@@ -127,8 +127,8 @@ export type Geometry =
  * City metadata and generation parameters
  */
 export interface CityMetadata {
-  type: 'Feature';
   id: 'values';
+  type: 'FeatureCollection' | string;   // Metadata marker
   generator: 'mfcg';                    // Generator identifier
   version: string;                      // Format version (e.g., "0.11.5")
   roadWidth: number;                    // Street/road width
@@ -141,8 +141,8 @@ export interface CityMetadata {
 /**
  * Individual feature in the city
  */
-export interface Feature extends Geometry {
-  type: Geometry['type'];
+export interface Feature {
+  type: string;
   id: string;                           // Feature identifier
   [key: string]: unknown;               // Allow additional properties
 }
@@ -313,15 +313,27 @@ export interface CitySummary {
 /**
  * Type guard to check if feature is metadata
  */
-export function isMetadataFeature(feature: Feature): feature is CityMetadata {
-  return feature.id === 'values';
+export function isMetadataFeature(feature: unknown): feature is CityMetadata {
+  return (
+    typeof feature === 'object' &&
+    feature !== null &&
+    'id' in feature &&
+    (feature as Record<string, unknown>).id === 'values'
+  );
 }
 
 /**
  * Type guard to check if feature is buildings
  */
-export function isBuildingsFeature(feature: Feature): feature is BuildingsFeature {
-  return feature.id === 'buildings' && feature.type === 'MultiPolygon';
+export function isBuildingsFeature(feature: unknown): feature is BuildingsFeature {
+  return (
+    typeof feature === 'object' &&
+    feature !== null &&
+    'id' in feature &&
+    'type' in feature &&
+    (feature as Record<string, unknown>).id === 'buildings' &&
+    (feature as Record<string, unknown>).type === 'MultiPolygon'
+  );
 }
 
 /**
