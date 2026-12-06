@@ -2,8 +2,8 @@
  * City-Enclaves Integration Service
  *
  * Integrates city data from Medieval Fantasy City Generator
- * with generated enclaves (districts, settlements) and their populations.
- * Uses dice-rolling tables to generate realistic population distributions.
+ * with a single generated enclave (settlement) sized according to city size.
+ * Uses city boundary complexity to estimate city size and population.
  */
 
 import { City } from '../models/City';
@@ -13,8 +13,8 @@ import { Settlement, SettlementType } from '../enclaves/types';
 export interface CityEnclaveMapping {
   cityId: string;
   cityName: string;
-  enclaves: MappedEnclave[];
-  totalPopulation: number;
+  enclave: MappedEnclave;
+  citySize: 'small' | 'medium' | 'large';
   createdAt: Date;
   seed: number;
 }
@@ -25,7 +25,7 @@ export interface MappedEnclave {
   type: SettlementType;
   population: number;
   features: EnclaveFeatures;
-  connections: string[]; // IDs of connected enclaves
+  description: string;
 }
 
 export interface EnclaveFeatures {
@@ -40,7 +40,7 @@ export interface EnclaveFeatures {
 }
 
 /**
- * Service to integrate city data with generated enclaves
+ * Service to integrate city data with a single generated enclave
  */
 export class CityEnclavesIntegration {
   private city: City;
@@ -54,126 +54,119 @@ export class CityEnclavesIntegration {
   }
 
   /**
-   * Generate complete city-enclaves mapping with population distribution
+   * Generate city enclave mapping with single enclave sized by city complexity
    */
   generateCityEnclaves(enclaveName: string): CityEnclaveMapping {
-    // Generate base settlements for the city
-    const baseSettlements = this.generateSettlements(5);
+    // Determine city size based on boundary complexity
+    const citySize = this.determineCitySize();
+    const population = this.calculatePopulationForSize(citySize);
 
-    // Create mapped enclaves with population distribution
-    const totalPopulation = this.calculateCityPopulation();
-    const populationDistribution = this.distributePopulation(baseSettlements.length, totalPopulation);
+    // Generate settlement for the enclave
+    const settlement = this.generateSettlement();
 
-    const mappedEnclaves: MappedEnclave[] = baseSettlements.map((settlement, index) => {
-      const population = populationDistribution[index];
-
-      return {
-        id: `enclave_${this.seed}_${index}`,
-        name: settlement.name,
-        type: settlement.type,
-        population,
-        features: this.generateEnclaveFeatures(population),
-        connections: this.findConnectedEnclaves(baseSettlements.length, index),
-      };
-    });
+    // Create mapped enclave
+    const mappedEnclave: MappedEnclave = {
+      id: `enclave_${this.seed}_0`,
+      name: settlement.name,
+      type: settlement.type,
+      population,
+      features: this.generateEnclaveFeatures(population),
+      description: this.generateDescription(citySize, population),
+    };
 
     return {
       cityId: this.generateCityId(),
       cityName: enclaveName,
-      enclaves: mappedEnclaves,
-      totalPopulation,
+      enclave: mappedEnclave,
+      citySize,
       createdAt: new Date(),
       seed: this.seed,
     };
   }
 
   /**
-   * Generate multiple settlements for the city
+   * Determine city size from boundary complexity (number of vertices in earth polygon)
+   * Small: < 65 vertices
+   * Medium: 65-85 vertices
+   * Large: > 85 vertices
    */
-  private generateSettlements(count: number): Settlement[] {
-    const settlements: Settlement[] = [];
+  private determineCitySize(): 'small' | 'medium' | 'large' {
+    const earthFeature = this.city.getFeatureById('earth');
     
-    for (let i = 0; i < count; i++) {
-      const options: TradingPostGeneratorOptions = {
-        seed: this.seed + i,
-      };
-      const settlement = this.tradingPostGenerator.generate(options);
-      settlements.push(settlement);
+    if (!earthFeature || typeof earthFeature !== 'object' || !('coordinates' in earthFeature)) {
+      return 'medium'; // Default to medium
     }
-    
-    return settlements;
+
+    const coords = (earthFeature as Record<string, unknown>).coordinates as unknown;
+    if (!Array.isArray(coords) || !Array.isArray(coords[0])) {
+      return 'medium'; // Default to medium
+    }
+
+    const vertexCount = (coords[0] as unknown[]).length;
+
+    if (vertexCount < 65) return 'small';
+    if (vertexCount < 85) return 'medium';
+    return 'large';
   }
 
   /**
-   * Estimate total city population based on city features
+   * Calculate population based on city size
    */
-  private calculateCityPopulation(): number {
-    // Use seed for deterministic population
-    const basePopulation = 2000;
-    // Create a seeded random by using modulo of seed
+  private calculatePopulationForSize(citySize: 'small' | 'medium' | 'large'): number {
+    // Use seed for deterministic variation within size category
     const seedRandom = ((this.seed * 9301 + 49297) % 233280) / 233280;
-    const variance = Math.floor(seedRandom * 2000) - 1000;
-    return Math.max(500, basePopulation + variance);
-  }
 
-  /**
-   * Distribute population among enclaves using weighted distribution
-   */
-  private distributePopulation(enclavesCount: number, totalPopulation: number): number[] {
-    const distribution: number[] = [];
-    const weights = this.generateWeights(enclavesCount);
-    const totalWeight = weights.reduce((a, b) => a + b, 0);
-
-    weights.forEach(weight => {
-      const population = Math.floor((weight / totalWeight) * totalPopulation);
-      distribution.push(population);
-    });
-
-    // Ensure exact total
-    const actual = distribution.reduce((a, b) => a + b, 0);
-    if (actual !== totalPopulation) {
-      distribution[0] += totalPopulation - actual;
+    switch (citySize) {
+      case 'small':
+        // Small cities: 300-800 inhabitants
+        return Math.floor(300 + seedRandom * 500);
+      case 'medium':
+        // Medium cities: 800-2500 inhabitants
+        return Math.floor(800 + seedRandom * 1700);
+      case 'large':
+        // Large cities: 2500-6000 inhabitants
+        return Math.floor(2500 + seedRandom * 3500);
     }
-
-    return distribution;
   }
 
   /**
-   * Generate random weights for enclave distribution
+   * Generate settlement for the enclave
    */
-  private generateWeights(count: number): number[] {
-    const weights: number[] = [];
-    // Use seed-based "random" for deterministic results
-    for (let i = 0; i < count; i++) {
-      const seedOffset = this.seed + i;
-      const seedRandom = ((seedOffset * 9301 + 49297) % 233280) / 233280;
-      // First enclave (main settlement) is always larger
-      weights.push(i === 0 ? seedRandom * 0.4 + 0.3 : seedRandom);
-    }
-    return weights;
+  private generateSettlement(): Settlement {
+    const options: TradingPostGeneratorOptions = {
+      seed: this.seed,
+    };
+    return this.tradingPostGenerator.generate(options);
   }
 
   /**
-   * Generate features for an enclave based on population
+   * Generate features for the enclave based on population
    */
   private generateEnclaveFeatures(population: number): EnclaveFeatures {
-    const populationLevel = population > 500 ? 'wealthy' : 
-                          population > 200 ? 'moderate' : 'poor';
+    // Prosperity levels based on population
+    let prosperity: 'poor' | 'moderate' | 'wealthy';
+    if (population < 500) {
+      prosperity = 'poor';
+    } else if (population < 2000) {
+      prosperity = 'moderate';
+    } else {
+      prosperity = 'wealthy';
+    }
 
     return {
-      hasMarket: population > 100,
-      hasTemple: population > 50,
-      hasGuild: population > 300,
-      hasInn: population > 75,
-      hasGuard: population > 150,
-      prosperity: populationLevel,
+      hasMarket: population > 400,
+      hasTemple: population > 300,
+      hasGuild: population > 1000,
+      hasInn: population > 200,
+      hasGuard: population > 500,
+      prosperity,
       culture: this.generateCulture(),
       governmentType: this.generateGovernment(),
     };
   }
 
   /**
-   * Generate culture for an enclave
+   * Generate culture for the enclave
    */
   private generateCulture(): string {
     const cultures = [
@@ -186,29 +179,39 @@ export class CityEnclavesIntegration {
       'Elven',
       'Mixed',
     ];
-    return cultures[Math.floor(Math.random() * cultures.length)];
+    // Use seed to pick deterministically
+    const index = Math.floor(((this.seed * 9301 + 49297) % 233280) / 233280 * cultures.length);
+    return cultures[index];
   }
 
   /**
-   * Generate government type for an enclave
+   * Generate government type for the enclave
    */
   private generateGovernment(): 'independent' | 'vassal' | 'mercenary' {
-    const rand = Math.random();
-    if (rand < 0.3) return 'independent';
+    const rand = ((this.seed * 9301 + 49297) % 233280) / 233280;
+    if (rand < 0.4) return 'independent';
     if (rand < 0.7) return 'vassal';
     return 'mercenary';
   }
 
   /**
-   * Find connected enclaves (adjacent districts/settlements)
+   * Generate a description of the enclave
    */
-  private findConnectedEnclaves(totalEnclaves: number, currentIndex: number): string[] {
-    const connections: string[] = [];
-    // Simple connection: adjacent enclaves in list
-    // In a real implementation, this would use geographical data
-    if (currentIndex > 0) connections.push(`enclave_${this.seed}_${currentIndex - 1}`);
-    if (currentIndex < totalEnclaves - 1) connections.push(`enclave_${this.seed}_${currentIndex + 1}`);
-    return connections;
+  private generateDescription(citySize: 'small' | 'medium' | 'large', population: number): string {
+    const sizeDesc = {
+      small: 'a small settlement',
+      medium: 'a town of moderate size',
+      large: 'a major city',
+    };
+
+    const popDesc = {
+      poor: 'struggling with limited resources',
+      moderate: 'managing with reasonable commerce',
+      wealthy: 'thriving with active trade',
+    };
+
+    const prosperity = population < 500 ? 'poor' : population < 2000 ? 'moderate' : 'wealthy';
+    return `${sizeDesc[citySize]} with approximately ${population.toLocaleString()} inhabitants, ${popDesc[prosperity as keyof typeof popDesc]}.`;
   }
 
   /**
@@ -232,4 +235,5 @@ export class CityEnclavesIntegration {
     return this.city;
   }
 }
+
 

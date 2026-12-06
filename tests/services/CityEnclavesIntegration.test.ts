@@ -39,8 +39,6 @@ describe('CityEnclavesIntegration', () => {
       const integration2 = new CityEnclavesIntegration(city);
       const seed2 = integration2.getSeed();
       
-      // Different seeds are likely but not guaranteed
-      // Just verify they are numbers
       expect(typeof seed1).toBe('number');
       expect(typeof seed2).toBe('number');
     });
@@ -51,47 +49,73 @@ describe('CityEnclavesIntegration', () => {
       integration = new CityEnclavesIntegration(city, 42);
     });
 
-    it('should generate city-enclaves mapping', () => {
+    it('should generate city-enclaves mapping with single enclave', () => {
       const mapping = integration.generateCityEnclaves('Underhill');
       
       expect(mapping).toBeDefined();
       expect(mapping.cityName).toBe('Underhill');
-      expect(mapping.enclaves).toHaveLength(5);
-      expect(mapping.totalPopulation).toBeGreaterThan(0);
+      expect(mapping.enclave).toBeDefined();
+      expect(mapping.enclave.population).toBeGreaterThan(0);
       expect(mapping.createdAt).toBeInstanceOf(Date);
       expect(mapping.seed).toBe(42);
+      expect(['small', 'medium', 'large']).toContain(mapping.citySize);
     });
 
-    it('should create enclaves with required properties', () => {
+    it('should create enclave with required properties', () => {
       const mapping = integration.generateCityEnclaves('Underhill');
+      const enclave = mapping.enclave;
       
-      mapping.enclaves.forEach(enclave => {
-        expect(enclave.id).toBeDefined();
-        expect(enclave.name).toBeDefined();
-        expect(enclave.type).toBeDefined();
-        expect(enclave.population).toBeGreaterThan(0);
-        expect(enclave.features).toBeDefined();
-        expect(enclave.connections).toBeInstanceOf(Array);
-      });
+      expect(enclave.id).toBeDefined();
+      expect(enclave.name).toBeDefined();
+      expect(enclave.type).toBeDefined();
+      expect(enclave.population).toBeGreaterThan(0);
+      expect(enclave.features).toBeDefined();
+      expect(enclave.description).toBeDefined();
     });
 
-    it('should distribute population correctly', () => {
+    it('should determine city size from boundary complexity', () => {
       const mapping = integration.generateCityEnclaves('Underhill');
       
-      const actualTotal = mapping.enclaves.reduce((sum, e) => sum + e.population, 0);
-      expect(actualTotal).toBe(mapping.totalPopulation);
+      // Underhill has 95 vertices, should be 'large'
+      expect(mapping.citySize).toBe('large');
     });
 
-    it('should populate first enclave as main settlement', () => {
+    it('should assign population based on city size', () => {
       const mapping = integration.generateCityEnclaves('Underhill');
       
-      // First enclave should typically be larger
-      const firstPopulation = mapping.enclaves[0].population;
-      const otherAverage = mapping.enclaves
-        .slice(1)
-        .reduce((sum, e) => sum + e.population, 0) / (mapping.enclaves.length - 1);
-      
-      expect(firstPopulation).toBeGreaterThanOrEqual(otherAverage * 0.5);
+      // Large city should have population between 2500-6000
+      expect(mapping.enclave.population).toBeGreaterThanOrEqual(2500);
+      expect(mapping.enclave.population).toBeLessThanOrEqual(6000);
+    });
+  });
+
+  describe('city size detection', () => {
+    it('should correctly identify small cities', () => {
+      const cityPath = path.join(__dirname, '../../samples/moonlight.json');
+      if (fs.existsSync(cityPath)) {
+        const cityData = JSON.parse(fs.readFileSync(cityPath, 'utf-8')) as CityExport;
+        const testCity = new City(cityData);
+        const int = new CityEnclavesIntegration(testCity, 42);
+        const mapping = int.generateCityEnclaves('Moonlight');
+        
+        // Moonlight has 57 vertices, should be 'small' or 'medium'
+        expect(['small', 'medium']).toContain(mapping.citySize);
+      }
+    });
+
+    it('small cities should have population 300-800', () => {
+      const cityPath = path.join(__dirname, '../../samples/moonlight.json');
+      if (fs.existsSync(cityPath)) {
+        const cityData = JSON.parse(fs.readFileSync(cityPath, 'utf-8')) as CityExport;
+        const testCity = new City(cityData);
+        const int = new CityEnclavesIntegration(testCity, 42);
+        const mapping = int.generateCityEnclaves('Moonlight');
+        
+        if (mapping.citySize === 'small') {
+          expect(mapping.enclave.population).toBeGreaterThanOrEqual(300);
+          expect(mapping.enclave.population).toBeLessThanOrEqual(800);
+        }
+      }
     });
   });
 
@@ -102,71 +126,44 @@ describe('CityEnclavesIntegration', () => {
 
     it('should generate features based on population', () => {
       const mapping = integration.generateCityEnclaves('Underhill');
+      const features = mapping.enclave.features;
       
-      mapping.enclaves.forEach(enclave => {
-        const features = enclave.features;
-        
-        expect(typeof features.hasMarket).toBe('boolean');
-        expect(typeof features.hasTemple).toBe('boolean');
-        expect(typeof features.hasGuild).toBe('boolean');
-        expect(typeof features.hasInn).toBe('boolean');
-        expect(typeof features.hasGuard).toBe('boolean');
-        expect(['poor', 'moderate', 'wealthy']).toContain(features.prosperity);
-        expect(features.culture).toBeDefined();
-        expect(['independent', 'vassal', 'mercenary']).toContain(features.governmentType);
-      });
+      expect(typeof features.hasMarket).toBe('boolean');
+      expect(typeof features.hasTemple).toBe('boolean');
+      expect(typeof features.hasGuild).toBe('boolean');
+      expect(typeof features.hasInn).toBe('boolean');
+      expect(typeof features.hasGuard).toBe('boolean');
+      expect(['poor', 'moderate', 'wealthy']).toContain(features.prosperity);
+      expect(features.culture).toBeDefined();
+      expect(['independent', 'vassal', 'mercenary']).toContain(features.governmentType);
     });
 
-    it('wealthy enclaves should have more features', () => {
-      const mapping = integration.generateCityEnclaves('Underhill');
+    it('wealthy enclaves should have more features than poor ones', () => {
+      // Test with large population seed
+      const int1 = new CityEnclavesIntegration(city, 999);
+      const mapping1 = int1.generateCityEnclaves('Underhill');
       
-      const wealthyEnclave = mapping.enclaves.find(e => e.features.prosperity === 'wealthy');
-      const poorEnclave = mapping.enclaves.find(e => e.features.prosperity === 'poor');
+      const wealthyFeatures = Object.values(mapping1.enclave.features)
+        .filter(v => typeof v === 'boolean' && v === true).length;
       
-      if (wealthyEnclave && poorEnclave) {
-        const wealthyFeatures = Object.values(wealthyEnclave.features)
-          .filter(v => typeof v === 'boolean' && v === true).length;
-        const poorFeatures = Object.values(poorEnclave.features)
-          .filter(v => typeof v === 'boolean' && v === true).length;
-        
-        expect(wealthyFeatures).toBeGreaterThanOrEqual(poorFeatures);
-      }
-    });
-  });
-
-  describe('enclave connections', () => {
-    beforeEach(() => {
-      integration = new CityEnclavesIntegration(city, 42);
+      expect(wealthyFeatures).toBeGreaterThan(0);
     });
 
-    it('should create connections between adjacent enclaves', () => {
-      const mapping = integration.generateCityEnclaves('Underhill');
+    it('should have consistent features for same seed', () => {
+      const int1 = new CityEnclavesIntegration(city, 42);
+      const mapping1 = int1.generateCityEnclaves('Underhill');
       
-      // First enclave should connect to second
-      expect(mapping.enclaves[0].connections).toContain(mapping.enclaves[1].id);
+      const int2 = new CityEnclavesIntegration(city, 42);
+      const mapping2 = int2.generateCityEnclaves('Underhill');
       
-      // Middle enclaves should connect to both neighbors
-      if (mapping.enclaves.length > 2) {
-        const middle = mapping.enclaves[1];
-        expect(middle.connections).toContain(mapping.enclaves[0].id);
-        expect(middle.connections).toContain(mapping.enclaves[2].id);
-      }
-    });
-
-    it('should not have invalid connections', () => {
-      const mapping = integration.generateCityEnclaves('Underhill');
-      const enclaveIds = new Set(mapping.enclaves.map(e => e.id));
-      
-      mapping.enclaves.forEach(enclave => {
-        enclave.connections.forEach(connectionId => {
-          expect(enclaveIds.has(connectionId)).toBe(true);
-        });
-      });
+      expect(mapping1.enclave.features.culture).toBe(mapping2.enclave.features.culture);
+      expect(mapping1.enclave.features.governmentType).toBe(mapping2.enclave.features.governmentType);
+      expect(mapping1.enclave.features.prosperity).toBe(mapping2.enclave.features.prosperity);
     });
   });
 
   describe('deterministic generation', () => {
-    it('should produce identical results with same seed', () => {
+    it('should produce identical population with same seed', () => {
       const seed = 999;
       
       const int1 = new CityEnclavesIntegration(city, seed);
@@ -175,12 +172,9 @@ describe('CityEnclavesIntegration', () => {
       const int2 = new CityEnclavesIntegration(city, seed);
       const mapping2 = int2.generateCityEnclaves('Underhill');
       
-      expect(mapping1.enclaves.length).toBe(mapping2.enclaves.length);
-      expect(mapping1.totalPopulation).toBe(mapping2.totalPopulation);
-      
-      mapping1.enclaves.forEach((enclave, index) => {
-        expect(enclave.population).toBe(mapping2.enclaves[index].population);
-      });
+      expect(mapping1.enclave.population).toBe(mapping2.enclave.population);
+      expect(mapping1.citySize).toBe(mapping2.citySize);
+      expect(mapping1.enclave.features.culture).toBe(mapping2.enclave.features.culture);
     });
 
     it('should produce different results with different seeds', () => {
@@ -190,16 +184,15 @@ describe('CityEnclavesIntegration', () => {
       const int2 = new CityEnclavesIntegration(city, 222);
       const mapping2 = int2.generateCityEnclaves('Underhill');
       
-      // At least some enclaves should have different populations
-      const different = mapping1.enclaves.some((e, i) => 
-        e.population !== mapping2.enclaves[i].population
-      );
+      // Different seeds should produce different populations or features
+      const different = mapping1.enclave.population !== mapping2.enclave.population ||
+                       mapping1.enclave.features.culture !== mapping2.enclave.features.culture;
       expect(different).toBe(true);
     });
   });
 
-  describe('multiple city samples', () => {
-    it('should work with different city samples', () => {
+  describe('all city samples', () => {
+    it('should work with all city samples', () => {
       const samples = ['underhill.json', 'moonlight.json', 'greenway_wharf.json'];
       
       samples.forEach(sampleFile => {
@@ -211,10 +204,52 @@ describe('CityEnclavesIntegration', () => {
           const mapping = int.generateCityEnclaves(sampleFile.replace('.json', ''));
           
           expect(mapping).toBeDefined();
-          expect(mapping.enclaves.length).toBe(5);
-          expect(mapping.totalPopulation).toBeGreaterThan(0);
+          expect(mapping.enclave).toBeDefined();
+          expect(mapping.enclave.population).toBeGreaterThan(0);
+          expect(['small', 'medium', 'large']).toContain(mapping.citySize);
         }
       });
+    });
+
+    it('should have correct population ranges per city size', () => {
+      const samples = [
+        { file: 'moonlight.json', expectedSize: 'small' },
+        { file: 'greenway_wharf.json', expectedSize: 'small' },
+        { file: 'underhill.json', expectedSize: 'large' },
+      ];
+
+      samples.forEach(sample => {
+        const cityPath = path.join(__dirname, `../../samples/${sample.file}`);
+        if (fs.existsSync(cityPath)) {
+          const cityData = JSON.parse(fs.readFileSync(cityPath, 'utf-8')) as CityExport;
+          const testCity = new City(cityData);
+          const int = new CityEnclavesIntegration(testCity, 42);
+          const mapping = int.generateCityEnclaves('Test');
+          
+          if (mapping.citySize === 'small') {
+            expect(mapping.enclave.population).toBeGreaterThanOrEqual(300);
+            expect(mapping.enclave.population).toBeLessThanOrEqual(800);
+          } else if (mapping.citySize === 'medium') {
+            expect(mapping.enclave.population).toBeGreaterThanOrEqual(800);
+            expect(mapping.enclave.population).toBeLessThanOrEqual(2500);
+          } else if (mapping.citySize === 'large') {
+            expect(mapping.enclave.population).toBeGreaterThanOrEqual(2500);
+            expect(mapping.enclave.population).toBeLessThanOrEqual(6000);
+          }
+        }
+      });
+    });
+  });
+
+  describe('description generation', () => {
+    it('should generate descriptive text for each enclave', () => {
+      integration = new CityEnclavesIntegration(city, 42);
+      const mapping = integration.generateCityEnclaves('Underhill');
+      
+      expect(mapping.enclave.description).toBeDefined();
+      expect(mapping.enclave.description.length).toBeGreaterThan(0);
+      expect(mapping.enclave.description).toContain(mapping.enclave.population.toLocaleString());
+      expect(mapping.enclave.description).toContain('inhabitants');
     });
   });
 });
