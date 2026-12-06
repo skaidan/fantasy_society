@@ -1,0 +1,1 @@
+export { SocietyGenerator } from './SocietyGenerator';
