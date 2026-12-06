@@ -44,7 +44,7 @@ export class FactionGenerator {
       id,
       name,
       type,
-      description: this.generateDescription(type, name),
+      description: this.generateDescription(type),
       leader: `npc_faction_leader_${index}`, // Will be replaced by NPC generator
       members: [],
       influence: basePower,
@@ -132,7 +132,7 @@ export class FactionGenerator {
     return `${prefix} ${suffix}`;
   }
 
-  private generateDescription(type: FactionType, name: string): string {
+  private generateDescription(type: FactionType): string {
     const descriptions: Record<FactionType, string[]> = {
       government: [
         `The official governing body of the city, responsible for law and order`,
