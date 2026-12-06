@@ -38,23 +38,127 @@ Complete testing, documentation, and examples.
 
 For detailed roadmap, see [INTEGRATION_ROADMAP.md](./docs/INTEGRATION_ROADMAP.md) (coming soon)
 
-## 📋 Project Structure (Coming Soon)
+## 📋 Project Structure
 
 ```
 src/
-├── models/           # TypeScript interfaces for city JSON
+├── types/            # TypeScript type definitions
+├── models/           # City and Society models
 ├── parsers/          # JSON parsing logic
-├── services/         # Business logic
-├── generators/       # Society generation algorithms
-└── types/            # Shared types
-tests/
-docs/
+├── validators/       # Schema validation
+├── generators/       # Generation algorithms
+│   ├── NPCGenerator.ts
+│   ├── FactionGenerator.ts
+│   ├── SocietyGenerator.ts
+│   └── index.ts
+├── utils/            # Utility functions (geometry, etc.)
+└── index.ts
+tests/                # Comprehensive test suite (150+ tests)
+docs/                 # Documentation
 samples/              # Sample city JSON exports
 ```
 
+## 🚀 Quick Start
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/skaidan/fantasy_society.git
+cd fantasy_society
+
+# Install dependencies
+npm install
+
+# Build the project
+npm run build
+
+# Run tests
+npm run test
+```
+
+### Basic Usage
+
+```typescript
+import { NPCGenerator, FactionGenerator, SocietyGenerator } from './src/generators';
+
+// Generate NPCs
+const npcGen = new NPCGenerator({ seed: 12345 });
+const npcs = npcGen.generateNPCs(50, ['faction_1', 'faction_2']);
+
+// Generate factions
+const factionGen = new FactionGenerator({ seed: 12345 });
+const factions = factionGen.generateFactions(5);
+
+// Generate complete society
+const societyGen = new SocietyGenerator({ seed: 12345 });
+const society = societyGen.generate('The Great Kingdom');
+const report = societyGen.generateReport(society);
+
+console.log(`Generated society: ${society.name}`);
+console.log(`NPCs: ${society.npcs.length}`);
+console.log(`Factions: ${society.factions.length}`);
+console.log(`Conflicts: ${society.conflicts.length}`);
+```
+
+### Available Commands
+
+```bash
+npm run build        # Compile TypeScript to JavaScript
+npm run test         # Run all tests (Jest)
+npm run test:watch   # Watch mode for tests
+npm run lint         # Check code quality (ESLint)
+npm run format       # Auto-format code (Prettier)
+npm run dev          # Run with ts-node
+npm run docs         # Generate API documentation
+```
+
+## 📖 Documentation
+
+- **[JSON_SCHEMA.md](./docs/JSON_SCHEMA.md)** - Medieval Fantasy City Generator JSON format
+- **[INTEGRATION_ROADMAP.md](./docs/INTEGRATION_ROADMAP.md)** - Detailed project roadmap
+- **[PHASE2_COMPLETE.md](./docs/PHASE2_COMPLETE.md)** - Phase 2 completion details
+
+## 🧪 Testing
+
+The project includes comprehensive test coverage:
+
+```bash
+# Run all tests
+npm run test
+
+# Run specific test suite
+npm test -- NPCGenerator
+
+# Watch mode
+npm run test:watch
+```
+
+**Current Status**: ✅ 150/150 tests passing
+
+## 📊 Current Implementation Status
+
+### ✅ Completed
+- **Phase 1**: Research & JSON format analysis
+- **Phase 2**: TypeScript infrastructure & base generators
+  - ✅ NPCGenerator (30 tests)
+  - ✅ FactionGenerator (20 tests)
+  - ✅ City parser & validator (20 tests)
+  - ✅ Geometry utilities (23 tests)
+
+### ⏳ In Progress
+- **Phase 3**: Society generation systems
+  - Economy system
+  - Social hierarchy
+  - Culture system
+  - Conflict generation
+  - City→Society integration
+
 ## 🤝 Contributing
 
-This is an active development project. Check the roadmap for contribution opportunities.
+This is an active development project. For Phase 3 implementation details, see:
+- [docs/PHASE3_PLAN.md](./docs/PHASE3_PLAN.md)
+- [docs/PHASE3_QUICKSTART.md](./docs/PHASE3_QUICKSTART.md)
 
 ## 📄 License
 
