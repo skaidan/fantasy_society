@@ -113,17 +113,45 @@ console.log(`Factions: ${society.factions.length}`);
 console.log(`Conflicts: ${society.conflicts.length}`);
 ```
 
-### Available Commands
+## 🎮 Examples
+
+### Generate a Society from a City
+
+```typescript
+import { City } from './src/models/City';
+import { CityEnclavesIntegration } from './src/services/CityEnclavesIntegration';
+
+// Load a city exported from Medieval Fantasy City Generator
+const cityData = JSON.parse(fs.readFileSync('my_city.json'));
+const city = new City(cityData);
+
+// Generate enclaves for the city
+const integration = new CityEnclavesIntegration(city, 42);
+const mapping = integration.generateCityEnclaves('My City');
+
+// Access generated enclaves
+mapping.enclaves.forEach(enclave => {
+  console.log(`${enclave.name}: ${enclave.population} inhabitants`);
+  console.log(`- Culture: ${enclave.features.culture}`);
+  console.log(`- Prosperity: ${enclave.features.prosperity}`);
+  console.log(`- Government: ${enclave.features.governmentType}`);
+});
+```
+
+### Run Live Examples
 
 ```bash
-npm run build        # Compile TypeScript to JavaScript
-npm run test         # Run all tests (Jest)
-npm run test:watch   # Watch mode for tests
-npm run lint         # Check code quality (ESLint)
-npm run format       # Auto-format code (Prettier)
-npm run dev          # Run with ts-node
-npm run docs         # Generate API documentation
+# Generate a society from scratch
+npx tsx example.mjs
+
+# Generate trading posts (enclaves)
+npx tsx example-enclaves.mjs
+
+# Integrate city with enclaves
+npx tsx example-city-integration.js
 ```
+
+Each example shows different capabilities of the system.
 
 ## 📖 Documentation
 
@@ -157,14 +185,18 @@ npm run test:watch
   - ✅ FactionGenerator (20 tests)
   - ✅ City parser & validator (20 tests)
   - ✅ Geometry utilities (23 tests)
+- **Phase 3**: Enclave generation & city integration
+  - ✅ TradingPostGenerator (dice-based settlements)
+  - ✅ CityEnclavesIntegration (connect cities with enclaves)
+  - ✅ Population distribution & features
+  - ✅ 186 total tests passing
 
 ### ⏳ In Progress
-- **Phase 3**: Society generation systems
-  - Economy system
-  - Social hierarchy
-  - Culture system
-  - Conflict generation
-  - City→Society integration
+- **Phase 4**: Society integration & NPCs
+  - Generate NPCs within enclaves
+  - Create factions based on enclave culture
+  - Build economy system
+  - Implement conflict generation
 
 ## 🤝 Contributing
 
