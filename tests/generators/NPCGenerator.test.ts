@@ -43,7 +43,7 @@ describe('NPCGenerator', () => {
       expect(npc.motivations).toBeDefined();
       expect(npc.fears).toBeDefined();
       expect(npc.desires).toBeDefined();
-      expect(npc.isAlive).toBeInstanceOf(Boolean);
+      expect(typeof npc.isAlive).toBe('boolean');
       expect(npc.wealth).toBeGreaterThanOrEqual(0);
     });
 
@@ -186,7 +186,6 @@ describe('NPCGenerator', () => {
       const npcs = generator.generateNPCs(100, ['faction_1']);
 
       const heroes = npcs.filter(n => n.archetype === 'hero');
-      const sages = npcs.filter(n => n.archetype === 'sage');
       const innocents = npcs.filter(n => n.archetype === 'innocent');
 
       if (heroes.length > 0 && innocents.length > 0) {

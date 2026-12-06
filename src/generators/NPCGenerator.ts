@@ -60,7 +60,7 @@ export class NPCGenerator {
       reputation: this.generateReputation(archetype),
       influence: this.generateInfluence(archetype),
       isAlive: this.seededRandom() > 0.1, // 90% alive
-      wealth: this.generateWealth(profession, archetype),
+      wealth: this.generateWealth(profession),
       knownSecrets: [],
     };
   }
@@ -339,7 +339,7 @@ export class NPCGenerator {
     return Math.floor(this.seededRandom() * 100);
   }
 
-  private generateWealth(profession: string, archetype: NPCArchetype): number {
+  private generateWealth(profession: string): number {
     // Wealthy professions
     if (profession === 'Merchant' || profession === 'Trader' || profession === 'Noble') {
       return 5000 + Math.floor(this.seededRandom() * 50000);
