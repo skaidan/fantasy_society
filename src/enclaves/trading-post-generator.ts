@@ -5,7 +5,21 @@
 
 import { DiceRoller, ModifierStack, processTableLookup } from './dice';
 import { TRADING_POST_TABLES } from './tables-trading-post';
-import { Settlement, SettlementType } from './types';
+import {
+  Settlement,
+  SettlementType,
+  Origin,
+  Age,
+  Specialty,
+  VisitorFlow,
+  Condition,
+  SettlementSize,
+  PopulationDensity,
+  Leadership,
+  LawEnforcement,
+  CrimeRate,
+  Wealth,
+} from './types';
 
 export interface TradingPostGeneratorOptions {
   seed?: number;
@@ -188,32 +202,32 @@ export class TradingPostGenerator {
     const settlement: Settlement = {
       type: SettlementType.TRADING_POST,
       name: options.name || this.generateName(),
-      origin: originResult.value as any,
-      age: ageResult.result.value as any,
+      origin: originResult.value as Origin,
+      age: ageResult.result.value as Age,
       ageRoll: ageResult.roll,
-      specialty: specialtyResult.value as any,
-      visitorsFlow: visitorFlowResult.result.value as any,
+      specialty: specialtyResult.value as Specialty,
+      visitorsFlow: visitorFlowResult.result.value as VisitorFlow,
       visitorsFlowRoll: visitorFlowResult.roll,
-      condition: conditionResult.result.value as any,
+      condition: conditionResult.result.value as Condition,
       conditionRoll: conditionResult.roll,
-      size: sizeResult.result.value as any,
+      size: sizeResult.result.value as SettlementSize,
       sizeRoll: sizeResult.roll,
-      populationDensity: popDensityResult.result.value as any,
+      populationDensity: popDensityResult.result.value as PopulationDensity,
       populationDensityRoll: popDensityResult.roll,
       estimatedPopulation: populationEstimate,
-      leadership: leadershipResult.value as any,
+      leadership: leadershipResult.value as Leadership,
       leadershipRoll,
-      lawEnforcement: lawEnforcementResult.result.value as any,
+      lawEnforcement: lawEnforcementResult.result.value as LawEnforcement,
       lawEnforcementRoll,
-      crimeRate: crimeRateResult.result.value as any,
+      crimeRate: crimeRateResult.result.value as CrimeRate,
       crimeRateRoll: crimeRateResult.roll,
-      wealthLevel: wealthResult.result.value as any,
+      wealthLevel: wealthResult.result.value as Wealth,
       wealthRoll,
       shops,
       services,
       placesOfWorship: [],
       createdAt: new Date(),
-      seed: this.roller as any,
+      seed: this.roller as unknown as number,
       rolls,
     };
 
