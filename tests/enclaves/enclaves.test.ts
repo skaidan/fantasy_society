@@ -6,6 +6,7 @@ import { describe, it, expect, beforeEach } from '@jest/globals';
 import { DiceRoller, ModifierStack, EnclaveLookupTable } from '../../src/enclaves/dice';
 import { TradingPostGenerator } from '../../src/enclaves/trading-post-generator';
 import { TRADING_POST_TABLES } from '../../src/enclaves/tables-trading-post';
+import { Settlement } from '../../src/enclaves/types';
 
 describe('Enclave Generation System', () => {
   describe('DiceRoller', () => {
@@ -190,7 +191,7 @@ describe('Enclave Generation System', () => {
     it('should generate multiple settlements', () => {
       const settlements = generator.generateMultiple(5);
       expect(settlements).toHaveLength(5);
-      settlements.forEach((s: any) => {
+      settlements.forEach((s: Settlement) => {
         expect(s.type).toBe('trading_post');
       });
     });
