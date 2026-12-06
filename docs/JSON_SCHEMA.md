@@ -1,0 +1,369 @@
+# Medieval Fantasy City Generator - JSON Schema Documentation
+
+**Version**: 0.11.5 (from watabou's Medieval Fantasy City Generator)  
+**Format**: GeoJSON FeatureCollection  
+**Last Updated**: 2026-12-06  
+
+---
+
+## Overview
+
+The Medieval Fantasy City Generator exports cities as **GeoJSON FeatureCollections**. Each city consists of multiple geometric features representing different aspects of the urban layout.
+
+### File Structure
+```json
+{
+  "type": "FeatureCollection",
+  "features": [
+    // Multiple features listed below
+  ]
+}
+```
+
+---
+
+## Features (Layers)
+
+Each exported city contains the following features (13-14 depending on configuration):
+
+### 1. **values** (Metadata)
+**Type**: Feature (not geometric)  
+**Purpose**: Global configuration and generation parameters
+
+**Properties**:
+```typescript
+{
+  "type": "Feature",
+  "id": "values",
+  "generator": "mfcg",           // Generator identifier
+  "version": "0.11.5",           // Format version
+  "roadWidth": number,           // Road/street width in units
+  "wallThickness": number,       // Wall thickness for city boundaries
+  "towerRadius": number,         // Tower/wall tower radius
+  "riverWidth": number           // Width of rivers/water bodies
+}
+```
+
+### 2. **earth** (City Boundary)
+**Type**: Polygon  
+**Purpose**: Outer boundary/perimeter of the city
+
+**Structure**:
+```typescript
+{
+  "type": "Polygon",
+  "id": "earth",
+  "coordinates": [
+    [
+      [x1, y1],
+      [x2, y2],
+      ...
+      [xN, yN]
+    ]
+  ]
+}
+```
+
+**Coordinates**: Array of [longitude, latitude] pairs forming the city perimeter
+
+### 3. **buildings** (Structures)
+**Type**: MultiPolygon  
+**Purpose**: Individual buildings and structures
+
+**Structure**:
+```typescript
+{
+  "type": "MultiPolygon",
+  "id": "buildings",
+  "coordinates": [
+    [           // First building
+      [[x1, y1], [x2, y2], ..., [xN, yN]]
+    ],
+    [           // Second building
+      [[x1, y1], [x2, y2], ..., [xN, yN]]
+    ]
+    // ... more buildings
+  ]
+}
+```
+
+**Notes**:
+- Each building is a closed polygon
+- MultiPolygon means multiple separate buildings in one feature
+- Coordinates describe the building footprint/outline
+
+### 4. **roads** (Streets and Paths)
+**Type**: MultiLineString  
+**Purpose**: Streets, roads, and pathways
+
+**Structure**:
+```typescript
+{
+  "type": "MultiLineString",
+  "id": "roads",
+  "coordinates": [
+    [[x1, y1], [x2, y2], ..., [xN, yN]],  // First road
+    [[x1, y1], [x2, y2], ..., [xM, yM]],  // Second road
+    // ... more roads
+  ]
+}
+```
+
+**Notes**:
+- Roads are lines connecting intersections
+- Form a connected network throughout the city
+- Width defined by `roadWidth` in metadata
+
+### 5. **water** (Water Bodies)
+**Type**: MultiPolygon  
+**Purpose**: Water features, lakes, ponds
+
+**Structure**: Similar to buildings - multiple polygons
+
+### 6. **rivers** (Flowing Water)
+**Type**: MultiLineString  
+**Purpose**: River and stream paths
+
+**Structure**: Similar to roads - multiple line strings
+
+### 7. **walls** (Defensive Walls)
+**Type**: MultiLineString  
+**Purpose**: City walls, fortifications
+
+**Structure**: Similar to roads - multiple line strings  
+**Width**: Defined by `wallThickness` in metadata
+
+### 8. **districts** (Zones/Regions)
+**Type**: MultiPolygon  
+**Purpose**: Named districts or neighborhoods
+
+**Structure**: Similar to buildings - multiple polygons
+
+**Notes**:
+- Larger areas than individual buildings
+- May represent neighborhoods or districts
+
+### 9. **greens** (Parks/Green Spaces)
+**Type**: MultiPolygon  
+**Purpose**: Parks, gardens, public green spaces
+
+**Structure**: Similar to buildings - multiple polygons
+
+### 10. **squares** (Plazas)
+**Type**: MultiPolygon  
+**Purpose**: Public squares, plazas, open areas
+
+**Structure**: Similar to buildings - multiple polygons
+
+### 11. **trees** (Vegetation)
+**Type**: MultiPoint  
+**Purpose**: Individual trees or vegetation markers
+
+**Structure**:
+```typescript
+{
+  "type": "MultiPoint",
+  "id": "trees",
+  "coordinates": [
+    [x1, y1],
+    [x2, y2],
+    // ... more tree locations
+  ]
+}
+```
+
+### 12. **fields** (Agricultural Areas)
+**Type**: MultiPolygon  
+**Purpose**: Fields, farmland outside city
+
+**Structure**: Similar to buildings - multiple polygons
+
+### 13. **prisms** (3D Building Models - Optional)
+**Type**: Can vary  
+**Purpose**: 3D representations for visualization
+
+**Notes**:
+- May not be present in all exports
+- Used by City Viewer for 3D visualization
+
+### 14. **planks** (Platforms/Docks - Optional)
+**Type**: MultiPolygon  
+**Purpose**: Docks, platforms, or specialized structures
+
+**Notes**:
+- Appears when city has water access
+- Represents ports or wharfs
+
+---
+
+## Coordinate System
+
+- **Type**: Cartesian coordinates (not latitude/longitude)
+- **Origin**: Arbitrary
+- **Units**: Relative units (not geographic)
+- **Scale**: Defined by city size and generation parameters
+- **Example Range**: -1500 to +2000 for coordinates (varies per city)
+
+---
+
+## Data Types Summary
+
+| Feature | Type | Cardinality | Contains |
+|---------|------|-------------|----------|
+| values | Feature | 1 | Metadata only |
+| earth | Polygon | 1 | City boundary |
+| buildings | MultiPolygon | 1 | Multiple building footprints |
+| roads | MultiLineString | 1 | Multiple street paths |
+| water | MultiPolygon | 1 | Multiple water bodies |
+| rivers | MultiLineString | 1 | Multiple river paths |
+| walls | MultiLineString | 1 | Multiple wall segments |
+| districts | MultiPolygon | 1 | Multiple district areas |
+| greens | MultiPolygon | 1 | Multiple green spaces |
+| squares | MultiPolygon | 1 | Multiple plaza areas |
+| trees | MultiPoint | 1 | Multiple tree locations |
+| fields | MultiPolygon | 1 | Multiple field areas |
+| prisms | Varies | 0-1 | 3D model data (optional) |
+| planks | MultiPolygon | 0-1 | Dock/platform areas (optional) |
+
+---
+
+## Example: Complete City Structure
+
+```json
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "values",
+      "generator": "mfcg",
+      "version": "0.11.5",
+      "roadWidth": 8,
+      "wallThickness": 7.6,
+      "towerRadius": 7.6,
+      "riverWidth": 40.5
+    },
+    {
+      "type": "Polygon",
+      "id": "earth",
+      "coordinates": [[[-1214.596, 1027.641], ...]]
+    },
+    {
+      "type": "MultiPolygon",
+      "id": "buildings",
+      "coordinates": [[[[-46.269, 40.606], ...]]]
+    },
+    {
+      "type": "MultiLineString",
+      "id": "roads",
+      "coordinates": [[[-100, 50], [-50, 60], ...], ...]
+    },
+    // ... more features
+  ]
+}
+```
+
+---
+
+## Sample Cities Analyzed
+
+| File | Features | Metadata |
+|------|----------|----------|
+| greenway_wharf.json | 14 | Road: 8, Wall: 7.6, River: 40.5 |
+| moonlight.json | 13 | Road: 8, Wall: 7.6, River: 40.5 |
+| underhill.json | 14 | Road: 8, Wall: 7.6, River: 40.5 |
+
+---
+
+## Key Insights
+
+1. **GeoJSON Standard**: Uses standard GeoJSON format for geographic data
+2. **Modular Design**: Each urban element is a separate feature/layer
+3. **Multi-Entity Support**: Uses MultiPolygon and MultiLineString for efficiency
+4. **Metadata-Driven**: Configuration parameters stored in "values" feature
+5. **Deterministic**: Same seed should produce identical layout
+6. **Scalable**: Structure supports cities of various sizes
+7. **Visualization-Ready**: Format supports both 2D and 3D visualization
+
+---
+
+## TypeScript Integration
+
+See `src/types/city.types.ts` for complete TypeScript type definitions.
+
+Key interfaces:
+- `CityExport` - Root GeoJSON structure
+- `CityMetadata` - Values feature properties
+- `Feature` - Individual features
+- `Coordinate` - [x, y] pairs
+- `Polygon`, `MultiPolygon`, `LineString`, `MultiLineString`, `Point`, `MultiPoint`
+
+---
+
+## Usage Examples
+
+### Parse City JSON
+```typescript
+import { readFileSync } from 'fs';
+import { CityExport } from './src/types/city.types';
+
+const cityJson = JSON.parse(readFileSync('samples/greenway_wharf.json', 'utf-8'));
+const city: CityExport = cityJson;
+
+// Access metadata
+const metadata = city.features.find(f => f.id === 'values');
+console.log(`Road width: ${metadata.roadWidth}`);
+
+// Access buildings
+const buildings = city.features.find(f => f.id === 'buildings');
+console.log(`Building count: ${buildings.coordinates.length}`);
+
+// Access roads
+const roads = city.features.find(f => f.id === 'roads');
+console.log(`Road segments: ${roads.coordinates.length}`);
+```
+
+### Extract All Coordinates
+```typescript
+function getAllCoordinates(city: CityExport): Array<[number, number]> {
+  const coords: Array<[number, number]> = [];
+  
+  city.features.forEach(feature => {
+    if (feature.type === 'Polygon' || feature.type === 'MultiPolygon') {
+      // Handle polygon coordinates
+    } else if (feature.type === 'LineString' || feature.type === 'MultiLineString') {
+      // Handle line coordinates
+    } else if (feature.type === 'Point' || feature.type === 'MultiPoint') {
+      // Handle point coordinates
+    }
+  });
+  
+  return coords;
+}
+```
+
+---
+
+## Related Resources
+
+- **Generator**: https://watabou.itch.io/medieval-fantasy-city-generator
+- **City Viewer** (3D): https://watabou.itch.io/city-viewer
+- **GeoJSON Spec**: https://geojson.org/
+- **Source Code**: https://github.com/watabou/TownGeneratorOS
+
+---
+
+## Version History
+
+| Version | Date | Changes |
+|---------|------|---------|
+| 0.11.5 | Current | Base version analyzed |
+
+---
+
+## Notes
+
+- Format is consistent across all tested cities
+- Optional features (prisms, planks) may appear or disappear based on generation
+- All coordinates are relative (not geographic)
+- Features maintain topological relationships (roads connect buildings, etc.)
