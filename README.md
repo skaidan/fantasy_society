@@ -1,54 +1,61 @@
-# fantasy_society
-Society generator for fantasy worlds.
-
-## Watabou city connector
-
-Export a city from the [Medieval Fantasy City Generator](https://watabou.itch.io/medieval-fantasy-city-generator) as GeoJSON, then:
-
-```python
-from fantasy_society import load_city
-city = load_city("my_city.json")
-print(city.name, len(city.buildings), city.has_walls)
-```
 # Fantasy Society
 
 A tool to generate rich fantasy societies based on cities created by [watabou's Medieval Fantasy City Generator](https://watabou.itch.io/medieval-fantasy-city-generator).
 
 ## 🎯 Goal
 
-Export a city from the Medieval Fantasy City Generator as JSON, then generate a complete fantasy society connected to that city—including factions, NPCs, cultures, economies, and conflicts.
+Export a city from the Medieval Fantasy City Generator as JSON, then generate a complete fantasy society connected to that city—including enclaves, lore, factions, NPCs, cultures, economies, and conflicts.
 
-## 🛣️ Integration Roadmap
+## 🏗️ System Components
 
-This project is currently in the planning phase. We're building integration with the Medieval Fantasy City Generator through 4 phases:
+### 1. **Enclave Autobuild System** (Python) ✨ NEW
+Procedurally generates fantasy settlements with lore based on `enclaves.md` and `Enclave_analysis.md`.
 
-### Phase 1: Research & Analysis 🔍
-Understand the JSON format exported by the city generator.
-- Research the watabou generator's JSON export format
-- Generate sample cities and analyze their structure
-- Document the complete JSON schema
+**Settlement Types**:
+- Trading Posts - Commercial hubs
+- Pueblos - Small settlements
+- Villas - Medium settlements
+- Fortresses - Military strongholds
+- Cities - Large urban centers
+- Fortifications - Defensive structures
+- Villages - Rural settlements
 
-### Phase 2: Project Setup & Infrastructure 🏗️
-Build the TypeScript foundation.
-- Initialize project with TypeScript, testing, linting
-- Create TypeScript models for city entities
-- Build a robust JSON parser
+**Usage**:
+```bash
+# Interactive CLI
+python3 -m enclave_autobuild_cli
 
-### Phase 3: Integration & Generation 🎭
-Create the society generation engine.
-- Design society data model
-- Map city data to society structures
-- Implement generation algorithms
+# Generate in Python
+from enclave_autobuild import EnclaveLoreGenerator
+gen = EnclaveLoreGenerator(seed=12345)
+settlement = gen.generate("My Fort", settlement_type="FORTIFICATION")
+print(settlement.to_dict())
+```
 
-### Phase 4: Polish & Release ✨
-Complete testing, documentation, and examples.
-- Comprehensive test suite
-- User documentation
-- Example outputs and showcase
+### 2. **City-Enclave Integration** (Python) ✨ NEW
+Maps Medieval Fantasy City Generator data to procedurally generated enclaves.
 
-**Estimated Timeline**: 2-3 weeks
+**Features**:
+- Load city JSON and extract buildings
+- Place enclaves at city coordinates
+- Associate city buildings with enclave types
+- Export to GeoJSON (for QGIS, geojson.io) or text reports
 
-For detailed roadmap, see [INTEGRATION_ROADMAP.md](./docs/INTEGRATION_ROADMAP.md) (coming soon)
+**Usage**:
+```bash
+# Generate enclaves in city
+python3 city_enclave_integration.py
+
+# Custom generation in Python
+from city_enclave_integration import CityEnclaveIntegration
+integration = CityEnclaveIntegration(city_json_path="city.json")
+integration.generate_enclaves(["FORTIFICATION", "CITY", "VILLAGE"], num_per_type=1, seed=6578)
+integration.export_to_geojson("output.geojson")
+integration.export_to_text_report("output.txt")
+```
+
+### 3. **TypeScript Society Generation** (Planned)
+Build upon enclave data to generate complete societies with NPCs, factions, and conflicts.
 
 ## 📋 Project Structure
 
@@ -72,7 +79,17 @@ samples/              # Sample city JSON exports
 
 ## 🚀 Quick Start
 
-### Installation
+### Python: Enclave Generation
+
+```bash
+# Interactive CLI
+python3 -m enclave_autobuild_cli
+
+# Or generate enclaves in a city
+python3 city_enclave_integration.py
+```
+
+### TypeScript: Society Generation (Coming Soon)
 
 ```bash
 # Clone the repository
@@ -91,26 +108,44 @@ npm run test
 
 ### Basic Usage
 
-```typescript
-import { NPCGenerator, FactionGenerator, SocietyGenerator } from './src/generators';
+**Python - Enclave Generator**:
+```python
+from enclave_autobuild import EnclaveLoreGenerator
 
-// Generate NPCs
-const npcGen = new NPCGenerator({ seed: 12345 });
-const npcs = npcGen.generateNPCs(50, ['faction_1', 'faction_2']);
+# Generate a settlement
+generator = EnclaveLoreGenerator(seed=12345)
+settlement = generator.generate(
+    name="Fort Blackwood",
+    settlement_type="FORTIFICATION",
+    seed=12345
+)
 
-// Generate factions
-const factionGen = new FactionGenerator({ seed: 12345 });
-const factions = factionGen.generateFactions(5);
+# Access settlement data
+print(f"{settlement.name} ({settlement.settlement_type})")
+print(f"Location: {settlement.location}")
+print(f"Size: {settlement.size}")
+print(f"Specialty: {settlement.specialty}")
+print(f"Crime Rate: {settlement.crime_rate}")
+print(f"Wealth: {settlement.wealth}")
+print(f"Buildings: Shops={settlement.num_shops}, Services={settlement.num_services}, Worship={settlement.num_worship}")
+```
 
-// Generate complete society
-const societyGen = new SocietyGenerator({ seed: 12345 });
-const society = societyGen.generate('The Great Kingdom');
-const report = societyGen.generateReport(society);
+**Python - City Integration**:
+```python
+from city_enclave_integration import CityEnclaveIntegration
 
-console.log(`Generated society: ${society.name}`);
-console.log(`NPCs: ${society.npcs.length}`);
-console.log(`Factions: ${society.factions.length}`);
-console.log(`Conflicts: ${society.conflicts.length}`);
+# Load a city and generate enclaves
+integration = CityEnclaveIntegration(city_json_path="my_city.json")
+enclaves = integration.generate_enclaves(
+    settlement_types=["FORTIFICATION", "CITY", "VILLAGE"],
+    num_per_type=1,
+    seed=6578
+)
+
+# Export results
+integration.export_to_geojson("city_enclaves.geojson")  # For QGIS, geojson.io
+integration.export_to_text_report("city_enclaves.txt")
+integration.export_to_dict("city_enclaves.json")
 ```
 
 ## 🎮 Examples
@@ -155,54 +190,45 @@ Each example shows different capabilities of the system.
 
 ## 📖 Documentation
 
+- **[INTEGRATION_GUIDE.md](./INTEGRATION_GUIDE.md)** - Complete guide to city-enclave integration (Python)
 - **[JSON_SCHEMA.md](./docs/JSON_SCHEMA.md)** - Medieval Fantasy City Generator JSON format
-- **[INTEGRATION_ROADMAP.md](./docs/INTEGRATION_ROADMAP.md)** - Detailed project roadmap
-- **[PHASE2_COMPLETE.md](./docs/PHASE2_COMPLETE.md)** - Phase 2 completion details
-
-## 🧪 Testing
-
-The project includes comprehensive test coverage:
-
-```bash
-# Run all tests
-npm run test
-
-# Run specific test suite
-npm test -- NPCGenerator
-
-# Watch mode
-npm run test:watch
-```
-
-**Current Status**: ✅ 150/150 tests passing
+- **[enclaves.md](./enclaves.md)** - Settlement type definitions and lore
+- **[Enclave_analysis.md](./Enclave_analysis.md)** - Analysis of settlement characteristics
 
 ## 📊 Current Implementation Status
 
-### ✅ Completed
-- **Phase 1**: Research & JSON format analysis
-- **Phase 2**: TypeScript infrastructure & base generators
-  - ✅ NPCGenerator (30 tests)
-  - ✅ FactionGenerator (20 tests)
-  - ✅ City parser & validator (20 tests)
-  - ✅ Geometry utilities (23 tests)
-- **Phase 3**: Enclave generation & city integration
-  - ✅ TradingPostGenerator (dice-based settlements)
-  - ✅ CityEnclavesIntegration (connect cities with enclaves)
-  - ✅ Population distribution & features
-  - ✅ 186 total tests passing
+### ✅ Completed (Python)
+- **Enclave Autobuild System**
+  - ✅ 7 settlement types (trading posts, pueblos, villas, fortresses, cities, fortifications, villages)
+  - ✅ Procedural lore generation from enclaves.md and Enclave_analysis.md
+  - ✅ Interactive CLI with seed control for reproducibility
+  - ✅ Rich settlement data (location, size, age, specialty, attitude, crime, wealth, buildings)
 
-### ⏳ In Progress
-- **Phase 4**: Society integration & NPCs
-  - Generate NPCs within enclaves
-  - Create factions based on enclave culture
-  - Build economy system
-  - Implement conflict generation
+- **City-Enclave Integration**
+  - ✅ Load Medieval Fantasy City Generator JSON
+  - ✅ Extract and categorize buildings (MILITARY, SERVICE, SHOP, WORSHIP, SUPPORT)
+  - ✅ Place enclaves at city coordinates
+  - ✅ Spatial building association
+  - ✅ GeoJSON export (for QGIS, geojson.io, Google Earth)
+  - ✅ Text report export
+  - ✅ Python dict export
+
+### ⏳ In Progress (TypeScript)
+- Build TypeScript integration layer
+- Generate NPCs within enclaves
+- Create factions based on enclave culture
+- Build economy system
+- Implement conflict generation
 
 ## 🤝 Contributing
 
-This is an active development project. For Phase 3 implementation details, see:
-- [docs/PHASE3_PLAN.md](./docs/PHASE3_PLAN.md)
-- [docs/PHASE3_QUICKSTART.md](./docs/PHASE3_QUICKSTART.md)
+This is an active development project. Work on:
+- Python: Enclave generation and city integration (✅ Complete)
+- TypeScript: Society generation, NPCs, factions, conflicts (In Progress)
+
+For detailed implementation, see:
+- [INTEGRATION_GUIDE.md](./INTEGRATION_GUIDE.md) - How to use Python components
+- [docs/](./docs/) - Additional documentation
 
 ## 📄 License
 

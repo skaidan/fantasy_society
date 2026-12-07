@@ -225,3 +225,11 @@ __marimo__/
 __pycache__/
 *.egg-info/
 .pytest_cache/
+
+# Generated output files from integration
+city_enclaves.geojson
+city_enclaves_report.txt
+city_enclaves.json
+*_enclaves.geojson
+*_enclaves_report.txt
+*_enclaves.json
