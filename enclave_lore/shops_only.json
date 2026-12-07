@@ -1,0 +1,136 @@
+{
+  "type": "shops",
+  "count": 13,
+  "places": [
+    {
+      "name": "Baker",
+      "description": "A shop specializing in baker services",
+      "lore": "The Baker stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.",
+      "characteristics": [
+        "Shops",
+        "Commercial",
+        "Trade"
+      ]
+    },
+    {
+      "name": "Blacksmith",
+      "description": "A shop specializing in blacksmith services",
+      "lore": "The Blacksmith stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.",
+      "characteristics": [
+        "Shops",
+        "Commercial",
+        "Trade"
+      ]
+    },
+    {
+      "name": "Cooper",
+      "description": "A shop specializing in cooper services",
+      "lore": "Travelers know the Cooper as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
+      "characteristics": [
+        "Shops",
+        "Commercial",
+        "Trade"
+      ]
+    },
+    {
+      "name": "Carpenter",
+      "description": "A shop specializing in carpenter services",
+      "lore": "The Carpenter stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.",
+      "characteristics": [
+        "Shops",
+        "Commercial",
+        "Trade"
+      ]
+    },
+    {
+      "name": "Herbalist",
+      "description": "A shop specializing in herbalist services",
+      "lore": "The Herbalist stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.",
+      "characteristics": [
+        "Shops",
+        "Commercial",
+        "Trade"
+      ]
+    },
+    {
+      "name": "Butcher",
+      "description": "A shop specializing in butcher services",
+      "lore": "The Butcher stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.",
+      "characteristics": [
+        "Shops",
+        "Commercial",
+        "Trade"
+      ]
+    },
+    {
+      "name": "Tailor",
+      "description": "A shop specializing in tailor services",
+      "lore": "The Tailor stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.",
+      "characteristics": [
+        "Shops",
+        "Commercial",
+        "Trade"
+      ]
+    },
+    {
+      "name": "Bank",
+      "description": "A shop specializing in bank services",
+      "lore": "The Bank stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.",
+      "characteristics": [
+        "Shops",
+        "Commercial",
+        "Trade"
+      ]
+    },
+    {
+      "name": "Alchemist",
+      "description": "A shop specializing in alchemist services",
+      "lore": "Alchemist has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
+      "characteristics": [
+        "Shops",
+        "Commercial",
+        "Trade"
+      ]
+    },
+    {
+      "name": "Jeweler",
+      "description": "A shop specializing in jeweler services",
+      "lore": "Travelers know the Jeweler as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
+      "characteristics": [
+        "Shops",
+        "Commercial",
+        "Trade"
+      ]
+    },
+    {
+      "name": "Armor Smith",
+      "description": "A shop specializing in armor smith services",
+      "lore": "Travelers know the Armor Smith as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
+      "characteristics": [
+        "Shops",
+        "Commercial",
+        "Trade"
+      ]
+    },
+    {
+      "name": "Mage",
+      "description": "A shop specializing in mage services",
+      "lore": "Mage has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
+      "characteristics": [
+        "Shops",
+        "Commercial",
+        "Trade"
+      ]
+    },
+    {
+      "name": "Artist",
+      "description": "A shop specializing in artist services",
+      "lore": "Travelers know the Artist as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
+      "characteristics": [
+        "Shops",
+        "Commercial",
+        "Trade"
+      ]
+    }
+  ]
+}
