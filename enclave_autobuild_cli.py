@@ -153,18 +153,100 @@ Please select an option (0-6): """, end="")
         print("=" * 70)
     
     def display_settlement_summary(self, settlement):
-        """Display settlement summary"""
-        print(f"Settlement: {settlement.name}")
-        print(f"Type: {settlement.settlement_type.name}")
-        print(f"Location: {settlement.location}")
-        print(f"Size: {settlement.size}")
-        print(f"Age: {settlement.age}")
-        print(f"Specialty: {settlement.specialty}")
-        print(f"Visitor Flow: {settlement.visitor_flow}")
-        print(f"Attitude: {settlement.attitude}")
-        print(f"Crime Rate: {settlement.crime_rate}")
-        print(f"Wealth: {settlement.wealth}")
-        print(f"Shops: {len(settlement.shops)} | Services: {len(settlement.services)} | Worship: {len(settlement.worship_places)}")
+        """Display complete settlement information"""
+        print("\n" + "=" * 90)
+        print(f"SETTLEMENT: {settlement.name}".center(90))
+        print("=" * 90)
+        
+        # BASIC INFO
+        print("\n📍 BASIC INFORMATION")
+        print("-" * 90)
+        print(f"  Type:              {settlement.settlement_type.name}")
+        print(f"  Seed:              {settlement.seed}")
+        print(f"  Location:          {settlement.location}")
+        print(f"  Size:              {settlement.size}")
+        print(f"  Age:               {settlement.age}")
+        
+        # PASO 1 - SPECIFIC INFO
+        print("\n📋 PASO 1: BASIC DETAILS")
+        print("-" * 90)
+        print(f"  Specialty:         {settlement.specialty}")
+        print(f"  Visitor Flow:      {settlement.visitor_flow}")
+        if hasattr(settlement, 'condition') and settlement.condition:
+            print(f"  Condition:         {settlement.condition}")
+        if hasattr(settlement, 'fortification_type') and settlement.fortification_type:
+            print(f"  Fortification Type: {settlement.fortification_type}")
+        
+        # PASO 2 - COMMUNITY INFO
+        print("\n👥 PASO 2: COMMUNITY CHARACTERISTICS")
+        print("-" * 90)
+        if hasattr(settlement, 'demographics') and settlement.demographics:
+            print(f"  Demographics:      {settlement.demographics}")
+        if hasattr(settlement, 'population_density') and settlement.population_density:
+            print(f"  Population:        {settlement.population_density}")
+        if hasattr(settlement, 'leadership') and settlement.leadership:
+            print(f"  Leadership:        {settlement.leadership}")
+        if hasattr(settlement, 'law_enforcement') and settlement.law_enforcement:
+            print(f"  Law Enforcement:   {settlement.law_enforcement}")
+        print(f"  Attitude:          {settlement.attitude}")
+        print(f"  Crime Rate:        {settlement.crime_rate}")
+        print(f"  Wealth:            {settlement.wealth}")
+        
+        # MILITARY INFO (for Fortifications)
+        if hasattr(settlement, 'garrison_size') and settlement.garrison_size:
+            print("\n🎖️  MILITARY INFORMATION")
+            print("-" * 90)
+            print(f"  Garrison Size:     {settlement.garrison_size}")
+            if hasattr(settlement, 'garrison_soldiers'):
+                print(f"  Soldiers:          {settlement.garrison_soldiers}")
+            if hasattr(settlement, 'purpose') and settlement.purpose:
+                print(f"  Purpose:           {settlement.purpose}")
+            if hasattr(settlement, 'morale') and settlement.morale:
+                print(f"  Morale:            {settlement.morale}")
+        
+        # PASO 3 - ESTABLISHMENTS
+        print("\n🏢 PASO 3: ESTABLISHMENTS")
+        print("-" * 90)
+        
+        if settlement.shops:
+            print(f"  Shops ({len(settlement.shops)}):")
+            for shop in settlement.shops:
+                print(f"    • {shop}")
+        else:
+            print(f"  Shops: None")
+        
+        if settlement.services:
+            print(f"\n  Services ({len(settlement.services)}):")
+            for service in settlement.services:
+                print(f"    • {service}")
+        else:
+            print(f"\n  Services: None")
+        
+        if settlement.worship_places:
+            print(f"\n  Worship Places ({len(settlement.worship_places)}):")
+            for place in settlement.worship_places:
+                print(f"    • {place}")
+        else:
+            print(f"\n  Worship Places: None")
+        
+        # MILITARY FEATURES (for Fortifications)
+        if hasattr(settlement, 'military_features') and settlement.military_features:
+            print(f"\n  Military Features ({len(settlement.military_features)}):")
+            for feature in settlement.military_features:
+                print(f"    • {feature}")
+        
+        if hasattr(settlement, 'support_features') and settlement.support_features:
+            print(f"\n  Support Features ({len(settlement.support_features)}):")
+            for feature in settlement.support_features:
+                print(f"    • {feature}")
+        
+        # LORE/NARRATIVE
+        if settlement.lore:
+            print("\n📖 NARRATIVE (LORE)")
+            print("-" * 90)
+            print(settlement.lore)
+        
+        print("\n" + "=" * 90)
     
     def display_full_settlement(self, settlement):
         """Display complete settlement details"""
