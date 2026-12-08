@@ -233,3 +233,8 @@ city_enclaves.json
 *_enclaves.geojson
 *_enclaves_report.txt
 *_enclaves.json
+
+# Node
+node_modules/
+dist/
+coverage/
