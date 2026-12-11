@@ -23,3 +23,13 @@ def test_generate_multiple_with_seed_is_reproducible_and_varied():
 
 def test_seed_from_text_is_stable():
     assert seed_from_text("dragon") == 925260
+
+
+def test_generate_multiple_without_type_is_reproducible_with_seed():
+    system = EnclavAutobuildSystem()
+    random.seed(1)
+    a = system.generate_multiple(8, None, seed=1)
+    random.seed(999)
+    b = system.generate_multiple(8, None, seed=1)
+    assert [s.settlement_type for s in a] == [s.settlement_type for s in b]
+    assert [s.name for s in a] == [s.name for s in b]

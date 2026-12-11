@@ -1780,7 +1780,11 @@ class EnclavAutobuildSystem:
         """Generate a settlement of given type"""
 
         if settlement_type is None:
-            settlement_type = random.choice(list(self.generators.keys()))
+            if seed is not None:
+                # Deterministic type pick so seeded calls are reproducible
+                settlement_type = random.Random(seed).choice(list(self.generators.keys()))
+            else:
+                settlement_type = random.choice(list(self.generators.keys()))
 
         # For now, only Trading Posts are fully implemented
         if settlement_type not in self.generators:
@@ -1842,7 +1846,8 @@ def main():
     settlements_by_type = {}
     for settlement_type in SettlementType:
         settlement = system.generate_settlement(
-            settlement_type=settlement_type, seed=42000 + settlement_type.value.__hash__() % 1000
+            settlement_type=settlement_type,
+            seed=42000 + seed_from_text(settlement_type.value) % 1000,
         )
         settlements_by_type[settlement_type] = settlement
         print(f"\n✓ {settlement_type.name:15} | {settlement.name}")
