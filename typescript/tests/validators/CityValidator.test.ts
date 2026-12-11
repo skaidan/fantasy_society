@@ -7,6 +7,21 @@ describe('CityValidator', () => {
     validator = new CityValidator();
   });
 
+  const errorsOf = (data: unknown): string[] => {
+    const result = validator.validate(data);
+    return result.ok ? [] : result.errors;
+  };
+
+  it('returns the typed value on success and errors on failure', () => {
+    const data = { type: 'FeatureCollection', features: [{ id: 'values' }] };
+    const ok = validator.validate(data);
+    expect(ok.ok).toBe(true);
+    if (ok.ok) expect(ok.value).toBe(data);
+
+    const bad = validator.validate(null);
+    expect(bad).toEqual({ ok: false, errors: ['Data must be an object'] });
+  });
+
   describe('validate - Valid data', () => {
     it('should accept valid city data', () => {
       const validData = {
@@ -25,7 +40,7 @@ describe('CityValidator', () => {
         ],
       };
 
-      const errors = validator.validate(validData);
+      const errors = errorsOf(validData);
 
       expect(errors).toHaveLength(0);
     });
@@ -52,7 +67,7 @@ describe('CityValidator', () => {
         ],
       };
 
-      const errors = validator.validate(completeData);
+      const errors = errorsOf(completeData);
 
       expect(errors).toHaveLength(0);
     });
@@ -75,7 +90,7 @@ describe('CityValidator', () => {
         bbox: null,
       };
 
-      const errors = validator.validate(dataWithExtras);
+      const errors = errorsOf(dataWithExtras);
 
       expect(errors).toHaveLength(0);
     });
@@ -83,25 +98,25 @@ describe('CityValidator', () => {
 
   describe('validate - Invalid data structure', () => {
     it('should reject non-object data', () => {
-      const errors = validator.validate('not an object');
+      const errors = errorsOf('not an object');
 
       expect(errors).toContain('Data must be an object');
     });
 
     it('should reject array data', () => {
-      const errors = validator.validate([]);
+      const errors = errorsOf([]);
 
       expect(errors).toContain('Data must be an object');
     });
 
     it('should reject null data', () => {
-      const errors = validator.validate(null);
+      const errors = errorsOf(null);
 
       expect(errors).toContain('Data must be an object');
     });
 
     it('should reject data missing type FeatureCollection', () => {
-      const errors = validator.validate({
+      const errors = errorsOf({
         features: [
           {
             id: 'values',
@@ -120,7 +135,7 @@ describe('CityValidator', () => {
     });
 
     it('should reject data missing features', () => {
-      const errors = validator.validate({
+      const errors = errorsOf({
         type: 'FeatureCollection',
       });
 
@@ -128,7 +143,7 @@ describe('CityValidator', () => {
     });
 
     it('should reject empty features array', () => {
-      const errors = validator.validate({
+      const errors = errorsOf({
         type: 'FeatureCollection',
         features: [],
       });
@@ -137,7 +152,7 @@ describe('CityValidator', () => {
     });
 
     it('should reject non-object feature', () => {
-      const errors = validator.validate({
+      const errors = errorsOf({
         type: 'FeatureCollection',
         features: ['not an object'],
       });

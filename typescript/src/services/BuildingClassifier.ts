@@ -193,7 +193,7 @@ export class BuildingClassifier {
    * Get classification statistics
    */
   getClassificationStats(buildings: Building[]): Record<BuildingType, number> {
-    const stats: Record<string, number> = {
+    const stats: Record<BuildingType, number> = {
       noble_estate: 0,
       merchant_house: 0,
       craftsman_workshop: 0,
@@ -212,10 +212,10 @@ export class BuildingClassifier {
     };
 
     for (const building of buildings) {
-      stats[building.type as string]++;
+      stats[building.type]++;
     }
 
-    return stats as Record<BuildingType, number>;
+    return stats;
   }
 
   /**
