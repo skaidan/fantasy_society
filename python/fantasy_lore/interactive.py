@@ -102,7 +102,9 @@ class InteractiveSession:
             print(f"{i:3d}. {settlement_line(settlement)}")
         if self._ask("\nExport batch to JSON file? (y/n): ").lower() == "y":
             data = [json.loads(self.generator.export_to_json(s)) for s in batch]
-            path = self._write(f"settlements_batch_{count}.json", json.dumps(data, indent=2))
+            path = self._write(
+                f"settlements_batch_{count}.json", json.dumps(data, indent=2, ensure_ascii=False)
+            )
             print(f"Exported to {path}")
 
     def view_last(self) -> None:
@@ -167,4 +169,8 @@ class InteractiveSession:
             if action is None:
                 print("\nInvalid selection. Please try again.")
                 continue
-            action()
+            try:
+                action()
+            except EOFError:
+                print("\n\nInput closed. Goodbye!")
+                return

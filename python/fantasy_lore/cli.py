@@ -15,7 +15,7 @@ from .lore_builder import DEFAULT_LORE_SEED, LoreLibrary, Place, PlaceType
 from .models import Settlement, SettlementType
 from .paths import analysis_md, enclaves_md, lore_output_dir
 
-FORMATS = ("summary", "full", "json")
+FORMATS = ("summary", "full", "json", "lore")
 
 
 class CliError(Exception):
@@ -43,20 +43,36 @@ def parse_place_type(text: str) -> PlaceType:
         raise CliError(f"unknown place type '{text}'. Valid types: {valid}", 2) from None
 
 
+def _non_empty_path(value: str) -> str:
+    if not value.strip():
+        raise argparse.ArgumentTypeError("must not be empty")
+    return value
+
+
+_DATA_DIR_HELP = (
+    "directory with enclaves.md and ENCLAVE_ANALYSIS.md "
+    "(default: $FANTASY_LORE_DATA_DIR or the repository data/ folder)"
+)
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="fantasy-lore",
         description="Procedural enclave settlements and place lore.",
     )
-    parser.add_argument(
+    parser.add_argument("--data-dir", metavar="PATH", type=_non_empty_path, help=_DATA_DIR_HELP)
+    # Same option accepted after the subcommand; SUPPRESS keeps a top-level value intact.
+    shared = argparse.ArgumentParser(add_help=False)
+    shared.add_argument(
         "--data-dir",
         metavar="PATH",
-        help="directory with enclaves.md and ENCLAVE_ANALYSIS.md "
-        "(default: $FANTASY_LORE_DATA_DIR or the repository data/ folder)",
+        type=_non_empty_path,
+        default=argparse.SUPPRESS,
+        help=argparse.SUPPRESS,
     )
     sub = parser.add_subparsers(dest="command", required=True, metavar="<command>")
 
-    gen = sub.add_parser("generate", help="generate one or more settlements")
+    gen = sub.add_parser("generate", parents=[shared], help="generate one or more settlements")
     gen.add_argument(
         "--type", "-t", help="TRADING_POST, VILLAGE, VILLA, CITY, CAPITAL, FORTIFICATION"
     )
@@ -71,36 +87,47 @@ def build_parser() -> argparse.ArgumentParser:
         choices=FORMATS,
         help="output format (default: full for one settlement, summary for several)",
     )
+    gen.add_argument("--output", "-o", metavar="FILE", help="write the output to FILE (UTF-8)")
     gen.set_defaults(func=cmd_generate)
 
-    lore = sub.add_parser("lore", help="build and query the place lore library")
+    lore = sub.add_parser("lore", parents=[shared], help="build and query the place lore library")
     lore_sub = lore.add_subparsers(dest="lore_command", required=True, metavar="<lore-command>")
 
-    p = lore_sub.add_parser("build", help="build the lore and export JSON + Markdown")
+    p = lore_sub.add_parser(
+        "build", parents=[shared], help="build the lore and export JSON + Markdown"
+    )
     p.set_defaults(func=cmd_lore_build)
 
-    p = lore_sub.add_parser("list", help="list all places")
+    p = lore_sub.add_parser("list", parents=[shared], help="list all places")
     p.add_argument("--type", "-t", help="only places of this type")
     p.add_argument("--json", action="store_true", help="JSON output")
     p.set_defaults(func=cmd_lore_list)
 
-    p = lore_sub.add_parser("search", help="search places by name (partial match)")
+    p = lore_sub.add_parser(
+        "search", parents=[shared], help="search places by name (partial match)"
+    )
     p.add_argument("query")
     p.set_defaults(func=cmd_lore_search)
 
-    p = lore_sub.add_parser("show", help="show details of one place")
+    p = lore_sub.add_parser("show", parents=[shared], help="show details of one place")
     p.add_argument("name")
     p.set_defaults(func=cmd_lore_show)
 
-    p = lore_sub.add_parser("export-type", help="export the places of one type to a JSON file")
+    p = lore_sub.add_parser(
+        "export-type", parents=[shared], help="export the places of one type to a JSON file"
+    )
     p.add_argument("type")
     p.add_argument("file")
     p.set_defaults(func=cmd_lore_export_type)
 
-    p = lore_sub.add_parser("stats", help="show statistics about the extracted places")
+    p = lore_sub.add_parser(
+        "stats", parents=[shared], help="show statistics about the extracted places"
+    )
     p.set_defaults(func=cmd_lore_stats)
 
-    inter = sub.add_parser("interactive", help="interactive settlement generator menu")
+    inter = sub.add_parser(
+        "interactive", parents=[shared], help="interactive settlement generator menu"
+    )
     inter.set_defaults(func=cmd_interactive)
 
     return parser
@@ -133,10 +160,20 @@ def cmd_generate(args: argparse.Namespace) -> int:
         settlements = generator.generate_multiple(args.count, stype, seed=seed)
 
     if fmt == "json":
-        print(_settlements_to_json(settlements, generator))
+        text = _settlements_to_json(settlements, generator)
+    elif fmt == "lore":
+        if len(settlements) == 1:
+            text = generator.export_to_text(settlements[0])
+        else:
+            text = "\n\n".join(f"# {s.name}\n{generator.export_to_text(s)}" for s in settlements)
     else:
         render = settlement_full if fmt == "full" else settlement_summary
-        print("\n\n".join(render(s) for s in settlements))
+        text = "\n\n".join(render(s) for s in settlements)
+
+    if args.output:
+        Path(args.output).write_text(text + "\n", encoding="utf-8")
+    else:
+        print(text)
     return 0
 
 
@@ -258,7 +295,7 @@ def cmd_lore_stats(args: argparse.Namespace) -> int:
 def cmd_interactive(args: argparse.Namespace) -> int:
     try:
         InteractiveSession().run()
-    except KeyboardInterrupt:
+    except (KeyboardInterrupt, EOFError):
         print("\n\nInterrupted. Goodbye!")
     return 0
 
@@ -281,13 +318,18 @@ def main(argv: list[str] | None = None) -> int:
         print(f"Error: {exc}", file=sys.stderr)
         return exc.code
     except FileNotFoundError as exc:
-        missing = Path(exc.filename) if exc.filename else exc
+        name = exc.filename if exc.filename else exc
         print(
-            f"Error: input file not found: {missing}\n"
-            "Point --data-dir (or FANTASY_LORE_DATA_DIR) at a folder containing "
-            "enclaves.md and ENCLAVE_ANALYSIS.md.",
+            f"Error: file not found: {name}\n"
+            "For the lore data, point --data-dir (or FANTASY_LORE_DATA_DIR) at a folder "
+            "containing enclaves.md and ENCLAVE_ANALYSIS.md.",
             file=sys.stderr,
         )
+        return 1
+    except KeyboardInterrupt:
+        return 130
+    except Exception as exc:  # last resort: no traceback for users
+        print(f"Error: {exc}", file=sys.stderr)
         return 1
 
 
