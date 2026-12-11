@@ -6,15 +6,6 @@
     "moduleResolution": "node",
     "outDir": "./dist",
     "rootDir": "./src",
-    "baseUrl": ".",
-    "paths": {
-      "@/*": ["src/*"],
-      "@types/*": ["src/types/*"],
-      "@models/*": ["src/models/*"],
-      "@parsers/*": ["src/parsers/*"],
-      "@validators/*": ["src/validators/*"],
-      "@utils/*": ["src/utils/*"]
-    },
     "strict": true,
     "esModuleInterop": true,
     "skipLibCheck": true,

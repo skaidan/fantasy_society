@@ -58,7 +58,10 @@ jobs:
         run: npm ci
       - name: Type check
         if: ${{ !cancelled() && steps.install.outcome == 'success' }}
-        run: npx tsc --noEmit -p tsconfig.json
+        run: npm run typecheck
+      - name: Build
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
+        run: npm run build
       - name: Lint
         if: ${{ !cancelled() && steps.install.outcome == 'success' }}
         run: npm run lint
