@@ -52,21 +52,19 @@ export class SocietyModel {
   }
 
   getFactionById(id: string): Faction | undefined {
-    return this.data.factions.find(f => f.id === id);
+    return this.data.factions.find((f) => f.id === id);
   }
 
   getFactionsByType(type: Faction['type']): Faction[] {
-    return this.data.factions.filter(f => f.type === type);
+    return this.data.factions.filter((f) => f.type === type);
   }
 
   getMostInfluentialFaction(): Faction | undefined {
-    return this.data.factions.reduce((max, f) => 
-      f.influence > (max?.influence ?? 0) ? f : max
-    );
+    return this.data.factions.reduce((max, f) => (f.influence > (max?.influence ?? 0) ? f : max));
   }
 
   getActiveFactions(): Faction[] {
-    return this.data.factions.filter(f => f.isActive);
+    return this.data.factions.filter((f) => f.isActive);
   }
 
   // ==================== NPCs ====================
@@ -80,35 +78,33 @@ export class SocietyModel {
   }
 
   getNPCById(id: string): NPC | undefined {
-    return this.data.npcs.find(n => n.id === id);
+    return this.data.npcs.find((n) => n.id === id);
   }
 
   getNPCsByFaction(factionId: string | 'independent'): NPC[] {
-    return this.data.npcs.filter(n => n.faction === factionId);
+    return this.data.npcs.filter((n) => n.faction === factionId);
   }
 
   getNPCsByProfession(profession: string): NPC[] {
-    return this.data.npcs.filter(n => n.profession.toLowerCase() === profession.toLowerCase());
+    return this.data.npcs.filter((n) => n.profession.toLowerCase() === profession.toLowerCase());
   }
 
   getNPCsByArchetype(archetype: NPC['archetype']): NPC[] {
-    return this.data.npcs.filter(n => n.archetype === archetype);
+    return this.data.npcs.filter((n) => n.archetype === archetype);
   }
 
   getMostInfluentialNPCs(count: number = 5): NPC[] {
-    return [...this.data.npcs]
-      .sort((a, b) => b.influence - a.influence)
-      .slice(0, count);
+    return [...this.data.npcs].sort((a, b) => b.influence - a.influence).slice(0, count);
   }
 
   getNPCsByTrait(trait: string): NPC[] {
-    return this.data.npcs.filter(n => 
-      n.traits.some(t => t.toLowerCase().includes(trait.toLowerCase()))
+    return this.data.npcs.filter((n) =>
+      n.traits.some((t) => t.toLowerCase().includes(trait.toLowerCase()))
     );
   }
 
   getAliveNPCs(): NPC[] {
-    return this.data.npcs.filter(n => n.isAlive);
+    return this.data.npcs.filter((n) => n.isAlive);
   }
 
   // ==================== ECONOMY ====================
@@ -135,13 +131,13 @@ export class SocietyModel {
 
   getMajorMerchants(): NPC[] {
     return this.data.economy.majorMerchants
-      .map(id => this.getNPCById(id))
+      .map((id) => this.getNPCById(id))
       .filter((n): n is NPC => n !== undefined);
   }
 
   getPrimaryArtisans(): NPC[] {
     return this.data.economy.primaryArtisans
-      .map(id => this.getNPCById(id))
+      .map((id) => this.getNPCById(id))
       .filter((n): n is NPC => n !== undefined);
   }
 
@@ -204,21 +200,19 @@ export class SocietyModel {
   }
 
   getConflictById(id: string): Conflict | undefined {
-    return this.data.conflicts.find(c => c.id === id);
+    return this.data.conflicts.find((c) => c.id === id);
   }
 
   getActiveConflicts(): Conflict[] {
-    return this.data.conflicts.filter(c => c.status === 'active' || c.status === 'escalating');
+    return this.data.conflicts.filter((c) => c.status === 'active' || c.status === 'escalating');
   }
 
   getConflictsByIntensity(minIntensity: number): Conflict[] {
-    return this.data.conflicts.filter(c => c.intensity >= minIntensity);
+    return this.data.conflicts.filter((c) => c.intensity >= minIntensity);
   }
 
   getHighestIntensityConflict(): Conflict | undefined {
-    return this.data.conflicts.reduce((max, c) => 
-      c.intensity > (max?.intensity ?? 0) ? c : max
-    );
+    return this.data.conflicts.reduce((max, c) => (c.intensity > (max?.intensity ?? 0) ? c : max));
   }
 
   // ==================== STATISTICS ====================
@@ -229,15 +223,16 @@ export class SocietyModel {
       factionCount: this.getFactionCount(),
       conflictCount: this.getConflictCount(),
       aliveNPCCount: this.getAliveNPCs().length,
-      averageFactionSize: this.getFactionCount() > 0 
-        ? this.getNPCs().length / this.getFactionCount() 
-        : 0,
-      averageNPCInfluence: this.getNPCCount() > 0
-        ? this.getNPCs().reduce((sum, n) => sum + n.influence, 0) / this.getNPCCount()
-        : 0,
-      averageFactionInfluence: this.getFactionCount() > 0
-        ? this.getFactions().reduce((sum, f) => sum + f.influence, 0) / this.getFactionCount()
-        : 0,
+      averageFactionSize:
+        this.getFactionCount() > 0 ? this.getNPCs().length / this.getFactionCount() : 0,
+      averageNPCInfluence:
+        this.getNPCCount() > 0
+          ? this.getNPCs().reduce((sum, n) => sum + n.influence, 0) / this.getNPCCount()
+          : 0,
+      averageFactionInfluence:
+        this.getFactionCount() > 0
+          ? this.getFactions().reduce((sum, f) => sum + f.influence, 0) / this.getFactionCount()
+          : 0,
       economicStability: this.getEconomicStability(),
       gdp: this.getGDP(),
       gini: this.getGiniCoefficient(),
@@ -266,10 +261,8 @@ export class SocietyModel {
     const pairs: Array<[Faction, Faction]> = [];
     const conflicts = this.getConflicts();
 
-    conflicts.forEach(conflict => {
-      const factionIds = conflict.parties
-        .map(p => p.id)
-        .filter(id => this.getFactionById(id));
+    conflicts.forEach((conflict) => {
+      const factionIds = conflict.parties.map((p) => p.id).filter((id) => this.getFactionById(id));
 
       for (let i = 0; i < factionIds.length; i++) {
         for (let j = i + 1; j < factionIds.length; j++) {
@@ -293,7 +286,7 @@ export class SocietyModel {
     if (this.data.factions.length === 0) return false;
     if (this.data.npcs.length === 0) return false;
     if (!this.data.economy || !this.data.hierarchy) return false;
-    
+
     return true;
   }
 
@@ -306,17 +299,17 @@ export class SocietyModel {
     if (this.data.npcs.length === 0) errors.push('No NPCs defined');
 
     // Check for orphaned faction references
-    const factionIds = new Set(this.data.factions.map(f => f.id));
-    this.data.npcs.forEach(npc => {
+    const factionIds = new Set(this.data.factions.map((f) => f.id));
+    this.data.npcs.forEach((npc) => {
       if (npc.faction !== 'independent' && !factionIds.has(npc.faction)) {
         errors.push(`NPC ${npc.id} references non-existent faction ${npc.faction}`);
       }
     });
 
     // Check for orphaned NPC references in conflicts
-    const npcIds = new Set(this.data.npcs.map(n => n.id));
-    this.data.conflicts.forEach(conflict => {
-      conflict.parties.forEach(party => {
+    const npcIds = new Set(this.data.npcs.map((n) => n.id));
+    this.data.conflicts.forEach((conflict) => {
+      conflict.parties.forEach((party) => {
         if (!factionIds.has(party.id) && !npcIds.has(party.id)) {
           errors.push(`Conflict ${conflict.id} references non-existent entity ${party.id}`);
         }

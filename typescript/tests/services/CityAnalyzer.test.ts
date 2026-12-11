@@ -45,7 +45,7 @@ describe('CityAnalyzer', () => {
       for (const district of districts) {
         expect(Array.isArray(district.boundaries)).toBe(true);
         expect(district.boundaries.length).toBeGreaterThanOrEqual(3);
-        
+
         // Check coordinate pairs
         for (const coord of district.boundaries) {
           expect(Array.isArray(coord)).toBe(true);
@@ -111,14 +111,20 @@ describe('CityAnalyzer', () => {
 
     it('should count buildings by type', () => {
       const distribution = analyzer.analyzeBuildingDistribution();
-      const totalByType = Object.values(distribution.buildingsByType).reduce((a: number, b: number) => a + b, 0);
+      const totalByType = Object.values(distribution.buildingsByType).reduce(
+        (a: number, b: number) => a + b,
+        0
+      );
 
       expect(totalByType).toBe(distribution.totalBuildings);
     });
 
     it('should count buildings by district', () => {
       const distribution = analyzer.analyzeBuildingDistribution();
-      const totalByDistrict = Object.values(distribution.buildingsByDistrict).reduce((a: number, b: number) => a + b, 0);
+      const totalByDistrict = Object.values(distribution.buildingsByDistrict).reduce(
+        (a: number, b: number) => a + b,
+        0
+      );
 
       expect(totalByDistrict).toBeGreaterThanOrEqual(distribution.totalBuildings * 0.8);
     });

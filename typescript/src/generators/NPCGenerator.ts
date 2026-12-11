@@ -97,7 +97,7 @@ export class NPCGenerator {
       firstName = this.firstNames[Math.floor(this.seededRandom() * this.firstNames.length)];
     } else if (gender === 'female') {
       // Use alternative female names (simple approach: add suffix or use different set)
-      const femaleNames = this.firstNames.map(n => this.feminize(n));
+      const femaleNames = this.firstNames.map((n) => this.feminize(n));
       firstName = femaleNames[Math.floor(this.seededRandom() * femaleNames.length)];
     } else {
       // Non-binary names
@@ -119,10 +119,12 @@ export class NPCGenerator {
 
   private generateAge(archetype: NPCArchetype): number {
     // Different archetypes have different age distributions
-    if (archetype === 'sage' || archetype === 'mentor') return 50 + Math.floor(this.seededRandom() * 30);
-    if (archetype === 'innocent' || archetype === 'explorer') return 18 + Math.floor(this.seededRandom() * 20);
+    if (archetype === 'sage' || archetype === 'mentor')
+      return 50 + Math.floor(this.seededRandom() * 30);
+    if (archetype === 'innocent' || archetype === 'explorer')
+      return 18 + Math.floor(this.seededRandom() * 20);
     if (archetype === 'magician') return 40 + Math.floor(this.seededRandom() * 40);
-    
+
     // Most others: 25-60
     return 25 + Math.floor(this.seededRandom() * 35);
   }
@@ -159,10 +161,14 @@ export class NPCGenerator {
     return undefined;
   }
 
-  private selectFaction(factionIds: string[], age: number, archetype: NPCArchetype): string | 'independent' {
+  private selectFaction(
+    factionIds: string[],
+    age: number,
+    archetype: NPCArchetype
+  ): string | 'independent' {
     // Younger people more likely to be independent
     if (age < 25 && this.seededRandom() > 0.3) return 'independent';
-    
+
     // Some archetypes often independent
     if ((archetype === 'explorer' || archetype === 'trickster') && this.seededRandom() > 0.4) {
       return 'independent';
@@ -320,9 +326,10 @@ export class NPCGenerator {
     // Heroes have good reputation, villains bad, etc.
     if (archetype === 'hero') return 50 + Math.floor(this.seededRandom() * 50);
     if (archetype === 'villain') return -80 + Math.floor(this.seededRandom() * 30);
-    if (archetype === 'mentor' || archetype === 'sage') return 30 + Math.floor(this.seededRandom() * 50);
+    if (archetype === 'mentor' || archetype === 'sage')
+      return 30 + Math.floor(this.seededRandom() * 50);
     if (archetype === 'trickster') return -30 + Math.floor(this.seededRandom() * 50);
-    
+
     // Neutral to positive for others
     return -20 + Math.floor(this.seededRandom() * 70);
   }
@@ -335,7 +342,7 @@ export class NPCGenerator {
     if (archetype === 'villain' || archetype === 'merchant' || archetype === 'magician') {
       return 30 + Math.floor(this.seededRandom() * 60);
     }
-    
+
     return Math.floor(this.seededRandom() * 100);
   }
 
@@ -344,12 +351,12 @@ export class NPCGenerator {
     if (profession === 'Merchant' || profession === 'Trader' || profession === 'Noble') {
       return 5000 + Math.floor(this.seededRandom() * 50000);
     }
-    
+
     // Moderate professions
     if (['Knight', 'Captain', 'Master', 'Scholar', 'Wizard'].includes(profession)) {
       return 500 + Math.floor(this.seededRandom() * 5000);
     }
-    
+
     // Poor to moderate
     return Math.floor(this.seededRandom() * 1000);
   }
@@ -365,22 +372,95 @@ export class NPCGenerator {
 
   private getFirstNames(): string[] {
     return [
-      'Arthur', 'Beatrice', 'Charles', 'Diana', 'Edward', 'Felicity', 'Gregory', 'Helena',
-      'Ivan', 'Jane', 'Kenneth', 'Laura', 'Marcus', 'Nora', 'Oliver', 'Patricia',
-      'Quentin', 'Rachel', 'Samuel', 'Theresa', 'Ulysses', 'Violet', 'Walter', 'Xenia',
-      'Yancy', 'Zachary', 'Adrian', 'Brenda', 'Curtis', 'Dorothy', 'Eugene', 'Fiona',
-      'Gregory', 'Harriet', 'Icarus', 'Julianna', 'Klaus', 'Leah', 'Matthias', 'Neville',
+      'Arthur',
+      'Beatrice',
+      'Charles',
+      'Diana',
+      'Edward',
+      'Felicity',
+      'Gregory',
+      'Helena',
+      'Ivan',
+      'Jane',
+      'Kenneth',
+      'Laura',
+      'Marcus',
+      'Nora',
+      'Oliver',
+      'Patricia',
+      'Quentin',
+      'Rachel',
+      'Samuel',
+      'Theresa',
+      'Ulysses',
+      'Violet',
+      'Walter',
+      'Xenia',
+      'Yancy',
+      'Zachary',
+      'Adrian',
+      'Brenda',
+      'Curtis',
+      'Dorothy',
+      'Eugene',
+      'Fiona',
+      'Gregory',
+      'Harriet',
+      'Icarus',
+      'Julianna',
+      'Klaus',
+      'Leah',
+      'Matthias',
+      'Neville',
     ];
   }
 
   private getLastNames(): string[] {
     return [
-      'Smith', 'Johnson', 'Williams', 'Brown', 'Jones', 'Garcia', 'Miller', 'Davis',
-      'Rodriguez', 'Martinez', 'Hernandez', 'Lopez', 'Gonzalez', 'Wilson', 'Anderson',
-      'Thomas', 'Taylor', 'Moore', 'Jackson', 'Martin', 'Lee', 'Walker', 'Hall',
-      'Allen', 'Young', 'King', 'Wright', 'Scott', 'Torres', 'Peterson', 'Phillips',
-      'Campbell', 'Parker', 'Evans', 'Edwards', 'Collins', 'Reeves', 'Stewart',
-      'Moreau', 'Devereux', 'Thornberry', 'Ashford', 'Blackwood', 'Ravenswood',
+      'Smith',
+      'Johnson',
+      'Williams',
+      'Brown',
+      'Jones',
+      'Garcia',
+      'Miller',
+      'Davis',
+      'Rodriguez',
+      'Martinez',
+      'Hernandez',
+      'Lopez',
+      'Gonzalez',
+      'Wilson',
+      'Anderson',
+      'Thomas',
+      'Taylor',
+      'Moore',
+      'Jackson',
+      'Martin',
+      'Lee',
+      'Walker',
+      'Hall',
+      'Allen',
+      'Young',
+      'King',
+      'Wright',
+      'Scott',
+      'Torres',
+      'Peterson',
+      'Phillips',
+      'Campbell',
+      'Parker',
+      'Evans',
+      'Edwards',
+      'Collins',
+      'Reeves',
+      'Stewart',
+      'Moreau',
+      'Devereux',
+      'Thornberry',
+      'Ashford',
+      'Blackwood',
+      'Ravenswood',
     ];
   }
 }

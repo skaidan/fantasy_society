@@ -406,7 +406,7 @@ describe('SocietyModel', () => {
     it('should get active factions', () => {
       const active = model.getActiveFactions();
       expect(active.length).toBe(3);
-      expect(active.every(f => f.isActive)).toBe(true);
+      expect(active.every((f) => f.isActive)).toBe(true);
     });
   });
 
@@ -470,7 +470,7 @@ describe('SocietyModel', () => {
     it('should get alive NPCs', () => {
       const alive = model.getAliveNPCs();
       expect(alive.length).toBe(6); // All except Sir Roland
-      expect(alive.every(n => n.isAlive)).toBe(true);
+      expect(alive.every((n) => n.isAlive)).toBe(true);
     });
   });
 
@@ -634,7 +634,7 @@ describe('SocietyModel', () => {
       };
       const model = new SocietyModel(invalid);
       const errors = model.getValidationErrors();
-      expect(errors.some(e => e.includes('non-existent faction'))).toBe(true);
+      expect(errors.some((e) => e.includes('non-existent faction'))).toBe(true);
     });
   });
 

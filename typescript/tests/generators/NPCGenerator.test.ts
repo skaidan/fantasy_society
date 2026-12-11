@@ -49,7 +49,7 @@ describe('NPCGenerator', () => {
 
     it('should generate diverse NPCs', () => {
       const npcs = generator.generateNPCs(20, ['faction_1', 'faction_2']);
-      const archetypes = new Set(npcs.map(n => n.archetype));
+      const archetypes = new Set(npcs.map((n) => n.archetype));
 
       expect(archetypes.size).toBeGreaterThan(1);
     });
@@ -59,7 +59,7 @@ describe('NPCGenerator', () => {
     it('should generate realistic names', () => {
       const npcs = generator.generateNPCs(10, ['faction_1']);
 
-      npcs.forEach(npc => {
+      npcs.forEach((npc) => {
         expect(npc.name).toBeTruthy();
         expect(npc.name.split(' ').length).toBe(2); // First and last name
       });
@@ -67,7 +67,7 @@ describe('NPCGenerator', () => {
 
     it('should generate various genders', () => {
       const npcs = generator.generateNPCs(100, []);
-      const genders = new Set(npcs.map(n => n.gender));
+      const genders = new Set(npcs.map((n) => n.gender));
 
       expect(genders.size).toBeGreaterThan(1);
     });
@@ -75,8 +75,8 @@ describe('NPCGenerator', () => {
     it('should generate age appropriate to archetype', () => {
       const npcs = generator.generateNPCs(50, []);
 
-      const sages = npcs.filter(n => n.archetype === 'sage');
-      const innocents = npcs.filter(n => n.archetype === 'innocent');
+      const sages = npcs.filter((n) => n.archetype === 'sage');
+      const innocents = npcs.filter((n) => n.archetype === 'innocent');
 
       if (sages.length > 0) {
         const sageAvgAge = sages.reduce((sum, n) => sum + n.age, 0) / sages.length;
@@ -92,7 +92,7 @@ describe('NPCGenerator', () => {
     it('should assign factions or independence', () => {
       const npcs = generator.generateNPCs(20, ['faction_1', 'faction_2']);
 
-      npcs.forEach(npc => {
+      npcs.forEach((npc) => {
         expect(['faction_1', 'faction_2', 'independent']).toContain(npc.faction);
       });
     });
@@ -100,7 +100,7 @@ describe('NPCGenerator', () => {
     it('should generate traits', () => {
       const npcs = generator.generateNPCs(10, ['faction_1']);
 
-      npcs.forEach(npc => {
+      npcs.forEach((npc) => {
         expect(npc.traits).toBeDefined();
         expect(npc.traits.length).toBeGreaterThan(0);
         expect(npc.traits.length).toBeLessThanOrEqual(5);
@@ -110,11 +110,11 @@ describe('NPCGenerator', () => {
     it('should generate motivations', () => {
       const npcs = generator.generateNPCs(10, ['faction_1']);
 
-      npcs.forEach(npc => {
+      npcs.forEach((npc) => {
         expect(npc.motivations).toBeDefined();
         expect(npc.motivations.length).toBeGreaterThan(0);
 
-        npc.motivations.forEach(mot => {
+        npc.motivations.forEach((mot) => {
           expect(mot.id).toBeDefined();
           expect(mot.type).toBeDefined();
           expect(mot.description).toBeDefined();
@@ -127,7 +127,7 @@ describe('NPCGenerator', () => {
     it('should generate fears', () => {
       const npcs = generator.generateNPCs(10, ['faction_1']);
 
-      npcs.forEach(npc => {
+      npcs.forEach((npc) => {
         expect(npc.fears).toBeDefined();
         expect(Array.isArray(npc.fears)).toBe(true);
         expect(npc.fears.length).toBeGreaterThan(0);
@@ -137,7 +137,7 @@ describe('NPCGenerator', () => {
     it('should generate desires', () => {
       const npcs = generator.generateNPCs(10, ['faction_1']);
 
-      npcs.forEach(npc => {
+      npcs.forEach((npc) => {
         expect(npc.desires).toBeDefined();
         expect(Array.isArray(npc.desires)).toBe(true);
         expect(npc.desires.length).toBeGreaterThan(0);
@@ -146,7 +146,7 @@ describe('NPCGenerator', () => {
 
     it('should mark most NPCs as alive', () => {
       const npcs = generator.generateNPCs(100, ['faction_1']);
-      const alive = npcs.filter(n => n.isAlive);
+      const alive = npcs.filter((n) => n.isAlive);
 
       expect(alive.length).toBeGreaterThan(80); // 90% alive
     });
@@ -155,18 +155,18 @@ describe('NPCGenerator', () => {
   describe('reputation generation', () => {
     it('heroes should have positive reputation', () => {
       const npcs = generator.generateNPCs(50, ['faction_1']);
-      const heroes = npcs.filter(n => n.archetype === 'hero');
+      const heroes = npcs.filter((n) => n.archetype === 'hero');
 
-      heroes.forEach(hero => {
+      heroes.forEach((hero) => {
         expect(hero.reputation).toBeGreaterThan(30);
       });
     });
 
     it('villains should have negative reputation', () => {
       const npcs = generator.generateNPCs(50, ['faction_1']);
-      const villains = npcs.filter(n => n.archetype === 'villain');
+      const villains = npcs.filter((n) => n.archetype === 'villain');
 
-      villains.forEach(villain => {
+      villains.forEach((villain) => {
         expect(villain.reputation).toBeLessThan(0);
       });
     });
@@ -176,7 +176,7 @@ describe('NPCGenerator', () => {
     it('should generate influence 0-100', () => {
       const npcs = generator.generateNPCs(50, ['faction_1']);
 
-      npcs.forEach(npc => {
+      npcs.forEach((npc) => {
         expect(npc.influence).toBeGreaterThanOrEqual(0);
         expect(npc.influence).toBeLessThanOrEqual(100);
       });
@@ -185,12 +185,13 @@ describe('NPCGenerator', () => {
     it('heroes and sages should have higher influence', () => {
       const npcs = generator.generateNPCs(100, ['faction_1']);
 
-      const heroes = npcs.filter(n => n.archetype === 'hero');
-      const innocents = npcs.filter(n => n.archetype === 'innocent');
+      const heroes = npcs.filter((n) => n.archetype === 'hero');
+      const innocents = npcs.filter((n) => n.archetype === 'innocent');
 
       if (heroes.length > 0 && innocents.length > 0) {
         const heroAvgInfluence = heroes.reduce((sum, n) => sum + n.influence, 0) / heroes.length;
-        const innocentAvgInfluence = innocents.reduce((sum, n) => sum + n.influence, 0) / innocents.length;
+        const innocentAvgInfluence =
+          innocents.reduce((sum, n) => sum + n.influence, 0) / innocents.length;
 
         expect(heroAvgInfluence).toBeGreaterThan(innocentAvgInfluence);
       }
@@ -201,11 +202,14 @@ describe('NPCGenerator', () => {
     it('merchants should have higher wealth', () => {
       const npcs = generator.generateNPCs(100, ['faction_1']);
 
-      const merchants = npcs.filter(n => n.profession === 'Merchant' || n.profession === 'Trader');
-      const peasants = npcs.filter(n => n.profession === 'Peasant');
+      const merchants = npcs.filter(
+        (n) => n.profession === 'Merchant' || n.profession === 'Trader'
+      );
+      const peasants = npcs.filter((n) => n.profession === 'Peasant');
 
       if (merchants.length > 0 && peasants.length > 0) {
-        const merchantAvgWealth = merchants.reduce((sum, n) => sum + n.wealth, 0) / merchants.length;
+        const merchantAvgWealth =
+          merchants.reduce((sum, n) => sum + n.wealth, 0) / merchants.length;
         const peasantAvgWealth = peasants.reduce((sum, n) => sum + n.wealth, 0) / peasants.length;
 
         expect(merchantAvgWealth).toBeGreaterThan(peasantAvgWealth);
@@ -217,7 +221,7 @@ describe('NPCGenerator', () => {
     it('mentors should be older', () => {
       const npcs = generator.generateNPCs(100, ['faction_1']);
 
-      const mentors = npcs.filter(n => n.archetype === 'mentor');
+      const mentors = npcs.filter((n) => n.archetype === 'mentor');
       if (mentors.length > 0) {
         const mentorAvgAge = mentors.reduce((sum, n) => sum + n.age, 0) / mentors.length;
         expect(mentorAvgAge).toBeGreaterThan(40);
@@ -227,15 +231,17 @@ describe('NPCGenerator', () => {
     it('archetype should influence profession', () => {
       const npcs = generator.generateNPCs(50, ['faction_1']);
 
-      const heroes = npcs.filter(n => n.archetype === 'hero');
-      const merchants = npcs.filter(n => n.archetype === 'merchant');
+      const heroes = npcs.filter((n) => n.archetype === 'hero');
+      const merchants = npcs.filter((n) => n.archetype === 'merchant');
 
-      heroes.forEach(hero => {
+      heroes.forEach((hero) => {
         expect(['Knight', 'Captain', 'Hero', 'Champion', 'Warrior']).toContain(hero.profession);
       });
 
-      merchants.forEach(merc => {
-        expect(['Merchant', 'Trader', 'Broker', 'Shopkeeper', 'Peddler']).toContain(merc.profession);
+      merchants.forEach((merc) => {
+        expect(['Merchant', 'Trader', 'Broker', 'Shopkeeper', 'Peddler']).toContain(
+          merc.profession
+        );
       });
     });
   });
@@ -269,7 +275,7 @@ describe('NPCGenerator', () => {
     it('should allow empty faction list', () => {
       const npcs = generator.generateNPCs(5, []);
 
-      npcs.forEach(npc => {
+      npcs.forEach((npc) => {
         expect(npc.faction).toBe('independent');
       });
     });

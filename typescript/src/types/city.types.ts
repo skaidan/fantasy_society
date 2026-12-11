@@ -1,10 +1,10 @@
 /**
  * Type definitions for Medieval Fantasy City Generator JSON export
- * 
+ *
  * Format: GeoJSON FeatureCollection (RFC 7946)
  * Version: 0.11.5
  * Generator: watabou's Medieval Fantasy City Generator
- * 
+ *
  * @see https://watabou.itch.io/medieval-fantasy-city-generator
  * @see https://geojson.org/
  */
@@ -111,13 +111,7 @@ export interface MultiPolygon extends BaseGeometry {
 /**
  * Any GeoJSON geometry type
  */
-export type Geometry = 
-  | Point 
-  | MultiPoint 
-  | LineString 
-  | MultiLineString 
-  | Polygon 
-  | MultiPolygon;
+export type Geometry = Point | MultiPoint | LineString | MultiLineString | Polygon | MultiPolygon;
 
 // ============================================================================
 // FEATURE TYPES
@@ -128,14 +122,14 @@ export type Geometry =
  */
 export interface CityMetadata {
   id: 'values';
-  type: 'FeatureCollection' | string;   // Metadata marker
-  generator: 'mfcg';                    // Generator identifier
-  version: string;                      // Format version (e.g., "0.11.5")
-  roadWidth: number;                    // Street/road width
-  wallThickness: number;                // Defensive wall thickness
-  towerRadius: number;                  // Tower radius for walls
-  riverWidth: number;                   // Width of river features
-  [key: string]: unknown;               // Additional fields
+  type: 'FeatureCollection' | string; // Metadata marker
+  generator: 'mfcg'; // Generator identifier
+  version: string; // Format version (e.g., "0.11.5")
+  roadWidth: number; // Street/road width
+  wallThickness: number; // Defensive wall thickness
+  towerRadius: number; // Tower radius for walls
+  riverWidth: number; // Width of river features
+  [key: string]: unknown; // Additional fields
 }
 
 /**
@@ -143,8 +137,8 @@ export interface CityMetadata {
  */
 export interface Feature {
   type: string;
-  id: string;                           // Feature identifier
-  [key: string]: unknown;               // Allow additional properties
+  id: string; // Feature identifier
+  [key: string]: unknown; // Allow additional properties
 }
 
 /**
@@ -262,7 +256,7 @@ export interface CityExport {
     | FieldsFeature
     | PrismsFeature
     | PlanksFeature
-    | Feature  // Catch-all for unknown features
+    | Feature // Catch-all for unknown features
   >;
 }
 
@@ -284,9 +278,9 @@ export interface ValidationResult {
  * Parser options
  */
 export interface ParseOptions {
-  strict?: boolean;              // If true, reject unknown fields
-  validateGeometry?: boolean;    // If true, validate GeoJSON geometry
-  version?: string;              // Expected format version
+  strict?: boolean; // If true, reject unknown fields
+  validateGeometry?: boolean; // If true, validate GeoJSON geometry
+  version?: string; // Expected format version
 }
 
 /**

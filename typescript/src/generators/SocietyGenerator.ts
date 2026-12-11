@@ -100,9 +100,8 @@ export class SocietyGenerator {
         npcCount: society.npcs.length,
         factionCount: society.factions.length,
         conflictCount: society.conflicts.length,
-        averageFactionSize: society.factions.length > 0
-          ? society.npcs.length / society.factions.length
-          : 0,
+        averageFactionSize:
+          society.factions.length > 0 ? society.npcs.length / society.factions.length : 0,
         economicStability: society.economy.economicStability,
       },
       warnings: this.getGenerationWarnings(society),
