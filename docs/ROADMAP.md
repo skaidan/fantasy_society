@@ -65,6 +65,7 @@ Python
 - [x] No `console` / `process.env.DEBUG` in library code (`SocietyGenerator`)
 - [x] ESLint 9 flat config + typescript-eslint v8
 - [x] `BuildingClassifier` no longer overwrites public building types (temple, tavern, ...) with `common_house`; snapshots regenerated deliberately
+- [x] Review fixes: the validator checks every feature (type, buildings/districts shape); household count used `rng.int(1)` (always 1, now 1-2); `BuildingClassifier` no longer drops buildings outside known districts; `unhoused` statistic computed; `CityAnalyzer` casts replaced by guards; city-config types exported from the package root (`BuildingOccupancy` there renamed `BuildingOccupancyConfig`); `typescript/CHANGELOG.md` added
 
 ## Phase 4 — Cleanup and scope
 

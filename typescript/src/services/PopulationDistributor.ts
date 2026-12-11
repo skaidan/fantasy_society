@@ -93,7 +93,7 @@ export class PopulationDistributor {
     remainingPopulation: number
   ): BuildingOccupancy {
     const capacity = BUILDING_CAPACITIES[building.type];
-    const occupants = this.calculateBuildingOccupants(building.type, remainingPopulation, capacity);
+    const occupants = this.calculateBuildingOccupants(remainingPopulation, capacity);
 
     const isPublic = isPublicBuilding(building.type);
     const households = isPublic
@@ -115,7 +115,6 @@ export class PopulationDistributor {
    * Calculate occupants for a building based on type and population pressure
    */
   private calculateBuildingOccupants(
-    _buildingType: BuildingType,
     remainingPopulation: number,
     capacity: BuildingCapacity
   ): number {
@@ -179,8 +178,4 @@ export class PopulationDistributor {
       return orderA - orderB;
     });
   }
-
-  /**
-   * Generate statistics for the distribution
-   */
 }

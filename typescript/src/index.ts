@@ -3,6 +3,7 @@
  */
 
 export type * from './types/city.types';
+export type * from './types/city-config.types';
 export * from './models/index';
 export * from './parsers/index';
 export * from './validators/index';
