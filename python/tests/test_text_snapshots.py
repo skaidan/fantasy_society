@@ -27,6 +27,8 @@ def _plain(value: Any) -> Any:
     """Reduce a value to builtins so the dump does not depend on class layout."""
     if isinstance(value, Enum):
         return value.name
+    if dataclasses.is_dataclass(value) and not isinstance(value, type):
+        return {f.name: _plain(getattr(value, f.name)) for f in dataclasses.fields(value)}
     if isinstance(value, dict):
         return {k: _plain(v) for k, v in value.items()}
     if isinstance(value, (list, tuple)):

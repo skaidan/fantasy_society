@@ -30,7 +30,7 @@ class TradingPostGenerator(SettlementGenerator):
     name_prefix = "Trading Post"
     name_range = (1, 999)
 
-    def _basic_info(self):
+    def _basic_info(self) -> None:
         """Generate basic information"""
         # Location (d10)
         location_roll = self.roller.roll(10)
@@ -72,7 +72,7 @@ class TradingPostGenerator(SettlementGenerator):
         size_roll = self.roller.roll(20, self.settlement.modifiers.get("size", 0))
         self.settlement.size = self.roller.select_from_table(TRADING_POST_SIZE, size_roll)
 
-    def _community(self):
+    def _community(self) -> None:
         """Generate community characteristics"""
         # Demographics (d20)
         demographics_roll = self.roller.roll(20)
@@ -117,7 +117,7 @@ class TradingPostGenerator(SettlementGenerator):
         wealth_roll = self.roller.roll(20, self.settlement.modifiers.get("wealth", 0))
         self.settlement.wealth = self.roller.select_from_table(TRADING_POST_WEALTH, wealth_roll)
 
-    def _places(self):
+    def _places(self) -> None:
         """Generate places of interest"""
         # Number of shops based on size
 
@@ -141,7 +141,7 @@ class TradingPostGenerator(SettlementGenerator):
             TRADING_POST_WORSHIP_PLACES, min(worship_count, len(TRADING_POST_WORSHIP_PLACES))
         )
 
-    def _lore(self):
+    def _lore(self) -> None:
         """Generate narrative lore"""
         lore = f"""
 Trading Post: {self.settlement.name}

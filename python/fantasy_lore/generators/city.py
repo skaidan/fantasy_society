@@ -1,6 +1,6 @@
 """Generate a City settlement with districts."""
 
-from ..models import SettlementType
+from ..models import CityDetails, District, SettlementType
 from ..tables import (
     CITY_AGE,
     CITY_ATTITUDE,
@@ -26,9 +26,11 @@ class CityGenerator(SettlementGenerator):
     settlement_type = SettlementType.CITY
     name_prefix = "City"
     name_range = (100, 999)
+    details: CityDetails
 
-    def _basic_info(self):
+    def _basic_info(self) -> None:
         """Basic Information"""
+        self.details = self.settlement.details = CityDetails()
         # Location
         self.settlement.location = self.roller.select_from_table(
             CITY_LOCATION, self.roller.roll(10)
@@ -55,21 +57,21 @@ class CityGenerator(SettlementGenerator):
 
         # Number of Districts (d4+2 = 3-6 districts)
         district_count = self.roller.roll(4) + 2
-        self.settlement.districts = []
+        self.details.districts = []
 
         selected_types = self.roller.rng.sample(
             CITY_DISTRICT_TYPES, min(district_count, len(CITY_DISTRICT_TYPES))
         )
         for _i, dtype in enumerate(selected_types):
-            self.settlement.districts.append(
-                {
-                    "name": dtype,
-                    "population": ["Small", "Medium", "Large"][self.roller.roll(3) % 3],
-                    "character": ["Rich", "Moderate", "Poor"][self.roller.roll(3) % 3],
-                }
+            self.details.districts.append(
+                District(
+                    name=dtype,
+                    population=["Small", "Medium", "Large"][self.roller.roll(3) % 3],
+                    character=["Rich", "Moderate", "Poor"][self.roller.roll(3) % 3],
+                )
             )
 
-    def _community(self):
+    def _community(self) -> None:
         """Community Characteristics"""
         # Demographics
         self.settlement.demographics = self.roller.select_from_table(
@@ -97,12 +99,12 @@ class CityGenerator(SettlementGenerator):
             CITY_ATTITUDE, self.roller.roll(20)
         )
 
-    def _places(self):
+    def _places(self) -> None:
         """Landmarks and Features"""
         # Major landmarks
 
         landmark_count = self.roller.roll(4) + 2
-        self.settlement.landmarks = self.roller.rng.sample(
+        self.details.landmarks = self.roller.rng.sample(
             CITY_LANDMARKS, min(landmark_count, len(CITY_LANDMARKS))
         )
 
@@ -117,13 +119,10 @@ class CityGenerator(SettlementGenerator):
             CITY_WORSHIP_PLACES, min(5, len(CITY_WORSHIP_PLACES))
         )
 
-    def _lore(self):
+    def _lore(self) -> None:
         """Generate narrative"""
         district_desc = "\n".join(
-            [
-                f"  - {d['name']}: {d['population']}, {d['character']}"
-                for d in self.settlement.districts
-            ]
+            [f"  - {d.name}: {d.population}, {d.character}" for d in self.details.districts]
         )
 
         lore = f"""City: {self.settlement.name}
@@ -133,7 +132,7 @@ AGE: {self.settlement.age}
 GOVERNMENT: {self.settlement.leadership}
 SIZE: Large Urban Center
 
-This large city is divided into {len(self.settlement.districts)} distinct districts:
+This large city is divided into {len(self.details.districts)} distinct districts:
 
 {district_desc}
 
@@ -146,7 +145,7 @@ COMMUNITY:
 - Attitude: {self.settlement.attitude}
 
 MAJOR LANDMARKS:
-{", ".join(self.settlement.landmarks)}
+{", ".join(self.details.landmarks)}
 
 ESTABLISHMENTS:
 Shops: {", ".join(self.settlement.shops[:10])}... and many more
