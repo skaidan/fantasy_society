@@ -328,7 +328,7 @@ export function getProfessionForBuildingType(buildingType: BuildingType): string
  */
 export function calculateHouseholdCount(totalOccupants: number, rng: Rng): number {
   if (totalOccupants <= 2) return 1;
-  if (totalOccupants <= 5) return rng.int(1) + 1; // 1-2
+  if (totalOccupants <= 5) return rng.int(2) + 1; // 1-2
   if (totalOccupants <= 12) return rng.int(2) + 2; // 2-3
   return rng.int(3) + 3; // 3-5
 }

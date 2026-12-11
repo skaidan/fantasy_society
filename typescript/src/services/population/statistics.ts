@@ -8,7 +8,17 @@ import type {
   PopulationDistributionStats,
 } from '../../types/population.types';
 
-export function generateStatistics(occupancies: BuildingOccupancy[]): PopulationDistributionStats {
+/**
+ * Summarise a population distribution.
+ *
+ * @param requestedPopulation Population the distribution was asked to place.
+ *   `unhoused` is the part of it that did not end up in any building; when
+ *   omitted, everyone is considered housed (`unhoused` is 0).
+ */
+export function generateStatistics(
+  occupancies: BuildingOccupancy[],
+  requestedPopulation?: number
+): PopulationDistributionStats {
   let totalPopulation = 0;
   let emptyBuildings = 0;
   const byType: Record<string, { buildings: number; population: number }> = {};
@@ -93,7 +103,7 @@ export function generateStatistics(occupancies: BuildingOccupancy[]): Population
       occupancyDistribution,
     },
     wealthDistribution,
-    unhoused: 0,
+    unhoused: Math.max(0, (requestedPopulation ?? totalPopulation) - totalPopulation),
     averageOccupancyRate:
       occupancyRates.length > 0
         ? Math.round((occupancyRates.reduce((a, b) => a + b, 0) / occupancyRates.length) * 100) /

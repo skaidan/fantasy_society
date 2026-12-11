@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { City } from '../../src/models/City';
+import { CityAnalyzer } from '../../src/services/CityAnalyzer';
 import { BuildingClassifier } from '../../src/services/BuildingClassifier';
 import type { BuildingType } from '../../src/types/city-config.types';
 
@@ -23,7 +24,10 @@ describe.each(['greenway_wharf', 'moonlight', 'underhill'])('public buildings: %
     const classifier = new BuildingClassifier(city, { seed: 12345 });
     const buildings = classifier.classifyAllBuildings();
 
-    expect(new Set(buildings.map((b) => b.id)).size).toBe(buildings.length);
+    // Every input building appears exactly once in the output.
+    const inputIds = new CityAnalyzer(city).getBuildings().map((b) => b.id);
+    expect(buildings).toHaveLength(inputIds.length);
+    expect(buildings.map((b) => b.id).sort()).toEqual([...inputIds].sort());
 
     const stats = classifier.getClassificationStats(buildings);
     const publicCount = PUBLIC_TYPES.reduce((sum, t) => sum + stats[t], 0);

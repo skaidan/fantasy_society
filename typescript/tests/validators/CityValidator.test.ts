@@ -12,8 +12,32 @@ describe('CityValidator', () => {
     return result.ok ? [] : result.errors;
   };
 
+  it('rejects a bad feature beyond the first three', () => {
+    const features = [{ type: 'Feature' }, { type: 'Feature' }, { type: 'Feature' }, { id: 'x' }];
+    expect(errorsOf({ type: 'FeatureCollection', features })).toContain(
+      'features[3].type must be a string'
+    );
+    expect(
+      errorsOf({ type: 'FeatureCollection', features: [{ type: 'Feature' }, null] })
+    ).toContain('features[1] must be an object');
+  });
+
+  it('requires coordinates for buildings and geometries for districts', () => {
+    const result = errorsOf({
+      type: 'FeatureCollection',
+      features: [
+        { id: 'buildings', type: 'MultiPolygon' },
+        { id: 'districts', type: 'GeometryCollection' },
+      ],
+    });
+    expect(result).toHaveLength(2);
+  });
+
   it('returns the typed value on success and errors on failure', () => {
-    const data = { type: 'FeatureCollection', features: [{ id: 'values' }] };
+    const data = {
+      type: 'FeatureCollection',
+      features: [{ id: 'values', type: 'FeatureCollection' }],
+    };
     const ok = validator.validate(data);
     expect(ok.ok).toBe(true);
     if (ok.ok) expect(ok.value).toBe(data);
