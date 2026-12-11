@@ -8,7 +8,7 @@ import json
 import logging
 import sys
 
-from .lore_builder import DEFAULT_LORE_SEED, EnclaveLorelibrary, Place, PlaceType
+from .lore_builder import DEFAULT_LORE_SEED, LoreLibrary, Place, PlaceType
 from .paths import ANALYSIS_MD, ENCLAVES_MD, LORE_OUTPUT_DIR
 
 
@@ -26,7 +26,7 @@ class EnclaveLoreCLI:
         if verbose:
             print("Building enclave lore library...")
 
-        self.library = EnclaveLorelibrary(
+        self.library = LoreLibrary(
             str(self.analysis_path), str(self.enclaves_path), seed=DEFAULT_LORE_SEED
         )
         self.library.build()

@@ -10,14 +10,16 @@ Capitals, and Fortifications.
 import json
 import sys
 
-from .autobuild_system import EnclavAutobuildSystem, SettlementType, seed_from_text
+from .dice import seed_from_text
+from .enclave import EnclaveGenerator
+from .models import SettlementType
 
 
 class EnclaveCLI:
     """Interactive CLI for Enclave Autobuild System"""
 
     def __init__(self):
-        self.system = EnclavAutobuildSystem()
+        self.system = EnclaveGenerator()
         self.last_settlement = None
 
     def clear_screen(self):

@@ -6,14 +6,15 @@ Interactive command-line interface for the Enclave Autobuild System
 
 from pathlib import Path
 
-from .autobuild_system import EnclavAutobuildSystem, SettlementType
+from .enclave import EnclaveGenerator
+from .models import SettlementType
 
 
 class EnclaveCLI:
     """Command-line interface for settlement generation"""
 
     def __init__(self):
-        self.system = EnclavAutobuildSystem()
+        self.system = EnclaveGenerator()
         self.last_settlement = None
 
     def print_header(self):

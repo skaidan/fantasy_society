@@ -1,0 +1,39 @@
+"""Dice rolling with optional seeding for reproducible generation."""
+
+import hashlib
+import random
+from typing import Any
+
+
+def seed_from_text(text: str) -> int:
+    """Derive a stable seed (0-999999) from text; unlike hash(), identical across runs."""
+    return int(hashlib.sha256(text.encode()).hexdigest(), 16) % 1000000
+
+
+class DiceRoller:
+    """Handles all dice rolling with optional seeding for reproducibility"""
+
+    def __init__(self, seed: int | None = None):
+        if seed is not None:
+            self.seed = seed
+        else:
+            self.seed = random.randint(0, 1000000)
+        # Private generator: never touches the global random state
+        self.rng = random.Random(self.seed)
+
+    def roll(self, dice_type: int, modifier: int = 0) -> int:
+        """Roll a single die with optional modifier"""
+        result = self.rng.randint(1, dice_type)
+        return max(1, result + modifier)  # Ensure never below 1
+
+    def roll_multiple(self, count: int, dice_type: int, modifier: int = 0) -> int:
+        """Roll multiple dice and sum results"""
+        total = sum(self.rng.randint(1, dice_type) for _ in range(count))
+        return max(1, total + modifier)
+
+    def select_from_table(self, table: list[tuple[int, Any]], roll: int) -> Any:
+        """Select from a lookup table based on roll result"""
+        for threshold, value in sorted(table, key=lambda x: x[0]):
+            if roll <= threshold:
+                return value
+        return table[-1][1]  # Return last if roll exceeds all
