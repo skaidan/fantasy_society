@@ -9,7 +9,7 @@ import json
 import random
 from dataclasses import asdict, dataclass, field
 from enum import Enum
-from typing import Any, Optional
+from typing import Any
 
 
 class SettlementType(Enum):
@@ -48,7 +48,7 @@ class Settlement:
 
     settlement_type: SettlementType
     name: str = "Unnamed Settlement"
-    seed: Optional[int] = None
+    seed: int | None = None
 
     # Basic Information (Paso 1)
     location: str = ""
@@ -81,7 +81,7 @@ class Settlement:
 class DiceRoller:
     """Handles all dice rolling with optional seeding for reproducibility"""
 
-    def __init__(self, seed: Optional[int] = None):
+    def __init__(self, seed: int | None = None):
         if seed is not None:
             random.seed(seed)
             self.seed = seed
@@ -114,7 +114,7 @@ class TradingPostGenerator:
         self.roller = roller
         self.settlement = Settlement(settlement_type=SettlementType.TRADING_POST)
 
-    def generate(self, name: Optional[str] = None) -> Settlement:
+    def generate(self, name: str | None = None) -> Settlement:
         """Generate a complete trading post"""
         self.settlement.name = name or f"Trading Post #{random.randint(1, 999)}"
         self.settlement.seed = self.roller.seed
@@ -410,7 +410,7 @@ class VillageGenerator:
         self.roller = roller
         self.settlement = None
 
-    def generate(self, name: Optional[str] = None) -> Settlement:
+    def generate(self, name: str | None = None) -> Settlement:
         """Generate complete village"""
 
         self.settlement = Settlement(
@@ -713,7 +713,7 @@ class VillaGenerator:
         self.roller = roller
         self.settlement = None
 
-    def generate(self, name: Optional[str] = None) -> Settlement:
+    def generate(self, name: str | None = None) -> Settlement:
         """Generate complete villa"""
 
         self.settlement = Settlement(
@@ -941,7 +941,7 @@ class CityGenerator:
         self.roller = roller
         self.settlement = None
 
-    def generate(self, name: Optional[str] = None) -> Settlement:
+    def generate(self, name: str | None = None) -> Settlement:
         """Generate complete city"""
         self.settlement = Settlement(
             settlement_type=SettlementType.CITY,
@@ -1207,7 +1207,7 @@ class CapitalGenerator:
         self.roller = roller
         self.settlement = None
 
-    def generate(self, name: Optional[str] = None) -> Settlement:
+    def generate(self, name: str | None = None) -> Settlement:
         """Generate complete capital"""
         self.settlement = Settlement(
             settlement_type=SettlementType.CAPITAL,
@@ -1466,7 +1466,7 @@ class FortificationGenerator:
         self.roller = roller
         self.settlement = None
 
-    def generate(self, name: Optional[str] = None) -> Settlement:
+    def generate(self, name: str | None = None) -> Settlement:
         """Generate complete fortification"""
         self.settlement = Settlement(
             settlement_type=SettlementType.FORTIFICATION,
@@ -1761,9 +1761,9 @@ class EnclavAutobuildSystem:
 
     def generate_settlement(
         self,
-        settlement_type: Optional[SettlementType] = None,
-        name: Optional[str] = None,
-        seed: Optional[int] = None,
+        settlement_type: SettlementType | None = None,
+        name: str | None = None,
+        seed: int | None = None,
     ) -> Settlement:
         """Generate a settlement of given type"""
 
@@ -1781,7 +1781,7 @@ class EnclavAutobuildSystem:
         return generator.generate(name=name)
 
     def generate_multiple(
-        self, count: int, settlement_type: Optional[SettlementType] = None
+        self, count: int, settlement_type: SettlementType | None = None
     ) -> list[Settlement]:
         """Generate multiple settlements"""
         return [self.generate_settlement(settlement_type=settlement_type) for _ in range(count)]

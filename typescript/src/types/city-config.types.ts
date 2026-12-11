@@ -13,7 +13,15 @@
 // ==================== DISTRICT ====================
 
 export type DistrictWealth = 'poor' | 'moderate' | 'wealthy' | 'mixed';
-export type DistrictType = 'noble' | 'merchant' | 'craftsman' | 'residential' | 'mixed' | 'industrial' | 'temple' | 'administrative';
+export type DistrictType =
+  | 'noble'
+  | 'merchant'
+  | 'craftsman'
+  | 'residential'
+  | 'mixed'
+  | 'industrial'
+  | 'temple'
+  | 'administrative';
 
 export interface District {
   id: string;
@@ -21,36 +29,36 @@ export interface District {
   wealth: DistrictWealth;
   type: DistrictType;
   population: number;
-  
+
   // Geographic
   centerLon: number;
   centerLat: number;
   boundaries: Array<[number, number]>; // Polygon coordinates
-  
+
   // Characteristics
   buildings: string[]; // Building IDs
   guards: number;
   majorNPCs: string[]; // NPC IDs of significant residents
   businesses: string[]; // Business IDs
-  
+
   // Infrastructure
   hasMarket: boolean;
   hasTemple: boolean;
   hasTavern: boolean;
   hasGuardHouse: boolean;
-  
+
   // Statistics
   buildingCount: number;
-  nobleSeries: number;      // Noble estates
-  merchantHouses: number;   // Merchant residences
-  craftsmans: number;       // Workshops
-  commonHouses: number;     // Common residences
-  publicBuildings: number;  // Temples, inns, markets, etc.
+  nobleSeries: number; // Noble estates
+  merchantHouses: number; // Merchant residences
+  craftsmans: number; // Workshops
+  commonHouses: number; // Common residences
+  publicBuildings: number; // Temples, inns, markets, etc.
 }
 
 // ==================== BUILDING ====================
 
-export type BuildingType = 
+export type BuildingType =
   | 'noble_estate'
   | 'merchant_house'
   | 'craftsman_workshop'
@@ -72,38 +80,38 @@ export type BuildingCondition = 'poor' | 'fair' | 'good' | 'excellent';
 export interface Building {
   id: string;
   coordinates: Array<[number, number]>; // Polygon
-  
+
   // Classification
   type: BuildingType;
   districtId: string;
   wealth: DistrictWealth;
   condition: BuildingCondition;
-  
+
   // Physical characteristics
   floors: number;
   area: number; // Approximate square units
-  
+
   // Occupancy
   inhabitants: number; // Current population
-  capacity: number;    // Maximum inhabitants
-  
+  capacity: number; // Maximum inhabitants
+
   // Ownership and operation
   owner: string | null; // NPC ID
   occupants: string[]; // NPC IDs living/working here
   profession: string | null; // Primary profession/purpose
-  
+
   // Commerce
   businesses: string[]; // Business IDs
-  
+
   // Amenities/Features
   features: BuildingFeature[];
-  
+
   // Flags
   isAbandonded: boolean;
   isCrisis: boolean; // Fire, plague, etc.
 }
 
-export type BuildingFeature = 
+export type BuildingFeature =
   | 'library'
   | 'forge'
   | 'workshop'
@@ -127,14 +135,14 @@ export interface BuildingOccupancy {
   districtName: string;
   inhabitants: number;
   capacity: number;
-  
+
   // People in building
-  owner: NpcOccupant | null;         // Primary resident (noble, merchant, master)
-  family: NpcOccupant[];             // Family members
-  servants: NpcOccupant[];           // Servants, slaves, retainers
-  apprentices: NpcOccupant[];        // Apprentices, trainees
-  guests: NpcOccupant[];             // Temporary residents (inn/tavern)
-  
+  owner: NpcOccupant | null; // Primary resident (noble, merchant, master)
+  family: NpcOccupant[]; // Family members
+  servants: NpcOccupant[]; // Servants, slaves, retainers
+  apprentices: NpcOccupant[]; // Apprentices, trainees
+  guests: NpcOccupant[]; // Temporary residents (inn/tavern)
+
   // Associated features
   profession: string | null;
   businesses: BusinessReference[];
@@ -154,7 +162,7 @@ export interface BusinessReference {
 
 // ==================== PROFESSION & SKILLS ====================
 
-export type ProfessionCategory = 
+export type ProfessionCategory =
   | 'noble'
   | 'merchant'
   | 'craftsman'
@@ -174,11 +182,11 @@ export interface ProfessionTemplate {
   wealth: number; // Expected wealth level 0-100
   influence: number; // Expected influence level 0-100
   skills: string[];
-  
+
   // Distribution
   targetDistribution: number; // Percentage of population
   buildingTypes: BuildingType[]; // Where these professions are found
-  
+
   // Description
   description: string;
   typicalTitle?: string;
@@ -199,7 +207,7 @@ export interface Profession {
 
 // ==================== BUSINESS ====================
 
-export type BusinessType = 
+export type BusinessType =
   | 'blacksmith'
   | 'tailor'
   | 'carpenter'
@@ -226,21 +234,21 @@ export interface Business {
   id: string;
   name: string;
   type: BusinessType;
-  
+
   // Location and ownership
   buildingId: string;
   owner: string; // NPC ID
   employees: string[]; // NPC IDs
-  
+
   // Operation
   profitability: number; // -100 to 100
   reputation: number; // -100 to 100
   established: number; // Year
-  
+
   // Supply and demand
   producedGoods: string[]; // Resource IDs
   neededGoods: string[]; // Resource IDs
-  
+
   // Description
   description: string;
   specialtySkills: string[];
@@ -250,7 +258,7 @@ export interface Business {
 
 export interface PopulationDistribution {
   totalPopulation: number;
-  
+
   // By building type
   byBuildingType: {
     nobleSeries: number;
@@ -259,7 +267,7 @@ export interface PopulationDistribution {
     commonHouses: number;
     publicBuildings: number;
   };
-  
+
   // By class
   byClass: {
     nobility: number;
@@ -268,12 +276,12 @@ export interface PopulationDistribution {
     laborers: number;
     poor: number;
   };
-  
+
   // By profession
   byProfession: {
     [profession: string]: number;
   };
-  
+
   // Statistics
   averageHouseholdSize: number;
   averageBusinessEmployees: number;
@@ -285,32 +293,32 @@ export interface PopulationDistribution {
 export interface CityConfiguration {
   cityId: string;
   name: string;
-  
+
   // Geographic analysis
   size: 'small' | 'medium' | 'large';
   boundaryComplexity: number; // Vertex count
-  
+
   // Population
   population: number;
   populationDensity: number;
   distribution: PopulationDistribution;
-  
+
   // Districts
   districts: District[];
-  
+
   // Buildings
   buildings: Building[];
-  
+
   // Occupancy records
   occupancy: BuildingOccupancy[];
-  
+
   // Businesses
   businesses: Business[];
-  
+
   // Profession system
   professions: Profession[];
   professionTemplates: ProfessionTemplate[];
-  
+
   // Infrastructure
   infrastructure: {
     totalGuards: number;
@@ -319,7 +327,7 @@ export interface CityConfiguration {
     totalTaverns: number;
     guards: GuardStation[];
   };
-  
+
   // Metadata
   generatedAt: Date;
   seed: number;
@@ -338,26 +346,26 @@ export interface GuardStation {
 
 export interface CityConfigurationOptions {
   seed?: number;
-  
+
   // Size classification
   forceSize?: 'small' | 'medium' | 'large';
-  
+
   // Population overrides
   overridePopulation?: number;
-  
+
   // Distribution preferences
   nobilityPercentage?: number;
   merchantPercentage?: number;
   craftsmanPercentage?: number;
-  
+
   // Wealth distribution
   giniCoefficient?: number; // 0-100 inequality
-  
+
   // Infrastructure
   guardDensity?: number; // Per capita
   marketSize?: number; // 0-100
   templeInfluence?: number; // 0-100
-  
+
   // NPC generation
   generateNPCsForBuildings?: boolean;
   npcDensity?: number; // Per population
@@ -368,7 +376,7 @@ export interface CityConfigurationOptions {
 export interface CityConfigurationReport {
   cityId: string;
   generatedAt: Date;
-  
+
   statistics: {
     totalPopulation: number;
     totalBuildings: number;
@@ -378,7 +386,7 @@ export interface CityConfigurationReport {
     averageHouseholdSize: number;
     averageBuildingOccupancy: number;
   };
-  
+
   distribution: {
     noblePctg: number;
     merchantPctg: number;
@@ -386,7 +394,7 @@ export interface CityConfigurationReport {
     laborerPctg: number;
     poorPctg: number;
   };
-  
+
   warnings: string[];
   metadata: Record<string, unknown>;
 }

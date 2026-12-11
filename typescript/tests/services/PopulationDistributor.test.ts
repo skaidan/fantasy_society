@@ -9,6 +9,7 @@ import fs from 'fs';
 import { City } from '../../src/models/City';
 import { BuildingClassifier } from '../../src/services/BuildingClassifier';
 import { PopulationDistributor } from '../../src/services/PopulationDistributor';
+import type { Household } from '../../src/services/PopulationDistributor';
 import type { CityExport } from '../../src/types';
 
 describe('PopulationDistributor', () => {
@@ -71,8 +72,8 @@ describe('PopulationDistributor', () => {
       const distributor = new PopulationDistributor(city, classifier, 5600, 12345);
 
       const occupancies = distributor.distributePopulation(classifiedBuildings);
-      const residentialOccupancies = occupancies.filter(
-        o => ['common_house', 'tenement', 'noble_estate', 'merchant_house'].includes(o.buildingType)
+      const residentialOccupancies = occupancies.filter((o) =>
+        ['common_house', 'tenement', 'noble_estate', 'merchant_house'].includes(o.buildingType)
       );
 
       for (const occupancy of residentialOccupancies) {
@@ -94,7 +95,7 @@ describe('PopulationDistributor', () => {
       const occupancies = distributor.distributePopulation(classifiedBuildings);
 
       // Check noble estates have noble wealth class
-      const nobleBuildingOccupancies = occupancies.filter(o => o.buildingType === 'noble_estate');
+      const nobleBuildingOccupancies = occupancies.filter((o) => o.buildingType === 'noble_estate');
       for (const occupancy of nobleBuildingOccupancies) {
         for (const household of occupancy.households) {
           expect(household.wealthClass).toBe('noble');
@@ -102,7 +103,9 @@ describe('PopulationDistributor', () => {
       }
 
       // Check common houses have laborer wealth class
-      const commonBuildingOccupancies = occupancies.filter(o => o.buildingType === 'common_house');
+      const commonBuildingOccupancies = occupancies.filter(
+        (o) => o.buildingType === 'common_house'
+      );
       for (const occupancy of commonBuildingOccupancies) {
         for (const household of occupancy.households) {
           expect(household.wealthClass).toBe('laborer');
@@ -110,7 +113,9 @@ describe('PopulationDistributor', () => {
       }
 
       // Check merchant houses have merchant wealth class
-      const merchantBuildingOccupancies = occupancies.filter(o => o.buildingType === 'merchant_house');
+      const merchantBuildingOccupancies = occupancies.filter(
+        (o) => o.buildingType === 'merchant_house'
+      );
       for (const occupancy of merchantBuildingOccupancies) {
         for (const household of occupancy.households) {
           expect(household.wealthClass).toBe('merchant');
@@ -124,12 +129,14 @@ describe('PopulationDistributor', () => {
       const distributor = new PopulationDistributor(city, classifier, 5600, 12345);
 
       const occupancies = distributor.distributePopulation(classifiedBuildings);
-      const craftBuildingOccupancies = occupancies.filter(o => o.buildingType === 'craftsman_workshop');
+      const craftBuildingOccupancies = occupancies.filter(
+        (o) => o.buildingType === 'craftsman_workshop'
+      );
 
       for (const occupancy of craftBuildingOccupancies) {
         for (const household of occupancy.households) {
           expect(household.roles.length).toBeGreaterThan(0);
-          const ownerRole = household.roles.find(r => r.type === 'owner');
+          const ownerRole = household.roles.find((r) => r.type === 'owner');
           expect(ownerRole).toBeDefined();
           if (ownerRole) {
             expect(ownerRole.profession).toBe('Craftsman');
@@ -144,9 +151,19 @@ describe('PopulationDistributor', () => {
       const distributor = new PopulationDistributor(city, classifier, 5600, 12345);
 
       const occupancies = distributor.distributePopulation(classifiedBuildings);
-      const publicBuildings = occupancies.filter(o => o.isPublicBuilding);
+      const publicBuildings = occupancies.filter((o) => o.isPublicBuilding);
 
-      const publicTypes = ['temple', 'tavern', 'inn', 'market', 'guardhouse', 'administrative', 'warehouse', 'mill', 'forge'];
+      const publicTypes = [
+        'temple',
+        'tavern',
+        'inn',
+        'market',
+        'guardhouse',
+        'administrative',
+        'warehouse',
+        'mill',
+        'forge',
+      ];
       for (const occupancy of publicBuildings) {
         expect(publicTypes).toContain(occupancy.buildingType);
       }
@@ -165,7 +182,7 @@ describe('PopulationDistributor', () => {
       const occupancies2 = distributor2.distributePopulation(classifiedBuildings);
 
       expect(occupancies1.length).toBe(occupancies2.length);
-      
+
       let matchingBuildings = 0;
       for (let i = 0; i < occupancies1.length; i++) {
         if (occupancies1[i].totalOccupants === occupancies2[i].totalOccupants) {
@@ -193,7 +210,7 @@ describe('PopulationDistributor', () => {
       // Both should distribute to some buildings (might differ due to different classifications)
       expect(occupancies1.length).toBeGreaterThan(0);
       expect(occupancies2.length).toBeGreaterThan(0);
-      
+
       // Calculate total population for each to compare
       const totalPop1 = occupancies1.reduce((sum, o) => sum + o.totalOccupants, 0);
       const totalPop2 = occupancies2.reduce((sum, o) => sum + o.totalOccupants, 0);
@@ -231,7 +248,7 @@ describe('PopulationDistributor', () => {
       const occupancies = distributor.distributePopulation(classifiedBuildings);
       const stats = distributor.generateStatistics(occupancies);
 
-      const totalWealth = 
+      const totalWealth =
         stats.wealthDistribution.noble +
         stats.wealthDistribution.merchant +
         stats.wealthDistribution.craftsman +
@@ -262,7 +279,7 @@ describe('PopulationDistributor', () => {
       const stats = distributor.generateStatistics(occupancies);
 
       expect(Object.keys(stats.byType).length).toBeGreaterThan(0);
-      
+
       for (const data of Object.values(stats.byType)) {
         if (data) {
           expect(data.buildings).toBeGreaterThan(0);
@@ -281,7 +298,7 @@ describe('PopulationDistributor', () => {
       const stats = distributor.generateStatistics(occupancies);
 
       expect(Object.keys(stats.byDistrict).length).toBeGreaterThan(0);
-      
+
       let totalDistrictPop = 0;
       for (const data of Object.values(stats.byDistrict)) {
         expect(data.population).toBeGreaterThanOrEqual(0);
@@ -307,7 +324,12 @@ describe('PopulationDistributor', () => {
         const testClassifier = new BuildingClassifier(testCity, 12345);
         const classifiedBuildings = testClassifier.classifyAllBuildings();
 
-        const distributor = new PopulationDistributor(testCity, testClassifier, populations[i], 12345);
+        const distributor = new PopulationDistributor(
+          testCity,
+          testClassifier,
+          populations[i],
+          12345
+        );
         const occupancies = distributor.distributePopulation(classifiedBuildings);
 
         expect(occupancies.length).toBeGreaterThan(0);
@@ -345,8 +367,8 @@ describe('PopulationDistributor', () => {
     it('should preserve building properties during distribution', () => {
       classifier = new BuildingClassifier(city, 12345);
       const classifiedBuildings = classifier.classifyAllBuildings();
-      
-      const originalBuildingIds = new Set(classifiedBuildings.map(b => b.id));
+
+      const originalBuildingIds = new Set(classifiedBuildings.map((b) => b.id));
 
       const distributor = new PopulationDistributor(city, classifier, 5600, 12345);
       const occupancies = distributor.distributePopulation(classifiedBuildings);
@@ -364,7 +386,7 @@ describe('PopulationDistributor', () => {
       const distributor = new PopulationDistributor(city, classifier, 5600, 12345);
 
       const occupancies = distributor.distributePopulation(classifiedBuildings);
-      const households: Array<any> = [];
+      const households: Household[] = [];
 
       for (const occupancy of occupancies) {
         households.push(...occupancy.households);
@@ -384,7 +406,7 @@ describe('PopulationDistributor', () => {
       const distributor = new PopulationDistributor(city, classifier, 5600, 12345);
 
       const occupancies = distributor.distributePopulation(classifiedBuildings);
-      const nobleBuildingOccupancies = occupancies.filter(o => o.buildingType === 'noble_estate');
+      const nobleBuildingOccupancies = occupancies.filter((o) => o.buildingType === 'noble_estate');
 
       let householdCount = 0;
       for (const occupancy of nobleBuildingOccupancies) {
