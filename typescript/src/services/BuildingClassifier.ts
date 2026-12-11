@@ -10,6 +10,8 @@
 import type { Building, BuildingType, District } from '../types/city-config.types';
 import { CityAnalyzer } from './CityAnalyzer';
 import type { City } from '../models/City';
+import { resolveRng } from '../utils/random';
+import type { Rng, RngOptions } from '../utils/random';
 
 interface DistrictAllocation {
   district: District;
@@ -21,33 +23,13 @@ interface DistrictAllocation {
   totalAllocated: number;
 }
 
-/**
- * Deterministic pseudo-random generator with seed
- */
-class SeededRandom {
-  constructor(private seed: number) {}
-
-  next(): number {
-    this.seed = (this.seed * 9301 + 49297) % 233280;
-    return this.seed / 233280;
-  }
-
-  nextInt(max: number): number {
-    return Math.floor(this.next() * max);
-  }
-
-  nextBoolean(probability: number = 0.5): boolean {
-    return this.next() < probability;
-  }
-}
-
 export class BuildingClassifier {
   private analyzer: CityAnalyzer;
-  private rng: SeededRandom;
+  private rng: Rng;
 
-  constructor(city: City, seed: number) {
+  constructor(city: City, options: RngOptions = {}) {
     this.analyzer = new CityAnalyzer(city);
-    this.rng = new SeededRandom(seed);
+    this.rng = resolveRng(options);
   }
 
   /**
@@ -101,15 +83,18 @@ export class BuildingClassifier {
         shuffled[index + pubIndex].type = this.selectPublicBuildingType();
       }
 
-      // Fill remaining with common houses
-      for (let i = index; i < shuffled.length; i++) {
-        if (shuffled[i].type === 'common_house') {
-          continue; // Already classified
-        }
-        shuffled[i].type = 'common_house';
-      }
+      // Buildings not assigned above keep their default type ('common_house').
 
       classifiedBuildings.push(...shuffled);
+    }
+
+    // Buildings outside every known district keep the default type ('common_house')
+    // but must still be part of the result.
+    const knownDistrictIds = new Set(allocations.map((a) => a.district.id));
+    for (const building of buildings) {
+      if (!knownDistrictIds.has(building.districtId)) {
+        classifiedBuildings.push(building);
+      }
     }
 
     return classifiedBuildings;
@@ -129,10 +114,10 @@ export class BuildingClassifier {
       const totalBuildings = buildingsInDistrict.length;
 
       // Calculate allocations
-      const nobleSeries = Math.max(1, this.rng.nextInt(2) + 1); // 1-2 noble estates
-      const merchantHouses = Math.round((totalBuildings * this.rng.nextInt(5)) / 100 + 0.05); // 5-10%
-      const craftsmanWorkshops = Math.round((totalBuildings * (this.rng.nextInt(5) + 10)) / 100); // 10-15%
-      const publicBuildings = Math.round((totalBuildings * this.rng.nextInt(5)) / 100 + 0.05); // 5-10%
+      const nobleSeries = Math.max(1, this.rng.int(2) + 1); // 1-2 noble estates
+      const merchantHouses = Math.round((totalBuildings * this.rng.int(5)) / 100 + 0.05); // 5-10%
+      const craftsmanWorkshops = Math.round((totalBuildings * (this.rng.int(5) + 10)) / 100); // 10-15%
+      const publicBuildings = Math.round((totalBuildings * this.rng.int(5)) / 100 + 0.05); // 5-10%
 
       return {
         district,
@@ -169,7 +154,7 @@ export class BuildingClassifier {
   private shuffleArray<T>(array: T[]): T[] {
     const shuffled = [...array];
     for (let i = shuffled.length - 1; i > 0; i--) {
-      const j = this.rng.nextInt(i + 1);
+      const j = this.rng.int(i + 1);
       [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
     }
     return shuffled;
@@ -183,7 +168,7 @@ export class BuildingClassifier {
     const maxCount = Math.min(count, total);
 
     while (indices.length < maxCount) {
-      const idx = this.rng.nextInt(total);
+      const idx = this.rng.int(total);
       if (!indices.includes(idx)) {
         indices.push(idx);
       }
@@ -204,14 +189,14 @@ export class BuildingClassifier {
       'guardhouse',
       'administrative',
     ];
-    return publicTypes[this.rng.nextInt(publicTypes.length)];
+    return publicTypes[this.rng.int(publicTypes.length)];
   }
 
   /**
    * Get classification statistics
    */
   getClassificationStats(buildings: Building[]): Record<BuildingType, number> {
-    const stats: Record<string, number> = {
+    const stats: Record<BuildingType, number> = {
       noble_estate: 0,
       merchant_house: 0,
       craftsman_workshop: 0,
@@ -230,10 +215,10 @@ export class BuildingClassifier {
     };
 
     for (const building of buildings) {
-      stats[building.type as string]++;
+      stats[building.type]++;
     }
 
-    return stats as Record<BuildingType, number>;
+    return stats;
   }
 
   /**

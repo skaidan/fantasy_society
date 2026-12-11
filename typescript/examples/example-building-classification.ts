@@ -10,6 +10,7 @@ import * as fs from 'fs';
 import * as path from 'path';
 import { City } from '../src/models/City';
 import { BuildingClassifier } from '../src/services/BuildingClassifier';
+import type { BuildingType } from '../src/types/city-config.types';
 
 function formatPercentage(value: number): string {
   return value.toFixed(2) + '%';
@@ -36,7 +37,7 @@ function runExample(): void {
 
     const cityData = JSON.parse(fs.readFileSync(samplePath, 'utf-8'));
     const city = new City(cityData);
-    const classifier = new BuildingClassifier(city, seed);
+    const classifier = new BuildingClassifier(city, { seed: seed });
 
     // Classify buildings
     const classifiedBuildings = classifier.classifyAllBuildings();
@@ -51,7 +52,7 @@ function runExample(): void {
       .sort((a, b) => b[1] - a[1]);
 
     for (const [type, count] of sortedTypes) {
-      const pct = report.byPercentage[type as never];
+      const pct = report.byPercentage[type as BuildingType];
       console.log(`   • ${type.padEnd(25)} ${String(count).padStart(6)} (${pct.padStart(6)})`);
     }
 
@@ -60,7 +61,10 @@ function runExample(): void {
     // Show first 3 districts
     const districtEntries = Object.entries(report.byDistrict).slice(0, 3);
     for (const [districtId, breakdown] of districtEntries) {
-      const total = Object.values(breakdown as Record<string, number>).reduce((a: number, b: number) => a + b, 0);
+      const total = Object.values(breakdown as Record<string, number>).reduce(
+        (a: number, b: number) => a + b,
+        0
+      );
       console.log(`\n   ${districtId}:`);
 
       const sortedDistrict = Object.entries(breakdown as Record<string, number>)
@@ -97,7 +101,7 @@ function runExample(): void {
   const results = [];
   for (let i = 0; i < 3; i++) {
     const city = new City(cityData);
-    const classifier = new BuildingClassifier(city, 12345);
+    const classifier = new BuildingClassifier(city, { seed: 12345 });
     const buildings = classifier.classifyAllBuildings();
     const stats = classifier.getClassificationStats(buildings);
     results.push(stats);
@@ -139,7 +143,7 @@ function runExample(): void {
 
   for (const s of seeds) {
     const city = new City(cityData);
-    const classifier = new BuildingClassifier(city, s);
+    const classifier = new BuildingClassifier(city, { seed: s });
     const buildings = classifier.classifyAllBuildings();
     const stats = classifier.getClassificationStats(buildings);
     seedResults.push(stats);

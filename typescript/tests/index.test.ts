@@ -5,7 +5,14 @@ import {
   CityJsonParser,
   CityValidator,
   PopulationDistributor,
-  createSeededRandomMulberry32,
+  createRng,
+} from '../src/index';
+import type {
+  Building,
+  BuildingOccupancy,
+  BuildingOccupancyConfig,
+  BuildingType,
+  District,
 } from '../src/index';
 
 describe('package entry', () => {
@@ -16,6 +23,18 @@ describe('package entry', () => {
     expect(CityJsonParser).toBeDefined();
     expect(CityValidator).toBeDefined();
     expect(City).toBeDefined();
-    expect(typeof createSeededRandomMulberry32).toBe('function');
+    expect(typeof createRng).toBe('function');
+  });
+
+  it('exposes city-config and population types from the package root', () => {
+    const type: BuildingType = 'temple';
+    const buildings: Building[] = new BuildingClassifier(
+      new City({ type: 'FeatureCollection', features: [] }),
+      { seed: 1 }
+    ).classifyAllBuildings();
+    const districts: District[] = [];
+    const occupancy: BuildingOccupancy[] = [];
+    const config: BuildingOccupancyConfig[] = [];
+    expect([type, buildings, districts, occupancy, config]).toHaveLength(5);
   });
 });

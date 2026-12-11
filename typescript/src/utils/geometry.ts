@@ -7,6 +7,24 @@ export interface Coordinates {
   latitude: number;
 }
 
+/** A [longitude, latitude] pair. */
+export type Position = [number, number];
+
+/** Type guard for a [x, y] pair of numbers. */
+export function isPosition(value: unknown): value is Position {
+  return (
+    Array.isArray(value) &&
+    value.length >= 2 &&
+    typeof value[0] === 'number' &&
+    typeof value[1] === 'number'
+  );
+}
+
+/** Type guard for a ring of positions (an outline of a polygon). */
+export function isPolygonRing(value: unknown): value is Position[] {
+  return Array.isArray(value) && value.every(isPosition);
+}
+
 export interface Bounds {
   minX: number;
   minY: number;
