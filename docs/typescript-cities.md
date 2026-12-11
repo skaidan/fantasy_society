@@ -17,21 +17,21 @@ npm run lint
 npm run build          # tsc -> dist/
 ```
 
-Node 18+. Tests load samples from the repo-root `data/samples` (`../../../data/samples` relative to `tests/<dir>/`).
+Node 20+. ESLint 9 flat config in `eslint.config.mjs`. Tests load samples from the repo-root `data/samples` (`../../../data/samples` relative to `tests/<dir>/`).
 
 ## Modules (`typescript/src/`)
 
 | Path | Contents |
 |---|---|
-| `types/` | `city.types.ts` (GeoJSON export shape), `society.types.ts`, `city-config.types.ts` (District, Building, BuildingOccupancy, Business, Profession, CityConfiguration) |
-| `models/` | `City` (typed accessors for features: buildings, roads, districts, water, rivers, walls, greens), `Society` |
+| `types/` | `city.types.ts` (GeoJSON export shape), `city-config.types.ts` (District, Building, Business, Profession, CityConfiguration), `population.types.ts` (Household, BuildingOccupancy, PopulationDistributionStats) |
+| `models/` | `City` (typed accessors for features: buildings, roads, districts, water, rivers, walls, greens) |
 | `parsers/` | `CityJsonParser` (`parse(string)`, `parseObject(unknown)`; throws `ParsingError` / `ValidationError`) |
-| `validators/` | `CityValidator` |
+| `validators/` | `CityValidator` (`validate(unknown)` returns `{ ok: true, value: CityExport }` or `{ ok: false, errors: string[] }`) |
 | `services/CityAnalyzer` | extracts districts and buildings, assigns buildings to districts (point-in-polygon), area/center, distribution analysis |
 | `services/BuildingClassifier` | seeded classification of every building into a type (`classifyAllBuildings`, `getClassificationReport`) |
-| `services/PopulationDistributor` | seeded distribution of a total population across classified buildings into households (`distributePopulation`, `generateStatistics`) |
-| `generators/` | `SocietyGenerator`, `FactionGenerator`, `NPCGenerator` |
-| `utils/` | geometry helpers and seeded random |
+| `services/PopulationDistributor` | seeded distribution of a total population across classified buildings into households (`distributePopulation`) |
+| `services/population/` | pure helpers: `households.ts` (household and role creation, taking an `Rng`) and `statistics.ts` (`generateStatistics(occupancies)`) |
+| `utils/` | geometry helpers and type guards (`isPolygonRing`), seeded `Rng` (`createRng`, `resolveRng`) |
 
 ## Usage
 
@@ -39,20 +39,28 @@ Node 18+. Tests load samples from the repo-root `data/samples` (`../../../data/s
 import { City } from '../src/models/City';
 import { BuildingClassifier } from '../src/services/BuildingClassifier';
 import { PopulationDistributor } from '../src/services/PopulationDistributor';
+import { generateStatistics } from '../src/services/population/statistics';
 import fs from 'fs';
 
 const city = new City(JSON.parse(fs.readFileSync('../data/samples/underhill.json', 'utf-8')));
-const classifier = new BuildingClassifier(city, 42);
+const classifier = new BuildingClassifier(city, { seed: 42 });
 const buildings = classifier.classifyAllBuildings();
 
-const distributor = new PopulationDistributor(city, classifier, 5600, 12345);
+const distributor = new PopulationDistributor(5600, { seed: 12345 });
 const occupancies = distributor.distributePopulation(buildings);
-console.log(distributor.generateStatistics(occupancies));
+console.log(generateStatistics(occupancies));
 ```
 
-Runnable examples are in `typescript/examples/`: `example.mjs` (society
-generation), `example-building-classification.ts`,
+Runnable examples are in `typescript/examples/`: `example-building-classification.ts` and
 `example-population-distribution.ts`.
+
+### Randomness
+
+Services take `{ rng?: Rng; seed?: number }`. Pass a `seed` for reproducible
+output, or an `Rng` from `createRng(seed)` to share one generator. With neither,
+a seed is drawn from `Math.random()` (the only use of it in `src/`). Output for a
+given seed is pinned by snapshot tests (`tests/snapshots.test.ts`) over the three
+sample cities.
 
 ## Design notes
 
@@ -85,7 +93,8 @@ is reproducible.
 
 ### Planned
 
-Profession mapping (buildings to professions), districts with wealth/type
-attributes, and NPC/faction generation on top of the occupancy data. Linking
+Profession mapping (buildings to professions) and districts with wealth/type
+attributes. The unfinished society/faction/NPC generators were removed; the
+TypeScript side is cities only. Linking
 cities with the Python lore/enclave generator was removed and is pending a new
 design.
