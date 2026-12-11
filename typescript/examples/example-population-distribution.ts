@@ -36,11 +36,11 @@ for (const cityInfo of cities) {
   const city = new City(cityData);
 
   // Classify buildings
-  const classifier = new BuildingClassifier(city, 12345);
+  const classifier = new BuildingClassifier(city, { seed: 12345 });
   const classifiedBuildings = classifier.classifyAllBuildings();
 
   // Distribute population
-  const distributor = new PopulationDistributor(city, classifier, cityInfo.population, 12345);
+  const distributor = new PopulationDistributor(city, classifier, cityInfo.population, { seed: 12345 });
   const occupancies = distributor.distributePopulation(classifiedBuildings);
   const stats = distributor.generateStatistics(occupancies);
 
@@ -104,9 +104,9 @@ const city = new City(cityData);
 
 const results = [];
 for (let i = 0; i < 3; i++) {
-  const classifier = new BuildingClassifier(city, 12345);
+  const classifier = new BuildingClassifier(city, { seed: 12345 });
   const classifiedBuildings = classifier.classifyAllBuildings();
-  const distributor = new PopulationDistributor(city, classifier, 5600, 12345);
+  const distributor = new PopulationDistributor(city, classifier, 5600, { seed: 12345 });
   const occupancies = distributor.distributePopulation(classifiedBuildings);
   const stats = distributor.generateStatistics(occupancies);
   

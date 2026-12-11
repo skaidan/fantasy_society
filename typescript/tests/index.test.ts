@@ -5,7 +5,7 @@ import {
   CityJsonParser,
   CityValidator,
   PopulationDistributor,
-  createSeededRandomMulberry32,
+  createRng,
 } from '../src/index';
 
 describe('package entry', () => {
@@ -16,6 +16,6 @@ describe('package entry', () => {
     expect(CityJsonParser).toBeDefined();
     expect(CityValidator).toBeDefined();
     expect(City).toBeDefined();
-    expect(typeof createSeededRandomMulberry32).toBe('function');
+    expect(typeof createRng).toBe('function');
   });
 });

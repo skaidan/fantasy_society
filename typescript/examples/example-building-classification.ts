@@ -36,7 +36,7 @@ function runExample(): void {
 
     const cityData = JSON.parse(fs.readFileSync(samplePath, 'utf-8'));
     const city = new City(cityData);
-    const classifier = new BuildingClassifier(city, seed);
+    const classifier = new BuildingClassifier(city, { seed: seed });
 
     // Classify buildings
     const classifiedBuildings = classifier.classifyAllBuildings();
@@ -97,7 +97,7 @@ function runExample(): void {
   const results = [];
   for (let i = 0; i < 3; i++) {
     const city = new City(cityData);
-    const classifier = new BuildingClassifier(city, 12345);
+    const classifier = new BuildingClassifier(city, { seed: 12345 });
     const buildings = classifier.classifyAllBuildings();
     const stats = classifier.getClassificationStats(buildings);
     results.push(stats);
@@ -139,7 +139,7 @@ function runExample(): void {
 
   for (const s of seeds) {
     const city = new City(cityData);
-    const classifier = new BuildingClassifier(city, s);
+    const classifier = new BuildingClassifier(city, { seed: s });
     const buildings = classifier.classifyAllBuildings();
     const stats = classifier.getClassificationStats(buildings);
     seedResults.push(stats);

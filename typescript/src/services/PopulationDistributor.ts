@@ -15,6 +15,8 @@
 import { City } from '../models/City';
 import { BuildingClassifier } from './BuildingClassifier';
 import type { Building, BuildingType } from '../types/city-config.types';
+import { resolveRng } from '../utils/random';
+import type { Rng, RngOptions } from '../utils/random';
 
 // ==================== TYPES ====================
 
@@ -190,33 +192,6 @@ const BUILDING_CAPACITIES: Record<BuildingType, BuildingCapacity> = {
   },
 };
 
-// ==================== SEEDED RANDOM ====================
-
-class SeededRandom {
-  private seed: number;
-
-  constructor(seed: number) {
-    this.seed = seed;
-  }
-
-  next(): number {
-    this.seed = ((this.seed * 9301 + 49297) % 233280) / 233280;
-    return this.seed;
-  }
-
-  nextInt(max: number): number {
-    return Math.floor(this.next() * max);
-  }
-
-  nextBoolean(probability: number = 0.5): boolean {
-    return this.next() < probability;
-  }
-
-  nextInRange(min: number, max: number): number {
-    return min + Math.floor(this.next() * (max - min + 1));
-  }
-}
-
 // ==================== POPULATION DISTRIBUTOR ====================
 
 /**
@@ -225,18 +200,17 @@ class SeededRandom {
  */
 export class PopulationDistributor {
   private totalPopulation: number;
-  private seed: number;
-  private random: SeededRandom;
+  private random: Rng;
 
   constructor(
     _city: City,
     _classifier: BuildingClassifier,
     totalPopulation: number,
-    seed?: number
+    options: RngOptions = {}
   ) {
     this.totalPopulation = totalPopulation;
-    this.seed = seed ?? Math.floor(Math.random() * 1000000);
-    this.random = new SeededRandom(this.seed);
+    // 'lcg-fractional' preserves the historical output of this service.
+    this.random = resolveRng(options, 'lcg-fractional');
   }
 
   /**
@@ -323,7 +297,7 @@ export class PopulationDistributor {
   ): number {
     // Base occupants with some randomness
     const baseOccupants = capacity.defaultOccupants;
-    const variance = this.random.nextInRange(-2, 2);
+    const variance = this.random.range(-2, 2);
     const targetOccupants = Math.max(1, baseOccupants + variance);
 
     // If running out of population, reduce occupants
@@ -349,7 +323,7 @@ export class PopulationDistributor {
       const isLastHousehold = i === householdCount - 1;
       const householdSize = isLastHousehold
         ? remainingOccupants
-        : Math.min(this.random.nextInRange(2, 5), remainingOccupants);
+        : Math.min(this.random.range(2, 5), remainingOccupants);
 
       const household: Household = {
         id: `household_${building.id}_${i}`,
@@ -407,7 +381,7 @@ export class PopulationDistributor {
 
     // Owner/Head of household
     roles.push({
-      id: `role_head_${this.random.nextInt(1000000)}`,
+      id: `role_head_${this.random.int(1000000)}`,
       name: 'Head of Household',
       type: 'owner',
       profession: this.getProfessionForBuildingType(buildingType),
@@ -417,7 +391,7 @@ export class PopulationDistributor {
     const familyCount = Math.max(0, householdSize - (wealthClass === 'noble' ? 2 : 1));
     for (let i = 0; i < familyCount; i++) {
       roles.push({
-        id: `role_family_${this.random.nextInt(1000000)}`,
+        id: `role_family_${this.random.int(1000000)}`,
         name: `Family Member ${i + 1}`,
         type: 'family',
       });
@@ -425,10 +399,10 @@ export class PopulationDistributor {
 
     // Servants (for noble households)
     if (wealthClass === 'noble' && householdSize > 5) {
-      const servantCount = this.random.nextInt(3) + 1;
+      const servantCount = this.random.int(3) + 1;
       for (let i = 0; i < servantCount; i++) {
         roles.push({
-          id: `role_servant_${this.random.nextInt(1000000)}`,
+          id: `role_servant_${this.random.int(1000000)}`,
           name: `Servant ${i + 1}`,
           type: 'servant',
         });
@@ -438,7 +412,7 @@ export class PopulationDistributor {
     // Apprentices (for craftsman)
     if (buildingType === 'craftsman_workshop' && householdSize > 4) {
       roles.push({
-        id: `role_apprentice_${this.random.nextInt(1000000)}`,
+        id: `role_apprentice_${this.random.int(1000000)}`,
         name: 'Apprentice',
         type: 'apprentice',
         profession: this.getProfessionForBuildingType(buildingType),
@@ -553,9 +527,9 @@ export class PopulationDistributor {
    */
   private calculateHouseholdCount(totalOccupants: number): number {
     if (totalOccupants <= 2) return 1;
-    if (totalOccupants <= 5) return this.random.nextInt(1) + 1; // 1-2
-    if (totalOccupants <= 12) return this.random.nextInt(2) + 2; // 2-3
-    return this.random.nextInt(3) + 3; // 3-5
+    if (totalOccupants <= 5) return this.random.int(1) + 1; // 1-2
+    if (totalOccupants <= 12) return this.random.int(2) + 2; // 2-3
+    return this.random.int(3) + 3; // 3-5
   }
 
   /**
