@@ -10,7 +10,7 @@ Capitals, and Fortifications.
 import json
 import sys
 
-from .autobuild_system import EnclavAutobuildSystem, SettlementType
+from .autobuild_system import EnclavAutobuildSystem, SettlementType, seed_from_text
 
 
 class EnclaveCLI:
@@ -79,7 +79,7 @@ class EnclaveCLI:
             return seed
         except ValueError:
             # Use string as seed by hashing it
-            seed = hash(seed_input) % 1000000
+            seed = seed_from_text(seed_input)
             print(f"  ✓ Using seed from '{seed_input}': {seed}")
             return seed
 
@@ -190,10 +190,10 @@ class EnclaveCLI:
         if stype is None:
             return
 
-        self.get_seed_input()
+        seed = self.get_seed_input()
 
         print(f"\n  Generating {count} {stype.name}s...")
-        settlements = self.system.generate_multiple(count, stype)
+        settlements = self.system.generate_multiple(count, stype, seed=seed)
 
         print(f"  ✓ Generated {len(settlements)} settlements\n")
 

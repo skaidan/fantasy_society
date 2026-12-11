@@ -21,20 +21,22 @@ Status legend: `[x]` done, `[ ]` pending.
 - [x] Fix the 3 ESLint errors in `PopulationDistributor`
 - [x] Apply prettier to the 20 unformatted TypeScript files; force LF line endings via `.gitattributes`
 
-## Phase 1 — Bugs and build
+## Phase 1 — Bugs and build ✅
 
 TypeScript
-- [ ] Align the module system: `package.json` declares `"type": "module"` but `tsconfig` emits CommonJS, so `dist/` cannot run. Pick one (ESM / `NodeNext` preferred)
-- [ ] Remove the path aliases (`@validators/*`, `@types/*`, …): `tsc` does not rewrite them, so `dist/` breaks at runtime, and `@types/*` collides with the npm scope
-- [ ] Complete the public API in `src/index.ts`: export the services (`BuildingClassifier`, `CityAnalyzer`, `PopulationDistributor`) and `utils/random`
-- [ ] Add `exports`, `types` and `files` to `package.json`
-- [ ] Make the `clean` script cross-platform (`rimraf` instead of `rm -rf`)
+- [x] Align the module system: `package.json` declared `"type": "module"` but `tsconfig` emits CommonJS, so `dist/` could not run. CommonJS was kept (`"type": "module"` removed) for ts-jest/ts-node simplicity and because no consumer needs ESM; ESM consumers can still import CJS
+- [x] Remove the path aliases (`@validators/*`, `@types/*`, …): `tsc` does not rewrite them, so `dist/` breaks at runtime, and `@types/*` collides with the npm scope
+- [x] Complete the public API in `src/index.ts`: export the services (`BuildingClassifier`, `CityAnalyzer`, `PopulationDistributor`) and `utils/random`
+- [x] Add `exports`, `types` and `files` to `package.json`
+- [x] Make the `clean` script cross-platform (`rimraf` instead of `rm -rf`)
+- [x] `npm run typecheck` covers `src` and `tests` (`tsconfig.test.json`), and CI runs it plus `npm run build`; `engines.node` is `>=20`
 
 Python
-- [ ] `DiceRoller` must own a `random.Random(seed)` instance instead of seeding the global `random` module; pass it everywhere, settlement names included
-- [ ] Batch generation in `enclave_cli.py` asks for a seed and then ignores it
-- [ ] Library code raises on missing input files instead of printing and continuing with empty content; replace `print` in library code with `logging`
-- [ ] Seed the lore builder so `data/enclave_lore/` is reproducible
+- [x] `DiceRoller` must own a `random.Random(seed)` instance instead of seeding the global `random` module; pass it everywhere, settlement names included
+- [x] Batch generation in `enclave_cli.py` asks for a seed and then ignores it
+- [x] Library code raises on missing input files instead of printing and continuing with empty content; replace `print` in library code with `logging`
+- [x] Seed the lore builder so `data/enclave_lore/` is reproducible
+- [x] String seeds in the CLI used Python's per-process randomized `hash()`; replaced by a stable `seed_from_text` (SHA-256)
 
 ## Phase 2 — Python architecture
 
