@@ -129,7 +129,7 @@ export type BuildingFeature =
 
 // ==================== OCCUPANCY & INHABITANTS ====================
 
-export interface BuildingOccupancy {
+export interface BuildingOccupancyConfig {
   buildingId: string;
   buildingType: BuildingType;
   districtName: string;
@@ -310,7 +310,7 @@ export interface CityConfiguration {
   buildings: Building[];
 
   // Occupancy records
-  occupancy: BuildingOccupancy[];
+  occupancy: BuildingOccupancyConfig[];
 
   // Businesses
   businesses: Business[];

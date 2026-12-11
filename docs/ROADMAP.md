@@ -57,17 +57,19 @@ Python
 - [ ] Real extraction in `lore_builder.py` (today the regex already contains the names it "extracts")
 - [ ] Enable mypy `check_untyped_defs` (33 errors after 2a, all `attr-defined` on the runtime-added `Settlement` attributes; they vanish with the typed sections)
 
-## Phase 3 — TypeScript architecture
+## Phase 3 — TypeScript architecture ✅
 
-- [ ] One `Rng` interface in `utils/random.ts` (Mulberry32), injected into every service and generator. Replaces the 6 current PRNG implementations; IDs must come from it too, not `Math.random()`
-- [ ] Split `PopulationDistributor` (731 lines): distribution, household roles, statistics. Move its types to `src/types/` and drop the unused `_city` / `_classifier` constructor parameters
-- [ ] Type guards instead of `as unknown as` casts in `CityAnalyzer`; validator returns a typed result instead of `string[]` + cast in the parser
-- [ ] No `console` / `process.env.DEBUG` in library code (`SocietyGenerator`)
-- [ ] ESLint 9 flat config + typescript-eslint v8
+- [x] One `Rng` interface in `utils/random.ts` injected into every service (`createRng`, `RngOptions`), Mulberry32 only. Replaces the old LCG variants (one was degenerate, output stuck in ~[0.21, 0.25]); snapshots were updated deliberately for this
+- [x] Split `PopulationDistributor` (731 lines): distribution, household roles, statistics. Move its types to `src/types/` and drop the unused `_city` / `_classifier` constructor parameters
+- [x] Type guards instead of `as unknown as` casts in `CityAnalyzer`; validator returns a typed result instead of `string[]` + cast in the parser
+- [x] No `console` / `process.env.DEBUG` in library code (`SocietyGenerator`)
+- [x] ESLint 9 flat config + typescript-eslint v8
+- [x] `BuildingClassifier` no longer overwrites public building types (temple, tavern, ...) with `common_house`; snapshots regenerated deliberately
+- [x] Review fixes: the validator checks every feature (type, buildings/districts shape); household count used `rng.int(1)` (always 1, now 1-2); `BuildingClassifier` no longer drops buildings outside known districts; `unhoused` statistic computed; `CityAnalyzer` casts replaced by guards; city-config types exported from the package root (`BuildingOccupancy` there renamed `BuildingOccupancyConfig`); `typescript/CHANGELOG.md` added
 
 ## Phase 4 — Cleanup and scope
 
-- [ ] Remove the unfinished society generators (`SocietyGenerator`, `FactionGenerator`, `NPCGenerator`) and the `Society` model; the TypeScript side is "cities only"
+- [x] Remove the unfinished society generators (`SocietyGenerator`, `FactionGenerator`, `NPCGenerator`) and the `Society` model; the TypeScript side is "cities only"
 - [ ] Stop versioning `data/enclave_lore/` or always generate it with a fixed seed
 - [ ] Delete `docs/archive/` (kept in git history)
 - [ ] Update README and guides; design the new city → enclave integration

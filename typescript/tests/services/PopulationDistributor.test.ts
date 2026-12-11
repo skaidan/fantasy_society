@@ -9,7 +9,8 @@ import fs from 'fs';
 import { City } from '../../src/models/City';
 import { BuildingClassifier } from '../../src/services/BuildingClassifier';
 import { PopulationDistributor } from '../../src/services/PopulationDistributor';
-import type { Household } from '../../src/services/PopulationDistributor';
+import { generateStatistics } from '../../src/services/population/statistics';
+import type { Household } from '../../src/types/population.types';
 import type { CityExport } from '../../src/types';
 
 describe('PopulationDistributor', () => {
@@ -26,9 +27,9 @@ describe('PopulationDistributor', () => {
 
   describe('Population Distribution', () => {
     it('should distribute population across buildings', () => {
-      classifier = new BuildingClassifier(city, 12345);
+      classifier = new BuildingClassifier(city, { seed: 12345 });
       const classifiedBuildings = classifier.classifyAllBuildings();
-      const distributor = new PopulationDistributor(city, classifier, 5600, 12345);
+      const distributor = new PopulationDistributor(5600, { seed: 12345 });
 
       const occupancies = distributor.distributePopulation(classifiedBuildings);
 
@@ -40,10 +41,12 @@ describe('PopulationDistributor', () => {
     });
 
     it('should distribute all population across buildings', () => {
-      classifier = new BuildingClassifier(city, 12345);
+      classifier = new BuildingClassifier(city, { seed: 12345 });
       const classifiedBuildings = classifier.classifyAllBuildings();
       const targetPopulation = 5600;
-      const distributor = new PopulationDistributor(city, classifier, targetPopulation, 12345);
+      const distributor = new PopulationDistributor(targetPopulation, {
+        seed: 12345,
+      });
 
       const occupancies = distributor.distributePopulation(classifiedBuildings);
       const totalDistributed = occupancies.reduce((sum, o) => sum + o.totalOccupants, 0);
@@ -53,9 +56,9 @@ describe('PopulationDistributor', () => {
     });
 
     it('should respect building capacity constraints', () => {
-      classifier = new BuildingClassifier(city, 12345);
+      classifier = new BuildingClassifier(city, { seed: 12345 });
       const classifiedBuildings = classifier.classifyAllBuildings();
-      const distributor = new PopulationDistributor(city, classifier, 5600, 12345);
+      const distributor = new PopulationDistributor(5600, { seed: 12345 });
 
       const occupancies = distributor.distributePopulation(classifiedBuildings);
 
@@ -67,9 +70,9 @@ describe('PopulationDistributor', () => {
     });
 
     it('should create households for residential buildings', () => {
-      classifier = new BuildingClassifier(city, 12345);
+      classifier = new BuildingClassifier(city, { seed: 12345 });
       const classifiedBuildings = classifier.classifyAllBuildings();
-      const distributor = new PopulationDistributor(city, classifier, 5600, 12345);
+      const distributor = new PopulationDistributor(5600, { seed: 12345 });
 
       const occupancies = distributor.distributePopulation(classifiedBuildings);
       const residentialOccupancies = occupancies.filter((o) =>
@@ -88,9 +91,9 @@ describe('PopulationDistributor', () => {
     });
 
     it('should assign wealth classes based on building type', () => {
-      classifier = new BuildingClassifier(city, 12345);
+      classifier = new BuildingClassifier(city, { seed: 12345 });
       const classifiedBuildings = classifier.classifyAllBuildings();
-      const distributor = new PopulationDistributor(city, classifier, 5600, 12345);
+      const distributor = new PopulationDistributor(5600, { seed: 12345 });
 
       const occupancies = distributor.distributePopulation(classifiedBuildings);
 
@@ -124,9 +127,9 @@ describe('PopulationDistributor', () => {
     });
 
     it('should create household roles with professions', () => {
-      classifier = new BuildingClassifier(city, 12345);
+      classifier = new BuildingClassifier(city, { seed: 12345 });
       const classifiedBuildings = classifier.classifyAllBuildings();
-      const distributor = new PopulationDistributor(city, classifier, 5600, 12345);
+      const distributor = new PopulationDistributor(5600, { seed: 12345 });
 
       const occupancies = distributor.distributePopulation(classifiedBuildings);
       const craftBuildingOccupancies = occupancies.filter(
@@ -146,9 +149,9 @@ describe('PopulationDistributor', () => {
     });
 
     it('should mark public buildings correctly', () => {
-      classifier = new BuildingClassifier(city, 12345);
+      classifier = new BuildingClassifier(city, { seed: 12345 });
       const classifiedBuildings = classifier.classifyAllBuildings();
-      const distributor = new PopulationDistributor(city, classifier, 5600, 12345);
+      const distributor = new PopulationDistributor(5600, { seed: 12345 });
 
       const occupancies = distributor.distributePopulation(classifiedBuildings);
       const publicBuildings = occupancies.filter((o) => o.isPublicBuilding);
@@ -172,13 +175,13 @@ describe('PopulationDistributor', () => {
 
   describe('Deterministic Distribution', () => {
     it('should produce same results with same seed', () => {
-      classifier = new BuildingClassifier(city, 12345);
+      classifier = new BuildingClassifier(city, { seed: 12345 });
       const classifiedBuildings = classifier.classifyAllBuildings();
 
-      const distributor1 = new PopulationDistributor(city, classifier, 5600, 99999);
+      const distributor1 = new PopulationDistributor(5600, { seed: 99999 });
       const occupancies1 = distributor1.distributePopulation(classifiedBuildings);
 
-      const distributor2 = new PopulationDistributor(city, classifier, 5600, 99999);
+      const distributor2 = new PopulationDistributor(5600, { seed: 99999 });
       const occupancies2 = distributor2.distributePopulation(classifiedBuildings);
 
       expect(occupancies1.length).toBe(occupancies2.length);
@@ -195,16 +198,16 @@ describe('PopulationDistributor', () => {
     });
 
     it('should produce different results with different seeds', () => {
-      const c1 = new BuildingClassifier(city, 11111);
+      const c1 = new BuildingClassifier(city, { seed: 11111 });
       const classifiedBuildings1 = c1.classifyAllBuildings();
 
-      const c2 = new BuildingClassifier(city, 22222);
+      const c2 = new BuildingClassifier(city, { seed: 22222 });
       const classifiedBuildings2 = c2.classifyAllBuildings();
 
-      const distributor1 = new PopulationDistributor(city, c1, 5600, 11111);
+      const distributor1 = new PopulationDistributor(5600, { seed: 11111 });
       const occupancies1 = distributor1.distributePopulation(classifiedBuildings1);
 
-      const distributor2 = new PopulationDistributor(city, c2, 5600, 22222);
+      const distributor2 = new PopulationDistributor(5600, { seed: 22222 });
       const occupancies2 = distributor2.distributePopulation(classifiedBuildings2);
 
       // Both should distribute to some buildings (might differ due to different classifications)
@@ -223,12 +226,12 @@ describe('PopulationDistributor', () => {
 
   describe('Distribution Statistics', () => {
     it('should generate accurate distribution statistics', () => {
-      classifier = new BuildingClassifier(city, 12345);
+      classifier = new BuildingClassifier(city, { seed: 12345 });
       const classifiedBuildings = classifier.classifyAllBuildings();
-      const distributor = new PopulationDistributor(city, classifier, 5600, 12345);
+      const distributor = new PopulationDistributor(5600, { seed: 12345 });
 
       const occupancies = distributor.distributePopulation(classifiedBuildings);
-      const stats = distributor.generateStatistics(occupancies);
+      const stats = generateStatistics(occupancies);
 
       expect(stats).toHaveProperty('totalPopulation');
       expect(stats).toHaveProperty('totalBuildings');
@@ -241,12 +244,12 @@ describe('PopulationDistributor', () => {
     });
 
     it('should sum wealth distribution correctly', () => {
-      const freshClassifier = new BuildingClassifier(city, 54321);
+      const freshClassifier = new BuildingClassifier(city, { seed: 54321 });
       const classifiedBuildings = freshClassifier.classifyAllBuildings();
-      const distributor = new PopulationDistributor(city, freshClassifier, 5600, 54321);
+      const distributor = new PopulationDistributor(5600, { seed: 54321 });
 
       const occupancies = distributor.distributePopulation(classifiedBuildings);
-      const stats = distributor.generateStatistics(occupancies);
+      const stats = generateStatistics(occupancies);
 
       const totalWealth =
         stats.wealthDistribution.noble +
@@ -259,24 +262,24 @@ describe('PopulationDistributor', () => {
     });
 
     it('should calculate average household size', () => {
-      classifier = new BuildingClassifier(city, 12345);
+      classifier = new BuildingClassifier(city, { seed: 12345 });
       const classifiedBuildings = classifier.classifyAllBuildings();
-      const distributor = new PopulationDistributor(city, classifier, 5600, 12345);
+      const distributor = new PopulationDistributor(5600, { seed: 12345 });
 
       const occupancies = distributor.distributePopulation(classifiedBuildings);
-      const stats = distributor.generateStatistics(occupancies);
+      const stats = generateStatistics(occupancies);
 
       expect(stats.householdStats.averageHouseholdSize).toBeGreaterThan(2);
       expect(stats.householdStats.averageHouseholdSize).toBeLessThan(10);
     });
 
     it('should track buildings by type in statistics', () => {
-      classifier = new BuildingClassifier(city, 12345);
+      classifier = new BuildingClassifier(city, { seed: 12345 });
       const classifiedBuildings = classifier.classifyAllBuildings();
-      const distributor = new PopulationDistributor(city, classifier, 5600, 12345);
+      const distributor = new PopulationDistributor(5600, { seed: 12345 });
 
       const occupancies = distributor.distributePopulation(classifiedBuildings);
-      const stats = distributor.generateStatistics(occupancies);
+      const stats = generateStatistics(occupancies);
 
       expect(Object.keys(stats.byType).length).toBeGreaterThan(0);
 
@@ -290,12 +293,12 @@ describe('PopulationDistributor', () => {
     });
 
     it('should track population by district', () => {
-      classifier = new BuildingClassifier(city, 12345);
+      classifier = new BuildingClassifier(city, { seed: 12345 });
       const classifiedBuildings = classifier.classifyAllBuildings();
-      const distributor = new PopulationDistributor(city, classifier, 5600, 12345);
+      const distributor = new PopulationDistributor(5600, { seed: 12345 });
 
       const occupancies = distributor.distributePopulation(classifiedBuildings);
-      const stats = distributor.generateStatistics(occupancies);
+      const stats = generateStatistics(occupancies);
 
       expect(Object.keys(stats.byDistrict).length).toBeGreaterThan(0);
 
@@ -321,15 +324,12 @@ describe('PopulationDistributor', () => {
         const data = JSON.parse(rawData);
         const testCity = new City(data);
 
-        const testClassifier = new BuildingClassifier(testCity, 12345);
+        const testClassifier = new BuildingClassifier(testCity, { seed: 12345 });
         const classifiedBuildings = testClassifier.classifyAllBuildings();
 
-        const distributor = new PopulationDistributor(
-          testCity,
-          testClassifier,
-          populations[i],
-          12345
-        );
+        const distributor = new PopulationDistributor(populations[i], {
+          seed: 12345,
+        });
         const occupancies = distributor.distributePopulation(classifiedBuildings);
 
         expect(occupancies.length).toBeGreaterThan(0);
@@ -341,9 +341,9 @@ describe('PopulationDistributor', () => {
 
   describe('Edge Cases', () => {
     it('should handle minimum population', () => {
-      classifier = new BuildingClassifier(city, 12345);
+      classifier = new BuildingClassifier(city, { seed: 12345 });
       const classifiedBuildings = classifier.classifyAllBuildings();
-      const distributor = new PopulationDistributor(city, classifier, 10, 12345);
+      const distributor = new PopulationDistributor(10, { seed: 12345 });
 
       const occupancies = distributor.distributePopulation(classifiedBuildings);
       const totalPop = occupancies.reduce((sum, o) => sum + o.totalOccupants, 0);
@@ -353,9 +353,9 @@ describe('PopulationDistributor', () => {
     });
 
     it('should handle large population', () => {
-      classifier = new BuildingClassifier(city, 12345);
+      classifier = new BuildingClassifier(city, { seed: 12345 });
       const classifiedBuildings = classifier.classifyAllBuildings();
-      const distributor = new PopulationDistributor(city, classifier, 50000, 12345);
+      const distributor = new PopulationDistributor(50000, { seed: 12345 });
 
       const occupancies = distributor.distributePopulation(classifiedBuildings);
       const totalPop = occupancies.reduce((sum, o) => sum + o.totalOccupants, 0);
@@ -365,12 +365,12 @@ describe('PopulationDistributor', () => {
     });
 
     it('should preserve building properties during distribution', () => {
-      classifier = new BuildingClassifier(city, 12345);
+      classifier = new BuildingClassifier(city, { seed: 12345 });
       const classifiedBuildings = classifier.classifyAllBuildings();
 
       const originalBuildingIds = new Set(classifiedBuildings.map((b) => b.id));
 
-      const distributor = new PopulationDistributor(city, classifier, 5600, 12345);
+      const distributor = new PopulationDistributor(5600, { seed: 12345 });
       const occupancies = distributor.distributePopulation(classifiedBuildings);
 
       for (const occupancy of occupancies) {
@@ -381,9 +381,9 @@ describe('PopulationDistributor', () => {
 
   describe('Household Structure', () => {
     it('should create appropriate number of households', () => {
-      classifier = new BuildingClassifier(city, 12345);
+      classifier = new BuildingClassifier(city, { seed: 12345 });
       const classifiedBuildings = classifier.classifyAllBuildings();
-      const distributor = new PopulationDistributor(city, classifier, 5600, 12345);
+      const distributor = new PopulationDistributor(5600, { seed: 12345 });
 
       const occupancies = distributor.distributePopulation(classifiedBuildings);
       const households: Household[] = [];
@@ -401,9 +401,9 @@ describe('PopulationDistributor', () => {
     });
 
     it('should include role diversity in households', () => {
-      classifier = new BuildingClassifier(city, 12345);
+      classifier = new BuildingClassifier(city, { seed: 12345 });
       const classifiedBuildings = classifier.classifyAllBuildings();
-      const distributor = new PopulationDistributor(city, classifier, 5600, 12345);
+      const distributor = new PopulationDistributor(5600, { seed: 12345 });
 
       const occupancies = distributor.distributePopulation(classifiedBuildings);
       const nobleBuildingOccupancies = occupancies.filter((o) => o.buildingType === 'noble_estate');

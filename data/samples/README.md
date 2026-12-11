@@ -7,7 +7,7 @@ This directory contains sample JSON files exported from the [Medieval Fantasy Ci
 These samples are used for:
 1. Understanding the JSON export format
 2. Testing the JSON parser
-3. Verifying society generation algorithms
+3. Verifying city parsing, building classification and population distribution
 
 ## Files
 
