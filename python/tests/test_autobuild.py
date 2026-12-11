@@ -2,12 +2,12 @@ import json
 
 import pytest
 
-from fantasy_lore import EnclavAutobuildSystem, SettlementType
+from fantasy_lore import EnclaveGenerator, SettlementType
 
 
 @pytest.fixture(scope="module")
 def system():
-    return EnclavAutobuildSystem()
+    return EnclaveGenerator()
 
 
 def test_all_types_registered(system):

@@ -38,18 +38,24 @@ Python
 - [x] Seed the lore builder so `data/enclave_lore/` is reproducible
 - [x] String seeds in the CLI used Python's per-process randomized `hash()`; replaced by a stable `seed_from_text` (SHA-256)
 
-## Phase 2 — Python architecture
+## Phase 2a — Python structure (done)
 
-- [ ] Move the dice tables out of code (a `tables/` module or JSON), sharing the common ones (location, age, condition — today `location_table` is copied 6 times)
-- [ ] `BaseSettlementGenerator` with the fixed steps (basic info → community → places → lore); each type only declares its tables and lore template
-- [ ] Type `Settlement`: base fields plus optional typed sections (`CityDetails`, `FortificationDetails`, …) instead of ~17 attributes added at runtime and `hasattr` checks in the CLIs
+- [x] Dice tables moved out of the generators into `tables.py` (one definition per distinct table; the identical crime-rate table of villa/city/capital is shared as `COMMON_CRIME_RATE`)
+  - The original "share the common tables" idea turned out to apply only to the crime-rate table; the location, age and other tables differ per type.
+- [x] `SettlementGenerator` base class with the fixed steps (basic info → community → places → lore); each type declares its tables and lore template
+- [x] Formatting separated from generation (`formatting.py` returns strings; the CLI and the interactive menu only print)
+- [x] One CLI with argparse subcommands (`fantasy-lore generate | lore | interactive`) registered in `[project.scripts]`, replacing `autobuild_cli.py`, `enclave_cli.py`, `full_info.py` and `lore_cli.py`
+- [x] Misspelled public names fixed (`EnclaveGenerator`, `LoreLibrary`) and identifiers unified in English (`_paso_1` → `_basic_info`), without deprecated aliases
+- [x] Data directory configurable (`--data-dir`, `FANTASY_LORE_DATA_DIR`). The built-in default only works from a repository checkout; non-editable installs must pass `--data-dir` or set `FANTASY_LORE_DATA_DIR`
+
+## Phase 2b — Python model
+
+- [ ] Type `Settlement`: base fields plus optional typed sections (`CityDetails`, `FortificationDetails`, …) instead of ~17 attributes added at runtime and `getattr` checks in `formatting.py`
+- [ ] JSON export omits class-specific fields (districts, garrison, …) because they are not dataclass fields; the typed sections must be included in the export
 - [ ] Structured table entries (`key`, `label`, modifiers) instead of `"Label - description"` strings parsed with `'Strategic' in str(...)`
-- [ ] Separate formatting (text, JSON, Markdown) from generation
-- [ ] One CLI with argparse subcommands (`fantasy-lore generate | show | lore | interactive`) registered in `[project.scripts]`, replacing `autobuild_cli.py`, `enclave_cli.py`, `full_info.py` and `lore_cli.py`
+- [ ] `SettlementType` values in English (`puestos_comerciales` → `trading_post`, …); regenerate the golden snapshots and update `docs/JSON_SCHEMA.md` if affected
 - [ ] Real extraction in `lore_builder.py` (today the regex already contains the names it "extracts")
-- [ ] Fix misspelled public names (`EnclavAutobuildSystem`, `EnclaveLorelibrary`) and unify identifier language (`_paso_1` → English), without deprecated aliases
-- [ ] Data directory configurable (argument / env var); `paths.py` only as default, so non-editable installs work
-- [ ] Enable mypy `check_untyped_defs` (209 errors today, almost all from `Optional` settlement state; should vanish with the refactor)
+- [ ] Enable mypy `check_untyped_defs` (33 errors after 2a, all `attr-defined` on the runtime-added `Settlement` attributes; they vanish with the typed sections)
 
 ## Phase 3 — TypeScript architecture
 

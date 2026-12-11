@@ -1,10 +1,10 @@
 import random
 
-from fantasy_lore.autobuild_system import EnclavAutobuildSystem, SettlementType, seed_from_text
+from fantasy_lore import EnclaveGenerator, SettlementType, seed_from_text
 
 
 def test_generation_does_not_alter_global_random_state():
-    system = EnclavAutobuildSystem()
+    system = EnclaveGenerator()
     random.seed(1234)
     before = random.getstate()
     for stype in SettlementType:
@@ -13,7 +13,7 @@ def test_generation_does_not_alter_global_random_state():
 
 
 def test_generate_multiple_with_seed_is_reproducible_and_varied():
-    system = EnclavAutobuildSystem()
+    system = EnclaveGenerator()
     a = system.generate_multiple(3, SettlementType.VILLAGE, seed=100)
     b = system.generate_multiple(3, SettlementType.VILLAGE, seed=100)
     assert [s.seed for s in a] == [100, 101, 102]
@@ -26,7 +26,7 @@ def test_seed_from_text_is_stable():
 
 
 def test_generate_multiple_without_type_is_reproducible_with_seed():
-    system = EnclavAutobuildSystem()
+    system = EnclaveGenerator()
     random.seed(1)
     a = system.generate_multiple(8, None, seed=1)
     random.seed(999)
