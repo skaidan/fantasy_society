@@ -136,7 +136,7 @@ settlement. Rules:
 | `fortification` | `fortification_type`, `garrison_size`, `purpose`, `morale` (entries), `garrison_soldiers`, `military_features`, `support_features` |
 
 In Python the same data is `settlement.details`, one of `VillageDetails`,
-`CityDetails`, `CapitalDetails` or `FortificationDetails` (check with `isinstance`).
+`CityDetails`, `CapitalDetails` or `FortificationDetails` (check with `isinstance`). `Entry`, the details classes and `District` are importable from `fantasy_lore`. The unused `Characteristic` class and `Settlement.characteristics` field were removed.
 
 ```json
 {
