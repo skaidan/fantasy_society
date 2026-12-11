@@ -22,11 +22,11 @@ capitals, fortifications) and background lore for places, based on the tables in
 
 ```bash
 cd python
-pip install -e .[dev]
+pip install -e ".[dev]"
 pytest
-python -m fantasy_lore.autobuild_cli          # interactive generator
-python -m fantasy_lore.full_info CITY 1234    # full report for one settlement
-python -m fantasy_lore.lore_cli help          # lore builder CLI
+fantasy-lore generate --type CITY --seed 1234   # full report for one settlement
+fantasy-lore lore build                         # build the place lore library
+fantasy-lore interactive                        # interactive generator menu
 ```
 
 Guide: [docs/python-lore.md](docs/python-lore.md)

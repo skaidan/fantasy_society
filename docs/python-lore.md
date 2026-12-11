@@ -6,26 +6,33 @@ files in `data/`.
 
 | Tool | Module | Input | Output |
 |---|---|---|---|
-| Autobuild | `fantasy_lore.autobuild_system` | dice tables hardcoded in the module | procedural settlements (JSON / text) |
+| Settlement generator | `fantasy_lore.enclave` (`EnclaveGenerator`) | dice tables in `fantasy_lore/tables.py` | procedural settlements (JSON / text) |
 | Lore builder | `fantasy_lore.lore_builder` | `data/enclaves.md`, `data/ENCLAVE_ANALYSIS.md` | `data/enclave_lore/` (JSON + Markdown) |
 
 ## Setup
 
 ```bash
 cd python
-pip install -e .[dev]
+pip install -e ".[dev]"
 pytest
 ```
 
-Requires Python 3.10+; there are no runtime dependencies. Run every command below
-from `python/`. Paths to `data/` are resolved by `fantasy_lore/paths.py`
-(`REPO_ROOT`, `DATA_DIR`, `ENCLAVES_MD`, `ANALYSIS_MD`, `LORE_OUTPUT_DIR`), so the
-working directory does not matter for data access.
+Requires Python 3.10+; there are no runtime dependencies. Installing registers the
+`fantasy-lore` command (`python -m fantasy_lore` is equivalent).
 
-On Windows consoles the tools print emoji and box characters; set
-`PYTHONIOENCODING=utf-8` if you see `UnicodeEncodeError`.
+### Data directory
 
-## 1. Autobuild system
+The lore builder reads `enclaves.md` and `ENCLAVE_ANALYSIS.md` and writes to
+`enclave_lore/`. The directory holding them is resolved by `fantasy_lore/paths.py`
+(`data_dir()`, `enclaves_md()`, `analysis_md()`, `lore_output_dir()`) in this order:
+
+1. the `--data-dir PATH` option of the CLI (or the argument of the path functions),
+2. the `FANTASY_LORE_DATA_DIR` environment variable,
+3. the repository's `data/` folder (only exists for editable installs).
+
+Settlement generation needs no data files.
+
+## 1. Settlement generator
 
 Generates a settlement by "rolling dice" through the book's tables, cascading
 modifiers forward (a roll never changes earlier results). Output is reproducible
@@ -37,14 +44,22 @@ for a given seed.
 `CITY` (Ciudad), `CAPITAL`, `FORTIFICATION` (Fortificacion). All six have
 generators.
 
-### The three steps
+### The steps
 
-1. **Basic information** - location, age, specialty, visitor flow, condition, size.
-2. **Community** - demographics, population density, leadership, law
+Every generator subclasses `SettlementGenerator` (`generators/base.py`), whose
+`generate()` runs the same four steps in a fixed order:
+
+1. `_basic_info` - location, age, specialty, visitor flow, condition, size.
+2. `_community` - demographics, population density, leadership, law
    enforcement, crime rate, wealth, attitude.
-3. **Places of interest** - shops (count depends on size), services, worship
+3. `_places` - shops (count depends on size), services, worship
    places. Types add their own data (districts for cities, garrison, purpose and
    morale for fortifications).
+4. `_lore` - narrative text from the generated fields.
+
+The dice tables are module-level constants in `fantasy_lore/tables.py`
+(`CITY_LOCATION`, `COMMON_CRIME_RATE`, ...); `generators/GENERATORS` maps each
+`SettlementType` to its class.
 
 Modifier cascade (trading post): age modifies visitor flow; visitor flow modifies
 size and crime; condition modifies wealth; law enforcement and population density
@@ -53,31 +68,28 @@ modify crime.
 ### Command line
 
 ```bash
-# Interactive menu (generate, view, export to ./enclave_autobuild/)
-python -m fantasy_lore.autobuild_cli
-
-# Alternative interactive CLI
-python -m fantasy_lore.enclave_cli
-
-# Full non-interactive report: all fields, every shop/service, lore
-python -m fantasy_lore.full_info FORTIFICATION 6578
-python -m fantasy_lore.full_info CITY --seed 9999
-python -m fantasy_lore.full_info --type VILLA --seed 555
-python -m fantasy_lore.full_info            # random type and seed
-
-# Built-in demo of all six types
-python -m fantasy_lore.autobuild_system
+fantasy-lore generate --type CITY --seed 1234            # full report (all fields + lore)
+fantasy-lore generate --type VILLA --seed-text dragon    # seed derived from text (= --seed 925260)
+fantasy-lore generate --type FORTIFICATION --name "Fort Blackwood"
+fantasy-lore generate                                    # random type and seed
+fantasy-lore generate --type VILLAGE --count 5 --seed 100        # 5 summaries, seeds 100..104
+fantasy-lore generate --type CITY --seed 1 --format json         # same JSON as export_to_json
+fantasy-lore interactive                                 # menu: generate, batch, view, export
 ```
 
-`full_info` type aliases: `FORT`/`FORTIFICATION`, `PUEBLO`/`VILLAGE`, `VILLA`,
-`CIUDAD`/`CITY`, `CAPITAL`, `TRADING`/`POST`/`TRADING_POST`.
+`--type` is a case-insensitive `SettlementType` name (`TRADING_POST`, `VILLAGE`,
+`VILLA`, `CITY`, `CAPITAL`, `FORTIFICATION`). `--format` is `full` (default for one
+settlement), `summary` (default with `--count` > 1) or `json` (an array when
+`--count` > 1). The seed is printed so any random result can be reproduced.
+
+A demo of all six types lives in `python/examples/settlement_demo.py`.
 
 ### Library
 
 ```python
-from fantasy_lore import EnclavAutobuildSystem, SettlementType
+from fantasy_lore import EnclaveGenerator, SettlementType
 
-system = EnclavAutobuildSystem()
+system = EnclaveGenerator()
 s = system.generate_settlement(SettlementType.FORTIFICATION, name="Fort Blackwood", seed=6578)
 
 print(s.location, s.size, s.wealth, s.shops, s.services, s.worship_places)
@@ -96,8 +108,6 @@ extras (`districts`, `garrison_size`, `garrison_soldiers`, `purpose`, `morale`)
 exist on the matching types. Omit `seed` for a random result; the same seed gives
 the same settlement.
 
-The class name `EnclavAutobuildSystem` (sic) is public API and is kept as is.
-
 ## 2. Lore builder
 
 Extracts places (shops, services, worship places, pregenerated locations) from
@@ -107,31 +117,28 @@ the two data files and generates template-based narrative lore for each
 ### Command line
 
 ```bash
-python -m fantasy_lore.lore_builder            # build and export both formats
-python -m fantasy_lore.lore_cli build
-python -m fantasy_lore.lore_cli export         # JSON + Markdown to data/enclave_lore/
-python -m fantasy_lore.lore_cli list [json]
-python -m fantasy_lore.lore_cli search inn
-python -m fantasy_lore.lore_cli details Blacksmith
-python -m fantasy_lore.lore_cli filter shop    # shop | service | worship | location | district | fortification
-python -m fantasy_lore.lore_cli export-type shop shops.json
-python -m fantasy_lore.lore_cli stats
-python -m fantasy_lore.lore_cli help
+fantasy-lore lore build                    # JSON + Markdown to <data dir>/enclave_lore/
+fantasy-lore lore list [--type shop] [--json]   # shop | service | worship | location | district | fortification
+fantasy-lore lore search inn
+fantasy-lore lore show Blacksmith
+fantasy-lore lore export-type shop shops.json
+fantasy-lore lore stats
+fantasy-lore --data-dir /path/to/data lore build   # use another data folder
 ```
 
-Running the builder or CLI rewrites `data/enclave_lore/enclave_lore.json` and
-`.md`; lore text contains random variation, so expect diffs after a run.
+`lore build` rewrites `enclave_lore.json` and `.md` in the output directory. It uses a
+fixed seed (`DEFAULT_LORE_SEED`), so the committed files are reproduced exactly.
 
 ### Library
 
 ```python
-from fantasy_lore import EnclaveLorelibrary, PlaceType
-from fantasy_lore.paths import ANALYSIS_MD, ENCLAVES_MD, LORE_OUTPUT_DIR
+from fantasy_lore import LoreLibrary, PlaceType
+from fantasy_lore.paths import analysis_md, enclaves_md, lore_output_dir
 
-lib = EnclaveLorelibrary(str(ANALYSIS_MD), str(ENCLAVES_MD))
+lib = LoreLibrary(str(analysis_md()), str(enclaves_md()))
 places = lib.build()
-lib.export_json(str(LORE_OUTPUT_DIR / "enclave_lore.json"))
-lib.export_markdown(str(LORE_OUTPUT_DIR / "enclave_lore.md"))
+lib.export_json(str(lore_output_dir() / "enclave_lore.json"))
+lib.export_markdown(str(lore_output_dir() / "enclave_lore.md"))
 
 shops = [p for p in places if p.place_type == PlaceType.SHOP]
 ```
@@ -141,7 +148,7 @@ Each `Place` has `name`, `place_type`, `description`, `enclave_type`
 
 Classes: `EnclaveAnalysisExtractor` (reads `ENCLAVE_ANALYSIS.md`),
 `EnclavesMarkdownExtractor` (reads `enclaves.md`), `LoreBuilder` (templates per
-place type), `EnclaveLorelibrary` (orchestrator and exporters).
+place type), `LoreLibrary` (orchestrator and exporters).
 
 ### Examples
 
@@ -157,8 +164,9 @@ It writes `shops_only.json` and `services_guide.md` into `data/enclave_lore/`.
 ## Tests
 
 `python/tests/` covers every settlement type with a fixed seed, determinism,
-exports, the lore builder against `data/*.md`, and the interactive CLI's display
-code (no stdin needed).
+exports, golden-file snapshots, the lore builder against `data/*.md`, the data-dir
+resolution and the `fantasy-lore` CLI (including the interactive menu, driven with
+patched `input`).
 
 ## Historical material
 
