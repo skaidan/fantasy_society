@@ -27,31 +27,16 @@ export interface RngOptions {
   seed?: number;
 }
 
-/**
- * Underlying generator algorithms.
- *
- * - `lcg`: linear congruential generator (a=9301, c=49297, m=233280) with an
- *   integer state. Used by `BuildingClassifier`.
- * - `lcg-fractional`: the same recurrence applied to its own normalised
- *   output (state in [0, 1)). Its output is confined to roughly
- *   [0.211, 0.251], so it is a poor generator; kept only so existing
- *   `PopulationDistributor` output stays identical.
- */
-export type RngAlgorithm = 'lcg' | 'lcg-fractional';
+/** Create a deterministic generator using the Mulberry32 algorithm. */
+export function createRng(seed: number): Rng {
+  let state = seed | 0;
 
-export function createRng(seed: number, algorithm: RngAlgorithm = 'lcg'): Rng {
-  let state = seed;
-
-  const next =
-    algorithm === 'lcg'
-      ? (): number => {
-          state = (state * 9301 + 49297) % 233280;
-          return state / 233280;
-        }
-      : (): number => {
-          state = ((state * 9301 + 49297) % 233280) / 233280;
-          return state;
-        };
+  const next = (): number => {
+    state = (state + 0x6d2b79f5) | 0;
+    let t = Math.imul(state ^ (state >>> 15), 1 | state);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
 
   const int = (maxExclusive: number): number => Math.floor(next() * maxExclusive);
 
@@ -69,8 +54,8 @@ export function createRng(seed: number, algorithm: RngAlgorithm = 'lcg'): Rng {
  * Resolve service options to an Rng: explicit `rng`, else a generator from
  * `seed`, else a generator seeded from `Math.random()`.
  */
-export function resolveRng(options: RngOptions = {}, algorithm: RngAlgorithm = 'lcg'): Rng {
+export function resolveRng(options: RngOptions = {}): Rng {
   if (options.rng) return options.rng;
   const seed = options.seed ?? Math.floor(Math.random() * 1000000);
-  return createRng(seed, algorithm);
+  return createRng(seed);
 }

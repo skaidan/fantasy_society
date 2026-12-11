@@ -59,7 +59,7 @@ Python
 
 ## Phase 3 — TypeScript architecture ✅
 
-- [x] One `Rng` interface in `utils/random.ts` injected into every service (`createRng`, `RngOptions`). Replaces the PRNG implementations in the services. Note: the two services used different LCG variants and were kept bit-for-bit (`lcg`, `lcg-fractional`) to preserve output; moving to Mulberry32 would change snapshots and is a deliberate follow-up
+- [x] One `Rng` interface in `utils/random.ts` injected into every service (`createRng`, `RngOptions`), Mulberry32 only. Replaces the old LCG variants (one was degenerate, output stuck in ~[0.21, 0.25]); snapshots were updated deliberately for this
 - [x] Split `PopulationDistributor` (731 lines): distribution, household roles, statistics. Move its types to `src/types/` and drop the unused `_city` / `_classifier` constructor parameters
 - [x] Type guards instead of `as unknown as` casts in `CityAnalyzer`; validator returns a typed result instead of `string[]` + cast in the parser
 - [x] No `console` / `process.env.DEBUG` in library code (`SocietyGenerator`)
