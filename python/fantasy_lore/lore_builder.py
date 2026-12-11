@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """
 Enclave Lore Builder
 Generates narrative lore from places and locations in enclaves based on
