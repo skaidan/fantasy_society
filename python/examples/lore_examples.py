@@ -13,7 +13,7 @@ from fantasy_lore.lore_builder import (
     LoreLibrary,
     PlaceType,
 )
-from fantasy_lore.paths import ANALYSIS_MD, ENCLAVES_MD, LORE_OUTPUT_DIR
+from fantasy_lore.paths import analysis_md, enclaves_md, lore_output_dir
 
 
 def example_1_basic_usage():
@@ -23,14 +23,14 @@ def example_1_basic_usage():
     print("=" * 60 + "\n")
 
     # Create the library
-    lib = LoreLibrary(str(ANALYSIS_MD), str(ENCLAVES_MD))
+    lib = LoreLibrary(str(analysis_md()), str(enclaves_md()))
 
     # Build the lore
     places = lib.build()
 
     # Export in all formats
-    lib.export_json(str(LORE_OUTPUT_DIR / "enclave_lore.json"))
-    lib.export_markdown(str(LORE_OUTPUT_DIR / "enclave_lore.md"))
+    lib.export_json(str(lore_output_dir() / "enclave_lore.json"))
+    lib.export_markdown(str(lore_output_dir() / "enclave_lore.md"))
 
     # Print summary
     print(lib.summary())
@@ -140,7 +140,7 @@ def example_6_export_filtered(places):
         ],
     }
 
-    output_path = str(LORE_OUTPUT_DIR / "shops_only.json")
+    output_path = str(lore_output_dir() / "shops_only.json")
     with open(output_path, "w", encoding="utf-8") as f:
         json.dump(shops_data, f, indent=2, ensure_ascii=False)
 
@@ -191,7 +191,7 @@ def example_8_create_place_guide(places):
         guide += f"## {service.name}\n\n"
         guide += f"{service.lore}\n\n"
 
-    output_path = str(LORE_OUTPUT_DIR / "services_guide.md")
+    output_path = str(lore_output_dir() / "services_guide.md")
     with open(output_path, "w", encoding="utf-8") as f:
         f.write(guide)
 
