@@ -20,7 +20,7 @@ describe.each(SAMPLES)('snapshot: %s', (name) => {
   const city = new City(new CityJsonParser().parse(raw));
 
   it('classifies buildings deterministically', () => {
-    const buildings = new BuildingClassifier(city, SEED).classifyAllBuildings();
+    const buildings = new BuildingClassifier(city, { seed: SEED }).classifyAllBuildings();
     const summary = buildings.map((b) => ({
       id: b.id,
       type: b.type,
@@ -33,9 +33,9 @@ describe.each(SAMPLES)('snapshot: %s', (name) => {
   });
 
   it('distributes population deterministically', () => {
-    const classifier = new BuildingClassifier(city, SEED);
+    const classifier = new BuildingClassifier(city, { seed: SEED });
     const buildings = classifier.classifyAllBuildings();
-    const distributor = new PopulationDistributor(city, classifier, POPULATION, SEED);
+    const distributor = new PopulationDistributor(city, classifier, POPULATION, { seed: SEED });
     const occupancies = distributor.distributePopulation(buildings);
     const stats = distributor.generateStatistics(occupancies);
     expect({ occupancies, stats }).toMatchSnapshot();

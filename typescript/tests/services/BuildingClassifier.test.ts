@@ -15,7 +15,7 @@ describe('BuildingClassifier', () => {
     const samplePath = path.join(__dirname, '..', '..', '..', 'data', 'samples', 'underhill.json');
     const cityData = JSON.parse(fs.readFileSync(samplePath, 'utf-8'));
     const city = new City(cityData);
-    classifier = new BuildingClassifier(city, 12345);
+    classifier = new BuildingClassifier(city, { seed: 12345 });
   });
 
   describe('Building Classification', () => {
@@ -89,11 +89,11 @@ describe('BuildingClassifier', () => {
       const cityData = JSON.parse(fs.readFileSync(samplePath, 'utf-8'));
       const city = new City(cityData);
 
-      const classifier1 = new BuildingClassifier(city, seed);
+      const classifier1 = new BuildingClassifier(city, { seed: seed });
       const result1 = classifier1.classifyAllBuildings();
       const stats1 = classifier1.getClassificationStats(result1);
 
-      const classifier2 = new BuildingClassifier(city, seed);
+      const classifier2 = new BuildingClassifier(city, { seed: seed });
       const result2 = classifier2.classifyAllBuildings();
       const stats2 = classifier2.getClassificationStats(result2);
 
@@ -116,11 +116,11 @@ describe('BuildingClassifier', () => {
       );
       const cityData = JSON.parse(fs.readFileSync(samplePath, 'utf-8'));
 
-      const classifier1 = new BuildingClassifier(new City(cityData), 11111);
+      const classifier1 = new BuildingClassifier(new City(cityData), { seed: 11111 });
       const result1 = classifier1.classifyAllBuildings();
       const stats1 = classifier1.getClassificationStats(result1);
 
-      const classifier2 = new BuildingClassifier(new City(cityData), 22222);
+      const classifier2 = new BuildingClassifier(new City(cityData), { seed: 22222 });
       const result2 = classifier2.classifyAllBuildings();
       const stats2 = classifier2.getClassificationStats(result2);
 
@@ -191,7 +191,7 @@ describe('BuildingClassifier', () => {
 
         const cityData = JSON.parse(fs.readFileSync(samplePath, 'utf-8'));
         const city = new City(cityData);
-        const classifier = new BuildingClassifier(city, 99999);
+        const classifier = new BuildingClassifier(city, { seed: 99999 });
 
         const classifiedBuildings = classifier.classifyAllBuildings();
         const stats = classifier.getClassificationStats(classifiedBuildings);
@@ -220,7 +220,7 @@ describe('BuildingClassifier', () => {
       const results = [];
       for (let i = 0; i < 3; i++) {
         const city = new City(cityData);
-        const c = new BuildingClassifier(city, seed);
+        const c = new BuildingClassifier(city, { seed: seed });
         const result = c.classifyAllBuildings();
         const stats = c.getClassificationStats(result);
         results.push(stats);
@@ -268,7 +268,7 @@ describe('BuildingClassifier', () => {
       );
       const cityData = JSON.parse(fs.readFileSync(samplePath, 'utf-8'));
       const city = new City(cityData);
-      const classifier = new BuildingClassifier(city, 1);
+      const classifier = new BuildingClassifier(city, { seed: 1 });
 
       // Should not throw
       expect(() => {
@@ -288,11 +288,11 @@ describe('BuildingClassifier', () => {
       );
       const cityData = JSON.parse(fs.readFileSync(samplePath, 'utf-8'));
 
-      const classifier1 = new BuildingClassifier(new City(cityData), 0);
+      const classifier1 = new BuildingClassifier(new City(cityData), { seed: 0 });
       const result1 = classifier1.classifyAllBuildings();
       expect(result1.length).toBeGreaterThan(0);
 
-      const classifier2 = new BuildingClassifier(new City(cityData), 999999999);
+      const classifier2 = new BuildingClassifier(new City(cityData), { seed: 999999999 });
       const result2 = classifier2.classifyAllBuildings();
       expect(result2.length).toBeGreaterThan(0);
     });
@@ -311,7 +311,7 @@ describe('BuildingClassifier', () => {
       );
       const cityData = JSON.parse(fs.readFileSync(samplePath, 'utf-8'));
       const city = new City(cityData);
-      const classifier = new BuildingClassifier(city, 55555);
+      const classifier = new BuildingClassifier(city, { seed: 55555 });
 
       const classifiedBuildings = classifier.classifyAllBuildings();
 
