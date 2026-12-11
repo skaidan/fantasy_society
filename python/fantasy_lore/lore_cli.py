@@ -5,9 +5,10 @@ Provides easy access to lore generation, filtering, and export capabilities
 """
 
 import json
+import logging
 import sys
 
-from .lore_builder import EnclaveLorelibrary, Place, PlaceType
+from .lore_builder import DEFAULT_LORE_SEED, EnclaveLorelibrary, Place, PlaceType
 from .paths import ANALYSIS_MD, ENCLAVES_MD, LORE_OUTPUT_DIR
 
 
@@ -25,7 +26,9 @@ class EnclaveLoreCLI:
         if verbose:
             print("Building enclave lore library...")
 
-        self.library = EnclaveLorelibrary(str(self.analysis_path), str(self.enclaves_path))
+        self.library = EnclaveLorelibrary(
+            str(self.analysis_path), str(self.enclaves_path), seed=DEFAULT_LORE_SEED
+        )
         self.library.build()
 
     def export_all(self) -> None:
@@ -206,6 +209,7 @@ For more information, see docs/python-lore.md
 
 def main():
     """Main CLI entry point"""
+    logging.basicConfig(level=logging.INFO, format="%(message)s")
     cli = EnclaveLoreCLI()
 
     if len(sys.argv) < 2:

@@ -6,12 +6,18 @@ enclaves.md and ENCLAVE_ANALYSIS.md
 """
 
 import json
+import logging
+import random
 import re
 from dataclasses import dataclass
 from enum import Enum
 from pathlib import Path
 
 from .paths import ANALYSIS_MD, ENCLAVES_MD, LORE_OUTPUT_DIR
+
+logger = logging.getLogger(__name__)
+
+DEFAULT_LORE_SEED = 42
 
 
 class PlaceType(Enum):
@@ -47,12 +53,8 @@ class EnclaveAnalysisExtractor:
 
     def _read_file(self) -> str:
         """Read the analysis file"""
-        try:
-            with open(self.file_path, encoding="utf-8") as f:
-                return f.read()
-        except FileNotFoundError:
-            print(f"File not found: {self.file_path}")
-            return ""
+        with open(self.file_path, encoding="utf-8") as f:
+            return f.read()
 
     def extract_places_from_analysis(self) -> list[Place]:
         """Extract places mentioned in PASO 3 (LUGARES DE INTERÉS)"""
@@ -66,7 +68,7 @@ class EnclaveAnalysisExtractor:
                 r"(Baker|Butcher|Cooper|Carpenter|Herbalist|Blacksmith|Tailor|Alchemist|Artist|Bank|Jeweler|Mage|Armor Smith)",
                 shops_section,
             )
-            for shop in set(shop_examples):
+            for shop in dict.fromkeys(shop_examples):
                 places.append(
                     Place(
                         name=shop,
@@ -84,7 +86,7 @@ class EnclaveAnalysisExtractor:
             service_examples = re.findall(
                 r"(Stables|Moneylenders|Hired Blades|Healers|Lodging|Guides|Inn)", services_section
             )
-            for service in set(service_examples):
+            for service in dict.fromkeys(service_examples):
                 places.append(
                     Place(
                         name=service,
@@ -100,7 +102,7 @@ class EnclaveAnalysisExtractor:
         if worship_match:
             worship_section = worship_match.group(0)
             worship_examples = re.findall(r"(Temple|Shrine|Cult location)", worship_section)
-            for place in set(worship_examples):
+            for place in dict.fromkeys(worship_examples):
                 places.append(
                     Place(
                         name=place,
@@ -125,12 +127,8 @@ class EnclavesMarkdownExtractor:
 
     def _read_file(self) -> str:
         """Read the enclaves markdown file"""
-        try:
-            with open(self.file_path, encoding="utf-8") as f:
-                return f.read()
-        except FileNotFoundError:
-            print(f"File not found: {self.file_path}")
-            return ""
+        with open(self.file_path, encoding="utf-8") as f:
+            return f.read()
 
     def extract_pregenerated_places(self) -> list[Place]:
         """Extract pregenerated enclave descriptions and their places"""
@@ -161,7 +159,8 @@ class EnclavesMarkdownExtractor:
 class LoreBuilder:
     """Builds narrative lore for places"""
 
-    def __init__(self):
+    def __init__(self, seed: int | None = None):
+        self.rng = random.Random(seed)
         self.lore_templates = {
             PlaceType.SHOP: [
                 "{name} has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings.",
@@ -195,12 +194,10 @@ class LoreBuilder:
 
     def generate_lore(self, place: Place) -> str:
         """Generate narrative lore for a place"""
-        import random
-
         templates = self.lore_templates.get(
             place.place_type, self.lore_templates[PlaceType.LOCATION]
         )
-        template = random.choice(templates)
+        template = self.rng.choice(templates)
 
         lore = template.format(name=place.name)
 
@@ -221,23 +218,23 @@ class LoreBuilder:
 class EnclaveLorelibrary:
     """Main orchestrator for building enclave lore"""
 
-    def __init__(self, analysis_path: str, enclaves_path: str):
+    def __init__(self, analysis_path: str, enclaves_path: str, seed: int | None = None):
         self.analysis_extractor = EnclaveAnalysisExtractor(analysis_path)
         self.enclaves_extractor = EnclavesMarkdownExtractor(enclaves_path)
-        self.lore_builder = LoreBuilder()
+        self.lore_builder = LoreBuilder(seed=seed)
         self.all_places: list[Place] = []
 
     def build(self) -> list[Place]:
         """Build lore from both sources"""
-        print("Extracting places from ENCLAVE_ANALYSIS.md...")
+        logger.info("Extracting places from ENCLAVE_ANALYSIS.md...")
         self.all_places.extend(self.analysis_extractor.extract_places_from_analysis())
 
-        print(f"Extracted {len(self.analysis_extractor.places)} places from analysis")
+        logger.info(f"Extracted {len(self.analysis_extractor.places)} places from analysis")
 
-        print("\nExtracting places from enclaves.md...")
+        logger.info("\nExtracting places from enclaves.md...")
         self.all_places.extend(self.enclaves_extractor.extract_pregenerated_places())
 
-        print(f"Extracted {len(self.enclaves_extractor.places)} places from enclaves")
+        logger.info(f"Extracted {len(self.enclaves_extractor.places)} places from enclaves")
 
         # Remove duplicates by name
         seen = set()
@@ -249,10 +246,10 @@ class EnclaveLorelibrary:
 
         self.all_places = unique_places
 
-        print(f"\nTotal unique places: {len(self.all_places)}")
+        logger.info(f"\nTotal unique places: {len(self.all_places)}")
 
         # Generate lore
-        print("\nGenerating lore for all places...")
+        logger.info("\nGenerating lore for all places...")
         self.all_places = self.lore_builder.enrich_places_with_lore(self.all_places)
 
         return self.all_places
@@ -280,7 +277,7 @@ class EnclaveLorelibrary:
         with open(output_path, "w", encoding="utf-8") as f:
             json.dump(data, f, indent=2, ensure_ascii=False)
 
-        print(f"\nLore exported to: {output_path}")
+        logger.info(f"\nLore exported to: {output_path}")
 
     def export_markdown(self, output_path: str) -> None:
         """Export lore as Markdown"""
@@ -314,7 +311,7 @@ class EnclaveLorelibrary:
                     f.write(f"\n**Lore:**\n\n{place.lore}\n\n")
                     f.write("---\n\n")
 
-        print(f"Markdown lore exported to: {output_path}")
+        logger.info(f"Markdown lore exported to: {output_path}")
 
     def print_summary(self) -> None:
         """Print summary of generated lore"""
@@ -343,12 +340,13 @@ class EnclaveLorelibrary:
 
 def main():
     """Main entry point"""
+    logging.basicConfig(level=logging.INFO, format="%(message)s")
     # Setup paths
     analysis_path = ANALYSIS_MD
     enclaves_path = ENCLAVES_MD
 
     # Create lore builder
-    library = EnclaveLorelibrary(str(analysis_path), str(enclaves_path))
+    library = EnclaveLorelibrary(str(analysis_path), str(enclaves_path), seed=DEFAULT_LORE_SEED)
 
     # Build lore
     library.build()

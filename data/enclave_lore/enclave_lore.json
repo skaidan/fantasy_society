@@ -17,19 +17,19 @@
         "Commercial",
         "Trade"
       ],
-      "lore": "The Baker stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
+      "lore": "Travelers know the Baker as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
     },
     {
-      "name": "Blacksmith",
+      "name": "Butcher",
       "type": "shop",
-      "description": "A shop specializing in blacksmith services",
+      "description": "A shop specializing in butcher services",
       "enclave_type": "general",
       "characteristics": [
         "Shops",
         "Commercial",
         "Trade"
       ],
-      "lore": "The Blacksmith stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
+      "lore": "Butcher has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
     },
     {
       "name": "Cooper",
@@ -41,7 +41,7 @@
         "Commercial",
         "Trade"
       ],
-      "lore": "Travelers know the Cooper as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
+      "lore": "Cooper has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
     },
     {
       "name": "Carpenter",
@@ -53,7 +53,7 @@
         "Commercial",
         "Trade"
       ],
-      "lore": "The Carpenter stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
+      "lore": "Travelers know the Carpenter as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
     },
     {
       "name": "Herbalist",
@@ -68,16 +68,16 @@
       "lore": "The Herbalist stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
     },
     {
-      "name": "Butcher",
+      "name": "Blacksmith",
       "type": "shop",
-      "description": "A shop specializing in butcher services",
+      "description": "A shop specializing in blacksmith services",
       "enclave_type": "general",
       "characteristics": [
         "Shops",
         "Commercial",
         "Trade"
       ],
-      "lore": "The Butcher stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
+      "lore": "Blacksmith has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
     },
     {
       "name": "Tailor",
@@ -89,19 +89,7 @@
         "Commercial",
         "Trade"
       ],
-      "lore": "The Tailor stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
-    },
-    {
-      "name": "Bank",
-      "type": "shop",
-      "description": "A shop specializing in bank services",
-      "enclave_type": "general",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ],
-      "lore": "The Bank stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
+      "lore": "Tailor has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
     },
     {
       "name": "Alchemist",
@@ -116,6 +104,30 @@
       "lore": "Alchemist has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
     },
     {
+      "name": "Artist",
+      "type": "shop",
+      "description": "A shop specializing in artist services",
+      "enclave_type": "general",
+      "characteristics": [
+        "Shops",
+        "Commercial",
+        "Trade"
+      ],
+      "lore": "Travelers know the Artist as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
+    },
+    {
+      "name": "Bank",
+      "type": "shop",
+      "description": "A shop specializing in bank services",
+      "enclave_type": "general",
+      "characteristics": [
+        "Shops",
+        "Commercial",
+        "Trade"
+      ],
+      "lore": "Bank has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
+    },
+    {
       "name": "Jeweler",
       "type": "shop",
       "description": "A shop specializing in jeweler services",
@@ -126,6 +138,18 @@
         "Trade"
       ],
       "lore": "Travelers know the Jeweler as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
+    },
+    {
+      "name": "Mage",
+      "type": "shop",
+      "description": "A shop specializing in mage services",
+      "enclave_type": "general",
+      "characteristics": [
+        "Shops",
+        "Commercial",
+        "Trade"
+      ],
+      "lore": "Travelers know the Mage as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
     },
     {
       "name": "Armor Smith",
@@ -140,28 +164,16 @@
       "lore": "Travelers know the Armor Smith as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
     },
     {
-      "name": "Mage",
-      "type": "shop",
-      "description": "A shop specializing in mage services",
+      "name": "Inn",
+      "type": "service",
+      "description": "A service provider offering inn",
       "enclave_type": "general",
       "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
+        "Services",
+        "Essential",
+        "Commerce"
       ],
-      "lore": "Mage has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
-    },
-    {
-      "name": "Artist",
-      "type": "shop",
-      "description": "A shop specializing in artist services",
-      "enclave_type": "general",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ],
-      "lore": "Travelers know the Artist as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
+      "lore": "The Inn serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce."
     },
     {
       "name": "Stables",
@@ -176,54 +188,6 @@
       "lore": "The Stables operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce."
     },
     {
-      "name": "Hired Blades",
-      "type": "service",
-      "description": "A service provider offering hired blades",
-      "enclave_type": "general",
-      "characteristics": [
-        "Services",
-        "Essential",
-        "Commerce"
-      ],
-      "lore": "The Hired Blades operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce."
-    },
-    {
-      "name": "Lodging",
-      "type": "service",
-      "description": "A service provider offering lodging",
-      "enclave_type": "general",
-      "characteristics": [
-        "Services",
-        "Essential",
-        "Commerce"
-      ],
-      "lore": "The Lodging operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce."
-    },
-    {
-      "name": "Inn",
-      "type": "service",
-      "description": "A service provider offering inn",
-      "enclave_type": "general",
-      "characteristics": [
-        "Services",
-        "Essential",
-        "Commerce"
-      ],
-      "lore": "Many have relied upon the Inn in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce."
-    },
-    {
-      "name": "Guides",
-      "type": "service",
-      "description": "A service provider offering guides",
-      "enclave_type": "general",
-      "characteristics": [
-        "Services",
-        "Essential",
-        "Commerce"
-      ],
-      "lore": "Many have relied upon the Guides in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce."
-    },
-    {
       "name": "Moneylenders",
       "type": "service",
       "description": "A service provider offering moneylenders",
@@ -233,7 +197,19 @@
         "Essential",
         "Commerce"
       ],
-      "lore": "The Moneylenders operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce."
+      "lore": "Many have relied upon the Moneylenders in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce."
+    },
+    {
+      "name": "Hired Blades",
+      "type": "service",
+      "description": "A service provider offering hired blades",
+      "enclave_type": "general",
+      "characteristics": [
+        "Services",
+        "Essential",
+        "Commerce"
+      ],
+      "lore": "The Hired Blades serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce."
     },
     {
       "name": "Healers",
@@ -245,10 +221,34 @@
         "Essential",
         "Commerce"
       ],
-      "lore": "Many have relied upon the Healers in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce."
+      "lore": "The Healers serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce."
     },
     {
-      "name": "Cult location",
+      "name": "Lodging",
+      "type": "service",
+      "description": "A service provider offering lodging",
+      "enclave_type": "general",
+      "characteristics": [
+        "Services",
+        "Essential",
+        "Commerce"
+      ],
+      "lore": "The Lodging serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce."
+    },
+    {
+      "name": "Guides",
+      "type": "service",
+      "description": "A service provider offering guides",
+      "enclave_type": "general",
+      "characteristics": [
+        "Services",
+        "Essential",
+        "Commerce"
+      ],
+      "lore": "The Guides serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce."
+    },
+    {
+      "name": "Temple",
       "type": "worship",
       "description": "A place of spiritual gathering and worship",
       "enclave_type": "general",
@@ -257,7 +257,7 @@
         "Culture",
         "Community"
       ],
-      "lore": "The Cult location houses the collective beliefs and hopes of the enclave's people. Its essence is tied to Religion, Culture, Community."
+      "lore": "The Temple stands as a spiritual anchor for the community. Believers gather here to find solace and connection. Its essence is tied to Religion, Culture, Community."
     },
     {
       "name": "Shrine",
@@ -272,7 +272,7 @@
       "lore": "The Shrine houses the collective beliefs and hopes of the enclave's people. Its essence is tied to Religion, Culture, Community."
     },
     {
-      "name": "Temple",
+      "name": "Cult location",
       "type": "worship",
       "description": "A place of spiritual gathering and worship",
       "enclave_type": "general",
@@ -281,7 +281,7 @@
         "Culture",
         "Community"
       ],
-      "lore": "Sacred ground, the Temple has been a place of faith and contemplation for generations. Its essence is tied to Religion, Culture, Community."
+      "lore": "The Cult location houses the collective beliefs and hopes of the enclave's people. Its essence is tied to Religion, Culture, Community."
     },
     {
       "name": "Tiendas",
@@ -292,7 +292,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Tiendas holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "The Tiendas exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Servicios",
@@ -303,7 +303,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Servicios exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "The Servicios holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Lugares de culto",
@@ -325,7 +325,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Tienda de miscelánea y curiosidades mágicas exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "The Tienda de miscelánea y curiosidades mágicas holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Modifi cada por",
@@ -336,7 +336,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Modifi cada por exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "The Modifi cada por holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Tirada de encuentro urbano",
@@ -347,7 +347,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Tirada de encuentro urbano exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "The Tirada de encuentro urbano holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Intriga adicional",
@@ -358,7 +358,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Intriga adicional exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "The Intriga adicional holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Tipo de adversidad",
@@ -402,7 +402,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Herborista exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "The Herborista holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Fabricante de carros",
@@ -424,7 +424,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Tejedor holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "The Tejedor exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Alquimista",
@@ -479,7 +479,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Tipo de lugar no comercial exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "Locals and travelers alike recognize the Tipo de lugar no comercial as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Tienda o servicio",
@@ -501,7 +501,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "Locals and travelers alike recognize the Eventos del día del mercado as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "The Eventos del día del mercado exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Cancillería",
@@ -512,7 +512,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Cancillería exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "Locals and travelers alike recognize the Cancillería as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Información general de los distritos",
@@ -523,7 +523,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Información general de los distritos holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "The Información general de los distritos exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Cantidad de distritos",
@@ -545,7 +545,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Bajo la superfi cie holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "Locals and travelers alike recognize the Bajo la superfi cie as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Visibilidad",
@@ -556,7 +556,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "Locals and travelers alike recognize the Visibilidad as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "The Visibilidad exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Distrito del mercado",
@@ -567,7 +567,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Distrito del mercado holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "Locals and travelers alike recognize the Distrito del mercado as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Distrito comercial",
@@ -600,7 +600,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Distrito del templo exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "Locals and travelers alike recognize the Distrito del templo as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Distrito pobre",
@@ -622,7 +622,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "Locals and travelers alike recognize the Distrito administrativo as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "The Distrito administrativo holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Distrito académico",
@@ -633,7 +633,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Distrito académico exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "Locals and travelers alike recognize the Distrito académico as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Distrito de clase alta",
@@ -644,7 +644,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "Locals and travelers alike recognize the Distrito de clase alta as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "The Distrito de clase alta holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Estilo de vida",
@@ -655,7 +655,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Estilo de vida holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "The Estilo de vida exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Residencia",
@@ -666,7 +666,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Residencia exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "Locals and travelers alike recognize the Residencia as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Intención",
@@ -677,7 +677,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "Locals and travelers alike recognize the Intención as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "The Intención exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Cantidad de contactos",
@@ -688,7 +688,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "Locals and travelers alike recognize the Cantidad de contactos as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "The Cantidad de contactos holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Información general\nde los distritos",
@@ -710,7 +710,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "Locals and travelers alike recognize the Encuentros urbanos as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "The Encuentros urbanos holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Notoriedad del lugar",
@@ -721,7 +721,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "Locals and travelers alike recognize the Notoriedad del lugar as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "The Notoriedad del lugar holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Lugares adicionales",
@@ -732,7 +732,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Lugares adicionales holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "Locals and travelers alike recognize the Lugares adicionales as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Individuales",
@@ -754,7 +754,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "Locals and travelers alike recognize the Nacionales as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "The Nacionales exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Distrito botánico",
@@ -765,7 +765,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "Locals and travelers alike recognize the Distrito botánico as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "The Distrito botánico holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Distrito industrial",
@@ -776,7 +776,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "Locals and travelers alike recognize the Distrito industrial as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "The Distrito industrial exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Distrito arcano",
@@ -787,7 +787,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Distrito arcano holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "The Distrito arcano exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Información básica",
@@ -798,7 +798,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Información básica exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "The Información básica holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Torreón",
@@ -809,7 +809,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Torreón holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "The Torreón exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Castillo",
@@ -820,7 +820,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Castillo exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "Locals and travelers alike recognize the Castillo as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Fortaleza",
@@ -831,7 +831,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Fortaleza holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "The Fortaleza exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Problema actual",
@@ -842,7 +842,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Problema actual holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "The Problema actual exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Ejemplo",
@@ -853,7 +853,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "Locals and travelers alike recognize the Ejemplo as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "The Ejemplo exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Defensas de la muralla",
@@ -864,7 +864,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Defensas de la muralla exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "Locals and travelers alike recognize the Defensas de la muralla as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Alojamiento del servicio",
@@ -886,7 +886,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Cocinas holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "Locals and travelers alike recognize the Cocinas as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Panadería",
@@ -897,7 +897,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "Locals and travelers alike recognize the Panadería as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "The Panadería holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Capilla",
@@ -908,7 +908,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Capilla holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "Locals and travelers alike recognize the Capilla as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Vivienda del sacerdote",
@@ -919,7 +919,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Vivienda del sacerdote holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "The Vivienda del sacerdote exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Establos",
@@ -941,7 +941,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Almacén holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "Locals and travelers alike recognize the Almacén as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Forja",
@@ -952,7 +952,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Forja holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "The Forja exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Dividir y apilar",
@@ -963,7 +963,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Dividir y apilar exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "The Dividir y apilar holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Edifi cio complejo",
@@ -985,7 +985,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "Locals and travelers alike recognize the Defensas de la murallaadicionales as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "The Defensas de la murallaadicionales holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Defensas mágicas",
@@ -996,7 +996,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Defensas mágicas exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "The Defensas mágicas holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Barbacana",
@@ -1007,7 +1007,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Barbacana exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "The Barbacana holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Varias estancias iguales",
@@ -1018,7 +1018,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Varias estancias iguales holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "The Varias estancias iguales exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Sirvientes",
@@ -1040,7 +1040,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "Locals and travelers alike recognize the Dormitorio as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "The Dormitorio holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Letrina",
@@ -1073,7 +1073,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Ventanas exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "The Ventanas holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Salón de banquetes",
@@ -1095,7 +1095,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Establos enormes holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "The Establos enormes exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Interior del torreón",
@@ -1106,7 +1106,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Interior del torreón exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "Locals and travelers alike recognize the Interior del torreón as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Suceso milagroso",
@@ -1117,7 +1117,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Suceso milagroso exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "Locals and travelers alike recognize the Suceso milagroso as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Lugar extraño",
@@ -1161,7 +1161,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Suceso catastrófi co exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "The Suceso catastrófi co holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Foro",
@@ -1172,7 +1172,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "Locals and travelers alike recognize the Foro as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "The Foro exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Escuela",
@@ -1183,7 +1183,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "Locals and travelers alike recognize the Escuela as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "The Escuela holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Anfi teatro",
@@ -1194,7 +1194,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Anfi teatro holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "Locals and travelers alike recognize the Anfi teatro as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Salón de baile",
@@ -1227,7 +1227,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Zona recreativa en exteriores holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "The Zona recreativa en exteriores exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Tribunal",
@@ -1238,7 +1238,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Tribunal holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "Locals and travelers alike recognize the Tribunal as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Ayuntamiento",
@@ -1271,7 +1271,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "Locals and travelers alike recognize the Altar as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "The Altar exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Oratorio",
@@ -1293,7 +1293,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Santuario exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "The Santuario holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Templo",
@@ -1304,7 +1304,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Templo exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "The Templo holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Gran templo",
@@ -1326,7 +1326,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Aspillera holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "The Aspillera exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Patio de armas",
@@ -1337,7 +1337,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Patio de armas exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "The Patio de armas holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
     },
     {
       "name": "Crestería",
@@ -1348,7 +1348,7 @@
         "Location",
         "Landmark"
       ],
-      "lore": "The Crestería exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "Locals and travelers alike recognize the Crestería as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
     }
   ]
 }
