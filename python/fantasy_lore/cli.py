@@ -1,0 +1,300 @@
+"""Command-line interface: ``fantasy-lore [--data-dir PATH] <command>``."""
+
+import argparse
+import json
+import logging
+import sys
+from collections.abc import Callable
+from pathlib import Path
+
+from .dice import seed_from_text
+from .enclave import EnclaveGenerator
+from .formatting import settlement_full, settlement_summary
+from .interactive import InteractiveSession
+from .lore_builder import DEFAULT_LORE_SEED, LoreLibrary, Place, PlaceType
+from .models import Settlement, SettlementType
+from .paths import analysis_md, enclaves_md, lore_output_dir
+
+FORMATS = ("summary", "full", "json")
+
+
+class CliError(Exception):
+    """A user-facing error: the message goes to stderr and ``code`` is the exit status."""
+
+    def __init__(self, message: str, code: int = 1) -> None:
+        super().__init__(message)
+        self.code = code
+
+
+def parse_settlement_type(text: str) -> SettlementType:
+    """Case-insensitive lookup of a SettlementType by member name."""
+    try:
+        return SettlementType[text.strip().upper().replace("-", "_")]
+    except KeyError:
+        valid = ", ".join(t.name for t in SettlementType)
+        raise CliError(f"unknown settlement type '{text}'. Valid types: {valid}", 2) from None
+
+
+def parse_place_type(text: str) -> PlaceType:
+    try:
+        return PlaceType(text.strip().lower())
+    except ValueError:
+        valid = ", ".join(t.value for t in PlaceType)
+        raise CliError(f"unknown place type '{text}'. Valid types: {valid}", 2) from None
+
+
+def build_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(
+        prog="fantasy-lore",
+        description="Procedural enclave settlements and place lore.",
+    )
+    parser.add_argument(
+        "--data-dir",
+        metavar="PATH",
+        help="directory with enclaves.md and ENCLAVE_ANALYSIS.md "
+        "(default: $FANTASY_LORE_DATA_DIR or the repository data/ folder)",
+    )
+    sub = parser.add_subparsers(dest="command", required=True, metavar="<command>")
+
+    gen = sub.add_parser("generate", help="generate one or more settlements")
+    gen.add_argument(
+        "--type", "-t", help="TRADING_POST, VILLAGE, VILLA, CITY, CAPITAL, FORTIFICATION"
+    )
+    seed = gen.add_mutually_exclusive_group()
+    seed.add_argument("--seed", "-s", type=int, help="integer seed for reproducible output")
+    seed.add_argument("--seed-text", help="derive the seed from text (stable across runs)")
+    gen.add_argument("--name", help="settlement name (single settlement only)")
+    gen.add_argument("--count", "-n", type=int, default=1, help="how many to generate (default 1)")
+    gen.add_argument(
+        "--format",
+        "-f",
+        choices=FORMATS,
+        help="output format (default: full for one settlement, summary for several)",
+    )
+    gen.set_defaults(func=cmd_generate)
+
+    lore = sub.add_parser("lore", help="build and query the place lore library")
+    lore_sub = lore.add_subparsers(dest="lore_command", required=True, metavar="<lore-command>")
+
+    p = lore_sub.add_parser("build", help="build the lore and export JSON + Markdown")
+    p.set_defaults(func=cmd_lore_build)
+
+    p = lore_sub.add_parser("list", help="list all places")
+    p.add_argument("--type", "-t", help="only places of this type")
+    p.add_argument("--json", action="store_true", help="JSON output")
+    p.set_defaults(func=cmd_lore_list)
+
+    p = lore_sub.add_parser("search", help="search places by name (partial match)")
+    p.add_argument("query")
+    p.set_defaults(func=cmd_lore_search)
+
+    p = lore_sub.add_parser("show", help="show details of one place")
+    p.add_argument("name")
+    p.set_defaults(func=cmd_lore_show)
+
+    p = lore_sub.add_parser("export-type", help="export the places of one type to a JSON file")
+    p.add_argument("type")
+    p.add_argument("file")
+    p.set_defaults(func=cmd_lore_export_type)
+
+    p = lore_sub.add_parser("stats", help="show statistics about the extracted places")
+    p.set_defaults(func=cmd_lore_stats)
+
+    inter = sub.add_parser("interactive", help="interactive settlement generator menu")
+    inter.set_defaults(func=cmd_interactive)
+
+    return parser
+
+
+# -- generate --------------------------------------------------------------
+
+
+def _settlements_to_json(settlements: list[Settlement], generator: EnclaveGenerator) -> str:
+    if len(settlements) == 1:
+        return generator.export_to_json(settlements[0])
+    data = [json.loads(generator.export_to_json(s)) for s in settlements]
+    return json.dumps(data, indent=2, ensure_ascii=False)
+
+
+def cmd_generate(args: argparse.Namespace) -> int:
+    if args.count < 1:
+        raise CliError("--count must be at least 1", 2)
+    if args.name and args.count > 1:
+        raise CliError("--name can only be used with a single settlement", 2)
+
+    stype = parse_settlement_type(args.type) if args.type else None
+    seed = seed_from_text(args.seed_text) if args.seed_text is not None else args.seed
+    fmt = args.format or ("full" if args.count == 1 else "summary")
+
+    generator = EnclaveGenerator()
+    if args.count == 1:
+        settlements = [generator.generate_settlement(stype, name=args.name, seed=seed)]
+    else:
+        settlements = generator.generate_multiple(args.count, stype, seed=seed)
+
+    if fmt == "json":
+        print(_settlements_to_json(settlements, generator))
+    else:
+        render = settlement_full if fmt == "full" else settlement_summary
+        print("\n\n".join(render(s) for s in settlements))
+    return 0
+
+
+# -- lore ------------------------------------------------------------------
+
+
+def _build_library(args: argparse.Namespace) -> LoreLibrary:
+    library = LoreLibrary(
+        str(analysis_md(args.data_dir)), str(enclaves_md(args.data_dir)), seed=DEFAULT_LORE_SEED
+    )
+    library.build()
+    return library
+
+
+def _print_places_by_type(places: list[Place]) -> None:
+    by_type: dict[str, list[Place]] = {}
+    for place in places:
+        by_type.setdefault(place.place_type.value, []).append(place)
+    for ptype in sorted(by_type):
+        group = by_type[ptype]
+        print(f"\n{ptype.upper()} ({len(group)})")
+        for place in sorted(group, key=lambda p: p.name):
+            print(f"  - {place.name}")
+
+
+def cmd_lore_build(args: argparse.Namespace) -> int:
+    print("Building enclave lore library...")
+    library = _build_library(args)
+    out = lore_output_dir(args.data_dir)
+    out.mkdir(parents=True, exist_ok=True)
+    library.export_json(str(out / "enclave_lore.json"))
+    library.export_markdown(str(out / "enclave_lore.md"))
+    print(library.summary())
+    print(f"\nBuild complete: {out}")
+    return 0
+
+
+def cmd_lore_list(args: argparse.Namespace) -> int:
+    places = _build_library(args).all_places
+    if args.type:
+        ptype = parse_place_type(args.type)
+        places = [p for p in places if p.place_type == ptype]
+    if args.json:
+        data = {
+            "total": len(places),
+            "places": [
+                {"name": p.name, "type": p.place_type.value, "enclave_type": p.enclave_type}
+                for p in places
+            ],
+        }
+        print(json.dumps(data, indent=2, ensure_ascii=False))
+    else:
+        _print_places_by_type(places)
+    return 0
+
+
+def cmd_lore_search(args: argparse.Namespace) -> int:
+    query = args.query.lower()
+    results = [p for p in _build_library(args).all_places if query in p.name.lower()]
+    if not results:
+        print(f"No places found matching: {args.query}")
+        return 0
+    print(f"\nFound {len(results)} place(s):\n")
+    for place in results:
+        print(f"  - {place.name} ({place.place_type.value})")
+        print(f"    {place.lore[:80]}...\n")
+    return 0
+
+
+def cmd_lore_show(args: argparse.Namespace) -> int:
+    wanted = args.name.lower()
+    for place in _build_library(args).all_places:
+        if place.name.lower() == wanted:
+            print(f"\n{'=' * 60}")
+            print(f"PLACE DETAILS: {place.name}")
+            print(f"{'=' * 60}\n")
+            print(f"Type: {place.place_type.value}")
+            print(f"Description: {place.description}")
+            print(f"Enclave Type: {place.enclave_type}")
+            print(f"Characteristics: {', '.join(place.related_characteristics)}")
+            print(f"\nLore:\n{place.lore}\n")
+            return 0
+    raise CliError(f"place not found: {args.name}")
+
+
+def cmd_lore_export_type(args: argparse.Namespace) -> int:
+    ptype = parse_place_type(args.type)
+    places = [p for p in _build_library(args).all_places if p.place_type == ptype]
+    if not places:
+        print(f"No places found for type: {args.type}")
+        return 0
+    data = {
+        "type": args.type,
+        "count": len(places),
+        "places": [
+            {
+                "name": p.name,
+                "description": p.description,
+                "characteristics": p.related_characteristics,
+                "lore": p.lore,
+            }
+            for p in places
+        ],
+    }
+    with open(args.file, "w", encoding="utf-8") as f:
+        json.dump(data, f, indent=2, ensure_ascii=False)
+    print(f"Exported {len(places)} places to {args.file}")
+    return 0
+
+
+def cmd_lore_stats(args: argparse.Namespace) -> int:
+    print(_build_library(args).summary())
+    return 0
+
+
+# -- interactive -----------------------------------------------------------
+
+
+def cmd_interactive(args: argparse.Namespace) -> int:
+    try:
+        InteractiveSession().run()
+    except KeyboardInterrupt:
+        print("\n\nInterrupted. Goodbye!")
+    return 0
+
+
+# -- entry points ----------------------------------------------------------
+
+
+def main(argv: list[str] | None = None) -> int:
+    """Run the CLI and return the process exit status."""
+    parser = build_parser()
+    try:
+        args = parser.parse_args(argv)
+    except SystemExit as exc:  # argparse: --help (0) or usage error (2)
+        return exc.code if isinstance(exc.code, int) else 0
+
+    func: Callable[[argparse.Namespace], int] = args.func
+    try:
+        return func(args)
+    except CliError as exc:
+        print(f"Error: {exc}", file=sys.stderr)
+        return exc.code
+    except FileNotFoundError as exc:
+        missing = Path(exc.filename) if exc.filename else exc
+        print(
+            f"Error: input file not found: {missing}\n"
+            "Point --data-dir (or FANTASY_LORE_DATA_DIR) at a folder containing "
+            "enclaves.md and ENCLAVE_ANALYSIS.md.",
+            file=sys.stderr,
+        )
+        return 1
+
+
+def run() -> None:
+    """Console-script entry point (``fantasy-lore``)."""
+    logging.basicConfig(level=logging.INFO, format="%(message)s")
+    reconfigure = getattr(sys.stdout, "reconfigure", None)
+    if reconfigure is not None:
+        reconfigure(encoding="utf-8")
+    sys.exit(main())
