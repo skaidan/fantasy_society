@@ -90,8 +90,8 @@ describe('CityJsonParser', () => {
           },
           {
             id: 'districts',
-            type: 'MultiPolygon',
-            coordinates: [],
+            type: 'GeometryCollection',
+            geometries: [],
           },
         ],
       });

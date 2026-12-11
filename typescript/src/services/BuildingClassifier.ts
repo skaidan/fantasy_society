@@ -88,6 +88,15 @@ export class BuildingClassifier {
       classifiedBuildings.push(...shuffled);
     }
 
+    // Buildings outside every known district keep the default type ('common_house')
+    // but must still be part of the result.
+    const knownDistrictIds = new Set(allocations.map((a) => a.district.id));
+    for (const building of buildings) {
+      if (!knownDistrictIds.has(building.districtId)) {
+        classifiedBuildings.push(building);
+      }
+    }
+
     return classifiedBuildings;
   }
 

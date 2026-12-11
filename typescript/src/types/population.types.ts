@@ -83,6 +83,7 @@ export interface PopulationDistributionStats {
     poor: number;
   };
 
+  /** Requested population that did not fit into any building. */
   unhoused: number;
   averageOccupancyRate: number;
 }

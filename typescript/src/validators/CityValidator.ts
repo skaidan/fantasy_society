@@ -56,22 +56,21 @@ export class CityValidator {
    * Validate features array
    */
   private validateFeatures(features: unknown[], errors: string[]): void {
-    // Check if we have at least one feature with metadata (id: 'values')
-    const hasMetadata = features.some((f) => this.isObject(f) && f.id === 'values');
-
-    if (!hasMetadata && features.length > 0) {
-      // It's okay if there's no metadata feature for now
-      // Just ensure we have valid feature structure
-    }
-
-    // Validate first few features for structure
-    const featuresToCheck = Math.min(features.length, 3);
-    for (let i = 0; i < featuresToCheck; i++) {
-      const feature = features[i];
+    features.forEach((feature, i) => {
       if (!this.isObject(feature)) {
         errors.push(`features[${i}] must be an object`);
+        return;
       }
-    }
+      if (typeof feature.type !== 'string') {
+        errors.push(`features[${i}].type must be a string`);
+      }
+      if (feature.id === 'buildings' && !Array.isArray(feature.coordinates)) {
+        errors.push(`features[${i}] (buildings) must have a coordinates array`);
+      }
+      if (feature.id === 'districts' && !Array.isArray(feature.geometries)) {
+        errors.push(`features[${i}] (districts) must have a geometries array`);
+      }
+    });
   }
 
   /**

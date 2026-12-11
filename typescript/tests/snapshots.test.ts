@@ -38,7 +38,7 @@ describe.each(SAMPLES)('snapshot: %s', (name) => {
     const buildings = classifier.classifyAllBuildings();
     const distributor = new PopulationDistributor(POPULATION, { seed: SEED });
     const occupancies = distributor.distributePopulation(buildings);
-    const stats = generateStatistics(occupancies);
+    const stats = generateStatistics(occupancies, POPULATION);
     expect({ occupancies, stats }).toMatchSnapshot();
   });
 });
