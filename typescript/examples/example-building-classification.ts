@@ -60,7 +60,10 @@ function runExample(): void {
     // Show first 3 districts
     const districtEntries = Object.entries(report.byDistrict).slice(0, 3);
     for (const [districtId, breakdown] of districtEntries) {
-      const total = Object.values(breakdown as Record<string, number>).reduce((a: number, b: number) => a + b, 0);
+      const total = Object.values(breakdown as Record<string, number>).reduce(
+        (a: number, b: number) => a + b,
+        0
+      );
       console.log(`\n   ${districtId}:`);
 
       const sortedDistrict = Object.entries(breakdown as Record<string, number>)
