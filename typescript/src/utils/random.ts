@@ -15,7 +15,7 @@ export interface Rng {
   range(minInclusive: number, maxInclusive: number): number;
   /** True with the given probability (default 0.5). */
   bool(probability?: number): boolean;
-  /** Pick a random element of a non-empty list. */
+  /** Pick a random element; throws RangeError on an empty list. */
   pick<T>(items: readonly T[]): T;
 }
 
@@ -46,7 +46,10 @@ export function createRng(seed: number): Rng {
     range: (minInclusive, maxInclusive) =>
       minInclusive + Math.floor(next() * (maxInclusive - minInclusive + 1)),
     bool: (probability = 0.5) => next() < probability,
-    pick: <T>(items: readonly T[]): T => items[int(items.length)],
+    pick: <T>(items: readonly T[]): T => {
+      if (items.length === 0) throw new RangeError('Cannot pick from an empty list');
+      return items[int(items.length)];
+    },
   };
 }
 

@@ -12,17 +12,33 @@ import { isPolygonRing } from '../utils/geometry';
 import type { City } from '../models/City';
 import type { District, Building, BuildingType } from '../types/city-config.types';
 
-interface BuildingCoordinates {
-  coordinates: unknown[];
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === 'object' && value !== null && !Array.isArray(value);
 }
 
-interface DistrictsFeature {
-  id: string;
-  geometries: Array<{
-    type: 'Polygon';
-    name?: string;
-    coordinates: Array<Array<[number, number]>>;
-  }>;
+interface DistrictGeometry {
+  name?: string;
+  ring: Array<[number, number]>;
+}
+
+/** Read the district geometries (name + outer ring) from a districts feature. */
+function readDistrictGeometries(feature: unknown): DistrictGeometry[] {
+  if (!isRecord(feature) || !Array.isArray(feature.geometries)) {
+    return [];
+  }
+  return feature.geometries.map((geom: unknown): DistrictGeometry => {
+    if (!isRecord(geom)) return { ring: [] };
+    const outer = Array.isArray(geom.coordinates) ? geom.coordinates[0] : undefined;
+    return {
+      name: typeof geom.name === 'string' ? geom.name : undefined,
+      ring: isPolygonRing(outer) ? outer : [],
+    };
+  });
+}
+
+/** Read the raw building polygons from a buildings feature. */
+function readBuildingPolygons(feature: unknown): unknown[] {
+  return isRecord(feature) && Array.isArray(feature.coordinates) ? feature.coordinates : [];
 }
 
 export class CityAnalyzer {
@@ -32,14 +48,11 @@ export class CityAnalyzer {
    * Extract all districts from city
    */
   getDistricts(): District[] {
-    const districtsFeature = this.city.getDistrictsFeature() as DistrictsFeature | null;
-    if (!districtsFeature?.geometries) {
-      return [];
-    }
+    const geometries = readDistrictGeometries(this.city.getDistrictsFeature());
 
-    return districtsFeature.geometries.map((geom, index) => {
+    return geometries.map((geom, index) => {
       const name = geom.name || `District ${index + 1}`;
-      const coordinates = geom.coordinates[0] || []; // First ring (outer boundary)
+      const coordinates = geom.ring; // First ring (outer boundary)
 
       // Calculate center
       const center = this.calculatePolygonCenter(coordinates);
@@ -75,14 +88,11 @@ export class CityAnalyzer {
    * Extract all buildings from city
    */
   getBuildings(): Building[] {
-    const buildingsFeature = this.city.getBuildingsFeature() as BuildingCoordinates | null;
-    if (!buildingsFeature?.coordinates) {
-      return [];
-    }
+    const polygons = readBuildingPolygons(this.city.getBuildingsFeature());
 
     const districts = this.getDistricts();
 
-    return buildingsFeature.coordinates.map((coords, index) => {
+    return polygons.map((coords, index) => {
       // Handle nested array structure: coords is either [ring] or the ring itself
       let polygonCoords: Array<[number, number]> = [];
 
@@ -266,12 +276,8 @@ export class CityAnalyzer {
    * Get metadata about the city
    */
   getCityMetadata(): Record<string, unknown> {
-    const metadata = this.city.getMetadata() as Record<string, unknown> | null;
-    if (!metadata) {
-      return {};
-    }
-
-    return metadata;
+    const metadata = this.city.getMetadata();
+    return isRecord(metadata) ? metadata : {};
   }
 
   /**

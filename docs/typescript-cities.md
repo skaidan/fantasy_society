@@ -29,26 +29,33 @@ Node 20+. ESLint 9 flat config in `eslint.config.mjs`. Tests load samples from t
 | `validators/` | `CityValidator` (`validate(unknown)` returns `{ ok: true, value: CityExport }` or `{ ok: false, errors: string[] }`) |
 | `services/CityAnalyzer` | extracts districts and buildings, assigns buildings to districts (point-in-polygon), area/center, distribution analysis |
 | `services/BuildingClassifier` | seeded classification of every building into a type (`classifyAllBuildings`, `getClassificationReport`) |
-| `services/PopulationDistributor` | seeded distribution of a total population across classified buildings into households (`distributePopulation`) |
+| `services/PopulationDistributor` | seeded distribution of a total population across classified buildings into households (`distributePopulation`); `generateStatistics(occupancies, requestedPopulation?)` reports `unhoused` |
 | `services/population/` | pure helpers: `households.ts` (household and role creation, taking an `Rng`) and `statistics.ts` (`generateStatistics(occupancies)`) |
 | `utils/` | geometry helpers and type guards (`isPolygonRing`), seeded Mulberry32 `Rng` (`createRng`, `resolveRng`) |
 
 ## Usage
 
-```ts
-import { City } from '../src/models/City';
-import { BuildingClassifier } from '../src/services/BuildingClassifier';
-import { PopulationDistributor } from '../src/services/PopulationDistributor';
-import { generateStatistics } from '../src/services/population/statistics';
-import fs from 'fs';
+Everything is exported from the package root (`fantasy-society`; inside this repo,
+`typescript/src/index.ts`). Run from the repository root:
 
-const city = new City(JSON.parse(fs.readFileSync('../data/samples/underhill.json', 'utf-8')));
+```ts
+import fs from 'fs';
+import {
+  BuildingClassifier,
+  City,
+  CityJsonParser,
+  PopulationDistributor,
+  generateStatistics,
+} from 'fantasy-society';
+
+const raw = fs.readFileSync('data/samples/underhill.json', 'utf-8');
+const city = new City(new CityJsonParser().parse(raw));
 const classifier = new BuildingClassifier(city, { seed: 42 });
 const buildings = classifier.classifyAllBuildings();
 
 const distributor = new PopulationDistributor(5600, { seed: 12345 });
 const occupancies = distributor.distributePopulation(buildings);
-console.log(generateStatistics(occupancies));
+console.log(generateStatistics(occupancies, 5600));
 ```
 
 Runnable examples are in `typescript/examples/`: `example-building-classification.ts` and

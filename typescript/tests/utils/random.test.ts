@@ -40,6 +40,10 @@ describe('createRng', () => {
     expect(createRng(1).bool(0)).toBe(false);
   });
 
+  it('pick throws RangeError on an empty list', () => {
+    expect(() => createRng(1).pick([])).toThrow(RangeError);
+  });
+
   it('resolveRng prefers rng, then seed', () => {
     const rng = createRng(3);
     expect(resolveRng({ rng })).toBe(rng);
