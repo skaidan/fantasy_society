@@ -10,6 +10,7 @@ import json
 from pathlib import Path
 
 from fantasy_lore.lore_builder import (
+    DEFAULT_LORE_SEED,
     LoreLibrary,
     PlaceType,
 )
@@ -23,7 +24,7 @@ def example_1_basic_usage():
     print("=" * 60 + "\n")
 
     # Create the library
-    lib = LoreLibrary(str(analysis_md()), str(enclaves_md()))
+    lib = LoreLibrary(str(analysis_md()), str(enclaves_md()), seed=DEFAULT_LORE_SEED)
 
     # Build the lore
     places = lib.build()

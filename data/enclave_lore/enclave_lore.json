@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_places": 79,
+    "total_places": 80,
     "source_files": [
       "ENCLAVE_ANALYSIS.md",
       "enclaves.md"
@@ -476,18 +476,6 @@
       "lore": "Many have relied upon the Taberna in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce."
     },
     {
-      "name": "Bazar",
-      "type": "shop",
-      "description": "A place found in the pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ],
-      "lore": "The Bazar stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
-    },
-    {
       "name": "Techador",
       "type": "shop",
       "description": "A place found in the pregenerated enclaves",
@@ -509,7 +497,7 @@
         "Commercial",
         "Trade"
       ],
-      "lore": "Carpintero has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
+      "lore": "The Carpintero stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
     },
     {
       "name": "Herborista",
@@ -533,7 +521,7 @@
         "Commercial",
         "Trade"
       ],
-      "lore": "The Curtidor/taxidermista stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
+      "lore": "Curtidor/taxidermista has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
     },
     {
       "name": "Molinero",
@@ -545,7 +533,7 @@
         "Commercial",
         "Trade"
       ],
-      "lore": "Molinero has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
+      "lore": "The Molinero stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
     },
     {
       "name": "Fábrica textil",
@@ -569,7 +557,7 @@
         "Commercial",
         "Trade"
       ],
-      "lore": "The Tienda de armas mágicas stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
+      "lore": "Tienda de armas mágicas has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
     },
     {
       "name": "Alquimista",
@@ -581,19 +569,7 @@
         "Commercial",
         "Trade"
       ],
-      "lore": "Alquimista has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
-    },
-    {
-      "name": "Posada",
-      "type": "service",
-      "description": "A place found in the pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Services",
-        "Essential",
-        "Commerce"
-      ],
-      "lore": "Many have relied upon the Posada in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce."
+      "lore": "The Alquimista stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
     },
     {
       "name": "Establo",
@@ -605,7 +581,7 @@
         "Essential",
         "Commerce"
       ],
-      "lore": "Many have relied upon the Establo in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce."
+      "lore": "The Establo serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce."
     },
     {
       "name": "Barbero",
@@ -617,7 +593,7 @@
         "Essential",
         "Commerce"
       ],
-      "lore": "The Barbero operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce."
+      "lore": "Many have relied upon the Barbero in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce."
     },
     {
       "name": "Mercenarios: manos de la divinidad",
@@ -641,7 +617,7 @@
         "Essential",
         "Commerce"
       ],
-      "lore": "The Mercenarios: caravaneros y monturas serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce."
+      "lore": "The Mercenarios: caravaneros y monturas operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce."
     },
     {
       "name": "Establecimiento de ocio",
@@ -653,7 +629,7 @@
         "Essential",
         "Commerce"
       ],
-      "lore": "The Establecimiento de ocio operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce."
+      "lore": "Many have relied upon the Establecimiento de ocio in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce."
     },
     {
       "name": "Panadero",
@@ -665,7 +641,7 @@
         "Commercial",
         "Trade"
       ],
-      "lore": "The Panadero stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
+      "lore": "Panadero has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
     },
     {
       "name": "Tonelero",
@@ -689,7 +665,7 @@
         "Commercial",
         "Trade"
       ],
-      "lore": "Artículos peculiares has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
+      "lore": "The Artículos peculiares stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
     },
     {
       "name": "Sastre",
@@ -701,7 +677,7 @@
         "Commercial",
         "Trade"
       ],
-      "lore": "The Sastre stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
+      "lore": "Travelers know the Sastre as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
     },
     {
       "name": "Fabricantes de carros",
@@ -725,7 +701,7 @@
         "Commercial",
         "Trade"
       ],
-      "lore": "Travelers know the Tienda de ropa mágica as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
+      "lore": "The Tienda de ropa mágica stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
     },
     {
       "name": "Plantas insólitas",
@@ -737,19 +713,7 @@
         "Commercial",
         "Trade"
       ],
-      "lore": "The Plantas insólitas stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
-    },
-    {
-      "name": "Fabricante de carros",
-      "type": "shop",
-      "description": "A place found in the pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ],
-      "lore": "Travelers know the Fabricante de carros as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
+      "lore": "Plantas insólitas has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
     },
     {
       "name": "Boticario",
@@ -788,6 +752,18 @@
       "lore": "Travelers know the Manjares y libaciones singulares as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
     },
     {
+      "name": "Mercenarios: guías y rastreadores",
+      "type": "service",
+      "description": "A place found in the pregenerated enclaves",
+      "enclave_type": "pregenerated",
+      "characteristics": [
+        "Services",
+        "Essential",
+        "Commerce"
+      ],
+      "lore": "The Mercenarios: guías y rastreadores operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce."
+    },
+    {
       "name": "Tejedor",
       "type": "shop",
       "description": "A place found in the pregenerated enclaves",
@@ -797,7 +773,7 @@
         "Commercial",
         "Trade"
       ],
-      "lore": "Tejedor has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
+      "lore": "The Tejedor stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
     },
     {
       "name": "Mercenarios: arqueros y honderos",
@@ -824,31 +800,7 @@
       "lore": "The Mercenarios: asesinos y espías serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce."
     },
     {
-      "name": "Herreros",
-      "type": "shop",
-      "description": "A place found in the pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ],
-      "lore": "Herreros has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
-    },
-    {
-      "name": "Tienda de armaduras mágicas",
-      "type": "shop",
-      "description": "A place found in the pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ],
-      "lore": "Travelers know the Tienda de armaduras mágicas as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
-    },
-    {
-      "name": "Tabernas",
+      "name": "Mercenarios: mercenarios mágicos",
       "type": "service",
       "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
@@ -857,19 +809,7 @@
         "Essential",
         "Commerce"
       ],
-      "lore": "The Tabernas serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce."
-    },
-    {
-      "name": "Club",
-      "type": "service",
-      "description": "A place found in the pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Services",
-        "Essential",
-        "Commerce"
-      ],
-      "lore": "Many have relied upon the Club in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce."
+      "lore": "The Mercenarios: mercenarios mágicos operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce."
     },
     {
       "name": "Fundición",
@@ -884,7 +824,31 @@
       "lore": "Fundición has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
     },
     {
-      "name": "Mercenarios: guías y rastreadores",
+      "name": "Fabricante de barcos",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
+      "enclave_type": "pregenerated",
+      "characteristics": [
+        "Shops",
+        "Commercial",
+        "Trade"
+      ],
+      "lore": "Fabricante de barcos has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
+    },
+    {
+      "name": "Tienda de armaduras mágicas",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
+      "enclave_type": "pregenerated",
+      "characteristics": [
+        "Shops",
+        "Commercial",
+        "Trade"
+      ],
+      "lore": "Travelers know the Tienda de armaduras mágicas as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
+    },
+    {
+      "name": "Club",
       "type": "service",
       "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
@@ -893,7 +857,67 @@
         "Essential",
         "Commerce"
       ],
-      "lore": "The Mercenarios: guías y rastreadores serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce."
+      "lore": "The Club serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce."
+    },
+    {
+      "name": "Mobiliario de lujo",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
+      "enclave_type": "pregenerated",
+      "characteristics": [
+        "Shops",
+        "Commercial",
+        "Trade"
+      ],
+      "lore": "The Mobiliario de lujo stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
+    },
+    {
+      "name": "Tienda de magia (miscelánea y curiosidades)",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
+      "enclave_type": "pregenerated",
+      "characteristics": [
+        "Shops",
+        "Commercial",
+        "Trade"
+      ],
+      "lore": "Tienda de magia (miscelánea y curiosidades) has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
+    },
+    {
+      "name": "Mercenarios: escribas y administrativos",
+      "type": "service",
+      "description": "A place found in the pregenerated enclaves",
+      "enclave_type": "pregenerated",
+      "characteristics": [
+        "Services",
+        "Essential",
+        "Commerce"
+      ],
+      "lore": "The Mercenarios: escribas y administrativos serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce."
+    },
+    {
+      "name": "Mercenarios: escribas",
+      "type": "service",
+      "description": "A place found in the pregenerated enclaves",
+      "enclave_type": "pregenerated",
+      "characteristics": [
+        "Services",
+        "Essential",
+        "Commerce"
+      ],
+      "lore": "The Mercenarios: escribas serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce."
+    },
+    {
+      "name": "Mercenarios: orientación sacerdotal",
+      "type": "service",
+      "description": "A place found in the pregenerated enclaves",
+      "enclave_type": "pregenerated",
+      "characteristics": [
+        "Services",
+        "Essential",
+        "Commerce"
+      ],
+      "lore": "Many have relied upon the Mercenarios: orientación sacerdotal in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce."
     },
     {
       "name": "Oratorio",
@@ -905,7 +929,7 @@
         "Culture",
         "Community"
       ],
-      "lore": "The Oratorio stands as a spiritual anchor for the community. Believers gather here to find solace and connection. Its essence is tied to Religion, Culture, Community."
+      "lore": "Sacred ground, the Oratorio has been a place of faith and contemplation for generations. Its essence is tied to Religion, Culture, Community."
     },
     {
       "name": "Templo",
@@ -929,7 +953,7 @@
         "Culture",
         "Community"
       ],
-      "lore": "Sacred ground, the Altar has been a place of faith and contemplation for generations. Its essence is tied to Religion, Culture, Community."
+      "lore": "The Altar houses the collective beliefs and hopes of the enclave's people. Its essence is tied to Religion, Culture, Community."
     },
     {
       "name": "Santuario",
@@ -942,18 +966,6 @@
         "Community"
       ],
       "lore": "Sacred ground, the Santuario has been a place of faith and contemplation for generations. Its essence is tied to Religion, Culture, Community."
-    },
-    {
-      "name": "Secreto",
-      "type": "worship",
-      "description": "A place found in the pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Religion",
-        "Culture",
-        "Community"
-      ],
-      "lore": "The Secreto houses the collective beliefs and hopes of the enclave's people. Its essence is tied to Religion, Culture, Community."
     }
   ]
 }
