@@ -9,6 +9,7 @@ import fs from 'fs';
 import { City } from '../../src/models/City';
 import { BuildingClassifier } from '../../src/services/BuildingClassifier';
 import { PopulationDistributor } from '../../src/services/PopulationDistributor';
+import type { Household } from '../../src/services/PopulationDistributor';
 import type { CityExport } from '../../src/types';
 
 describe('PopulationDistributor', () => {
@@ -364,7 +365,7 @@ describe('PopulationDistributor', () => {
       const distributor = new PopulationDistributor(city, classifier, 5600, 12345);
 
       const occupancies = distributor.distributePopulation(classifiedBuildings);
-      const households: Array<any> = [];
+      const households: Household[] = [];
 
       for (const occupancy of occupancies) {
         households.push(...occupancy.households);
