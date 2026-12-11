@@ -83,13 +83,7 @@ export class BuildingClassifier {
         shuffled[index + pubIndex].type = this.selectPublicBuildingType();
       }
 
-      // Fill remaining with common houses
-      for (let i = index; i < shuffled.length; i++) {
-        if (shuffled[i].type === 'common_house') {
-          continue; // Already classified
-        }
-        shuffled[i].type = 'common_house';
-      }
+      // Buildings not assigned above keep their default type ('common_house').
 
       classifiedBuildings.push(...shuffled);
     }

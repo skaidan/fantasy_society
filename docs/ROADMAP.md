@@ -64,6 +64,7 @@ Python
 - [x] Type guards instead of `as unknown as` casts in `CityAnalyzer`; validator returns a typed result instead of `string[]` + cast in the parser
 - [x] No `console` / `process.env.DEBUG` in library code (`SocietyGenerator`)
 - [x] ESLint 9 flat config + typescript-eslint v8
+- [x] `BuildingClassifier` no longer overwrites public building types (temple, tavern, ...) with `common_house`; snapshots regenerated deliberately
 
 ## Phase 4 — Cleanup and scope
 
