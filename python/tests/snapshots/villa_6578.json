@@ -1,0 +1,39 @@
+{
+  "settlement_type": "SettlementType.VILLA",
+  "name": "Villa #648",
+  "seed": 6578,
+  "location": "Valley",
+  "age": "Long-lived",
+  "specialty": "Commerce - Trading focus",
+  "visitor_flow": "Moderate - Regular flow",
+  "condition": "",
+  "size": "Small",
+  "demographics": "Homogeneous",
+  "attitude": "Neutral",
+  "population_density": "Moderate",
+  "leadership": "Oligarchy",
+  "law_enforcement": "Well-equipped guard",
+  "crime_rate": "Low",
+  "wealth": "Wealthy",
+  "shops": [
+    "Tailor",
+    "Bank",
+    "Tavern",
+    "Alchemist",
+    "Baker",
+    "Scribe",
+    "Potter"
+  ],
+  "services": [
+    "Blacksmith",
+    "Stables",
+    "Guides"
+  ],
+  "worship_places": [
+    "Altar",
+    "Sacred Site"
+  ],
+  "characteristics": {},
+  "modifiers": {},
+  "lore": "Villa: Villa #648\n\nLOCATION: Valley\nAGE: Long-lived\nSPECIALTY: Commerce - Trading focus\n\nThis small villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nCOMMUNITY:\n- Demographics: Homogeneous\n- Population Density: Moderate\n- Leadership: Oligarchy\n- Law Enforcement: Well-equipped guard\n- Crime Rate: Low\n- Wealth: Wealthy\n- Attitude: Neutral\n\nESTABLISHMENTS:\nShops: Tailor, Bank, Tavern, Alchemist, Baker, Scribe, Potter\nServices: Blacksmith, Stables, Guides\nWorship: Altar, Sacred Site"
+}

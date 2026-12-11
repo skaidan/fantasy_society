@@ -1,0 +1,49 @@
+{
+  "settlement_type": "SettlementType.TRADING_POST",
+  "name": "Trading Post #915",
+  "seed": 6578,
+  "location": "Tundra - Very cold environment",
+  "age": "Old",
+  "specialty": "Information hub",
+  "visitor_flow": "Groups - Few visitors",
+  "condition": "Ramshackle",
+  "size": "Medium",
+  "demographics": "Single race - 100%",
+  "attitude": "Neutral - Distant but can be pleasant",
+  "population_density": "Congested",
+  "leadership": "Elected leader",
+  "law_enforcement": "None",
+  "crime_rate": "Average crime",
+  "wealth": "Impoverished",
+  "shops": [
+    "Tavern",
+    "Butcher",
+    "Healer",
+    "Weaver",
+    "Carpenter",
+    "Mage's Tower",
+    "Bank",
+    "Scribe",
+    "Armor Smith",
+    "Mason",
+    "Jeweler",
+    "Leatherworker"
+  ],
+  "services": [
+    "Inn",
+    "Caravan Master",
+    "Healer"
+  ],
+  "worship_places": [
+    "Cult Location",
+    "Temple"
+  ],
+  "characteristics": {},
+  "modifiers": {
+    "visitor_flow": 2,
+    "size": 4,
+    "crime": -8,
+    "wealth": -6
+  },
+  "lore": "Trading Post: Trading Post #915\n\nLOCATION: Tundra - Very cold environment\nAGE: Old\nSPECIALTY: Information hub\n\nThis medium trading post serves as a hub for groups - few visitors. \nThe settlement is in ramshackle condition and is known to be neutral - distant but can be pleasant.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Single race - 100%\n- Population Density: Congested\n- Leadership: Elected leader\n- Law Enforcement: None\n- Crime Rate: Average crime\n- Population Wealth: Impoverished\n\nESTABLISHMENTS:\nShops: Tavern, Butcher, Healer, Weaver, Carpenter, Mage's Tower, Bank, Scribe, Armor Smith, Mason, Jeweler, Leatherworker\nServices: Inn, Caravan Master, Healer\nWorship: Cult Location, Temple"
+}

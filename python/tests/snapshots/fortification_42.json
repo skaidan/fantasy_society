@@ -1,0 +1,35 @@
+{
+  "settlement_type": "SettlementType.FORTIFICATION",
+  "name": "Fort #754",
+  "seed": 42,
+  "location": "River Crossing",
+  "age": "Established",
+  "specialty": "Strategic garrison",
+  "visitor_flow": "Very Low - Restricted access",
+  "condition": "Poor",
+  "size": "Medium",
+  "demographics": "",
+  "attitude": "Neutral",
+  "population_density": "Military - Disciplined",
+  "leadership": "Council",
+  "law_enforcement": "",
+  "crime_rate": "Very Low - Strictly enforced",
+  "wealth": "Poor - Basic supplies only",
+  "shops": [
+    "Weaponsmith"
+  ],
+  "services": [
+    "Armorer",
+    "Blacksmith",
+    "Healer",
+    "Quartermaster",
+    "Tavern"
+  ],
+  "worship_places": [
+    "Chapel",
+    "Shrine"
+  ],
+  "characteristics": {},
+  "modifiers": {},
+  "lore": "Fort #754: Long-standing well-established fortification\n\nLOCATION: River Crossing\n\nThis long-standing tower provides a remote outpost. The garrison of 67 soldiers maintains order and security under the command of a council.\n\nSTRUCTURAL STATUS:\nThe fortification is in poor condition with visible damage. Currently, morale is exceptional among the stationed forces.\n\nTACTICAL POSITION:\nMaintains neutral relations with surrounding settlements\n\nMILITARY INFRASTRUCTURE:\nKey facilities include Barracks, Armory, Training Grounds for defensive operations, supplemented by Supply Store for garrison support.\n\nSERVICES & AMENITIES:\nThe garrison sustains itself through Armorer, Blacksmith, Healer, Quartermaster, Tavern and Weaponsmith for essential needs. A chapel provides spiritual comfort to those stationed here.\n\nOVERVIEW:\nThis tower represents an important military installation, maintaining manageable circumstances."
+}

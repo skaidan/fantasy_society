@@ -1,0 +1,36 @@
+{
+  "settlement_type": "SettlementType.VILLAGE",
+  "name": "Village #754",
+  "seed": 42,
+  "location": "Forest - Woodland resources",
+  "age": "Recent",
+  "specialty": "Crafting - Artisan goods",
+  "visitor_flow": "Very Low - Remote isolation",
+  "condition": "",
+  "size": "Tiny",
+  "demographics": "Diverse - Many different backgrounds",
+  "attitude": "Hostile - Suspicious of outsiders",
+  "population_density": "Very Sparse",
+  "leadership": "Charismatic leader",
+  "law_enforcement": "Local watch",
+  "crime_rate": "Low - Infrequent crime",
+  "wealth": "Impoverished",
+  "shops": [
+    "Healer",
+    "Tailor"
+  ],
+  "services": [
+    "Miller"
+  ],
+  "worship_places": [
+    "Altar"
+  ],
+  "characteristics": {},
+  "modifiers": {
+    "density": -7,
+    "adversity": -4,
+    "wealth": -2,
+    "crime": 2
+  },
+  "lore": "Village: Village #754\n\nLOCATION: Forest - Woodland resources\nAGE: Recent\nSPECIALTY: Crafting - Artisan goods\n\nThis tiny village is focused on crafting - artisan goods. \nThe community is diverse - many different backgrounds and very sparse.\nThe settlement is impoverished and known to be hostile - suspicious of outsiders.\n\nChallenges: The village has faced 1 adversity/adversities: Incursion - External attack (Moderate).\n\nCOMMUNITY:\n- Leadership: Charismatic leader\n- Law Enforcement: Local watch\n- Crime Rate: Low - Infrequent crime\n- Population Wealth: Impoverished\n- Community Attitude: Hostile - Suspicious of outsiders\n\nESTABLISHMENTS:\nShops: Healer, Tailor\nServices: Miller\nWorship: Altar"
+}
