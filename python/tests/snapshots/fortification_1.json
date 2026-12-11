@@ -1,0 +1,35 @@
+{
+  "settlement_type": "SettlementType.FORTIFICATION",
+  "name": "Fort #237",
+  "seed": 1,
+  "location": "River Crossing",
+  "age": "Recent",
+  "specialty": "Strategic garrison",
+  "visitor_flow": "Moderate - Regulated flow",
+  "condition": "Excellent",
+  "size": "Massive",
+  "demographics": "",
+  "attitude": "Neutral",
+  "population_density": "Military - Disciplined",
+  "leadership": "Local Noble",
+  "law_enforcement": "",
+  "crime_rate": "Moderate - Some petty crime",
+  "wealth": "Excellent - Abundant resources",
+  "shops": [
+    "Blacksmith"
+  ],
+  "services": [
+    "Healer",
+    "Armorer",
+    "Tavern",
+    "Blacksmith",
+    "Quartermaster"
+  ],
+  "worship_places": [
+    "Chapel",
+    "Shrine"
+  ],
+  "characteristics": {},
+  "modifiers": {},
+  "lore": "Fort #237: Newly constructed towering bastion of power\n\nLOCATION: River Crossing\n\nThis newly constructed castle maintains strict control over regional trade. The garrison of 270 soldiers maintains order and security under the command of a local noble.\n\nSTRUCTURAL STATUS:\nThe fortification is in excellent condition with recent repairs. Currently, morale is concerning among the stationed forces.\n\nTACTICAL POSITION:\nMaintains neutral relations with surrounding settlements\n\nMILITARY INFRASTRUCTURE:\nKey facilities include Barracks, Armory, Training Grounds for defensive operations, supplemented by Chapel for garrison support.\n\nSERVICES & AMENITIES:\nThe garrison sustains itself through Healer, Armorer, Tavern, Blacksmith, Quartermaster and Blacksmith for essential needs. A chapel provides spiritual comfort to those stationed here.\n\nOVERVIEW:\nThis castle represents an important military installation, struggling with manageable circumstances."
+}

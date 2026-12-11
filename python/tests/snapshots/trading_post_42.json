@@ -1,0 +1,42 @@
+{
+  "settlement_type": "SettlementType.TRADING_POST",
+  "name": "Trading Post #655",
+  "seed": 42,
+  "location": "Forest - Among dense trees",
+  "age": "Recent",
+  "specialty": "Unscrupulous contractors - Mercenaries",
+  "visitor_flow": "Clusters - Regular visitors",
+  "condition": "Poor",
+  "size": "Small",
+  "demographics": "Single race - 100%",
+  "attitude": "Unfriendly - Suspicious or fearful",
+  "population_density": "Congested",
+  "leadership": "Hereditary ruler",
+  "law_enforcement": "Overwhelming presence",
+  "crime_rate": "Scarce crime",
+  "wealth": "No resources",
+  "shops": [
+    "Butcher",
+    "Alchemist",
+    "Jeweler",
+    "Leatherworker",
+    "Blacksmith",
+    "Tailor"
+  ],
+  "services": [
+    "Guides",
+    "Stables"
+  ],
+  "worship_places": [
+    "Cult Location",
+    "Temple"
+  ],
+  "characteristics": {},
+  "modifiers": {
+    "visitor_flow": -1,
+    "size": 5,
+    "crime": 7,
+    "wealth": -3
+  },
+  "lore": "Trading Post: Trading Post #655\n\nLOCATION: Forest - Among dense trees\nAGE: Recent\nSPECIALTY: Unscrupulous contractors - Mercenaries\n\nThis small trading post serves as a hub for clusters - regular visitors. \nThe settlement is in poor condition and is known to be unfriendly - suspicious or fearful.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Single race - 100%\n- Population Density: Congested\n- Leadership: Hereditary ruler\n- Law Enforcement: Overwhelming presence\n- Crime Rate: Scarce crime\n- Population Wealth: No resources\n\nESTABLISHMENTS:\nShops: Butcher, Alchemist, Jeweler, Leatherworker, Blacksmith, Tailor\nServices: Guides, Stables\nWorship: Cult Location, Temple"
+}

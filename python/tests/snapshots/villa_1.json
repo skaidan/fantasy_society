@@ -1,0 +1,37 @@
+{
+  "settlement_type": "SettlementType.VILLA",
+  "name": "Villa #237",
+  "seed": 1,
+  "location": "Desert",
+  "age": "Recent",
+  "specialty": "Craft - Artisan production",
+  "visitor_flow": "High - Constant stream",
+  "condition": "",
+  "size": "Small",
+  "demographics": "Mixed",
+  "attitude": "Unfriendly",
+  "population_density": "Very Dense",
+  "leadership": "Elected leader",
+  "law_enforcement": "Local guard",
+  "crime_rate": "Low",
+  "wealth": "Wealthy",
+  "shops": [
+    "Stables",
+    "Armor Smith",
+    "Tailor",
+    "Jeweler",
+    "Potter",
+    "Scribe",
+    "Blacksmith",
+    "Leatherworker"
+  ],
+  "services": [
+    "Healer"
+  ],
+  "worship_places": [
+    "Temple"
+  ],
+  "characteristics": {},
+  "modifiers": {},
+  "lore": "Villa: Villa #237\n\nLOCATION: Desert\nAGE: Recent\nSPECIALTY: Craft - Artisan production\n\nThis small villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nCOMMUNITY:\n- Demographics: Mixed\n- Population Density: Very Dense\n- Leadership: Elected leader\n- Law Enforcement: Local guard\n- Crime Rate: Low\n- Wealth: Wealthy\n- Attitude: Unfriendly\n\nESTABLISHMENTS:\nShops: Stables, Armor Smith, Tailor, Jeweler, Potter, Scribe, Blacksmith, Leatherworker\nServices: Healer\nWorship: Temple"
+}
