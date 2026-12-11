@@ -39,13 +39,13 @@ export class CityJsonParser {
    * Validate and return CityExport object
    */
   private validate(data: unknown): CityExport {
-    const errors = this.validator.validate(data);
+    const result = this.validator.validate(data);
 
-    if (errors.length > 0) {
-      throw new ValidationError(`Validation failed: ${errors.join('; ')}`);
+    if (!result.ok) {
+      throw new ValidationError(`Validation failed: ${result.errors.join('; ')}`);
     }
 
-    return data as CityExport;
+    return result.value;
   }
 }
 

@@ -8,11 +8,12 @@
  * - Geographic characteristics
  */
 
+import { isPolygonRing } from '../utils/geometry';
 import type { City } from '../models/City';
 import type { District, Building, BuildingType } from '../types/city-config.types';
 
 interface BuildingCoordinates {
-  coordinates: Array<[number, number]>;
+  coordinates: unknown[];
 }
 
 interface DistrictsFeature {
@@ -82,20 +83,13 @@ export class CityAnalyzer {
     const districts = this.getDistricts();
 
     return buildingsFeature.coordinates.map((coords, index) => {
-      // Handle nested array structure: buildings[index][0] is the actual polygon
-      let polygonCoords: Array<[number, number]>;
+      // Handle nested array structure: coords is either [ring] or the ring itself
+      let polygonCoords: Array<[number, number]> = [];
 
-      if (Array.isArray(coords) && coords.length > 0 && Array.isArray(coords[0])) {
-        if (Array.isArray(coords[0][0]) && typeof coords[0][0][0] === 'number') {
-          // coords is [[[lon, lat], ...]]
-          polygonCoords = coords[0] as unknown as Array<[number, number]>;
-        } else {
-          // coords is [[lon, lat], ...]
-          polygonCoords = coords as unknown as Array<[number, number]>;
-        }
-      } else {
-        // Fallback
-        polygonCoords = [];
+      if (Array.isArray(coords) && isPolygonRing(coords[0])) {
+        polygonCoords = coords[0];
+      } else if (isPolygonRing(coords)) {
+        polygonCoords = coords;
       }
 
       if (polygonCoords.length === 0) {
@@ -156,7 +150,7 @@ export class CityAnalyzer {
     averageBuildingArea: number;
   } {
     const buildings = this.getBuildings();
-    const buildingsByType: Record<string, number> = {
+    const buildingsByType: Record<BuildingType, number> = {
       noble_estate: 0,
       merchant_house: 0,
       craftsman_workshop: 0,
@@ -178,7 +172,7 @@ export class CityAnalyzer {
     let totalArea = 0;
 
     for (const building of buildings) {
-      buildingsByType[building.type as unknown as string]++;
+      buildingsByType[building.type]++;
       buildingsByDistrict[building.districtId] =
         (buildingsByDistrict[building.districtId] || 0) + 1;
       totalArea += building.area;
@@ -186,7 +180,7 @@ export class CityAnalyzer {
 
     return {
       totalBuildings: buildings.length,
-      buildingsByType: buildingsByType as Record<BuildingType, number>,
+      buildingsByType,
       buildingsByDistrict,
       averageBuildingArea: buildings.length > 0 ? totalArea / buildings.length : 0,
     };
