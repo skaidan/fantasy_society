@@ -313,29 +313,31 @@ class EnclaveLorelibrary:
 
         logger.info(f"Markdown lore exported to: {output_path}")
 
-    def print_summary(self) -> None:
-        """Print summary of generated lore"""
-        print("\n" + "=" * 60)
-        print("ENCLAVE LORE SUMMARY")
-        print("=" * 60)
-        print(f"\nTotal Places: {len(self.all_places)}\n")
+    def summary(self) -> str:
+        """Return a text summary of the generated lore"""
+        lines = [
+            "",
+            "=" * 60,
+            "ENCLAVE LORE SUMMARY",
+            "=" * 60,
+            f"\nTotal Places: {len(self.all_places)}\n",
+        ]
 
         # Group by type
-        by_type = {}
+        by_type: dict[str, int] = {}
         for place in self.all_places:
             place_type = place.place_type.value
-            if place_type not in by_type:
-                by_type[place_type] = 0
-            by_type[place_type] += 1
+            by_type[place_type] = by_type.get(place_type, 0) + 1
 
-        print("Places by Type:")
+        lines.append("Places by Type:")
         for place_type, count in sorted(by_type.items()):
-            print(f"  {place_type.title()}: {count}")
+            lines.append(f"  {place_type.title()}: {count}")
 
-        print("\nTop 5 Places with Lore:")
+        lines.append("\nTop 5 Places with Lore:")
         for i, place in enumerate(self.all_places[:5], 1):
-            print(f"\n{i}. {place.name} ({place.place_type.value})")
-            print(f"   {place.lore[:100]}...")
+            lines.append(f"\n{i}. {place.name} ({place.place_type.value})")
+            lines.append(f"   {place.lore[:100]}...")
+        return "\n".join(lines)
 
 
 def main():
@@ -359,7 +361,7 @@ def main():
     library.export_markdown(str(output_dir / "enclave_lore.md"))
 
     # Print summary
-    library.print_summary()
+    print(library.summary())
 
 
 if __name__ == "__main__":
