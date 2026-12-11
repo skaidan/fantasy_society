@@ -1,7 +1,7 @@
 {
   "name": "fantasy-society",
   "version": "0.1.0",
-  "description": "Generate rich fantasy societies based on cities from watabou's Medieval Fantasy City Generator",
+  "description": "Parse, classify and populate cities from watabou's Medieval Fantasy City Generator",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "exports": {
@@ -34,6 +34,7 @@
   "keywords": [
     "fantasy",
     "worldbuilding",
+    "city",
     "city-generator",
     "rpg",
     "procedural-generation"
