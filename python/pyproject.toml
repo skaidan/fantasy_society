@@ -9,11 +9,14 @@ description = "Procedural enclave settlement generator and city background lore 
 requires-python = ">=3.10"
 dependencies = []
 
+[project.scripts]
+fantasy-lore = "fantasy_lore.cli:run"
+
 [project.optional-dependencies]
 dev = ["pytest", "ruff", "mypy"]
 
 [tool.setuptools]
-packages = ["fantasy_lore"]
+packages = ["fantasy_lore", "fantasy_lore.generators"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
@@ -28,9 +31,8 @@ ignore = ["E501"]
 
 [tool.ruff.lint.per-file-ignores]
 # Trailing whitespace inside multi-line lore/help strings is part of the output
-"fantasy_lore/autobuild_system.py" = ["W291"]
-"fantasy_lore/autobuild_cli.py" = ["W293"]
-"fantasy_lore/lore_cli.py" = ["W293"]
+"fantasy_lore/generators/trading_post.py" = ["W291"]
+"fantasy_lore/generators/village.py" = ["W291"]
 
 [tool.ruff.lint.isort]
 known-first-party = ["fantasy_lore"]

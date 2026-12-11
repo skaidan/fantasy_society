@@ -1,37 +1,296 @@
+import json
+import shutil
+
 import pytest
 
-from fantasy_lore import SettlementType
-from fantasy_lore.enclave_cli import EnclaveCLI
+from fantasy_lore import EnclaveGenerator, SettlementType
+from fantasy_lore.cli import main
+from fantasy_lore.interactive import InteractiveSession
+from fantasy_lore.paths import analysis_md, enclaves_md, lore_output_dir
 
 
-@pytest.fixture
-def cli():
-    return EnclaveCLI()
-
-
-def test_display_fortification(cli, capsys):
-    s = cli.system.generate_settlement(SettlementType.FORTIFICATION, seed=6578)
-    cli.last_settlement = s
-    cli.display_settlement(s, show_full=True)
-    assert s.name in capsys.readouterr().out
-
-
-def test_batch_fortifications(cli):
-    batch = cli.system.generate_multiple(3, SettlementType.FORTIFICATION)
-    assert len(batch) == 3
-    for s in batch:
-        assert s.garrison_size
-        assert s.purpose
+def run(capsys, *argv):
+    code = main(list(argv))
+    captured = capsys.readouterr()
+    return code, captured.out, captured.err
 
 
 @pytest.mark.parametrize("stype", list(SettlementType))
-def test_all_types_display(cli, stype, capsys):
-    s = cli.system.generate_settlement(stype, seed=42)
-    cli.display_settlement(s, show_full=False)
-    assert capsys.readouterr().out
+def test_generate_full_contains_name(capsys, stype):
+    code, out, _ = run(capsys, "generate", "--type", stype.name, "--seed", "42")
+    expected = EnclaveGenerator().generate_settlement(stype, seed=42)
+    assert code == 0
+    assert expected.name in out
+    assert "NARRATIVE" in out
 
 
-@pytest.mark.parametrize("seed", [6578, 1234, 999])
-def test_fortification_seeds(cli, seed):
-    f = cli.system.generate_settlement(SettlementType.FORTIFICATION, seed=seed)
-    assert f.name and f.lore
+def test_type_is_case_insensitive(capsys):
+    code, out, _ = run(capsys, "generate", "--type", "city", "--seed", "7", "--format", "json")
+    assert code == 0
+    assert json.loads(out)["settlement_type"] == str(SettlementType.CITY)
+
+
+@pytest.mark.parametrize("stype", list(SettlementType))
+def test_json_matches_export(capsys, stype):
+    code, out, _ = run(capsys, "generate", "--type", stype.name, "--seed", "6578", "-f", "json")
+    system = EnclaveGenerator()
+    expected = system.export_to_json(system.generate_settlement(stype, seed=6578))
+    assert code == 0
+    assert json.loads(out) == json.loads(expected)
+
+
+def test_count_json_is_reproducible_array(capsys):
+    args = ("generate", "--type", "VILLAGE", "--count", "3", "--seed", "5", "--format", "json")
+    code, first, _ = run(capsys, *args)
+    _, second, _ = run(capsys, *args)
+    assert code == 0
+    data = json.loads(first)
+    assert len(data) == 3
+    assert [d["seed"] for d in data] == [5, 6, 7]
+    assert first == second
+
+
+def test_count_defaults_to_summary(capsys):
+    code, out, _ = run(capsys, "generate", "--type", "CITY", "--count", "2", "--seed", "1")
+    names = [s.name for s in EnclaveGenerator().generate_multiple(2, SettlementType.CITY, seed=1)]
+    assert code == 0
+    assert "NARRATIVE" not in out
+    assert all(name in out for name in names)
+
+
+def test_seed_text_equals_numeric_seed(capsys):
+    _, by_text, _ = run(
+        capsys, "generate", "--type", "CITY", "--seed-text", "dragon", "--format", "json"
+    )
+    _, by_seed, _ = run(
+        capsys, "generate", "--type", "CITY", "--seed", "925260", "--format", "json"
+    )
+    assert by_text == by_seed
+
+
+def test_custom_name(capsys):
+    code, out, _ = run(capsys, "generate", "--type", "VILLA", "--seed", "1", "--name", "Eldoria")
+    assert code == 0
+    assert "Eldoria" in out
+
+
+def test_invalid_type_fails(capsys):
+    code, out, err = run(capsys, "generate", "--type", "castle")
+    assert code != 0
+    assert out == ""
+    assert "castle" in err
+    assert "CITY" in err
+
+
+def test_usage_error_returns_code(capsys):
+    code, _, err = run(capsys, "generate", "--seed", "x")
+    assert code == 2
+    assert err
+
+
+def test_name_with_count_rejected(capsys):
+    code, _, err = run(capsys, "generate", "--count", "2", "--name", "X")
+    assert code == 2
+    assert "--name" in err
+
+
+@pytest.fixture
+def lore_data(tmp_path):
+    """A private copy of the data files so builds never touch the repository."""
+    shutil.copy(enclaves_md(), tmp_path / "enclaves.md")
+    shutil.copy(analysis_md(), tmp_path / "ENCLAVE_ANALYSIS.md")
+    return tmp_path
+
+
+def test_lore_stats(capsys, lore_data):
+    code, out, _ = run(capsys, "--data-dir", str(lore_data), "lore", "stats")
+    assert code == 0
+    assert "ENCLAVE LORE SUMMARY" in out
+
+
+def test_lore_search(capsys, lore_data):
+    code, out, _ = run(capsys, "--data-dir", str(lore_data), "lore", "search", "inn")
+    assert code == 0
+    assert "Found" in out
+
+
+def test_lore_show_and_unknown(capsys, lore_data):
+    code, out, _ = run(capsys, "--data-dir", str(lore_data), "lore", "show", "Blacksmith")
+    assert code == 0
+    assert "PLACE DETAILS: Blacksmith" in out
+    code, _, err = run(capsys, "--data-dir", str(lore_data), "lore", "show", "No Such Place")
+    assert code == 1
+    assert "not found" in err
+
+
+def test_lore_list_json_and_type_filter(capsys, lore_data):
+    code, out, _ = run(
+        capsys, "--data-dir", str(lore_data), "lore", "list", "--type", "shop", "--json"
+    )
+    data = json.loads(out)
+    assert code == 0
+    assert data["total"] == len(data["places"]) > 0
+    assert {p["type"] for p in data["places"]} == {"shop"}
+
+
+def test_lore_list_invalid_type(capsys, lore_data):
+    code, _, err = run(capsys, "--data-dir", str(lore_data), "lore", "list", "--type", "bogus")
+    assert code == 2
+    assert "bogus" in err
+
+
+def test_lore_export_type(capsys, lore_data, tmp_path):
+    target = tmp_path / "shops.json"
+    code, _, _ = run(
+        capsys, "--data-dir", str(lore_data), "lore", "export-type", "shop", str(target)
+    )
+    assert code == 0
+    assert json.loads(target.read_text(encoding="utf-8"))["type"] == "shop"
+
+
+def test_lore_build_writes_to_data_dir_and_matches_committed(capsys, lore_data):
+    code, out, _ = run(capsys, "--data-dir", str(lore_data), "lore", "build")
+    assert code == 0
+    built = lore_data / "enclave_lore" / "enclave_lore.json"
+    assert built.is_file()
+    assert (lore_data / "enclave_lore" / "enclave_lore.md").is_file()
+    committed = lore_output_dir() / "enclave_lore.json"
+    assert json.loads(built.read_text(encoding="utf-8")) == json.loads(
+        committed.read_text(encoding="utf-8")
+    )
+
+
+def test_empty_data_dir_fails_clearly(capsys, tmp_path):
+    code, out, err = run(capsys, "--data-dir", str(tmp_path), "lore", "build")
+    assert code != 0
+    assert "file not found" in err
+    assert "--data-dir" in err
+    assert not (tmp_path / "enclave_lore").exists()
+
+
+def test_env_var_data_dir_is_used(capsys, monkeypatch, tmp_path):
+    monkeypatch.setenv("FANTASY_LORE_DATA_DIR", str(tmp_path))
+    code, _, err = run(capsys, "lore", "stats")
+    assert code == 1
+    assert "file not found" in err
+
+
+def test_interactive_generate_one_and_quit(monkeypatch, capsys, tmp_path):
+    # menu 1 -> type 4 (City) -> name -> seed text -> menu 0
+    answers = iter(["1", "4", "Testville", "dragon", "0"])
+    monkeypatch.setattr("builtins.input", lambda prompt="": next(answers))
+    session = InteractiveSession(export_dir=tmp_path)
+    session.run()
+    out = capsys.readouterr().out
+    assert session.last_settlement is not None
+    assert session.last_settlement.name == "Testville"
+    assert session.last_settlement.seed == 925260
+    assert "Testville" in out
+    assert "Goodbye" in out
+
+
+def test_interactive_export_last(monkeypatch, tmp_path):
+    answers = iter(["1", "5", "", "42", "4", "1", "0"])
+    monkeypatch.setattr("builtins.input", lambda prompt="": next(answers))
+    session = InteractiveSession(export_dir=tmp_path)
+    session.run()
+    exported = list(tmp_path.glob("*.json"))
+    assert len(exported) == 1
+    assert json.loads(exported[0].read_text(encoding="utf-8"))["seed"] == 42
+
+
+def test_interactive_batch(monkeypatch, capsys, tmp_path):
+    answers = iter(["2", "2", "3", "10", "n", "0"])
+    monkeypatch.setattr("builtins.input", lambda prompt="": next(answers))
+    session = InteractiveSession(export_dir=tmp_path)
+    session.run()
+    assert "Generated 3 settlements" in capsys.readouterr().out
+    assert session.last_settlement is not None
+    assert session.last_settlement.seed == 12
+
+
+def test_seed_and_seed_text_are_exclusive(capsys):
+    code, _, err = run(capsys, "generate", "--seed", "1", "--seed-text", "x")
+    assert code == 2
+    assert "not allowed" in err
+
+
+def test_interactive_eof_mid_action_ends_cleanly(monkeypatch, capsys, tmp_path):
+    answers = iter(["1", "4"])  # menu -> type, then input closes at the name prompt
+
+    def fake_input(prompt=""):
+        try:
+            return next(answers)
+        except StopIteration:
+            raise EOFError from None
+
+    monkeypatch.setattr("builtins.input", fake_input)
+    InteractiveSession(export_dir=tmp_path).run()
+    assert "Goodbye" in capsys.readouterr().out
+
+
+def test_unexpected_exception_returns_1(monkeypatch, capsys, lore_data):
+    def boom(self):
+        raise ValueError("kaboom")
+
+    monkeypatch.setattr("fantasy_lore.cli.LoreLibrary.build", boom)
+    code, out, err = run(capsys, "--data-dir", str(lore_data), "lore", "stats")
+    assert code == 1
+    assert "Error: kaboom" in err
+
+
+def test_export_type_unwritable_output_reports_file(capsys, lore_data, tmp_path):
+    target = tmp_path / "missing_dir" / "out.json"
+    code, _, err = run(
+        capsys, "--data-dir", str(lore_data), "lore", "export-type", "shop", str(target)
+    )
+    assert code == 1
+    assert "file not found" in err
+    assert "out.json" in err
+
+
+def test_data_dir_after_subcommand(capsys, tmp_path):
+    code, _, err = run(capsys, "lore", "stats", "--data-dir", str(tmp_path))
+    assert code == 1
+    assert "file not found" in err
+    code, _, err = run(capsys, "lore", "--data-dir", str(tmp_path), "stats")
+    assert code == 1
+
+
+def test_data_dir_top_level_not_clobbered(capsys, lore_data):
+    code, out, _ = run(capsys, "--data-dir", str(lore_data), "lore", "stats")
+    assert code == 0
+
+
+def test_empty_data_dir_is_usage_error(capsys):
+    code, _, err = run(capsys, "--data-dir", "", "lore", "stats")
+    assert code == 2
+
+
+def test_format_lore(capsys):
+    code, out, _ = run(capsys, "generate", "--type", "CITY", "--seed", "3", "--format", "lore")
+    s = EnclaveGenerator().generate_settlement(SettlementType.CITY, seed=3)
+    assert code == 0
+    assert out.strip() == s.lore
+
+
+def test_format_lore_count_has_headers(capsys):
+    code, out, _ = run(
+        capsys, "generate", "--type", "VILLA", "--count", "2", "--seed", "3", "-f", "lore"
+    )
+    batch = EnclaveGenerator().generate_multiple(2, SettlementType.VILLA, seed=3)
+    assert code == 0
+    for s in batch:
+        assert f"# {s.name}\n" in out
+
+
+def test_output_file(capsys, tmp_path):
+    target = tmp_path / "city.json"
+    code, out, _ = run(
+        capsys, "generate", "--type", "CITY", "--seed", "9", "-f", "json", "-o", str(target)
+    )
+    assert code == 0
+    assert out == ""
+    system = EnclaveGenerator()
+    expected = system.export_to_json(system.generate_settlement(SettlementType.CITY, seed=9))
+    assert json.loads(target.read_text(encoding="utf-8")) == json.loads(expected)
