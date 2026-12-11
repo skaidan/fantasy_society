@@ -37,15 +37,10 @@ export class CityValidator {
   /**
    * Validate features array
    */
-  private validateFeatures(
-    features: unknown[],
-    errors: string[]
-  ): void {
+  private validateFeatures(features: unknown[], errors: string[]): void {
     // Check if we have at least one feature with metadata (id: 'values')
     const hasMetadata = features.some(
-      (f) =>
-        this.isObject(f) &&
-        (f as Record<string, unknown>).id === 'values'
+      (f) => this.isObject(f) && (f as Record<string, unknown>).id === 'values'
     );
 
     if (!hasMetadata && features.length > 0) {

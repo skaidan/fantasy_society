@@ -179,7 +179,8 @@ export class CityAnalyzer {
 
     for (const building of buildings) {
       buildingsByType[building.type as unknown as string]++;
-      buildingsByDistrict[building.districtId] = (buildingsByDistrict[building.districtId] || 0) + 1;
+      buildingsByDistrict[building.districtId] =
+        (buildingsByDistrict[building.districtId] || 0) + 1;
       totalArea += building.area;
     }
 
@@ -251,7 +252,10 @@ export class CityAnalyzer {
   /**
    * Find which district contains a building
    */
-  private findBuildingDistrict(buildingCoords: Array<[number, number]>, districts: District[]): District | null {
+  private findBuildingDistrict(
+    buildingCoords: Array<[number, number]>,
+    districts: District[]
+  ): District | null {
     // Use the center of the building polygon
     const buildingCenter = this.calculatePolygonCenter(buildingCoords);
 

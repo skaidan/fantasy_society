@@ -57,7 +57,7 @@ export interface PopulationDistributionStats {
   totalBuildings: number;
   occupiedBuildings: number;
   emptyBuildings: number;
-  
+
   byType: {
     [key in BuildingType]?: {
       buildings: number;
@@ -65,7 +65,7 @@ export interface PopulationDistributionStats {
       averagePerBuilding: number;
     };
   };
-  
+
   byDistrict: {
     [districtId: string]: {
       population: number;
@@ -73,7 +73,7 @@ export interface PopulationDistributionStats {
       averagePerBuilding: number;
     };
   };
-  
+
   householdStats: {
     totalHouseholds: number;
     averageHouseholdSize: number;
@@ -82,7 +82,7 @@ export interface PopulationDistributionStats {
       count: number;
     }[];
   };
-  
+
   wealthDistribution: {
     noble: number;
     merchant: number;
@@ -90,7 +90,7 @@ export interface PopulationDistributionStats {
     laborer: number;
     poor: number;
   };
-  
+
   unhoused: number;
   averageOccupancyRate: number;
 }
@@ -228,7 +228,12 @@ export class PopulationDistributor {
   private seed: number;
   private random: SeededRandom;
 
-  constructor(_city: City, _classifier: BuildingClassifier, totalPopulation: number, seed?: number) {
+  constructor(
+    _city: City,
+    _classifier: BuildingClassifier,
+    totalPopulation: number,
+    seed?: number
+  ) {
     this.totalPopulation = totalPopulation;
     this.seed = seed ?? Math.floor(Math.random() * 1000000);
     this.random = new SeededRandom(this.seed);
@@ -254,7 +259,10 @@ export class PopulationDistributor {
       populationPerDistrict[districtId] = totalCapacity;
     }
 
-    const totalCapacityAllDistricts = Object.values(populationPerDistrict).reduce((a, b) => a + b, 0);
+    const totalCapacityAllDistricts = Object.values(populationPerDistrict).reduce(
+      (a, b) => a + b,
+      0
+    );
 
     // Distribute population per district
     for (const districtId of districtIds) {
@@ -269,11 +277,7 @@ export class PopulationDistributor {
       for (const building of sortedBuildings) {
         if (districtRemaining <= 0) break;
 
-        const occupancy = this.createBuildingOccupancy(
-          building,
-          districtId,
-          districtRemaining
-        );
+        const occupancy = this.createBuildingOccupancy(building, districtId, districtRemaining);
         occupancies.push(occupancy);
         districtRemaining -= occupancy.totalOccupants;
       }
@@ -291,14 +295,10 @@ export class PopulationDistributor {
     remainingPopulation: number
   ): BuildingOccupancy {
     const capacity = BUILDING_CAPACITIES[building.type];
-    const occupants = this.calculateBuildingOccupants(
-      building.type,
-      remainingPopulation,
-      capacity
-    );
+    const occupants = this.calculateBuildingOccupants(building.type, remainingPopulation, capacity);
 
     const isPublic = this.isPublicBuilding(building.type);
-    const households = isPublic 
+    const households = isPublic
       ? this.createPublicBuildingOccupants(building, occupants)
       : this.createHouseholds(building, occupants);
 
@@ -338,10 +338,7 @@ export class PopulationDistributor {
   /**
    * Create household records for residential buildings
    */
-  private createHouseholds(
-    building: Building,
-    totalOccupants: number
-  ): Household[] {
+  private createHouseholds(building: Building, totalOccupants: number): Household[] {
     const households: Household[] = [];
     const householdCount = this.calculateHouseholdCount(totalOccupants);
     const wealthClass = this.determineWealthClass(building.type);
@@ -386,10 +383,7 @@ export class PopulationDistributor {
   /**
    * Create occupant records for public buildings (tavern, temple, etc.)
    */
-  private createPublicBuildingOccupants(
-    building: Building,
-    totalOccupants: number
-  ): Household[] {
+  private createPublicBuildingOccupants(building: Building, totalOccupants: number): Household[] {
     const household: Household = {
       id: `public_occupants_${building.id}`,
       buildingId: building.id,
@@ -504,25 +498,27 @@ export class PopulationDistributor {
   /**
    * Determine wealth class based on building type
    */
-  private determineWealthClass(buildingType: BuildingType): 
-    'noble' | 'merchant' | 'craftsman' | 'laborer' | 'poor' {
-    const classMap: Record<BuildingType, 'noble' | 'merchant' | 'craftsman' | 'laborer' | 'poor'> = {
-      noble_estate: 'noble',
-      merchant_house: 'merchant',
-      craftsman_workshop: 'craftsman',
-      common_house: 'laborer',
-      tenement: 'poor',
-      temple: 'laborer',
-      tavern: 'laborer',
-      inn: 'laborer',
-      market: 'merchant',
-      guardhouse: 'laborer',
-      administrative: 'laborer',
-      warehouse: 'laborer',
-      mill: 'laborer',
-      forge: 'craftsman',
-      other: 'laborer',
-    };
+  private determineWealthClass(
+    buildingType: BuildingType
+  ): 'noble' | 'merchant' | 'craftsman' | 'laborer' | 'poor' {
+    const classMap: Record<BuildingType, 'noble' | 'merchant' | 'craftsman' | 'laborer' | 'poor'> =
+      {
+        noble_estate: 'noble',
+        merchant_house: 'merchant',
+        craftsman_workshop: 'craftsman',
+        common_house: 'laborer',
+        tenement: 'poor',
+        temple: 'laborer',
+        tavern: 'laborer',
+        inn: 'laborer',
+        market: 'merchant',
+        guardhouse: 'laborer',
+        administrative: 'laborer',
+        warehouse: 'laborer',
+        mill: 'laborer',
+        forge: 'craftsman',
+        other: 'laborer',
+      };
 
     return classMap[buildingType];
   }
@@ -566,7 +562,17 @@ export class PopulationDistributor {
    * Check if building is public (service, government, etc.)
    */
   private isPublicBuilding(buildingType: BuildingType): boolean {
-    return ['temple', 'tavern', 'inn', 'market', 'guardhouse', 'administrative', 'warehouse', 'mill', 'forge'].includes(buildingType);
+    return [
+      'temple',
+      'tavern',
+      'inn',
+      'market',
+      'guardhouse',
+      'administrative',
+      'warehouse',
+      'mill',
+      'forge',
+    ].includes(buildingType);
   }
 
   /**
@@ -675,39 +681,50 @@ export class PopulationDistributor {
       totalBuildings: occupancies.length,
       occupiedBuildings: occupancies.length - emptyBuildings,
       emptyBuildings,
-      byType: Object.entries(byType).reduce((acc, [type, data]) => ({
-        ...acc,
-        [type]: {
-          buildings: data.buildings,
-          population: data.population,
-          averagePerBuilding: Math.round(data.population / data.buildings * 100) / 100,
-        },
-      }), {} as PopulationDistributionStats['byType']),
-      byDistrict: Object.entries(byDistrict).reduce((acc, [district, data]) => ({
-        ...acc,
-        [district]: {
-          population: data.population,
-          buildings: data.buildings,
-          averagePerBuilding: Math.round(data.population / data.buildings * 100) / 100,
-        },
-      }), {} as PopulationDistributionStats['byDistrict']),
+      byType: Object.entries(byType).reduce(
+        (acc, [type, data]) => ({
+          ...acc,
+          [type]: {
+            buildings: data.buildings,
+            population: data.population,
+            averagePerBuilding: Math.round((data.population / data.buildings) * 100) / 100,
+          },
+        }),
+        {} as PopulationDistributionStats['byType']
+      ),
+      byDistrict: Object.entries(byDistrict).reduce(
+        (acc, [district, data]) => ({
+          ...acc,
+          [district]: {
+            population: data.population,
+            buildings: data.buildings,
+            averagePerBuilding: Math.round((data.population / data.buildings) * 100) / 100,
+          },
+        }),
+        {} as PopulationDistributionStats['byDistrict']
+      ),
       householdStats: {
         totalHouseholds: households.length,
-        averageHouseholdSize: households.length > 0 ? Math.round(totalPopulation / households.length * 100) / 100 : 0,
+        averageHouseholdSize:
+          households.length > 0 ? Math.round((totalPopulation / households.length) * 100) / 100 : 0,
         occupancyDistribution,
       },
       wealthDistribution,
       unhoused: 0,
-      averageOccupancyRate: occupancyRates.length > 0 ? Math.round(
-        occupancyRates.reduce((a, b) => a + b, 0) / occupancyRates.length * 100
-      ) / 100 : 0,
+      averageOccupancyRate:
+        occupancyRates.length > 0
+          ? Math.round((occupancyRates.reduce((a, b) => a + b, 0) / occupancyRates.length) * 100) /
+            100
+          : 0,
     };
   }
 
   /**
    * Calculate distribution of household sizes
    */
-  private calculateOccupancyDistribution(households: Household[]): Array<{ range: string; count: number }> {
+  private calculateOccupancyDistribution(
+    households: Household[]
+  ): Array<{ range: string; count: number }> {
     const distribution: Record<string, number> = {
       '1-2': 0,
       '3-4': 0,

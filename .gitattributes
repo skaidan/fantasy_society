@@ -1,1 +1,3 @@
-python/tests/snapshots/*.json text eol=lf
+* text=auto eol=lf
+*.png binary
+*.jpg binary
