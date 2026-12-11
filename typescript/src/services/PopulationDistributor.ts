@@ -239,7 +239,6 @@ export class PopulationDistributor {
    */
   distributePopulation(classifiedBuildings: Building[]): BuildingOccupancy[] {
     const occupancies: BuildingOccupancy[] = [];
-    let remainingPopulation = this.totalPopulation;
 
     // Group buildings by district for more realistic distribution
     const buildingsByDistrict = this.groupByDistrict(classifiedBuildings);
@@ -277,7 +276,6 @@ export class PopulationDistributor {
         );
         occupancies.push(occupancy);
         districtRemaining -= occupancy.totalOccupants;
-        remainingPopulation -= occupancy.totalOccupants;
       }
     }
 
@@ -684,7 +682,7 @@ export class PopulationDistributor {
           population: data.population,
           averagePerBuilding: Math.round(data.population / data.buildings * 100) / 100,
         },
-      }), {} as Record<string, any>),
+      }), {} as PopulationDistributionStats['byType']),
       byDistrict: Object.entries(byDistrict).reduce((acc, [district, data]) => ({
         ...acc,
         [district]: {
@@ -692,7 +690,7 @@ export class PopulationDistributor {
           buildings: data.buildings,
           averagePerBuilding: Math.round(data.population / data.buildings * 100) / 100,
         },
-      }), {}),
+      }), {} as PopulationDistributionStats['byDistrict']),
       householdStats: {
         totalHouseholds: households.length,
         averageHouseholdSize: households.length > 0 ? Math.round(totalPopulation / households.length * 100) / 100 : 0,
