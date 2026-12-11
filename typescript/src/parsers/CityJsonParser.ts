@@ -1,5 +1,5 @@
 import type { CityExport } from '../types/city.types';
-import { CityValidator } from '@validators/index';
+import { CityValidator } from '../validators/index';
 
 /**
  * Parse city JSON data with validation

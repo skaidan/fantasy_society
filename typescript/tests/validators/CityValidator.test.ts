@@ -1,4 +1,4 @@
-import { CityValidator } from '@validators/index';
+import { CityValidator } from '../../src/validators/index';
 
 describe('CityValidator', () => {
   let validator: CityValidator;
