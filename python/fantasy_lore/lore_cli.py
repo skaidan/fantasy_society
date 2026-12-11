@@ -6,7 +6,6 @@ Provides easy access to lore generation, filtering, and export capabilities
 
 import json
 import sys
-from typing import Optional
 
 from .lore_builder import EnclaveLorelibrary, Place, PlaceType
 from .paths import ANALYSIS_MD, ENCLAVES_MD, LORE_OUTPUT_DIR
@@ -58,7 +57,7 @@ class EnclaveLoreCLI:
         query_lower = query.lower()
         return [p for p in self.library.all_places if query_lower in p.name.lower()]
 
-    def get_place_details(self, name: str) -> Optional[Place]:
+    def get_place_details(self, name: str) -> Place | None:
         """Get detailed information about a specific place"""
         if not self.library:
             self.build(verbose=False)

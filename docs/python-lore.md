@@ -17,7 +17,7 @@ pip install -e .[dev]
 pytest
 ```
 
-Requires Python 3.9+; there are no runtime dependencies. Run every command below
+Requires Python 3.10+; there are no runtime dependencies. Run every command below
 from `python/`. Paths to `data/` are resolved by `fantasy_lore/paths.py`
 (`REPO_ROOT`, `DATA_DIR`, `ENCLAVES_MD`, `ANALYSIS_MD`, `LORE_OUTPUT_DIR`), so the
 working directory does not matter for data access.
