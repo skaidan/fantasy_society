@@ -52,9 +52,9 @@ Python
 
 - [x] Type `Settlement`: base fields plus optional typed sections (`CityDetails`, `FortificationDetails`, …) instead of ~17 attributes added at runtime and `getattr` checks in `formatting.py`
 - [x] JSON export omits class-specific fields (districts, garrison, …) because they are not dataclass fields; the typed sections must be included in the export
-- [x] Structured table entries (`key`, `label`, modifiers) instead of `"Label - description"` strings parsed with `'Strategic' in str(...)`
+- [x] Structured table entries: `Entry(label, description)` replaces the `"Label - description"` strings, and code compares `label` instead of substrings. Modifiers were not folded into `Entry`; they stay as extra elements of the table tuples (e.g. `(Entry("Recent"), -5, -4)`)
 - [x] `SettlementType` values in English (`puestos_comerciales` → `trading_post`, …); regenerate the golden snapshots and update `docs/JSON_SCHEMA.md` if affected
-- [x] Real extraction in `lore_builder.py` (today the regex already contains the names it "extracts")
+- [x] Real extraction in `lore_builder.py`: `ENCLAVE_ANALYSIS.md` is parsed from the `PASO 3` subsections (`Default:` / `Examples:` lines); `enclaves.md` from the `Tiendas` / `Servicios` list lines and the `Tamaño` of each `Lugar de culto` of the pregenerated enclaves. Known limits: only the pregenerated enclaves (not the generator tables of `enclaves.md`) are read; chapter tutorial examples and dice instructions are skipped; secret places of worship (`Secreto`) are not named; plural/singular names are merged by a simple Spanish rule; names stay in Spanish
 - [x] Enable mypy `check_untyped_defs` (done: the typed sections removed the 33 `attr-defined` errors)
 
 ## Phase 3 — TypeScript architecture ✅
