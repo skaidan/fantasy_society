@@ -13,7 +13,7 @@ Generated from ENCLAVE_ANALYSIS.md and enclaves.md
 
 **Lore:**
 
-The Barbero operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+Many have relied upon the Barbero in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
 
 ---
 
@@ -52,7 +52,7 @@ The Casa de baños operates as a nexus of activity, where stories intersect and 
 
 **Lore:**
 
-Many have relied upon the Club in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+The Club serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
 
 ---
 
@@ -65,7 +65,7 @@ Many have relied upon the Club in their time of need. Its reputation extends far
 
 **Lore:**
 
-The Establecimiento de ocio operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+Many have relied upon the Establecimiento de ocio in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
 
 ---
 
@@ -78,7 +78,7 @@ The Establecimiento de ocio operates as a nexus of activity, where stories inter
 
 **Lore:**
 
-Many have relied upon the Establo in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+The Establo serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
 
 ---
 
@@ -195,7 +195,33 @@ The Mercenarios: brutos y matones serves as a vital institution in the enclave, 
 
 **Lore:**
 
-The Mercenarios: caravaneros y monturas serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+The Mercenarios: caravaneros y monturas operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+
+---
+
+### Mercenarios: escribas
+
+**Type:** service
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Services, Essential, Commerce
+
+**Lore:**
+
+The Mercenarios: escribas serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+
+---
+
+### Mercenarios: escribas y administrativos
+
+**Type:** service
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Services, Essential, Commerce
+
+**Lore:**
+
+The Mercenarios: escribas y administrativos serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
 
 ---
 
@@ -208,7 +234,7 @@ The Mercenarios: caravaneros y monturas serves as a vital institution in the enc
 
 **Lore:**
 
-The Mercenarios: guías y rastreadores serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+The Mercenarios: guías y rastreadores operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
 
 ---
 
@@ -222,6 +248,32 @@ The Mercenarios: guías y rastreadores serves as a vital institution in the encl
 **Lore:**
 
 Many have relied upon the Mercenarios: manos de la divinidad in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+
+---
+
+### Mercenarios: mercenarios mágicos
+
+**Type:** service
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Services, Essential, Commerce
+
+**Lore:**
+
+The Mercenarios: mercenarios mágicos operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+
+---
+
+### Mercenarios: orientación sacerdotal
+
+**Type:** service
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Services, Essential, Commerce
+
+**Lore:**
+
+Many have relied upon the Mercenarios: orientación sacerdotal in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
 
 ---
 
@@ -248,19 +300,6 @@ The Moneylenders serves as a vital institution in the enclave, offering essentia
 **Lore:**
 
 Many have relied upon the Médico/boticario in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
-
----
-
-### Posada
-
-**Type:** service
-**Description:** A place found in the pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Services, Essential, Commerce
-
-**Lore:**
-
-Many have relied upon the Posada in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
 
 ---
 
@@ -303,19 +342,6 @@ Many have relied upon the Taberna in their time of need. Its reputation extends 
 
 ---
 
-### Tabernas
-
-**Type:** service
-**Description:** A place found in the pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Services, Essential, Commerce
-
-**Lore:**
-
-The Tabernas serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
-
----
-
 ### Vidente
 
 **Type:** service
@@ -353,7 +379,7 @@ Travelers know the Alchemist as a trusted waypoint. It has weathered many season
 
 **Lore:**
 
-Alquimista has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+The Alquimista stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
 
 ---
 
@@ -405,7 +431,7 @@ Travelers know the Artista as a trusted waypoint. It has weathered many seasons 
 
 **Lore:**
 
-Artículos peculiares has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+The Artículos peculiares stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
 
 ---
 
@@ -458,19 +484,6 @@ Travelers know the Bank as a trusted waypoint. It has weathered many seasons and
 **Lore:**
 
 Travelers know the Bazaar as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
-
----
-
-### Bazar
-
-**Type:** shop
-**Description:** A place found in the pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Shops, Commercial, Trade
-
-**Lore:**
-
-The Bazar stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
 
 ---
 
@@ -561,7 +574,7 @@ The Carpenter stands as a testament to craftsmanship and trade. Stories echo wit
 
 **Lore:**
 
-Carpintero has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+The Carpintero stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
 
 ---
 
@@ -587,11 +600,11 @@ Travelers know the Cooper as a trusted waypoint. It has weathered many seasons a
 
 **Lore:**
 
-The Curtidor/taxidermista stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
+Curtidor/taxidermista has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
 
 ---
 
-### Fabricante de carros
+### Fabricante de barcos
 
 **Type:** shop
 **Description:** A place found in the pregenerated enclaves
@@ -600,7 +613,7 @@ The Curtidor/taxidermista stands as a testament to craftsmanship and trade. Stor
 
 **Lore:**
 
-Travelers know the Fabricante de carros as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
+Fabricante de barcos has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
 
 ---
 
@@ -682,19 +695,6 @@ The Herrero stands as a testament to craftsmanship and trade. Stories echo withi
 
 ---
 
-### Herreros
-
-**Type:** shop
-**Description:** A place found in the pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Shops, Commercial, Trade
-
-**Lore:**
-
-Herreros has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
-
----
-
 ### Jeweler
 
 **Type:** shop
@@ -734,6 +734,19 @@ Travelers know the Manjares y libaciones singulares as a trusted waypoint. It ha
 
 ---
 
+### Mobiliario de lujo
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+The Mobiliario de lujo stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
 ### Molinero
 
 **Type:** shop
@@ -743,7 +756,7 @@ Travelers know the Manjares y libaciones singulares as a trusted waypoint. It ha
 
 **Lore:**
 
-Molinero has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+The Molinero stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
 
 ---
 
@@ -756,7 +769,7 @@ Molinero has long been a cornerstone of commerce in the enclave. Merchants from 
 
 **Lore:**
 
-The Panadero stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
+Panadero has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
 
 ---
 
@@ -769,7 +782,7 @@ The Panadero stands as a testament to craftsmanship and trade. Stories echo with
 
 **Lore:**
 
-The Plantas insólitas stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
+Plantas insólitas has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
 
 ---
 
@@ -782,7 +795,7 @@ The Plantas insólitas stands as a testament to craftsmanship and trade. Stories
 
 **Lore:**
 
-The Sastre stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
+Travelers know the Sastre as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
 
 ---
 
@@ -821,7 +834,7 @@ The Techador stands as a testament to craftsmanship and trade. Stories echo with
 
 **Lore:**
 
-Tejedor has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+The Tejedor stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
 
 ---
 
@@ -847,7 +860,7 @@ Travelers know the Tienda de armaduras mágicas as a trusted waypoint. It has we
 
 **Lore:**
 
-The Tienda de armas mágicas stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
+Tienda de armas mágicas has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
 
 ---
 
@@ -877,6 +890,19 @@ The Tienda de libros mágicos stands as a testament to craftsmanship and trade. 
 
 ---
 
+### Tienda de magia (miscelánea y curiosidades)
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+Tienda de magia (miscelánea y curiosidades) has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
 ### Tienda de miscelánea y curiosidades mágicas
 
 **Type:** shop
@@ -899,7 +925,7 @@ Tienda de miscelánea y curiosidades mágicas has long been a cornerstone of com
 
 **Lore:**
 
-Travelers know the Tienda de ropa mágica as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
+The Tienda de ropa mágica stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
 
 ---
 
@@ -940,7 +966,7 @@ Travelers know the Zapatero as a trusted waypoint. It has weathered many seasons
 
 **Lore:**
 
-Sacred ground, the Altar has been a place of faith and contemplation for generations. Its essence is tied to Religion, Culture, Community.
+The Altar houses the collective beliefs and hopes of the enclave's people. Its essence is tied to Religion, Culture, Community.
 
 ---
 
@@ -966,7 +992,7 @@ The Cult location stands as a spiritual anchor for the community. Believers gath
 
 **Lore:**
 
-The Oratorio stands as a spiritual anchor for the community. Believers gather here to find solace and connection. Its essence is tied to Religion, Culture, Community.
+Sacred ground, the Oratorio has been a place of faith and contemplation for generations. Its essence is tied to Religion, Culture, Community.
 
 ---
 
@@ -980,19 +1006,6 @@ The Oratorio stands as a spiritual anchor for the community. Believers gather he
 **Lore:**
 
 Sacred ground, the Santuario has been a place of faith and contemplation for generations. Its essence is tied to Religion, Culture, Community.
-
----
-
-### Secreto
-
-**Type:** worship
-**Description:** A place found in the pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Religion, Culture, Community
-
-**Lore:**
-
-The Secreto houses the collective beliefs and hopes of the enclave's people. Its essence is tied to Religion, Culture, Community.
 
 ---
 

@@ -81,7 +81,7 @@ class EnclaveAnalysisExtractor:
                     Place(
                         name=name,
                         place_type=place_type,
-                        description=description.format(name=name.lower()),
+                        description=description.replace("{name}", name.lower()),
                         enclave_type="general",
                         related_characteristics=list(characteristics),
                     )
@@ -144,30 +144,27 @@ class EnclavesMarkdownExtractor:
         """
         places: list[Place] = []
 
-        for match in re.finditer(
-            r"^\*\*(Tiendas|Servicios)(?::\*\*|\*\*\s*:)\s*(.+?)(?=\n\s*\n|\n\*\*|\Z)",
-            self.content,
-            re.M | re.S,
-        ):
+        for match in _LIST_LINE.finditer(self.content):
+            # The tutorial of each chapter shows how to mark the default shop and service
+            # ("... anótalos. / Tiendas: Bazar.") - that is an example, not an enclave.
+            preceding = self.content[: match.start()].splitlines()[-6:]
+            if any("anótalos" in line for line in preceding):
+                continue
             place_type, characteristics = _PREGENERATED_LISTS[match.group(1)]
             # The list ends at its first period; anything after it is prose
             text = re.split(r"\.(?:\s|$)", re.sub(r"\s+", " ", match.group(2)))[0]
-            for item in text.split(","):
+            for item in _split_items(text):
                 name = _clean_item(item)
-                if name:
+                if name and not _is_placeholder(name):
                     places.append(self._place(name, place_type, characteristics))
 
-        for match in re.finditer(
-            r"[Ll]ugar(?:es)? de culto(?: \d+)?:(?:\*\*)?\s*(?:```\s*)?-?\s*(?:\*\*)?Tama.o:\*\*\s*_([^_]+)_",
-            self.content,
-        ):
-            places.append(
-                self._place(
-                    _clean_item(match.group(1).rstrip(". ")),
-                    PlaceType.WORSHIP,
-                    ("Religion", "Culture", "Community"),
+        for match in _WORSHIP_SIZE.finditer(self.content):
+            name = _clean_item(match.group(1).rstrip(". "))
+            # "Secreto" is not a kind of building: the size of that place of worship is unknown
+            if name.lower() != "secreto":
+                places.append(
+                    self._place(name, PlaceType.WORSHIP, ("Religion", "Culture", "Community"))
                 )
-            )
 
         self.places.extend(places)
         return places
@@ -183,16 +180,63 @@ class EnclavesMarkdownExtractor:
         )
 
 
+# "**Tiendas:** a, b", "**Servicios** : a, b", "Tiendas: a, b", "Servicios : a, b", "_Servicios:_ a"
+# at the start of a line; the list ends at a blank line, a code fence, a bullet or the next label.
+_LIST_LINE = re.compile(
+    r"^[ \t]*[*_]*(Tiendas|Servicios)[*_]*[ \t]*:[*_]*\s*(.+?)(?=\n\s*\n|\n```|\n\*\*|\n- |\nCantidad|\Z)",
+    re.M | re.S,
+)
+
+# "Lugar de culto[ N]:" (also bold/italic) followed by a bullet "Tamaño: _Templo_"
+_WORSHIP_SIZE = re.compile(
+    r"[Ll]ugar(?:es)? de culto(?: \d+)?:[*_]*\s*(?:```\s*)?-?\s*(?:\*\*)?Tama.o:\*\*\s*_([^_]+)_"
+)
+
 _PREGENERATED_LISTS = {
     "Tiendas": (PlaceType.SHOP, ("Shops", "Commercial", "Trade")),
     "Servicios": (PlaceType.SERVICE, ("Services", "Essential", "Commerce")),
 }
 
 
+def _split_items(text: str) -> list[str]:
+    """Split on commas that are not inside parentheses."""
+    items, depth, current = [], 0, ""
+    for char in text:
+        depth += (char == "(") - (char == ")")
+        if char == "," and depth <= 0:
+            items.append(current)
+            current = ""
+        else:
+            current += char
+    return [*items, current]
+
+
+def _is_placeholder(name: str) -> bool:
+    """ "Ninguno" or a dice instruction ("Tienda de magia (tira 1d6): 1: armadura") is no place."""
+    return name.lower() in ("ninguno", "ninguna") or bool(
+        re.search(r"\btira\b|\d+(?:-\d+)?:", name)
+    )
+
+
 def _clean_item(text: str) -> str:
     """Drop the quantity prefix ("2 posadas" -> "posadas") and capitalize the first letter."""
     name = re.sub(r"^\d+\s+", "", text.strip())
     return name[:1].upper() + name[1:]
+
+
+def dedup_key(name: str) -> str:
+    """Case-insensitive key that also folds a plural first word ("Bazares" -> "bazar").
+
+    Simple Spanish rules: ``-es`` after r/l/n/d/z/j drops "es", ``-s`` after a vowel drops
+    "s" (so "fabricantes" -> "fabricante", "posadas" -> "posada").
+    """
+    first, _, rest = name.lower().partition(" ")
+    if len(first) > 3:
+        if first.endswith("es") and first[-3] in "rlndzj":
+            first = first[:-2]
+        elif first.endswith("s") and first[-2] in "aeiou":
+            first = first[:-1]
+    return f"{first} {rest}".strip()
 
 
 class LoreBuilder:
@@ -238,7 +282,7 @@ class LoreBuilder:
         )
         template = self.rng.choice(templates)
 
-        lore = template.format(name=place.name)
+        lore = template.replace("{name}", place.name)
 
         # Add related characteristics
         if place.related_characteristics:
@@ -279,8 +323,9 @@ class LoreLibrary:
         seen = set()
         unique_places = []
         for place in self.all_places:
-            if place.name.lower() not in seen:
-                seen.add(place.name.lower())
+            key = dedup_key(place.name)
+            if key not in seen:
+                seen.add(key)
                 unique_places.append(place)
 
         self.all_places = unique_places
