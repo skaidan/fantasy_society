@@ -48,14 +48,14 @@ Python
 - [x] Misspelled public names fixed (`EnclaveGenerator`, `LoreLibrary`) and identifiers unified in English (`_paso_1` → `_basic_info`), without deprecated aliases
 - [x] Data directory configurable (`--data-dir`, `FANTASY_LORE_DATA_DIR`). The built-in default only works from a repository checkout; non-editable installs must pass `--data-dir` or set `FANTASY_LORE_DATA_DIR`
 
-## Phase 2b — Python model
+## Phase 2b — Python model ✅
 
-- [ ] Type `Settlement`: base fields plus optional typed sections (`CityDetails`, `FortificationDetails`, …) instead of ~17 attributes added at runtime and `getattr` checks in `formatting.py`
-- [ ] JSON export omits class-specific fields (districts, garrison, …) because they are not dataclass fields; the typed sections must be included in the export
-- [ ] Structured table entries (`key`, `label`, modifiers) instead of `"Label - description"` strings parsed with `'Strategic' in str(...)`
-- [ ] `SettlementType` values in English (`puestos_comerciales` → `trading_post`, …); regenerate the golden snapshots and update `docs/JSON_SCHEMA.md` if affected
-- [ ] Real extraction in `lore_builder.py` (today the regex already contains the names it "extracts")
-- [ ] Enable mypy `check_untyped_defs` (33 errors after 2a, all `attr-defined` on the runtime-added `Settlement` attributes; they vanish with the typed sections)
+- [x] Type `Settlement`: base fields plus optional typed sections (`CityDetails`, `FortificationDetails`, …) instead of ~17 attributes added at runtime and `getattr` checks in `formatting.py`
+- [x] JSON export omits class-specific fields (districts, garrison, …) because they are not dataclass fields; the typed sections must be included in the export
+- [x] Structured table entries (`key`, `label`, modifiers) instead of `"Label - description"` strings parsed with `'Strategic' in str(...)`
+- [x] `SettlementType` values in English (`puestos_comerciales` → `trading_post`, …); regenerate the golden snapshots and update `docs/JSON_SCHEMA.md` if affected
+- [x] Real extraction in `lore_builder.py` (today the regex already contains the names it "extracts")
+- [x] Enable mypy `check_untyped_defs` (done: the typed sections removed the 33 `attr-defined` errors)
 
 ## Phase 3 — TypeScript architecture ✅
 
