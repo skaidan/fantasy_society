@@ -1,0 +1,117 @@
+==========================================================================================
+                                  SETTLEMENT: City #648
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CITY
+  Seed:                6578
+  Location:            Crossroads
+  Size:                Large
+  Age:                 Old
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Trade Hub - Major commerce
+  Visitor Flow:        Very High - Major destination
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Mixed
+  Population:          High - Urban density
+  Leadership:          Republic
+  Law Enforcement:     Moderate
+  Attitude:            Unfriendly
+  Crime Rate:          Very High
+  Wealth:              Very Wealthy
+
+DISTRICTS
+------------------------------------------------------------------------------------------
+    - Merchant District: Small, Rich
+    - Temple Quarter: Large, Moderate
+    - Noble Quarter: Large, Poor
+    - Administrative Center: Medium, Rich
+    - Common District: Small, Rich
+    - Craftsman District: Medium, Poor
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (20):
+    - Carpenter
+    - Armor Smith
+    - Potter
+    - Bank
+    - Library
+    - Herbalist
+    - Tailor
+    - Weaver
+    - Scribe
+    - Tavern
+    - Alchemist
+    - Butcher
+    - Tinker
+    - Blacksmith
+    - Baker
+    - Leatherworker
+    - Inn
+    - Mason
+    - Stables
+    - Jeweler
+
+  Services (8):
+    - Healers
+    - Mages Guild
+    - Stables
+    - Blacksmith
+    - Caravan Master
+    - Guides
+    - Banking
+    - Information Broker
+
+  Worship Places (5):
+    - Shrines
+    - Altars
+    - Sacred Sites
+    - Great Temple
+    - Cathedral
+
+  Landmarks (3):
+    - Gates
+    - Academy
+    - Library
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+City: City #648
+
+LOCATION: Crossroads
+AGE: Old
+GOVERNMENT: Republic
+SIZE: Large Urban Center
+
+This large city is divided into 6 distinct districts:
+
+  - Merchant District: Small, Rich
+  - Temple Quarter: Large, Moderate
+  - Noble Quarter: Large, Poor
+  - Administrative Center: Medium, Rich
+  - Common District: Small, Rich
+  - Craftsman District: Medium, Poor
+
+COMMUNITY:
+- Demographics: Mixed
+- Population Density: High - Urban density
+- Law Enforcement: Moderate
+- Crime Rate: Very High
+- Wealth: Very Wealthy
+- Attitude: Unfriendly
+
+MAJOR LANDMARKS:
+Gates, Academy, Library
+
+ESTABLISHMENTS:
+Shops: Carpenter, Armor Smith, Potter, Bank, Library, Herbalist, Tailor, Weaver, Scribe, Tavern... and many more
+Services: Healers, Mages Guild, Stables, Blacksmith, Caravan Master, Guides, Banking, Information Broker
+Worship: Shrines, Altars, Sacred Sites, Great Temple, Cathedral
+
+==========================================================================================

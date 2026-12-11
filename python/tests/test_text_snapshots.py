@@ -1,0 +1,79 @@
+"""Golden files for the lore text and the displayed values.
+
+These goldens are independent of the JSON shape: they must stay identical while the data
+model is refactored. Regenerate only on purpose with:
+UPDATE_SNAPSHOTS=1 python -m pytest tests/test_text_snapshots.py
+"""
+
+import dataclasses
+import os
+from enum import Enum
+from pathlib import Path
+from typing import Any
+
+import pytest
+
+from fantasy_lore import EnclaveGenerator, SettlementType
+from fantasy_lore.formatting import settlement_full
+from fantasy_lore.models import Settlement
+
+TEXT_DIR = Path(__file__).parent / "snapshots" / "text"
+SEEDS = [1, 42, 6578]
+CASES = [(stype, seed) for stype in SettlementType for seed in SEEDS]
+IDS = [f"{s.name.lower()}_{n}" for s, n in CASES]
+
+
+def _plain(value: Any) -> Any:
+    """Reduce a value to builtins so the dump does not depend on class layout."""
+    if isinstance(value, Enum):
+        return value.name
+    if isinstance(value, dict):
+        return {k: _plain(v) for k, v in value.items()}
+    if isinstance(value, (list, tuple)):
+        return [_plain(v) for v in value]
+    if isinstance(value, (str, int, float, bool)) or value is None:
+        return value
+    return str(value)
+
+
+def _vars_dump(settlement: Settlement) -> str:
+    """Every runtime attribute, sorted; typed ``details`` are flattened into the top level."""
+    data = dict(vars(settlement))
+    data.pop("characteristics", None)  # dead field (always empty), removed in the model refactor
+    details = data.pop("details", None)
+    if details is not None:
+        data.update(_fields(details))
+    return "\n".join(f"{key} = {_plain(data[key])!r}" for key in sorted(data)) + "\n"
+
+
+def _fields(obj: Any) -> dict[str, Any]:
+    return {f.name: getattr(obj, f.name) for f in dataclasses.fields(obj)}
+
+
+def _outputs(stype: SettlementType, seed: int) -> dict[str, str]:
+    system = EnclaveGenerator()
+    s = system.generate_settlement(stype, seed=seed)
+    return {
+        "lore": system.export_to_text(s),
+        "full": settlement_full(s),
+        "vars": _vars_dump(s),
+    }
+
+
+@pytest.mark.parametrize(("stype", "seed"), CASES, ids=IDS)
+def test_text_snapshots(stype: SettlementType, seed: int) -> None:
+    outputs = _outputs(stype, seed)
+    assert outputs == _outputs(stype, seed), "Generation is not deterministic"
+
+    for kind, text in outputs.items():
+        text = text.replace("\r\n", "\n")
+        path = TEXT_DIR / f"{stype.name.lower()}_{seed}.{kind}.txt"
+        if os.environ.get("UPDATE_SNAPSHOTS") == "1":
+            TEXT_DIR.mkdir(parents=True, exist_ok=True)
+            with open(path, "w", encoding="utf-8", newline="\n") as f:
+                f.write(text)
+            continue
+        if not path.exists():
+            pytest.fail(f"Golden {path.name} is missing; run with UPDATE_SNAPSHOTS=1")
+        expected = path.read_text(encoding="utf-8").replace("\r\n", "\n")
+        assert text == expected, f"{kind} output differs from {path.name}"

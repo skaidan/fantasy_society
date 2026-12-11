@@ -1,0 +1,79 @@
+==========================================================================================
+                                 SETTLEMENT: Village #237
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                VILLAGE
+  Seed:                1
+  Location:            Desert - Arid lands
+  Size:                Large
+  Age:                 Recent
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Mining - Extracting minerals
+  Visitor Flow:        Moderate - Some travelers
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Diverse - Many different backgrounds
+  Population:          Sparse
+  Leadership:          Hereditary elder
+  Law Enforcement:     None
+  Attitude:            Neutral - Tolerant
+  Crime Rate:          High - Common crime
+  Wealth:              Impoverished
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (11):
+    - Tinker
+    - Baker
+    - Scribe
+    - Leatherworker
+    - Healer
+    - Tailor
+    - Weaver
+    - Carpenter
+    - Mason
+    - Alchemist
+    - Potter
+
+  Services (1):
+    - Stable
+
+  Worship Places (1):
+    - Altar
+
+MODIFIERS
+------------------------------------------------------------------------------------------
+  density: -5
+  adversity: -4
+  crime: -2
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Village: Village #237
+
+LOCATION: Desert - Arid lands
+AGE: Recent
+SPECIALTY: Mining - Extracting minerals
+
+This large village is focused on mining - extracting minerals. 
+The community is diverse - many different backgrounds and sparse.
+The settlement is impoverished and known to be neutral - tolerant.
+
+COMMUNITY:
+- Leadership: Hereditary elder
+- Law Enforcement: None
+- Crime Rate: High - Common crime
+- Population Wealth: Impoverished
+- Community Attitude: Neutral - Tolerant
+
+ESTABLISHMENTS:
+Shops: Tinker, Baker, Scribe, Leatherworker, Healer, Tailor, Weaver, Carpenter, Mason, Alchemist, Potter
+Services: Stable
+Worship: Altar
+
+==========================================================================================

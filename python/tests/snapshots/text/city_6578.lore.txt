@@ -1,0 +1,31 @@
+City: City #648
+
+LOCATION: Crossroads
+AGE: Old
+GOVERNMENT: Republic
+SIZE: Large Urban Center
+
+This large city is divided into 6 distinct districts:
+
+  - Merchant District: Small, Rich
+  - Temple Quarter: Large, Moderate
+  - Noble Quarter: Large, Poor
+  - Administrative Center: Medium, Rich
+  - Common District: Small, Rich
+  - Craftsman District: Medium, Poor
+
+COMMUNITY:
+- Demographics: Mixed
+- Population Density: High - Urban density
+- Law Enforcement: Moderate
+- Crime Rate: Very High
+- Wealth: Very Wealthy
+- Attitude: Unfriendly
+
+MAJOR LANDMARKS:
+Gates, Academy, Library
+
+ESTABLISHMENTS:
+Shops: Carpenter, Armor Smith, Potter, Bank, Library, Herbalist, Tailor, Weaver, Scribe, Tavern... and many more
+Services: Healers, Mages Guild, Stables, Blacksmith, Caravan Master, Guides, Banking, Information Broker
+Worship: Shrines, Altars, Sacred Sites, Great Temple, Cathedral
