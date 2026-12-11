@@ -1,0 +1,21 @@
+Village: Village #237
+
+LOCATION: Desert - Arid lands
+AGE: Recent
+SPECIALTY: Mining - Extracting minerals
+
+This large village is focused on mining - extracting minerals. 
+The community is diverse - many different backgrounds and sparse.
+The settlement is impoverished and known to be neutral - tolerant.
+
+COMMUNITY:
+- Leadership: Hereditary elder
+- Law Enforcement: None
+- Crime Rate: High - Common crime
+- Population Wealth: Impoverished
+- Community Attitude: Neutral - Tolerant
+
+ESTABLISHMENTS:
+Shops: Tinker, Baker, Scribe, Leatherworker, Healer, Tailor, Weaver, Carpenter, Mason, Alchemist, Potter
+Services: Stable
+Worship: Altar

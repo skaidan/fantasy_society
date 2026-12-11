@@ -1,0 +1,117 @@
+==========================================================================================
+                                  SETTLEMENT: City #237
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CITY
+  Seed:                1
+  Location:            Crossroads
+  Size:                Large
+  Age:                 Young
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Trade Hub - Major commerce
+  Visitor Flow:        Very High - Major destination
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Homogeneous
+  Population:          High - Urban density
+  Leadership:          Oligarchy
+  Law Enforcement:     Strong
+  Attitude:            Unfriendly
+  Crime Rate:          Low
+  Wealth:              Poor
+
+DISTRICTS
+------------------------------------------------------------------------------------------
+    - Slums: Large, Moderate
+    - Military Quarter: Large, Poor
+    - Market Square: Small, Moderate
+    - Administrative Center: Small, Poor
+    - Merchant District: Large, Rich
+    - Noble Quarter: Medium, Rich
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (20):
+    - Armor Smith
+    - Tavern
+    - Inn
+    - Stables
+    - Tailor
+    - Jeweler
+    - Blacksmith
+    - Carpenter
+    - Scribe
+    - Library
+    - Mason
+    - Tinker
+    - Butcher
+    - Alchemist
+    - Leatherworker
+    - Weaver
+    - Herbalist
+    - Potter
+    - Baker
+    - Bank
+
+  Services (8):
+    - Guard Hire
+    - Information Broker
+    - Guides
+    - Blacksmith
+    - Mages Guild
+    - Stables
+    - Healers
+    - Caravan Master
+
+  Worship Places (5):
+    - Sacred Sites
+    - Altars
+    - Shrines
+    - Cathedral
+    - Great Temple
+
+  Landmarks (3):
+    - Monuments
+    - Theater
+    - Plazas
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+City: City #237
+
+LOCATION: Crossroads
+AGE: Young
+GOVERNMENT: Oligarchy
+SIZE: Large Urban Center
+
+This large city is divided into 6 distinct districts:
+
+  - Slums: Large, Moderate
+  - Military Quarter: Large, Poor
+  - Market Square: Small, Moderate
+  - Administrative Center: Small, Poor
+  - Merchant District: Large, Rich
+  - Noble Quarter: Medium, Rich
+
+COMMUNITY:
+- Demographics: Homogeneous
+- Population Density: High - Urban density
+- Law Enforcement: Strong
+- Crime Rate: Low
+- Wealth: Poor
+- Attitude: Unfriendly
+
+MAJOR LANDMARKS:
+Monuments, Theater, Plazas
+
+ESTABLISHMENTS:
+Shops: Armor Smith, Tavern, Inn, Stables, Tailor, Jeweler, Blacksmith, Carpenter, Scribe, Library... and many more
+Services: Guard Hire, Information Broker, Guides, Blacksmith, Mages Guild, Stables, Healers, Caravan Master
+Worship: Sacred Sites, Altars, Shrines, Cathedral, Great Temple
+
+==========================================================================================

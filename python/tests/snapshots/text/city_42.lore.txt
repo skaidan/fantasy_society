@@ -1,0 +1,29 @@
+City: City #754
+
+LOCATION: Forest
+AGE: Young
+GOVERNMENT: Oligarchy
+SIZE: Large Urban Center
+
+This large city is divided into 4 distinct districts:
+
+  - Common District: Large, Moderate
+  - Merchant District: Medium, Moderate
+  - Administrative Center: Medium, Moderate
+  - Temple Quarter: Small, Rich
+
+COMMUNITY:
+- Demographics: Homogeneous
+- Population Density: High - Urban density
+- Law Enforcement: Overwhelming
+- Crime Rate: Moderate
+- Wealth: Very Wealthy
+- Attitude: Friendly
+
+MAJOR LANDMARKS:
+Bridges, Academy, Grand Temple, Monuments
+
+ESTABLISHMENTS:
+Shops: Carpenter, Scribe, Library, Jeweler, Butcher, Blacksmith, Potter, Alchemist, Baker, Mason... and many more
+Services: Guides, Stables, Blacksmith, Mages Guild, Guard Hire, Caravan Master, Healers, Banking
+Worship: Cathedral, Great Temple, Altars, Shrines, Sacred Sites

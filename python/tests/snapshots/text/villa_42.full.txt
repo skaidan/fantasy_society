@@ -1,0 +1,71 @@
+==========================================================================================
+                                  SETTLEMENT: Villa #754
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                VILLA
+  Seed:                42
+  Location:            Forest
+  Size:                Medium
+  Age:                 Recent
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Mixed - Balanced economy
+  Visitor Flow:        Low - Occasional visitors
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Mostly Homogeneous
+  Population:          Sparse
+  Leadership:          Local lord/lady
+  Law Enforcement:     Well-equipped guard
+  Attitude:            Friendly
+  Crime Rate:          Low
+  Wealth:              Wealthy
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (8):
+    - Armor Smith
+    - Bank
+    - Healer
+    - Inn
+    - Jeweler
+    - Leatherworker
+    - Alchemist
+    - Tailor
+
+  Services (1):
+    - Banking
+
+  Worship Places (2):
+    - Shrine
+    - Sacred Site
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Villa: Villa #754
+
+LOCATION: Forest
+AGE: Recent
+SPECIALTY: Mixed - Balanced economy
+
+This medium villa combines commerce and community. The settlement features both merchant activity and established community structures.
+
+COMMUNITY:
+- Demographics: Mostly Homogeneous
+- Population Density: Sparse
+- Leadership: Local lord/lady
+- Law Enforcement: Well-equipped guard
+- Crime Rate: Low
+- Wealth: Wealthy
+- Attitude: Friendly
+
+ESTABLISHMENTS:
+Shops: Armor Smith, Bank, Healer, Inn, Jeweler, Leatherworker, Alchemist, Tailor
+Services: Banking
+Worship: Shrine, Sacred Site
+
+==========================================================================================

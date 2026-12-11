@@ -1,0 +1,72 @@
+==========================================================================================
+                                  SETTLEMENT: Villa #648
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                VILLA
+  Seed:                6578
+  Location:            Valley
+  Size:                Small
+  Age:                 Long-lived
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Commerce - Trading focus
+  Visitor Flow:        Moderate - Regular flow
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Homogeneous
+  Population:          Moderate
+  Leadership:          Oligarchy
+  Law Enforcement:     Well-equipped guard
+  Attitude:            Neutral
+  Crime Rate:          Low
+  Wealth:              Wealthy
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (7):
+    - Tailor
+    - Bank
+    - Tavern
+    - Alchemist
+    - Baker
+    - Scribe
+    - Potter
+
+  Services (3):
+    - Blacksmith
+    - Stables
+    - Guides
+
+  Worship Places (2):
+    - Altar
+    - Sacred Site
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Villa: Villa #648
+
+LOCATION: Valley
+AGE: Long-lived
+SPECIALTY: Commerce - Trading focus
+
+This small villa combines commerce and community. The settlement features both merchant activity and established community structures.
+
+COMMUNITY:
+- Demographics: Homogeneous
+- Population Density: Moderate
+- Leadership: Oligarchy
+- Law Enforcement: Well-equipped guard
+- Crime Rate: Low
+- Wealth: Wealthy
+- Attitude: Neutral
+
+ESTABLISHMENTS:
+Shops: Tailor, Bank, Tavern, Alchemist, Baker, Scribe, Potter
+Services: Blacksmith, Stables, Guides
+Worship: Altar, Sacred Site
+
+==========================================================================================

@@ -1,0 +1,77 @@
+==========================================================================================
+                                 SETTLEMENT: Village #754
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                VILLAGE
+  Seed:                42
+  Location:            Forest - Woodland resources
+  Size:                Tiny
+  Age:                 Recent
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Crafting - Artisan goods
+  Visitor Flow:        Very Low - Remote isolation
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Diverse - Many different backgrounds
+  Population:          Very Sparse
+  Leadership:          Charismatic leader
+  Law Enforcement:     Local watch
+  Attitude:            Hostile - Suspicious of outsiders
+  Crime Rate:          Low - Infrequent crime
+  Wealth:              Impoverished
+
+ADVERSITIES
+------------------------------------------------------------------------------------------
+    - Incursion - External attack (Moderate)
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (2):
+    - Healer
+    - Tailor
+
+  Services (1):
+    - Miller
+
+  Worship Places (1):
+    - Altar
+
+MODIFIERS
+------------------------------------------------------------------------------------------
+  density: -7
+  adversity: -4
+  wealth: -2
+  crime: +2
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Village: Village #754
+
+LOCATION: Forest - Woodland resources
+AGE: Recent
+SPECIALTY: Crafting - Artisan goods
+
+This tiny village is focused on crafting - artisan goods. 
+The community is diverse - many different backgrounds and very sparse.
+The settlement is impoverished and known to be hostile - suspicious of outsiders.
+
+Challenges: The village has faced 1 adversity/adversities: Incursion - External attack (Moderate).
+
+COMMUNITY:
+- Leadership: Charismatic leader
+- Law Enforcement: Local watch
+- Crime Rate: Low - Infrequent crime
+- Population Wealth: Impoverished
+- Community Attitude: Hostile - Suspicious of outsiders
+
+ESTABLISHMENTS:
+Shops: Healer, Tailor
+Services: Miller
+Worship: Altar
+
+==========================================================================================

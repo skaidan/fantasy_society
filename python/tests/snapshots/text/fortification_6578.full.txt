@@ -1,0 +1,89 @@
+==========================================================================================
+                                  SETTLEMENT: Fort #648
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                FORTIFICATION
+  Seed:                6578
+  Location:            Plains Fort
+  Size:                Small
+  Age:                 Recent
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Trade checkpoint
+  Visitor Flow:        High - Open to merchants/officials
+  Condition:           Excellent
+  Fortification Type:  Fortress
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Population:          Military - Disciplined
+  Leadership:          Military Commander
+  Attitude:            Tense
+  Crime Rate:          Moderate - Some petty crime
+  Wealth:              Poor - Basic supplies only
+
+MILITARY INFORMATION
+------------------------------------------------------------------------------------------
+  Garrison Size:       Large
+  Soldiers:            175
+  Purpose:             Resource Protection
+  Morale:              Fair
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (1):
+    - Herbalist
+
+  Services (5):
+    - Quartermaster
+    - Tavern
+    - Healer
+    - Armorer
+    - Blacksmith
+
+  Worship Places (2):
+    - Chapel
+    - Shrine
+
+  Military Features (7):
+    - Barracks
+    - Armory
+    - Training Grounds
+    - Watchtowers
+    - Walls
+    - Gates
+    - Stables
+
+  Support Features (4):
+    - Chapel
+    - Infirmary
+    - Kitchen
+    - Command Center
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Fort #648: Newly constructed modest stronghold
+
+LOCATION: Plains Fort
+
+This newly constructed fortress defends valuable regional resources. The garrison of 175 soldiers maintains order and security under the command of a military commander.
+
+STRUCTURAL STATUS:
+The fortification is in excellent condition with recent repairs. Currently, morale is acceptable among the stationed forces.
+
+TACTICAL POSITION:
+Relations are strained and difficult
+
+MILITARY INFRASTRUCTURE:
+Key facilities include Barracks, Armory, Training Grounds for defensive operations, supplemented by Chapel, Infirmary, Kitchen, Command Center for garrison support.
+
+SERVICES & AMENITIES:
+The garrison sustains itself through Quartermaster, Tavern, Healer, Armorer, Blacksmith and Herbalist for essential needs. A chapel provides spiritual comfort to those stationed here.
+
+OVERVIEW:
+This fortress represents an important military installation, maintaining manageable circumstances.
+
+==========================================================================================

@@ -1,0 +1,70 @@
+==========================================================================================
+                                  SETTLEMENT: Villa #237
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                VILLA
+  Seed:                1
+  Location:            Desert
+  Size:                Small
+  Age:                 Recent
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Craft - Artisan production
+  Visitor Flow:        High - Constant stream
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Mixed
+  Population:          Very Dense
+  Leadership:          Elected leader
+  Law Enforcement:     Local guard
+  Attitude:            Unfriendly
+  Crime Rate:          Low
+  Wealth:              Wealthy
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (8):
+    - Stables
+    - Armor Smith
+    - Tailor
+    - Jeweler
+    - Potter
+    - Scribe
+    - Blacksmith
+    - Leatherworker
+
+  Services (1):
+    - Healer
+
+  Worship Places (1):
+    - Temple
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Villa: Villa #237
+
+LOCATION: Desert
+AGE: Recent
+SPECIALTY: Craft - Artisan production
+
+This small villa combines commerce and community. The settlement features both merchant activity and established community structures.
+
+COMMUNITY:
+- Demographics: Mixed
+- Population Density: Very Dense
+- Leadership: Elected leader
+- Law Enforcement: Local guard
+- Crime Rate: Low
+- Wealth: Wealthy
+- Attitude: Unfriendly
+
+ESTABLISHMENTS:
+Shops: Stables, Armor Smith, Tailor, Jeweler, Potter, Scribe, Blacksmith, Leatherworker
+Services: Healer
+Worship: Temple
+
+==========================================================================================
