@@ -14,12 +14,12 @@ Status legend: `[x]` done, `[ ]` pending.
 - [x] Ruff and mypy configured in `python/pyproject.toml`; safe autofixes applied (510 → 0 issues)
 - [x] GitHub Actions CI: Python job (ruff, format, mypy, pytest) and TypeScript job (tsc, eslint, prettier, jest)
 
-## Phase 0.5 — Green CI (in progress)
+## Phase 0.5 — Green CI ✅
 
 - [x] Minimum Python raised to 3.10 (3.9 is EOL and unavailable on current runners)
 - [x] CI: current action versions, Node 22, Python 3.10 / 3.13 matrix, all check steps reported
 - [x] Fix the 3 ESLint errors in `PopulationDistributor`
-- [ ] Fix whatever `prettier --check` and `jest` report once they run in CI for the first time
+- [x] Apply prettier to the 20 unformatted TypeScript files; force LF line endings via `.gitattributes`
 
 ## Phase 1 — Bugs and build
 
@@ -45,7 +45,7 @@ Python
 - [ ] Separate formatting (text, JSON, Markdown) from generation
 - [ ] One CLI with argparse subcommands (`fantasy-lore generate | show | lore | interactive`) registered in `[project.scripts]`, replacing `autobuild_cli.py`, `enclave_cli.py`, `full_info.py` and `lore_cli.py`
 - [ ] Real extraction in `lore_builder.py` (today the regex already contains the names it "extracts")
-- [ ] Fix misspelled public names (`EnclavAutobuildSystem`, `EnclaveLorelibrary`) and unify identifier language (`_paso_1` → English); decide whether to keep deprecated aliases
+- [ ] Fix misspelled public names (`EnclavAutobuildSystem`, `EnclaveLorelibrary`) and unify identifier language (`_paso_1` → English), without deprecated aliases
 - [ ] Data directory configurable (argument / env var); `paths.py` only as default, so non-editable installs work
 - [ ] Enable mypy `check_untyped_defs` (209 errors today, almost all from `Optional` settlement state; should vanish with the refactor)
 
@@ -59,7 +59,7 @@ Python
 
 ## Phase 4 — Cleanup and scope
 
-- [ ] Decide on the society generators (`SocietyGenerator`, `FactionGenerator`, `NPCGenerator`): finish and wire them, or remove them. The README describes the TypeScript side as "cities only"
+- [ ] Remove the unfinished society generators (`SocietyGenerator`, `FactionGenerator`, `NPCGenerator`) and the `Society` model; the TypeScript side is "cities only"
 - [ ] Stop versioning `data/enclave_lore/` or always generate it with a fixed seed
 - [ ] Delete `docs/archive/` (kept in git history)
 - [ ] Update README and guides; design the new city → enclave integration
@@ -69,6 +69,6 @@ Python
 | Decision | Status |
 |---|---|
 | Minimum Python version | 3.10 (taken in phase 0.5) |
-| Society generators in TypeScript: finish or remove | pending |
-| Break CLI / class names or keep deprecated aliases | pending |
-| Delete `docs/archive/` | pending |
+| Society generators in TypeScript: finish or remove | remove (phase 4) |
+| Break CLI / class names or keep deprecated aliases | break, no aliases (phase 2) |
+| Delete `docs/archive/` | delete (phase 4) |
