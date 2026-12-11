@@ -29,6 +29,7 @@ TypeScript
 - [x] Complete the public API in `src/index.ts`: export the services (`BuildingClassifier`, `CityAnalyzer`, `PopulationDistributor`) and `utils/random`
 - [x] Add `exports`, `types` and `files` to `package.json`
 - [x] Make the `clean` script cross-platform (`rimraf` instead of `rm -rf`)
+- [x] `npm run typecheck` covers `src` and `tests` (`tsconfig.test.json`), and CI runs it plus `npm run build`; `engines.node` is `>=20`
 
 Python
 - [x] `DiceRoller` must own a `random.Random(seed)` instance instead of seeding the global `random` module; pass it everywhere, settlement names included
