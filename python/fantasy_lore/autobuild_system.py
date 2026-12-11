@@ -5,6 +5,7 @@ Complete procedural generation system for fantasy settlements based on enclaves.
 Supports: Trading Posts, Villages, Villas, Cities, Capitals, Fortifications
 """
 
+import hashlib
 import json
 import random
 from dataclasses import asdict, dataclass, field
@@ -76,6 +77,11 @@ class Settlement:
     characteristics: dict[str, Any] = field(default_factory=dict)
     modifiers: dict[str, int] = field(default_factory=dict)
     lore: str = ""
+
+
+def seed_from_text(text: str) -> int:
+    """Derive a stable seed (0-999999) from text; unlike hash(), identical across runs."""
+    return int(hashlib.sha256(text.encode()).hexdigest(), 16) % 1000000
 
 
 class DiceRoller:
@@ -1787,10 +1793,24 @@ class EnclavAutobuildSystem:
         return generator.generate(name=name)
 
     def generate_multiple(
-        self, count: int, settlement_type: SettlementType | None = None
+        self,
+        count: int,
+        settlement_type: SettlementType | None = None,
+        seed: int | None = None,
     ) -> list[Settlement]:
-        """Generate multiple settlements"""
-        return [self.generate_settlement(settlement_type=settlement_type) for _ in range(count)]
+        """Generate multiple settlements.
+
+        When ``seed`` is given, settlement ``i`` (0-based) uses seed ``seed + i``,
+        so the whole batch is reproducible while settlements differ from each other.
+        Without a seed each settlement is randomly seeded.
+        """
+        return [
+            self.generate_settlement(
+                settlement_type=settlement_type,
+                seed=None if seed is None else seed + i,
+            )
+            for i in range(count)
+        ]
 
     def export_to_json(self, settlement: Settlement) -> str:
         """Export settlement to JSON"""
