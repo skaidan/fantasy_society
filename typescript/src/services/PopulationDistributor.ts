@@ -34,8 +34,7 @@ export class PopulationDistributor {
 
   constructor(totalPopulation: number, options: RngOptions = {}) {
     this.totalPopulation = totalPopulation;
-    // 'lcg-fractional' preserves the historical output of this service.
-    this.random = resolveRng(options, 'lcg-fractional');
+    this.random = resolveRng(options);
   }
 
   /**

@@ -31,7 +31,7 @@ Node 20+. ESLint 9 flat config in `eslint.config.mjs`. Tests load samples from t
 | `services/BuildingClassifier` | seeded classification of every building into a type (`classifyAllBuildings`, `getClassificationReport`) |
 | `services/PopulationDistributor` | seeded distribution of a total population across classified buildings into households (`distributePopulation`) |
 | `services/population/` | pure helpers: `households.ts` (household and role creation, taking an `Rng`) and `statistics.ts` (`generateStatistics(occupancies)`) |
-| `utils/` | geometry helpers and type guards (`isPolygonRing`), seeded `Rng` (`createRng`, `resolveRng`) |
+| `utils/` | geometry helpers and type guards (`isPolygonRing`), seeded Mulberry32 `Rng` (`createRng`, `resolveRng`) |
 
 ## Usage
 
@@ -59,7 +59,7 @@ Runnable examples are in `typescript/examples/`: `example-building-classificatio
 Services take `{ rng?: Rng; seed?: number }`. Pass a `seed` for reproducible
 output, or an `Rng` from `createRng(seed)` to share one generator. With neither,
 a seed is drawn from `Math.random()` (the only use of it in `src/`). Output for a
-given seed is pinned by snapshot tests (`tests/snapshots.test.ts`) over the three
+given seed is pinned by snapshot tests (generated with the Mulberry32 generator; they were regenerated deliberately when it replaced the old LCGs) (`tests/snapshots.test.ts`) over the three
 sample cities.
 
 ## Design notes
