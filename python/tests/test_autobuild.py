@@ -32,7 +32,9 @@ def test_deterministic_with_seed(system, stype):
 
 def test_type_specific_fields(system):
     assert len(system.generate_settlement(SettlementType.CITY, seed=42).districts) > 0
-    assert hasattr(system.generate_settlement(SettlementType.FORTIFICATION, seed=42), "garrison_size")
+    assert hasattr(
+        system.generate_settlement(SettlementType.FORTIFICATION, seed=42), "garrison_size"
+    )
     assert len(system.generate_settlement(SettlementType.TRADING_POST, seed=42).shops) > 0
 
 

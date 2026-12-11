@@ -25,9 +25,7 @@ def _generate(stype: SettlementType, seed: int) -> str:
     return system.export_to_json(settlement)
 
 
-@pytest.mark.parametrize(
-    ("stype", "seed"), CASES, ids=[f"{s.name.lower()}_{n}" for s, n in CASES]
-)
+@pytest.mark.parametrize(("stype", "seed"), CASES, ids=[f"{s.name.lower()}_{n}" for s, n in CASES])
 def test_settlement_snapshot(stype: SettlementType, seed: int) -> None:
     first = _normalize(_generate(stype, seed))
     second = _normalize(_generate(stype, seed))
