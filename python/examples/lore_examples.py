@@ -33,7 +33,7 @@ def example_1_basic_usage():
     lib.export_markdown(str(LORE_OUTPUT_DIR / "enclave_lore.md"))
 
     # Print summary
-    lib.print_summary()
+    print(lib.summary())
 
     return places
 

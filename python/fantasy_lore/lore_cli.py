@@ -204,7 +204,7 @@ For more information, see docs/python-lore.md
         if not self.library:
             self.build(verbose=False)
 
-        self.library.print_summary()
+        print(self.library.summary())
 
 
 def main():
@@ -295,6 +295,9 @@ def main():
             print(f"Unknown command: {command}")
             print("Use 'help' for available commands")
 
+    except FileNotFoundError as e:
+        print(f"Error: input file not found: {e.filename or e}", file=sys.stderr)
+        sys.exit(1)
     except Exception as e:
         print(f"Error: {e}", file=sys.stderr)
         sys.exit(1)
