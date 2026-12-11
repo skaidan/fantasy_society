@@ -3,14 +3,6 @@ module.exports = {
   testEnvironment: 'node',
   roots: ['<rootDir>/tests'],
   testMatch: ['**/__tests__/**/*.ts', '**/?(*.)+(spec|test).ts'],
-  moduleNameMapper: {
-    '^@/(.*)$': '<rootDir>/src/$1',
-    '^@types/(.*)$': '<rootDir>/src/types/$1',
-    '^@models/(.*)$': '<rootDir>/src/models/$1',
-    '^@parsers/(.*)$': '<rootDir>/src/parsers/$1',
-    '^@validators/(.*)$': '<rootDir>/src/validators/$1',
-    '^@utils/(.*)$': '<rootDir>/src/utils/$1',
-  },
   collectCoverageFrom: [
     'src/**/*.ts',
     '!src/**/*.d.ts',

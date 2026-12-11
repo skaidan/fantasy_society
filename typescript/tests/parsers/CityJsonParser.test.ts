@@ -1,4 +1,4 @@
-import { CityJsonParser, ParsingError, ValidationError } from '@parsers/index';
+import { CityJsonParser, ParsingError, ValidationError } from '../../src/parsers/index';
 import { readFileSync } from 'fs';
 import { join } from 'path';
 

@@ -4,7 +4,7 @@ import {
   isPointInPolygon,
   calculatePolygonCenter,
   boundsOverlap,
-} from '@utils/index';
+} from '../../src/utils/index';
 
 describe('Geometry utilities', () => {
   describe('calculateBounds', () => {
