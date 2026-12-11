@@ -9,6 +9,7 @@ import { CityJsonParser } from '../src/parsers/CityJsonParser';
 import { City } from '../src/models/City';
 import { BuildingClassifier } from '../src/services/BuildingClassifier';
 import { PopulationDistributor } from '../src/services/PopulationDistributor';
+import { generateStatistics } from '../src/services/population/statistics';
 
 const SAMPLES_DIR = path.join(__dirname, '..', '..', 'data', 'samples');
 const SAMPLES = ['greenway_wharf', 'moonlight', 'underhill'];
@@ -35,9 +36,9 @@ describe.each(SAMPLES)('snapshot: %s', (name) => {
   it('distributes population deterministically', () => {
     const classifier = new BuildingClassifier(city, { seed: SEED });
     const buildings = classifier.classifyAllBuildings();
-    const distributor = new PopulationDistributor(city, classifier, POPULATION, { seed: SEED });
+    const distributor = new PopulationDistributor(POPULATION, { seed: SEED });
     const occupancies = distributor.distributePopulation(buildings);
-    const stats = distributor.generateStatistics(occupancies);
+    const stats = generateStatistics(occupancies);
     expect({ occupancies, stats }).toMatchSnapshot();
   });
 });
