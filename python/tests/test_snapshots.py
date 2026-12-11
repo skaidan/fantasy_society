@@ -8,7 +8,7 @@ from pathlib import Path
 
 import pytest
 
-from fantasy_lore.autobuild_system import EnclavAutobuildSystem, SettlementType
+from fantasy_lore import EnclaveGenerator, SettlementType
 
 SNAPSHOT_DIR = Path(__file__).parent / "snapshots"
 SEEDS = [1, 42, 6578]
@@ -20,7 +20,7 @@ def _normalize(text: str) -> str:
 
 
 def _generate(stype: SettlementType, seed: int) -> str:
-    system = EnclavAutobuildSystem()
+    system = EnclaveGenerator()
     settlement = system.generate_settlement(stype, seed=seed)
     return system.export_to_json(settlement)
 

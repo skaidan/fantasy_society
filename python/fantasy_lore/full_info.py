@@ -8,7 +8,8 @@ Usage: python -m fantasy_lore.full_info [settlement_type] [seed]
 import argparse
 
 from .autobuild_cli import EnclaveCLI
-from .autobuild_system import EnclavAutobuildSystem, SettlementType
+from .enclave import EnclaveGenerator
+from .models import SettlementType
 
 
 def parse_args():
@@ -104,7 +105,7 @@ def main():
         seed = args.seed
 
     # Generate settlement
-    system = EnclavAutobuildSystem()
+    system = EnclaveGenerator()
     settlement = system.generate_settlement(settlement_type=settlement_type, seed=seed)
 
     # Display using CLI

@@ -10,7 +10,7 @@ import json
 from pathlib import Path
 
 from fantasy_lore.lore_builder import (
-    EnclaveLorelibrary,
+    LoreLibrary,
     PlaceType,
 )
 from fantasy_lore.paths import ANALYSIS_MD, ENCLAVES_MD, LORE_OUTPUT_DIR
@@ -23,7 +23,7 @@ def example_1_basic_usage():
     print("=" * 60 + "\n")
 
     # Create the library
-    lib = EnclaveLorelibrary(str(ANALYSIS_MD), str(ENCLAVES_MD))
+    lib = LoreLibrary(str(ANALYSIS_MD), str(ENCLAVES_MD))
 
     # Build the lore
     places = lib.build()

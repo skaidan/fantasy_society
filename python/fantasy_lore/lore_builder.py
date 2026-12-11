@@ -215,7 +215,7 @@ class LoreBuilder:
         return places
 
 
-class EnclaveLorelibrary:
+class LoreLibrary:
     """Main orchestrator for building enclave lore"""
 
     def __init__(self, analysis_path: str, enclaves_path: str, seed: int | None = None):
@@ -348,7 +348,7 @@ def main():
     enclaves_path = ENCLAVES_MD
 
     # Create lore builder
-    library = EnclaveLorelibrary(str(analysis_path), str(enclaves_path), seed=DEFAULT_LORE_SEED)
+    library = LoreLibrary(str(analysis_path), str(enclaves_path), seed=DEFAULT_LORE_SEED)
 
     # Build lore
     library.build()
