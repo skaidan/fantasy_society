@@ -24,5 +24,10 @@ export default tseslint.config(
     languageOptions: {
       globals: { ...globals.jest, ...globals.node },
     },
+  },
+  {
+    files: ['examples/**/*.ts'],
+    languageOptions: { globals: globals.node },
+    rules: { 'no-console': 'off' },
   }
 );

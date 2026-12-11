@@ -10,6 +10,7 @@ import * as fs from 'fs';
 import * as path from 'path';
 import { City } from '../src/models/City';
 import { BuildingClassifier } from '../src/services/BuildingClassifier';
+import type { BuildingType } from '../src/types/city-config.types';
 
 function formatPercentage(value: number): string {
   return value.toFixed(2) + '%';
@@ -51,7 +52,7 @@ function runExample(): void {
       .sort((a, b) => b[1] - a[1]);
 
     for (const [type, count] of sortedTypes) {
-      const pct = report.byPercentage[type as never];
+      const pct = report.byPercentage[type as BuildingType];
       console.log(`   • ${type.padEnd(25)} ${String(count).padStart(6)} (${pct.padStart(6)})`);
     }
 
