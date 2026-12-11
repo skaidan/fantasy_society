@@ -2,7 +2,7 @@ import json
 
 import pytest
 
-from fantasy_lore import EnclaveGenerator, SettlementType
+from fantasy_lore import CityDetails, EnclaveGenerator, FortificationDetails, SettlementType
 
 
 @pytest.fixture(scope="module")
@@ -31,10 +31,12 @@ def test_deterministic_with_seed(system, stype):
 
 
 def test_type_specific_fields(system):
-    assert len(system.generate_settlement(SettlementType.CITY, seed=42).districts) > 0
-    assert hasattr(
-        system.generate_settlement(SettlementType.FORTIFICATION, seed=42), "garrison_size"
-    )
+    city = system.generate_settlement(SettlementType.CITY, seed=42)
+    assert isinstance(city.details, CityDetails)
+    assert len(city.details.districts) > 0
+    fort = system.generate_settlement(SettlementType.FORTIFICATION, seed=42)
+    assert isinstance(fort.details, FortificationDetails)
+    assert fort.details.garrison_size
     assert len(system.generate_settlement(SettlementType.TRADING_POST, seed=42).shops) > 0
 
 

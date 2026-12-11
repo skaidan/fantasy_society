@@ -1,6 +1,6 @@
 """Generate a Village settlement."""
 
-from ..models import SettlementType
+from ..models import SettlementType, VillageDetails
 from ..tables import (
     VILLAGE_ADVERSITY_COUNT,
     VILLAGE_ADVERSITY_KINDS,
@@ -31,9 +31,11 @@ class VillageGenerator(SettlementGenerator):
     settlement_type = SettlementType.VILLAGE
     name_prefix = "Village"
     name_range = (100, 999)
+    details: VillageDetails
 
-    def _basic_info(self):
+    def _basic_info(self) -> None:
         """Basic Information"""
+        self.details = self.settlement.details = VillageDetails()
         # Location (d10)
         self.settlement.location = self.roller.select_from_table(
             VILLAGE_LOCATION, self.roller.roll(10)
@@ -55,10 +57,10 @@ class VillageGenerator(SettlementGenerator):
         adversity_name, adversity_count = self.roller.select_from_table(
             VILLAGE_ADVERSITY_COUNT, adversity_roll
         )
-        self.settlement.adversities_count = adversity_count
+        self.details.adversities_count = adversity_count
 
         # Generate adversities if any
-        self.settlement.adversities = []
+        self.details.adversities = []
         for _ in range(adversity_count):
             adversity_type_roll = self.roller.roll(20)
             adversity_type = self.roller.select_from_table(
@@ -70,7 +72,7 @@ class VillageGenerator(SettlementGenerator):
                 VILLAGE_ADVERSITY_SEVERITY, adversity_result_roll
             )
 
-            self.settlement.adversities.append(f"{adversity_type} ({result_severity})")
+            self.details.adversities.append(f"{adversity_type} ({result_severity})")
             self.settlement.modifiers["density"] = (
                 self.settlement.modifiers.get("density", 0) + result_mod
             )
@@ -87,7 +89,7 @@ class VillageGenerator(SettlementGenerator):
             VILLAGE_VISITOR_FLOW, self.roller.roll(20)
         )
 
-    def _community(self):
+    def _community(self) -> None:
         """Community Characteristics"""
         # Demographics (d20)
         self.settlement.demographics = self.roller.select_from_table(
@@ -124,7 +126,7 @@ class VillageGenerator(SettlementGenerator):
             VILLAGE_ATTITUDE, self.roller.roll(20)
         )
 
-    def _places(self):
+    def _places(self) -> None:
         """Places of Interest"""
         # Shops (based on size)
 
@@ -146,11 +148,11 @@ class VillageGenerator(SettlementGenerator):
             VILLAGE_WORSHIP_PLACES, min(worship_count, len(VILLAGE_WORSHIP_PLACES))
         )
 
-    def _lore(self):
+    def _lore(self) -> None:
         """Generate narrative description"""
         adversity_text = ""
-        if self.settlement.adversities:
-            adversity_text = f"\n\nChallenges: The village has faced {len(self.settlement.adversities)} adversity/adversities: {', '.join(self.settlement.adversities)}."
+        if self.details.adversities:
+            adversity_text = f"\n\nChallenges: The village has faced {len(self.details.adversities)} adversity/adversities: {', '.join(self.details.adversities)}."
 
         lore = f"""Village: {self.settlement.name}
 

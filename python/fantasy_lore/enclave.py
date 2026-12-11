@@ -61,7 +61,14 @@ class EnclaveGenerator:
 
     def export_to_json(self, settlement: Settlement) -> str:
         """Export settlement to JSON"""
-        return json.dumps(asdict(settlement), indent=2, default=str, ensure_ascii=False)
+        data = asdict(settlement)
+        # Transitional: keeps the pre-refactor JSON shape until the export is redesigned
+        data.pop("details")
+        modifiers = data.pop("modifiers")
+        data["characteristics"] = {}
+        data["modifiers"] = modifiers
+        data["lore"] = data.pop("lore")
+        return json.dumps(data, indent=2, default=str, ensure_ascii=False)
 
     def export_to_text(self, settlement: Settlement) -> str:
         """Export settlement as formatted text"""

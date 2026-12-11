@@ -1,6 +1,6 @@
 """Generate a Fortification settlement."""
 
-from ..models import SettlementType
+from ..models import FortificationDetails, SettlementType
 from ..tables import (
     FORTIFICATION_AGE,
     FORTIFICATION_COMMANDER_TYPE,
@@ -31,16 +31,18 @@ class FortificationGenerator(SettlementGenerator):
     settlement_type = SettlementType.FORTIFICATION
     name_prefix = "Fort"
     name_range = (100, 999)
+    details: FortificationDetails
 
-    def _basic_info(self):
+    def _basic_info(self) -> None:
         """Basic Information"""
+        self.details = self.settlement.details = FortificationDetails()
         # Location - Fortifications are strategic
         self.settlement.location = self.roller.select_from_table(
             FORTIFICATION_LOCATION, self.roller.roll(8)
         )
 
         # Type of Fortification
-        self.settlement.fortification_type = self.roller.select_from_table(
+        self.details.fortification_type = self.roller.select_from_table(
             FORTIFICATION_TYPES, self.roller.roll(6)
         )
 
@@ -56,8 +58,8 @@ class FortificationGenerator(SettlementGenerator):
         garrison_name, min_sol, max_sol = self.roller.select_from_table(
             FORTIFICATION_GARRISON, self.roller.roll(20)
         )
-        self.settlement.garrison_size = garrison_name
-        self.settlement.garrison_soldiers = self.roller.rng.randint(min_sol, max_sol)
+        self.details.garrison_size = garrison_name
+        self.details.garrison_soldiers = self.roller.rng.randint(min_sol, max_sol)
 
         # Specialty (fortification purpose in settlement context)
         self.settlement.specialty = self.roller.select_from_table(
@@ -69,10 +71,10 @@ class FortificationGenerator(SettlementGenerator):
             FORTIFICATION_VISITOR_FLOW, self.roller.roll(20)
         )
 
-    def _community(self):
+    def _community(self) -> None:
         """Community Characteristics"""
         # Purpose
-        self.settlement.purpose = self.roller.select_from_table(
+        self.details.purpose = self.roller.select_from_table(
             FORTIFICATION_PURPOSE, self.roller.roll(6)
         )
 
@@ -90,7 +92,7 @@ class FortificationGenerator(SettlementGenerator):
         self.settlement.population_density = "Military - Disciplined"
 
         # Morale
-        self.settlement.morale = self.roller.select_from_table(
+        self.details.morale = self.roller.select_from_table(
             FORTIFICATION_MORALE, self.roller.roll(20)
         )
 
@@ -109,13 +111,13 @@ class FortificationGenerator(SettlementGenerator):
             FORTIFICATION_WEALTH, self.roller.roll(20)
         )
 
-    def _places(self):
+    def _places(self) -> None:
         """Fortification Features"""
         # Military facilities
-        self.settlement.military_features = list(FORTIFICATION_MILITARY_FEATURES)
+        self.details.military_features = list(FORTIFICATION_MILITARY_FEATURES)
 
         # Support facilities
-        self.settlement.support_features = self.roller.rng.sample(
+        self.details.support_features = self.roller.rng.sample(
             FORTIFICATION_SUPPORT_FEATURES, self.roller.roll(4)
         )
 
@@ -130,7 +132,7 @@ class FortificationGenerator(SettlementGenerator):
         # Worship
         self.settlement.worship_places = list(FORTIFICATION_WORSHIP_PLACES)
 
-    def _lore(self):
+    def _lore(self) -> None:
         """Generate narrative"""
         # Build narrative summary based on characteristics
         size_desc = {
@@ -154,14 +156,14 @@ class FortificationGenerator(SettlementGenerator):
             "Strategic Position": "commands a vital strategic location",
             "Resource Protection": "defends valuable regional resources",
             "Outpost": "provides a remote outpost",
-        }.get(str(self.settlement.purpose), "serves its military purpose")
+        }.get(str(self.details.purpose), "serves its military purpose")
 
         morale_narrative = {
             "Low": "morale is concerning",
             "Fair": "morale is acceptable",
             "Good": "morale is strong",
             "Excellent": "morale is exceptional",
-        }.get(str(self.settlement.morale), "")
+        }.get(str(self.details.morale), "")
 
         relations_narrative = {
             "Hostile": "relations with neighbors are openly hostile",
@@ -181,7 +183,7 @@ class FortificationGenerator(SettlementGenerator):
 
 LOCATION: {self.settlement.location}
 
-This {age_desc if age_desc else "fortified"} {self.settlement.fortification_type.lower()} {purpose_narrative}. The garrison of {self.settlement.garrison_soldiers} soldiers maintains order and security under the command of a {str(self.settlement.leadership).lower()}.
+This {age_desc if age_desc else "fortified"} {self.details.fortification_type.lower()} {purpose_narrative}. The garrison of {self.details.garrison_soldiers} soldiers maintains order and security under the command of a {str(self.settlement.leadership).lower()}.
 
 STRUCTURAL STATUS:
 The fortification is {condition_narrative.lower()}. Currently, {morale_narrative.lower()} among the stationed forces.
@@ -190,12 +192,12 @@ TACTICAL POSITION:
 {relations_narrative.capitalize() if relations_narrative else "Relations with the outside world vary."}
 
 MILITARY INFRASTRUCTURE:
-Key facilities include {", ".join(self.settlement.military_features[:3])} for defensive operations, supplemented by {", ".join(self.settlement.support_features)} for garrison support.
+Key facilities include {", ".join(self.details.military_features[:3])} for defensive operations, supplemented by {", ".join(self.details.support_features)} for garrison support.
 
 SERVICES & AMENITIES:
 The garrison sustains itself through {", ".join(self.settlement.services)} and {", ".join(self.settlement.shops[:2])} for essential needs. A {self.settlement.worship_places[0].lower() if self.settlement.worship_places else "chapel"} provides spiritual comfort to those stationed here.
 
 OVERVIEW:
-This {self.settlement.fortification_type.lower()} represents {"a critical" if "Strategic" in str(self.settlement.purpose) else "an important"} military installation, {"struggling with" if "Low" in str(self.settlement.morale) else "maintaining"} {"difficult" if "Hostile" in str(self.settlement.attitude) else "manageable"} circumstances.""".strip()
+This {self.details.fortification_type.lower()} represents {"a critical" if "Strategic" in str(self.details.purpose) else "an important"} military installation, {"struggling with" if "Low" in str(self.details.morale) else "maintaining"} {"difficult" if "Hostile" in str(self.settlement.attitude) else "manageable"} circumstances.""".strip()
 
         self.settlement.lore = lore
