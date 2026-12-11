@@ -121,7 +121,7 @@ class TradingPostGenerator(SettlementGenerator):
         """Generate places of interest"""
         # Number of shops based on size
 
-        min_shops, max_shops = TRADING_POST_SIZE_TO_SHOPS.get(self.settlement.size, (1, 5))
+        min_shops, max_shops = TRADING_POST_SIZE_TO_SHOPS.get(self.settlement.size.label, (1, 5))
         shop_count = self.roller.rng.randint(min_shops, max_shops)
 
         # Sample shops list
@@ -150,8 +150,8 @@ LOCATION: {self.settlement.location}
 AGE: {self.settlement.age}
 SPECIALTY: {self.settlement.specialty}
 
-This {self.settlement.size.lower()} trading post serves as a hub for {self.settlement.visitor_flow.lower()}. 
-The settlement is in {self.settlement.condition.lower()} condition and is known to be {self.settlement.attitude.lower()}.
+This {str(self.settlement.size).lower()} trading post serves as a hub for {str(self.settlement.visitor_flow).lower()}. 
+The settlement is in {str(self.settlement.condition).lower()} condition and is known to be {str(self.settlement.attitude).lower()}.
 
 POPULATION & GOVERNANCE:
 - Demographics: {self.settlement.demographics}

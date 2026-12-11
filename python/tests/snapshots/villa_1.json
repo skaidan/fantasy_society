@@ -1,20 +1,59 @@
 {
-  "settlement_type": "SettlementType.VILLA",
+  "settlement_type": "villa",
   "name": "Villa #237",
   "seed": 1,
-  "location": "Desert",
-  "age": "Recent",
-  "specialty": "Craft - Artisan production",
-  "visitor_flow": "High - Constant stream",
-  "condition": "",
-  "size": "Small",
-  "demographics": "Mixed",
-  "attitude": "Unfriendly",
-  "population_density": "Very Dense",
-  "leadership": "Elected leader",
-  "law_enforcement": "Local guard",
-  "crime_rate": "Low",
-  "wealth": "Wealthy",
+  "location": {
+    "label": "Desert",
+    "description": ""
+  },
+  "age": {
+    "label": "Recent",
+    "description": ""
+  },
+  "specialty": {
+    "label": "Craft",
+    "description": "Artisan production"
+  },
+  "visitor_flow": {
+    "label": "High",
+    "description": "Constant stream"
+  },
+  "condition": {
+    "label": "",
+    "description": ""
+  },
+  "size": {
+    "label": "Small",
+    "description": ""
+  },
+  "demographics": {
+    "label": "Mixed",
+    "description": ""
+  },
+  "attitude": {
+    "label": "Unfriendly",
+    "description": ""
+  },
+  "population_density": {
+    "label": "Very Dense",
+    "description": ""
+  },
+  "leadership": {
+    "label": "Elected leader",
+    "description": ""
+  },
+  "law_enforcement": {
+    "label": "Local guard",
+    "description": ""
+  },
+  "crime_rate": {
+    "label": "Low",
+    "description": ""
+  },
+  "wealth": {
+    "label": "Wealthy",
+    "description": ""
+  },
   "shops": [
     "Stables",
     "Armor Smith",
@@ -31,7 +70,7 @@
   "worship_places": [
     "Temple"
   ],
-  "characteristics": {},
   "modifiers": {},
+  "details": null,
   "lore": "Villa: Villa #237\n\nLOCATION: Desert\nAGE: Recent\nSPECIALTY: Craft - Artisan production\n\nThis small villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nCOMMUNITY:\n- Demographics: Mixed\n- Population Density: Very Dense\n- Leadership: Elected leader\n- Law Enforcement: Local guard\n- Crime Rate: Low\n- Wealth: Wealthy\n- Attitude: Unfriendly\n\nESTABLISHMENTS:\nShops: Stables, Armor Smith, Tailor, Jeweler, Potter, Scribe, Blacksmith, Leatherworker\nServices: Healer\nWorship: Temple"
 }

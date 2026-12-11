@@ -7,12 +7,36 @@ from enum import Enum
 class SettlementType(Enum):
     """Supported settlement types"""
 
-    TRADING_POST = "puestos_comerciales"
-    VILLAGE = "pueblos"
-    VILLA = "villas"
-    CITY = "ciudades"
-    CAPITAL = "capitales"
-    FORTIFICATION = "fortificaciones"
+    TRADING_POST = "trading_post"
+    VILLAGE = "village"
+    VILLA = "villa"
+    CITY = "city"
+    CAPITAL = "capital"
+    FORTIFICATION = "fortification"
+
+
+@dataclass(frozen=True)
+class Entry:
+    """A table result: a short ``label`` plus an optional ``description``.
+
+    ``str(entry)`` is ``"label - description"`` (or just ``label``), the text the lore
+    and the reports have always shown. Code must branch on ``label``, never on substrings.
+    """
+
+    label: str
+    description: str = ""
+
+    def __str__(self) -> str:
+        return f"{self.label} - {self.description}" if self.description else self.label
+
+    def __format__(self, format_spec: str) -> str:
+        return format(str(self), format_spec)
+
+    def __bool__(self) -> bool:
+        return bool(self.label or self.description)
+
+
+EMPTY = Entry("")
 
 
 @dataclass
@@ -53,11 +77,11 @@ class CapitalDetails:
 class FortificationDetails:
     """Military data of a fortification."""
 
-    fortification_type: str = ""
-    garrison_size: str = ""
+    fortification_type: Entry = EMPTY
+    garrison_size: Entry = EMPTY
     garrison_soldiers: int = 0
-    purpose: str = ""
-    morale: str = ""
+    purpose: Entry = EMPTY
+    morale: Entry = EMPTY
     military_features: list[str] = field(default_factory=list)
     support_features: list[str] = field(default_factory=list)
 
@@ -74,21 +98,21 @@ class Settlement:
     seed: int | None = None
 
     # Basic information
-    location: str = ""
-    age: str = ""
-    specialty: str = ""
-    visitor_flow: str = ""
-    condition: str = ""
-    size: str = ""
+    location: Entry = EMPTY
+    age: Entry = EMPTY
+    specialty: Entry = EMPTY
+    visitor_flow: Entry = EMPTY
+    condition: Entry = EMPTY
+    size: Entry = EMPTY
 
     # Community
-    demographics: str = ""
-    attitude: str = ""
-    population_density: str = ""
-    leadership: str = ""
-    law_enforcement: str = ""
-    crime_rate: str = ""
-    wealth: str = ""
+    demographics: Entry = EMPTY
+    attitude: Entry = EMPTY
+    population_density: Entry = EMPTY
+    leadership: Entry = EMPTY
+    law_enforcement: Entry = EMPTY
+    crime_rate: Entry = EMPTY
+    wealth: Entry = EMPTY
 
     # Places of interest
     shops: list[str] = field(default_factory=list)

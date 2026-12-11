@@ -1,20 +1,59 @@
 {
-  "settlement_type": "SettlementType.VILLAGE",
+  "settlement_type": "village",
   "name": "Village #754",
   "seed": 42,
-  "location": "Forest - Woodland resources",
-  "age": "Recent",
-  "specialty": "Crafting - Artisan goods",
-  "visitor_flow": "Very Low - Remote isolation",
-  "condition": "",
-  "size": "Tiny",
-  "demographics": "Diverse - Many different backgrounds",
-  "attitude": "Hostile - Suspicious of outsiders",
-  "population_density": "Very Sparse",
-  "leadership": "Charismatic leader",
-  "law_enforcement": "Local watch",
-  "crime_rate": "Low - Infrequent crime",
-  "wealth": "Impoverished",
+  "location": {
+    "label": "Forest",
+    "description": "Woodland resources"
+  },
+  "age": {
+    "label": "Recent",
+    "description": ""
+  },
+  "specialty": {
+    "label": "Crafting",
+    "description": "Artisan goods"
+  },
+  "visitor_flow": {
+    "label": "Very Low",
+    "description": "Remote isolation"
+  },
+  "condition": {
+    "label": "",
+    "description": ""
+  },
+  "size": {
+    "label": "Tiny",
+    "description": ""
+  },
+  "demographics": {
+    "label": "Diverse",
+    "description": "Many different backgrounds"
+  },
+  "attitude": {
+    "label": "Hostile",
+    "description": "Suspicious of outsiders"
+  },
+  "population_density": {
+    "label": "Very Sparse",
+    "description": ""
+  },
+  "leadership": {
+    "label": "Charismatic leader",
+    "description": ""
+  },
+  "law_enforcement": {
+    "label": "Local watch",
+    "description": ""
+  },
+  "crime_rate": {
+    "label": "Low",
+    "description": "Infrequent crime"
+  },
+  "wealth": {
+    "label": "Impoverished",
+    "description": ""
+  },
   "shops": [
     "Healer",
     "Tailor"
@@ -25,12 +64,17 @@
   "worship_places": [
     "Altar"
   ],
-  "characteristics": {},
   "modifiers": {
     "density": -7,
     "adversity": -4,
     "wealth": -2,
     "crime": 2
+  },
+  "details": {
+    "adversities": [
+      "Incursion - External attack (Moderate)"
+    ],
+    "adversities_count": 1
   },
   "lore": "Village: Village #754\n\nLOCATION: Forest - Woodland resources\nAGE: Recent\nSPECIALTY: Crafting - Artisan goods\n\nThis tiny village is focused on crafting - artisan goods. \nThe community is diverse - many different backgrounds and very sparse.\nThe settlement is impoverished and known to be hostile - suspicious of outsiders.\n\nChallenges: The village has faced 1 adversity/adversities: Incursion - External attack (Moderate).\n\nCOMMUNITY:\n- Leadership: Charismatic leader\n- Law Enforcement: Local watch\n- Crime Rate: Low - Infrequent crime\n- Population Wealth: Impoverished\n- Community Attitude: Hostile - Suspicious of outsiders\n\nESTABLISHMENTS:\nShops: Healer, Tailor\nServices: Miller\nWorship: Altar"
 }

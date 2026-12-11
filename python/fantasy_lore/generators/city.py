@@ -1,6 +1,6 @@
 """Generate a City settlement with districts."""
 
-from ..models import CityDetails, District, SettlementType
+from ..models import CityDetails, District, Entry, SettlementType
 from ..tables import (
     CITY_AGE,
     CITY_ATTITUDE,
@@ -45,7 +45,7 @@ class CityGenerator(SettlementGenerator):
         )
 
         # Size (always large for cities)
-        self.settlement.size = "Large"
+        self.settlement.size = Entry("Large")
 
         # Specialty (city focus)
         self.settlement.specialty = self.roller.select_from_table(
@@ -53,7 +53,7 @@ class CityGenerator(SettlementGenerator):
         )
 
         # Visitor Flow (cities always have high flow)
-        self.settlement.visitor_flow = "Very High - Major destination"
+        self.settlement.visitor_flow = Entry("Very High", "Major destination")
 
         # Number of Districts (d4+2 = 3-6 districts)
         district_count = self.roller.roll(4) + 2
@@ -79,7 +79,7 @@ class CityGenerator(SettlementGenerator):
         )
 
         # Population Density - Always high for cities
-        self.settlement.population_density = "High - Urban density"
+        self.settlement.population_density = Entry("High", "Urban density")
 
         # Law Enforcement
         self.settlement.law_enforcement = self.roller.select_from_table(
