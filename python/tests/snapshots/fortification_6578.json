@@ -1,0 +1,35 @@
+{
+  "settlement_type": "SettlementType.FORTIFICATION",
+  "name": "Fort #648",
+  "seed": 6578,
+  "location": "Plains Fort",
+  "age": "Recent",
+  "specialty": "Trade checkpoint",
+  "visitor_flow": "High - Open to merchants/officials",
+  "condition": "Excellent",
+  "size": "Small",
+  "demographics": "",
+  "attitude": "Tense",
+  "population_density": "Military - Disciplined",
+  "leadership": "Military Commander",
+  "law_enforcement": "",
+  "crime_rate": "Moderate - Some petty crime",
+  "wealth": "Poor - Basic supplies only",
+  "shops": [
+    "Herbalist"
+  ],
+  "services": [
+    "Quartermaster",
+    "Tavern",
+    "Healer",
+    "Armorer",
+    "Blacksmith"
+  ],
+  "worship_places": [
+    "Chapel",
+    "Shrine"
+  ],
+  "characteristics": {},
+  "modifiers": {},
+  "lore": "Fort #648: Newly constructed modest stronghold\n\nLOCATION: Plains Fort\n\nThis newly constructed fortress defends valuable regional resources. The garrison of 175 soldiers maintains order and security under the command of a military commander.\n\nSTRUCTURAL STATUS:\nThe fortification is in excellent condition with recent repairs. Currently, morale is acceptable among the stationed forces.\n\nTACTICAL POSITION:\nRelations are strained and difficult\n\nMILITARY INFRASTRUCTURE:\nKey facilities include Barracks, Armory, Training Grounds for defensive operations, supplemented by Chapel, Infirmary, Kitchen, Command Center for garrison support.\n\nSERVICES & AMENITIES:\nThe garrison sustains itself through Quartermaster, Tavern, Healer, Armorer, Blacksmith and Herbalist for essential needs. A chapel provides spiritual comfort to those stationed here.\n\nOVERVIEW:\nThis fortress represents an important military installation, maintaining manageable circumstances."
+}

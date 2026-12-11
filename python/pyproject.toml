@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fantasy_lore"
+version = "0.1.0"
+description = "Procedural enclave settlement generator and city background lore builder"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff", "mypy"]
+
+[tool.setuptools]
+packages = ["fantasy_lore"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "I", "UP", "SIM"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+# Trailing whitespace inside multi-line lore/help strings is part of the output
+"fantasy_lore/autobuild_system.py" = ["W291"]
+"fantasy_lore/autobuild_cli.py" = ["W293"]
+"fantasy_lore/lore_cli.py" = ["W293"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["fantasy_lore"]
+
+[tool.mypy]
+python_version = "3.10"
+warn_unused_ignores = true
+warn_redundant_casts = true
+files = ["fantasy_lore"]

@@ -1,8 +1,0 @@
-[project]
-name = "fantasy_society"
-version = "0.1.0"
-description = "Society generator for fantasy worlds"
-requires-python = ">=3.9"
-
-[tool.setuptools]
-packages = ["fantasy_society"]
