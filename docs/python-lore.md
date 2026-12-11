@@ -28,7 +28,11 @@ The lore builder reads `enclaves.md` and `ENCLAVE_ANALYSIS.md` and writes to
 
 1. the `--data-dir PATH` option of the CLI (or the argument of the path functions),
 2. the `FANTASY_LORE_DATA_DIR` environment variable,
-3. the repository's `data/` folder (only exists for editable installs).
+3. the repository's `data/` folder, which only exists in a repository checkout
+   (editable install). With a regular install, pass `--data-dir` (before or after
+   the subcommand) or set `FANTASY_LORE_DATA_DIR`, e.g.
+   `fantasy-lore --data-dir ~/lore-data lore build` or
+   `export FANTASY_LORE_DATA_DIR=~/lore-data`.
 
 Settlement generation needs no data files.
 

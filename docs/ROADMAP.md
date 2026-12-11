@@ -41,15 +41,17 @@ Python
 ## Phase 2a — Python structure (done)
 
 - [x] Dice tables moved out of the generators into `tables.py` (one definition per distinct table; the identical crime-rate table of villa/city/capital is shared as `COMMON_CRIME_RATE`)
+  - The original "share the common tables" idea turned out to apply only to the crime-rate table; the location, age and other tables differ per type.
 - [x] `SettlementGenerator` base class with the fixed steps (basic info → community → places → lore); each type declares its tables and lore template
 - [x] Formatting separated from generation (`formatting.py` returns strings; the CLI and the interactive menu only print)
 - [x] One CLI with argparse subcommands (`fantasy-lore generate | lore | interactive`) registered in `[project.scripts]`, replacing `autobuild_cli.py`, `enclave_cli.py`, `full_info.py` and `lore_cli.py`
 - [x] Misspelled public names fixed (`EnclaveGenerator`, `LoreLibrary`) and identifiers unified in English (`_paso_1` → `_basic_info`), without deprecated aliases
-- [x] Data directory configurable (`--data-dir`, `FANTASY_LORE_DATA_DIR`); `paths.py` only provides the default, so non-editable installs work
+- [x] Data directory configurable (`--data-dir`, `FANTASY_LORE_DATA_DIR`). The built-in default only works from a repository checkout; non-editable installs must pass `--data-dir` or set `FANTASY_LORE_DATA_DIR`
 
 ## Phase 2b — Python model
 
 - [ ] Type `Settlement`: base fields plus optional typed sections (`CityDetails`, `FortificationDetails`, …) instead of ~17 attributes added at runtime and `getattr` checks in `formatting.py`
+- [ ] JSON export omits class-specific fields (districts, garrison, …) because they are not dataclass fields; the typed sections must be included in the export
 - [ ] Structured table entries (`key`, `label`, modifiers) instead of `"Label - description"` strings parsed with `'Strategic' in str(...)`
 - [ ] `SettlementType` values in English (`puestos_comerciales` → `trading_post`, …); regenerate the golden snapshots and update `docs/JSON_SCHEMA.md` if affected
 - [ ] Real extraction in `lore_builder.py` (today the regex already contains the names it "extracts")
