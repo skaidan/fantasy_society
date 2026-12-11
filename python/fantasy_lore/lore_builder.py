@@ -54,59 +54,36 @@ class EnclaveAnalysisExtractor:
             return f.read()
 
     def extract_places_from_analysis(self) -> list[Place]:
-        """Extract places mentioned in PASO 3 (LUGARES DE INTERÉS)"""
-        places = []
+        """Parse the places listed in PASO 3 (LUGARES DE INTERÉS).
 
-        # Extract shops section
-        shops_match = re.search(r"#### Shops.*?(?=####|\Z)", self.content, re.DOTALL)
-        if shops_match:
-            shops_section = shops_match.group(0)
-            shop_examples = re.findall(
-                r"(Baker|Butcher|Cooper|Carpenter|Herbalist|Blacksmith|Tailor|Alchemist|Artist|Bank|Jeweler|Mage|Armor Smith)",
-                shops_section,
-            )
-            for shop in dict.fromkeys(shop_examples):
+        Each ``#### <Heading>`` subsection holds an optional ``Default: <name> (note)`` line
+        and an optional ``Examples: a, b, c, etc.`` line; both are read as place names, in
+        document order.
+        """
+        section = re.search(
+            r"^### PASO 3: LUGARES DE INTER.S\s*$(.*?)(?=^#{1,3} |^---\s*$|\Z)",
+            self.content,
+            re.DOTALL | re.MULTILINE,
+        )
+        if section is None:
+            return []
+
+        places: list[Place] = []
+        for heading, body in re.findall(
+            r"^#### (.+?)\s*$(.*?)(?=^#### |\Z)", section.group(1), re.M | re.S
+        ):
+            spec = _ANALYSIS_SECTIONS.get(re.sub(r"\s*\(.*\)\s*$", "", heading).strip())
+            if spec is None:
+                continue
+            place_type, description, characteristics = spec
+            for name in _analysis_names(body):
                 places.append(
                     Place(
-                        name=shop,
-                        place_type=PlaceType.SHOP,
-                        description=f"A shop specializing in {shop.lower()} services",
+                        name=name,
+                        place_type=place_type,
+                        description=description.format(name=name.lower()),
                         enclave_type="general",
-                        related_characteristics=["Shops", "Commercial", "Trade"],
-                    )
-                )
-
-        # Extract services section
-        services_match = re.search(r"#### Services.*?(?=####|\Z)", self.content, re.DOTALL)
-        if services_match:
-            services_section = services_match.group(0)
-            service_examples = re.findall(
-                r"(Stables|Moneylenders|Hired Blades|Healers|Lodging|Guides|Inn)", services_section
-            )
-            for service in dict.fromkeys(service_examples):
-                places.append(
-                    Place(
-                        name=service,
-                        place_type=PlaceType.SERVICE,
-                        description=f"A service provider offering {service.lower()}",
-                        enclave_type="general",
-                        related_characteristics=["Services", "Essential", "Commerce"],
-                    )
-                )
-
-        # Extract worship places
-        worship_match = re.search(r"#### Places of Worship.*?(?=####|\Z)", self.content, re.DOTALL)
-        if worship_match:
-            worship_section = worship_match.group(0)
-            worship_examples = re.findall(r"(Temple|Shrine|Cult location)", worship_section)
-            for place in dict.fromkeys(worship_examples):
-                places.append(
-                    Place(
-                        name=place,
-                        place_type=PlaceType.WORSHIP,
-                        description="A place of spiritual gathering and worship",
-                        enclave_type="general",
-                        related_characteristics=["Religion", "Culture", "Community"],
+                        related_characteristics=list(characteristics),
                     )
                 )
 
@@ -114,8 +91,40 @@ class EnclaveAnalysisExtractor:
         return places
 
 
+# Heading of a PASO 3 subsection -> (place type, description template, characteristics)
+_ANALYSIS_SECTIONS: dict[str, tuple[PlaceType, str, tuple[str, ...]]] = {
+    "Shops": (
+        PlaceType.SHOP,
+        "A shop specializing in {name} services",
+        ("Shops", "Commercial", "Trade"),
+    ),
+    "Services": (
+        PlaceType.SERVICE,
+        "A service provider offering {name}",
+        ("Services", "Essential", "Commerce"),
+    ),
+    "Places of Worship": (
+        PlaceType.WORSHIP,
+        "A place of spiritual gathering and worship",
+        ("Religion", "Culture", "Community"),
+    ),
+}
+
+
+def _analysis_names(body: str) -> list[str]:
+    """Names from the ``Default:`` and ``Examples:`` lines of a subsection, without repeats."""
+    names: list[str] = []
+    for line in body.splitlines():
+        key, _, value = line.partition(":")
+        if key.strip() == "Default":
+            names.append(re.sub(r"\s*\(.*?\)", "", value).strip())
+        elif key.strip() == "Examples":
+            names.extend(item.strip() for item in value.split(","))
+    return [n for n in dict.fromkeys(names) if n and n.lower() not in ("etc", "etc.")]
+
+
 class EnclavesMarkdownExtractor:
-    """Extracts place information from enclaves.md (Spanish guide)"""
+    """Extracts the places of the pregenerated enclaves in enclaves.md (Spanish guide)"""
 
     def __init__(self, file_path: str):
         self.file_path = Path(file_path)
@@ -128,29 +137,62 @@ class EnclavesMarkdownExtractor:
             return f.read()
 
     def extract_pregenerated_places(self) -> list[Place]:
-        """Extract pregenerated enclave descriptions and their places"""
-        places = []
+        """Parse the ``**Tiendas:**``, ``**Servicios:**`` and ``**Lugar de culto:**`` entries.
 
-        # Look for pregenerated enclave sections
-        enclave_sections = re.findall(r"### (.+?)(?=###|\Z)", self.content, re.DOTALL)
+        The pregenerated enclaves list their shops and services as comma-separated
+        names ("2 posadas, vidente, taberna") and describe the worship place by its size.
+        """
+        places: list[Place] = []
 
-        for section in enclave_sections:
-            # Extract location/place names (capitalized words followed by description)
-            location_matches = re.findall(r"\*\*([A-Z][a-záéíóúñ\s]+)\*\*", section)
+        for match in re.finditer(
+            r"^\*\*(Tiendas|Servicios)(?::\*\*|\*\*\s*:)\s*(.+?)(?=\n\s*\n|\n\*\*|\Z)",
+            self.content,
+            re.M | re.S,
+        ):
+            place_type, characteristics = _PREGENERATED_LISTS[match.group(1)]
+            # The list ends at its first period; anything after it is prose
+            text = re.split(r"\.(?:\s|$)", re.sub(r"\s+", " ", match.group(2)))[0]
+            for item in text.split(","):
+                name = _clean_item(item)
+                if name:
+                    places.append(self._place(name, place_type, characteristics))
 
-            for location in location_matches:
-                places.append(
-                    Place(
-                        name=location.strip(),
-                        place_type=PlaceType.LOCATION,
-                        description="A location found in pregenerated enclaves",
-                        enclave_type="pregenerated",
-                        related_characteristics=["Location", "Landmark"],
-                    )
+        for match in re.finditer(
+            r"[Ll]ugar(?:es)? de culto(?: \d+)?:(?:\*\*)?\s*(?:```\s*)?-?\s*(?:\*\*)?Tama.o:\*\*\s*_([^_]+)_",
+            self.content,
+        ):
+            places.append(
+                self._place(
+                    _clean_item(match.group(1).rstrip(". ")),
+                    PlaceType.WORSHIP,
+                    ("Religion", "Culture", "Community"),
                 )
+            )
 
         self.places.extend(places)
         return places
+
+    @staticmethod
+    def _place(name: str, place_type: PlaceType, characteristics: tuple[str, ...]) -> Place:
+        return Place(
+            name=name,
+            place_type=place_type,
+            description="A place found in the pregenerated enclaves",
+            enclave_type="pregenerated",
+            related_characteristics=list(characteristics),
+        )
+
+
+_PREGENERATED_LISTS = {
+    "Tiendas": (PlaceType.SHOP, ("Shops", "Commercial", "Trade")),
+    "Servicios": (PlaceType.SERVICE, ("Services", "Essential", "Commerce")),
+}
+
+
+def _clean_item(text: str) -> str:
+    """Drop the quantity prefix ("2 posadas" -> "posadas") and capitalize the first letter."""
+    name = re.sub(r"^\d+\s+", "", text.strip())
+    return name[:1].upper() + name[1:]
 
 
 class LoreBuilder:
