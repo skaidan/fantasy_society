@@ -3,6 +3,16 @@
   "version": "0.1.0",
   "description": "Generate rich fantasy societies based on cities from watabou's Medieval Fantasy City Generator",
   "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
   "engines": {
     "node": ">=18.0.0"
   },
@@ -18,6 +28,7 @@
     "test:coverage": "jest --coverage",
     "docs": "typedoc",
     "typecheck": "tsc -p tsconfig.test.json",
+    "prepublishOnly": "npm run clean && npm run build",
     "clean": "rimraf dist coverage"
   },
   "keywords": [
