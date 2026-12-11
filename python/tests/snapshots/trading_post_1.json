@@ -1,0 +1,54 @@
+{
+  "settlement_type": "SettlementType.TRADING_POST",
+  "name": "Trading Post #138",
+  "seed": 1,
+  "location": "Desert - Arid, dry environment",
+  "age": "Recent",
+  "specialty": "Hospitality - Quality inn",
+  "visitor_flow": "Groups - Few visitors",
+  "condition": "Good",
+  "size": "Large",
+  "demographics": "Wide distribution - 20% primary, rest mixed",
+  "attitude": "Neutral - Distant but can be pleasant",
+  "population_density": "Balanced",
+  "leadership": "Hereditary ruler",
+  "law_enforcement": "Well-equipped guard",
+  "crime_rate": "Habitual crime",
+  "wealth": "Prosperous",
+  "shops": [
+    "Weaver",
+    "Blacksmith",
+    "Tavern",
+    "Tailor",
+    "Jeweler",
+    "Armor Smith",
+    "Baker",
+    "Herbalist",
+    "Potter",
+    "Bank",
+    "Artist",
+    "Leatherworker",
+    "Mason",
+    "Carpenter",
+    "Mage's Tower",
+    "Scribe"
+  ],
+  "services": [
+    "Inn",
+    "Healer",
+    "Stables",
+    "Hired Blades"
+  ],
+  "worship_places": [
+    "Shrine",
+    "Altar"
+  ],
+  "characteristics": {},
+  "modifiers": {
+    "visitor_flow": -1,
+    "size": 3,
+    "crime": 5,
+    "wealth": 3
+  },
+  "lore": "Trading Post: Trading Post #138\n\nLOCATION: Desert - Arid, dry environment\nAGE: Recent\nSPECIALTY: Hospitality - Quality inn\n\nThis large trading post serves as a hub for groups - few visitors. \nThe settlement is in good condition and is known to be neutral - distant but can be pleasant.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Wide distribution - 20% primary, rest mixed\n- Population Density: Balanced\n- Leadership: Hereditary ruler\n- Law Enforcement: Well-equipped guard\n- Crime Rate: Habitual crime\n- Population Wealth: Prosperous\n\nESTABLISHMENTS:\nShops: Weaver, Blacksmith, Tavern, Tailor, Jeweler, Armor Smith, Baker, Herbalist, Potter, Bank, Artist, Leatherworker, Mason, Carpenter, Mage's Tower, Scribe\nServices: Inn, Healer, Stables, Hired Blades\nWorship: Shrine, Altar"
+}
