@@ -1,20 +1,59 @@
 {
-  "settlement_type": "SettlementType.CITY",
+  "settlement_type": "city",
   "name": "City #754",
   "seed": 42,
-  "location": "Forest",
-  "age": "Young",
-  "specialty": "Military Center - Strategic garrison",
-  "visitor_flow": "Very High - Major destination",
-  "condition": "",
-  "size": "Large",
-  "demographics": "Homogeneous",
-  "attitude": "Friendly",
-  "population_density": "High - Urban density",
-  "leadership": "Oligarchy",
-  "law_enforcement": "Overwhelming",
-  "crime_rate": "Moderate",
-  "wealth": "Very Wealthy",
+  "location": {
+    "label": "Forest",
+    "description": ""
+  },
+  "age": {
+    "label": "Young",
+    "description": ""
+  },
+  "specialty": {
+    "label": "Military Center",
+    "description": "Strategic garrison"
+  },
+  "visitor_flow": {
+    "label": "Very High",
+    "description": "Major destination"
+  },
+  "condition": {
+    "label": "",
+    "description": ""
+  },
+  "size": {
+    "label": "Large",
+    "description": ""
+  },
+  "demographics": {
+    "label": "Homogeneous",
+    "description": ""
+  },
+  "attitude": {
+    "label": "Friendly",
+    "description": ""
+  },
+  "population_density": {
+    "label": "High",
+    "description": "Urban density"
+  },
+  "leadership": {
+    "label": "Oligarchy",
+    "description": ""
+  },
+  "law_enforcement": {
+    "label": "Overwhelming",
+    "description": ""
+  },
+  "crime_rate": {
+    "label": "Moderate",
+    "description": ""
+  },
+  "wealth": {
+    "label": "Very Wealthy",
+    "description": ""
+  },
   "shops": [
     "Carpenter",
     "Scribe",
@@ -54,7 +93,36 @@
     "Shrines",
     "Sacred Sites"
   ],
-  "characteristics": {},
   "modifiers": {},
+  "details": {
+    "districts": [
+      {
+        "name": "Common District",
+        "population": "Large",
+        "character": "Moderate"
+      },
+      {
+        "name": "Merchant District",
+        "population": "Medium",
+        "character": "Moderate"
+      },
+      {
+        "name": "Administrative Center",
+        "population": "Medium",
+        "character": "Moderate"
+      },
+      {
+        "name": "Temple Quarter",
+        "population": "Small",
+        "character": "Rich"
+      }
+    ],
+    "landmarks": [
+      "Bridges",
+      "Academy",
+      "Grand Temple",
+      "Monuments"
+    ]
+  },
   "lore": "City: City #754\n\nLOCATION: Forest\nAGE: Young\nGOVERNMENT: Oligarchy\nSIZE: Large Urban Center\n\nThis large city is divided into 4 distinct districts:\n\n  - Common District: Large, Moderate\n  - Merchant District: Medium, Moderate\n  - Administrative Center: Medium, Moderate\n  - Temple Quarter: Small, Rich\n\nCOMMUNITY:\n- Demographics: Homogeneous\n- Population Density: High - Urban density\n- Law Enforcement: Overwhelming\n- Crime Rate: Moderate\n- Wealth: Very Wealthy\n- Attitude: Friendly\n\nMAJOR LANDMARKS:\nBridges, Academy, Grand Temple, Monuments\n\nESTABLISHMENTS:\nShops: Carpenter, Scribe, Library, Jeweler, Butcher, Blacksmith, Potter, Alchemist, Baker, Mason... and many more\nServices: Guides, Stables, Blacksmith, Mages Guild, Guard Hire, Caravan Master, Healers, Banking\nWorship: Cathedral, Great Temple, Altars, Shrines, Sacred Sites"
 }

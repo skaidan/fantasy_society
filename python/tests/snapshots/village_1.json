@@ -1,20 +1,59 @@
 {
-  "settlement_type": "SettlementType.VILLAGE",
+  "settlement_type": "village",
   "name": "Village #237",
   "seed": 1,
-  "location": "Desert - Arid lands",
-  "age": "Recent",
-  "specialty": "Mining - Extracting minerals",
-  "visitor_flow": "Moderate - Some travelers",
-  "condition": "",
-  "size": "Large",
-  "demographics": "Diverse - Many different backgrounds",
-  "attitude": "Neutral - Tolerant",
-  "population_density": "Sparse",
-  "leadership": "Hereditary elder",
-  "law_enforcement": "None",
-  "crime_rate": "High - Common crime",
-  "wealth": "Impoverished",
+  "location": {
+    "label": "Desert",
+    "description": "Arid lands"
+  },
+  "age": {
+    "label": "Recent",
+    "description": ""
+  },
+  "specialty": {
+    "label": "Mining",
+    "description": "Extracting minerals"
+  },
+  "visitor_flow": {
+    "label": "Moderate",
+    "description": "Some travelers"
+  },
+  "condition": {
+    "label": "",
+    "description": ""
+  },
+  "size": {
+    "label": "Large",
+    "description": ""
+  },
+  "demographics": {
+    "label": "Diverse",
+    "description": "Many different backgrounds"
+  },
+  "attitude": {
+    "label": "Neutral",
+    "description": "Tolerant"
+  },
+  "population_density": {
+    "label": "Sparse",
+    "description": ""
+  },
+  "leadership": {
+    "label": "Hereditary elder",
+    "description": ""
+  },
+  "law_enforcement": {
+    "label": "None",
+    "description": ""
+  },
+  "crime_rate": {
+    "label": "High",
+    "description": "Common crime"
+  },
+  "wealth": {
+    "label": "Impoverished",
+    "description": ""
+  },
   "shops": [
     "Tinker",
     "Baker",
@@ -34,11 +73,14 @@
   "worship_places": [
     "Altar"
   ],
-  "characteristics": {},
   "modifiers": {
     "density": -5,
     "adversity": -4,
     "crime": -2
+  },
+  "details": {
+    "adversities": [],
+    "adversities_count": 0
   },
   "lore": "Village: Village #237\n\nLOCATION: Desert - Arid lands\nAGE: Recent\nSPECIALTY: Mining - Extracting minerals\n\nThis large village is focused on mining - extracting minerals. \nThe community is diverse - many different backgrounds and sparse.\nThe settlement is impoverished and known to be neutral - tolerant.\n\nCOMMUNITY:\n- Leadership: Hereditary elder\n- Law Enforcement: None\n- Crime Rate: High - Common crime\n- Population Wealth: Impoverished\n- Community Attitude: Neutral - Tolerant\n\nESTABLISHMENTS:\nShops: Tinker, Baker, Scribe, Leatherworker, Healer, Tailor, Weaver, Carpenter, Mason, Alchemist, Potter\nServices: Stable\nWorship: Altar"
 }

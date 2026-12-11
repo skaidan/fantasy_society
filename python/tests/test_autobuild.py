@@ -50,3 +50,16 @@ def test_exports(system):
 
 def test_batch(system):
     assert len(system.generate_multiple(10, SettlementType.VILLAGE)) == 10
+
+
+def test_json_shape(system):
+    city = json.loads(
+        system.export_to_json(system.generate_settlement(SettlementType.CITY, seed=42))
+    )
+    assert city["settlement_type"] == "city"
+    assert set(city["location"]) == {"label", "description"}
+    assert city["details"]["districts"][0].keys() == {"name", "population", "character"}
+    post = json.loads(
+        system.export_to_json(system.generate_settlement(SettlementType.TRADING_POST, seed=42))
+    )
+    assert post["details"] is None

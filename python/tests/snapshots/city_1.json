@@ -1,20 +1,59 @@
 {
-  "settlement_type": "SettlementType.CITY",
+  "settlement_type": "city",
   "name": "City #237",
   "seed": 1,
-  "location": "Crossroads",
-  "age": "Young",
-  "specialty": "Trade Hub - Major commerce",
-  "visitor_flow": "Very High - Major destination",
-  "condition": "",
-  "size": "Large",
-  "demographics": "Homogeneous",
-  "attitude": "Unfriendly",
-  "population_density": "High - Urban density",
-  "leadership": "Oligarchy",
-  "law_enforcement": "Strong",
-  "crime_rate": "Low",
-  "wealth": "Poor",
+  "location": {
+    "label": "Crossroads",
+    "description": ""
+  },
+  "age": {
+    "label": "Young",
+    "description": ""
+  },
+  "specialty": {
+    "label": "Trade Hub",
+    "description": "Major commerce"
+  },
+  "visitor_flow": {
+    "label": "Very High",
+    "description": "Major destination"
+  },
+  "condition": {
+    "label": "",
+    "description": ""
+  },
+  "size": {
+    "label": "Large",
+    "description": ""
+  },
+  "demographics": {
+    "label": "Homogeneous",
+    "description": ""
+  },
+  "attitude": {
+    "label": "Unfriendly",
+    "description": ""
+  },
+  "population_density": {
+    "label": "High",
+    "description": "Urban density"
+  },
+  "leadership": {
+    "label": "Oligarchy",
+    "description": ""
+  },
+  "law_enforcement": {
+    "label": "Strong",
+    "description": ""
+  },
+  "crime_rate": {
+    "label": "Low",
+    "description": ""
+  },
+  "wealth": {
+    "label": "Poor",
+    "description": ""
+  },
   "shops": [
     "Armor Smith",
     "Tavern",
@@ -54,7 +93,45 @@
     "Cathedral",
     "Great Temple"
   ],
-  "characteristics": {},
   "modifiers": {},
+  "details": {
+    "districts": [
+      {
+        "name": "Slums",
+        "population": "Large",
+        "character": "Moderate"
+      },
+      {
+        "name": "Military Quarter",
+        "population": "Large",
+        "character": "Poor"
+      },
+      {
+        "name": "Market Square",
+        "population": "Small",
+        "character": "Moderate"
+      },
+      {
+        "name": "Administrative Center",
+        "population": "Small",
+        "character": "Poor"
+      },
+      {
+        "name": "Merchant District",
+        "population": "Large",
+        "character": "Rich"
+      },
+      {
+        "name": "Noble Quarter",
+        "population": "Medium",
+        "character": "Rich"
+      }
+    ],
+    "landmarks": [
+      "Monuments",
+      "Theater",
+      "Plazas"
+    ]
+  },
   "lore": "City: City #237\n\nLOCATION: Crossroads\nAGE: Young\nGOVERNMENT: Oligarchy\nSIZE: Large Urban Center\n\nThis large city is divided into 6 distinct districts:\n\n  - Slums: Large, Moderate\n  - Military Quarter: Large, Poor\n  - Market Square: Small, Moderate\n  - Administrative Center: Small, Poor\n  - Merchant District: Large, Rich\n  - Noble Quarter: Medium, Rich\n\nCOMMUNITY:\n- Demographics: Homogeneous\n- Population Density: High - Urban density\n- Law Enforcement: Strong\n- Crime Rate: Low\n- Wealth: Poor\n- Attitude: Unfriendly\n\nMAJOR LANDMARKS:\nMonuments, Theater, Plazas\n\nESTABLISHMENTS:\nShops: Armor Smith, Tavern, Inn, Stables, Tailor, Jeweler, Blacksmith, Carpenter, Scribe, Library... and many more\nServices: Guard Hire, Information Broker, Guides, Blacksmith, Mages Guild, Stables, Healers, Caravan Master\nWorship: Sacred Sites, Altars, Shrines, Cathedral, Great Temple"
 }

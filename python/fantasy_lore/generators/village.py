@@ -130,7 +130,7 @@ class VillageGenerator(SettlementGenerator):
         """Places of Interest"""
         # Shops (based on size)
 
-        min_shops, max_shops = VILLAGE_SIZE_TO_SHOPS.get(self.settlement.size, (2, 4))
+        min_shops, max_shops = VILLAGE_SIZE_TO_SHOPS.get(self.settlement.size.label, (2, 4))
         shop_count = self.roller.rng.randint(min_shops, max_shops)
         self.settlement.shops = self.roller.rng.sample(
             VILLAGE_SHOPS, min(shop_count, len(VILLAGE_SHOPS))
@@ -160,9 +160,9 @@ LOCATION: {self.settlement.location}
 AGE: {self.settlement.age}
 SPECIALTY: {self.settlement.specialty}
 
-This {self.settlement.size.lower()} village is focused on {self.settlement.specialty.lower()}. 
-The community is {self.settlement.demographics.lower()} and {self.settlement.population_density.lower()}.
-The settlement is {self.settlement.wealth.lower()} and known to be {self.settlement.attitude.lower()}.{adversity_text}
+This {str(self.settlement.size).lower()} village is focused on {str(self.settlement.specialty).lower()}. 
+The community is {str(self.settlement.demographics).lower()} and {str(self.settlement.population_density).lower()}.
+The settlement is {str(self.settlement.wealth).lower()} and known to be {str(self.settlement.attitude).lower()}.{adversity_text}
 
 COMMUNITY:
 - Leadership: {self.settlement.leadership}

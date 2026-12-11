@@ -88,7 +88,7 @@ class VillaGenerator(SettlementGenerator):
     def _places(self) -> None:
         """Places of Interest"""
 
-        min_c, max_c = VILLA_SIZE_TO_COUNT.get(self.settlement.size, (5, 10))
+        min_c, max_c = VILLA_SIZE_TO_COUNT.get(self.settlement.size.label, (5, 10))
         shop_count = self.roller.rng.randint(min_c, max_c)
         self.settlement.shops = self.roller.rng.sample(
             VILLA_SHOPS, min(shop_count, len(VILLA_SHOPS))
@@ -108,7 +108,7 @@ LOCATION: {self.settlement.location}
 AGE: {self.settlement.age}
 SPECIALTY: {self.settlement.specialty}
 
-This {self.settlement.size.lower()} villa combines commerce and community. The settlement features both merchant activity and established community structures.
+This {str(self.settlement.size).lower()} villa combines commerce and community. The settlement features both merchant activity and established community structures.
 
 COMMUNITY:
 - Demographics: {self.settlement.demographics}

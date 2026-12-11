@@ -27,7 +27,14 @@ def test_generate_full_contains_name(capsys, stype):
 def test_type_is_case_insensitive(capsys):
     code, out, _ = run(capsys, "generate", "--type", "city", "--seed", "7", "--format", "json")
     assert code == 0
-    assert json.loads(out)["settlement_type"] == str(SettlementType.CITY)
+    assert json.loads(out)["settlement_type"] == "city"
+
+
+@pytest.mark.parametrize("text", ["TRADING_POST", "trading_post", "trading-post", "Trading_Post"])
+def test_type_accepts_name_and_value(capsys, text):
+    code, out, _ = run(capsys, "generate", "--type", text, "--seed", "7", "--format", "json")
+    assert code == 0
+    assert json.loads(out)["settlement_type"] == "trading_post"
 
 
 @pytest.mark.parametrize("stype", list(SettlementType))
@@ -79,7 +86,7 @@ def test_invalid_type_fails(capsys):
     assert code != 0
     assert out == ""
     assert "castle" in err
-    assert "CITY" in err
+    assert "city" in err
 
 
 def test_usage_error_returns_code(capsys):

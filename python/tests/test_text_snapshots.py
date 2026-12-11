@@ -15,7 +15,7 @@ import pytest
 
 from fantasy_lore import EnclaveGenerator, SettlementType
 from fantasy_lore.formatting import settlement_full
-from fantasy_lore.models import Settlement
+from fantasy_lore.models import Entry, Settlement
 
 TEXT_DIR = Path(__file__).parent / "snapshots" / "text"
 SEEDS = [1, 42, 6578]
@@ -27,6 +27,8 @@ def _plain(value: Any) -> Any:
     """Reduce a value to builtins so the dump does not depend on class layout."""
     if isinstance(value, Enum):
         return value.name
+    if isinstance(value, Entry):
+        return str(value)  # displayed text, independent of the label/description split
     if dataclasses.is_dataclass(value) and not isinstance(value, type):
         return {f.name: _plain(getattr(value, f.name)) for f in dataclasses.fields(value)}
     if isinstance(value, dict):
