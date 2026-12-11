@@ -13,8 +13,6 @@ from dataclasses import dataclass
 from enum import Enum
 from pathlib import Path
 
-from .paths import ANALYSIS_MD, ENCLAVES_MD, LORE_OUTPUT_DIR
-
 logger = logging.getLogger(__name__)
 
 DEFAULT_LORE_SEED = 42
@@ -338,31 +336,3 @@ class LoreLibrary:
             lines.append(f"\n{i}. {place.name} ({place.place_type.value})")
             lines.append(f"   {place.lore[:100]}...")
         return "\n".join(lines)
-
-
-def main():
-    """Main entry point"""
-    logging.basicConfig(level=logging.INFO, format="%(message)s")
-    # Setup paths
-    analysis_path = ANALYSIS_MD
-    enclaves_path = ENCLAVES_MD
-
-    # Create lore builder
-    library = LoreLibrary(str(analysis_path), str(enclaves_path), seed=DEFAULT_LORE_SEED)
-
-    # Build lore
-    library.build()
-
-    # Export results
-    output_dir = LORE_OUTPUT_DIR
-    output_dir.mkdir(parents=True, exist_ok=True)
-
-    library.export_json(str(output_dir / "enclave_lore.json"))
-    library.export_markdown(str(output_dir / "enclave_lore.md"))
-
-    # Print summary
-    print(library.summary())
-
-
-if __name__ == "__main__":
-    main()

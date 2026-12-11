@@ -9,16 +9,16 @@ import logging
 import sys
 
 from .lore_builder import DEFAULT_LORE_SEED, LoreLibrary, Place, PlaceType
-from .paths import ANALYSIS_MD, ENCLAVES_MD, LORE_OUTPUT_DIR
+from .paths import analysis_md, enclaves_md, lore_output_dir
 
 
 class EnclaveLoreCLI:
     """Command-line interface for enclave lore operations"""
 
     def __init__(self):
-        self.analysis_path = ANALYSIS_MD
-        self.enclaves_path = ENCLAVES_MD
-        self.output_dir = LORE_OUTPUT_DIR
+        self.analysis_path = analysis_md()
+        self.enclaves_path = enclaves_md()
+        self.output_dir = lore_output_dir()
         self.library = None
 
     def build(self, verbose: bool = True) -> None:
