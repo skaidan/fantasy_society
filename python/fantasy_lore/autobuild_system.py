@@ -83,20 +83,20 @@ class DiceRoller:
 
     def __init__(self, seed: int | None = None):
         if seed is not None:
-            random.seed(seed)
             self.seed = seed
         else:
             self.seed = random.randint(0, 1000000)
-            random.seed(self.seed)
+        # Private generator: never touches the global random state
+        self.rng = random.Random(self.seed)
 
     def roll(self, dice_type: int, modifier: int = 0) -> int:
         """Roll a single die with optional modifier"""
-        result = random.randint(1, dice_type)
+        result = self.rng.randint(1, dice_type)
         return max(1, result + modifier)  # Ensure never below 1
 
     def roll_multiple(self, count: int, dice_type: int, modifier: int = 0) -> int:
         """Roll multiple dice and sum results"""
-        total = sum(random.randint(1, dice_type) for _ in range(count))
+        total = sum(self.rng.randint(1, dice_type) for _ in range(count))
         return max(1, total + modifier)
 
     def select_from_table(self, table: list[tuple[int, Any]], roll: int) -> Any:
@@ -116,7 +116,7 @@ class TradingPostGenerator:
 
     def generate(self, name: str | None = None) -> Settlement:
         """Generate a complete trading post"""
-        self.settlement.name = name or f"Trading Post #{random.randint(1, 999)}"
+        self.settlement.name = name or f"Trading Post #{self.roller.rng.randint(1, 999)}"
         self.settlement.seed = self.roller.seed
 
         # Paso 1: Basic Information
@@ -325,7 +325,7 @@ class TradingPostGenerator:
         }
 
         min_shops, max_shops = size_to_shops.get(self.settlement.size, (1, 5))
-        shop_count = random.randint(min_shops, max_shops)
+        shop_count = self.roller.rng.randint(min_shops, max_shops)
 
         # Sample shops list
         shops = [
@@ -350,7 +350,7 @@ class TradingPostGenerator:
             "Potter",
             "Weaver",
         ]
-        self.settlement.shops = random.sample(shops, min(shop_count, len(shops)))
+        self.settlement.shops = self.roller.rng.sample(shops, min(shop_count, len(shops)))
 
         # Services
         services = [
@@ -363,13 +363,15 @@ class TradingPostGenerator:
             "Guides",
             "Caravan Master",
         ]
-        service_count = random.randint(1, 4)
-        self.settlement.services = random.sample(services, min(service_count, len(services)))
+        service_count = self.roller.rng.randint(1, 4)
+        self.settlement.services = self.roller.rng.sample(
+            services, min(service_count, len(services))
+        )
 
         # Worship places
         worship_places = ["Temple", "Shrine", "Cult Location", "Altar"]
-        worship_count = random.randint(1, 2)
-        self.settlement.worship_places = random.sample(
+        worship_count = self.roller.rng.randint(1, 2)
+        self.settlement.worship_places = self.roller.rng.sample(
             worship_places, min(worship_count, len(worship_places))
         )
 
@@ -415,7 +417,7 @@ class VillageGenerator:
 
         self.settlement = Settlement(
             settlement_type=SettlementType.VILLAGE,
-            name=name or f"Village #{random.randint(100, 999)}",
+            name=name or f"Village #{self.roller.rng.randint(100, 999)}",
             seed=self.roller.seed,
         )
 
@@ -657,20 +659,20 @@ class VillageGenerator:
         ]
 
         min_shops, max_shops = size_to_shops.get(self.settlement.size, (2, 4))
-        shop_count = random.randint(min_shops, max_shops)
-        self.settlement.shops = random.sample(shops_list, min(shop_count, len(shops_list)))
+        shop_count = self.roller.rng.randint(min_shops, max_shops)
+        self.settlement.shops = self.roller.rng.sample(shops_list, min(shop_count, len(shops_list)))
 
         # Services (1-2 for villages)
         services_list = ["Inn", "Healer", "Blacksmith", "Stable", "Miller", "Herbalist"]
         service_count = self.roller.roll(2)
-        self.settlement.services = random.sample(
+        self.settlement.services = self.roller.rng.sample(
             services_list, min(service_count, len(services_list))
         )
 
         # Worship (1-2)
         worship_list = ["Temple", "Shrine", "Sacred Grove", "Altar"]
         worship_count = self.roller.roll(2)
-        self.settlement.worship_places = random.sample(
+        self.settlement.worship_places = self.roller.rng.sample(
             worship_list, min(worship_count, len(worship_list))
         )
 
@@ -718,7 +720,7 @@ class VillaGenerator:
 
         self.settlement = Settlement(
             settlement_type=SettlementType.VILLA,
-            name=name or f"Villa #{random.randint(100, 999)}",
+            name=name or f"Villa #{self.roller.rng.randint(100, 999)}",
             seed=self.roller.seed,
         )
 
@@ -896,14 +898,14 @@ class VillaGenerator:
             "Very Large": (15, 30),
         }
         min_c, max_c = size_to_count.get(self.settlement.size, (5, 10))
-        shop_count = random.randint(min_c, max_c)
-        self.settlement.shops = random.sample(shops_list, min(shop_count, len(shops_list)))
+        shop_count = self.roller.rng.randint(min_c, max_c)
+        self.settlement.shops = self.roller.rng.sample(shops_list, min(shop_count, len(shops_list)))
 
         services_list = ["Inn", "Stables", "Healer", "Guides", "Blacksmith", "Banking"]
-        self.settlement.services = random.sample(services_list, self.roller.roll(3))
+        self.settlement.services = self.roller.rng.sample(services_list, self.roller.roll(3))
 
         worship_list = ["Temple", "Shrine", "Altar", "Sacred Site"]
-        self.settlement.worship_places = random.sample(worship_list, self.roller.roll(2))
+        self.settlement.worship_places = self.roller.rng.sample(worship_list, self.roller.roll(2))
 
     def _generate_lore(self):
         """Generate narrative"""
@@ -945,7 +947,7 @@ class CityGenerator:
         """Generate complete city"""
         self.settlement = Settlement(
             settlement_type=SettlementType.CITY,
-            name=name or f"City #{random.randint(100, 999)}",
+            name=name or f"City #{self.roller.rng.randint(100, 999)}",
             seed=self.roller.seed,
         )
 
@@ -1029,7 +1031,9 @@ class CityGenerator:
             "Military Quarter",
         ]
 
-        selected_types = random.sample(district_types, min(district_count, len(district_types)))
+        selected_types = self.roller.rng.sample(
+            district_types, min(district_count, len(district_types))
+        )
         for _i, dtype in enumerate(selected_types):
             self.settlement.districts.append(
                 {
@@ -1114,7 +1118,9 @@ class CityGenerator:
         ]
 
         landmark_count = self.roller.roll(4) + 2
-        self.settlement.landmarks = random.sample(landmarks, min(landmark_count, len(landmarks)))
+        self.settlement.landmarks = self.roller.rng.sample(
+            landmarks, min(landmark_count, len(landmarks))
+        )
 
         # Create shop distribution across districts
         shops = [
@@ -1139,7 +1145,7 @@ class CityGenerator:
             "Weaver",
             "Alchemist",
         ]
-        self.settlement.shops = random.sample(shops, min(20, len(shops)))
+        self.settlement.shops = self.roller.rng.sample(shops, min(20, len(shops)))
 
         # Major services
         services = [
@@ -1154,11 +1160,11 @@ class CityGenerator:
             "Information Broker",
             "Mages Guild",
         ]
-        self.settlement.services = random.sample(services, min(8, len(services)))
+        self.settlement.services = self.roller.rng.sample(services, min(8, len(services)))
 
         # Worship
         worship = ["Great Temple", "Cathedral", "Shrines", "Altars", "Sacred Sites"]
-        self.settlement.worship_places = random.sample(worship, min(5, len(worship)))
+        self.settlement.worship_places = self.roller.rng.sample(worship, min(5, len(worship)))
 
     def _generate_lore(self):
         """Generate narrative"""
@@ -1211,7 +1217,7 @@ class CapitalGenerator:
         """Generate complete capital"""
         self.settlement = Settlement(
             settlement_type=SettlementType.CAPITAL,
-            name=name or f"Capital #{random.randint(100, 999)}",
+            name=name or f"Capital #{self.roller.rng.randint(100, 999)}",
             seed=self.roller.seed,
         )
 
@@ -1367,7 +1373,7 @@ class CapitalGenerator:
             "Museum",
             "Gates",
         ]
-        self.settlement.landmarks = random.sample(landmarks, min(8, len(landmarks)))
+        self.settlement.landmarks = self.roller.rng.sample(landmarks, min(8, len(landmarks)))
 
         # Extensive shops
         shops = [
@@ -1470,7 +1476,7 @@ class FortificationGenerator:
         """Generate complete fortification"""
         self.settlement = Settlement(
             settlement_type=SettlementType.FORTIFICATION,
-            name=name or f"Fort #{random.randint(100, 999)}",
+            name=name or f"Fort #{self.roller.rng.randint(100, 999)}",
             seed=self.roller.seed,
         )
 
@@ -1540,7 +1546,7 @@ class FortificationGenerator:
             garrison_table, self.roller.roll(20)
         )
         self.settlement.garrison_size = garrison_name
-        self.settlement.garrison_soldiers = random.randint(min_sol, max_sol)
+        self.settlement.garrison_soldiers = self.roller.rng.randint(min_sol, max_sol)
 
         # Specialty (fortification purpose in settlement context)
         specialty_table = [
@@ -1662,15 +1668,15 @@ class FortificationGenerator:
 
         # Support facilities
         support = ["Infirmary", "Supply Store", "Kitchen", "Chapel", "Command Center"]
-        self.settlement.support_features = random.sample(support, self.roller.roll(4))
+        self.settlement.support_features = self.roller.rng.sample(support, self.roller.roll(4))
 
         # Services for garrison
         services = ["Blacksmith", "Armorer", "Healer", "Quartermaster", "Tavern"]
-        self.settlement.services = random.sample(services, min(5, len(services)))
+        self.settlement.services = self.roller.rng.sample(services, min(5, len(services)))
 
         # Limited shops (mostly military-focused)
         shops = ["Blacksmith", "Armorer", "Leatherworker", "Weaponsmith", "Herbalist"]
-        self.settlement.shops = random.sample(shops, self.roller.roll(3))
+        self.settlement.shops = self.roller.rng.sample(shops, self.roller.roll(3))
 
         # Worship
         self.settlement.worship_places = ["Chapel", "Shrine"]
