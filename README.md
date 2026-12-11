@@ -49,7 +49,8 @@ Guide: [docs/typescript-cities.md](docs/typescript-cities.md). Export format:
 
 The earlier city-to-enclave integration (generating enclaves from a parsed
 city) was removed when the two systems were separated; a new integration is
-pending. Historical reports are in [docs/archive/](docs/archive/).
+pending. The quality and architecture plan is in
+[docs/ROADMAP.md](docs/ROADMAP.md). Historical reports are in [docs/archive/](docs/archive/).
 
 ## License
 

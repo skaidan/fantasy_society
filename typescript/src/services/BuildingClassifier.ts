@@ -124,15 +124,15 @@ export class BuildingClassifier {
   ): DistrictAllocation[] {
     const districtBuildings = this.groupBuildingsByDistrict(buildings);
 
-    return districts.map(district => {
+    return districts.map((district) => {
       const buildingsInDistrict = districtBuildings.get(district.id) || [];
       const totalBuildings = buildingsInDistrict.length;
 
       // Calculate allocations
       const nobleSeries = Math.max(1, this.rng.nextInt(2) + 1); // 1-2 noble estates
-      const merchantHouses = Math.round(totalBuildings * this.rng.nextInt(5) / 100 + 0.05); // 5-10%
-      const craftsmanWorkshops = Math.round(totalBuildings * (this.rng.nextInt(5) + 10) / 100); // 10-15%
-      const publicBuildings = Math.round(totalBuildings * this.rng.nextInt(5) / 100 + 0.05); // 5-10%
+      const merchantHouses = Math.round((totalBuildings * this.rng.nextInt(5)) / 100 + 0.05); // 5-10%
+      const craftsmanWorkshops = Math.round((totalBuildings * (this.rng.nextInt(5) + 10)) / 100); // 10-15%
+      const publicBuildings = Math.round((totalBuildings * this.rng.nextInt(5)) / 100 + 0.05); // 5-10%
 
       return {
         district,
@@ -140,7 +140,8 @@ export class BuildingClassifier {
         merchantHouses,
         craftsmanWorkshops,
         publicBuildings,
-        commonHouses: totalBuildings - nobleSeries - merchantHouses - craftsmanWorkshops - publicBuildings,
+        commonHouses:
+          totalBuildings - nobleSeries - merchantHouses - craftsmanWorkshops - publicBuildings,
         totalAllocated: totalBuildings,
       };
     });
@@ -195,7 +196,14 @@ export class BuildingClassifier {
    * Select a public building type randomly
    */
   private selectPublicBuildingType(): BuildingType {
-    const publicTypes: BuildingType[] = ['temple', 'tavern', 'inn', 'market', 'guardhouse', 'administrative'];
+    const publicTypes: BuildingType[] = [
+      'temple',
+      'tavern',
+      'inn',
+      'market',
+      'guardhouse',
+      'administrative',
+    ];
     return publicTypes[this.rng.nextInt(publicTypes.length)];
   }
 
@@ -257,7 +265,9 @@ export class BuildingClassifier {
   /**
    * Get classification breakdown by district
    */
-  private getClassificationByDistrict(buildings: Building[]): Record<string, Record<BuildingType, number>> {
+  private getClassificationByDistrict(
+    buildings: Building[]
+  ): Record<string, Record<BuildingType, number>> {
     const result: Record<string, Record<BuildingType, number>> = {};
 
     for (const building of buildings) {

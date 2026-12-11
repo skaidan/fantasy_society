@@ -29,9 +29,23 @@ describe('BuildingClassifier', () => {
 
       for (const building of classifiedBuildings) {
         expect(building.type).toBeDefined();
-        expect(['noble_estate', 'merchant_house', 'craftsman_workshop', 'common_house', 
-                'tenement', 'temple', 'tavern', 'inn', 'market', 'guardhouse', 
-                'administrative', 'warehouse', 'mill', 'forge', 'other']).toContain(building.type);
+        expect([
+          'noble_estate',
+          'merchant_house',
+          'craftsman_workshop',
+          'common_house',
+          'tenement',
+          'temple',
+          'tavern',
+          'inn',
+          'market',
+          'guardhouse',
+          'administrative',
+          'warehouse',
+          'mill',
+          'forge',
+          'other',
+        ]).toContain(building.type);
       }
     });
 
@@ -63,7 +77,15 @@ describe('BuildingClassifier', () => {
   describe('Deterministic Generation', () => {
     it('should generate same results with same seed', () => {
       const seed = 54321;
-      const samplePath = path.join(__dirname, '..', '..', '..', 'data', 'samples', 'underhill.json');
+      const samplePath = path.join(
+        __dirname,
+        '..',
+        '..',
+        '..',
+        'data',
+        'samples',
+        'underhill.json'
+      );
       const cityData = JSON.parse(fs.readFileSync(samplePath, 'utf-8'));
       const city = new City(cityData);
 
@@ -83,7 +105,15 @@ describe('BuildingClassifier', () => {
     });
 
     it('should generate different results with different seeds', () => {
-      const samplePath = path.join(__dirname, '..', '..', '..', 'data', 'samples', 'underhill.json');
+      const samplePath = path.join(
+        __dirname,
+        '..',
+        '..',
+        '..',
+        'data',
+        'samples',
+        'underhill.json'
+      );
       const cityData = JSON.parse(fs.readFileSync(samplePath, 'utf-8'));
 
       const classifier1 = new BuildingClassifier(new City(cityData), 11111);
@@ -142,7 +172,10 @@ describe('BuildingClassifier', () => {
 
       // Each district should have building counts
       for (const districtBreakdown of Object.values(report.byDistrict)) {
-        const districtTotal = Object.values(districtBreakdown).reduce((a: number, b: number) => a + b, 0);
+        const districtTotal = Object.values(districtBreakdown).reduce(
+          (a: number, b: number) => a + b,
+          0
+        );
         expect(districtTotal).toBeGreaterThan(0);
       }
     });
@@ -173,7 +206,15 @@ describe('BuildingClassifier', () => {
   describe('Distribution Consistency', () => {
     it('should allocate buildings consistently across repeated calls', () => {
       const seed = 77777;
-      const samplePath = path.join(__dirname, '..', '..', '..', 'data', 'samples', 'underhill.json');
+      const samplePath = path.join(
+        __dirname,
+        '..',
+        '..',
+        '..',
+        'data',
+        'samples',
+        'underhill.json'
+      );
       const cityData = JSON.parse(fs.readFileSync(samplePath, 'utf-8'));
 
       const results = [];
@@ -201,7 +242,12 @@ describe('BuildingClassifier', () => {
         // Most districts should have at least 1 noble estate
         const hasNobleEstate = (districtBreakdown as Record<string, number>).noble_estate >= 1;
         // Allow some small districts to not have one
-        if (Object.values(districtBreakdown as Record<string, number>).reduce((a: number, b: number) => a + b, 0) > 100) {
+        if (
+          Object.values(districtBreakdown as Record<string, number>).reduce(
+            (a: number, b: number) => a + b,
+            0
+          ) > 100
+        ) {
           expect(hasNobleEstate).toBe(true);
         }
       }
@@ -211,7 +257,15 @@ describe('BuildingClassifier', () => {
   describe('Edge Cases', () => {
     it('should handle cities with no buildings gracefully', () => {
       // This is a theoretical test - actual cities from the generator have buildings
-      const samplePath = path.join(__dirname, '..', '..', '..', 'data', 'samples', 'underhill.json');
+      const samplePath = path.join(
+        __dirname,
+        '..',
+        '..',
+        '..',
+        'data',
+        'samples',
+        'underhill.json'
+      );
       const cityData = JSON.parse(fs.readFileSync(samplePath, 'utf-8'));
       const city = new City(cityData);
       const classifier = new BuildingClassifier(city, 1);
@@ -223,7 +277,15 @@ describe('BuildingClassifier', () => {
     });
 
     it('should handle extreme seed values', () => {
-      const samplePath = path.join(__dirname, '..', '..', '..', 'data', 'samples', 'underhill.json');
+      const samplePath = path.join(
+        __dirname,
+        '..',
+        '..',
+        '..',
+        'data',
+        'samples',
+        'underhill.json'
+      );
       const cityData = JSON.parse(fs.readFileSync(samplePath, 'utf-8'));
 
       const classifier1 = new BuildingClassifier(new City(cityData), 0);
@@ -238,7 +300,15 @@ describe('BuildingClassifier', () => {
 
   describe('Type Preservation', () => {
     it('should not modify building coordinates during classification', () => {
-      const samplePath = path.join(__dirname, '..', '..', '..', 'data', 'samples', 'underhill.json');
+      const samplePath = path.join(
+        __dirname,
+        '..',
+        '..',
+        '..',
+        'data',
+        'samples',
+        'underhill.json'
+      );
       const cityData = JSON.parse(fs.readFileSync(samplePath, 'utf-8'));
       const city = new City(cityData);
       const classifier = new BuildingClassifier(city, 55555);

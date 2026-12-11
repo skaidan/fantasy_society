@@ -24,8 +24,12 @@ export class City {
    * Get feature by ID
    */
   getFeatureById(id: string): CityExport['features'][number] | undefined {
-    return this.data.features.find((feature: CityExport['features'][number]) => 
-      typeof feature === 'object' && feature !== null && 'id' in feature && (feature as Record<string, unknown>).id === id
+    return this.data.features.find(
+      (feature: CityExport['features'][number]) =>
+        typeof feature === 'object' &&
+        feature !== null &&
+        'id' in feature &&
+        (feature as Record<string, unknown>).id === id
     );
   }
 
@@ -97,7 +101,13 @@ export class City {
    */
   getFeatureIds(): string[] {
     return this.data.features
-      .filter((feature: CityExport['features'][number]) => typeof feature === 'object' && feature !== null && 'id' in feature)
-      .map((feature: CityExport['features'][number]) => (feature as Record<string, unknown>).id as string);
+      .filter(
+        (feature: CityExport['features'][number]) =>
+          typeof feature === 'object' && feature !== null && 'id' in feature
+      )
+      .map(
+        (feature: CityExport['features'][number]) =>
+          (feature as Record<string, unknown>).id as string
+      );
   }
 }

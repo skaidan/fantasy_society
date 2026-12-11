@@ -59,7 +59,7 @@ describe('FactionGenerator', () => {
 
     it('should have diverse faction types', () => {
       const factions = generator.generateFactions(100, 8);
-      const types = new Set(factions.map(f => f.type));
+      const types = new Set(factions.map((f) => f.type));
 
       expect(types.size).toBeGreaterThan(2);
     });
@@ -69,7 +69,7 @@ describe('FactionGenerator', () => {
     it('should generate realistic names', () => {
       const factions = generator.generateFactions(100, 10);
 
-      factions.forEach(faction => {
+      factions.forEach((faction) => {
         expect(faction.name).toBeTruthy();
         expect(faction.name.split(' ').length).toBeGreaterThanOrEqual(2);
       });
@@ -78,7 +78,7 @@ describe('FactionGenerator', () => {
     it('should generate descriptions', () => {
       const factions = generator.generateFactions(100, 5);
 
-      factions.forEach(faction => {
+      factions.forEach((faction) => {
         expect(faction.description).toBeTruthy();
         expect(faction.description.length).toBeGreaterThan(10);
       });
@@ -87,7 +87,7 @@ describe('FactionGenerator', () => {
     it('should generate primary goals', () => {
       const factions = generator.generateFactions(100, 3);
 
-      factions.forEach(faction => {
+      factions.forEach((faction) => {
         expect(faction.primaryGoal).toBeDefined();
         expect(faction.primaryGoal.id).toBeDefined();
         expect(faction.primaryGoal.description).toBeDefined();
@@ -99,7 +99,7 @@ describe('FactionGenerator', () => {
     it('should generate beliefs', () => {
       const factions = generator.generateFactions(100, 3);
 
-      factions.forEach(faction => {
+      factions.forEach((faction) => {
         expect(faction.beliefs).toBeDefined();
         expect(Array.isArray(faction.beliefs)).toBe(true);
       });
@@ -108,7 +108,7 @@ describe('FactionGenerator', () => {
     it('should generate valid wealth', () => {
       const factions = generator.generateFactions(100, 5);
 
-      factions.forEach(faction => {
+      factions.forEach((faction) => {
         expect(faction.wealth).toBeGreaterThan(0);
         expect(typeof faction.wealth).toBe('number');
       });
@@ -117,7 +117,7 @@ describe('FactionGenerator', () => {
     it('should assign territories', () => {
       const factions = generator.generateFactions(100, 5);
 
-      factions.forEach(faction => {
+      factions.forEach((faction) => {
         expect(faction.territories).toBeDefined();
         expect(Array.isArray(faction.territories)).toBe(true);
         expect(faction.territories.length).toBeGreaterThan(0);
@@ -127,7 +127,7 @@ describe('FactionGenerator', () => {
     it('should mark factions as active', () => {
       const factions = generator.generateFactions(100, 3);
 
-      factions.forEach(faction => {
+      factions.forEach((faction) => {
         expect(faction.isActive).toBe(true);
       });
     });
@@ -135,7 +135,7 @@ describe('FactionGenerator', () => {
     it('should have founding years', () => {
       const factions = generator.generateFactions(100, 3);
 
-      factions.forEach(faction => {
+      factions.forEach((faction) => {
         expect(faction.foundedYear).toBeDefined();
         expect(faction.foundedYear).toBeGreaterThan(1800);
         expect(faction.foundedYear).toBeLessThanOrEqual(new Date().getFullYear());
@@ -153,7 +153,7 @@ describe('FactionGenerator', () => {
     it('criminals should have negative reputation', () => {
       const gen = new FactionGenerator(99);
       const factions = gen.generateFactions(100, 8);
-      const criminal = factions.find(f => f.type === 'criminal');
+      const criminal = factions.find((f) => f.type === 'criminal');
 
       if (criminal) {
         expect(criminal.reputation).toBeLessThan(0);
@@ -169,8 +169,8 @@ describe('FactionGenerator', () => {
       const factions1 = gen1.generateFactions(100, 8);
       const factions2 = gen2.generateFactions(100, 8);
 
-      const merchant1 = factions1.find(f => f.type === 'merchant');
-      const merchant2 = factions2.find(f => f.type === 'merchant');
+      const merchant1 = factions1.find((f) => f.type === 'merchant');
+      const merchant2 = factions2.find((f) => f.type === 'merchant');
 
       if (merchant1 && merchant2) {
         expect(merchant1.wealth).toBeGreaterThan(10000);

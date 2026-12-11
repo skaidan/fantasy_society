@@ -17,9 +17,7 @@ export interface Bounds {
 /**
  * Calculate bounds from a list of coordinate arrays [lng, lat]
  */
-export function calculateBounds(
-  coordinates: Array<[number, number]>
-): Bounds | null {
+export function calculateBounds(coordinates: Array<[number, number]>): Bounds | null {
   if (coordinates.length === 0) {
     return null;
   }
@@ -43,10 +41,7 @@ export function calculateBounds(
  * Calculate distance between two coordinates using Haversine formula (approximate)
  * Returns distance in meters (using rough conversion)
  */
-export function calculateDistance(
-  coord1: [number, number],
-  coord2: [number, number]
-): number {
+export function calculateDistance(coord1: [number, number], coord2: [number, number]): number {
   const [lng1, lat1] = coord1;
   const [lng2, lat2] = coord2;
 
@@ -56,10 +51,7 @@ export function calculateDistance(
 
   const a =
     Math.sin(dLat / 2) * Math.sin(dLat / 2) +
-    Math.cos(toRadians(lat1)) *
-      Math.cos(toRadians(lat2)) *
-      Math.sin(dLng / 2) *
-      Math.sin(dLng / 2);
+    Math.cos(toRadians(lat1)) * Math.cos(toRadians(lat2)) * Math.sin(dLng / 2) * Math.sin(dLng / 2);
 
   const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
   return R * c;
@@ -79,9 +71,7 @@ export function isPointInPolygon(
     const [xi, yi] = polygon[i];
     const [xj, yj] = polygon[j];
 
-    const intersect =
-      yi > y !== yj > y &&
-      x < ((xj - xi) * (y - yi)) / (yj - yi) + xi;
+    const intersect = yi > y !== yj > y && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi;
 
     if (intersect) {
       isInside = !isInside;
@@ -101,17 +91,12 @@ function toRadians(degrees: number): number {
 /**
  * Calculate center point of a polygon
  */
-export function calculatePolygonCenter(
-  polygon: Array<[number, number]>
-): [number, number] | null {
+export function calculatePolygonCenter(polygon: Array<[number, number]>): [number, number] | null {
   if (polygon.length === 0) {
     return null;
   }
 
-  const sum = polygon.reduce(
-    (acc, [x, y]) => [acc[0] + x, acc[1] + y],
-    [0, 0]
-  );
+  const sum = polygon.reduce((acc, [x, y]) => [acc[0] + x, acc[1] + y], [0, 0]);
 
   return [sum[0] / polygon.length, sum[1] / polygon.length];
 }

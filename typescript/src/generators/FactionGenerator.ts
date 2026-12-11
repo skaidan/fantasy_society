@@ -184,16 +184,16 @@ export class FactionGenerator {
     // Government and military generally well-regarded
     if (type === 'government') return 50 + Math.floor(this.seededRandom() * 40);
     if (type === 'military') return 40 + Math.floor(this.seededRandom() * 50);
-    
+
     // Merchants and guilds neutral to positive
     if (type === 'merchant' || type === 'guild') return 20 + Math.floor(this.seededRandom() * 50);
-    
+
     // Nobles variable
     if (type === 'noble') return this.seededRandom() > 0.5 ? 30 : -30;
-    
+
     // Cults and rebels suspicious to negative
     if (type === 'cult' || type === 'rebel') return -20 + Math.floor(this.seededRandom() * 40);
-    
+
     // Criminals decidedly negative
     return -80 + Math.floor(this.seededRandom() * 30);
   }
@@ -391,19 +391,19 @@ export class FactionGenerator {
     // Government and military have resources
     if (type === 'government') return 50000 + Math.floor(this.seededRandom() * 50000);
     if (type === 'military') return 30000 + Math.floor(this.seededRandom() * 30000);
-    
+
     // Merchants very wealthy
     if (type === 'merchant') return 40000 + Math.floor(this.seededRandom() * 60000);
-    
+
     // Nobles wealthy
     if (type === 'noble') return 30000 + Math.floor(this.seededRandom() * 40000);
-    
+
     // Guilds moderate
     if (type === 'guild') return 10000 + Math.floor(this.seededRandom() * 20000);
-    
+
     // Cults and rebels less so
     if (type === 'cult' || type === 'rebel') return 1000 + Math.floor(this.seededRandom() * 5000);
-    
+
     // Criminals
     return 5000 + Math.floor(this.seededRandom() * 15000);
   }

@@ -150,7 +150,7 @@ describe('SocietyGenerator', () => {
       expect(names.size).toBeGreaterThan(1);
 
       // All names should be non-empty strings
-      names.forEach(name => {
+      names.forEach((name) => {
         expect(typeof name).toBe('string');
         expect(name.length).toBeGreaterThan(0);
       });

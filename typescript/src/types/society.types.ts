@@ -16,7 +16,7 @@ export interface Society {
   id: string;
   name: string;
   cityId: string;
-  
+
   // Core components
   factions: Faction[];
   npcs: NPC[];
@@ -24,7 +24,7 @@ export interface Society {
   hierarchy: SocialHierarchy;
   culture: Culture;
   conflicts: Conflict[];
-  
+
   // Metadata
   generatedAt: Date;
   seed: number; // For reproducibility
@@ -33,35 +33,36 @@ export interface Society {
 
 // ==================== FACTIONS ====================
 
-export type FactionType = 'guild' | 'cult' | 'government' | 'rebel' | 'merchant' | 'noble' | 'criminal' | 'military';
+export type FactionType =
+  'guild' | 'cult' | 'government' | 'rebel' | 'merchant' | 'noble' | 'criminal' | 'military';
 
 export interface Faction {
   id: string;
   name: string;
   type: FactionType;
   description: string;
-  
+
   // Hierarchy
   leader: string; // NPC ID
   members: string[]; // NPC IDs
   influence: number; // 0-100
   reputation: number; // -100 to 100 (negative = notorious)
-  
+
   // Goals and beliefs
   primaryGoal: Goal;
   secondaryGoals: Goal[];
   beliefs: Belief[];
-  
+
   // Relationships
   rivals: FactionRelation[];
   allies: FactionRelation[];
   enemies: FactionRelation[];
-  
+
   // Resources
   wealth: number;
   territories: string[];
   baseLocation?: string;
-  
+
   // Status
   isActive: boolean;
   foundedYear?: number;
@@ -100,35 +101,44 @@ export interface NPC {
   name: string;
   age: number;
   gender: 'male' | 'female' | 'other' | 'unknown';
-  
+
   // Role and faction
   profession: string;
   title?: string;
   faction: string | 'independent'; // Faction ID or 'independent'
   role: 'leader' | 'member' | 'associate' | 'rival';
-  
+
   // Personality
   archetype: NPCArchetype;
   traits: string[];
   motivations: Motivation[];
   fears: string[];
   desires: string[];
-  
+
   // Social
   relationships: NPCRelationship[];
   reputation: number; // -100 to 100
   influence: number; // 0-100
-  
+
   // Status
   isAlive: boolean;
   wealth: number; // Estimated personal wealth
   knownSecrets: string[];
 }
 
-export type NPCArchetype = 
-  | 'hero' | 'villain' | 'mentor' | 'trickster'
-  | 'lover' | 'sage' | 'rebel' | 'caretaker'
-  | 'innocent' | 'explorer' | 'magician' | 'merchant';
+export type NPCArchetype =
+  | 'hero'
+  | 'villain'
+  | 'mentor'
+  | 'trickster'
+  | 'lover'
+  | 'sage'
+  | 'rebel'
+  | 'caretaker'
+  | 'innocent'
+  | 'explorer'
+  | 'magician'
+  | 'merchant';
 
 export interface Motivation {
   id: string;
@@ -139,7 +149,16 @@ export interface Motivation {
 
 export interface NPCRelationship {
   targetId: string; // Other NPC ID
-  type: 'ally' | 'enemy' | 'friend' | 'rival' | 'mentor' | 'student' | 'family' | 'love' | 'professional';
+  type:
+    | 'ally'
+    | 'enemy'
+    | 'friend'
+    | 'rival'
+    | 'mentor'
+    | 'student'
+    | 'family'
+    | 'love'
+    | 'professional';
   affinity: number; // -100 to 100
   history: string[];
 }
@@ -152,15 +171,15 @@ export interface Economy {
   secondaryResources: Resource[];
   trades: Trade[];
   wealth: WealthDistribution;
-  
+
   // Key figures
   majorMerchants: string[]; // NPC IDs
   primaryArtisans: string[]; // NPC IDs
-  
+
   // Economic systems
   currencies: Currency[];
   markets: Market[];
-  
+
   economicStability: number; // 0-100
   gdpPerCapita: number;
 }
@@ -253,7 +272,7 @@ export interface Culture {
   taboos: string[];
   languages: string[];
   arts: ArtForm[];
-  
+
   // Characteristics
   progressiveness: number; // 0-100 (traditional vs modern)
   materialism: number; // 0-100
@@ -291,18 +310,18 @@ export interface Conflict {
   id: string;
   name: string;
   type: 'rivalry' | 'feud' | 'war' | 'cold_war' | 'ideological';
-  
+
   // Parties involved
   parties: ConflictParty[];
-  
+
   // Conflict details
   cause: string;
   intensity: number; // 0-100
   duration: number; // in years
-  
+
   // History
   history: ConflictEvent[];
-  
+
   // Status
   status: 'active' | 'dormant' | 'resolved' | 'escalating';
   resolution_path?: string;
