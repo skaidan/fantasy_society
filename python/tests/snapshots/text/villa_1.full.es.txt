@@ -1,0 +1,70 @@
+==========================================================================================
+                                   ENCLAVE: Villa #237
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Villa
+  Semilla:                   1
+  Ubicación:                 Desierto
+  Tamaño:                    Pequeño
+  Antigüedad:                Reciente
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Artesanía - Producción artesanal
+  Afluencia de visitantes:   Alta - Flujo constante
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Mixta
+  Densidad de población:     Muy densa
+  Liderazgo:                 Líder electo
+  Fuerzas del orden:         Guardia local
+  Actitud:                   Antipática
+  Delincuencia:              Baja
+  Riqueza:                   Pudiente
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (8):
+    - Establos
+    - Fabricante de armaduras
+    - Sastre
+    - Joyero
+    - Alfarero
+    - Escriba
+    - Herrero
+    - Artesano del cuero
+
+  Servicios (1):
+    - Curandero
+
+  Lugares de culto (1):
+    - Templo
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Villa: Villa #237
+
+UBICACIÓN: Desierto
+ANTIGÜEDAD: Reciente
+ESPECIALIDAD: Artesanía - Producción artesanal
+
+Esta villa, de tamaño pequeño, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.
+
+COMUNIDAD:
+- Demografía: Mixta
+- Densidad de población: Muy densa
+- Liderazgo: Líder electo
+- Fuerzas del orden: Guardia local
+- Delincuencia: Baja
+- Riqueza: Pudiente
+- Actitud: Antipática
+
+ESTABLECIMIENTOS:
+Tiendas: establos, fabricante de armaduras, sastre, joyero, alfarero, escriba, herrero, artesano del cuero
+Servicios: curandero
+Lugares de culto: templo
+
+==========================================================================================

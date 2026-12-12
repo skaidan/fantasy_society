@@ -1,0 +1,72 @@
+==========================================================================================
+                                   ENCLAVE: Villa #648
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Villa
+  Semilla:                   6578
+  Ubicación:                 Valle
+  Tamaño:                    Pequeño
+  Antigüedad:                Longeva
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Comercio - Enfoque comercial
+  Afluencia de visitantes:   Moderada - Flujo regular
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Homogénea
+  Densidad de población:     Moderada
+  Liderazgo:                 Oligarquía
+  Fuerzas del orden:         Guardia bien equipada
+  Actitud:                   Neutral
+  Delincuencia:              Baja
+  Riqueza:                   Pudiente
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (7):
+    - Sastre
+    - Banco
+    - Taberna
+    - Alquimista
+    - Panadero
+    - Escriba
+    - Alfarero
+
+  Servicios (3):
+    - Herrero
+    - Establos
+    - Guías
+
+  Lugares de culto (2):
+    - Altar
+    - Lugar sagrado
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Villa: Villa #648
+
+UBICACIÓN: Valle
+ANTIGÜEDAD: Longeva
+ESPECIALIDAD: Comercio - Enfoque comercial
+
+Esta villa, de tamaño pequeño, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.
+
+COMUNIDAD:
+- Demografía: Homogénea
+- Densidad de población: Moderada
+- Liderazgo: Oligarquía
+- Fuerzas del orden: Guardia bien equipada
+- Delincuencia: Baja
+- Riqueza: Pudiente
+- Actitud: Neutral
+
+ESTABLECIMIENTOS:
+Tiendas: sastre, banco, taberna, alquimista, panadero, escriba, alfarero
+Servicios: herrero, establos, guías
+Lugares de culto: altar, lugar sagrado
+
+==========================================================================================

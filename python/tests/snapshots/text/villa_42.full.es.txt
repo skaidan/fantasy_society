@@ -1,0 +1,71 @@
+==========================================================================================
+                                   ENCLAVE: Villa #754
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Villa
+  Semilla:                   42
+  Ubicación:                 Bosque
+  Tamaño:                    Mediano
+  Antigüedad:                Reciente
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Mixta - Economía equilibrada
+  Afluencia de visitantes:   Baja - Visitantes ocasionales
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Mayormente homogénea
+  Densidad de población:     Dispersa
+  Liderazgo:                 Señor o señora local
+  Fuerzas del orden:         Guardia bien equipada
+  Actitud:                   Amistosa
+  Delincuencia:              Baja
+  Riqueza:                   Pudiente
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (8):
+    - Fabricante de armaduras
+    - Banco
+    - Curandero
+    - Posada
+    - Joyero
+    - Artesano del cuero
+    - Alquimista
+    - Sastre
+
+  Servicios (1):
+    - Servicios bancarios
+
+  Lugares de culto (2):
+    - Santuario
+    - Lugar sagrado
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Villa: Villa #754
+
+UBICACIÓN: Bosque
+ANTIGÜEDAD: Reciente
+ESPECIALIDAD: Mixta - Economía equilibrada
+
+Esta villa, de tamaño mediano, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.
+
+COMUNIDAD:
+- Demografía: Mayormente homogénea
+- Densidad de población: Dispersa
+- Liderazgo: Señor o señora local
+- Fuerzas del orden: Guardia bien equipada
+- Delincuencia: Baja
+- Riqueza: Pudiente
+- Actitud: Amistosa
+
+ESTABLECIMIENTOS:
+Tiendas: fabricante de armaduras, banco, curandero, posada, joyero, artesano del cuero, alquimista, sastre
+Servicios: servicios bancarios
+Lugares de culto: santuario, lugar sagrado
+
+==========================================================================================

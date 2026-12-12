@@ -3,6 +3,7 @@
 from .dice import DiceRoller, seed_from_text
 from .enclave import EnclaveGenerator
 from .generators import GENERATORS, SettlementGenerator
+from .i18n import Language, LocalizedList, LocalizedText, translate
 from .lore_builder import (
     EnclaveAnalysisExtractor,
     EnclavesMarkdownExtractor,
@@ -33,6 +34,9 @@ __all__ = [
     "Entry",
     "EnclavesMarkdownExtractor",
     "FortificationDetails",
+    "Language",
+    "LocalizedList",
+    "LocalizedText",
     "LoreBuilder",
     "LoreLibrary",
     "Place",
@@ -42,4 +46,5 @@ __all__ = [
     "SettlementType",
     "VillageDetails",
     "seed_from_text",
+    "translate",
 ]

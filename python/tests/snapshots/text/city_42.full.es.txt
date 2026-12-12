@@ -1,0 +1,114 @@
+==========================================================================================
+                                   ENCLAVE: Ciudad #754
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Ciudad
+  Semilla:                   42
+  Ubicación:                 Bosque
+  Tamaño:                    Grande
+  Antigüedad:                Joven
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Centro militar - Guarnición estratégica
+  Afluencia de visitantes:   Muy alta - Destino de primer orden
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Homogénea
+  Densidad de población:     Alta - Densidad urbana
+  Liderazgo:                 Oligarquía
+  Fuerzas del orden:         Abrumadoras
+  Actitud:                   Amistosa
+  Delincuencia:              Moderada
+  Riqueza:                   Muy pudiente
+
+DISTRITOS
+------------------------------------------------------------------------------------------
+    - Barrio popular: población grande, carácter moderado
+    - Distrito mercantil: población mediana, carácter moderado
+    - Centro administrativo: población mediana, carácter moderado
+    - Barrio de los templos: población pequeña, carácter acomodado
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (20):
+    - Carpintero
+    - Escriba
+    - Librería
+    - Joyero
+    - Carnicero
+    - Herrero
+    - Alfarero
+    - Alquimista
+    - Panadero
+    - Cantero
+    - Herborista
+    - Calderero
+    - Tejedor
+    - Artesano del cuero
+    - Banco
+    - Sastre
+    - Posada
+    - Fabricante de armaduras
+    - Taberna
+    - Establos
+
+  Servicios (8):
+    - Guías
+    - Establos
+    - Herrero
+    - Gremio de magos
+    - Alquiler de guardias
+    - Maestro de caravanas
+    - Curanderos
+    - Servicios bancarios
+
+  Lugares de culto (5):
+    - Catedral
+    - Gran templo
+    - Altares
+    - Santuarios
+    - Lugares sagrados
+
+  Hitos (4):
+    - Puentes
+    - Academia
+    - Gran templo
+    - Monumentos
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Ciudad: Ciudad #754
+
+UBICACIÓN: Bosque
+ANTIGÜEDAD: Joven
+GOBIERNO: Oligarquía
+TAMAÑO: Gran centro urbano
+
+Esta gran ciudad se divide en 4 distritos diferenciados:
+
+  - Barrio popular: población grande, carácter moderado
+  - Distrito mercantil: población mediana, carácter moderado
+  - Centro administrativo: población mediana, carácter moderado
+  - Barrio de los templos: población pequeña, carácter acomodado
+
+COMUNIDAD:
+- Demografía: Homogénea
+- Densidad de población: Alta - Densidad urbana
+- Fuerzas del orden: Abrumadoras
+- Delincuencia: Moderada
+- Riqueza: Muy pudiente
+- Actitud: Amistosa
+
+PRINCIPALES HITOS:
+puentes, academia, gran templo, monumentos
+
+ESTABLECIMIENTOS:
+Tiendas: carpintero, escriba, librería, joyero, carnicero, herrero, alfarero, alquimista, panadero, cantero... y muchas más
+Servicios: guías, establos, herrero, gremio de magos, alquiler de guardias, maestro de caravanas, curanderos, servicios bancarios
+Lugares de culto: catedral, gran templo, altares, santuarios, lugares sagrados
+
+==========================================================================================

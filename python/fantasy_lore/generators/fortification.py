@@ -1,5 +1,6 @@
 """Generate a Fortification settlement."""
 
+from ..i18n import Language, join_es, lower_first, translate
 from ..models import Entry, FortificationDetails, SettlementType
 from ..tables import (
     FORTIFICATION_AGE,
@@ -30,6 +31,7 @@ class FortificationGenerator(SettlementGenerator):
 
     settlement_type = SettlementType.FORTIFICATION
     name_prefix = "Fort"
+    name_prefix_es = "Fortificación"
     name_range = (100, 999)
     details: FortificationDetails
 
@@ -132,8 +134,8 @@ class FortificationGenerator(SettlementGenerator):
         # Worship
         self.settlement.worship_places = list(FORTIFICATION_WORSHIP_PLACES)
 
-    def _lore(self) -> None:
-        """Generate narrative"""
+    def _lore_en(self) -> str:
+        """English narrative"""
         # Build narrative summary based on characteristics
         size_desc = {
             "Small": "modest stronghold",
@@ -200,4 +202,97 @@ The garrison sustains itself through {", ".join(self.settlement.services)} and {
 OVERVIEW:
 This {str(self.details.fortification_type).lower()} represents {"a critical" if self.details.purpose.label == "Strategic Position" else "an important"} military installation, {"struggling with" if self.details.morale.label == "Low" else "maintaining"} {"difficult" if self.settlement.attitude.label == "Hostile" else "manageable"} circumstances.""".strip()
 
-        self.settlement.lore = lore
+        return lore
+
+    def _lore_es(self) -> str:
+        """Spanish narrative"""
+        s = self.settlement
+        d = self.details
+        label = {
+            "size": s.size.label,
+            "age": s.age.label,
+            "purpose": d.purpose.label,
+            "morale": d.morale.label,
+            "relations": s.attitude.label,
+            "condition": s.condition.label,
+        }
+
+        size_desc = {
+            "Small": "puesto fortificado modesto",
+            "Medium": "fortificación consolidada",
+            "Large": "imponente fortaleza militar",
+            "Massive": "descomunal bastión de poder",
+        }.get(label["size"], "fortificación")
+
+        # Neutral phrases: they agree with any of the nouns above
+        age_desc = {
+            "Recent": "de construcción reciente",
+            "Established": "de larga data",
+            "Historic": "con siglos a sus espaldas",
+            "Ancient": "de origen ancestral",
+        }.get(label["age"], "")
+
+        purpose_narrative = {
+            "Border Defense": "vigila la frontera frente a las amenazas externas",
+            "Trade Control": "mantiene un control estricto sobre el comercio de la región",
+            "Prisoner Holding": "sirve como centro de detención seguro",
+            "Strategic Position": "domina una posición estratégica vital",
+            "Resource Protection": "defiende valiosos recursos de la región",
+            "Outpost": "ofrece un puesto avanzado remoto",
+        }.get(label["purpose"], "cumple su propósito militar")
+
+        morale_narrative = {
+            "Low": "la moral es preocupante",
+            "Fair": "la moral es aceptable",
+            "Good": "la moral es sólida",
+            "Excellent": "la moral es excepcional",
+        }.get(label["morale"], "")
+
+        relations_narrative = {
+            "Hostile": "Las relaciones con los vecinos son abiertamente hostiles.",
+            "Tense": "Las relaciones son tensas y difíciles.",
+            "Neutral": "Mantiene relaciones neutrales con los asentamientos cercanos.",
+            "Friendly": "Ha establecido relaciones amistosas con sus vecinos.",
+        }.get(label["relations"], "Las relaciones con el exterior varían.")
+
+        condition_narrative = {
+            "Poor": "se encuentra en mal estado, con daños visibles",
+            "Fair": "se mantiene en un estado aceptable",
+            "Good": "está bien conservada y es defendible",
+            "Excellent": "se halla en excelente estado, con reparaciones recientes",
+        }.get(label["condition"], "")
+
+        fort_type = lower_first(
+            translate(d.fortification_type.label, Language.ES, "fortification_type")
+        )
+        leadership = lower_first(self._es(s.leadership, "leadership"))
+        provisions = [
+            *self._es_items(s.services, "service"),
+            *self._es_items(s.shops[:2], "shop"),
+        ]
+        worship = (
+            lower_first(translate(s.worship_places[0], Language.ES, "worship"))
+            if s.worship_places
+            else "capilla"
+        )
+
+        return f"""{self.name_es}: {size_desc.capitalize()} {age_desc}
+
+UBICACIÓN: {self._es(s.location, "location")}
+
+Esta fortificación {age_desc}, de tipo {fort_type}, {purpose_narrative}. La guarnición, de {d.garrison_soldiers} soldados, vela por el orden y la seguridad. Al mando: {leadership}.
+
+ESTADO ESTRUCTURAL:
+La fortificación {condition_narrative}. Actualmente, {morale_narrative} entre las tropas acuarteladas.
+
+POSICIÓN TÁCTICA:
+{relations_narrative}
+
+INFRAESTRUCTURA MILITAR:
+Entre sus instalaciones clave figuran {join_es(self._es_items(d.military_features[:3], "military_feature"))} para las operaciones defensivas, complementadas con {join_es(self._es_items(d.support_features, "support_feature"))} como apoyo a la guarnición.
+
+SERVICIOS Y COMODIDADES:
+La guarnición se sostiene con estos servicios y comercios para cubrir lo esencial: {join_es(provisions)}. Para el consuelo espiritual de la tropa hay un lugar de culto ({worship}).
+
+RESUMEN:
+Esta fortificación de tipo {fort_type} constituye una instalación militar {"crítica" if d.purpose.label == "Strategic Position" else "importante"}, que {"lidia con" if d.morale.label == "Low" else "sobrelleva"} circunstancias {"difíciles" if s.attitude.label == "Hostile" else "manejables"}.""".strip()

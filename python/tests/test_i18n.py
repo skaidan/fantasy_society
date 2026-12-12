@@ -1,0 +1,297 @@
+"""The bilingual lore: the catalog, the Spanish text and its parity with the English one."""
+
+import logging
+import re
+
+import pytest
+
+from fantasy_lore import tables
+from fantasy_lore.enclave import EnclaveGenerator, settlement_to_dict
+from fantasy_lore.formatting import localized_name, settlement_full, settlement_summary
+from fantasy_lore.i18n import (
+    Language,
+    LocalizedText,
+    entry_text,
+    join_es,
+    translate,
+    translate_adversity,
+)
+from fantasy_lore.models import (
+    CapitalDetails,
+    CityDetails,
+    Entry,
+    FortificationDetails,
+    Settlement,
+    SettlementType,
+    VillageDetails,
+)
+from fantasy_lore.translations_es import CATALOG, CONTEXTUAL
+
+SEEDS = range(1, 301)
+TOKEN = re.compile(r"[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+")
+
+# English words that are also correct Spanish (or proper names the rulebook keeps)
+SHARED_WORDS = {
+    "a", "altar", "capital", "central", "control", "criminal", "cultural", "delta", "etc",
+    "formal", "habitual", "imperial", "local", "lore", "multicultural", "natural", "neutral",
+    "noble", "normal", "plazas", "regional", "regular", "sheriff", "tundra", "villa", "vital",
+}  # fmt: skip
+ENGLISH_STOPWORDS = {
+    "the", "and", "of", "with", "is", "are", "for", "from", "its", "this", "that", "under",
+    "which", "by", "in", "at", "an", "has", "have", "was", "or", "to",
+}  # fmt: skip
+
+
+@pytest.fixture(scope="module")
+def system() -> EnclaveGenerator:
+    return EnclaveGenerator()
+
+
+def _tokens(text: str) -> set[str]:
+    return {t.lower() for t in TOKEN.findall(text)}
+
+
+def _strings(value: object) -> list[str]:
+    """Every string of a table: labels, descriptions, list items and dict keys."""
+    if isinstance(value, Entry):
+        return [s for s in (value.label, value.description) if s]
+    if isinstance(value, str):
+        return [value]
+    if isinstance(value, dict):
+        return [s for k, v in value.items() for s in (*_strings(k), *_strings(v))]
+    if isinstance(value, (list, tuple)):
+        return [s for item in value for s in _strings(item)]
+    return []
+
+
+# -- the catalog ----------------------------------------------------------------
+
+
+def test_english_is_returned_as_is() -> None:
+    assert translate("Very High", Language.EN) == "Very High"
+    assert translate("anything at all", Language.EN, "size") == "anything at all"
+
+
+def test_spanish_lookup_and_context() -> None:
+    assert translate("Coast", Language.ES) == "Costa"
+    assert translate("Good", Language.ES, "condition") == "Bueno"  # el estado
+    assert translate("Good", Language.ES, "morale") == "Buena"  # la moral
+    assert translate("Good", Language.ES, "wealth") == "Buena"  # la riqueza
+    assert translate("Small", Language.ES, "size") == "Pequeño"
+    assert translate("Small", Language.ES, "garrison_size") == "Pequeña"
+    assert translate("Moderate", Language.ES, "crime_rate") == "Moderada"
+    assert translate("Moderate", Language.ES, "law_enforcement") == "Moderadas"
+    assert translate("Mixed", Language.ES, "leadership") == "Mixto"
+    assert translate("Mixed", Language.ES, "demographics") == "Mixta"
+    assert translate("Desert", Language.ES, "location") == "Desierto"
+    assert translate("Desert", Language.ES, "visitor_flow") == "Desierta"
+    assert translate("Library", Language.ES, "landmark") == "Biblioteca"
+    assert translate("Library", Language.ES, "shop") == "Librería"
+    assert translate("Rich", Language.ES, "wealth") == "Acaudalada"
+    assert translate("Rich", Language.ES, "district_character") == "acomodado"
+
+
+def test_missing_translation_warns_and_keeps_the_text(caplog: pytest.LogCaptureFixture) -> None:
+    with caplog.at_level(logging.WARNING):
+        assert translate("Zeppelin Dock", Language.ES) == "Zeppelin Dock"
+    assert any("missing translation" in r.getMessage() for r in caplog.records)
+
+
+def test_localized_text() -> None:
+    text = LocalizedText(en="a", es="b")
+    assert text.get(Language.EN) == "a"
+    assert text.get(Language.ES) == "b"
+    assert not LocalizedText()
+
+
+def test_join_es() -> None:
+    assert join_es(["a"]) == "a"
+    assert join_es(["a", "b"]) == "a y b"
+    assert join_es(["a", "b", "c"]) == "a, b y c"
+    assert join_es(["a", "incursión"]) == "a e incursión"
+    assert join_es(["a", "hierro"]) == "a y hierro"
+    assert join_es(["a", "hipódromo"]) == "a e hipódromo"
+
+
+def test_every_string_of_tables_py_is_translated() -> None:
+    contextual = {english for english, _ in CONTEXTUAL}
+    names = [n for n in dir(tables) if n.isupper()]
+    assert len(names) > 60
+    missing = {
+        (name, s)
+        for name in names
+        for s in _strings(getattr(tables, name))
+        if s not in CATALOG and s not in contextual
+    }
+    assert not missing, f"untranslated strings in tables.py: {sorted(missing)}"
+
+
+def test_contextual_entries_have_a_plain_fallback() -> None:
+    assert {english for english, _ in CONTEXTUAL} <= set(CATALOG)
+
+
+def test_spanish_catalog_has_no_obvious_english_leftovers() -> None:
+    for english, spanish in CATALOG.items():
+        assert spanish.strip() == spanish and spanish, english
+        words = _tokens(spanish) - SHARED_WORDS
+        assert not words & ENGLISH_STOPWORDS, (english, spanish)
+
+
+# -- generated settlements -----------------------------------------------------
+
+
+def _generate_all(system: EnclaveGenerator) -> list[Settlement]:
+    return [
+        system.generate_settlement(stype, seed=seed) for stype in SettlementType for seed in SEEDS
+    ]
+
+
+@pytest.fixture(scope="module")
+def settlements(system: EnclaveGenerator) -> list[Settlement]:
+    return _generate_all(system)
+
+
+def test_no_missing_translation_in_generated_output(
+    caplog: pytest.LogCaptureFixture, system: EnclaveGenerator
+) -> None:
+    with caplog.at_level(logging.WARNING):
+        for s in _generate_all(system):
+            settlement_full(s, Language.ES)
+            settlement_summary(s, Language.ES)
+    missing = [r.getMessage() for r in caplog.records if "missing translation" in r.getMessage()]
+    assert not missing, sorted(set(missing))
+
+
+def test_spanish_lore_has_no_leftover_english(settlements: list[Settlement]) -> None:
+    for s in settlements:
+        for text in (s.lore.es, settlement_full(s, Language.ES)):
+            words = _tokens(text)
+            assert not words & ENGLISH_STOPWORDS, (s.name, s.seed, words & ENGLISH_STOPWORDS)
+            # words that read the same in both languages must be known cognates
+            same = _tokens(s.lore.en) & words - SHARED_WORDS
+            assert not same, (s.settlement_type.name, s.seed, same)
+
+
+def _numbers(text: str) -> list[str]:
+    return sorted(re.findall(r"\d+", text))
+
+
+def _sections(text: str) -> int:
+    return len(re.findall(r"^[A-ZÁÉÍÓÚÑ &]{4,}:", text, flags=re.M))
+
+
+def _listed(s: Settlement) -> list[tuple[str, str]]:
+    """(item, context) of every list whose items the lore of ``s`` names."""
+    d = s.details
+    stype = s.settlement_type
+    items: list[tuple[str, str]] = []
+    if stype is SettlementType.CAPITAL:
+        assert isinstance(d, CapitalDetails)
+        items += [(i, "government_building") for i in d.government_buildings]
+        items += [(i, "landmark") for i in d.landmarks]
+        return items  # shops, services and worship are only counted in the capital lore
+    shops = s.shops[:10] if stype is SettlementType.CITY else s.shops
+    if stype is SettlementType.FORTIFICATION:
+        assert isinstance(d, FortificationDetails)
+        shops = s.shops[:2]
+        items += [(i, "military_feature") for i in d.military_features[:3]]
+        items += [(i, "support_feature") for i in d.support_features]
+        items += [(s.worship_places[0], "worship")]
+    else:
+        items += [(i, "worship") for i in s.worship_places]
+    if isinstance(d, CityDetails):
+        items += [(i, "landmark") for i in d.landmarks]
+    return [*items, *((i, "shop") for i in shops), *((i, "service") for i in s.services)]
+
+
+def test_both_languages_carry_the_same_facts(settlements: list[Settlement]) -> None:
+    for s in settlements:
+        en, es = s.lore.en, s.lore.es
+        assert _numbers(en) == _numbers(es), (s.settlement_type.name, s.seed)
+        assert _sections(en) == _sections(es), (s.settlement_type.name, s.seed)
+        spanish = es.lower()
+        for item, context in _listed(s):
+            assert translate(item, Language.ES, context).lower() in spanish, (s.seed, item)
+        if isinstance(s.details, VillageDetails):
+            assert str(len(s.details.adversities)) in es or not s.details.adversities
+            for adversity in s.details.adversities:
+                assert translate_adversity(adversity, Language.ES).lower() in spanish
+        if isinstance(s.details, CityDetails):
+            for district in s.details.districts:
+                assert translate(district.name, Language.ES, "district") in es
+
+
+def test_spanish_lore_is_written_with_accents_and_enye(settlements: list[Settlement]) -> None:
+    text = "\n".join(s.lore.es for s in settlements)
+    for char in "ÓÜÑñáéíóú":
+        assert char in text
+
+
+def test_generated_names_read_naturally_in_spanish(system: EnclaveGenerator) -> None:
+    expected = {
+        SettlementType.TRADING_POST: "Puesto comercial",
+        SettlementType.VILLAGE: "Pueblo",
+        SettlementType.VILLA: "Villa",
+        SettlementType.CITY: "Ciudad",
+        SettlementType.CAPITAL: "Capital",
+        SettlementType.FORTIFICATION: "Fortificación",
+    }
+    for stype, prefix in expected.items():
+        s = system.generate_settlement(stype, seed=42)
+        number = s.name.split("#")[1]
+        assert localized_name(s, Language.ES) == f"{prefix} #{number}"
+        assert f"{prefix} #{number}" in s.lore.es
+        assert prefix in settlement_full(s, Language.ES)
+
+
+def test_user_given_names_are_never_translated(system: EnclaveGenerator) -> None:
+    for stype in SettlementType:
+        s = system.generate_settlement(stype, name="Eldoria", seed=42)
+        assert localized_name(s, Language.ES) == "Eldoria"
+        assert "Eldoria" in s.lore.en
+        assert "Eldoria" in s.lore.es
+        assert "ENCLAVE: Eldoria" in settlement_full(s, Language.ES)
+    # a name that merely looks like a generated one in another language is kept
+    s = system.generate_settlement(SettlementType.CITY, name="Ciudad #5", seed=42)
+    assert localized_name(s, Language.ES) == "Ciudad #5"
+
+
+def test_both_languages_come_from_the_same_rolls(system: EnclaveGenerator) -> None:
+    # the English lore is exactly what the generator wrote before the Spanish one existed
+    s = system.generate_settlement(SettlementType.FORTIFICATION, seed=42)
+    assert s.lore.en.startswith("Fort #754: Long-standing well-established fortification")
+    assert s.lore.es.startswith("Fortificación #754: Fortificación consolidada de larga data")
+    assert "67" in s.lore.en and "67" in s.lore.es
+
+
+def test_json_carries_both_languages(system: EnclaveGenerator) -> None:
+    for stype in SettlementType:
+        s = system.generate_settlement(stype, seed=7)
+        data = settlement_to_dict(s)
+        assert data["lore"] == {"en": s.lore.en, "es": s.lore.es}
+        assert data["lore"]["es"] != data["lore"]["en"]
+        # every other field stays canonical English data
+        assert data["location"]["label"] == s.location.label
+        assert data["name"] == s.name
+
+
+def test_spanish_report_is_complete(settlements: list[Settlement]) -> None:
+    for s in settlements[:: len(SEEDS) // 3]:
+        english, spanish = settlement_full(s), settlement_full(s, Language.ES)
+        assert english.count("\n") + 1 == spanish.count("\n") + 1
+        assert _numbers(english.split("NARRATIVE")[0]) == _numbers(spanish.split("RELATO")[0])
+        assert "SETTLEMENT" not in spanish and "ENCLAVE" in spanish
+        # the labels of the report are aligned whatever their length
+        for line in spanish.split("MODIFICADORES")[0].splitlines():
+            match = re.match(r"^  ([^\s:][^:]*):( +)\S", line)
+            if match and not line.startswith(("    ", "  - ")):
+                assert len(match.group(1)) + 1 + len(match.group(2)) == 27, line
+
+
+def test_entry_text_styles() -> None:
+    entry = Entry("Low", "Rare crime")
+    assert entry_text(entry, Language.EN) == "Low - Rare crime"
+    assert entry_text(entry, Language.ES, "crime_rate") == "Baja - Delincuencia escasa"
+    assert entry_text(entry, Language.ES, "crime_rate", style="paren") == (
+        "Baja (Delincuencia escasa)"
+    )

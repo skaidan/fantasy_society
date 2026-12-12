@@ -10,6 +10,7 @@ from pathlib import Path
 from .dice import seed_from_text
 from .enclave import EnclaveGenerator
 from .formatting import settlement_full, settlement_summary
+from .i18n import Language
 from .interactive import InteractiveSession
 from .lore_builder import DEFAULT_LORE_SEED, LoreLibrary, Place, PlaceType
 from .models import Settlement, SettlementType
@@ -164,9 +165,11 @@ def cmd_generate(args: argparse.Namespace) -> int:
         text = _settlements_to_json(settlements, generator)
     elif fmt == "lore":
         if len(settlements) == 1:
-            text = generator.export_to_text(settlements[0])
+            text = generator.export_to_text(settlements[0], Language.EN)
         else:
-            text = "\n\n".join(f"# {s.name}\n{generator.export_to_text(s)}" for s in settlements)
+            text = "\n\n".join(
+                f"# {s.name}\n{generator.export_to_text(s, Language.EN)}" for s in settlements
+            )
     else:
         render = settlement_full if fmt == "full" else settlement_summary
         text = "\n\n".join(render(s) for s in settlements)

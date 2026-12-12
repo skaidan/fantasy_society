@@ -1,0 +1,117 @@
+==========================================================================================
+                                   ENCLAVE: Ciudad #648
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Ciudad
+  Semilla:                   6578
+  Ubicación:                 Cruce de caminos
+  Tamaño:                    Grande
+  Antigüedad:                Vieja
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Centro comercial - Gran actividad comercial
+  Afluencia de visitantes:   Muy alta - Destino de primer orden
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Mixta
+  Densidad de población:     Alta - Densidad urbana
+  Liderazgo:                 República
+  Fuerzas del orden:         Moderadas
+  Actitud:                   Antipática
+  Delincuencia:              Muy alta
+  Riqueza:                   Muy pudiente
+
+DISTRITOS
+------------------------------------------------------------------------------------------
+    - Distrito mercantil: población pequeña, carácter acomodado
+    - Barrio de los templos: población grande, carácter moderado
+    - Barrio noble: población grande, carácter humilde
+    - Centro administrativo: población mediana, carácter acomodado
+    - Barrio popular: población pequeña, carácter acomodado
+    - Barrio de artesanos: población mediana, carácter humilde
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (20):
+    - Carpintero
+    - Fabricante de armaduras
+    - Alfarero
+    - Banco
+    - Librería
+    - Herborista
+    - Sastre
+    - Tejedor
+    - Escriba
+    - Taberna
+    - Alquimista
+    - Carnicero
+    - Calderero
+    - Herrero
+    - Panadero
+    - Artesano del cuero
+    - Posada
+    - Cantero
+    - Establos
+    - Joyero
+
+  Servicios (8):
+    - Curanderos
+    - Gremio de magos
+    - Establos
+    - Herrero
+    - Maestro de caravanas
+    - Guías
+    - Servicios bancarios
+    - Corredor de información
+
+  Lugares de culto (5):
+    - Santuarios
+    - Altares
+    - Lugares sagrados
+    - Gran templo
+    - Catedral
+
+  Hitos (3):
+    - Puertas
+    - Academia
+    - Biblioteca
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Ciudad: Ciudad #648
+
+UBICACIÓN: Cruce de caminos
+ANTIGÜEDAD: Vieja
+GOBIERNO: República
+TAMAÑO: Gran centro urbano
+
+Esta gran ciudad se divide en 6 distritos diferenciados:
+
+  - Distrito mercantil: población pequeña, carácter acomodado
+  - Barrio de los templos: población grande, carácter moderado
+  - Barrio noble: población grande, carácter humilde
+  - Centro administrativo: población mediana, carácter acomodado
+  - Barrio popular: población pequeña, carácter acomodado
+  - Barrio de artesanos: población mediana, carácter humilde
+
+COMUNIDAD:
+- Demografía: Mixta
+- Densidad de población: Alta - Densidad urbana
+- Fuerzas del orden: Moderadas
+- Delincuencia: Muy alta
+- Riqueza: Muy pudiente
+- Actitud: Antipática
+
+PRINCIPALES HITOS:
+puertas, academia, biblioteca
+
+ESTABLECIMIENTOS:
+Tiendas: carpintero, fabricante de armaduras, alfarero, banco, librería, herborista, sastre, tejedor, escriba, taberna... y muchas más
+Servicios: curanderos, gremio de magos, establos, herrero, maestro de caravanas, guías, servicios bancarios, corredor de información
+Lugares de culto: santuarios, altares, lugares sagrados, gran templo, catedral
+
+==========================================================================================
