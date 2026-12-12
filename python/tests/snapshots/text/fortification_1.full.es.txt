@@ -1,0 +1,86 @@
+==========================================================================================
+                               ENCLAVE: Fortificación #237
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Fortificación
+  Semilla:                   1
+  Ubicación:                 Paso del río
+  Tamaño:                    Descomunal
+  Antigüedad:                Reciente
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Guarnición estratégica
+  Afluencia de visitantes:   Moderada - Flujo regulado
+  Estado:                    Excelente
+  Tipo de fortificación:     Castillo
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Densidad de población:     Militar - Disciplinada
+  Liderazgo:                 Noble local
+  Actitud:                   Neutral
+  Delincuencia:              Moderada - Algo de delincuencia menor
+  Riqueza:                   Excelente - Recursos abundantes
+
+INFORMACIÓN MILITAR
+------------------------------------------------------------------------------------------
+  Tamaño de la guarnición:   Grande
+  Soldados:                  270
+  Propósito:                 Control comercial
+  Moral:                     Baja
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (1):
+    - Herrero
+
+  Servicios (5):
+    - Curandero
+    - Armero
+    - Taberna
+    - Herrero
+    - Intendente
+
+  Lugares de culto (2):
+    - Capilla
+    - Santuario
+
+  Instalaciones militares (7):
+    - Cuarteles
+    - Armería
+    - Campos de entrenamiento
+    - Atalayas
+    - Murallas
+    - Puertas
+    - Establos
+
+  Instalaciones de apoyo (1):
+    - Capilla
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Fortificación #237: Descomunal bastión de poder de construcción reciente
+
+UBICACIÓN: Paso del río
+
+Esta fortificación de construcción reciente, de tipo castillo, mantiene un control estricto sobre el comercio de la región. La guarnición, de 270 soldados, vela por el orden y la seguridad. Al mando: noble local.
+
+ESTADO ESTRUCTURAL:
+La fortificación se halla en excelente estado, con reparaciones recientes. Actualmente, la moral es preocupante entre las tropas acuarteladas.
+
+POSICIÓN TÁCTICA:
+Mantiene relaciones neutrales con los asentamientos cercanos.
+
+INFRAESTRUCTURA MILITAR:
+Entre sus instalaciones clave figuran cuarteles, armería y campos de entrenamiento para las operaciones defensivas, complementadas con capilla como apoyo a la guarnición.
+
+SERVICIOS Y COMODIDADES:
+La guarnición se sostiene con estos servicios y comercios para cubrir lo esencial: curandero, armero, taberna, herrero, intendente y herrero. Para el consuelo espiritual de la tropa hay un lugar de culto (capilla).
+
+RESUMEN:
+Esta fortificación de tipo castillo constituye una instalación militar importante, que lidia con circunstancias manejables.
+
+==========================================================================================

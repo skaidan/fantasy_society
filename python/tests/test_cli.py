@@ -278,7 +278,7 @@ def test_format_lore(capsys):
     code, out, _ = run(capsys, "generate", "--type", "CITY", "--seed", "3", "--format", "lore")
     s = EnclaveGenerator().generate_settlement(SettlementType.CITY, seed=3)
     assert code == 0
-    assert out.strip() == s.lore
+    assert out.strip() == s.lore.en
 
 
 def test_format_lore_count_has_headers(capsys):

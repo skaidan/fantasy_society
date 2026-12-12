@@ -7,6 +7,7 @@ from typing import Any
 
 from .dice import DiceRoller
 from .generators import GENERATORS
+from .i18n import Language, both_languages
 from .models import Settlement, SettlementType
 
 
@@ -14,7 +15,9 @@ def settlement_to_dict(settlement: Settlement) -> dict[str, Any]:
     """Plain-data view of a settlement, ready for ``json.dumps``.
 
     The type becomes its snake_case value, table results become ``{"label", "description"}``
-    objects and ``details`` is the type-specific section (``null`` for types without one).
+    objects, ``lore`` is a ``{"en", "es"}`` object with the narrative in both languages and
+    ``details`` is the type-specific section (``null`` for types without one). Every other
+    field is canonical English data: identifiers for code, not text meant to be read.
     """
     data = asdict(settlement)
     data["settlement_type"] = settlement.settlement_type.value
@@ -75,9 +78,15 @@ class EnclaveGenerator:
         """Export settlement to JSON"""
         return json.dumps(settlement_to_dict(settlement), indent=2, ensure_ascii=False)
 
-    def export_to_text(self, settlement: Settlement) -> str:
-        """Export settlement as formatted text"""
-        return settlement.lore
+    def export_to_text(self, settlement: Settlement, language: Language | None = None) -> str:
+        """Export the lore of a settlement as text.
+
+        ``language`` selects English or Spanish; ``None`` (the default) returns both,
+        English first, each under its own heading.
+        """
+        if language is not None:
+            return settlement.lore.get(language)
+        return both_languages(settlement.lore.en, settlement.lore.es)
 
     def export_to_both(self, settlement: Settlement) -> dict[str, str]:
         """Export in both formats"""

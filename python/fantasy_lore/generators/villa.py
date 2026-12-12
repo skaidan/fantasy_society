@@ -27,6 +27,7 @@ class VillaGenerator(SettlementGenerator):
 
     settlement_type = SettlementType.VILLA
     name_prefix = "Villa"
+    name_prefix_es = "Villa"
     name_range = (100, 999)
 
     def _basic_info(self) -> None:
@@ -100,8 +101,8 @@ class VillaGenerator(SettlementGenerator):
             VILLA_WORSHIP_PLACES, self.roller.roll(2)
         )
 
-    def _lore(self) -> None:
-        """Generate narrative"""
+    def _lore_en(self) -> str:
+        """English narrative"""
         lore = f"""Villa: {self.settlement.name}
 
 LOCATION: {self.settlement.location}
@@ -124,4 +125,29 @@ Shops: {", ".join(self.settlement.shops)}
 Services: {", ".join(self.settlement.services)}
 Worship: {", ".join(self.settlement.worship_places)}
         """.strip()
-        self.settlement.lore = lore
+        return lore
+
+    def _lore_es(self) -> str:
+        """Spanish narrative"""
+        s = self.settlement
+        return f"""Villa: {self.name_es}
+
+UBICACIÓN: {self._es(s.location, "location")}
+ANTIGÜEDAD: {self._es(s.age, "age")}
+ESPECIALIDAD: {self._es(s.specialty, "specialty")}
+
+Esta villa, de tamaño {self._es_prose(s.size, "size")}, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.
+
+COMUNIDAD:
+- Demografía: {self._es(s.demographics, "demographics")}
+- Densidad de población: {self._es(s.population_density, "population_density")}
+- Liderazgo: {self._es(s.leadership, "leadership")}
+- Fuerzas del orden: {self._es(s.law_enforcement, "law_enforcement")}
+- Delincuencia: {self._es(s.crime_rate, "crime_rate")}
+- Riqueza: {self._es(s.wealth, "wealth")}
+- Actitud: {self._es(s.attitude, "attitude")}
+
+ESTABLECIMIENTOS:
+Tiendas: {", ".join(self._es_items(s.shops, "shop"))}
+Servicios: {", ".join(self._es_items(s.services, "service"))}
+Lugares de culto: {", ".join(self._es_items(s.worship_places, "worship"))}""".strip()

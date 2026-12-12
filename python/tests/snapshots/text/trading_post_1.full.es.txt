@@ -1,0 +1,90 @@
+==========================================================================================
+                              ENCLAVE: Puesto comercial #138
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Puesto comercial
+  Semilla:                   1
+  Ubicación:                 Desierto - Entorno árido y seco
+  Tamaño:                    Grande
+  Antigüedad:                Reciente
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Hospitalidad - Posada de calidad
+  Afluencia de visitantes:   Grupos - Pocos visitantes
+  Estado:                    Bueno
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Distribución amplia - 20% de la raza principal, el resto mezclado
+  Densidad de población:     Equilibrada
+  Liderazgo:                 Gobernante hereditario
+  Fuerzas del orden:         Guardia bien equipada
+  Actitud:                   Neutral - Distante, aunque puede ser agradable
+  Delincuencia:              Habitual
+  Riqueza:                   Próspera
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (16):
+    - Tejedor
+    - Herrero
+    - Taberna
+    - Sastre
+    - Joyero
+    - Fabricante de armaduras
+    - Panadero
+    - Herborista
+    - Alfarero
+    - Banco
+    - Artista
+    - Artesano del cuero
+    - Cantero
+    - Carpintero
+    - Torre del mago
+    - Escriba
+
+  Servicios (4):
+    - Posada
+    - Curandero
+    - Establos
+    - Espadas de alquiler
+
+  Lugares de culto (2):
+    - Santuario
+    - Altar
+
+MODIFICADORES
+------------------------------------------------------------------------------------------
+  afluencia de visitantes: -1
+  tamaño: +3
+  delincuencia: +5
+  riqueza: +3
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Puesto comercial: Puesto comercial #138
+
+UBICACIÓN: Desierto - Entorno árido y seco
+ANTIGÜEDAD: Reciente
+ESPECIALIDAD: Hospitalidad - Posada de calidad
+
+Este puesto comercial, de tamaño grande, funciona como punto de encuentro. Afluencia de visitantes: grupos (pocos visitantes).
+El estado del asentamiento es bueno y su actitud es neutral (distante, aunque puede ser agradable).
+
+POBLACIÓN Y GOBIERNO:
+- Demografía: Distribución amplia - 20% de la raza principal, el resto mezclado
+- Densidad de población: Equilibrada
+- Liderazgo: Gobernante hereditario
+- Fuerzas del orden: Guardia bien equipada
+- Delincuencia: Habitual
+- Riqueza de la población: Próspera
+
+ESTABLECIMIENTOS:
+Tiendas: tejedor, herrero, taberna, sastre, joyero, fabricante de armaduras, panadero, herborista, alfarero, banco, artista, artesano del cuero, cantero, carpintero, torre del mago, escriba
+Servicios: posada, curandero, establos, espadas de alquiler
+Lugares de culto: santuario, altar
+
+==========================================================================================

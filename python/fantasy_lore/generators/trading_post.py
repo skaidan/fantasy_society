@@ -28,6 +28,7 @@ class TradingPostGenerator(SettlementGenerator):
 
     settlement_type = SettlementType.TRADING_POST
     name_prefix = "Trading Post"
+    name_prefix_es = "Puesto comercial"
     name_range = (1, 999)
 
     def _basic_info(self) -> None:
@@ -141,8 +142,8 @@ class TradingPostGenerator(SettlementGenerator):
             TRADING_POST_WORSHIP_PLACES, min(worship_count, len(TRADING_POST_WORSHIP_PLACES))
         )
 
-    def _lore(self) -> None:
-        """Generate narrative lore"""
+    def _lore_en(self) -> str:
+        """English narrative lore"""
         lore = f"""
 Trading Post: {self.settlement.name}
 
@@ -166,4 +167,29 @@ Shops: {", ".join(self.settlement.shops)}
 Services: {", ".join(self.settlement.services)}
 Worship: {", ".join(self.settlement.worship_places)}
         """.strip()
-        self.settlement.lore = lore
+        return lore
+
+    def _lore_es(self) -> str:
+        """Spanish narrative"""
+        s = self.settlement
+        return f"""Puesto comercial: {self.name_es}
+
+UBICACIÓN: {self._es(s.location, "location")}
+ANTIGÜEDAD: {self._es(s.age, "age")}
+ESPECIALIDAD: {self._es(s.specialty, "specialty")}
+
+Este puesto comercial, de tamaño {self._es_prose(s.size, "size")}, funciona como punto de encuentro. Afluencia de visitantes: {self._es_prose(s.visitor_flow, "visitor_flow")}.
+El estado del asentamiento es {self._es_prose(s.condition, "condition")} y su actitud es {self._es_prose(s.attitude, "attitude")}.
+
+POBLACIÓN Y GOBIERNO:
+- Demografía: {self._es(s.demographics, "demographics")}
+- Densidad de población: {self._es(s.population_density, "population_density")}
+- Liderazgo: {self._es(s.leadership, "leadership")}
+- Fuerzas del orden: {self._es(s.law_enforcement, "law_enforcement")}
+- Delincuencia: {self._es(s.crime_rate, "crime_rate")}
+- Riqueza de la población: {self._es(s.wealth, "wealth")}
+
+ESTABLECIMIENTOS:
+Tiendas: {", ".join(self._es_items(s.shops, "shop"))}
+Servicios: {", ".join(self._es_items(s.services, "service"))}
+Lugares de culto: {", ".join(self._es_items(s.worship_places, "worship"))}""".strip()
