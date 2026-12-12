@@ -218,7 +218,10 @@ patched `input`).
 
 ## Historical material
 
-Earlier status reports and the original per-feature guides (including the Spanish
-rules explanation `ENCLAVE_GUIDE_ES.md`) are in `docs/archive/`. They may describe
-removed code or outdated limitations (for example "only trading posts are
-implemented").
+Earlier status reports and per-feature guides (including the Spanish rules
+explanation `ENCLAVE_GUIDE_ES.md`) were removed from the repository. They remain in
+git history and describe code that no longer exists:
+
+```bash
+git show adf2ef1:docs/archive/ENCLAVE_GUIDE_ES.md
+```
