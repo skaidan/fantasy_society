@@ -11,7 +11,7 @@ data/         shared inputs and generated output
   enclave_lore/                      generated lore (JSON + Markdown)
 python/       fantasy_lore: enclave settlement generator and lore builder
 typescript/   city JSON parser, validator, building classifier, population distributor
-docs/         guides; docs/archive holds historical reports
+docs/         guides, roadmap and design notes
 ```
 
 ## Python (lore only)
@@ -48,9 +48,11 @@ Guide: [docs/typescript-cities.md](docs/typescript-cities.md). Export format:
 ## Status
 
 The earlier city-to-enclave integration (generating enclaves from a parsed
-city) was removed when the two systems were separated; a new integration is
-pending. The quality and architecture plan is in
-[docs/ROADMAP.md](docs/ROADMAP.md). Historical reports are in [docs/archive/](docs/archive/).
+city) was removed when the two systems were separated. A new one is designed but
+not implemented: [docs/INTEGRATION_DESIGN.md](docs/INTEGRATION_DESIGN.md).
+
+The quality and architecture plan, and what was done in each phase, is in
+[docs/ROADMAP.md](docs/ROADMAP.md).
 
 ## License
 
