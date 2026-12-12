@@ -117,7 +117,11 @@ profile to stdout, or writes it with `--output FILE`. Exit codes: 0 ok, 1 error
 3. Python: load and validate the profile, then apply the table above. Existing snapshots must not change.
 4. `fantasy-city profile` is done, with a CI step that diffs its output against the committed Underhill profile. `fantasy-lore --profile` and the end-to-end job remain.
 
+## Decisions
+
+- **Villas store their districts.** Step 3 adds a `VillaDetails` section with the same `District` type as cities, filled from the profile. Without a profile a villa has no districts, as today.
+- **Lore is always written in full in English and Spanish**, from the same dice rolls.
+
 ## Open questions
 
-- **Villas have no `details` section.** A mid-sized map with districts needs either a `VillaDetails` or to drop the districts.
-- **Language.** Places extracted from `enclaves.md` are in Spanish and the generator tables are in English. Decide on one before mixing them in the same lore.
+- **District lore.** How to turn the stored districts into narrative is still to be decided. Until then they are data only.
