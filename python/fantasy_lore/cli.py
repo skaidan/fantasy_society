@@ -10,13 +10,14 @@ from pathlib import Path
 from .dice import seed_from_text
 from .enclave import EnclaveGenerator
 from .formatting import settlement_full, settlement_summary
-from .i18n import Language
+from .i18n import Language, both_languages
 from .interactive import InteractiveSession
 from .lore_builder import DEFAULT_LORE_SEED, LoreLibrary, Place, PlaceType
 from .models import Settlement, SettlementType
 from .paths import analysis_md, enclaves_md, lore_output_dir
 
 FORMATS = ("summary", "full", "json", "lore")
+LANG_CHOICES = ("en", "es", "both")
 
 
 class CliError(Exception):
@@ -43,6 +44,21 @@ def parse_place_type(text: str) -> PlaceType:
     except ValueError:
         valid = ", ".join(t.value for t in PlaceType)
         raise CliError(f"unknown place type '{text}'. Valid types: {valid}", 2) from None
+
+
+def _add_lang_option(parser: argparse.ArgumentParser, extra: str = "") -> None:
+    parser.add_argument(
+        "--lang",
+        "-l",
+        choices=LANG_CHOICES,
+        default="both",
+        help=f"language of the text: en, es or both (default: both){extra}",
+    )
+
+
+def _languages(choice: str) -> list[Language]:
+    """The languages to print for a ``--lang`` value, English first."""
+    return list(Language) if choice == "both" else [Language(choice)]
 
 
 def _non_empty_path(value: str) -> str:
@@ -90,6 +106,7 @@ def build_parser() -> argparse.ArgumentParser:
         help="output format (default: full for one settlement, summary for several)",
     )
     gen.add_argument("--output", "-o", metavar="FILE", help="write the output to FILE (UTF-8)")
+    _add_lang_option(gen, "; json always carries both languages and ignores --lang")
     gen.set_defaults(func=cmd_generate)
 
     lore = sub.add_parser("lore", parents=[shared], help="build and query the place lore library")
@@ -145,6 +162,21 @@ def _settlements_to_json(settlements: list[Settlement], generator: EnclaveGenera
     return json.dumps(data, indent=2, ensure_ascii=False)
 
 
+def _render(settlement: Settlement, fmt: str, lang: str) -> str:
+    """One settlement as ``fmt`` text in the chosen language(s); both: English, then Spanish."""
+    texts = {}
+    for language in _languages(lang):
+        if fmt == "lore":
+            texts[language] = settlement.lore.get(language)
+        elif fmt == "full":
+            texts[language] = settlement_full(settlement, language)
+        else:
+            texts[language] = settlement_summary(settlement, language)
+    if len(texts) == 1:
+        return next(iter(texts.values()))
+    return both_languages(texts[Language.EN], texts[Language.ES])
+
+
 def cmd_generate(args: argparse.Namespace) -> int:
     if args.count < 1:
         raise CliError("--count must be at least 1", 2)
@@ -162,17 +194,12 @@ def cmd_generate(args: argparse.Namespace) -> int:
         settlements = generator.generate_multiple(args.count, stype, seed=seed)
 
     if fmt == "json":
+        # JSON always carries both languages: --lang does not apply to it
         text = _settlements_to_json(settlements, generator)
-    elif fmt == "lore":
-        if len(settlements) == 1:
-            text = generator.export_to_text(settlements[0], Language.EN)
-        else:
-            text = "\n\n".join(
-                f"# {s.name}\n{generator.export_to_text(s, Language.EN)}" for s in settlements
-            )
+    elif fmt == "lore" and len(settlements) > 1:
+        text = "\n\n".join(f"# {s.name}\n{_render(s, fmt, args.lang)}" for s in settlements)
     else:
-        render = settlement_full if fmt == "full" else settlement_summary
-        text = "\n\n".join(render(s) for s in settlements)
+        text = "\n\n".join(_render(s, fmt, args.lang) for s in settlements)
 
     if args.output:
         Path(args.output).write_text(text + "\n", encoding="utf-8")
@@ -339,8 +366,11 @@ def main(argv: list[str] | None = None) -> int:
 
 def run() -> None:
     """Console-script entry point (``fantasy-lore``)."""
+    # The Spanish lore has accents, ñ and ¿¡: write UTF-8 to the console, pipes and files
+    # whatever the Windows code page is.
+    for stream in (sys.stdout, sys.stderr):
+        reconfigure = getattr(stream, "reconfigure", None)
+        if reconfigure is not None:
+            reconfigure(encoding="utf-8")
     logging.basicConfig(level=logging.INFO, format="%(message)s")
-    reconfigure = getattr(sys.stdout, "reconfigure", None)
-    if reconfigure is not None:
-        reconfigure(encoding="utf-8")
     sys.exit(main())
