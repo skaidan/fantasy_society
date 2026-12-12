@@ -13,6 +13,8 @@ from fantasy_lore.lore_builder import (
     DEFAULT_LORE_SEED,
     LoreLibrary,
     PlaceType,
+    normalize,
+    place_to_dict,
 )
 from fantasy_lore.paths import analysis_md, enclaves_md, lore_output_dir
 
@@ -49,14 +51,14 @@ def example_2_filter_places(places):
     shops = [p for p in places if p.place_type == PlaceType.SHOP]
     print(f"Found {len(shops)} shops:\n")
     for shop in shops:
-        print(f"  • {shop.name}")
-        print(f"    {shop.lore[:60]}...\n")
+        print(f"  • {shop.name.en} / {shop.name.es}")
+        print(f"    {shop.lore.en[:60]}...\n")
 
     # Get only services
     services = [p for p in places if p.place_type == PlaceType.SERVICE]
     print(f"\nFound {len(services)} services:\n")
     for service in services:
-        print(f"  • {service.name}")
+        print(f"  • {service.name.en} / {service.name.es}")
 
 
 def example_3_search_places(places):
@@ -65,13 +67,17 @@ def example_3_search_places(places):
     print("EXAMPLE 3: Search for Places")
     print("=" * 60 + "\n")
 
-    search_terms = ["inn", "temple", "smith"]
+    # Names are searched in either language, ignoring case and accents
+    search_terms = ["inn", "templo", "smith", "medico"]
 
     for search_term in search_terms:
-        results = [p for p in places if search_term.lower() in p.name.lower()]
+        wanted = normalize(search_term)
+        results = [
+            p for p in places if wanted in normalize(p.name.en) or wanted in normalize(p.name.es)
+        ]
         print(f"Search results for '{search_term}': {len(results)} found")
         for place in results:
-            print(f"  • {place.name} ({place.place_type.value})")
+            print(f"  • {place.name.en} / {place.name.es} ({place.place_type.value})")
         print()
 
 
@@ -82,15 +88,17 @@ def example_4_get_place_details(places):
     print("=" * 60 + "\n")
 
     # Find a specific place
-    blacksmith = next((p for p in places if p.name == "Blacksmith"), None)
+    blacksmith = next((p for p in places if p.name.en == "Blacksmith"), None)
 
     if blacksmith:
-        print(f"Name: {blacksmith.name}")
+        print(f"Name: {blacksmith.name.en} / {blacksmith.name.es}")
         print(f"Type: {blacksmith.place_type.value}")
-        print(f"Description: {blacksmith.description}")
+        print(f"Description: {blacksmith.description.en}")
+        print(f"Descripción: {blacksmith.description.es}")
         print(f"Enclave Type: {blacksmith.enclave_type}")
-        print(f"Characteristics: {', '.join(blacksmith.related_characteristics)}")
-        print(f"\nLore:\n{blacksmith.lore}")
+        print(f"Characteristics: {', '.join(blacksmith.related_characteristics.en)}")
+        print(f"\nLore:\n{blacksmith.lore.en}")
+        print(f"\nLore (español):\n{blacksmith.lore.es}")
 
 
 def example_5_group_by_type(places):
@@ -112,8 +120,8 @@ def example_5_group_by_type(places):
         places_of_type = by_type[ptype]
         print(f"\n{ptype.upper()} ({len(places_of_type)})")
         print("-" * 40)
-        for place in sorted(places_of_type, key=lambda p: p.name)[:5]:
-            print(f"  • {place.name}")
+        for place in sorted(places_of_type, key=lambda p: p.name.en)[:5]:
+            print(f"  • {place.name.en} / {place.name.es}")
         if len(places_of_type) > 5:
             print(f"  ... and {len(places_of_type) - 5} more")
 
@@ -130,15 +138,7 @@ def example_6_export_filtered(places):
     shops_data = {
         "type": "shops",
         "count": len(shops),
-        "places": [
-            {
-                "name": p.name,
-                "description": p.description,
-                "lore": p.lore,
-                "characteristics": p.related_characteristics,
-            }
-            for p in shops
-        ],
+        "places": [place_to_dict(p) for p in shops],
     }
 
     output_path = str(lore_output_dir() / "shops_only.json")
@@ -151,8 +151,8 @@ def example_6_export_filtered(places):
     # Print sample
     print("Sample shops:")
     for shop in shops[:3]:
-        print(f"\n{shop.name}:")
-        print(f"  {shop.lore[:80]}...")
+        print(f"\n{shop.name.en} / {shop.name.es}:")
+        print(f"  {shop.lore.en[:80]}...")
 
 
 def example_7_analyze_characteristics(places):
@@ -164,7 +164,7 @@ def example_7_analyze_characteristics(places):
     # Collect all characteristics
     all_chars = {}
     for place in places:
-        for char in place.related_characteristics:
+        for char in place.related_characteristics.en:
             if char not in all_chars:
                 all_chars[char] = 0
             all_chars[char] += 1
@@ -185,12 +185,14 @@ def example_8_create_place_guide(places):
     # Create a guide for services
     services = [p for p in places if p.place_type == PlaceType.SERVICE]
 
-    guide = "# Enclave Services Guide\n\n"
+    guide = "# Enclave Services Guide / Guía de servicios del enclave\n\n"
     guide += "Welcome to our enclave! Here's where you can find essential services:\n\n"
+    guide += "¡Bienvenido a nuestro enclave! Aquí encontrarás los servicios esenciales:\n\n"
 
-    for service in sorted(services, key=lambda p: p.name):
-        guide += f"## {service.name}\n\n"
-        guide += f"{service.lore}\n\n"
+    for service in sorted(services, key=lambda p: p.name.en):
+        guide += f"## {service.name.en} / {service.name.es}\n\n"
+        guide += f"{service.lore.en}\n\n"
+        guide += f"{service.lore.es}\n\n"
 
     output_path = str(lore_output_dir() / "services_guide.md")
     with open(output_path, "w", encoding="utf-8") as f:
@@ -209,18 +211,18 @@ def example_9_programmatic_access(places):
     print("=" * 60 + "\n")
 
     # Example: Create a tavern encounter hook
-    inns = [p for p in places if "inn" in p.name.lower()]
+    inns = [p for p in places if p.name.en == "Inn"]
 
     if inns:
         inn = inns[0]
         print("TAVERN ENCOUNTER HOOK\n")
-        print(f"Location: {inn.name}")
-        print(f"Established Lore: {inn.lore}\n")
+        print(f"Location: {inn.name.en} / {inn.name.es}")
+        print(f"Established Lore: {inn.lore.en}\n")
 
         encounter = f"""
-When the party enters {inn.name}, they notice:
+When the party enters the {inn.name.en} ({inn.name.es}), they notice:
 - The atmosphere is shaped by the place's history
-- {inn.lore}
+- {inn.lore.en}
 - Potential patrons might include merchants, travelers, or locals
 
 What hooks might connect the party to this location?
@@ -231,9 +233,9 @@ What hooks might connect the party to this location?
     shops = [p for p in places if p.place_type == PlaceType.SHOP][:3]
     print("\nSHOPPING DISTRICT EXPLORATION\n")
     for i, shop in enumerate(shops, 1):
-        print(f"{i}. {shop.name}")
-        print(f"   {shop.description}")
-        print(f"   Atmosphere: {shop.lore[:60]}...\n")
+        print(f"{i}. {shop.name.en} / {shop.name.es}")
+        print(f"   {shop.description.en}")
+        print(f"   Atmosphere: {shop.lore.en[:60]}...\n")
 
 
 def example_10_statistics(places):
@@ -269,11 +271,11 @@ def example_10_statistics(places):
         print(f"  {etype:15} {count:3} places ({percent:.1f}%)")
 
     # Average characteristic count
-    avg_chars = sum(len(p.related_characteristics) for p in places) / len(places)
+    avg_chars = sum(len(p.related_characteristics.en) for p in places) / len(places)
     print(f"\nAverage characteristics per place: {avg_chars:.1f}")
 
     # Total lore length
-    total_lore = sum(len(p.lore) for p in places)
+    total_lore = sum(len(p.lore.en) + len(p.lore.es) for p in places)
     print(f"Total lore generated: {total_lore:,} characters")
     print(f"Average lore per place: {total_lore // len(places)} characters")
 
