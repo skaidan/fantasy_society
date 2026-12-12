@@ -44,8 +44,9 @@ for a given seed.
 
 ### Settlement types
 
-`SettlementType`: `TRADING_POST` (Puesto Comercial), `VILLAGE` (Pueblo), `VILLA`,
-`CITY` (Ciudad), `CAPITAL`, `FORTIFICATION` (Fortificacion). All six have
+`SettlementType`: `TRADING_POST`, `VILLAGE`, `VILLA`, `CITY`, `CAPITAL`,
+`FORTIFICATION`. Their values (used in the JSON) are the snake_case names:
+`trading_post`, `village`, `villa`, `city`, `capital`, `fortification`. All six have
 generators.
 
 ### The steps
@@ -81,8 +82,8 @@ fantasy-lore generate --type CITY --seed 1 --format json         # same JSON as 
 fantasy-lore interactive                                 # menu: generate, batch, view, export
 ```
 
-`--type` is a case-insensitive `SettlementType` name (`TRADING_POST`, `VILLAGE`,
-`VILLA`, `CITY`, `CAPITAL`, `FORTIFICATION`). `--format` is `full` (default for one
+`--type` is a case-insensitive `SettlementType` name or value (`CITY` or `city`,
+`TRADING_POST` or `trading_post`). `--format` is `full` (default for one
 settlement), `summary` (default with `--count` > 1) or `json` (an array when
 `--count` > 1). The seed is printed so any random result can be reproduced.
 
@@ -106,17 +107,60 @@ both = system.export_to_both(s)            # {"json": ..., "text": ...}
 villages = system.generate_multiple(10, SettlementType.VILLAGE)
 ```
 
-`Settlement` is a dataclass with `settlement_type`, `name`, `seed`, the step 1-3
-fields above, plus `characteristics`, `modifiers` and `lore`. Type-specific
-extras (`districts`, `garrison_size`, `garrison_soldiers`, `purpose`, `morale`)
-exist on the matching types. Omit `seed` for a random result; the same seed gives
-the same settlement.
+`Settlement` is a dataclass with the common fields (`settlement_type`, `name`,
+`seed`, the step 1-3 fields, `modifiers`, `lore`) and an optional, typed `details`
+section for the types that have extra data. Omit `seed` for a random result; the
+same seed gives the same settlement.
+
+### Settlement JSON
+
+`export_to_json` (and `fantasy-lore generate --format json`) writes the whole
+settlement. Rules:
+
+- `settlement_type` is the enum value (`"city"`).
+- Table results (location, age, specialty, visitor flow, condition, size,
+  demographics, attitude, population density, leadership, law enforcement,
+  crime rate, wealth) are `Entry` objects: `{"label": "Coast", "description":
+  "Near water and maritime trade"}`. In text, an entry reads `"Coast - Near water
+  and maritime trade"` (just the label when `description` is empty). A field a type
+  does not roll has an empty label. Code compares `label`, never substrings.
+- `shops`, `services` and `worship_places` are lists of strings; `modifiers` maps
+  a modifier name to an integer; `lore` is the narrative text.
+- `details` is `null` for trading posts and villas, otherwise an object:
+
+| Type | `details` fields |
+|---|---|
+| `village` | `adversities` (list of strings), `adversities_count` |
+| `city` | `districts` (list of `{name, population, character}`), `landmarks` |
+| `capital` | `regions_influenced`, `government_buildings`, `landmarks` |
+| `fortification` | `fortification_type`, `garrison_size`, `purpose`, `morale` (entries), `garrison_soldiers`, `military_features`, `support_features` |
+
+In Python the same data is `settlement.details`, one of `VillageDetails`,
+`CityDetails`, `CapitalDetails` or `FortificationDetails` (check with `isinstance`). `Entry`, the details classes and `District` are importable from `fantasy_lore`. The unused `Characteristic` class and `Settlement.characteristics` field were removed.
+
+```json
+{
+  "settlement_type": "village",
+  "name": "Village #237",
+  "seed": 1,
+  "location": {"label": "Desert", "description": "Arid lands"},
+  "age": {"label": "Recent", "description": ""},
+  "size": {"label": "Small", "description": ""},
+  "shops": ["Baker", "Tailor"],
+  "modifiers": {"density": -5, "adversity": -4},
+  "details": {"adversities": [], "adversities_count": 0},
+  "lore": "Village: Village #237\n..."
+}
+```
+
+(abbreviated: the real output has every field.)
 
 ## 2. Lore builder
 
-Extracts places (shops, services, worship places, pregenerated locations) from
-the two data files and generates template-based narrative lore for each
-(about 120 places).
+Parses places (shops, services, worship places) from the two data files: the
+`PASO 3` tables of `ENCLAVE_ANALYSIS.md` and the shop, service and worship lists of the
+pregenerated enclaves in `enclaves.md`, and generates template-based narrative lore for each
+(about 80 places).
 
 ### Command line
 

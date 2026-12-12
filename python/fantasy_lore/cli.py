@@ -27,12 +27,13 @@ class CliError(Exception):
 
 
 def parse_settlement_type(text: str) -> SettlementType:
-    """Case-insensitive lookup of a SettlementType by member name."""
-    try:
-        return SettlementType[text.strip().upper().replace("-", "_")]
-    except KeyError:
-        valid = ", ".join(t.name for t in SettlementType)
-        raise CliError(f"unknown settlement type '{text}'. Valid types: {valid}", 2) from None
+    """Case-insensitive lookup of a SettlementType by member name (CITY) or value (city)."""
+    key = text.strip().lower().replace("-", "_")
+    for settlement_type in SettlementType:
+        if key in (settlement_type.name.lower(), settlement_type.value):
+            return settlement_type
+    valid = ", ".join(t.value for t in SettlementType)
+    raise CliError(f"unknown settlement type '{text}'. Valid types: {valid}", 2)
 
 
 def parse_place_type(text: str) -> PlaceType:

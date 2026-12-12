@@ -1,20 +1,59 @@
 {
-  "settlement_type": "SettlementType.VILLA",
+  "settlement_type": "villa",
   "name": "Villa #754",
   "seed": 42,
-  "location": "Forest",
-  "age": "Recent",
-  "specialty": "Mixed - Balanced economy",
-  "visitor_flow": "Low - Occasional visitors",
-  "condition": "",
-  "size": "Medium",
-  "demographics": "Mostly Homogeneous",
-  "attitude": "Friendly",
-  "population_density": "Sparse",
-  "leadership": "Local lord/lady",
-  "law_enforcement": "Well-equipped guard",
-  "crime_rate": "Low",
-  "wealth": "Wealthy",
+  "location": {
+    "label": "Forest",
+    "description": ""
+  },
+  "age": {
+    "label": "Recent",
+    "description": ""
+  },
+  "specialty": {
+    "label": "Mixed",
+    "description": "Balanced economy"
+  },
+  "visitor_flow": {
+    "label": "Low",
+    "description": "Occasional visitors"
+  },
+  "condition": {
+    "label": "",
+    "description": ""
+  },
+  "size": {
+    "label": "Medium",
+    "description": ""
+  },
+  "demographics": {
+    "label": "Mostly Homogeneous",
+    "description": ""
+  },
+  "attitude": {
+    "label": "Friendly",
+    "description": ""
+  },
+  "population_density": {
+    "label": "Sparse",
+    "description": ""
+  },
+  "leadership": {
+    "label": "Local lord/lady",
+    "description": ""
+  },
+  "law_enforcement": {
+    "label": "Well-equipped guard",
+    "description": ""
+  },
+  "crime_rate": {
+    "label": "Low",
+    "description": ""
+  },
+  "wealth": {
+    "label": "Wealthy",
+    "description": ""
+  },
   "shops": [
     "Armor Smith",
     "Bank",
@@ -32,7 +71,7 @@
     "Shrine",
     "Sacred Site"
   ],
-  "characteristics": {},
   "modifiers": {},
+  "details": null,
   "lore": "Villa: Villa #754\n\nLOCATION: Forest\nAGE: Recent\nSPECIALTY: Mixed - Balanced economy\n\nThis medium villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nCOMMUNITY:\n- Demographics: Mostly Homogeneous\n- Population Density: Sparse\n- Leadership: Local lord/lady\n- Law Enforcement: Well-equipped guard\n- Crime Rate: Low\n- Wealth: Wealthy\n- Attitude: Friendly\n\nESTABLISHMENTS:\nShops: Armor Smith, Bank, Healer, Inn, Jeweler, Leatherworker, Alchemist, Tailor\nServices: Banking\nWorship: Shrine, Sacred Site"
 }

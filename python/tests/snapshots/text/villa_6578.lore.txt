@@ -1,0 +1,21 @@
+Villa: Villa #648
+
+LOCATION: Valley
+AGE: Long-lived
+SPECIALTY: Commerce - Trading focus
+
+This small villa combines commerce and community. The settlement features both merchant activity and established community structures.
+
+COMMUNITY:
+- Demographics: Homogeneous
+- Population Density: Moderate
+- Leadership: Oligarchy
+- Law Enforcement: Well-equipped guard
+- Crime Rate: Low
+- Wealth: Wealthy
+- Attitude: Neutral
+
+ESTABLISHMENTS:
+Shops: Tailor, Bank, Tavern, Alchemist, Baker, Scribe, Potter
+Services: Blacksmith, Stables, Guides
+Worship: Altar, Sacred Site

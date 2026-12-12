@@ -1,0 +1,90 @@
+==========================================================================================
+                              SETTLEMENT: Trading Post #138
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                TRADING_POST
+  Seed:                1
+  Location:            Desert - Arid, dry environment
+  Size:                Large
+  Age:                 Recent
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Hospitality - Quality inn
+  Visitor Flow:        Groups - Few visitors
+  Condition:           Good
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Wide distribution - 20% primary, rest mixed
+  Population:          Balanced
+  Leadership:          Hereditary ruler
+  Law Enforcement:     Well-equipped guard
+  Attitude:            Neutral - Distant but can be pleasant
+  Crime Rate:          Habitual crime
+  Wealth:              Prosperous
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (16):
+    - Weaver
+    - Blacksmith
+    - Tavern
+    - Tailor
+    - Jeweler
+    - Armor Smith
+    - Baker
+    - Herbalist
+    - Potter
+    - Bank
+    - Artist
+    - Leatherworker
+    - Mason
+    - Carpenter
+    - Mage's Tower
+    - Scribe
+
+  Services (4):
+    - Inn
+    - Healer
+    - Stables
+    - Hired Blades
+
+  Worship Places (2):
+    - Shrine
+    - Altar
+
+MODIFIERS
+------------------------------------------------------------------------------------------
+  visitor_flow: -1
+  size: +3
+  crime: +5
+  wealth: +3
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Trading Post: Trading Post #138
+
+LOCATION: Desert - Arid, dry environment
+AGE: Recent
+SPECIALTY: Hospitality - Quality inn
+
+This large trading post serves as a hub for groups - few visitors. 
+The settlement is in good condition and is known to be neutral - distant but can be pleasant.
+
+POPULATION & GOVERNANCE:
+- Demographics: Wide distribution - 20% primary, rest mixed
+- Population Density: Balanced
+- Leadership: Hereditary ruler
+- Law Enforcement: Well-equipped guard
+- Crime Rate: Habitual crime
+- Population Wealth: Prosperous
+
+ESTABLISHMENTS:
+Shops: Weaver, Blacksmith, Tavern, Tailor, Jeweler, Armor Smith, Baker, Herbalist, Potter, Bank, Artist, Leatherworker, Mason, Carpenter, Mage's Tower, Scribe
+Services: Inn, Healer, Stables, Hired Blades
+Worship: Shrine, Altar
+
+==========================================================================================

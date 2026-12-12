@@ -1,0 +1,86 @@
+==========================================================================================
+                                  SETTLEMENT: Fort #754
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                FORTIFICATION
+  Seed:                42
+  Location:            River Crossing
+  Size:                Medium
+  Age:                 Established
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Strategic garrison
+  Visitor Flow:        Very Low - Restricted access
+  Condition:           Poor
+  Fortification Type:  Tower
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Population:          Military - Disciplined
+  Leadership:          Council
+  Attitude:            Neutral
+  Crime Rate:          Very Low - Strictly enforced
+  Wealth:              Poor - Basic supplies only
+
+MILITARY INFORMATION
+------------------------------------------------------------------------------------------
+  Garrison Size:       Medium
+  Soldiers:            67
+  Purpose:             Outpost
+  Morale:              Excellent
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (1):
+    - Weaponsmith
+
+  Services (5):
+    - Armorer
+    - Blacksmith
+    - Healer
+    - Quartermaster
+    - Tavern
+
+  Worship Places (2):
+    - Chapel
+    - Shrine
+
+  Military Features (7):
+    - Barracks
+    - Armory
+    - Training Grounds
+    - Watchtowers
+    - Walls
+    - Gates
+    - Stables
+
+  Support Features (1):
+    - Supply Store
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Fort #754: Long-standing well-established fortification
+
+LOCATION: River Crossing
+
+This long-standing tower provides a remote outpost. The garrison of 67 soldiers maintains order and security under the command of a council.
+
+STRUCTURAL STATUS:
+The fortification is in poor condition with visible damage. Currently, morale is exceptional among the stationed forces.
+
+TACTICAL POSITION:
+Maintains neutral relations with surrounding settlements
+
+MILITARY INFRASTRUCTURE:
+Key facilities include Barracks, Armory, Training Grounds for defensive operations, supplemented by Supply Store for garrison support.
+
+SERVICES & AMENITIES:
+The garrison sustains itself through Armorer, Blacksmith, Healer, Quartermaster, Tavern and Weaponsmith for essential needs. A chapel provides spiritual comfort to those stationed here.
+
+OVERVIEW:
+This tower represents an important military installation, maintaining manageable circumstances.
+
+==========================================================================================

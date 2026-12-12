@@ -1,6 +1,6 @@
 """Generate a Capital settlement."""
 
-from ..models import SettlementType
+from ..models import CapitalDetails, Entry, SettlementType
 from ..tables import (
     CAPITAL_AGE,
     CAPITAL_ATTITUDE,
@@ -26,9 +26,11 @@ class CapitalGenerator(SettlementGenerator):
     settlement_type = SettlementType.CAPITAL
     name_prefix = "Capital"
     name_range = (100, 999)
+    details: CapitalDetails
 
-    def _basic_info(self):
+    def _basic_info(self) -> None:
         """Basic Information"""
+        self.details = self.settlement.details = CapitalDetails()
         # Capital is always at a major location
         self.settlement.location = self.roller.select_from_table(
             CAPITAL_LOCATION, self.roller.roll(8)
@@ -43,7 +45,7 @@ class CapitalGenerator(SettlementGenerator):
         )
 
         # Size - Always huge
-        self.settlement.size = "Huge"
+        self.settlement.size = Entry("Huge")
 
         # Specialty (capital role)
         self.settlement.specialty = self.roller.select_from_table(
@@ -51,12 +53,12 @@ class CapitalGenerator(SettlementGenerator):
         )
 
         # Visitor Flow (capitals always have massive flow)
-        self.settlement.visitor_flow = "Extreme - International pilgrimage"
+        self.settlement.visitor_flow = Entry("Extreme", "International pilgrimage")
 
         # Regions influenced
-        self.settlement.regions_influenced = self.roller.roll(4) + 2
+        self.details.regions_influenced = self.roller.roll(4) + 2
 
-    def _community(self):
+    def _community(self) -> None:
         """Community Characteristics"""
         # Demographics - Very cosmopolitan
         self.settlement.demographics = self.roller.select_from_table(
@@ -64,7 +66,7 @@ class CapitalGenerator(SettlementGenerator):
         )
 
         # Population Density - Very high
-        self.settlement.population_density = "Extremely High - Dense urban core"
+        self.settlement.population_density = Entry("Extremely High", "Dense urban core")
 
         # Law Enforcement - Strong
         self.settlement.law_enforcement = self.roller.select_from_table(
@@ -84,13 +86,13 @@ class CapitalGenerator(SettlementGenerator):
             CAPITAL_ATTITUDE, self.roller.roll(20)
         )
 
-    def _places(self):
+    def _places(self) -> None:
         """Capital Structures"""
         # Government buildings
-        self.settlement.government_buildings = list(CAPITAL_GOVERNMENT_BUILDINGS)
+        self.details.government_buildings = list(CAPITAL_GOVERNMENT_BUILDINGS)
 
         # Major landmarks
-        self.settlement.landmarks = self.roller.rng.sample(
+        self.details.landmarks = self.roller.rng.sample(
             CAPITAL_LANDMARKS, min(8, len(CAPITAL_LANDMARKS))
         )
 
@@ -103,7 +105,7 @@ class CapitalGenerator(SettlementGenerator):
         # Major worship
         self.settlement.worship_places = list(CAPITAL_WORSHIP_PLACES)
 
-    def _lore(self):
+    def _lore(self) -> None:
         """Generate narrative"""
         lore = f"""Capital: {self.settlement.name}
 
@@ -111,15 +113,15 @@ LOCATION: {self.settlement.location}
 AGE: {self.settlement.age}
 GOVERNMENT: {self.settlement.leadership}
 SIZE: Huge Imperial City
-REGIONAL INFLUENCE: Governs {self.settlement.regions_influenced} regions
+REGIONAL INFLUENCE: Governs {self.details.regions_influenced} regions
 
 This enormous capital serves as the administrative and cultural center of a vast realm. The city combines governance infrastructure with grand architecture and extensive commerce.
 
 GOVERNMENT BUILDINGS:
-{", ".join(self.settlement.government_buildings)}
+{", ".join(self.details.government_buildings)}
 
 MAJOR LANDMARKS:
-{", ".join(self.settlement.landmarks)}
+{", ".join(self.details.landmarks)}
 
 COMMUNITY:
 - Demographics: {self.settlement.demographics}

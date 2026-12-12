@@ -1,20 +1,59 @@
 {
-  "settlement_type": "SettlementType.VILLA",
+  "settlement_type": "villa",
   "name": "Villa #648",
   "seed": 6578,
-  "location": "Valley",
-  "age": "Long-lived",
-  "specialty": "Commerce - Trading focus",
-  "visitor_flow": "Moderate - Regular flow",
-  "condition": "",
-  "size": "Small",
-  "demographics": "Homogeneous",
-  "attitude": "Neutral",
-  "population_density": "Moderate",
-  "leadership": "Oligarchy",
-  "law_enforcement": "Well-equipped guard",
-  "crime_rate": "Low",
-  "wealth": "Wealthy",
+  "location": {
+    "label": "Valley",
+    "description": ""
+  },
+  "age": {
+    "label": "Long-lived",
+    "description": ""
+  },
+  "specialty": {
+    "label": "Commerce",
+    "description": "Trading focus"
+  },
+  "visitor_flow": {
+    "label": "Moderate",
+    "description": "Regular flow"
+  },
+  "condition": {
+    "label": "",
+    "description": ""
+  },
+  "size": {
+    "label": "Small",
+    "description": ""
+  },
+  "demographics": {
+    "label": "Homogeneous",
+    "description": ""
+  },
+  "attitude": {
+    "label": "Neutral",
+    "description": ""
+  },
+  "population_density": {
+    "label": "Moderate",
+    "description": ""
+  },
+  "leadership": {
+    "label": "Oligarchy",
+    "description": ""
+  },
+  "law_enforcement": {
+    "label": "Well-equipped guard",
+    "description": ""
+  },
+  "crime_rate": {
+    "label": "Low",
+    "description": ""
+  },
+  "wealth": {
+    "label": "Wealthy",
+    "description": ""
+  },
   "shops": [
     "Tailor",
     "Bank",
@@ -33,7 +72,7 @@
     "Altar",
     "Sacred Site"
   ],
-  "characteristics": {},
   "modifiers": {},
+  "details": null,
   "lore": "Villa: Villa #648\n\nLOCATION: Valley\nAGE: Long-lived\nSPECIALTY: Commerce - Trading focus\n\nThis small villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nCOMMUNITY:\n- Demographics: Homogeneous\n- Population Density: Moderate\n- Leadership: Oligarchy\n- Law Enforcement: Well-equipped guard\n- Crime Rate: Low\n- Wealth: Wealthy\n- Attitude: Neutral\n\nESTABLISHMENTS:\nShops: Tailor, Bank, Tavern, Alchemist, Baker, Scribe, Potter\nServices: Blacksmith, Stables, Guides\nWorship: Altar, Sacred Site"
 }

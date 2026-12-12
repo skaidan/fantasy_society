@@ -1,20 +1,59 @@
 {
-  "settlement_type": "SettlementType.VILLAGE",
+  "settlement_type": "village",
   "name": "Village #648",
   "seed": 6578,
-  "location": "Valley - Protected lowlands",
-  "age": "Long-lived",
-  "specialty": "Agriculture - Grain and crops",
-  "visitor_flow": "Very Low - Remote isolation",
-  "condition": "",
-  "size": "Large",
-  "demographics": "Mixed - Multiple cultures",
-  "attitude": "Neutral - Tolerant",
-  "population_density": "Dense",
-  "leadership": "Council of elders",
-  "law_enforcement": "None",
-  "crime_rate": "High - Common crime",
-  "wealth": "Average",
+  "location": {
+    "label": "Valley",
+    "description": "Protected lowlands"
+  },
+  "age": {
+    "label": "Long-lived",
+    "description": ""
+  },
+  "specialty": {
+    "label": "Agriculture",
+    "description": "Grain and crops"
+  },
+  "visitor_flow": {
+    "label": "Very Low",
+    "description": "Remote isolation"
+  },
+  "condition": {
+    "label": "",
+    "description": ""
+  },
+  "size": {
+    "label": "Large",
+    "description": ""
+  },
+  "demographics": {
+    "label": "Mixed",
+    "description": "Multiple cultures"
+  },
+  "attitude": {
+    "label": "Neutral",
+    "description": "Tolerant"
+  },
+  "population_density": {
+    "label": "Dense",
+    "description": ""
+  },
+  "leadership": {
+    "label": "Council of elders",
+    "description": ""
+  },
+  "law_enforcement": {
+    "label": "None",
+    "description": ""
+  },
+  "crime_rate": {
+    "label": "High",
+    "description": "Common crime"
+  },
+  "wealth": {
+    "label": "Average",
+    "description": ""
+  },
   "shops": [
     "Blacksmith",
     "Scribe",
@@ -36,11 +75,14 @@
     "Temple",
     "Sacred Grove"
   ],
-  "characteristics": {},
   "modifiers": {
     "density": 0,
     "adversity": 0,
     "crime": -2
+  },
+  "details": {
+    "adversities": [],
+    "adversities_count": 0
   },
   "lore": "Village: Village #648\n\nLOCATION: Valley - Protected lowlands\nAGE: Long-lived\nSPECIALTY: Agriculture - Grain and crops\n\nThis large village is focused on agriculture - grain and crops. \nThe community is mixed - multiple cultures and dense.\nThe settlement is average and known to be neutral - tolerant.\n\nCOMMUNITY:\n- Leadership: Council of elders\n- Law Enforcement: None\n- Crime Rate: High - Common crime\n- Population Wealth: Average\n- Community Attitude: Neutral - Tolerant\n\nESTABLISHMENTS:\nShops: Blacksmith, Scribe, Weaver, Alchemist, Healer, Tinker, Potter, Carpenter, Baker, Mason, Tailor, Leatherworker\nServices: Inn\nWorship: Temple, Sacred Grove"
 }

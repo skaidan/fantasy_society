@@ -1,0 +1,114 @@
+==========================================================================================
+                                  SETTLEMENT: City #754
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CITY
+  Seed:                42
+  Location:            Forest
+  Size:                Large
+  Age:                 Young
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Military Center - Strategic garrison
+  Visitor Flow:        Very High - Major destination
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Homogeneous
+  Population:          High - Urban density
+  Leadership:          Oligarchy
+  Law Enforcement:     Overwhelming
+  Attitude:            Friendly
+  Crime Rate:          Moderate
+  Wealth:              Very Wealthy
+
+DISTRICTS
+------------------------------------------------------------------------------------------
+    - Common District: Large, Moderate
+    - Merchant District: Medium, Moderate
+    - Administrative Center: Medium, Moderate
+    - Temple Quarter: Small, Rich
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (20):
+    - Carpenter
+    - Scribe
+    - Library
+    - Jeweler
+    - Butcher
+    - Blacksmith
+    - Potter
+    - Alchemist
+    - Baker
+    - Mason
+    - Herbalist
+    - Tinker
+    - Weaver
+    - Leatherworker
+    - Bank
+    - Tailor
+    - Inn
+    - Armor Smith
+    - Tavern
+    - Stables
+
+  Services (8):
+    - Guides
+    - Stables
+    - Blacksmith
+    - Mages Guild
+    - Guard Hire
+    - Caravan Master
+    - Healers
+    - Banking
+
+  Worship Places (5):
+    - Cathedral
+    - Great Temple
+    - Altars
+    - Shrines
+    - Sacred Sites
+
+  Landmarks (4):
+    - Bridges
+    - Academy
+    - Grand Temple
+    - Monuments
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+City: City #754
+
+LOCATION: Forest
+AGE: Young
+GOVERNMENT: Oligarchy
+SIZE: Large Urban Center
+
+This large city is divided into 4 distinct districts:
+
+  - Common District: Large, Moderate
+  - Merchant District: Medium, Moderate
+  - Administrative Center: Medium, Moderate
+  - Temple Quarter: Small, Rich
+
+COMMUNITY:
+- Demographics: Homogeneous
+- Population Density: High - Urban density
+- Law Enforcement: Overwhelming
+- Crime Rate: Moderate
+- Wealth: Very Wealthy
+- Attitude: Friendly
+
+MAJOR LANDMARKS:
+Bridges, Academy, Grand Temple, Monuments
+
+ESTABLISHMENTS:
+Shops: Carpenter, Scribe, Library, Jeweler, Butcher, Blacksmith, Potter, Alchemist, Baker, Mason... and many more
+Services: Guides, Stables, Blacksmith, Mages Guild, Guard Hire, Caravan Master, Healers, Banking
+Worship: Cathedral, Great Temple, Altars, Shrines, Sacred Sites
+
+==========================================================================================

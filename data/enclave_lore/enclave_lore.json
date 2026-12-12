@@ -1,12 +1,24 @@
 {
   "metadata": {
-    "total_places": 120,
+    "total_places": 80,
     "source_files": [
       "ENCLAVE_ANALYSIS.md",
       "enclaves.md"
     ]
   },
   "places": [
+    {
+      "name": "Bazaar",
+      "type": "shop",
+      "description": "A shop specializing in bazaar services",
+      "enclave_type": "general",
+      "characteristics": [
+        "Shops",
+        "Commercial",
+        "Trade"
+      ],
+      "lore": "Travelers know the Bazaar as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
+    },
     {
       "name": "Baker",
       "type": "shop",
@@ -17,7 +29,7 @@
         "Commercial",
         "Trade"
       ],
-      "lore": "Travelers know the Baker as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
+      "lore": "Baker has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
     },
     {
       "name": "Butcher",
@@ -41,7 +53,7 @@
         "Commercial",
         "Trade"
       ],
-      "lore": "Cooper has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
+      "lore": "Travelers know the Cooper as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
     },
     {
       "name": "Carpenter",
@@ -53,7 +65,7 @@
         "Commercial",
         "Trade"
       ],
-      "lore": "Travelers know the Carpenter as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
+      "lore": "The Carpenter stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
     },
     {
       "name": "Herbalist",
@@ -65,7 +77,7 @@
         "Commercial",
         "Trade"
       ],
-      "lore": "The Herbalist stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
+      "lore": "Herbalist has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
     },
     {
       "name": "Blacksmith",
@@ -101,7 +113,7 @@
         "Commercial",
         "Trade"
       ],
-      "lore": "Alchemist has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
+      "lore": "Travelers know the Alchemist as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
     },
     {
       "name": "Artist",
@@ -113,7 +125,7 @@
         "Commercial",
         "Trade"
       ],
-      "lore": "Travelers know the Artist as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
+      "lore": "Artist has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
     },
     {
       "name": "Bank",
@@ -125,7 +137,7 @@
         "Commercial",
         "Trade"
       ],
-      "lore": "Bank has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
+      "lore": "Travelers know the Bank as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
     },
     {
       "name": "Jeweler",
@@ -161,7 +173,7 @@
         "Commercial",
         "Trade"
       ],
-      "lore": "Travelers know the Armor Smith as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
+      "lore": "Armor Smith has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
     },
     {
       "name": "Inn",
@@ -173,7 +185,7 @@
         "Essential",
         "Commerce"
       ],
-      "lore": "The Inn serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce."
+      "lore": "The Inn operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce."
     },
     {
       "name": "Stables",
@@ -185,7 +197,7 @@
         "Essential",
         "Commerce"
       ],
-      "lore": "The Stables operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce."
+      "lore": "Many have relied upon the Stables in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce."
     },
     {
       "name": "Moneylenders",
@@ -197,7 +209,7 @@
         "Essential",
         "Commerce"
       ],
-      "lore": "Many have relied upon the Moneylenders in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce."
+      "lore": "The Moneylenders serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce."
     },
     {
       "name": "Hired Blades",
@@ -257,7 +269,7 @@
         "Culture",
         "Community"
       ],
-      "lore": "The Temple stands as a spiritual anchor for the community. Believers gather here to find solace and connection. Its essence is tied to Religion, Culture, Community."
+      "lore": "The Temple houses the collective beliefs and hopes of the enclave's people. Its essence is tied to Religion, Culture, Community."
     },
     {
       "name": "Shrine",
@@ -281,1074 +293,679 @@
         "Culture",
         "Community"
       ],
-      "lore": "The Cult location houses the collective beliefs and hopes of the enclave's people. Its essence is tied to Religion, Culture, Community."
+      "lore": "The Cult location stands as a spiritual anchor for the community. Believers gather here to find solace and connection. Its essence is tied to Religion, Culture, Community."
     },
     {
-      "name": "Tiendas",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Artista",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Shops",
+        "Commercial",
+        "Trade"
       ],
-      "lore": "The Tiendas exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "Travelers know the Artista as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
     },
     {
-      "name": "Servicios",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Banco y divisas",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Shops",
+        "Commercial",
+        "Trade"
       ],
-      "lore": "The Servicios holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "Banco y divisas has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
     },
     {
-      "name": "Lugares de culto",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Carnicero",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Shops",
+        "Commercial",
+        "Trade"
       ],
-      "lore": "The Lugares de culto exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "Travelers know the Carnicero as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
+    },
+    {
+      "name": "Zapatero",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
+      "enclave_type": "pregenerated",
+      "characteristics": [
+        "Shops",
+        "Commercial",
+        "Trade"
+      ],
+      "lore": "Travelers know the Zapatero as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
+    },
+    {
+      "name": "Calderero",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
+      "enclave_type": "pregenerated",
+      "characteristics": [
+        "Shops",
+        "Commercial",
+        "Trade"
+      ],
+      "lore": "Travelers know the Calderero as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
+    },
+    {
+      "name": "Bazares",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
+      "enclave_type": "pregenerated",
+      "characteristics": [
+        "Shops",
+        "Commercial",
+        "Trade"
+      ],
+      "lore": "Travelers know the Bazares as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
+    },
+    {
+      "name": "Tienda de libros mágicos",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
+      "enclave_type": "pregenerated",
+      "characteristics": [
+        "Shops",
+        "Commercial",
+        "Trade"
+      ],
+      "lore": "The Tienda de libros mágicos stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
     },
     {
       "name": "Tienda de miscelánea y curiosidades mágicas",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Shops",
+        "Commercial",
+        "Trade"
       ],
-      "lore": "The Tienda de miscelánea y curiosidades mágicas holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "Tienda de miscelánea y curiosidades mágicas has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
     },
     {
-      "name": "Modifi cada por",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Herrero",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Shops",
+        "Commercial",
+        "Trade"
       ],
-      "lore": "The Modifi cada por holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "The Herrero stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
     },
     {
-      "name": "Tirada de encuentro urbano",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Casa de baños",
+      "type": "service",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Services",
+        "Essential",
+        "Commerce"
       ],
-      "lore": "The Tirada de encuentro urbano holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "The Casa de baños operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce."
     },
     {
-      "name": "Intriga adicional",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Médico/boticario",
+      "type": "service",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Services",
+        "Essential",
+        "Commerce"
       ],
-      "lore": "The Intriga adicional holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "Many have relied upon the Médico/boticario in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce."
     },
     {
-      "name": "Tipo de adversidad",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Mercenarios: brutos y matones",
+      "type": "service",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Services",
+        "Essential",
+        "Commerce"
       ],
-      "lore": "Locals and travelers alike recognize the Tipo de adversidad as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "The Mercenarios: brutos y matones serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce."
     },
     {
-      "name": "Resultado de la\nadversidad",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Posadas",
+      "type": "service",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Services",
+        "Essential",
+        "Commerce"
       ],
-      "lore": "The Resultado de la\nadversidad exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "The Posadas serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce."
     },
     {
-      "name": "Importante",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Vidente",
+      "type": "service",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Services",
+        "Essential",
+        "Commerce"
       ],
-      "lore": "Locals and travelers alike recognize the Importante as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "The Vidente operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce."
+    },
+    {
+      "name": "Taberna",
+      "type": "service",
+      "description": "A place found in the pregenerated enclaves",
+      "enclave_type": "pregenerated",
+      "characteristics": [
+        "Services",
+        "Essential",
+        "Commerce"
+      ],
+      "lore": "Many have relied upon the Taberna in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce."
+    },
+    {
+      "name": "Techador",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
+      "enclave_type": "pregenerated",
+      "characteristics": [
+        "Shops",
+        "Commercial",
+        "Trade"
+      ],
+      "lore": "The Techador stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
+    },
+    {
+      "name": "Carpintero",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
+      "enclave_type": "pregenerated",
+      "characteristics": [
+        "Shops",
+        "Commercial",
+        "Trade"
+      ],
+      "lore": "The Carpintero stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
     },
     {
       "name": "Herborista",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Shops",
+        "Commercial",
+        "Trade"
       ],
-      "lore": "The Herborista holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "Herborista has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
     },
     {
-      "name": "Fabricante de carros",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Curtidor/taxidermista",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Shops",
+        "Commercial",
+        "Trade"
       ],
-      "lore": "Locals and travelers alike recognize the Fabricante de carros as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "Curtidor/taxidermista has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
     },
     {
-      "name": "Tejedor",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Molinero",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Shops",
+        "Commercial",
+        "Trade"
       ],
-      "lore": "The Tejedor exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "The Molinero stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
+    },
+    {
+      "name": "Fábrica textil",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
+      "enclave_type": "pregenerated",
+      "characteristics": [
+        "Shops",
+        "Commercial",
+        "Trade"
+      ],
+      "lore": "Fábrica textil has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
+    },
+    {
+      "name": "Tienda de armas mágicas",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
+      "enclave_type": "pregenerated",
+      "characteristics": [
+        "Shops",
+        "Commercial",
+        "Trade"
+      ],
+      "lore": "Tienda de armas mágicas has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
     },
     {
       "name": "Alquimista",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Shops",
+        "Commercial",
+        "Trade"
       ],
-      "lore": "The Alquimista exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "The Alquimista stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
     },
     {
-      "name": "Presa de un monstruo",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Establo",
+      "type": "service",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Services",
+        "Essential",
+        "Commerce"
       ],
-      "lore": "The Presa de un monstruo holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "The Establo serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce."
     },
     {
-      "name": "Otros lugares",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Barbero",
+      "type": "service",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Services",
+        "Essential",
+        "Commerce"
       ],
-      "lore": "Locals and travelers alike recognize the Otros lugares as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "Many have relied upon the Barbero in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce."
     },
     {
-      "name": "Nosolorol",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Mercenarios: manos de la divinidad",
+      "type": "service",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Services",
+        "Essential",
+        "Commerce"
       ],
-      "lore": "Locals and travelers alike recognize the Nosolorol as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "Many have relied upon the Mercenarios: manos de la divinidad in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce."
     },
     {
-      "name": "Tipo de lugar no comercial",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Mercenarios: caravaneros y monturas",
+      "type": "service",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Services",
+        "Essential",
+        "Commerce"
       ],
-      "lore": "Locals and travelers alike recognize the Tipo de lugar no comercial as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "The Mercenarios: caravaneros y monturas operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce."
     },
     {
-      "name": "Tienda o servicio",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Establecimiento de ocio",
+      "type": "service",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Services",
+        "Essential",
+        "Commerce"
       ],
-      "lore": "The Tienda o servicio exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "Many have relied upon the Establecimiento de ocio in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce."
     },
     {
-      "name": "Eventos del día del mercado",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Panadero",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Shops",
+        "Commercial",
+        "Trade"
       ],
-      "lore": "The Eventos del día del mercado exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "Panadero has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
     },
     {
-      "name": "Cancillería",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Tonelero",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Shops",
+        "Commercial",
+        "Trade"
       ],
-      "lore": "Locals and travelers alike recognize the Cancillería as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "Travelers know the Tonelero as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
     },
     {
-      "name": "Información general de los distritos",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Artículos peculiares",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Shops",
+        "Commercial",
+        "Trade"
       ],
-      "lore": "The Información general de los distritos exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "The Artículos peculiares stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
     },
     {
-      "name": "Cantidad de distritos",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Sastre",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Shops",
+        "Commercial",
+        "Trade"
       ],
-      "lore": "The Cantidad de distritos exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "Travelers know the Sastre as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
     },
     {
-      "name": "Bajo la superfi cie",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Fabricantes de carros",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Shops",
+        "Commercial",
+        "Trade"
       ],
-      "lore": "Locals and travelers alike recognize the Bajo la superfi cie as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "Fabricantes de carros has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
     },
     {
-      "name": "Visibilidad",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Tienda de ropa mágica",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Shops",
+        "Commercial",
+        "Trade"
       ],
-      "lore": "The Visibilidad exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "The Tienda de ropa mágica stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
     },
     {
-      "name": "Distrito del mercado",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Plantas insólitas",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Shops",
+        "Commercial",
+        "Trade"
       ],
-      "lore": "Locals and travelers alike recognize the Distrito del mercado as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "Plantas insólitas has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
     },
     {
-      "name": "Distrito comercial",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Boticario",
+      "type": "service",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Services",
+        "Essential",
+        "Commerce"
       ],
-      "lore": "Locals and travelers alike recognize the Distrito comercial as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "The Boticario operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce."
     },
     {
-      "name": "Distrito artesano",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Tienda de joyería mágica",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Shops",
+        "Commercial",
+        "Trade"
       ],
-      "lore": "The Distrito artesano holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "The Tienda de joyería mágica stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
     },
     {
-      "name": "Distrito del templo",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Manjares y libaciones singulares",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Shops",
+        "Commercial",
+        "Trade"
       ],
-      "lore": "Locals and travelers alike recognize the Distrito del templo as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "Travelers know the Manjares y libaciones singulares as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
     },
     {
-      "name": "Distrito pobre",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Mercenarios: guías y rastreadores",
+      "type": "service",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Services",
+        "Essential",
+        "Commerce"
       ],
-      "lore": "The Distrito pobre exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "The Mercenarios: guías y rastreadores operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce."
     },
     {
-      "name": "Distrito administrativo",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Tejedor",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Shops",
+        "Commercial",
+        "Trade"
       ],
-      "lore": "The Distrito administrativo holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "The Tejedor stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
     },
     {
-      "name": "Distrito académico",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Mercenarios: arqueros y honderos",
+      "type": "service",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Services",
+        "Essential",
+        "Commerce"
       ],
-      "lore": "Locals and travelers alike recognize the Distrito académico as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "The Mercenarios: arqueros y honderos operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce."
     },
     {
-      "name": "Distrito de clase alta",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Mercenarios: asesinos y espías",
+      "type": "service",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Services",
+        "Essential",
+        "Commerce"
       ],
-      "lore": "The Distrito de clase alta holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "The Mercenarios: asesinos y espías serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce."
     },
     {
-      "name": "Estilo de vida",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Mercenarios: mercenarios mágicos",
+      "type": "service",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Services",
+        "Essential",
+        "Commerce"
       ],
-      "lore": "The Estilo de vida exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "The Mercenarios: mercenarios mágicos operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce."
     },
     {
-      "name": "Residencia",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Fundición",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Shops",
+        "Commercial",
+        "Trade"
       ],
-      "lore": "Locals and travelers alike recognize the Residencia as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "Fundición has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
     },
     {
-      "name": "Intención",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Fabricante de barcos",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Shops",
+        "Commercial",
+        "Trade"
       ],
-      "lore": "The Intención exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "Fabricante de barcos has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
     },
     {
-      "name": "Cantidad de contactos",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Tienda de armaduras mágicas",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Shops",
+        "Commercial",
+        "Trade"
       ],
-      "lore": "The Cantidad de contactos holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "Travelers know the Tienda de armaduras mágicas as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade."
     },
     {
-      "name": "Información general\nde los distritos",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Club",
+      "type": "service",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Services",
+        "Essential",
+        "Commerce"
       ],
-      "lore": "Locals and travelers alike recognize the Información general\nde los distritos as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "The Club serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce."
     },
     {
-      "name": "Encuentros urbanos",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Mobiliario de lujo",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Shops",
+        "Commercial",
+        "Trade"
       ],
-      "lore": "The Encuentros urbanos holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "The Mobiliario de lujo stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade."
     },
     {
-      "name": "Notoriedad del lugar",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Tienda de magia (miscelánea y curiosidades)",
+      "type": "shop",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Shops",
+        "Commercial",
+        "Trade"
       ],
-      "lore": "The Notoriedad del lugar holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "Tienda de magia (miscelánea y curiosidades) has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade."
     },
     {
-      "name": "Lugares adicionales",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Mercenarios: escribas y administrativos",
+      "type": "service",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Services",
+        "Essential",
+        "Commerce"
       ],
-      "lore": "Locals and travelers alike recognize the Lugares adicionales as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "The Mercenarios: escribas y administrativos serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce."
     },
     {
-      "name": "Individuales",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Mercenarios: escribas",
+      "type": "service",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Services",
+        "Essential",
+        "Commerce"
       ],
-      "lore": "The Individuales holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "The Mercenarios: escribas serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce."
     },
     {
-      "name": "Nacionales",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Mercenarios: orientación sacerdotal",
+      "type": "service",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Services",
+        "Essential",
+        "Commerce"
       ],
-      "lore": "The Nacionales exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Distrito botánico",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Distrito botánico holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Distrito industrial",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Distrito industrial exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Distrito arcano",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Distrito arcano exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Información básica",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Información básica holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Torreón",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Torreón exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Castillo",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "Locals and travelers alike recognize the Castillo as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Fortaleza",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Fortaleza exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Problema actual",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Problema actual exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Ejemplo",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Ejemplo exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Defensas de la muralla",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "Locals and travelers alike recognize the Defensas de la muralla as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Alojamiento del servicio",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "Locals and travelers alike recognize the Alojamiento del servicio as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Cocinas",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "Locals and travelers alike recognize the Cocinas as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Panadería",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Panadería holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Capilla",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "Locals and travelers alike recognize the Capilla as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Vivienda del sacerdote",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Vivienda del sacerdote exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Establos",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "Locals and travelers alike recognize the Establos as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Almacén",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "Locals and travelers alike recognize the Almacén as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Forja",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Forja exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Dividir y apilar",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Dividir y apilar holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Edifi cio complejo",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "Locals and travelers alike recognize the Edifi cio complejo as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Defensas de la murallaadicionales",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Defensas de la murallaadicionales holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Defensas mágicas",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Defensas mágicas holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Barbacana",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Barbacana holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Varias estancias iguales",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Varias estancias iguales exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Sirvientes",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Sirvientes holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Dormitorio",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Dormitorio holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Letrina",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Letrina exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Gran salón",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Gran salón holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Ventanas",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Ventanas holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Salón de banquetes",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Salón de banquetes exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Establos enormes",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Establos enormes exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Interior del torreón",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "Locals and travelers alike recognize the Interior del torreón as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Suceso milagroso",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "Locals and travelers alike recognize the Suceso milagroso as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Lugar extraño",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "Locals and travelers alike recognize the Lugar extraño as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Biblioteca",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Biblioteca holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Muralla",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Muralla holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Suceso catastrófi co",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Suceso catastrófi co holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Foro",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Foro exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Escuela",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Escuela holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Anfi teatro",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "Locals and travelers alike recognize the Anfi teatro as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Salón de baile",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Salón de baile exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Salón de reuniones",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Salón de reuniones exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Zona recreativa en exteriores",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Zona recreativa en exteriores exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Tribunal",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "Locals and travelers alike recognize the Tribunal as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Ayuntamiento",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "Locals and travelers alike recognize the Ayuntamiento as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Tesorería",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "Locals and travelers alike recognize the Tesorería as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Altar",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Altar exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
+      "lore": "Many have relied upon the Mercenarios: orientación sacerdotal in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce."
     },
     {
       "name": "Oratorio",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "type": "worship",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Religion",
+        "Culture",
+        "Community"
       ],
-      "lore": "The Oratorio exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Santuario",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Santuario holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "Sacred ground, the Oratorio has been a place of faith and contemplation for generations. Its essence is tied to Religion, Culture, Community."
     },
     {
       "name": "Templo",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "type": "worship",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Religion",
+        "Culture",
+        "Community"
       ],
-      "lore": "The Templo holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
+      "lore": "Sacred ground, the Templo has been a place of faith and contemplation for generations. Its essence is tied to Religion, Culture, Community."
     },
     {
-      "name": "Gran templo",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Altar",
+      "type": "worship",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Religion",
+        "Culture",
+        "Community"
       ],
-      "lore": "Locals and travelers alike recognize the Gran templo as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "The Altar houses the collective beliefs and hopes of the enclave's people. Its essence is tied to Religion, Culture, Community."
     },
     {
-      "name": "Aspillera",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
+      "name": "Santuario",
+      "type": "worship",
+      "description": "A place found in the pregenerated enclaves",
       "enclave_type": "pregenerated",
       "characteristics": [
-        "Location",
-        "Landmark"
+        "Religion",
+        "Culture",
+        "Community"
       ],
-      "lore": "The Aspillera exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Patio de armas",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "The Patio de armas holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark."
-    },
-    {
-      "name": "Crestería",
-      "type": "location",
-      "description": "A location found in pregenerated enclaves",
-      "enclave_type": "pregenerated",
-      "characteristics": [
-        "Location",
-        "Landmark"
-      ],
-      "lore": "Locals and travelers alike recognize the Crestería as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark."
+      "lore": "Sacred ground, the Santuario has been a place of faith and contemplation for generations. Its essence is tied to Religion, Culture, Community."
     }
   ]
 }

@@ -4,133 +4,134 @@ Tables are lists of ``(max_roll, value)`` pairs consumed by ``DiceRoller.select_
 Tables shared by several generators are prefixed ``COMMON_``.
 """
 
+from .models import Entry
 
 # ======== TRADING POST ========
 
 # Location (d10)
 TRADING_POST_LOCATION = [
-    (1, "Coast - Near water and maritime trade"),
-    (2, "Forest - Among dense trees"),
-    (3, "Mountains - Rocky pass or high peak"),
-    (4, "Plains - Open fields"),
-    (5, "River - Near flowing water"),
-    (6, "Swamp - Stagnant waters"),
-    (7, "Underground - Cave network"),
-    (8, "Valley - Sunken terrain"),
-    (9, "Tundra - Very cold environment"),
-    (10, "Desert - Arid, dry environment"),
+    (1, Entry("Coast", "Near water and maritime trade")),
+    (2, Entry("Forest", "Among dense trees")),
+    (3, Entry("Mountains", "Rocky pass or high peak")),
+    (4, Entry("Plains", "Open fields")),
+    (5, Entry("River", "Near flowing water")),
+    (6, Entry("Swamp", "Stagnant waters")),
+    (7, Entry("Underground", "Cave network")),
+    (8, Entry("Valley", "Sunken terrain")),
+    (9, Entry("Tundra", "Very cold environment")),
+    (10, Entry("Desert", "Arid, dry environment")),
 ]
 
 # Age (d20) - Modifies visitor flow
 TRADING_POST_AGE = [
-    (3, ("Recent", -1)),
-    (8, ("Established", 0)),
-    (13, ("Long-lived", 1)),
-    (17, ("Old", 2)),
-    (19, ("Ancient", 3)),
-    (20, ("Unknown", 4)),
+    (3, (Entry("Recent"), -1)),
+    (8, (Entry("Established"), 0)),
+    (13, (Entry("Long-lived"), 1)),
+    (17, (Entry("Old"), 2)),
+    (19, (Entry("Ancient"), 3)),
+    (20, (Entry("Unknown"), 4)),
 ]
 
 # Specialty (d6)
 TRADING_POST_SPECIALTY = [
-    (1, "Unusual shipping methods"),
-    (2, "Food and beverage"),
-    (3, "Hospitality - Quality inn"),
-    (4, "Information hub"),
-    (5, "Connections - Finding services"),
-    (6, "Unscrupulous contractors - Mercenaries"),
+    (1, Entry("Unusual shipping methods")),
+    (2, Entry("Food and beverage")),
+    (3, Entry("Hospitality", "Quality inn")),
+    (4, Entry("Information hub")),
+    (5, Entry("Connections", "Finding services")),
+    (6, Entry("Unscrupulous contractors", "Mercenaries")),
 ]
 
 TRADING_POST_VISITOR_FLOW = [
-    (2, ("Desert - No visitors", 0, 2)),
-    (6, ("Groups - Few visitors", 1, 1)),
-    (14, ("Clusters - Regular visitors", 2, 0)),
-    (18, ("Crowds - Many visitors", 3, -1)),
-    (20, ("Masses - Constant flow", 4, -2)),
+    (2, (Entry("Desert", "No visitors"), 0, 2)),
+    (6, (Entry("Groups", "Few visitors"), 1, 1)),
+    (14, (Entry("Clusters", "Regular visitors"), 2, 0)),
+    (18, (Entry("Crowds", "Many visitors"), 3, -1)),
+    (20, (Entry("Masses", "Constant flow"), 4, -2)),
 ]
 
 # Condition (d20) - Modifies wealth
 TRADING_POST_CONDITION = [
-    (3, ("Ramshackle", -6)),
-    (8, ("Poor", -3)),
-    (14, ("Decent", 0)),
-    (18, ("Good", 3)),
-    (20, ("Immaculate", 6)),
+    (3, (Entry("Ramshackle"), -6)),
+    (8, (Entry("Poor"), -3)),
+    (14, (Entry("Decent"), 0)),
+    (18, (Entry("Good"), 3)),
+    (20, (Entry("Immaculate"), 6)),
 ]
 
 TRADING_POST_SIZE = [
-    (3, "Tiny"),
-    (7, "Minute"),
-    (11, "Small"),
-    (15, "Medium"),
-    (18, "Large"),
-    (20, "Huge"),
+    (3, Entry("Tiny")),
+    (7, Entry("Minute")),
+    (11, Entry("Small")),
+    (15, Entry("Medium")),
+    (18, Entry("Large")),
+    (20, Entry("Huge")),
 ]
 
 # Demographics (d20)
 TRADING_POST_DEMOGRAPHICS = [
-    (5, "Single race - 100%"),
-    (10, "Two races - 60/40"),
-    (14, "Normal distribution - 50/25/15/10"),
-    (17, "Wide distribution - 20% primary, rest mixed"),
-    (19, "Contrast - 80/20"),
-    (20, "Changing - No fixed distribution"),
+    (5, Entry("Single race", "100%")),
+    (10, Entry("Two races", "60/40")),
+    (14, Entry("Normal distribution", "50/25/15/10")),
+    (17, Entry("Wide distribution", "20% primary, rest mixed")),
+    (19, Entry("Contrast", "80/20")),
+    (20, Entry("Changing", "No fixed distribution")),
 ]
 
 # Attitude (d20)
 TRADING_POST_ATTITUDE = [
-    (2, "Hostile - Unfriendly to visitors"),
-    (6, "Unfriendly - Suspicious or fearful"),
-    (14, "Neutral - Distant but can be pleasant"),
-    (18, "Friendly - Welcoming"),
-    (20, "Open - Welcoming, visitors celebrated"),
+    (2, Entry("Hostile", "Unfriendly to visitors")),
+    (6, Entry("Unfriendly", "Suspicious or fearful")),
+    (14, Entry("Neutral", "Distant but can be pleasant")),
+    (18, Entry("Friendly", "Welcoming")),
+    (20, Entry("Open", "Welcoming, visitors celebrated")),
 ]
 
 # Population Density (d20)
 TRADING_POST_POPULATION_DENSITY = [
-    (2, ("Nearly empty", 0, 2)),
-    (6, ("Solitary", 1, 1)),
-    (14, ("Balanced", 2, 0)),
-    (18, ("Congested", 3, -1)),
-    (20, ("Overwhelming", 4, -2)),
+    (2, (Entry("Nearly empty"), 0, 2)),
+    (6, (Entry("Solitary"), 1, 1)),
+    (14, (Entry("Balanced"), 2, 0)),
+    (18, (Entry("Congested"), 3, -1)),
+    (20, (Entry("Overwhelming"), 4, -2)),
 ]
 
 # Leadership (d20)
 TRADING_POST_LEADERSHIP = [
-    (1, "No leader"),
-    (4, "Hereditary ruler"),
-    (7, "Merchant prince"),
-    (10, "Criminal/Underworld"),
-    (13, "Oligarchy - Multiple rulers"),
-    (16, "Local council"),
-    (19, "Elected leader"),
-    (20, "Anarcho-syndicalist commune"),
+    (1, Entry("No leader")),
+    (4, Entry("Hereditary ruler")),
+    (7, Entry("Merchant prince")),
+    (10, Entry("Criminal/Underworld")),
+    (13, Entry("Oligarchy", "Multiple rulers")),
+    (16, Entry("Local council")),
+    (19, Entry("Elected leader")),
+    (20, Entry("Anarcho-syndicalist commune")),
 ]
 
 # Law Enforcement (d20)
 TRADING_POST_LAW_ENFORCEMENT = [
-    (2, ("None", -8)),
-    (6, ("Sheriff", -4)),
-    (14, ("Small guard", 0)),
-    (18, ("Well-equipped guard", 4)),
-    (20, ("Overwhelming presence", 8)),
+    (2, (Entry("None"), -8)),
+    (6, (Entry("Sheriff"), -4)),
+    (14, (Entry("Small guard"), 0)),
+    (18, (Entry("Well-equipped guard"), 4)),
+    (20, (Entry("Overwhelming presence"), 8)),
 ]
 
 TRADING_POST_CRIME_RATE = [
-    (2, "Constant crime"),
-    (6, "Habitual crime"),
-    (14, "Average crime"),
-    (18, "Infrequent crime"),
-    (20, "Scarce crime"),
+    (2, Entry("Constant crime")),
+    (6, Entry("Habitual crime")),
+    (14, Entry("Average crime")),
+    (18, Entry("Infrequent crime")),
+    (20, Entry("Scarce crime")),
 ]
 
 TRADING_POST_WEALTH = [
-    (2, "No resources"),
-    (6, "Impoverished"),
-    (14, "Average"),
-    (17, "Prosperous"),
-    (19, "Wealthy"),
-    (20, "Rich"),
+    (2, Entry("No resources")),
+    (6, Entry("Impoverished")),
+    (14, Entry("Average")),
+    (17, Entry("Prosperous")),
+    (19, Entry("Wealthy")),
+    (20, Entry("Rich")),
 ]
 
 # Number of shops based on size
@@ -187,136 +188,136 @@ TRADING_POST_WORSHIP_PLACES = ["Temple", "Shrine", "Cult Location", "Altar"]
 
 # Location (d10)
 VILLAGE_LOCATION = [
-    (1, "Coast - Near water and maritime trade"),
-    (2, "Forest - Woodland resources"),
-    (3, "Mountains - Mining or herding"),
-    (4, "Plains - Agricultural lands"),
-    (5, "River - Fishing or water resources"),
-    (6, "Swamp - Marshland resources"),
-    (7, "Underground - Cave dwelling"),
-    (8, "Valley - Protected lowlands"),
-    (9, "Tundra - Cold frontier"),
-    (10, "Desert - Arid lands"),
+    (1, Entry("Coast", "Near water and maritime trade")),
+    (2, Entry("Forest", "Woodland resources")),
+    (3, Entry("Mountains", "Mining or herding")),
+    (4, Entry("Plains", "Agricultural lands")),
+    (5, Entry("River", "Fishing or water resources")),
+    (6, Entry("Swamp", "Marshland resources")),
+    (7, Entry("Underground", "Cave dwelling")),
+    (8, Entry("Valley", "Protected lowlands")),
+    (9, Entry("Tundra", "Cold frontier")),
+    (10, Entry("Desert", "Arid lands")),
 ]
 
 # Age (d20) - Villages have different age mechanics
 VILLAGE_AGE = [
-    (5, ("Recent", -5, -4)),  # (name, density_mod, adversity_mod)
-    (10, ("Settled", -2, -2)),
-    (14, ("Long-lived", 0, 0)),
-    (18, ("Old", 0, 2)),
-    (20, ("Ancient", 0, 4)),
+    (5, (Entry("Recent"), -5, -4)),  # (name, density_mod, adversity_mod)
+    (10, (Entry("Settled"), -2, -2)),
+    (14, (Entry("Long-lived"), 0, 0)),
+    (18, (Entry("Old"), 0, 2)),
+    (20, (Entry("Ancient"), 0, 4)),
 ]
 
 # Resource Production (d6) - Main specialization for villages
 VILLAGE_PRODUCTION = [
-    (1, "Agriculture - Grain and crops"),
-    (2, "Livestock - Herding animals"),
-    (3, "Mining - Extracting minerals"),
-    (4, "Forestry - Timber and wood"),
-    (5, "Fishing - Aquatic resources"),
-    (6, "Crafting - Artisan goods"),
+    (1, Entry("Agriculture", "Grain and crops")),
+    (2, Entry("Livestock", "Herding animals")),
+    (3, Entry("Mining", "Extracting minerals")),
+    (4, Entry("Forestry", "Timber and wood")),
+    (5, Entry("Fishing", "Aquatic resources")),
+    (6, Entry("Crafting", "Artisan goods")),
 ]
 
 VILLAGE_ADVERSITY_COUNT = [
-    (2, ("None", 0)),
-    (6, ("One", 1)),
-    (14, ("Two", 2)),
-    (18, ("Three", 3)),
-    (20, ("Four", 4)),
+    (2, (Entry("None"), 0)),
+    (6, (Entry("One"), 1)),
+    (14, (Entry("Two"), 2)),
+    (18, (Entry("Three"), 3)),
+    (20, (Entry("Four"), 4)),
 ]
 
 VILLAGE_SIZE = [
-    (3, "Tiny"),
-    (6, "Small"),
-    (10, "Medium"),
-    (14, "Large"),
-    (18, "Very Large"),
-    (20, "Huge"),
+    (3, Entry("Tiny")),
+    (6, Entry("Small")),
+    (10, Entry("Medium")),
+    (14, Entry("Large")),
+    (18, Entry("Very Large")),
+    (20, Entry("Huge")),
 ]
 
 # Visitor Flow (d20) - Villages can be isolated or along trade routes
 VILLAGE_VISITOR_FLOW = [
-    (5, "Very Low - Remote isolation"),
-    (10, "Low - Rarely visited"),
-    (15, "Moderate - Some travelers"),
-    (20, "High - On trade route"),
+    (5, Entry("Very Low", "Remote isolation")),
+    (10, Entry("Low", "Rarely visited")),
+    (15, Entry("Moderate", "Some travelers")),
+    (20, Entry("High", "On trade route")),
 ]
 
 VILLAGE_ADVERSITY_KINDS = [
-    (3, "Conflict - Internal strife"),
-    (6, "Famine - Food shortage"),
-    (9, "Incursion - External attack"),
-    (12, "Plague - Disease outbreak"),
-    (15, "Natural Disaster - Flood, storm, etc."),
-    (18, "Betrayal - Treachery or theft"),
-    (20, "Loss of Resources - Depletion"),
+    (3, Entry("Conflict", "Internal strife")),
+    (6, Entry("Famine", "Food shortage")),
+    (9, Entry("Incursion", "External attack")),
+    (12, Entry("Plague", "Disease outbreak")),
+    (15, Entry("Natural Disaster", "Flood, storm, etc.")),
+    (18, Entry("Betrayal", "Treachery or theft")),
+    (20, Entry("Loss of Resources", "Depletion")),
 ]
 
 VILLAGE_ADVERSITY_SEVERITY = [
-    (5, ("Minor", -1)),
-    (10, ("Moderate", -2)),
-    (15, ("Severe", -3)),
-    (20, ("Catastrophic", -5)),
+    (5, (Entry("Minor"), -1)),
+    (10, (Entry("Moderate"), -2)),
+    (15, (Entry("Severe"), -3)),
+    (20, (Entry("Catastrophic"), -5)),
 ]
 
 # Demographics (d20)
 VILLAGE_DEMOGRAPHICS = [
-    (3, "Homogeneous - Single dominant culture"),
-    (8, "Mostly Homogeneous - 80/20 split"),
-    (13, "Mixed - Multiple cultures"),
-    (18, "Diverse - Many different backgrounds"),
-    (20, "Highly Diverse - Multicultural"),
+    (3, Entry("Homogeneous", "Single dominant culture")),
+    (8, Entry("Mostly Homogeneous", "80/20 split")),
+    (13, Entry("Mixed", "Multiple cultures")),
+    (18, Entry("Diverse", "Many different backgrounds")),
+    (20, Entry("Highly Diverse", "Multicultural")),
 ]
 
 VILLAGE_POPULATION_DENSITY = [
-    (3, "Very Sparse"),
-    (8, "Sparse"),
-    (13, "Moderate"),
-    (18, "Dense"),
-    (20, "Very Dense"),
+    (3, Entry("Very Sparse")),
+    (8, Entry("Sparse")),
+    (13, Entry("Moderate")),
+    (18, Entry("Dense")),
+    (20, Entry("Very Dense")),
 ]
 
 # Leadership (d20)
 VILLAGE_LEADERSHIP = [
-    (3, "No formal leader"),
-    (8, "Hereditary elder"),
-    (13, "Elected leader"),
-    (18, "Council of elders"),
-    (20, "Charismatic leader"),
+    (3, Entry("No formal leader")),
+    (8, Entry("Hereditary elder")),
+    (13, Entry("Elected leader")),
+    (18, Entry("Council of elders")),
+    (20, Entry("Charismatic leader")),
 ]
 
 # Law Enforcement (d20)
 VILLAGE_LAW_ENFORCEMENT = [
-    (5, ("None", -2)),
-    (10, ("Militia", 0)),
-    (15, ("Local watch", 2)),
-    (20, ("Organized guard", 4)),
+    (5, (Entry("None"), -2)),
+    (10, (Entry("Militia"), 0)),
+    (15, (Entry("Local watch"), 2)),
+    (20, (Entry("Organized guard"), 4)),
 ]
 
 VILLAGE_CRIME_RATE = [
-    (3, "Very Low - Rare crime"),
-    (8, "Low - Infrequent crime"),
-    (13, "Moderate - Average crime"),
-    (18, "High - Common crime"),
-    (20, "Very High - Constant crime"),
+    (3, Entry("Very Low", "Rare crime")),
+    (8, Entry("Low", "Infrequent crime")),
+    (13, Entry("Moderate", "Average crime")),
+    (18, Entry("High", "Common crime")),
+    (20, Entry("Very High", "Constant crime")),
 ]
 
 VILLAGE_WEALTH = [
-    (3, "Impoverished"),
-    (8, "Poor"),
-    (13, "Average"),
-    (18, "Prosperous"),
-    (20, "Wealthy"),
+    (3, Entry("Impoverished")),
+    (8, Entry("Poor")),
+    (13, Entry("Average")),
+    (18, Entry("Prosperous")),
+    (20, Entry("Wealthy")),
 ]
 
 # Attitude (d20)
 VILLAGE_ATTITUDE = [
-    (3, "Hostile - Suspicious of outsiders"),
-    (8, "Unfriendly - Wary"),
-    (13, "Neutral - Tolerant"),
-    (18, "Friendly - Welcoming"),
-    (20, "Very Friendly - Celebrating visitors"),
+    (3, Entry("Hostile", "Suspicious of outsiders")),
+    (8, Entry("Unfriendly", "Wary")),
+    (13, Entry("Neutral", "Tolerant")),
+    (18, Entry("Friendly", "Welcoming")),
+    (20, Entry("Very Friendly", "Celebrating visitors")),
 ]
 
 # Shops (based on size)
@@ -355,82 +356,82 @@ VILLAGE_WORSHIP_PLACES = ["Temple", "Shrine", "Sacred Grove", "Altar"]
 
 # Location (d10)
 VILLA_LOCATION = [
-    (1, "Coast"),
-    (2, "Forest"),
-    (3, "Mountains"),
-    (4, "Plains"),
-    (5, "River"),
-    (6, "Swamp"),
-    (7, "Underground"),
-    (8, "Valley"),
-    (9, "Tundra"),
-    (10, "Desert"),
+    (1, Entry("Coast")),
+    (2, Entry("Forest")),
+    (3, Entry("Mountains")),
+    (4, Entry("Plains")),
+    (5, Entry("River")),
+    (6, Entry("Swamp")),
+    (7, Entry("Underground")),
+    (8, Entry("Valley")),
+    (9, Entry("Tundra")),
+    (10, Entry("Desert")),
 ]
 
 # Age (d20)
 VILLA_AGE = [
-    (5, "Recent"),
-    (10, "Established"),
-    (15, "Long-lived"),
-    (20, "Ancient"),
+    (5, Entry("Recent")),
+    (10, Entry("Established")),
+    (15, Entry("Long-lived")),
+    (20, Entry("Ancient")),
 ]
 
 # Primary Focus (d6)
 VILLA_FOCUS = [
-    (1, "Commerce - Trading focus"),
-    (2, "Agriculture - Community farming"),
-    (3, "Craft - Artisan production"),
-    (4, "Strategic - Location control"),
-    (5, "Religious - Spiritual center"),
-    (6, "Mixed - Balanced economy"),
+    (1, Entry("Commerce", "Trading focus")),
+    (2, Entry("Agriculture", "Community farming")),
+    (3, Entry("Craft", "Artisan production")),
+    (4, Entry("Strategic", "Location control")),
+    (5, Entry("Religious", "Spiritual center")),
+    (6, Entry("Mixed", "Balanced economy")),
 ]
 
 # Size (d20)
 VILLA_SIZE = [
-    (5, "Small"),
-    (10, "Medium"),
-    (15, "Large"),
-    (20, "Very Large"),
+    (5, Entry("Small")),
+    (10, Entry("Medium")),
+    (15, Entry("Large")),
+    (20, Entry("Very Large")),
 ]
 
 # Visitor Flow (d20)
 VILLA_VISITOR_FLOW = [
-    (5, "Very Low - Rarely visits"),
-    (10, "Low - Occasional visitors"),
-    (15, "Moderate - Regular flow"),
-    (20, "High - Constant stream"),
+    (5, Entry("Very Low", "Rarely visits")),
+    (10, Entry("Low", "Occasional visitors")),
+    (15, Entry("Moderate", "Regular flow")),
+    (20, Entry("High", "Constant stream")),
 ]
 
 # Demographics
 VILLA_DEMOGRAPHICS = [
-    (5, "Homogeneous"),
-    (10, "Mostly Homogeneous"),
-    (15, "Mixed"),
-    (20, "Diverse"),
+    (5, Entry("Homogeneous")),
+    (10, Entry("Mostly Homogeneous")),
+    (15, Entry("Mixed")),
+    (20, Entry("Diverse")),
 ]
 
 # Population Density
 VILLA_POPULATION_DENSITY = [
-    (5, "Sparse"),
-    (10, "Moderate"),
-    (15, "Dense"),
-    (20, "Very Dense"),
+    (5, Entry("Sparse")),
+    (10, Entry("Moderate")),
+    (15, Entry("Dense")),
+    (20, Entry("Very Dense")),
 ]
 
 # Leadership
 VILLA_LEADERSHIP = [
-    (5, "Local lord/lady"),
-    (10, "Council"),
-    (15, "Elected leader"),
-    (20, "Oligarchy"),
+    (5, Entry("Local lord/lady")),
+    (10, Entry("Council")),
+    (15, Entry("Elected leader")),
+    (20, Entry("Oligarchy")),
 ]
 
 # Law Enforcement
 VILLA_LAW_ENFORCEMENT = [
-    (5, "Militia"),
-    (10, "Local guard"),
-    (15, "Professional guard"),
-    (20, "Well-equipped guard"),
+    (5, Entry("Militia")),
+    (10, Entry("Local guard")),
+    (15, Entry("Professional guard")),
+    (20, Entry("Well-equipped guard")),
 ]
 
 
@@ -438,10 +439,10 @@ VILLA_LAW_ENFORCEMENT = [
 
 # Crime Rate
 COMMON_CRIME_RATE = [
-    (5, "Low"),
-    (10, "Moderate"),
-    (15, "High"),
-    (20, "Very High"),
+    (5, Entry("Low")),
+    (10, Entry("Moderate")),
+    (15, Entry("High")),
+    (20, Entry("Very High")),
 ]
 
 
@@ -449,18 +450,18 @@ COMMON_CRIME_RATE = [
 
 # Wealth
 VILLA_WEALTH = [
-    (5, "Poor"),
-    (10, "Average"),
-    (15, "Prosperous"),
-    (20, "Wealthy"),
+    (5, Entry("Poor")),
+    (10, Entry("Average")),
+    (15, Entry("Prosperous")),
+    (20, Entry("Wealthy")),
 ]
 
 # Attitude
 VILLA_ATTITUDE = [
-    (5, "Unfriendly"),
-    (10, "Neutral"),
-    (15, "Friendly"),
-    (20, "Very Friendly"),
+    (5, Entry("Unfriendly")),
+    (10, Entry("Neutral")),
+    (15, Entry("Friendly")),
+    (20, Entry("Very Friendly")),
 ]
 
 VILLA_SHOPS = [
@@ -501,42 +502,42 @@ VILLA_WORSHIP_PLACES = ["Temple", "Shrine", "Altar", "Sacred Site"]
 
 # Location
 CITY_LOCATION = [
-    (1, "Coast"),
-    (2, "Forest"),
-    (3, "Mountains"),
-    (4, "Plains"),
-    (5, "River"),
-    (6, "Valley"),
-    (10, "Crossroads"),
+    (1, Entry("Coast")),
+    (2, Entry("Forest")),
+    (3, Entry("Mountains")),
+    (4, Entry("Plains")),
+    (5, Entry("River")),
+    (6, Entry("Valley")),
+    (10, Entry("Crossroads")),
 ]
 
 # Age
 CITY_AGE = [
-    (5, "Young"),
-    (10, "Mature"),
-    (15, "Old"),
-    (20, "Ancient"),
+    (5, Entry("Young")),
+    (10, Entry("Mature")),
+    (15, Entry("Old")),
+    (20, Entry("Ancient")),
 ]
 
 # Government Type
 CITY_GOVERNMENT = [
-    (3, "Monarchy"),
-    (6, "Republic"),
-    (9, "Oligarchy"),
-    (12, "Theocracy"),
-    (15, "Democracy"),
-    (18, "Autocracy"),
-    (20, "Mixed"),
+    (3, Entry("Monarchy")),
+    (6, Entry("Republic")),
+    (9, Entry("Oligarchy")),
+    (12, Entry("Theocracy")),
+    (15, Entry("Democracy")),
+    (18, Entry("Autocracy")),
+    (20, Entry("Mixed")),
 ]
 
 # Specialty (city focus)
 CITY_SPECIALTY = [
-    (1, "Trade Hub - Major commerce"),
-    (2, "Military Center - Strategic garrison"),
-    (3, "Religious Capital - Spiritual focus"),
-    (4, "Artisan Hub - Craft production"),
-    (5, "Academic Center - Knowledge center"),
-    (6, "Mixed - Balanced development"),
+    (1, Entry("Trade Hub", "Major commerce")),
+    (2, Entry("Military Center", "Strategic garrison")),
+    (3, Entry("Religious Capital", "Spiritual focus")),
+    (4, Entry("Artisan Hub", "Craft production")),
+    (5, Entry("Academic Center", "Knowledge center")),
+    (6, Entry("Mixed", "Balanced development")),
 ]
 
 CITY_DISTRICT_TYPES = [
@@ -554,34 +555,34 @@ CITY_DISTRICT_TYPES = [
 
 # Demographics
 CITY_DEMOGRAPHICS = [
-    (5, "Homogeneous"),
-    (10, "Mostly Homogeneous"),
-    (15, "Mixed"),
-    (20, "Very Diverse"),
+    (5, Entry("Homogeneous")),
+    (10, Entry("Mostly Homogeneous")),
+    (15, Entry("Mixed")),
+    (20, Entry("Very Diverse")),
 ]
 
 # Law Enforcement
 CITY_LAW_ENFORCEMENT = [
-    (5, "Weak"),
-    (10, "Moderate"),
-    (15, "Strong"),
-    (20, "Overwhelming"),
+    (5, Entry("Weak")),
+    (10, Entry("Moderate")),
+    (15, Entry("Strong")),
+    (20, Entry("Overwhelming")),
 ]
 
 # Wealth
 CITY_WEALTH = [
-    (5, "Poor"),
-    (10, "Average"),
-    (15, "Prosperous"),
-    (20, "Very Wealthy"),
+    (5, Entry("Poor")),
+    (10, Entry("Average")),
+    (15, Entry("Prosperous")),
+    (20, Entry("Very Wealthy")),
 ]
 
 # Attitude
 CITY_ATTITUDE = [
-    (5, "Unfriendly"),
-    (10, "Neutral"),
-    (15, "Friendly"),
-    (20, "Welcoming"),
+    (5, Entry("Unfriendly")),
+    (10, Entry("Neutral")),
+    (15, Entry("Friendly")),
+    (20, Entry("Welcoming")),
 ]
 
 # Major landmarks
@@ -644,77 +645,77 @@ CITY_WORSHIP_PLACES = ["Great Temple", "Cathedral", "Shrines", "Altars", "Sacred
 
 # Capital is always at a major location
 CAPITAL_LOCATION = [
-    (1, "River Crossing"),
-    (2, "Coastal Harbor"),
-    (3, "Mountain Pass"),
-    (4, "Great Plains"),
-    (5, "Central Valley"),
-    (6, "Island"),
-    (7, "Delta"),
-    (8, "Confluence"),
+    (1, Entry("River Crossing")),
+    (2, Entry("Coastal Harbor")),
+    (3, Entry("Mountain Pass")),
+    (4, Entry("Great Plains")),
+    (5, Entry("Central Valley")),
+    (6, Entry("Island")),
+    (7, Entry("Delta")),
+    (8, Entry("Confluence")),
 ]
 
 # Age
 CAPITAL_AGE = [
-    (5, "Founded"),
-    (10, "Established"),
-    (15, "Historic"),
-    (20, "Ancient"),
+    (5, Entry("Founded")),
+    (10, Entry("Established")),
+    (15, Entry("Historic")),
+    (20, Entry("Ancient")),
 ]
 
 # Government - Capitals have strong governance
 CAPITAL_GOVERNMENT = [
-    (3, "Absolute Monarchy"),
-    (6, "Constitutional Monarchy"),
-    (9, "Royal Republic"),
-    (12, "Theocracy"),
-    (15, "Representative Democracy"),
-    (18, "Council of Houses"),
-    (20, "Empire"),
+    (3, Entry("Absolute Monarchy")),
+    (6, Entry("Constitutional Monarchy")),
+    (9, Entry("Royal Republic")),
+    (12, Entry("Theocracy")),
+    (15, Entry("Representative Democracy")),
+    (18, Entry("Council of Houses")),
+    (20, Entry("Empire")),
 ]
 
 # Specialty (capital role)
 CAPITAL_SPECIALTY = [
-    (1, "Political Center - Seat of power"),
-    (2, "Religious Center - Spiritual capital"),
-    (3, "Commercial Hub - Trade dominance"),
-    (4, "Military Capital - Defense focus"),
-    (5, "Cultural Center - Arts & learning"),
-    (6, "Multi-Purpose - Balanced seat"),
+    (1, Entry("Political Center", "Seat of power")),
+    (2, Entry("Religious Center", "Spiritual capital")),
+    (3, Entry("Commercial Hub", "Trade dominance")),
+    (4, Entry("Military Capital", "Defense focus")),
+    (5, Entry("Cultural Center", "Arts & learning")),
+    (6, Entry("Multi-Purpose", "Balanced seat")),
 ]
 
 # Demographics - Very cosmopolitan
 CAPITAL_DEMOGRAPHICS = [
-    (3, "Mostly Homogeneous"),
-    (8, "Mixed"),
-    (13, "Very Mixed"),
-    (18, "Extremely Diverse"),
-    (20, "Every race represented"),
+    (3, Entry("Mostly Homogeneous")),
+    (8, Entry("Mixed")),
+    (13, Entry("Very Mixed")),
+    (18, Entry("Extremely Diverse")),
+    (20, Entry("Every race represented")),
 ]
 
 # Law Enforcement - Strong
 CAPITAL_LAW_ENFORCEMENT = [
-    (3, "Extensive guard"),
-    (8, "Professional city watch"),
-    (13, "Army garrison"),
-    (18, "Elite guard"),
-    (20, "Overwhelming military presence"),
+    (3, Entry("Extensive guard")),
+    (8, Entry("Professional city watch")),
+    (13, Entry("Army garrison")),
+    (18, Entry("Elite guard")),
+    (20, Entry("Overwhelming military presence")),
 ]
 
 # Wealth - Capitals are wealthy
 CAPITAL_WEALTH = [
-    (5, "Prosperous"),
-    (10, "Very Wealthy"),
-    (15, "Extremely Wealthy"),
-    (20, "Fabulously Rich"),
+    (5, Entry("Prosperous")),
+    (10, Entry("Very Wealthy")),
+    (15, Entry("Extremely Wealthy")),
+    (20, Entry("Fabulously Rich")),
 ]
 
 # Attitude
 CAPITAL_ATTITUDE = [
-    (5, "Cold"),
-    (10, "Professional"),
-    (15, "Welcoming"),
-    (20, "Celebrating"),
+    (5, Entry("Cold")),
+    (10, Entry("Professional")),
+    (15, Entry("Welcoming")),
+    (20, Entry("Celebrating")),
 ]
 
 # Government buildings
@@ -798,127 +799,127 @@ CAPITAL_WORSHIP_PLACES = [
 
 # Location - Fortifications are strategic
 FORTIFICATION_LOCATION = [
-    (1, "Mountain Pass"),
-    (2, "River Crossing"),
-    (3, "Coastal Defense"),
-    (4, "Border Control"),
-    (5, "Island Fortress"),
-    (6, "Desert Stronghold"),
-    (7, "Forest Outpost"),
-    (8, "Plains Fort"),
+    (1, Entry("Mountain Pass")),
+    (2, Entry("River Crossing")),
+    (3, Entry("Coastal Defense")),
+    (4, Entry("Border Control")),
+    (5, Entry("Island Fortress")),
+    (6, Entry("Desert Stronghold")),
+    (7, Entry("Forest Outpost")),
+    (8, Entry("Plains Fort")),
 ]
 
 # Type of Fortification
 FORTIFICATION_TYPES = [
-    (1, "Tower"),
-    (2, "Fort"),
-    (3, "Castle"),
-    (4, "Fortress"),
-    (5, "Citadel"),
-    (6, "Stronghold"),
+    (1, Entry("Tower")),
+    (2, Entry("Fort")),
+    (3, Entry("Castle")),
+    (4, Entry("Fortress")),
+    (5, Entry("Citadel")),
+    (6, Entry("Stronghold")),
 ]
 
 # Age
 FORTIFICATION_AGE = [
-    (5, "Recent"),
-    (10, "Established"),
-    (15, "Historic"),
-    (20, "Ancient"),
+    (5, Entry("Recent")),
+    (10, Entry("Established")),
+    (15, Entry("Historic")),
+    (20, Entry("Ancient")),
 ]
 
 # Size (fortifications vary)
 FORTIFICATION_SIZE = [
-    (5, "Small"),
-    (10, "Medium"),
-    (15, "Large"),
-    (20, "Massive"),
+    (5, Entry("Small")),
+    (10, Entry("Medium")),
+    (15, Entry("Large")),
+    (20, Entry("Massive")),
 ]
 
 # Garrison Size
 FORTIFICATION_GARRISON = [
-    (5, ("Small", 10, 50)),
-    (10, ("Medium", 50, 150)),
-    (15, ("Large", 150, 300)),
-    (20, ("Huge", 300, 1000)),
+    (5, (Entry("Small"), 10, 50)),
+    (10, (Entry("Medium"), 50, 150)),
+    (15, (Entry("Large"), 150, 300)),
+    (20, (Entry("Huge"), 300, 1000)),
 ]
 
 # Specialty (fortification purpose in settlement context)
 FORTIFICATION_SPECIALTY = [
-    (1, "Military stronghold"),
-    (2, "Prison fortress"),
-    (3, "Trade checkpoint"),
-    (4, "Resource defense"),
-    (5, "Border patrol"),
-    (6, "Strategic garrison"),
+    (1, Entry("Military stronghold")),
+    (2, Entry("Prison fortress")),
+    (3, Entry("Trade checkpoint")),
+    (4, Entry("Resource defense")),
+    (5, Entry("Border patrol")),
+    (6, Entry("Strategic garrison")),
 ]
 
 # Visitor Flow (fortifications have controlled access)
 FORTIFICATION_VISITOR_FLOW = [
-    (5, "Very Low - Restricted access"),
-    (10, "Low - Limited visitors"),
-    (15, "Moderate - Regulated flow"),
-    (20, "High - Open to merchants/officials"),
+    (5, Entry("Very Low", "Restricted access")),
+    (10, Entry("Low", "Limited visitors")),
+    (15, Entry("Moderate", "Regulated flow")),
+    (20, Entry("High", "Open to merchants/officials")),
 ]
 
 # Purpose
 FORTIFICATION_PURPOSE = [
-    (1, "Border Defense"),
-    (2, "Trade Control"),
-    (3, "Prisoner Holding"),
-    (4, "Strategic Position"),
-    (5, "Resource Protection"),
-    (6, "Outpost"),
+    (1, Entry("Border Defense")),
+    (2, Entry("Trade Control")),
+    (3, Entry("Prisoner Holding")),
+    (4, Entry("Strategic Position")),
+    (5, Entry("Resource Protection")),
+    (6, Entry("Outpost")),
 ]
 
 # Commander Type
 FORTIFICATION_COMMANDER_TYPE = [
-    (3, "Military Commander"),
-    (6, "Local Noble"),
-    (9, "Mercenary Captain"),
-    (12, "Royal Officer"),
-    (15, "Elder/Leader"),
-    (18, "Council"),
-    (20, "Autonomous"),
+    (3, Entry("Military Commander")),
+    (6, Entry("Local Noble")),
+    (9, Entry("Mercenary Captain")),
+    (12, Entry("Royal Officer")),
+    (15, Entry("Elder/Leader")),
+    (18, Entry("Council")),
+    (20, Entry("Autonomous")),
 ]
 
 # Condition
 FORTIFICATION_CONDITION = [
-    (5, "Poor"),
-    (10, "Fair"),
-    (15, "Good"),
-    (20, "Excellent"),
+    (5, Entry("Poor")),
+    (10, Entry("Fair")),
+    (15, Entry("Good")),
+    (20, Entry("Excellent")),
 ]
 
 # Morale
 FORTIFICATION_MORALE = [
-    (5, "Low"),
-    (10, "Fair"),
-    (15, "Good"),
-    (20, "Excellent"),
+    (5, Entry("Low")),
+    (10, Entry("Fair")),
+    (15, Entry("Good")),
+    (20, Entry("Excellent")),
 ]
 
 # Relations with neighbors
 FORTIFICATION_RELATIONS = [
-    (5, "Hostile"),
-    (10, "Tense"),
-    (15, "Neutral"),
-    (20, "Friendly"),
+    (5, Entry("Hostile")),
+    (10, Entry("Tense")),
+    (15, Entry("Neutral")),
+    (20, Entry("Friendly")),
 ]
 
 # Crime Rate (fortifications have controlled crime)
 FORTIFICATION_CRIME_RATE = [
-    (5, "Very Low - Strictly enforced"),
-    (10, "Low - Well controlled"),
-    (15, "Moderate - Some petty crime"),
-    (20, "High - Corruption within ranks"),
+    (5, Entry("Very Low", "Strictly enforced")),
+    (10, Entry("Low", "Well controlled")),
+    (15, Entry("Moderate", "Some petty crime")),
+    (20, Entry("High", "Corruption within ranks")),
 ]
 
 # Wealth (based on condition and garrison size)
 FORTIFICATION_WEALTH = [
-    (5, "Poor - Basic supplies only"),
-    (10, "Fair - Adequate resources"),
-    (15, "Good - Well funded"),
-    (20, "Excellent - Abundant resources"),
+    (5, Entry("Poor", "Basic supplies only")),
+    (10, Entry("Fair", "Adequate resources")),
+    (15, Entry("Good", "Well funded")),
+    (20, Entry("Excellent", "Abundant resources")),
 ]
 
 # Military facilities

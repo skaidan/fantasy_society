@@ -1,0 +1,78 @@
+==========================================================================================
+                              SETTLEMENT: Trading Post #655
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                TRADING_POST
+  Seed:                42
+  Location:            Forest - Among dense trees
+  Size:                Small
+  Age:                 Recent
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Unscrupulous contractors - Mercenaries
+  Visitor Flow:        Clusters - Regular visitors
+  Condition:           Poor
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Single race - 100%
+  Population:          Congested
+  Leadership:          Hereditary ruler
+  Law Enforcement:     Overwhelming presence
+  Attitude:            Unfriendly - Suspicious or fearful
+  Crime Rate:          Scarce crime
+  Wealth:              No resources
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (6):
+    - Butcher
+    - Alchemist
+    - Jeweler
+    - Leatherworker
+    - Blacksmith
+    - Tailor
+
+  Services (2):
+    - Guides
+    - Stables
+
+  Worship Places (2):
+    - Cult Location
+    - Temple
+
+MODIFIERS
+------------------------------------------------------------------------------------------
+  visitor_flow: -1
+  size: +5
+  crime: +7
+  wealth: -3
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Trading Post: Trading Post #655
+
+LOCATION: Forest - Among dense trees
+AGE: Recent
+SPECIALTY: Unscrupulous contractors - Mercenaries
+
+This small trading post serves as a hub for clusters - regular visitors. 
+The settlement is in poor condition and is known to be unfriendly - suspicious or fearful.
+
+POPULATION & GOVERNANCE:
+- Demographics: Single race - 100%
+- Population Density: Congested
+- Leadership: Hereditary ruler
+- Law Enforcement: Overwhelming presence
+- Crime Rate: Scarce crime
+- Population Wealth: No resources
+
+ESTABLISHMENTS:
+Shops: Butcher, Alchemist, Jeweler, Leatherworker, Blacksmith, Tailor
+Services: Guides, Stables
+Worship: Cult Location, Temple
+
+==========================================================================================
