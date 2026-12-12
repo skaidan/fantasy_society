@@ -7,6 +7,7 @@ from pathlib import Path
 from .dice import seed_from_text
 from .enclave import EnclaveGenerator
 from .formatting import settlement_full, settlement_line
+from .i18n import Language, both_languages
 from .models import Settlement, SettlementType
 
 RULE = "=" * 70
@@ -66,6 +67,15 @@ class InteractiveSession:
             print(f"Using seed {seed} (from text '{raw}')")
             return seed
 
+    # -- output ------------------------------------------------------------
+
+    @staticmethod
+    def _show(settlement: Settlement) -> str:
+        """The full report in English followed by the Spanish one."""
+        return both_languages(
+            settlement_full(settlement, Language.EN), settlement_full(settlement, Language.ES)
+        )
+
     # -- actions -----------------------------------------------------------
 
     def generate_single(self) -> None:
@@ -79,7 +89,7 @@ class InteractiveSession:
             settlement_type=stype, name=name, seed=seed
         )
         print()
-        print(settlement_full(self.last_settlement))
+        print(self._show(self.last_settlement))
 
     def generate_batch(self) -> None:
         print(f"\n{RULE}\nGENERATE MULTIPLE SETTLEMENTS\n{RULE}")
@@ -99,7 +109,8 @@ class InteractiveSession:
         self.last_settlement = batch[-1]
         print(f"\nGenerated {len(batch)} settlements:")
         for i, settlement in enumerate(batch, 1):
-            print(f"{i:3d}. {settlement_line(settlement)}")
+            print(f"{i:3d}. {settlement_line(settlement, Language.EN)}")
+            print(f"     {settlement_line(settlement, Language.ES)}")
         if self._ask("\nExport batch to JSON file? (y/n): ").lower() == "y":
             data = [json.loads(self.generator.export_to_json(s)) for s in batch]
             path = self._write(
@@ -112,14 +123,17 @@ class InteractiveSession:
             print("\nNo settlement generated yet. Generate one first.")
             return
         print()
-        print(settlement_full(self.last_settlement))
+        print(self._show(self.last_settlement))
 
     def export_last(self) -> None:
         settlement = self.last_settlement
         if settlement is None:
             print("\nNo settlement to export. Generate one first.")
             return
-        print("\nEXPORT FORMAT:\n  1. JSON\n  2. Text (lore)\n  3. Both\n  0. Cancel")
+        print(
+            "\nEXPORT FORMAT (the lore is exported in English and Spanish):\n"
+            "  1. JSON\n  2. Text (lore)\n  3. Both\n  0. Cancel"
+        )
         choice = self._ask("Select format (0-3): ")
         stem = re.sub(r"[^\w-]+", "_", settlement.name.lower()).strip("_") or "settlement"
         written: list[Path] = []

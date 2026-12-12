@@ -275,7 +275,9 @@ def test_empty_data_dir_is_usage_error(capsys):
 
 
 def test_format_lore(capsys):
-    code, out, _ = run(capsys, "generate", "--type", "CITY", "--seed", "3", "--format", "lore")
+    code, out, _ = run(
+        capsys, "generate", "--type", "CITY", "--seed", "3", "--format", "lore", "--lang", "en"
+    )
     s = EnclaveGenerator().generate_settlement(SettlementType.CITY, seed=3)
     assert code == 0
     assert out.strip() == s.lore.en
@@ -301,3 +303,92 @@ def test_output_file(capsys, tmp_path):
     system = EnclaveGenerator()
     expected = system.export_to_json(system.generate_settlement(SettlementType.CITY, seed=9))
     assert json.loads(target.read_text(encoding="utf-8")) == json.loads(expected)
+
+
+# -- bilingual output ---------------------------------------------------------
+
+
+def _lore(capsys, *argv):
+    return run(capsys, "generate", "--type", "CITY", "--seed", "3", *argv)
+
+
+@pytest.mark.parametrize("fmt", ["summary", "full", "lore"])
+def test_lang_en_es_both(capsys, fmt):
+    s = EnclaveGenerator().generate_settlement(SettlementType.CITY, seed=3)
+    _, en, _ = _lore(capsys, "-f", fmt, "--lang", "en")
+    _, es, _ = _lore(capsys, "-f", fmt, "--lang", "es")
+    _, both, _ = _lore(capsys, "-f", fmt)  # the default is both
+    assert "ENGLISH" not in en and "ESPAÑOL" not in en and "Ciudad #" not in en
+    assert "ENGLISH" not in es and "ESPAÑOL" not in es and "City #" not in es
+    assert f"City #{s.name.split('#')[1]}" in en
+    assert f"Ciudad #{s.name.split('#')[1]}" in es
+    heading_en, heading_es = "=" * 20 + " ENGLISH " + "=" * 20, "=" * 20 + " ESPAÑOL " + "=" * 20
+    assert both == f"{heading_en}\n{en.rstrip(chr(10))}\n\n{heading_es}\n{es}"
+    assert both.index(heading_en) < both.index(heading_es)
+
+
+def test_default_is_both_languages(capsys):
+    _, out, _ = run(capsys, "generate", "--type", "VILLAGE", "--seed", "42")
+    assert "ENGLISH" in out and "ESPAÑOL" in out
+    assert "NARRATIVE (LORE)" in out and "RELATO (LORE)" in out
+    assert "Village #754" in out and "Pueblo #754" in out
+
+
+def test_lang_does_not_change_json(capsys):
+    outputs = [
+        _lore(capsys, "-f", "json", *extra)[1] for extra in ((), ("--lang", "en"), ("-l", "es"))
+    ]
+    assert outputs[0] == outputs[1] == outputs[2]
+    lore = json.loads(outputs[0])["lore"]
+    assert set(lore) == {"en", "es"}
+    assert lore["en"].startswith("City: City #")
+    assert lore["es"].startswith("Ciudad: Ciudad #")
+
+
+def test_lang_count_lore_has_headers_and_both(capsys):
+    code, out, _ = run(
+        capsys, "generate", "--type", "VILLA", "--count", "2", "--seed", "3", "-f", "lore"
+    )
+    assert code == 0
+    assert out.count("ENGLISH") == out.count("ESPAÑOL") == 2
+
+
+def test_invalid_lang_is_a_usage_error(capsys):
+    code, _, err = run(capsys, "generate", "--lang", "fr")
+    assert code == 2
+    assert "fr" in err
+
+
+def test_name_given_by_the_user_is_not_translated(capsys):
+    _, out, _ = run(capsys, "generate", "--type", "CITY", "--seed", "3", "--name", "Eldoria")
+    assert out.count("Eldoria") >= 4
+    assert "Ciudad #" not in out
+
+
+def test_interactive_shows_and_exports_both_languages(monkeypatch, capsys, tmp_path):
+    answers = iter(["1", "6", "", "42", "4", "3", "0"])
+    monkeypatch.setattr("builtins.input", lambda prompt="": next(answers))
+    InteractiveSession(export_dir=tmp_path).run()
+    out = capsys.readouterr().out
+    assert "ENGLISH" in out and "ESPAÑOL" in out and "Fortificación #754" in out
+    text = (tmp_path / "fort_754.txt").read_text(encoding="utf-8")
+    assert "ENGLISH" in text and "ESPAÑOL" in text
+    assert "Fort #754" in text and "Fortificación #754" in text
+    data = json.loads((tmp_path / "fort_754.json").read_text(encoding="utf-8"))
+    assert set(data["lore"]) == {"en", "es"}
+
+
+def test_real_process_writes_utf8_to_pipes_and_files(tmp_path):
+    import os
+    import subprocess
+    import sys
+
+    env = {k: v for k, v in os.environ.items() if k not in ("PYTHONUTF8", "PYTHONIOENCODING")}
+    env["PYTHONIOENCODING"] = "cp1252"  # what a legacy Windows pipe would use
+    base = [sys.executable, "-m", "fantasy_lore", "generate", "-t", "city", "-s", "3", "-f", "lore"]
+    done = subprocess.run(base + ["-l", "es"], capture_output=True, env=env, check=True)
+    text = done.stdout.decode("utf-8")
+    assert "UBICACIÓN" in text and "ANTIGÜEDAD" in text and "�" not in text
+    target = tmp_path / "ciudad.txt"
+    subprocess.run(base + ["-l", "both", "-o", str(target)], env=env, check=True)
+    assert "ANTIGÜEDAD" in target.read_text(encoding="utf-8")
