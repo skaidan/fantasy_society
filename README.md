@@ -29,6 +29,8 @@ fantasy-lore lore build                         # build the place lore library
 fantasy-lore interactive                        # interactive generator menu
 ```
 
+All lore is produced in English and Spanish at the same time (`--lang en|es|both`, default `both`).
+
 Guide: [docs/python-lore.md](docs/python-lore.md)
 
 ## TypeScript (cities only)
