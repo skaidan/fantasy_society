@@ -365,6 +365,68 @@ def test_name_given_by_the_user_is_not_translated(capsys):
     assert "Ciudad #" not in out
 
 
+def test_lore_search_is_accent_and_case_insensitive_in_both_languages(capsys, lore_data):
+    base = ("--data-dir", str(lore_data), "lore")
+    for query in ("medico", "MÉDICO", "healer", "boticario"):
+        _, out, _ = run(capsys, *base, "search", query)
+        assert "Healer / Médico/boticario" in out, query
+    _, out, _ = run(capsys, *base, "search", "posada", "--lang", "es")
+    assert "Posada (service)" in out
+    assert "Inn" not in out
+    _, out, _ = run(capsys, *base, "search", "POSADA", "--lang", "en")
+    assert "  - Inn (service)" in out
+
+
+def test_lore_show_either_language_and_both_texts(capsys, lore_data):
+    base = ("--data-dir", str(lore_data), "lore", "show")
+    for name in ("Inn", "inn", "Posada", "POSADA"):
+        code, out, _ = run(capsys, *base, name)
+        assert code == 0
+        assert "PLACE DETAILS: Inn / Posada" in out
+        assert "--- English ---" in out and "--- Español ---" in out
+        assert "Su esencia está ligada a" in out and "Its essence is tied to" in out
+    _, out, _ = run(capsys, *base, "temple", "--lang", "es")
+    assert "--- English ---" not in out and "Templo" in out
+    _, out, _ = run(capsys, *base, "MEDICO/boticario")
+    assert "Médico/boticario" in out
+
+
+def test_lore_list_languages_and_json(capsys, lore_data):
+    base = ("--data-dir", str(lore_data), "lore", "list")
+    _, out, _ = run(capsys, *base, "--lang", "es")
+    assert "  - Panadero" in out and "Baker" not in out
+    _, out, _ = run(capsys, *base, "--lang", "en")
+    assert "  - Baker" in out and "Panadero" not in out
+    _, out, _ = run(capsys, *base)
+    assert "  - Baker / Panadero" in out
+    _, out, _ = run(capsys, *base, "--json", "--lang", "en")
+    place = json.loads(out)["places"][0]
+    assert set(place["name"]) == {"en", "es"}
+
+
+def test_lore_json_places_have_both_languages(capsys, lore_data, tmp_path):
+    target = tmp_path / "shops.json"
+    run(capsys, "--data-dir", str(lore_data), "lore", "export-type", "shop", str(target))
+    place = json.loads(target.read_text(encoding="utf-8"))["places"][0]
+    for field in ("name", "description", "lore", "characteristics"):
+        assert set(place[field]) == {"en", "es"}
+    assert isinstance(place["characteristics"]["es"], list)
+
+
+def test_lore_stats_languages(capsys, lore_data):
+    _, es, _ = run(capsys, "--data-dir", str(lore_data), "lore", "stats", "--lang", "es")
+    assert "RESUMEN DEL LORE" in es and "ENCLAVE LORE SUMMARY" not in es
+    _, both, _ = run(capsys, "--data-dir", str(lore_data), "lore", "stats")
+    assert "RESUMEN DEL LORE" in both and "ENCLAVE LORE SUMMARY" in both
+
+
+def test_markdown_shows_both_languages_per_place(capsys, lore_data):
+    run(capsys, "--data-dir", str(lore_data), "lore", "build")
+    text = (lore_data / "enclave_lore" / "enclave_lore.md").read_text(encoding="utf-8")
+    assert "### Inn / Posada" in text
+    assert "**Lore (English):**" in text and "**Lore (español):**" in text
+
+
 def test_interactive_shows_and_exports_both_languages(monkeypatch, capsys, tmp_path):
     answers = iter(["1", "6", "", "42", "4", "3", "0"])
     monkeypatch.setattr("builtins.input", lambda prompt="": next(answers))

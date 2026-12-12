@@ -12,7 +12,7 @@ from .enclave import EnclaveGenerator
 from .formatting import settlement_full, settlement_summary
 from .i18n import Language, both_languages
 from .interactive import InteractiveSession
-from .lore_builder import DEFAULT_LORE_SEED, LoreLibrary, Place, PlaceType
+from .lore_builder import DEFAULT_LORE_SEED, LoreLibrary, Place, PlaceType, place_to_dict
 from .models import Settlement, SettlementType
 from .paths import analysis_md, enclaves_md, lore_output_dir
 
@@ -115,25 +115,37 @@ def build_parser() -> argparse.ArgumentParser:
     p = lore_sub.add_parser(
         "build", parents=[shared], help="build the lore and export JSON + Markdown"
     )
+    _add_lang_option(p)
     p.set_defaults(func=cmd_lore_build)
 
     p = lore_sub.add_parser("list", parents=[shared], help="list all places")
     p.add_argument("--type", "-t", help="only places of this type")
-    p.add_argument("--json", action="store_true", help="JSON output")
+    p.add_argument("--json", action="store_true", help="JSON output (always both languages)")
+    _add_lang_option(p)
     p.set_defaults(func=cmd_lore_list)
 
     p = lore_sub.add_parser(
-        "search", parents=[shared], help="search places by name (partial match)"
+        "search",
+        parents=[shared],
+        help="search places by name in either language (partial match, ignores case and accents)",
     )
     p.add_argument("query")
+    _add_lang_option(p)
     p.set_defaults(func=cmd_lore_search)
 
-    p = lore_sub.add_parser("show", parents=[shared], help="show details of one place")
+    p = lore_sub.add_parser(
+        "show",
+        parents=[shared],
+        help="show details of one place by its name in either language",
+    )
     p.add_argument("name")
+    _add_lang_option(p)
     p.set_defaults(func=cmd_lore_show)
 
     p = lore_sub.add_parser(
-        "export-type", parents=[shared], help="export the places of one type to a JSON file"
+        "export-type",
+        parents=[shared],
+        help="export the places of one type to a JSON file (both languages)",
     )
     p.add_argument("type")
     p.add_argument("file")
@@ -142,6 +154,7 @@ def build_parser() -> argparse.ArgumentParser:
     p = lore_sub.add_parser(
         "stats", parents=[shared], help="show statistics about the extracted places"
     )
+    _add_lang_option(p)
     p.set_defaults(func=cmd_lore_stats)
 
     inter = sub.add_parser(
@@ -219,15 +232,19 @@ def _build_library(args: argparse.Namespace) -> LoreLibrary:
     return library
 
 
-def _print_places_by_type(places: list[Place]) -> None:
+def _print_places_by_type(places: list[Place], languages: list[Language]) -> None:
     by_type: dict[str, list[Place]] = {}
     for place in places:
         by_type.setdefault(place.place_type.value, []).append(place)
     for ptype in sorted(by_type):
         group = by_type[ptype]
         print(f"\n{ptype.upper()} ({len(group)})")
-        for place in sorted(group, key=lambda p: p.name):
-            print(f"  - {place.name}")
+        for place in sorted(group, key=lambda p: p.name.en):
+            print(f"  - {' / '.join(place.name.get(lang) for lang in languages)}")
+
+
+def _summary(library: LoreLibrary, lang: str) -> str:
+    return library.summary(None if lang == "both" else Language(lang))
 
 
 def cmd_lore_build(args: argparse.Namespace) -> int:
@@ -237,7 +254,7 @@ def cmd_lore_build(args: argparse.Namespace) -> int:
     out.mkdir(parents=True, exist_ok=True)
     library.export_json(str(out / "enclave_lore.json"))
     library.export_markdown(str(out / "enclave_lore.md"))
-    print(library.summary())
+    print(_summary(library, args.lang))
     print(f"\nBuild complete: {out}")
     return 0
 
@@ -250,44 +267,49 @@ def cmd_lore_list(args: argparse.Namespace) -> int:
     if args.json:
         data = {
             "total": len(places),
-            "places": [
-                {"name": p.name, "type": p.place_type.value, "enclave_type": p.enclave_type}
-                for p in places
-            ],
+            "places": [place_to_dict(p, with_lore=False) for p in places],
         }
         print(json.dumps(data, indent=2, ensure_ascii=False))
     else:
-        _print_places_by_type(places)
+        _print_places_by_type(places, _languages(args.lang))
     return 0
 
 
 def cmd_lore_search(args: argparse.Namespace) -> int:
-    query = args.query.lower()
-    results = [p for p in _build_library(args).all_places if query in p.name.lower()]
+    results = _build_library(args).find(args.query)
     if not results:
         print(f"No places found matching: {args.query}")
         return 0
+    languages = _languages(args.lang)
     print(f"\nFound {len(results)} place(s):\n")
     for place in results:
-        print(f"  - {place.name} ({place.place_type.value})")
-        print(f"    {place.lore[:80]}...\n")
+        print(
+            f"  - {' / '.join(place.name.get(lang) for lang in languages)} ({place.place_type.value})"
+        )
+        for lang in languages:
+            print(f"    [{lang}] {place.lore.get(lang)[:80]}...")
+        print()
     return 0
 
 
 def cmd_lore_show(args: argparse.Namespace) -> int:
-    wanted = args.name.lower()
-    for place in _build_library(args).all_places:
-        if place.name.lower() == wanted:
-            print(f"\n{'=' * 60}")
-            print(f"PLACE DETAILS: {place.name}")
-            print(f"{'=' * 60}\n")
-            print(f"Type: {place.place_type.value}")
-            print(f"Description: {place.description}")
-            print(f"Enclave Type: {place.enclave_type}")
-            print(f"Characteristics: {', '.join(place.related_characteristics)}")
-            print(f"\nLore:\n{place.lore}\n")
-            return 0
-    raise CliError(f"place not found: {args.name}")
+    place = _build_library(args).get(args.name)
+    if place is None:
+        raise CliError(f"place not found: {args.name}")
+    languages = _languages(args.lang)
+    print(f"\n{'=' * 60}")
+    print(f"PLACE DETAILS: {' / '.join(place.name.get(lang) for lang in languages)}")
+    print(f"{'=' * 60}\n")
+    print(f"Type: {place.place_type.value}")
+    print(f"Enclave Type: {place.enclave_type}")
+    for lang in languages:
+        label = "English" if lang is Language.EN else "Español"
+        print(f"\n--- {label} ---")
+        print(f"Description: {place.description.get(lang)}")
+        print(f"Characteristics: {', '.join(place.related_characteristics.get(lang))}")
+        print(f"Lore:\n{place.lore.get(lang)}")
+    print()
+    return 0
 
 
 def cmd_lore_export_type(args: argparse.Namespace) -> int:
@@ -299,15 +321,7 @@ def cmd_lore_export_type(args: argparse.Namespace) -> int:
     data = {
         "type": args.type,
         "count": len(places),
-        "places": [
-            {
-                "name": p.name,
-                "description": p.description,
-                "characteristics": p.related_characteristics,
-                "lore": p.lore,
-            }
-            for p in places
-        ],
+        "places": [place_to_dict(p) for p in places],
     }
     with open(args.file, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
@@ -316,7 +330,7 @@ def cmd_lore_export_type(args: argparse.Namespace) -> int:
 
 
 def cmd_lore_stats(args: argparse.Namespace) -> int:
-    print(_build_library(args).summary())
+    print(_summary(_build_library(args), args.lang))
     return 0
 
 

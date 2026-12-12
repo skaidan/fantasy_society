@@ -1,16 +1,39 @@
 """
 Enclave Lore Builder
 Generates narrative lore from places and locations in enclaves based on
-enclaves.md and ENCLAVE_ANALYSIS.md
+enclaves.md (Spanish) and ENCLAVE_ANALYSIS.md (English).
+
+Every place carries its name, description, characteristics and lore in English and in
+Spanish. Both languages come from one template choice (one dice roll per place) and the
+place is keyed on its canonical English name, so "Baker" (analysis) and "Panadero"
+(enclaves) are one and the same place.
 """
 
 import json
 import logging
 import random
 import re
-from dataclasses import dataclass
+import unicodedata
+from dataclasses import dataclass, field
 from enum import Enum
 from pathlib import Path
+
+from .i18n import (
+    Language,
+    LocalizedList,
+    LocalizedText,
+    join_es,
+    language_heading,
+    lower_first,
+    translate,
+)
+from .translations_es import (
+    ANALYSIS_PLACE_ALIASES,
+    PLACE_DESCRIPTIONS_ES,
+    PLACE_EN_TO_ES,
+    PLACE_ES_TO_EN,
+    PLACE_TYPE_NAMES_ES,
+)
 
 logger = logging.getLogger(__name__)
 
@@ -32,12 +55,34 @@ class PlaceType(Enum):
 class Place:
     """Represents a place within an enclave"""
 
-    name: str
+    name: LocalizedText
     place_type: PlaceType
-    description: str
+    description: LocalizedText
     enclave_type: str
-    related_characteristics: list[str]
-    lore: str = ""
+    related_characteristics: LocalizedList
+    lore: LocalizedText = field(default_factory=LocalizedText)
+
+    @property
+    def key(self) -> str:
+        """Identity of the place across languages: its canonical English name."""
+        return self.name.en.casefold()
+
+
+def normalize(text: str) -> str:
+    """Case- and accent-insensitive form of a text, for searching ("Médico" == "medico")."""
+    decomposed = unicodedata.normalize("NFKD", text)
+    return "".join(c for c in decomposed if not unicodedata.combining(c)).casefold()
+
+
+def _characteristics(names: tuple[str, ...]) -> LocalizedList:
+    return LocalizedList(
+        en=list(names),
+        es=[translate(n, Language.ES, "characteristic") for n in names],
+    )
+
+
+def _warn_untranslated(name: str, source: str) -> None:
+    logger.warning("missing translation (es) for place %r from %s", name, source)
 
 
 class EnclaveAnalysisExtractor:
@@ -77,13 +122,23 @@ class EnclaveAnalysisExtractor:
                 continue
             place_type, description, characteristics = spec
             for name in _analysis_names(body):
+                canonical = ANALYSIS_PLACE_ALIASES.get(name, name)
+                spanish = PLACE_EN_TO_ES.get(canonical)
+                if spanish is None:  # unknown place: keep the original text in both languages
+                    _warn_untranslated(name, "ENCLAVE_ANALYSIS.md")
+                    spanish = canonical
                 places.append(
                     Place(
-                        name=name,
+                        name=LocalizedText(en=canonical, es=spanish),
                         place_type=place_type,
-                        description=description.replace("{name}", name.lower()),
+                        description=LocalizedText(
+                            en=description.replace("{name}", name.lower()),
+                            es=PLACE_DESCRIPTIONS_ES.get(description, description).replace(
+                                "{name}", spanish.lower()
+                            ),
+                        ),
                         enclave_type="general",
-                        related_characteristics=list(characteristics),
+                        related_characteristics=_characteristics(characteristics),
                     )
                 )
 
@@ -171,12 +226,17 @@ class EnclavesMarkdownExtractor:
 
     @staticmethod
     def _place(name: str, place_type: PlaceType, characteristics: tuple[str, ...]) -> Place:
+        english = PLACE_ES_TO_EN.get(name)
+        if english is None:  # unknown place: keep the original text in both languages
+            _warn_untranslated(name, "enclaves.md")
+            english = name
+        description = "A place found in the pregenerated enclaves"
         return Place(
-            name=name,
+            name=LocalizedText(en=english, es=PLACE_EN_TO_ES.get(english, name)),
             place_type=place_type,
-            description="A place found in the pregenerated enclaves",
+            description=LocalizedText(en=description, es=PLACE_DESCRIPTIONS_ES[description]),
             enclave_type="pregenerated",
-            related_characteristics=list(characteristics),
+            related_characteristics=_characteristics(characteristics),
         )
 
 
@@ -224,23 +284,14 @@ def _clean_item(text: str) -> str:
     return name[:1].upper() + name[1:]
 
 
-def dedup_key(name: str) -> str:
-    """Case-insensitive key that also folds a plural first word ("Bazares" -> "bazar").
-
-    Simple Spanish rules: ``-es`` after r/l/n/d/z/j drops "es", ``-s`` after a vowel drops
-    "s" (so "fabricantes" -> "fabricante", "posadas" -> "posada").
-    """
-    first, _, rest = name.lower().partition(" ")
-    if len(first) > 3:
-        if first.endswith("es") and first[-3] in "rlndzj":
-            first = first[:-2]
-        elif first.endswith("s") and first[-2] in "aeiou":
-            first = first[:-1]
-    return f"{first} {rest}".strip()
-
-
 class LoreBuilder:
-    """Builds narrative lore for places"""
+    """Builds narrative lore for places, in English and Spanish from one dice roll.
+
+    ``lore_templates`` (English) and ``lore_templates_es`` have the same shape: the template
+    at the same index says the same thing in both languages. The Spanish ones never use the
+    place name in an agreement slot ("{name}" can be masculine, feminine or plural), so they
+    work for every place: the name goes between quotes and is referred to as "este lugar".
+    """
 
     def __init__(self, seed: int | None = None):
         self.rng = random.Random(seed)
@@ -274,28 +325,67 @@ class LoreBuilder:
                 "Built with purpose and reinforced by necessity, the {name} represents the enclave's commitment to survival.",
             ],
         }
+        self.lore_templates_es = {
+            PlaceType.SHOP: [
+                "Quien comercia en el enclave conoce «{name}», un pilar del comercio desde hace mucho tiempo. Mercaderes de tierras lejanas acuden a este establecimiento por su fama de calidad y trato justo.",
+                "Como testimonio del buen oficio y del comercio, entre los muros de «{name}» resuenan historias de tratos cerrados y fortunas hechas.",
+                "Los viajeros conocen «{name}» como un punto de parada de confianza. Este lugar ha resistido muchas estaciones y vaivenes económicos.",
+            ],
+            PlaceType.SERVICE: [
+                "Residentes y visitantes recurren por igual a «{name}», un servicio vital del enclave que ofrece apoyo esencial a quien lo necesita.",
+                "Muchos han confiado en «{name}» en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave.",
+                "En «{name}» confluye la actividad del enclave: allí se cruzan las historias y se decide la fortuna de la gente.",
+            ],
+            PlaceType.WORSHIP: [
+                "La comunidad encuentra en «{name}» un ancla espiritual. Los creyentes se reúnen aquí en busca de consuelo y comunión.",
+                "Quienes acuden a «{name}» pisan tierra sagrada: este lugar lleva generaciones dedicado a la fe y la contemplación.",
+                "En «{name}» se resguardan las creencias y las esperanzas colectivas de la gente del enclave.",
+            ],
+            PlaceType.LOCATION: [
+                "El enclave debe parte de su carácter y de su cultura a «{name}», uno de sus rasgos definitorios.",
+                "Lugareños y viajeros reconocen por igual «{name}» como un hito fundamental en la geografía del asentamiento.",
+                "Quienes habitan el enclave dan a «{name}» un significado a la vez práctico y simbólico.",
+            ],
+            PlaceType.DISTRICT: [
+                "El distrito de «{name}» tiene un carácter propio dentro del enclave, con su propia cultura y sus tradiciones.",
+                "El distrito de «{name}» prospera como una microcomunidad propia, aunque unida al asentamiento principal.",
+            ],
+            PlaceType.FORTIFICATION: [
+                "Contra las amenazas, reales e imaginarias, la fortificación de «{name}» se alza como un baluarte.",
+                "Construida con un propósito y reforzada por la necesidad, la fortificación de «{name}» representa el empeño del enclave por sobrevivir.",
+            ],
+        }
 
-    def generate_lore(self, place: Place) -> str:
-        """Generate narrative lore for a place"""
-        templates = self.lore_templates.get(
-            place.place_type, self.lore_templates[PlaceType.LOCATION]
+    def generate_lore(self, place: Place) -> LocalizedText:
+        """Generate narrative lore for a place, in both languages"""
+        kind = place.place_type if place.place_type in self.lore_templates else PlaceType.LOCATION
+        # One roll, the same template index in both languages
+        index = self.rng.randrange(len(self.lore_templates[kind]))
+
+        lore_en = self.lore_templates[kind][index].replace("{name}", place.name.en)
+        lore_es = self.lore_templates_es[kind][index].replace(
+            "{name}", _inline_name_es(place.name.es)
         )
-        template = self.rng.choice(templates)
-
-        lore = template.replace("{name}", place.name)
 
         # Add related characteristics
         if place.related_characteristics:
-            characteristics_str = ", ".join(place.related_characteristics)
-            lore += f" Its essence is tied to {characteristics_str}."
+            lore_en += f" Its essence is tied to {', '.join(place.related_characteristics.en)}."
+            ties = join_es([lower_first(c) for c in place.related_characteristics.es])
+            lore_es += f" Su esencia está ligada a {ties}."
 
-        return lore
+        return LocalizedText(en=lore_en, es=lore_es)
 
     def enrich_places_with_lore(self, places: list[Place]) -> list[Place]:
         """Add lore to all places"""
         for place in places:
             place.lore = self.generate_lore(place)
         return places
+
+
+def _inline_name_es(name: str) -> str:
+    """A name inside a sentence: "Mercenarios: escribas" reads "Mercenarios (escribas)"."""
+    head, sep, rest = name.partition(": ")
+    return f"{head} ({rest})" if sep else name
 
 
 class LoreLibrary:
@@ -319,13 +409,13 @@ class LoreLibrary:
 
         logger.info(f"Extracted {len(self.enclaves_extractor.places)} places from enclaves")
 
-        # Remove duplicates by name
+        # Remove duplicates: a place is its canonical English name, whatever the language
+        # or the number it was written in ("Baker", "Panadero")
         seen = set()
         unique_places = []
         for place in self.all_places:
-            key = dedup_key(place.name)
-            if key not in seen:
-                seen.add(key)
+            if place.key not in seen:
+                seen.add(place.key)
                 unique_places.append(place)
 
         self.all_places = unique_places
@@ -338,24 +428,31 @@ class LoreLibrary:
 
         return self.all_places
 
+    def find(self, query: str) -> list[Place]:
+        """Places whose name (either language) contains ``query``, ignoring case and accents."""
+        wanted = normalize(query)
+        return [
+            p
+            for p in self.all_places
+            if wanted in normalize(p.name.en) or wanted in normalize(p.name.es)
+        ]
+
+    def get(self, name: str) -> Place | None:
+        """The place called ``name`` in either language, ignoring case and accents."""
+        wanted = normalize(name)
+        for place in self.all_places:
+            if wanted in (normalize(place.name.en), normalize(place.name.es)):
+                return place
+        return None
+
     def export_json(self, output_path: str) -> None:
-        """Export lore as JSON"""
+        """Export lore as JSON: every text field is an ``{"en", "es"}`` object"""
         data = {
             "metadata": {
                 "total_places": len(self.all_places),
                 "source_files": ["ENCLAVE_ANALYSIS.md", "enclaves.md"],
             },
-            "places": [
-                {
-                    "name": place.name,
-                    "type": place.place_type.value,
-                    "description": place.description,
-                    "enclave_type": place.enclave_type,
-                    "characteristics": place.related_characteristics,
-                    "lore": place.lore,
-                }
-                for place in self.all_places
-            ],
+            "places": [place_to_dict(place) for place in self.all_places],
         }
 
         with open(output_path, "w", encoding="utf-8") as f:
@@ -364,10 +461,11 @@ class LoreLibrary:
         logger.info(f"\nLore exported to: {output_path}")
 
     def export_markdown(self, output_path: str) -> None:
-        """Export lore as Markdown"""
+        """Export lore as Markdown, each place in English and in Spanish"""
         with open(output_path, "w", encoding="utf-8") as f:
-            f.write("# Enclave Places Lore\n\n")
-            f.write("Generated from ENCLAVE_ANALYSIS.md and enclaves.md\n\n")
+            f.write("# Enclave Places Lore / Lore de los lugares de enclave\n\n")
+            f.write("Generated from ENCLAVE_ANALYSIS.md and enclaves.md / ")
+            f.write("Generado a partir de ENCLAVE_ANALYSIS.md y enclaves.md\n\n")
 
             # Group by place type
             by_type: dict[str, list[Place]] = {}
@@ -379,32 +477,41 @@ class LoreLibrary:
 
             # Write organized lore
             for place_type, places in sorted(by_type.items()):
-                f.write(f"## {place_type.title()}\n\n")
+                f.write(f"## {place_type.title()} / {PLACE_TYPE_NAMES_ES[place_type]}\n\n")
 
-                for place in sorted(places, key=lambda p: p.name):
-                    f.write(f"### {place.name}\n\n")
-                    f.write(f"**Type:** {place.place_type.value}\n")
-                    f.write(f"**Description:** {place.description}\n")
+                for place in sorted(places, key=lambda p: p.name.en):
+                    f.write(f"### {place.name.en} / {place.name.es}\n\n")
+                    f.write(f"**Type / Tipo:** {place.place_type.value} / ")
+                    f.write(f"{PLACE_TYPE_NAMES_ES[place.place_type.value].lower()}\n")
+                    f.write(f"**Description:** {place.description.en}\n")
+                    f.write(f"**Descripción:** {place.description.es}\n")
                     f.write(f"**Enclave Context:** {place.enclave_type}\n")
 
                     if place.related_characteristics:
                         f.write(
-                            f"**Characteristics:** {', '.join(place.related_characteristics)}\n"
+                            f"**Characteristics:** {', '.join(place.related_characteristics.en)}\n"
+                        )
+                        f.write(
+                            f"**Características:** {', '.join(place.related_characteristics.es)}\n"
                         )
 
-                    f.write(f"\n**Lore:**\n\n{place.lore}\n\n")
+                    f.write(f"\n**Lore (English):**\n\n{place.lore.en}\n\n")
+                    f.write(f"**Lore (español):**\n\n{place.lore.es}\n\n")
                     f.write("---\n\n")
 
         logger.info(f"Markdown lore exported to: {output_path}")
 
-    def summary(self) -> str:
-        """Return a text summary of the generated lore"""
+    def summary(self, language: Language | None = None) -> str:
+        """Return a text summary of the generated lore (``None``: both languages)"""
+        if language is None:
+            return "\n".join(f"{language_heading(lang)}\n{self.summary(lang)}" for lang in Language)
+        es = language is Language.ES
         lines = [
             "",
             "=" * 60,
-            "ENCLAVE LORE SUMMARY",
+            "RESUMEN DEL LORE DE ENCLAVES" if es else "ENCLAVE LORE SUMMARY",
             "=" * 60,
-            f"\nTotal Places: {len(self.all_places)}\n",
+            f"\n{'Lugares totales' if es else 'Total Places'}: {len(self.all_places)}\n",
         ]
 
         # Group by type
@@ -413,12 +520,30 @@ class LoreLibrary:
             place_type = place.place_type.value
             by_type[place_type] = by_type.get(place_type, 0) + 1
 
-        lines.append("Places by Type:")
+        lines.append("Lugares por tipo:" if es else "Places by Type:")
         for place_type, count in sorted(by_type.items()):
-            lines.append(f"  {place_type.title()}: {count}")
+            shown = PLACE_TYPE_NAMES_ES[place_type] if es else place_type.title()
+            lines.append(f"  {shown}: {count}")
 
-        lines.append("\nTop 5 Places with Lore:")
+        lines.append("\n5 primeros lugares con lore:" if es else "\nTop 5 Places with Lore:")
         for i, place in enumerate(self.all_places[:5], 1):
-            lines.append(f"\n{i}. {place.name} ({place.place_type.value})")
-            lines.append(f"   {place.lore[:100]}...")
+            lines.append(f"\n{i}. {place.name.get(language)} ({place.place_type.value})")
+            lines.append(f"   {place.lore.get(language)[:100]}...")
         return "\n".join(lines)
+
+
+def place_to_dict(place: Place, *, with_lore: bool = True) -> dict[str, object]:
+    """JSON view of a place: name, description, characteristics and lore in both languages."""
+    data: dict[str, object] = {
+        "name": {"en": place.name.en, "es": place.name.es},
+        "type": place.place_type.value,
+        "description": {"en": place.description.en, "es": place.description.es},
+        "enclave_type": place.enclave_type,
+        "characteristics": {
+            "en": place.related_characteristics.en,
+            "es": place.related_characteristics.es,
+        },
+    }
+    if with_lore:
+        data["lore"] = {"en": place.lore.en, "es": place.lore.es}
+    return data

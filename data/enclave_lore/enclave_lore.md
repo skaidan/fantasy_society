@@ -1,1050 +1,1207 @@
-# Enclave Places Lore
+# Enclave Places Lore / Lore de los lugares de enclave
 
-Generated from ENCLAVE_ANALYSIS.md and enclaves.md
+Generated from ENCLAVE_ANALYSIS.md and enclaves.md / Generado a partir de ENCLAVE_ANALYSIS.md y enclaves.md
 
-## Service
+## Service / Servicio
 
-### Barbero
+### Apothecary / Boticario
 
-**Type:** service
+**Type / Tipo:** service / servicio
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
+**Características:** Servicios, Lo esencial, Negocios
 
-**Lore:**
+**Lore (English):**
 
-Many have relied upon the Barbero in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+The Apothecary serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+
+**Lore (español):**
+
+Residentes y visitantes recurren por igual a «Boticario», un servicio vital del enclave que ofrece apoyo esencial a quien lo necesita. Su esencia está ligada a servicios, lo esencial y negocios.
 
 ---
 
-### Boticario
+### Barber / Barbero
 
-**Type:** service
+**Type / Tipo:** service / servicio
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
+**Características:** Servicios, Lo esencial, Negocios
 
-**Lore:**
+**Lore (English):**
 
-The Boticario operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+The Barber operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+
+**Lore (español):**
+
+En «Barbero» confluye la actividad del enclave: allí se cruzan las historias y se decide la fortuna de la gente. Su esencia está ligada a servicios, lo esencial y negocios.
 
 ---
 
-### Casa de baños
+### Bathhouse / Casa de baños
 
-**Type:** service
+**Type / Tipo:** service / servicio
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
+**Características:** Servicios, Lo esencial, Negocios
 
-**Lore:**
+**Lore (English):**
 
-The Casa de baños operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+The Bathhouse operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+
+**Lore (español):**
+
+En «Casa de baños» confluye la actividad del enclave: allí se cruzan las historias y se decide la fortuna de la gente. Su esencia está ligada a servicios, lo esencial y negocios.
 
 ---
 
-### Club
+### Club / Club
 
-**Type:** service
+**Type / Tipo:** service / servicio
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
+**Características:** Servicios, Lo esencial, Negocios
 
-**Lore:**
+**Lore (English):**
 
 The Club serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
 
+**Lore (español):**
+
+Residentes y visitantes recurren por igual a «Club», un servicio vital del enclave que ofrece apoyo esencial a quien lo necesita. Su esencia está ligada a servicios, lo esencial y negocios.
+
 ---
 
-### Establecimiento de ocio
+### Entertainment Venue / Establecimiento de ocio
 
-**Type:** service
+**Type / Tipo:** service / servicio
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
+**Características:** Servicios, Lo esencial, Negocios
 
-**Lore:**
+**Lore (English):**
 
-Many have relied upon the Establecimiento de ocio in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+Many have relied upon the Entertainment Venue in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
 
----
+**Lore (español):**
 
-### Establo
-
-**Type:** service
-**Description:** A place found in the pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Services, Essential, Commerce
-
-**Lore:**
-
-The Establo serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+Muchos han confiado en «Establecimiento de ocio» en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su esencia está ligada a servicios, lo esencial y negocios.
 
 ---
 
-### Guides
+### Guide / Guía
 
-**Type:** service
+**Type / Tipo:** service / servicio
 **Description:** A service provider offering guides
+**Descripción:** Un servicio del tipo «guía»
 **Enclave Context:** general
 **Characteristics:** Services, Essential, Commerce
+**Características:** Servicios, Lo esencial, Negocios
 
-**Lore:**
+**Lore (English):**
 
-The Guides serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+The Guide serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+
+**Lore (español):**
+
+Residentes y visitantes recurren por igual a «Guía», un servicio vital del enclave que ofrece apoyo esencial a quien lo necesita. Su esencia está ligada a servicios, lo esencial y negocios.
 
 ---
 
-### Healers
+### Healer / Médico/boticario
 
-**Type:** service
+**Type / Tipo:** service / servicio
 **Description:** A service provider offering healers
+**Descripción:** Un servicio del tipo «médico/boticario»
 **Enclave Context:** general
 **Characteristics:** Services, Essential, Commerce
+**Características:** Servicios, Lo esencial, Negocios
 
-**Lore:**
+**Lore (English):**
 
-The Healers serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+The Healer serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+
+**Lore (español):**
+
+Residentes y visitantes recurren por igual a «Médico/boticario», un servicio vital del enclave que ofrece apoyo esencial a quien lo necesita. Su esencia está ligada a servicios, lo esencial y negocios.
 
 ---
 
-### Hired Blades
+### Hired Blades / Espadas de alquiler
 
-**Type:** service
+**Type / Tipo:** service / servicio
 **Description:** A service provider offering hired blades
+**Descripción:** Un servicio del tipo «espadas de alquiler»
 **Enclave Context:** general
 **Characteristics:** Services, Essential, Commerce
+**Características:** Servicios, Lo esencial, Negocios
 
-**Lore:**
+**Lore (English):**
 
 The Hired Blades serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
 
+**Lore (español):**
+
+Residentes y visitantes recurren por igual a «Espadas de alquiler», un servicio vital del enclave que ofrece apoyo esencial a quien lo necesita. Su esencia está ligada a servicios, lo esencial y negocios.
+
 ---
 
-### Inn
+### Inn / Posada
 
-**Type:** service
+**Type / Tipo:** service / servicio
 **Description:** A service provider offering inn
+**Descripción:** Un servicio del tipo «posada»
 **Enclave Context:** general
 **Characteristics:** Services, Essential, Commerce
+**Características:** Servicios, Lo esencial, Negocios
 
-**Lore:**
+**Lore (English):**
 
 The Inn operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
 
+**Lore (español):**
+
+En «Posada» confluye la actividad del enclave: allí se cruzan las historias y se decide la fortuna de la gente. Su esencia está ligada a servicios, lo esencial y negocios.
+
 ---
 
-### Lodging
+### Lodging / Alojamiento
 
-**Type:** service
+**Type / Tipo:** service / servicio
 **Description:** A service provider offering lodging
+**Descripción:** Un servicio del tipo «alojamiento»
 **Enclave Context:** general
 **Characteristics:** Services, Essential, Commerce
+**Características:** Servicios, Lo esencial, Negocios
 
-**Lore:**
+**Lore (English):**
 
 The Lodging serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
 
+**Lore (español):**
+
+Residentes y visitantes recurren por igual a «Alojamiento», un servicio vital del enclave que ofrece apoyo esencial a quien lo necesita. Su esencia está ligada a servicios, lo esencial y negocios.
+
 ---
 
-### Mercenarios: arqueros y honderos
+### Mercenaries: Archers and Slingers / Mercenarios: arqueros y honderos
 
-**Type:** service
+**Type / Tipo:** service / servicio
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
+**Características:** Servicios, Lo esencial, Negocios
 
-**Lore:**
+**Lore (English):**
 
-The Mercenarios: arqueros y honderos operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+The Mercenaries: Archers and Slingers operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+
+**Lore (español):**
+
+En «Mercenarios (arqueros y honderos)» confluye la actividad del enclave: allí se cruzan las historias y se decide la fortuna de la gente. Su esencia está ligada a servicios, lo esencial y negocios.
 
 ---
 
-### Mercenarios: asesinos y espías
+### Mercenaries: Assassins and Spies / Mercenarios: asesinos y espías
 
-**Type:** service
+**Type / Tipo:** service / servicio
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
+**Características:** Servicios, Lo esencial, Negocios
 
-**Lore:**
+**Lore (English):**
 
-The Mercenarios: asesinos y espías serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+Many have relied upon the Mercenaries: Assassins and Spies in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+
+**Lore (español):**
+
+Muchos han confiado en «Mercenarios (asesinos y espías)» en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su esencia está ligada a servicios, lo esencial y negocios.
 
 ---
 
-### Mercenarios: brutos y matones
+### Mercenaries: Brutes and Thugs / Mercenarios: brutos y matones
 
-**Type:** service
+**Type / Tipo:** service / servicio
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
+**Características:** Servicios, Lo esencial, Negocios
 
-**Lore:**
+**Lore (English):**
 
-The Mercenarios: brutos y matones serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+The Mercenaries: Brutes and Thugs operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+
+**Lore (español):**
+
+En «Mercenarios (brutos y matones)» confluye la actividad del enclave: allí se cruzan las historias y se decide la fortuna de la gente. Su esencia está ligada a servicios, lo esencial y negocios.
 
 ---
 
-### Mercenarios: caravaneros y monturas
+### Mercenaries: Caravaneers and Mounts / Mercenarios: caravaneros y monturas
 
-**Type:** service
+**Type / Tipo:** service / servicio
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
+**Características:** Servicios, Lo esencial, Negocios
 
-**Lore:**
+**Lore (English):**
 
-The Mercenarios: caravaneros y monturas operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+Many have relied upon the Mercenaries: Caravaneers and Mounts in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+
+**Lore (español):**
+
+Muchos han confiado en «Mercenarios (caravaneros y monturas)» en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su esencia está ligada a servicios, lo esencial y negocios.
 
 ---
 
-### Mercenarios: escribas
+### Mercenaries: Guides and Trackers / Mercenarios: guías y rastreadores
 
-**Type:** service
+**Type / Tipo:** service / servicio
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
+**Características:** Servicios, Lo esencial, Negocios
 
-**Lore:**
+**Lore (English):**
 
-The Mercenarios: escribas serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+Many have relied upon the Mercenaries: Guides and Trackers in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+
+**Lore (español):**
+
+Muchos han confiado en «Mercenarios (guías y rastreadores)» en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su esencia está ligada a servicios, lo esencial y negocios.
 
 ---
 
-### Mercenarios: escribas y administrativos
+### Mercenaries: Hands of the Divine / Mercenarios: manos de la divinidad
 
-**Type:** service
+**Type / Tipo:** service / servicio
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
+**Características:** Servicios, Lo esencial, Negocios
 
-**Lore:**
+**Lore (English):**
 
-The Mercenarios: escribas y administrativos serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+Many have relied upon the Mercenaries: Hands of the Divine in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+
+**Lore (español):**
+
+Muchos han confiado en «Mercenarios (manos de la divinidad)» en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su esencia está ligada a servicios, lo esencial y negocios.
 
 ---
 
-### Mercenarios: guías y rastreadores
+### Mercenaries: Magical Hirelings / Mercenarios: mercenarios mágicos
 
-**Type:** service
+**Type / Tipo:** service / servicio
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
+**Características:** Servicios, Lo esencial, Negocios
 
-**Lore:**
+**Lore (English):**
 
-The Mercenarios: guías y rastreadores operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+The Mercenaries: Magical Hirelings serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+
+**Lore (español):**
+
+Residentes y visitantes recurren por igual a «Mercenarios (mercenarios mágicos)», un servicio vital del enclave que ofrece apoyo esencial a quien lo necesita. Su esencia está ligada a servicios, lo esencial y negocios.
 
 ---
 
-### Mercenarios: manos de la divinidad
+### Mercenaries: Priestly Guidance / Mercenarios: orientación sacerdotal
 
-**Type:** service
+**Type / Tipo:** service / servicio
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
+**Características:** Servicios, Lo esencial, Negocios
 
-**Lore:**
+**Lore (English):**
 
-Many have relied upon the Mercenarios: manos de la divinidad in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+Many have relied upon the Mercenaries: Priestly Guidance in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+
+**Lore (español):**
+
+Muchos han confiado en «Mercenarios (orientación sacerdotal)» en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su esencia está ligada a servicios, lo esencial y negocios.
 
 ---
 
-### Mercenarios: mercenarios mágicos
+### Mercenaries: Scribes / Mercenarios: escribas
 
-**Type:** service
+**Type / Tipo:** service / servicio
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
+**Características:** Servicios, Lo esencial, Negocios
 
-**Lore:**
+**Lore (English):**
 
-The Mercenarios: mercenarios mágicos operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+The Mercenaries: Scribes operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+
+**Lore (español):**
+
+En «Mercenarios (escribas)» confluye la actividad del enclave: allí se cruzan las historias y se decide la fortuna de la gente. Su esencia está ligada a servicios, lo esencial y negocios.
 
 ---
 
-### Mercenarios: orientación sacerdotal
+### Mercenaries: Scribes and Clerks / Mercenarios: escribas y administrativos
 
-**Type:** service
+**Type / Tipo:** service / servicio
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
+**Características:** Servicios, Lo esencial, Negocios
 
-**Lore:**
+**Lore (English):**
 
-Many have relied upon the Mercenarios: orientación sacerdotal in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+The Mercenaries: Scribes and Clerks serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+
+**Lore (español):**
+
+Residentes y visitantes recurren por igual a «Mercenarios (escribas y administrativos)», un servicio vital del enclave que ofrece apoyo esencial a quien lo necesita. Su esencia está ligada a servicios, lo esencial y negocios.
 
 ---
 
-### Moneylenders
+### Moneylender / Prestamista
 
-**Type:** service
+**Type / Tipo:** service / servicio
 **Description:** A service provider offering moneylenders
+**Descripción:** Un servicio del tipo «prestamista»
 **Enclave Context:** general
 **Characteristics:** Services, Essential, Commerce
+**Características:** Servicios, Lo esencial, Negocios
 
-**Lore:**
+**Lore (English):**
 
-The Moneylenders serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+The Moneylender serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+
+**Lore (español):**
+
+Residentes y visitantes recurren por igual a «Prestamista», un servicio vital del enclave que ofrece apoyo esencial a quien lo necesita. Su esencia está ligada a servicios, lo esencial y negocios.
 
 ---
 
-### Médico/boticario
+### Seer / Vidente
 
-**Type:** service
+**Type / Tipo:** service / servicio
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
+**Características:** Servicios, Lo esencial, Negocios
 
-**Lore:**
+**Lore (English):**
 
-Many have relied upon the Médico/boticario in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+Many have relied upon the Seer in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
 
----
+**Lore (español):**
 
-### Posadas
-
-**Type:** service
-**Description:** A place found in the pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Services, Essential, Commerce
-
-**Lore:**
-
-The Posadas serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+Muchos han confiado en «Vidente» en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su esencia está ligada a servicios, lo esencial y negocios.
 
 ---
 
-### Stables
+### Stable / Establo
 
-**Type:** service
+**Type / Tipo:** service / servicio
 **Description:** A service provider offering stables
+**Descripción:** Un servicio del tipo «establo»
 **Enclave Context:** general
 **Characteristics:** Services, Essential, Commerce
+**Características:** Servicios, Lo esencial, Negocios
 
-**Lore:**
+**Lore (English):**
 
-Many have relied upon the Stables in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+Many have relied upon the Stable in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+
+**Lore (español):**
+
+Muchos han confiado en «Establo» en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su esencia está ligada a servicios, lo esencial y negocios.
 
 ---
 
-### Taberna
+### Tavern / Taberna
 
-**Type:** service
+**Type / Tipo:** service / servicio
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
+**Características:** Servicios, Lo esencial, Negocios
 
-**Lore:**
+**Lore (English):**
 
-Many have relied upon the Taberna in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+The Tavern serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
 
----
+**Lore (español):**
 
-### Vidente
-
-**Type:** service
-**Description:** A place found in the pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Services, Essential, Commerce
-
-**Lore:**
-
-The Vidente operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+Residentes y visitantes recurren por igual a «Taberna», un servicio vital del enclave que ofrece apoyo esencial a quien lo necesita. Su esencia está ligada a servicios, lo esencial y negocios.
 
 ---
 
-## Shop
+## Shop / Tienda
 
-### Alchemist
+### Alchemist / Alquimista
 
-**Type:** shop
+**Type / Tipo:** shop / tienda
 **Description:** A shop specializing in alchemist services
+**Descripción:** Un comercio del tipo «alquimista»
 **Enclave Context:** general
 **Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
 
-**Lore:**
+**Lore (English):**
 
 Travelers know the Alchemist as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
 
----
+**Lore (español):**
 
-### Alquimista
-
-**Type:** shop
-**Description:** A place found in the pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Shops, Commercial, Trade
-
-**Lore:**
-
-The Alquimista stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
+Los viajeros conocen «Alquimista» como un punto de parada de confianza. Este lugar ha resistido muchas estaciones y vaivenes económicos. Su esencia está ligada a tiendas, actividad mercantil y comercio.
 
 ---
 
-### Armor Smith
+### Armor Smith / Fabricante de armaduras
 
-**Type:** shop
+**Type / Tipo:** shop / tienda
 **Description:** A shop specializing in armor smith services
+**Descripción:** Un comercio del tipo «fabricante de armaduras»
 **Enclave Context:** general
 **Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
 
-**Lore:**
+**Lore (English):**
 
 Armor Smith has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
 
+**Lore (español):**
+
+Quien comercia en el enclave conoce «Fabricante de armaduras», un pilar del comercio desde hace mucho tiempo. Mercaderes de tierras lejanas acuden a este establecimiento por su fama de calidad y trato justo. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+
 ---
 
-### Artist
+### Artist / Artista
 
-**Type:** shop
+**Type / Tipo:** shop / tienda
 **Description:** A shop specializing in artist services
+**Descripción:** Un comercio del tipo «artista»
 **Enclave Context:** general
 **Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
 
-**Lore:**
+**Lore (English):**
 
 Artist has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
 
----
+**Lore (español):**
 
-### Artista
-
-**Type:** shop
-**Description:** A place found in the pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Shops, Commercial, Trade
-
-**Lore:**
-
-Travelers know the Artista as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
+Quien comercia en el enclave conoce «Artista», un pilar del comercio desde hace mucho tiempo. Mercaderes de tierras lejanas acuden a este establecimiento por su fama de calidad y trato justo. Su esencia está ligada a tiendas, actividad mercantil y comercio.
 
 ---
 
-### Artículos peculiares
+### Baker / Panadero
 
-**Type:** shop
-**Description:** A place found in the pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Shops, Commercial, Trade
-
-**Lore:**
-
-The Artículos peculiares stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
-
----
-
-### Baker
-
-**Type:** shop
+**Type / Tipo:** shop / tienda
 **Description:** A shop specializing in baker services
+**Descripción:** Un comercio del tipo «panadero»
 **Enclave Context:** general
 **Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
 
-**Lore:**
+**Lore (English):**
 
 Baker has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
 
----
+**Lore (español):**
 
-### Banco y divisas
-
-**Type:** shop
-**Description:** A place found in the pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Shops, Commercial, Trade
-
-**Lore:**
-
-Banco y divisas has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+Quien comercia en el enclave conoce «Panadero», un pilar del comercio desde hace mucho tiempo. Mercaderes de tierras lejanas acuden a este establecimiento por su fama de calidad y trato justo. Su esencia está ligada a tiendas, actividad mercantil y comercio.
 
 ---
 
-### Bank
+### Bank / Banco y divisas
 
-**Type:** shop
+**Type / Tipo:** shop / tienda
 **Description:** A shop specializing in bank services
+**Descripción:** Un comercio del tipo «banco y divisas»
 **Enclave Context:** general
 **Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
 
-**Lore:**
+**Lore (English):**
 
 Travelers know the Bank as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
 
+**Lore (español):**
+
+Los viajeros conocen «Banco y divisas» como un punto de parada de confianza. Este lugar ha resistido muchas estaciones y vaivenes económicos. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+
 ---
 
-### Bazaar
+### Bazaar / Bazar
 
-**Type:** shop
+**Type / Tipo:** shop / tienda
 **Description:** A shop specializing in bazaar services
+**Descripción:** Un comercio del tipo «bazar»
 **Enclave Context:** general
 **Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
 
-**Lore:**
+**Lore (English):**
 
 Travelers know the Bazaar as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
 
----
+**Lore (español):**
 
-### Bazares
-
-**Type:** shop
-**Description:** A place found in the pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Shops, Commercial, Trade
-
-**Lore:**
-
-Travelers know the Bazares as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
+Los viajeros conocen «Bazar» como un punto de parada de confianza. Este lugar ha resistido muchas estaciones y vaivenes económicos. Su esencia está ligada a tiendas, actividad mercantil y comercio.
 
 ---
 
-### Blacksmith
+### Blacksmith / Herrero
 
-**Type:** shop
+**Type / Tipo:** shop / tienda
 **Description:** A shop specializing in blacksmith services
+**Descripción:** Un comercio del tipo «herrero»
 **Enclave Context:** general
 **Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
 
-**Lore:**
+**Lore (English):**
 
 Blacksmith has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
 
+**Lore (español):**
+
+Quien comercia en el enclave conoce «Herrero», un pilar del comercio desde hace mucho tiempo. Mercaderes de tierras lejanas acuden a este establecimiento por su fama de calidad y trato justo. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+
 ---
 
-### Butcher
+### Butcher / Carnicero
 
-**Type:** shop
+**Type / Tipo:** shop / tienda
 **Description:** A shop specializing in butcher services
+**Descripción:** Un comercio del tipo «carnicero»
 **Enclave Context:** general
 **Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
 
-**Lore:**
+**Lore (English):**
 
 Butcher has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
 
----
+**Lore (español):**
 
-### Calderero
-
-**Type:** shop
-**Description:** A place found in the pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Shops, Commercial, Trade
-
-**Lore:**
-
-Travelers know the Calderero as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
+Quien comercia en el enclave conoce «Carnicero», un pilar del comercio desde hace mucho tiempo. Mercaderes de tierras lejanas acuden a este establecimiento por su fama de calidad y trato justo. Su esencia está ligada a tiendas, actividad mercantil y comercio.
 
 ---
 
-### Carnicero
+### Carpenter / Carpintero
 
-**Type:** shop
-**Description:** A place found in the pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Shops, Commercial, Trade
-
-**Lore:**
-
-Travelers know the Carnicero as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
-
----
-
-### Carpenter
-
-**Type:** shop
+**Type / Tipo:** shop / tienda
 **Description:** A shop specializing in carpenter services
+**Descripción:** Un comercio del tipo «carpintero»
 **Enclave Context:** general
 **Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
 
-**Lore:**
+**Lore (English):**
 
 The Carpenter stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
 
+**Lore (español):**
+
+Como testimonio del buen oficio y del comercio, entre los muros de «Carpintero» resuenan historias de tratos cerrados y fortunas hechas. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+
 ---
 
-### Carpintero
+### Cartwright / Fabricante de carros
 
-**Type:** shop
+**Type / Tipo:** shop / tienda
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
 
-**Lore:**
+**Lore (English):**
 
-The Carpintero stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
+Cartwright has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+
+**Lore (español):**
+
+Quien comercia en el enclave conoce «Fabricante de carros», un pilar del comercio desde hace mucho tiempo. Mercaderes de tierras lejanas acuden a este establecimiento por su fama de calidad y trato justo. Su esencia está ligada a tiendas, actividad mercantil y comercio.
 
 ---
 
-### Cooper
+### Cobbler / Zapatero
 
-**Type:** shop
+**Type / Tipo:** shop / tienda
+**Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
+
+**Lore (English):**
+
+Travelers know the Cobbler as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
+
+**Lore (español):**
+
+Los viajeros conocen «Zapatero» como un punto de parada de confianza. Este lugar ha resistido muchas estaciones y vaivenes económicos. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+
+---
+
+### Cooper / Tonelero
+
+**Type / Tipo:** shop / tienda
 **Description:** A shop specializing in cooper services
+**Descripción:** Un comercio del tipo «tonelero»
 **Enclave Context:** general
 **Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
 
-**Lore:**
+**Lore (English):**
 
 Travelers know the Cooper as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
 
+**Lore (español):**
+
+Los viajeros conocen «Tonelero» como un punto de parada de confianza. Este lugar ha resistido muchas estaciones y vaivenes económicos. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+
 ---
 
-### Curtidor/taxidermista
+### Exotic Food and Drink / Manjares y libaciones singulares
 
-**Type:** shop
+**Type / Tipo:** shop / tienda
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
 
-**Lore:**
+**Lore (English):**
 
-Curtidor/taxidermista has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+Exotic Food and Drink has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+
+**Lore (español):**
+
+Quien comercia en el enclave conoce «Manjares y libaciones singulares», un pilar del comercio desde hace mucho tiempo. Mercaderes de tierras lejanas acuden a este establecimiento por su fama de calidad y trato justo. Su esencia está ligada a tiendas, actividad mercantil y comercio.
 
 ---
 
-### Fabricante de barcos
+### Foundry / Fundición
 
-**Type:** shop
+**Type / Tipo:** shop / tienda
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
 
-**Lore:**
+**Lore (English):**
 
-Fabricante de barcos has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+Travelers know the Foundry as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
 
----
+**Lore (español):**
 
-### Fabricantes de carros
-
-**Type:** shop
-**Description:** A place found in the pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Shops, Commercial, Trade
-
-**Lore:**
-
-Fabricantes de carros has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+Los viajeros conocen «Fundición» como un punto de parada de confianza. Este lugar ha resistido muchas estaciones y vaivenes económicos. Su esencia está ligada a tiendas, actividad mercantil y comercio.
 
 ---
 
-### Fundición
+### Herbalist / Herborista
 
-**Type:** shop
-**Description:** A place found in the pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Shops, Commercial, Trade
-
-**Lore:**
-
-Fundición has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
-
----
-
-### Fábrica textil
-
-**Type:** shop
-**Description:** A place found in the pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Shops, Commercial, Trade
-
-**Lore:**
-
-Fábrica textil has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
-
----
-
-### Herbalist
-
-**Type:** shop
+**Type / Tipo:** shop / tienda
 **Description:** A shop specializing in herbalist services
+**Descripción:** Un comercio del tipo «herborista»
 **Enclave Context:** general
 **Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
 
-**Lore:**
+**Lore (English):**
 
 Herbalist has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
 
----
+**Lore (español):**
 
-### Herborista
-
-**Type:** shop
-**Description:** A place found in the pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Shops, Commercial, Trade
-
-**Lore:**
-
-Herborista has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+Quien comercia en el enclave conoce «Herborista», un pilar del comercio desde hace mucho tiempo. Mercaderes de tierras lejanas acuden a este establecimiento por su fama de calidad y trato justo. Su esencia está ligada a tiendas, actividad mercantil y comercio.
 
 ---
 
-### Herrero
+### Jeweler / Joyero
 
-**Type:** shop
-**Description:** A place found in the pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Shops, Commercial, Trade
-
-**Lore:**
-
-The Herrero stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
-
----
-
-### Jeweler
-
-**Type:** shop
+**Type / Tipo:** shop / tienda
 **Description:** A shop specializing in jeweler services
+**Descripción:** Un comercio del tipo «joyero»
 **Enclave Context:** general
 **Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
 
-**Lore:**
+**Lore (English):**
 
 Travelers know the Jeweler as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
 
+**Lore (español):**
+
+Los viajeros conocen «Joyero» como un punto de parada de confianza. Este lugar ha resistido muchas estaciones y vaivenes económicos. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+
 ---
 
-### Mage
+### Luxury Furniture / Mobiliario de lujo
 
-**Type:** shop
+**Type / Tipo:** shop / tienda
+**Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
+
+**Lore (English):**
+
+The Luxury Furniture stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
+
+**Lore (español):**
+
+Como testimonio del buen oficio y del comercio, entre los muros de «Mobiliario de lujo» resuenan historias de tratos cerrados y fortunas hechas. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+
+---
+
+### Mage / Mago
+
+**Type / Tipo:** shop / tienda
 **Description:** A shop specializing in mage services
+**Descripción:** Un comercio del tipo «mago»
 **Enclave Context:** general
 **Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
 
-**Lore:**
+**Lore (English):**
 
 Travelers know the Mage as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
 
+**Lore (español):**
+
+Los viajeros conocen «Mago» como un punto de parada de confianza. Este lugar ha resistido muchas estaciones y vaivenes económicos. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+
 ---
 
-### Manjares y libaciones singulares
+### Magic Armor Shop / Tienda de armaduras mágicas
 
-**Type:** shop
+**Type / Tipo:** shop / tienda
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
 
-**Lore:**
+**Lore (English):**
 
-Travelers know the Manjares y libaciones singulares as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
+Travelers know the Magic Armor Shop as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
+
+**Lore (español):**
+
+Los viajeros conocen «Tienda de armaduras mágicas» como un punto de parada de confianza. Este lugar ha resistido muchas estaciones y vaivenes económicos. Su esencia está ligada a tiendas, actividad mercantil y comercio.
 
 ---
 
-### Mobiliario de lujo
+### Magic Book Shop / Tienda de libros mágicos
 
-**Type:** shop
+**Type / Tipo:** shop / tienda
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
 
-**Lore:**
+**Lore (English):**
 
-The Mobiliario de lujo stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
+Travelers know the Magic Book Shop as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
+
+**Lore (español):**
+
+Los viajeros conocen «Tienda de libros mágicos» como un punto de parada de confianza. Este lugar ha resistido muchas estaciones y vaivenes económicos. Su esencia está ligada a tiendas, actividad mercantil y comercio.
 
 ---
 
-### Molinero
+### Magic Clothing Shop / Tienda de ropa mágica
 
-**Type:** shop
+**Type / Tipo:** shop / tienda
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
 
-**Lore:**
+**Lore (English):**
 
-The Molinero stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
+The Magic Clothing Shop stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
+
+**Lore (español):**
+
+Como testimonio del buen oficio y del comercio, entre los muros de «Tienda de ropa mágica» resuenan historias de tratos cerrados y fortunas hechas. Su esencia está ligada a tiendas, actividad mercantil y comercio.
 
 ---
 
-### Panadero
+### Magic Curiosities Shop / Tienda de magia (miscelánea y curiosidades)
 
-**Type:** shop
+**Type / Tipo:** shop / tienda
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
 
-**Lore:**
+**Lore (English):**
 
-Panadero has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+Travelers know the Magic Curiosities Shop as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
+
+**Lore (español):**
+
+Los viajeros conocen «Tienda de magia (miscelánea y curiosidades)» como un punto de parada de confianza. Este lugar ha resistido muchas estaciones y vaivenes económicos. Su esencia está ligada a tiendas, actividad mercantil y comercio.
 
 ---
 
-### Plantas insólitas
+### Magic Jewelry Shop / Tienda de joyería mágica
 
-**Type:** shop
+**Type / Tipo:** shop / tienda
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
 
-**Lore:**
+**Lore (English):**
 
-Plantas insólitas has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+The Magic Jewelry Shop stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
+
+**Lore (español):**
+
+Como testimonio del buen oficio y del comercio, entre los muros de «Tienda de joyería mágica» resuenan historias de tratos cerrados y fortunas hechas. Su esencia está ligada a tiendas, actividad mercantil y comercio.
 
 ---
 
-### Sastre
+### Magic Weapon Shop / Tienda de armas mágicas
 
-**Type:** shop
+**Type / Tipo:** shop / tienda
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
 
-**Lore:**
+**Lore (English):**
 
-Travelers know the Sastre as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
+Magic Weapon Shop has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+
+**Lore (español):**
+
+Quien comercia en el enclave conoce «Tienda de armas mágicas», un pilar del comercio desde hace mucho tiempo. Mercaderes de tierras lejanas acuden a este establecimiento por su fama de calidad y trato justo. Su esencia está ligada a tiendas, actividad mercantil y comercio.
 
 ---
 
-### Tailor
+### Miller / Molinero
 
-**Type:** shop
+**Type / Tipo:** shop / tienda
+**Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
+
+**Lore (English):**
+
+The Miller stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
+
+**Lore (español):**
+
+Como testimonio del buen oficio y del comercio, entre los muros de «Molinero» resuenan historias de tratos cerrados y fortunas hechas. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+
+---
+
+### Peculiar Goods / Artículos peculiares
+
+**Type / Tipo:** shop / tienda
+**Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
+
+**Lore (English):**
+
+Peculiar Goods has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+
+**Lore (español):**
+
+Quien comercia en el enclave conoce «Artículos peculiares», un pilar del comercio desde hace mucho tiempo. Mercaderes de tierras lejanas acuden a este establecimiento por su fama de calidad y trato justo. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+
+---
+
+### Roofer / Techador
+
+**Type / Tipo:** shop / tienda
+**Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
+
+**Lore (English):**
+
+The Roofer stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
+
+**Lore (español):**
+
+Como testimonio del buen oficio y del comercio, entre los muros de «Techador» resuenan historias de tratos cerrados y fortunas hechas. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+
+---
+
+### Shipbuilder / Fabricante de barcos
+
+**Type / Tipo:** shop / tienda
+**Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
+
+**Lore (English):**
+
+The Shipbuilder stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
+
+**Lore (español):**
+
+Como testimonio del buen oficio y del comercio, entre los muros de «Fabricante de barcos» resuenan historias de tratos cerrados y fortunas hechas. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+
+---
+
+### Tailor / Sastre
+
+**Type / Tipo:** shop / tienda
 **Description:** A shop specializing in tailor services
+**Descripción:** Un comercio del tipo «sastre»
 **Enclave Context:** general
 **Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
 
-**Lore:**
+**Lore (English):**
 
 Tailor has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
 
+**Lore (español):**
+
+Quien comercia en el enclave conoce «Sastre», un pilar del comercio desde hace mucho tiempo. Mercaderes de tierras lejanas acuden a este establecimiento por su fama de calidad y trato justo. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+
 ---
 
-### Techador
+### Tanner/Taxidermist / Curtidor/taxidermista
 
-**Type:** shop
+**Type / Tipo:** shop / tienda
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
 
-**Lore:**
+**Lore (English):**
 
-The Techador stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
+Travelers know the Tanner/Taxidermist as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
+
+**Lore (español):**
+
+Los viajeros conocen «Curtidor/taxidermista» como un punto de parada de confianza. Este lugar ha resistido muchas estaciones y vaivenes económicos. Su esencia está ligada a tiendas, actividad mercantil y comercio.
 
 ---
 
-### Tejedor
+### Textile Mill / Fábrica textil
 
-**Type:** shop
+**Type / Tipo:** shop / tienda
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
 
-**Lore:**
+**Lore (English):**
 
-The Tejedor stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
+Textile Mill has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+
+**Lore (español):**
+
+Quien comercia en el enclave conoce «Fábrica textil», un pilar del comercio desde hace mucho tiempo. Mercaderes de tierras lejanas acuden a este establecimiento por su fama de calidad y trato justo. Su esencia está ligada a tiendas, actividad mercantil y comercio.
 
 ---
 
-### Tienda de armaduras mágicas
+### Tinker / Calderero
 
-**Type:** shop
+**Type / Tipo:** shop / tienda
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
 
-**Lore:**
+**Lore (English):**
 
-Travelers know the Tienda de armaduras mágicas as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
+Tinker has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+
+**Lore (español):**
+
+Quien comercia en el enclave conoce «Calderero», un pilar del comercio desde hace mucho tiempo. Mercaderes de tierras lejanas acuden a este establecimiento por su fama de calidad y trato justo. Su esencia está ligada a tiendas, actividad mercantil y comercio.
 
 ---
 
-### Tienda de armas mágicas
+### Unusual Plants / Plantas insólitas
 
-**Type:** shop
+**Type / Tipo:** shop / tienda
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
 
-**Lore:**
+**Lore (English):**
 
-Tienda de armas mágicas has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+Unusual Plants has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+
+**Lore (español):**
+
+Quien comercia en el enclave conoce «Plantas insólitas», un pilar del comercio desde hace mucho tiempo. Mercaderes de tierras lejanas acuden a este establecimiento por su fama de calidad y trato justo. Su esencia está ligada a tiendas, actividad mercantil y comercio.
 
 ---
 
-### Tienda de joyería mágica
+### Weaver / Tejedor
 
-**Type:** shop
+**Type / Tipo:** shop / tienda
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Shops, Commercial, Trade
+**Características:** Tiendas, Actividad mercantil, Comercio
 
-**Lore:**
+**Lore (English):**
 
-The Tienda de joyería mágica stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
+The Weaver stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
 
----
+**Lore (español):**
 
-### Tienda de libros mágicos
-
-**Type:** shop
-**Description:** A place found in the pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Shops, Commercial, Trade
-
-**Lore:**
-
-The Tienda de libros mágicos stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
+Como testimonio del buen oficio y del comercio, entre los muros de «Tejedor» resuenan historias de tratos cerrados y fortunas hechas. Su esencia está ligada a tiendas, actividad mercantil y comercio.
 
 ---
 
-### Tienda de magia (miscelánea y curiosidades)
+## Worship / Lugar de culto
 
-**Type:** shop
+### Altar / Altar
+
+**Type / Tipo:** worship / lugar de culto
 **Description:** A place found in the pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Shops, Commercial, Trade
-
-**Lore:**
-
-Tienda de magia (miscelánea y curiosidades) has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
-
----
-
-### Tienda de miscelánea y curiosidades mágicas
-
-**Type:** shop
-**Description:** A place found in the pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Shops, Commercial, Trade
-
-**Lore:**
-
-Tienda de miscelánea y curiosidades mágicas has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
-
----
-
-### Tienda de ropa mágica
-
-**Type:** shop
-**Description:** A place found in the pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Shops, Commercial, Trade
-
-**Lore:**
-
-The Tienda de ropa mágica stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
-
----
-
-### Tonelero
-
-**Type:** shop
-**Description:** A place found in the pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Shops, Commercial, Trade
-
-**Lore:**
-
-Travelers know the Tonelero as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
-
----
-
-### Zapatero
-
-**Type:** shop
-**Description:** A place found in the pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Shops, Commercial, Trade
-
-**Lore:**
-
-Travelers know the Zapatero as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
-
----
-
-## Worship
-
-### Altar
-
-**Type:** worship
-**Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Religion, Culture, Community
+**Características:** Religión, Cultura, Comunidad
 
-**Lore:**
+**Lore (English):**
 
 The Altar houses the collective beliefs and hopes of the enclave's people. Its essence is tied to Religion, Culture, Community.
 
+**Lore (español):**
+
+En «Altar» se resguardan las creencias y las esperanzas colectivas de la gente del enclave. Su esencia está ligada a religión, cultura y comunidad.
+
 ---
 
-### Cult location
+### Cult location / Lugar de culto
 
-**Type:** worship
+**Type / Tipo:** worship / lugar de culto
 **Description:** A place of spiritual gathering and worship
+**Descripción:** Un lugar de reunión espiritual y de culto
 **Enclave Context:** general
 **Characteristics:** Religion, Culture, Community
+**Características:** Religión, Cultura, Comunidad
 
-**Lore:**
+**Lore (English):**
 
 The Cult location stands as a spiritual anchor for the community. Believers gather here to find solace and connection. Its essence is tied to Religion, Culture, Community.
 
+**Lore (español):**
+
+La comunidad encuentra en «Lugar de culto» un ancla espiritual. Los creyentes se reúnen aquí en busca de consuelo y comunión. Su esencia está ligada a religión, cultura y comunidad.
+
 ---
 
-### Oratorio
+### Oratory / Oratorio
 
-**Type:** worship
+**Type / Tipo:** worship / lugar de culto
 **Description:** A place found in the pregenerated enclaves
+**Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Religion, Culture, Community
+**Características:** Religión, Cultura, Comunidad
 
-**Lore:**
+**Lore (English):**
 
-Sacred ground, the Oratorio has been a place of faith and contemplation for generations. Its essence is tied to Religion, Culture, Community.
+The Oratory houses the collective beliefs and hopes of the enclave's people. Its essence is tied to Religion, Culture, Community.
 
----
+**Lore (español):**
 
-### Santuario
-
-**Type:** worship
-**Description:** A place found in the pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Religion, Culture, Community
-
-**Lore:**
-
-Sacred ground, the Santuario has been a place of faith and contemplation for generations. Its essence is tied to Religion, Culture, Community.
+En «Oratorio» se resguardan las creencias y las esperanzas colectivas de la gente del enclave. Su esencia está ligada a religión, cultura y comunidad.
 
 ---
 
-### Shrine
+### Shrine / Santuario
 
-**Type:** worship
+**Type / Tipo:** worship / lugar de culto
 **Description:** A place of spiritual gathering and worship
+**Descripción:** Un lugar de reunión espiritual y de culto
 **Enclave Context:** general
 **Characteristics:** Religion, Culture, Community
+**Características:** Religión, Cultura, Comunidad
 
-**Lore:**
+**Lore (English):**
 
 The Shrine houses the collective beliefs and hopes of the enclave's people. Its essence is tied to Religion, Culture, Community.
 
+**Lore (español):**
+
+En «Santuario» se resguardan las creencias y las esperanzas colectivas de la gente del enclave. Su esencia está ligada a religión, cultura y comunidad.
+
 ---
 
-### Temple
+### Temple / Templo
 
-**Type:** worship
+**Type / Tipo:** worship / lugar de culto
 **Description:** A place of spiritual gathering and worship
+**Descripción:** Un lugar de reunión espiritual y de culto
 **Enclave Context:** general
 **Characteristics:** Religion, Culture, Community
+**Características:** Religión, Cultura, Comunidad
 
-**Lore:**
+**Lore (English):**
 
 The Temple houses the collective beliefs and hopes of the enclave's people. Its essence is tied to Religion, Culture, Community.
 
----
+**Lore (español):**
 
-### Templo
-
-**Type:** worship
-**Description:** A place found in the pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Religion, Culture, Community
-
-**Lore:**
-
-Sacred ground, the Templo has been a place of faith and contemplation for generations. Its essence is tied to Religion, Culture, Community.
+En «Templo» se resguardan las creencias y las esperanzas colectivas de la gente del enclave. Su esencia está ligada a religión, cultura y comunidad.
 
 ---
 
