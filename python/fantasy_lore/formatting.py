@@ -2,14 +2,15 @@
 
 from typing import Any
 
-from .models import Settlement
+from .models import (
+    CapitalDetails,
+    CityDetails,
+    FortificationDetails,
+    Settlement,
+    VillageDetails,
+)
 
 WIDTH = 90
-
-
-def _extra(settlement: Settlement, name: str) -> Any:
-    """Type-specific attribute set by a generator, or None when the type lacks it."""
-    return getattr(settlement, name, None)
 
 
 def _field(label: str, value: Any, indent: int = 2, pad: int = 21) -> str:
@@ -70,8 +71,9 @@ def settlement_full(settlement: Settlement) -> str:
     lines += [_field("Specialty", s.specialty), _field("Visitor Flow", s.visitor_flow)]
     if s.condition:
         lines.append(_field("Condition", s.condition))
-    if _extra(s, "fortification_type"):
-        lines.append(_field("Fortification Type", _extra(s, "fortification_type")))
+    details = s.details
+    if isinstance(details, FortificationDetails) and details.fortification_type:
+        lines.append(_field("Fortification Type", details.fortification_type))
 
     lines += _section("STEP 2: COMMUNITY CHARACTERISTICS")
     for label, value in (
@@ -88,42 +90,53 @@ def settlement_full(settlement: Settlement) -> str:
         _field("Wealth", s.wealth),
     ]
 
-    if _extra(s, "garrison_size"):
+    if isinstance(details, FortificationDetails) and details.garrison_size:
         lines += _section("MILITARY INFORMATION")
-        lines.append(_field("Garrison Size", _extra(s, "garrison_size")))
-        for label, attr in (
-            ("Soldiers", "garrison_soldiers"),
-            ("Purpose", "purpose"),
-            ("Morale", "morale"),
-        ):
-            if _extra(s, attr):
-                lines.append(_field(label, _extra(s, attr)))
+        lines.append(_field("Garrison Size", details.garrison_size))
+        military: tuple[tuple[str, Any], ...] = (
+            ("Soldiers", details.garrison_soldiers),
+            ("Purpose", details.purpose),
+            ("Morale", details.morale),
+        )
+        for label, value in military:
+            if value:
+                lines.append(_field(label, value))
 
-    if _extra(s, "regions_influenced"):
+    if isinstance(details, CapitalDetails) and details.regions_influenced:
         lines += _section("REGIONAL INFLUENCE")
-        lines.append(_field("Regions Governed", _extra(s, "regions_influenced")))
+        lines.append(_field("Regions Governed", details.regions_influenced))
 
-    if _extra(s, "adversities"):
+    if isinstance(details, VillageDetails) and details.adversities:
         lines += _section("ADVERSITIES")
-        lines.extend(f"    - {a}" for a in _extra(s, "adversities"))
+        lines.extend(f"    - {a}" for a in details.adversities)
 
-    if _extra(s, "districts"):
+    if isinstance(details, CityDetails) and details.districts:
         lines += _section("DISTRICTS")
-        for district in _extra(s, "districts"):
-            lines.append(
-                f"    - {district.get('name', 'Unknown')}: "
-                f"{district.get('population', '?')}, {district.get('character', '?')}"
-            )
+        for district in details.districts:
+            lines.append(f"    - {district.name}: {district.population}, {district.character}")
+
+    landmarks: list[str] = []
+    government_buildings: list[str] = []
+    military_features: list[str] = []
+    support_features: list[str] = []
+    if isinstance(details, CityDetails):
+        landmarks = details.landmarks
+    elif isinstance(details, CapitalDetails):
+        landmarks = details.landmarks
+        government_buildings = details.government_buildings
+    elif isinstance(details, FortificationDetails):
+        military_features = details.military_features
+        support_features = details.support_features
 
     lines += _section("STEP 3: ESTABLISHMENTS")
     for title, items in (
         ("Shops", s.shops),
         ("Services", s.services),
         ("Worship Places", s.worship_places),
-        ("Landmarks", _extra(s, "landmarks")),
-        ("Government Buildings", _extra(s, "government_buildings")),
-        ("Military Features", _extra(s, "military_features")),
-        ("Support Features", _extra(s, "support_features")),
+        ("Landmarks", landmarks),
+        ("Government Buildings", government_buildings),
+        ("Military Features", military_features),
+        ("Support Features", support_features),
     ):
         if items:
             lines += _bullets(title, items)

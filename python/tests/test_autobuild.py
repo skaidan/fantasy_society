@@ -2,7 +2,7 @@ import json
 
 import pytest
 
-from fantasy_lore import EnclaveGenerator, SettlementType
+from fantasy_lore import CityDetails, EnclaveGenerator, FortificationDetails, SettlementType
 
 
 @pytest.fixture(scope="module")
@@ -31,10 +31,12 @@ def test_deterministic_with_seed(system, stype):
 
 
 def test_type_specific_fields(system):
-    assert len(system.generate_settlement(SettlementType.CITY, seed=42).districts) > 0
-    assert hasattr(
-        system.generate_settlement(SettlementType.FORTIFICATION, seed=42), "garrison_size"
-    )
+    city = system.generate_settlement(SettlementType.CITY, seed=42)
+    assert isinstance(city.details, CityDetails)
+    assert len(city.details.districts) > 0
+    fort = system.generate_settlement(SettlementType.FORTIFICATION, seed=42)
+    assert isinstance(fort.details, FortificationDetails)
+    assert fort.details.garrison_size
     assert len(system.generate_settlement(SettlementType.TRADING_POST, seed=42).shops) > 0
 
 
@@ -48,3 +50,16 @@ def test_exports(system):
 
 def test_batch(system):
     assert len(system.generate_multiple(10, SettlementType.VILLAGE)) == 10
+
+
+def test_json_shape(system):
+    city = json.loads(
+        system.export_to_json(system.generate_settlement(SettlementType.CITY, seed=42))
+    )
+    assert city["settlement_type"] == "city"
+    assert set(city["location"]) == {"label", "description"}
+    assert city["details"]["districts"][0].keys() == {"name", "population", "character"}
+    post = json.loads(
+        system.export_to_json(system.generate_settlement(SettlementType.TRADING_POST, seed=42))
+    )
+    assert post["details"] is None

@@ -1,0 +1,81 @@
+==========================================================================================
+                                 SETTLEMENT: Village #648
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                VILLAGE
+  Seed:                6578
+  Location:            Valley - Protected lowlands
+  Size:                Large
+  Age:                 Long-lived
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Agriculture - Grain and crops
+  Visitor Flow:        Very Low - Remote isolation
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Mixed - Multiple cultures
+  Population:          Dense
+  Leadership:          Council of elders
+  Law Enforcement:     None
+  Attitude:            Neutral - Tolerant
+  Crime Rate:          High - Common crime
+  Wealth:              Average
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (12):
+    - Blacksmith
+    - Scribe
+    - Weaver
+    - Alchemist
+    - Healer
+    - Tinker
+    - Potter
+    - Carpenter
+    - Baker
+    - Mason
+    - Tailor
+    - Leatherworker
+
+  Services (1):
+    - Inn
+
+  Worship Places (2):
+    - Temple
+    - Sacred Grove
+
+MODIFIERS
+------------------------------------------------------------------------------------------
+  density: +0
+  adversity: +0
+  crime: -2
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Village: Village #648
+
+LOCATION: Valley - Protected lowlands
+AGE: Long-lived
+SPECIALTY: Agriculture - Grain and crops
+
+This large village is focused on agriculture - grain and crops. 
+The community is mixed - multiple cultures and dense.
+The settlement is average and known to be neutral - tolerant.
+
+COMMUNITY:
+- Leadership: Council of elders
+- Law Enforcement: None
+- Crime Rate: High - Common crime
+- Population Wealth: Average
+- Community Attitude: Neutral - Tolerant
+
+ESTABLISHMENTS:
+Shops: Blacksmith, Scribe, Weaver, Alchemist, Healer, Tinker, Potter, Carpenter, Baker, Mason, Tailor, Leatherworker
+Services: Inn
+Worship: Temple, Sacred Grove
+
+==========================================================================================

@@ -11,15 +11,28 @@ from .lore_builder import (
     Place,
     PlaceType,
 )
-from .models import Characteristic, Settlement, SettlementType
+from .models import (
+    CapitalDetails,
+    CityDetails,
+    District,
+    Entry,
+    FortificationDetails,
+    Settlement,
+    SettlementType,
+    VillageDetails,
+)
 
 __all__ = [
     "GENERATORS",
-    "Characteristic",
+    "CapitalDetails",
+    "CityDetails",
     "DiceRoller",
+    "District",
     "EnclaveAnalysisExtractor",
     "EnclaveGenerator",
+    "Entry",
     "EnclavesMarkdownExtractor",
+    "FortificationDetails",
     "LoreBuilder",
     "LoreLibrary",
     "Place",
@@ -27,5 +40,6 @@ __all__ = [
     "Settlement",
     "SettlementGenerator",
     "SettlementType",
+    "VillageDetails",
     "seed_from_text",
 ]

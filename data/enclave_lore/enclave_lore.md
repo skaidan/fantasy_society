@@ -2,1274 +2,85 @@
 
 Generated from ENCLAVE_ANALYSIS.md and enclaves.md
 
-## Location
-
-### Almacén
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Almacén as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Alojamiento del servicio
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Alojamiento del servicio as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Alquimista
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Alquimista exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Altar
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Altar exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Anfi teatro
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Anfi teatro as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Aspillera
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Aspillera exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Ayuntamiento
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Ayuntamiento as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Bajo la superfi cie
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Bajo la superfi cie as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Barbacana
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Barbacana holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Biblioteca
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Biblioteca holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Cancillería
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Cancillería as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Cantidad de contactos
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Cantidad de contactos holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Cantidad de distritos
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Cantidad de distritos exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Capilla
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Capilla as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Castillo
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Castillo as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Cocinas
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Cocinas as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Crestería
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Crestería as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Defensas de la muralla
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Defensas de la muralla as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Defensas de la murallaadicionales
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Defensas de la murallaadicionales holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Defensas mágicas
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Defensas mágicas holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Distrito académico
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Distrito académico as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Distrito administrativo
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Distrito administrativo holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Distrito arcano
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Distrito arcano exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Distrito artesano
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Distrito artesano holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Distrito botánico
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Distrito botánico holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Distrito comercial
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Distrito comercial as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Distrito de clase alta
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Distrito de clase alta holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Distrito del mercado
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Distrito del mercado as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Distrito del templo
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Distrito del templo as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Distrito industrial
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Distrito industrial exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Distrito pobre
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Distrito pobre exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Dividir y apilar
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Dividir y apilar holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Dormitorio
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Dormitorio holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Edifi cio complejo
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Edifi cio complejo as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Ejemplo
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Ejemplo exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Encuentros urbanos
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Encuentros urbanos holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Escuela
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Escuela holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Establos
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Establos as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Establos enormes
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Establos enormes exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Estilo de vida
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Estilo de vida exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Eventos del día del mercado
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Eventos del día del mercado exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Fabricante de carros
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Fabricante de carros as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Forja
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Forja exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Foro
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Foro exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Fortaleza
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Fortaleza exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Gran salón
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Gran salón holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Gran templo
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Gran templo as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Herborista
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Herborista holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Importante
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Importante as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Individuales
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Individuales holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Información básica
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Información básica holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Información general
-de los distritos
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Información general
-de los distritos as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Información general de los distritos
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Información general de los distritos exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Intención
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Intención exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Interior del torreón
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Interior del torreón as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Intriga adicional
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Intriga adicional holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Letrina
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Letrina exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Lugar extraño
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Lugar extraño as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Lugares adicionales
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Lugares adicionales as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Lugares de culto
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Lugares de culto exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Modifi cada por
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Modifi cada por holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Muralla
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Muralla holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Nacionales
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Nacionales exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Nosolorol
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Nosolorol as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Notoriedad del lugar
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Notoriedad del lugar holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Oratorio
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Oratorio exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Otros lugares
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Otros lugares as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Panadería
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Panadería holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Patio de armas
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Patio de armas holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Presa de un monstruo
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Presa de un monstruo holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Problema actual
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Problema actual exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Residencia
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Residencia as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Resultado de la
-adversidad
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Resultado de la
-adversidad exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Salón de baile
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Salón de baile exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Salón de banquetes
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Salón de banquetes exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Salón de reuniones
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Salón de reuniones exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Santuario
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Santuario holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Servicios
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Servicios holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Sirvientes
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Sirvientes holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Suceso catastrófi co
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Suceso catastrófi co holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Suceso milagroso
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Suceso milagroso as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Tejedor
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Tejedor exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Templo
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Templo holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Tesorería
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Tesorería as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Tienda de miscelánea y curiosidades mágicas
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Tienda de miscelánea y curiosidades mágicas holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Tienda o servicio
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Tienda o servicio exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Tiendas
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Tiendas exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Tipo de adversidad
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Tipo de adversidad as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Tipo de lugar no comercial
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Tipo de lugar no comercial as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Tirada de encuentro urbano
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Tirada de encuentro urbano holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Torreón
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Torreón exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Tribunal
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-Locals and travelers alike recognize the Tribunal as a critical landmark in the settlement's geography. Its essence is tied to Location, Landmark.
-
----
-
-### Varias estancias iguales
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Varias estancias iguales exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Ventanas
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Ventanas holds significance both practical and symbolic for those who inhabit the enclave. Its essence is tied to Location, Landmark.
-
----
-
-### Visibilidad
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Visibilidad exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Vivienda del sacerdote
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Vivienda del sacerdote exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
-### Zona recreativa en exteriores
-
-**Type:** location
-**Description:** A location found in pregenerated enclaves
-**Enclave Context:** pregenerated
-**Characteristics:** Location, Landmark
-
-**Lore:**
-
-The Zona recreativa en exteriores exists as a defining feature of the enclave, shaping its character and culture. Its essence is tied to Location, Landmark.
-
----
-
 ## Service
+
+### Barbero
+
+**Type:** service
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Services, Essential, Commerce
+
+**Lore:**
+
+Many have relied upon the Barbero in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+
+---
+
+### Boticario
+
+**Type:** service
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Services, Essential, Commerce
+
+**Lore:**
+
+The Boticario operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+
+---
+
+### Casa de baños
+
+**Type:** service
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Services, Essential, Commerce
+
+**Lore:**
+
+The Casa de baños operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+
+---
+
+### Club
+
+**Type:** service
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Services, Essential, Commerce
+
+**Lore:**
+
+The Club serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+
+---
+
+### Establecimiento de ocio
+
+**Type:** service
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Services, Essential, Commerce
+
+**Lore:**
+
+Many have relied upon the Establecimiento de ocio in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+
+---
+
+### Establo
+
+**Type:** service
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Services, Essential, Commerce
+
+**Lore:**
+
+The Establo serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+
+---
 
 ### Guides
 
@@ -1319,7 +130,7 @@ The Hired Blades serves as a vital institution in the enclave, offering essentia
 
 **Lore:**
 
-The Inn serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+The Inn operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
 
 ---
 
@@ -1336,6 +147,136 @@ The Lodging serves as a vital institution in the enclave, offering essential sup
 
 ---
 
+### Mercenarios: arqueros y honderos
+
+**Type:** service
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Services, Essential, Commerce
+
+**Lore:**
+
+The Mercenarios: arqueros y honderos operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+
+---
+
+### Mercenarios: asesinos y espías
+
+**Type:** service
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Services, Essential, Commerce
+
+**Lore:**
+
+The Mercenarios: asesinos y espías serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+
+---
+
+### Mercenarios: brutos y matones
+
+**Type:** service
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Services, Essential, Commerce
+
+**Lore:**
+
+The Mercenarios: brutos y matones serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+
+---
+
+### Mercenarios: caravaneros y monturas
+
+**Type:** service
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Services, Essential, Commerce
+
+**Lore:**
+
+The Mercenarios: caravaneros y monturas operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+
+---
+
+### Mercenarios: escribas
+
+**Type:** service
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Services, Essential, Commerce
+
+**Lore:**
+
+The Mercenarios: escribas serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+
+---
+
+### Mercenarios: escribas y administrativos
+
+**Type:** service
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Services, Essential, Commerce
+
+**Lore:**
+
+The Mercenarios: escribas y administrativos serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+
+---
+
+### Mercenarios: guías y rastreadores
+
+**Type:** service
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Services, Essential, Commerce
+
+**Lore:**
+
+The Mercenarios: guías y rastreadores operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+
+---
+
+### Mercenarios: manos de la divinidad
+
+**Type:** service
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Services, Essential, Commerce
+
+**Lore:**
+
+Many have relied upon the Mercenarios: manos de la divinidad in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+
+---
+
+### Mercenarios: mercenarios mágicos
+
+**Type:** service
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Services, Essential, Commerce
+
+**Lore:**
+
+The Mercenarios: mercenarios mágicos operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+
+---
+
+### Mercenarios: orientación sacerdotal
+
+**Type:** service
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Services, Essential, Commerce
+
+**Lore:**
+
+Many have relied upon the Mercenarios: orientación sacerdotal in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+
+---
+
 ### Moneylenders
 
 **Type:** service
@@ -1345,7 +286,33 @@ The Lodging serves as a vital institution in the enclave, offering essential sup
 
 **Lore:**
 
-Many have relied upon the Moneylenders in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+The Moneylenders serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+
+---
+
+### Médico/boticario
+
+**Type:** service
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Services, Essential, Commerce
+
+**Lore:**
+
+Many have relied upon the Médico/boticario in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+
+---
+
+### Posadas
+
+**Type:** service
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Services, Essential, Commerce
+
+**Lore:**
+
+The Posadas serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
 
 ---
 
@@ -1358,7 +325,33 @@ Many have relied upon the Moneylenders in their time of need. Its reputation ext
 
 **Lore:**
 
-The Stables operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+Many have relied upon the Stables in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+
+---
+
+### Taberna
+
+**Type:** service
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Services, Essential, Commerce
+
+**Lore:**
+
+Many have relied upon the Taberna in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+
+---
+
+### Vidente
+
+**Type:** service
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Services, Essential, Commerce
+
+**Lore:**
+
+The Vidente operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
 
 ---
 
@@ -1373,7 +366,20 @@ The Stables operates as a nexus of activity, where stories intersect and fortune
 
 **Lore:**
 
-Alchemist has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+Travelers know the Alchemist as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
+### Alquimista
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+The Alquimista stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
 
 ---
 
@@ -1386,7 +392,7 @@ Alchemist has long been a cornerstone of commerce in the enclave. Merchants from
 
 **Lore:**
 
-Travelers know the Armor Smith as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
+Armor Smith has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
 
 ---
 
@@ -1399,7 +405,33 @@ Travelers know the Armor Smith as a trusted waypoint. It has weathered many seas
 
 **Lore:**
 
-Travelers know the Artist as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
+Artist has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
+### Artista
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+Travelers know the Artista as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
+### Artículos peculiares
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+The Artículos peculiares stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
 
 ---
 
@@ -1412,7 +444,20 @@ Travelers know the Artist as a trusted waypoint. It has weathered many seasons a
 
 **Lore:**
 
-Travelers know the Baker as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
+Baker has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
+### Banco y divisas
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+Banco y divisas has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
 
 ---
 
@@ -1425,7 +470,33 @@ Travelers know the Baker as a trusted waypoint. It has weathered many seasons an
 
 **Lore:**
 
-Bank has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+Travelers know the Bank as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
+### Bazaar
+
+**Type:** shop
+**Description:** A shop specializing in bazaar services
+**Enclave Context:** general
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+Travelers know the Bazaar as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
+### Bazares
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+Travelers know the Bazares as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
 
 ---
 
@@ -1455,6 +526,32 @@ Butcher has long been a cornerstone of commerce in the enclave. Merchants from d
 
 ---
 
+### Calderero
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+Travelers know the Calderero as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
+### Carnicero
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+Travelers know the Carnicero as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
 ### Carpenter
 
 **Type:** shop
@@ -1464,7 +561,20 @@ Butcher has long been a cornerstone of commerce in the enclave. Merchants from d
 
 **Lore:**
 
-Travelers know the Carpenter as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
+The Carpenter stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
+### Carpintero
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+The Carpintero stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
 
 ---
 
@@ -1477,7 +587,72 @@ Travelers know the Carpenter as a trusted waypoint. It has weathered many season
 
 **Lore:**
 
-Cooper has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+Travelers know the Cooper as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
+### Curtidor/taxidermista
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+Curtidor/taxidermista has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
+### Fabricante de barcos
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+Fabricante de barcos has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
+### Fabricantes de carros
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+Fabricantes de carros has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
+### Fundición
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+Fundición has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
+### Fábrica textil
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+Fábrica textil has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
 
 ---
 
@@ -1490,7 +665,33 @@ Cooper has long been a cornerstone of commerce in the enclave. Merchants from di
 
 **Lore:**
 
-The Herbalist stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
+Herbalist has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
+### Herborista
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+Herborista has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
+### Herrero
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+The Herrero stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
 
 ---
 
@@ -1520,6 +721,84 @@ Travelers know the Mage as a trusted waypoint. It has weathered many seasons and
 
 ---
 
+### Manjares y libaciones singulares
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+Travelers know the Manjares y libaciones singulares as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
+### Mobiliario de lujo
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+The Mobiliario de lujo stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
+### Molinero
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+The Molinero stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
+### Panadero
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+Panadero has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
+### Plantas insólitas
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+Plantas insólitas has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
+### Sastre
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+Travelers know the Sastre as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
 ### Tailor
 
 **Type:** shop
@@ -1533,7 +812,163 @@ Tailor has long been a cornerstone of commerce in the enclave. Merchants from di
 
 ---
 
+### Techador
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+The Techador stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
+### Tejedor
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+The Tejedor stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
+### Tienda de armaduras mágicas
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+Travelers know the Tienda de armaduras mágicas as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
+### Tienda de armas mágicas
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+Tienda de armas mágicas has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
+### Tienda de joyería mágica
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+The Tienda de joyería mágica stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
+### Tienda de libros mágicos
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+The Tienda de libros mágicos stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
+### Tienda de magia (miscelánea y curiosidades)
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+Tienda de magia (miscelánea y curiosidades) has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
+### Tienda de miscelánea y curiosidades mágicas
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+Tienda de miscelánea y curiosidades mágicas has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
+### Tienda de ropa mágica
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+The Tienda de ropa mágica stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
+### Tonelero
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+Travelers know the Tonelero as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
+### Zapatero
+
+**Type:** shop
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Shops, Commercial, Trade
+
+**Lore:**
+
+Travelers know the Zapatero as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.
+
+---
+
 ## Worship
+
+### Altar
+
+**Type:** worship
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Religion, Culture, Community
+
+**Lore:**
+
+The Altar houses the collective beliefs and hopes of the enclave's people. Its essence is tied to Religion, Culture, Community.
+
+---
 
 ### Cult location
 
@@ -1544,7 +979,33 @@ Tailor has long been a cornerstone of commerce in the enclave. Merchants from di
 
 **Lore:**
 
-The Cult location houses the collective beliefs and hopes of the enclave's people. Its essence is tied to Religion, Culture, Community.
+The Cult location stands as a spiritual anchor for the community. Believers gather here to find solace and connection. Its essence is tied to Religion, Culture, Community.
+
+---
+
+### Oratorio
+
+**Type:** worship
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Religion, Culture, Community
+
+**Lore:**
+
+Sacred ground, the Oratorio has been a place of faith and contemplation for generations. Its essence is tied to Religion, Culture, Community.
+
+---
+
+### Santuario
+
+**Type:** worship
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Religion, Culture, Community
+
+**Lore:**
+
+Sacred ground, the Santuario has been a place of faith and contemplation for generations. Its essence is tied to Religion, Culture, Community.
 
 ---
 
@@ -1570,7 +1031,20 @@ The Shrine houses the collective beliefs and hopes of the enclave's people. Its 
 
 **Lore:**
 
-The Temple stands as a spiritual anchor for the community. Believers gather here to find solace and connection. Its essence is tied to Religion, Culture, Community.
+The Temple houses the collective beliefs and hopes of the enclave's people. Its essence is tied to Religion, Culture, Community.
+
+---
+
+### Templo
+
+**Type:** worship
+**Description:** A place found in the pregenerated enclaves
+**Enclave Context:** pregenerated
+**Characteristics:** Religion, Culture, Community
+
+**Lore:**
+
+Sacred ground, the Templo has been a place of faith and contemplation for generations. Its essence is tied to Religion, Culture, Community.
 
 ---
 

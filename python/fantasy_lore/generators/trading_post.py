@@ -30,7 +30,7 @@ class TradingPostGenerator(SettlementGenerator):
     name_prefix = "Trading Post"
     name_range = (1, 999)
 
-    def _basic_info(self):
+    def _basic_info(self) -> None:
         """Generate basic information"""
         # Location (d10)
         location_roll = self.roller.roll(10)
@@ -72,7 +72,7 @@ class TradingPostGenerator(SettlementGenerator):
         size_roll = self.roller.roll(20, self.settlement.modifiers.get("size", 0))
         self.settlement.size = self.roller.select_from_table(TRADING_POST_SIZE, size_roll)
 
-    def _community(self):
+    def _community(self) -> None:
         """Generate community characteristics"""
         # Demographics (d20)
         demographics_roll = self.roller.roll(20)
@@ -117,11 +117,11 @@ class TradingPostGenerator(SettlementGenerator):
         wealth_roll = self.roller.roll(20, self.settlement.modifiers.get("wealth", 0))
         self.settlement.wealth = self.roller.select_from_table(TRADING_POST_WEALTH, wealth_roll)
 
-    def _places(self):
+    def _places(self) -> None:
         """Generate places of interest"""
         # Number of shops based on size
 
-        min_shops, max_shops = TRADING_POST_SIZE_TO_SHOPS.get(self.settlement.size, (1, 5))
+        min_shops, max_shops = TRADING_POST_SIZE_TO_SHOPS.get(self.settlement.size.label, (1, 5))
         shop_count = self.roller.rng.randint(min_shops, max_shops)
 
         # Sample shops list
@@ -141,7 +141,7 @@ class TradingPostGenerator(SettlementGenerator):
             TRADING_POST_WORSHIP_PLACES, min(worship_count, len(TRADING_POST_WORSHIP_PLACES))
         )
 
-    def _lore(self):
+    def _lore(self) -> None:
         """Generate narrative lore"""
         lore = f"""
 Trading Post: {self.settlement.name}
@@ -150,8 +150,8 @@ LOCATION: {self.settlement.location}
 AGE: {self.settlement.age}
 SPECIALTY: {self.settlement.specialty}
 
-This {self.settlement.size.lower()} trading post serves as a hub for {self.settlement.visitor_flow.lower()}. 
-The settlement is in {self.settlement.condition.lower()} condition and is known to be {self.settlement.attitude.lower()}.
+This {str(self.settlement.size).lower()} trading post serves as a hub for {str(self.settlement.visitor_flow).lower()}. 
+The settlement is in {str(self.settlement.condition).lower()} condition and is known to be {str(self.settlement.attitude).lower()}.
 
 POPULATION & GOVERNANCE:
 - Demographics: {self.settlement.demographics}

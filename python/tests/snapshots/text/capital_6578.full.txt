@@ -1,0 +1,129 @@
+==========================================================================================
+                                 SETTLEMENT: Capital #648
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CAPITAL
+  Seed:                6578
+  Location:            Confluence
+  Size:                Huge
+  Age:                 Historic
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Political Center - Seat of power
+  Visitor Flow:        Extreme - International pilgrimage
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Mixed
+  Population:          Extremely High - Dense urban core
+  Leadership:          Constitutional Monarchy
+  Law Enforcement:     Army garrison
+  Attitude:            Cold
+  Crime Rate:          Very High
+  Wealth:              Fabulously Rich
+
+REGIONAL INFLUENCE
+------------------------------------------------------------------------------------------
+  Regions Governed:    6
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (22):
+    - Armor Smith
+    - Baker
+    - Bank
+    - Blacksmith
+    - Butcher
+    - Carpenter
+    - Herbalist
+    - Inn
+    - Jeweler
+    - Leatherworker
+    - Library
+    - Mason
+    - Potter
+    - Scribe
+    - Stables
+    - Tailor
+    - Tavern
+    - Tinker
+    - Weaver
+    - Alchemist
+    - Mage Shop
+    - Artificer
+
+  Services (11):
+    - Grand Inns
+    - Stables
+    - Master Healers
+    - Banking Houses
+    - Blacksmiths
+    - Guard Companies
+    - Information Network
+    - Caravan Master
+    - Mages Guild
+    - Thieves Den
+    - Scholars
+
+  Worship Places (7):
+    - Grand Cathedral
+    - Temple District
+    - Sacred Temples
+    - Shrines
+    - Altars
+    - Monastic Communities
+    - Holy Orders
+
+  Landmarks (8):
+    - Gates
+    - Theater
+    - Museum
+    - Monument District
+    - Harbor Complex
+    - University
+    - Grand Palace
+    - Central Temple
+
+  Government Buildings (6):
+    - Royal Palace
+    - Parliament
+    - Treasury
+    - Courts of Law
+    - Archives
+    - Ministry Buildings
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Capital: Capital #648
+
+LOCATION: Confluence
+AGE: Historic
+GOVERNMENT: Constitutional Monarchy
+SIZE: Huge Imperial City
+REGIONAL INFLUENCE: Governs 6 regions
+
+This enormous capital serves as the administrative and cultural center of a vast realm. The city combines governance infrastructure with grand architecture and extensive commerce.
+
+GOVERNMENT BUILDINGS:
+Royal Palace, Parliament, Treasury, Courts of Law, Archives, Ministry Buildings
+
+MAJOR LANDMARKS:
+Gates, Theater, Museum, Monument District, Harbor Complex, University, Grand Palace, Central Temple
+
+COMMUNITY:
+- Demographics: Mixed
+- Population Density: Extremely High - Dense urban core
+- Law Enforcement: Army garrison
+- Crime Rate: Very High
+- Wealth: Fabulously Rich
+- Attitude: Cold
+
+COMMERCE & SERVICES:
+Shops & Traders: 22+ types available
+Services: 11+ major services
+Worship Sites: 7+ temples and shrines
+
+==========================================================================================

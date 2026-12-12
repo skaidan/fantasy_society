@@ -1,3 +1,6 @@
 * text=auto eol=lf
 *.png binary
 *.jpg binary
+*.png binary
+*.jpg binary
+python/tests/snapshots/** text eol=lf

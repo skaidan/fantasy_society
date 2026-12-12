@@ -1,0 +1,85 @@
+==========================================================================================
+                              SETTLEMENT: Trading Post #915
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                TRADING_POST
+  Seed:                6578
+  Location:            Tundra - Very cold environment
+  Size:                Medium
+  Age:                 Old
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Information hub
+  Visitor Flow:        Groups - Few visitors
+  Condition:           Ramshackle
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Single race - 100%
+  Population:          Congested
+  Leadership:          Elected leader
+  Law Enforcement:     None
+  Attitude:            Neutral - Distant but can be pleasant
+  Crime Rate:          Average crime
+  Wealth:              Impoverished
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (12):
+    - Tavern
+    - Butcher
+    - Healer
+    - Weaver
+    - Carpenter
+    - Mage's Tower
+    - Bank
+    - Scribe
+    - Armor Smith
+    - Mason
+    - Jeweler
+    - Leatherworker
+
+  Services (3):
+    - Inn
+    - Caravan Master
+    - Healer
+
+  Worship Places (2):
+    - Cult Location
+    - Temple
+
+MODIFIERS
+------------------------------------------------------------------------------------------
+  visitor_flow: +2
+  size: +4
+  crime: -8
+  wealth: -6
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Trading Post: Trading Post #915
+
+LOCATION: Tundra - Very cold environment
+AGE: Old
+SPECIALTY: Information hub
+
+This medium trading post serves as a hub for groups - few visitors. 
+The settlement is in ramshackle condition and is known to be neutral - distant but can be pleasant.
+
+POPULATION & GOVERNANCE:
+- Demographics: Single race - 100%
+- Population Density: Congested
+- Leadership: Elected leader
+- Law Enforcement: None
+- Crime Rate: Average crime
+- Population Wealth: Impoverished
+
+ESTABLISHMENTS:
+Shops: Tavern, Butcher, Healer, Weaver, Carpenter, Mage's Tower, Bank, Scribe, Armor Smith, Mason, Jeweler, Leatherworker
+Services: Inn, Caravan Master, Healer
+Worship: Cult Location, Temple
+
+==========================================================================================

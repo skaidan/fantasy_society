@@ -29,7 +29,7 @@ class VillaGenerator(SettlementGenerator):
     name_prefix = "Villa"
     name_range = (100, 999)
 
-    def _basic_info(self):
+    def _basic_info(self) -> None:
         """Basic Information"""
         # Location (d10)
         self.settlement.location = self.roller.select_from_table(
@@ -50,7 +50,7 @@ class VillaGenerator(SettlementGenerator):
             VILLA_VISITOR_FLOW, self.roller.roll(20)
         )
 
-    def _community(self):
+    def _community(self) -> None:
         """Community Characteristics"""
         # Demographics
         self.settlement.demographics = self.roller.select_from_table(
@@ -85,10 +85,10 @@ class VillaGenerator(SettlementGenerator):
             VILLA_ATTITUDE, self.roller.roll(20)
         )
 
-    def _places(self):
+    def _places(self) -> None:
         """Places of Interest"""
 
-        min_c, max_c = VILLA_SIZE_TO_COUNT.get(self.settlement.size, (5, 10))
+        min_c, max_c = VILLA_SIZE_TO_COUNT.get(self.settlement.size.label, (5, 10))
         shop_count = self.roller.rng.randint(min_c, max_c)
         self.settlement.shops = self.roller.rng.sample(
             VILLA_SHOPS, min(shop_count, len(VILLA_SHOPS))
@@ -100,7 +100,7 @@ class VillaGenerator(SettlementGenerator):
             VILLA_WORSHIP_PLACES, self.roller.roll(2)
         )
 
-    def _lore(self):
+    def _lore(self) -> None:
         """Generate narrative"""
         lore = f"""Villa: {self.settlement.name}
 
@@ -108,7 +108,7 @@ LOCATION: {self.settlement.location}
 AGE: {self.settlement.age}
 SPECIALTY: {self.settlement.specialty}
 
-This {self.settlement.size.lower()} villa combines commerce and community. The settlement features both merchant activity and established community structures.
+This {str(self.settlement.size).lower()} villa combines commerce and community. The settlement features both merchant activity and established community structures.
 
 COMMUNITY:
 - Demographics: {self.settlement.demographics}

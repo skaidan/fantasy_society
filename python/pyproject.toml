@@ -41,4 +41,5 @@ known-first-party = ["fantasy_lore"]
 python_version = "3.10"
 warn_unused_ignores = true
 warn_redundant_casts = true
+check_untyped_defs = true
 files = ["fantasy_lore"]

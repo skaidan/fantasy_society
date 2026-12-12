@@ -1,0 +1,21 @@
+Villa: Villa #237
+
+LOCATION: Desert
+AGE: Recent
+SPECIALTY: Craft - Artisan production
+
+This small villa combines commerce and community. The settlement features both merchant activity and established community structures.
+
+COMMUNITY:
+- Demographics: Mixed
+- Population Density: Very Dense
+- Leadership: Elected leader
+- Law Enforcement: Local guard
+- Crime Rate: Low
+- Wealth: Wealthy
+- Attitude: Unfriendly
+
+ESTABLISHMENTS:
+Shops: Stables, Armor Smith, Tailor, Jeweler, Potter, Scribe, Blacksmith, Leatherworker
+Services: Healer
+Worship: Temple
