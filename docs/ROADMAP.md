@@ -38,7 +38,7 @@ Python
 - [x] Seed the lore builder so `data/enclave_lore/` is reproducible
 - [x] String seeds in the CLI used Python's per-process randomized `hash()`; replaced by a stable `seed_from_text` (SHA-256)
 
-## Phase 2a — Python structure (done)
+## Phase 2a — Python structure ✅
 
 - [x] Dice tables moved out of the generators into `tables.py` (one definition per distinct table; the identical crime-rate table of villa/city/capital is shared as `COMMON_CRIME_RATE`)
   - The original "share the common tables" idea turned out to apply only to the crime-rate table; the location, age and other tables differ per type.
@@ -67,18 +67,22 @@ Python
 - [x] `BuildingClassifier` no longer overwrites public building types (temple, tavern, ...) with `common_house`; snapshots regenerated deliberately
 - [x] Review fixes: the validator checks every feature (type, buildings/districts shape); household count used `rng.int(1)` (always 1, now 1-2); `BuildingClassifier` no longer drops buildings outside known districts; `unhoused` statistic computed; `CityAnalyzer` casts replaced by guards; city-config types exported from the package root (`BuildingOccupancy` there renamed `BuildingOccupancyConfig`); `typescript/CHANGELOG.md` added
 
-## Phase 4 — Cleanup and scope
+## Phase 4 — Cleanup and scope ✅
 
 - [x] Remove the unfinished society generators (`SocietyGenerator`, `FactionGenerator`, `NPCGenerator`) and the `Society` model; the TypeScript side is "cities only"
-- [ ] Stop versioning `data/enclave_lore/` or always generate it with a fixed seed
-- [ ] Delete `docs/archive/` (kept in git history)
-- [ ] Update README and guides; design the new city → enclave integration
+- [x] `data/enclave_lore/` stays versioned and is always generated with a fixed seed; a test checks that `enclave_lore.json` matches a fresh build
+- [x] Delete `docs/archive/` (kept in git history)
+- [x] Update README and guides; design the new city → enclave integration ([INTEGRATION_DESIGN.md](INTEGRATION_DESIGN.md))
+
+## Next
+
+- [ ] Implement the city → enclave integration, following the steps in the design
 
 ## Decisions
 
 | Decision | Status |
 |---|---|
 | Minimum Python version | 3.10 (taken in phase 0.5) |
-| Society generators in TypeScript: finish or remove | remove (phase 4) |
+| Society generators in TypeScript: finish or remove | removed (phase 3) |
 | Break CLI / class names or keep deprecated aliases | break, no aliases (phase 2) |
-| Delete `docs/archive/` | delete (phase 4) |
+| Delete `docs/archive/` | deleted (phase 4) |
