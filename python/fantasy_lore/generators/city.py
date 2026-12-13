@@ -125,7 +125,7 @@ class CityGenerator(SettlementGenerator):
 
     def _lore_en(self) -> str:
         """English narrative"""
-        district_desc = "\n".join(district_paragraphs(self.settlement.districts, Language.EN))
+        district_desc = "\n\n".join(district_paragraphs(self.settlement.districts, Language.EN))
 
         lore = f"""City: {self.settlement.name}
 
@@ -162,7 +162,7 @@ Worship: {self._names(self.settlement.worship_places)}
         """Spanish narrative"""
         s = self.settlement
         d = self.details
-        district_desc = "\n".join(district_paragraphs(s.districts, Language.ES))
+        district_desc = "\n\n".join(district_paragraphs(s.districts, Language.ES))
 
         return f"""{self._heading_es()}
 
