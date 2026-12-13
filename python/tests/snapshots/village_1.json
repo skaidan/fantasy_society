@@ -78,6 +78,7 @@
     "adversity": -4,
     "crime": -2
   },
+  "districts": [],
   "details": {
     "adversities": [],
     "adversities_count": 0

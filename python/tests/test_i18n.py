@@ -217,7 +217,7 @@ def test_both_languages_carry_the_same_facts(settlements: list[Settlement]) -> N
             for adversity in s.details.adversities:
                 assert adversity_phrase(adversity).lower() in spanish
         if isinstance(s.details, CityDetails):
-            for district in s.details.districts:
+            for district in s.districts:
                 assert translate(district.name, Language.ES, "district") in es
 
 

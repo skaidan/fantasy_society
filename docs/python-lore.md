@@ -126,7 +126,7 @@ Every generator subclasses `SettlementGenerator` (`generators/base.py`), whose
 2. `_community` - demographics, population density, leadership, law
    enforcement, crime rate, wealth, attitude.
 3. `_places` - shops (count depends on size), services, worship
-   places. Types add their own data (districts for cities, garrison, purpose and
+   places. Types add their own data (landmarks for cities, garrison, purpose and
    morale for fortifications).
 4. `_lore_en` and `_lore_es` - the narrative text in English and in Spanish, from the
    generated fields (no dice); the base class stores both in `settlement.lore`.
@@ -200,12 +200,15 @@ settlement. Rules:
 - `shops`, `services` and `worship_places` are lists of strings; `modifiers` maps
   a modifier name to an integer; `lore` is `{"en": "...", "es": "..."}`, the narrative
   text in both languages.
+- `districts` is a list of `{name, population, character, id, type, inhabitants}` for every
+  type: rolled for cities (with `id`, `type` and `inhabitants` null), empty for the rest unless a
+  [city profile](#city-profiles) is given.
 - `details` is `null` for trading posts and villas, otherwise an object:
 
 | Type | `details` fields |
 |---|---|
 | `village` | `adversities` (list of strings), `adversities_count` |
-| `city` | `districts` (list of `{name, population, character}`), `landmarks` |
+| `city` | `landmarks` |
 | `capital` | `regions_influenced`, `government_buildings`, `landmarks` |
 | `fortification` | `fortification_type`, `garrison_size`, `purpose`, `morale` (entries), `garrison_soldiers`, `military_features`, `support_features` |
 
@@ -228,6 +231,45 @@ In Python the same data is `settlement.details`, one of `VillageDetails`,
 ```
 
 (abbreviated: the real output has every field.)
+
+## City profiles
+
+`fantasy-lore generate --profile FILE` (or `EnclaveGenerator.generate_settlement(profile=...)`)
+builds a settlement that matches a city analysed by the TypeScript package. The profile is the
+JSON written by `fantasy-city profile` (contract: `data/city_profiles/city-profile.schema.json`,
+design: [INTEGRATION_DESIGN.md](INTEGRATION_DESIGN.md)).
+
+```bash
+npx fantasy-city profile underhill.json --name Underhill --population 5000 --seed 12345 > underhill-profile.json
+fantasy-lore generate --profile underhill-profile.json --format json
+```
+
+- `city_profile.py`: `load_city_profile(path)` and `parse_city_profile(data)` validate the
+  profile in plain Python and raise `ProfileError` naming the field (`districts[0].wealth: ...`).
+  The tests give the same verdict as the JSON Schema (`jsonschema` is a dev dependency only).
+- The name and seed come from the profile unless `--name` / `--seed` are given. The type is
+  inferred from the population (up to 1,000 village, 15,000 villa, 100,000 city, above that
+  capital; never a trading post or a fortification) unless `--type` is given.
+  `--profile` cannot be combined with `--count` greater than 1.
+- **The map wins over the dice.** The generator rolls everything exactly as it does without a
+  profile and `profile_rules.apply_profile` then overrides what the map decides, before the
+  lore is written, so every other field equals that of the same type and seed without a profile:
+  - `districts`: one per map district, same order, with `id`, `type` and `inhabitants`;
+    `wealth` wealthy / moderate / poor becomes `character` Rich / Moderate / Poor; the
+    population is Small (< 0.5 x the mean), Large (> 1.5 x the mean) or Medium. The names are
+    proper names and are never translated.
+  - `worship_places`: at most as many as the map has temples, none if it has none.
+  - `services` and `shops`: Inn (also Grand Inns and Lodging) only if the map has inns, Tavern
+    only if it has taverns.
+  - `location`: river entries (River, River Crossing, Confluence, Delta) need `features.river`
+    and coast entries (Coast, Coastal Harbor / Defense, Island) need `features.water`. If the
+    map has either, the location is one of the matching entries; if it has neither, those
+    entries are excluded. A location that fits is kept; otherwise the replacement is picked
+    from the position of the rolled entry, so no extra dice roll is consumed. (With a profile
+    the number of an automatic name is drawn even when the name is given, for the same reason.)
+- Districts are stored for every type in `Settlement.districts`. A city's lore lists them; the
+  other types show them only in the full report and in the JSON. How to narrate them is an open
+  decision.
 
 ## 2. Lore builder
 

@@ -13,7 +13,7 @@ from typing import TYPE_CHECKING
 from .translations_es import CATALOG, CONTEXTUAL
 
 if TYPE_CHECKING:  # models imports this module for LocalizedText
-    from .models import Entry
+    from .models import District, Entry
 
 logger = logging.getLogger(__name__)
 
@@ -95,6 +95,13 @@ def entry_text(
     if not label:
         return description
     return f"{label} ({description})" if style == "paren" else f"{label} - {description}"
+
+
+def district_name(district: "District", language: Language) -> str:
+    """Name of a district: rolled ones are translated, the names of a map never are."""
+    if district.id is not None:
+        return district.name
+    return translate(district.name, language, "district")
 
 
 def translate_all(items: list[str], language: Language, context: str | None = None) -> list[str]:

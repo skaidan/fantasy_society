@@ -164,9 +164,9 @@ POPULATION & GOVERNANCE:
 - Population Wealth: {self.settlement.wealth}
 
 ESTABLISHMENTS:
-Shops: {", ".join(self.settlement.shops)}
-Services: {", ".join(self.settlement.services)}
-Worship: {", ".join(self.settlement.worship_places)}
+Shops: {self._names(self.settlement.shops)}
+Services: {self._names(self.settlement.services)}
+Worship: {self._names(self.settlement.worship_places)}
         """.strip()
         return lore
 
@@ -191,6 +191,6 @@ POBLACIÓN Y GOBIERNO:
 - Riqueza de la población: {self._es(s.wealth, "wealth")}
 
 ESTABLECIMIENTOS:
-Tiendas: {", ".join(self._es_items(s.shops, "shop"))}
-Servicios: {", ".join(self._es_items(s.services, "service"))}
-Lugares de culto: {", ".join(self._es_items(s.worship_places, "worship"))}""".strip()
+Tiendas: {self._names_es(self._es_items(s.shops, "shop"))}
+Servicios: {self._names_es(self._es_items(s.services, "service"))}
+Lugares de culto: {self._names_es(self._es_items(s.worship_places, "worship"))}""".strip()
