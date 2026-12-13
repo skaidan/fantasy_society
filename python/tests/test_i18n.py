@@ -7,7 +7,7 @@ import pytest
 
 from fantasy_lore import tables
 from fantasy_lore.enclave import EnclaveGenerator, settlement_to_dict
-from fantasy_lore.formatting import localized_name, settlement_full, settlement_summary
+from fantasy_lore.formatting import settlement_full, settlement_summary
 from fantasy_lore.i18n import (
     Language,
     LocalizedText,
@@ -165,10 +165,11 @@ def test_no_missing_translation_in_generated_output(
 def test_spanish_lore_has_no_leftover_english(settlements: list[Settlement]) -> None:
     for s in settlements:
         for text in (s.lore.es, settlement_full(s, Language.ES)):
-            words = _tokens(text)
+            # the name is the same in both languages by design, and may hold English words
+            words = _tokens(text.replace(s.name, ""))
             assert not words & ENGLISH_STOPWORDS, (s.name, s.seed, words & ENGLISH_STOPWORDS)
             # words that read the same in both languages must be known cognates
-            same = _tokens(s.lore.en) & words - SHARED_WORDS
+            same = _tokens(s.lore.en.replace(s.name, "")) & words - SHARED_WORDS
             assert not same, (s.settlement_type.name, s.seed, same)
 
 
@@ -227,41 +228,43 @@ def test_spanish_lore_is_written_with_accents_and_enye(settlements: list[Settlem
         assert char in text
 
 
-def test_generated_names_read_naturally_in_spanish(system: EnclaveGenerator) -> None:
-    expected = {
-        SettlementType.TRADING_POST: "Puesto comercial",
-        SettlementType.VILLAGE: "Pueblo",
-        SettlementType.VILLA: "Villa",
-        SettlementType.CITY: "Ciudad",
-        SettlementType.CAPITAL: "Capital",
-        SettlementType.FORTIFICATION: "Fortificación",
+def test_generated_names_are_the_same_in_both_languages(system: EnclaveGenerator) -> None:
+    headings = {
+        SettlementType.TRADING_POST: ("Trading Post", "Puesto comercial"),
+        SettlementType.VILLAGE: ("Village", "Pueblo"),
+        SettlementType.VILLA: ("Villa", "Villa"),
+        SettlementType.CITY: ("City", "Ciudad"),
+        SettlementType.CAPITAL: ("Capital", "Capital"),
+        SettlementType.FORTIFICATION: ("Fortification", "Fortificación"),
     }
-    for stype, prefix in expected.items():
+    for stype, (en, es) in headings.items():
         s = system.generate_settlement(stype, seed=42)
-        number = s.name.split("#")[1]
-        assert localized_name(s, Language.ES) == f"{prefix} #{number}"
-        assert f"{prefix} #{number}" in s.lore.es
-        assert prefix in settlement_full(s, Language.ES)
+        assert s.lore.en.startswith(f"{en}: {s.name}")
+        assert s.lore.es.startswith(f"{es}: {s.name}")
+        assert s.name in settlement_full(s, Language.ES)
+        assert "#" not in s.name
 
 
 def test_user_given_names_are_never_translated(system: EnclaveGenerator) -> None:
     for stype in SettlementType:
         s = system.generate_settlement(stype, name="Eldoria", seed=42)
-        assert localized_name(s, Language.ES) == "Eldoria"
+        assert s.name == "Eldoria"
         assert "Eldoria" in s.lore.en
         assert "Eldoria" in s.lore.es
         assert "ENCLAVE: Eldoria" in settlement_full(s, Language.ES)
-    # a name that merely looks like a generated one in another language is kept
+    # a name that looks like a type word in another language is kept as well
     s = system.generate_settlement(SettlementType.CITY, name="Ciudad #5", seed=42)
-    assert localized_name(s, Language.ES) == "Ciudad #5"
+    assert s.name == "Ciudad #5" and "Ciudad: Ciudad #5" in s.lore.es
 
 
 def test_both_languages_come_from_the_same_rolls(system: EnclaveGenerator) -> None:
     # the English lore is exactly what the generator wrote before the Spanish one existed
     s = system.generate_settlement(SettlementType.FORTIFICATION, seed=42)
-    assert s.lore.en.startswith("Fort #754: Long-standing well-established fortification")
+    assert s.lore.en.startswith(
+        f"Fortification: {s.name} - Long-standing well-established fortification"
+    )
     assert s.lore.es.startswith(
-        "Fortificación #754: Fortificación consolidada con una larga trayectoria"
+        f"Fortificación: {s.name} - Fortificación consolidada con una larga trayectoria"
     )
     assert "67" in s.lore.en and "67" in s.lore.es
 
@@ -395,8 +398,8 @@ def test_place_lore_in_spanish_has_no_quoted_known_places() -> None:
         assert "Su esencia está ligada" not in place.lore.es
 
 
-def test_spanish_heading_drops_the_prefix_for_generated_names(system: EnclaveGenerator) -> None:
+def test_spanish_heading_states_the_type_for_every_name(system: EnclaveGenerator) -> None:
     auto = system.generate_settlement(SettlementType.VILLAGE, seed=5)
-    assert auto.lore.es.startswith("Pueblo #")
+    assert auto.lore.es.startswith(f"Pueblo: {auto.name}")
     named = system.generate_settlement(SettlementType.VILLAGE, name="Robledal", seed=5)
     assert named.lore.es.startswith("Pueblo: Robledal")

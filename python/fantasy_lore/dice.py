@@ -10,6 +10,15 @@ def seed_from_text(text: str) -> int:
     return int(hashlib.sha256(text.encode()).hexdigest(), 16) % 1000000
 
 
+def derived_rng(seed: int, part: str) -> random.Random:
+    """A generator of its own for one part of a settlement ("names", "places", ...).
+
+    It is seeded with the whole SHA-256 of ``f"{seed}:{part}"``, so distinct seeds never share a
+    stream through ``seed_from_text``'s 1,000,000 values, and it never touches the dice.
+    """
+    return random.Random(int(hashlib.sha256(f"{seed}:{part}".encode()).hexdigest(), 16))
+
+
 class DiceRoller:
     """Handles all dice rolling with optional seeding for reproducibility"""
 
