@@ -243,8 +243,28 @@ and soldiers, purpose, morale, military and support features). Values that sit i
 the phrase dictionaries, so they read as prose. The same type and seed gives the same data as
 before (the `*.vars.txt` goldens prove it); only the text changed. `tests/test_lore_coverage.py`
 iterates the dataclass fields, so a new field fails until it is narrated or excluded there with
-a reason. The only deliberate exclusions are `seed`, `modifiers` and, for types other than the
-city, `districts` (how to narrate them is still an open decision).
+a reason. The only deliberate exclusions are `seed`, `modifiers`, the lore itself and the
+settlement type.
+
+### Districts
+
+Every settlement with `districts` gets a "DISTRICTS" / "DISTRITOS" section: one paragraph per
+district, in order, separated by blank lines (a city keeps its introduction and replaces the old
+list; the other types place the section before their community, population or
+military-infrastructure section). `fantasy_lore/district_lore.py` is shared by all types.
+
+A paragraph is one or two connected sentences written for the district's type and wealth
+(`BODIES`, English and Spanish side by side, so index `k` says the same in both), with the name
+and the population worked into the sentence. It tells only what is stored: the type, the wealth
+(`character`) and the exact `inhabitants` when known, otherwise the size. A rolled district has
+no type: its flavour, article and number come from its name (`ROLLED`), and it is named with an
+article ("The Harbor", "El Puerto", "Los Barrios bajos"). Names of a map are proper names and
+decide nothing. With 0 inhabitants it says that nobody lives there; with 1 it is singular;
+thousands are plain digits (`12345`), as in the rest of the lore. A repeated name reads "A second
+district called X" / "Otro distrito llamado X". The variant is chosen by counting (no dice):
+the first unused sentence of the type and wealth, preferring a different shape from the previous
+paragraph, so neighbours differ and the English and Spanish texts use the same variants. A
+settlement without districts shows no section.
 
 ## City profiles
 
@@ -289,9 +309,8 @@ fantasy-lore generate --profile underhill-profile.json --format json
     entries are excluded. A location that fits is kept; otherwise the replacement is picked
     from the position of the rolled entry, so no extra dice roll is consumed. (With a profile
     the number of an automatic name is drawn even when the name is given, for the same reason.)
-- Districts are stored for every type in `Settlement.districts`. A city's lore lists them; the
-  other types show them only in the full report and in the JSON. How to narrate them is an open
-  decision.
+- Districts are stored for every type in `Settlement.districts` and narrated in the lore of
+  every type (see "Districts").
 
 ## 2. Lore builder
 

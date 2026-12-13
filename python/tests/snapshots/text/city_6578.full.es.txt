@@ -92,12 +92,17 @@ ESPECIALIDAD: Nudo comercial - Gran actividad comercial
 
 Esta gran ciudad se divide en 6 distritos diferenciados:
 
-  - Distrito mercantil: población pequeña, carácter acomodado
-  - Barrio de los templos: población grande, carácter moderado
-  - Barrio noble: población grande, carácter humilde
-  - Centro administrativo: población mediana, carácter acomodado
-  - Barrio popular: población pequeña, carácter acomodado
-  - Barrio de artesanos: población mediana, carácter humilde
+El Distrito mercantil, de población pequeña, vive del comercio y ha hecho fortuna con él.
+
+El Barrio de los templos gira en torno a su fe, y hay lo suficiente para todos; tiene una población numerosa.
+
+El Barrio noble, de población numerosa, conserva sus títulos, pero con poco dinero que los acompañe.
+
+El Centro administrativo es una sede administrativa bien dotada; su población es mediana.
+
+El Barrio popular, de población pequeña, es un lugar de buenas casas y comodidad tranquila.
+
+El Barrio de artesanos trabaja duro en sus oficios por muy poco dinero; la población es mediana.
 
 COMUNIDAD:
 - Afluencia de visitantes: Muy alta - Destino de primer orden

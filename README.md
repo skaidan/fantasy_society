@@ -51,8 +51,8 @@ Guide: [docs/typescript-cities.md](docs/typescript-cities.md). Export format:
 
 The city-to-enclave integration is implemented on both sides: the TypeScript package writes a
 city profile and the Python package generates a settlement from it
-([docs/INTEGRATION_DESIGN.md](docs/INTEGRATION_DESIGN.md)). How to turn the stored districts
-into lore is still undecided.
+([docs/INTEGRATION_DESIGN.md](docs/INTEGRATION_DESIGN.md)), whose lore describes each district.
+The next steps are in [docs/LIVING_SETTLEMENTS.md](docs/LIVING_SETTLEMENTS.md).
 
 End to end:
 

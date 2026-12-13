@@ -125,7 +125,7 @@ GOVERNMENT BUILDINGS:
 MAJOR LANDMARKS:
 {", ".join(self.details.landmarks)}
 
-COMMUNITY:
+{self._districts_en()}COMMUNITY:
 - Visitor Flow: {self.settlement.visitor_flow}
 - Demographics: {self.settlement.demographics}
 - Population Density: {self.settlement.population_density}
@@ -162,7 +162,7 @@ EDIFICIOS GUBERNAMENTALES:
 LUGARES EMBLEMÁTICOS:
 {", ".join(self._es_items(d.landmarks, "landmark"))}
 
-COMUNIDAD:
+{self._districts_es()}COMUNIDAD:
 - Afluencia de visitantes: {self._es(s.visitor_flow, "visitor_flow")}
 - Demografía: {self._es(s.demographics, "demographics")}
 - Densidad de población: {self._es(s.population_density, "population_density")}
