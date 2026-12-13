@@ -183,13 +183,13 @@ def test_every_type_and_location_has_hundreds_of_names(every_name):
 
 SEA = ("haven", "port", "cove", "strand", "shore", "quay", "wharf", "tide", "gull", "shell")
 SEA += ("kelp", "spray", "wave", "dock", "pier", "isle", "holm", "skerry", "reef", "anchor")
-SEA += ("mast", "keel", "sail", "surf", "brine", "salt", "mouth", "ness")
+SEA += ("mast", "keel", "sail", "surf", "brine", "salt", "mouth")
 RIVER = ("ford", "brook", "burn", "bourne", "bridge", "wade", "water", "willow", "otter")
 RIVER += ("trout", "ripple", "heron", "silt", "reed", "wash", "span")
 COLD = ("frost", "rime", "snow", "hoar", "ice", "north", "wolf", "elk")
 HOT = ("dune", "sand", "ember", "dust", "cinder", "saffron", "mesa", "waste", "scar")
 HIGH = ("peak", "crag", "tor", "fell", "horn", "crest", "spire", "granite")
-UNDER = ("delve", "burrow", "vault", "gloam", "umber", "lantern", "echo", "hollow")
+UNDER = ("delve", "burrow", "warren", "vault", "gloam", "umber", "lantern", "echo", "hollow")
 
 ALLOWED = {  # the locations that may suggest each kind of place
     "sea": {"Coast", "Coastal Harbor", "Coastal Defense", "Island", "Island Fortress", "Delta"},
