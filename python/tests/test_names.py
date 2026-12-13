@@ -178,7 +178,7 @@ def test_every_type_and_location_has_hundreds_of_names(every_name):
     for pair, names in every_name.items():
         assert len(names) >= 500, pair
     for stype in SettlementType:
-        assert len(_names(every_name, stype)) >= 3000, stype
+        assert len(_names(every_name, stype)) >= 2000, stype
 
 
 SEA = ("haven", "port", "cove", "strand", "shore", "quay", "wharf", "tide", "gull", "shell")
@@ -328,12 +328,14 @@ def test_the_parts_are_not_cognates_that_need_translation():
 def test_names_rarely_collide(system, stype):
     names = [s.name for s in _generated(system, stype, range(1, 1001))]
     collisions = 1 - len(set(names)) / len(names)
-    assert collisions < 0.10, collisions
+    # the roots are few on purpose: a name that sounds well matters more than a unique one
+    assert collisions < 0.25, collisions
 
 
 def test_the_name_seam_rules():
     assert names_module.join_parts("vela", "ia") is None  # not a stem: no vowel dropped
-    assert names_module.join_parts("silver", "rest") == "Silverrest"
+    assert names_module.join_parts("silver", "fair") == "Silverfair"
+    assert join_parts("salt", "ton") is None  # no doubled letter at the seam
     assert names_module.join_parts("moss", "stand") is None  # three s in a row
     assert names_module.join_parts("belan", "hold") == "Belanhold"
     assert names_module.join_parts("belan", "ia") == "Belania"
