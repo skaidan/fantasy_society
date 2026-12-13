@@ -1,9 +1,7 @@
 """Pure text formatting for settlements: functions return strings and never print."""
 
-import re
 from typing import Any
 
-from .generators import GENERATORS
 from .i18n import Language, district_name, entry_text, translate, translate_adversity
 from .models import (
     CapitalDetails,
@@ -33,20 +31,6 @@ def _bullets(title: str, items: list[Any]) -> list[str]:
     return lines
 
 
-def localized_name(settlement: Settlement, language: Language) -> str:
-    """The settlement name in ``language``.
-
-    A generated name ("City #754") is built from the type, so it reads "Ciudad #754" in
-    Spanish; a name given by the user is never translated.
-    """
-    name = settlement.name
-    if language is Language.EN:
-        return name
-    generator = GENERATORS[settlement.settlement_type]
-    match = re.fullmatch(rf"{re.escape(generator.name_prefix)} #(\d+)", name)
-    return f"{generator.name_prefix_es} #{match.group(1)}" if match else name
-
-
 def _type_name(settlement: Settlement, language: Language) -> str:
     return translate(settlement.settlement_type.name, language)
 
@@ -57,7 +41,7 @@ def _place_name(item: str, language: Language, context: str) -> str:
 
 def settlement_line(settlement: Settlement, language: Language = Language.EN) -> str:
     """One line: name, location and size (used for batch listings)."""
-    name = localized_name(settlement, language)
+    name = settlement.name
     location = entry_text(settlement.location, language, "location")
     size = entry_text(settlement.size, language, "size")
     return f"{name:30s} | {location:30s} | {translate('Size', language)}: {size}"
@@ -80,7 +64,7 @@ def settlement_summary(settlement: Settlement, language: Language = Language.EN)
         )
         places_label = "Lugares"
     lines = [
-        f"{localized_name(settlement, language)} "
+        f"{settlement.name} "
         f"({_type_name(settlement, language)}, {t['Seed'].lower()} {settlement.seed})",
         _field(t["Location"], entry_text(settlement.location, language, "location"), pad=pad),
         _field(t["Size"], entry_text(settlement.size, language, "size"), pad=pad),
@@ -107,7 +91,7 @@ def settlement_full(settlement: Settlement, language: Language = Language.EN) ->
 
     lines = [
         "=" * WIDTH,
-        f"{t('SETTLEMENT')}: {localized_name(s, language)}".center(WIDTH).rstrip(),
+        f"{t('SETTLEMENT')}: {s.name}".center(WIDTH).rstrip(),
         "=" * WIDTH,
     ]
 
