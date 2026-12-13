@@ -49,9 +49,18 @@ Guide: [docs/typescript-cities.md](docs/typescript-cities.md). Export format:
 
 ## Status
 
-The earlier city-to-enclave integration (generating enclaves from a parsed
-city) was removed when the two systems were separated. A new one is designed but
-not implemented: [docs/INTEGRATION_DESIGN.md](docs/INTEGRATION_DESIGN.md).
+The city-to-enclave integration is implemented on both sides: the TypeScript package writes a
+city profile and the Python package generates a settlement from it
+([docs/INTEGRATION_DESIGN.md](docs/INTEGRATION_DESIGN.md)). How to turn the stored districts
+into lore is still undecided.
+
+End to end:
+
+```bash
+cd typescript && npm ci && npm run build && cd ..
+node typescript/dist/cli.js profile data/samples/underhill.json --name Underhill --population 5000 --seed 12345 --output profile.json
+cd python && pip install -e . && fantasy-lore generate --profile ../profile.json --format json
+```
 
 The quality and architecture plan, and what was done in each phase, is in
 [docs/ROADMAP.md](docs/ROADMAP.md).

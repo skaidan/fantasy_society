@@ -75,3 +75,34 @@ jobs:
       - name: Test
         if: ${{ !cancelled() && steps.install.outcome == 'success' }}
         run: npm test -- --ci
+
+  integration:
+    # TypeScript writes the city profile, Python generates the settlement from it
+    runs-on: ubuntu-latest
+    needs: [python, typescript]
+    steps:
+      - uses: actions/checkout@v5
+      - name: Set up Node 22
+        uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: typescript/package-lock.json
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Build the TypeScript CLI
+        working-directory: typescript
+        run: |
+          npm ci
+          npm run build
+      - name: Create the Underhill profile
+        run: node typescript/dist/cli.js profile data/samples/underhill.json --name Underhill --population 5000 --seed 12345 --output "$RUNNER_TEMP/underhill-profile.json"
+      - name: Install the Python package
+        working-directory: python
+        run: pip install -e .
+      - name: Generate the settlement from the profile
+        run: python -m fantasy_lore generate --profile "$RUNNER_TEMP/underhill-profile.json" --format json --output "$RUNNER_TEMP/underhill-settlement.json"
+      - name: Settlement matches the profile
+        run: python scripts/check_profile_integration.py "$RUNNER_TEMP/underhill-profile.json" "$RUNNER_TEMP/underhill-settlement.json"

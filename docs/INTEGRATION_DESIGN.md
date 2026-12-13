@@ -1,6 +1,6 @@
 # Design: city → enclave integration
 
-Status: **TypeScript side implemented (profile, schema, `fantasy-city profile`); Python side proposed.**
+Status: **implemented on both sides** (TypeScript: profile, schema, `fantasy-city profile`; Python: `fantasy-lore generate --profile`). Open question: how to narrate the stored districts.
 
 Goal: take a city exported from watabou's generator, analyse it with the
 TypeScript package, and generate a matching settlement with the Python package,
@@ -80,10 +80,10 @@ output stays exactly as it is today.
 |---|---|
 | `settlement_type` | Chosen from the population unless given (see below) |
 | `name` | From the profile |
-| `details.districts` | One per profile district; `wealth` maps to `character`, relative population to Small / Medium / Large |
-| `worship_places` | Count limited by the number of temples; none if the map has none |
-| `services` | Inns and taverns only if the map has them |
-| `location` | Limited to river or coast entries when the map has that water |
+| `districts` (top level, every type) | One per profile district (a profile with no districts keeps the rolled ones), same order; `wealth` maps to `character` (wealthy → Rich, moderate → Moderate, poor → Poor), population relative to the mean to Small (< 0.5x) / Medium / Large (> 1.5x); keeps `id`, `type` and `inhabitants` |
+| `worship_places` | Count limited by the number of temples; none if the map has none. A fortification's rolled `Chapel` support feature is also dropped when there is no temple |
+| `services`, `shops` | Inn-like entries only if the map has inns, Tavern only if it has taverns |
+| `location` | River entries need `features.river`, coast entries `features.water`; with water on the map only matching entries are chosen, without it they are excluded. Chosen from the same roll, no extra draw |
 | Everything else | Rolled on the tables, as today |
 
 Population to type follows `data/ENCLAVE_ANALYSIS.md`: up to 1,000 village, up
@@ -108,20 +108,21 @@ fantasy-lore generate --profile city-profile.json --format full
 `fantasy-city profile` (installed as the `fantasy-city` bin, `dist/cli.js`) prints the
 profile to stdout, or writes it with `--output FILE`. Exit codes: 0 ok, 1 error
 (file, JSON, city), 2 usage error (including invalid name, population or seed).
-`fantasy-lore generate --profile` is not implemented yet.
+`fantasy-lore generate --profile FILE` accepts `--type`, `--name`, `--seed`, `--format`, `--lang` and `--output` (explicit arguments beat the profile) and rejects `--count` above 1. An invalid profile exits with 1 and names the field.
 
 ## Steps
 
 1. **Done.** TypeScript: derive district type and wealth, then `buildCityProfile(city, options)` and its type.
 2. **Done on the TypeScript side.** Shared contract: a JSON Schema in `data/city_profiles/`, plus one committed profile per sample city. The TypeScript tests check that built profiles equal the committed ones and validate; the Python tests should validate the same files.
-3. Python: load and validate the profile, then apply the table above. Existing snapshots must not change.
-4. `fantasy-city profile` is done, with a CI step that diffs its output against the committed Underhill profile. `fantasy-lore --profile` and the end-to-end job remain.
+3. **Done.** Python: `city_profile.py` (strict validation, tested against the JSON Schema) and `profile_rules.py` (the table above, applied after the rolls). Existing text snapshots do not change; the JSON snapshots gained the top-level `districts`.
+4. **Done.** `fantasy-city profile` has a CI step that diffs its output against the committed Underhill profile, and the `integration` job builds the TypeScript CLI, creates the Underhill profile, generates the settlement with Python and checks name, district names and worship count (`scripts/check_profile_integration.py`).
 
 ## Decisions
 
-- **Villas store their districts.** Step 3 adds a `VillaDetails` section with the same `District` type as cities, filled from the profile. Without a profile a villa has no districts, as today.
-- **Lore is always written in full in English and Spanish**, from the same dice rolls.
+- **Districts are stored for every settlement type**, in a top-level `Settlement.districts` (not inside the details of one type). A district keeps `name`, `population` (Small / Medium / Large) and `character` (Rich / Moderate / Poor) and gains optional `id`, `type` and `inhabitants`, which are `null` when the district was rolled. Map names are proper names: they are never translated.
+- **Same dice, then the map.** The generators roll as always and the profile overrides afterwards (`profile_rules.apply_profile`); with a profile an automatic name still draws its number, so the other fields equal those of the same type and seed without a profile.
+- **Lore is always written in full in English and Spanish**, from the same dice rolls, after the map has been applied; with no worship, services or shops the lists read "none" / "ninguno" and the fortification text omits the sentence.
 
 ## Open questions
 
-- **District lore.** How to turn the stored districts into narrative is still to be decided. Until then they are data only.
+- **District lore.** How to turn the stored districts into narrative is still to be decided. A city's lore already lists its districts (the map's, when there is a profile); other types show them only in the full report and in the JSON. No district text is invented until the decision is made.

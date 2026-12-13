@@ -101,6 +101,7 @@
     "Holy Orders"
   ],
   "modifiers": {},
+  "districts": [],
   "details": {
     "regions_influenced": 6,
     "government_buildings": [

@@ -94,39 +94,57 @@
     "Cathedral"
   ],
   "modifiers": {},
+  "districts": [
+    {
+      "name": "Merchant District",
+      "population": "Small",
+      "character": "Rich",
+      "id": null,
+      "type": null,
+      "inhabitants": null
+    },
+    {
+      "name": "Temple Quarter",
+      "population": "Large",
+      "character": "Moderate",
+      "id": null,
+      "type": null,
+      "inhabitants": null
+    },
+    {
+      "name": "Noble Quarter",
+      "population": "Large",
+      "character": "Poor",
+      "id": null,
+      "type": null,
+      "inhabitants": null
+    },
+    {
+      "name": "Administrative Center",
+      "population": "Medium",
+      "character": "Rich",
+      "id": null,
+      "type": null,
+      "inhabitants": null
+    },
+    {
+      "name": "Common District",
+      "population": "Small",
+      "character": "Rich",
+      "id": null,
+      "type": null,
+      "inhabitants": null
+    },
+    {
+      "name": "Craftsman District",
+      "population": "Medium",
+      "character": "Poor",
+      "id": null,
+      "type": null,
+      "inhabitants": null
+    }
+  ],
   "details": {
-    "districts": [
-      {
-        "name": "Merchant District",
-        "population": "Small",
-        "character": "Rich"
-      },
-      {
-        "name": "Temple Quarter",
-        "population": "Large",
-        "character": "Moderate"
-      },
-      {
-        "name": "Noble Quarter",
-        "population": "Large",
-        "character": "Poor"
-      },
-      {
-        "name": "Administrative Center",
-        "population": "Medium",
-        "character": "Rich"
-      },
-      {
-        "name": "Common District",
-        "population": "Small",
-        "character": "Rich"
-      },
-      {
-        "name": "Craftsman District",
-        "population": "Medium",
-        "character": "Poor"
-      }
-    ],
     "landmarks": [
       "Gates",
       "Academy",

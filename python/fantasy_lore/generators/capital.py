@@ -106,6 +106,14 @@ class CapitalGenerator(SettlementGenerator):
         # Major worship
         self.settlement.worship_places = list(CAPITAL_WORSHIP_PLACES)
 
+    @staticmethod
+    def _count_en(count: int, what: str) -> str:
+        return f"{count}+ {what}" if count else "none"
+
+    @staticmethod
+    def _count_es(count: int, what: str) -> str:
+        return f"{count} o más {what}" if count else "ninguno"
+
     def _lore_en(self) -> str:
         """English narrative"""
         lore = f"""Capital: {self.settlement.name}
@@ -135,7 +143,7 @@ COMMUNITY:
 COMMERCE & SERVICES:
 Shops & Traders: {len(self.settlement.shops)}+ types available
 Services: {len(self.settlement.services)}+ major services
-Worship Sites: {len(self.settlement.worship_places)}+ temples and shrines
+Worship Sites: {self._count_en(len(self.settlement.worship_places), "temples and shrines")}
         """.strip()
         return lore
 
@@ -170,4 +178,4 @@ COMUNIDAD:
 COMERCIO Y SERVICIOS:
 Tiendas y comerciantes: {len(s.shops)} o más tipos disponibles
 Servicios: {len(s.services)} o más servicios principales
-Lugares de culto: {len(s.worship_places)} o más templos y santuarios""".strip()
+Lugares de culto: {self._count_es(len(s.worship_places), "templos y santuarios")}""".strip()

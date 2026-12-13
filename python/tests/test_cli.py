@@ -1,5 +1,6 @@
 import json
 import shutil
+from pathlib import Path
 
 import pytest
 
@@ -477,3 +478,78 @@ def test_unwritable_output_is_not_blamed_on_the_lore_data(capsys, tmp_path):
     assert code == 1
     assert "out.txt" in err and "could not" in err
     assert "--data-dir" not in err
+
+
+# -- generate --profile ------------------------------------------------------
+
+PROFILE = str(Path(__file__).resolve().parents[2] / "data" / "city_profiles" / "underhill.json")
+
+
+def test_profile_sets_name_seed_type_and_districts(capsys):
+    code, out, _ = run(capsys, "generate", "--profile", PROFILE, "-f", "json")
+    assert code == 0
+    data = json.loads(out)
+    profile = json.loads(Path(PROFILE).read_text(encoding="utf-8"))
+    assert data["name"] == "Underhill"
+    assert data["seed"] == 12345
+    assert data["settlement_type"] == "villa"
+    assert [d["name"] for d in data["districts"]] == [d["name"] for d in profile["districts"]]
+    assert len(data["worship_places"]) <= profile["buildings"]["temple"]
+
+
+def test_profile_combines_with_other_options(capsys, tmp_path):
+    out_file = tmp_path / "city.txt"
+    code, out, _ = run(
+        capsys,
+        "generate",
+        "--profile",
+        PROFILE,
+        "--type",
+        "city",
+        "--name",
+        "Elsewhere",
+        "--seed",
+        "9",
+        "--format",
+        "lore",
+        "--lang",
+        "es",
+        "--output",
+        str(out_file),
+    )
+    assert code == 0 and out == ""
+    text = out_file.read_text(encoding="utf-8")
+    assert text.startswith("Ciudad: Elsewhere")
+    names = [d["name"] for d in json.loads(Path(PROFILE).read_text(encoding="utf-8"))["districts"]]
+    assert all(name in text for name in names)
+    assert "se divide en 15 distritos" in text
+    assert "--- English ---" not in text
+
+
+def test_profile_with_count_is_a_usage_error(capsys):
+    code, _, err = run(capsys, "generate", "--profile", PROFILE, "--count", "2")
+    assert code == 2
+    assert "--profile" in err
+
+
+def test_invalid_profile_exits_1_naming_the_field(capsys, tmp_path):
+    data = json.loads(Path(PROFILE).read_text(encoding="utf-8"))
+    data["districts"][0]["wealth"] = "rich"
+    bad = tmp_path / "bad.json"
+    bad.write_text(json.dumps(data), encoding="utf-8")
+    code, _, err = run(capsys, "generate", "--profile", str(bad))
+    assert code == 1
+    assert "districts[0].wealth" in err and "Traceback" not in err
+
+    code, _, err = run(capsys, "generate", "--profile", str(tmp_path / "missing.json"))
+    assert code == 1 and "missing.json" in err
+    assert "--data-dir" not in err
+
+
+def test_profile_directory_and_non_object_errors(capsys, tmp_path):
+    code, _, err = run(capsys, "generate", "--profile", str(tmp_path))
+    assert code == 1 and "is a directory, not a profile file" in err
+    array = tmp_path / "array.json"
+    array.write_text("[]", encoding="utf-8")
+    code, _, err = run(capsys, "generate", "--profile", str(array))
+    assert code == 1 and "the profile must be a JSON object" in err
