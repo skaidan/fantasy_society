@@ -9,6 +9,7 @@ other value must appear as written (``label - description``, or the translated o
 
 import dataclasses
 import enum
+import re
 from pathlib import Path
 from typing import Any
 
@@ -178,7 +179,7 @@ def _check(s: Settlement, field: str, value: Any, text: str, lang: Language) -> 
     if isinstance(value, (bool, enum.Enum)):
         raise AssertionError(f"no way to check {field}: add it to the coverage test")
     if isinstance(value, int):
-        return [] if _has(text, str(value)) else [str(value)]
+        return [] if re.search(rf"\b{value}\b", text) else [str(value)]
     if isinstance(value, list) and all(isinstance(i, str) for i in value):
         return [i for i in value if _item_missing(stype, field, i, text, lang)]
     raise AssertionError(f"no way to check {field}={value!r}: add it to the coverage test")
