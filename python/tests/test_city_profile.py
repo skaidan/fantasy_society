@@ -484,7 +484,6 @@ def test_fortification_lore_with_no_support_features():
 
     generator = GENERATORS[SettlementType.FORTIFICATION](DiceRoller(seed=1))
     generator.settlement, generator.details = s, s.details
-    generator.name_es, generator.auto_name = s.name, False
     en, es = generator._lore_en(), generator._lore_es()
     assert "for defensive operations.\n" in en and "supplemented" not in en
     assert "defensivas.\n" in es and "además de" not in es

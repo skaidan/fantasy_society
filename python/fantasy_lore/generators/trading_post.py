@@ -34,8 +34,6 @@ class TradingPostGenerator(SettlementGenerator):
     """Generate a Trading Post settlement"""
 
     settlement_type = SettlementType.TRADING_POST
-    name_prefix = "Trading Post"
-    name_prefix_es = "Puesto comercial"
     name_range = (1, 999)
 
     def _basic_info(self) -> None:

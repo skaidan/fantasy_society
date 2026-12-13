@@ -64,8 +64,6 @@ class FortificationGenerator(SettlementGenerator):
     """Generate a Fortification settlement"""
 
     settlement_type = SettlementType.FORTIFICATION
-    name_prefix = "Fort"
-    name_prefix_es = "Fortificación"
     name_range = (100, 999)
     details: FortificationDetails
 
@@ -204,7 +202,7 @@ class FortificationGenerator(SettlementGenerator):
         struggling = "struggling with" if d.morale.label == "Low" else "maintaining"
         difficult = "difficult" if s.attitude.label == "Hostile" else "manageable"
 
-        return f"""{s.name}: {age.capitalize()} {FORTIFICATION_SIZE_EN[s.size.label]}
+        return f"""Fortification: {s.name} - {age.capitalize()} {FORTIFICATION_SIZE_EN[s.size.label]}
 
 LOCATION: {s.location}
 
@@ -278,7 +276,7 @@ This {fort_type} represents {critical} military installation, {struggling} {diff
         circumstances += " difíciles" if s.attitude.label == "Hostile" else " manejables"
 
         provisions = [p.replace("de el ", "del ") for p in provisions]
-        return f"""{self.name_es}: {size_desc.capitalize()} {age_desc}
+        return f"""{self._heading_es()} - {size_desc.capitalize()} {age_desc}
 
 UBICACIÓN: {self._es(s.location, "location")}
 

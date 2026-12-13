@@ -2,6 +2,7 @@
 
 import json
 import re
+import unicodedata
 from pathlib import Path
 
 from .dice import seed_from_text
@@ -12,6 +13,12 @@ from .models import Settlement, SettlementType
 
 RULE = "=" * 70
 MAX_BATCH = 100
+
+
+def file_stem(name: str) -> str:
+    """A name as a safe ASCII file name ("Aldhaven" -> "aldhaven", "Ñuñoa Alta" -> "nunoa_alta")."""
+    ascii_name = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9-]+", "_", ascii_name.lower()).strip("_") or "settlement"
 
 
 class InteractiveSession:
@@ -135,7 +142,7 @@ class InteractiveSession:
             "  1. JSON\n  2. Text (lore)\n  3. Both\n  0. Cancel"
         )
         choice = self._ask("Select format (0-3): ")
-        stem = re.sub(r"[^\w-]+", "_", settlement.name.lower()).strip("_") or "settlement"
+        stem = file_stem(settlement.name)
         written: list[Path] = []
         if choice in ("1", "3"):
             written.append(self._write(f"{stem}.json", self.generator.export_to_json(settlement)))

@@ -25,8 +25,6 @@ class CapitalGenerator(SettlementGenerator):
     """Generate a Capital settlement"""
 
     settlement_type = SettlementType.CAPITAL
-    name_prefix = "Capital"
-    name_prefix_es = "Capital"
     name_range = (100, 999)
     details: CapitalDetails
 

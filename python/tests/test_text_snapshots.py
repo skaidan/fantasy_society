@@ -6,8 +6,9 @@ the original ones: ``UPDATE_SNAPSHOTS=1`` never rewrites them. Only the Spanish 
 (``*.lore.es.txt``, ``*.full.es.txt``) are regenerated on purpose with:
 UPDATE_SNAPSHOTS=1 python -m pytest tests/test_text_snapshots.py
 The English narrative goldens (``*.lore.txt``, ``*.full.txt``) change only when the narrative is
-rewritten on purpose: add UPDATE_ENGLISH_NARRATIVE=1. ``*.vars.txt`` is never rewritten (its
-``lore`` line is ignored): it proves the generated data did not change.
+rewritten on purpose: add UPDATE_ENGLISH_NARRATIVE=1. ``*.vars.txt`` proves the generated data
+did not change: its ``lore`` line is ignored and a changed ``name`` line is the only thing that
+may be rewritten (with both variables set, and only if every other line still matches).
 """
 
 import dataclasses
@@ -53,6 +54,19 @@ def _without_lore(dump: str) -> str:
     return "\n".join(line for line in dump.split("\n") if not line.startswith("lore = "))
 
 
+def _without_name(dump: str) -> str:
+    """The data of a vars dump: neither the lore nor the (invented) name."""
+    return _without_lore(
+        "\n".join(line for line in dump.split("\n") if not line.startswith("name = "))
+    )
+
+
+def _with_name_of(expected: str, new: str) -> str:
+    """``expected`` with its ``name`` line replaced by the one of ``new``."""
+    name = next(line for line in new.split("\n") if line.startswith("name = "))
+    return "\n".join(name if line.startswith("name = ") else line for line in expected.split("\n"))
+
+
 def _vars_dump(settlement: Settlement) -> str:
     """Every runtime attribute, sorted; typed ``details`` are flattened into the top level."""
     data = dict(vars(settlement))
@@ -96,10 +110,9 @@ def test_text_snapshots(stype: SettlementType, seed: int) -> None:
     for kind, text in outputs.items():
         text = text.replace("\r\n", "\n")
         path = TEXT_DIR / f"{stype.name.lower()}_{seed}.{kind}.txt"
-        # ``vars`` is never rewritten: it is the proof that the data did not change
-        rewritable = kind.endswith(".es") or (
-            os.environ.get("UPDATE_ENGLISH_NARRATIVE") == "1" and kind in ("lore", "full")
-        )
+        # ``vars`` proves the data did not change: only its name line can be rewritten (below)
+        english = os.environ.get("UPDATE_ENGLISH_NARRATIVE") == "1"
+        rewritable = kind.endswith(".es") or (english and kind in ("lore", "full"))
         if os.environ.get("UPDATE_SNAPSHOTS") == "1" and rewritable:
             TEXT_DIR.mkdir(parents=True, exist_ok=True)
             with open(path, "w", encoding="utf-8", newline="\n") as f:
@@ -108,6 +121,11 @@ def test_text_snapshots(stype: SettlementType, seed: int) -> None:
         if not path.exists():
             pytest.fail(f"Golden {path.name} is missing; run with UPDATE_SNAPSHOTS=1")
         expected = path.read_text(encoding="utf-8").replace("\r\n", "\n")
+        if kind == "vars" and english and os.environ.get("UPDATE_SNAPSHOTS") == "1":
+            assert _without_name(text) == _without_name(expected), f"data changed in {path.name}"
+            with open(path, "w", encoding="utf-8", newline="\n") as f:
+                f.write(_with_name_of(expected, text))
+            continue
         if kind == "vars":
             text, expected = _without_lore(text), _without_lore(expected)
         assert text == expected, f"{kind} output differs from {path.name}"

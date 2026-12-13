@@ -87,10 +87,13 @@ Design: [LIVING_SETTLEMENTS.md](LIVING_SETTLEMENTS.md). Each part uses its own r
 stream derived from the seed, so the fields generated today do not change.
 In this order:
 
-- [ ] Proper names: a settlement with no name given gets one that fits its type and location, instead of "Village #754"
-- [ ] Notable places: some shops, services and worship places of each settlement get a name, a trait and a story
+- [x] Proper names: a settlement with no name given gets one that fits its type and location, instead of "Village #754"
+- [x] Notable places: some shops, services and worship places of each settlement get a name, a trait and a story
 - [ ] Rumours and adventure hooks, derived from the settlement's data (crime, adversities, morale, districts...), with the truth behind each one in a separate section for the game master
-- [ ] Full society: people, families, key characters (ruler, head of the guard, priest, owners of the notable places), factions and the relations between them
+- [ ] Society, step 1: people, families and key characters (who rules, who keeps order, who leads worship, who runs each notable place)
+- [ ] Society, step 2: factions and the relations between people, families and factions, with their secrets
+- [ ] Society, step 3: rumours about people and factions
+- [ ] Society, step 4: optional census with every inhabitant of a village
 
 ## Phase 6 — Make more of the map
 
