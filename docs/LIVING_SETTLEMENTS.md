@@ -57,26 +57,83 @@ and a history of their own.
 
 ## 3. Society
 
-The full society, with its key characters inside it. It comes after the other three
-because it uses their names and places.
+The full society of a settlement, with its key characters inside it. It comes after the
+other three parts because it uses their names and places. It is a new implementation in
+Python, where the lore is written; the unfinished TypeScript generators were removed in
+phase 3 and TypeScript stays "cities only".
 
-- **People:** name, age, profession, trait, motivation and home district.
-- **Families:** households with their kinship, wealth and standing.
-- **Key characters:** the ruler (matching `leadership`), the head of the guard
-  (matching `law_enforcement`), the priest, and the owners of the notable places.
-- **Factions:** guilds, noble houses, temples and criminal groups, each with a leader,
-  a goal, resources and influence, depending on the type, wealth and crime rate.
-- **Relations:** alliances, debts, rivalries and secrets between people, families and
-  factions. Every reference must point to somebody who exists.
-- **Scale:** a village can hold everybody; in a city only the notable people are
-  generated and the rest is given as figures.
-- **Hooks** gain rumours about people and factions.
+### Data
 
-To decide before starting:
+`Settlement.society`, built from four lists that refer to each other by `id`:
 
-- Whether the households of the map (TypeScript `PopulationDistributor`) travel in the
-  profile or Python generates its own from the district figures.
-- From what size only notable people are generated.
+| Item | Fields |
+|---|---|
+| `Person` | `id`, `name`, `gender`, `age`, `family`, `profession`, `role` (if it holds one), `district` (if there are any), `trait`, `motivation`, `secret` |
+| `Family` | `id`, `surname`, `standing` (noble, merchant, craft, common, poor), `head`, `members` with their kinship, `district` |
+| `Faction` | `id`, `kind`, `name`, `leader`, `members`, `goal`, `method`, `influence` (1 to 5), `public` (false for a hidden one) |
+| `Relation` | `from`, `to`, `kind` (alliance, debt, rivalry, love, blackmail...), `reason`, `known` (false when it is a secret) |
 
-The unfinished TypeScript society generators were removed in phase 3. This is a new
-implementation in Python, where the lore is written; TypeScript stays "cities only".
+Names and surnames are invented and the same in both languages, like the names of
+settlements. Professions, traits, reasons and the rest are written in both, and the Spanish
+agrees with the gender of the person.
+
+### Key characters
+
+They follow the fields that exist, and never contradict them:
+
+- **Who rules**, from `leadership` or the government: one ruler, a council of three to
+  five, or nobody. With "No leader" or an anarchist commune there is no ruler, but a
+  person others listen to.
+- **Who keeps order**, from `law_enforcement`; nobody when it is "None".
+- **Who leads worship**, only if there is a place of worship.
+- **Who runs each notable place.** The owner belongs to a family, and the story of the
+  place stays true.
+- In a fortification, the commander comes from the commander type, and the rest are
+  officers and people who serve the garrison.
+
+### Factions
+
+Their number grows with the type, from none or one in a village to six in a capital. Each
+kind has its conditions: a guild needs its trade among the shops, a temple needs a place of
+worship, a noble house needs a size or a district that supports it, a criminal group
+becomes likelier and stronger with the crime rate. Every faction has a leader who is one of
+the people, a goal, and at least one relation with another faction or with who rules.
+
+### Scale
+
+| | Always generated | With `--census` |
+|---|---|---|
+| Village | Key characters, their families, factions | Every inhabitant |
+| Other types | Key characters, their families, factions | Not available |
+
+Without a map, the population of a village is drawn from its size, up to 1,000. With a map
+it is the sum of its districts; above 1,000 there is no census. The census is optional
+because a full village makes a large JSON. It adds people and changes none of those that are
+always generated.
+
+### From the map
+
+The households of the TypeScript `PopulationDistributor` are not added to the profile: they
+hold sizes and roles, with no names or kinship. Python builds its own families from what the
+profile already has, the inhabitants and the wealth of each district and the count of each
+kind of building, so the contract does not change. Nobody lives in an empty district.
+
+### Lore
+
+Two sections in both languages: PEOPLE / GENTE, a short paragraph per key character, and
+FACTIONS / FACCIONES, with what is publicly known. Secrets, hidden factions and hidden
+relations go in the game master section, next to the truth behind the rumours, and
+`--players` leaves them out of every format.
+
+### Checks
+
+Every reference points to somebody who exists; ages fit kinship (a parent is at least 16
+years older than a child); no person holds two roles that exclude each other; nobody is a
+relative of somebody who does not list them; and no secret appears in the players' copy.
+
+### Steps
+
+1. People, families and key characters, with their lore.
+2. Factions and relations, with their secrets.
+3. Rumours about people and factions.
+4. The census of a village.
