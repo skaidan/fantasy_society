@@ -1,0 +1,167 @@
+/**
+ * City profile: the JSON contract between the TypeScript and Python packages.
+ *
+ * The schema is `data/city_profiles/city-profile.schema.json`. A profile
+ * summarises a watabou city (features, building counts, districts) plus the
+ * values the caller supplies (name, population, seed).
+ */
+
+import type { City } from '../models/City';
+import type { BuildingType, DistrictType, DistrictWealth } from '../types/city-config.types';
+import { BuildingClassifier } from './BuildingClassifier';
+import { CityAnalyzer } from './CityAnalyzer';
+import { PopulationDistributor } from './PopulationDistributor';
+import { generateStatistics } from './population/statistics';
+import { deriveDistrictCharacter, type BuildingCounts } from './districtCharacter';
+
+export const CITY_PROFILE_VERSION = 1;
+
+/** Every building type, in the order they appear in a profile. */
+export const BUILDING_TYPES: readonly BuildingType[] = [
+  'noble_estate',
+  'merchant_house',
+  'craftsman_workshop',
+  'common_house',
+  'tenement',
+  'temple',
+  'tavern',
+  'inn',
+  'market',
+  'guardhouse',
+  'administrative',
+  'warehouse',
+  'mill',
+  'forge',
+  'other',
+];
+
+export interface CityProfileDistrict {
+  id: string;
+  name: string;
+  type: DistrictType;
+  wealth: Exclude<DistrictWealth, 'mixed'>;
+  population: number;
+}
+
+export interface CityProfile {
+  profileVersion: 1;
+  name: string;
+  seed: number;
+  /** The requested total. The districts' populations can add up to less (see `buildCityProfile`). */
+  population: number;
+  features: { walls: boolean; river: boolean; water: boolean };
+  /** Count per building type; only types present in the city. */
+  buildings: Partial<Record<BuildingType, number>>;
+  districts: CityProfileDistrict[];
+}
+
+export interface CityProfileOptions {
+  name: string;
+  population: number;
+  seed: number;
+}
+
+/** The options given to `buildCityProfile` are invalid. */
+export class InvalidProfileOptionsError extends Error {
+  constructor(message: string) {
+    super(message);
+    this.name = 'InvalidProfileOptionsError';
+  }
+}
+
+function validateOptions(options: CityProfileOptions): string {
+  const { name, population, seed } = options ?? ({} as Partial<CityProfileOptions>);
+  if (typeof name !== 'string' || name.trim() === '') {
+    throw new InvalidProfileOptionsError('name must be a non-empty string');
+  }
+  if (!Number.isSafeInteger(population) || population <= 0) {
+    throw new InvalidProfileOptionsError('population must be a positive integer');
+  }
+  if (!Number.isSafeInteger(seed)) {
+    throw new InvalidProfileOptionsError('seed must be an integer');
+  }
+  return name.trim();
+}
+
+/** True when a feature has a non-empty `geometries` or `coordinates` array. */
+function hasContent(feature: unknown): boolean {
+  if (typeof feature !== 'object' || feature === null) return false;
+  const record = feature as Record<string, unknown>;
+  const items = Array.isArray(record.geometries) ? record.geometries : record.coordinates;
+  return Array.isArray(items) && items.length > 0;
+}
+
+/**
+ * Build the profile of a city. Deterministic for a given city and seed.
+ *
+ * `population` is the requested total, not a measured one. Buildings have
+ * limited capacity (the rest is unhoused) and buildings outside every district
+ * (a few dozen at the edge of a map) belong to no entry of `districts`, so the
+ * districts' populations can add up to less than `population`. A district
+ * without buildings has population 0.
+ *
+ * Districts with the same name (two "North Docks" in Underhill) are kept; their
+ * `id` tells them apart.
+ *
+ * @throws InvalidProfileOptionsError when `options` are invalid.
+ */
+export function buildCityProfile(city: City, options: CityProfileOptions): CityProfile {
+  const name = validateOptions(options);
+  const { population, seed } = options;
+
+  const buildings = new BuildingClassifier(city, { seed }).classifyAllBuildings();
+  const occupancies = new PopulationDistributor(population, { seed }).distributePopulation(
+    buildings
+  );
+  const stats = generateStatistics(occupancies, population);
+
+  const cityCounts: BuildingCounts = {};
+  const districtCounts = new Map<string, BuildingCounts>();
+  for (const building of buildings) {
+    cityCounts[building.type] = (cityCounts[building.type] ?? 0) + 1;
+    if (building.districtId === '') continue;
+    const counts = districtCounts.get(building.districtId) ?? {};
+    counts[building.type] = (counts[building.type] ?? 0) + 1;
+    districtCounts.set(building.districtId, counts);
+  }
+
+  const buildingsOut: CityProfile['buildings'] = {};
+  for (const type of BUILDING_TYPES) {
+    const count = cityCounts[type];
+    if (count) buildingsOut[type] = count;
+  }
+
+  const districts = new CityAnalyzer(city).getDistricts().map((district): CityProfileDistrict => {
+    const character = deriveDistrictCharacter(
+      district.name,
+      districtCounts.get(district.id) ?? {},
+      cityCounts
+    );
+    return {
+      id: district.id,
+      name: district.name,
+      type: character.type,
+      wealth: character.wealth as CityProfileDistrict['wealth'],
+      population: stats.byDistrict[district.id]?.population ?? 0,
+    };
+  });
+
+  return {
+    profileVersion: CITY_PROFILE_VERSION,
+    name,
+    seed,
+    population,
+    features: {
+      walls: hasContent(city.getWallsFeature()),
+      river: hasContent(city.getRiversFeature()),
+      water: hasContent(city.getWaterFeature()),
+    },
+    buildings: buildingsOut,
+    districts,
+  };
+}
+
+/** Serialise a profile as the committed files are: 2-space JSON, trailing newline. */
+export function serializeCityProfile(profile: CityProfile): string {
+  return `${JSON.stringify(profile, null, 2)}\n`;
+}
