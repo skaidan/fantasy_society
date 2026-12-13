@@ -1,17 +1,39 @@
 """Generate a Fortification settlement."""
 
-from ..i18n import Language, join_es, lower_first, translate
+from ..i18n import Language, join_en, join_es, lower_first, translate
 from ..models import Entry, FortificationDetails, SettlementType
+from ..prose_en import (
+    FORTIFICATION_AGE_EN,
+    FORTIFICATION_COMMAND_EN,
+    FORTIFICATION_CONDITION_EN,
+    FORTIFICATION_CRIME_EN,
+    FORTIFICATION_DENSITY_EN,
+    FORTIFICATION_GARRISON_EN,
+    FORTIFICATION_MORALE_EN,
+    FORTIFICATION_PURPOSE_EN,
+    FORTIFICATION_RELATIONS_EN,
+    FORTIFICATION_SIZE_EN,
+    FORTIFICATION_SPECIALTY_EN,
+    FORTIFICATION_VISITORS_EN,
+    FORTIFICATION_WEALTH_EN,
+    FORTIFICATION_WORSHIP_EN,
+)
 from ..prose_es import (
     FORTIFICATION_AGE_ES,
     FORTIFICATION_COMMAND_ES,
     FORTIFICATION_CONDITION_ES,
+    FORTIFICATION_CRIME_ES,
+    FORTIFICATION_DENSITY_ES,
     FORTIFICATION_FEATURES_ES,
+    FORTIFICATION_GARRISON_ES,
     FORTIFICATION_MORALE_ES,
     FORTIFICATION_PROVISIONS_ES,
     FORTIFICATION_PURPOSE_ES,
     FORTIFICATION_RELATIONS_ES,
     FORTIFICATION_SIZE_ES,
+    FORTIFICATION_SPECIALTY_ES,
+    FORTIFICATION_VISITORS_ES,
+    FORTIFICATION_WEALTH_ES,
     FORTIFICATION_WORSHIP_ES,
 )
 from ..tables import (
@@ -147,98 +169,64 @@ class FortificationGenerator(SettlementGenerator):
         self.settlement.worship_places = list(FORTIFICATION_WORSHIP_PLACES)
 
     def _lore_en(self) -> str:
-        """English narrative"""
-        # Build narrative summary based on characteristics
-        size_desc = {
-            "Small": "modest stronghold",
-            "Medium": "well-established fortification",
-            "Large": "impressive military fortress",
-            "Massive": "towering bastion of power",
-        }.get(self.settlement.size.label, "fortification")
+        """English narrative: every generated fact, as sentences"""
+        s = self.settlement
+        d = self.details
+        age = FORTIFICATION_AGE_EN[s.age.label]
+        fort_type = str(d.fortification_type).lower()
 
-        age_desc = {
-            "Recent": "newly constructed",
-            "Established": "long-standing",
-            "Historic": "time-weathered",
-            "Ancient": "ancient",
-        }.get(self.settlement.age.label, "")
+        # The chapel is told once: with the worship places when the map has one
+        support = [
+            f"the {f.lower()}"
+            for f in d.support_features
+            if not (f == "Chapel" and "Chapel" in s.worship_places)
+        ]
+        support_clause = (
+            f", supplemented by {join_en(support)} for garrison support" if support else ""
+        )
+        # An item that is both a service and a shop is named once
+        services = [x.lower() for x in s.services]
+        trades = [x.lower() for x in s.shops if x.lower() not in services]
+        provisions = []
+        if services:
+            provisions.append(
+                f"The garrison relies on its {join_en(services)} for essential needs."
+            )
+        if trades:
+            provisions.append(f"Trade within the walls is handled by its {join_en(trades)}.")
+        if not provisions:
+            provisions.append("The garrison has no services or shops of its own.")
+        if s.worship_places:
+            worship = join_en([FORTIFICATION_WORSHIP_EN[w] for w in s.worship_places])
+            provisions.append(f"For spiritual comfort there is {worship}.")
 
-        purpose_narrative = {
-            "Border Defense": "guards the border against external threats",
-            "Trade Control": "maintains strict control over regional trade",
-            "Prisoner Holding": "serves as a secure detention facility",
-            "Strategic Position": "commands a vital strategic location",
-            "Resource Protection": "defends valuable regional resources",
-            "Outpost": "provides a remote outpost",
-        }.get(self.details.purpose.label, "serves its military purpose")
+        critical = "a critical" if d.purpose.label == "Strategic Position" else "an important"
+        struggling = "struggling with" if d.morale.label == "Low" else "maintaining"
+        difficult = "difficult" if s.attitude.label == "Hostile" else "manageable"
 
-        morale_narrative = {
-            "Low": "morale is concerning",
-            "Fair": "morale is acceptable",
-            "Good": "morale is strong",
-            "Excellent": "morale is exceptional",
-        }.get(self.details.morale.label, "")
+        return f"""{s.name}: {age.capitalize()} {FORTIFICATION_SIZE_EN[s.size.label]}
 
-        relations_narrative = {
-            "Hostile": "relations with neighbors are openly hostile",
-            "Tense": "relations are strained and difficult",
-            "Neutral": "maintains neutral relations with surrounding settlements",
-            "Friendly": "has established friendly relations with neighbors",
-        }.get(self.settlement.attitude.label, "")
+LOCATION: {s.location}
 
-        condition_narrative = {
-            "Poor": "in poor condition with visible damage",
-            "Fair": "maintained in fair condition",
-            "Good": "well-maintained and defensible",
-            "Excellent": "in excellent condition with recent repairs",
-        }.get(self.settlement.condition.label, "")
-
-        lore = f"""{self.settlement.name}: {age_desc.capitalize() if age_desc else "A"} {size_desc}
-
-LOCATION: {self.settlement.location}
-
-This {age_desc if age_desc else "fortified"} {str(self.details.fortification_type).lower()} {purpose_narrative}. The garrison of {self.details.garrison_soldiers} soldiers maintains order and security under the command of a {str(self.settlement.leadership).lower()}.
+This {age} {fort_type} {FORTIFICATION_PURPOSE_EN[d.purpose.label]}. Its {FORTIFICATION_GARRISON_EN[d.garrison_size.label]} garrison of {d.garrison_soldiers} soldiers maintains order and security {FORTIFICATION_COMMAND_EN[s.leadership.label]}. {FORTIFICATION_DENSITY_EN[s.population_density.label]} {FORTIFICATION_SPECIALTY_EN[s.specialty.label]}
 
 STRUCTURAL STATUS:
-The fortification is {condition_narrative.lower()}. Currently, {morale_narrative.lower()} among the stationed forces.
+The fortification is {FORTIFICATION_CONDITION_EN[s.condition.label]}. Currently, {FORTIFICATION_MORALE_EN[d.morale.label]} among the stationed forces.
 
 TACTICAL POSITION:
-{relations_narrative.capitalize() if relations_narrative else "Relations with the outside world vary."}
+{FORTIFICATION_RELATIONS_EN[s.attitude.label]} {FORTIFICATION_VISITORS_EN[s.visitor_flow.label]}
+
+ORDER & RESOURCES:
+{FORTIFICATION_CRIME_EN[s.crime_rate.label]} {FORTIFICATION_WEALTH_EN[s.wealth.label]}
 
 MILITARY INFRASTRUCTURE:
-Key facilities include {", ".join(self.details.military_features[:3])} for defensive operations{self._support_en()}.
+Key facilities include {join_en([f"the {f.lower()}" for f in d.military_features])} for defensive operations{support_clause}.
 
 SERVICES & AMENITIES:
-{self._provisions_en()}{self._worship_en()}
+{" ".join(provisions)}
 
 OVERVIEW:
-This {str(self.details.fortification_type).lower()} represents {"a critical" if self.details.purpose.label == "Strategic Position" else "an important"} military installation, {"struggling with" if self.details.morale.label == "Low" else "maintaining"} {"difficult" if self.settlement.attitude.label == "Hostile" else "manageable"} circumstances.""".strip()
-
-        return lore
-
-    def _support_en(self) -> str:
-        support = self.details.support_features
-        if not support:
-            return ""
-        return f", supplemented by {', '.join(support)} for garrison support"
-
-    def _provisions_en(self) -> str:
-        s = self.settlement
-        if s.services and s.shops:
-            return (
-                f"The garrison sustains itself through {', '.join(s.services)} "
-                f"and {', '.join(s.shops[:2])} for essential needs."
-            )
-        if s.services or s.shops:
-            items = s.services or s.shops[:2]
-            return f"The garrison sustains itself through {', '.join(items)} for essential needs."
-        return "The garrison has no services or shops of its own."
-
-    def _worship_en(self) -> str:
-        worship = self.settlement.worship_places
-        if not worship:
-            return ""
-        return f" A {worship[0].lower()} provides spiritual comfort to those stationed here."
+This {fort_type} represents {critical} military installation, {struggling} {difficult} circumstances.""".strip()
 
     def _lore_es(self) -> str:
         """Spanish narrative"""
@@ -247,51 +235,69 @@ This {str(self.details.fortification_type).lower()} represents {"a critical" if 
         size_desc = FORTIFICATION_SIZE_ES[s.size.label]
         age_desc = FORTIFICATION_AGE_ES[s.age.label]
         fort_type = lower_first(translate(d.fortification_type.label, Language.ES))
-        # A provision that is both a service and a shop is named once
-        provisions = list(
-            dict.fromkeys(FORTIFICATION_PROVISIONS_ES[item] for item in [*s.services, *s.shops[:2]])
+
+        # The chapel is told once: with the worship places when the map has one
+        support = join_es(
+            [
+                FORTIFICATION_FEATURES_ES[f]
+                for f in d.support_features
+                if not (f == "Chapel" and "Chapel" in s.worship_places)
+            ]
         )
-        if provisions:
-            supplies = f"La guarnición cubre sus necesidades básicas con {join_es(provisions)}."
-        else:
-            supplies = "La guarnición no cuenta con servicios ni comercios propios."
-        worship = FORTIFICATION_WORSHIP_ES[s.worship_places[0]] if s.worship_places else ""
-        features = join_es([FORTIFICATION_FEATURES_ES[f] for f in d.military_features[:3]])
-        support = join_es([FORTIFICATION_FEATURES_ES[f] for f in d.support_features])
-        support_clause = f", además de {support} como apoyo a la guarnición".replace(
-            "de el ", "del "
+        support_clause = (
+            f", además de {support} como apoyo a la guarnición".replace("de el ", "del ")
+            if support
+            else ""
         )
-        if not d.support_features:
-            support_clause = ""
-        if not worship:
-            spiritual = ""
-        elif f"la {worship.split()[-1]}" in support:  # the chapel was already listed as support
-            spiritual = f" La {worship.split()[-1]} ofrece consuelo espiritual a la tropa."
-        else:
-            spiritual = f" Para el consuelo espiritual de la tropa hay {worship}."
+        # An item that is both a service and a shop is named once
+        services = [FORTIFICATION_PROVISIONS_ES[x] for x in s.services]
+        trades = [
+            FORTIFICATION_PROVISIONS_ES[x]
+            for x in s.shops
+            if FORTIFICATION_PROVISIONS_ES[x] not in services
+        ]
+        provisions = []
+        if services:
+            provisions.append(
+                f"La guarnición cubre sus necesidades básicas con {join_es(services)}."
+            )
+        if trades:
+            provisions.append(
+                f"El comercio dentro de sus muros corre a cargo de {join_es(trades)}."
+            )
+        if not provisions:
+            provisions.append("La guarnición no cuenta con servicios ni comercios propios.")
+        if s.worship_places:
+            worship = join_es([FORTIFICATION_WORSHIP_ES[w] for w in s.worship_places])
+            provisions.append(f"Para el consuelo espiritual de la tropa hay {worship}.")
+
         critical = "crítica" if d.purpose.label == "Strategic Position" else "importante"
         circumstances = (
             "lidia con circunstancias" if d.morale.label == "Low" else "sobrelleva circunstancias"
         )
         circumstances += " difíciles" if s.attitude.label == "Hostile" else " manejables"
 
+        provisions = [p.replace("de el ", "del ") for p in provisions]
         return f"""{self.name_es}: {size_desc.capitalize()} {age_desc}
 
 UBICACIÓN: {self._es(s.location, "location")}
 
-Esta fortificación, de tipo {fort_type} y {age_desc}, {FORTIFICATION_PURPOSE_ES[d.purpose.label]}. Su guarnición, de {d.garrison_soldiers} soldados, vela por el orden y la seguridad {FORTIFICATION_COMMAND_ES[s.leadership.label]}.
+Esta fortificación, de tipo {fort_type} y {age_desc}, {FORTIFICATION_PURPOSE_ES[d.purpose.label]}. Su guarnición, {FORTIFICATION_GARRISON_ES[d.garrison_size.label]} y compuesta por {d.garrison_soldiers} soldados, vela por el orden y la seguridad {FORTIFICATION_COMMAND_ES[s.leadership.label]}. {FORTIFICATION_DENSITY_ES[s.population_density.label]} {FORTIFICATION_SPECIALTY_ES[s.specialty.label]}
 
 ESTADO ESTRUCTURAL:
 La fortificación {FORTIFICATION_CONDITION_ES[s.condition.label]}. Actualmente, la moral de las tropas acuarteladas es {FORTIFICATION_MORALE_ES[d.morale.label]}.
 
 POSICIÓN TÁCTICA:
-{FORTIFICATION_RELATIONS_ES[s.attitude.label]}
+{FORTIFICATION_RELATIONS_ES[s.attitude.label]} {FORTIFICATION_VISITORS_ES[s.visitor_flow.label]}
+
+ORDEN Y RECURSOS:
+{FORTIFICATION_CRIME_ES[s.crime_rate.label]} {FORTIFICATION_WEALTH_ES[s.wealth.label]}
 
 INFRAESTRUCTURA MILITAR:
-Entre sus instalaciones clave figuran {features}, pensadas para las operaciones defensivas{support_clause}.
+Entre sus instalaciones clave figuran {join_es([FORTIFICATION_FEATURES_ES[f] for f in d.military_features])}, pensadas para las operaciones defensivas{support_clause}.
 
 SERVICIOS Y COMODIDADES:
-{supplies}{spiritual}
+{" ".join(provisions)}
 
 RESUMEN:
 En resumen, esta fortificación de tipo {fort_type} es una instalación militar {critical} que {circumstances}."""

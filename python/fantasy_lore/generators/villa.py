@@ -112,6 +112,7 @@ SPECIALTY: {self.settlement.specialty}
 This {str(self.settlement.size).lower()} villa combines commerce and community. The settlement features both merchant activity and established community structures.
 
 COMMUNITY:
+- Visitor Flow: {self.settlement.visitor_flow}
 - Demographics: {self.settlement.demographics}
 - Population Density: {self.settlement.population_density}
 - Leadership: {self.settlement.leadership}
@@ -139,6 +140,7 @@ ESPECIALIDAD: {self._es(s.specialty, "specialty")}
 Esta villa, de tamaño {self._es_prose(s.size, "size")}, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.
 
 COMUNIDAD:
+- Flujo de visitantes: {self._es(s.visitor_flow, "visitor_flow")}
 - Demografía: {self._es(s.demographics, "demographics")}
 - Densidad de población: {self._es(s.population_density, "population_density")}
 - Liderazgo: {self._es(s.leadership, "leadership")}

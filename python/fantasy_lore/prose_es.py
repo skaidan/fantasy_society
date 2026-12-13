@@ -188,3 +188,44 @@ FORTIFICATION_PROVISIONS_ES = {
 }
 
 FORTIFICATION_WORSHIP_ES = {"Chapel": "una capilla", "Shrine": "un santuario"}
+
+FORTIFICATION_GARRISON_ES = {  # "Su guarnición <phrase>, de N soldados"
+    "Small": "reducida",
+    "Medium": "de tamaño medio",
+    "Large": "numerosa",
+    "Huge": "enorme",
+}
+
+FORTIFICATION_DENSITY_ES = {  # a sentence
+    "Military": "La vida en su interior es la de una comunidad militar disciplinada.",
+}
+
+FORTIFICATION_SPECIALTY_ES = {  # a sentence
+    "Military stronghold": "Es, ante todo, un bastión militar.",
+    "Prison fortress": "Es conocida sobre todo como fortaleza prisión.",
+    "Trade checkpoint": "Su labor diaria es la de un puesto de control comercial.",
+    "Resource defense": "Su labor diaria es la defensa de los recursos.",
+    "Border patrol": "Su labor diaria es patrullar la frontera.",
+    "Strategic garrison": "Es, en esencia, una guarnición estratégica.",
+}
+
+FORTIFICATION_VISITORS_ES = {  # a sentence
+    "Very Low": "El acceso está muy restringido: apenas se deja entrar a nadie.",
+    "Low": "Los visitantes son pocos y están estrictamente limitados.",
+    "Moderate": "La afluencia de visitantes está regulada.",
+    "High": "Está abierta a mercaderes y funcionarios, por lo que el tránsito es constante.",
+}
+
+FORTIFICATION_CRIME_ES = {  # a sentence
+    "Very Low": "La disciplina se hace cumplir con rigor y el delito es muy raro.",
+    "Low": "La delincuencia es baja y está bien controlada.",
+    "Moderate": "Entre las filas se cometen pequeños delitos.",
+    "High": "La corrupción dentro de las filas es un problema grave.",
+}
+
+FORTIFICATION_WEALTH_ES = {  # a sentence
+    "Poor": "Los suministros son básicos y sobra poco.",
+    "Fair": "Sus recursos son adecuados.",
+    "Good": "Cuenta con buena financiación.",
+    "Excellent": "Sus recursos son abundantes.",
+}

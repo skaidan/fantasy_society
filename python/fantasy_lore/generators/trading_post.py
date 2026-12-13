@@ -1,6 +1,11 @@
 """Generate a Trading Post settlement."""
 
 from ..models import SettlementType
+from ..prose_en import (
+    TRADING_POST_ATTITUDE_EN,
+    TRADING_POST_CONDITION_EN,
+    TRADING_POST_VISITORS_EN,
+)
 from ..prose_es import TRADING_POST_ATTITUDE_ES, TRADING_POST_CONDITION_ES, TRADING_POST_VISITORS_ES
 from ..tables import (
     TRADING_POST_AGE,
@@ -152,8 +157,8 @@ LOCATION: {self.settlement.location}
 AGE: {self.settlement.age}
 SPECIALTY: {self.settlement.specialty}
 
-This {str(self.settlement.size).lower()} trading post serves as a hub for {str(self.settlement.visitor_flow).lower()}. 
-The settlement is in {str(self.settlement.condition).lower()} condition and is known to be {str(self.settlement.attitude).lower()}.
+This {str(self.settlement.size).lower()} trading post serves as a meeting place for travelers, and {TRADING_POST_VISITORS_EN[self.settlement.visitor_flow.label]}.
+The settlement {TRADING_POST_CONDITION_EN[self.settlement.condition.label]}, and {TRADING_POST_ATTITUDE_EN[self.settlement.attitude.label]}.
 
 POPULATION & GOVERNANCE:
 - Demographics: {self.settlement.demographics}

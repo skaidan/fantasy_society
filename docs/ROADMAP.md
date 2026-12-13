@@ -78,6 +78,7 @@ Python
 
 - [x] Bilingual lore (English and Spanish): every settlement and every place carries its complete lore in both languages, written from the same dice rolls; outputs show both by default (`--lang en|es|both`)
 - [x] City → enclave integration: `fantasy-lore generate --profile`, districts stored for every settlement type, end-to-end CI job
+- [x] Complete lore: the narrative of every settlement type tells every generated field in both languages (visitor flow, specialty, garrison, crime, wealth, full shop, service and worship lists, ...); the data for a given type and seed is unchanged, only the text; a coverage test iterates the dataclass fields
 - [ ] Decide how to turn stored districts into lore (cities list them; other types only show them in the full report and JSON)
 
 ## Decisions

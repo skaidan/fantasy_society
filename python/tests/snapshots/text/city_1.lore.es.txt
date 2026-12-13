@@ -4,6 +4,7 @@ UBICACIÓN: Cruce de caminos
 ANTIGÜEDAD: Joven
 GOBIERNO: Oligarquía
 TAMAÑO: Gran centro urbano
+ESPECIALIDAD: Nudo comercial - Gran actividad comercial
 
 Esta gran ciudad se divide en 6 distritos diferenciados:
 
@@ -15,6 +16,7 @@ Esta gran ciudad se divide en 6 distritos diferenciados:
   - Barrio noble: población mediana, carácter acomodado
 
 COMUNIDAD:
+- Flujo de visitantes: Muy alta - Destino de primer orden
 - Demografía: Homogénea
 - Densidad de población: Alta - Densidad urbana
 - Fuerzas del orden: Fuertes
@@ -26,6 +28,6 @@ LUGARES EMBLEMÁTICOS:
 monumentos, teatro, plazas
 
 ESTABLECIMIENTOS:
-Tiendas: fabricante de armaduras, taberna, posada, establos, sastre, joyero, herrero, carpintero, escriba, librería... y muchas más
+Tiendas: fabricante de armaduras, taberna, posada, establos, sastre, joyero, herrero, carpintero, escriba, librería, cantero, calderero, carnicero, alquimista, artesano del cuero, tejedor, herborista, alfarero, panadero, banco
 Servicios: alquiler de guardias, corredor de información, guías, herrero, gremio de magos, establos, curanderos, maestro de caravanas
 Lugares de culto: lugares sagrados, altares, santuarios, catedral, gran templo
