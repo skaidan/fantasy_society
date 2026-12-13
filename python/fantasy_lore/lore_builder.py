@@ -29,9 +29,11 @@ from .i18n import (
 )
 from .translations_es import (
     ANALYSIS_PLACE_ALIASES,
+    PLACE_CLOSINGS_ES,
     PLACE_DESCRIPTIONS_ES,
     PLACE_EN_TO_ES,
     PLACE_ES_TO_EN,
+    PLACE_PHRASES_ES,
     PLACE_TYPE_NAMES_ES,
 )
 
@@ -327,32 +329,32 @@ class LoreBuilder:
         }
         self.lore_templates_es = {
             PlaceType.SHOP: [
-                "Quien comercia en el enclave conoce «{name}», un pilar del comercio desde hace mucho tiempo. Mercaderes de tierras lejanas acuden a este establecimiento por su fama de calidad y trato justo.",
-                "Como testimonio del buen oficio y del comercio, entre los muros de «{name}» resuenan historias de tratos cerrados y fortunas hechas.",
-                "Los viajeros conocen «{name}» como un punto de parada de confianza. Este lugar ha resistido muchas estaciones y vaivenes económicos.",
+                "{The} es desde hace mucho un pilar del comercio del enclave. Mercaderes de tierras lejanas acuden a {it} por su fama de calidad y trato justo.",
+                "{The} da testimonio del buen oficio y del comercio. Entre sus muros resuenan historias de tratos cerrados y fortunas hechas.",
+                "Los viajeros conocen {the} como un punto de parada de confianza. Ha resistido muchas estaciones y vaivenes económicos.",
             ],
             PlaceType.SERVICE: [
-                "Residentes y visitantes recurren por igual a «{name}», un servicio vital del enclave que ofrece apoyo esencial a quien lo necesita.",
-                "Muchos han confiado en «{name}» en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave.",
-                "En «{name}» confluye la actividad del enclave: allí se cruzan las historias y se decide la fortuna de la gente.",
+                "{The} es una institución vital del enclave y ofrece apoyo esencial a residentes y visitantes por igual.",
+                "Muchos han recurrido {a_the} en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave.",
+                "{The} funciona como un nudo de actividad, donde se cruzan las historias y se decide la fortuna de la gente.",
             ],
             PlaceType.WORSHIP: [
-                "La comunidad encuentra en «{name}» un ancla espiritual. Los creyentes se reúnen aquí en busca de consuelo y comunión.",
-                "Quienes acuden a «{name}» pisan tierra sagrada: este lugar lleva generaciones dedicado a la fe y la contemplación.",
-                "En «{name}» se resguardan las creencias y las esperanzas colectivas de la gente del enclave.",
+                "{The} es el ancla espiritual de la comunidad. Los creyentes se reúnen aquí en busca de consuelo y comunión.",
+                "Tierra sagrada, {the} lleva generaciones siendo un lugar de fe y contemplación.",
+                "{The} guarda las creencias y las esperanzas colectivas de la gente del enclave.",
             ],
             PlaceType.LOCATION: [
-                "El enclave debe parte de su carácter y de su cultura a «{name}», uno de sus rasgos definitorios.",
-                "Lugareños y viajeros reconocen por igual «{name}» como un hito fundamental en la geografía del asentamiento.",
-                "Quienes habitan el enclave dan a «{name}» un significado a la vez práctico y simbólico.",
+                "{The} es un rasgo definitorio del enclave y moldea su carácter y su cultura.",
+                "Lugareños y viajeros reconocen {the} como un hito fundamental en la geografía del asentamiento.",
+                "{The} tiene un significado a la vez práctico y simbólico para quienes habitan el enclave.",
             ],
             PlaceType.DISTRICT: [
-                "El distrito de «{name}» tiene un carácter propio dentro del enclave, con su propia cultura y sus tradiciones.",
-                "El distrito de «{name}» prospera como una microcomunidad propia, aunque unida al asentamiento principal.",
+                "El distrito de {name} tiene un carácter propio dentro del enclave, con su propia cultura y sus tradiciones.",
+                "El distrito de {name} prospera como una microcomunidad propia, aunque unida al asentamiento principal.",
             ],
             PlaceType.FORTIFICATION: [
-                "Contra las amenazas, reales e imaginarias, la fortificación de «{name}» se alza como un baluarte.",
-                "Construida con un propósito y reforzada por la necesidad, la fortificación de «{name}» representa el empeño del enclave por sobrevivir.",
+                "Contra las amenazas, reales e imaginarias, la fortificación de {name} se alza como un baluarte.",
+                "Construida con un propósito y reforzada por la necesidad, la fortificación de {name} representa el empeño del enclave por sobrevivir.",
             ],
         }
 
@@ -363,15 +365,16 @@ class LoreBuilder:
         index = self.rng.randrange(len(self.lore_templates[kind]))
 
         lore_en = self.lore_templates[kind][index].replace("{name}", place.name.en)
-        lore_es = self.lore_templates_es[kind][index].replace(
-            "{name}", _inline_name_es(place.name.es)
-        )
+        lore_es = _fill_es(self.lore_templates_es[kind][index], place)
 
         # Add related characteristics
         if place.related_characteristics:
             lore_en += f" Its essence is tied to {', '.join(place.related_characteristics.en)}."
-            ties = join_es([lower_first(c) for c in place.related_characteristics.es])
-            lore_es += f" Su esencia está ligada a {ties}."
+            closing = PLACE_CLOSINGS_ES.get(tuple(place.related_characteristics.en))
+            if closing is None:
+                ties = join_es([lower_first(c) for c in place.related_characteristics.es])
+                closing = f"Su esencia está ligada a {ties}."
+            lore_es += f" {closing}"
 
         return LocalizedText(en=lore_en, es=lore_es)
 
@@ -383,9 +386,45 @@ class LoreBuilder:
 
 
 def _inline_name_es(name: str) -> str:
-    """A name inside a sentence: "Mercenarios: escribas" reads "Mercenarios (escribas)"."""
+    """A name inside a sentence: "Mercenarios: escribas" reads "«Mercenarios (escribas)»"."""
     head, sep, rest = name.partition(": ")
-    return f"{head} ({rest})" if sep else name
+    return f"«{head} ({rest})»" if sep else f"«{name}»"
+
+
+def _forms_es(place: Place) -> dict[str, str]:
+    """The words of the Spanish templates for ``place``, agreeing with its article.
+
+    A known place is a singular noun phrase ("la panadería"): ``The`` starts a sentence,
+    ``the`` follows a verb, ``de_the`` and ``a_the`` contract with "el" ("del", "al"), and
+    ``it`` / ``lo`` are the pronouns. An unknown place falls back to its quoted name, which
+    stays grammatical in the same slots ("este lugar" for the pronoun).
+    """
+    quoted = _inline_name_es(place.name.es)
+    phrase = PLACE_PHRASES_ES.get(place.name.en)
+    if phrase is None:
+        return {
+            "name": quoted,
+            "The": quoted,
+            "the": quoted,
+            "de_the": f"de {quoted}",
+            "a_the": f"a {quoted}",
+            "it": "este lugar",
+        }
+    masculine = phrase.startswith("el ")
+    return {
+        "name": quoted,
+        "The": phrase[:1].upper() + phrase[1:],
+        "the": phrase,
+        "de_the": ("del " + phrase[3:]) if masculine else f"de {phrase}",
+        "a_the": ("al " + phrase[3:]) if masculine else f"a {phrase}",
+        "it": "él" if masculine else "ella",
+    }
+
+
+def _fill_es(template: str, place: Place) -> str:
+    """Fill a Spanish template in one pass, so a name cannot contain a placeholder."""
+    forms = _forms_es(place)
+    return re.sub(r"\{(\w+)\}", lambda m: forms.get(m.group(1), m.group(0)), template)
 
 
 class LoreLibrary:

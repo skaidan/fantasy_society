@@ -1,7 +1,15 @@
 """Generate a Village settlement."""
 
-from ..i18n import Language, join_es, translate_adversity
+from ..i18n import join_es
 from ..models import SettlementType, VillageDetails
+from ..prose_es import (
+    VILLAGE_ATTITUDE_ES,
+    VILLAGE_DEMOGRAPHICS_ES,
+    VILLAGE_DENSITY_ES,
+    VILLAGE_PRODUCTION_ES,
+    VILLAGE_WEALTH_ES,
+    adversity_phrase,
+)
 from ..tables import (
     VILLAGE_ADVERSITY_COUNT,
     VILLAGE_ADVERSITY_KINDS,
@@ -183,26 +191,22 @@ Worship: {", ".join(self.settlement.worship_places)}
     def _lore_es(self) -> str:
         """Spanish narrative"""
         s = self.settlement
-        adversities = [
-            translate_adversity(a, Language.ES).lower() for a in self.details.adversities
-        ]
+        adversities = [adversity_phrase(a) for a in self.details.adversities]
         adversity_text = ""
         if adversities:
             count = len(adversities)
             noun = "adversidad" if count == 1 else "adversidades"
-            adversity_text = (
-                f"\n\nDificultades: el pueblo ha sufrido {count} {noun}: {join_es(adversities)}."
-            )
+            adversity_text = f"\n\nEl pueblo ha sufrido {count} {noun}: {join_es(adversities)}."
 
-        return f"""Pueblo: {self.name_es}
+        return f"""{self._heading_es()}
 
 UBICACIÓN: {self._es(s.location, "location")}
 ANTIGÜEDAD: {self._es(s.age, "age")}
 ESPECIALIDAD: {self._es(s.specialty, "specialty")}
 
-Este pueblo, de tamaño {self._es_prose(s.size, "size")}, tiene como actividad principal: {self._es_prose(s.specialty, "specialty")}.
-La demografía de la comunidad es {self._es_prose(s.demographics, "demographics")} y su población es {self._es_prose(s.population_density, "population_density")}.
-La actitud de sus gentes es {self._es_prose(s.attitude, "attitude")}. En cuanto a la riqueza: {self._es_prose(s.wealth, "wealth")}.{adversity_text}
+Este pueblo, de tamaño {self._es_prose(s.size, "size")}, {VILLAGE_PRODUCTION_ES[s.specialty.label]}.
+{VILLAGE_DEMOGRAPHICS_ES[s.demographics.label]} {VILLAGE_DENSITY_ES[s.population_density.label]}
+{VILLAGE_WEALTH_ES[s.wealth.label]} {VILLAGE_ATTITUDE_ES[s.attitude.label]}{adversity_text}
 
 COMUNIDAD:
 - Liderazgo: {self._es(s.leadership, "leadership")}

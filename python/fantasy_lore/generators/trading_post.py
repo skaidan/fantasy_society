@@ -1,6 +1,7 @@
 """Generate a Trading Post settlement."""
 
 from ..models import SettlementType
+from ..prose_es import TRADING_POST_ATTITUDE_ES, TRADING_POST_CONDITION_ES, TRADING_POST_VISITORS_ES
 from ..tables import (
     TRADING_POST_AGE,
     TRADING_POST_ATTITUDE,
@@ -172,14 +173,14 @@ Worship: {", ".join(self.settlement.worship_places)}
     def _lore_es(self) -> str:
         """Spanish narrative"""
         s = self.settlement
-        return f"""Puesto comercial: {self.name_es}
+        return f"""{self._heading_es()}
 
 UBICACIÓN: {self._es(s.location, "location")}
 ANTIGÜEDAD: {self._es(s.age, "age")}
 ESPECIALIDAD: {self._es(s.specialty, "specialty")}
 
-Este puesto comercial, de tamaño {self._es_prose(s.size, "size")}, funciona como punto de encuentro. Afluencia de visitantes: {self._es_prose(s.visitor_flow, "visitor_flow")}.
-El estado del asentamiento es {self._es_prose(s.condition, "condition")} y su actitud es {self._es_prose(s.attitude, "attitude")}.
+Este puesto comercial, de tamaño {self._es_prose(s.size, "size")}, sirve de punto de encuentro a los viajeros, y {TRADING_POST_VISITORS_ES[s.visitor_flow.label]}.
+El asentamiento {TRADING_POST_CONDITION_ES[s.condition.label]}, y {TRADING_POST_ATTITUDE_ES[s.attitude.label]}.
 
 POBLACIÓN Y GOBIERNO:
 - Demografía: {self._es(s.demographics, "demographics")}

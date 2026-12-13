@@ -82,14 +82,20 @@ del orden*, *lugar de culto*...
    returns the English text. `tests/test_i18n.py` walks every string of `tables.py` and 1800
    generated settlements (6 types x 300 seeds) and fails if any is untranslated or if English
    is left in the Spanish lore.
-4. Places: add the English singular name and its Spanish name to `PLACE_EN_TO_ES`, and every
+4. Places: add the English singular name and its Spanish name to `PLACE_EN_TO_ES`, its
+   noun phrase with article (`la panadería`, `el taller del artista`) to `PLACE_PHRASES_ES`, and every
    spelling found in `enclaves.md` (plurals included) to `PLACE_ES_TO_EN`. Places are
    deduplicated across languages on the English name, so `Baker` and `Panadero` are one place.
 5. New narrative templates must have the same facts in both languages (a template of
    `_lore_en` needs its `_lore_es`) and must not put a table value where it has to agree with
    a noun: use a neutral slot (`Al mando: {leadership}`, a list after a colon) or one phrase per
-   value. In the place templates the name goes between quotes (`«{name}»`) because it can be
-   masculine, feminine, plural or contain a colon.
+   value. The place templates use the phrase tokens `{The}`, `{the}`,
+   `{de_the}` (del/de la), `{a_the}` (al/a la) and `{it}` (él/ella), which take their gender
+   from the article of the phrase, so the sentences agree. A place without a phrase falls
+   back to its name between quotes (`«Name»`) and "este lugar". Closing sentences live in
+   `PLACE_CLOSINGS_ES`, keyed by the English characteristics. The prose of the settlements
+   uses the per-label phrase dictionaries of `prose_es.py`; a test checks that each covers
+   every label of its table.
 6. Regenerate the Spanish goldens with `UPDATE_SNAPSHOTS=1 python -m pytest
    tests/test_text_snapshots.py`; this only rewrites `*.es.txt` (the English goldens are
    never regenerated).

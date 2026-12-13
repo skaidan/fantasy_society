@@ -143,7 +143,7 @@ Worship Sites: {len(self.settlement.worship_places)}+ temples and shrines
         """Spanish narrative"""
         s = self.settlement
         d = self.details
-        return f"""Capital: {self.name_es}
+        return f"""{self._heading_es()}
 
 UBICACIÓN: {self._es(s.location, "location")}
 ANTIGÜEDAD: {self._es(s.age, "age")}
@@ -156,7 +156,7 @@ Esta enorme capital es el centro administrativo y cultural de un vasto reino. La
 EDIFICIOS GUBERNAMENTALES:
 {", ".join(self._es_items(d.government_buildings, "government_building"))}
 
-PRINCIPALES HITOS:
+LUGARES EMBLEMÁTICOS:
 {", ".join(self._es_items(d.landmarks, "landmark"))}
 
 COMUNIDAD:
