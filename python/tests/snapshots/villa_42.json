@@ -1,6 +1,6 @@
 {
   "settlement_type": "villa",
-  "name": "Villa #754",
+  "name": "Litanholt",
   "seed": 42,
   "location": {
     "label": "Forest",
@@ -75,7 +75,7 @@
   "districts": [],
   "details": null,
   "lore": {
-    "en": "Villa: Villa #754\n\nLOCATION: Forest\nAGE: Recent\nSPECIALTY: Mixed - Balanced economy\n\nThis medium villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nCOMMUNITY:\n- Visitor Flow: Low - Occasional visitors\n- Demographics: Mostly Homogeneous\n- Population Density: Sparse\n- Leadership: Local lord/lady\n- Law Enforcement: Well-equipped guard\n- Crime Rate: Low\n- Wealth: Wealthy\n- Attitude: Friendly\n\nESTABLISHMENTS:\nShops: Armor Smith, Bank, Healer, Inn, Jeweler, Leatherworker, Alchemist, Tailor\nServices: Banking\nWorship: Shrine, Sacred Site",
-    "es": "Villa #754\n\nUBICACIÓN: Bosque\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Mixta - Economía equilibrada\n\nEsta villa, de tamaño mediano, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Baja - Visitantes ocasionales\n- Demografía: Mayormente homogénea\n- Densidad de población: Dispersa\n- Liderazgo: Señor o señora local\n- Fuerzas del orden: Guardia bien equipada\n- Delincuencia: Baja\n- Riqueza: Pudiente\n- Actitud: Amistosa\n\nESTABLECIMIENTOS:\nTiendas: fabricante de armaduras, banco, curandero, posada, joyero, artesano del cuero, alquimista, sastre\nServicios: servicios bancarios\nLugares de culto: santuario, lugar sagrado"
+    "en": "Villa: Litanholt\n\nLOCATION: Forest\nAGE: Recent\nSPECIALTY: Mixed - Balanced economy\n\nThis medium villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nCOMMUNITY:\n- Visitor Flow: Low - Occasional visitors\n- Demographics: Mostly Homogeneous\n- Population Density: Sparse\n- Leadership: Local lord/lady\n- Law Enforcement: Well-equipped guard\n- Crime Rate: Low\n- Wealth: Wealthy\n- Attitude: Friendly\n\nESTABLISHMENTS:\nShops: Armor Smith, Bank, Healer, Inn, Jeweler, Leatherworker, Alchemist, Tailor\nServices: Banking\nWorship: Shrine, Sacred Site",
+    "es": "Villa: Litanholt\n\nUBICACIÓN: Bosque\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Mixta - Economía equilibrada\n\nEsta villa, de tamaño mediano, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Baja - Visitantes ocasionales\n- Demografía: Mayormente homogénea\n- Densidad de población: Dispersa\n- Liderazgo: Señor o señora local\n- Fuerzas del orden: Guardia bien equipada\n- Delincuencia: Baja\n- Riqueza: Pudiente\n- Actitud: Amistosa\n\nESTABLECIMIENTOS:\nTiendas: fabricante de armaduras, banco, curandero, posada, joyero, artesano del cuero, alquimista, sastre\nServicios: servicios bancarios\nLugares de culto: santuario, lugar sagrado"
   }
 }

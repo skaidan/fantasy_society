@@ -1,5 +1,5 @@
 ==========================================================================================
-                                 SETTLEMENT: Village #754
+                                  SETTLEMENT: Mevarwood
 ==========================================================================================
 
 BASIC INFORMATION
@@ -50,7 +50,7 @@ MODIFIERS
 
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
-Village: Village #754
+Village: Mevarwood
 
 LOCATION: Forest - Woodland resources
 AGE: Recent

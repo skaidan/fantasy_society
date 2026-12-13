@@ -1,6 +1,6 @@
 {
   "settlement_type": "trading_post",
-  "name": "Trading Post #655",
+  "name": "Tesinweald",
   "seed": 42,
   "location": {
     "label": "Forest",
@@ -79,7 +79,7 @@
   "districts": [],
   "details": null,
   "lore": {
-    "en": "Trading Post: Trading Post #655\n\nLOCATION: Forest - Among dense trees\nAGE: Recent\nSPECIALTY: Unscrupulous contractors - Mercenaries\n\nThis small trading post serves as a meeting place for travelers, and new faces turn up almost every day.\nThe settlement is dirty and run down, and its people are unfriendly, suspicious and fearful.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Single race - 100%\n- Population Density: Congested\n- Leadership: Hereditary ruler\n- Law Enforcement: Overwhelming presence\n- Crime Rate: Scarce crime\n- Population Wealth: No resources\n\nESTABLISHMENTS:\nShops: Butcher, Alchemist, Jeweler, Leatherworker, Blacksmith, Tailor\nServices: Guides, Stables\nWorship: Cult Location, Temple",
-    "es": "Puesto comercial #655\n\nUBICACIÓN: Bosque - Entre árboles frondosos\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Contratistas sin escrúpulos - Mercenarios\n\nEste puesto comercial, de tamaño pequeño, sirve de punto de encuentro a los viajeros, y casi a diario llegan caras nuevas.\nEl asentamiento está sucio y en mal estado, y sus habitantes se muestran antipáticos, desconfiados y temerosos.\n\nPOBLACIÓN Y GOBIERNO:\n- Demografía: Una sola raza - 100%\n- Densidad de población: Congestionada\n- Liderazgo: Gobernante hereditario\n- Fuerzas del orden: Presencia abrumadora\n- Delincuencia: Escasa\n- Riqueza de la población: Sin recursos\n\nESTABLECIMIENTOS:\nTiendas: carnicero, alquimista, joyero, artesano del cuero, herrero, sastre\nServicios: guías, establos\nLugares de culto: lugar de culto, templo"
+    "en": "Trading Post: Tesinweald\n\nLOCATION: Forest - Among dense trees\nAGE: Recent\nSPECIALTY: Unscrupulous contractors - Mercenaries\n\nThis small trading post serves as a meeting place for travelers, and new faces turn up almost every day.\nThe settlement is dirty and run down, and its people are unfriendly, suspicious and fearful.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Single race - 100%\n- Population Density: Congested\n- Leadership: Hereditary ruler\n- Law Enforcement: Overwhelming presence\n- Crime Rate: Scarce crime\n- Population Wealth: No resources\n\nESTABLISHMENTS:\nShops: Butcher, Alchemist, Jeweler, Leatherworker, Blacksmith, Tailor\nServices: Guides, Stables\nWorship: Cult Location, Temple",
+    "es": "Puesto comercial: Tesinweald\n\nUBICACIÓN: Bosque - Entre árboles frondosos\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Contratistas sin escrúpulos - Mercenarios\n\nEste puesto comercial, de tamaño pequeño, sirve de punto de encuentro a los viajeros, y casi a diario llegan caras nuevas.\nEl asentamiento está sucio y en mal estado, y sus habitantes se muestran antipáticos, desconfiados y temerosos.\n\nPOBLACIÓN Y GOBIERNO:\n- Demografía: Una sola raza - 100%\n- Densidad de población: Congestionada\n- Liderazgo: Gobernante hereditario\n- Fuerzas del orden: Presencia abrumadora\n- Delincuencia: Escasa\n- Riqueza de la población: Sin recursos\n\nESTABLECIMIENTOS:\nTiendas: carnicero, alquimista, joyero, artesano del cuero, herrero, sastre\nServicios: guías, establos\nLugares de culto: lugar de culto, templo"
   }
 }
