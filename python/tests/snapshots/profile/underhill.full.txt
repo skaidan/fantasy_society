@@ -73,6 +73,23 @@ SPECIALTY: Craft - Artisan production
 
 This medium villa combines commerce and community. The settlement features both merchant activity and established community structures.
 
+DISTRICTS:
+Green Mire is a mixed district, home to 174 people. Homes, trade and work share its streets. Means are modest but steady.
+With 5 inhabitants, Fortress is an administrative district. Administration and official business set its tone. Life is neither lavish nor desperate.
+Iron Court, a noble district, has 545 inhabitants. Titles and old privilege set its tone. Money is plentiful.
+The mixed district of Downkey Water has 513 inhabitants. No single activity dominates it. There is enough money to get by.
+Wine Shade is a mixed district, home to 667 people. It has a little of everything. The district gets by on ordinary means.
+With 20 inhabitants, Cherry Fair is a merchant district. Trade sets its pace. Fortunes here are ordinary.
+Low Pass, a mixed district, has 133 inhabitants. Homes, trade and work share its streets. Means are modest but steady.
+The mixed district of Greyway Road has 485 inhabitants. No single activity dominates it. Life is neither lavish nor desperate.
+West Underhill is a mixed district, home to 689 people. It has a little of everything. There is enough money to get by.
+With 83 inhabitants, North Docks is a merchant district. Buying and selling drive its days. The district gets by on ordinary means.
+Deep Docks, a merchant district, has 47 inhabitants. Commerce is the business of the district. Fortunes here are ordinary.
+The craftsmen's district of The Forge has 184 inhabitants. Skilled trades give it its character. Means are modest but steady.
+Another district is also called North Docks: a merchant district, home to 431 people. Trade sets its pace. Life is neither lavish nor desperate.
+With 185 inhabitants, Noon Docks is a merchant district. Buying and selling drive its days. There is enough money to get by.
+Blue Bank, a mixed district, has 804 inhabitants. Homes, trade and work share its streets. The district gets by on ordinary means.
+
 COMMUNITY:
 - Visitor Flow: Low - Occasional visitors
 - Demographics: Diverse

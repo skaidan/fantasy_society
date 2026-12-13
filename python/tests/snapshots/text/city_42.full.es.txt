@@ -91,10 +91,10 @@ ESPECIALIDAD: Centro militar - Guarnición estratégica
 
 Esta gran ciudad se divide en 4 distritos diferenciados:
 
-  - Barrio popular: población grande, carácter moderado
-  - Distrito mercantil: población mediana, carácter moderado
-  - Centro administrativo: población mediana, carácter moderado
-  - Barrio de los templos: población pequeña, carácter acomodado
+«Barrio popular» es un distrito, de población numerosa. Sus calles se dedican sobre todo a viviendas. Los medios son modestos pero estables.
+Con una población mediana, «Distrito mercantil» es un distrito. El comercio marca su ritmo. La vida no es ni lujosa ni desesperada.
+«Centro administrativo», un distrito, tiene una población mediana. La administración y los asuntos oficiales marcan su tono. Hay dinero suficiente para ir tirando.
+El distrito de «Barrio de los templos» tiene una población pequeña. La fe está en el corazón de su vida. El dinero abunda.
 
 COMUNIDAD:
 - Afluencia de visitantes: Muy alta - Destino de primer orden

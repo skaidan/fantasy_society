@@ -92,12 +92,12 @@ SPECIALTY: Trade Hub - Major commerce
 
 This large city is divided into 6 distinct districts:
 
-  - Merchant District: Small, Rich
-  - Temple Quarter: Large, Moderate
-  - Noble Quarter: Large, Poor
-  - Administrative Center: Medium, Rich
-  - Common District: Small, Rich
-  - Craftsman District: Medium, Poor
+Merchant District is a district, with a small population. Trade sets its pace. Money is plentiful.
+With a large population, Temple Quarter is a district. Faith is at the heart of its life. Means are modest but steady.
+Noble Quarter, a district, has a large population. Titles and old privilege set its tone. Money is scarce.
+The district of Administrative Center has a middling population. Administration and official business set its tone. Wealth is plain to see.
+Common District is a district, with a small population. Its streets are given over mostly to homes. The district is well off.
+With a middling population, Craftsman District is a district. Skilled trades give it its character. Times are lean in these streets.
 
 COMMUNITY:
 - Visitor Flow: Very High - Major destination

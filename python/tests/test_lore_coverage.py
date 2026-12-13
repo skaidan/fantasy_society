@@ -15,7 +15,7 @@ from typing import Any
 
 import pytest
 
-from fantasy_lore import EnclaveGenerator, SettlementType, prose_en, prose_es
+from fantasy_lore import EnclaveGenerator, SettlementType, district_lore, prose_en, prose_es
 from fantasy_lore.city_profile import load_city_profile
 from fantasy_lore.formatting import localized_name
 from fantasy_lore.i18n import Language, district_name, entry_text, translate
@@ -31,9 +31,6 @@ EXCLUDED = {
     "lore": "it is the lore itself",
     "settlement_type": "told by the heading and the first sentence of every lore",
 }
-# Districts of a city are listed by its lore; for the other types how to narrate them is an
-# open decision, so they only appear in the full report and the JSON
-DISTRICTS_ONLY_FOR = {T.CITY}
 
 # Values that the prose paraphrases: (type, field) -> {label: phrase} in each language
 _EN: dict[tuple[SettlementType, str], dict[str, str]] = {
@@ -153,14 +150,48 @@ def missing_facts(s: Settlement) -> list[str]:
             if holder is s and f.name == "details" or f.name in EXCLUDED:
                 continue
             value = getattr(holder, f.name)
-            if f.name == "districts" and s.settlement_type not in DISTRICTS_ONLY_FOR:
-                continue  # open decision, see DISTRICTS_ONLY_FOR
             if not value:
                 continue
             for lang, text in lore.items():
                 for what in _check(s, f.name, value, text, lang):
                     problems.append(f"{lang.value}: {f.name} {what}")
     return problems
+
+
+def _districts_missing(districts, text: str, lang: Language) -> list[str]:
+    """Name, type flavour, wealth and inhabitants (or size) of every district, in order."""
+    en = lang is Language.EN
+    colours = district_lore.COLOUR_EN if en else district_lore.COLOUR_ES
+    wealths = district_lore.WEALTH_EN if en else district_lore.WEALTH_ES
+    empty_wealths = district_lore.WEALTH_EMPTY_EN if en else district_lore.WEALTH_EMPTY_ES
+    sizes = district_lore.SIZE_EN if en else district_lore.SIZE_ES
+    missing = []
+    position = 0
+    for d, plan in zip(districts, district_lore.plan_districts(districts), strict=True):
+        paragraph = district_lore.district_paragraph(d, plan, lang)
+        where = text.find(paragraph, position)
+        if where < 0:
+            missing.append(f"{d.name}: its paragraph, in order")
+            continue
+        position = where + len(paragraph)
+        if not _has(paragraph, district_name(d, lang)):
+            missing.append(f"{d.name}: name")
+        flavour = district_lore.flavour_of(d)
+        wealth = d.character
+        if d.inhabitants == 0:
+            if not any(_has(paragraph, w) for w in empty_wealths[wealth]):
+                missing.append(f"{d.name}: wealth")
+            continue
+        if not any(_has(paragraph, c) for c in colours[flavour]):
+            missing.append(f"{d.name}: type")
+        if not any(_has(paragraph, w) for w in wealths[wealth]):
+            missing.append(f"{d.name}: wealth")
+        if d.inhabitants is not None:
+            if d.inhabitants != 1 and str(d.inhabitants) not in paragraph:
+                missing.append(f"{d.name}: inhabitants")
+        elif not any(_has(paragraph, phrase) for phrase in sizes[d.population]):
+            missing.append(f"{d.name}: size")
+    return missing
 
 
 def _check(s: Settlement, field: str, value: Any, text: str, lang: Language) -> list[str]:
@@ -172,7 +203,7 @@ def _check(s: Settlement, field: str, value: Any, text: str, lang: Language) -> 
         found = prose_en.adversity_phrase_en if lang is Language.EN else prose_es.adversity_phrase
         return [a for a in value if not _has(text, found(a))]
     if field == "districts":
-        return [d.name for d in value if not _has(text, district_name(d, lang))]
+        return _districts_missing(value, text, lang)
     if isinstance(value, Entry):
         miss = _entry_missing(stype, field, value, text, lang)
         return [miss] if miss else []

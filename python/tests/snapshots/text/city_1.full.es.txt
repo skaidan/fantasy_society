@@ -92,12 +92,12 @@ ESPECIALIDAD: Nudo comercial - Gran actividad comercial
 
 Esta gran ciudad se divide en 6 distritos diferenciados:
 
-  - Barrios bajos: población grande, carácter moderado
-  - Barrio militar: población grande, carácter humilde
-  - Plaza del mercado: población pequeña, carácter moderado
-  - Centro administrativo: población pequeña, carácter humilde
-  - Distrito mercantil: población grande, carácter acomodado
-  - Barrio noble: población mediana, carácter acomodado
+«Barrios bajos» es un distrito, de población numerosa. Sus calles se dedican sobre todo a viviendas. Los medios son modestos pero estables.
+Con una población numerosa, «Barrio militar» es un distrito. La disciplina y el orden marcan su tono. El dinero escasea.
+«Plaza del mercado», un distrito, tiene una población pequeña. El comercio marca su ritmo. La vida no es ni lujosa ni desesperada.
+El distrito de «Centro administrativo» tiene una población pequeña. La administración y los asuntos oficiales marcan su tono. Los tiempos son duros en estas calles.
+«Distrito mercantil» es un distrito, de población numerosa. El comercio marca su ritmo. El dinero abunda.
+Con una población mediana, «Barrio noble» es un distrito. Los títulos y los viejos privilegios marcan su tono. La riqueza salta a la vista.
 
 COMUNIDAD:
 - Afluencia de visitantes: Muy alta - Destino de primer orden

@@ -5,6 +5,7 @@ from typing import ClassVar
 
 from ..city_profile import CityProfile
 from ..dice import DiceRoller
+from ..district_lore import district_paragraphs
 from ..i18n import Language, LocalizedText, entry_text, lower_first, translate
 from ..models import Entry, Settlement, SettlementType
 from ..profile_rules import apply_profile
@@ -80,6 +81,20 @@ class SettlementGenerator(ABC):
     @abstractmethod
     def _lore_es(self) -> str:
         """Spanish narrative built from the same fields (no dice)"""
+
+    def _districts_block(self, language: Language, heading: str) -> str:
+        """The districts section (heading and one paragraph each), or nothing without districts."""
+        districts = self.settlement.districts
+        if not districts:
+            return ""
+        paragraphs = "\n".join(district_paragraphs(districts, language))
+        return f"{heading}:\n{paragraphs}\n\n"
+
+    def _districts_en(self) -> str:
+        return self._districts_block(Language.EN, "DISTRICTS")
+
+    def _districts_es(self) -> str:
+        return self._districts_block(Language.ES, "DISTRITOS")
 
     @staticmethod
     def _names(items: list[str]) -> str:
