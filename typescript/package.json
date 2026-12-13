@@ -4,6 +4,9 @@
   "description": "Parse, classify and populate cities from watabou's Medieval Fantasy City Generator",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
+  "bin": {
+    "fantasy-city": "dist/cli.js"
+  },
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
@@ -45,6 +48,7 @@
     "@eslint/js": "^9.39.5",
     "@types/jest": "^29.5.11",
     "@types/node": "^20.10.0",
+    "ajv": "^8.20.0",
     "eslint": "^9.39.5",
     "globals": "^17.15.0",
     "jest": "^29.7.0",

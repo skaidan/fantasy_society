@@ -1,0 +1,81 @@
+{
+  "profileVersion": 1,
+  "name": "Moonlight",
+  "seed": 12345,
+  "population": 2000,
+  "features": {
+    "walls": true,
+    "river": true,
+    "water": false
+  },
+  "buildings": {
+    "noble_estate": 14,
+    "merchant_house": 13,
+    "craftsman_workshop": 77,
+    "common_house": 502,
+    "temple": 1,
+    "tavern": 2,
+    "inn": 4,
+    "market": 5,
+    "guardhouse": 3,
+    "administrative": 1
+  },
+  "districts": [
+    {
+      "id": "district_0",
+      "name": "Dragonsoul Shade",
+      "type": "mixed",
+      "wealth": "moderate",
+      "population": 515
+    },
+    {
+      "id": "district_1",
+      "name": "Military Ward",
+      "type": "administrative",
+      "wealth": "moderate",
+      "population": 67
+    },
+    {
+      "id": "district_2",
+      "name": "Fargate",
+      "type": "mixed",
+      "wealth": "moderate",
+      "population": 290
+    },
+    {
+      "id": "district_3",
+      "name": "Cherry Road",
+      "type": "mixed",
+      "wealth": "moderate",
+      "population": 349
+    },
+    {
+      "id": "district_4",
+      "name": "Forest Mile",
+      "type": "mixed",
+      "wealth": "moderate",
+      "population": 143
+    },
+    {
+      "id": "district_5",
+      "name": "Western Moonlight",
+      "type": "mixed",
+      "wealth": "moderate",
+      "population": 308
+    },
+    {
+      "id": "district_6",
+      "name": "Frosthill Quarter",
+      "type": "mixed",
+      "wealth": "moderate",
+      "population": 60
+    },
+    {
+      "id": "district_7",
+      "name": "Southern Slums",
+      "type": "residential",
+      "wealth": "poor",
+      "population": 267
+    }
+  ]
+}
