@@ -209,12 +209,30 @@ MILITARY INFRASTRUCTURE:
 Key facilities include {", ".join(self.details.military_features[:3])} for defensive operations, supplemented by {", ".join(self.details.support_features)} for garrison support.
 
 SERVICES & AMENITIES:
-The garrison sustains itself through {", ".join(self.settlement.services)} and {", ".join(self.settlement.shops[:2])} for essential needs. A {self.settlement.worship_places[0].lower() if self.settlement.worship_places else "chapel"} provides spiritual comfort to those stationed here.
+{self._provisions_en()}{self._worship_en()}
 
 OVERVIEW:
 This {str(self.details.fortification_type).lower()} represents {"a critical" if self.details.purpose.label == "Strategic Position" else "an important"} military installation, {"struggling with" if self.details.morale.label == "Low" else "maintaining"} {"difficult" if self.settlement.attitude.label == "Hostile" else "manageable"} circumstances.""".strip()
 
         return lore
+
+    def _provisions_en(self) -> str:
+        s = self.settlement
+        if s.services and s.shops:
+            return (
+                f"The garrison sustains itself through {', '.join(s.services)} "
+                f"and {', '.join(s.shops[:2])} for essential needs."
+            )
+        if s.services or s.shops:
+            items = s.services or s.shops[:2]
+            return f"The garrison sustains itself through {', '.join(items)} for essential needs."
+        return "The garrison has no services or shops of its own."
+
+    def _worship_en(self) -> str:
+        worship = self.settlement.worship_places
+        if not worship:
+            return ""
+        return f" A {worship[0].lower()} provides spiritual comfort to those stationed here."
 
     def _lore_es(self) -> str:
         """Spanish narrative"""
@@ -227,16 +245,20 @@ This {str(self.details.fortification_type).lower()} represents {"a critical" if 
         provisions = list(
             dict.fromkeys(FORTIFICATION_PROVISIONS_ES[item] for item in [*s.services, *s.shops[:2]])
         )
-        worship = "una capilla"
-        if s.worship_places:
-            worship = FORTIFICATION_WORSHIP_ES[s.worship_places[0]]
+        if provisions:
+            supplies = f"La guarnición cubre sus necesidades básicas con {join_es(provisions)}."
+        else:
+            supplies = "La guarnición no cuenta con servicios ni comercios propios."
+        worship = FORTIFICATION_WORSHIP_ES[s.worship_places[0]] if s.worship_places else ""
         features = join_es([FORTIFICATION_FEATURES_ES[f] for f in d.military_features[:3]])
         support = join_es([FORTIFICATION_FEATURES_ES[f] for f in d.support_features])
         support_clause = f"además de {support}".replace("de el ", "del ")
-        if f"la {worship.split()[-1]}" in support:  # the chapel was already listed as support
-            spiritual = f"La {worship.split()[-1]} ofrece consuelo espiritual a la tropa."
+        if not worship:
+            spiritual = ""
+        elif f"la {worship.split()[-1]}" in support:  # the chapel was already listed as support
+            spiritual = f" La {worship.split()[-1]} ofrece consuelo espiritual a la tropa."
         else:
-            spiritual = f"Para el consuelo espiritual de la tropa hay {worship}."
+            spiritual = f" Para el consuelo espiritual de la tropa hay {worship}."
         critical = "crítica" if d.purpose.label == "Strategic Position" else "importante"
         circumstances = (
             "lidia con circunstancias" if d.morale.label == "Low" else "sobrelleva circunstancias"
@@ -259,7 +281,7 @@ INFRAESTRUCTURA MILITAR:
 Entre sus instalaciones clave figuran {features}, pensadas para las operaciones defensivas, {support_clause} como apoyo a la guarnición.
 
 SERVICIOS Y COMODIDADES:
-La guarnición cubre sus necesidades básicas con {join_es(provisions)}. {spiritual}
+{supplies}{spiritual}
 
 RESUMEN:
 En resumen, esta fortificación de tipo {fort_type} es una instalación militar {critical} que {circumstances}."""

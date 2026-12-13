@@ -33,7 +33,7 @@ def test_deterministic_with_seed(system, stype):
 def test_type_specific_fields(system):
     city = system.generate_settlement(SettlementType.CITY, seed=42)
     assert isinstance(city.details, CityDetails)
-    assert len(city.details.districts) > 0
+    assert len(city.districts) > 0
     fort = system.generate_settlement(SettlementType.FORTIFICATION, seed=42)
     assert isinstance(fort.details, FortificationDetails)
     assert fort.details.garrison_size
@@ -58,7 +58,14 @@ def test_json_shape(system):
     )
     assert city["settlement_type"] == "city"
     assert set(city["location"]) == {"label", "description"}
-    assert city["details"]["districts"][0].keys() == {"name", "population", "character"}
+    assert city["districts"][0].keys() == {
+        "name",
+        "population",
+        "character",
+        "id",
+        "type",
+        "inhabitants",
+    }
     post = json.loads(
         system.export_to_json(system.generate_settlement(SettlementType.TRADING_POST, seed=42))
     )

@@ -94,39 +94,57 @@
     "Great Temple"
   ],
   "modifiers": {},
+  "districts": [
+    {
+      "name": "Slums",
+      "population": "Large",
+      "character": "Moderate",
+      "id": null,
+      "type": null,
+      "inhabitants": null
+    },
+    {
+      "name": "Military Quarter",
+      "population": "Large",
+      "character": "Poor",
+      "id": null,
+      "type": null,
+      "inhabitants": null
+    },
+    {
+      "name": "Market Square",
+      "population": "Small",
+      "character": "Moderate",
+      "id": null,
+      "type": null,
+      "inhabitants": null
+    },
+    {
+      "name": "Administrative Center",
+      "population": "Small",
+      "character": "Poor",
+      "id": null,
+      "type": null,
+      "inhabitants": null
+    },
+    {
+      "name": "Merchant District",
+      "population": "Large",
+      "character": "Rich",
+      "id": null,
+      "type": null,
+      "inhabitants": null
+    },
+    {
+      "name": "Noble Quarter",
+      "population": "Medium",
+      "character": "Rich",
+      "id": null,
+      "type": null,
+      "inhabitants": null
+    }
+  ],
   "details": {
-    "districts": [
-      {
-        "name": "Slums",
-        "population": "Large",
-        "character": "Moderate"
-      },
-      {
-        "name": "Military Quarter",
-        "population": "Large",
-        "character": "Poor"
-      },
-      {
-        "name": "Market Square",
-        "population": "Small",
-        "character": "Moderate"
-      },
-      {
-        "name": "Administrative Center",
-        "population": "Small",
-        "character": "Poor"
-      },
-      {
-        "name": "Merchant District",
-        "population": "Large",
-        "character": "Rich"
-      },
-      {
-        "name": "Noble Quarter",
-        "population": "Medium",
-        "character": "Rich"
-      }
-    ],
     "landmarks": [
       "Monuments",
       "Theater",

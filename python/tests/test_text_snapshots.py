@@ -52,6 +52,13 @@ def _vars_dump(settlement: Settlement) -> str:
     details = data.pop("details", None)
     if details is not None:
         data.update(_fields(details))
+    # Districts moved from the city details to the settlement; the goldens predate that, so
+    # they only list them for cities and only with the three original fields.
+    districts = data.pop("districts", [])
+    if settlement.settlement_type is SettlementType.CITY:
+        data["districts"] = [
+            {key: getattr(d, key) for key in ("name", "population", "character")} for d in districts
+        ]
     return "\n".join(f"{key} = {_plain(data[key])!r}" for key in sorted(data)) + "\n"
 
 

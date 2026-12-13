@@ -7,6 +7,7 @@ import sys
 from collections.abc import Callable
 from pathlib import Path
 
+from .city_profile import ProfileError, load_city_profile
 from .dice import seed_from_text
 from .enclave import EnclaveGenerator
 from .formatting import settlement_full, settlement_summary
@@ -98,6 +99,13 @@ def build_parser() -> argparse.ArgumentParser:
     seed.add_argument("--seed", "-s", type=int, help="integer seed for reproducible output")
     seed.add_argument("--seed-text", help="derive the seed from text (stable across runs)")
     gen.add_argument("--name", help="settlement name (single settlement only)")
+    gen.add_argument(
+        "--profile",
+        metavar="FILE",
+        help="city profile (from `fantasy-city profile`): the map decides the districts, "
+        "worship, inns and location; name, seed and type default to the profile's "
+        "(single settlement only)",
+    )
     gen.add_argument("--count", "-n", type=int, default=1, help="how many to generate (default 1)")
     gen.add_argument(
         "--format",
@@ -196,13 +204,25 @@ def cmd_generate(args: argparse.Namespace) -> int:
     if args.name and args.count > 1:
         raise CliError("--name can only be used with a single settlement", 2)
 
+    if args.profile and args.count > 1:
+        raise CliError("--profile can only be used with a single settlement", 2)
+
     stype = parse_settlement_type(args.type) if args.type else None
     seed = seed_from_text(args.seed_text) if args.seed_text is not None else args.seed
     fmt = args.format or ("full" if args.count == 1 else "summary")
 
+    profile = None
+    if args.profile:
+        try:
+            profile = load_city_profile(args.profile)
+        except ProfileError as exc:
+            raise CliError(f"invalid city profile: {exc}") from exc
+
     generator = EnclaveGenerator()
     if args.count == 1:
-        settlements = [generator.generate_settlement(stype, name=args.name, seed=seed)]
+        settlements = [
+            generator.generate_settlement(stype, name=args.name, seed=seed, profile=profile)
+        ]
     else:
         settlements = generator.generate_multiple(args.count, stype, seed=seed)
 

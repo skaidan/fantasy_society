@@ -1,0 +1,203 @@
+"""City profile: the summary of a watabou city that the TypeScript package writes.
+
+The contract is ``data/city_profiles/city-profile.schema.json`` (see
+``docs/INTEGRATION_DESIGN.md``). The validation here is plain Python, without third-party
+dependencies, and gives the same verdict as the schema; the tests check both together.
+"""
+
+import json
+from collections.abc import Mapping
+from dataclasses import dataclass
+from pathlib import Path
+from typing import Any
+
+PROFILE_VERSION = 1
+
+BUILDING_TYPES = (
+    "noble_estate",
+    "merchant_house",
+    "craftsman_workshop",
+    "common_house",
+    "tenement",
+    "temple",
+    "tavern",
+    "inn",
+    "market",
+    "guardhouse",
+    "administrative",
+    "warehouse",
+    "mill",
+    "forge",
+    "other",
+)
+DISTRICT_TYPES = (
+    "noble",
+    "merchant",
+    "craftsman",
+    "residential",
+    "mixed",
+    "industrial",
+    "temple",
+    "administrative",
+)
+DISTRICT_WEALTH = ("poor", "moderate", "wealthy")
+
+
+class ProfileError(ValueError):
+    """The profile cannot be read or breaks the contract; the message names the field."""
+
+
+@dataclass(frozen=True)
+class ProfileFeatures:
+    """Features of the map."""
+
+    walls: bool
+    river: bool
+    water: bool
+
+
+@dataclass(frozen=True)
+class ProfileDistrict:
+    """A district of the map."""
+
+    id: str
+    name: str
+    type: str
+    wealth: str
+    population: int
+
+
+@dataclass(frozen=True)
+class CityProfile:
+    """What the generator needs to know about a map."""
+
+    name: str
+    seed: int
+    population: int
+    features: ProfileFeatures
+    buildings: Mapping[str, int]
+    districts: tuple[ProfileDistrict, ...]
+    profile_version: int = PROFILE_VERSION
+
+    def count(self, building: str) -> int:
+        """Number of buildings of a type (0 when the map has none)."""
+        return self.buildings.get(building, 0)
+
+
+# -- validation ------------------------------------------------------------
+
+
+def _object(value: Any, path: str, required: tuple[str, ...]) -> dict[str, Any]:
+    if not isinstance(value, dict):
+        raise ProfileError(f"{path}: must be an object")
+    for key in required:
+        if key not in value:
+            raise ProfileError(f"{path}.{key}: missing" if path else f"{key}: missing")
+    return value
+
+
+def _no_extra(data: dict[str, Any], path: str, allowed: tuple[str, ...]) -> None:
+    for key in data:
+        if key not in allowed:
+            raise ProfileError(f"{path}.{key}: unknown field" if path else f"{key}: unknown field")
+
+
+def _integer(value: Any, path: str, minimum: int | None) -> int:
+    # bool is a subclass of int in Python but not an integer in JSON
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        raise ProfileError(f"{path}: must be an integer")
+    if isinstance(value, float):
+        if not value.is_integer():  # JSON Schema accepts 5.0 as an integer
+            raise ProfileError(f"{path}: must be an integer")
+        value = int(value)
+    if minimum is not None and value < minimum:
+        raise ProfileError(f"{path}: must be at least {minimum}")
+    return value
+
+
+def _text(value: Any, path: str) -> str:
+    if not isinstance(value, str):
+        raise ProfileError(f"{path}: must be a string")
+    if not value:
+        raise ProfileError(f"{path}: must not be empty")
+    return value
+
+
+def _boolean(value: Any, path: str) -> bool:
+    if not isinstance(value, bool):
+        raise ProfileError(f"{path}: must be true or false")
+    return value
+
+
+def _choice(value: Any, path: str, options: tuple[str, ...]) -> str:
+    if not isinstance(value, str) or value not in options:
+        raise ProfileError(f"{path}: must be one of {', '.join(options)}")
+    return value
+
+
+def parse_city_profile(data: Any) -> CityProfile:
+    """Validate a decoded JSON profile and return it; raises ``ProfileError``."""
+    top = ("profileVersion", "name", "seed", "population", "features", "buildings", "districts")
+    root = _object(data, "", top)
+    version = root["profileVersion"]
+    if isinstance(version, bool) or not isinstance(version, (int, float)):
+        raise ProfileError("profileVersion: must be the number 1")
+    if version != PROFILE_VERSION:
+        raise ProfileError(
+            f"profileVersion: unknown version {version!r} (this package reads {PROFILE_VERSION})"
+        )
+    _no_extra(root, "", top)
+
+    name = _text(root["name"], "name")
+    seed = _integer(root["seed"], "seed", None)
+    population = _integer(root["population"], "population", minimum=1)
+
+    flags = ("walls", "river", "water")
+    raw_features = _object(root["features"], "features", flags)
+    _no_extra(raw_features, "features", flags)
+    features = ProfileFeatures(**{k: _boolean(raw_features[k], f"features.{k}") for k in flags})
+
+    raw_buildings = _object(root["buildings"], "buildings", ())
+    _no_extra(raw_buildings, "buildings", BUILDING_TYPES)
+    buildings = {k: _integer(v, f"buildings.{k}", 1) for k, v in raw_buildings.items()}
+
+    raw_districts = root["districts"]
+    if not isinstance(raw_districts, list):
+        raise ProfileError("districts: must be a list")
+    keys = ("id", "name", "type", "wealth", "population")
+    districts = []
+    for i, item in enumerate(raw_districts):
+        where = f"districts[{i}]"
+        raw = _object(item, where, keys)
+        _no_extra(raw, where, keys)
+        districts.append(
+            ProfileDistrict(
+                id=_text(raw["id"], f"{where}.id"),
+                name=_text(raw["name"], f"{where}.name"),
+                type=_choice(raw["type"], f"{where}.type", DISTRICT_TYPES),
+                wealth=_choice(raw["wealth"], f"{where}.wealth", DISTRICT_WEALTH),
+                population=_integer(raw["population"], f"{where}.population", 0),
+            )
+        )
+
+    return CityProfile(
+        name=name,
+        seed=seed,
+        population=population,
+        features=features,
+        buildings=buildings,
+        districts=tuple(districts),
+    )
+
+
+def load_city_profile(path: str | Path) -> CityProfile:
+    """Read and validate a profile file; raises ``ProfileError`` naming the problem."""
+    try:
+        text = Path(path).read_text(encoding="utf-8")
+    except OSError as exc:
+        raise ProfileError(f"cannot read the profile {path}: {exc.strerror or exc}") from exc
+    try:
+        data = json.loads(text)
+    except ValueError as exc:
+        raise ProfileError(f"{path} is not valid JSON: {exc}") from exc
+    return parse_city_profile(data)

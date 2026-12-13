@@ -5,6 +5,7 @@ import random
 from dataclasses import asdict
 from typing import Any
 
+from .city_profile import CityProfile
 from .dice import DiceRoller
 from .generators import GENERATORS
 from .i18n import Language, both_languages
@@ -24,6 +25,17 @@ def settlement_to_dict(settlement: Settlement) -> dict[str, Any]:
     return data
 
 
+def type_for_population(population: int) -> SettlementType:
+    """Settlement type for a population (data/ENCLAVE_ANALYSIS.md); never a post or a fort."""
+    if population <= 1000:
+        return SettlementType.VILLAGE
+    if population <= 15000:
+        return SettlementType.VILLA
+    if population <= 100000:
+        return SettlementType.CITY
+    return SettlementType.CAPITAL
+
+
 class EnclaveGenerator:
     """Main system orchestrating settlement generation"""
 
@@ -35,8 +47,19 @@ class EnclaveGenerator:
         settlement_type: SettlementType | None = None,
         name: str | None = None,
         seed: int | None = None,
+        profile: CityProfile | None = None,
     ) -> Settlement:
-        """Generate a settlement of given type"""
+        """Generate a settlement of given type.
+
+        With a city ``profile`` the map wins over the dice (see ``profile_rules``). An explicit
+        ``settlement_type``, ``name`` or ``seed`` beats the profile's; otherwise the name and
+        seed come from the profile and the type is inferred from its population.
+        """
+        if profile is not None:
+            name = name or profile.name
+            seed = profile.seed if seed is None else seed
+            if settlement_type is None:
+                settlement_type = type_for_population(profile.population)
 
         if settlement_type is None:
             if seed is not None:
@@ -52,7 +75,7 @@ class EnclaveGenerator:
         generator_class = self.generators[settlement_type]
         generator = generator_class(roller)
 
-        return generator.generate(name=name)
+        return generator.generate(name=name, profile=profile)
 
     def generate_multiple(
         self,
