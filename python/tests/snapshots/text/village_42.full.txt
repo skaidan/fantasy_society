@@ -1,5 +1,5 @@
 ==========================================================================================
-                                  SETTLEMENT: Mevarwood
+                                  SETTLEMENT: Ildrenwood
 ==========================================================================================
 
 BASIC INFORMATION
@@ -50,7 +50,7 @@ MODIFIERS
 
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
-Village: Mevarwood
+Village: Ildrenwood
 
 LOCATION: Forest - Woodland resources
 AGE: Recent

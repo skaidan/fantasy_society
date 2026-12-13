@@ -335,7 +335,7 @@ def test_names_rarely_collide(system, stype):
 def test_the_name_seam_rules():
     assert names_module.join_parts("vela", "ia") is None  # not a stem: no vowel dropped
     assert names_module.join_parts("silver", "fair") == "Silverfair"
-    assert join_parts("salt", "ton") is None  # no doubled letter at the seam
+    assert names_module.join_parts("salt", "ton") is None  # no doubled letter at the seam
     assert names_module.join_parts("moss", "stand") is None  # three s in a row
     assert names_module.join_parts("belan", "hold") == "Belanhold"
     assert names_module.join_parts("belan", "ia") == "Belania"

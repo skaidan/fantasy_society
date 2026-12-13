@@ -1,5 +1,5 @@
 ==========================================================================================
-                                  SETTLEMENT: Gadelwaste
+                                  SETTLEMENT: Drethwaste
 ==========================================================================================
 
 BASIC INFORMATION
@@ -45,7 +45,7 @@ STEP 3: ESTABLISHMENTS
 
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
-Villa: Gadelwaste
+Villa: Drethwaste
 
 LOCATION: Desert
 AGE: Recent

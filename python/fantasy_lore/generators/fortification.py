@@ -217,7 +217,7 @@ TACTICAL POSITION:
 ORDER & RESOURCES:
 {FORTIFICATION_CRIME_EN[s.crime_rate.label]} {FORTIFICATION_WEALTH_EN[s.wealth.label]}
 
-MILITARY INFRASTRUCTURE:
+{self._districts_en()}MILITARY INFRASTRUCTURE:
 Key facilities include {join_en([f"the {f.lower()}" for f in d.military_features])} for defensive operations{support_clause}.
 
 SERVICES & AMENITIES:
@@ -291,7 +291,7 @@ POSICIÓN TÁCTICA:
 ORDEN Y RECURSOS:
 {FORTIFICATION_CRIME_ES[s.crime_rate.label]} {FORTIFICATION_WEALTH_ES[s.wealth.label]}
 
-INFRAESTRUCTURA MILITAR:
+{self._districts_es()}INFRAESTRUCTURA MILITAR:
 Entre sus instalaciones clave figuran {join_es([FORTIFICATION_FEATURES_ES[f] for f in d.military_features])}, pensadas para las operaciones defensivas{support_clause}.
 
 SERVICIOS Y COMODIDADES:

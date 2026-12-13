@@ -91,10 +91,13 @@ SPECIALTY: Military Center - Strategic garrison
 
 This large city is divided into 4 distinct districts:
 
-  - Common District: Large, Moderate
-  - Merchant District: Medium, Moderate
-  - Administrative Center: Medium, Moderate
-  - Temple Quarter: Small, Rich
+The Common District, with a large population, is mostly homes, lived in without fuss.
+
+The Merchant District makes its living from buying and selling, without getting rich; it has a middling population.
+
+The Administrative Center, with a middling population, lives by administration and official business, on a steady salary.
+
+The Temple Quarter is a wealthy place of worship; its population is small.
 
 COMMUNITY:
 - Visitor Flow: Very High - Major destination

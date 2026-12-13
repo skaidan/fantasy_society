@@ -184,7 +184,7 @@ This {str(s.size).lower()} village {VILLAGE_PRODUCTION_EN[s.specialty.label]}.
 {VILLAGE_DEMOGRAPHICS_EN[s.demographics.label]} {VILLAGE_DENSITY_EN[s.population_density.label]}
 {VILLAGE_WEALTH_EN[s.wealth.label]} {VILLAGE_ATTITUDE_EN[s.attitude.label]}{adversity_text}
 
-COMMUNITY:
+{self._districts_en()}COMMUNITY:
 - Visitor Flow: {s.visitor_flow}
 - Leadership: {s.leadership}
 - Law Enforcement: {s.law_enforcement}
@@ -217,7 +217,7 @@ Este pueblo, de tamaño {self._es_prose(s.size, "size")}, {VILLAGE_PRODUCTION_ES
 {VILLAGE_DEMOGRAPHICS_ES[s.demographics.label]} {VILLAGE_DENSITY_ES[s.population_density.label]}
 {VILLAGE_WEALTH_ES[s.wealth.label]} {VILLAGE_ATTITUDE_ES[s.attitude.label]}{adversity_text}
 
-COMUNIDAD:
+{self._districts_es()}COMUNIDAD:
 - Afluencia de visitantes: {self._es(s.visitor_flow, "visitor_flow")}
 - Liderazgo: {self._es(s.leadership, "leadership")}
 - Fuerzas del orden: {self._es(s.law_enforcement, "law_enforcement")}
