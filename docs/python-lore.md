@@ -248,16 +248,22 @@ settlement type.
 
 ### Districts
 
-Every settlement with `districts` gets a "DISTRICTS" / "DISTRITOS" section: one paragraph of one
-to three sentences per district, in order (a city keeps its introduction and replaces the old
-list; the other types place it before their community, population or military-infrastructure
-section). `fantasy_lore/district_lore.py` is shared by all types. A paragraph tells only what is
-stored: the name, the type (a rolled district takes its flavour from an explicit dictionary of
-its name, and map names decide nothing), the wealth (`character`) and the exact `inhabitants`
-when known, otherwise the size. With 0 inhabitants it says that nobody lives there; with 1 it
-is singular; thousands are plain digits (`12345`), as in the rest of the lore. A repeated name
-reads as "another district called X". The wording rotates by counting (no dice), so consecutive
-paragraphs open differently and the English and Spanish texts use the same variants. A
+Every settlement with `districts` gets a "DISTRICTS" / "DISTRITOS" section: one paragraph per
+district, in order, separated by blank lines (a city keeps its introduction and replaces the old
+list; the other types place the section before their community, population or
+military-infrastructure section). `fantasy_lore/district_lore.py` is shared by all types.
+
+A paragraph is one or two connected sentences written for the district's type and wealth
+(`BODIES`, English and Spanish side by side, so index `k` says the same in both), with the name
+and the population worked into the sentence. It tells only what is stored: the type, the wealth
+(`character`) and the exact `inhabitants` when known, otherwise the size. A rolled district has
+no type: its flavour, article and number come from its name (`ROLLED`), and it is named with an
+article ("The Harbor", "El Puerto", "Los Barrios bajos"). Names of a map are proper names and
+decide nothing. With 0 inhabitants it says that nobody lives there; with 1 it is singular;
+thousands are plain digits (`12345`), as in the rest of the lore. A repeated name reads "A second
+district called X" / "Otro distrito llamado X". The variant is chosen by counting (no dice):
+the first unused sentence of the type and wealth, preferring a different shape from the previous
+paragraph, so neighbours differ and the English and Spanish texts use the same variants. A
 settlement without districts shows no section.
 
 ## City profiles

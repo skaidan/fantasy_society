@@ -87,7 +87,7 @@ class SettlementGenerator(ABC):
         districts = self.settlement.districts
         if not districts:
             return ""
-        paragraphs = "\n".join(district_paragraphs(districts, language))
+        paragraphs = "\n\n".join(district_paragraphs(districts, language))
         return f"{heading}:\n{paragraphs}\n\n"
 
     def _districts_en(self) -> str:

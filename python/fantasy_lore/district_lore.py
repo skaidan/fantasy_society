@@ -2,17 +2,20 @@
 
 Only what is stored is told: the name, the type, the wealth (``character``), the size
 (``population``) and the exact ``inhabitants`` when the district comes from a city profile.
-The type gives generic colour ("trade sets its pace"), never specific facts. Districts that
-were rolled have no type: their flavour comes from their name through ``ROLLED_FLAVOUR``.
-Names of a map are proper names and are never translated or used to infer anything.
+The type and the wealth give generic colour, never specific facts. Districts that were rolled
+have no type: their flavour comes from their name through ``ROLLED`` (which also stores the
+Spanish article and the number), and they are named with an article ("The Harbor", "El
+Puerto"). Names of a map are proper names: never translated, never used to infer anything.
 
-A paragraph is an identity sentence (opening, rotating), a colour sentence from the type and a
-wealth sentence. The variant of each is chosen without dice: how many districts of this
-settlement already used the same type and wealth picks the colour and wealth variant, and the
-opening rotates so that neighbours never begin alike. English and Spanish share the indices,
-so both languages say the same thing.
+Every flavour and wealth has its own complete sentences (``BODIES``, English and Spanish side
+by side, so index ``k`` says the same in both). A sentence has a ``{name}`` slot and one slot
+for the population: ``{app}`` (an aside after the name, ", with 545 inhabitants,") or
+``{tail}`` (a closing clause, "; 545 people live there"). The variant is chosen without dice,
+by counting what the settlement already used, so no two districts read the same while variants
+remain and neighbours do not take the same shape.
 """
 
+import re
 from dataclasses import dataclass
 
 from .city_profile import DISTRICT_TYPES
@@ -22,19 +25,20 @@ from .models import District
 # Flavours: the types of a profile plus two that rolled names can name outright
 FLAVOURS = (*DISTRICT_TYPES, "harbor", "military")
 
-# Rolled districts have no type: the flavour comes from the name of CITY_DISTRICT_TYPES
-ROLLED_FLAVOUR = {
-    "Noble Quarter": "noble",
-    "Merchant District": "merchant",
-    "Common District": "residential",
-    "Harbor": "harbor",
-    "Temple Quarter": "temple",
-    "Craftsman District": "craftsman",
-    "Market Square": "merchant",
-    "Slums": "residential",
-    "Administrative Center": "administrative",
-    "Military Quarter": "military",
+# Rolled districts have no type: name -> (flavour, Spanish article, plural)
+ROLLED = {
+    "Noble Quarter": ("noble", "El", False),
+    "Merchant District": ("merchant", "El", False),
+    "Common District": ("residential", "El", False),
+    "Harbor": ("harbor", "El", False),
+    "Temple Quarter": ("temple", "El", False),
+    "Craftsman District": ("craftsman", "El", False),
+    "Market Square": ("merchant", "La", False),
+    "Slums": ("residential", "Los", True),
+    "Administrative Center": ("administrative", "El", False),
+    "Military Quarter": ("military", "El", False),
 }
+ROLLED_FLAVOUR = {name: flavour for name, (flavour, _, _) in ROLLED.items()}
 
 WEALTHS = ("Rich", "Moderate", "Poor")
 
@@ -59,384 +63,675 @@ KIND_ES = {
     "temple": ("un distrito de templos", "distrito de templos"),
     "administrative": ("un distrito administrativo", "distrito administrativo"),
 }
-GENERIC_KIND = {Language.EN: ("a district", "district"), Language.ES: ("un distrito", "distrito")}
 
-# Colour of each flavour: wealth-neutral and free of specific facts (3 variants each)
-COLOUR_EN = {
-    "noble": [
-        "Titles and old privilege set its tone.",
-        "It is where rank counts for most.",
-        "Rank and lineage matter more here than elsewhere.",
+# Complete sentences per (flavour, wealth), as (English, Spanish) pairs. "[is|are]" agrees with
+# a plural name ("The Slums"); only the residential sentences need it.
+BODIES: dict[tuple[str, str], list[tuple[str, str]]] = {
+    ("noble", "Rich"): [
+        (
+            "{name}{app} lives in the shadow of old titles, and money shows plainly.",
+            "{name}{app} vive a la sombra de sus títulos, y el dinero se nota por todas partes.",
+        ),
+        (
+            "{name} is where rank and fortune meet{tail}.",
+            "{name} es donde se dan la mano el rango y la fortuna{tail}.",
+        ),
+        (
+            "{name}{app} carries its rank lightly, with plenty of money behind it.",
+            "{name}{app} lleva su rango con soltura, con mucho dinero detrás.",
+        ),
     ],
-    "merchant": [
-        "Trade sets its pace.",
-        "Buying and selling drive its days.",
-        "Commerce is the business of the district.",
+    ("noble", "Moderate"): [
+        (
+            "{name}{app} holds on to its titles, though the money is only moderate.",
+            "{name}{app} conserva sus títulos, aunque el dinero es solo moderado.",
+        ),
+        (
+            "{name} is a place of rank, though not of great riches{tail}.",
+            "{name} es un lugar de rango, aunque no de grandes riquezas{tail}.",
+        ),
+        (
+            "{name}{app} keeps up the manners of rank on an ordinary income.",
+            "{name}{app} mantiene los modales del rango con unos ingresos corrientes.",
+        ),
     ],
-    "craftsman": [
-        "Skilled trades give it its character.",
-        "Crafts are the district's stock in trade.",
-        "Work done by hand defines it.",
+    ("noble", "Poor"): [
+        (
+            "{name}{app} still has its titles, but little money to go with them.",
+            "{name}{app} conserva sus títulos, pero con poco dinero que los acompañe.",
+        ),
+        (
+            "{name} is a seat of rank fallen on hard times{tail}.",
+            "{name} es un lugar de rango venido a menos{tail}.",
+        ),
+        (
+            "{name}{app} clings to old privilege while its purse runs thin.",
+            "{name}{app} se aferra a los viejos privilegios mientras la bolsa se vacía.",
+        ),
     ],
-    "residential": [
-        "Its streets are given over mostly to homes.",
-        "It is a place to live rather than to trade or toil.",
-        "Everyday home life defines it.",
+    ("merchant", "Rich"): [
+        (
+            "{name}{app} lives by trade and has grown rich on it.",
+            "{name}{app} vive del comercio y ha hecho fortuna con él.",
+        ),
+        (
+            "{name} has prospered on trade, and it shows{tail}.",
+            "{name} ha prosperado con el comercio, y se nota{tail}.",
+        ),
+        (
+            "{name}{app} is a place of brisk, profitable business.",
+            "{name}{app} es un lugar de negocios ágiles y provechosos.",
+        ),
     ],
-    "mixed": [
-        "Homes, trade and work share its streets.",
-        "No single activity dominates it.",
-        "It has a little of everything.",
+    ("merchant", "Moderate"): [
+        (
+            "{name}{app} lives by trade and earns enough to keep going.",
+            "{name}{app} vive pendiente del comercio y saca de él lo justo para mantenerse.",
+        ),
+        (
+            "{name} makes its living from buying and selling, without getting rich{tail}.",
+            "{name} se gana la vida comprando y vendiendo, sin enriquecerse{tail}.",
+        ),
+        (
+            "{name}{app} does steady business and keeps its head above water.",
+            "{name}{app} hace negocios sin sobresaltos y se mantiene a flote.",
+        ),
+        (
+            "{name} buys and sells for a fair return{tail}.",
+            "{name} compra y vende por un beneficio razonable{tail}.",
+        ),
+        (
+            "{name} lives on commerce and ordinary profits{tail}.",
+            "{name} vive del comercio y de beneficios corrientes{tail}.",
+        ),
+        (
+            "{name}{app} trades steadily and lives comfortably enough on it.",
+            "{name}{app} comercia con regularidad y vive de ello sin apuros.",
+        ),
     ],
-    "industrial": [
-        "Industry sets its rhythm.",
-        "Work and production define it.",
-        "It is built around labor and output.",
+    ("merchant", "Poor"): [
+        (
+            "{name}{app} depends on trade, but there is little profit in it.",
+            "{name}{app} depende del comercio, pero deja poco beneficio.",
+        ),
+        (
+            "{name} trades hard for small returns{tail}.",
+            "{name} comercia con esfuerzo para ganar poco{tail}.",
+        ),
+        (
+            "{name}{app} gets by on small deals and thin margins.",
+            "{name}{app} sobrevive a base de pequeños tratos y márgenes escasos.",
+        ),
     ],
-    "temple": [
-        "Faith is at the heart of its life.",
-        "Worship and religious life give it its character.",
-        "Devotion shapes its days.",
+    ("craftsman", "Rich"): [
+        (
+            "{name}{app} is a place of skilled hands, and good work has made it prosperous.",
+            "{name}{app} es un lugar de manos hábiles, y el buen oficio lo ha hecho próspero.",
+        ),
+        (
+            "{name} is prized for its skilled trades and paid well for them{tail}.",
+            "{name} es apreciado por sus oficios y cobra bien por ellos{tail}.",
+        ),
+        (
+            "{name}{app} turns craft into comfortable wealth.",
+            "{name}{app} convierte el oficio en una riqueza holgada.",
+        ),
     ],
-    "administrative": [
-        "Administration and official business set its tone.",
-        "The business of governing is done here.",
-        "Order and procedure rule its days.",
+    ("craftsman", "Moderate"): [
+        (
+            "{name}{app} lives by skilled work and makes a fair living at it.",
+            "{name}{app} vive de los oficios y se gana con ellos un sustento digno.",
+        ),
+        (
+            "{name} works with its hands and earns a modest, steady wage{tail}.",
+            "{name} trabaja con las manos y cobra un jornal modesto pero seguro{tail}.",
+        ),
+        (
+            "{name}{app} is a place of workshops and ordinary means.",
+            "{name}{app} es un lugar de talleres y medios corrientes.",
+        ),
+        (
+            "{name} earns its bread with skilled hands{tail}.",
+            "{name} se gana el pan con manos hábiles{tail}.",
+        ),
     ],
-    "harbor": [
-        "The sea and the trade it brings shape its days.",
-        "Life here follows the rhythm of the water.",
-        "It is a district turned toward the water.",
+    ("craftsman", "Poor"): [
+        (
+            "{name}{app} has skilled trades, but they pay little.",
+            "{name}{app} tiene oficios hábiles, pero pagan poco.",
+        ),
+        (
+            "{name} works hard at its crafts for very little money{tail}.",
+            "{name} trabaja duro en sus oficios por muy poco dinero{tail}.",
+        ),
+        (
+            "{name}{app} makes things well and sells them cheap.",
+            "{name}{app} hace las cosas bien y las vende baratas.",
+        ),
     ],
-    "military": [
-        "Discipline and order set its tone.",
-        "Soldiers and their duties shape its days.",
-        "It is a district organized around defense.",
+    ("residential", "Rich"): [
+        (
+            "{name}{app} [is|are] a place of fine homes and quiet comfort.",
+            "{name}{app} [es|son] un lugar de buenas casas y comodidad tranquila.",
+        ),
+        (
+            "{name} [offers|offer] comfortable living to those who can afford it{tail}.",
+            "{name} [ofrece|ofrecen] una vida cómoda a quien puede pagarla{tail}.",
+        ),
+        (
+            "{name}{app} [is|are] almost all well-kept homes.",
+            "{name}{app} [es|son] casi todo viviendas bien cuidadas.",
+        ),
     ],
-}
-COLOUR_ES = {
-    "noble": [
-        "Los títulos y los viejos privilegios marcan su tono.",
-        "Es donde más cuenta el rango.",
-        "El rango y el linaje pesan aquí más que en otras partes.",
+    ("residential", "Moderate"): [
+        (
+            "{name}{app} [is|are] mostly homes, lived in without fuss.",
+            "{name}{app} [es|son] sobre todo viviendas, donde se vive sin sobresaltos.",
+        ),
+        (
+            "{name} [houses|house] ordinary households on ordinary means{tail}.",
+            "{name} [alberga|albergan] hogares corrientes con medios corrientes{tail}.",
+        ),
+        (
+            "{name}{app} [is|are] a quiet place to live, with just enough to go round.",
+            "{name}{app} [es|son] un lugar tranquilo donde vivir, con lo justo para todos.",
+        ),
+        (
+            "{name}{app} [is|are] residential through and through, and gets by without worry.",
+            "{name}{app} [es|son] residencial de cabo a rabo, y se vive sin apuros.",
+        ),
     ],
-    "merchant": [
-        "El comercio marca su ritmo.",
-        "Comprar y vender mueven sus días.",
-        "El comercio es el negocio del distrito.",
+    ("residential", "Poor"): [
+        (
+            "{name}{app} [gives|give] shelter to people with very little money.",
+            "{name}{app} [da|dan] techo a gente con muy poco dinero.",
+        ),
+        (
+            "{name} [is|are] all homes and hard times{tail}.",
+            "{name} [es|son] todo viviendas y estrecheces{tail}.",
+        ),
+        (
+            "{name}{app} [makes|make] do with very little.",
+            "{name}{app} [se las arregla|se las arreglan] con muy poco.",
+        ),
     ],
-    "craftsman": [
-        "Los oficios le dan su carácter.",
-        "La artesanía es el pan de cada día del distrito.",
-        "El trabajo hecho a mano lo define.",
+    ("mixed", "Rich"): [
+        (
+            "{name}{app} mixes homes, trade and craft, and all of it pays well.",
+            "{name}{app} mezcla viviendas, comercio y oficios, y todo ello rinde bien.",
+        ),
+        (
+            "{name} has a bit of everything and money to spare{tail}.",
+            "{name} tiene de todo un poco y dinero de sobra{tail}.",
+        ),
+        ("{name}{app} is varied and well off.", "{name}{app} es variado y acomodado."),
     ],
-    "residential": [
-        "Sus calles se dedican sobre todo a viviendas.",
-        "Es un lugar para vivir más que para comerciar o trabajar.",
-        "La vida doméstica de cada día lo define.",
+    ("mixed", "Moderate"): [
+        (
+            "{name}{app} mixes homes, workshops and trade without any of them standing out.",
+            "{name}{app} mezcla viviendas, talleres y comercio sin que nada destaque.",
+        ),
+        ("{name} has a little of everything{tail}.", "{name} tiene un poco de todo{tail}."),
+        (
+            "{name}{app} is neither one thing nor another, and gets by.",
+            "{name}{app} no es una cosa ni otra, y se las arregla.",
+        ),
+        (
+            "{name} answers to no single trade{tail}.",
+            "{name} no depende de un solo oficio{tail}.",
+        ),
+        (
+            "{name}{app} gives ordinary people ordinary work.",
+            "{name}{app} da trabajo corriente a gente corriente.",
+        ),
+        (
+            "{name}{app} is a patchwork of uses, and a bearable one.",
+            "{name}{app} es un mosaico de usos, y bastante llevadero.",
+        ),
+        ("{name} lives a little off everything{tail}.", "{name} vive un poco de todo{tail}."),
+        (
+            "{name}{app} is plain and busy, with enough to live on.",
+            "{name}{app} es sencillo y trajinado, con lo suficiente para vivir.",
+        ),
+        (
+            "{name} ticks along, neither rich nor poor{tail}.",
+            "{name} sigue su curso, ni rico ni pobre{tail}.",
+        ),
+        (
+            "{name}{app} earns its keep from whatever comes along.",
+            "{name}{app} se gana el pan con lo que va saliendo.",
+        ),
     ],
-    "mixed": [
-        "Viviendas, comercio y trabajo comparten sus calles.",
-        "Ninguna actividad domina sobre las demás.",
-        "Tiene un poco de todo.",
+    ("mixed", "Poor"): [
+        (
+            "{name}{app} mixes homes and work, and neither pays much.",
+            "{name}{app} mezcla viviendas y trabajo, y ninguno da mucho.",
+        ),
+        (
+            "{name} has a little of everything and not much money{tail}.",
+            "{name} tiene de todo un poco y poco dinero{tail}.",
+        ),
+        ("{name}{app} is varied and hard up.", "{name}{app} es variado y anda escaso de dinero."),
     ],
-    "industrial": [
-        "La industria marca su ritmo.",
-        "El trabajo y la producción lo definen.",
-        "Se organiza en torno al trabajo y la producción.",
+    ("industrial", "Rich"): [
+        (
+            "{name}{app} runs on industry, and industry has paid it well.",
+            "{name}{app} funciona a base de industria, y la industria le ha pagado bien.",
+        ),
+        (
+            "{name} makes things in bulk and makes money doing it{tail}.",
+            "{name} produce en cantidad y gana dinero con ello{tail}.",
+        ),
+        (
+            "{name}{app} is a prosperous place of heavy work.",
+            "{name}{app} es un lugar próspero de trabajo duro.",
+        ),
     ],
-    "temple": [
-        "La fe está en el corazón de su vida.",
-        "El culto y la vida religiosa le dan su carácter.",
-        "La devoción marca sus días.",
+    ("industrial", "Moderate"): [
+        (
+            "{name}{app} lives by industry and earns a fair wage from it.",
+            "{name}{app} vive de la industria y saca de ella un jornal razonable.",
+        ),
+        (
+            "{name} is given over to production, on ordinary means{tail}.",
+            "{name} se dedica a producir, con medios corrientes{tail}.",
+        ),
+        (
+            "{name}{app} works steadily and is paid steadily.",
+            "{name}{app} trabaja con constancia y cobra con regularidad.",
+        ),
     ],
-    "administrative": [
-        "La administración y los asuntos oficiales marcan su tono.",
-        "Aquí se despachan los asuntos de gobierno.",
-        "El orden y los trámites gobiernan sus días.",
+    ("industrial", "Poor"): [
+        (
+            "{name}{app} labours hard in industry for little pay.",
+            "{name}{app} trabaja duro en la industria por poca paga.",
+        ),
+        (
+            "{name} lives by hard industrial work and has little to show for it{tail}.",
+            "{name} vive del duro trabajo industrial y tiene poco que mostrar{tail}.",
+        ),
+        (
+            "{name}{app} is all work and short of money.",
+            "{name}{app} es todo trabajo y escasez de dinero.",
+        ),
     ],
-    "harbor": [
-        "El mar y el comercio que trae marcan sus días.",
-        "La vida aquí sigue el ritmo del agua.",
-        "Es un distrito vuelto hacia el agua.",
+    ("temple", "Rich"): [
+        (
+            "{name}{app} lives for its faith, and faith has made it rich.",
+            "{name}{app} vive para su fe, y la fe lo ha enriquecido.",
+        ),
+        (
+            "{name} is a wealthy place of worship{tail}.",
+            "{name} es un próspero lugar de culto{tail}.",
+        ),
+        (
+            "{name}{app} keeps its devotion in comfort.",
+            "{name}{app} vive su devoción con holgura.",
+        ),
     ],
-    "military": [
-        "La disciplina y el orden marcan su tono.",
-        "Los soldados y sus deberes marcan sus días.",
-        "Es un distrito organizado en torno a la defensa.",
+    ("temple", "Moderate"): [
+        (
+            "{name}{app} lives by its faith, on modest means.",
+            "{name}{app} vive de su fe, con medios modestos.",
+        ),
+        (
+            "{name} turns on its faith, and there is enough to go round{tail}.",
+            "{name} gira en torno a su fe, y hay lo suficiente para todos{tail}.",
+        ),
+        (
+            "{name}{app} is quiet, devout and comfortable enough.",
+            "{name}{app} es tranquilo, devoto y bastante llevadero.",
+        ),
+    ],
+    ("temple", "Poor"): [
+        (
+            "{name}{app} has its faith and little else.",
+            "{name}{app} tiene su fe y poco más.",
+        ),
+        ("{name} is devout and poor{tail}.", "{name} es devoto y pobre{tail}."),
+        (
+            "{name}{app} gives its faith more than it can spare.",
+            "{name}{app} da a su fe más de lo que le sobra.",
+        ),
+    ],
+    ("administrative", "Rich"): [
+        (
+            "{name}{app} lives by offices and procedure, and offices are well paid.",
+            "{name}{app} vive de los cargos y los trámites, y los cargos se pagan bien.",
+        ),
+        (
+            "{name} is a well-funded seat of administration{tail}.",
+            "{name} es una sede administrativa bien dotada{tail}.",
+        ),
+        (
+            "{name}{app} governs from comfort.",
+            "{name}{app} administra desde la holgura.",
+        ),
+    ],
+    ("administrative", "Moderate"): [
+        (
+            "{name}{app} lives by administration and official business, on a steady salary.",
+            "{name}{app} vive de la administración y los asuntos oficiales, con sueldo fijo.",
+        ),
+        (
+            "{name} is where the paperwork gets done{tail}.",
+            "{name} es donde se despacha el papeleo{tail}.",
+        ),
+        (
+            "{name}{app} keeps the machinery of government running, for ordinary pay.",
+            "{name}{app} mantiene en marcha la maquinaria del gobierno, por un sueldo corriente.",
+        ),
+    ],
+    ("administrative", "Poor"): [
+        (
+            "{name}{app} handles official business on a poor budget.",
+            "{name}{app} despacha los asuntos oficiales con un presupuesto escaso.",
+        ),
+        (
+            "{name} is an administrative district short of funds{tail}.",
+            "{name} es un distrito administrativo escaso de fondos{tail}.",
+        ),
+        (
+            "{name}{app} shuffles papers for poor wages.",
+            "{name}{app} mueve papeles por sueldos pobres.",
+        ),
+    ],
+    ("harbor", "Rich"): [
+        (
+            "{name}{app} lives from the sea and the trade it brings, and prospers.",
+            "{name}{app} vive del mar y del comercio que trae, y prospera.",
+        ),
+        (
+            "{name} has grown rich on seagoing trade{tail}.",
+            "{name} se ha enriquecido con el comercio marítimo{tail}.",
+        ),
+        (
+            "{name}{app} faces the sea and does well by it.",
+            "{name}{app} mira al mar y le saca buen provecho.",
+        ),
+    ],
+    ("harbor", "Moderate"): [
+        (
+            "{name}{app} lives from the sea and the trade it brings, without getting rich.",
+            "{name}{app} vive del mar y del comercio que trae, sin enriquecerse.",
+        ),
+        (
+            "{name} makes a fair living from the sea and what it brings{tail}.",
+            "{name} se gana un sustento digno con el mar y lo que trae{tail}.",
+        ),
+        (
+            "{name}{app} follows the sea and earns an ordinary living.",
+            "{name}{app} sigue al mar y gana un sustento corriente.",
+        ),
+    ],
+    ("harbor", "Poor"): [
+        (
+            "{name}{app} lives from the sea, and the sea pays little.",
+            "{name}{app} vive del mar, y el mar paga poco.",
+        ),
+        (
+            "{name} is a seafaring district with little money{tail}.",
+            "{name} es un distrito marinero con poco dinero{tail}.",
+        ),
+        (
+            "{name}{app} scrapes a living from the sea and the trade it brings.",
+            "{name}{app} se saca el sustento del mar y del comercio que trae.",
+        ),
+    ],
+    ("military", "Rich"): [
+        (
+            "{name}{app} is a place of military life, and a well-funded one.",
+            "{name}{app} es un lugar de vida militar, bien dotado.",
+        ),
+        (
+            "{name} keeps military order, and has the money to pay for it{tail}.",
+            "{name} guarda el orden militar, y tiene dinero para pagarlo{tail}.",
+        ),
+        (
+            "{name}{app} lives by discipline and has the funds for it.",
+            "{name}{app} vive de la disciplina y tiene fondos para ella.",
+        ),
+    ],
+    ("military", "Moderate"): [
+        (
+            "{name}{app} lives by discipline and duty, on ordinary pay.",
+            "{name}{app} vive de la disciplina y el deber, con una paga corriente.",
+        ),
+        (
+            "{name} is shaped by military life and kept on a steady budget{tail}.",
+            "{name} se rige por la vida militar, con un presupuesto regular{tail}.",
+        ),
+        (
+            "{name}{app} keeps order on ordinary means.",
+            "{name}{app} mantiene el orden con medios corrientes.",
+        ),
+    ],
+    ("military", "Poor"): [
+        (
+            "{name}{app} lives by duty on short pay.",
+            "{name}{app} vive del deber con paga escasa.",
+        ),
+        (
+            "{name} is a military district with a lean purse{tail}.",
+            "{name} es un distrito militar de bolsa flaca{tail}.",
+        ),
+        (
+            "{name}{app} keeps discipline despite the lack of money.",
+            "{name}{app} mantiene la disciplina pese a la falta de dinero.",
+        ),
     ],
 }
 
-# Wealth sentences (5 variants each); they say nothing about how many people live there
-WEALTH_EN = {
-    "Rich": [
-        "Money is plentiful.",
-        "Wealth is plain to see.",
-        "The district is well off.",
-        "Coin flows freely.",
-        "Prosperity marks the place.",
-    ],
-    "Moderate": [
-        "Means are modest but steady.",
-        "Life is neither lavish nor desperate.",
-        "There is enough money to get by.",
-        "The district gets by on ordinary means.",
-        "Fortunes here are ordinary.",
-    ],
-    "Poor": [
-        "Money is scarce.",
-        "Times are lean in these streets.",
-        "Coin is hard to come by.",
-        "Poverty marks the place.",
-        "Little money changes hands.",
-    ],
-}
-WEALTH_ES = {
-    "Rich": [
-        "El dinero abunda.",
-        "La riqueza salta a la vista.",
-        "El distrito vive con holgura.",
-        "El dinero corre con libertad.",
-        "La prosperidad marca el lugar.",
-    ],
-    "Moderate": [
-        "Los medios son modestos pero estables.",
-        "La vida no es ni lujosa ni desesperada.",
-        "Hay dinero suficiente para ir tirando.",
-        "El distrito se las arregla con medios corrientes.",
-        "Las fortunas son corrientes.",
-    ],
-    "Poor": [
-        "El dinero escasea.",
-        "Los tiempos son duros en estas calles.",
-        "Cuesta conseguir dinero.",
-        "La pobreza marca el lugar.",
-        "Apenas circula dinero.",
-    ],
-}
-
-# Wealth of a district where nobody lives: told of the district, never of its residents
-WEALTH_EMPTY_EN = {
-    "Rich": [
-        "It is classed as a wealthy district.",
-        "It ranks as a wealthy district.",
-        "Its standing is wealthy.",
-    ],
-    "Moderate": [
-        "It is classed as a district of moderate means.",
-        "It ranks as a district of moderate means.",
-        "Its standing is that of moderate means.",
-    ],
-    "Poor": [
-        "It is classed as a poor district.",
-        "It ranks as a poor district.",
-        "Its standing is poor.",
-    ],
-}
-WEALTH_EMPTY_ES = {
-    "Rich": [
-        "Está clasificado como un distrito acomodado.",
-        "Figura entre los distritos acomodados.",
-        "Su posición es la de un distrito acomodado.",
-    ],
-    "Moderate": [
-        "Está clasificado como un distrito de recursos moderados.",
-        "Figura entre los distritos de recursos moderados.",
-        "Su posición es la de un distrito de recursos moderados.",
-    ],
-    "Poor": [
-        "Está clasificado como un distrito humilde.",
-        "Figura entre los distritos humildes.",
-        "Su posición es la de un distrito humilde.",
-    ],
-}
-
-OPENINGS = 4  # identity-sentence templates per language (indices are shared)
-COLOURS = 3
-WEALTH_VARIANTS = 5
-EMPTY_WEALTH_VARIANTS = 3
-
-# Identity sentences. Placeholders: {name}, {a_kind}, {kind}, {tail}, {lead}, {has}
-OPENING_EN = [
-    "{name} is {a_kind}, {tail}.",
-    "{lead}, {name} is {a_kind}.",
-    "{name}, {a_kind}, {has}.",
-    "The {kind} of {name} {has}.",
-]
-OPENING_ES = [
-    "{name} es {a_kind}, {tail}.",
-    "{lead}, {name} es {a_kind}.",
-    "{name}, {a_kind}, {has}.",
-    "El {kind} de {name} {has}.",
-]
-# the same, for a district whose name an earlier district of the settlement already has
-OPENING_REPEAT_EN = [
-    "Another district is also called {name}: {a_kind}, {tail}.",
-    "{lead}, another district called {name} is {a_kind}.",
-    "Another district called {name}, {a_kind}, {has}.",
-    "Another {kind} also goes by the name {name} and {has}.",
-]
-OPENING_REPEAT_ES = [
-    "Otro distrito se llama también {name}: es {a_kind}, {tail}.",
-    "{lead}, otro distrito llamado {name} es {a_kind}.",
-    "Otro distrito llamado {name}, {a_kind}, {has}.",
-    "Otro {kind} más lleva el nombre de {name} y {has}.",
-]
-# districts where nobody lives
+# A district nobody lives in: ({name}, {mid} = name inside a sentence, {desc} = kind and wealth)
 EMPTY_EN = [
-    "{name} is {a_kind} where nobody lives.",
-    "Nobody lives in {name}, {a_kind}.",
-    "{name}, {a_kind}, has no inhabitants.",
-    "The {kind} of {name} is home to no one.",
+    "Nobody lives in {mid}, {desc}, which stands empty.",
+    "{name} is {desc} that nobody calls home.",
+    "{name}, {desc}, has no inhabitants.",
+    "{name} stands empty: {desc}, with nobody living in it.",
 ]
 EMPTY_ES = [
-    "{name} es {a_kind} donde no vive nadie.",
-    "En {name}, {a_kind}, no vive nadie.",
-    "{name}, {a_kind}, no tiene habitantes.",
-    "El {kind} de {name} no cuenta con habitantes.",
+    "Nadie vive en {mid}, {desc}, que permanece vacío.",
+    "{name} es {desc} en el que no vive nadie.",
+    "{name}, {desc}, no tiene habitantes.",
+    "{name} está vacío: {desc} sin un solo habitante.",
 ]
-EMPTY_REPEAT_EN = [
-    "Another district called {name} is {a_kind} where nobody lives.",
-    "Nobody lives in another district called {name}, {a_kind}.",
-    "Another district called {name}, {a_kind}, has no inhabitants.",
-    "Another {kind} also goes by the name {name} and is home to no one.",
-]
-EMPTY_REPEAT_ES = [
-    "Otro distrito llamado {name} es {a_kind} donde no vive nadie.",
-    "En otro distrito llamado {name}, {a_kind}, no vive nadie.",
-    "Otro distrito llamado {name}, {a_kind}, no tiene habitantes.",
-    "Otro {kind} más lleva el nombre de {name} y no cuenta con habitantes.",
-]
+OPENINGS = len(EMPTY_EN)
+EMPTY_WORDS_EN = {"Rich": "wealthy", "Moderate": "modest means", "Poor": "poor"}
+EMPTY_WORDS_ES = {"Rich": "acomodado", "Moderate": "medios modestos", "Poor": "pobre"}
 
-# Size words of rolled districts: (tail, lead, has)
-SIZE_EN = {
-    "Small": ("with a small population", "With a small population", "has a small population"),
-    "Medium": (
-        "with a middling population",
-        "With a middling population",
-        "has a middling population",
-    ),
-    "Large": ("with a large population", "With a large population", "has a large population"),
-}
-SIZE_ES = {
-    "Small": ("de población pequeña", "Con una población pequeña", "tiene una población pequeña"),
-    "Medium": ("de población mediana", "Con una población mediana", "tiene una población mediana"),
-    "Large": (
-        "de población numerosa",
-        "Con una población numerosa",
-        "tiene una población numerosa",
-    ),
-}
+SIZE_WORD_EN = {"Small": "small", "Medium": "middling", "Large": "large"}
+SIZE_WORD_ES = {"Small": "pequeña", "Medium": "mediana", "Large": "numerosa"}
+
+_PLACEHOLDER = re.compile(r"\{\w+\}|\[[^|\]]*\|[^\]]*\]")
+
+
+def matches(template: str, text: str) -> bool:
+    """Whether ``text`` was written from ``template`` (slots stand for any text)."""
+    parts = []
+    last = 0
+    for found in _PLACEHOLDER.finditer(template):
+        parts.append(re.escape(template[last : found.start()]))
+        token = found.group()
+        if token.startswith("{"):
+            parts.append(".+?")
+        else:
+            parts.append("(?:" + "|".join(re.escape(x) for x in token[1:-1].split("|")) + ")")
+        last = found.end()
+    parts.append(re.escape(template[last:]))
+    return re.fullmatch("".join(parts), text) is not None
 
 
 def flavour_of(district: District) -> str:
     """The flavour of a district: its stored type, or the one its rolled name stands for."""
     if district.id is not None and district.type in FLAVOURS:
         return str(district.type)
-    return ROLLED_FLAVOUR.get(district.name, "mixed")
+    if district.id is None and district.name in ROLLED:
+        return ROLLED[district.name][0]
+    return "mixed"
 
 
 def _wealth(district: District) -> str:
     return district.character if district.character in WEALTHS else "Moderate"
 
 
+def _is_tail(template: str) -> bool:
+    return "{tail}" in template
+
+
 @dataclass(frozen=True)
 class Plan:
     """The variant indices of one paragraph, shared by both languages."""
 
-    opening: int
-    colour: int
-    wealth: int
-    repeated_name: bool
+    body: int  # sentence of its flavour and wealth
+    app: int  # shape of the population aside
+    tail: int  # shape of the population closing clause
+    opening: int  # sentence of an empty district
+    repeat: int  # how many districts before it share the name
     empty: bool
 
 
 def plan_districts(districts: list[District]) -> list[Plan]:
     """Choose the variants without dice, by counting.
 
-    The opening follows the position, the colour how many districts of the same type and wealth
-    came before, the wealth sentence how many of the same wealth; so districts that share
-    a type and a wealth differ in at least one of them while variants remain.
+    The sentence is the first one of the flavour and wealth that this settlement has not used
+    yet, starting from how many came before and preferring a different shape (aside or closing
+    clause) than the previous district; the population wording and the empty openings rotate
+    with the position.
     """
     plans = []
-    by_key: dict[tuple[str, str], int] = {}
-    by_wealth: dict[tuple[bool, str], int] = {}
-    names: set[str] = set()
+    used: dict[tuple[str, str], set[int]] = {}
+    seen: dict[str, int] = {}
+    previous_tail: bool | None = None
     for i, district in enumerate(districts):
         empty = district.inhabitants == 0
-        wealth = _wealth(district)
-        key = ("empty" if empty else flavour_of(district), wealth)
-        n_key = by_key.get(key, 0)
-        n_wealth = by_wealth.get((empty, wealth), 0)
-        by_key[key] = n_key + 1
-        by_wealth[(empty, wealth)] = n_wealth + 1
+        key = (flavour_of(district), _wealth(district))
+        taken = used.setdefault(key, set())
+        variants = BODIES[key]
+        body = 0
+        if not empty:
+            order = [(len(taken) + k) % len(variants) for k in range(len(variants))]
+            fresh = [k for k in order if k not in taken] or order
+            body = next((k for k in fresh if _is_tail(variants[k][0]) != previous_tail), fresh[0])
+            taken.add(body)
+            previous_tail = _is_tail(variants[body][0])
         plans.append(
             Plan(
-                opening=i % OPENINGS,  # consecutive districts never open alike
-                colour=n_key % COLOURS,
-                wealth=n_wealth % (EMPTY_WEALTH_VARIANTS if empty else WEALTH_VARIANTS),
-                repeated_name=district.name in names,
+                body=body,
+                app=i % 2,
+                tail=i % 3,
+                opening=i % OPENINGS,
+                repeat=seen.get(district.name, 0),
                 empty=empty,
             )
         )
-        names.add(district.name)
+        seen[district.name] = seen.get(district.name, 0) + 1
     return plans
 
 
-def _population(district: District, language: Language) -> tuple[str, str, str]:
-    """(tail, lead, has) phrases for the inhabitants, or for the size of a rolled district."""
+def _size_phrases(district: District, language: Language, plan: Plan) -> tuple[str, str]:
+    """(app, tail) wording of the inhabitants, or of the size of a rolled district."""
     n = district.inhabitants
+    en = language is Language.EN
     if n is None:
-        sizes = SIZE_EN if language is Language.EN else SIZE_ES
-        return sizes.get(district.population, sizes["Medium"])
+        if en:
+            size = SIZE_WORD_EN.get(district.population, "middling")
+            apps = [f", with a {size} population,", f", of {size} size,"]
+            tails = [
+                f"; [its|their] population is {size}",
+                f"; [it has|they have] a {size} population",
+                f"; the population is {size}",
+            ]
+        else:
+            size = SIZE_WORD_ES.get(district.population, "mediana")
+            apps = [f", de población {size},", f", con una población {size},"]
+            tails = [
+                f"; su población es {size}",
+                f"; [tiene|tienen] una población {size}",
+                f"; la población es {size}",
+            ]
+    elif n == 1:
+        if en:
+            apps = [", with a single inhabitant,", ", home to one person,"]
+            tails = [
+                "; a single person lives there",
+                "; it has a single inhabitant",
+                "; it is home to one person",
+            ]
+        else:
+            apps = [", de un único habitante,", ", donde vive una sola persona,"]
+            tails = [
+                "; allí vive una sola persona",
+                "; tiene un único habitante",
+                "; cuenta con un único habitante",
+            ]
+    elif en:
+        apps = [f", with {n} inhabitants,", f", home to {n} people,"]
+        tails = [
+            f"; {n} people live there",
+            f"; it has {n} inhabitants",
+            f"; it is home to {n} people",
+        ]
+    else:
+        apps = [f", de {n} habitantes,", f", donde viven {n} personas,"]
+        tails = [
+            f"; allí viven {n} personas",
+            f"; tiene {n} habitantes",
+            f"; cuenta con {n} habitantes",
+        ]
+    return apps[plan.app], tails[plan.tail]
+
+
+def _names(district: District, plan: Plan, language: Language) -> tuple[str, str, bool]:
+    """(name opening a sentence, name inside one, plural) of a district."""
+    en = language is Language.EN
+    name = district_name(district, language)
+    if plan.repeat:
+        if en:
+            ordinal = {1: "A second", 2: "A third"}.get(plan.repeat, "Another")
+            start = f"{ordinal} district called {name}"
+        else:
+            start = f"Otro distrito llamado {name}"
+        return start, start[0].lower() + start[1:], False
+    if district.id is None and district.name in ROLLED:
+        _, article, plural = ROLLED[district.name]
+        start = f"The {name}" if en else f"{article} {name}"
+        return start, start[0].lower() + start[1:], plural
+    return name, name, False
+
+
+def _agree(text: str, plural: bool) -> str:
+    return re.sub(r"\[([^|\]]*)\|([^\]]*)\]", lambda m: m[2] if plural else m[1], text)
+
+
+def _empty_description(district: District, language: Language) -> str:
+    kinds = KIND_EN if language is Language.EN else KIND_ES
+    a_kind, kind = kinds.get(flavour_of(district), kinds["mixed"])
+    wealth = _wealth(district)
     if language is Language.EN:
-        if n == 1:
-            return (
-                "home to a single person",
-                "With a single inhabitant",
-                "has a single inhabitant",
-            )
-        return (f"home to {n} people", f"With {n} inhabitants", f"has {n} inhabitants")
-    if n == 1:
-        return ("donde vive una sola persona", "Con un único habitante", "tiene un único habitante")
-    return (f"donde viven {n} personas", f"Con {n} habitantes", f"tiene {n} habitantes")
+        return {
+            "Rich": f"a wealthy {kind}",
+            "Moderate": f"{a_kind} of modest means",
+            "Poor": f"a poor {kind}",
+        }[wealth]
+    return {
+        "Rich": f"{a_kind} y acomodado",
+        "Moderate": f"{a_kind} de medios modestos",
+        "Poor": f"{a_kind} y pobre",
+    }[wealth]
 
 
 def district_paragraph(district: District, plan: Plan, language: Language) -> str:
     """The paragraph of one district in ``language``."""
     en = language is Language.EN
-    flavour = flavour_of(district)
-    name = district_name(district, language)
-    if not en and district.id is None:
-        name = f"«{name}»"  # a rolled Spanish name is a common noun: «Barrios bajos»
-    if district.id is None:
-        a_kind, kind = GENERIC_KIND[language]
-    else:
-        a_kind, kind = (KIND_EN if en else KIND_ES).get(flavour, GENERIC_KIND[language])
-    tail, lead, has = _population(district, language)
-    wealth = _wealth(district)
-
+    start, mid, plural = _names(district, plan, language)
     if plan.empty:
-        templates = (
-            (EMPTY_REPEAT_EN if en else EMPTY_REPEAT_ES)
-            if plan.repeated_name
-            else (EMPTY_EN if en else EMPTY_ES)
-        )
-        wealth_sentence = (WEALTH_EMPTY_EN if en else WEALTH_EMPTY_ES)[wealth][plan.wealth]
-        first = templates[plan.opening].format(name=name, a_kind=a_kind, kind=kind)
-        return f"{first} {wealth_sentence}"
-
-    templates = (
-        (OPENING_REPEAT_EN if en else OPENING_REPEAT_ES)
-        if plan.repeated_name
-        else (OPENING_EN if en else OPENING_ES)
-    )
-    first = templates[plan.opening].format(
-        name=name, a_kind=a_kind, kind=kind, tail=tail, lead=lead, has=has
-    )
-    colour = (COLOUR_EN if en else COLOUR_ES)[flavour][plan.colour]
-    wealth_sentence = (WEALTH_EN if en else WEALTH_ES)[wealth][plan.wealth]
-    return f"{first} {colour} {wealth_sentence}"
+        template = (EMPTY_EN if en else EMPTY_ES)[plan.opening]
+        return template.format(name=start, mid=mid, desc=_empty_description(district, language))
+    app, tail = _size_phrases(district, language, plan)
+    tail = _agree(tail, plural)
+    pair = BODIES[(flavour_of(district), _wealth(district))][plan.body]
+    template = _agree(pair[0 if en else 1], plural)
+    return template.format(name=start, app=app, tail=tail)
 
 
 def district_paragraphs(districts: list[District], language: Language) -> list[str]:

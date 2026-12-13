@@ -161,10 +161,10 @@ def missing_facts(s: Settlement) -> list[str]:
 def _districts_missing(districts, text: str, lang: Language) -> list[str]:
     """Name, type flavour, wealth and inhabitants (or size) of every district, in order."""
     en = lang is Language.EN
-    colours = district_lore.COLOUR_EN if en else district_lore.COLOUR_ES
-    wealths = district_lore.WEALTH_EN if en else district_lore.WEALTH_ES
-    empty_wealths = district_lore.WEALTH_EMPTY_EN if en else district_lore.WEALTH_EMPTY_ES
-    sizes = district_lore.SIZE_EN if en else district_lore.SIZE_ES
+    sizes = district_lore.SIZE_WORD_EN if en else district_lore.SIZE_WORD_ES
+    empty_words = district_lore.EMPTY_WORDS_EN if en else district_lore.EMPTY_WORDS_ES
+    empty_templates = district_lore.EMPTY_EN if en else district_lore.EMPTY_ES
+    kinds = district_lore.KIND_EN if en else district_lore.KIND_ES
     missing = []
     position = 0
     for d, plan in zip(districts, district_lore.plan_districts(districts), strict=True):
@@ -179,17 +179,21 @@ def _districts_missing(districts, text: str, lang: Language) -> list[str]:
         flavour = district_lore.flavour_of(d)
         wealth = d.character
         if d.inhabitants == 0:
-            if not any(_has(paragraph, w) for w in empty_wealths[wealth]):
+            if not any(district_lore.matches(t, paragraph) for t in empty_templates):
+                missing.append(f"{d.name}: that nobody lives there")
+            if not _has(paragraph, empty_words[wealth]):
                 missing.append(f"{d.name}: wealth")
+            if not _has(paragraph, kinds[flavour][1]):
+                missing.append(f"{d.name}: type")
             continue
-        if not any(_has(paragraph, c) for c in colours[flavour]):
-            missing.append(f"{d.name}: type")
-        if not any(_has(paragraph, w) for w in wealths[wealth]):
-            missing.append(f"{d.name}: wealth")
+        # the paragraph is one of the sentences written for its type and wealth
+        pairs = district_lore.BODIES[flavour, wealth]
+        if not any(district_lore.matches(p[0 if en else 1], paragraph) for p in pairs):
+            missing.append(f"{d.name}: type and wealth")
         if d.inhabitants is not None:
             if d.inhabitants != 1 and str(d.inhabitants) not in paragraph:
                 missing.append(f"{d.name}: inhabitants")
-        elif not any(_has(paragraph, phrase) for phrase in sizes[d.population]):
+        elif sizes[d.population] not in paragraph:
             missing.append(f"{d.name}: size")
     return missing
 
