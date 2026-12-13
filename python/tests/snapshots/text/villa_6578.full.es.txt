@@ -45,6 +45,18 @@ PASO 3: LUGARES DE INTERÉS
     - Altar
     - Lugar sagrado
 
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Cadena Honrada (Herrero)
+      Cada hoja sale de la forja con una marca diminuta escondida junto a la empuñadura, y el herrero no quiere decir qué significa.
+      Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.
+    - La Brújula Polvorienta (Guías)
+      En el mostrador hay un pequeño altar a los viajeros perdidos: una lámpara, una copa y un trozo de tela doblado.
+      La casa nació cuando dos desconocidos discreparon sobre una ruta con tanta cortesía que acabaron tomando las dos, por turnos.
+    - Altar de las Dos Campanas (Altar)
+      Cada mañana aparecen flores frescas, y todos están seguros de que las deja otro.
+      Un hombre que la movió tres veces encontró la piedra de nuevo en su sitio cada primavera, y acabó levantando una cerca a su alrededor.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Fairden
@@ -69,5 +81,12 @@ ESTABLECIMIENTOS:
 Tiendas: sastre, banco, taberna, alquimista, panadero, escriba, alfarero
 Servicios: herrero, establos, guías
 Lugares de culto: altar, lugar sagrado
+
+LUGARES DESTACADOS:
+La Cadena Honrada es una herrería. Cada hoja sale de la forja con una marca diminuta escondida junto a la empuñadura, y el herrero no quiere decir qué significa. Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.
+
+Cualquier visitante oirá hablar de La Brújula Polvorienta, una casa de guías. En el mostrador hay un pequeño altar a los viajeros perdidos: una lámpara, una copa y un trozo de tela doblado. La casa nació cuando dos desconocidos discreparon sobre una ruta con tanta cortesía que acabaron tomando las dos, por turnos.
+
+Altar de las Dos Campanas es un lugar que los fieles conocen bien. Cada mañana aparecen flores frescas, y todos están seguros de que las deja otro. Un hombre que la movió tres veces encontró la piedra de nuevo en su sitio cada primavera, y acabó levantando una cerca a su alrededor.
 
 ==========================================================================================

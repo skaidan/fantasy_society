@@ -144,6 +144,88 @@
       "inhabitants": null
     }
   ],
+  "notable_places": [
+    {
+      "kind": "Stables",
+      "group": "shop",
+      "name": {
+        "en": "The Sure Hoof",
+        "es": "El Casco Seguro"
+      },
+      "trait": {
+        "en": "A water trough carved from a single block of stone stands in the yard, and nobody remembers how it got there.",
+        "es": "En el patio hay un abrevadero tallado en un solo bloque de piedra, y nadie recuerda cómo llegó allí."
+      },
+      "story": {
+        "en": "A mare left here by a traveller who never returned is said to have raised three generations of foals, each with the same white sock.",
+        "es": "Se cuenta que una yegua dejada aquí por un viajero que no volvió crio tres generaciones de potros, todos con la misma calceta blanca."
+      }
+    },
+    {
+      "kind": "Scribe",
+      "group": "shop",
+      "name": {
+        "en": "The Careful Candle",
+        "es": "La Vela Cuidadosa"
+      },
+      "trait": {
+        "en": "Letters are read aloud to those who cannot read, and the scribe never repeats what was said once the door has closed.",
+        "es": "Las cartas se leen en voz alta a quien no sabe leer, y el escriba nunca repite lo dicho una vez cerrada la puerta."
+      },
+      "story": {
+        "en": "A stranger paid to have a blank page sealed and kept, and asked that it be handed over only to a person who could say what was written on it.",
+        "es": "Un desconocido pagó para que se sellara y guardara una página en blanco, y pidió que solo se entregara a quien supiera decir qué ponía en ella."
+      }
+    },
+    {
+      "kind": "Tinker",
+      "group": "shop",
+      "name": {
+        "en": "The Steady Thimble",
+        "es": "El Dedal Firme"
+      },
+      "trait": {
+        "en": "The maker will not take a commission without first being told who it is for and what they are like.",
+        "es": "El artesano no acepta un encargo sin que antes le digan para quién es y cómo es esa persona."
+      },
+      "story": {
+        "en": "A fire once destroyed the shop's stock, and the neighbours came the next morning each carrying one thing for the maker to begin again.",
+        "es": "Un fuego destruyó una vez las existencias del taller, y a la mañana siguiente los vecinos llegaron cada uno con una cosa para que el artesano empezara de nuevo."
+      }
+    },
+    {
+      "kind": "Bank",
+      "group": "shop",
+      "name": {
+        "en": "The Golden Scale",
+        "es": "La Balanza Dorada"
+      },
+      "trait": {
+        "en": "A single stool is placed before the counter, and it is the owner's quiet way of telling borrowers to sit down.",
+        "es": "Un único taburete se coloca ante el mostrador, y es la manera discreta del dueño de decir a los deudores que se sienten."
+      },
+      "story": {
+        "en": "A debtor once repaid a loan with a rare book rather than coin, and the book has remained in the vault, unread, ever since.",
+        "es": "Un deudor saldó una vez un préstamo con un libro raro en lugar de moneda, y el libro permanece desde entonces en la cámara, sin leer."
+      }
+    },
+    {
+      "kind": "Shrines",
+      "group": "worship",
+      "name": {
+        "en": "Shrine of the Two Lamps",
+        "es": "Santuario de las Dos Lámparas"
+      },
+      "trait": {
+        "en": "Coins are pressed into the cracks of the base, and the oldest are so worn their faces cannot be told.",
+        "es": "Las monedas se hunden en las grietas de la base, y las más viejas están tan gastadas que no se distingue su cara."
+      },
+      "story": {
+        "en": "Its first keeper was a child who said a voice asked her to look after it; she tended it for sixty years and never explained.",
+        "es": "Su primera guardiana fue una niña que decía que una voz le había pedido que lo cuidara; lo atendió durante sesenta años y nunca dio explicaciones."
+      }
+    }
+  ],
   "details": {
     "landmarks": [
       "Monuments",
@@ -152,7 +234,7 @@
     ]
   },
   "lore": {
-    "en": "City: Midcourt\n\nLOCATION: Crossroads\nAGE: Young\nGOVERNMENT: Oligarchy\nSIZE: Large Urban Center\nSPECIALTY: Trade Hub - Major commerce\n\nThis large city is divided into 6 distinct districts:\n\nThe Slums, with a large population, are mostly homes, lived in without fuss.\n\nThe Military Quarter is a military district with a lean purse; it has a large population.\n\nThe Market Square, with a small population, lives by trade and earns enough to keep going.\n\nThe Administrative Center is an administrative district short of funds; its population is small.\n\nThe Merchant District, with a large population, lives by trade and has grown rich on it.\n\nThe Noble Quarter is where rank and fortune meet; the population is middling.\n\nCOMMUNITY:\n- Visitor Flow: Very High - Major destination\n- Demographics: Homogeneous\n- Population Density: High - Urban density\n- Law Enforcement: Strong\n- Crime Rate: Low\n- Wealth: Poor\n- Attitude: Unfriendly\n\nMAJOR LANDMARKS:\nMonuments, Theater, Plazas\n\nESTABLISHMENTS:\nShops: Armor Smith, Tavern, Inn, Stables, Tailor, Jeweler, Blacksmith, Carpenter, Scribe, Library, Mason, Tinker, Butcher, Alchemist, Leatherworker, Weaver, Herbalist, Potter, Baker, Bank\nServices: Guard Hire, Information Broker, Guides, Blacksmith, Mages Guild, Stables, Healers, Caravan Master\nWorship: Sacred Sites, Altars, Shrines, Cathedral, Great Temple",
-    "es": "Ciudad: Midcourt\n\nUBICACIÓN: Cruce de caminos\nANTIGÜEDAD: Joven\nGOBIERNO: Oligarquía\nTAMAÑO: Gran centro urbano\nESPECIALIDAD: Nudo comercial - Gran actividad comercial\n\nEsta gran ciudad se divide en 6 distritos diferenciados:\n\nLos Barrios bajos, de población numerosa, son ante todo un lugar de viviendas, donde se vive sin sobresaltos.\n\nEl Barrio militar es un distrito militar de bolsa flaca; tiene una población numerosa.\n\nLa Plaza del mercado, de población pequeña, vive pendiente del comercio y saca de él lo justo para mantenerse.\n\nEl Centro administrativo es un distrito administrativo escaso de fondos; su población es pequeña.\n\nEl Distrito mercantil, de población numerosa, vive del comercio y ha hecho fortuna con él.\n\nEl Barrio noble es donde se dan la mano el rango y la fortuna; la población es mediana.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Muy alta - Destino de primer orden\n- Demografía: Homogénea\n- Densidad de población: Alta - Densidad urbana\n- Fuerzas del orden: Fuertes\n- Delincuencia: Baja\n- Riqueza: Pobre\n- Actitud: Antipática\n\nLUGARES EMBLEMÁTICOS:\nmonumentos, teatro, plazas\n\nESTABLECIMIENTOS:\nTiendas: fabricante de armaduras, taberna, posada, establos, sastre, joyero, herrero, carpintero, escriba, librería, cantero, calderero, carnicero, alquimista, artesano del cuero, tejedor, herborista, alfarero, panadero, banco\nServicios: alquiler de guardias, corredor de información, guías, herrero, gremio de magos, establos, curanderos, maestro de caravanas\nLugares de culto: lugares sagrados, altares, santuarios, catedral, gran templo"
+    "en": "City: Midcourt\n\nLOCATION: Crossroads\nAGE: Young\nGOVERNMENT: Oligarchy\nSIZE: Large Urban Center\nSPECIALTY: Trade Hub - Major commerce\n\nThis large city is divided into 6 distinct districts:\n\nThe Slums, with a large population, are mostly homes, lived in without fuss.\n\nThe Military Quarter is a military district with a lean purse; it has a large population.\n\nThe Market Square, with a small population, lives by trade and earns enough to keep going.\n\nThe Administrative Center is an administrative district short of funds; its population is small.\n\nThe Merchant District, with a large population, lives by trade and has grown rich on it.\n\nThe Noble Quarter is where rank and fortune meet; the population is middling.\n\nCOMMUNITY:\n- Visitor Flow: Very High - Major destination\n- Demographics: Homogeneous\n- Population Density: High - Urban density\n- Law Enforcement: Strong\n- Crime Rate: Low\n- Wealth: Poor\n- Attitude: Unfriendly\n\nMAJOR LANDMARKS:\nMonuments, Theater, Plazas\n\nESTABLISHMENTS:\nShops: Armor Smith, Tavern, Inn, Stables, Tailor, Jeweler, Blacksmith, Carpenter, Scribe, Library, Mason, Tinker, Butcher, Alchemist, Leatherworker, Weaver, Herbalist, Potter, Baker, Bank\nServices: Guard Hire, Information Broker, Guides, Blacksmith, Mages Guild, Stables, Healers, Caravan Master\nWorship: Sacred Sites, Altars, Shrines, Cathedral, Great Temple\n\nNOTABLE PLACES:\nThe Sure Hoof is a stable. A water trough carved from a single block of stone stands in the yard, and nobody remembers how it got there. A mare left here by a traveller who never returned is said to have raised three generations of foals, each with the same white sock.\n\nVisitors will hear of The Careful Candle, a scribe's office. Letters are read aloud to those who cannot read, and the scribe never repeats what was said once the door has closed. A stranger paid to have a blank page sealed and kept, and asked that it be handed over only to a person who could say what was written on it.\n\nA tinker's workshop goes by the name of The Steady Thimble. The maker will not take a commission without first being told who it is for and what they are like. A fire once destroyed the shop's stock, and the neighbours came the next morning each carrying one thing for the maker to begin again.\n\nThen there is The Golden Scale, a bank. A single stool is placed before the counter, and it is the owner's quiet way of telling borrowers to sit down. A debtor once repaid a loan with a rare book rather than coin, and the book has remained in the vault, unread, ever since.\n\nShrine of the Two Lamps deserves a mention. Coins are pressed into the cracks of the base, and the oldest are so worn their faces cannot be told. Its first keeper was a child who said a voice asked her to look after it; she tended it for sixty years and never explained.",
+    "es": "Ciudad: Midcourt\n\nUBICACIÓN: Cruce de caminos\nANTIGÜEDAD: Joven\nGOBIERNO: Oligarquía\nTAMAÑO: Gran centro urbano\nESPECIALIDAD: Nudo comercial - Gran actividad comercial\n\nEsta gran ciudad se divide en 6 distritos diferenciados:\n\nLos Barrios bajos, de población numerosa, son ante todo un lugar de viviendas, donde se vive sin sobresaltos.\n\nEl Barrio militar es un distrito militar de bolsa flaca; tiene una población numerosa.\n\nLa Plaza del mercado, de población pequeña, vive pendiente del comercio y saca de él lo justo para mantenerse.\n\nEl Centro administrativo es un distrito administrativo escaso de fondos; su población es pequeña.\n\nEl Distrito mercantil, de población numerosa, vive del comercio y ha hecho fortuna con él.\n\nEl Barrio noble es donde se dan la mano el rango y la fortuna; la población es mediana.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Muy alta - Destino de primer orden\n- Demografía: Homogénea\n- Densidad de población: Alta - Densidad urbana\n- Fuerzas del orden: Fuertes\n- Delincuencia: Baja\n- Riqueza: Pobre\n- Actitud: Antipática\n\nLUGARES EMBLEMÁTICOS:\nmonumentos, teatro, plazas\n\nESTABLECIMIENTOS:\nTiendas: fabricante de armaduras, taberna, posada, establos, sastre, joyero, herrero, carpintero, escriba, librería, cantero, calderero, carnicero, alquimista, artesano del cuero, tejedor, herborista, alfarero, panadero, banco\nServicios: alquiler de guardias, corredor de información, guías, herrero, gremio de magos, establos, curanderos, maestro de caravanas\nLugares de culto: lugares sagrados, altares, santuarios, catedral, gran templo\n\nLUGARES DESTACADOS:\nEl Casco Seguro es un establo. En el patio hay un abrevadero tallado en un solo bloque de piedra, y nadie recuerda cómo llegó allí. Se cuenta que una yegua dejada aquí por un viajero que no volvió crio tres generaciones de potros, todos con la misma calceta blanca.\n\nCualquier visitante oirá hablar de La Vela Cuidadosa, un despacho de escriba. Las cartas se leen en voz alta a quien no sabe leer, y el escriba nunca repite lo dicho una vez cerrada la puerta. Un desconocido pagó para que se sellara y guardara una página en blanco, y pidió que solo se entregara a quien supiera decir qué ponía en ella.\n\nUn taller de calderero lleva el nombre de El Dedal Firme. El artesano no acepta un encargo sin que antes le digan para quién es y cómo es esa persona. Un fuego destruyó una vez las existencias del taller, y a la mañana siguiente los vecinos llegaron cada uno con una cosa para que el artesano empezara de nuevo.\n\nEstá también La Balanza Dorada, un banco. Un único taburete se coloca ante el mostrador, y es la manera discreta del dueño de decir a los deudores que se sienten. Un deudor saldó una vez un préstamo con un libro raro en lugar de moneda, y el libro permanece desde entonces en la cámara, sin leer.\n\nSantuario de las Dos Lámparas merece una mención. Las monedas se hunden en las grietas de la base, y las más viejas están tan gastadas que no se distingue su cara. Su primera guardiana fue una niña que decía que una voz le había pedido que lo cuidara; lo atendió durante sesenta años y nunca dio explicaciones."
   }
 }

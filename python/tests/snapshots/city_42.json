@@ -128,6 +128,88 @@
       "inhabitants": null
     }
   ],
+  "notable_places": [
+    {
+      "kind": "Scribe",
+      "group": "shop",
+      "name": {
+        "en": "The Patient Inkwell",
+        "es": "El Tintero Paciente"
+      },
+      "trait": {
+        "en": "Every surface is covered in sheets of paper held down by stones, and the scribe can find any of them without looking up.",
+        "es": "Todas las superficies están cubiertas de hojas sujetas con piedras, y el escriba encuentra cualquiera sin levantar la vista."
+      },
+      "story": {
+        "en": "A stranger paid to have a blank page sealed and kept, and asked that it be handed over only to a person who could say what was written on it.",
+        "es": "Un desconocido pagó para que se sellara y guardara una página en blanco, y pidió que solo se entregara a quien supiera decir qué ponía en ella."
+      }
+    },
+    {
+      "kind": "Herbalist",
+      "group": "shop",
+      "name": {
+        "en": "The Steady Willow",
+        "es": "El Sauce Firme"
+      },
+      "trait": {
+        "en": "Patients wait on a bench carved with the names of the ailments the house has cured, and a few are crossed out.",
+        "es": "Los pacientes esperan en un banco grabado con los nombres de los males que la casa ha curado, y algunos están tachados."
+      },
+      "story": {
+        "en": "A traveling doctor who sneered at the herbs stayed a week, left with a cough cured, and has been writing letters of apology ever since.",
+        "es": "Un médico itinerante que se burlaba de las hierbas se quedó una semana, se fue con la tos curada, y desde entonces escribe cartas de disculpa."
+      }
+    },
+    {
+      "kind": "Weaver",
+      "group": "shop",
+      "name": {
+        "en": "The Careful Spindle",
+        "es": "El Huso Cuidadoso"
+      },
+      "trait": {
+        "en": "Half-finished work covers the benches, and every piece wears a tag with the name of the person who asked for it.",
+        "es": "Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó."
+      },
+      "story": {
+        "en": "A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.",
+        "es": "Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto."
+      }
+    },
+    {
+      "kind": "Mages Guild",
+      "group": "service",
+      "name": {
+        "en": "The Curious Moth",
+        "es": "La Polilla Curiosa"
+      },
+      "trait": {
+        "en": "Questions are answered with a question, and the master of the house keeps a tally of how many were truly useful.",
+        "es": "Las preguntas se responden con otra pregunta, y el maestro de la casa lleva la cuenta de cuántas fueron realmente útiles."
+      },
+      "story": {
+        "en": "A feud with a neighbouring house of the trade ended when both sides discovered they had been writing the same book in secret.",
+        "es": "Una enemistad con otra casa del oficio terminó cuando ambas descubrieron que escribían en secreto el mismo libro."
+      }
+    },
+    {
+      "kind": "Great Temple",
+      "group": "worship",
+      "name": {
+        "en": "Temple of the Faithful Door",
+        "es": "Templo de la Puerta Fiel"
+      },
+      "trait": {
+        "en": "An old tapestry covers one wall, so faded that the faithful tell three different versions of what it shows.",
+        "es": "Un viejo tapiz cubre un muro, tan desvaído que los fieles cuentan tres versiones distintas de lo que representa."
+      },
+      "story": {
+        "en": "A stranger once gave the temple a heavy book in a language nobody reads, and each priest takes a turn guessing what it says.",
+        "es": "Un desconocido regaló una vez al templo un libro pesado en una lengua que nadie lee, y cada sacerdote prueba por turnos a adivinar qué dice."
+      }
+    }
+  ],
   "details": {
     "landmarks": [
       "Bridges",
@@ -137,7 +219,7 @@
     ]
   },
   "lore": {
-    "en": "City: Fernminster\n\nLOCATION: Forest\nAGE: Young\nGOVERNMENT: Oligarchy\nSIZE: Large Urban Center\nSPECIALTY: Military Center - Strategic garrison\n\nThis large city is divided into 4 distinct districts:\n\nThe Common District, with a large population, is mostly homes, lived in without fuss.\n\nThe Merchant District makes its living from buying and selling, without getting rich; it has a middling population.\n\nThe Administrative Center, with a middling population, lives by administration and official business, on a steady salary.\n\nThe Temple Quarter is a wealthy place of worship; its population is small.\n\nCOMMUNITY:\n- Visitor Flow: Very High - Major destination\n- Demographics: Homogeneous\n- Population Density: High - Urban density\n- Law Enforcement: Overwhelming\n- Crime Rate: Moderate\n- Wealth: Very Wealthy\n- Attitude: Friendly\n\nMAJOR LANDMARKS:\nBridges, Academy, Grand Temple, Monuments\n\nESTABLISHMENTS:\nShops: Carpenter, Scribe, Library, Jeweler, Butcher, Blacksmith, Potter, Alchemist, Baker, Mason, Herbalist, Tinker, Weaver, Leatherworker, Bank, Tailor, Inn, Armor Smith, Tavern, Stables\nServices: Guides, Stables, Blacksmith, Mages Guild, Guard Hire, Caravan Master, Healers, Banking\nWorship: Cathedral, Great Temple, Altars, Shrines, Sacred Sites",
-    "es": "Ciudad: Fernminster\n\nUBICACIÓN: Bosque\nANTIGÜEDAD: Joven\nGOBIERNO: Oligarquía\nTAMAÑO: Gran centro urbano\nESPECIALIDAD: Centro militar - Guarnición estratégica\n\nEsta gran ciudad se divide en 4 distritos diferenciados:\n\nEl Barrio popular, de población numerosa, es ante todo un lugar de viviendas, donde se vive sin sobresaltos.\n\nEl Distrito mercantil se gana la vida comprando y vendiendo, sin enriquecerse; tiene una población mediana.\n\nEl Centro administrativo, de población mediana, vive de la administración y los asuntos oficiales, con sueldo fijo.\n\nEl Barrio de los templos es un próspero lugar de culto; su población es pequeña.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Muy alta - Destino de primer orden\n- Demografía: Homogénea\n- Densidad de población: Alta - Densidad urbana\n- Fuerzas del orden: Abrumadoras\n- Delincuencia: Moderada\n- Riqueza: Muy pudiente\n- Actitud: Amistosa\n\nLUGARES EMBLEMÁTICOS:\npuentes, academia, gran templo, monumentos\n\nESTABLECIMIENTOS:\nTiendas: carpintero, escriba, librería, joyero, carnicero, herrero, alfarero, alquimista, panadero, cantero, herborista, calderero, tejedor, artesano del cuero, banco, sastre, posada, fabricante de armaduras, taberna, establos\nServicios: guías, establos, herrero, gremio de magos, alquiler de guardias, maestro de caravanas, curanderos, servicios bancarios\nLugares de culto: catedral, gran templo, altares, santuarios, lugares sagrados"
+    "en": "City: Fernminster\n\nLOCATION: Forest\nAGE: Young\nGOVERNMENT: Oligarchy\nSIZE: Large Urban Center\nSPECIALTY: Military Center - Strategic garrison\n\nThis large city is divided into 4 distinct districts:\n\nThe Common District, with a large population, is mostly homes, lived in without fuss.\n\nThe Merchant District makes its living from buying and selling, without getting rich; it has a middling population.\n\nThe Administrative Center, with a middling population, lives by administration and official business, on a steady salary.\n\nThe Temple Quarter is a wealthy place of worship; its population is small.\n\nCOMMUNITY:\n- Visitor Flow: Very High - Major destination\n- Demographics: Homogeneous\n- Population Density: High - Urban density\n- Law Enforcement: Overwhelming\n- Crime Rate: Moderate\n- Wealth: Very Wealthy\n- Attitude: Friendly\n\nMAJOR LANDMARKS:\nBridges, Academy, Grand Temple, Monuments\n\nESTABLISHMENTS:\nShops: Carpenter, Scribe, Library, Jeweler, Butcher, Blacksmith, Potter, Alchemist, Baker, Mason, Herbalist, Tinker, Weaver, Leatherworker, Bank, Tailor, Inn, Armor Smith, Tavern, Stables\nServices: Guides, Stables, Blacksmith, Mages Guild, Guard Hire, Caravan Master, Healers, Banking\nWorship: Cathedral, Great Temple, Altars, Shrines, Sacred Sites\n\nNOTABLE PLACES:\nThe Patient Inkwell is a scribe's office. Every surface is covered in sheets of paper held down by stones, and the scribe can find any of them without looking up. A stranger paid to have a blank page sealed and kept, and asked that it be handed over only to a person who could say what was written on it.\n\nVisitors will hear of The Steady Willow, an herbalist's shop. Patients wait on a bench carved with the names of the ailments the house has cured, and a few are crossed out. A traveling doctor who sneered at the herbs stayed a week, left with a cough cured, and has been writing letters of apology ever since.\n\nA weaver's workshop goes by the name of The Careful Spindle. Half-finished work covers the benches, and every piece wears a tag with the name of the person who asked for it. A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.\n\nThen there is The Curious Moth, a mages' guildhall. Questions are answered with a question, and the master of the house keeps a tally of how many were truly useful. A feud with a neighbouring house of the trade ended when both sides discovered they had been writing the same book in secret.\n\nTemple of the Faithful Door deserves a mention. An old tapestry covers one wall, so faded that the faithful tell three different versions of what it shows. A stranger once gave the temple a heavy book in a language nobody reads, and each priest takes a turn guessing what it says.",
+    "es": "Ciudad: Fernminster\n\nUBICACIÓN: Bosque\nANTIGÜEDAD: Joven\nGOBIERNO: Oligarquía\nTAMAÑO: Gran centro urbano\nESPECIALIDAD: Centro militar - Guarnición estratégica\n\nEsta gran ciudad se divide en 4 distritos diferenciados:\n\nEl Barrio popular, de población numerosa, es ante todo un lugar de viviendas, donde se vive sin sobresaltos.\n\nEl Distrito mercantil se gana la vida comprando y vendiendo, sin enriquecerse; tiene una población mediana.\n\nEl Centro administrativo, de población mediana, vive de la administración y los asuntos oficiales, con sueldo fijo.\n\nEl Barrio de los templos es un próspero lugar de culto; su población es pequeña.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Muy alta - Destino de primer orden\n- Demografía: Homogénea\n- Densidad de población: Alta - Densidad urbana\n- Fuerzas del orden: Abrumadoras\n- Delincuencia: Moderada\n- Riqueza: Muy pudiente\n- Actitud: Amistosa\n\nLUGARES EMBLEMÁTICOS:\npuentes, academia, gran templo, monumentos\n\nESTABLECIMIENTOS:\nTiendas: carpintero, escriba, librería, joyero, carnicero, herrero, alfarero, alquimista, panadero, cantero, herborista, calderero, tejedor, artesano del cuero, banco, sastre, posada, fabricante de armaduras, taberna, establos\nServicios: guías, establos, herrero, gremio de magos, alquiler de guardias, maestro de caravanas, curanderos, servicios bancarios\nLugares de culto: catedral, gran templo, altares, santuarios, lugares sagrados\n\nLUGARES DESTACADOS:\nEl Tintero Paciente es un despacho de escriba. Todas las superficies están cubiertas de hojas sujetas con piedras, y el escriba encuentra cualquiera sin levantar la vista. Un desconocido pagó para que se sellara y guardara una página en blanco, y pidió que solo se entregara a quien supiera decir qué ponía en ella.\n\nCualquier visitante oirá hablar de El Sauce Firme, una herboristería. Los pacientes esperan en un banco grabado con los nombres de los males que la casa ha curado, y algunos están tachados. Un médico itinerante que se burlaba de las hierbas se quedó una semana, se fue con la tos curada, y desde entonces escribe cartas de disculpa.\n\nUn taller de tejedor lleva el nombre de El Huso Cuidadoso. Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.\n\nEstá también La Polilla Curiosa, un gremio de magos. Las preguntas se responden con otra pregunta, y el maestro de la casa lleva la cuenta de cuántas fueron realmente útiles. Una enemistad con otra casa del oficio terminó cuando ambas descubrieron que escribían en secreto el mismo libro.\n\nTemplo de la Puerta Fiel merece una mención. Un viejo tapiz cubre un muro, tan desvaído que los fieles cuentan tres versiones distintas de lo que representa. Un desconocido regaló una vez al templo un libro pesado en una lengua que nadie lee, y cada sacerdote prueba por turnos a adivinar qué dice."
   }
 }

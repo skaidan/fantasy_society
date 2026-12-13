@@ -102,6 +102,104 @@
   ],
   "modifiers": {},
   "districts": [],
+  "notable_places": [
+    {
+      "kind": "Blacksmith",
+      "group": "shop",
+      "name": {
+        "en": "The Black Crucible",
+        "es": "El Crisol Negro"
+      },
+      "trait": {
+        "en": "Charcoal is stacked to the rafters, and the smith sorts it by size in a ritual nobody else may help with.",
+        "es": "El carbón se apila hasta las vigas, y el herrero lo clasifica por tamaños en un rito en el que nadie más puede ayudar."
+      },
+      "story": {
+        "en": "The forge was lit with a coal carried from the founder's old workshop, and the owners swear it has never gone fully cold since.",
+        "es": "La forja se encendió con un carbón traído del antiguo taller del fundador, y los dueños juran que desde entonces nunca se ha apagado del todo."
+      }
+    },
+    {
+      "kind": "Scribe",
+      "group": "shop",
+      "name": {
+        "en": "The Careful Candle",
+        "es": "La Vela Cuidadosa"
+      },
+      "trait": {
+        "en": "Letters are read aloud to those who cannot read, and the scribe never repeats what was said once the door has closed.",
+        "es": "Las cartas se leen en voz alta a quien no sabe leer, y el escriba nunca repite lo dicho una vez cerrada la puerta."
+      },
+      "story": {
+        "en": "A stranger paid to have a blank page sealed and kept, and asked that it be handed over only to a person who could say what was written on it.",
+        "es": "Un desconocido pagó para que se sellara y guardara una página en blanco, y pidió que solo se entregara a quien supiera decir qué ponía en ella."
+      }
+    },
+    {
+      "kind": "Tinker",
+      "group": "shop",
+      "name": {
+        "en": "The Steady Thimble",
+        "es": "El Dedal Firme"
+      },
+      "trait": {
+        "en": "The maker will not take a commission without first being told who it is for and what they are like.",
+        "es": "El artesano no acepta un encargo sin que antes le digan para quién es y cómo es esa persona."
+      },
+      "story": {
+        "en": "A fire once destroyed the shop's stock, and the neighbours came the next morning each carrying one thing for the maker to begin again.",
+        "es": "Un fuego destruyó una vez las existencias del taller, y a la mañana siguiente los vecinos llegaron cada uno con una cosa para que el artesano empezara de nuevo."
+      }
+    },
+    {
+      "kind": "Alchemist",
+      "group": "shop",
+      "name": {
+        "en": "The Wandering Star",
+        "es": "La Estrella Errante"
+      },
+      "trait": {
+        "en": "Questions are answered with a question, and the master of the house keeps a tally of how many were truly useful.",
+        "es": "Las preguntas se responden con otra pregunta, y el maestro de la casa lleva la cuenta de cuántas fueron realmente útiles."
+      },
+      "story": {
+        "en": "The house was founded by a student who failed an examination elsewhere and set out to prove the examiners wrong; the examiners still send letters.",
+        "es": "La casa la fundó un estudiante que suspendió un examen en otro sitio y se propuso demostrar que los examinadores se equivocaban; los examinadores aún escriben cartas."
+      }
+    },
+    {
+      "kind": "Grand Inns",
+      "group": "service",
+      "name": {
+        "en": "The Last Heron",
+        "es": "La Garza Última"
+      },
+      "trait": {
+        "en": "Breakfast is served on a single long table, and sitting anywhere but the end is thought rude.",
+        "es": "El desayuno se sirve en una sola mesa larga, y sentarse en cualquier sitio que no sea la cabecera se considera una descortesía."
+      },
+      "story": {
+        "en": "A scholar rented one room for a single night and stayed a winter, paying in lessons for the innkeeper's children.",
+        "es": "Una erudita alquiló una habitación por una sola noche y se quedó todo un invierno, pagando con lecciones para los hijos de la posadera."
+      }
+    },
+    {
+      "kind": "Sacred Temples",
+      "group": "worship",
+      "name": {
+        "en": "Temple of the Faithful Rain",
+        "es": "Templo de la Lluvia Fiel"
+      },
+      "trait": {
+        "en": "A stone bench along the wall is kept free for the weary, and no one is asked why they are there.",
+        "es": "Un banco de piedra a lo largo del muro se guarda libre para los cansados, y a nadie se le pregunta por qué está allí."
+      },
+      "story": {
+        "en": "On the longest night, the entire congregation brings a spoonful of oil to refill the lamps, and no one counts how much each person gives.",
+        "es": "En la noche más larga, toda la comunidad trae una cucharada de aceite para rellenar las lámparas, y nadie cuenta cuánto da cada cual."
+      }
+    }
+  ],
   "details": {
     "regions_influenced": 6,
     "government_buildings": [
@@ -124,7 +222,7 @@
     ]
   },
   "lore": {
-    "en": "Capital: Svarora\n\nLOCATION: Coastal Harbor\nAGE: Established\nGOVERNMENT: Constitutional Monarchy\nSIZE: Huge Imperial City\nSPECIALTY: Military Capital - Defense focus\nREGIONAL INFLUENCE: Governs 6 regions\n\nThis enormous capital serves as the administrative and cultural center of a vast realm. The city combines governance infrastructure with grand architecture and extensive commerce.\n\nGOVERNMENT BUILDINGS:\nRoyal Palace, Parliament, Treasury, Courts of Law, Archives, Ministry Buildings\n\nMAJOR LANDMARKS:\nGrand Palace, Harbor Complex, Museum, Theater, Gates, University, Great Library, Academy\n\nCOMMUNITY:\n- Visitor Flow: Extreme - International pilgrimage\n- Demographics: Extremely Diverse\n- Population Density: Extremely High - Dense urban core\n- Law Enforcement: Army garrison\n- Crime Rate: Moderate\n- Wealth: Prosperous\n- Attitude: Celebrating\n\nCOMMERCE & SERVICES:\nShops & Traders: Armor Smith, Baker, Bank, Blacksmith, Butcher, Carpenter, Herbalist, Inn, Jeweler, Leatherworker, Library, Mason, Potter, Scribe, Stables, Tailor, Tavern, Tinker, Weaver, Alchemist, Mage Shop, Artificer\nServices: Grand Inns, Stables, Master Healers, Banking Houses, Blacksmiths, Guard Companies, Information Network, Caravan Master, Mages Guild, Thieves Den, Scholars\nWorship Sites: Grand Cathedral, Temple District, Sacred Temples, Shrines, Altars, Monastic Communities, Holy Orders",
-    "es": "Capital: Svarora\n\nUBICACIÓN: Puerto costero\nANTIGÜEDAD: Consolidada\nGOBIERNO: Monarquía constitucional\nTAMAÑO: Enorme ciudad imperial\nESPECIALIDAD: Capital militar - Enfoque defensivo\nINFLUENCIA REGIONAL: Gobierna 6 regiones\n\nEsta enorme capital es el centro administrativo y cultural de un vasto reino. La ciudad combina una infraestructura de gobierno con una arquitectura grandiosa y un extenso comercio.\n\nEDIFICIOS GUBERNAMENTALES:\npalacio real, parlamento, tesorería, tribunales, archivos, edificios ministeriales\n\nLUGARES EMBLEMÁTICOS:\ngran palacio, complejo portuario, museo, teatro, puertas, universidad, gran biblioteca, academia\n\nCOMUNIDAD:\n- Afluencia de visitantes: Extrema - Peregrinación internacional\n- Demografía: Extremadamente diversa\n- Densidad de población: Extremadamente alta - Núcleo urbano denso\n- Fuerzas del orden: Guarnición del ejército\n- Delincuencia: Moderada\n- Riqueza: Próspera\n- Actitud: Festiva\n\nCOMERCIO Y SERVICIOS:\nTiendas y comerciantes: fabricante de armaduras, panadero, banco, herrero, carnicero, carpintero, herborista, posada, joyero, artesano del cuero, librería, cantero, alfarero, escriba, establos, sastre, taberna, calderero, tejedor, alquimista, tienda de magia, artífice\nServicios: grandes posadas, establos, maestros curanderos, casas de banca, herreros, compañías de guardia, red de información, maestro de caravanas, gremio de magos, guarida de ladrones, eruditos\nLugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas"
+    "en": "Capital: Svarora\n\nLOCATION: Coastal Harbor\nAGE: Established\nGOVERNMENT: Constitutional Monarchy\nSIZE: Huge Imperial City\nSPECIALTY: Military Capital - Defense focus\nREGIONAL INFLUENCE: Governs 6 regions\n\nThis enormous capital serves as the administrative and cultural center of a vast realm. The city combines governance infrastructure with grand architecture and extensive commerce.\n\nGOVERNMENT BUILDINGS:\nRoyal Palace, Parliament, Treasury, Courts of Law, Archives, Ministry Buildings\n\nMAJOR LANDMARKS:\nGrand Palace, Harbor Complex, Museum, Theater, Gates, University, Great Library, Academy\n\nCOMMUNITY:\n- Visitor Flow: Extreme - International pilgrimage\n- Demographics: Extremely Diverse\n- Population Density: Extremely High - Dense urban core\n- Law Enforcement: Army garrison\n- Crime Rate: Moderate\n- Wealth: Prosperous\n- Attitude: Celebrating\n\nCOMMERCE & SERVICES:\nShops & Traders: Armor Smith, Baker, Bank, Blacksmith, Butcher, Carpenter, Herbalist, Inn, Jeweler, Leatherworker, Library, Mason, Potter, Scribe, Stables, Tailor, Tavern, Tinker, Weaver, Alchemist, Mage Shop, Artificer\nServices: Grand Inns, Stables, Master Healers, Banking Houses, Blacksmiths, Guard Companies, Information Network, Caravan Master, Mages Guild, Thieves Den, Scholars\nWorship Sites: Grand Cathedral, Temple District, Sacred Temples, Shrines, Altars, Monastic Communities, Holy Orders\n\nNOTABLE PLACES:\nThe Black Crucible is a smithy. Charcoal is stacked to the rafters, and the smith sorts it by size in a ritual nobody else may help with. The forge was lit with a coal carried from the founder's old workshop, and the owners swear it has never gone fully cold since.\n\nVisitors will hear of The Careful Candle, a scribe's office. Letters are read aloud to those who cannot read, and the scribe never repeats what was said once the door has closed. A stranger paid to have a blank page sealed and kept, and asked that it be handed over only to a person who could say what was written on it.\n\nA tinker's workshop goes by the name of The Steady Thimble. The maker will not take a commission without first being told who it is for and what they are like. A fire once destroyed the shop's stock, and the neighbours came the next morning each carrying one thing for the maker to begin again.\n\nThen there is The Wandering Star, an alchemist's workshop. Questions are answered with a question, and the master of the house keeps a tally of how many were truly useful. The house was founded by a student who failed an examination elsewhere and set out to prove the examiners wrong; the examiners still send letters.\n\nThe Last Heron, a grand inn, deserves a mention. Breakfast is served on a single long table, and sitting anywhere but the end is thought rude. A scholar rented one room for a single night and stayed a winter, paying in lessons for the innkeeper's children.\n\nTemple of the Faithful Rain is a place of worship. A stone bench along the wall is kept free for the weary, and no one is asked why they are there. On the longest night, the entire congregation brings a spoonful of oil to refill the lamps, and no one counts how much each person gives.",
+    "es": "Capital: Svarora\n\nUBICACIÓN: Puerto costero\nANTIGÜEDAD: Consolidada\nGOBIERNO: Monarquía constitucional\nTAMAÑO: Enorme ciudad imperial\nESPECIALIDAD: Capital militar - Enfoque defensivo\nINFLUENCIA REGIONAL: Gobierna 6 regiones\n\nEsta enorme capital es el centro administrativo y cultural de un vasto reino. La ciudad combina una infraestructura de gobierno con una arquitectura grandiosa y un extenso comercio.\n\nEDIFICIOS GUBERNAMENTALES:\npalacio real, parlamento, tesorería, tribunales, archivos, edificios ministeriales\n\nLUGARES EMBLEMÁTICOS:\ngran palacio, complejo portuario, museo, teatro, puertas, universidad, gran biblioteca, academia\n\nCOMUNIDAD:\n- Afluencia de visitantes: Extrema - Peregrinación internacional\n- Demografía: Extremadamente diversa\n- Densidad de población: Extremadamente alta - Núcleo urbano denso\n- Fuerzas del orden: Guarnición del ejército\n- Delincuencia: Moderada\n- Riqueza: Próspera\n- Actitud: Festiva\n\nCOMERCIO Y SERVICIOS:\nTiendas y comerciantes: fabricante de armaduras, panadero, banco, herrero, carnicero, carpintero, herborista, posada, joyero, artesano del cuero, librería, cantero, alfarero, escriba, establos, sastre, taberna, calderero, tejedor, alquimista, tienda de magia, artífice\nServicios: grandes posadas, establos, maestros curanderos, casas de banca, herreros, compañías de guardia, red de información, maestro de caravanas, gremio de magos, guarida de ladrones, eruditos\nLugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas\n\nLUGARES DESTACADOS:\nEl Crisol Negro es una herrería. El carbón se apila hasta las vigas, y el herrero lo clasifica por tamaños en un rito en el que nadie más puede ayudar. La forja se encendió con un carbón traído del antiguo taller del fundador, y los dueños juran que desde entonces nunca se ha apagado del todo.\n\nCualquier visitante oirá hablar de La Vela Cuidadosa, un despacho de escriba. Las cartas se leen en voz alta a quien no sabe leer, y el escriba nunca repite lo dicho una vez cerrada la puerta. Un desconocido pagó para que se sellara y guardara una página en blanco, y pidió que solo se entregara a quien supiera decir qué ponía en ella.\n\nUn taller de calderero lleva el nombre de El Dedal Firme. El artesano no acepta un encargo sin que antes le digan para quién es y cómo es esa persona. Un fuego destruyó una vez las existencias del taller, y a la mañana siguiente los vecinos llegaron cada uno con una cosa para que el artesano empezara de nuevo.\n\nEstá también La Estrella Errante, un taller de alquimista. Las preguntas se responden con otra pregunta, y el maestro de la casa lleva la cuenta de cuántas fueron realmente útiles. La casa la fundó un estudiante que suspendió un examen en otro sitio y se propuso demostrar que los examinadores se equivocaban; los examinadores aún escriben cartas.\n\nLa Garza Última, una gran posada, merece una mención. El desayuno se sirve en una sola mesa larga, y sentarse en cualquier sitio que no sea la cabecera se considera una descortesía. Una erudita alquiló una habitación por una sola noche y se quedó todo un invierno, pagando con lecciones para los hijos de la posadera.\n\nTemplo de la Lluvia Fiel es un lugar de culto. Un banco de piedra a lo largo del muro se guarda libre para los cansados, y a nadie se le pregunta por qué está allí. En la noche más larga, toda la comunidad trae una cucharada de aceite para rellenar las lámparas, y nadie cuenta cuánto da cada cual."
   }
 }

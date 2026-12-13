@@ -74,9 +74,59 @@
   ],
   "modifiers": {},
   "districts": [],
+  "notable_places": [
+    {
+      "kind": "Blacksmith",
+      "group": "service",
+      "name": {
+        "en": "The Honest Chain",
+        "es": "La Cadena Honrada"
+      },
+      "trait": {
+        "en": "Every blade leaves the forge with a tiny mark hidden near the hilt, and the smith will not say what it means.",
+        "es": "Cada hoja sale de la forja con una marca diminuta escondida junto a la empuñadura, y el herrero no quiere decir qué significa."
+      },
+      "story": {
+        "en": "A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.",
+        "es": "Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas."
+      }
+    },
+    {
+      "kind": "Guides",
+      "group": "service",
+      "name": {
+        "en": "The Dusty Compass",
+        "es": "La Brújula Polvorienta"
+      },
+      "trait": {
+        "en": "A small shrine to lost travellers sits on the counter: a lamp, a cup and a folded scrap of cloth.",
+        "es": "En el mostrador hay un pequeño altar a los viajeros perdidos: una lámpara, una copa y un trozo de tela doblado."
+      },
+      "story": {
+        "en": "The firm began when a pair of strangers disagreed over a route so politely that they ended up taking both, in turns.",
+        "es": "La casa nació cuando dos desconocidos discreparon sobre una ruta con tanta cortesía que acabaron tomando las dos, por turnos."
+      }
+    },
+    {
+      "kind": "Altar",
+      "group": "worship",
+      "name": {
+        "en": "Altar of the Two Bells",
+        "es": "Altar de las Dos Campanas"
+      },
+      "trait": {
+        "en": "Fresh flowers appear every morning, and everyone is certain somebody else is leaving them.",
+        "es": "Cada mañana aparecen flores frescas, y todos están seguros de que las deja otro."
+      },
+      "story": {
+        "en": "A man who moved it three times found the stone back in place each spring, and eventually built a fence around it.",
+        "es": "Un hombre que la movió tres veces encontró la piedra de nuevo en su sitio cada primavera, y acabó levantando una cerca a su alrededor."
+      }
+    }
+  ],
   "details": null,
   "lore": {
-    "en": "Villa: Fairden\n\nLOCATION: Valley\nAGE: Long-lived\nSPECIALTY: Commerce - Trading focus\n\nThis small villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nCOMMUNITY:\n- Visitor Flow: Moderate - Regular flow\n- Demographics: Homogeneous\n- Population Density: Moderate\n- Leadership: Oligarchy\n- Law Enforcement: Well-equipped guard\n- Crime Rate: Low\n- Wealth: Wealthy\n- Attitude: Neutral\n\nESTABLISHMENTS:\nShops: Tailor, Bank, Tavern, Alchemist, Baker, Scribe, Potter\nServices: Blacksmith, Stables, Guides\nWorship: Altar, Sacred Site",
-    "es": "Villa: Fairden\n\nUBICACIÓN: Valle\nANTIGÜEDAD: Longeva\nESPECIALIDAD: Comercio - Enfoque comercial\n\nEsta villa, de tamaño pequeño, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Moderada - Flujo regular\n- Demografía: Homogénea\n- Densidad de población: Moderada\n- Liderazgo: Oligarquía\n- Fuerzas del orden: Guardia bien equipada\n- Delincuencia: Baja\n- Riqueza: Pudiente\n- Actitud: Neutral\n\nESTABLECIMIENTOS:\nTiendas: sastre, banco, taberna, alquimista, panadero, escriba, alfarero\nServicios: herrero, establos, guías\nLugares de culto: altar, lugar sagrado"
+    "en": "Villa: Fairden\n\nLOCATION: Valley\nAGE: Long-lived\nSPECIALTY: Commerce - Trading focus\n\nThis small villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nCOMMUNITY:\n- Visitor Flow: Moderate - Regular flow\n- Demographics: Homogeneous\n- Population Density: Moderate\n- Leadership: Oligarchy\n- Law Enforcement: Well-equipped guard\n- Crime Rate: Low\n- Wealth: Wealthy\n- Attitude: Neutral\n\nESTABLISHMENTS:\nShops: Tailor, Bank, Tavern, Alchemist, Baker, Scribe, Potter\nServices: Blacksmith, Stables, Guides\nWorship: Altar, Sacred Site\n\nNOTABLE PLACES:\nThe Honest Chain is a smithy. Every blade leaves the forge with a tiny mark hidden near the hilt, and the smith will not say what it means. A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.\n\nVisitors will hear of The Dusty Compass, a guides' lodge. A small shrine to lost travellers sits on the counter: a lamp, a cup and a folded scrap of cloth. The firm began when a pair of strangers disagreed over a route so politely that they ended up taking both, in turns.\n\nAltar of the Two Bells is a place the faithful know well. Fresh flowers appear every morning, and everyone is certain somebody else is leaving them. A man who moved it three times found the stone back in place each spring, and eventually built a fence around it.",
+    "es": "Villa: Fairden\n\nUBICACIÓN: Valle\nANTIGÜEDAD: Longeva\nESPECIALIDAD: Comercio - Enfoque comercial\n\nEsta villa, de tamaño pequeño, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Moderada - Flujo regular\n- Demografía: Homogénea\n- Densidad de población: Moderada\n- Liderazgo: Oligarquía\n- Fuerzas del orden: Guardia bien equipada\n- Delincuencia: Baja\n- Riqueza: Pudiente\n- Actitud: Neutral\n\nESTABLECIMIENTOS:\nTiendas: sastre, banco, taberna, alquimista, panadero, escriba, alfarero\nServicios: herrero, establos, guías\nLugares de culto: altar, lugar sagrado\n\nLUGARES DESTACADOS:\nLa Cadena Honrada es una herrería. Cada hoja sale de la forja con una marca diminuta escondida junto a la empuñadura, y el herrero no quiere decir qué significa. Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.\n\nCualquier visitante oirá hablar de La Brújula Polvorienta, una casa de guías. En el mostrador hay un pequeño altar a los viajeros perdidos: una lámpara, una copa y un trozo de tela doblado. La casa nació cuando dos desconocidos discreparon sobre una ruta con tanta cortesía que acabaron tomando las dos, por turnos.\n\nAltar de las Dos Campanas es un lugar que los fieles conocen bien. Cada mañana aparecen flores frescas, y todos están seguros de que las deja otro. Un hombre que la movió tres veces encontró la piedra de nuevo en su sitio cada primavera, y acabó levantando una cerca a su alrededor."
   }
 }

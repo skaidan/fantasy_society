@@ -80,6 +80,24 @@ PASO 3: LUGARES DE INTERÉS
     - Teatro
     - Plazas
 
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - El Casco Seguro (Establos)
+      En el patio hay un abrevadero tallado en un solo bloque de piedra, y nadie recuerda cómo llegó allí.
+      Se cuenta que una yegua dejada aquí por un viajero que no volvió crio tres generaciones de potros, todos con la misma calceta blanca.
+    - La Vela Cuidadosa (Escriba)
+      Las cartas se leen en voz alta a quien no sabe leer, y el escriba nunca repite lo dicho una vez cerrada la puerta.
+      Un desconocido pagó para que se sellara y guardara una página en blanco, y pidió que solo se entregara a quien supiera decir qué ponía en ella.
+    - El Dedal Firme (Calderero)
+      El artesano no acepta un encargo sin que antes le digan para quién es y cómo es esa persona.
+      Un fuego destruyó una vez las existencias del taller, y a la mañana siguiente los vecinos llegaron cada uno con una cosa para que el artesano empezara de nuevo.
+    - La Balanza Dorada (Banco)
+      Un único taburete se coloca ante el mostrador, y es la manera discreta del dueño de decir a los deudores que se sienten.
+      Un deudor saldó una vez un préstamo con un libro raro en lugar de moneda, y el libro permanece desde entonces en la cámara, sin leer.
+    - Santuario de las Dos Lámparas (Santuarios)
+      Las monedas se hunden en las grietas de la base, y las más viejas están tan gastadas que no se distingue su cara.
+      Su primera guardiana fue una niña que decía que una voz le había pedido que lo cuidara; lo atendió durante sesenta años y nunca dio explicaciones.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Ciudad: Midcourt
@@ -120,5 +138,16 @@ ESTABLECIMIENTOS:
 Tiendas: fabricante de armaduras, taberna, posada, establos, sastre, joyero, herrero, carpintero, escriba, librería, cantero, calderero, carnicero, alquimista, artesano del cuero, tejedor, herborista, alfarero, panadero, banco
 Servicios: alquiler de guardias, corredor de información, guías, herrero, gremio de magos, establos, curanderos, maestro de caravanas
 Lugares de culto: lugares sagrados, altares, santuarios, catedral, gran templo
+
+LUGARES DESTACADOS:
+El Casco Seguro es un establo. En el patio hay un abrevadero tallado en un solo bloque de piedra, y nadie recuerda cómo llegó allí. Se cuenta que una yegua dejada aquí por un viajero que no volvió crio tres generaciones de potros, todos con la misma calceta blanca.
+
+Cualquier visitante oirá hablar de La Vela Cuidadosa, un despacho de escriba. Las cartas se leen en voz alta a quien no sabe leer, y el escriba nunca repite lo dicho una vez cerrada la puerta. Un desconocido pagó para que se sellara y guardara una página en blanco, y pidió que solo se entregara a quien supiera decir qué ponía en ella.
+
+Un taller de calderero lleva el nombre de El Dedal Firme. El artesano no acepta un encargo sin que antes le digan para quién es y cómo es esa persona. Un fuego destruyó una vez las existencias del taller, y a la mañana siguiente los vecinos llegaron cada uno con una cosa para que el artesano empezara de nuevo.
+
+Está también La Balanza Dorada, un banco. Un único taburete se coloca ante el mostrador, y es la manera discreta del dueño de decir a los deudores que se sienten. Un deudor saldó una vez un préstamo con un libro raro en lugar de moneda, y el libro permanece desde entonces en la cámara, sin leer.
+
+Santuario de las Dos Lámparas merece una mención. Las monedas se hunden en las grietas de la base, y las más viejas están tan gastadas que no se distingue su cara. Su primera guardiana fue una niña que decía que una voz le había pedido que lo cuidara; lo atendió durante sesenta años y nunca dio explicaciones.
 
 ==========================================================================================

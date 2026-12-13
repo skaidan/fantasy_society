@@ -48,6 +48,15 @@ STEP 3: ESTABLISHMENTS
     - Temple
     - Sacred Grove
 
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Full Sack (Baker)
+      A bench by the door is reserved for anyone who has nothing to pay, and they are served last but never least.
+      A traveller once gave a handful of unfamiliar seeds in payment, and what grew from them still flavours one of the house's dishes.
+    - The Sharp Thread (Mason)
+      A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most.
+      A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.
+
 MODIFIERS
 ------------------------------------------------------------------------------------------
   density: +0
@@ -78,5 +87,10 @@ ESTABLISHMENTS:
 Shops: Blacksmith, Scribe, Weaver, Alchemist, Healer, Tinker, Potter, Carpenter, Baker, Mason, Tailor, Leatherworker
 Services: Inn
 Worship: Temple, Sacred Grove
+
+NOTABLE PLACES:
+The Full Sack is a bakery. A bench by the door is reserved for anyone who has nothing to pay, and they are served last but never least. A traveller once gave a handful of unfamiliar seeds in payment, and what grew from them still flavours one of the house's dishes.
+
+Visitors will hear of The Sharp Thread, a mason's yard. A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most. A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.
 
 ==========================================================================================

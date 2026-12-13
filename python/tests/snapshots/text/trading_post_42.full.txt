@@ -44,6 +44,15 @@ STEP 3: ESTABLISHMENTS
     - Cult Location
     - Temple
 
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Early Milestone (Guides)
+      A bell hangs by the door and is rung once at every departure, whatever the hour.
+      A ledger of every journey is kept, and the final page of each entry carries a single word chosen by the traveller on return.
+    - The Bright Seed (Cult Location)
+      A single candle burns in a niche, sheltered from the wind by a clay hood blackened with soot.
+      Travellers believe a coin left here brings them home safely, and a small purse is emptied each year to pay for the upkeep of the place.
+
 MODIFIERS
 ------------------------------------------------------------------------------------------
   visitor_flow: -1
@@ -74,5 +83,10 @@ ESTABLISHMENTS:
 Shops: Butcher, Alchemist, Jeweler, Leatherworker, Blacksmith, Tailor
 Services: Guides, Stables
 Worship: Cult Location, Temple
+
+NOTABLE PLACES:
+The Early Milestone is a guides' lodge. A bell hangs by the door and is rung once at every departure, whatever the hour. A ledger of every journey is kept, and the final page of each entry carries a single word chosen by the traveller on return.
+
+Visitors will hear of The Bright Seed, a cult site. A single candle burns in a niche, sheltered from the wind by a clay hood blackened with soot. Travellers believe a coin left here brings them home safely, and a small purse is emptied each year to pay for the upkeep of the place.
 
 ==========================================================================================

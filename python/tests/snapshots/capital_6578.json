@@ -102,6 +102,104 @@
   ],
   "modifiers": {},
   "districts": [],
+  "notable_places": [
+    {
+      "kind": "Armor Smith",
+      "group": "shop",
+      "name": {
+        "en": "The Cold Nail",
+        "es": "El Clavo Frío"
+      },
+      "trait": {
+        "en": "The smith charges by weight for iron and by silence for repairs, giving a discount to customers who do not complain.",
+        "es": "El herrero cobra el hierro por peso y las reparaciones por silencio, y hace descuento a quien no se queja."
+      },
+      "story": {
+        "en": "The smith's grandfather once forged a bell for a hall that never paid, and kept it; it still rings under the rafters when the wind is right.",
+        "es": "El abuelo del herrero forjó una vez una campana para un salón que nunca pagó, y se la quedó; todavía suena bajo las vigas cuando el viento es propicio."
+      }
+    },
+    {
+      "kind": "Bank",
+      "group": "shop",
+      "name": {
+        "en": "The Careful Seal",
+        "es": "El Sello Cuidadoso"
+      },
+      "trait": {
+        "en": "A tall clock ticks loudly in the hall, and customers say it is set five minutes slow so that no one feels rushed.",
+        "es": "Un reloj alto marca con fuerza el tiempo en el vestíbulo, y los clientes dicen que va cinco minutos atrasado para que nadie se sienta apurado."
+      },
+      "story": {
+        "en": "The founder started with a single purse and a reputation for returning more than was lent, and the first ledger still lies open on the counter.",
+        "es": "El fundador empezó con una sola bolsa y fama de devolver más de lo prestado, y el primer libro de cuentas sigue abierto sobre el mostrador."
+      }
+    },
+    {
+      "kind": "Herbalist",
+      "group": "shop",
+      "name": {
+        "en": "The Nine Herbs",
+        "es": "Las Nueve Hierbas"
+      },
+      "trait": {
+        "en": "The windows are covered in paper cut into small stars, so the light falls in speckles on the floor.",
+        "es": "Las ventanas están cubiertas de papel recortado en pequeñas estrellas, de modo que la luz cae en motas sobre el suelo."
+      },
+      "story": {
+        "en": "A patient once left a sealed letter 'to be opened when I am forgotten,' and it sits unopened in a drawer.",
+        "es": "Un paciente dejó una vez una carta sellada «para abrir cuando me hayan olvidado», y descansa sin abrir en un cajón."
+      }
+    },
+    {
+      "kind": "Inn",
+      "group": "shop",
+      "name": {
+        "en": "The Weary Wagon",
+        "es": "La Carreta Cansada"
+      },
+      "trait": {
+        "en": "The beams are hung with dried herbs and old keys, and guests are asked to add one of their own.",
+        "es": "De las vigas cuelgan hierbas secas y llaves viejas, y se pide a los huéspedes que añadan una propia."
+      },
+      "story": {
+        "en": "It is said that the house once sheltered a stranger who left a seed in the garden, and the tree that grew from it bears fruit no one can name.",
+        "es": "Se dice que la casa dio cobijo a un desconocido que dejó una semilla en el huerto, y el árbol que nació de ella da frutos que nadie sabe nombrar."
+      }
+    },
+    {
+      "kind": "Mage Shop",
+      "group": "shop",
+      "name": {
+        "en": "The Wandering Cauldron",
+        "es": "El Caldero Errante"
+      },
+      "trait": {
+        "en": "Visitors are asked to leave their rings at the door, in a dish that is never emptied.",
+        "es": "Se pide a los visitantes que dejen los anillos en la puerta, en un plato que nunca se vacía."
+      },
+      "story": {
+        "en": "A customer once paid in full for a charm that, he insisted, never worked, and has come back every year since to complain.",
+        "es": "Un cliente pagó una vez por completo un amuleto que, según insistía, nunca funcionó, y desde entonces vuelve cada año a quejarse."
+      }
+    },
+    {
+      "kind": "Grand Cathedral",
+      "group": "worship",
+      "name": {
+        "en": "Cathedral of the Patient Rain",
+        "es": "Catedral de la Lluvia Paciente"
+      },
+      "trait": {
+        "en": "Hymns are sung without instruments, and a dropped note is greeted with a gentle laugh rather than a frown.",
+        "es": "Los himnos se cantan sin instrumentos, y una nota fallida se recibe con una risa suave en vez de un ceño fruncido."
+      },
+      "story": {
+        "en": "A choir that once quarrelled so badly it split in two now sings the same hymn from opposite ends of the hall, and the echo between them is considered holy.",
+        "es": "Un coro que se enemistó tanto que se dividió en dos canta ahora el mismo himno desde los extremos opuestos del salón, y el eco entre ambos se considera sagrado."
+      }
+    }
+  ],
   "details": {
     "regions_influenced": 6,
     "government_buildings": [
@@ -124,7 +222,7 @@
     ]
   },
   "lore": {
-    "en": "Capital: Narvbourne\n\nLOCATION: Confluence\nAGE: Historic\nGOVERNMENT: Constitutional Monarchy\nSIZE: Huge Imperial City\nSPECIALTY: Political Center - Seat of power\nREGIONAL INFLUENCE: Governs 6 regions\n\nThis enormous capital serves as the administrative and cultural center of a vast realm. The city combines governance infrastructure with grand architecture and extensive commerce.\n\nGOVERNMENT BUILDINGS:\nRoyal Palace, Parliament, Treasury, Courts of Law, Archives, Ministry Buildings\n\nMAJOR LANDMARKS:\nGates, Theater, Museum, Monument District, Harbor Complex, University, Grand Palace, Central Temple\n\nCOMMUNITY:\n- Visitor Flow: Extreme - International pilgrimage\n- Demographics: Mixed\n- Population Density: Extremely High - Dense urban core\n- Law Enforcement: Army garrison\n- Crime Rate: Very High\n- Wealth: Fabulously Rich\n- Attitude: Cold\n\nCOMMERCE & SERVICES:\nShops & Traders: Armor Smith, Baker, Bank, Blacksmith, Butcher, Carpenter, Herbalist, Inn, Jeweler, Leatherworker, Library, Mason, Potter, Scribe, Stables, Tailor, Tavern, Tinker, Weaver, Alchemist, Mage Shop, Artificer\nServices: Grand Inns, Stables, Master Healers, Banking Houses, Blacksmiths, Guard Companies, Information Network, Caravan Master, Mages Guild, Thieves Den, Scholars\nWorship Sites: Grand Cathedral, Temple District, Sacred Temples, Shrines, Altars, Monastic Communities, Holy Orders",
-    "es": "Capital: Narvbourne\n\nUBICACIÓN: Confluencia\nANTIGÜEDAD: Histórica\nGOBIERNO: Monarquía constitucional\nTAMAÑO: Enorme ciudad imperial\nESPECIALIDAD: Centro político - Sede del poder\nINFLUENCIA REGIONAL: Gobierna 6 regiones\n\nEsta enorme capital es el centro administrativo y cultural de un vasto reino. La ciudad combina una infraestructura de gobierno con una arquitectura grandiosa y un extenso comercio.\n\nEDIFICIOS GUBERNAMENTALES:\npalacio real, parlamento, tesorería, tribunales, archivos, edificios ministeriales\n\nLUGARES EMBLEMÁTICOS:\npuertas, teatro, museo, distrito de los monumentos, complejo portuario, universidad, gran palacio, templo central\n\nCOMUNIDAD:\n- Afluencia de visitantes: Extrema - Peregrinación internacional\n- Demografía: Mixta\n- Densidad de población: Extremadamente alta - Núcleo urbano denso\n- Fuerzas del orden: Guarnición del ejército\n- Delincuencia: Muy alta\n- Riqueza: Fabulosamente rica\n- Actitud: Fría\n\nCOMERCIO Y SERVICIOS:\nTiendas y comerciantes: fabricante de armaduras, panadero, banco, herrero, carnicero, carpintero, herborista, posada, joyero, artesano del cuero, librería, cantero, alfarero, escriba, establos, sastre, taberna, calderero, tejedor, alquimista, tienda de magia, artífice\nServicios: grandes posadas, establos, maestros curanderos, casas de banca, herreros, compañías de guardia, red de información, maestro de caravanas, gremio de magos, guarida de ladrones, eruditos\nLugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas"
+    "en": "Capital: Narvbourne\n\nLOCATION: Confluence\nAGE: Historic\nGOVERNMENT: Constitutional Monarchy\nSIZE: Huge Imperial City\nSPECIALTY: Political Center - Seat of power\nREGIONAL INFLUENCE: Governs 6 regions\n\nThis enormous capital serves as the administrative and cultural center of a vast realm. The city combines governance infrastructure with grand architecture and extensive commerce.\n\nGOVERNMENT BUILDINGS:\nRoyal Palace, Parliament, Treasury, Courts of Law, Archives, Ministry Buildings\n\nMAJOR LANDMARKS:\nGates, Theater, Museum, Monument District, Harbor Complex, University, Grand Palace, Central Temple\n\nCOMMUNITY:\n- Visitor Flow: Extreme - International pilgrimage\n- Demographics: Mixed\n- Population Density: Extremely High - Dense urban core\n- Law Enforcement: Army garrison\n- Crime Rate: Very High\n- Wealth: Fabulously Rich\n- Attitude: Cold\n\nCOMMERCE & SERVICES:\nShops & Traders: Armor Smith, Baker, Bank, Blacksmith, Butcher, Carpenter, Herbalist, Inn, Jeweler, Leatherworker, Library, Mason, Potter, Scribe, Stables, Tailor, Tavern, Tinker, Weaver, Alchemist, Mage Shop, Artificer\nServices: Grand Inns, Stables, Master Healers, Banking Houses, Blacksmiths, Guard Companies, Information Network, Caravan Master, Mages Guild, Thieves Den, Scholars\nWorship Sites: Grand Cathedral, Temple District, Sacred Temples, Shrines, Altars, Monastic Communities, Holy Orders\n\nNOTABLE PLACES:\nThe Cold Nail is an armorer's forge. The smith charges by weight for iron and by silence for repairs, giving a discount to customers who do not complain. The smith's grandfather once forged a bell for a hall that never paid, and kept it; it still rings under the rafters when the wind is right.\n\nVisitors will hear of The Careful Seal, a bank. A tall clock ticks loudly in the hall, and customers say it is set five minutes slow so that no one feels rushed. The founder started with a single purse and a reputation for returning more than was lent, and the first ledger still lies open on the counter.\n\nAn herbalist's shop goes by the name of The Nine Herbs. The windows are covered in paper cut into small stars, so the light falls in speckles on the floor. A patient once left a sealed letter 'to be opened when I am forgotten,' and it sits unopened in a drawer.\n\nThen there is The Weary Wagon, an inn. The beams are hung with dried herbs and old keys, and guests are asked to add one of their own. It is said that the house once sheltered a stranger who left a seed in the garden, and the tree that grew from it bears fruit no one can name.\n\nThe Wandering Cauldron, a mage's shop, deserves a mention. Visitors are asked to leave their rings at the door, in a dish that is never emptied. A customer once paid in full for a charm that, he insisted, never worked, and has come back every year since to complain.\n\nCathedral of the Patient Rain is a place of worship. Hymns are sung without instruments, and a dropped note is greeted with a gentle laugh rather than a frown. A choir that once quarrelled so badly it split in two now sings the same hymn from opposite ends of the hall, and the echo between them is considered holy.",
+    "es": "Capital: Narvbourne\n\nUBICACIÓN: Confluencia\nANTIGÜEDAD: Histórica\nGOBIERNO: Monarquía constitucional\nTAMAÑO: Enorme ciudad imperial\nESPECIALIDAD: Centro político - Sede del poder\nINFLUENCIA REGIONAL: Gobierna 6 regiones\n\nEsta enorme capital es el centro administrativo y cultural de un vasto reino. La ciudad combina una infraestructura de gobierno con una arquitectura grandiosa y un extenso comercio.\n\nEDIFICIOS GUBERNAMENTALES:\npalacio real, parlamento, tesorería, tribunales, archivos, edificios ministeriales\n\nLUGARES EMBLEMÁTICOS:\npuertas, teatro, museo, distrito de los monumentos, complejo portuario, universidad, gran palacio, templo central\n\nCOMUNIDAD:\n- Afluencia de visitantes: Extrema - Peregrinación internacional\n- Demografía: Mixta\n- Densidad de población: Extremadamente alta - Núcleo urbano denso\n- Fuerzas del orden: Guarnición del ejército\n- Delincuencia: Muy alta\n- Riqueza: Fabulosamente rica\n- Actitud: Fría\n\nCOMERCIO Y SERVICIOS:\nTiendas y comerciantes: fabricante de armaduras, panadero, banco, herrero, carnicero, carpintero, herborista, posada, joyero, artesano del cuero, librería, cantero, alfarero, escriba, establos, sastre, taberna, calderero, tejedor, alquimista, tienda de magia, artífice\nServicios: grandes posadas, establos, maestros curanderos, casas de banca, herreros, compañías de guardia, red de información, maestro de caravanas, gremio de magos, guarida de ladrones, eruditos\nLugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas\n\nLUGARES DESTACADOS:\nEl Clavo Frío es un taller de armero. El herrero cobra el hierro por peso y las reparaciones por silencio, y hace descuento a quien no se queja. El abuelo del herrero forjó una vez una campana para un salón que nunca pagó, y se la quedó; todavía suena bajo las vigas cuando el viento es propicio.\n\nCualquier visitante oirá hablar de El Sello Cuidadoso, un banco. Un reloj alto marca con fuerza el tiempo en el vestíbulo, y los clientes dicen que va cinco minutos atrasado para que nadie se sienta apurado. El fundador empezó con una sola bolsa y fama de devolver más de lo prestado, y el primer libro de cuentas sigue abierto sobre el mostrador.\n\nUna herboristería lleva el nombre de Las Nueve Hierbas. Las ventanas están cubiertas de papel recortado en pequeñas estrellas, de modo que la luz cae en motas sobre el suelo. Un paciente dejó una vez una carta sellada «para abrir cuando me hayan olvidado», y descansa sin abrir en un cajón.\n\nEstá también La Carreta Cansada, una posada. De las vigas cuelgan hierbas secas y llaves viejas, y se pide a los huéspedes que añadan una propia. Se dice que la casa dio cobijo a un desconocido que dejó una semilla en el huerto, y el árbol que nació de ella da frutos que nadie sabe nombrar.\n\nEl Caldero Errante, una tienda de magia, merece una mención. Se pide a los visitantes que dejen los anillos en la puerta, en un plato que nunca se vacía. Un cliente pagó una vez por completo un amuleto que, según insistía, nunca funcionó, y desde entonces vuelve cada año a quejarse.\n\nCatedral de la Lluvia Paciente es un lugar de culto. Los himnos se cantan sin instrumentos, y una nota fallida se recibe con una risa suave en vez de un ceño fruncido. Un coro que se enemistó tanto que se dividió en dos canta ahora el mismo himno desde los extremos opuestos del salón, y el eco entre ambos se considera sagrado."
   }
 }

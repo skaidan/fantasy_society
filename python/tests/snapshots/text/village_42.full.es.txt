@@ -41,6 +41,15 @@ PASO 3: LUGARES DE INTERÉS
   Lugares de culto (1):
     - Altar
 
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - El Huso Orgulloso (Sastre)
+      El artesano no acepta un encargo sin que antes le digan para quién es y cómo es esa persona.
+      Se dice que un viejo banco del rincón lo talló la abuela del artesano, y nadie se ha atrevido nunca a apoyarse en él.
+    - Altar de las Tres Campanas (Altar)
+      Las monedas se hunden en las grietas de la base, y las más viejas están tan gastadas que no se distingue su cara.
+      Se dice que una promesa susurrada aquí se cumple con más frecuencia que una escrita.
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   densidad de población: -7
@@ -74,5 +83,10 @@ ESTABLECIMIENTOS:
 Tiendas: curandero, sastre
 Servicios: molinero
 Lugares de culto: altar
+
+LUGARES DESTACADOS:
+El Huso Orgulloso es una sastrería. El artesano no acepta un encargo sin que antes le digan para quién es y cómo es esa persona. Se dice que un viejo banco del rincón lo talló la abuela del artesano, y nadie se ha atrevido nunca a apoyarse en él.
+
+Cualquier visitante oirá hablar de Altar de las Tres Campanas. Las monedas se hunden en las grietas de la base, y las más viejas están tan gastadas que no se distingue su cara. Se dice que una promesa susurrada aquí se cumple con más frecuencia que una escrita.
 
 ==========================================================================================

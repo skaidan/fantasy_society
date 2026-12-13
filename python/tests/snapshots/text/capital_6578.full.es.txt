@@ -95,6 +95,27 @@ PASO 3: LUGARES DE INTERÉS
     - Archivos
     - Edificios ministeriales
 
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - El Clavo Frío (Fabricante de armaduras)
+      El herrero cobra el hierro por peso y las reparaciones por silencio, y hace descuento a quien no se queja.
+      El abuelo del herrero forjó una vez una campana para un salón que nunca pagó, y se la quedó; todavía suena bajo las vigas cuando el viento es propicio.
+    - El Sello Cuidadoso (Banco)
+      Un reloj alto marca con fuerza el tiempo en el vestíbulo, y los clientes dicen que va cinco minutos atrasado para que nadie se sienta apurado.
+      El fundador empezó con una sola bolsa y fama de devolver más de lo prestado, y el primer libro de cuentas sigue abierto sobre el mostrador.
+    - Las Nueve Hierbas (Herborista)
+      Las ventanas están cubiertas de papel recortado en pequeñas estrellas, de modo que la luz cae en motas sobre el suelo.
+      Un paciente dejó una vez una carta sellada «para abrir cuando me hayan olvidado», y descansa sin abrir en un cajón.
+    - La Carreta Cansada (Posada)
+      De las vigas cuelgan hierbas secas y llaves viejas, y se pide a los huéspedes que añadan una propia.
+      Se dice que la casa dio cobijo a un desconocido que dejó una semilla en el huerto, y el árbol que nació de ella da frutos que nadie sabe nombrar.
+    - El Caldero Errante (Tienda de magia)
+      Se pide a los visitantes que dejen los anillos en la puerta, en un plato que nunca se vacía.
+      Un cliente pagó una vez por completo un amuleto que, según insistía, nunca funcionó, y desde entonces vuelve cada año a quejarse.
+    - Catedral de la Lluvia Paciente (Gran catedral)
+      Los himnos se cantan sin instrumentos, y una nota fallida se recibe con una risa suave en vez de un ceño fruncido.
+      Un coro que se enemistó tanto que se dividió en dos canta ahora el mismo himno desde los extremos opuestos del salón, y el eco entre ambos se considera sagrado.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Capital: Narvbourne
@@ -127,5 +148,18 @@ COMERCIO Y SERVICIOS:
 Tiendas y comerciantes: fabricante de armaduras, panadero, banco, herrero, carnicero, carpintero, herborista, posada, joyero, artesano del cuero, librería, cantero, alfarero, escriba, establos, sastre, taberna, calderero, tejedor, alquimista, tienda de magia, artífice
 Servicios: grandes posadas, establos, maestros curanderos, casas de banca, herreros, compañías de guardia, red de información, maestro de caravanas, gremio de magos, guarida de ladrones, eruditos
 Lugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas
+
+LUGARES DESTACADOS:
+El Clavo Frío es un taller de armero. El herrero cobra el hierro por peso y las reparaciones por silencio, y hace descuento a quien no se queja. El abuelo del herrero forjó una vez una campana para un salón que nunca pagó, y se la quedó; todavía suena bajo las vigas cuando el viento es propicio.
+
+Cualquier visitante oirá hablar de El Sello Cuidadoso, un banco. Un reloj alto marca con fuerza el tiempo en el vestíbulo, y los clientes dicen que va cinco minutos atrasado para que nadie se sienta apurado. El fundador empezó con una sola bolsa y fama de devolver más de lo prestado, y el primer libro de cuentas sigue abierto sobre el mostrador.
+
+Una herboristería lleva el nombre de Las Nueve Hierbas. Las ventanas están cubiertas de papel recortado en pequeñas estrellas, de modo que la luz cae en motas sobre el suelo. Un paciente dejó una vez una carta sellada «para abrir cuando me hayan olvidado», y descansa sin abrir en un cajón.
+
+Está también La Carreta Cansada, una posada. De las vigas cuelgan hierbas secas y llaves viejas, y se pide a los huéspedes que añadan una propia. Se dice que la casa dio cobijo a un desconocido que dejó una semilla en el huerto, y el árbol que nació de ella da frutos que nadie sabe nombrar.
+
+El Caldero Errante, una tienda de magia, merece una mención. Se pide a los visitantes que dejen los anillos en la puerta, en un plato que nunca se vacía. Un cliente pagó una vez por completo un amuleto que, según insistía, nunca funcionó, y desde entonces vuelve cada año a quejarse.
+
+Catedral de la Lluvia Paciente es un lugar de culto. Los himnos se cantan sin instrumentos, y una nota fallida se recibe con una risa suave en vez de un ceño fruncido. Un coro que se enemistó tanto que se dividió en dos canta ahora el mismo himno desde los extremos opuestos del salón, y el eco entre ambos se considera sagrado.
 
 ==========================================================================================
