@@ -31,6 +31,8 @@ Node 20+. ESLint 9 flat config in `eslint.config.mjs`. Tests load samples from t
 | `services/BuildingClassifier` | seeded classification of every building into a type (`classifyAllBuildings`, `getClassificationReport`) |
 | `services/PopulationDistributor` | seeded distribution of a total population across classified buildings into households (`distributePopulation`); `generateStatistics(occupancies, requestedPopulation?)` reports `unhoused` |
 | `services/population/` | pure helpers: `households.ts` (household and role creation, taking an `Rng`) and `statistics.ts` (`generateStatistics(occupancies)`) |
+| `services/CityProfile`, `services/districtCharacter` | `buildCityProfile(city, { name, population, seed })` builds the city profile (see below); `deriveDistrictCharacter` derives a district's type and wealth from its name and building mix |
+| `cli.ts` | `fantasy-city` command (`main(argv, io)`); not part of the library entry |
 | `utils/` | geometry helpers and type guards (`isPolygonRing`), seeded Mulberry32 `Rng` (`createRng`, `resolveRng`) |
 
 ## Usage
@@ -98,10 +100,39 @@ workshops, 55-70% in common housing, the rest in public buildings. Households
 get roles (owner, family, servants, apprentices). All steps are seeded so output
 is reproducible.
 
+### City profile and command line
+
+`buildCityProfile` summarises a city for the Python generator: features
+(walls, river, water, each present and non-empty), building counts, and
+districts with `type`, `wealth` and population. The format and the district
+rules are in [INTEGRATION_DESIGN.md](INTEGRATION_DESIGN.md); the contract is
+`data/city_profiles/city-profile.schema.json`. `population` is the requested
+total, so the districts can add up to less.
+
+```bash
+cd typescript
+npm run build
+node dist/cli.js profile ../data/samples/underhill.json --name Underhill --population 5000 --seed 12345 > profile.json
+node dist/cli.js --help
+```
+
+(`npx fantasy-city` works once the package is installed.) Exit codes: 0 ok,
+1 error, 2 usage error.
+
+Regenerate the committed profiles (after changing the classifier, the
+distributor or the district rules; review the diff):
+
+```bash
+cd typescript && npm run build
+node dist/cli.js profile ../data/samples/underhill.json --name Underhill --population 5000 --seed 12345 --output ../data/city_profiles/underhill.json
+node dist/cli.js profile ../data/samples/moonlight.json --name Moonlight --population 2000 --seed 12345 --output ../data/city_profiles/moonlight.json
+node dist/cli.js profile ../data/samples/greenway_wharf.json --name "Greenway Wharf" --population 1800 --seed 12345 --output ../data/city_profiles/greenway_wharf.json
+```
+
+`tests/services/CityProfile.test.ts` fails if a committed file differs from
+what the code builds.
+
 ### Planned
 
-Profession mapping (buildings to professions) and districts with wealth/type
-attributes. The unfinished society/faction/NPC generators were removed; the
-TypeScript side is cities only. Linking
-cities with the Python lore/enclave generator was removed and is pending a new
-design.
+Profession mapping (buildings to professions). The unfinished society/faction/NPC generators were removed; the
+TypeScript side is cities only. The Python side of the city-enclave link is pending (see INTEGRATION_DESIGN.md).
