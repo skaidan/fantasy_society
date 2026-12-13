@@ -1,6 +1,6 @@
 # Design: city → enclave integration
 
-Status: **implemented on both sides** (TypeScript: profile, schema, `fantasy-city profile`; Python: `fantasy-lore generate --profile`). Open question: how to narrate the stored districts.
+Status: **implemented on both sides** (TypeScript: profile, schema, `fantasy-city profile`; Python: `fantasy-lore generate --profile`). The stored districts are narrated in the lore of every settlement type (see Decisions).
 
 Goal: take a city exported from watabou's generator, analyse it with the
 TypeScript package, and generate a matching settlement with the Python package,
@@ -122,7 +122,4 @@ profile to stdout, or writes it with `--output FILE`. Exit codes: 0 ok, 1 error
 - **Districts are stored for every settlement type**, in a top-level `Settlement.districts` (not inside the details of one type). A district keeps `name`, `population` (Small / Medium / Large) and `character` (Rich / Moderate / Poor) and gains optional `id`, `type` and `inhabitants`, which are `null` when the district was rolled. Map names are proper names: they are never translated.
 - **Same dice, then the map.** The generators roll as always and the profile overrides afterwards (`profile_rules.apply_profile`); with a profile an automatic name still draws its number, so the other fields equal those of the same type and seed without a profile.
 - **Lore is always written in full in English and Spanish**, from the same dice rolls, after the map has been applied; with no worship, services or shops the lists read "none" / "ninguno" and the fortification text omits the sentence.
-
-## Open questions
-
-- **District lore.** How to turn the stored districts into narrative is still to be decided. A city's lore already lists its districts (the map's, when there is a profile); other types show them only in the full report and in the JSON. No district text is invented until the decision is made.
+- **District lore.** Every settlement with districts tells them in `lore.en` and `lore.es`: one paragraph of one to three sentences per district, in order, naming it and telling only what is stored (type, wealth, size or exact inhabitants). A city's paragraphs replace its old list; the other types place the section before their community / governance / military-infrastructure section. The wording rotates by counting, never by dice, so the RNG and every other field stay the same. Nobody lives in a district with 0 inhabitants, and repeated names read as "another district called X". A settlement without districts shows no section.

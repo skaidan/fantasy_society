@@ -92,12 +92,12 @@ SPECIALTY: Trade Hub - Major commerce
 
 This large city is divided into 6 distinct districts:
 
-  - Slums: Large, Moderate
-  - Military Quarter: Large, Poor
-  - Market Square: Small, Moderate
-  - Administrative Center: Small, Poor
-  - Merchant District: Large, Rich
-  - Noble Quarter: Medium, Rich
+Slums is a district, with a large population. Its streets are given over mostly to homes. Means are modest but steady.
+With a large population, Military Quarter is a district. Discipline and order set its tone. Money is scarce.
+Market Square, a district, has a small population. Trade sets its pace. Life is neither lavish nor desperate.
+The district of Administrative Center has a small population. Administration and official business set its tone. Times are lean in these streets.
+Merchant District is a district, with a large population. Trade sets its pace. Money is plentiful.
+With a middling population, Noble Quarter is a district. Titles and old privilege set its tone. Wealth is plain to see.
 
 COMMUNITY:
 - Visitor Flow: Very High - Major destination
