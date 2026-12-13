@@ -62,6 +62,10 @@ jobs:
       - name: Build
         if: ${{ !cancelled() && steps.install.outcome == 'success' }}
         run: npm run build
+      - name: CLI matches committed profile
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
+        shell: bash
+        run: node dist/cli.js profile ../data/samples/underhill.json --name Underhill --population 5000 --seed 12345 | diff - ../data/city_profiles/underhill.json
       - name: Lint
         if: ${{ !cancelled() && steps.install.outcome == 'success' }}
         run: npm run lint

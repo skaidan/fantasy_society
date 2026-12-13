@@ -10,3 +10,18 @@ export type {
   PopulationDistributionStats,
   WealthClass,
 } from '../types/population.types';
+export {
+  buildCityProfile,
+  serializeCityProfile,
+  InvalidProfileOptionsError,
+  CITY_PROFILE_VERSION,
+  BUILDING_TYPES,
+} from './CityProfile';
+export type { CityProfile, CityProfileDistrict, CityProfileOptions } from './CityProfile';
+export {
+  deriveDistrictCharacter,
+  characterFromName,
+  characterFromMix,
+  NAME_KEYWORDS,
+} from './districtCharacter';
+export type { DistrictCharacter, BuildingCounts } from './districtCharacter';

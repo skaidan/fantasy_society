@@ -1,6 +1,6 @@
 # Design: city → enclave integration
 
-Status: **proposed, not implemented.**
+Status: **TypeScript side implemented (profile, schema, `fantasy-city profile`); Python side proposed.**
 
 Goal: take a city exported from watabou's generator, analyse it with the
 TypeScript package, and generate a matching settlement with the Python package,
@@ -46,7 +46,27 @@ Alternatives rejected:
 | `buildings` | Count per `BuildingType` from `BuildingClassifier` |
 | `districts[].id`, `name` | `CityAnalyzer.getDistricts()`; the names come from the watabou export |
 | `districts[].population` | `generateStatistics().byDistrict` |
-| `districts[].type`, `wealth` | **To be written.** `getDistricts()` returns the fixed values `mixed` and `moderate`; derive both from the mix of building types in each district |
+| `districts[].type`, `wealth` | `services/districtCharacter.ts`. `getDistricts()` still returns the fixed `mixed` / `moderate`; the profile derives both (see below) |
+
+**District type and wealth.** The classifier gives every district nearly the same
+building mix, so the mix alone says little; watabou's district names carry more.
+In order:
+
+1. Name keywords, whole word, any case: slums → residential/poor; castle, palace, court → noble/wealthy; fortress, military, citadel, barracks → administrative/moderate; dock, harbour, harbor, wharf → merchant/moderate; fair, market, bazaar → merchant/moderate; forge, smithy, foundry → craftsman/moderate; temple, abbey, cathedral → temple/moderate. Simple plurals match too (castles, wharves, foundries). A name ending in road, street, lane, way or row ("Castle Road") is a street, so the name rule is skipped. First row that matches wins.
+2. Building mix: for districts with at least 20 buildings, a noble, merchant, craftsman or temple share at least 1.5 times the city share and at least 3 points above it (noble → wealthy, the others moderate). Largest excess wins.
+3. Otherwise `mixed` / `moderate`.
+
+Nothing is inferred as `poor` from the mix, and `wealth` is never `mixed` in a profile. In the three samples only the name rule fires.
+
+**Population.** `population` is the requested total, not a measured one. Some of
+it is unhoused (buildings have limited capacity) and a few dozen buildings at the
+edge of a map lie in no district, so the districts' populations can add up to
+less (Underhill: 4,965 of 5,000). A district with no buildings has population 0
+(Greenway Wharf's "Castle"). District names can repeat (Underhill has two "North
+Docks"); keep both, the `id` tells them apart.
+
+The contract is `data/city_profiles/city-profile.schema.json` (JSON Schema 2020-12,
+no extra fields). One profile per sample city is committed next to it.
 
 `profileVersion` changes only when a field is removed or changes meaning. Python
 rejects versions it does not know.
@@ -85,14 +105,17 @@ npx fantasy-city profile underhill.json --name Underhill --population 5000 --see
 fantasy-lore generate --profile city-profile.json --format full
 ```
 
-The TypeScript package has no command line today; `profile` would be its first command.
+`fantasy-city profile` (installed as the `fantasy-city` bin, `dist/cli.js`) prints the
+profile to stdout, or writes it with `--output FILE`. Exit codes: 0 ok, 1 error
+(file, JSON, city), 2 usage error (including invalid name, population or seed).
+`fantasy-lore generate --profile` is not implemented yet.
 
 ## Steps
 
-1. TypeScript: derive district type and wealth from their buildings, then `buildCityProfile(city, options)` and its type, with snapshots for the three sample cities.
-2. Shared contract: a JSON Schema in `data/`, plus one committed profile per sample city. Both test suites validate against them, so a change on one side breaks the build.
+1. **Done.** TypeScript: derive district type and wealth, then `buildCityProfile(city, options)` and its type.
+2. **Done on the TypeScript side.** Shared contract: a JSON Schema in `data/city_profiles/`, plus one committed profile per sample city. The TypeScript tests check that built profiles equal the committed ones and validate; the Python tests should validate the same files.
 3. Python: load and validate the profile, then apply the table above. Existing snapshots must not change.
-4. The two commands, and an end-to-end CI job.
+4. `fantasy-city profile` is done, with a CI step that diffs its output against the committed Underhill profile. `fantasy-lore --profile` and the end-to-end job remain.
 
 ## Open questions
 
