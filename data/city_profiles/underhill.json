@@ -1,0 +1,130 @@
+{
+  "profileVersion": 1,
+  "name": "Underhill",
+  "seed": 12345,
+  "population": 5000,
+  "features": {
+    "walls": true,
+    "river": true,
+    "water": true
+  },
+  "buildings": {
+    "noble_estate": 24,
+    "merchant_house": 123,
+    "craftsman_workshop": 557,
+    "common_house": 4068,
+    "temple": 12,
+    "tavern": 15,
+    "inn": 14,
+    "market": 18,
+    "guardhouse": 18,
+    "administrative": 12
+  },
+  "districts": [
+    {
+      "id": "district_0",
+      "name": "Green Mire",
+      "type": "mixed",
+      "wealth": "moderate",
+      "population": 174
+    },
+    {
+      "id": "district_1",
+      "name": "Fortress",
+      "type": "administrative",
+      "wealth": "moderate",
+      "population": 5
+    },
+    {
+      "id": "district_2",
+      "name": "Iron Court",
+      "type": "noble",
+      "wealth": "wealthy",
+      "population": 545
+    },
+    {
+      "id": "district_3",
+      "name": "Downkey Water",
+      "type": "mixed",
+      "wealth": "moderate",
+      "population": 513
+    },
+    {
+      "id": "district_4",
+      "name": "Wine Shade",
+      "type": "mixed",
+      "wealth": "moderate",
+      "population": 667
+    },
+    {
+      "id": "district_5",
+      "name": "Cherry Fair",
+      "type": "merchant",
+      "wealth": "moderate",
+      "population": 20
+    },
+    {
+      "id": "district_6",
+      "name": "Low Pass",
+      "type": "mixed",
+      "wealth": "moderate",
+      "population": 133
+    },
+    {
+      "id": "district_7",
+      "name": "Greyway Road",
+      "type": "mixed",
+      "wealth": "moderate",
+      "population": 485
+    },
+    {
+      "id": "district_8",
+      "name": "West Underhill",
+      "type": "mixed",
+      "wealth": "moderate",
+      "population": 689
+    },
+    {
+      "id": "district_9",
+      "name": "North Docks",
+      "type": "merchant",
+      "wealth": "moderate",
+      "population": 83
+    },
+    {
+      "id": "district_10",
+      "name": "Deep Docks",
+      "type": "merchant",
+      "wealth": "moderate",
+      "population": 47
+    },
+    {
+      "id": "district_11",
+      "name": "The Forge",
+      "type": "craftsman",
+      "wealth": "moderate",
+      "population": 184
+    },
+    {
+      "id": "district_12",
+      "name": "North Docks",
+      "type": "merchant",
+      "wealth": "moderate",
+      "population": 431
+    },
+    {
+      "id": "district_13",
+      "name": "Noon Docks",
+      "type": "merchant",
+      "wealth": "moderate",
+      "population": 185
+    },
+    {
+      "id": "district_14",
+      "name": "Blue Bank",
+      "type": "mixed",
+      "wealth": "moderate",
+      "population": 804
+    }
+  ]
+}

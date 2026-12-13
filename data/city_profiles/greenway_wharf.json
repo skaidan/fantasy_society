@@ -1,0 +1,88 @@
+{
+  "profileVersion": 1,
+  "name": "Greenway Wharf",
+  "seed": 12345,
+  "population": 1800,
+  "features": {
+    "walls": true,
+    "river": true,
+    "water": true
+  },
+  "buildings": {
+    "noble_estate": 14,
+    "merchant_house": 10,
+    "craftsman_workshop": 69,
+    "common_house": 463,
+    "temple": 2,
+    "tavern": 3,
+    "inn": 3,
+    "market": 2,
+    "guardhouse": 3,
+    "administrative": 4
+  },
+  "districts": [
+    {
+      "id": "district_0",
+      "name": "Old City",
+      "type": "mixed",
+      "wealth": "moderate",
+      "population": 691
+    },
+    {
+      "id": "district_1",
+      "name": "Castle",
+      "type": "noble",
+      "wealth": "wealthy",
+      "population": 0
+    },
+    {
+      "id": "district_2",
+      "name": "Silkgate",
+      "type": "mixed",
+      "wealth": "moderate",
+      "population": 164
+    },
+    {
+      "id": "district_3",
+      "name": "Bright Bank",
+      "type": "mixed",
+      "wealth": "moderate",
+      "population": 179
+    },
+    {
+      "id": "district_4",
+      "name": "White Docks",
+      "type": "merchant",
+      "wealth": "moderate",
+      "population": 213
+    },
+    {
+      "id": "district_5",
+      "name": "North Docks",
+      "type": "merchant",
+      "wealth": "moderate",
+      "population": 78
+    },
+    {
+      "id": "district_6",
+      "name": "Dark Heath",
+      "type": "mixed",
+      "wealth": "moderate",
+      "population": 74
+    },
+    {
+      "id": "district_7",
+      "name": "Northern Slums",
+      "type": "residential",
+      "wealth": "poor",
+      "population": 240
+    },
+    {
+      "id": "district_8",
+      "name": "North Hill",
+      "type": "mixed",
+      "wealth": "moderate",
+      "population": 148
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+import fs from 'fs';
+import path from 'path';
+import Ajv2020 from 'ajv/dist/2020';
+import { City } from '../../src/models/City';
+import { CityJsonParser } from '../../src/parsers/CityJsonParser';
+import {
+  buildCityProfile,
+  InvalidProfileOptionsError,
+  serializeCityProfile,
+} from '../../src/services/CityProfile';
+
+const DATA = path.join(__dirname, '..', '..', '..', 'data');
+const PROFILES = path.join(DATA, 'city_profiles');
+const SEED = 12345;
+
+/** Samples with the name and population of their committed profile. */
+const SAMPLES = [
+  { file: 'underhill', name: 'Underhill', population: 5000 },
+  { file: 'moonlight', name: 'Moonlight', population: 2000 },
+  { file: 'greenway_wharf', name: 'Greenway Wharf', population: 1800 },
+];
+
+function loadCity(file: string): City {
+  const raw = fs.readFileSync(path.join(DATA, 'samples', `${file}.json`), 'utf-8');
+  return new City(new CityJsonParser().parse(raw));
+}
+
+const schema = JSON.parse(
+  fs.readFileSync(path.join(PROFILES, 'city-profile.schema.json'), 'utf-8')
+);
+const validate = new Ajv2020({ allErrors: true, strict: true }).compile(schema);
+
+describe.each(SAMPLES)('city profile: $file', ({ file, name, population }) => {
+  const city = loadCity(file);
+  const profile = buildCityProfile(city, { name, population, seed: SEED });
+  const committed = fs.readFileSync(path.join(PROFILES, `${file}.json`), 'utf-8');
+
+  it('equals the committed profile', () => {
+    expect(serializeCityProfile(profile)).toBe(committed);
+    expect(profile).toEqual(JSON.parse(committed));
+  });
+
+  it('validates against the schema', () => {
+    expect(validate(profile)).toBe(true);
+    expect(validate.errors).toBeNull();
+  });
+
+  it('is deterministic for a seed', () => {
+    expect(buildCityProfile(city, { name, population, seed: SEED })).toEqual(profile);
+  });
+
+  it('never places more people than requested', () => {
+    const sum = profile.districts.reduce((total, d) => total + d.population, 0);
+    expect(sum).toBeLessThanOrEqual(population);
+    expect(sum).toBeGreaterThan(0);
+  });
+
+  it('keeps one entry per district with a unique id', () => {
+    const ids = profile.districts.map((d) => d.id);
+    expect(new Set(ids).size).toBe(ids.length);
+  });
+});
+
+describe('city profile content', () => {
+  it('keeps duplicate district names, told apart by id', () => {
+    const profile = buildCityProfile(loadCity('underhill'), {
+      name: 'U',
+      population: 5000,
+      seed: SEED,
+    });
+    const docks = profile.districts.filter((d) => d.name === 'North Docks');
+    expect(docks.map((d) => d.id)).toEqual(['district_9', 'district_12']);
+  });
+
+  it('reports water only when the feature has content', () => {
+    const moonlight = buildCityProfile(loadCity('moonlight'), {
+      name: 'M',
+      population: 2000,
+      seed: SEED,
+    });
+    expect(moonlight.features).toEqual({ walls: true, river: true, water: false });
+  });
+
+  it('lists only building types present, in a fixed order', () => {
+    const profile = buildCityProfile(loadCity('moonlight'), {
+      name: 'M',
+      population: 2000,
+      seed: SEED,
+    });
+    expect(Object.keys(profile.buildings)).not.toContain('tenement');
+    expect(Object.keys(profile.buildings)[0]).toBe('noble_estate');
+  });
+
+  it('rejects a profile with an extra field', () => {
+    const profile = buildCityProfile(loadCity('moonlight'), {
+      name: 'M',
+      population: 2000,
+      seed: SEED,
+    });
+    expect(validate({ ...profile, extra: 1 })).toBe(false);
+    expect(validate({ ...profile, districts: [{ ...profile.districts[0], type: 'bogus' }] })).toBe(
+      false
+    );
+  });
+});
+
+describe('city profile options', () => {
+  const city = loadCity('moonlight');
+
+  it.each([
+    [{ name: '', population: 100, seed: 1 }, /name/],
+    [{ name: '   ', population: 100, seed: 1 }, /name/],
+    [{ name: 'X', population: 0, seed: 1 }, /population/],
+    [{ name: 'X', population: -5, seed: 1 }, /population/],
+    [{ name: 'X', population: 1.5, seed: 1 }, /population/],
+    [{ name: 'X', population: NaN, seed: 1 }, /population/],
+    [{ name: 'X', population: 100, seed: 1.5 }, /seed/],
+    [{ name: 'X', population: 100, seed: NaN }, /seed/],
+  ])('rejects %j', (options, message) => {
+    expect(() => buildCityProfile(city, options)).toThrow(InvalidProfileOptionsError);
+    expect(() => buildCityProfile(city, options)).toThrow(message);
+  });
+
+  it('trims the name', () => {
+    expect(buildCityProfile(city, { name: ' Moon ', population: 100, seed: 1 }).name).toBe('Moon');
+  });
+});

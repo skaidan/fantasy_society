@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+Added:
+
+- `buildCityProfile(city, { name, population, seed })` and the `CityProfile` type: the JSON contract with the Python package (`data/city_profiles/city-profile.schema.json`, one committed profile per sample city). Validates its options (`InvalidProfileOptionsError`).
+- `deriveDistrictCharacter` (`services/districtCharacter.ts`): district `type` and `wealth` from the district name, then the building mix. `CityAnalyzer.getDistricts()` is unchanged.
+- `fantasy-city profile` command (`bin`, `dist/cli.js`). The library entry does not export it.
+- `ajv` as a dev dependency, for the schema tests.
+
 Breaking changes (0.1.0, no external users yet):
 
 - Removed the unfinished society generators (`SocietyGenerator`, `FactionGenerator`, `NPCGenerator`), the `SocietyModel` and the society types. The package is cities only.

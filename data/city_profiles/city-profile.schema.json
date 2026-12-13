@@ -1,0 +1,169 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/skaidan/fantasy_society/data/city_profiles/city-profile.schema.json",
+  "title": "City profile",
+  "description": "Summary of a watabou city that the TypeScript package writes and the Python package reads. See docs/INTEGRATION_DESIGN.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "profileVersion",
+    "name",
+    "seed",
+    "population",
+    "features",
+    "buildings",
+    "districts"
+  ],
+  "properties": {
+    "profileVersion": {
+      "const": 1,
+      "description": "Changes only when a field is removed or changes meaning."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "seed": {
+      "type": "integer"
+    },
+    "population": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Requested total; the districts can add up to less."
+    },
+    "features": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "walls",
+        "river",
+        "water"
+      ],
+      "properties": {
+        "walls": {
+          "type": "boolean"
+        },
+        "river": {
+          "type": "boolean"
+        },
+        "water": {
+          "type": "boolean"
+        }
+      }
+    },
+    "buildings": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Count per building type; only types present in the city.",
+      "properties": {
+        "noble_estate": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "merchant_house": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "craftsman_workshop": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "common_house": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "tenement": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "temple": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "tavern": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "inn": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "market": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "guardhouse": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "administrative": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "warehouse": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "mill": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "forge": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "other": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "districts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "type",
+          "wealth",
+          "population"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "type": {
+            "enum": [
+              "noble",
+              "merchant",
+              "craftsman",
+              "residential",
+              "mixed",
+              "industrial",
+              "temple",
+              "administrative"
+            ]
+          },
+          "wealth": {
+            "enum": [
+              "poor",
+              "moderate",
+              "wealthy"
+            ]
+          },
+          "population": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    }
+  }
+}
