@@ -8,12 +8,17 @@ SPECIALTY: Trade Hub - Major commerce
 
 This large city is divided into 6 distinct districts:
 
-  - Slums: Large, Moderate
-  - Military Quarter: Large, Poor
-  - Market Square: Small, Moderate
-  - Administrative Center: Small, Poor
-  - Merchant District: Large, Rich
-  - Noble Quarter: Medium, Rich
+The Slums, with a large population, are mostly homes, lived in without fuss.
+
+The Military Quarter is a military district with a lean purse; it has a large population.
+
+The Market Square, with a small population, lives by trade and earns enough to keep going.
+
+The Administrative Center is an administrative district short of funds; its population is small.
+
+The Merchant District, with a large population, lives by trade and has grown rich on it.
+
+The Noble Quarter is where rank and fortune meet; the population is middling.
 
 COMMUNITY:
 - Visitor Flow: Very High - Major destination

@@ -1,5 +1,5 @@
 ==========================================================================================
-                                   SETTLEMENT: Foninton
+                                 SETTLEMENT: Dorrinworth
 ==========================================================================================
 
 BASIC INFORMATION
@@ -56,7 +56,7 @@ MODIFIERS
 
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
-Village: Foninton
+Village: Dorrinworth
 
 LOCATION: Valley - Protected lowlands
 AGE: Long-lived

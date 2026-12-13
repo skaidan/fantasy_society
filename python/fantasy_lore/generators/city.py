@@ -1,6 +1,7 @@
 """Generate a City settlement with districts."""
 
-from ..i18n import Language, district_name, lower_first, translate
+from ..district_lore import district_paragraphs
+from ..i18n import Language
 from ..models import CityDetails, District, Entry, SettlementType
 from ..tables import (
     CITY_AGE,
@@ -122,9 +123,7 @@ class CityGenerator(SettlementGenerator):
 
     def _lore_en(self) -> str:
         """English narrative"""
-        district_desc = "\n".join(
-            [f"  - {d.name}: {d.population}, {d.character}" for d in self.settlement.districts]
-        )
+        district_desc = "\n\n".join(district_paragraphs(self.settlement.districts, Language.EN))
 
         lore = f"""City: {self.settlement.name}
 
@@ -161,12 +160,7 @@ Worship: {self._names(self.settlement.worship_places)}
         """Spanish narrative"""
         s = self.settlement
         d = self.details
-        district_desc = "\n".join(
-            f"  - {district_name(x, Language.ES)}: "
-            f"población {lower_first(translate(x.population, Language.ES, 'district_population'))}, "
-            f"carácter {translate(x.character, Language.ES, 'district_character')}"
-            for x in s.districts
-        )
+        district_desc = "\n\n".join(district_paragraphs(s.districts, Language.ES))
 
         return f"""{self._heading_es()}
 

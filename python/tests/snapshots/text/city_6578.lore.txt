@@ -1,4 +1,4 @@
-City: Sakorwend
+City: Nethfork
 
 LOCATION: Crossroads
 AGE: Old
@@ -8,12 +8,17 @@ SPECIALTY: Trade Hub - Major commerce
 
 This large city is divided into 6 distinct districts:
 
-  - Merchant District: Small, Rich
-  - Temple Quarter: Large, Moderate
-  - Noble Quarter: Large, Poor
-  - Administrative Center: Medium, Rich
-  - Common District: Small, Rich
-  - Craftsman District: Medium, Poor
+The Merchant District, with a small population, lives by trade and has grown rich on it.
+
+The Temple Quarter turns on its faith, and there is enough to go round; it has a large population.
+
+The Noble Quarter, with a large population, still has its titles, but little money to go with them.
+
+The Administrative Center is a well-funded seat of administration; its population is middling.
+
+The Common District, with a small population, is a place of fine homes and quiet comfort.
+
+The Craftsman District works hard at its crafts for very little money; the population is middling.
 
 COMMUNITY:
 - Visitor Flow: Very High - Major destination
