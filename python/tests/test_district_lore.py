@@ -44,7 +44,7 @@ def test_every_rolled_name_has_a_flavour_an_article_and_a_number():
 
 def test_every_flavour_and_wealth_has_sentences_in_both_languages():
     assert set(DISTRICT_TYPES) <= set(district_lore.FLAVOURS)
-    assert set(district_lore.KIND_EN) == set(district_lore.KIND_ES) == set(DISTRICT_TYPES)
+    assert set(district_lore.KIND_EN) == set(district_lore.KIND_ES) == set(district_lore.FLAVOURS)
     assert set(CITY_DISTRICT_CHARACTERS) == set(district_lore.WEALTHS)
     assert set(district_lore.BODIES) == {
         (f, w) for f in district_lore.FLAVOURS for w in district_lore.WEALTHS
@@ -177,7 +177,7 @@ def test_a_repeated_name_reads_as_another_district():
     assert en[2].startswith("A second district called North Docks")
     assert es[2].startswith("Otro distrito llamado North Docks")
     assert "A third district called North Docks" in en[3]
-    assert "otro distrito llamado North Docks" in es[3] or "Otro distrito llamado" in es[3]
+    assert "otro distrito llamado North Docks" in es[3].replace("Otro", "otro")
     assert en[4].startswith("Another district called North Docks")
 
 
