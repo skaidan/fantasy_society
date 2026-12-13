@@ -342,7 +342,7 @@ def test_lang_does_not_change_json(capsys):
     lore = json.loads(outputs[0])["lore"]
     assert set(lore) == {"en", "es"}
     assert lore["en"].startswith("City: City #")
-    assert lore["es"].startswith("Ciudad: Ciudad #")
+    assert lore["es"].startswith("Ciudad #")
 
 
 def test_lang_count_lore_has_headers_and_both(capsys):
@@ -384,7 +384,10 @@ def test_lore_show_either_language_and_both_texts(capsys, lore_data):
         assert code == 0
         assert "PLACE DETAILS: Inn / Posada" in out
         assert "--- English ---" in out and "--- Español ---" in out
-        assert "Su esencia está ligada a" in out and "Its essence is tied to" in out
+        assert (
+            "Su razón de ser son los servicios esenciales" in out
+            and "Its essence is tied to" in out
+        )
     _, out, _ = run(capsys, *base, "temple", "--lang", "es")
     assert "--- English ---" not in out and "Templo" in out
     _, out, _ = run(capsys, *base, "MEDICO/boticario")

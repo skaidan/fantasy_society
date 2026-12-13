@@ -169,7 +169,7 @@ Worship: {", ".join(self.settlement.worship_places)}
             for x in d.districts
         )
 
-        return f"""Ciudad: {self.name_es}
+        return f"""{self._heading_es()}
 
 UBICACIÓN: {self._es(s.location, "location")}
 ANTIGÜEDAD: {self._es(s.age, "age")}
@@ -188,7 +188,7 @@ COMUNIDAD:
 - Riqueza: {self._es(s.wealth, "wealth")}
 - Actitud: {self._es(s.attitude, "attitude")}
 
-PRINCIPALES HITOS:
+LUGARES EMBLEMÁTICOS:
 {", ".join(self._es_items(d.landmarks, "landmark"))}
 
 ESTABLECIMIENTOS:

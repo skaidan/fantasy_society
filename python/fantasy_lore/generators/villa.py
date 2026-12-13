@@ -130,7 +130,7 @@ Worship: {", ".join(self.settlement.worship_places)}
     def _lore_es(self) -> str:
         """Spanish narrative"""
         s = self.settlement
-        return f"""Villa: {self.name_es}
+        return f"""{self._heading_es()}
 
 UBICACIÓN: {self._es(s.location, "location")}
 ANTIGÜEDAD: {self._es(s.age, "age")}

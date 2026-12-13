@@ -14,7 +14,6 @@ from fantasy_lore.i18n import (
     entry_text,
     join_es,
     translate,
-    translate_adversity,
 )
 from fantasy_lore.models import (
     CapitalDetails,
@@ -25,6 +24,7 @@ from fantasy_lore.models import (
     SettlementType,
     VillageDetails,
 )
+from fantasy_lore.prose_es import adversity_phrase
 from fantasy_lore.translations_es import CATALOG, CONTEXTUAL
 
 SEEDS = range(1, 301)
@@ -215,7 +215,7 @@ def test_both_languages_carry_the_same_facts(settlements: list[Settlement]) -> N
         if isinstance(s.details, VillageDetails):
             assert str(len(s.details.adversities)) in es or not s.details.adversities
             for adversity in s.details.adversities:
-                assert translate_adversity(adversity, Language.ES).lower() in spanish
+                assert adversity_phrase(adversity).lower() in spanish
         if isinstance(s.details, CityDetails):
             for district in s.details.districts:
                 assert translate(district.name, Language.ES, "district") in es
@@ -260,7 +260,9 @@ def test_both_languages_come_from_the_same_rolls(system: EnclaveGenerator) -> No
     # the English lore is exactly what the generator wrote before the Spanish one existed
     s = system.generate_settlement(SettlementType.FORTIFICATION, seed=42)
     assert s.lore.en.startswith("Fort #754: Long-standing well-established fortification")
-    assert s.lore.es.startswith("Fortificación #754: Fortificación consolidada de larga data")
+    assert s.lore.es.startswith(
+        "Fortificación #754: Fortificación consolidada con una larga trayectoria"
+    )
     assert "67" in s.lore.en and "67" in s.lore.es
 
 
@@ -295,3 +297,75 @@ def test_entry_text_styles() -> None:
     assert entry_text(entry, Language.ES, "crime_rate", style="paren") == (
         "Baja (Delincuencia escasa)"
     )
+
+
+def _labels(table: list) -> set[str]:
+    """Every Entry label inside a (possibly nested) weighted table."""
+
+    def walk(node: object) -> list[str]:
+        if isinstance(node, Entry):
+            return [node.label]
+        if isinstance(node, (tuple, list)):
+            return [label for child in node for label in walk(child)]
+        return []
+
+    return set(walk(table))
+
+
+def test_every_table_label_has_a_spanish_phrase() -> None:
+    from fantasy_lore import prose_es as p
+
+    labelled = [
+        (p.TRADING_POST_VISITORS_ES, tables.TRADING_POST_VISITOR_FLOW),
+        (p.TRADING_POST_CONDITION_ES, tables.TRADING_POST_CONDITION),
+        (p.TRADING_POST_ATTITUDE_ES, tables.TRADING_POST_ATTITUDE),
+        (p.VILLAGE_PRODUCTION_ES, tables.VILLAGE_PRODUCTION),
+        (p.VILLAGE_DEMOGRAPHICS_ES, tables.VILLAGE_DEMOGRAPHICS),
+        (p.VILLAGE_DENSITY_ES, tables.VILLAGE_POPULATION_DENSITY),
+        (p.VILLAGE_WEALTH_ES, tables.VILLAGE_WEALTH),
+        (p.VILLAGE_ATTITUDE_ES, tables.VILLAGE_ATTITUDE),
+        (p.VILLAGE_ADVERSITY_KINDS_ES, tables.VILLAGE_ADVERSITY_KINDS),
+        (p.VILLAGE_ADVERSITY_SEVERITY_ES, tables.VILLAGE_ADVERSITY_SEVERITY),
+        (p.FORTIFICATION_SIZE_ES, tables.FORTIFICATION_SIZE),
+        (p.FORTIFICATION_AGE_ES, tables.FORTIFICATION_AGE),
+        (p.FORTIFICATION_PURPOSE_ES, tables.FORTIFICATION_PURPOSE),
+        (p.FORTIFICATION_COMMAND_ES, tables.FORTIFICATION_COMMANDER_TYPE),
+        (p.FORTIFICATION_CONDITION_ES, tables.FORTIFICATION_CONDITION),
+        (p.FORTIFICATION_MORALE_ES, tables.FORTIFICATION_MORALE),
+        (p.FORTIFICATION_RELATIONS_ES, tables.FORTIFICATION_RELATIONS),
+    ]
+    for phrases, table in labelled:
+        missing = _labels(table) - set(phrases)
+        assert not missing, missing
+
+    features = set(tables.FORTIFICATION_MILITARY_FEATURES) | set(
+        tables.FORTIFICATION_SUPPORT_FEATURES
+    )
+    assert features <= set(p.FORTIFICATION_FEATURES_ES)
+    provisions = set(tables.FORTIFICATION_SERVICES) | set(tables.FORTIFICATION_SHOPS)
+    assert provisions <= set(p.FORTIFICATION_PROVISIONS_ES)
+    assert set(tables.FORTIFICATION_WORSHIP_PLACES) <= set(p.FORTIFICATION_WORSHIP_ES)
+
+
+def test_every_place_has_a_spanish_phrase_and_closing() -> None:
+    from fantasy_lore.translations_es import PLACE_EN_TO_ES, PLACE_PHRASES_ES
+
+    assert set(PLACE_EN_TO_ES) <= set(PLACE_PHRASES_ES)
+    for phrase in PLACE_PHRASES_ES.values():
+        assert phrase.startswith(("el ", "la ", "los ", "las ")), phrase
+
+
+def test_place_lore_in_spanish_has_no_quoted_known_places() -> None:
+    from fantasy_lore import LoreLibrary
+    from fantasy_lore.paths import analysis_md, enclaves_md
+
+    for place in LoreLibrary(str(analysis_md()), str(enclaves_md()), seed=3).build():
+        assert "«" not in place.lore.es, place.name.es
+        assert "Su esencia está ligada" not in place.lore.es
+
+
+def test_spanish_heading_drops_the_prefix_for_generated_names(system: EnclaveGenerator) -> None:
+    auto = system.generate_settlement(SettlementType.VILLAGE, seed=5)
+    assert auto.lore.es.startswith("Pueblo #")
+    named = system.generate_settlement(SettlementType.VILLAGE, name="Robledal", seed=5)
+    assert named.lore.es.startswith("Pueblo: Robledal")

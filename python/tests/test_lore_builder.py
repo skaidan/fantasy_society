@@ -1,3 +1,5 @@
+import re
+
 from fantasy_lore import LoreBuilder, LoreLibrary
 from fantasy_lore.paths import analysis_md, enclaves_md
 
@@ -171,7 +173,10 @@ def test_place_templates_match_in_both_languages():
     assert builder.lore_templates.keys() == builder.lore_templates_es.keys()
     for kind, templates in builder.lore_templates.items():
         assert len(templates) == len(builder.lore_templates_es[kind])
-        assert all("{name}" in t for t in builder.lore_templates_es[kind])
+        assert all(
+            re.search(r"\{(name|The|the|de_the|a_the|it)\}", t)
+            for t in builder.lore_templates_es[kind]
+        )
 
 
 def test_place_lore_uses_one_roll_for_both_languages():
@@ -182,7 +187,8 @@ def test_place_lore_uses_one_roll_for_both_languages():
         english = [t.replace("{name}", place.name.en) for t in builder.lore_templates[kind]]
         index = next(i for i, t in enumerate(english) if place.lore.en.startswith(t))
         template_es = builder.lore_templates_es[kind][index]
-        assert place.lore.es.startswith(template_es.split("{name}")[0])
+        prefix = re.split(r"\{(?:name|The|the|de_the|a_the|it)\}", template_es)[0]
+        assert place.lore.es.startswith(prefix)
 
 
 def test_colon_names_read_naturally_in_spanish():
@@ -190,7 +196,8 @@ def test_colon_names_read_naturally_in_spanish():
     mercenaries = [p for p in lib.build() if p.name.es.startswith("Mercenarios: ")]
     assert mercenaries
     for place in mercenaries:
-        assert "«Mercenarios (" in place.lore.es
+        assert place.lore.es[:1].isupper()
+        assert "«" not in place.lore.es
         assert "«Mercenarios:" not in place.lore.es
 
 

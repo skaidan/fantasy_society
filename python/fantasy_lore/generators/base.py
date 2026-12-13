@@ -26,11 +26,13 @@ class SettlementGenerator(ABC):
         self.roller = roller
         self.settlement: Settlement
         self.name_es: str
+        self.auto_name: bool
 
     def generate(self, name: str | None = None) -> Settlement:
         """Generate a complete settlement"""
         # A name given by the user is kept as is in both languages; a generated one
         # ("City #754") is built from the type name, "Ciudad #754" in Spanish.
+        self.auto_name = not name
         if name:
             self.name_es = name
         else:
@@ -71,6 +73,12 @@ class SettlementGenerator(ABC):
         """Spanish narrative built from the same fields (no dice)"""
 
     # -- Spanish helpers ---------------------------------------------------
+
+    def _heading_es(self) -> str:
+        """First line of the Spanish lore: a generated name already says the type."""
+        if self.auto_name:
+            return self.name_es
+        return f"{self.name_prefix_es}: {self.name_es}"
 
     @staticmethod
     def _es(entry: Entry, field: str) -> str:

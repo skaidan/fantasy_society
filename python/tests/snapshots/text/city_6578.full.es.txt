@@ -12,7 +12,7 @@ INFORMACIÓN BÁSICA
 
 PASO 1: DATOS BÁSICOS
 ------------------------------------------------------------------------------------------
-  Especialidad:              Centro comercial - Gran actividad comercial
+  Especialidad:              Nudo comercial - Gran actividad comercial
   Afluencia de visitantes:   Muy alta - Destino de primer orden
 
 PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
@@ -75,14 +75,14 @@ PASO 3: LUGARES DE INTERÉS
     - Gran templo
     - Catedral
 
-  Hitos (3):
+  Lugares emblemáticos (3):
     - Puertas
     - Academia
     - Biblioteca
 
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
-Ciudad: Ciudad #648
+Ciudad #648
 
 UBICACIÓN: Cruce de caminos
 ANTIGÜEDAD: Vieja
@@ -106,7 +106,7 @@ COMUNIDAD:
 - Riqueza: Muy pudiente
 - Actitud: Antipática
 
-PRINCIPALES HITOS:
+LUGARES EMBLEMÁTICOS:
 puertas, academia, biblioteca
 
 ESTABLECIMIENTOS:

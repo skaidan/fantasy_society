@@ -11,7 +11,7 @@ Generated from ENCLAVE_ANALYSIS.md and enclaves.md / Generado a partir de ENCLAV
 **Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
-**Características:** Servicios, Lo esencial, Negocios
+**Características:** Servicios, Esencial, Negocios
 
 **Lore (English):**
 
@@ -19,7 +19,7 @@ The Apothecary serves as a vital institution in the enclave, offering essential 
 
 **Lore (español):**
 
-Residentes y visitantes recurren por igual a «Boticario», un servicio vital del enclave que ofrece apoyo esencial a quien lo necesita. Su esencia está ligada a servicios, lo esencial y negocios.
+La botica es una institución vital del enclave y ofrece apoyo esencial a residentes y visitantes por igual. Su razón de ser son los servicios esenciales y los negocios.
 
 ---
 
@@ -30,7 +30,7 @@ Residentes y visitantes recurren por igual a «Boticario», un servicio vital de
 **Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
-**Características:** Servicios, Lo esencial, Negocios
+**Características:** Servicios, Esencial, Negocios
 
 **Lore (English):**
 
@@ -38,7 +38,7 @@ The Barber operates as a nexus of activity, where stories intersect and fortunes
 
 **Lore (español):**
 
-En «Barbero» confluye la actividad del enclave: allí se cruzan las historias y se decide la fortuna de la gente. Su esencia está ligada a servicios, lo esencial y negocios.
+La barbería funciona como un nudo de actividad, donde se cruzan las historias y se decide la fortuna de la gente. Su razón de ser son los servicios esenciales y los negocios.
 
 ---
 
@@ -49,7 +49,7 @@ En «Barbero» confluye la actividad del enclave: allí se cruzan las historias 
 **Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
-**Características:** Servicios, Lo esencial, Negocios
+**Características:** Servicios, Esencial, Negocios
 
 **Lore (English):**
 
@@ -57,7 +57,7 @@ The Bathhouse operates as a nexus of activity, where stories intersect and fortu
 
 **Lore (español):**
 
-En «Casa de baños» confluye la actividad del enclave: allí se cruzan las historias y se decide la fortuna de la gente. Su esencia está ligada a servicios, lo esencial y negocios.
+La casa de baños funciona como un nudo de actividad, donde se cruzan las historias y se decide la fortuna de la gente. Su razón de ser son los servicios esenciales y los negocios.
 
 ---
 
@@ -68,7 +68,7 @@ En «Casa de baños» confluye la actividad del enclave: allí se cruzan las his
 **Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
-**Características:** Servicios, Lo esencial, Negocios
+**Características:** Servicios, Esencial, Negocios
 
 **Lore (English):**
 
@@ -76,7 +76,7 @@ The Club serves as a vital institution in the enclave, offering essential suppor
 
 **Lore (español):**
 
-Residentes y visitantes recurren por igual a «Club», un servicio vital del enclave que ofrece apoyo esencial a quien lo necesita. Su esencia está ligada a servicios, lo esencial y negocios.
+El club es una institución vital del enclave y ofrece apoyo esencial a residentes y visitantes por igual. Su razón de ser son los servicios esenciales y los negocios.
 
 ---
 
@@ -87,7 +87,7 @@ Residentes y visitantes recurren por igual a «Club», un servicio vital del enc
 **Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
-**Características:** Servicios, Lo esencial, Negocios
+**Características:** Servicios, Esencial, Negocios
 
 **Lore (English):**
 
@@ -95,7 +95,7 @@ Many have relied upon the Entertainment Venue in their time of need. Its reputat
 
 **Lore (español):**
 
-Muchos han confiado en «Establecimiento de ocio» en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su esencia está ligada a servicios, lo esencial y negocios.
+Muchos han recurrido al local de ocio en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su razón de ser son los servicios esenciales y los negocios.
 
 ---
 
@@ -106,7 +106,7 @@ Muchos han confiado en «Establecimiento de ocio» en sus horas de necesidad. Su
 **Descripción:** Un servicio del tipo «guía»
 **Enclave Context:** general
 **Characteristics:** Services, Essential, Commerce
-**Características:** Servicios, Lo esencial, Negocios
+**Características:** Servicios, Esencial, Negocios
 
 **Lore (English):**
 
@@ -114,7 +114,7 @@ The Guide serves as a vital institution in the enclave, offering essential suppo
 
 **Lore (español):**
 
-Residentes y visitantes recurren por igual a «Guía», un servicio vital del enclave que ofrece apoyo esencial a quien lo necesita. Su esencia está ligada a servicios, lo esencial y negocios.
+La casa de guías es una institución vital del enclave y ofrece apoyo esencial a residentes y visitantes por igual. Su razón de ser son los servicios esenciales y los negocios.
 
 ---
 
@@ -125,7 +125,7 @@ Residentes y visitantes recurren por igual a «Guía», un servicio vital del en
 **Descripción:** Un servicio del tipo «médico/boticario»
 **Enclave Context:** general
 **Characteristics:** Services, Essential, Commerce
-**Características:** Servicios, Lo esencial, Negocios
+**Características:** Servicios, Esencial, Negocios
 
 **Lore (English):**
 
@@ -133,18 +133,18 @@ The Healer serves as a vital institution in the enclave, offering essential supp
 
 **Lore (español):**
 
-Residentes y visitantes recurren por igual a «Médico/boticario», un servicio vital del enclave que ofrece apoyo esencial a quien lo necesita. Su esencia está ligada a servicios, lo esencial y negocios.
+La consulta del médico es una institución vital del enclave y ofrece apoyo esencial a residentes y visitantes por igual. Su razón de ser son los servicios esenciales y los negocios.
 
 ---
 
-### Hired Blades / Espadas de alquiler
+### Hired Blades / Mercenarios
 
 **Type / Tipo:** service / servicio
 **Description:** A service provider offering hired blades
-**Descripción:** Un servicio del tipo «espadas de alquiler»
+**Descripción:** Un servicio del tipo «mercenarios»
 **Enclave Context:** general
 **Characteristics:** Services, Essential, Commerce
-**Características:** Servicios, Lo esencial, Negocios
+**Características:** Servicios, Esencial, Negocios
 
 **Lore (English):**
 
@@ -152,7 +152,7 @@ The Hired Blades serves as a vital institution in the enclave, offering essentia
 
 **Lore (español):**
 
-Residentes y visitantes recurren por igual a «Espadas de alquiler», un servicio vital del enclave que ofrece apoyo esencial a quien lo necesita. Su esencia está ligada a servicios, lo esencial y negocios.
+La compañía de mercenarios es una institución vital del enclave y ofrece apoyo esencial a residentes y visitantes por igual. Su razón de ser son los servicios esenciales y los negocios.
 
 ---
 
@@ -163,7 +163,7 @@ Residentes y visitantes recurren por igual a «Espadas de alquiler», un servici
 **Descripción:** Un servicio del tipo «posada»
 **Enclave Context:** general
 **Characteristics:** Services, Essential, Commerce
-**Características:** Servicios, Lo esencial, Negocios
+**Características:** Servicios, Esencial, Negocios
 
 **Lore (English):**
 
@@ -171,7 +171,7 @@ The Inn operates as a nexus of activity, where stories intersect and fortunes ar
 
 **Lore (español):**
 
-En «Posada» confluye la actividad del enclave: allí se cruzan las historias y se decide la fortuna de la gente. Su esencia está ligada a servicios, lo esencial y negocios.
+La posada funciona como un nudo de actividad, donde se cruzan las historias y se decide la fortuna de la gente. Su razón de ser son los servicios esenciales y los negocios.
 
 ---
 
@@ -182,7 +182,7 @@ En «Posada» confluye la actividad del enclave: allí se cruzan las historias y
 **Descripción:** Un servicio del tipo «alojamiento»
 **Enclave Context:** general
 **Characteristics:** Services, Essential, Commerce
-**Características:** Servicios, Lo esencial, Negocios
+**Características:** Servicios, Esencial, Negocios
 
 **Lore (English):**
 
@@ -190,7 +190,7 @@ The Lodging serves as a vital institution in the enclave, offering essential sup
 
 **Lore (español):**
 
-Residentes y visitantes recurren por igual a «Alojamiento», un servicio vital del enclave que ofrece apoyo esencial a quien lo necesita. Su esencia está ligada a servicios, lo esencial y negocios.
+El alojamiento es una institución vital del enclave y ofrece apoyo esencial a residentes y visitantes por igual. Su razón de ser son los servicios esenciales y los negocios.
 
 ---
 
@@ -201,7 +201,7 @@ Residentes y visitantes recurren por igual a «Alojamiento», un servicio vital 
 **Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
-**Características:** Servicios, Lo esencial, Negocios
+**Características:** Servicios, Esencial, Negocios
 
 **Lore (English):**
 
@@ -209,7 +209,7 @@ The Mercenaries: Archers and Slingers operates as a nexus of activity, where sto
 
 **Lore (español):**
 
-En «Mercenarios (arqueros y honderos)» confluye la actividad del enclave: allí se cruzan las historias y se decide la fortuna de la gente. Su esencia está ligada a servicios, lo esencial y negocios.
+La compañía de arqueros y honderos funciona como un nudo de actividad, donde se cruzan las historias y se decide la fortuna de la gente. Su razón de ser son los servicios esenciales y los negocios.
 
 ---
 
@@ -220,7 +220,7 @@ En «Mercenarios (arqueros y honderos)» confluye la actividad del enclave: all�
 **Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
-**Características:** Servicios, Lo esencial, Negocios
+**Características:** Servicios, Esencial, Negocios
 
 **Lore (English):**
 
@@ -228,7 +228,7 @@ Many have relied upon the Mercenaries: Assassins and Spies in their time of need
 
 **Lore (español):**
 
-Muchos han confiado en «Mercenarios (asesinos y espías)» en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su esencia está ligada a servicios, lo esencial y negocios.
+Muchos han recurrido a la compañía de asesinos y espías en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su razón de ser son los servicios esenciales y los negocios.
 
 ---
 
@@ -239,7 +239,7 @@ Muchos han confiado en «Mercenarios (asesinos y espías)» en sus horas de nece
 **Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
-**Características:** Servicios, Lo esencial, Negocios
+**Características:** Servicios, Esencial, Negocios
 
 **Lore (English):**
 
@@ -247,7 +247,7 @@ The Mercenaries: Brutes and Thugs operates as a nexus of activity, where stories
 
 **Lore (español):**
 
-En «Mercenarios (brutos y matones)» confluye la actividad del enclave: allí se cruzan las historias y se decide la fortuna de la gente. Su esencia está ligada a servicios, lo esencial y negocios.
+La compañía de brutos y matones funciona como un nudo de actividad, donde se cruzan las historias y se decide la fortuna de la gente. Su razón de ser son los servicios esenciales y los negocios.
 
 ---
 
@@ -258,7 +258,7 @@ En «Mercenarios (brutos y matones)» confluye la actividad del enclave: allí s
 **Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
-**Características:** Servicios, Lo esencial, Negocios
+**Características:** Servicios, Esencial, Negocios
 
 **Lore (English):**
 
@@ -266,7 +266,7 @@ Many have relied upon the Mercenaries: Caravaneers and Mounts in their time of n
 
 **Lore (español):**
 
-Muchos han confiado en «Mercenarios (caravaneros y monturas)» en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su esencia está ligada a servicios, lo esencial y negocios.
+Muchos han recurrido a la compañía de caravaneros y monturas en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su razón de ser son los servicios esenciales y los negocios.
 
 ---
 
@@ -277,7 +277,7 @@ Muchos han confiado en «Mercenarios (caravaneros y monturas)» en sus horas de 
 **Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
-**Características:** Servicios, Lo esencial, Negocios
+**Características:** Servicios, Esencial, Negocios
 
 **Lore (English):**
 
@@ -285,7 +285,7 @@ Many have relied upon the Mercenaries: Guides and Trackers in their time of need
 
 **Lore (español):**
 
-Muchos han confiado en «Mercenarios (guías y rastreadores)» en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su esencia está ligada a servicios, lo esencial y negocios.
+Muchos han recurrido a la compañía de guías y rastreadores en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su razón de ser son los servicios esenciales y los negocios.
 
 ---
 
@@ -296,7 +296,7 @@ Muchos han confiado en «Mercenarios (guías y rastreadores)» en sus horas de n
 **Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
-**Características:** Servicios, Lo esencial, Negocios
+**Características:** Servicios, Esencial, Negocios
 
 **Lore (English):**
 
@@ -304,7 +304,7 @@ Many have relied upon the Mercenaries: Hands of the Divine in their time of need
 
 **Lore (español):**
 
-Muchos han confiado en «Mercenarios (manos de la divinidad)» en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su esencia está ligada a servicios, lo esencial y negocios.
+Muchos han recurrido a la hermandad de las manos de la divinidad en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su razón de ser son los servicios esenciales y los negocios.
 
 ---
 
@@ -315,7 +315,7 @@ Muchos han confiado en «Mercenarios (manos de la divinidad)» en sus horas de n
 **Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
-**Características:** Servicios, Lo esencial, Negocios
+**Características:** Servicios, Esencial, Negocios
 
 **Lore (English):**
 
@@ -323,7 +323,7 @@ The Mercenaries: Magical Hirelings serves as a vital institution in the enclave,
 
 **Lore (español):**
 
-Residentes y visitantes recurren por igual a «Mercenarios (mercenarios mágicos)», un servicio vital del enclave que ofrece apoyo esencial a quien lo necesita. Su esencia está ligada a servicios, lo esencial y negocios.
+La compañía de mercenarios mágicos es una institución vital del enclave y ofrece apoyo esencial a residentes y visitantes por igual. Su razón de ser son los servicios esenciales y los negocios.
 
 ---
 
@@ -334,7 +334,7 @@ Residentes y visitantes recurren por igual a «Mercenarios (mercenarios mágicos
 **Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
-**Características:** Servicios, Lo esencial, Negocios
+**Características:** Servicios, Esencial, Negocios
 
 **Lore (English):**
 
@@ -342,7 +342,7 @@ Many have relied upon the Mercenaries: Priestly Guidance in their time of need. 
 
 **Lore (español):**
 
-Muchos han confiado en «Mercenarios (orientación sacerdotal)» en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su esencia está ligada a servicios, lo esencial y negocios.
+Muchos han recurrido a la compañía de orientación sacerdotal en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su razón de ser son los servicios esenciales y los negocios.
 
 ---
 
@@ -353,7 +353,7 @@ Muchos han confiado en «Mercenarios (orientación sacerdotal)» en sus horas de
 **Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
-**Características:** Servicios, Lo esencial, Negocios
+**Características:** Servicios, Esencial, Negocios
 
 **Lore (English):**
 
@@ -361,7 +361,7 @@ The Mercenaries: Scribes operates as a nexus of activity, where stories intersec
 
 **Lore (español):**
 
-En «Mercenarios (escribas)» confluye la actividad del enclave: allí se cruzan las historias y se decide la fortuna de la gente. Su esencia está ligada a servicios, lo esencial y negocios.
+La compañía de escribas funciona como un nudo de actividad, donde se cruzan las historias y se decide la fortuna de la gente. Su razón de ser son los servicios esenciales y los negocios.
 
 ---
 
@@ -372,7 +372,7 @@ En «Mercenarios (escribas)» confluye la actividad del enclave: allí se cruzan
 **Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
-**Características:** Servicios, Lo esencial, Negocios
+**Características:** Servicios, Esencial, Negocios
 
 **Lore (English):**
 
@@ -380,7 +380,7 @@ The Mercenaries: Scribes and Clerks serves as a vital institution in the enclave
 
 **Lore (español):**
 
-Residentes y visitantes recurren por igual a «Mercenarios (escribas y administrativos)», un servicio vital del enclave que ofrece apoyo esencial a quien lo necesita. Su esencia está ligada a servicios, lo esencial y negocios.
+La compañía de escribas y administrativos es una institución vital del enclave y ofrece apoyo esencial a residentes y visitantes por igual. Su razón de ser son los servicios esenciales y los negocios.
 
 ---
 
@@ -391,7 +391,7 @@ Residentes y visitantes recurren por igual a «Mercenarios (escribas y administr
 **Descripción:** Un servicio del tipo «prestamista»
 **Enclave Context:** general
 **Characteristics:** Services, Essential, Commerce
-**Características:** Servicios, Lo esencial, Negocios
+**Características:** Servicios, Esencial, Negocios
 
 **Lore (English):**
 
@@ -399,7 +399,7 @@ The Moneylender serves as a vital institution in the enclave, offering essential
 
 **Lore (español):**
 
-Residentes y visitantes recurren por igual a «Prestamista», un servicio vital del enclave que ofrece apoyo esencial a quien lo necesita. Su esencia está ligada a servicios, lo esencial y negocios.
+La casa del prestamista es una institución vital del enclave y ofrece apoyo esencial a residentes y visitantes por igual. Su razón de ser son los servicios esenciales y los negocios.
 
 ---
 
@@ -410,7 +410,7 @@ Residentes y visitantes recurren por igual a «Prestamista», un servicio vital 
 **Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
-**Características:** Servicios, Lo esencial, Negocios
+**Características:** Servicios, Esencial, Negocios
 
 **Lore (English):**
 
@@ -418,7 +418,7 @@ Many have relied upon the Seer in their time of need. Its reputation extends far
 
 **Lore (español):**
 
-Muchos han confiado en «Vidente» en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su esencia está ligada a servicios, lo esencial y negocios.
+Muchos han recurrido a la casa del vidente en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su razón de ser son los servicios esenciales y los negocios.
 
 ---
 
@@ -429,7 +429,7 @@ Muchos han confiado en «Vidente» en sus horas de necesidad. Su fama se extiend
 **Descripción:** Un servicio del tipo «establo»
 **Enclave Context:** general
 **Characteristics:** Services, Essential, Commerce
-**Características:** Servicios, Lo esencial, Negocios
+**Características:** Servicios, Esencial, Negocios
 
 **Lore (English):**
 
@@ -437,7 +437,7 @@ Many have relied upon the Stable in their time of need. Its reputation extends f
 
 **Lore (español):**
 
-Muchos han confiado en «Establo» en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su esencia está ligada a servicios, lo esencial y negocios.
+Muchos han recurrido al establo en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su razón de ser son los servicios esenciales y los negocios.
 
 ---
 
@@ -448,7 +448,7 @@ Muchos han confiado en «Establo» en sus horas de necesidad. Su fama se extiend
 **Descripción:** Un lugar presente en los enclaves pregenerados
 **Enclave Context:** pregenerated
 **Characteristics:** Services, Essential, Commerce
-**Características:** Servicios, Lo esencial, Negocios
+**Características:** Servicios, Esencial, Negocios
 
 **Lore (English):**
 
@@ -456,7 +456,7 @@ The Tavern serves as a vital institution in the enclave, offering essential supp
 
 **Lore (español):**
 
-Residentes y visitantes recurren por igual a «Taberna», un servicio vital del enclave que ofrece apoyo esencial a quien lo necesita. Su esencia está ligada a servicios, lo esencial y negocios.
+La taberna es una institución vital del enclave y ofrece apoyo esencial a residentes y visitantes por igual. Su razón de ser son los servicios esenciales y los negocios.
 
 ---
 
@@ -477,7 +477,7 @@ Travelers know the Alchemist as a trusted waypoint. It has weathered many season
 
 **Lore (español):**
 
-Los viajeros conocen «Alquimista» como un punto de parada de confianza. Este lugar ha resistido muchas estaciones y vaivenes económicos. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+Los viajeros conocen el laboratorio del alquimista como un punto de parada de confianza. Ha resistido muchas estaciones y vaivenes económicos. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -496,7 +496,7 @@ Armor Smith has long been a cornerstone of commerce in the enclave. Merchants fr
 
 **Lore (español):**
 
-Quien comercia en el enclave conoce «Fabricante de armaduras», un pilar del comercio desde hace mucho tiempo. Mercaderes de tierras lejanas acuden a este establecimiento por su fama de calidad y trato justo. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+El taller de armaduras es desde hace mucho un pilar del comercio del enclave. Mercaderes de tierras lejanas acuden a él por su fama de calidad y trato justo. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -515,7 +515,7 @@ Artist has long been a cornerstone of commerce in the enclave. Merchants from di
 
 **Lore (español):**
 
-Quien comercia en el enclave conoce «Artista», un pilar del comercio desde hace mucho tiempo. Mercaderes de tierras lejanas acuden a este establecimiento por su fama de calidad y trato justo. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+El taller del artista es desde hace mucho un pilar del comercio del enclave. Mercaderes de tierras lejanas acuden a él por su fama de calidad y trato justo. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -534,7 +534,7 @@ Baker has long been a cornerstone of commerce in the enclave. Merchants from dis
 
 **Lore (español):**
 
-Quien comercia en el enclave conoce «Panadero», un pilar del comercio desde hace mucho tiempo. Mercaderes de tierras lejanas acuden a este establecimiento por su fama de calidad y trato justo. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+La panadería es desde hace mucho un pilar del comercio del enclave. Mercaderes de tierras lejanas acuden a ella por su fama de calidad y trato justo. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -553,7 +553,7 @@ Travelers know the Bank as a trusted waypoint. It has weathered many seasons and
 
 **Lore (español):**
 
-Los viajeros conocen «Banco y divisas» como un punto de parada de confianza. Este lugar ha resistido muchas estaciones y vaivenes económicos. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+Los viajeros conocen el banco como un punto de parada de confianza. Ha resistido muchas estaciones y vaivenes económicos. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -572,7 +572,7 @@ Travelers know the Bazaar as a trusted waypoint. It has weathered many seasons a
 
 **Lore (español):**
 
-Los viajeros conocen «Bazar» como un punto de parada de confianza. Este lugar ha resistido muchas estaciones y vaivenes económicos. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+Los viajeros conocen el bazar como un punto de parada de confianza. Ha resistido muchas estaciones y vaivenes económicos. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -591,7 +591,7 @@ Blacksmith has long been a cornerstone of commerce in the enclave. Merchants fro
 
 **Lore (español):**
 
-Quien comercia en el enclave conoce «Herrero», un pilar del comercio desde hace mucho tiempo. Mercaderes de tierras lejanas acuden a este establecimiento por su fama de calidad y trato justo. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+La herrería es desde hace mucho un pilar del comercio del enclave. Mercaderes de tierras lejanas acuden a ella por su fama de calidad y trato justo. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -610,7 +610,7 @@ Butcher has long been a cornerstone of commerce in the enclave. Merchants from d
 
 **Lore (español):**
 
-Quien comercia en el enclave conoce «Carnicero», un pilar del comercio desde hace mucho tiempo. Mercaderes de tierras lejanas acuden a este establecimiento por su fama de calidad y trato justo. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+La carnicería es desde hace mucho un pilar del comercio del enclave. Mercaderes de tierras lejanas acuden a ella por su fama de calidad y trato justo. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -629,7 +629,7 @@ The Carpenter stands as a testament to craftsmanship and trade. Stories echo wit
 
 **Lore (español):**
 
-Como testimonio del buen oficio y del comercio, entre los muros de «Carpintero» resuenan historias de tratos cerrados y fortunas hechas. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+La carpintería da testimonio del buen oficio y del comercio. Entre sus muros resuenan historias de tratos cerrados y fortunas hechas. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -648,7 +648,7 @@ Cartwright has long been a cornerstone of commerce in the enclave. Merchants fro
 
 **Lore (español):**
 
-Quien comercia en el enclave conoce «Fabricante de carros», un pilar del comercio desde hace mucho tiempo. Mercaderes de tierras lejanas acuden a este establecimiento por su fama de calidad y trato justo. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+El taller de carros es desde hace mucho un pilar del comercio del enclave. Mercaderes de tierras lejanas acuden a él por su fama de calidad y trato justo. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -667,7 +667,7 @@ Travelers know the Cobbler as a trusted waypoint. It has weathered many seasons 
 
 **Lore (español):**
 
-Los viajeros conocen «Zapatero» como un punto de parada de confianza. Este lugar ha resistido muchas estaciones y vaivenes económicos. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+Los viajeros conocen la zapatería como un punto de parada de confianza. Ha resistido muchas estaciones y vaivenes económicos. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -686,7 +686,7 @@ Travelers know the Cooper as a trusted waypoint. It has weathered many seasons a
 
 **Lore (español):**
 
-Los viajeros conocen «Tonelero» como un punto de parada de confianza. Este lugar ha resistido muchas estaciones y vaivenes económicos. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+Los viajeros conocen la tonelería como un punto de parada de confianza. Ha resistido muchas estaciones y vaivenes económicos. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -705,7 +705,7 @@ Exotic Food and Drink has long been a cornerstone of commerce in the enclave. Me
 
 **Lore (español):**
 
-Quien comercia en el enclave conoce «Manjares y libaciones singulares», un pilar del comercio desde hace mucho tiempo. Mercaderes de tierras lejanas acuden a este establecimiento por su fama de calidad y trato justo. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+La tienda de manjares y libaciones singulares es desde hace mucho un pilar del comercio del enclave. Mercaderes de tierras lejanas acuden a ella por su fama de calidad y trato justo. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -724,7 +724,7 @@ Travelers know the Foundry as a trusted waypoint. It has weathered many seasons 
 
 **Lore (español):**
 
-Los viajeros conocen «Fundición» como un punto de parada de confianza. Este lugar ha resistido muchas estaciones y vaivenes económicos. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+Los viajeros conocen la fundición como un punto de parada de confianza. Ha resistido muchas estaciones y vaivenes económicos. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -743,7 +743,7 @@ Herbalist has long been a cornerstone of commerce in the enclave. Merchants from
 
 **Lore (español):**
 
-Quien comercia en el enclave conoce «Herborista», un pilar del comercio desde hace mucho tiempo. Mercaderes de tierras lejanas acuden a este establecimiento por su fama de calidad y trato justo. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+La herboristería es desde hace mucho un pilar del comercio del enclave. Mercaderes de tierras lejanas acuden a ella por su fama de calidad y trato justo. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -762,7 +762,7 @@ Travelers know the Jeweler as a trusted waypoint. It has weathered many seasons 
 
 **Lore (español):**
 
-Los viajeros conocen «Joyero» como un punto de parada de confianza. Este lugar ha resistido muchas estaciones y vaivenes económicos. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+Los viajeros conocen la joyería como un punto de parada de confianza. Ha resistido muchas estaciones y vaivenes económicos. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -781,7 +781,7 @@ The Luxury Furniture stands as a testament to craftsmanship and trade. Stories e
 
 **Lore (español):**
 
-Como testimonio del buen oficio y del comercio, entre los muros de «Mobiliario de lujo» resuenan historias de tratos cerrados y fortunas hechas. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+La tienda de mobiliario de lujo da testimonio del buen oficio y del comercio. Entre sus muros resuenan historias de tratos cerrados y fortunas hechas. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -800,7 +800,7 @@ Travelers know the Mage as a trusted waypoint. It has weathered many seasons and
 
 **Lore (español):**
 
-Los viajeros conocen «Mago» como un punto de parada de confianza. Este lugar ha resistido muchas estaciones y vaivenes económicos. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+Los viajeros conocen la tienda del mago como un punto de parada de confianza. Ha resistido muchas estaciones y vaivenes económicos. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -819,7 +819,7 @@ Travelers know the Magic Armor Shop as a trusted waypoint. It has weathered many
 
 **Lore (español):**
 
-Los viajeros conocen «Tienda de armaduras mágicas» como un punto de parada de confianza. Este lugar ha resistido muchas estaciones y vaivenes económicos. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+Los viajeros conocen la tienda de armaduras mágicas como un punto de parada de confianza. Ha resistido muchas estaciones y vaivenes económicos. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -838,7 +838,7 @@ Travelers know the Magic Book Shop as a trusted waypoint. It has weathered many 
 
 **Lore (español):**
 
-Los viajeros conocen «Tienda de libros mágicos» como un punto de parada de confianza. Este lugar ha resistido muchas estaciones y vaivenes económicos. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+Los viajeros conocen la tienda de libros mágicos como un punto de parada de confianza. Ha resistido muchas estaciones y vaivenes económicos. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -857,7 +857,7 @@ The Magic Clothing Shop stands as a testament to craftsmanship and trade. Storie
 
 **Lore (español):**
 
-Como testimonio del buen oficio y del comercio, entre los muros de «Tienda de ropa mágica» resuenan historias de tratos cerrados y fortunas hechas. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+La tienda de ropa mágica da testimonio del buen oficio y del comercio. Entre sus muros resuenan historias de tratos cerrados y fortunas hechas. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -876,7 +876,7 @@ Travelers know the Magic Curiosities Shop as a trusted waypoint. It has weathere
 
 **Lore (español):**
 
-Los viajeros conocen «Tienda de magia (miscelánea y curiosidades)» como un punto de parada de confianza. Este lugar ha resistido muchas estaciones y vaivenes económicos. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+Los viajeros conocen la tienda de magia y curiosidades como un punto de parada de confianza. Ha resistido muchas estaciones y vaivenes económicos. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -895,7 +895,7 @@ The Magic Jewelry Shop stands as a testament to craftsmanship and trade. Stories
 
 **Lore (español):**
 
-Como testimonio del buen oficio y del comercio, entre los muros de «Tienda de joyería mágica» resuenan historias de tratos cerrados y fortunas hechas. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+La tienda de joyería mágica da testimonio del buen oficio y del comercio. Entre sus muros resuenan historias de tratos cerrados y fortunas hechas. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -914,7 +914,7 @@ Magic Weapon Shop has long been a cornerstone of commerce in the enclave. Mercha
 
 **Lore (español):**
 
-Quien comercia en el enclave conoce «Tienda de armas mágicas», un pilar del comercio desde hace mucho tiempo. Mercaderes de tierras lejanas acuden a este establecimiento por su fama de calidad y trato justo. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+La tienda de armas mágicas es desde hace mucho un pilar del comercio del enclave. Mercaderes de tierras lejanas acuden a ella por su fama de calidad y trato justo. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -933,7 +933,7 @@ The Miller stands as a testament to craftsmanship and trade. Stories echo within
 
 **Lore (español):**
 
-Como testimonio del buen oficio y del comercio, entre los muros de «Molinero» resuenan historias de tratos cerrados y fortunas hechas. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+El molino da testimonio del buen oficio y del comercio. Entre sus muros resuenan historias de tratos cerrados y fortunas hechas. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -952,7 +952,7 @@ Peculiar Goods has long been a cornerstone of commerce in the enclave. Merchants
 
 **Lore (español):**
 
-Quien comercia en el enclave conoce «Artículos peculiares», un pilar del comercio desde hace mucho tiempo. Mercaderes de tierras lejanas acuden a este establecimiento por su fama de calidad y trato justo. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+La tienda de artículos peculiares es desde hace mucho un pilar del comercio del enclave. Mercaderes de tierras lejanas acuden a ella por su fama de calidad y trato justo. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -971,7 +971,7 @@ The Roofer stands as a testament to craftsmanship and trade. Stories echo within
 
 **Lore (español):**
 
-Como testimonio del buen oficio y del comercio, entre los muros de «Techador» resuenan historias de tratos cerrados y fortunas hechas. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+El taller del techador da testimonio del buen oficio y del comercio. Entre sus muros resuenan historias de tratos cerrados y fortunas hechas. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -990,7 +990,7 @@ The Shipbuilder stands as a testament to craftsmanship and trade. Stories echo w
 
 **Lore (español):**
 
-Como testimonio del buen oficio y del comercio, entre los muros de «Fabricante de barcos» resuenan historias de tratos cerrados y fortunas hechas. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+El astillero da testimonio del buen oficio y del comercio. Entre sus muros resuenan historias de tratos cerrados y fortunas hechas. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -1009,7 +1009,7 @@ Tailor has long been a cornerstone of commerce in the enclave. Merchants from di
 
 **Lore (español):**
 
-Quien comercia en el enclave conoce «Sastre», un pilar del comercio desde hace mucho tiempo. Mercaderes de tierras lejanas acuden a este establecimiento por su fama de calidad y trato justo. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+La sastrería es desde hace mucho un pilar del comercio del enclave. Mercaderes de tierras lejanas acuden a ella por su fama de calidad y trato justo. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -1028,7 +1028,7 @@ Travelers know the Tanner/Taxidermist as a trusted waypoint. It has weathered ma
 
 **Lore (español):**
 
-Los viajeros conocen «Curtidor/taxidermista» como un punto de parada de confianza. Este lugar ha resistido muchas estaciones y vaivenes económicos. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+Los viajeros conocen el taller del curtidor y taxidermista como un punto de parada de confianza. Ha resistido muchas estaciones y vaivenes económicos. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -1047,7 +1047,7 @@ Textile Mill has long been a cornerstone of commerce in the enclave. Merchants f
 
 **Lore (español):**
 
-Quien comercia en el enclave conoce «Fábrica textil», un pilar del comercio desde hace mucho tiempo. Mercaderes de tierras lejanas acuden a este establecimiento por su fama de calidad y trato justo. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+La fábrica textil es desde hace mucho un pilar del comercio del enclave. Mercaderes de tierras lejanas acuden a ella por su fama de calidad y trato justo. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -1066,7 +1066,7 @@ Tinker has long been a cornerstone of commerce in the enclave. Merchants from di
 
 **Lore (español):**
 
-Quien comercia en el enclave conoce «Calderero», un pilar del comercio desde hace mucho tiempo. Mercaderes de tierras lejanas acuden a este establecimiento por su fama de calidad y trato justo. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+El taller del calderero es desde hace mucho un pilar del comercio del enclave. Mercaderes de tierras lejanas acuden a él por su fama de calidad y trato justo. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -1085,7 +1085,7 @@ Unusual Plants has long been a cornerstone of commerce in the enclave. Merchants
 
 **Lore (español):**
 
-Quien comercia en el enclave conoce «Plantas insólitas», un pilar del comercio desde hace mucho tiempo. Mercaderes de tierras lejanas acuden a este establecimiento por su fama de calidad y trato justo. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+La tienda de plantas insólitas es desde hace mucho un pilar del comercio del enclave. Mercaderes de tierras lejanas acuden a ella por su fama de calidad y trato justo. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -1104,7 +1104,7 @@ The Weaver stands as a testament to craftsmanship and trade. Stories echo within
 
 **Lore (español):**
 
-Como testimonio del buen oficio y del comercio, entre los muros de «Tejedor» resuenan historias de tratos cerrados y fortunas hechas. Su esencia está ligada a tiendas, actividad mercantil y comercio.
+El taller del tejedor da testimonio del buen oficio y del comercio. Entre sus muros resuenan historias de tratos cerrados y fortunas hechas. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio.
 
 ---
 
@@ -1125,7 +1125,7 @@ The Altar houses the collective beliefs and hopes of the enclave's people. Its e
 
 **Lore (español):**
 
-En «Altar» se resguardan las creencias y las esperanzas colectivas de la gente del enclave. Su esencia está ligada a religión, cultura y comunidad.
+El altar guarda las creencias y las esperanzas colectivas de la gente del enclave. En este lugar se entrelazan la religión, la cultura y la comunidad.
 
 ---
 
@@ -1144,7 +1144,7 @@ The Cult location stands as a spiritual anchor for the community. Believers gath
 
 **Lore (español):**
 
-La comunidad encuentra en «Lugar de culto» un ancla espiritual. Los creyentes se reúnen aquí en busca de consuelo y comunión. Su esencia está ligada a religión, cultura y comunidad.
+El lugar de culto es el ancla espiritual de la comunidad. Los creyentes se reúnen aquí en busca de consuelo y comunión. En este lugar se entrelazan la religión, la cultura y la comunidad.
 
 ---
 
@@ -1163,7 +1163,7 @@ The Oratory houses the collective beliefs and hopes of the enclave's people. Its
 
 **Lore (español):**
 
-En «Oratorio» se resguardan las creencias y las esperanzas colectivas de la gente del enclave. Su esencia está ligada a religión, cultura y comunidad.
+El oratorio guarda las creencias y las esperanzas colectivas de la gente del enclave. En este lugar se entrelazan la religión, la cultura y la comunidad.
 
 ---
 
@@ -1182,7 +1182,7 @@ The Shrine houses the collective beliefs and hopes of the enclave's people. Its 
 
 **Lore (español):**
 
-En «Santuario» se resguardan las creencias y las esperanzas colectivas de la gente del enclave. Su esencia está ligada a religión, cultura y comunidad.
+El santuario guarda las creencias y las esperanzas colectivas de la gente del enclave. En este lugar se entrelazan la religión, la cultura y la comunidad.
 
 ---
 
@@ -1201,7 +1201,7 @@ The Temple houses the collective beliefs and hopes of the enclave's people. Its 
 
 **Lore (español):**
 
-En «Templo» se resguardan las creencias y las esperanzas colectivas de la gente del enclave. Su esencia está ligada a religión, cultura y comunidad.
+El templo guarda las creencias y las esperanzas colectivas de la gente del enclave. En este lugar se entrelazan la religión, la cultura y la comunidad.
 
 ---
 
