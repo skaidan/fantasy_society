@@ -74,6 +74,7 @@ SPECIALTY: Craft - Artisan production
 This medium villa combines commerce and community. The settlement features both merchant activity and established community structures.
 
 COMMUNITY:
+- Visitor Flow: Low - Occasional visitors
 - Demographics: Diverse
 - Population Density: Dense
 - Leadership: Council

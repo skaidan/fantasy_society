@@ -1,0 +1,220 @@
+"""The lore tells every generated field, in English and in Spanish.
+
+Every non-empty field of ``Settlement`` and of its ``details`` is checked, found by iterating
+the dataclass fields: a new field fails here until the lore tells it or it is excluded below
+with a reason. A value that the prose paraphrases is checked through the phrase dictionary of
+``prose_en`` / ``prose_es`` that the generator uses (so it cannot be dropped silently); any
+other value must appear as written (``label - description``, or the translated one).
+"""
+
+import dataclasses
+import enum
+import re
+from pathlib import Path
+from typing import Any
+
+import pytest
+
+from fantasy_lore import EnclaveGenerator, SettlementType, prose_en, prose_es
+from fantasy_lore.city_profile import load_city_profile
+from fantasy_lore.formatting import localized_name
+from fantasy_lore.i18n import Language, district_name, entry_text, translate
+from fantasy_lore.models import Entry, Settlement
+
+PROFILE_DIR = Path(__file__).resolve().parents[2] / "data" / "city_profiles"
+T = SettlementType
+
+# Fields the lore does not tell, each with its reason
+EXCLUDED = {
+    "seed": "the seed is how the settlement was rolled, not something that exists in the world",
+    "modifiers": "dice modifiers: scratch state of the generation",
+    "lore": "it is the lore itself",
+    "settlement_type": "told by the heading and the first sentence of every lore",
+}
+# Districts of a city are listed by its lore; for the other types how to narrate them is an
+# open decision, so they only appear in the full report and the JSON
+DISTRICTS_ONLY_FOR = {T.CITY}
+
+# Values that the prose paraphrases: (type, field) -> {label: phrase} in each language
+_EN: dict[tuple[SettlementType, str], dict[str, str]] = {
+    (T.TRADING_POST, "visitor_flow"): prose_en.TRADING_POST_VISITORS_EN,
+    (T.TRADING_POST, "condition"): prose_en.TRADING_POST_CONDITION_EN,
+    (T.TRADING_POST, "attitude"): prose_en.TRADING_POST_ATTITUDE_EN,
+    (T.VILLAGE, "specialty"): prose_en.VILLAGE_PRODUCTION_EN,
+    (T.VILLAGE, "demographics"): prose_en.VILLAGE_DEMOGRAPHICS_EN,
+    (T.VILLAGE, "population_density"): prose_en.VILLAGE_DENSITY_EN,
+    (T.VILLAGE, "wealth"): prose_en.VILLAGE_WEALTH_EN,
+    (T.VILLAGE, "attitude"): prose_en.VILLAGE_ATTITUDE_EN,
+    (T.FORTIFICATION, "size"): prose_en.FORTIFICATION_SIZE_EN,
+    (T.FORTIFICATION, "age"): prose_en.FORTIFICATION_AGE_EN,
+    (T.FORTIFICATION, "leadership"): prose_en.FORTIFICATION_COMMAND_EN,
+    (T.FORTIFICATION, "population_density"): prose_en.FORTIFICATION_DENSITY_EN,
+    (T.FORTIFICATION, "specialty"): prose_en.FORTIFICATION_SPECIALTY_EN,
+    (T.FORTIFICATION, "condition"): prose_en.FORTIFICATION_CONDITION_EN,
+    (T.FORTIFICATION, "attitude"): prose_en.FORTIFICATION_RELATIONS_EN,
+    (T.FORTIFICATION, "visitor_flow"): prose_en.FORTIFICATION_VISITORS_EN,
+    (T.FORTIFICATION, "crime_rate"): prose_en.FORTIFICATION_CRIME_EN,
+    (T.FORTIFICATION, "wealth"): prose_en.FORTIFICATION_WEALTH_EN,
+    (T.FORTIFICATION, "garrison_size"): prose_en.FORTIFICATION_GARRISON_EN,
+    (T.FORTIFICATION, "purpose"): prose_en.FORTIFICATION_PURPOSE_EN,
+    (T.FORTIFICATION, "morale"): prose_en.FORTIFICATION_MORALE_EN,
+}
+_ES: dict[tuple[SettlementType, str], dict[str, str]] = {
+    (T.TRADING_POST, "visitor_flow"): prose_es.TRADING_POST_VISITORS_ES,
+    (T.TRADING_POST, "condition"): prose_es.TRADING_POST_CONDITION_ES,
+    (T.TRADING_POST, "attitude"): prose_es.TRADING_POST_ATTITUDE_ES,
+    (T.VILLAGE, "specialty"): prose_es.VILLAGE_PRODUCTION_ES,
+    (T.VILLAGE, "demographics"): prose_es.VILLAGE_DEMOGRAPHICS_ES,
+    (T.VILLAGE, "population_density"): prose_es.VILLAGE_DENSITY_ES,
+    (T.VILLAGE, "wealth"): prose_es.VILLAGE_WEALTH_ES,
+    (T.VILLAGE, "attitude"): prose_es.VILLAGE_ATTITUDE_ES,
+    (T.FORTIFICATION, "size"): prose_es.FORTIFICATION_SIZE_ES,
+    (T.FORTIFICATION, "age"): prose_es.FORTIFICATION_AGE_ES,
+    (T.FORTIFICATION, "leadership"): prose_es.FORTIFICATION_COMMAND_ES,
+    (T.FORTIFICATION, "population_density"): prose_es.FORTIFICATION_DENSITY_ES,
+    (T.FORTIFICATION, "specialty"): prose_es.FORTIFICATION_SPECIALTY_ES,
+    (T.FORTIFICATION, "condition"): prose_es.FORTIFICATION_CONDITION_ES,
+    (T.FORTIFICATION, "attitude"): prose_es.FORTIFICATION_RELATIONS_ES,
+    (T.FORTIFICATION, "visitor_flow"): prose_es.FORTIFICATION_VISITORS_ES,
+    (T.FORTIFICATION, "crime_rate"): prose_es.FORTIFICATION_CRIME_ES,
+    (T.FORTIFICATION, "wealth"): prose_es.FORTIFICATION_WEALTH_ES,
+    (T.FORTIFICATION, "garrison_size"): prose_es.FORTIFICATION_GARRISON_ES,
+    (T.FORTIFICATION, "purpose"): prose_es.FORTIFICATION_PURPOSE_ES,
+    (T.FORTIFICATION, "morale"): prose_es.FORTIFICATION_MORALE_ES,
+    # headers that give the size as a fixed phrase
+    (T.CITY, "size"): {"Large": "gran centro urbano"},
+    (T.CAPITAL, "size"): {"Huge": "enorme ciudad imperial"},
+}
+# Lists whose items the prose names with an article or a phrase
+_ES_ITEMS: dict[tuple[SettlementType, str], dict[str, str]] = {
+    (T.FORTIFICATION, "shops"): prose_es.FORTIFICATION_PROVISIONS_ES,
+    (T.FORTIFICATION, "services"): prose_es.FORTIFICATION_PROVISIONS_ES,
+    (T.FORTIFICATION, "worship_places"): prose_es.FORTIFICATION_WORSHIP_ES,
+    (T.FORTIFICATION, "military_features"): prose_es.FORTIFICATION_FEATURES_ES,
+    (T.FORTIFICATION, "support_features"): prose_es.FORTIFICATION_FEATURES_ES,
+}
+_EN_ITEMS: dict[tuple[SettlementType, str], dict[str, str]] = {
+    (T.FORTIFICATION, "worship_places"): prose_en.FORTIFICATION_WORSHIP_EN,
+}
+LIST_CONTEXT = {
+    "shops": "shop",
+    "services": "service",
+    "worship_places": "worship",
+    "landmarks": "landmark",
+    "government_buildings": "government_building",
+}
+
+
+def _has(text: str, needle: str) -> bool:
+    return needle.lower() in text.lower()
+
+
+def _entry_missing(stype: SettlementType, field: str, entry: Entry, lore: str, lang: Language):
+    phrases = (_EN if lang is Language.EN else _ES).get((stype, field))
+    if phrases is not None:
+        phrase = phrases.get(entry.label)
+        # the phrase of a value the dictionary lacks is a failure too
+        return None if phrase and _has(lore, phrase) else f"phrase {phrase!r} for {entry}"
+    if lang is Language.EN:
+        return None if _has(lore, str(entry)) else f"{str(entry)!r}"
+    forms = {
+        entry_text(entry, lang, context, style=style)
+        for context in (field, None)
+        for style in ("dash", "paren")
+    }
+    return None if any(_has(lore, form) for form in forms) else f"one of {sorted(forms)}"
+
+
+def _item_missing(stype: SettlementType, field: str, item: str, lore: str, lang: Language):
+    if lang is Language.EN:
+        phrases = _EN_ITEMS.get((stype, field))
+        needle = phrases[item] if phrases else item
+        return None if _has(lore, needle) else needle
+    phrases = _ES_ITEMS.get((stype, field))
+    if phrases is not None:
+        options = [phrases[item]]
+        if field == "support_features" and item == "Chapel":
+            # a chapel that is also a place of worship is told once, with the worship places
+            options.append(prose_es.FORTIFICATION_WORSHIP_ES["Chapel"])
+        return None if any(_has(lore, o) for o in options) else phrases[item]
+    return None if _has(lore, translate(item, lang, LIST_CONTEXT.get(field))) else item
+
+
+def missing_facts(s: Settlement) -> list[str]:
+    """Every field of ``s`` that its lore does not tell, as ``language: field (value)``."""
+    problems = []
+    lore = {Language.EN: s.lore.en, Language.ES: s.lore.es}
+    holders: list[tuple[Any, list[dataclasses.Field]]] = [(s, list(dataclasses.fields(s)))]
+    if s.details is not None:
+        holders.append((s.details, list(dataclasses.fields(s.details))))
+
+    for holder, fields in holders:
+        for f in fields:
+            if holder is s and f.name == "details" or f.name in EXCLUDED:
+                continue
+            value = getattr(holder, f.name)
+            if f.name == "districts" and s.settlement_type not in DISTRICTS_ONLY_FOR:
+                continue  # open decision, see DISTRICTS_ONLY_FOR
+            if not value:
+                continue
+            for lang, text in lore.items():
+                for what in _check(s, f.name, value, text, lang):
+                    problems.append(f"{lang.value}: {f.name} {what}")
+    return problems
+
+
+def _check(s: Settlement, field: str, value: Any, text: str, lang: Language) -> list[str]:
+    stype = s.settlement_type
+    if field == "name":
+        shown = localized_name(s, lang)
+        return [] if _has(text, shown) else [repr(shown)]
+    if field == "adversities":
+        found = prose_en.adversity_phrase_en if lang is Language.EN else prose_es.adversity_phrase
+        return [a for a in value if not _has(text, found(a))]
+    if field == "districts":
+        return [d.name for d in value if not _has(text, district_name(d, lang))]
+    if isinstance(value, Entry):
+        miss = _entry_missing(stype, field, value, text, lang)
+        return [miss] if miss else []
+    if isinstance(value, (bool, enum.Enum)):
+        raise AssertionError(f"no way to check {field}: add it to the coverage test")
+    if isinstance(value, int):
+        return [] if re.search(rf"\b{value}\b", text) else [str(value)]
+    if isinstance(value, list) and all(isinstance(i, str) for i in value):
+        return [i for i in value if _item_missing(stype, field, i, text, lang)]
+    raise AssertionError(f"no way to check {field}={value!r}: add it to the coverage test")
+
+
+def test_every_field_is_told_or_excluded_with_a_reason():
+    assert all(EXCLUDED.values())
+    s = EnclaveGenerator().generate_settlement(T.CITY, seed=1)
+    names = {f.name for f in dataclasses.fields(s)}
+    assert set(EXCLUDED) <= names
+
+
+@pytest.mark.parametrize("stype", list(SettlementType))
+def test_the_lore_tells_every_field(stype):
+    system = EnclaveGenerator()
+    for seed in range(1, 61):
+        s = system.generate_settlement(stype, seed=seed)
+        assert missing_facts(s) == [], (stype, seed)
+
+
+@pytest.mark.parametrize("stype", list(SettlementType))
+def test_the_lore_tells_every_field_with_a_profile(stype):
+    system = EnclaveGenerator()
+    for name in ("underhill", "moonlight", "greenway_wharf"):
+        profile = load_city_profile(PROFILE_DIR / f"{name}.json")
+        for seed in range(1, 21):
+            s = system.generate_settlement(stype, seed=seed, profile=profile)
+            assert missing_facts(s) == [], (stype, name, seed)
+
+
+def test_the_coverage_check_notices_a_dropped_fact():
+    s = EnclaveGenerator().generate_settlement(T.FORTIFICATION, seed=42)
+    assert missing_facts(s) == []
+    s.lore = dataclasses.replace(s.lore, es=s.lore.es.replace(str(s.details.garrison_soldiers), ""))
+    assert any("garrison_soldiers" in p for p in missing_facts(s))
+    v = EnclaveGenerator().generate_settlement(T.VILLAGE, seed=7)
+    v.lore = dataclasses.replace(v.lore, en=v.lore.en.replace(v.visitor_flow.description, ""))
+    assert any("visitor_flow" in p for p in missing_facts(v))

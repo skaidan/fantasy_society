@@ -103,6 +103,7 @@ UBICACIÓN: Puerto costero
 ANTIGÜEDAD: Recién fundada
 GOBIERNO: República real
 TAMAÑO: Enorme ciudad imperial
+ESPECIALIDAD: Centro religioso - Capital espiritual
 INFLUENCIA REGIONAL: Gobierna 4 regiones
 
 Esta enorme capital es el centro administrativo y cultural de un vasto reino. La ciudad combina una infraestructura de gobierno con una arquitectura grandiosa y un extenso comercio.
@@ -114,6 +115,7 @@ LUGARES EMBLEMÁTICOS:
 complejo portuario, gran palacio, museo, academia, templo central, distrito de los monumentos, puertas, gran biblioteca
 
 COMUNIDAD:
+- Afluencia de visitantes: Extrema - Peregrinación internacional
 - Demografía: Mixta
 - Densidad de población: Extremadamente alta - Núcleo urbano denso
 - Fuerzas del orden: Vigilancia urbana profesional
@@ -122,8 +124,8 @@ COMUNIDAD:
 - Actitud: Festiva
 
 COMERCIO Y SERVICIOS:
-Tiendas y comerciantes: 22 o más tipos disponibles
-Servicios: 11 o más servicios principales
-Lugares de culto: 7 o más templos y santuarios
+Tiendas y comerciantes: fabricante de armaduras, panadero, banco, herrero, carnicero, carpintero, herborista, posada, joyero, artesano del cuero, librería, cantero, alfarero, escriba, establos, sastre, taberna, calderero, tejedor, alquimista, tienda de magia, artífice
+Servicios: grandes posadas, establos, maestros curanderos, casas de banca, herreros, compañías de guardia, red de información, maestro de caravanas, gremio de magos, guarida de ladrones, eruditos
+Lugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas
 
 ==========================================================================================

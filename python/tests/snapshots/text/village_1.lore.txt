@@ -4,11 +4,12 @@ LOCATION: Desert - Arid lands
 AGE: Recent
 SPECIALTY: Mining - Extracting minerals
 
-This large village is focused on mining - extracting minerals. 
-The community is diverse - many different backgrounds and sparse.
-The settlement is impoverished and known to be neutral - tolerant.
+This large village lives mostly from mining and the extraction of ore.
+The community is diverse and brings together many different backgrounds. Houses are somewhat spread out.
+Most people live in destitution. The villagers are neutral and tolerate outsiders.
 
 COMMUNITY:
+- Visitor Flow: Moderate - Some travelers
 - Leadership: Hereditary elder
 - Law Enforcement: None
 - Crime Rate: High - Common crime
