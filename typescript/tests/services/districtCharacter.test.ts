@@ -39,6 +39,44 @@ describe('characterFromName', () => {
   });
 });
 
+describe('plurals and road names', () => {
+  it.each([
+    ['Castles', 'noble'],
+    ['The Courts', 'noble'],
+    ['Palaces', 'noble'],
+    ['Fortresses', 'administrative'],
+    ['Old Wharves', 'merchant'],
+    ['Harbor', 'merchant'],
+    ['Fairs', 'merchant'],
+    ['Markets', 'merchant'],
+    ['Forges', 'craftsman'],
+    ['Foundries', 'craftsman'],
+    ['Smithies', 'craftsman'],
+    ['Temples', 'temple'],
+    ['Abbeys', 'temple'],
+    ['Slums', 'residential'],
+  ])('%s -> %s', (name, type) => {
+    expect(characterFromName(name)?.type).toBe(type);
+  });
+
+  it('does not match inside longer words', () => {
+    expect(characterFromName('Fairfields')).toBeNull();
+    expect(characterFromName('Courtyards')).toBeNull();
+    expect(characterFromName('Dockyard')).toBeNull();
+  });
+
+  it.each(['Castle Road', 'Court Street', 'Market Lane', 'Temple Way', 'Forge Row', 'Slums Road'])(
+    'skips the name rule for road name %s',
+    (name) => {
+      expect(characterFromName(name)).toBeNull();
+    }
+  );
+
+  it('still matches when a road word is not last', () => {
+    expect(characterFromName('Road Market')?.type).toBe('merchant');
+  });
+});
+
 describe('characterFromMix', () => {
   it('picks a type clearly above the city average', () => {
     const district = { noble_estate: 10, common_house: 90 };

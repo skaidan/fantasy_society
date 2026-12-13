@@ -7,12 +7,16 @@
  */
 
 import type { City } from '../models/City';
-import type { BuildingType, DistrictType, DistrictWealth } from '../types/city-config.types';
+import type { BuildingType, DistrictType } from '../types/city-config.types';
 import { BuildingClassifier } from './BuildingClassifier';
 import { CityAnalyzer } from './CityAnalyzer';
 import { PopulationDistributor } from './PopulationDistributor';
 import { generateStatistics } from './population/statistics';
-import { deriveDistrictCharacter, type BuildingCounts } from './districtCharacter';
+import {
+  deriveDistrictCharacter,
+  type BuildingCounts,
+  type DistrictCharacter,
+} from './districtCharacter';
 
 export const CITY_PROFILE_VERSION = 1;
 
@@ -39,7 +43,7 @@ export interface CityProfileDistrict {
   id: string;
   name: string;
   type: DistrictType;
-  wealth: Exclude<DistrictWealth, 'mixed'>;
+  wealth: DistrictCharacter['wealth'];
   population: number;
 }
 
@@ -141,7 +145,7 @@ export function buildCityProfile(city: City, options: CityProfileOptions): CityP
       id: district.id,
       name: district.name,
       type: character.type,
-      wealth: character.wealth as CityProfileDistrict['wealth'],
+      wealth: character.wealth,
       population: stats.byDistrict[district.id]?.population ?? 0,
     };
   });
