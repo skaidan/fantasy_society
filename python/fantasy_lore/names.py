@@ -19,32 +19,28 @@ from dataclasses import dataclass
 from .dice import derived_rng
 from .models import SettlementType
 
-# Invented roots, valid in any place. None of them is a word in English or Spanish.
-_CURATED_STEMS: tuple[str, ...] = (
-    "brenn", "dorn", "drev", "fael", "gorm", "vorn", "dovan", "evran", "falan", "garun", "helan", "kovan", "lavin", "ravin",
-    "silan", "tavor", "wovan", "yaran", "norin", "orin", "lorin", "rilen", "talen", "zaren",
-    "faren", "maren", "waren", "adren", "yoren", "joren", "cadan", "jaran", "vesan", "peren",
+# Invented roots, valid in any place, chosen by ear: short, distinct from each other, and
+# neither a word in English or Spanish nor the start of a well-known place.
+_ALL_STEMS: tuple[str, ...] = (
+    "aeld", "aldren", "arvel", "askel", "averil", "bael", "balder", "bereth", "bervin", "bram",
+    "brand", "breck", "brenn", "brisk", "brov", "brun", "cald", "caerl", "carrow",
+    "cerren", "corv", "corrin", "crav", "cren", "cull", "dagna", "dervin", "dorn", "dorrin",
+    "drack", "drav", "dreth", "drosk", "durn", "eber", "edrin", "eld", "elsin", "embry",
+    "erd", "esk", "ethel", "evar", "fael", "fald", "farrow", "feld", "fenn", "ferrin", "fjor",
+    "frey", "frost", "gald", "garrick", "gelt", "gorm", "grav", "greth", "grum", "gund", "gwen",
+    "hadrin", "hald", "harl", "hask", "heddin", "helm", "hesk", "holv", "horst", "hroth",
+    "hulm", "ildren", "ingar", "isen", "jarl", "jorv", "jost", "kael", "karsk", "kell", "kerrin",
+    "keth", "kolv", "korrin", "krag", "kyr", "lann", "larn", "leof", "lerrin", "lind", "lod",
+    "lorn", "lund", "lyr", "maer", "marrow", "meld", "merrin", "mord", "morv", "myr", "nael",
+    "narv", "neth", "norl", "nyr", "odrin", "olm", "orm", "orrin", "osk", "pell",
+    "perrin", "quell", "quor", "raeld", "ragn", "rand", "rask", "reth", "riven", "rold",
+    "ronn", "rorik", "rusk", "saed", "sarn", "selk", "serrin", "sigr", "skald", "skarn", "skel",
+    "soren", "stig", "storr", "strom", "sunder", "svar", "swen", "tarn", "tarrin", "tegn",
+    "tharn", "thessel", "thorn", "thran", "thrum", "torv", "trell", "trev", "tusk", "tyr",
+    "ulf", "urd", "vael", "vald", "vandrel", "vark", "veld", "verrin", "vesk", "vildren",
+    "vorn", "vost", "warrin", "weft", "wendel", "wern", "wilm", "wroth", "wulf", "wyn", "yarl",
+    "yarrow", "yorl", "yselt", "zarn", "zell", "zoren",
 )  # fmt: skip
-
-# Roots of two syllables: onset, vowel, consonant and a closing sound ("belan", "doren")
-_ONSETS = ("b", "d", "f", "g", "h", "k", "l", "m", "n", "p", "r", "s", "t", "v", "br", "dr", "gr")
-_MIDDLES = ("l", "n", "r", "m", "v", "d", "t", "s", "k")
-_CLOSINGS = ("an", "en", "in", "or", "ar", "el")
-_ALL_STEMS = tuple(
-    dict.fromkeys(
-        (
-            *_CURATED_STEMS,
-            *(
-                f"{o}{v}{m}{c}"
-                for o in _ONSETS
-                for v in "aeio"
-                for m in _MIDDLES
-                for c in _CLOSINGS
-                if m != o and v != c[0] and m != c[0]
-            ),
-        )
-    )
-)
 
 # Plain words that read as the first half of a name wherever the settlement is.
 NEUTRAL_PREFIXES = (
@@ -185,7 +181,7 @@ TYPE_SUFFIXES: dict[SettlementType, tuple[str, ...]] = {
     SettlementType.VILLAGE: ("ton", "stead", "by", "thorpe", "ham", "worth", "cot", "ley"),
     SettlementType.VILLA: ("ton", "bury", "stow", "ham", "worth", "borough", "ley", "by"),
     SettlementType.CITY: ("burg", "minster", "caster", "borough", "gard", "heim", "wall", "court"),
-    SettlementType.CAPITAL: ("ia", "ora", "andor", "enor", "alis", "onia", "crown"),
+    SettlementType.CAPITAL: ("ia", "ora", "ara", "enor", "alis", "onia", "crown"),
     SettlementType.FORTIFICATION: (
         "hold", "keep", "ward", "guard", "watch", "wall", "garth", "fast", "gard", "burg", "hall",
     ),
@@ -209,26 +205,26 @@ PATTERNS: dict[SettlementType, tuple[tuple[int, str, str], ...]] = {
     SettlementType.TRADING_POST: (
         (3, "stem", "place_suf"),
         (8, "stem", "type_suf"),
-        (2, "place_pre", "type_suf"),
+        (3, "place_pre", "type_suf"),
         (1, "neutral", "type_suf"),
     ),
     SettlementType.VILLAGE: (
         (5, "stem", "place_suf"),
         (5, "stem", "type_suf"),
-        (2, "place_pre", "type_suf"),
+        (3, "place_pre", "type_suf"),
         (1, "neutral", "place_suf"),
     ),
     SettlementType.VILLA: (
         (5, "stem", "place_suf"),
         (5, "stem", "type_suf"),
-        (2, "place_pre", "type_suf"),
+        (3, "place_pre", "type_suf"),
         (1, "neutral", "place_suf"),
         (1, "neutral", "type_suf"),
     ),
     SettlementType.CITY: (
         (5, "stem", "place_suf"),
         (5, "stem", "type_suf"),
-        (2, "place_pre", "type_suf"),
+        (3, "place_pre", "type_suf"),
         (1, "neutral", "place_suf"),
         (1, "neutral", "type_suf"),
     ),
@@ -239,7 +235,7 @@ PATTERNS: dict[SettlementType, tuple[tuple[int, str, str], ...]] = {
     ),
     SettlementType.FORTIFICATION: (
         (8, "stem", "type_suf"),
-        (2, "place_pre", "type_suf"),
+        (3, "place_pre", "type_suf"),
         (1, "neutral", "type_suf"),
     ),
 }
@@ -293,15 +289,16 @@ def join_parts(left: str, right: str) -> str | None:
     """Join two parts into one capitalised word, or ``None`` when the seam would read badly.
 
     A final vowel of an invented stem is dropped before a vowel ("Vela" + "ia" is "Velia"). A
-    seam with two vowels between words, a letter three times in a row or four consonants in a
-    row is refused.
+    seam with two vowels between words, a doubled letter or four consonants in a row is refused.
     """
     if left[-1] in _VOWEL_LETTERS and right[0] in _VOWEL_LETTERS:
         if left not in _STEM_SET:
             return None
         left = left[:-1]
     word = left + right
-    if len(word) > MAX_LENGTH or word in _REAL_PLACES or _BAD_SEAM.search(word):
+    if left[-1] == right[0] or len(word) > MAX_LENGTH:
+        return None
+    if word in _REAL_PLACES or _BAD_SEAM.search(word):
         return None
     return word.capitalize()
 
