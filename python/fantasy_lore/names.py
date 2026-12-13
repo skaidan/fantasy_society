@@ -58,6 +58,8 @@ MAX_LENGTH = 11
 _REAL_PLACES = frozenset(
     {"blackburn", "highbury", "longford", "oldbury", "oldham", "highworth", "longworth"}
     | {"highfield", "fairfield", "longfield", "oldfield", "redfield", "highwood", "longwood"}
+    | {"midgard", "blackrock", "stargard", "stonewall", "whitehaven", "greyhaven", "darkhaven"}
+    | {"highgate", "blackwater", "whitewater", "redbridge", "goldmine", "greyfriars"}
 )
 _VOWEL_LETTERS = "aeiou"
 _BAD_SEAM = re.compile(r"(.)\1\1|[^aeiouy]{4}")
@@ -82,11 +84,11 @@ THEMES: dict[str, Theme] = {
     ),
     "island": Theme(
         ("mist", "gull", "tern", "spray", "wave", "kelp", "surf"),
-        ("holm", "isle", "rock", "reef", "sound", "skerry", "ness"),
+        ("holm", "isle", "rock", "reef", "sound", "skerry", "stack"),
     ),
     "river": Theme(
         ("reed", "alder", "willow", "otter", "heron", "silt", "ripple", "trout"),
-        ("ford", "brook", "burn", "wash", "water", "run", "bourne"),
+        ("ford", "brook", "burn", "beck", "water", "run", "bourne"),
     ),
     "river_crossing": Theme(
         ("reed", "heron", "stone", "otter", "alder", "plank", "willow"),
@@ -94,11 +96,11 @@ THEMES: dict[str, Theme] = {
     ),
     "confluence": Theme(
         ("twin", "fork", "reed", "silt", "willow", "heron"),
-        ("water", "fork", "meet", "bourne", "wash", "run", "forks"),
+        ("water", "fork", "meet", "bourne", "beck", "run", "forks"),
     ),
     "delta": Theme(
         ("reed", "silt", "heron", "sedge", "eel", "ripple"),
-        ("mouth", "mere", "reach", "wash", "fen", "marsh"),
+        ("mouth", "mere", "reach", "slough", "fen", "marsh"),
     ),
     "swamp": Theme(
         ("reed", "moss", "mist", "sedge", "gloam", "willow", "peat", "heron"),
@@ -134,7 +136,7 @@ THEMES: dict[str, Theme] = {
     ),
     "underground": Theme(
         ("deep", "gloam", "echo", "lantern", "umber", "shale", "slate"),
-        ("deep", "delve", "hollow", "vault", "burrow", "mine", "gloam"),
+        ("deep", "delve", "hollow", "vault", "burrow", "warren", "gloam"),
     ),
     "crossroads": Theme(
         ("four", "mid", "star", "mile", "wend", "bright"),
