@@ -38,3 +38,12 @@ describe('package entry', () => {
     expect([type, buildings, districts, occupancy, config]).toHaveLength(5);
   });
 });
+
+describe('package entry and the CLI', () => {
+  it('exports the profile API but not the CLI', async () => {
+    const api = await import('../src/index');
+    expect(typeof api.buildCityProfile).toBe('function');
+    expect(api).not.toHaveProperty('main');
+    expect(api).not.toHaveProperty('USAGE');
+  });
+});
