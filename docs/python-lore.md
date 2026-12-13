@@ -239,8 +239,12 @@ builds a settlement that matches a city analysed by the TypeScript package. The 
 JSON written by `fantasy-city profile` (contract: `data/city_profiles/city-profile.schema.json`,
 design: [INTEGRATION_DESIGN.md](INTEGRATION_DESIGN.md)).
 
+From the repository root:
+
 ```bash
-npx fantasy-city profile underhill.json --name Underhill --population 5000 --seed 12345 > underhill-profile.json
+(cd typescript && npm ci && npm run build)
+node typescript/dist/cli.js profile data/samples/underhill.json --name Underhill --population 5000 --seed 12345 --output underhill-profile.json
+(cd python && pip install -e .)
 fantasy-lore generate --profile underhill-profile.json --format json
 ```
 
@@ -254,11 +258,15 @@ fantasy-lore generate --profile underhill-profile.json --format json
 - **The map wins over the dice.** The generator rolls everything exactly as it does without a
   profile and `profile_rules.apply_profile` then overrides what the map decides, before the
   lore is written, so every other field equals that of the same type and seed without a profile:
-  - `districts`: one per map district, same order, with `id`, `type` and `inhabitants`;
+  - `districts`: one per map district, same order, with `id`, `type` and `inhabitants`; a
+    profile with `"districts": []` (valid in the schema) says nothing about them, so the
+    rolled districts are kept;
     `wealth` wealthy / moderate / poor becomes `character` Rich / Moderate / Poor; the
     population is Small (< 0.5 x the mean), Large (> 1.5 x the mean) or Medium. The names are
     proper names and are never translated.
   - `worship_places`: at most as many as the map has temples, none if it has none.
+  - `support_features` (fortifications): the rolled Chapel is dropped when the map has no
+    temple; if the list ends up empty the lore simply leaves the sentence out.
   - `services` and `shops`: Inn (also Grand Inns and Lodging) only if the map has inns, Tavern
     only if it has taverns.
   - `location`: river entries (River, River Crossing, Confluence, Delta) need `features.river`

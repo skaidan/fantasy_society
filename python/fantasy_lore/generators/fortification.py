@@ -206,7 +206,7 @@ TACTICAL POSITION:
 {relations_narrative.capitalize() if relations_narrative else "Relations with the outside world vary."}
 
 MILITARY INFRASTRUCTURE:
-Key facilities include {", ".join(self.details.military_features[:3])} for defensive operations, supplemented by {", ".join(self.details.support_features)} for garrison support.
+Key facilities include {", ".join(self.details.military_features[:3])} for defensive operations{self._support_en()}.
 
 SERVICES & AMENITIES:
 {self._provisions_en()}{self._worship_en()}
@@ -215,6 +215,12 @@ OVERVIEW:
 This {str(self.details.fortification_type).lower()} represents {"a critical" if self.details.purpose.label == "Strategic Position" else "an important"} military installation, {"struggling with" if self.details.morale.label == "Low" else "maintaining"} {"difficult" if self.settlement.attitude.label == "Hostile" else "manageable"} circumstances.""".strip()
 
         return lore
+
+    def _support_en(self) -> str:
+        support = self.details.support_features
+        if not support:
+            return ""
+        return f", supplemented by {', '.join(support)} for garrison support"
 
     def _provisions_en(self) -> str:
         s = self.settlement
@@ -252,7 +258,11 @@ This {str(self.details.fortification_type).lower()} represents {"a critical" if 
         worship = FORTIFICATION_WORSHIP_ES[s.worship_places[0]] if s.worship_places else ""
         features = join_es([FORTIFICATION_FEATURES_ES[f] for f in d.military_features[:3]])
         support = join_es([FORTIFICATION_FEATURES_ES[f] for f in d.support_features])
-        support_clause = f"además de {support}".replace("de el ", "del ")
+        support_clause = f", además de {support} como apoyo a la guarnición".replace(
+            "de el ", "del "
+        )
+        if not d.support_features:
+            support_clause = ""
         if not worship:
             spiritual = ""
         elif f"la {worship.split()[-1]}" in support:  # the chapel was already listed as support
@@ -278,7 +288,7 @@ POSICIÓN TÁCTICA:
 {FORTIFICATION_RELATIONS_ES[s.attitude.label]}
 
 INFRAESTRUCTURA MILITAR:
-Entre sus instalaciones clave figuran {features}, pensadas para las operaciones defensivas, {support_clause} como apoyo a la guarnición.
+Entre sus instalaciones clave figuran {features}, pensadas para las operaciones defensivas{support_clause}.
 
 SERVICIOS Y COMODIDADES:
 {supplies}{spiritual}

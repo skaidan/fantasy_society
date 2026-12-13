@@ -89,6 +89,8 @@ class CityProfile:
 
 def _object(value: Any, path: str, required: tuple[str, ...]) -> dict[str, Any]:
     if not isinstance(value, dict):
+        if not path:
+            raise ProfileError("the profile must be a JSON object")
         raise ProfileError(f"{path}: must be an object")
     for key in required:
         if key not in value:
@@ -192,6 +194,8 @@ def parse_city_profile(data: Any) -> CityProfile:
 
 def load_city_profile(path: str | Path) -> CityProfile:
     """Read and validate a profile file; raises ``ProfileError`` naming the problem."""
+    if Path(path).is_dir():
+        raise ProfileError(f"{path} is a directory, not a profile file")
     try:
         text = Path(path).read_text(encoding="utf-8")
     except OSError as exc:

@@ -520,7 +520,9 @@ def test_profile_combines_with_other_options(capsys, tmp_path):
     assert code == 0 and out == ""
     text = out_file.read_text(encoding="utf-8")
     assert text.startswith("Ciudad: Elsewhere")
-    assert "Old Town" in text or "Green Mire" in text
+    names = [d["name"] for d in json.loads(Path(PROFILE).read_text(encoding="utf-8"))["districts"]]
+    assert all(name in text for name in names)
+    assert "se divide en 15 distritos" in text
     assert "--- English ---" not in text
 
 
@@ -542,3 +544,12 @@ def test_invalid_profile_exits_1_naming_the_field(capsys, tmp_path):
     code, _, err = run(capsys, "generate", "--profile", str(tmp_path / "missing.json"))
     assert code == 1 and "missing.json" in err
     assert "--data-dir" not in err
+
+
+def test_profile_directory_and_non_object_errors(capsys, tmp_path):
+    code, _, err = run(capsys, "generate", "--profile", str(tmp_path))
+    assert code == 1 and "is a directory, not a profile file" in err
+    array = tmp_path / "array.json"
+    array.write_text("[]", encoding="utf-8")
+    code, _, err = run(capsys, "generate", "--profile", str(array))
+    assert code == 1 and "the profile must be a JSON object" in err
