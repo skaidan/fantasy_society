@@ -27,8 +27,6 @@ class CityGenerator(SettlementGenerator):
     """Generate a City settlement with districts"""
 
     settlement_type = SettlementType.CITY
-    name_prefix = "City"
-    name_prefix_es = "Ciudad"
     name_range = (100, 999)
     details: CityDetails
 

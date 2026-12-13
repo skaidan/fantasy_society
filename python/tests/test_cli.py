@@ -319,10 +319,11 @@ def test_lang_en_es_both(capsys, fmt):
     _, en, _ = _lore(capsys, "-f", fmt, "--lang", "en")
     _, es, _ = _lore(capsys, "-f", fmt, "--lang", "es")
     _, both, _ = _lore(capsys, "-f", fmt)  # the default is both
-    assert "ENGLISH" not in en and "ESPAÑOL" not in en and "Ciudad #" not in en
-    assert "ENGLISH" not in es and "ESPAÑOL" not in es and "City #" not in es
-    assert f"City #{s.name.split('#')[1]}" in en
-    assert f"Ciudad #{s.name.split('#')[1]}" in es
+    assert "ENGLISH" not in en and "ESPAÑOL" not in en and "Ciudad:" not in en
+    assert "ENGLISH" not in es and "ESPAÑOL" not in es and "City:" not in es
+    assert s.name in en and s.name in es
+    if fmt == "lore":
+        assert f"City: {s.name}" in en and f"Ciudad: {s.name}" in es
     heading_en, heading_es = "=" * 20 + " ENGLISH " + "=" * 20, "=" * 20 + " ESPAÑOL " + "=" * 20
     assert both == f"{heading_en}\n{en.rstrip(chr(10))}\n\n{heading_es}\n{es}"
     assert both.index(heading_en) < both.index(heading_es)
@@ -332,7 +333,8 @@ def test_default_is_both_languages(capsys):
     _, out, _ = run(capsys, "generate", "--type", "VILLAGE", "--seed", "42")
     assert "ENGLISH" in out and "ESPAÑOL" in out
     assert "NARRATIVE (LORE)" in out and "RELATO (LORE)" in out
-    assert "Village #754" in out and "Pueblo #754" in out
+    name = EnclaveGenerator().generate_settlement(SettlementType.VILLAGE, seed=42).name
+    assert f"Village: {name}" in out and f"Pueblo: {name}" in out
 
 
 def test_lang_does_not_change_json(capsys):
@@ -342,8 +344,8 @@ def test_lang_does_not_change_json(capsys):
     assert outputs[0] == outputs[1] == outputs[2]
     lore = json.loads(outputs[0])["lore"]
     assert set(lore) == {"en", "es"}
-    assert lore["en"].startswith("City: City #")
-    assert lore["es"].startswith("Ciudad #")
+    assert lore["en"].startswith("City: ") and "#" not in lore["en"].split("\n")[0]
+    assert lore["es"].startswith("Ciudad: ")
 
 
 def test_lang_count_lore_has_headers_and_both(capsys):
@@ -436,11 +438,13 @@ def test_interactive_shows_and_exports_both_languages(monkeypatch, capsys, tmp_p
     monkeypatch.setattr("builtins.input", lambda prompt="": next(answers))
     InteractiveSession(export_dir=tmp_path).run()
     out = capsys.readouterr().out
-    assert "ENGLISH" in out and "ESPAÑOL" in out and "Fortificación #754" in out
-    text = (tmp_path / "fort_754.txt").read_text(encoding="utf-8")
+    s = EnclaveGenerator().generate_settlement(SettlementType.FORTIFICATION, seed=42)
+    assert "ENGLISH" in out and "ESPAÑOL" in out and f"Fortificación: {s.name}" in out
+    stem = s.name.lower()
+    text = (tmp_path / f"{stem}.txt").read_text(encoding="utf-8")
     assert "ENGLISH" in text and "ESPAÑOL" in text
-    assert "Fort #754" in text and "Fortificación #754" in text
-    data = json.loads((tmp_path / "fort_754.json").read_text(encoding="utf-8"))
+    assert f"Fortification: {s.name}" in text and f"Fortificación: {s.name}" in text
+    data = json.loads((tmp_path / f"{stem}.json").read_text(encoding="utf-8"))
     assert set(data["lore"]) == {"en", "es"}
 
 

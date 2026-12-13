@@ -46,8 +46,6 @@ class VillageGenerator(SettlementGenerator):
     """Generate a Village settlement"""
 
     settlement_type = SettlementType.VILLAGE
-    name_prefix = "Village"
-    name_prefix_es = "Pueblo"
     name_range = (100, 999)
     details: VillageDetails
 

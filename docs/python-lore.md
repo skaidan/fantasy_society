@@ -53,10 +53,9 @@ del orden*, *lugar de culto*...
   ignores `--lang`. The interactive menu shows and exports both.
 - **Encoding**: the CLI writes UTF-8 to the console, to pipes and to `-o FILE`, whatever the
   Windows code page (`fantasy_lore.cli.run` reconfigures `stdout` and `stderr`).
-- **Names**: a generated name (`City #754`) reads naturally in Spanish (`Ciudad #754`); a name
-  given with `--name` is never translated. The Spanish name is derived from the type, so a
-  user name that looks exactly like a generated one (`"City #754"` for a city) is shown as
-  `Ciudad #754` in the Spanish report.
+- **Names**: a settlement's name is a proper name, the same in both languages (see
+  "Proper names" below); only the heading that states the type changes (`Village: Cindercot` /
+  `Pueblo: Cindercot`). A name given with `--name` or by a profile is never changed.
 - **Library**: `settlement.lore` is a `LocalizedText(en, es)`; `.get(Language.ES)` picks one.
   `settlement_summary` / `settlement_full(settlement, language=Language.EN)` produce the whole
   report in either language, and `export_to_text(settlement, language=None)` returns one
@@ -130,6 +129,11 @@ Every generator subclasses `SettlementGenerator` (`generators/base.py`), whose
    morale for fortifications).
 4. `_lore_en` and `_lore_es` - the narrative text in English and in Spanish, from the
    generated fields (no dice); the base class stores both in `settlement.lore`.
+
+After the profile is applied, and only when no name was given, the settlement is named from
+its type and its final location (see "Proper names"). The number that used to name it
+(`Village #754`) is still drawn from the dice and thrown away, so every other field of a given
+type and seed is exactly what it was.
 
 The dice tables are module-level constants in `fantasy_lore/tables.py`
 (`CITY_LOCATION`, `COMMON_CRIME_RATE`, ...); `generators/GENERATORS` maps each
@@ -218,7 +222,7 @@ In Python the same data is `settlement.details`, one of `VillageDetails`,
 ```json
 {
   "settlement_type": "village",
-  "name": "Village #237",
+  "name": "Cindercot",
   "seed": 1,
   "location": {"label": "Desert", "description": "Arid lands"},
   "age": {"label": "Recent", "description": ""},
@@ -226,11 +230,29 @@ In Python the same data is `settlement.details`, one of `VillageDetails`,
   "shops": ["Baker", "Tailor"],
   "modifiers": {"density": -5, "adversity": -4},
   "details": {"adversities": [], "adversities_count": 0},
-  "lore": {"en": "Village: Village #237\n...", "es": "Pueblo #237\n..."}
+  "lore": {"en": "Village: Cindercot\n...", "es": "Pueblo: Cindercot\n..."}
 }
 ```
 
 (abbreviated: the real output has every field.)
+
+### Proper names
+
+A settlement with no name gets an invented one (`fantasy_lore/names.py`): `Cindercot` (a village
+in a desert), `Tominhalt` (a trading post), `Ironhold`-style names for fortifications,
+`Kimanalis` for a capital. Each name is one ASCII word built from an invented root or a plain
+word (`Belan`, `Salt`) and an ending that tells the place (`-haven`, `-crag`, `-dune`) or the
+kind of settlement (`-wick`, `-hold`, `-minster`). Every label of the six location tables maps to
+a theme, so a name never suggests a place the settlement is not in (no harbour in a desert),
+fortifications always end like a fortress and trading posts like a post. Tens of thousands of names
+exist for every type, and between 3% and 8% of 1,000 consecutive seeds repeat one.
+
+- The name has its own random stream, `derived_rng(seed, "names:<type>")` (`dice.py`, built from
+  the whole SHA-256 of the text, unlike `seed_from_text`). Choosing it draws no dice.
+- Upgrade note: the same type and seed keeps all its data (shops, location, lore facts...) but
+  gets a new name, so the lore text and the golden files change.
+- A name given by the user or by a city profile is kept as it is, in both languages.
+- Names written to a file by the interactive menu are ASCII-safe (`file_stem`).
 
 ### The lore tells every field
 
@@ -288,7 +310,7 @@ fantasy-lore generate --profile underhill-profile.json --format json
     map has either, the location is one of the matching entries; if it has neither, those
     entries are excluded. A location that fits is kept; otherwise the replacement is picked
     from the position of the rolled entry, so no extra dice roll is consumed. (With a profile
-    the number of an automatic name is drawn even when the name is given, for the same reason.)
+    the number that used to name the settlement is drawn even when the name is given, for the same reason.)
 - Districts are stored for every type in `Settlement.districts`. A city's lore lists them; the
   other types show them only in the full report and in the JSON. How to narrate them is an open
   decision.
