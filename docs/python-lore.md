@@ -36,6 +36,74 @@ The lore builder reads `enclaves.md` and `ENCLAVE_ANALYSIS.md` and writes to
 
 Settlement generation needs no data files.
 
+## Bilingual lore (English and Spanish)
+
+All the lore is written in English and in Spanish at the same time. A settlement is
+generated once (one sequence of dice rolls) and its narrative is built twice from the finished
+fields, so both languages tell exactly the same facts; neither draws any dice. The same
+holds for the places of the lore builder, which use one template choice for both languages.
+Spanish follows the vocabulary of the source book (`data/enclaves.md`): *puesto comercial*,
+*pueblo*, *villa*, *ciudad*, *capital*, *fortificación*, *afluencia de visitantes*, *fuerzas
+del orden*, *lugar de culto*...
+
+- **Command line**: `generate` and the lore commands (`lore build | list | search | show |
+  stats`) take `--lang en|es|both` (`-l`), default `both`. For `summary`, `full` and `lore`,
+  `both` prints the English version first and the Spanish one after it, each under a heading
+  (`==== ENGLISH ====`, `==== ESPAÑOL ====`). `--format json` always carries both languages and
+  ignores `--lang`. The interactive menu shows and exports both.
+- **Encoding**: the CLI writes UTF-8 to the console, to pipes and to `-o FILE`, whatever the
+  Windows code page (`fantasy_lore.cli.run` reconfigures `stdout` and `stderr`).
+- **Names**: a generated name (`City #754`) reads naturally in Spanish (`Ciudad #754`); a name
+  given with `--name` is never translated. The Spanish name is derived from the type, so a
+  user name that looks exactly like a generated one (`"City #754"` for a city) is shown as
+  `Ciudad #754` in the Spanish report.
+- **Library**: `settlement.lore` is a `LocalizedText(en, es)`; `.get(Language.ES)` picks one.
+  `settlement_summary` / `settlement_full(settlement, language=Language.EN)` produce the whole
+  report in either language, and `export_to_text(settlement, language=None)` returns one
+  language, or both under their headings when `language` is `None`.
+- **JSON**: `"lore"` is an object `{"en": "...", "es": "..."}`. Every other field stays
+  canonical English data (labels such as `"Coast"` or `"Very High"` are identifiers that code
+  compares, not text to read); the Spanish version of those values appears only in the
+  reports and in the Spanish lore. The place JSON (`enclave_lore.json`) has `{"en", "es"}`
+  objects for `name`, `description` and `lore`, and `{"en": [...], "es": [...]}` for
+  `characteristics`.
+  **Breaking change:** `lore` used to be a single string and is now this `{"en", "es"}` object,
+  in settlements and in places. `lore list --json` does not include the lore of the places
+  (name, type, description, enclave type and characteristics only); use `lore show` or the
+  `enclave_lore.json` file for the text.
+
+### Adding or fixing a translation
+
+1. `fantasy_lore/translations_es.py` holds `CATALOG`, a dictionary from the English string to
+   the Spanish one (labels and descriptions of every table, shops, services, landmarks,
+   adversities, report labels...). Add the new English string there.
+2. If one English word needs two Spanish forms depending on what it describes (gender or
+   number: *"Good"* is *Bueno* for the condition but *Buena* for the morale), add the
+   exception to `CONTEXTUAL` as `("Good", "condition"): "Bueno"`. The context is the field
+   name used by the code (`condition`, `morale`, `law_enforcement`, `garrison_size`...);
+   descriptions use `<field>_description`. The plain `CATALOG` entry is the fallback.
+3. A missing key never crashes: `translate()` logs a warning (`missing translation (es)...`) and
+   returns the English text. `tests/test_i18n.py` walks every string of `tables.py` and 1800
+   generated settlements (6 types x 300 seeds) and fails if any is untranslated or if English
+   is left in the Spanish lore.
+4. Places: add the English singular name and its Spanish name to `PLACE_EN_TO_ES`, its
+   noun phrase with article (`la panadería`, `el taller del artista`) to `PLACE_PHRASES_ES`, and every
+   spelling found in `enclaves.md` (plurals included) to `PLACE_ES_TO_EN`. Places are
+   deduplicated across languages on the English name, so `Baker` and `Panadero` are one place.
+5. New narrative templates must have the same facts in both languages (a template of
+   `_lore_en` needs its `_lore_es`) and must not put a table value where it has to agree with
+   a noun: use a neutral slot (`Al mando: {leadership}`, a list after a colon) or one phrase per
+   value. The place templates use the phrase tokens `{The}`, `{the}`,
+   `{de_the}` (del/de la), `{a_the}` (al/a la) and `{it}` (él/ella), which take their gender
+   from the article of the phrase, so the sentences agree. A place without a phrase falls
+   back to its name between quotes (`«Name»`) and "este lugar". Closing sentences live in
+   `PLACE_CLOSINGS_ES`, keyed by the English characteristics. The prose of the settlements
+   uses the per-label phrase dictionaries of `prose_es.py`; a test checks that each covers
+   every label of its table.
+6. Regenerate the Spanish goldens with `UPDATE_SNAPSHOTS=1 python -m pytest
+   tests/test_text_snapshots.py`; this only rewrites `*.es.txt` (the English goldens are
+   never regenerated).
+
 ## 1. Settlement generator
 
 Generates a settlement by "rolling dice" through the book's tables, cascading
@@ -60,7 +128,8 @@ Every generator subclasses `SettlementGenerator` (`generators/base.py`), whose
 3. `_places` - shops (count depends on size), services, worship
    places. Types add their own data (districts for cities, garrison, purpose and
    morale for fortifications).
-4. `_lore` - narrative text from the generated fields.
+4. `_lore_en` and `_lore_es` - the narrative text in English and in Spanish, from the
+   generated fields (no dice); the base class stores both in `settlement.lore`.
 
 The dice tables are module-level constants in `fantasy_lore/tables.py`
 (`CITY_LOCATION`, `COMMON_CRIME_RATE`, ...); `generators/GENERATORS` maps each
@@ -79,9 +148,12 @@ fantasy-lore generate --type FORTIFICATION --name "Fort Blackwood"
 fantasy-lore generate                                    # random type and seed
 fantasy-lore generate --type VILLAGE --count 5 --seed 100        # 5 summaries, seeds 100..104
 fantasy-lore generate --type CITY --seed 1 --format json         # same JSON as export_to_json
+fantasy-lore generate --type CITY --seed 1 --lang es             # only the Spanish version
+fantasy-lore generate --type CITY --seed 1 --format lore --lang both   # English then Spanish (default)
 fantasy-lore interactive                                 # menu: generate, batch, view, export
 ```
 
+`--lang` is `en`, `es` or `both` (default); see *Bilingual lore* above.
 `--type` is a case-insensitive `SettlementType` name or value (`CITY` or `city`,
 `TRADING_POST` or `trading_post`). `--format` is `full` (default for one
 settlement), `summary` (default with `--count` > 1) or `json` (an array when
@@ -98,10 +170,11 @@ system = EnclaveGenerator()
 s = system.generate_settlement(SettlementType.FORTIFICATION, name="Fort Blackwood", seed=6578)
 
 print(s.location, s.size, s.wealth, s.shops, s.services, s.worship_places)
-print(s.lore)                              # narrative text
+print(s.lore.en)                           # narrative text in English
+print(s.lore.es)                           # ...and in Spanish
 
 json_str = system.export_to_json(s)
-text_str = system.export_to_text(s)
+text_str = system.export_to_text(s)        # both languages; export_to_text(s, Language.ES) for one
 both = system.export_to_both(s)            # {"json": ..., "text": ...}
 
 villages = system.generate_multiple(10, SettlementType.VILLAGE)
@@ -125,7 +198,8 @@ settlement. Rules:
   and maritime trade"` (just the label when `description` is empty). A field a type
   does not roll has an empty label. Code compares `label`, never substrings.
 - `shops`, `services` and `worship_places` are lists of strings; `modifiers` maps
-  a modifier name to an integer; `lore` is the narrative text.
+  a modifier name to an integer; `lore` is `{"en": "...", "es": "..."}`, the narrative
+  text in both languages.
 - `details` is `null` for trading posts and villas, otherwise an object:
 
 | Type | `details` fields |
@@ -149,7 +223,7 @@ In Python the same data is `settlement.details`, one of `VillageDetails`,
   "shops": ["Baker", "Tailor"],
   "modifiers": {"density": -5, "adversity": -4},
   "details": {"adversities": [], "adversities_count": 0},
-  "lore": "Village: Village #237\n..."
+  "lore": {"en": "Village: Village #237\n...", "es": "Pueblo #237\n..."}
 }
 ```
 
@@ -160,15 +234,15 @@ In Python the same data is `settlement.details`, one of `VillageDetails`,
 Parses places (shops, services, worship places) from the two data files: the
 `PASO 3` tables of `ENCLAVE_ANALYSIS.md` and the shop, service and worship lists of the
 pregenerated enclaves in `enclaves.md`, and generates template-based narrative lore for each
-(about 80 places).
+(63 places: 80 before the English and Spanish names of the same place were merged).
 
 ### Command line
 
 ```bash
 fantasy-lore lore build                    # JSON + Markdown to <data dir>/enclave_lore/
 fantasy-lore lore list [--type shop] [--json]   # shop | service | worship | location | district | fortification
-fantasy-lore lore search inn
-fantasy-lore lore show Blacksmith
+fantasy-lore lore search inn               # also: lore search posada, lore search "médico" or "MEDICO"
+fantasy-lore lore show Blacksmith          # or: lore show herrero (--lang en|es|both)
 fantasy-lore lore export-type shop shops.json
 fantasy-lore lore stats
 fantasy-lore --data-dir /path/to/data lore build   # use another data folder
@@ -191,8 +265,12 @@ lib.export_markdown(str(lore_output_dir() / "enclave_lore.md"))
 shops = [p for p in places if p.place_type == PlaceType.SHOP]
 ```
 
-Each `Place` has `name`, `place_type`, `description`, `enclave_type`
-(`general` or `pregenerated`), `characteristics` and `lore`.
+Each `Place` has a localized `name`, `description` and `lore` (`LocalizedText`), localized
+`related_characteristics` (`LocalizedList`), `place_type` and `enclave_type` (`general` or
+`pregenerated`). The English name is the key of the place: `Baker` (analysis, English) and
+`Panadero` (enclaves, Spanish) are one place, and plural spellings (`Posadas`) are folded
+into the singular (`Inn` / `Posada`). `lore search` and `lore show` match the name in either
+language, ignoring case and accents. `enclave_lore.md` lists every place in both languages.
 
 Classes: `EnclaveAnalysisExtractor` (reads `ENCLAVE_ANALYSIS.md`),
 `EnclavesMarkdownExtractor` (reads `enclaves.md`), `LoreBuilder` (templates per
@@ -212,7 +290,7 @@ It writes `shops_only.json` and `services_guide.md` into `data/enclave_lore/`.
 ## Tests
 
 `python/tests/` covers every settlement type with a fixed seed, determinism,
-exports, golden-file snapshots, the lore builder against `data/*.md`, the data-dir
+exports, golden-file snapshots (English and Spanish text, JSON), the translation catalog, the lore builder against `data/*.md`, the data-dir
 resolution and the `fantasy-lore` CLI (including the interactive menu, driven with
 patched `input`).
 

@@ -41,7 +41,7 @@ def main() -> None:
     print(f"Location: {post.location}")
     print(f"Size: {post.size}")
     print(f"Shops: {', '.join(post.shops[:5])}...")
-    print(f"Lore:\n{post.lore[:300]}...")
+    print(f"Lore:\n{post.lore.en[:300]}...")
 
     # City detail (with districts)
     city = settlements_by_type[SettlementType.CITY]
@@ -52,7 +52,7 @@ def main() -> None:
         print(f"Districts: {len(city.districts)}")
         for i, district in enumerate(city.districts[:3], 1):
             print(f"  {i}. {district.get('name', 'Unknown')}")
-    print(f"Lore:\n{city.lore[:300]}...")
+    print(f"Lore:\n{city.lore.en[:300]}...")
 
     # Fortification detail (with garrison)
     fort = settlements_by_type[SettlementType.FORTIFICATION]
@@ -63,7 +63,7 @@ def main() -> None:
         print(f"Garrison: {fort.garrison_size}")
     if hasattr(fort, "purpose"):
         print(f"Purpose: {fort.purpose}")
-    print(f"Lore:\n{fort.lore[:300]}...")
+    print(f"Lore:\n{fort.lore.en[:300]}...")
 
     # Export demonstration
     print("\n" + "=" * 70)

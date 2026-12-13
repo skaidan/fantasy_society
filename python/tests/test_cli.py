@@ -252,8 +252,8 @@ def test_export_type_unwritable_output_reports_file(capsys, lore_data, tmp_path)
         capsys, "--data-dir", str(lore_data), "lore", "export-type", "shop", str(target)
     )
     assert code == 1
-    assert "file not found" in err
-    assert "out.json" in err
+    assert "could not" in err and "out.json" in err
+    assert "--data-dir" not in err
 
 
 def test_data_dir_after_subcommand(capsys, tmp_path):
@@ -275,10 +275,12 @@ def test_empty_data_dir_is_usage_error(capsys):
 
 
 def test_format_lore(capsys):
-    code, out, _ = run(capsys, "generate", "--type", "CITY", "--seed", "3", "--format", "lore")
+    code, out, _ = run(
+        capsys, "generate", "--type", "CITY", "--seed", "3", "--format", "lore", "--lang", "en"
+    )
     s = EnclaveGenerator().generate_settlement(SettlementType.CITY, seed=3)
     assert code == 0
-    assert out.strip() == s.lore
+    assert out.strip() == s.lore.en
 
 
 def test_format_lore_count_has_headers(capsys):
@@ -301,3 +303,177 @@ def test_output_file(capsys, tmp_path):
     system = EnclaveGenerator()
     expected = system.export_to_json(system.generate_settlement(SettlementType.CITY, seed=9))
     assert json.loads(target.read_text(encoding="utf-8")) == json.loads(expected)
+
+
+# -- bilingual output ---------------------------------------------------------
+
+
+def _lore(capsys, *argv):
+    return run(capsys, "generate", "--type", "CITY", "--seed", "3", *argv)
+
+
+@pytest.mark.parametrize("fmt", ["summary", "full", "lore"])
+def test_lang_en_es_both(capsys, fmt):
+    s = EnclaveGenerator().generate_settlement(SettlementType.CITY, seed=3)
+    _, en, _ = _lore(capsys, "-f", fmt, "--lang", "en")
+    _, es, _ = _lore(capsys, "-f", fmt, "--lang", "es")
+    _, both, _ = _lore(capsys, "-f", fmt)  # the default is both
+    assert "ENGLISH" not in en and "ESPAÑOL" not in en and "Ciudad #" not in en
+    assert "ENGLISH" not in es and "ESPAÑOL" not in es and "City #" not in es
+    assert f"City #{s.name.split('#')[1]}" in en
+    assert f"Ciudad #{s.name.split('#')[1]}" in es
+    heading_en, heading_es = "=" * 20 + " ENGLISH " + "=" * 20, "=" * 20 + " ESPAÑOL " + "=" * 20
+    assert both == f"{heading_en}\n{en.rstrip(chr(10))}\n\n{heading_es}\n{es}"
+    assert both.index(heading_en) < both.index(heading_es)
+
+
+def test_default_is_both_languages(capsys):
+    _, out, _ = run(capsys, "generate", "--type", "VILLAGE", "--seed", "42")
+    assert "ENGLISH" in out and "ESPAÑOL" in out
+    assert "NARRATIVE (LORE)" in out and "RELATO (LORE)" in out
+    assert "Village #754" in out and "Pueblo #754" in out
+
+
+def test_lang_does_not_change_json(capsys):
+    outputs = [
+        _lore(capsys, "-f", "json", *extra)[1] for extra in ((), ("--lang", "en"), ("-l", "es"))
+    ]
+    assert outputs[0] == outputs[1] == outputs[2]
+    lore = json.loads(outputs[0])["lore"]
+    assert set(lore) == {"en", "es"}
+    assert lore["en"].startswith("City: City #")
+    assert lore["es"].startswith("Ciudad #")
+
+
+def test_lang_count_lore_has_headers_and_both(capsys):
+    code, out, _ = run(
+        capsys, "generate", "--type", "VILLA", "--count", "2", "--seed", "3", "-f", "lore"
+    )
+    assert code == 0
+    assert out.count("ENGLISH") == out.count("ESPAÑOL") == 2
+
+
+def test_invalid_lang_is_a_usage_error(capsys):
+    code, _, err = run(capsys, "generate", "--lang", "fr")
+    assert code == 2
+    assert "fr" in err
+
+
+def test_name_given_by_the_user_is_not_translated(capsys):
+    _, out, _ = run(capsys, "generate", "--type", "CITY", "--seed", "3", "--name", "Eldoria")
+    assert out.count("Eldoria") >= 4
+    assert "Ciudad #" not in out
+
+
+def test_lore_search_is_accent_and_case_insensitive_in_both_languages(capsys, lore_data):
+    base = ("--data-dir", str(lore_data), "lore")
+    for query in ("medico", "MÉDICO", "healer", "boticario"):
+        _, out, _ = run(capsys, *base, "search", query)
+        assert "Healer / Médico/boticario" in out, query
+    _, out, _ = run(capsys, *base, "search", "posada", "--lang", "es")
+    assert "Posada (service)" in out
+    assert "Inn" not in out
+    _, out, _ = run(capsys, *base, "search", "POSADA", "--lang", "en")
+    assert "  - Inn (service)" in out
+
+
+def test_lore_show_either_language_and_both_texts(capsys, lore_data):
+    base = ("--data-dir", str(lore_data), "lore", "show")
+    for name in ("Inn", "inn", "Posada", "POSADA"):
+        code, out, _ = run(capsys, *base, name)
+        assert code == 0
+        assert "PLACE DETAILS: Inn / Posada" in out
+        assert "--- English ---" in out and "--- Español ---" in out
+        assert (
+            "Su razón de ser son los servicios esenciales" in out
+            and "Its essence is tied to" in out
+        )
+    _, out, _ = run(capsys, *base, "temple", "--lang", "es")
+    assert "--- English ---" not in out and "Templo" in out
+    _, out, _ = run(capsys, *base, "MEDICO/boticario")
+    assert "Médico/boticario" in out
+
+
+def test_lore_list_languages_and_json(capsys, lore_data):
+    base = ("--data-dir", str(lore_data), "lore", "list")
+    _, out, _ = run(capsys, *base, "--lang", "es")
+    assert "  - Panadero" in out and "Baker" not in out
+    _, out, _ = run(capsys, *base, "--lang", "en")
+    assert "  - Baker" in out and "Panadero" not in out
+    _, out, _ = run(capsys, *base)
+    assert "  - Baker / Panadero" in out
+    _, out, _ = run(capsys, *base, "--json", "--lang", "en")
+    place = json.loads(out)["places"][0]
+    assert set(place["name"]) == {"en", "es"}
+
+
+def test_lore_json_places_have_both_languages(capsys, lore_data, tmp_path):
+    target = tmp_path / "shops.json"
+    run(capsys, "--data-dir", str(lore_data), "lore", "export-type", "shop", str(target))
+    place = json.loads(target.read_text(encoding="utf-8"))["places"][0]
+    for field in ("name", "description", "lore", "characteristics"):
+        assert set(place[field]) == {"en", "es"}
+    assert isinstance(place["characteristics"]["es"], list)
+
+
+def test_lore_stats_languages(capsys, lore_data):
+    _, es, _ = run(capsys, "--data-dir", str(lore_data), "lore", "stats", "--lang", "es")
+    assert "RESUMEN DEL LORE" in es and "ENCLAVE LORE SUMMARY" not in es
+    _, both, _ = run(capsys, "--data-dir", str(lore_data), "lore", "stats")
+    assert "RESUMEN DEL LORE" in both and "ENCLAVE LORE SUMMARY" in both
+
+
+def test_markdown_shows_both_languages_per_place(capsys, lore_data):
+    run(capsys, "--data-dir", str(lore_data), "lore", "build")
+    text = (lore_data / "enclave_lore" / "enclave_lore.md").read_text(encoding="utf-8")
+    assert "### Inn / Posada" in text
+    assert "**Lore (English):**" in text and "**Lore (español):**" in text
+
+
+def test_interactive_shows_and_exports_both_languages(monkeypatch, capsys, tmp_path):
+    answers = iter(["1", "6", "", "42", "4", "3", "0"])
+    monkeypatch.setattr("builtins.input", lambda prompt="": next(answers))
+    InteractiveSession(export_dir=tmp_path).run()
+    out = capsys.readouterr().out
+    assert "ENGLISH" in out and "ESPAÑOL" in out and "Fortificación #754" in out
+    text = (tmp_path / "fort_754.txt").read_text(encoding="utf-8")
+    assert "ENGLISH" in text and "ESPAÑOL" in text
+    assert "Fort #754" in text and "Fortificación #754" in text
+    data = json.loads((tmp_path / "fort_754.json").read_text(encoding="utf-8"))
+    assert set(data["lore"]) == {"en", "es"}
+
+
+def test_real_process_writes_utf8_to_pipes_and_files(tmp_path):
+    import os
+    import subprocess
+    import sys
+
+    env = {k: v for k, v in os.environ.items() if k not in ("PYTHONUTF8", "PYTHONIOENCODING")}
+    env["PYTHONIOENCODING"] = "cp1252"  # what a legacy Windows pipe would use
+    base = [sys.executable, "-m", "fantasy_lore", "generate", "-t", "city", "-s", "3", "-f", "lore"]
+    done = subprocess.run(base + ["-l", "es"], capture_output=True, env=env, check=True)
+    text = done.stdout.decode("utf-8")
+    assert "UBICACIÓN" in text and "ANTIGÜEDAD" in text and "�" not in text
+    target = tmp_path / "ciudad.txt"
+    subprocess.run(base + ["-l", "both", "-o", str(target)], env=env, check=True)
+    assert "ANTIGÜEDAD" in target.read_text(encoding="utf-8")
+
+
+def test_lore_search_labels_languages_with_codes(capsys, lore_data):
+    _, out, _ = run(capsys, "--data-dir", str(lore_data), "lore", "search", "inn")
+    assert "[en]" in out and "[es]" in out
+    assert "Language." not in out
+
+
+def test_missing_lore_data_shows_the_data_dir_hint(capsys, tmp_path):
+    code, _, err = run(capsys, "--data-dir", str(tmp_path), "lore", "stats")
+    assert code == 1
+    assert "file not found" in err and "--data-dir" in err
+
+
+def test_unwritable_output_is_not_blamed_on_the_lore_data(capsys, tmp_path):
+    target = tmp_path / "missing_folder" / "out.txt"
+    code, _, err = run(capsys, "generate", "-t", "village", "-s", "1", "--output", str(target))
+    assert code == 1
+    assert "out.txt" in err and "could not" in err
+    assert "--data-dir" not in err

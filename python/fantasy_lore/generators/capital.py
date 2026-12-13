@@ -25,6 +25,7 @@ class CapitalGenerator(SettlementGenerator):
 
     settlement_type = SettlementType.CAPITAL
     name_prefix = "Capital"
+    name_prefix_es = "Capital"
     name_range = (100, 999)
     details: CapitalDetails
 
@@ -105,8 +106,8 @@ class CapitalGenerator(SettlementGenerator):
         # Major worship
         self.settlement.worship_places = list(CAPITAL_WORSHIP_PLACES)
 
-    def _lore(self) -> None:
-        """Generate narrative"""
+    def _lore_en(self) -> str:
+        """English narrative"""
         lore = f"""Capital: {self.settlement.name}
 
 LOCATION: {self.settlement.location}
@@ -136,4 +137,37 @@ Shops & Traders: {len(self.settlement.shops)}+ types available
 Services: {len(self.settlement.services)}+ major services
 Worship Sites: {len(self.settlement.worship_places)}+ temples and shrines
         """.strip()
-        self.settlement.lore = lore
+        return lore
+
+    def _lore_es(self) -> str:
+        """Spanish narrative"""
+        s = self.settlement
+        d = self.details
+        return f"""{self._heading_es()}
+
+UBICACIÓN: {self._es(s.location, "location")}
+ANTIGÜEDAD: {self._es(s.age, "age")}
+GOBIERNO: {self._es(s.leadership, "leadership")}
+TAMAÑO: Enorme ciudad imperial
+INFLUENCIA REGIONAL: Gobierna {d.regions_influenced} regiones
+
+Esta enorme capital es el centro administrativo y cultural de un vasto reino. La ciudad combina una infraestructura de gobierno con una arquitectura grandiosa y un extenso comercio.
+
+EDIFICIOS GUBERNAMENTALES:
+{", ".join(self._es_items(d.government_buildings, "government_building"))}
+
+LUGARES EMBLEMÁTICOS:
+{", ".join(self._es_items(d.landmarks, "landmark"))}
+
+COMUNIDAD:
+- Demografía: {self._es(s.demographics, "demographics")}
+- Densidad de población: {self._es(s.population_density, "population_density")}
+- Fuerzas del orden: {self._es(s.law_enforcement, "law_enforcement")}
+- Delincuencia: {self._es(s.crime_rate, "crime_rate")}
+- Riqueza: {self._es(s.wealth, "wealth")}
+- Actitud: {self._es(s.attitude, "attitude")}
+
+COMERCIO Y SERVICIOS:
+Tiendas y comerciantes: {len(s.shops)} o más tipos disponibles
+Servicios: {len(s.services)} o más servicios principales
+Lugares de culto: {len(s.worship_places)} o más templos y santuarios""".strip()

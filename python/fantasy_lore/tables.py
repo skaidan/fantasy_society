@@ -553,6 +553,10 @@ CITY_DISTRICT_TYPES = [
     "Military Quarter",
 ]
 
+# Population and character of a district (d3 each)
+CITY_DISTRICT_POPULATIONS = ["Small", "Medium", "Large"]
+CITY_DISTRICT_CHARACTERS = ["Rich", "Moderate", "Poor"]
+
 # Demographics
 CITY_DEMOGRAPHICS = [
     (5, Entry("Homogeneous")),

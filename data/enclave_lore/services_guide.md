@@ -1,112 +1,150 @@
-# Enclave Services Guide
+# Enclave Services Guide / Guía de servicios del enclave
 
 Welcome to our enclave! Here's where you can find essential services:
 
-## Barbero
+¡Bienvenido a nuestro enclave! Aquí encontrarás los servicios esenciales:
 
-Many have relied upon the Barbero in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+## Apothecary / Boticario
 
-## Boticario
+The Apothecary serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
 
-The Boticario operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+La botica es una institución vital del enclave y ofrece apoyo esencial a residentes y visitantes por igual. Su razón de ser son los servicios esenciales y los negocios.
 
-## Casa de baños
+## Barber / Barbero
 
-The Casa de baños operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+The Barber operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
 
-## Club
+La barbería funciona como un nudo de actividad, donde se cruzan las historias y se decide la fortuna de la gente. Su razón de ser son los servicios esenciales y los negocios.
+
+## Bathhouse / Casa de baños
+
+The Bathhouse operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+
+La casa de baños funciona como un nudo de actividad, donde se cruzan las historias y se decide la fortuna de la gente. Su razón de ser son los servicios esenciales y los negocios.
+
+## Club / Club
 
 The Club serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
 
-## Establecimiento de ocio
+El club es una institución vital del enclave y ofrece apoyo esencial a residentes y visitantes por igual. Su razón de ser son los servicios esenciales y los negocios.
 
-Many have relied upon the Establecimiento de ocio in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+## Entertainment Venue / Establecimiento de ocio
 
-## Establo
+Many have relied upon the Entertainment Venue in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
 
-The Establo serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+Muchos han recurrido al local de ocio en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su razón de ser son los servicios esenciales y los negocios.
 
-## Guides
+## Guide / Guía
 
-The Guides serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+The Guide serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
 
-## Healers
+La casa de guías es una institución vital del enclave y ofrece apoyo esencial a residentes y visitantes por igual. Su razón de ser son los servicios esenciales y los negocios.
 
-The Healers serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+## Healer / Médico/boticario
 
-## Hired Blades
+The Healer serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+
+La consulta del médico es una institución vital del enclave y ofrece apoyo esencial a residentes y visitantes por igual. Su razón de ser son los servicios esenciales y los negocios.
+
+## Hired Blades / Mercenarios
 
 The Hired Blades serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
 
-## Inn
+La compañía de mercenarios es una institución vital del enclave y ofrece apoyo esencial a residentes y visitantes por igual. Su razón de ser son los servicios esenciales y los negocios.
+
+## Inn / Posada
 
 The Inn operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
 
-## Lodging
+La posada funciona como un nudo de actividad, donde se cruzan las historias y se decide la fortuna de la gente. Su razón de ser son los servicios esenciales y los negocios.
+
+## Lodging / Alojamiento
 
 The Lodging serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
 
-## Mercenarios: arqueros y honderos
+El alojamiento es una institución vital del enclave y ofrece apoyo esencial a residentes y visitantes por igual. Su razón de ser son los servicios esenciales y los negocios.
 
-The Mercenarios: arqueros y honderos operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+## Mercenaries: Archers and Slingers / Mercenarios: arqueros y honderos
 
-## Mercenarios: asesinos y espías
+The Mercenaries: Archers and Slingers operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
 
-The Mercenarios: asesinos y espías serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+La compañía de arqueros y honderos funciona como un nudo de actividad, donde se cruzan las historias y se decide la fortuna de la gente. Su razón de ser son los servicios esenciales y los negocios.
 
-## Mercenarios: brutos y matones
+## Mercenaries: Assassins and Spies / Mercenarios: asesinos y espías
 
-The Mercenarios: brutos y matones serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+Many have relied upon the Mercenaries: Assassins and Spies in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
 
-## Mercenarios: caravaneros y monturas
+Muchos han recurrido a la compañía de asesinos y espías en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su razón de ser son los servicios esenciales y los negocios.
 
-The Mercenarios: caravaneros y monturas operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+## Mercenaries: Brutes and Thugs / Mercenarios: brutos y matones
 
-## Mercenarios: escribas
+The Mercenaries: Brutes and Thugs operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
 
-The Mercenarios: escribas serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+La compañía de brutos y matones funciona como un nudo de actividad, donde se cruzan las historias y se decide la fortuna de la gente. Su razón de ser son los servicios esenciales y los negocios.
 
-## Mercenarios: escribas y administrativos
+## Mercenaries: Caravaneers and Mounts / Mercenarios: caravaneros y monturas
 
-The Mercenarios: escribas y administrativos serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+Many have relied upon the Mercenaries: Caravaneers and Mounts in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
 
-## Mercenarios: guías y rastreadores
+Muchos han recurrido a la compañía de caravaneros y monturas en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su razón de ser son los servicios esenciales y los negocios.
 
-The Mercenarios: guías y rastreadores operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+## Mercenaries: Guides and Trackers / Mercenarios: guías y rastreadores
 
-## Mercenarios: manos de la divinidad
+Many have relied upon the Mercenaries: Guides and Trackers in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
 
-Many have relied upon the Mercenarios: manos de la divinidad in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+Muchos han recurrido a la compañía de guías y rastreadores en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su razón de ser son los servicios esenciales y los negocios.
 
-## Mercenarios: mercenarios mágicos
+## Mercenaries: Hands of the Divine / Mercenarios: manos de la divinidad
 
-The Mercenarios: mercenarios mágicos operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+Many have relied upon the Mercenaries: Hands of the Divine in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
 
-## Mercenarios: orientación sacerdotal
+Muchos han recurrido a la hermandad de las manos de la divinidad en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su razón de ser son los servicios esenciales y los negocios.
 
-Many have relied upon the Mercenarios: orientación sacerdotal in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+## Mercenaries: Magical Hirelings / Mercenarios: mercenarios mágicos
 
-## Moneylenders
+The Mercenaries: Magical Hirelings serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
 
-The Moneylenders serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+La compañía de mercenarios mágicos es una institución vital del enclave y ofrece apoyo esencial a residentes y visitantes por igual. Su razón de ser son los servicios esenciales y los negocios.
 
-## Médico/boticario
+## Mercenaries: Priestly Guidance / Mercenarios: orientación sacerdotal
 
-Many have relied upon the Médico/boticario in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+Many have relied upon the Mercenaries: Priestly Guidance in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
 
-## Posadas
+Muchos han recurrido a la compañía de orientación sacerdotal en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su razón de ser son los servicios esenciales y los negocios.
 
-The Posadas serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+## Mercenaries: Scribes / Mercenarios: escribas
 
-## Stables
+The Mercenaries: Scribes operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
 
-Many have relied upon the Stables in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+La compañía de escribas funciona como un nudo de actividad, donde se cruzan las historias y se decide la fortuna de la gente. Su razón de ser son los servicios esenciales y los negocios.
 
-## Taberna
+## Mercenaries: Scribes and Clerks / Mercenarios: escribas y administrativos
 
-Many have relied upon the Taberna in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+The Mercenaries: Scribes and Clerks serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
 
-## Vidente
+La compañía de escribas y administrativos es una institución vital del enclave y ofrece apoyo esencial a residentes y visitantes por igual. Su razón de ser son los servicios esenciales y los negocios.
 
-The Vidente operates as a nexus of activity, where stories intersect and fortunes are determined. Its essence is tied to Services, Essential, Commerce.
+## Moneylender / Prestamista
+
+The Moneylender serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+
+La casa del prestamista es una institución vital del enclave y ofrece apoyo esencial a residentes y visitantes por igual. Su razón de ser son los servicios esenciales y los negocios.
+
+## Seer / Vidente
+
+Many have relied upon the Seer in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+
+Muchos han recurrido a la casa del vidente en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su razón de ser son los servicios esenciales y los negocios.
+
+## Stable / Establo
+
+Many have relied upon the Stable in their time of need. Its reputation extends far beyond the enclave's borders. Its essence is tied to Services, Essential, Commerce.
+
+Muchos han recurrido al establo en sus horas de necesidad. Su fama se extiende mucho más allá de las fronteras del enclave. Su razón de ser son los servicios esenciales y los negocios.
+
+## Tavern / Taberna
+
+The Tavern serves as a vital institution in the enclave, offering essential support to residents and visitors alike. Its essence is tied to Services, Essential, Commerce.
+
+La taberna es una institución vital del enclave y ofrece apoyo esencial a residentes y visitantes por igual. Su razón de ser son los servicios esenciales y los negocios.
 

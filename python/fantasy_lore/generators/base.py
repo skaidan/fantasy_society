@@ -4,37 +4,51 @@ from abc import ABC, abstractmethod
 from typing import ClassVar
 
 from ..dice import DiceRoller
-from ..models import Settlement, SettlementType
+from ..i18n import Language, LocalizedText, entry_text, lower_first, translate
+from ..models import Entry, Settlement, SettlementType
 
 
 class SettlementGenerator(ABC):
     """Template for a settlement generator.
 
-    ``generate`` always runs the same four steps in order; each subclass supplies
-    its own tables and narrative template by implementing them. The order of the
-    random draws is part of the contract: seeded output must stay stable.
+    ``generate`` always runs the same steps in order; each subclass supplies its own
+    tables and narrative templates by implementing them. The order of the random draws
+    is part of the contract: seeded output must stay stable. The lore is written in
+    English and Spanish from the finished settlement, so neither language draws dice.
     """
 
     settlement_type: ClassVar[SettlementType]
     name_prefix: ClassVar[str]
+    name_prefix_es: ClassVar[str]
     name_range: ClassVar[tuple[int, int]]
 
     def __init__(self, roller: DiceRoller):
         self.roller = roller
         self.settlement: Settlement
+        self.name_es: str
+        self.auto_name: bool
 
     def generate(self, name: str | None = None) -> Settlement:
         """Generate a complete settlement"""
+        # A name given by the user is kept as is in both languages; a generated one
+        # ("City #754") is built from the type name, "Ciudad #754" in Spanish.
+        self.auto_name = not name
+        if name:
+            self.name_es = name
+        else:
+            number = self.roller.rng.randint(*self.name_range)
+            name = f"{self.name_prefix} #{number}"
+            self.name_es = f"{self.name_prefix_es} #{number}"
         self.settlement = Settlement(
             settlement_type=self.settlement_type,
-            name=name or f"{self.name_prefix} #{self.roller.rng.randint(*self.name_range)}",
+            name=name,
             seed=self.roller.seed,
         )
 
         self._basic_info()
         self._community()
         self._places()
-        self._lore()
+        self.settlement.lore = LocalizedText(en=self._lore_en(), es=self._lore_es())
 
         return self.settlement
 
@@ -51,5 +65,32 @@ class SettlementGenerator(ABC):
         """Shops, services, worship places and type-specific features"""
 
     @abstractmethod
-    def _lore(self) -> None:
-        """Narrative text built from the generated fields"""
+    def _lore_en(self) -> str:
+        """English narrative built from the generated fields (no dice)"""
+
+    @abstractmethod
+    def _lore_es(self) -> str:
+        """Spanish narrative built from the same fields (no dice)"""
+
+    # -- Spanish helpers ---------------------------------------------------
+
+    def _heading_es(self) -> str:
+        """First line of the Spanish lore: a generated name already says the type."""
+        if self.auto_name:
+            return self.name_es
+        return f"{self.name_prefix_es}: {self.name_es}"
+
+    @staticmethod
+    def _es(entry: Entry, field: str) -> str:
+        """``label - description`` in Spanish."""
+        return entry_text(entry, Language.ES, field)
+
+    @staticmethod
+    def _es_prose(entry: Entry, field: str) -> str:
+        """``label (description)`` in lower case, to be used inside a sentence."""
+        return entry_text(entry, Language.ES, field, style="paren").lower()
+
+    @staticmethod
+    def _es_items(items: list[str], context: str) -> list[str]:
+        """Translated list items in lower case, to be used inside a sentence."""
+        return [lower_first(translate(item, Language.ES, context)) for item in items]

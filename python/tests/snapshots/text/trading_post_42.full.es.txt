@@ -1,0 +1,78 @@
+==========================================================================================
+                              ENCLAVE: Puesto comercial #655
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Puesto comercial
+  Semilla:                   42
+  Ubicación:                 Bosque - Entre árboles frondosos
+  Tamaño:                    Pequeño
+  Antigüedad:                Reciente
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Contratistas sin escrúpulos - Mercenarios
+  Afluencia de visitantes:   Aglomeraciones - Visitantes habituales
+  Estado:                    Pobre
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Una sola raza - 100%
+  Densidad de población:     Congestionada
+  Liderazgo:                 Gobernante hereditario
+  Fuerzas del orden:         Presencia abrumadora
+  Actitud:                   Antipática - Desconfiada o temerosa
+  Delincuencia:              Escasa
+  Riqueza:                   Sin recursos
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (6):
+    - Carnicero
+    - Alquimista
+    - Joyero
+    - Artesano del cuero
+    - Herrero
+    - Sastre
+
+  Servicios (2):
+    - Guías
+    - Establos
+
+  Lugares de culto (2):
+    - Lugar de culto
+    - Templo
+
+MODIFICADORES
+------------------------------------------------------------------------------------------
+  afluencia de visitantes: -1
+  tamaño: +5
+  delincuencia: +7
+  riqueza: -3
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Puesto comercial #655
+
+UBICACIÓN: Bosque - Entre árboles frondosos
+ANTIGÜEDAD: Reciente
+ESPECIALIDAD: Contratistas sin escrúpulos - Mercenarios
+
+Este puesto comercial, de tamaño pequeño, sirve de punto de encuentro a los viajeros, y casi a diario llegan caras nuevas.
+El asentamiento está sucio y en mal estado, y sus habitantes se muestran antipáticos, desconfiados y temerosos.
+
+POBLACIÓN Y GOBIERNO:
+- Demografía: Una sola raza - 100%
+- Densidad de población: Congestionada
+- Liderazgo: Gobernante hereditario
+- Fuerzas del orden: Presencia abrumadora
+- Delincuencia: Escasa
+- Riqueza de la población: Sin recursos
+
+ESTABLECIMIENTOS:
+Tiendas: carnicero, alquimista, joyero, artesano del cuero, herrero, sastre
+Servicios: guías, establos
+Lugares de culto: lugar de culto, templo
+
+==========================================================================================

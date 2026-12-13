@@ -1,0 +1,31 @@
+Ciudad #237
+
+UBICACIÓN: Cruce de caminos
+ANTIGÜEDAD: Joven
+GOBIERNO: Oligarquía
+TAMAÑO: Gran centro urbano
+
+Esta gran ciudad se divide en 6 distritos diferenciados:
+
+  - Barrios bajos: población grande, carácter moderado
+  - Barrio militar: población grande, carácter humilde
+  - Plaza del mercado: población pequeña, carácter moderado
+  - Centro administrativo: población pequeña, carácter humilde
+  - Distrito mercantil: población grande, carácter acomodado
+  - Barrio noble: población mediana, carácter acomodado
+
+COMUNIDAD:
+- Demografía: Homogénea
+- Densidad de población: Alta - Densidad urbana
+- Fuerzas del orden: Fuertes
+- Delincuencia: Baja
+- Riqueza: Pobre
+- Actitud: Antipática
+
+LUGARES EMBLEMÁTICOS:
+monumentos, teatro, plazas
+
+ESTABLECIMIENTOS:
+Tiendas: fabricante de armaduras, taberna, posada, establos, sastre, joyero, herrero, carpintero, escriba, librería... y muchas más
+Servicios: alquiler de guardias, corredor de información, guías, herrero, gremio de magos, establos, curanderos, maestro de caravanas
+Lugares de culto: lugares sagrados, altares, santuarios, catedral, gran templo

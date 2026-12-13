@@ -1,10 +1,13 @@
 """Generate a City settlement with districts."""
 
+from ..i18n import Language, lower_first, translate
 from ..models import CityDetails, District, Entry, SettlementType
 from ..tables import (
     CITY_AGE,
     CITY_ATTITUDE,
     CITY_DEMOGRAPHICS,
+    CITY_DISTRICT_CHARACTERS,
+    CITY_DISTRICT_POPULATIONS,
     CITY_DISTRICT_TYPES,
     CITY_GOVERNMENT,
     CITY_LANDMARKS,
@@ -25,6 +28,7 @@ class CityGenerator(SettlementGenerator):
 
     settlement_type = SettlementType.CITY
     name_prefix = "City"
+    name_prefix_es = "Ciudad"
     name_range = (100, 999)
     details: CityDetails
 
@@ -66,8 +70,8 @@ class CityGenerator(SettlementGenerator):
             self.details.districts.append(
                 District(
                     name=dtype,
-                    population=["Small", "Medium", "Large"][self.roller.roll(3) % 3],
-                    character=["Rich", "Moderate", "Poor"][self.roller.roll(3) % 3],
+                    population=CITY_DISTRICT_POPULATIONS[self.roller.roll(3) % 3],
+                    character=CITY_DISTRICT_CHARACTERS[self.roller.roll(3) % 3],
                 )
             )
 
@@ -119,8 +123,8 @@ class CityGenerator(SettlementGenerator):
             CITY_WORSHIP_PLACES, min(5, len(CITY_WORSHIP_PLACES))
         )
 
-    def _lore(self) -> None:
-        """Generate narrative"""
+    def _lore_en(self) -> str:
+        """English narrative"""
         district_desc = "\n".join(
             [f"  - {d.name}: {d.population}, {d.character}" for d in self.details.districts]
         )
@@ -152,4 +156,42 @@ Shops: {", ".join(self.settlement.shops[:10])}... and many more
 Services: {", ".join(self.settlement.services)}
 Worship: {", ".join(self.settlement.worship_places)}
         """.strip()
-        self.settlement.lore = lore
+        return lore
+
+    def _lore_es(self) -> str:
+        """Spanish narrative"""
+        s = self.settlement
+        d = self.details
+        district_desc = "\n".join(
+            f"  - {translate(x.name, Language.ES, 'district')}: "
+            f"población {lower_first(translate(x.population, Language.ES, 'district_population'))}, "
+            f"carácter {translate(x.character, Language.ES, 'district_character')}"
+            for x in d.districts
+        )
+
+        return f"""{self._heading_es()}
+
+UBICACIÓN: {self._es(s.location, "location")}
+ANTIGÜEDAD: {self._es(s.age, "age")}
+GOBIERNO: {self._es(s.leadership, "leadership")}
+TAMAÑO: Gran centro urbano
+
+Esta gran ciudad se divide en {len(d.districts)} distritos diferenciados:
+
+{district_desc}
+
+COMUNIDAD:
+- Demografía: {self._es(s.demographics, "demographics")}
+- Densidad de población: {self._es(s.population_density, "population_density")}
+- Fuerzas del orden: {self._es(s.law_enforcement, "law_enforcement")}
+- Delincuencia: {self._es(s.crime_rate, "crime_rate")}
+- Riqueza: {self._es(s.wealth, "wealth")}
+- Actitud: {self._es(s.attitude, "attitude")}
+
+LUGARES EMBLEMÁTICOS:
+{", ".join(self._es_items(d.landmarks, "landmark"))}
+
+ESTABLECIMIENTOS:
+Tiendas: {", ".join(self._es_items(s.shops[:10], "shop"))}... y muchas más
+Servicios: {", ".join(self._es_items(s.services, "service"))}
+Lugares de culto: {", ".join(self._es_items(s.worship_places, "worship"))}""".strip()
