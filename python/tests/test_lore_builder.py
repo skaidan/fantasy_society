@@ -210,3 +210,12 @@ def test_braces_in_names_do_not_crash():
     lore = LoreBuilder(seed=1).generate_lore(place)
     assert "Odd {0} {name} shop" in lore.en
     assert "Tienda rara {0} {name}" in lore.es
+
+
+def test_every_spanish_place_name_resolves_back_to_english():
+    from fantasy_lore.translations_es import PLACE_EN_TO_ES, PLACE_ES_TO_EN
+
+    for english, spanish in PLACE_EN_TO_ES.items():
+        assert PLACE_ES_TO_EN[spanish] == english
+    assert PLACE_ES_TO_EN["Joyero"] == "Jeweler"
+    assert PLACE_ES_TO_EN["Herreros"] == "Blacksmith"

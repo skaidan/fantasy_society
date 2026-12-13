@@ -252,8 +252,8 @@ def test_export_type_unwritable_output_reports_file(capsys, lore_data, tmp_path)
         capsys, "--data-dir", str(lore_data), "lore", "export-type", "shop", str(target)
     )
     assert code == 1
-    assert "file not found" in err
-    assert "out.json" in err
+    assert "could not" in err and "out.json" in err
+    assert "--data-dir" not in err
 
 
 def test_data_dir_after_subcommand(capsys, tmp_path):
@@ -457,3 +457,23 @@ def test_real_process_writes_utf8_to_pipes_and_files(tmp_path):
     target = tmp_path / "ciudad.txt"
     subprocess.run(base + ["-l", "both", "-o", str(target)], env=env, check=True)
     assert "ANTIGÜEDAD" in target.read_text(encoding="utf-8")
+
+
+def test_lore_search_labels_languages_with_codes(capsys, lore_data):
+    _, out, _ = run(capsys, "--data-dir", str(lore_data), "lore", "search", "inn")
+    assert "[en]" in out and "[es]" in out
+    assert "Language." not in out
+
+
+def test_missing_lore_data_shows_the_data_dir_hint(capsys, tmp_path):
+    code, _, err = run(capsys, "--data-dir", str(tmp_path), "lore", "stats")
+    assert code == 1
+    assert "file not found" in err and "--data-dir" in err
+
+
+def test_unwritable_output_is_not_blamed_on_the_lore_data(capsys, tmp_path):
+    target = tmp_path / "missing_folder" / "out.txt"
+    code, _, err = run(capsys, "generate", "-t", "village", "-s", "1", "--output", str(target))
+    assert code == 1
+    assert "out.txt" in err and "could not" in err
+    assert "--data-dir" not in err
