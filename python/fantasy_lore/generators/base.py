@@ -7,6 +7,7 @@ from ..city_profile import CityProfile
 from ..dice import DiceRoller
 from ..i18n import Language, LocalizedText, entry_text, lower_first, translate
 from ..models import Entry, Settlement, SettlementType
+from ..names import generate_name
 from ..profile_rules import apply_profile
 
 
@@ -20,35 +21,26 @@ class SettlementGenerator(ABC):
     """
 
     settlement_type: ClassVar[SettlementType]
-    name_prefix: ClassVar[str]
-    name_prefix_es: ClassVar[str]
-    name_range: ClassVar[tuple[int, int]]
+    name_range: ClassVar[tuple[int, int]]  # the number drawn where "Village #754" used to be
 
     def __init__(self, roller: DiceRoller):
         self.roller = roller
         self.settlement: Settlement
-        self.name_es: str
-        self.auto_name: bool
 
     def generate(self, name: str | None = None, profile: CityProfile | None = None) -> Settlement:
         """Generate a complete settlement.
 
-        With a ``profile`` the dice are rolled exactly as without one (the number of a
-        generated name is drawn even when the name is given) and the map then overrides
-        the fields it decides, before the lore is written.
+        With a ``profile`` the dice are rolled exactly as without one (the number that used to
+        name the settlement is drawn even when the name is given) and the map then overrides the
+        fields it decides. A name that is not given is invented last, from the final location.
         """
-        # A name given by the user is kept as is in both languages; a generated one
-        # ("City #754") is built from the type name, "Ciudad #754" in Spanish.
-        self.auto_name = not name
-        number = self.roller.rng.randint(*self.name_range) if (not name or profile) else 0
-        if name:
-            self.name_es = name
-        else:
-            name = f"{self.name_prefix} #{number}"
-            self.name_es = f"{self.name_prefix_es} #{number}"
+        # The number that used to name the settlement is still drawn (and thrown away), so every
+        # later roll stays where it was; the name comes from its own stream, once fields are final.
+        if not name or profile:
+            self.roller.rng.randint(*self.name_range)
         self.settlement = Settlement(
             settlement_type=self.settlement_type,
-            name=name,
+            name=name or "",
             seed=self.roller.seed,
         )
 
@@ -57,6 +49,10 @@ class SettlementGenerator(ABC):
         self._places()
         if profile is not None:
             apply_profile(self.settlement, profile)
+        if not name:
+            self.settlement.name = generate_name(
+                self.settlement_type, self.settlement.location.label, self.roller.seed
+            )
         self.settlement.lore = LocalizedText(en=self._lore_en(), es=self._lore_es())
 
         return self.settlement
@@ -93,10 +89,8 @@ class SettlementGenerator(ABC):
     # -- Spanish helpers ---------------------------------------------------
 
     def _heading_es(self) -> str:
-        """First line of the Spanish lore: a generated name already says the type."""
-        if self.auto_name:
-            return self.name_es
-        return f"{self.name_prefix_es}: {self.name_es}"
+        """First line of the Spanish lore: the type and the name, which is never translated."""
+        return f"{translate(self.settlement_type.name, Language.ES)}: {self.settlement.name}"
 
     @staticmethod
     def _es(entry: Entry, field: str) -> str:

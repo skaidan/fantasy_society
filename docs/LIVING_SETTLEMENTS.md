@@ -6,8 +6,8 @@ the society. The order of work is in [ROADMAP.md](ROADMAP.md).
 ## Rules for every part
 
 - **Own random stream.** Each part draws from its own generator, derived from the
-  settlement seed and the name of the part (`seed_from_text(f"{seed}:names")`,
-  `":places"`, `":hooks"`, `":society"`). It never draws from `DiceRoller`, so adding
+  settlement seed and the name of the part (`derived_rng(seed, "names")` in `dice.py`, then
+  `"places"`, `"hooks"`, `"society"`; names add the type, `"names:village"`). It never draws from `DiceRoller`, so adding
   a part changes no field that exists today, and no part changes another.
 - **Data first, prose second.** Each part stores structured data in `Settlement`; the
   lore is written from that data and draws no dice.
