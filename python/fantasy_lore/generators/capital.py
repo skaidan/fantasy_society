@@ -163,7 +163,7 @@ LUGARES EMBLEMÁTICOS:
 {", ".join(self._es_items(d.landmarks, "landmark"))}
 
 COMUNIDAD:
-- Flujo de visitantes: {self._es(s.visitor_flow, "visitor_flow")}
+- Afluencia de visitantes: {self._es(s.visitor_flow, "visitor_flow")}
 - Demografía: {self._es(s.demographics, "demographics")}
 - Densidad de población: {self._es(s.population_density, "population_density")}
 - Fuerzas del orden: {self._es(s.law_enforcement, "law_enforcement")}

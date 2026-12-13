@@ -220,7 +220,7 @@ Este pueblo, de tamaño {self._es_prose(s.size, "size")}, {VILLAGE_PRODUCTION_ES
 {VILLAGE_WEALTH_ES[s.wealth.label]} {VILLAGE_ATTITUDE_ES[s.attitude.label]}{adversity_text}
 
 COMUNIDAD:
-- Flujo de visitantes: {self._es(s.visitor_flow, "visitor_flow")}
+- Afluencia de visitantes: {self._es(s.visitor_flow, "visitor_flow")}
 - Liderazgo: {self._es(s.leadership, "leadership")}
 - Fuerzas del orden: {self._es(s.law_enforcement, "law_enforcement")}
 - Delincuencia: {self._es(s.crime_rate, "crime_rate")}

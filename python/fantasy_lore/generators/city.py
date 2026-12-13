@@ -183,7 +183,7 @@ Esta gran ciudad se divide en {len(s.districts)} distritos diferenciados:
 {district_desc}
 
 COMUNIDAD:
-- Flujo de visitantes: {self._es(s.visitor_flow, "visitor_flow")}
+- Afluencia de visitantes: {self._es(s.visitor_flow, "visitor_flow")}
 - Demografía: {self._es(s.demographics, "demographics")}
 - Densidad de población: {self._es(s.population_density, "population_density")}
 - Fuerzas del orden: {self._es(s.law_enforcement, "law_enforcement")}

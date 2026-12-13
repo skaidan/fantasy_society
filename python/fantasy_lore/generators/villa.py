@@ -140,7 +140,7 @@ ESPECIALIDAD: {self._es(s.specialty, "specialty")}
 Esta villa, de tamaño {self._es_prose(s.size, "size")}, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.
 
 COMUNIDAD:
-- Flujo de visitantes: {self._es(s.visitor_flow, "visitor_flow")}
+- Afluencia de visitantes: {self._es(s.visitor_flow, "visitor_flow")}
 - Demografía: {self._es(s.demographics, "demographics")}
 - Densidad de población: {self._es(s.population_density, "population_density")}
 - Liderazgo: {self._es(s.leadership, "leadership")}
