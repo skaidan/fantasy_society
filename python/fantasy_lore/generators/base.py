@@ -8,6 +8,7 @@ from ..dice import DiceRoller
 from ..district_lore import district_paragraphs
 from ..i18n import Language, LocalizedText, entry_text, lower_first, translate
 from ..models import Entry, Settlement, SettlementType
+from ..places import HEADING, choose_places, place_paragraphs
 from ..profile_rules import apply_profile
 
 
@@ -58,6 +59,7 @@ class SettlementGenerator(ABC):
         self._places()
         if profile is not None:
             apply_profile(self.settlement, profile)
+        self.settlement.notable_places = choose_places(self.settlement)
         self.settlement.lore = LocalizedText(en=self._lore_en(), es=self._lore_es())
 
         return self.settlement
@@ -89,6 +91,24 @@ class SettlementGenerator(ABC):
             return ""
         paragraphs = "\n\n".join(district_paragraphs(districts, language))
         return f"{heading}:\n{paragraphs}\n\n"
+
+    def _places_section(self, language: Language) -> str:
+        """The notable places section (heading and one paragraph each), or nothing."""
+        places = self.settlement.notable_places
+        if not places:
+            return ""
+        paragraphs = "\n\n".join(place_paragraphs(places, language))
+        return f"{HEADING[language]}:\n{paragraphs}"
+
+    def _places_end(self, language: Language) -> str:
+        """The section as the end of a lore (with its leading blank line), or nothing."""
+        section = self._places_section(language)
+        return f"\n\n{section}" if section else ""
+
+    def _places_before(self, language: Language) -> str:
+        """The section followed by a blank line, to sit before another section."""
+        section = self._places_section(language)
+        return f"{section}\n\n" if section else ""
 
     def _districts_en(self) -> str:
         return self._districts_block(Language.EN, "DISTRICTS")
