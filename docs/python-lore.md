@@ -67,6 +67,10 @@ del orden*, *lugar de culto*...
   reports and in the Spanish lore. The place JSON (`enclave_lore.json`) has `{"en", "es"}`
   objects for `name`, `description` and `lore`, and `{"en": [...], "es": [...]}` for
   `characteristics`.
+  **Breaking change:** `lore` used to be a single string and is now this `{"en", "es"}` object,
+  in settlements and in places. `lore list --json` does not include the lore of the places
+  (name, type, description, enclave type and characteristics only); use `lore show` or the
+  `enclave_lore.json` file for the text.
 
 ### Adding or fixing a translation
 
@@ -219,7 +223,7 @@ In Python the same data is `settlement.details`, one of `VillageDetails`,
   "shops": ["Baker", "Tailor"],
   "modifiers": {"density": -5, "adversity": -4},
   "details": {"adversities": [], "adversities_count": 0},
-  "lore": {"en": "Village: Village #237\n...", "es": "Pueblo: Pueblo #237\n..."}
+  "lore": {"en": "Village: Village #237\n...", "es": "Pueblo #237\n..."}
 }
 ```
 

@@ -225,9 +225,15 @@ def cmd_generate(args: argparse.Namespace) -> int:
 
 
 def _build_library(args: argparse.Namespace) -> LoreLibrary:
-    library = LoreLibrary(
-        str(analysis_md(args.data_dir)), str(enclaves_md(args.data_dir)), seed=DEFAULT_LORE_SEED
-    )
+    analysis, enclaves = analysis_md(args.data_dir), enclaves_md(args.data_dir)
+    for path in (analysis, enclaves):
+        if not path.is_file():
+            raise CliError(
+                f"file not found: {path}\n"
+                "For the lore data, point --data-dir (or FANTASY_LORE_DATA_DIR) at a folder "
+                "containing enclaves.md and ENCLAVE_ANALYSIS.md."
+            )
+    library = LoreLibrary(str(analysis), str(enclaves), seed=DEFAULT_LORE_SEED)
     library.build()
     return library
 
@@ -287,7 +293,7 @@ def cmd_lore_search(args: argparse.Namespace) -> int:
             f"  - {' / '.join(place.name.get(lang) for lang in languages)} ({place.place_type.value})"
         )
         for lang in languages:
-            print(f"    [{lang}] {place.lore.get(lang)[:80]}...")
+            print(f"    [{lang.value}] {place.lore.get(lang)[:80]}...")
         print()
     return 0
 
@@ -362,14 +368,9 @@ def main(argv: list[str] | None = None) -> int:
     except CliError as exc:
         print(f"Error: {exc}", file=sys.stderr)
         return exc.code
-    except FileNotFoundError as exc:
-        name = exc.filename if exc.filename else exc
-        print(
-            f"Error: file not found: {name}\n"
-            "For the lore data, point --data-dir (or FANTASY_LORE_DATA_DIR) at a folder "
-            "containing enclaves.md and ENCLAVE_ANALYSIS.md.",
-            file=sys.stderr,
-        )
+    except OSError as exc:
+        name = exc.filename if exc.filename else "a file"
+        print(f"Error: could not read or write {name}: {exc.strerror or exc}", file=sys.stderr)
         return 1
     except KeyboardInterrupt:
         return 130
