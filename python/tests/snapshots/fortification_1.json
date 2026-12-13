@@ -69,6 +69,7 @@
     "Shrine"
   ],
   "modifiers": {},
+  "districts": [],
   "details": {
     "fortification_type": {
       "label": "Castle",

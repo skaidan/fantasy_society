@@ -80,6 +80,7 @@
     "adversity": 0,
     "crime": -2
   },
+  "districts": [],
   "details": {
     "adversities": [],
     "adversities_count": 0

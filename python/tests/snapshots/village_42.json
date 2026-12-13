@@ -70,6 +70,7 @@
     "wealth": -2,
     "crime": 2
   },
+  "districts": [],
   "details": {
     "adversities": [
       "Incursion - External attack (Moderate)"

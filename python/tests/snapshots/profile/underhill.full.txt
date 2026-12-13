@@ -1,0 +1,90 @@
+==========================================================================================
+                                  SETTLEMENT: Underhill
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                VILLA
+  Seed:                12345
+  Location:            Coast
+  Size:                Medium
+  Age:                 Established
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Craft - Artisan production
+  Visitor Flow:        Low - Occasional visitors
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Diverse
+  Population:          Dense
+  Leadership:          Council
+  Law Enforcement:     Professional guard
+  Attitude:            Neutral
+  Crime Rate:          Low
+  Wealth:              Prosperous
+
+DISTRICTS
+------------------------------------------------------------------------------------------
+    - Green Mire: Medium, Moderate
+    - Fortress: Small, Moderate
+    - Iron Court: Large, Rich
+    - Downkey Water: Large, Moderate
+    - Wine Shade: Large, Moderate
+    - Cherry Fair: Small, Moderate
+    - Low Pass: Small, Moderate
+    - Greyway Road: Medium, Moderate
+    - West Underhill: Large, Moderate
+    - North Docks: Small, Moderate
+    - Deep Docks: Small, Moderate
+    - The Forge: Medium, Moderate
+    - North Docks: Medium, Moderate
+    - Noon Docks: Medium, Moderate
+    - Blue Bank: Large, Moderate
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (10):
+    - Weaver
+    - Carpenter
+    - Potter
+    - Bank
+    - Jeweler
+    - Tinker
+    - Healer
+    - Leatherworker
+    - Tailor
+    - Tavern
+
+  Services (1):
+    - Stables
+
+  Worship Places (1):
+    - Shrine
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Villa: Underhill
+
+LOCATION: Coast
+AGE: Established
+SPECIALTY: Craft - Artisan production
+
+This medium villa combines commerce and community. The settlement features both merchant activity and established community structures.
+
+COMMUNITY:
+- Demographics: Diverse
+- Population Density: Dense
+- Leadership: Council
+- Law Enforcement: Professional guard
+- Crime Rate: Low
+- Wealth: Prosperous
+- Attitude: Neutral
+
+ESTABLISHMENTS:
+Shops: Weaver, Carpenter, Potter, Bank, Jeweler, Tinker, Healer, Leatherworker, Tailor, Tavern
+Services: Stables
+Worship: Shrine
+
+==========================================================================================

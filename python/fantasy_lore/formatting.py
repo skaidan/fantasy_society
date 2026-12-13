@@ -4,7 +4,7 @@ import re
 from typing import Any
 
 from .generators import GENERATORS
-from .i18n import Language, entry_text, translate, translate_adversity
+from .i18n import Language, district_name, entry_text, translate, translate_adversity
 from .models import (
     CapitalDetails,
     CityDetails,
@@ -168,10 +168,10 @@ def settlement_full(settlement: Settlement, language: Language = Language.EN) ->
         lines += _section(t("ADVERSITIES"))
         lines.extend(f"    - {translate_adversity(a, language)}" for a in details.adversities)
 
-    if isinstance(details, CityDetails) and details.districts:
+    if settlement.districts:
         lines += _section(t("DISTRICTS"))
-        for district in details.districts:
-            name = translate(district.name, language, "district")
+        for district in settlement.districts:
+            name = district_name(district, language)
             population = translate(district.population, language, "district_population")
             character = translate(district.character, language, "district_character")
             if language is Language.EN:

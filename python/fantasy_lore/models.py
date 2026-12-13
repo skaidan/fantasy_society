@@ -43,11 +43,20 @@ EMPTY = Entry("")
 
 @dataclass
 class District:
-    """A city district."""
+    """A district of a settlement.
+
+    ``population`` is Small / Medium / Large and ``character`` Rich / Moderate / Poor, either
+    rolled or derived from a city profile. Only districts that come from a profile have
+    ``id`` (the map's identifier), ``type`` (noble, merchant...) and ``inhabitants``; their
+    ``name`` is a proper name from the map and is never translated.
+    """
 
     name: str
     population: str
     character: str
+    id: str | None = None
+    type: str | None = None
+    inhabitants: int | None = None
 
 
 @dataclass
@@ -60,9 +69,8 @@ class VillageDetails:
 
 @dataclass
 class CityDetails:
-    """Districts and landmarks of a city."""
+    """Landmarks of a city (its districts are in ``Settlement.districts``)."""
 
-    districts: list[District] = field(default_factory=list)
     landmarks: list[str] = field(default_factory=list)
 
 
@@ -123,6 +131,9 @@ class Settlement:
 
     # Generation scratch state (dice modifiers); displayed in the full report
     modifiers: dict[str, int] = field(default_factory=dict)
+
+    # Districts: rolled for cities, taken from the map when a city profile is given
+    districts: list[District] = field(default_factory=list)
 
     # Type-specific section (None for trading posts and villas)
     details: Details | None = None

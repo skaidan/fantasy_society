@@ -3,9 +3,11 @@
 from abc import ABC, abstractmethod
 from typing import ClassVar
 
+from ..city_profile import CityProfile
 from ..dice import DiceRoller
 from ..i18n import Language, LocalizedText, entry_text, lower_first, translate
 from ..models import Entry, Settlement, SettlementType
+from ..profile_rules import apply_profile
 
 
 class SettlementGenerator(ABC):
@@ -28,15 +30,20 @@ class SettlementGenerator(ABC):
         self.name_es: str
         self.auto_name: bool
 
-    def generate(self, name: str | None = None) -> Settlement:
-        """Generate a complete settlement"""
+    def generate(self, name: str | None = None, profile: CityProfile | None = None) -> Settlement:
+        """Generate a complete settlement.
+
+        With a ``profile`` the dice are rolled exactly as without one (the number of a
+        generated name is drawn even when the name is given) and the map then overrides
+        the fields it decides, before the lore is written.
+        """
         # A name given by the user is kept as is in both languages; a generated one
         # ("City #754") is built from the type name, "Ciudad #754" in Spanish.
         self.auto_name = not name
+        number = self.roller.rng.randint(*self.name_range) if (not name or profile) else 0
         if name:
             self.name_es = name
         else:
-            number = self.roller.rng.randint(*self.name_range)
             name = f"{self.name_prefix} #{number}"
             self.name_es = f"{self.name_prefix_es} #{number}"
         self.settlement = Settlement(
@@ -48,6 +55,8 @@ class SettlementGenerator(ABC):
         self._basic_info()
         self._community()
         self._places()
+        if profile is not None:
+            apply_profile(self.settlement, profile)
         self.settlement.lore = LocalizedText(en=self._lore_en(), es=self._lore_es())
 
         return self.settlement
@@ -71,6 +80,15 @@ class SettlementGenerator(ABC):
     @abstractmethod
     def _lore_es(self) -> str:
         """Spanish narrative built from the same fields (no dice)"""
+
+    @staticmethod
+    def _names(items: list[str]) -> str:
+        """Comma-separated list for the lore; a map without such places has none."""
+        return ", ".join(items) or "none"
+
+    @staticmethod
+    def _names_es(items: list[str]) -> str:
+        return ", ".join(items) or "ninguno"
 
     # -- Spanish helpers ---------------------------------------------------
 
