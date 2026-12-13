@@ -81,6 +81,34 @@ Python
 - [x] Complete lore: the narrative of every settlement type tells every generated field in both languages (visitor flow, specialty, garrison, crime, wealth, full shop, service and worship lists, ...); the data for a given type and seed is unchanged, only the text; a coverage test iterates the dataclass fields
 - [x] Districts are narrated in every settlement type: one short paragraph per district, in English and Spanish, from its stored type, wealth and inhabitants (`district_lore.py`)
 
+## Phase 5 — Living settlements
+
+Design: [LIVING_SETTLEMENTS.md](LIVING_SETTLEMENTS.md). Each part uses its own random
+stream derived from the seed, so the fields generated today do not change.
+In this order:
+
+- [ ] Proper names: a settlement with no name given gets one that fits its type and location, instead of "Village #754"
+- [ ] Notable places: some shops, services and worship places of each settlement get a name, a trait and a story
+- [ ] Rumours and adventure hooks, derived from the settlement's data (crime, adversities, morale, districts...), with the truth behind each one in a separate section for the game master
+- [ ] Full society: people, families, key characters (ruler, head of the guard, priest, owners of the notable places), factions and the relations between them
+
+## Phase 6 — Make more of the map
+
+- [ ] Use the rest of the city profile: walls, markets, guardhouses, noble estates and workshops are exported today but ignored by Python
+- [ ] Place shops, services and temples in their district; needs building counts per district in the profile
+- [ ] One command from the watabou JSON to the finished lore (today it takes two tools)
+
+## Phase 7 — Output and distribution
+
+- [ ] Export a settlement as Markdown and HTML, ready to print or to use in Obsidian
+- [ ] Review the rights to the content taken from *Enclaves Espectaculares* (`data/enclaves.md` and what derives from it) before publishing any package
+- [ ] Installable packages on PyPI and npm; the Python package must find its data without a repository checkout
+- [ ] Web page: upload a map and see it next to its lore
+
+## Phase 8 — Coherence
+
+- [ ] Optional rules between fields, to avoid odd combinations (a destitute city with every luxury shop). Off by default, because they change the data of a given seed
+
 ## Decisions
 
 | Decision | Status |
@@ -89,3 +117,4 @@ Python
 | Society generators in TypeScript: finish or remove | removed (phase 3) |
 | Break CLI / class names or keep deprecated aliases | break, no aliases (phase 2) |
 | Delete `docs/archive/` | deleted (phase 4) |
+| Society | full society in Python, new implementation (phase 5); TypeScript stays "cities only" |
