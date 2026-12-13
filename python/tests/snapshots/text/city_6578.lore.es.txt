@@ -4,6 +4,7 @@ UBICACIÓN: Cruce de caminos
 ANTIGÜEDAD: Vieja
 GOBIERNO: República
 TAMAÑO: Gran centro urbano
+ESPECIALIDAD: Nudo comercial - Gran actividad comercial
 
 Esta gran ciudad se divide en 6 distritos diferenciados:
 
@@ -15,6 +16,7 @@ Esta gran ciudad se divide en 6 distritos diferenciados:
   - Barrio de artesanos: población mediana, carácter humilde
 
 COMUNIDAD:
+- Flujo de visitantes: Muy alta - Destino de primer orden
 - Demografía: Mixta
 - Densidad de población: Alta - Densidad urbana
 - Fuerzas del orden: Moderadas
@@ -26,6 +28,6 @@ LUGARES EMBLEMÁTICOS:
 puertas, academia, biblioteca
 
 ESTABLECIMIENTOS:
-Tiendas: carpintero, fabricante de armaduras, alfarero, banco, librería, herborista, sastre, tejedor, escriba, taberna... y muchas más
+Tiendas: carpintero, fabricante de armaduras, alfarero, banco, librería, herborista, sastre, tejedor, escriba, taberna, alquimista, carnicero, calderero, herrero, panadero, artesano del cuero, posada, cantero, establos, joyero
 Servicios: curanderos, gremio de magos, establos, herrero, maestro de caravanas, guías, servicios bancarios, corredor de información
 Lugares de culto: santuarios, altares, lugares sagrados, gran templo, catedral

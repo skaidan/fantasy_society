@@ -88,6 +88,7 @@ LOCATION: Crossroads
 AGE: Young
 GOVERNMENT: Oligarchy
 SIZE: Large Urban Center
+SPECIALTY: Trade Hub - Major commerce
 
 This large city is divided into 6 distinct districts:
 
@@ -99,6 +100,7 @@ This large city is divided into 6 distinct districts:
   - Noble Quarter: Medium, Rich
 
 COMMUNITY:
+- Visitor Flow: Very High - Major destination
 - Demographics: Homogeneous
 - Population Density: High - Urban density
 - Law Enforcement: Strong
@@ -110,7 +112,7 @@ MAJOR LANDMARKS:
 Monuments, Theater, Plazas
 
 ESTABLISHMENTS:
-Shops: Armor Smith, Tavern, Inn, Stables, Tailor, Jeweler, Blacksmith, Carpenter, Scribe, Library... and many more
+Shops: Armor Smith, Tavern, Inn, Stables, Tailor, Jeweler, Blacksmith, Carpenter, Scribe, Library, Mason, Tinker, Butcher, Alchemist, Leatherworker, Weaver, Herbalist, Potter, Baker, Bank
 Services: Guard Hire, Information Broker, Guides, Blacksmith, Mages Guild, Stables, Healers, Caravan Master
 Worship: Sacred Sites, Altars, Shrines, Cathedral, Great Temple
 

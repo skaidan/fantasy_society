@@ -98,7 +98,7 @@ del orden*, *lugar de culto*...
    from the article of the phrase, so the sentences agree. A place without a phrase falls
    back to its name between quotes (`«Name»`) and "este lugar". Closing sentences live in
    `PLACE_CLOSINGS_ES`, keyed by the English characteristics. The prose of the settlements
-   uses the per-label phrase dictionaries of `prose_es.py`; a test checks that each covers
+   uses the per-label phrase dictionaries of `prose_es.py` (and `prose_en.py` for English); a test checks that each covers
    every label of its table.
 6. Regenerate the Spanish goldens with `UPDATE_SNAPSHOTS=1 python -m pytest
    tests/test_text_snapshots.py`; this only rewrites `*.es.txt` (the English goldens are
@@ -231,6 +231,20 @@ In Python the same data is `settlement.details`, one of `VillageDetails`,
 ```
 
 (abbreviated: the real output has every field.)
+
+### The lore tells every field
+
+`lore.en` and `lore.es` of every settlement type tell every generated value: location, age,
+specialty, visitor flow, condition, size, demographics, attitude, density, leadership, law
+enforcement, crime rate, wealth, the complete lists of shops, services and worship places, and
+the details of the type (adversities, landmarks, government buildings, regions, garrison size
+and soldiers, purpose, morale, military and support features). Values that sit in a label line
+(`Visitor Flow: High - On trade route`) appear as written; values inside a sentence go through
+the phrase dictionaries, so they read as prose. The same type and seed gives the same data as
+before (the `*.vars.txt` goldens prove it); only the text changed. `tests/test_lore_coverage.py`
+iterates the dataclass fields, so a new field fails until it is narrated or excluded there with
+a reason. The only deliberate exclusions are `seed`, `modifiers` and, for types other than the
+city, `districts` (how to narrate them is still an open decision).
 
 ## City profiles
 

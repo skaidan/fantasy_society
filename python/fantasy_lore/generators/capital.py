@@ -106,14 +106,6 @@ class CapitalGenerator(SettlementGenerator):
         # Major worship
         self.settlement.worship_places = list(CAPITAL_WORSHIP_PLACES)
 
-    @staticmethod
-    def _count_en(count: int, what: str) -> str:
-        return f"{count}+ {what}" if count else "none"
-
-    @staticmethod
-    def _count_es(count: int, what: str) -> str:
-        return f"{count} o más {what}" if count else "ninguno"
-
     def _lore_en(self) -> str:
         """English narrative"""
         lore = f"""Capital: {self.settlement.name}
@@ -122,17 +114,19 @@ LOCATION: {self.settlement.location}
 AGE: {self.settlement.age}
 GOVERNMENT: {self.settlement.leadership}
 SIZE: Huge Imperial City
+SPECIALTY: {self.settlement.specialty}
 REGIONAL INFLUENCE: Governs {self.details.regions_influenced} regions
 
 This enormous capital serves as the administrative and cultural center of a vast realm. The city combines governance infrastructure with grand architecture and extensive commerce.
 
 GOVERNMENT BUILDINGS:
-{", ".join(self.details.government_buildings)}
+{self._names(self.details.government_buildings)}
 
 MAJOR LANDMARKS:
 {", ".join(self.details.landmarks)}
 
 COMMUNITY:
+- Visitor Flow: {self.settlement.visitor_flow}
 - Demographics: {self.settlement.demographics}
 - Population Density: {self.settlement.population_density}
 - Law Enforcement: {self.settlement.law_enforcement}
@@ -141,9 +135,9 @@ COMMUNITY:
 - Attitude: {self.settlement.attitude}
 
 COMMERCE & SERVICES:
-Shops & Traders: {len(self.settlement.shops)}+ types available
-Services: {len(self.settlement.services)}+ major services
-Worship Sites: {self._count_en(len(self.settlement.worship_places), "temples and shrines")}
+Shops & Traders: {self._names(self.settlement.shops)}
+Services: {self._names(self.settlement.services)}
+Worship Sites: {self._names(self.settlement.worship_places)}
         """.strip()
         return lore
 
@@ -157,6 +151,7 @@ UBICACIÓN: {self._es(s.location, "location")}
 ANTIGÜEDAD: {self._es(s.age, "age")}
 GOBIERNO: {self._es(s.leadership, "leadership")}
 TAMAÑO: Enorme ciudad imperial
+ESPECIALIDAD: {self._es(s.specialty, "specialty")}
 INFLUENCIA REGIONAL: Gobierna {d.regions_influenced} regiones
 
 Esta enorme capital es el centro administrativo y cultural de un vasto reino. La ciudad combina una infraestructura de gobierno con una arquitectura grandiosa y un extenso comercio.
@@ -168,6 +163,7 @@ LUGARES EMBLEMÁTICOS:
 {", ".join(self._es_items(d.landmarks, "landmark"))}
 
 COMUNIDAD:
+- Flujo de visitantes: {self._es(s.visitor_flow, "visitor_flow")}
 - Demografía: {self._es(s.demographics, "demographics")}
 - Densidad de población: {self._es(s.population_density, "population_density")}
 - Fuerzas del orden: {self._es(s.law_enforcement, "law_enforcement")}
@@ -176,6 +172,6 @@ COMUNIDAD:
 - Actitud: {self._es(s.attitude, "attitude")}
 
 COMERCIO Y SERVICIOS:
-Tiendas y comerciantes: {len(s.shops)} o más tipos disponibles
-Servicios: {len(s.services)} o más servicios principales
-Lugares de culto: {self._count_es(len(s.worship_places), "templos y santuarios")}""".strip()
+Tiendas y comerciantes: {self._names_es(self._es_items(s.shops, "shop"))}
+Servicios: {self._names_es(self._es_items(s.services, "service"))}
+Lugares de culto: {self._names_es(self._es_items(s.worship_places, "worship"))}""".strip()

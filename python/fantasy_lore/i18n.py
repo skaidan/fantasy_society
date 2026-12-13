@@ -146,7 +146,10 @@ def join_es(items: list[str]) -> str:
 
 
 def join_en(items: list[str]) -> str:
-    return ", ".join(items)
+    """ "a, b and c"."""
+    if len(items) <= 1:
+        return "".join(items)
+    return f"{', '.join(items[:-1])} and {items[-1]}"
 
 
 HEADINGS = {Language.EN: "ENGLISH", Language.ES: "ESPAÑOL"}
