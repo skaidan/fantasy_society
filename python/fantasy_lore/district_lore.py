@@ -52,6 +52,8 @@ KIND_EN = {
     "industrial": ("an industrial district", "industrial district"),
     "temple": ("a temple district", "temple district"),
     "administrative": ("an administrative district", "administrative district"),
+    "harbor": ("a harbor district", "harbor district"),
+    "military": ("a military district", "military district"),
 }
 KIND_ES = {
     "noble": ("un distrito noble", "distrito noble"),
@@ -62,6 +64,8 @@ KIND_ES = {
     "industrial": ("un distrito industrial", "distrito industrial"),
     "temple": ("un distrito de templos", "distrito de templos"),
     "administrative": ("un distrito administrativo", "distrito administrativo"),
+    "harbor": ("un distrito portuario", "distrito portuario"),
+    "military": ("un distrito militar", "distrito militar"),
 }
 
 # Complete sentences per (flavour, wealth), as (English, Spanish) pairs. "[is|are]" agrees with
@@ -152,7 +156,7 @@ BODIES: dict[tuple[str, str], list[tuple[str, str]]] = {
     ("merchant", "Poor"): [
         (
             "{name}{app} depends on trade, but there is little profit in it.",
-            "{name}{app} depende del comercio, pero deja poco beneficio.",
+            "{name}{app} depende del comercio, que le deja poco beneficio.",
         ),
         (
             "{name} trades hard for small returns{tail}.",
@@ -197,8 +201,8 @@ BODIES: dict[tuple[str, str], list[tuple[str, str]]] = {
     ],
     ("craftsman", "Poor"): [
         (
-            "{name}{app} has skilled trades, but they pay little.",
-            "{name}{app} tiene oficios hábiles, pero pagan poco.",
+            "{name}{app} has good craftsmen, but their work pays little.",
+            "{name}{app} tiene buenos artesanos, pero su trabajo se paga poco.",
         ),
         (
             "{name} works hard at its crafts for very little money{tail}.",
@@ -220,13 +224,13 @@ BODIES: dict[tuple[str, str], list[tuple[str, str]]] = {
         ),
         (
             "{name}{app} [is|are] almost all well-kept homes.",
-            "{name}{app} [es|son] casi todo viviendas bien cuidadas.",
+            "{name}{app} apenas [tiene|tienen] otra cosa que viviendas bien cuidadas.",
         ),
     ],
     ("residential", "Moderate"): [
         (
             "{name}{app} [is|are] mostly homes, lived in without fuss.",
-            "{name}{app} [es|son] sobre todo viviendas, donde se vive sin sobresaltos.",
+            "{name}{app} [es|son] ante todo un lugar de viviendas, donde se vive sin sobresaltos.",
         ),
         (
             "{name} [houses|house] ordinary households on ordinary means{tail}.",
@@ -237,8 +241,8 @@ BODIES: dict[tuple[str, str], list[tuple[str, str]]] = {
             "{name}{app} [es|son] un lugar tranquilo donde vivir, con lo justo para todos.",
         ),
         (
-            "{name}{app} [is|are] residential through and through, and gets by without worry.",
-            "{name}{app} [es|son] residencial de cabo a rabo, y se vive sin apuros.",
+            "{name}{app} [is|are] a place to live rather than to work, and [gets|get] by without worry.",
+            "{name}{app} [es|son] más un lugar donde vivir que donde trabajar, y [sale|salen] adelante sin apuros.",
         ),
     ],
     ("residential", "Poor"): [
@@ -248,7 +252,7 @@ BODIES: dict[tuple[str, str], list[tuple[str, str]]] = {
         ),
         (
             "{name} [is|are] all homes and hard times{tail}.",
-            "{name} [es|son] todo viviendas y estrecheces{tail}.",
+            "{name} [reúne|reúnen] viviendas humildes y muchas estrecheces{tail}.",
         ),
         (
             "{name}{app} [makes|make] do with very little.",
@@ -274,7 +278,7 @@ BODIES: dict[tuple[str, str], list[tuple[str, str]]] = {
         ("{name} has a little of everything{tail}.", "{name} tiene un poco de todo{tail}."),
         (
             "{name}{app} is neither one thing nor another, and gets by.",
-            "{name}{app} no es una cosa ni otra, y se las arregla.",
+            "{name}{app} no es ni una cosa ni la otra, y va tirando.",
         ),
         (
             "{name} answers to no single trade{tail}.",
@@ -285,10 +289,10 @@ BODIES: dict[tuple[str, str], list[tuple[str, str]]] = {
             "{name}{app} da trabajo corriente a gente corriente.",
         ),
         (
-            "{name}{app} is a patchwork of uses, and a bearable one.",
-            "{name}{app} es un mosaico de usos, y bastante llevadero.",
+            "{name}{app} is a patchwork of uses where life is plain but bearable.",
+            "{name}{app} es un mosaico de usos donde la vida es sencilla pero llevadera.",
         ),
-        ("{name} lives a little off everything{tail}.", "{name} vive un poco de todo{tail}."),
+        ("{name} lives off a little of everything{tail}.", "{name} vive de un poco de todo{tail}."),
         (
             "{name}{app} is plain and busy, with enough to live on.",
             "{name}{app} es sencillo y trajinado, con lo suficiente para vivir.",
@@ -305,7 +309,7 @@ BODIES: dict[tuple[str, str], list[tuple[str, str]]] = {
     ("mixed", "Poor"): [
         (
             "{name}{app} mixes homes and work, and neither pays much.",
-            "{name}{app} mezcla viviendas y trabajo, y ninguno da mucho.",
+            "{name}{app} mezcla viviendas y trabajo, y nada de ello da mucho dinero.",
         ),
         (
             "{name} has a little of everything and not much money{tail}.",
@@ -348,11 +352,11 @@ BODIES: dict[tuple[str, str], list[tuple[str, str]]] = {
         ),
         (
             "{name} lives by hard industrial work and has little to show for it{tail}.",
-            "{name} vive del duro trabajo industrial y tiene poco que mostrar{tail}.",
+            "{name} vive del duro trabajo industrial y apenas saca nada de él{tail}.",
         ),
         (
-            "{name}{app} is all work and short of money.",
-            "{name}{app} es todo trabajo y escasez de dinero.",
+            "{name}{app} works a great deal and is short of money.",
+            "{name}{app} trabaja mucho y anda escaso de dinero.",
         ),
     ],
     ("temple", "Rich"): [
@@ -380,7 +384,7 @@ BODIES: dict[tuple[str, str], list[tuple[str, str]]] = {
         ),
         (
             "{name}{app} is quiet, devout and comfortable enough.",
-            "{name}{app} es tranquilo, devoto y bastante llevadero.",
+            "{name}{app} es tranquilo y devoto, y vive sin apuros.",
         ),
     ],
     ("temple", "Poor"): [
@@ -390,8 +394,8 @@ BODIES: dict[tuple[str, str], list[tuple[str, str]]] = {
         ),
         ("{name} is devout and poor{tail}.", "{name} es devoto y pobre{tail}."),
         (
-            "{name}{app} gives its faith more than it can spare.",
-            "{name}{app} da a su fe más de lo que le sobra.",
+            "{name}{app} gives its faith more than it can afford.",
+            "{name}{app} da a su fe más de lo que puede permitirse.",
         ),
     ],
     ("administrative", "Rich"): [
@@ -433,7 +437,7 @@ BODIES: dict[tuple[str, str], list[tuple[str, str]]] = {
         ),
         (
             "{name}{app} shuffles papers for poor wages.",
-            "{name}{app} mueve papeles por sueldos pobres.",
+            "{name}{app} mueve papeles por sueldos míseros.",
         ),
     ],
     ("harbor", "Rich"): [
@@ -461,7 +465,7 @@ BODIES: dict[tuple[str, str], list[tuple[str, str]]] = {
         ),
         (
             "{name}{app} follows the sea and earns an ordinary living.",
-            "{name}{app} sigue al mar y gana un sustento corriente.",
+            "{name}{app} vive con la vista en el mar y gana un sustento corriente.",
         ),
     ],
     ("harbor", "Poor"): [
@@ -705,7 +709,7 @@ def _agree(text: str, plural: bool) -> str:
 
 def _empty_description(district: District, language: Language) -> str:
     kinds = KIND_EN if language is Language.EN else KIND_ES
-    a_kind, kind = kinds.get(flavour_of(district), kinds["mixed"])
+    a_kind, kind = kinds[flavour_of(district)]
     wealth = _wealth(district)
     if language is Language.EN:
         return {
