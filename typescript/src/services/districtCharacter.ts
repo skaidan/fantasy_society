@@ -13,7 +13,8 @@ import type { BuildingType, DistrictType, DistrictWealth } from '../types/city-c
 
 export interface DistrictCharacter {
   type: DistrictType;
-  wealth: DistrictWealth;
+  /** Never `mixed`: a profile always commits to one of these. */
+  wealth: Exclude<DistrictWealth, 'mixed'>;
 }
 
 /** Count of buildings per type; absent types count as zero. */
@@ -31,14 +32,14 @@ export const NAME_KEYWORDS: ReadonlyArray<{
   words: readonly string[];
   character: DistrictCharacter;
 }> = [
-  { words: ['slum', 'slums'], character: { type: 'residential', wealth: 'poor' } },
+  { words: ['slum'], character: { type: 'residential', wealth: 'poor' } },
   { words: ['castle', 'palace', 'court'], character: { type: 'noble', wealth: 'wealthy' } },
   {
     words: ['fortress', 'military', 'citadel', 'barracks'],
     character: { type: 'administrative', wealth: 'moderate' },
   },
   {
-    words: ['dock', 'docks', 'harbour', 'harbor', 'wharf'],
+    words: ['dock', 'harbour', 'harbor', 'wharf'],
     character: { type: 'merchant', wealth: 'moderate' },
   },
   {
@@ -76,16 +77,36 @@ function total(counts: BuildingCounts): number {
   return sum;
 }
 
-/** Character given by the district name, or null when no keyword matches. */
+/** Irregular plurals among the keywords. */
+const IRREGULAR_PLURALS: Readonly<Record<string, string>> = { wharf: 'wharves' };
+
+/** The word and its simple plural: castle/castles, abbey/abbeys, foundry/foundries, fortress/fortresses. */
+export function wordForms(word: string): string[] {
+  const irregular = IRREGULAR_PLURALS[word];
+  if (irregular) return [word, irregular];
+  if (/[^aeiou]y$/.test(word)) return [word, `${word.slice(0, -1)}ies`];
+  if (/(s|x|ch|sh)$/.test(word)) return [word, `${word}es`];
+  return [word, `${word}s`];
+}
+
+/** A name ending in one of these words is a street, not a district of that kind. */
+export const ROAD_WORDS: readonly string[] = ['road', 'street', 'lane', 'way', 'row'];
+
+/**
+ * Character given by the district name, or null when no keyword matches, or
+ * when the name ends in a road word ("Castle Road", "Market Lane").
+ */
 export function characterFromName(name: string): DistrictCharacter | null {
-  const tokens = new Set(
-    name
-      .toLowerCase()
-      .split(/[^a-z]+/)
-      .filter(Boolean)
-  );
+  const words = name
+    .toLowerCase()
+    .split(/[^a-z]+/)
+    .filter(Boolean);
+  if (words.length > 0 && ROAD_WORDS.includes(words[words.length - 1])) return null;
+  const tokens = new Set(words);
   for (const row of NAME_KEYWORDS) {
-    if (row.words.some((word) => tokens.has(word))) return { ...row.character };
+    if (row.words.some((word) => wordForms(word).some((form) => tokens.has(form)))) {
+      return { ...row.character };
+    }
   }
   return null;
 }
