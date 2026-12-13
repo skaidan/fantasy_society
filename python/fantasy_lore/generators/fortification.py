@@ -1,6 +1,19 @@
 """Generate a Fortification settlement."""
 
+from ..i18n import Language, join_es, lower_first, translate
 from ..models import Entry, FortificationDetails, SettlementType
+from ..prose_es import (
+    FORTIFICATION_AGE_ES,
+    FORTIFICATION_COMMAND_ES,
+    FORTIFICATION_CONDITION_ES,
+    FORTIFICATION_FEATURES_ES,
+    FORTIFICATION_MORALE_ES,
+    FORTIFICATION_PROVISIONS_ES,
+    FORTIFICATION_PURPOSE_ES,
+    FORTIFICATION_RELATIONS_ES,
+    FORTIFICATION_SIZE_ES,
+    FORTIFICATION_WORSHIP_ES,
+)
 from ..tables import (
     FORTIFICATION_AGE,
     FORTIFICATION_COMMANDER_TYPE,
@@ -30,6 +43,7 @@ class FortificationGenerator(SettlementGenerator):
 
     settlement_type = SettlementType.FORTIFICATION
     name_prefix = "Fort"
+    name_prefix_es = "Fortificación"
     name_range = (100, 999)
     details: FortificationDetails
 
@@ -132,8 +146,8 @@ class FortificationGenerator(SettlementGenerator):
         # Worship
         self.settlement.worship_places = list(FORTIFICATION_WORSHIP_PLACES)
 
-    def _lore(self) -> None:
-        """Generate narrative"""
+    def _lore_en(self) -> str:
+        """English narrative"""
         # Build narrative summary based on characteristics
         size_desc = {
             "Small": "modest stronghold",
@@ -200,4 +214,52 @@ The garrison sustains itself through {", ".join(self.settlement.services)} and {
 OVERVIEW:
 This {str(self.details.fortification_type).lower()} represents {"a critical" if self.details.purpose.label == "Strategic Position" else "an important"} military installation, {"struggling with" if self.details.morale.label == "Low" else "maintaining"} {"difficult" if self.settlement.attitude.label == "Hostile" else "manageable"} circumstances.""".strip()
 
-        self.settlement.lore = lore
+        return lore
+
+    def _lore_es(self) -> str:
+        """Spanish narrative"""
+        s = self.settlement
+        d = self.details
+        size_desc = FORTIFICATION_SIZE_ES[s.size.label]
+        age_desc = FORTIFICATION_AGE_ES[s.age.label]
+        fort_type = lower_first(translate(d.fortification_type.label, Language.ES))
+        # A provision that is both a service and a shop is named once
+        provisions = list(
+            dict.fromkeys(FORTIFICATION_PROVISIONS_ES[item] for item in [*s.services, *s.shops[:2]])
+        )
+        worship = "una capilla"
+        if s.worship_places:
+            worship = FORTIFICATION_WORSHIP_ES[s.worship_places[0]]
+        features = join_es([FORTIFICATION_FEATURES_ES[f] for f in d.military_features[:3]])
+        support = join_es([FORTIFICATION_FEATURES_ES[f] for f in d.support_features])
+        support_clause = f"además de {support}".replace("de el ", "del ")
+        if f"la {worship.split()[-1]}" in support:  # the chapel was already listed as support
+            spiritual = f"La {worship.split()[-1]} ofrece consuelo espiritual a la tropa."
+        else:
+            spiritual = f"Para el consuelo espiritual de la tropa hay {worship}."
+        critical = "crítica" if d.purpose.label == "Strategic Position" else "importante"
+        circumstances = (
+            "lidia con circunstancias" if d.morale.label == "Low" else "sobrelleva circunstancias"
+        )
+        circumstances += " difíciles" if s.attitude.label == "Hostile" else " manejables"
+
+        return f"""{self.name_es}: {size_desc.capitalize()} {age_desc}
+
+UBICACIÓN: {self._es(s.location, "location")}
+
+Esta fortificación, de tipo {fort_type} y {age_desc}, {FORTIFICATION_PURPOSE_ES[d.purpose.label]}. Su guarnición, de {d.garrison_soldiers} soldados, vela por el orden y la seguridad {FORTIFICATION_COMMAND_ES[s.leadership.label]}.
+
+ESTADO ESTRUCTURAL:
+La fortificación {FORTIFICATION_CONDITION_ES[s.condition.label]}. Actualmente, la moral de las tropas acuarteladas es {FORTIFICATION_MORALE_ES[d.morale.label]}.
+
+POSICIÓN TÁCTICA:
+{FORTIFICATION_RELATIONS_ES[s.attitude.label]}
+
+INFRAESTRUCTURA MILITAR:
+Entre sus instalaciones clave figuran {features}, pensadas para las operaciones defensivas, {support_clause} como apoyo a la guarnición.
+
+SERVICIOS Y COMODIDADES:
+La guarnición cubre sus necesidades básicas con {join_es(provisions)}. {spiritual}
+
+RESUMEN:
+En resumen, esta fortificación de tipo {fort_type} es una instalación militar {critical} que {circumstances}."""

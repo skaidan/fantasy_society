@@ -1,0 +1,89 @@
+==========================================================================================
+                               ENCLAVE: Fortificación #648
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Fortificación
+  Semilla:                   6578
+  Ubicación:                 Fuerte de las llanuras
+  Tamaño:                    Pequeño
+  Antigüedad:                Reciente
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Control comercial
+  Afluencia de visitantes:   Alta - Abierta a comerciantes y funcionarios
+  Estado:                    Excelente
+  Tipo de fortificación:     Fortaleza
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Densidad de población:     Militar - Disciplinada
+  Liderazgo:                 Comandante militar
+  Actitud:                   Tensa
+  Delincuencia:              Moderada - Algo de delincuencia menor
+  Riqueza:                   Pobre - Solo suministros básicos
+
+INFORMACIÓN MILITAR
+------------------------------------------------------------------------------------------
+  Tamaño de la guarnición:   Grande
+  Soldados:                  175
+  Propósito:                 Protección de recursos
+  Moral:                     Aceptable
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (1):
+    - Herborista
+
+  Servicios (5):
+    - Intendente
+    - Taberna
+    - Curandero
+    - Armero
+    - Herrero
+
+  Lugares de culto (2):
+    - Capilla
+    - Santuario
+
+  Instalaciones militares (7):
+    - Cuarteles
+    - Armería
+    - Campos de entrenamiento
+    - Atalayas
+    - Murallas
+    - Puertas
+    - Establos
+
+  Instalaciones de apoyo (4):
+    - Capilla
+    - Enfermería
+    - Cocina
+    - Centro de mando
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Fortificación #648: Puesto fortificado modesto de construcción reciente
+
+UBICACIÓN: Fuerte de las llanuras
+
+Esta fortificación, de tipo fortaleza y de construcción reciente, defiende valiosos recursos de la región. Su guarnición, de 175 soldados, vela por el orden y la seguridad bajo el mando de un comandante militar.
+
+ESTADO ESTRUCTURAL:
+La fortificación se halla en excelente estado, con reparaciones recientes. Actualmente, la moral de las tropas acuarteladas es aceptable.
+
+POSICIÓN TÁCTICA:
+Las relaciones con los vecinos son tensas y difíciles.
+
+INFRAESTRUCTURA MILITAR:
+Entre sus instalaciones clave figuran los cuarteles, la armería y los campos de entrenamiento, pensadas para las operaciones defensivas, además de la capilla, la enfermería, la cocina y el centro de mando como apoyo a la guarnición.
+
+SERVICIOS Y COMODIDADES:
+La guarnición cubre sus necesidades básicas con el intendente, la taberna, el curandero, el armero, el herrero y el herborista. La capilla ofrece consuelo espiritual a la tropa.
+
+RESUMEN:
+En resumen, esta fortificación de tipo fortaleza es una instalación militar importante que sobrelleva circunstancias manejables.
+
+==========================================================================================

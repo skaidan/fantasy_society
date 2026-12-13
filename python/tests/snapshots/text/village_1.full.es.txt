@@ -1,0 +1,79 @@
+==========================================================================================
+                                   ENCLAVE: Pueblo #237
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Pueblo
+  Semilla:                   1
+  Ubicación:                 Desierto - Tierras áridas
+  Tamaño:                    Grande
+  Antigüedad:                Reciente
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Minería - Extracción de minerales
+  Afluencia de visitantes:   Moderada - Algunos viajeros
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Diversa - Orígenes muy variados
+  Densidad de población:     Dispersa
+  Liderazgo:                 Anciano hereditario
+  Fuerzas del orden:         Ninguna
+  Actitud:                   Neutral - Tolerante
+  Delincuencia:              Alta - Delincuencia común
+  Riqueza:                   Empobrecida
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (11):
+    - Calderero
+    - Panadero
+    - Escriba
+    - Artesano del cuero
+    - Curandero
+    - Sastre
+    - Tejedor
+    - Carpintero
+    - Cantero
+    - Alquimista
+    - Alfarero
+
+  Servicios (1):
+    - Establo
+
+  Lugares de culto (1):
+    - Altar
+
+MODIFICADORES
+------------------------------------------------------------------------------------------
+  densidad de población: -5
+  adversidades: -4
+  delincuencia: -2
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Pueblo #237
+
+UBICACIÓN: Desierto - Tierras áridas
+ANTIGÜEDAD: Reciente
+ESPECIALIDAD: Minería - Extracción de minerales
+
+Este pueblo, de tamaño grande, vive sobre todo de la minería y de la extracción de minerales.
+La comunidad es diversa y reúne orígenes muy variados. Las casas quedan algo separadas entre sí.
+La mayoría vive en la miseria. Sus gentes son neutrales y toleran a los forasteros.
+
+COMUNIDAD:
+- Liderazgo: Anciano hereditario
+- Fuerzas del orden: Ninguna
+- Delincuencia: Alta - Delincuencia común
+- Riqueza de la población: Empobrecida
+- Actitud de la comunidad: Neutral - Tolerante
+
+ESTABLECIMIENTOS:
+Tiendas: calderero, panadero, escriba, artesano del cuero, curandero, sastre, tejedor, carpintero, cantero, alquimista, alfarero
+Servicios: establo
+Lugares de culto: altar
+
+==========================================================================================

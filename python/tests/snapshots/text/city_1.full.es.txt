@@ -1,0 +1,117 @@
+==========================================================================================
+                                   ENCLAVE: Ciudad #237
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Ciudad
+  Semilla:                   1
+  Ubicación:                 Cruce de caminos
+  Tamaño:                    Grande
+  Antigüedad:                Joven
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Nudo comercial - Gran actividad comercial
+  Afluencia de visitantes:   Muy alta - Destino de primer orden
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Homogénea
+  Densidad de población:     Alta - Densidad urbana
+  Liderazgo:                 Oligarquía
+  Fuerzas del orden:         Fuertes
+  Actitud:                   Antipática
+  Delincuencia:              Baja
+  Riqueza:                   Pobre
+
+DISTRITOS
+------------------------------------------------------------------------------------------
+    - Barrios bajos: población grande, carácter moderado
+    - Barrio militar: población grande, carácter humilde
+    - Plaza del mercado: población pequeña, carácter moderado
+    - Centro administrativo: población pequeña, carácter humilde
+    - Distrito mercantil: población grande, carácter acomodado
+    - Barrio noble: población mediana, carácter acomodado
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (20):
+    - Fabricante de armaduras
+    - Taberna
+    - Posada
+    - Establos
+    - Sastre
+    - Joyero
+    - Herrero
+    - Carpintero
+    - Escriba
+    - Librería
+    - Cantero
+    - Calderero
+    - Carnicero
+    - Alquimista
+    - Artesano del cuero
+    - Tejedor
+    - Herborista
+    - Alfarero
+    - Panadero
+    - Banco
+
+  Servicios (8):
+    - Alquiler de guardias
+    - Corredor de información
+    - Guías
+    - Herrero
+    - Gremio de magos
+    - Establos
+    - Curanderos
+    - Maestro de caravanas
+
+  Lugares de culto (5):
+    - Lugares sagrados
+    - Altares
+    - Santuarios
+    - Catedral
+    - Gran templo
+
+  Lugares emblemáticos (3):
+    - Monumentos
+    - Teatro
+    - Plazas
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Ciudad #237
+
+UBICACIÓN: Cruce de caminos
+ANTIGÜEDAD: Joven
+GOBIERNO: Oligarquía
+TAMAÑO: Gran centro urbano
+
+Esta gran ciudad se divide en 6 distritos diferenciados:
+
+  - Barrios bajos: población grande, carácter moderado
+  - Barrio militar: población grande, carácter humilde
+  - Plaza del mercado: población pequeña, carácter moderado
+  - Centro administrativo: población pequeña, carácter humilde
+  - Distrito mercantil: población grande, carácter acomodado
+  - Barrio noble: población mediana, carácter acomodado
+
+COMUNIDAD:
+- Demografía: Homogénea
+- Densidad de población: Alta - Densidad urbana
+- Fuerzas del orden: Fuertes
+- Delincuencia: Baja
+- Riqueza: Pobre
+- Actitud: Antipática
+
+LUGARES EMBLEMÁTICOS:
+monumentos, teatro, plazas
+
+ESTABLECIMIENTOS:
+Tiendas: fabricante de armaduras, taberna, posada, establos, sastre, joyero, herrero, carpintero, escriba, librería... y muchas más
+Servicios: alquiler de guardias, corredor de información, guías, herrero, gremio de magos, establos, curanderos, maestro de caravanas
+Lugares de culto: lugares sagrados, altares, santuarios, catedral, gran templo
+
+==========================================================================================

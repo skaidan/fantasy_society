@@ -1,6 +1,15 @@
 """Generate a Village settlement."""
 
+from ..i18n import join_es
 from ..models import SettlementType, VillageDetails
+from ..prose_es import (
+    VILLAGE_ATTITUDE_ES,
+    VILLAGE_DEMOGRAPHICS_ES,
+    VILLAGE_DENSITY_ES,
+    VILLAGE_PRODUCTION_ES,
+    VILLAGE_WEALTH_ES,
+    adversity_phrase,
+)
 from ..tables import (
     VILLAGE_ADVERSITY_COUNT,
     VILLAGE_ADVERSITY_KINDS,
@@ -30,6 +39,7 @@ class VillageGenerator(SettlementGenerator):
 
     settlement_type = SettlementType.VILLAGE
     name_prefix = "Village"
+    name_prefix_es = "Pueblo"
     name_range = (100, 999)
     details: VillageDetails
 
@@ -148,8 +158,8 @@ class VillageGenerator(SettlementGenerator):
             VILLAGE_WORSHIP_PLACES, min(worship_count, len(VILLAGE_WORSHIP_PLACES))
         )
 
-    def _lore(self) -> None:
-        """Generate narrative description"""
+    def _lore_en(self) -> str:
+        """English narrative description"""
         adversity_text = ""
         if self.details.adversities:
             adversity_text = f"\n\nChallenges: The village has faced {len(self.details.adversities)} adversity/adversities: {', '.join(self.details.adversities)}."
@@ -176,4 +186,36 @@ Shops: {", ".join(self.settlement.shops)}
 Services: {", ".join(self.settlement.services)}
 Worship: {", ".join(self.settlement.worship_places)}
         """.strip()
-        self.settlement.lore = lore
+        return lore
+
+    def _lore_es(self) -> str:
+        """Spanish narrative"""
+        s = self.settlement
+        adversities = [adversity_phrase(a) for a in self.details.adversities]
+        adversity_text = ""
+        if adversities:
+            count = len(adversities)
+            noun = "adversidad" if count == 1 else "adversidades"
+            adversity_text = f"\n\nEl pueblo ha sufrido {count} {noun}: {join_es(adversities)}."
+
+        return f"""{self._heading_es()}
+
+UBICACIÓN: {self._es(s.location, "location")}
+ANTIGÜEDAD: {self._es(s.age, "age")}
+ESPECIALIDAD: {self._es(s.specialty, "specialty")}
+
+Este pueblo, de tamaño {self._es_prose(s.size, "size")}, {VILLAGE_PRODUCTION_ES[s.specialty.label]}.
+{VILLAGE_DEMOGRAPHICS_ES[s.demographics.label]} {VILLAGE_DENSITY_ES[s.population_density.label]}
+{VILLAGE_WEALTH_ES[s.wealth.label]} {VILLAGE_ATTITUDE_ES[s.attitude.label]}{adversity_text}
+
+COMUNIDAD:
+- Liderazgo: {self._es(s.leadership, "leadership")}
+- Fuerzas del orden: {self._es(s.law_enforcement, "law_enforcement")}
+- Delincuencia: {self._es(s.crime_rate, "crime_rate")}
+- Riqueza de la población: {self._es(s.wealth, "wealth")}
+- Actitud de la comunidad: {self._es(s.attitude, "attitude")}
+
+ESTABLECIMIENTOS:
+Tiendas: {", ".join(self._es_items(s.shops, "shop"))}
+Servicios: {", ".join(self._es_items(s.services, "service"))}
+Lugares de culto: {", ".join(self._es_items(s.worship_places, "worship"))}""".strip()

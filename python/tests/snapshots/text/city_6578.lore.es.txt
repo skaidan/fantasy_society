@@ -1,0 +1,31 @@
+Ciudad #648
+
+UBICACIÓN: Cruce de caminos
+ANTIGÜEDAD: Vieja
+GOBIERNO: República
+TAMAÑO: Gran centro urbano
+
+Esta gran ciudad se divide en 6 distritos diferenciados:
+
+  - Distrito mercantil: población pequeña, carácter acomodado
+  - Barrio de los templos: población grande, carácter moderado
+  - Barrio noble: población grande, carácter humilde
+  - Centro administrativo: población mediana, carácter acomodado
+  - Barrio popular: población pequeña, carácter acomodado
+  - Barrio de artesanos: población mediana, carácter humilde
+
+COMUNIDAD:
+- Demografía: Mixta
+- Densidad de población: Alta - Densidad urbana
+- Fuerzas del orden: Moderadas
+- Delincuencia: Muy alta
+- Riqueza: Muy pudiente
+- Actitud: Antipática
+
+LUGARES EMBLEMÁTICOS:
+puertas, academia, biblioteca
+
+ESTABLECIMIENTOS:
+Tiendas: carpintero, fabricante de armaduras, alfarero, banco, librería, herborista, sastre, tejedor, escriba, taberna... y muchas más
+Servicios: curanderos, gremio de magos, establos, herrero, maestro de caravanas, guías, servicios bancarios, corredor de información
+Lugares de culto: santuarios, altares, lugares sagrados, gran templo, catedral

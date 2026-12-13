@@ -1,0 +1,85 @@
+==========================================================================================
+                              ENCLAVE: Puesto comercial #915
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Puesto comercial
+  Semilla:                   6578
+  Ubicación:                 Tundra - Entorno muy frío
+  Tamaño:                    Mediano
+  Antigüedad:                Vieja
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Centro de información
+  Afluencia de visitantes:   Grupos - Pocos visitantes
+  Estado:                    Destartalado
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Una sola raza - 100%
+  Densidad de población:     Congestionada
+  Liderazgo:                 Líder electo
+  Fuerzas del orden:         Ninguna
+  Actitud:                   Neutral - Distante, aunque puede ser agradable
+  Delincuencia:              Media
+  Riqueza:                   Empobrecida
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (12):
+    - Taberna
+    - Carnicero
+    - Curandero
+    - Tejedor
+    - Carpintero
+    - Torre del mago
+    - Banco
+    - Escriba
+    - Fabricante de armaduras
+    - Cantero
+    - Joyero
+    - Artesano del cuero
+
+  Servicios (3):
+    - Posada
+    - Maestro de caravanas
+    - Curandero
+
+  Lugares de culto (2):
+    - Lugar de culto
+    - Templo
+
+MODIFICADORES
+------------------------------------------------------------------------------------------
+  afluencia de visitantes: +2
+  tamaño: +4
+  delincuencia: -8
+  riqueza: -6
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Puesto comercial #915
+
+UBICACIÓN: Tundra - Entorno muy frío
+ANTIGÜEDAD: Vieja
+ESPECIALIDAD: Centro de información
+
+Este puesto comercial, de tamaño mediano, sirve de punto de encuentro a los viajeros, y solo lo frecuentan pequeños grupos de vez en cuando.
+El asentamiento está destartalado y a punto de venirse abajo, y sus habitantes son distantes, aunque pueden resultar agradables.
+
+POBLACIÓN Y GOBIERNO:
+- Demografía: Una sola raza - 100%
+- Densidad de población: Congestionada
+- Liderazgo: Líder electo
+- Fuerzas del orden: Ninguna
+- Delincuencia: Media
+- Riqueza de la población: Empobrecida
+
+ESTABLECIMIENTOS:
+Tiendas: taberna, carnicero, curandero, tejedor, carpintero, torre del mago, banco, escriba, fabricante de armaduras, cantero, joyero, artesano del cuero
+Servicios: posada, maestro de caravanas, curandero
+Lugares de culto: lugar de culto, templo
+
+==========================================================================================

@@ -72,5 +72,8 @@
   ],
   "modifiers": {},
   "details": null,
-  "lore": "Villa: Villa #237\n\nLOCATION: Desert\nAGE: Recent\nSPECIALTY: Craft - Artisan production\n\nThis small villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nCOMMUNITY:\n- Demographics: Mixed\n- Population Density: Very Dense\n- Leadership: Elected leader\n- Law Enforcement: Local guard\n- Crime Rate: Low\n- Wealth: Wealthy\n- Attitude: Unfriendly\n\nESTABLISHMENTS:\nShops: Stables, Armor Smith, Tailor, Jeweler, Potter, Scribe, Blacksmith, Leatherworker\nServices: Healer\nWorship: Temple"
+  "lore": {
+    "en": "Villa: Villa #237\n\nLOCATION: Desert\nAGE: Recent\nSPECIALTY: Craft - Artisan production\n\nThis small villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nCOMMUNITY:\n- Demographics: Mixed\n- Population Density: Very Dense\n- Leadership: Elected leader\n- Law Enforcement: Local guard\n- Crime Rate: Low\n- Wealth: Wealthy\n- Attitude: Unfriendly\n\nESTABLISHMENTS:\nShops: Stables, Armor Smith, Tailor, Jeweler, Potter, Scribe, Blacksmith, Leatherworker\nServices: Healer\nWorship: Temple",
+    "es": "Villa #237\n\nUBICACIÓN: Desierto\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Artesanía - Producción artesanal\n\nEsta villa, de tamaño pequeño, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.\n\nCOMUNIDAD:\n- Demografía: Mixta\n- Densidad de población: Muy densa\n- Liderazgo: Líder electo\n- Fuerzas del orden: Guardia local\n- Delincuencia: Baja\n- Riqueza: Pudiente\n- Actitud: Antipática\n\nESTABLECIMIENTOS:\nTiendas: establos, fabricante de armaduras, sastre, joyero, alfarero, escriba, herrero, artesano del cuero\nServicios: curandero\nLugares de culto: templo"
+  }
 }

@@ -1,0 +1,77 @@
+==========================================================================================
+                                   ENCLAVE: Pueblo #754
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Pueblo
+  Semilla:                   42
+  Ubicación:                 Bosque - Recursos forestales
+  Tamaño:                    Diminuto
+  Antigüedad:                Reciente
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Artesanía - Productos artesanales
+  Afluencia de visitantes:   Muy baja - Aislamiento remoto
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Diversa - Orígenes muy variados
+  Densidad de población:     Muy dispersa
+  Liderazgo:                 Líder carismático
+  Fuerzas del orden:         Vigilancia local
+  Actitud:                   Hostil - Desconfía de los forasteros
+  Delincuencia:              Baja - Delincuencia infrecuente
+  Riqueza:                   Empobrecida
+
+ADVERSIDADES
+------------------------------------------------------------------------------------------
+    - Incursión - Ataque externo (gravedad moderada)
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (2):
+    - Curandero
+    - Sastre
+
+  Servicios (1):
+    - Molinero
+
+  Lugares de culto (1):
+    - Altar
+
+MODIFICADORES
+------------------------------------------------------------------------------------------
+  densidad de población: -7
+  adversidades: -4
+  riqueza: -2
+  delincuencia: +2
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Pueblo #754
+
+UBICACIÓN: Bosque - Recursos forestales
+ANTIGÜEDAD: Reciente
+ESPECIALIDAD: Artesanía - Productos artesanales
+
+Este pueblo, de tamaño diminuto, vive sobre todo de la artesanía y elabora productos artesanales.
+La comunidad es diversa y reúne orígenes muy variados. Las casas quedan muy separadas unas de otras.
+La mayoría vive en la miseria. Sus gentes son hostiles y desconfían de los forasteros.
+
+El pueblo ha sufrido 1 adversidad: una incursión, un ataque externo, de gravedad moderada.
+
+COMUNIDAD:
+- Liderazgo: Líder carismático
+- Fuerzas del orden: Vigilancia local
+- Delincuencia: Baja - Delincuencia infrecuente
+- Riqueza de la población: Empobrecida
+- Actitud de la comunidad: Hostil - Desconfía de los forasteros
+
+ESTABLECIMIENTOS:
+Tiendas: curandero, sastre
+Servicios: molinero
+Lugares de culto: altar
+
+==========================================================================================

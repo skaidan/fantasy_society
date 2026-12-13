@@ -1,466 +1,958 @@
 {
   "type": "shops",
-  "count": 46,
+  "count": 34,
   "places": [
     {
-      "name": "Bazaar",
-      "description": "A shop specializing in bazaar services",
-      "lore": "Travelers know the Bazaar as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Bazaar",
+        "es": "Bazar"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A shop specializing in bazaar services",
+        "es": "Un comercio del tipo «bazar»"
+      },
+      "enclave_type": "general",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "Travelers know the Bazaar as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "Los viajeros conocen el bazar como un punto de parada de confianza. Ha resistido muchas estaciones y vaivenes económicos. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Baker",
-      "description": "A shop specializing in baker services",
-      "lore": "Baker has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Baker",
+        "es": "Panadero"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A shop specializing in baker services",
+        "es": "Un comercio del tipo «panadero»"
+      },
+      "enclave_type": "general",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "Baker has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "La panadería es desde hace mucho un pilar del comercio del enclave. Mercaderes de tierras lejanas acuden a ella por su fama de calidad y trato justo. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Butcher",
-      "description": "A shop specializing in butcher services",
-      "lore": "Butcher has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Butcher",
+        "es": "Carnicero"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A shop specializing in butcher services",
+        "es": "Un comercio del tipo «carnicero»"
+      },
+      "enclave_type": "general",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "Butcher has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "La carnicería es desde hace mucho un pilar del comercio del enclave. Mercaderes de tierras lejanas acuden a ella por su fama de calidad y trato justo. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Cooper",
-      "description": "A shop specializing in cooper services",
-      "lore": "Travelers know the Cooper as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Cooper",
+        "es": "Tonelero"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A shop specializing in cooper services",
+        "es": "Un comercio del tipo «tonelero»"
+      },
+      "enclave_type": "general",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "Travelers know the Cooper as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "Los viajeros conocen la tonelería como un punto de parada de confianza. Ha resistido muchas estaciones y vaivenes económicos. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Carpenter",
-      "description": "A shop specializing in carpenter services",
-      "lore": "The Carpenter stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Carpenter",
+        "es": "Carpintero"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A shop specializing in carpenter services",
+        "es": "Un comercio del tipo «carpintero»"
+      },
+      "enclave_type": "general",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "The Carpenter stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "La carpintería da testimonio del buen oficio y del comercio. Entre sus muros resuenan historias de tratos cerrados y fortunas hechas. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Herbalist",
-      "description": "A shop specializing in herbalist services",
-      "lore": "Herbalist has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Herbalist",
+        "es": "Herborista"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A shop specializing in herbalist services",
+        "es": "Un comercio del tipo «herborista»"
+      },
+      "enclave_type": "general",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "Herbalist has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "La herboristería es desde hace mucho un pilar del comercio del enclave. Mercaderes de tierras lejanas acuden a ella por su fama de calidad y trato justo. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Blacksmith",
-      "description": "A shop specializing in blacksmith services",
-      "lore": "Blacksmith has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Blacksmith",
+        "es": "Herrero"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A shop specializing in blacksmith services",
+        "es": "Un comercio del tipo «herrero»"
+      },
+      "enclave_type": "general",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "Blacksmith has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "La herrería es desde hace mucho un pilar del comercio del enclave. Mercaderes de tierras lejanas acuden a ella por su fama de calidad y trato justo. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Tailor",
-      "description": "A shop specializing in tailor services",
-      "lore": "Tailor has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Tailor",
+        "es": "Sastre"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A shop specializing in tailor services",
+        "es": "Un comercio del tipo «sastre»"
+      },
+      "enclave_type": "general",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "Tailor has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "La sastrería es desde hace mucho un pilar del comercio del enclave. Mercaderes de tierras lejanas acuden a ella por su fama de calidad y trato justo. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Alchemist",
-      "description": "A shop specializing in alchemist services",
-      "lore": "Travelers know the Alchemist as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Alchemist",
+        "es": "Alquimista"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A shop specializing in alchemist services",
+        "es": "Un comercio del tipo «alquimista»"
+      },
+      "enclave_type": "general",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "Travelers know the Alchemist as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "Los viajeros conocen el laboratorio del alquimista como un punto de parada de confianza. Ha resistido muchas estaciones y vaivenes económicos. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Artist",
-      "description": "A shop specializing in artist services",
-      "lore": "Artist has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Artist",
+        "es": "Artista"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A shop specializing in artist services",
+        "es": "Un comercio del tipo «artista»"
+      },
+      "enclave_type": "general",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "Artist has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "El taller del artista es desde hace mucho un pilar del comercio del enclave. Mercaderes de tierras lejanas acuden a él por su fama de calidad y trato justo. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Bank",
-      "description": "A shop specializing in bank services",
-      "lore": "Travelers know the Bank as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Bank",
+        "es": "Banco y divisas"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A shop specializing in bank services",
+        "es": "Un comercio del tipo «banco y divisas»"
+      },
+      "enclave_type": "general",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "Travelers know the Bank as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "Los viajeros conocen el banco como un punto de parada de confianza. Ha resistido muchas estaciones y vaivenes económicos. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Jeweler",
-      "description": "A shop specializing in jeweler services",
-      "lore": "Travelers know the Jeweler as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Jeweler",
+        "es": "Joyero"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A shop specializing in jeweler services",
+        "es": "Un comercio del tipo «joyero»"
+      },
+      "enclave_type": "general",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "Travelers know the Jeweler as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "Los viajeros conocen la joyería como un punto de parada de confianza. Ha resistido muchas estaciones y vaivenes económicos. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Mage",
-      "description": "A shop specializing in mage services",
-      "lore": "Travelers know the Mage as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Mage",
+        "es": "Mago"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A shop specializing in mage services",
+        "es": "Un comercio del tipo «mago»"
+      },
+      "enclave_type": "general",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "Travelers know the Mage as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "Los viajeros conocen la tienda del mago como un punto de parada de confianza. Ha resistido muchas estaciones y vaivenes económicos. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Armor Smith",
-      "description": "A shop specializing in armor smith services",
-      "lore": "Armor Smith has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Armor Smith",
+        "es": "Fabricante de armaduras"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A shop specializing in armor smith services",
+        "es": "Un comercio del tipo «fabricante de armaduras»"
+      },
+      "enclave_type": "general",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "Armor Smith has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "El taller de armaduras es desde hace mucho un pilar del comercio del enclave. Mercaderes de tierras lejanas acuden a él por su fama de calidad y trato justo. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Artista",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "Travelers know the Artista as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Cobbler",
+        "es": "Zapatero"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A place found in the pregenerated enclaves",
+        "es": "Un lugar presente en los enclaves pregenerados"
+      },
+      "enclave_type": "pregenerated",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "Travelers know the Cobbler as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "Los viajeros conocen la zapatería como un punto de parada de confianza. Ha resistido muchas estaciones y vaivenes económicos. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Banco y divisas",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "Banco y divisas has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Tinker",
+        "es": "Calderero"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A place found in the pregenerated enclaves",
+        "es": "Un lugar presente en los enclaves pregenerados"
+      },
+      "enclave_type": "pregenerated",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "Tinker has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "El taller del calderero es desde hace mucho un pilar del comercio del enclave. Mercaderes de tierras lejanas acuden a él por su fama de calidad y trato justo. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Carnicero",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "Travelers know the Carnicero as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Magic Book Shop",
+        "es": "Tienda de libros mágicos"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A place found in the pregenerated enclaves",
+        "es": "Un lugar presente en los enclaves pregenerados"
+      },
+      "enclave_type": "pregenerated",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "Travelers know the Magic Book Shop as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "Los viajeros conocen la tienda de libros mágicos como un punto de parada de confianza. Ha resistido muchas estaciones y vaivenes económicos. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Zapatero",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "Travelers know the Zapatero as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Magic Curiosities Shop",
+        "es": "Tienda de magia (miscelánea y curiosidades)"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A place found in the pregenerated enclaves",
+        "es": "Un lugar presente en los enclaves pregenerados"
+      },
+      "enclave_type": "pregenerated",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "Travelers know the Magic Curiosities Shop as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "Los viajeros conocen la tienda de magia y curiosidades como un punto de parada de confianza. Ha resistido muchas estaciones y vaivenes económicos. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Calderero",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "Travelers know the Calderero as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Roofer",
+        "es": "Techador"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A place found in the pregenerated enclaves",
+        "es": "Un lugar presente en los enclaves pregenerados"
+      },
+      "enclave_type": "pregenerated",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "The Roofer stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "El taller del techador da testimonio del buen oficio y del comercio. Entre sus muros resuenan historias de tratos cerrados y fortunas hechas. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Bazares",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "Travelers know the Bazares as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Tanner/Taxidermist",
+        "es": "Curtidor/taxidermista"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A place found in the pregenerated enclaves",
+        "es": "Un lugar presente en los enclaves pregenerados"
+      },
+      "enclave_type": "pregenerated",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "Travelers know the Tanner/Taxidermist as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "Los viajeros conocen el taller del curtidor y taxidermista como un punto de parada de confianza. Ha resistido muchas estaciones y vaivenes económicos. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Tienda de libros mágicos",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "The Tienda de libros mágicos stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Miller",
+        "es": "Molinero"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A place found in the pregenerated enclaves",
+        "es": "Un lugar presente en los enclaves pregenerados"
+      },
+      "enclave_type": "pregenerated",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "The Miller stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "El molino da testimonio del buen oficio y del comercio. Entre sus muros resuenan historias de tratos cerrados y fortunas hechas. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Tienda de miscelánea y curiosidades mágicas",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "Tienda de miscelánea y curiosidades mágicas has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Textile Mill",
+        "es": "Fábrica textil"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A place found in the pregenerated enclaves",
+        "es": "Un lugar presente en los enclaves pregenerados"
+      },
+      "enclave_type": "pregenerated",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "Textile Mill has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "La fábrica textil es desde hace mucho un pilar del comercio del enclave. Mercaderes de tierras lejanas acuden a ella por su fama de calidad y trato justo. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Herrero",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "The Herrero stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Magic Weapon Shop",
+        "es": "Tienda de armas mágicas"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A place found in the pregenerated enclaves",
+        "es": "Un lugar presente en los enclaves pregenerados"
+      },
+      "enclave_type": "pregenerated",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "Magic Weapon Shop has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "La tienda de armas mágicas es desde hace mucho un pilar del comercio del enclave. Mercaderes de tierras lejanas acuden a ella por su fama de calidad y trato justo. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Techador",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "The Techador stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Peculiar Goods",
+        "es": "Artículos peculiares"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A place found in the pregenerated enclaves",
+        "es": "Un lugar presente en los enclaves pregenerados"
+      },
+      "enclave_type": "pregenerated",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "Peculiar Goods has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "La tienda de artículos peculiares es desde hace mucho un pilar del comercio del enclave. Mercaderes de tierras lejanas acuden a ella por su fama de calidad y trato justo. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Carpintero",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "The Carpintero stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Cartwright",
+        "es": "Fabricante de carros"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A place found in the pregenerated enclaves",
+        "es": "Un lugar presente en los enclaves pregenerados"
+      },
+      "enclave_type": "pregenerated",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "Cartwright has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "El taller de carros es desde hace mucho un pilar del comercio del enclave. Mercaderes de tierras lejanas acuden a él por su fama de calidad y trato justo. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Herborista",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "Herborista has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Magic Clothing Shop",
+        "es": "Tienda de ropa mágica"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A place found in the pregenerated enclaves",
+        "es": "Un lugar presente en los enclaves pregenerados"
+      },
+      "enclave_type": "pregenerated",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "The Magic Clothing Shop stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "La tienda de ropa mágica da testimonio del buen oficio y del comercio. Entre sus muros resuenan historias de tratos cerrados y fortunas hechas. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Curtidor/taxidermista",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "Curtidor/taxidermista has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Unusual Plants",
+        "es": "Plantas insólitas"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A place found in the pregenerated enclaves",
+        "es": "Un lugar presente en los enclaves pregenerados"
+      },
+      "enclave_type": "pregenerated",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "Unusual Plants has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "La tienda de plantas insólitas es desde hace mucho un pilar del comercio del enclave. Mercaderes de tierras lejanas acuden a ella por su fama de calidad y trato justo. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Molinero",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "The Molinero stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Magic Jewelry Shop",
+        "es": "Tienda de joyería mágica"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A place found in the pregenerated enclaves",
+        "es": "Un lugar presente en los enclaves pregenerados"
+      },
+      "enclave_type": "pregenerated",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "The Magic Jewelry Shop stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "La tienda de joyería mágica da testimonio del buen oficio y del comercio. Entre sus muros resuenan historias de tratos cerrados y fortunas hechas. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Fábrica textil",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "Fábrica textil has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Exotic Food and Drink",
+        "es": "Manjares y libaciones singulares"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A place found in the pregenerated enclaves",
+        "es": "Un lugar presente en los enclaves pregenerados"
+      },
+      "enclave_type": "pregenerated",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "Exotic Food and Drink has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "La tienda de manjares y libaciones singulares es desde hace mucho un pilar del comercio del enclave. Mercaderes de tierras lejanas acuden a ella por su fama de calidad y trato justo. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Tienda de armas mágicas",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "Tienda de armas mágicas has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Weaver",
+        "es": "Tejedor"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A place found in the pregenerated enclaves",
+        "es": "Un lugar presente en los enclaves pregenerados"
+      },
+      "enclave_type": "pregenerated",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "The Weaver stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "El taller del tejedor da testimonio del buen oficio y del comercio. Entre sus muros resuenan historias de tratos cerrados y fortunas hechas. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Alquimista",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "The Alquimista stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Foundry",
+        "es": "Fundición"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A place found in the pregenerated enclaves",
+        "es": "Un lugar presente en los enclaves pregenerados"
+      },
+      "enclave_type": "pregenerated",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "Travelers know the Foundry as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "Los viajeros conocen la fundición como un punto de parada de confianza. Ha resistido muchas estaciones y vaivenes económicos. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Panadero",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "Panadero has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Shipbuilder",
+        "es": "Fabricante de barcos"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A place found in the pregenerated enclaves",
+        "es": "Un lugar presente en los enclaves pregenerados"
+      },
+      "enclave_type": "pregenerated",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "The Shipbuilder stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "El astillero da testimonio del buen oficio y del comercio. Entre sus muros resuenan historias de tratos cerrados y fortunas hechas. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Tonelero",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "Travelers know the Tonelero as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Magic Armor Shop",
+        "es": "Tienda de armaduras mágicas"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A place found in the pregenerated enclaves",
+        "es": "Un lugar presente en los enclaves pregenerados"
+      },
+      "enclave_type": "pregenerated",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "Travelers know the Magic Armor Shop as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "Los viajeros conocen la tienda de armaduras mágicas como un punto de parada de confianza. Ha resistido muchas estaciones y vaivenes económicos. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     },
     {
-      "name": "Artículos peculiares",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "The Artículos peculiares stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
-    },
-    {
-      "name": "Sastre",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "Travelers know the Sastre as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
-    },
-    {
-      "name": "Fabricantes de carros",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "Fabricantes de carros has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
-    },
-    {
-      "name": "Tienda de ropa mágica",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "The Tienda de ropa mágica stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
-    },
-    {
-      "name": "Plantas insólitas",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "Plantas insólitas has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
-    },
-    {
-      "name": "Tienda de joyería mágica",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "The Tienda de joyería mágica stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
-    },
-    {
-      "name": "Manjares y libaciones singulares",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "Travelers know the Manjares y libaciones singulares as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
-    },
-    {
-      "name": "Tejedor",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "The Tejedor stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
-    },
-    {
-      "name": "Fundición",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "Fundición has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
-    },
-    {
-      "name": "Fabricante de barcos",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "Fabricante de barcos has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
-    },
-    {
-      "name": "Tienda de armaduras mágicas",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "Travelers know the Tienda de armaduras mágicas as a trusted waypoint. It has weathered many seasons and economic shifts. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
-    },
-    {
-      "name": "Mobiliario de lujo",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "The Mobiliario de lujo stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
-    },
-    {
-      "name": "Tienda de magia (miscelánea y curiosidades)",
-      "description": "A place found in the pregenerated enclaves",
-      "lore": "Tienda de magia (miscelánea y curiosidades) has long been a cornerstone of commerce in the enclave. Merchants from distant lands seek it out for its renowned quality and fair dealings. Its essence is tied to Shops, Commercial, Trade.",
-      "characteristics": [
-        "Shops",
-        "Commercial",
-        "Trade"
-      ]
+      "name": {
+        "en": "Luxury Furniture",
+        "es": "Mobiliario de lujo"
+      },
+      "type": "shop",
+      "description": {
+        "en": "A place found in the pregenerated enclaves",
+        "es": "Un lugar presente en los enclaves pregenerados"
+      },
+      "enclave_type": "pregenerated",
+      "characteristics": {
+        "en": [
+          "Shops",
+          "Commercial",
+          "Trade"
+        ],
+        "es": [
+          "Tiendas",
+          "Actividad mercantil",
+          "Comercio"
+        ]
+      },
+      "lore": {
+        "en": "The Luxury Furniture stands as a testament to craftsmanship and trade. Stories echo within its walls of deals struck and fortunes made. Its essence is tied to Shops, Commercial, Trade.",
+        "es": "La tienda de mobiliario de lujo da testimonio del buen oficio y del comercio. Entre sus muros resuenan historias de tratos cerrados y fortunas hechas. Encarna el espíritu de las tiendas, la actividad mercantil y el comercio."
+      }
     }
   ]
 }

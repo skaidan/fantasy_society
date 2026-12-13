@@ -1,7 +1,9 @@
 """Golden files for the lore text and the displayed values.
 
 These goldens are independent of the JSON shape: they must stay identical while the data
-model is refactored. Regenerate only on purpose with:
+model is refactored. The English files (``*.lore.txt``, ``*.full.txt``, ``*.vars.txt``) are
+the original ones: ``UPDATE_SNAPSHOTS=1`` never rewrites them. Only the Spanish goldens
+(``*.lore.es.txt``, ``*.full.es.txt``) are regenerated on purpose with:
 UPDATE_SNAPSHOTS=1 python -m pytest tests/test_text_snapshots.py
 """
 
@@ -15,6 +17,7 @@ import pytest
 
 from fantasy_lore import EnclaveGenerator, SettlementType
 from fantasy_lore.formatting import settlement_full
+from fantasy_lore.i18n import Language, LocalizedText
 from fantasy_lore.models import Entry, Settlement
 
 TEXT_DIR = Path(__file__).parent / "snapshots" / "text"
@@ -27,6 +30,8 @@ def _plain(value: Any) -> Any:
     """Reduce a value to builtins so the dump does not depend on class layout."""
     if isinstance(value, Enum):
         return value.name
+    if isinstance(value, LocalizedText):
+        return value.en  # the English goldens predate the bilingual lore
     if isinstance(value, Entry):
         return str(value)  # displayed text, independent of the label/description split
     if dataclasses.is_dataclass(value) and not isinstance(value, type):
@@ -58,9 +63,11 @@ def _outputs(stype: SettlementType, seed: int) -> dict[str, str]:
     system = EnclaveGenerator()
     s = system.generate_settlement(stype, seed=seed)
     return {
-        "lore": system.export_to_text(s),
-        "full": settlement_full(s),
+        "lore": system.export_to_text(s, Language.EN),
+        "full": settlement_full(s, Language.EN),
         "vars": _vars_dump(s),
+        "lore.es": system.export_to_text(s, Language.ES),
+        "full.es": settlement_full(s, Language.ES),
     }
 
 
@@ -72,7 +79,7 @@ def test_text_snapshots(stype: SettlementType, seed: int) -> None:
     for kind, text in outputs.items():
         text = text.replace("\r\n", "\n")
         path = TEXT_DIR / f"{stype.name.lower()}_{seed}.{kind}.txt"
-        if os.environ.get("UPDATE_SNAPSHOTS") == "1":
+        if os.environ.get("UPDATE_SNAPSHOTS") == "1" and kind.endswith(".es"):
             TEXT_DIR.mkdir(parents=True, exist_ok=True)
             with open(path, "w", encoding="utf-8", newline="\n") as f:
                 f.write(text)

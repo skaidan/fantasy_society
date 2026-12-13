@@ -76,6 +76,7 @@ Python
 
 ## Next
 
+- [x] Bilingual lore (English and Spanish): every settlement and every place carries its complete lore in both languages, written from the same dice rolls; outputs show both by default (`--lang en|es|both`)
 - [ ] Implement the city → enclave integration, following the steps in the design
 
 ## Decisions

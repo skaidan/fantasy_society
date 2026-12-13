@@ -10,12 +10,14 @@ from pathlib import Path
 from .dice import seed_from_text
 from .enclave import EnclaveGenerator
 from .formatting import settlement_full, settlement_summary
+from .i18n import Language, both_languages
 from .interactive import InteractiveSession
-from .lore_builder import DEFAULT_LORE_SEED, LoreLibrary, Place, PlaceType
+from .lore_builder import DEFAULT_LORE_SEED, LoreLibrary, Place, PlaceType, place_to_dict
 from .models import Settlement, SettlementType
 from .paths import analysis_md, enclaves_md, lore_output_dir
 
 FORMATS = ("summary", "full", "json", "lore")
+LANG_CHOICES = ("en", "es", "both")
 
 
 class CliError(Exception):
@@ -42,6 +44,21 @@ def parse_place_type(text: str) -> PlaceType:
     except ValueError:
         valid = ", ".join(t.value for t in PlaceType)
         raise CliError(f"unknown place type '{text}'. Valid types: {valid}", 2) from None
+
+
+def _add_lang_option(parser: argparse.ArgumentParser, extra: str = "") -> None:
+    parser.add_argument(
+        "--lang",
+        "-l",
+        choices=LANG_CHOICES,
+        default="both",
+        help=f"language of the text: en, es or both (default: both){extra}",
+    )
+
+
+def _languages(choice: str) -> list[Language]:
+    """The languages to print for a ``--lang`` value, English first."""
+    return list(Language) if choice == "both" else [Language(choice)]
 
 
 def _non_empty_path(value: str) -> str:
@@ -89,6 +106,7 @@ def build_parser() -> argparse.ArgumentParser:
         help="output format (default: full for one settlement, summary for several)",
     )
     gen.add_argument("--output", "-o", metavar="FILE", help="write the output to FILE (UTF-8)")
+    _add_lang_option(gen, "; json always carries both languages and ignores --lang")
     gen.set_defaults(func=cmd_generate)
 
     lore = sub.add_parser("lore", parents=[shared], help="build and query the place lore library")
@@ -97,25 +115,37 @@ def build_parser() -> argparse.ArgumentParser:
     p = lore_sub.add_parser(
         "build", parents=[shared], help="build the lore and export JSON + Markdown"
     )
+    _add_lang_option(p)
     p.set_defaults(func=cmd_lore_build)
 
     p = lore_sub.add_parser("list", parents=[shared], help="list all places")
     p.add_argument("--type", "-t", help="only places of this type")
-    p.add_argument("--json", action="store_true", help="JSON output")
+    p.add_argument("--json", action="store_true", help="JSON output (always both languages)")
+    _add_lang_option(p)
     p.set_defaults(func=cmd_lore_list)
 
     p = lore_sub.add_parser(
-        "search", parents=[shared], help="search places by name (partial match)"
+        "search",
+        parents=[shared],
+        help="search places by name in either language (partial match, ignores case and accents)",
     )
     p.add_argument("query")
+    _add_lang_option(p)
     p.set_defaults(func=cmd_lore_search)
 
-    p = lore_sub.add_parser("show", parents=[shared], help="show details of one place")
+    p = lore_sub.add_parser(
+        "show",
+        parents=[shared],
+        help="show details of one place by its name in either language",
+    )
     p.add_argument("name")
+    _add_lang_option(p)
     p.set_defaults(func=cmd_lore_show)
 
     p = lore_sub.add_parser(
-        "export-type", parents=[shared], help="export the places of one type to a JSON file"
+        "export-type",
+        parents=[shared],
+        help="export the places of one type to a JSON file (both languages)",
     )
     p.add_argument("type")
     p.add_argument("file")
@@ -124,6 +154,7 @@ def build_parser() -> argparse.ArgumentParser:
     p = lore_sub.add_parser(
         "stats", parents=[shared], help="show statistics about the extracted places"
     )
+    _add_lang_option(p)
     p.set_defaults(func=cmd_lore_stats)
 
     inter = sub.add_parser(
@@ -144,6 +175,21 @@ def _settlements_to_json(settlements: list[Settlement], generator: EnclaveGenera
     return json.dumps(data, indent=2, ensure_ascii=False)
 
 
+def _render(settlement: Settlement, fmt: str, lang: str) -> str:
+    """One settlement as ``fmt`` text in the chosen language(s); both: English, then Spanish."""
+    texts = {}
+    for language in _languages(lang):
+        if fmt == "lore":
+            texts[language] = settlement.lore.get(language)
+        elif fmt == "full":
+            texts[language] = settlement_full(settlement, language)
+        else:
+            texts[language] = settlement_summary(settlement, language)
+    if len(texts) == 1:
+        return next(iter(texts.values()))
+    return both_languages(texts[Language.EN], texts[Language.ES])
+
+
 def cmd_generate(args: argparse.Namespace) -> int:
     if args.count < 1:
         raise CliError("--count must be at least 1", 2)
@@ -161,15 +207,12 @@ def cmd_generate(args: argparse.Namespace) -> int:
         settlements = generator.generate_multiple(args.count, stype, seed=seed)
 
     if fmt == "json":
+        # JSON always carries both languages: --lang does not apply to it
         text = _settlements_to_json(settlements, generator)
-    elif fmt == "lore":
-        if len(settlements) == 1:
-            text = generator.export_to_text(settlements[0])
-        else:
-            text = "\n\n".join(f"# {s.name}\n{generator.export_to_text(s)}" for s in settlements)
+    elif fmt == "lore" and len(settlements) > 1:
+        text = "\n\n".join(f"# {s.name}\n{_render(s, fmt, args.lang)}" for s in settlements)
     else:
-        render = settlement_full if fmt == "full" else settlement_summary
-        text = "\n\n".join(render(s) for s in settlements)
+        text = "\n\n".join(_render(s, fmt, args.lang) for s in settlements)
 
     if args.output:
         Path(args.output).write_text(text + "\n", encoding="utf-8")
@@ -182,22 +225,32 @@ def cmd_generate(args: argparse.Namespace) -> int:
 
 
 def _build_library(args: argparse.Namespace) -> LoreLibrary:
-    library = LoreLibrary(
-        str(analysis_md(args.data_dir)), str(enclaves_md(args.data_dir)), seed=DEFAULT_LORE_SEED
-    )
+    analysis, enclaves = analysis_md(args.data_dir), enclaves_md(args.data_dir)
+    for path in (analysis, enclaves):
+        if not path.is_file():
+            raise CliError(
+                f"file not found: {path}\n"
+                "For the lore data, point --data-dir (or FANTASY_LORE_DATA_DIR) at a folder "
+                "containing enclaves.md and ENCLAVE_ANALYSIS.md."
+            )
+    library = LoreLibrary(str(analysis), str(enclaves), seed=DEFAULT_LORE_SEED)
     library.build()
     return library
 
 
-def _print_places_by_type(places: list[Place]) -> None:
+def _print_places_by_type(places: list[Place], languages: list[Language]) -> None:
     by_type: dict[str, list[Place]] = {}
     for place in places:
         by_type.setdefault(place.place_type.value, []).append(place)
     for ptype in sorted(by_type):
         group = by_type[ptype]
         print(f"\n{ptype.upper()} ({len(group)})")
-        for place in sorted(group, key=lambda p: p.name):
-            print(f"  - {place.name}")
+        for place in sorted(group, key=lambda p: p.name.en):
+            print(f"  - {' / '.join(place.name.get(lang) for lang in languages)}")
+
+
+def _summary(library: LoreLibrary, lang: str) -> str:
+    return library.summary(None if lang == "both" else Language(lang))
 
 
 def cmd_lore_build(args: argparse.Namespace) -> int:
@@ -207,7 +260,7 @@ def cmd_lore_build(args: argparse.Namespace) -> int:
     out.mkdir(parents=True, exist_ok=True)
     library.export_json(str(out / "enclave_lore.json"))
     library.export_markdown(str(out / "enclave_lore.md"))
-    print(library.summary())
+    print(_summary(library, args.lang))
     print(f"\nBuild complete: {out}")
     return 0
 
@@ -220,44 +273,49 @@ def cmd_lore_list(args: argparse.Namespace) -> int:
     if args.json:
         data = {
             "total": len(places),
-            "places": [
-                {"name": p.name, "type": p.place_type.value, "enclave_type": p.enclave_type}
-                for p in places
-            ],
+            "places": [place_to_dict(p, with_lore=False) for p in places],
         }
         print(json.dumps(data, indent=2, ensure_ascii=False))
     else:
-        _print_places_by_type(places)
+        _print_places_by_type(places, _languages(args.lang))
     return 0
 
 
 def cmd_lore_search(args: argparse.Namespace) -> int:
-    query = args.query.lower()
-    results = [p for p in _build_library(args).all_places if query in p.name.lower()]
+    results = _build_library(args).find(args.query)
     if not results:
         print(f"No places found matching: {args.query}")
         return 0
+    languages = _languages(args.lang)
     print(f"\nFound {len(results)} place(s):\n")
     for place in results:
-        print(f"  - {place.name} ({place.place_type.value})")
-        print(f"    {place.lore[:80]}...\n")
+        print(
+            f"  - {' / '.join(place.name.get(lang) for lang in languages)} ({place.place_type.value})"
+        )
+        for lang in languages:
+            print(f"    [{lang.value}] {place.lore.get(lang)[:80]}...")
+        print()
     return 0
 
 
 def cmd_lore_show(args: argparse.Namespace) -> int:
-    wanted = args.name.lower()
-    for place in _build_library(args).all_places:
-        if place.name.lower() == wanted:
-            print(f"\n{'=' * 60}")
-            print(f"PLACE DETAILS: {place.name}")
-            print(f"{'=' * 60}\n")
-            print(f"Type: {place.place_type.value}")
-            print(f"Description: {place.description}")
-            print(f"Enclave Type: {place.enclave_type}")
-            print(f"Characteristics: {', '.join(place.related_characteristics)}")
-            print(f"\nLore:\n{place.lore}\n")
-            return 0
-    raise CliError(f"place not found: {args.name}")
+    place = _build_library(args).get(args.name)
+    if place is None:
+        raise CliError(f"place not found: {args.name}")
+    languages = _languages(args.lang)
+    print(f"\n{'=' * 60}")
+    print(f"PLACE DETAILS: {' / '.join(place.name.get(lang) for lang in languages)}")
+    print(f"{'=' * 60}\n")
+    print(f"Type: {place.place_type.value}")
+    print(f"Enclave Type: {place.enclave_type}")
+    for lang in languages:
+        label = "English" if lang is Language.EN else "Español"
+        print(f"\n--- {label} ---")
+        print(f"Description: {place.description.get(lang)}")
+        print(f"Characteristics: {', '.join(place.related_characteristics.get(lang))}")
+        print(f"Lore:\n{place.lore.get(lang)}")
+    print()
+    return 0
 
 
 def cmd_lore_export_type(args: argparse.Namespace) -> int:
@@ -269,15 +327,7 @@ def cmd_lore_export_type(args: argparse.Namespace) -> int:
     data = {
         "type": args.type,
         "count": len(places),
-        "places": [
-            {
-                "name": p.name,
-                "description": p.description,
-                "characteristics": p.related_characteristics,
-                "lore": p.lore,
-            }
-            for p in places
-        ],
+        "places": [place_to_dict(p) for p in places],
     }
     with open(args.file, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
@@ -286,7 +336,7 @@ def cmd_lore_export_type(args: argparse.Namespace) -> int:
 
 
 def cmd_lore_stats(args: argparse.Namespace) -> int:
-    print(_build_library(args).summary())
+    print(_summary(_build_library(args), args.lang))
     return 0
 
 
@@ -318,14 +368,9 @@ def main(argv: list[str] | None = None) -> int:
     except CliError as exc:
         print(f"Error: {exc}", file=sys.stderr)
         return exc.code
-    except FileNotFoundError as exc:
-        name = exc.filename if exc.filename else exc
-        print(
-            f"Error: file not found: {name}\n"
-            "For the lore data, point --data-dir (or FANTASY_LORE_DATA_DIR) at a folder "
-            "containing enclaves.md and ENCLAVE_ANALYSIS.md.",
-            file=sys.stderr,
-        )
+    except OSError as exc:
+        name = exc.filename if exc.filename else "a file"
+        print(f"Error: could not read or write {name}: {exc.strerror or exc}", file=sys.stderr)
         return 1
     except KeyboardInterrupt:
         return 130
@@ -336,8 +381,11 @@ def main(argv: list[str] | None = None) -> int:
 
 def run() -> None:
     """Console-script entry point (``fantasy-lore``)."""
+    # The Spanish lore has accents, ñ and ¿¡: write UTF-8 to the console, pipes and files
+    # whatever the Windows code page is.
+    for stream in (sys.stdout, sys.stderr):
+        reconfigure = getattr(stream, "reconfigure", None)
+        if reconfigure is not None:
+            reconfigure(encoding="utf-8")
     logging.basicConfig(level=logging.INFO, format="%(message)s")
-    reconfigure = getattr(sys.stdout, "reconfigure", None)
-    if reconfigure is not None:
-        reconfigure(encoding="utf-8")
     sys.exit(main())

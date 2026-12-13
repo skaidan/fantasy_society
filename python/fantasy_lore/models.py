@@ -3,6 +3,8 @@
 from dataclasses import dataclass, field
 from enum import Enum
 
+from .i18n import LocalizedText
+
 
 class SettlementType(Enum):
     """Supported settlement types"""
@@ -124,4 +126,5 @@ class Settlement:
 
     # Type-specific section (None for trading posts and villas)
     details: Details | None = None
-    lore: str = ""
+    # Narrative text in English and Spanish, written from the same dice rolls
+    lore: LocalizedText = field(default_factory=LocalizedText)

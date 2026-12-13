@@ -1,0 +1,81 @@
+==========================================================================================
+                                   ENCLAVE: Pueblo #648
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Pueblo
+  Semilla:                   6578
+  Ubicación:                 Valle - Tierras bajas protegidas
+  Tamaño:                    Grande
+  Antigüedad:                Longeva
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Agricultura - Cereales y cultivos
+  Afluencia de visitantes:   Muy baja - Aislamiento remoto
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Mixta - Varias culturas
+  Densidad de población:     Densa
+  Liderazgo:                 Consejo de ancianos
+  Fuerzas del orden:         Ninguna
+  Actitud:                   Neutral - Tolerante
+  Delincuencia:              Alta - Delincuencia común
+  Riqueza:                   Media
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (12):
+    - Herrero
+    - Escriba
+    - Tejedor
+    - Alquimista
+    - Curandero
+    - Calderero
+    - Alfarero
+    - Carpintero
+    - Panadero
+    - Cantero
+    - Sastre
+    - Artesano del cuero
+
+  Servicios (1):
+    - Posada
+
+  Lugares de culto (2):
+    - Templo
+    - Arboleda sagrada
+
+MODIFICADORES
+------------------------------------------------------------------------------------------
+  densidad de población: +0
+  adversidades: +0
+  delincuencia: -2
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Pueblo #648
+
+UBICACIÓN: Valle - Tierras bajas protegidas
+ANTIGÜEDAD: Longeva
+ESPECIALIDAD: Agricultura - Cereales y cultivos
+
+Este pueblo, de tamaño grande, vive sobre todo de la agricultura y de sus cereales y cultivos.
+En la comunidad conviven varias culturas. Las casas están muy juntas.
+La mayoría tiene lo suficiente para vivir. Sus gentes son neutrales y toleran a los forasteros.
+
+COMUNIDAD:
+- Liderazgo: Consejo de ancianos
+- Fuerzas del orden: Ninguna
+- Delincuencia: Alta - Delincuencia común
+- Riqueza de la población: Media
+- Actitud de la comunidad: Neutral - Tolerante
+
+ESTABLECIMIENTOS:
+Tiendas: herrero, escriba, tejedor, alquimista, curandero, calderero, alfarero, carpintero, panadero, cantero, sastre, artesano del cuero
+Servicios: posada
+Lugares de culto: templo, arboleda sagrada
+
+==========================================================================================
