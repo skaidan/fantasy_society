@@ -18,7 +18,6 @@ import pytest
 from fantasy_lore import EnclaveGenerator, SettlementType, district_lore, prose_en, prose_es
 from fantasy_lore import places as places_module
 from fantasy_lore.city_profile import load_city_profile
-from fantasy_lore.formatting import localized_name
 from fantasy_lore.i18n import Language, district_name, entry_text, translate
 from fantasy_lore.models import Entry, Settlement
 
@@ -223,8 +222,7 @@ def _places_missing(places, text: str, lang: Language) -> list[str]:
 def _check(s: Settlement, field: str, value: Any, text: str, lang: Language) -> list[str]:
     stype = s.settlement_type
     if field == "name":
-        shown = localized_name(s, lang)
-        return [] if _has(text, shown) else [repr(shown)]
+        return [] if _has(text, s.name) else [repr(s.name)]
     if field == "adversities":
         found = prose_en.adversity_phrase_en if lang is Language.EN else prose_es.adversity_phrase
         return [a for a in value if not _has(text, found(a))]

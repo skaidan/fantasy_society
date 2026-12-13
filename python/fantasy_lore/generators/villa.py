@@ -27,8 +27,6 @@ class VillaGenerator(SettlementGenerator):
     """Generate a Villa settlement - hybrid between Trading Post and Village"""
 
     settlement_type = SettlementType.VILLA
-    name_prefix = "Villa"
-    name_prefix_es = "Villa"
     name_range = (100, 999)
 
     def _basic_info(self) -> None:

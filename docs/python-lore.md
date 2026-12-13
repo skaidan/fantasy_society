@@ -53,10 +53,9 @@ del orden*, *lugar de culto*...
   ignores `--lang`. The interactive menu shows and exports both.
 - **Encoding**: the CLI writes UTF-8 to the console, to pipes and to `-o FILE`, whatever the
   Windows code page (`fantasy_lore.cli.run` reconfigures `stdout` and `stderr`).
-- **Names**: a generated name (`City #754`) reads naturally in Spanish (`Ciudad #754`); a name
-  given with `--name` is never translated. The Spanish name is derived from the type, so a
-  user name that looks exactly like a generated one (`"City #754"` for a city) is shown as
-  `Ciudad #754` in the Spanish report.
+- **Names**: a settlement's name is a proper name, the same in both languages (see
+  "Proper names" below); only the heading that states the type changes (`Village: Cindercot` /
+  `Pueblo: Cindercot`). A name given with `--name` or by a profile is never changed.
 - **Library**: `settlement.lore` is a `LocalizedText(en, es)`; `.get(Language.ES)` picks one.
   `settlement_summary` / `settlement_full(settlement, language=Language.EN)` produce the whole
   report in either language, and `export_to_text(settlement, language=None)` returns one
@@ -130,6 +129,11 @@ Every generator subclasses `SettlementGenerator` (`generators/base.py`), whose
    morale for fortifications).
 4. `_lore_en` and `_lore_es` - the narrative text in English and in Spanish, from the
    generated fields (no dice); the base class stores both in `settlement.lore`.
+
+After the profile is applied, and only when no name was given, the settlement is named from
+its type and its final location (see "Proper names"). The number that used to name it
+(`Village #754`) is still drawn from the dice and thrown away, so every other field of a given
+type and seed is exactly what it was.
 
 The dice tables are module-level constants in `fantasy_lore/tables.py`
 (`CITY_LOCATION`, `COMMON_CRIME_RATE`, ...); `generators/GENERATORS` maps each
@@ -218,7 +222,7 @@ In Python the same data is `settlement.details`, one of `VillageDetails`,
 ```json
 {
   "settlement_type": "village",
-  "name": "Village #237",
+  "name": "Cindercot",
   "seed": 1,
   "location": {"label": "Desert", "description": "Arid lands"},
   "age": {"label": "Recent", "description": ""},
@@ -226,11 +230,29 @@ In Python the same data is `settlement.details`, one of `VillageDetails`,
   "shops": ["Baker", "Tailor"],
   "modifiers": {"density": -5, "adversity": -4},
   "details": {"adversities": [], "adversities_count": 0},
-  "lore": {"en": "Village: Village #237\n...", "es": "Pueblo #237\n..."}
+  "lore": {"en": "Village: Cindercot\n...", "es": "Pueblo: Cindercot\n..."}
 }
 ```
 
 (abbreviated: the real output has every field.)
+
+### Proper names
+
+A settlement with no name gets an invented one (`fantasy_lore/names.py`): `Heronthorpe` (a
+village), `Fernminster` (a city), `Thesselora` (a capital), `Skarnhold` (a fortification). Each
+name is one ASCII word built from an invented root or a plain word (`Skarn`, `Heron`) and an
+ending that tells the place (`-haven`, `-crag`, `-dune`) or the kind of settlement (`-wick`,
+`-hold`, `-minster`). Every label of the six location tables maps to a theme, so a name never
+suggests a place the settlement is not in (no harbour in a desert), fortifications always end
+like a fortress and trading posts mostly like a post. The roots are a short list chosen by ear,
+so a batch of 1,000 settlements of one type repeats some names (10% to 20%).
+
+- The name has its own random stream, `derived_rng(seed, "names:<type>")` (`dice.py`, built from
+  the whole SHA-256 of the text, unlike `seed_from_text`). Choosing it draws no dice.
+- Upgrade note: the same type and seed keeps all its data (shops, location, lore facts...) but
+  gets a new name, so the lore text and the golden files change.
+- A name given by the user or by a city profile is kept as it is, in both languages.
+- Names written to a file by the interactive menu are ASCII-safe (`file_stem`).
 
 ### The lore tells every field
 
@@ -265,6 +287,42 @@ district called X" / "Otro distrito llamado X". The variant is chosen by countin
 the first unused sentence of the type and wealth, preferring a different shape from the previous
 paragraph, so neighbours differ and the English and Spanish texts use the same variants. A
 settlement without districts shows no section.
+
+### Notable places
+
+`Settlement.notable_places` holds a few of the settlement's shops, services and worship places
+as places with a proper name, a trait and a short story. Each is a `NotablePlace` with `kind`
+(the canonical entry, `"Tavern"`), `group` (`"shop"`, `"service"` or `"worship"`) and `name`,
+`trait` and `story` as `LocalizedText` (English and Spanish, the same pair). They are exported
+in the JSON.
+
+- **Own random stream.** They are chosen with `derived_rng(seed, "places")`, after the profile
+  is applied and only from the final lists, so a map with no tavern never has a notable one, and
+  no other field depends on them (the `*.vars.txt` goldens do not list the new field). The lore
+  draws no dice.
+- **How many:** village 2, trading post 2, fortification 2, villa 3, city 5, capital 6, or fewer
+  if the lists do not have enough families. With 3 or more a worship place is included when
+  there is one, and two places never share a family (a tavern and an inn do; a blacksmith and
+  blacksmiths do not). A plural entry such as "Shrines" gives one place. No place gives an empty
+  list and no section.
+- **Families.** `places.ENTRIES` maps every entry of every shop, service and worship table to a
+  family (tavern, inn, smith, healer, temple, shrine, grove, bank, scribe, library, mage, stables,
+  travel, food, stores, craft, guards, intrigue) and to the phrase that says what it is.
+  `places.NEVER_NOTABLE` lists the entries that are not a place or a business, each with its
+  reason ("Temple District", "Holy Orders"...). A test checks both against the tables.
+- **Names** (`places_names.py`) are common words, built from nouns with their gender and
+  adjectives with both Spanish forms, so the agreement is right ("The Drunken Stag" / "El Ciervo
+  Borracho", "The Three Crows" / "Los Tres Cuervos"). Temples and shrines are named with the kind
+  ("Shrine of the Three Candles" / "Santuario de las Tres Velas"). Names do not repeat within a
+  settlement. Spanish names have no quotes.
+- **Traits and stories** (`places_text.py`) are pairs written for each family: at least 12
+  traits and 12 stories for the six common ones and 8 for the others. They tell only about the
+  place and never about the settlement (size, wealth, water, walls, war, age, roads, other
+  establishments, guards), and name people only by role, so any trait goes with any story.
+- **The lore** has a NOTABLE PLACES / LUGARES DESTACADOS section after the lists of shops,
+  services and worship (in the fortification, after its services and before the overview), with
+  one paragraph per place separated by blank lines; the full report lists them in its data part.
+  The library of kinds of places (`fantasy-lore lore`) is unchanged.
 
 ## City profiles
 
@@ -308,7 +366,7 @@ fantasy-lore generate --profile underhill-profile.json --format json
     map has either, the location is one of the matching entries; if it has neither, those
     entries are excluded. A location that fits is kept; otherwise the replacement is picked
     from the position of the rolled entry, so no extra dice roll is consumed. (With a profile
-    the number of an automatic name is drawn even when the name is given, for the same reason.)
+    the number that used to name the settlement is drawn even when the name is given, for the same reason.)
 - Districts are stored for every type in `Settlement.districts` and narrated in the lore of
   every type (see "Districts").
 
