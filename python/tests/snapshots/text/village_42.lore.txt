@@ -4,13 +4,14 @@ LOCATION: Forest - Woodland resources
 AGE: Recent
 SPECIALTY: Crafting - Artisan goods
 
-This tiny village is focused on crafting - artisan goods. 
-The community is diverse - many different backgrounds and very sparse.
-The settlement is impoverished and known to be hostile - suspicious of outsiders.
+This tiny village lives mostly from crafts and produces artisan goods.
+The community is diverse and brings together many different backgrounds. Houses stand far apart from one another.
+Most people live in destitution. The villagers are hostile and suspicious of outsiders.
 
-Challenges: The village has faced 1 adversity/adversities: Incursion - External attack (Moderate).
+The village has suffered 1 adversity: a moderate incursion, an external attack.
 
 COMMUNITY:
+- Visitor Flow: Very Low - Remote isolation
 - Leadership: Charismatic leader
 - Law Enforcement: Local watch
 - Crime Rate: Low - Infrequent crime

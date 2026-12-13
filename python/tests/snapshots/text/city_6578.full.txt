@@ -88,6 +88,7 @@ LOCATION: Crossroads
 AGE: Old
 GOVERNMENT: Republic
 SIZE: Large Urban Center
+SPECIALTY: Trade Hub - Major commerce
 
 This large city is divided into 6 distinct districts:
 
@@ -99,6 +100,7 @@ This large city is divided into 6 distinct districts:
   - Craftsman District: Medium, Poor
 
 COMMUNITY:
+- Visitor Flow: Very High - Major destination
 - Demographics: Mixed
 - Population Density: High - Urban density
 - Law Enforcement: Moderate
@@ -110,7 +112,7 @@ MAJOR LANDMARKS:
 Gates, Academy, Library
 
 ESTABLISHMENTS:
-Shops: Carpenter, Armor Smith, Potter, Bank, Library, Herbalist, Tailor, Weaver, Scribe, Tavern... and many more
+Shops: Carpenter, Armor Smith, Potter, Bank, Library, Herbalist, Tailor, Weaver, Scribe, Tavern, Alchemist, Butcher, Tinker, Blacksmith, Baker, Leatherworker, Inn, Mason, Stables, Jeweler
 Services: Healers, Mages Guild, Stables, Blacksmith, Caravan Master, Guides, Banking, Information Broker
 Worship: Shrines, Altars, Sacred Sites, Great Temple, Cathedral
 

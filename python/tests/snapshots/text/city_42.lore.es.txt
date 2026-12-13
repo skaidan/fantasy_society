@@ -4,6 +4,7 @@ UBICACIÓN: Bosque
 ANTIGÜEDAD: Joven
 GOBIERNO: Oligarquía
 TAMAÑO: Gran centro urbano
+ESPECIALIDAD: Centro militar - Guarnición estratégica
 
 Esta gran ciudad se divide en 4 distritos diferenciados:
 
@@ -13,6 +14,7 @@ Esta gran ciudad se divide en 4 distritos diferenciados:
   - Barrio de los templos: población pequeña, carácter acomodado
 
 COMUNIDAD:
+- Afluencia de visitantes: Muy alta - Destino de primer orden
 - Demografía: Homogénea
 - Densidad de población: Alta - Densidad urbana
 - Fuerzas del orden: Abrumadoras
@@ -24,6 +26,6 @@ LUGARES EMBLEMÁTICOS:
 puentes, academia, gran templo, monumentos
 
 ESTABLECIMIENTOS:
-Tiendas: carpintero, escriba, librería, joyero, carnicero, herrero, alfarero, alquimista, panadero, cantero... y muchas más
+Tiendas: carpintero, escriba, librería, joyero, carnicero, herrero, alfarero, alquimista, panadero, cantero, herborista, calderero, tejedor, artesano del cuero, banco, sastre, posada, fabricante de armaduras, taberna, establos
 Servicios: guías, establos, herrero, gremio de magos, alquiler de guardias, maestro de caravanas, curanderos, servicios bancarios
 Lugares de culto: catedral, gran templo, altares, santuarios, lugares sagrados

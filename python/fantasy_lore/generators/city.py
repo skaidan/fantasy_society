@@ -134,12 +134,14 @@ LOCATION: {self.settlement.location}
 AGE: {self.settlement.age}
 GOVERNMENT: {self.settlement.leadership}
 SIZE: Large Urban Center
+SPECIALTY: {self.settlement.specialty}
 
 This large city is divided into {len(self.settlement.districts)} distinct districts:
 
 {district_desc}
 
 COMMUNITY:
+- Visitor Flow: {self.settlement.visitor_flow}
 - Demographics: {self.settlement.demographics}
 - Population Density: {self.settlement.population_density}
 - Law Enforcement: {self.settlement.law_enforcement}
@@ -151,7 +153,7 @@ MAJOR LANDMARKS:
 {", ".join(self.details.landmarks)}
 
 ESTABLISHMENTS:
-Shops: {", ".join(self.settlement.shops[:10])}... and many more
+Shops: {self._names(self.settlement.shops)}
 Services: {self._names(self.settlement.services)}
 Worship: {self._names(self.settlement.worship_places)}
         """.strip()
@@ -174,12 +176,14 @@ UBICACIÓN: {self._es(s.location, "location")}
 ANTIGÜEDAD: {self._es(s.age, "age")}
 GOBIERNO: {self._es(s.leadership, "leadership")}
 TAMAÑO: Gran centro urbano
+ESPECIALIDAD: {self._es(s.specialty, "specialty")}
 
 Esta gran ciudad se divide en {len(s.districts)} distritos diferenciados:
 
 {district_desc}
 
 COMUNIDAD:
+- Afluencia de visitantes: {self._es(s.visitor_flow, "visitor_flow")}
 - Demografía: {self._es(s.demographics, "demographics")}
 - Densidad de población: {self._es(s.population_density, "population_density")}
 - Fuerzas del orden: {self._es(s.law_enforcement, "law_enforcement")}
@@ -191,6 +195,6 @@ LUGARES EMBLEMÁTICOS:
 {", ".join(self._es_items(d.landmarks, "landmark"))}
 
 ESTABLECIMIENTOS:
-Tiendas: {", ".join(self._es_items(s.shops[:10], "shop"))}... y muchas más
+Tiendas: {self._names_es(self._es_items(s.shops, "shop"))}
 Servicios: {self._names_es(self._es_items(s.services, "service"))}
 Lugares de culto: {self._names_es(self._es_items(s.worship_places, "worship"))}""".strip()

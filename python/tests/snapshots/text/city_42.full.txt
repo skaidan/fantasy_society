@@ -87,6 +87,7 @@ LOCATION: Forest
 AGE: Young
 GOVERNMENT: Oligarchy
 SIZE: Large Urban Center
+SPECIALTY: Military Center - Strategic garrison
 
 This large city is divided into 4 distinct districts:
 
@@ -96,6 +97,7 @@ This large city is divided into 4 distinct districts:
   - Temple Quarter: Small, Rich
 
 COMMUNITY:
+- Visitor Flow: Very High - Major destination
 - Demographics: Homogeneous
 - Population Density: High - Urban density
 - Law Enforcement: Overwhelming
@@ -107,7 +109,7 @@ MAJOR LANDMARKS:
 Bridges, Academy, Grand Temple, Monuments
 
 ESTABLISHMENTS:
-Shops: Carpenter, Scribe, Library, Jeweler, Butcher, Blacksmith, Potter, Alchemist, Baker, Mason... and many more
+Shops: Carpenter, Scribe, Library, Jeweler, Butcher, Blacksmith, Potter, Alchemist, Baker, Mason, Herbalist, Tinker, Weaver, Leatherworker, Bank, Tailor, Inn, Armor Smith, Tavern, Stables
 Services: Guides, Stables, Blacksmith, Mages Guild, Guard Hire, Caravan Master, Healers, Banking
 Worship: Cathedral, Great Temple, Altars, Shrines, Sacred Sites
 
