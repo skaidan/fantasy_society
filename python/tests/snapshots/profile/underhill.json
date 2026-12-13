@@ -1,0 +1,203 @@
+{
+  "settlement_type": "villa",
+  "name": "Underhill",
+  "seed": 12345,
+  "location": {
+    "label": "Coast",
+    "description": ""
+  },
+  "age": {
+    "label": "Established",
+    "description": ""
+  },
+  "specialty": {
+    "label": "Craft",
+    "description": "Artisan production"
+  },
+  "visitor_flow": {
+    "label": "Low",
+    "description": "Occasional visitors"
+  },
+  "condition": {
+    "label": "",
+    "description": ""
+  },
+  "size": {
+    "label": "Medium",
+    "description": ""
+  },
+  "demographics": {
+    "label": "Diverse",
+    "description": ""
+  },
+  "attitude": {
+    "label": "Neutral",
+    "description": ""
+  },
+  "population_density": {
+    "label": "Dense",
+    "description": ""
+  },
+  "leadership": {
+    "label": "Council",
+    "description": ""
+  },
+  "law_enforcement": {
+    "label": "Professional guard",
+    "description": ""
+  },
+  "crime_rate": {
+    "label": "Low",
+    "description": ""
+  },
+  "wealth": {
+    "label": "Prosperous",
+    "description": ""
+  },
+  "shops": [
+    "Weaver",
+    "Carpenter",
+    "Potter",
+    "Bank",
+    "Jeweler",
+    "Tinker",
+    "Healer",
+    "Leatherworker",
+    "Tailor",
+    "Tavern"
+  ],
+  "services": [
+    "Stables"
+  ],
+  "worship_places": [
+    "Shrine"
+  ],
+  "modifiers": {},
+  "districts": [
+    {
+      "name": "Green Mire",
+      "population": "Medium",
+      "character": "Moderate",
+      "id": "district_0",
+      "type": "mixed",
+      "inhabitants": 174
+    },
+    {
+      "name": "Fortress",
+      "population": "Small",
+      "character": "Moderate",
+      "id": "district_1",
+      "type": "administrative",
+      "inhabitants": 5
+    },
+    {
+      "name": "Iron Court",
+      "population": "Large",
+      "character": "Rich",
+      "id": "district_2",
+      "type": "noble",
+      "inhabitants": 545
+    },
+    {
+      "name": "Downkey Water",
+      "population": "Large",
+      "character": "Moderate",
+      "id": "district_3",
+      "type": "mixed",
+      "inhabitants": 513
+    },
+    {
+      "name": "Wine Shade",
+      "population": "Large",
+      "character": "Moderate",
+      "id": "district_4",
+      "type": "mixed",
+      "inhabitants": 667
+    },
+    {
+      "name": "Cherry Fair",
+      "population": "Small",
+      "character": "Moderate",
+      "id": "district_5",
+      "type": "merchant",
+      "inhabitants": 20
+    },
+    {
+      "name": "Low Pass",
+      "population": "Small",
+      "character": "Moderate",
+      "id": "district_6",
+      "type": "mixed",
+      "inhabitants": 133
+    },
+    {
+      "name": "Greyway Road",
+      "population": "Medium",
+      "character": "Moderate",
+      "id": "district_7",
+      "type": "mixed",
+      "inhabitants": 485
+    },
+    {
+      "name": "West Underhill",
+      "population": "Large",
+      "character": "Moderate",
+      "id": "district_8",
+      "type": "mixed",
+      "inhabitants": 689
+    },
+    {
+      "name": "North Docks",
+      "population": "Small",
+      "character": "Moderate",
+      "id": "district_9",
+      "type": "merchant",
+      "inhabitants": 83
+    },
+    {
+      "name": "Deep Docks",
+      "population": "Small",
+      "character": "Moderate",
+      "id": "district_10",
+      "type": "merchant",
+      "inhabitants": 47
+    },
+    {
+      "name": "The Forge",
+      "population": "Medium",
+      "character": "Moderate",
+      "id": "district_11",
+      "type": "craftsman",
+      "inhabitants": 184
+    },
+    {
+      "name": "North Docks",
+      "population": "Medium",
+      "character": "Moderate",
+      "id": "district_12",
+      "type": "merchant",
+      "inhabitants": 431
+    },
+    {
+      "name": "Noon Docks",
+      "population": "Medium",
+      "character": "Moderate",
+      "id": "district_13",
+      "type": "merchant",
+      "inhabitants": 185
+    },
+    {
+      "name": "Blue Bank",
+      "population": "Large",
+      "character": "Moderate",
+      "id": "district_14",
+      "type": "mixed",
+      "inhabitants": 804
+    }
+  ],
+  "details": null,
+  "lore": {
+    "en": "Villa: Underhill\n\nLOCATION: Coast\nAGE: Established\nSPECIALTY: Craft - Artisan production\n\nThis medium villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nCOMMUNITY:\n- Demographics: Diverse\n- Population Density: Dense\n- Leadership: Council\n- Law Enforcement: Professional guard\n- Crime Rate: Low\n- Wealth: Prosperous\n- Attitude: Neutral\n\nESTABLISHMENTS:\nShops: Weaver, Carpenter, Potter, Bank, Jeweler, Tinker, Healer, Leatherworker, Tailor, Tavern\nServices: Stables\nWorship: Shrine",
+    "es": "Villa: Underhill\n\nUBICACIÓN: Costa\nANTIGÜEDAD: Consolidada\nESPECIALIDAD: Artesanía - Producción artesanal\n\nEsta villa, de tamaño mediano, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.\n\nCOMUNIDAD:\n- Demografía: Diversa\n- Densidad de población: Densa\n- Liderazgo: Consejo\n- Fuerzas del orden: Guardia profesional\n- Delincuencia: Baja\n- Riqueza: Próspera\n- Actitud: Neutral\n\nESTABLECIMIENTOS:\nTiendas: tejedor, carpintero, alfarero, banco, joyero, calderero, curandero, artesano del cuero, sastre, taberna\nServicios: establos\nLugares de culto: santuario"
+  }
+}

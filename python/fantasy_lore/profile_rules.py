@@ -8,7 +8,7 @@ profile, and the lore (written afterwards) tells the corrected story.
 
 from . import tables
 from .city_profile import CityProfile
-from .models import District, Entry, Settlement, SettlementType
+from .models import District, Entry, FortificationDetails, Settlement, SettlementType
 
 _WEALTH_TO_CHARACTER = {"wealthy": "Rich", "moderate": "Moderate", "poor": "Poor"}
 
@@ -34,8 +34,12 @@ TAVERN_LIKE = frozenset({"Tavern"})
 
 def apply_profile(settlement: Settlement, profile: CityProfile) -> None:
     """Override ``settlement`` with what the map says (in place)."""
-    settlement.districts = districts_from_profile(profile)
+    if profile.districts:  # a map with no districts says nothing about them: keep the rolled ones
+        settlement.districts = districts_from_profile(profile)
     settlement.worship_places = settlement.worship_places[: profile.count("temple")]
+    if isinstance(settlement.details, FortificationDetails) and not profile.count("temple"):
+        support = settlement.details.support_features
+        settlement.details.support_features = [f for f in support if f != "Chapel"]
 
     missing = _missing(profile)
     settlement.services = [s for s in settlement.services if s not in missing]

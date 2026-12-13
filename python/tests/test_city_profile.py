@@ -349,7 +349,11 @@ def test_unconstrained_fields_equal_those_without_a_profile(stype):
                 system.generate_settlement(stype, seed=seed, profile=profile)
             )
             for key in free:
-                if key not in CONSTRAINED:
+                if key == "details" and free[key] and "support_features" in free[key]:
+                    # a fortification loses its chapel when the map has no temple
+                    rest = {k: v for k, v in free[key].items() if k != "support_features"}
+                    assert {k: v for k, v in mapped[key].items() if k != "support_features"} == rest
+                elif key not in CONSTRAINED:
                     assert mapped[key] == free[key], (stype, seed, key)
 
 
@@ -435,3 +439,121 @@ def test_lore_of_fortification_without_worship_or_provisions():
         if not s.services and not s.shops:
             assert "no services or shops" in s.lore.en
             assert "no cuenta con servicios" in s.lore.es
+
+
+# -- review fixes ----------------------------------------------------------------
+
+
+def test_a_map_without_districts_keeps_the_rolled_ones():
+    system = EnclaveGenerator()
+    free = system.generate_settlement(SettlementType.CITY, seed=3)
+    mapped = system.generate_settlement(SettlementType.CITY, seed=3, profile=make(districts=[]))
+    assert mapped.districts == free.districts and free.districts
+    assert f"divided into {len(free.districts)} distinct districts" in mapped.lore.en
+    villa = system.generate_settlement(SettlementType.VILLA, seed=3, profile=make(districts=[]))
+    assert villa.districts == []
+
+
+def test_a_fortification_without_temples_has_no_chapel():
+    system = EnclaveGenerator()
+    seen_chapel = False
+    for seed in range(1, 80):
+        free = system.generate_settlement(SettlementType.FORTIFICATION, seed=seed)
+        s = system.generate_settlement(
+            SettlementType.FORTIFICATION, seed=seed, profile=make(temple=0)
+        )
+        kept = system.generate_settlement(
+            SettlementType.FORTIFICATION, seed=seed, profile=make(temple=2)
+        )
+        assert "Chapel" not in s.details.support_features
+        assert s.details.support_features == [
+            f for f in free.details.support_features if f != "Chapel"
+        ]
+        assert kept.details.support_features == free.details.support_features
+        seen_chapel |= "Chapel" in free.details.support_features
+        assert "chapel" not in s.lore.en.lower() and "capilla" not in s.lore.es.lower()
+    assert seen_chapel
+
+
+def test_fortification_lore_with_no_support_features():
+    system = EnclaveGenerator()
+    s = system.generate_settlement(SettlementType.FORTIFICATION, seed=1, profile=make(temple=0))
+    s.details.support_features = []
+    from fantasy_lore.dice import DiceRoller
+    from fantasy_lore.generators import GENERATORS
+
+    generator = GENERATORS[SettlementType.FORTIFICATION](DiceRoller(seed=1))
+    generator.settlement, generator.details = s, s.details
+    generator.name_es, generator.auto_name = s.name, False
+    en, es = generator._lore_en(), generator._lore_es()
+    assert "for defensive operations.\n" in en and "supplemented" not in en
+    assert "defensivas.\n" in es and "además de" not in es
+
+
+def test_the_script_check_reports_every_failure():
+    import importlib.util
+
+    path = Path(__file__).resolve().parents[2] / "scripts" / "check_profile_integration.py"
+    spec = importlib.util.spec_from_file_location("check_profile_integration", path)
+    assert spec and spec.loader
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+
+    profile = raw()
+    settlement = settlement_to_dict(
+        EnclaveGenerator().generate_settlement(profile=parse_city_profile(profile))
+    )
+    assert module.check(profile, settlement) == []
+
+    def broken(**changes):
+        data = copy.deepcopy(settlement)
+        data.update(changes)
+        return module.check(profile, data)
+
+    assert any("name" in p for p in broken(name="Other"))
+    assert any("district names" in p for p in broken(districts=[]))
+    assert any(
+        "district ids" in p
+        for p in broken(districts=[{**d, "id": "x"} for d in settlement["districts"]])
+    )
+    assert any("worship" in p for p in broken(worship_places=["Shrine"] * 13))
+    no_inn = copy.deepcopy(profile)
+    no_inn["buildings"].pop("inn")
+    for item in ("Inn", "Grand Inns", "Lodging"):
+        data = {**settlement, "services": [item]}
+        assert any("inn" in p for p in module.check(no_inn, data)), item
+    no_tavern = copy.deepcopy(profile)
+    no_tavern["buildings"].pop("tavern")
+    assert any("tavern" in p for p in module.check(no_tavern, {**settlement, "shops": ["Tavern"]}))
+    assert any("location" in p for p in broken(location={"label": "Desert", "description": ""}))
+    dry = copy.deepcopy(profile)
+    dry["features"].update(river=False, water=False)
+    assert any("location" in p for p in module.check(dry, settlement))
+    assert any("empty lore" in p for p in broken(lore={"en": "", "es": "x"}))
+
+
+# -- goldens ---------------------------------------------------------------------
+
+GOLDEN_DIR = Path(__file__).parent / "snapshots" / "profile"
+
+
+def test_underhill_profile_goldens():
+    import os
+
+    system = EnclaveGenerator()
+    s = system.generate_settlement(profile=load_city_profile(PROFILE_DIR / "underhill.json"))
+    outputs = {
+        "underhill.json": system.export_to_json(s),
+        "underhill.full.txt": settlement_full(s, Language.EN),
+        "underhill.full.es.txt": settlement_full(s, Language.ES),
+    }
+    for name, text in outputs.items():
+        text = text.replace("\r\n", "\n")
+        path = GOLDEN_DIR / name
+        if os.environ.get("UPDATE_SNAPSHOTS") == "1":
+            GOLDEN_DIR.mkdir(parents=True, exist_ok=True)
+            with open(path, "w", encoding="utf-8", newline="\n") as f:
+                f.write(text)
+            continue
+        assert path.exists(), f"{name} is missing; run with UPDATE_SNAPSHOTS=1"
+        assert text == path.read_text(encoding="utf-8").replace("\r\n", "\n"), name

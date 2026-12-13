@@ -1,0 +1,90 @@
+==========================================================================================
+                                    ENCLAVE: Underhill
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Villa
+  Semilla:                   12345
+  Ubicación:                 Costa
+  Tamaño:                    Mediano
+  Antigüedad:                Consolidada
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Artesanía - Producción artesanal
+  Afluencia de visitantes:   Baja - Visitantes ocasionales
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Diversa
+  Densidad de población:     Densa
+  Liderazgo:                 Consejo
+  Fuerzas del orden:         Guardia profesional
+  Actitud:                   Neutral
+  Delincuencia:              Baja
+  Riqueza:                   Próspera
+
+DISTRITOS
+------------------------------------------------------------------------------------------
+    - Green Mire: población mediana, carácter moderado
+    - Fortress: población pequeña, carácter moderado
+    - Iron Court: población grande, carácter acomodado
+    - Downkey Water: población grande, carácter moderado
+    - Wine Shade: población grande, carácter moderado
+    - Cherry Fair: población pequeña, carácter moderado
+    - Low Pass: población pequeña, carácter moderado
+    - Greyway Road: población mediana, carácter moderado
+    - West Underhill: población grande, carácter moderado
+    - North Docks: población pequeña, carácter moderado
+    - Deep Docks: población pequeña, carácter moderado
+    - The Forge: población mediana, carácter moderado
+    - North Docks: población mediana, carácter moderado
+    - Noon Docks: población mediana, carácter moderado
+    - Blue Bank: población grande, carácter moderado
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (10):
+    - Tejedor
+    - Carpintero
+    - Alfarero
+    - Banco
+    - Joyero
+    - Calderero
+    - Curandero
+    - Artesano del cuero
+    - Sastre
+    - Taberna
+
+  Servicios (1):
+    - Establos
+
+  Lugares de culto (1):
+    - Santuario
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Villa: Underhill
+
+UBICACIÓN: Costa
+ANTIGÜEDAD: Consolidada
+ESPECIALIDAD: Artesanía - Producción artesanal
+
+Esta villa, de tamaño mediano, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.
+
+COMUNIDAD:
+- Demografía: Diversa
+- Densidad de población: Densa
+- Liderazgo: Consejo
+- Fuerzas del orden: Guardia profesional
+- Delincuencia: Baja
+- Riqueza: Próspera
+- Actitud: Neutral
+
+ESTABLECIMIENTOS:
+Tiendas: tejedor, carpintero, alfarero, banco, joyero, calderero, curandero, artesano del cuero, sastre, taberna
+Servicios: establos
+Lugares de culto: santuario
+
+==========================================================================================

@@ -80,8 +80,8 @@ output stays exactly as it is today.
 |---|---|
 | `settlement_type` | Chosen from the population unless given (see below) |
 | `name` | From the profile |
-| `districts` (top level, every type) | One per profile district, same order; `wealth` maps to `character` (wealthy → Rich, moderate → Moderate, poor → Poor), population relative to the mean to Small (< 0.5x) / Medium / Large (> 1.5x); keeps `id`, `type` and `inhabitants` |
-| `worship_places` | Count limited by the number of temples; none if the map has none |
+| `districts` (top level, every type) | One per profile district (a profile with no districts keeps the rolled ones), same order; `wealth` maps to `character` (wealthy → Rich, moderate → Moderate, poor → Poor), population relative to the mean to Small (< 0.5x) / Medium / Large (> 1.5x); keeps `id`, `type` and `inhabitants` |
+| `worship_places` | Count limited by the number of temples; none if the map has none. A fortification's rolled `Chapel` support feature is also dropped when there is no temple |
 | `services`, `shops` | Inn-like entries only if the map has inns, Tavern only if it has taverns |
 | `location` | River entries need `features.river`, coast entries `features.water`; with water on the map only matching entries are chosen, without it they are excluded. Chosen from the same roll, no extra draw |
 | Everything else | Rolled on the tables, as today |
