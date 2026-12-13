@@ -95,6 +95,27 @@ STEP 3: ESTABLISHMENTS
     - Archives
     - Ministry Buildings
 
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Cold Nail (Armor Smith)
+      The smith charges by weight for iron and by silence for repairs, giving a discount to customers who do not complain.
+      The smith's grandfather once forged a bell for a hall that never paid, and kept it; it still rings under the rafters when the wind is right.
+    - The Careful Seal (Bank)
+      A tall clock ticks loudly in the hall, and customers say it is set five minutes slow so that no one feels rushed.
+      The founder started with a single purse and a reputation for returning more than was lent, and the first ledger still lies open on the counter.
+    - The Nine Herbs (Herbalist)
+      The windows are covered in paper cut into small stars, so the light falls in speckles on the floor.
+      A patient once left a sealed letter 'to be opened when I am forgotten,' and it sits unopened in a drawer.
+    - The Weary Wagon (Inn)
+      The beams are hung with dried herbs and old keys, and guests are asked to add one of their own.
+      It is said that the house once sheltered a stranger who left a seed in the garden, and the tree that grew from it bears fruit no one can name.
+    - The Wandering Cauldron (Mage Shop)
+      Visitors are asked to leave their rings at the door, in a dish that is never emptied.
+      A customer once paid in full for a charm that, he insisted, never worked, and has come back every year since to complain.
+    - Cathedral of the Patient Rain (Grand Cathedral)
+      Hymns are sung without instruments, and a dropped note is greeted with a gentle laugh rather than a frown.
+      A choir that once quarrelled so badly it split in two now sings the same hymn from opposite ends of the hall, and the echo between them is considered holy.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Capital: Narvbourne
@@ -127,5 +148,18 @@ COMMERCE & SERVICES:
 Shops & Traders: Armor Smith, Baker, Bank, Blacksmith, Butcher, Carpenter, Herbalist, Inn, Jeweler, Leatherworker, Library, Mason, Potter, Scribe, Stables, Tailor, Tavern, Tinker, Weaver, Alchemist, Mage Shop, Artificer
 Services: Grand Inns, Stables, Master Healers, Banking Houses, Blacksmiths, Guard Companies, Information Network, Caravan Master, Mages Guild, Thieves Den, Scholars
 Worship Sites: Grand Cathedral, Temple District, Sacred Temples, Shrines, Altars, Monastic Communities, Holy Orders
+
+NOTABLE PLACES:
+The Cold Nail is an armorer's forge. The smith charges by weight for iron and by silence for repairs, giving a discount to customers who do not complain. The smith's grandfather once forged a bell for a hall that never paid, and kept it; it still rings under the rafters when the wind is right.
+
+Visitors will hear of The Careful Seal, a bank. A tall clock ticks loudly in the hall, and customers say it is set five minutes slow so that no one feels rushed. The founder started with a single purse and a reputation for returning more than was lent, and the first ledger still lies open on the counter.
+
+An herbalist's shop goes by the name of The Nine Herbs. The windows are covered in paper cut into small stars, so the light falls in speckles on the floor. A patient once left a sealed letter 'to be opened when I am forgotten,' and it sits unopened in a drawer.
+
+Then there is The Weary Wagon, an inn. The beams are hung with dried herbs and old keys, and guests are asked to add one of their own. It is said that the house once sheltered a stranger who left a seed in the garden, and the tree that grew from it bears fruit no one can name.
+
+The Wandering Cauldron, a mage's shop, deserves a mention. Visitors are asked to leave their rings at the door, in a dish that is never emptied. A customer once paid in full for a charm that, he insisted, never worked, and has come back every year since to complain.
+
+Cathedral of the Patient Rain is a place of worship. Hymns are sung without instruments, and a dropped note is greeted with a gentle laugh rather than a frown. A choir that once quarrelled so badly it split in two now sings the same hymn from opposite ends of the hall, and the echo between them is considered holy.
 
 ==========================================================================================

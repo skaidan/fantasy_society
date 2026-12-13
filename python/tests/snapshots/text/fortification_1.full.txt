@@ -60,6 +60,15 @@ STEP 3: ESTABLISHMENTS
   Support Features (1):
     - Chapel
 
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Red Bellows (Blacksmith)
+      The smith charges by weight for iron and by silence for repairs, giving a discount to customers who do not complain.
+      A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.
+    - The Patient Crate (Quartermaster)
+      A brass scale and a notched ruler hang at the door, and no one is exempt from being measured.
+      A shipment once arrived with a single extra crate nobody had ordered; it has been opened three times and always held something different.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Fortification: Durnwatch - Newly constructed towering bastion of power
@@ -82,6 +91,11 @@ Key facilities include the barracks, the armory, the training grounds, the watch
 
 SERVICES & AMENITIES:
 The garrison relies on its healer, armorer, tavern, blacksmith and quartermaster for essential needs. For spiritual comfort there is a chapel and a shrine.
+
+NOTABLE PLACES:
+The Red Bellows is a smithy. The smith charges by weight for iron and by silence for repairs, giving a discount to customers who do not complain. A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.
+
+Visitors will hear of The Patient Crate, a quartermaster's store. A brass scale and a notched ruler hang at the door, and no one is exempt from being measured. A shipment once arrived with a single extra crate nobody had ordered; it has been opened three times and always held something different.
 
 OVERVIEW:
 This castle represents an important military installation, struggling with manageable circumstances.

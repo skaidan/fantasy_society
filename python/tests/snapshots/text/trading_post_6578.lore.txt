@@ -19,3 +19,8 @@ ESTABLISHMENTS:
 Shops: Tavern, Butcher, Healer, Weaver, Carpenter, Mage's Tower, Bank, Scribe, Armor Smith, Mason, Jeweler, Leatherworker
 Services: Inn, Caravan Master, Healer
 Worship: Cult Location, Temple
+
+NOTABLE PLACES:
+The Calm Poppy is a healer's house. Bills are paid in whatever the patient can spare: a basket of eggs, a mended roof, a day of company. A ledger of every illness treated here is kept, but the pages are written in a cipher that only three people ever learned.
+
+Visitors will hear of The Humble Candle, a cult site. Small figures of clay, no bigger than a thumb, are left in rows on a ledge, each one a little different. Travellers believe a coin left here brings them home safely, and a small purse is emptied each year to pay for the upkeep of the place.

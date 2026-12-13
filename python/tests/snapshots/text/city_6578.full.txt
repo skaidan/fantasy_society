@@ -80,6 +80,24 @@ STEP 3: ESTABLISHMENTS
     - Academy
     - Library
 
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Long Lamp (Library)
+      Shelves climb to the ceiling, and a single ladder on wheels is shared by everyone who comes in.
+      A scholar who spent a season here bequeathed his entire notebook, and the keepers refuse to catalogue it so that it may never be called finished.
+    - The Nine Lanterns (Tavern)
+      Every chair has legs of a different length, and the regulars know which to take.
+      The house ale follows a recipe the first owner swore she bought from a stranger in exchange for a promise she never explained.
+    - The Fine Thimble (Mason)
+      A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most.
+      A fire once destroyed the shop's stock, and the neighbours came the next morning each carrying one thing for the maker to begin again.
+    - Shrine of the Open Candle (Shrines)
+      A faded cloth, tied around it each year, forms a thick band the colour of the seasons.
+      Once a year, the people nearby gather here to share a meal, and the first mouthful is always set aside for whoever is absent.
+    - Cathedral of the Gentle Harvest (Cathedral)
+      The air smells of beeswax and cold stone, and the priest speaks softly even outside the hours of service.
+      A thief once hid in the rafters overnight and left at dawn, leaving behind everything he had stolen elsewhere; the goods were returned to their owners.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 City: Nethfork
@@ -120,5 +138,16 @@ ESTABLISHMENTS:
 Shops: Carpenter, Armor Smith, Potter, Bank, Library, Herbalist, Tailor, Weaver, Scribe, Tavern, Alchemist, Butcher, Tinker, Blacksmith, Baker, Leatherworker, Inn, Mason, Stables, Jeweler
 Services: Healers, Mages Guild, Stables, Blacksmith, Caravan Master, Guides, Banking, Information Broker
 Worship: Shrines, Altars, Sacred Sites, Great Temple, Cathedral
+
+NOTABLE PLACES:
+The Long Lamp is a library. Shelves climb to the ceiling, and a single ladder on wheels is shared by everyone who comes in. A scholar who spent a season here bequeathed his entire notebook, and the keepers refuse to catalogue it so that it may never be called finished.
+
+Visitors will hear of The Nine Lanterns, a tavern. Every chair has legs of a different length, and the regulars know which to take. The house ale follows a recipe the first owner swore she bought from a stranger in exchange for a promise she never explained.
+
+A mason's yard goes by the name of The Fine Thimble. A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most. A fire once destroyed the shop's stock, and the neighbours came the next morning each carrying one thing for the maker to begin again.
+
+Then there is Shrine of the Open Candle. A faded cloth, tied around it each year, forms a thick band the colour of the seasons. Once a year, the people nearby gather here to share a meal, and the first mouthful is always set aside for whoever is absent.
+
+Cathedral of the Gentle Harvest deserves a mention. The air smells of beeswax and cold stone, and the priest speaks softly even outside the hours of service. A thief once hid in the rafters overnight and left at dawn, leaving behind everything he had stolen elsewhere; the goods were returned to their owners.
 
 ==========================================================================================

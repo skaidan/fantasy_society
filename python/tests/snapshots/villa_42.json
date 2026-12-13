@@ -73,9 +73,59 @@
   ],
   "modifiers": {},
   "districts": [],
+  "notable_places": [
+    {
+      "kind": "Healer",
+      "group": "shop",
+      "name": {
+        "en": "The White Herb",
+        "es": "La Hierba Blanca"
+      },
+      "trait": {
+        "en": "A brass scale on the counter weighs everything, even the keeper's tea, down to the last grain.",
+        "es": "Una balanza de latón sobre el mostrador pesa todo, hasta el té de la encargada, hasta el último grano."
+      },
+      "story": {
+        "en": "The keeper's mother refused to charge anyone who could not walk in, and the custom has become a quiet rule of the house.",
+        "es": "La madre de la encargada se negaba a cobrar a quien no podía entrar por su propio pie, y la costumbre se ha convertido en una regla discreta de la casa."
+      }
+    },
+    {
+      "kind": "Alchemist",
+      "group": "shop",
+      "name": {
+        "en": "The Hidden Moth",
+        "es": "La Polilla Oculta"
+      },
+      "trait": {
+        "en": "Visitors are asked to leave their rings at the door, in a dish that is never emptied.",
+        "es": "Se pide a los visitantes que dejen los anillos en la puerta, en un plato que nunca se vacía."
+      },
+      "story": {
+        "en": "A customer once paid in full for a charm that, he insisted, never worked, and has come back every year since to complain.",
+        "es": "Un cliente pagó una vez por completo un amuleto que, según insistía, nunca funcionó, y desde entonces vuelve cada año a quejarse."
+      }
+    },
+    {
+      "kind": "Shrine",
+      "group": "worship",
+      "name": {
+        "en": "Shrine of the Forgotten Stone",
+        "es": "Santuario de la Piedra Olvidada"
+      },
+      "trait": {
+        "en": "A faded cloth, tied around it each year, forms a thick band the colour of the seasons.",
+        "es": "Una tela desvaída, atada cada año a su alrededor, forma una gruesa banda del color de las estaciones."
+      },
+      "story": {
+        "en": "A craftsman carved the first figure after a dream and spent the rest of his life unable to remember its face, which he said was the point.",
+        "es": "Un artesano talló la primera figura tras un sueño y pasó el resto de su vida sin poder recordar su rostro, lo cual, decía, era la gracia."
+      }
+    }
+  ],
   "details": null,
   "lore": {
-    "en": "Villa: Heddinholt\n\nLOCATION: Forest\nAGE: Recent\nSPECIALTY: Mixed - Balanced economy\n\nThis medium villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nCOMMUNITY:\n- Visitor Flow: Low - Occasional visitors\n- Demographics: Mostly Homogeneous\n- Population Density: Sparse\n- Leadership: Local lord/lady\n- Law Enforcement: Well-equipped guard\n- Crime Rate: Low\n- Wealth: Wealthy\n- Attitude: Friendly\n\nESTABLISHMENTS:\nShops: Armor Smith, Bank, Healer, Inn, Jeweler, Leatherworker, Alchemist, Tailor\nServices: Banking\nWorship: Shrine, Sacred Site",
-    "es": "Villa: Heddinholt\n\nUBICACIÓN: Bosque\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Mixta - Economía equilibrada\n\nEsta villa, de tamaño mediano, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Baja - Visitantes ocasionales\n- Demografía: Mayormente homogénea\n- Densidad de población: Dispersa\n- Liderazgo: Señor o señora local\n- Fuerzas del orden: Guardia bien equipada\n- Delincuencia: Baja\n- Riqueza: Pudiente\n- Actitud: Amistosa\n\nESTABLECIMIENTOS:\nTiendas: fabricante de armaduras, banco, curandero, posada, joyero, artesano del cuero, alquimista, sastre\nServicios: servicios bancarios\nLugares de culto: santuario, lugar sagrado"
+    "en": "Villa: Heddinholt\n\nLOCATION: Forest\nAGE: Recent\nSPECIALTY: Mixed - Balanced economy\n\nThis medium villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nCOMMUNITY:\n- Visitor Flow: Low - Occasional visitors\n- Demographics: Mostly Homogeneous\n- Population Density: Sparse\n- Leadership: Local lord/lady\n- Law Enforcement: Well-equipped guard\n- Crime Rate: Low\n- Wealth: Wealthy\n- Attitude: Friendly\n\nESTABLISHMENTS:\nShops: Armor Smith, Bank, Healer, Inn, Jeweler, Leatherworker, Alchemist, Tailor\nServices: Banking\nWorship: Shrine, Sacred Site\n\nNOTABLE PLACES:\nThe White Herb is a healer's house. A brass scale on the counter weighs everything, even the keeper's tea, down to the last grain. The keeper's mother refused to charge anyone who could not walk in, and the custom has become a quiet rule of the house.\n\nVisitors will hear of The Hidden Moth, an alchemist's workshop. Visitors are asked to leave their rings at the door, in a dish that is never emptied. A customer once paid in full for a charm that, he insisted, never worked, and has come back every year since to complain.\n\nShrine of the Forgotten Stone is a place the faithful know well. A faded cloth, tied around it each year, forms a thick band the colour of the seasons. A craftsman carved the first figure after a dream and spent the rest of his life unable to remember its face, which he said was the point.",
+    "es": "Villa: Heddinholt\n\nUBICACIÓN: Bosque\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Mixta - Economía equilibrada\n\nEsta villa, de tamaño mediano, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Baja - Visitantes ocasionales\n- Demografía: Mayormente homogénea\n- Densidad de población: Dispersa\n- Liderazgo: Señor o señora local\n- Fuerzas del orden: Guardia bien equipada\n- Delincuencia: Baja\n- Riqueza: Pudiente\n- Actitud: Amistosa\n\nESTABLECIMIENTOS:\nTiendas: fabricante de armaduras, banco, curandero, posada, joyero, artesano del cuero, alquimista, sastre\nServicios: servicios bancarios\nLugares de culto: santuario, lugar sagrado\n\nLUGARES DESTACADOS:\nLa Hierba Blanca es una casa de curandero. Una balanza de latón sobre el mostrador pesa todo, hasta el té de la encargada, hasta el último grano. La madre de la encargada se negaba a cobrar a quien no podía entrar por su propio pie, y la costumbre se ha convertido en una regla discreta de la casa.\n\nCualquier visitante oirá hablar de La Polilla Oculta, un taller de alquimista. Se pide a los visitantes que dejen los anillos en la puerta, en un plato que nunca se vacía. Un cliente pagó una vez por completo un amuleto que, según insistía, nunca funcionó, y desde entonces vuelve cada año a quejarse.\n\nSantuario de la Piedra Olvidada es un lugar que los fieles conocen bien. Una tela desvaída, atada cada año a su alrededor, forma una gruesa banda del color de las estaciones. Un artesano talló la primera figura tras un sueño y pasó el resto de su vida sin poder recordar su rostro, lo cual, decía, era la gracia."
   }
 }

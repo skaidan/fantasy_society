@@ -147,6 +147,10 @@ def _name_pair(kind: str, index: int) -> tuple[str, str]:
     return en, es
 
 
+def _words(name: str) -> set[str]:
+    return set(name.lower().split()) - {"the", "of"}
+
+
 def choose_places(settlement: Settlement) -> list[NotablePlace]:
     """Pick the notable places of a finished settlement; the dice are never touched."""
     candidates = [
@@ -182,11 +186,16 @@ def choose_places(settlement: Settlement) -> list[NotablePlace]:
 
     places: list[NotablePlace] = []
     taken: set[str] = set()
+    used_words: set[str] = set()
     for group, kind in picked:
         family = family_of(kind)
-        free = [i for i in range(len(NAMES[family])) if _name_pair(kind, i)[0] not in taken]
+        pool = [(i, _name_pair(kind, i)[0]) for i in range(len(NAMES[family]))]
+        # no repeated name, and if possible no word shared with a name already chosen
+        fresh = [(i, n) for i, n in pool if n not in taken]
+        free = [i for i, n in fresh if not _words(n) & used_words] or [i for i, _ in fresh]
         name_en, name_es = _name_pair(kind, rng.choice(free))
         taken.add(name_en)
+        used_words |= _words(name_en)
         trait_en, trait_es = TRAITS[family][rng.randrange(len(TRAITS[family]))]
         story_en, story_es = STORIES[family][rng.randrange(len(STORIES[family]))]
         places.append(

@@ -144,6 +144,88 @@
       "inhabitants": null
     }
   ],
+  "notable_places": [
+    {
+      "kind": "Library",
+      "group": "shop",
+      "name": {
+        "en": "The Long Lamp",
+        "es": "La Lámpara Larga"
+      },
+      "trait": {
+        "en": "Shelves climb to the ceiling, and a single ladder on wheels is shared by everyone who comes in.",
+        "es": "Los estantes suben hasta el techo, y una única escalera con ruedas la comparten todos los que entran."
+      },
+      "story": {
+        "en": "A scholar who spent a season here bequeathed his entire notebook, and the keepers refuse to catalogue it so that it may never be called finished.",
+        "es": "Un erudito que pasó aquí una temporada legó todo su cuaderno, y los bibliotecarios se niegan a catalogarlo para que nunca pueda llamarse acabado."
+      }
+    },
+    {
+      "kind": "Tavern",
+      "group": "shop",
+      "name": {
+        "en": "The Nine Lanterns",
+        "es": "Las Nueve Linternas"
+      },
+      "trait": {
+        "en": "Every chair has legs of a different length, and the regulars know which to take.",
+        "es": "Cada silla tiene las patas de un largo distinto, y los habituales saben cuál elegir."
+      },
+      "story": {
+        "en": "The house ale follows a recipe the first owner swore she bought from a stranger in exchange for a promise she never explained.",
+        "es": "La cerveza de la casa sigue una receta que la primera dueña juraba haber comprado a un desconocido a cambio de una promesa que nunca explicó."
+      }
+    },
+    {
+      "kind": "Mason",
+      "group": "shop",
+      "name": {
+        "en": "The Fine Thimble",
+        "es": "El Dedal Fino"
+      },
+      "trait": {
+        "en": "A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most.",
+        "es": "Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió."
+      },
+      "story": {
+        "en": "A fire once destroyed the shop's stock, and the neighbours came the next morning each carrying one thing for the maker to begin again.",
+        "es": "Un fuego destruyó una vez las existencias del taller, y a la mañana siguiente los vecinos llegaron cada uno con una cosa para que el artesano empezara de nuevo."
+      }
+    },
+    {
+      "kind": "Shrines",
+      "group": "worship",
+      "name": {
+        "en": "Shrine of the Open Candle",
+        "es": "Santuario de la Vela Abierta"
+      },
+      "trait": {
+        "en": "A faded cloth, tied around it each year, forms a thick band the colour of the seasons.",
+        "es": "Una tela desvaída, atada cada año a su alrededor, forma una gruesa banda del color de las estaciones."
+      },
+      "story": {
+        "en": "Once a year, the people nearby gather here to share a meal, and the first mouthful is always set aside for whoever is absent.",
+        "es": "Una vez al año la gente de los alrededores se reúne aquí para compartir una comida, y el primer bocado se aparta siempre para quien falta."
+      }
+    },
+    {
+      "kind": "Cathedral",
+      "group": "worship",
+      "name": {
+        "en": "Cathedral of the Gentle Harvest",
+        "es": "Catedral de la Cosecha Suave"
+      },
+      "trait": {
+        "en": "The air smells of beeswax and cold stone, and the priest speaks softly even outside the hours of service.",
+        "es": "El aire huele a cera de abeja y a piedra fría, y el sacerdote habla en voz baja incluso fuera de las horas del culto."
+      },
+      "story": {
+        "en": "A thief once hid in the rafters overnight and left at dawn, leaving behind everything he had stolen elsewhere; the goods were returned to their owners.",
+        "es": "Un ladrón se escondió una vez entre las vigas durante la noche y se fue al amanecer, dejando todo lo que había robado en otra parte; los bienes fueron devueltos a sus dueños."
+      }
+    }
+  ],
   "details": {
     "landmarks": [
       "Gates",
@@ -152,7 +234,7 @@
     ]
   },
   "lore": {
-    "en": "City: Nethfork\n\nLOCATION: Crossroads\nAGE: Old\nGOVERNMENT: Republic\nSIZE: Large Urban Center\nSPECIALTY: Trade Hub - Major commerce\n\nThis large city is divided into 6 distinct districts:\n\nThe Merchant District, with a small population, lives by trade and has grown rich on it.\n\nThe Temple Quarter turns on its faith, and there is enough to go round; it has a large population.\n\nThe Noble Quarter, with a large population, still has its titles, but little money to go with them.\n\nThe Administrative Center is a well-funded seat of administration; its population is middling.\n\nThe Common District, with a small population, is a place of fine homes and quiet comfort.\n\nThe Craftsman District works hard at its crafts for very little money; the population is middling.\n\nCOMMUNITY:\n- Visitor Flow: Very High - Major destination\n- Demographics: Mixed\n- Population Density: High - Urban density\n- Law Enforcement: Moderate\n- Crime Rate: Very High\n- Wealth: Very Wealthy\n- Attitude: Unfriendly\n\nMAJOR LANDMARKS:\nGates, Academy, Library\n\nESTABLISHMENTS:\nShops: Carpenter, Armor Smith, Potter, Bank, Library, Herbalist, Tailor, Weaver, Scribe, Tavern, Alchemist, Butcher, Tinker, Blacksmith, Baker, Leatherworker, Inn, Mason, Stables, Jeweler\nServices: Healers, Mages Guild, Stables, Blacksmith, Caravan Master, Guides, Banking, Information Broker\nWorship: Shrines, Altars, Sacred Sites, Great Temple, Cathedral",
-    "es": "Ciudad: Nethfork\n\nUBICACIÓN: Cruce de caminos\nANTIGÜEDAD: Vieja\nGOBIERNO: República\nTAMAÑO: Gran centro urbano\nESPECIALIDAD: Nudo comercial - Gran actividad comercial\n\nEsta gran ciudad se divide en 6 distritos diferenciados:\n\nEl Distrito mercantil, de población pequeña, vive del comercio y ha hecho fortuna con él.\n\nEl Barrio de los templos gira en torno a su fe, y hay lo suficiente para todos; tiene una población numerosa.\n\nEl Barrio noble, de población numerosa, conserva sus títulos, pero con poco dinero que los acompañe.\n\nEl Centro administrativo es una sede administrativa bien dotada; su población es mediana.\n\nEl Barrio popular, de población pequeña, es un lugar de buenas casas y comodidad tranquila.\n\nEl Barrio de artesanos trabaja duro en sus oficios por muy poco dinero; la población es mediana.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Muy alta - Destino de primer orden\n- Demografía: Mixta\n- Densidad de población: Alta - Densidad urbana\n- Fuerzas del orden: Moderadas\n- Delincuencia: Muy alta\n- Riqueza: Muy pudiente\n- Actitud: Antipática\n\nLUGARES EMBLEMÁTICOS:\npuertas, academia, biblioteca\n\nESTABLECIMIENTOS:\nTiendas: carpintero, fabricante de armaduras, alfarero, banco, librería, herborista, sastre, tejedor, escriba, taberna, alquimista, carnicero, calderero, herrero, panadero, artesano del cuero, posada, cantero, establos, joyero\nServicios: curanderos, gremio de magos, establos, herrero, maestro de caravanas, guías, servicios bancarios, corredor de información\nLugares de culto: santuarios, altares, lugares sagrados, gran templo, catedral"
+    "en": "City: Nethfork\n\nLOCATION: Crossroads\nAGE: Old\nGOVERNMENT: Republic\nSIZE: Large Urban Center\nSPECIALTY: Trade Hub - Major commerce\n\nThis large city is divided into 6 distinct districts:\n\nThe Merchant District, with a small population, lives by trade and has grown rich on it.\n\nThe Temple Quarter turns on its faith, and there is enough to go round; it has a large population.\n\nThe Noble Quarter, with a large population, still has its titles, but little money to go with them.\n\nThe Administrative Center is a well-funded seat of administration; its population is middling.\n\nThe Common District, with a small population, is a place of fine homes and quiet comfort.\n\nThe Craftsman District works hard at its crafts for very little money; the population is middling.\n\nCOMMUNITY:\n- Visitor Flow: Very High - Major destination\n- Demographics: Mixed\n- Population Density: High - Urban density\n- Law Enforcement: Moderate\n- Crime Rate: Very High\n- Wealth: Very Wealthy\n- Attitude: Unfriendly\n\nMAJOR LANDMARKS:\nGates, Academy, Library\n\nESTABLISHMENTS:\nShops: Carpenter, Armor Smith, Potter, Bank, Library, Herbalist, Tailor, Weaver, Scribe, Tavern, Alchemist, Butcher, Tinker, Blacksmith, Baker, Leatherworker, Inn, Mason, Stables, Jeweler\nServices: Healers, Mages Guild, Stables, Blacksmith, Caravan Master, Guides, Banking, Information Broker\nWorship: Shrines, Altars, Sacred Sites, Great Temple, Cathedral\n\nNOTABLE PLACES:\nThe Long Lamp is a library. Shelves climb to the ceiling, and a single ladder on wheels is shared by everyone who comes in. A scholar who spent a season here bequeathed his entire notebook, and the keepers refuse to catalogue it so that it may never be called finished.\n\nVisitors will hear of The Nine Lanterns, a tavern. Every chair has legs of a different length, and the regulars know which to take. The house ale follows a recipe the first owner swore she bought from a stranger in exchange for a promise she never explained.\n\nA mason's yard goes by the name of The Fine Thimble. A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most. A fire once destroyed the shop's stock, and the neighbours came the next morning each carrying one thing for the maker to begin again.\n\nThen there is Shrine of the Open Candle. A faded cloth, tied around it each year, forms a thick band the colour of the seasons. Once a year, the people nearby gather here to share a meal, and the first mouthful is always set aside for whoever is absent.\n\nCathedral of the Gentle Harvest deserves a mention. The air smells of beeswax and cold stone, and the priest speaks softly even outside the hours of service. A thief once hid in the rafters overnight and left at dawn, leaving behind everything he had stolen elsewhere; the goods were returned to their owners.",
+    "es": "Ciudad: Nethfork\n\nUBICACIÓN: Cruce de caminos\nANTIGÜEDAD: Vieja\nGOBIERNO: República\nTAMAÑO: Gran centro urbano\nESPECIALIDAD: Nudo comercial - Gran actividad comercial\n\nEsta gran ciudad se divide en 6 distritos diferenciados:\n\nEl Distrito mercantil, de población pequeña, vive del comercio y ha hecho fortuna con él.\n\nEl Barrio de los templos gira en torno a su fe, y hay lo suficiente para todos; tiene una población numerosa.\n\nEl Barrio noble, de población numerosa, conserva sus títulos, pero con poco dinero que los acompañe.\n\nEl Centro administrativo es una sede administrativa bien dotada; su población es mediana.\n\nEl Barrio popular, de población pequeña, es un lugar de buenas casas y comodidad tranquila.\n\nEl Barrio de artesanos trabaja duro en sus oficios por muy poco dinero; la población es mediana.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Muy alta - Destino de primer orden\n- Demografía: Mixta\n- Densidad de población: Alta - Densidad urbana\n- Fuerzas del orden: Moderadas\n- Delincuencia: Muy alta\n- Riqueza: Muy pudiente\n- Actitud: Antipática\n\nLUGARES EMBLEMÁTICOS:\npuertas, academia, biblioteca\n\nESTABLECIMIENTOS:\nTiendas: carpintero, fabricante de armaduras, alfarero, banco, librería, herborista, sastre, tejedor, escriba, taberna, alquimista, carnicero, calderero, herrero, panadero, artesano del cuero, posada, cantero, establos, joyero\nServicios: curanderos, gremio de magos, establos, herrero, maestro de caravanas, guías, servicios bancarios, corredor de información\nLugares de culto: santuarios, altares, lugares sagrados, gran templo, catedral\n\nLUGARES DESTACADOS:\nLa Lámpara Larga es una biblioteca. Los estantes suben hasta el techo, y una única escalera con ruedas la comparten todos los que entran. Un erudito que pasó aquí una temporada legó todo su cuaderno, y los bibliotecarios se niegan a catalogarlo para que nunca pueda llamarse acabado.\n\nCualquier visitante oirá hablar de Las Nueve Linternas, una taberna. Cada silla tiene las patas de un largo distinto, y los habituales saben cuál elegir. La cerveza de la casa sigue una receta que la primera dueña juraba haber comprado a un desconocido a cambio de una promesa que nunca explicó.\n\nUn taller de cantería lleva el nombre de El Dedal Fino. Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió. Un fuego destruyó una vez las existencias del taller, y a la mañana siguiente los vecinos llegaron cada uno con una cosa para que el artesano empezara de nuevo.\n\nEstá también Santuario de la Vela Abierta. Una tela desvaída, atada cada año a su alrededor, forma una gruesa banda del color de las estaciones. Una vez al año la gente de los alrededores se reúne aquí para compartir una comida, y el primer bocado se aparta siempre para quien falta.\n\nCatedral de la Cosecha Suave merece una mención. El aire huele a cera de abeja y a piedra fría, y el sacerdote habla en voz baja incluso fuera de las horas del culto. Un ladrón se escondió una vez entre las vigas durante la noche y se fue al amanecer, dejando todo lo que había robado en otra parte; los bienes fueron devueltos a sus dueños."
   }
 }

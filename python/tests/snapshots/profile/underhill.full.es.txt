@@ -63,6 +63,18 @@ PASO 3: LUGARES DE INTERÉS
   Lugares de culto (1):
     - Santuario
 
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - El Mazo Cuidadoso (Joyero)
+      Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó.
+      Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.
+    - La Brida Fiel (Establos)
+      A cada animal se le cepilla antes de darle de comer, y el mozo dice que a quien altere el orden se le negará el servicio.
+      Un jinete pagó una vez un mes de pienso con una caja sellada y no volvió; los dueños nunca la han abierto.
+    - Santuario de la Estrella Oculta (Santuario)
+      Nadie habla en voz alta a pocos pasos de allí, y hasta los perros parecen bajar la voz.
+      Se dice que marca el lugar donde un desconocido se sentó una vez a descansar y no se le vio levantarse, aunque nadie se pone de acuerdo sobre de dónde vino.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Underhill
@@ -118,5 +130,12 @@ ESTABLECIMIENTOS:
 Tiendas: tejedor, carpintero, alfarero, banco, joyero, calderero, curandero, artesano del cuero, sastre, taberna
 Servicios: establos
 Lugares de culto: santuario
+
+LUGARES DESTACADOS:
+El Mazo Cuidadoso es una joyería. Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.
+
+Cualquier visitante oirá hablar de La Brida Fiel, un establo. A cada animal se le cepilla antes de darle de comer, y el mozo dice que a quien altere el orden se le negará el servicio. Un jinete pagó una vez un mes de pienso con una caja sellada y no volvió; los dueños nunca la han abierto.
+
+Santuario de la Estrella Oculta es un lugar que los fieles conocen bien. Nadie habla en voz alta a pocos pasos de allí, y hasta los perros parecen bajar la voz. Se dice que marca el lugar donde un desconocido se sentó una vez a descansar y no se le vio levantarse, aunque nadie se pone de acuerdo sobre de dónde vino.
 
 ==========================================================================================
