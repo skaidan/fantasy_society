@@ -6,6 +6,7 @@ English string to Spanish through the catalog in ``translations_es``.
 """
 
 import logging
+import re
 from dataclasses import dataclass, field
 from enum import Enum
 from typing import TYPE_CHECKING
@@ -135,6 +136,11 @@ def _needs_e(word: str) -> bool:
     if word.startswith("hi"):
         return word[2:3] not in ("a", "e", "o", "u", "")
     return word.startswith("i") and word[1:2] not in ("a", "e", "o", "u")
+
+
+def euphony_es(text: str) -> str:
+    """Spanish "y" written "e" before the sound i-: "Davor e Ingrel". For names put in a text."""
+    return re.sub(r"\by (?=(\w+))", lambda m: "e " if _needs_e(m.group(1)) else m.group(0), text)
 
 
 def join_es(items: list[str]) -> str:

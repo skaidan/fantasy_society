@@ -1,0 +1,302 @@
+"""Society, step 3: rumours about people and factions (catalogue, selection, secrets)."""
+
+import dataclasses
+import itertools
+import json
+import re
+from collections import Counter
+from functools import cache
+
+import pytest
+from test_society import PROFILES, gen, profile_of  # type: ignore[import-not-found]
+
+from fantasy_lore import EnclaveGenerator, SettlementType
+from fantasy_lore.faction_goals import KINDS as FACTION_KINDS
+from fantasy_lore.hook_society import Ctx, fill, neutral_key, slots_for
+from fantasy_lore.hook_society_catalog import TEMPLATES
+from fantasy_lore.hooks import CATALOG, SOCIETY_HOOK_COUNT, generate_society_hooks, lore_text
+from fantasy_lore.i18n import LANGUAGES, Language, euphony_es
+from fantasy_lore.models import Settlement
+from fantasy_lore.places import family_of
+from fantasy_lore.relation_reasons import KINDS as RELATION_KINDS
+from fantasy_lore.society_roles import FAMILY_RULES  # noqa: F401 - roles come from step 1
+
+T = SettlementType
+SEEDS = range(1, 201)
+ROLES = ("ruler", "councillor", "informal_leader", "law", "officer", "worship", "keeper")
+BY_NEUTRAL = {neutral_key(t.key): t for t in TEMPLATES}
+SYSTEM = EnclaveGenerator()
+
+
+@cache
+def cached(stype: T, seed: int) -> Settlement:
+    return gen(stype, seed)
+
+
+def cases():
+    return [(t, sd) for t in T for sd in SEEDS]
+
+
+def society_hooks(s: Settlement):
+    return [h for h in s.hooks if h.sources == ["society"]]
+
+
+# -- the catalogue -------------------------------------------------------------------------------
+
+
+def test_the_catalogue_is_large_and_covers_every_kind():
+    assert len(TEMPLATES) >= 40
+    assert len({t.key for t in TEMPLATES}) == len(TEMPLATES)
+    assert len({neutral_key(t.key) for t in TEMPLATES}) == len(TEMPLATES)
+    assert all(len(t.variants) >= 2 for t in TEMPLATES)
+    relations = Counter(t.predicate[1] for t in TEMPLATES if t.predicate[0] == "relation")
+    assert set(relations) == set(RELATION_KINDS) and min(relations.values()) >= 2
+    factions = Counter(t.predicate[1] for t in TEMPLATES if t.predicate[0] == "faction")
+    assert set(factions) == set(FACTION_KINDS) and min(factions.values()) >= 2
+    assert {t.predicate[1] for t in TEMPLATES if t.predicate[0] == "role"} == set(ROLES)
+    assert len([t for t in TEMPLATES if t.predicate[0] == "join"]) >= 3
+    assert any(t.predicate == ("faction", "criminal", False) for t in TEMPLATES)
+
+
+def test_the_texts_are_complete_and_distinct():
+    for t in TEMPLATES:
+        for v in t.variants:
+            for pair in (v.rumour, v.truth):
+                assert len(pair) == 2 and all(len(x) > 25 for x in pair), t.key
+                assert pair[0] != pair[1], t.key
+            assert v.rumour[0].rstrip().endswith(".") and v.rumour[1].rstrip().endswith(".")
+
+
+def test_every_template_is_reachable_and_renders_in_both_languages():
+    found: dict[str, int] = Counter()
+    for t_, sd in cases():
+        s = cached(t_, sd)
+        ctx = Ctx(s)
+        for template in TEMPLATES:
+            subjects = template.find(ctx)
+            if not subjects:
+                continue
+            found[template.key] += 1
+            subject = subjects[0]
+            for variant in template.variants:
+                for language in LANGUAGES:
+                    slots = slots_for(ctx, subject, language)
+                    for pair in (variant.rumour, variant.truth):
+                        text = pair[0 if language is Language.EN else 1]
+                        # every gender combination of the people and of the faction
+                        for ga, gb, gf in itertools.product("fm", repeat=3):
+                            out = fill(text, slots, ga, gb, gf, language)
+                            assert not re.search(r"[<>{}\[\]|]|\(\(|\)\)", out), (template.key, out)
+                            if language is Language.ES:
+                                assert not re.search(r"\b(de|a) el\b", out), out
+                                assert not re.search(r"\bdel (La|Las|El|Los)\b", out), out
+    assert set(found) == {t.key for t in TEMPLATES}, {t.key for t in TEMPLATES} - set(found)
+
+
+# -- selection -----------------------------------------------------------------------------------
+
+
+def test_every_settlement_gets_its_count():
+    for t, sd in cases():
+        s = cached(t, sd)
+        assert len(society_hooks(s)) == SOCIETY_HOOK_COUNT[t], (t, sd)
+        assert SOCIETY_HOOK_COUNT[t] == (2 if t in (T.CITY, T.CAPITAL) else 1)
+        # after the others
+        flags = [h.sources == ["society"] for h in s.hooks]
+        assert flags == sorted(flags)
+
+
+def test_determinism_and_a_stream_of_their_own():
+    for t in T:
+        a, b = gen(t, 11), gen(t, 11)
+        assert a.hooks == b.hooks
+        existing = [h for h in a.hooks if h.sources != ["society"]]
+        assert generate_society_hooks(a, existing) == society_hooks(a)
+
+
+def test_existing_hooks_and_every_other_field_stay_identical(monkeypatch):
+    with_ = {(t, sd): cached(t, sd) for t, sd in cases()}
+    profiled = {(n, t): gen(t, 3, profile_of(n)) for n in PROFILES for t in T}
+    monkeypatch.setattr("fantasy_lore.generators.base.generate_society_hooks", lambda s, e: [])
+    for (t, sd), s in with_.items():
+        plain = gen(t, sd)
+        old = [h for h in s.hooks if h.sources != ["society"]]
+        assert old == plain.hooks, (t, sd)
+        for f in dataclasses.fields(Settlement):
+            if f.name not in ("hooks", "lore"):
+                assert getattr(plain, f.name) == getattr(s, f.name), (t, sd, f.name)
+        for language, heading in ((Language.EN, "RUMOURS"), (Language.ES, "RUMORES")):
+            assert (
+                plain.lore.get(language).split(heading)[0] == s.lore.get(language).split(heading)[0]
+            )
+    for (n, t), s in profiled.items():
+        plain = gen(t, 3, profile_of(n))
+        assert [h for h in s.hooks if h.sources != ["society"]] == plain.hooks
+        for f in dataclasses.fields(Settlement):
+            if f.name not in ("hooks", "lore"):
+                assert getattr(plain, f.name) == getattr(s, f.name), (n, t, f.name)
+
+
+def test_two_rumours_share_nothing_and_clear_the_existing_ones():
+    by_key = {t.key: t for t in CATALOG}
+    for t, sd in cases():
+        s = cached(t, sd)
+        ctx = Ctx(s)
+        mine = society_hooks(s)
+        old = [h for h in s.hooks if h.sources != ["society"]]
+        topics = {x for h in old for x in h.sources}
+        families = {f for h in old if h.key in by_key for f in by_key[h.key].families}
+        footprints = []
+        used_topics: list[str] = []
+        for h in mine:
+            template = BY_NEUTRAL[h.key]
+            assert not set(template.topics) & topics, (t, sd, template.key)
+            assert not set(template.topics) & set(used_topics), (t, sd, template.key)
+            used_topics += template.topics
+            matching = [sub for sub in template.find(ctx) if render_is(ctx, template, sub, h)]
+            assert matching, (t, sd, template.key)
+            sub = matching[0]
+            footprints.append(sub.keys())
+            if sub.place is not None:
+                assert family_of(s.notable_places[sub.place].kind) not in families
+        if len(footprints) == 2:
+            assert not footprints[0] & footprints[1], (t, sd)
+
+
+def render_is(ctx, template, subject, hook) -> bool:
+    """Whether a hook is the rendering of a subject (by the names in its rumour)."""
+    slots = slots_for(ctx, subject, Language.EN)
+    names = [slots[k] for k in ("a", "b", "f", "g") if k in slots and k not in ("b",)]
+    return all(n in hook.rumour.en or n in hook.truth.en for n in names)
+
+
+def test_what_a_rumour_implies_about_everybody_it_touches():
+    """Friendly bonds are not told between people whose groups are at odds, nor hostile ones
+    between members of one group (the ruler's two groups, say)."""
+    for t, sd in cases():
+        s = cached(t, sd)
+        ctx = Ctx(s)
+        for template in TEMPLATES:
+            if template.predicate[0] != "relation":
+                continue
+            hostile = template.predicate[1] in ("rivalry", "old_grudge", "blackmail")
+            for sub in template.find(ctx):
+                a, b = sub.people
+                assert ctx.adult(a) and ctx.adult(b)
+                assert ctx.people[a].family != ctx.people[b].family
+                if hostile:
+                    assert not ctx.groups(a) & ctx.groups(b), (t, sd, template.key)
+                else:
+                    assert not ctx.at_odds(a, b, skip=sub.relation), (t, sd, template.key)
+        for template in TEMPLATES:
+            if template.predicate[:2] == ("join", "leader_and_ruler"):
+                continue
+            for sub in template.find(ctx):
+                for pid in sub.people:
+                    assert ctx.adult(pid)
+
+
+# -- secrets -------------------------------------------------------------------------------------
+
+
+def _secrets(s: Settlement, language: Language):
+    hidden = [f for f in s.society.factions if not f.public]
+    names = [f.name.get(language) for f in hidden]
+    goals = [f.goal.get(language) for f in hidden]
+    methods = [f.method.get(language) for f in s.society.factions]
+    secrets = [p.secret.get(language) for p in s.society.people]
+    pairs = []
+    for r in s.society.relations:
+        if r.known:
+            continue
+        ends = []
+        for kind, ident in ((r.source_type, r.source), (r.target_type, r.target)):
+            if kind == "person":
+                ends.append(next(p.name for p in s.society.people if p.id == ident))
+        pairs.append(ends)
+    return names, goals, methods, secrets, pairs
+
+
+def test_a_rumour_never_gives_away_a_secret():
+    for t, sd in cases():
+        s = cached(t, sd)
+        for language in LANGUAGES:
+            names, goals, methods, secrets, pairs = _secrets(s, language)
+            for h in society_hooks(s):
+                text = h.rumour.get(language)
+                for secret in names + goals + methods + secrets:
+                    assert secret not in text, (t, sd, secret)
+                for ends in pairs:
+                    if len(ends) == 2:
+                        assert not all(n in text for n in ends), (t, sd, ends, text)
+                # nobody under age is named
+                for family in s.society.families:
+                    for member in family.members:
+                        if member.age < 18 and member.person is None:
+                            assert member.name not in text, (t, sd, member.name)
+
+
+def test_the_players_copies_say_nothing_of_the_hidden():
+    for t, sd in list(cases())[::6]:
+        s = cached(t, sd)
+        data = json.loads(SYSTEM.export_to_json(s, players=True))
+        hidden_ids = {f.id for f in s.society.factions if not f.public}
+        for hook in data["hooks"]:
+            assert "truth" not in hook
+        mine = [h for h in data["hooks"] if h["sources"] == ["society"]]
+        assert len(mine) == len(society_hooks(s))
+        for hook in mine:
+            assert re.fullmatch(r"society_[0-9a-f]{8}", hook["key"])
+            blob = (hook["key"] + " ".join(hook["sources"])).lower()
+            for word in ("blackmail", "hidden", "secret", "criminal", "grudge", "love"):
+                assert word not in blob
+            assert not any(i in blob for i in hidden_ids)
+        for language in LANGUAGES:
+            names, goals, methods, secrets, pairs = _secrets(s, language)
+            text = lore_text(s, language, players=True)
+            for secret in names + goals + methods + secrets:
+                assert secret not in text, (t, sd)
+            for h in society_hooks(s):
+                assert h.truth.get(language) not in text
+
+
+def test_the_numbers_of_rumours_and_truths_match():
+    for t in T:
+        for sd in (3, 7, 42):
+            s = cached(t, sd)
+            for language in LANGUAGES:
+                full = lore_text(s, language)
+                narrative = s.lore.get(language)
+                for number, hook in enumerate(s.hooks, 1):
+                    assert f"{number}. {hook.rumour.get(language)}" in narrative
+                    assert f"{number}. {hook.truth.get(language)}" in full
+
+
+def test_frequency_of_templates_is_even_enough():
+    counts = Counter()
+    for t, sd in cases():
+        for h in society_hooks(cached(t, sd)):
+            counts[BY_NEUTRAL[h.key].key] += 1
+    assert len(counts) >= len(TEMPLATES) - 8
+    assert max(counts.values()) < 0.2 * sum(counts.values())
+
+
+@pytest.mark.parametrize("stype", list(T))
+def test_no_rumour_without_people(stype):
+    s = dataclasses.replace(
+        cached(stype, 5), society=dataclasses.replace(cached(stype, 5).society, people=[])
+    )
+    assert generate_society_hooks(s, []) == []
+
+
+def test_spanish_and_before_a_name_in_i():
+    assert (
+        euphony_es("Davor y Ingrel, y Ilmara y Hierro y Ana")
+        == "Davor e Ingrel, e Ilmara y Hierro y Ana"
+    )
+    for t_, sd in cases():
+        s = cached(t_, sd)
+        texts = [x for h in s.hooks for x in (h.rumour.es, h.truth.es)]
+        texts += [r.reason.es for r in s.society.relations]
+        for text in texts:
+            assert euphony_es(text) == text

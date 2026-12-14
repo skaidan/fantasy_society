@@ -18,10 +18,13 @@ from .hook_general import GENERAL
 from .hook_notable import NOTABLE
 from .hook_people import PEOPLE
 from .hook_places import PLACES
+from .hook_society import Ctx, SocietyTemplate, render
+from .hook_society_catalog import TEMPLATES as SOCIETY_CATALOG
 from .hook_types import HookTemplate, Slots, Variant
 from .hook_world import WORLD
 from .i18n import LANGUAGES, Language, LocalizedText
 from .models import Hook, Settlement, SettlementType
+from .places import family_of
 from .society_lore import secrets_section
 
 CATALOG: tuple[HookTemplate, ...] = (*GENERAL, *PEOPLE, *WORLD, *PLACES, *NOTABLE)
@@ -50,6 +53,16 @@ PLACE_LIMIT = {
     SettlementType.CAPITAL: 2,
 }
 PLACE_WEIGHT = 25
+
+# Rumours about the society, after the others
+SOCIETY_HOOK_COUNT = {
+    SettlementType.VILLAGE: 1,
+    SettlementType.TRADING_POST: 1,
+    SettlementType.VILLA: 1,
+    SettlementType.FORTIFICATION: 1,
+    SettlementType.CITY: 2,
+    SettlementType.CAPITAL: 2,
+}
 
 RUMOURS_HEADING = {Language.EN: "RUMOURS", Language.ES: "RUMORES"}
 MASTER_HEADING = {Language.EN: "FOR THE GAME MASTER", Language.ES: "PARA EL MÁSTER"}
@@ -103,6 +116,62 @@ def generate_hooks(settlement: Settlement) -> list[Hook]:
         slots = template.slots(settlement, rng) if template.slots else None
         hooks.append(_render(template, variant, slots, sources))
     return hooks
+
+
+def generate_society_hooks(settlement: Settlement, existing: list[Hook]) -> list[Hook]:
+    """The rumours about the people and factions, from the final society.
+
+    Own stream, ``derived_rng(seed, "society-hooks")``. Two of them never share a person, a
+    faction, a relation, a field or a notable place, and none concerns the field or the place of
+    an ``existing`` hook. Nothing without key characters.
+    """
+    if not settlement.society.people:
+        return []
+    ctx = Ctx(settlement)
+    rng = derived_rng(settlement.seed or 0, "society-hooks")
+    by_key = {t.key: t for t in CATALOG}
+    topics = {s for h in existing for s in h.sources}
+    families = {f for h in existing if h.key in by_key for f in by_key[h.key].families}
+
+    def family(subject) -> str:
+        if subject.place is None:
+            return ""
+        return family_of(settlement.notable_places[subject.place].kind)
+
+    found = []
+    for template in sorted(
+        SOCIETY_CATALOG, key=lambda t: _order(settlement.settlement_type, t.key)
+    ):
+        if settlement.settlement_type not in template.types or set(template.topics) & topics:
+            continue
+        subjects = [s for s in template.find(ctx) if family(s) not in families]
+        if subjects:
+            found.append((template, subjects))
+
+    chosen: list[tuple[SocietyTemplate, object]] = []
+    taken: set[str] = set()
+    used_topics: set[str] = set()
+    used_families: set[str] = set()
+    for _ in range(SOCIETY_HOOK_COUNT[settlement.settlement_type]):
+        pool = []
+        for template, subjects in found:
+            if any(template is c for c, _ in chosen) or set(template.topics) & used_topics:
+                continue
+            free = [s for s in subjects if not s.keys() & taken and family(s) not in used_families]
+            if free:
+                pool.append((template, free))
+        if not pool:
+            break
+        template, free = rng.choice(pool)
+        subject = rng.choice(free)
+        chosen.append((template, subject))
+        taken |= subject.keys()
+        used_topics |= set(template.topics)
+        used_families |= {family(subject)} - {""}
+    return [
+        render(ctx, template, rng.choice(template.variants), subject)  # type: ignore[arg-type]
+        for template, subject in chosen
+    ]
 
 
 def _weight(template: HookTemplate) -> int:

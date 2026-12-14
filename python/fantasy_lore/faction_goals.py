@@ -1076,7 +1076,7 @@ METHODS["household"] = [
     ("remembering every name and every slight", "recordando cada nombre y cada desaire"),
     (
         "making itself needed in a hundred small ways",
-        "haciéndose necesaria de cien pequeñas maneras",
+        "haciéndose imprescindible de cien pequeñas maneras",
     ),
     (
         "sharing out the household's gossip in measured portions",
