@@ -56,12 +56,12 @@ KIND_LABEL = {
 }  # fmt: skip
 
 OPENINGS_EN = [
-    "<name> <is> <kind>, led by <leader>, <aprof>.",
+    "<name> is <kind>, led by <leader>, <aprof>.",
     "<leader>, <aprof>, leads <name>, <kind>.",
     "<name>, <kind>, is headed by <leader>, <aprof>.",
 ]
 OPENINGS_ES = [
-    "<name> <is> <kind> que dirige <leader>, <prof>.",
+    "<name> es <kind> que dirige <leader>, <prof>.",
     "<leader>, <prof>, dirige <name>, <kind>.",
     "Al frente de <name>, <kind>, está <leader>, <prof>.",
 ]
@@ -192,14 +192,6 @@ def _least_used(phrases: list[str], start: int, used: Counter[str] | None) -> st
     return best
 
 
-def _be(faction: Faction, language: Language) -> str:
-    """The verb "to be" for the name: plural when the Spanish name is ("Los Nueve Martillos")."""
-    plural = faction.name.es.split()[0] in ("Los", "Las")
-    if language is Language.ES:
-        return "son" if plural else "es"
-    return "are" if plural else "is"
-
-
 def _gender(faction: Faction) -> str:
     """The grammatical gender of a faction in Spanish, from the article of its kind."""
     return "m" if KIND_PHRASE[Language.ES][faction.kind].startswith("un ") else "f"
@@ -221,12 +213,11 @@ def faction_paragraph(
     prof = _prof(leader, language)
     slots = {
         "name": faction.name.get(language),
-        "is": _be(faction, language),
         "kind": KIND_PHRASE[language][faction.kind],
         "leader": leader.name,
         "prof": prof,
         "aprof": _a_en(prof) if en else prof,
-        "goal": agree(faction.goal.get(language), "m"),
+        "goal": faction.goal.get(language) if en else _clause_es(faction.goal.get(language)),
     }
 
     def fill(template: str) -> str:
