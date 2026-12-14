@@ -11,6 +11,7 @@ from .models import (
     Settlement,
     VillageDetails,
 )
+from .society_lore import people_lines
 
 WIDTH = 90
 
@@ -207,6 +208,8 @@ def settlement_full(
             lines.append(f"    - {place.name.get(language)} ({kind})")
             lines.append(f"      {place.trait.get(language)}")
             lines.append(f"      {place.story.get(language)}")
+
+    lines += people_lines(s, language)
 
     if s.modifiers:
         lines += _section(t("MODIFIERS"))

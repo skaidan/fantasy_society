@@ -153,7 +153,38 @@ def _worship_place(s: Settlement) -> int | None:
     return worship[0] if worship else None
 
 
-def key_specs(s: Settlement, rng: random.Random) -> list[Spec]:
+# Secrets that a job that reads and writes rules out
+ILLITERATE = "has never learned to read well"
+READING_ROLES = ("ruler", "councillor", "law", "officer", "worship")
+READING_FAMILIES = ("scribe", "library", "bank", "mage", "temple")
+# Habits that a ruler nobody has seen in public cannot have (hook leader_crown)
+UNSEEN_RULER = ("receives petitioners standing", "goes out alone at dawn")
+
+
+def _adapt_to_hooks(specs: list[Spec], s: Settlement, hook_keys: frozenset[str]) -> None:
+    """Keep the data of the key characters true to the rumours chosen for the settlement.
+
+    leader_family needs a ruler with an adult child (the heir who will not inherit);
+    leader_crown needs a ruler who is not seen in public. Whatever reads or writes for a living
+    cannot hide that they never learned to.
+    """
+    for spec in specs:
+        family = family_of(s.notable_places[spec.place].kind) if spec.place is not None else ""
+        if spec.role in READING_ROLES or family in READING_FAMILIES:
+            spec.forbid_secret += (ILLITERATE,)
+        if spec.role != "ruler":
+            continue
+        if "leader_family" in hook_keys and spec.ages[1] >= 40:
+            spec.heir = True
+            spec.together = True
+            spec.ages = (max(spec.ages[0], 40), spec.ages[1])
+        if "leader_crown" in hook_keys:
+            spec.forbid_trait += UNSEEN_RULER
+
+
+def key_specs(
+    s: Settlement, rng: random.Random, hook_keys: frozenset[str] = frozenset()
+) -> list[Spec]:
     """Who holds each role: leadership, order, worship and one keeper per notable place."""
     specs = _leadership_specs(s, rng) + _law_specs(s)
     merged: int | None = None
@@ -192,15 +223,17 @@ class _Housing:
     def room(self, index: int) -> int:
         d = self.districts[index]
         if d.inhabitants is None:
-            return MAX_MEMBERS if self.total is None else min(MAX_MEMBERS, self.total)
-        cap = self.left[index]
-        return min(cap, MAX_MEMBERS, self.total if self.total is not None else cap)
+            return MAX_MEMBERS
+        return min(self.left[index], MAX_MEMBERS)
 
-    def take(self, index: int, count: int) -> None:
-        if self.districts[index].inhabitants is not None:
+    def take(self, index: int | None, count: int) -> None:
+        if index is not None and self.districts[index].inhabitants is not None:
             self.left[index] -= count
         if self.total is not None:
             self.total -= count
+
+
+LEADING = ("ruler", "councillor", "informal_leader")
 
 
 class _Builder:
@@ -216,24 +249,28 @@ class _Builder:
         }
         self.people: list[Person] = []
         self.families: list[Family] = []
+        self.dropped: list[Spec] = []
         districts = s.districts
-        housing_total = population
+        total = population
         if districts and all(d.inhabitants is not None for d in districts):
-            housing_total = sum(d.inhabitants or 0 for d in districts)
+            total = sum(d.inhabitants or 0 for d in districts)
             if population is not None:
-                housing_total = min(housing_total, population)
+                total = min(total, population)
         self.housing = _Housing(
             districts,
             {i: d.inhabitants for i, d in enumerate(districts) if d.inhabitants is not None},
-            housing_total,
+            total,
         )
 
     # texts
     def _pick(
-        self, kind: str, general, by_role, tags: tuple[str, ...], gender: str
+        self, kind: str, general, by_role, tags: tuple[str, ...], gender: str, forbid=()
     ) -> LocalizedText:
-        pool = list(general)
-        special = [x for t in tags for x in by_role.get(t, [])]
+        def allowed(pair) -> bool:
+            return not any(pair[0].startswith(f) for f in forbid)
+
+        pool = [x for x in general if allowed(x)]
+        special = [x for t in tags for x in by_role.get(t, []) if allowed(x)]
         taken = self.used[kind]
         if special and self.rng.random() < ROLE_TEXT_CHANCE:
             fresh = [x for x in special if x not in taken] or special
@@ -243,37 +280,64 @@ class _Builder:
         taken.add(choice)
         return agree_pair(choice, gender)
 
-    # districts
-    def _place_family(self, spec: Spec, standings: list[str]) -> tuple[str, int | None, int] | None:
-        """(standing, district, room) for a new family; None if the map has no room."""
-        districts = self.s.districts
-        if not districts:
-            room = (
-                MAX_MEMBERS if self.housing.total is None else min(MAX_MEMBERS, self.housing.total)
-            )
-            if room < 1:
+    # homes
+    def _room(self, index: int | None, reserve: int) -> int:
+        """Members a new family may have: what the district and the map leave, keeping one
+        place for each key character still to come."""
+        room = MAX_MEMBERS if index is None else self.housing.room(index)
+        total = self.housing.total
+        if total is not None:
+            room = min(room, max(total - reserve, min(total, 1)))
+        return room
+
+    def _homes(self, standing: str, spec: Spec, need: int, reserve: int) -> list[tuple[int, int]]:
+        found = []
+        for i, d in enumerate(self.s.districts):
+            if d.inhabitants == 0 or self._room(i, reserve) < need:
+                continue
+            weight = district_fit(standing, spec.role, d)
+            if weight > 0:
+                found.append((i, weight))
+        return found
+
+    def _place_family(
+        self, spec: Spec, standings: list[str], need: int, reserve: int
+    ) -> tuple[str, int | None, int] | None:
+        """(standing, district, room) for a new family with room for ``need`` people, or None.
+
+        Standings are tried in order of preference and never above the best the role allows;
+        a ruler that finds no fitting district gets a home in any with room.
+        """
+        if not self.s.districts:
+            room = self._room(None, reserve)
+            if room < need:
                 return None
             return self._weighted_standing(standings), None, room
-        order = list(standings)
-        extra = [s for s in ("common", "craft", "poor", "merchant", "noble") if s not in order]
-        for group in (order, [e for e in extra if self._standing_ok(e)]):
+        top = max(STANDING_RANK[x] for x in standings)
+        extra = [
+            x
+            for x in STANDING_RANK
+            if x not in standings and STANDING_RANK[x] <= min(top, self.cap)
+        ]
+        for group in (standings, extra):
             pool = list(group)
             while pool:
                 standing = self._weighted_standing(pool)
                 pool.remove(standing)
-                options = [
-                    (i, district_fit(standing, spec.role, d))
-                    for i, d in enumerate(districts)
-                    if self.housing.room(i) >= 1 and (d.inhabitants is None or d.inhabitants > 0)
-                ]
-                options = [(i, w) for i, w in options if w > 0]
+                options = self._homes(standing, spec, need, reserve)
                 if options:
                     index = self.rng.choices([i for i, _ in options], [w for _, w in options])[0]
-                    return standing, index, self.housing.room(index)
+                    return standing, index, self._room(index, reserve)
+        if spec.role in LEADING:
+            anywhere = [
+                i
+                for i, d in enumerate(self.s.districts)
+                if d.inhabitants != 0 and self._room(i, reserve) >= need
+            ]
+            if anywhere:
+                index = self.rng.choice(anywhere)
+                return standings[0], index, self._room(index, reserve)
         return None
-
-    def _standing_ok(self, standing: str) -> bool:
-        return STANDING_RANK[standing] <= self.cap
 
     def _weighted_standing(self, standings: list[str]) -> str:
         weights = [4, 2, 1, 1, 1][: len(standings)]
@@ -293,9 +357,11 @@ class _Builder:
             family=family.id,
             profession=prof.text(gender),
             role=spec.role,
-            trait=self._pick("trait", TRAITS, ROLE_TRAITS, spec.tags, gender),
+            trait=self._pick("trait", TRAITS, ROLE_TRAITS, spec.tags, gender, spec.forbid_trait),
             motivation=self._pick("want", MOTIVATIONS, ROLE_MOTIVATIONS, spec.tags, gender),
-            secret=self._pick("secret", SECRETS, ROLE_SECRETS, spec.tags, gender),
+            secret=self._pick(
+                "secret", SECRETS, ROLE_SECRETS, spec.tags, gender, spec.forbid_secret
+            ),
             district=district,
             place=spec.place,
         )
@@ -304,6 +370,8 @@ class _Builder:
 
     def _try_share(self, spec: Spec) -> bool:
         """Take the place of an unclaimed relative in a family that fits the role."""
+        if spec.heir:
+            return False
         allowed = allowed_standings(spec.standings, self.cap)
         candidates: list[tuple[Family, FamilyMember]] = []
         for family in self.families:
@@ -327,9 +395,10 @@ class _Builder:
         self.people.append(self._make_person(spec, member, family, family.district))
         return True
 
-    def _found_family(self, spec: Spec) -> bool:
+    def _found_family(self, spec: Spec, reserve: int, *, relaxed: bool = False) -> bool:
+        need = 2 if (spec.together or spec.children) and not relaxed else 1
         standings = allowed_standings(spec.standings, self.cap)
-        placed = self._place_family(spec, standings)
+        placed = self._place_family(spec, standings, need, reserve)
         if placed is None:
             return False
         standing, district, room = placed
@@ -344,9 +413,10 @@ class _Builder:
             self.names,
             self.rng,
             room,
-            together=spec.together,
-            children=spec.children,
+            together=spec.together and not relaxed,
+            children=spec.children and not relaxed,
             worship=spec.worship,
+            heir=spec.heir and not relaxed,
         )
         head = FamilyMember(head_name, gender, age, "head")
         note = LocalizedText()
@@ -361,29 +431,41 @@ class _Builder:
             district=district,
             note=note,
         )
-        if district is not None:
-            self.housing.take(district, len(family.members))
-        elif self.housing.total is not None:
-            self.housing.total -= len(family.members)
+        self.housing.take(district, len(family.members))
         self.families.append(family)
         self.people.append(self._make_person(spec, head, family, district))
         return True
 
     def build(self, specs: list[Spec]) -> Society:
         share = SHARE_CHANCE[self.s.settlement_type]
-        for spec in specs:
+        for i, spec in enumerate(specs):
+            reserve = len(specs) - i - 1
             if self.families and self.rng.random() < share and self._try_share(spec):
                 continue
-            self._found_family(spec)
+            if self._found_family(spec, reserve):
+                continue
+            # No room for the household that the story asks for: share one, or give way
+            if (spec.together or spec.children) and self._try_share(spec):
+                continue
+            if not self._found_family(spec, reserve, relaxed=True):
+                self.dropped.append(spec)
         return Society(self.people, self.families)
 
 
-def build_society(settlement: Settlement, population: int | None = None) -> Society:
+def build_society(
+    settlement: Settlement,
+    population: int | None = None,
+    hook_keys: frozenset[str] = frozenset(),
+) -> Society:
     """The key characters of ``settlement`` and their families.
 
     ``population`` is the inhabitants of the map, when there is a city profile; the people
-    never outnumber it, nor the inhabitants of the district they live in.
+    never outnumber it, nor the inhabitants of the district they live in. ``hook_keys`` are the
+    keys of the rumours chosen for the settlement: the data of the people never contradicts them.
+
+    When even the relaxed search finds no room (a map with fewer places than key characters)
+    the last key characters are left out; rulers are placed first and always get a home.
     """
     builder = _Builder(settlement, population)
-    specs = key_specs(settlement, builder.rng)
+    specs = key_specs(settlement, builder.rng, hook_keys)
     return builder.build(specs)

@@ -146,12 +146,14 @@ def compose(
 
     shapes: list[tuple[int, str]] = []
     if max_size >= 2:
-        shapes += [(5, "couple"), (3, "parent"), (2, "sibling")]
+        shapes += [(5, "couple"), (2, "sibling")]
+        if age + MIN_PARENT_GAP <= MAX_AGE:
+            shapes += [(3, "parent")]
         if age >= 40:
             shapes += [(4, "adult_child")]
     if max_size >= 3:
         shapes += [(6, "couple_kids"), (2, "single_parent")]
-    if max_size >= 4:
+    if max_size >= 4 and age + MIN_PARENT_GAP <= MAX_AGE:
         shapes += [(2, "three_generations")]
     if max_size >= 3 and age >= 52:
         shapes += [(2, "grandchild")]
@@ -172,7 +174,9 @@ def compose(
     if shape == "couple":
         members = [spouse()]
     elif shape == "parent":
-        members = [member("parent", rng.choice("fm"), min(MAX_AGE, age + rng.randint(16, 30)))]
+        members = [
+            member("parent", rng.choice("fm"), min(MAX_AGE, age + rng.randint(MIN_PARENT_GAP, 30)))
+        ]
     elif shape == "sibling":
         members = [member("sibling", rng.choice("fm"), max(18, age + rng.randint(-10, 10)))]
     elif shape == "adult_child":
@@ -188,7 +192,7 @@ def compose(
         members = [
             partner,
             *kids(1, min(age, partner.age)),
-            member("parent", rng.choice("fm"), min(MAX_AGE, age + rng.randint(16, 28))),
+            member("parent", rng.choice("fm"), min(MAX_AGE, age + rng.randint(MIN_PARENT_GAP, 28))),
         ]
     elif shape == "grandchild":
         child = member("child", rng.choice("fm"), rng.randint(18, age - MIN_PARENT_GAP))

@@ -53,7 +53,7 @@ def place_flags(place: NotablePlace) -> frozenset[str]:
 
 def constrained_texts() -> list[tuple[str, str, str]]:
     """Every (family, kind, English text) that carries a constraint, for the tests."""
-    found = []
+    found: list[tuple[str, str, str]] = []
     for (fam, kind, start), _ in CONSTRAINTS.items():
         pool = POOLS[kind][fam]
         found.extend((fam, kind, en) for en, _es in pool if en.startswith(start))

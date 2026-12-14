@@ -14,7 +14,7 @@ from .places import PREFIXES, _articles_es
 from .society import agree
 
 HEADING = {Language.EN: "PEOPLE", Language.ES: "GENTE"}
-SECRETS_HEADING = {Language.EN: "SECRETS OF THE PEOPLE", Language.ES: "SECRETOS DE LA GENTE"}
+SECRETS_HEADING = {Language.EN: "SECRETS", Language.ES: "SECRETOS"}
 
 NUMBERS_EN = ["no", "one", "two", "three", "four", "five", "six"]
 NUMBERS_ES = ["ningún", "un", "dos", "tres", "cuatro", "cinco", "seis"]
@@ -47,25 +47,39 @@ KINSHIP_WORD = {
 
 
 def _a_en(text: str) -> str:
-    return ("an " if text[:1].lower() in "aeiou" else "a ") + text
+    vowel = text[:1].lower() in "aeiou" or text.startswith(("8", "11-", "18-"))
+    return ("an " if vowel else "a ") + text
 
 
 def _art_es(gender: str, definite: bool = True) -> str:
     return ("la" if gender == "f" else "el") if definite else ("una" if gender == "f" else "un")
 
 
-def place_ref(place: NotablePlace, language: Language, *, start: bool = False) -> str:
+TENDED = {"Shrine", "Shrines", "Altar", "Altars", "Sacred Grove", "Sacred Site", "Sacred Sites"}
+
+
+def place_ref(
+    place: NotablePlace, language: Language, *, start: bool = False, of: bool = False
+) -> str:
     """The name of a place inside a sentence: temples and shrines take their article, the
-    others are titles ("The Drunken Stag", "El Caldero Azul") and stay as they are."""
+    others are titles ("The Drunken Stag", "El Caldero Azul") and stay as they are.
+
+    With ``of`` the Spanish form follows "de": "del Altar de la Puerta Suave", but "de El
+    Caldero Azul" (a title is never contracted). English ignores it ("of the Altar", "of The").
+    """
     name = place.name.get(language)
+    es = language is Language.ES
     if place.kind in PREFIXES:
-        article = "the" if language is Language.EN else _articles_es(name)["el"]
+        articles = _articles_es(name)
+        article = "the" if not es else articles["del" if of else "el"]
         name = f"{article} {name}"
+    elif of:
+        name = f"de {name}" if es else name
     return name[:1].upper() + name[1:] if start else name
 
 
 def district_ref(settlement: Settlement, index: int, language: Language) -> str:
-    """"in the Harbor" / "en el Puerto" for a rolled district, the bare name for a map's."""
+    """ "in the Harbor" / "en el Puerto" for a rolled district, the bare name for a map's."""
     d = settlement.districts[index]
     name = district_name(d, language)
     if d.id is None and d.name in ROLLED:
@@ -89,7 +103,7 @@ _TENS_ES = {2: "veinte", 3: "treinta", 4: "cuarenta", 5: "cincuenta", 6: "sesent
 
 
 def stage_es(age: int, gender: str) -> str:
-    who = "mujer" if gender == "f" else "hombre"
+    who = "una mujer" if gender == "f" else "un hombre"
     if age < 30:
         return f"{who} joven"
     if age >= 65:
@@ -124,10 +138,14 @@ def household(person: Person, family: Family, language: Language) -> list[str]:
     kids = [m for m in others if m.kinship == "child"]
     if len(kids) == 1:
         w = words["child"][1 if kids[0].gender == "f" else 0]
+        age = kids[0].age
         if en:
-            parts.append(f"a {kids[0].age}-year-old {w}")
+            how = "newborn" if age == 0 else f"{age}-year-old"
+            parts.append(f"{_a_en(how)} {w}")
         else:
-            parts.append(f"{_art_es(kids[0].gender, False)} {w} de {kids[0].age} años")
+            how = "recién nacid" + ("a" if kids[0].gender == "f" else "o")
+            tail = how if age == 0 else "de un año" if age == 1 else f"de {age} años"
+            parts.append(f"{_art_es(kids[0].gender, False)} {w} {tail}")
     elif kids:
         n = len(kids)
         sexes = {k.gender for k in kids}
@@ -180,15 +198,15 @@ OPENINGS_ES = [
     "<name> <pred>. Es <stage>.",
 ]
 TRAIT_EN = [
-    "{He|She} <trait>.",
+    "{He|She} is someone who <trait>.",
     "Those who meet {him|her} notice that {he|she} <trait>.",
-    "<name> <trait>.",
+    "{He|She} <trait>.",
     "The first thing you notice is that {he|she} <trait>.",
 ]
 TRAIT_ES = [
-    "<Trait1>.",
+    "Es de esas personas que <trait>.",
     "Quien {lo|la} conoce nota que <trait>.",
-    "<name> <trait>.",
+    "<Trait>.",
     "Lo primero que se nota es que <trait>.",
 ]
 WANT_EN = [
@@ -208,6 +226,7 @@ WANT_ES = [
 
 
 def _pred(person: Person, s: Settlement, language: Language, variant: int) -> str:
+    """What the person is, as the rest of a sentence ("is the sheriff of Brenwick")."""
     en = language is Language.EN
     prof = person.profession.get(language)
     g = person.gender
@@ -218,30 +237,84 @@ def _pred(person: Person, s: Settlement, language: Language, variant: int) -> st
     else:
         a_prof, the_prof = f"{_art_es(g, False)} {prof}", f"{_art_es(g)} {prof}"
     role = person.role
+
+    def pick(options_en: list[str], options_es: list[str]) -> str:
+        options = options_en if en else options_es
+        return options[variant % len(options)]
+
     if role == "ruler":
-        return (f"is {the_prof} of {town}", f"is the {prof} who rules {town}")[variant % 2] if en else (
-            f"es {the_prof} de {town}", f"es {the_prof} que gobierna {town}")[variant % 2]
+        return pick(
+            [f"is {the_prof} of {town}", f"is the {prof} who rules {town}"],
+            [f"es {the_prof} de {town}", f"es {the_prof} que gobierna {town}"],
+        )
     if role == "councillor":
-        return (f"is {a_prof} among those who govern {town}", f"sits among the rulers of {town} as {a_prof}")[variant % 2] if en else (
-            f"es {a_prof} de quienes gobiernan {town}", f"se sienta entre quienes gobiernan {town} como {prof}")[variant % 2]
+        return pick(
+            [
+                f"is {a_prof} among those who govern {town}",
+                f"sits among the rulers of {town} as {a_prof}",
+            ],
+            [
+                f"forma parte de quienes gobiernan {town} como {prof}",
+                f"se sienta entre quienes gobiernan {town} como {prof}",
+            ],
+        )
     if role == "informal_leader":
-        return f"holds no title in {town}, but as {a_prof} is the one people listen to" if en else (
-            f"no tiene cargo en {town}, pero, como {prof}, es a quien todos escuchan")
+        return pick(
+            [f"holds no title in {town}, but as {a_prof} is the one people listen to"],
+            [f"no tiene cargo en {town}, pero, como {prof}, es a quien todos escuchan"],
+        )
     if role == "law":
-        return (f"is {the_prof}, in charge of keeping order in {town}", f"keeps order in {town} as {a_prof}")[variant % 2] if en else (
-            f"es {the_prof} y vela por el orden en {town}", f"mantiene el orden en {town} como {prof}")[variant % 2]
+        return pick(
+            [
+                f"is {the_prof}, in charge of keeping order in {town}",
+                f"keeps order in {town} as {a_prof}",
+            ],
+            [
+                f"es {the_prof} y vela por el orden en {town}",
+                f"mantiene el orden en {town} como {prof}",
+            ],
+        )
     if role == "officer":
-        return f"serves as {a_prof} and answers to those who command {town}" if en else (
-            f"sirve como {prof} y responde ante quienes mandan en {town}")
-    if role == "worship" and place is None:
-        return f"leads the worship of {town} as {a_prof}" if en else f"dirige el culto de {town} como {prof}"
-    assert place is not None
+        return pick(
+            [f"serves as {a_prof} and answers to those who command {town}"],
+            [f"sirve como {prof} y responde ante quienes mandan en {town}"],
+        )
+    if place is None:
+        return pick(
+            [f"leads the worship of {town} as {a_prof}"], [f"dirige el culto de {town} como {prof}"]
+        )
     ref = place_ref(place, language)
+    of_ref = place_ref(place, language, of=True)
+    if place.kind in TENDED:
+        if role == "worship":
+            return pick(
+                [f"leads the worship at {ref}", f"tends {ref} and leads the worship there"],
+                [f"dirige el culto {of_ref}", f"cuida {ref} y dirige allí el culto"],
+            )
+        return pick([f"tends {ref}", f"looks after {ref}"], [f"cuida {ref}", f"se ocupa {of_ref}"])
     if role == "worship":
-        return (f"leads the worship at {ref} as {a_prof}", f"is {the_prof} of {ref}, where {{he|she}} leads the worship")[variant % 2] if en else (
-            f"dirige el culto de {ref} como {prof}", f"es {the_prof} de {ref}, donde dirige el culto")[variant % 2]
-    return (f"is {the_prof} of {ref}", f"runs {ref} as {a_prof}", f"keeps {ref}, as {the_prof} should")[variant % 3] if en else (
-        f"es {the_prof} de {ref}", f"lleva {ref} como {prof}", f"regenta {ref}, como corresponde a {a_prof}")[variant % 3]
+        return pick(
+            [
+                f"leads the worship at {ref} as {a_prof}",
+                f"is {the_prof} of {ref}, where {{he|she}} leads the worship",
+            ],
+            [
+                f"dirige el culto {of_ref} como {prof}",
+                f"es {the_prof} {of_ref}, donde dirige el culto",
+            ],
+        )
+    return pick(
+        [
+            f"is {the_prof} of {ref}",
+            f"runs {ref} as {a_prof}",
+            f"is in charge of {ref} as {a_prof}",
+        ],
+        [
+            f"es {the_prof} {of_ref}",
+            f"lleva {ref} como {prof}",
+            f"está al frente {of_ref} como {prof}",
+        ],
+    )
 
 
 def _fill(template: str, slots: dict[str, str], gender: str) -> str:
@@ -265,7 +338,7 @@ def person_paragraph(s: Settlement, index: int, language: Language) -> str:
     slots = {
         "name": name, "age": str(person.age), "stage": stage, "Stage": stage[0].upper() + stage[1:],
         "He": "She" if g == "f" else "He", "trait": trait,
-        "Trait1": (name + " " + trait), "want": want, "surname": family.surname,
+        "Trait": trait[:1].upper() + trait[1:], "want": want, "surname": family.surname,
     }  # fmt: skip
     # the variant of each sentence rotates with the position, shifted per sentence
     opening = (OPENINGS_EN if en else OPENINGS_ES)[v % 5]
@@ -281,7 +354,9 @@ def person_paragraph(s: Settlement, index: int, language: Language) -> str:
     sentence = fam_text
     if person.id != family.head:
         head = next(m for m in family.members if m.person == family.head)
-        rel = KINSHIP_WORD[language][next(m.kinship for m in family.members if m.person == person.id)]
+        rel = KINSHIP_WORD[language][
+            next(m.kinship for m in family.members if m.person == person.id)
+        ]
         word = rel[1 if g == "f" else 0]
         sentence = (
             f"{{He|She}} is the {word} of {head.name}, who heads the {family.surname} family."
@@ -295,13 +370,14 @@ def person_paragraph(s: Settlement, index: int, language: Language) -> str:
         tpl = (HOUSEHOLD_EN if en else HOUSEHOLD_ES)[(v + 1) % 3]
         parts.append(_fill(tpl, {"list": _list(relatives, language)}, g))
     elif not relatives and family.note:
-        note = family.note.get(language)
-        parts.append(f"{'{He|She} ' if en else ''}{note}.".replace("{He|She}", "She" if g == "f" else "He"))
+        note = agree(family.note.get(language), g)
+        if en:
+            parts.append(f"{'She' if g == 'f' else 'He'} {note}.")
+        else:
+            parts.append(f"{note[:1].upper()}{note[1:]}.")
     if person.district is not None and v % 2 == 0:
         where = district_ref(s, person.district, language)
-        parts.append(
-            f"The family lives in {where}." if en else f"La familia vive en {where}."
-        )
+        parts.append(f"The family lives in {where}." if en else f"La familia vive en {where}.")
     return " ".join(parts)
 
 
@@ -323,5 +399,76 @@ def secrets_section(s: Settlement, language: Language) -> str:
     lines = []
     for p in s.society.people:
         secret = p.secret.get(language)
-        lines.append(f"- {p.name} ({p.profession.get(language)}): {secret[:1].upper()}{secret[1:]}.")
+        lines.append(
+            f"- {p.name} ({p.profession.get(language)}): {secret[:1].upper()}{secret[1:]}."
+        )
     return f"{SECRETS_HEADING[language]}:\n" + "\n".join(lines)
+
+
+FULL_HEADING = {Language.EN: ("PEOPLE", "FAMILIES"), Language.ES: ("GENTE", "FAMILIAS")}
+STANDING_NAME = {
+    Language.EN: {"noble": "noble", "merchant": "merchant", "craft": "craft", "common": "common", "poor": "poor"},
+    Language.ES: {"noble": "noble", "merchant": "mercantil", "craft": "artesana", "common": "corriente", "poor": "pobre"},
+}  # fmt: skip
+ROLE_NAME = {
+    Language.EN: {
+        "ruler": "rules", "councillor": "sits on the council", "informal_leader": "informal leader",
+        "law": "keeps order", "officer": "officer under the command", "worship": "leads worship",
+        "keeper": "runs a place",
+    },
+    Language.ES: {
+        "ruler": "gobierna", "councillor": "forma parte del consejo", "informal_leader": "líder informal",
+        "law": "mantiene el orden", "officer": "oficial a las órdenes del mando", "worship": "dirige el culto",
+        "keeper": "lleva un lugar",
+    },
+}  # fmt: skip
+
+
+def people_lines(s: Settlement, language: Language) -> list[str]:
+    """The people and families for the full report (no secrets): a section of two lists."""
+    if not s.society.people:
+        return []
+    en = language is Language.EN
+    people_title, families_title = FULL_HEADING[language]
+    lines = ["", people_title, "-" * 90]
+    for p in s.society.people:
+        sex = (
+            ("woman" if p.gender == "f" else "man")
+            if en
+            else ("mujer" if p.gender == "f" else "hombre")
+        )
+        age = f"{p.age} " + ("years" if en else "años")
+        lines.append(
+            f"    - {p.name}, {p.profession.get(language)} ({sex}, {age}): {ROLE_NAME[language][p.role]}"
+        )
+        extras = []
+        if p.place is not None:
+            extras.append(place_ref(s.notable_places[p.place], language, start=True))
+        if p.district is not None:
+            extras.append(district_name(s.districts[p.district], language))
+        if extras:
+            lines.append(f"      {'; '.join(extras)}")
+        lines.append(
+            f"      {p.trait.get(language)}; "
+            + (
+                f"wants to {p.motivation.get(language)}"
+                if en
+                else f"quiere {p.motivation.get(language)}"
+            )
+        )
+    lines += ["", families_title, "-" * 90]
+    word = KINSHIP_WORD[language]
+    for f in s.society.families:
+        standing = STANDING_NAME[language][f.standing]
+        where = (
+            f" - {district_name(s.districts[f.district], language)}"
+            if f.district is not None
+            else ""
+        )
+        lines.append(f"    - {f.surname} ({standing}){where}")
+        for m in f.members:
+            kin = word[m.kinship][1 if m.gender == "f" else 0]
+            lines.append(f"        {m.name}, {m.age}: {kin}")
+        if f.note:
+            lines.append(f"        {f.note.get(language)}")
+    return lines
