@@ -1,0 +1,253 @@
+"""Families: who lives with a key character, their ages and the district they live in.
+
+Everything here draws from the ``random.Random`` it is given (the stream of the society), never
+from the dice. Ages follow kinship: a parent is at least 16 years older than a child, spouses
+are within a few years of each other, siblings within a dozen.
+"""
+
+import random
+from dataclasses import dataclass
+
+from . import district_lore
+from .i18n import LocalizedText
+from .models import District, FamilyMember
+from .society_names import FEMININE, MASCULINE, SURNAMES
+
+MAX_MEMBERS = 6
+MIN_PARENT_GAP = 16
+MAX_AGE = 92
+
+STANDING_RANK = {"poor": 0, "common": 1, "craft": 2, "merchant": 3, "noble": 4}
+
+# Rank of the highest standing that a wealth tier supports (0 destitute ... 4 rich)
+WEALTH_TIER = {
+    "No resources": 0, "Impoverished": 0, "Poor": 1, "Average": 2, "Fair": 2, "Prosperous": 3,
+    "Good": 3, "Wealthy": 4, "Very Wealthy": 4, "Rich": 4, "Excellent": 4,
+    "Extremely Wealthy": 4, "Fabulously Rich": 4,
+}  # fmt: skip
+
+
+def standing_cap(wealth_label: str) -> int:
+    """The highest standing rank compatible with the wealth: no nobles where it is poor."""
+    tier = WEALTH_TIER.get(wealth_label, 2)
+    return 1 if tier == 0 else 3 if tier == 1 else 4
+
+
+def allowed_standings(preferred: tuple[str, ...], cap: int) -> list[str]:
+    """The preferred standings that the wealth allows; the best one that it allows if none."""
+    allowed = [s for s in preferred if STANDING_RANK[s] <= cap]
+    if allowed:
+        return allowed
+    return [max((s for s in STANDING_RANK if STANDING_RANK[s] <= cap), key=STANDING_RANK.get)]  # type: ignore[arg-type]
+
+
+# -- names -------------------------------------------------------------------
+
+
+class NamePool:
+    """Given names and surnames that do not repeat while some remain."""
+
+    def __init__(self, rng: random.Random):
+        self.rng = rng
+        self.used: dict[str, set[str]] = {"f": set(), "m": set(), "s": set()}
+        self.full: set[str] = set()
+
+    def _pick(self, kind: str, source: tuple[str, ...]) -> str:
+        fresh = [n for n in source if n not in self.used[kind]]
+        if not fresh:
+            self.used[kind].clear()
+            fresh = list(source)
+        name = self.rng.choice(fresh)
+        self.used[kind].add(name)
+        return name
+
+    def given(self, gender: str) -> str:
+        return self._pick(gender, FEMININE if gender == "f" else MASCULINE)
+
+    def surname(self) -> str:
+        return self._pick("s", SURNAMES)
+
+
+def slug(text: str) -> str:
+    return text.lower().replace(" ", "-")
+
+
+# -- composition -------------------------------------------------------------
+
+ALONE_REASONS: list[tuple[int, str, LocalizedText]] = [
+    (34, "any", LocalizedText("has lived alone since a spouse died", "vive {solo|sola} desde que enviudó")),
+    (22, "any", LocalizedText("has never married and lives alone", "nunca se casó y vive {solo|sola}")),
+    (46, "any", LocalizedText("lives alone since the children grew up and left", "vive {solo|sola} desde que los hijos se hicieron mayores y se marcharon")),
+    (22, "any", LocalizedText("came here alone and has no family in the settlement", "llegó {solo|sola} y no tiene aquí a nadie de su sangre")),
+    (22, "any", LocalizedText("lives alone, and the work takes all {his|her} time", "vive {solo|sola}, y el trabajo le ocupa todo el tiempo")),
+    (24, "worship", LocalizedText("lives alone by choice, as {his|her} vocation asks", "vive {solo|sola} por decisión propia, como pide su vocación")),
+]  # fmt: skip
+
+
+def alone_reason(age: int, worship: bool, rng: random.Random) -> LocalizedText:
+    """A reason for living alone that reads naturally at this age (gender marks unresolved)."""
+    options = [
+        r
+        for min_age, kind, r in ALONE_REASONS
+        if age >= min_age and kind in ("any", "worship" if worship else "any")
+    ]
+    return rng.choice(options)
+
+
+@dataclass
+class Draft:
+    """A family being built: its head and the other listed members."""
+
+    head_gender: str
+    head_age: int
+    members: list[FamilyMember]
+    alone: bool
+
+
+def _opposite_or_any(gender: str, rng: random.Random) -> str:
+    other = "m" if gender == "f" else "f"
+    return other if rng.random() < 0.88 else gender
+
+
+def _child_ages(count: int, ceiling: int, rng: random.Random) -> list[int]:
+    ceiling = max(ceiling, 0)
+    return sorted((rng.randint(0, ceiling) for _ in range(count)), reverse=True)
+
+
+def compose(
+    gender: str,
+    age: int,
+    surname: str,
+    pool: NamePool,
+    rng: random.Random,
+    max_size: int,
+    *,
+    together: bool = False,
+    children: bool = False,
+    worship: bool = False,
+) -> Draft:
+    """The other members of the family of a head of ``gender`` and ``age``.
+
+    ``together`` forbids living alone and ``children`` asks for at least one child; both give
+    way only when ``max_size`` leaves no room for them.
+    """
+
+    def member(kinship: str, g: str, a: int) -> FamilyMember:
+        return FamilyMember(f"{pool.given(g)} {surname}", g, a, kinship)
+
+    def spouse() -> FamilyMember:
+        a = max(18, min(MAX_AGE, age + rng.randint(-6, 6)))
+        return member("spouse", _opposite_or_any(gender, rng), a)
+
+    def kids(count: int, parents_age: int) -> list[FamilyMember]:
+        ceiling = parents_age - MIN_PARENT_GAP
+        return [member("child", rng.choice("fm"), a) for a in _child_ages(count, ceiling, rng)]
+
+    shapes: list[tuple[int, str]] = []
+    if max_size >= 2:
+        shapes += [(5, "couple"), (3, "parent"), (2, "sibling")]
+        if age >= 40:
+            shapes += [(4, "adult_child")]
+    if max_size >= 3:
+        shapes += [(6, "couple_kids"), (2, "single_parent")]
+    if max_size >= 4:
+        shapes += [(2, "three_generations")]
+    if max_size >= 3 and age >= 52:
+        shapes += [(2, "grandchild")]
+    if not together and not children:
+        shapes += [(2 if max_size > 1 else 1, "alone")]
+    if children:
+        keep = {"couple_kids", "single_parent", "three_generations", "adult_child", "grandchild"}
+        shapes = [s for s in shapes if s[1] in keep]
+        if not shapes and max_size >= 2:
+            shapes = [(1, "single_parent")]
+    if not shapes:
+        shapes = [(1, "alone")]
+    shape = rng.choices([s[1] for s in shapes], [s[0] for s in shapes])[0]
+
+    members: list[FamilyMember] = []
+    if shape == "couple":
+        members = [spouse()]
+    elif shape == "parent":
+        members = [member("parent", rng.choice("fm"), min(MAX_AGE, age + rng.randint(16, 30)))]
+    elif shape == "sibling":
+        members = [member("sibling", rng.choice("fm"), max(18, age + rng.randint(-10, 10)))]
+    elif shape == "adult_child":
+        members = [member("child", rng.choice("fm"), rng.randint(18, age - MIN_PARENT_GAP))]
+    elif shape == "couple_kids":
+        partner = spouse()
+        count = rng.randint(1, min(3, max_size - 2))
+        members = [partner, *kids(count, min(age, partner.age))]
+    elif shape == "single_parent":
+        members = kids(rng.randint(1, min(2, max_size - 1)), age)
+    elif shape == "three_generations":
+        partner = spouse()
+        members = [
+            partner,
+            *kids(1, min(age, partner.age)),
+            member("parent", rng.choice("fm"), min(MAX_AGE, age + rng.randint(16, 28))),
+        ]
+    elif shape == "grandchild":
+        child = member("child", rng.choice("fm"), rng.randint(18, age - MIN_PARENT_GAP))
+        grand_ceiling = child.age - MIN_PARENT_GAP
+        if grand_ceiling >= 0:
+            members = [child, member("grandchild", rng.choice("fm"), rng.randint(0, grand_ceiling))]
+        else:
+            members = [child]
+    members = members[: max_size - 1]
+    # a trimmed shape can lose the child that a grandchild needs
+    kinds = {m.kinship for m in members}
+    if "grandchild" in kinds and "child" not in kinds:
+        members = [m for m in members if m.kinship != "grandchild"]
+    return Draft(gender, age, members, alone=not members)
+
+
+KIN_ORDER = {"head": 0, "spouse": 1, "parent": 2, "sibling": 3, "child": 4, "grandchild": 5}
+
+
+def sort_members(members: list[FamilyMember]) -> list[FamilyMember]:
+    return sorted(members, key=lambda m: (KIN_ORDER[m.kinship], -m.age))
+
+
+# -- districts ---------------------------------------------------------------
+
+# Flavour of a district -> score for a standing; a missing standing excludes the district
+FIT: dict[str, dict[str, int]] = {
+    "noble": {"noble": 6, "administrative": 3, "merchant": 3, "temple": 2, "mixed": 2, "residential": 1},
+    "merchant": {"merchant": 6, "harbor": 4, "mixed": 3, "noble": 2, "craftsman": 2, "administrative": 2, "residential": 1},
+    "craft": {"craftsman": 6, "industrial": 4, "mixed": 4, "merchant": 3, "harbor": 3, "residential": 2, "temple": 1, "administrative": 1},
+    "common": {"residential": 5, "mixed": 5, "craftsman": 3, "harbor": 3, "temple": 3, "merchant": 2, "industrial": 2, "administrative": 1, "military": 1},
+    "poor": {"residential": 6, "mixed": 3, "harbor": 3, "industrial": 3, "craftsman": 1, "merchant": 1},
+}  # fmt: skip
+
+# Roles that make some flavours more likely
+ROLE_BONUS: dict[str, dict[str, int]] = {
+    "worship": {"temple": 4},
+    "law": {"military": 4, "administrative": 3},
+    "officer": {"military": 5, "administrative": 2},
+    "ruler": {"administrative": 3, "noble": 2},
+    "councillor": {"administrative": 3, "noble": 1},
+}
+
+
+def district_fit(standing: str, role: str, district: District) -> int:
+    """How well a family of ``standing`` fits a district (0: it does not belong there)."""
+    flavour = district_lore.flavour_of(district)
+    base = FIT[standing].get(flavour, 0)
+    if base == 0:
+        return 0
+    character = district.character
+    if standing == "noble" and character == "Poor":
+        return 0
+    if standing == "merchant" and character == "Poor":
+        return 0
+    if standing == "poor" and character == "Rich":
+        return 0
+    score = base
+    if (standing in ("noble", "merchant") and character == "Rich") or (
+        standing == "poor" and character == "Poor"
+    ):
+        score += 2
+    if standing == "common" and character == "Moderate":
+        score += 1
+    return score + ROLE_BONUS.get(role, {}).get(flavour, 0)
