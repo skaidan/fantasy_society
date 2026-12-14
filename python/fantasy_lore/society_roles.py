@@ -247,7 +247,7 @@ LEADERSHIP: dict[str, Rule] = {
 # "Council" of a fortification is a council of officers, not of citizens
 FORTIFICATION_COUNCIL = _r(
     "council",
-    [p("officer of the council", "oficial del consejo")],
+    [p("officer", "oficial")],
     ["common", "craft", "merchant"],
     (34, 62),
     ["ruler", "soldier"],
