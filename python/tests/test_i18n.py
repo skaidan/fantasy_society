@@ -32,9 +32,11 @@ TOKEN = re.compile(r"[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+")
 
 # English words that are also correct Spanish (or proper names the rulebook keeps)
 SHARED_WORDS = {
-    "a", "altar", "capital", "central", "control", "criminal", "cultural", "delta", "etc",
-    "formal", "habitual", "imperial", "local", "lore", "multicultural", "natural", "neutral",
-    "noble", "normal", "plazas", "regional", "regular", "sheriff", "tundra", "villa", "vital",
+    "a", "altar", "animal", "base", "capital", "central", "control", "criminal", "cultural",
+    "delta", "dice", "error", "etc", "extra", "formal", "funeral", "habitual", "hay", "imperial",
+    "local", "lore", "multicultural", "natural", "neutral", "no", "noble", "normal", "original",
+    "pie", "plazas", "red", "regional", "regular", "rival", "sale", "sea", "sheriff", "tundra",
+    "villa", "vital",
 }  # fmt: skip
 ENGLISH_STOPWORDS = {
     "the", "and", "of", "with", "is", "are", "for", "from", "its", "this", "that", "under",

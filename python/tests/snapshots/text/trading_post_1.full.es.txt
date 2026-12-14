@@ -56,6 +56,15 @@ PASO 3: LUGARES DE INTERÉS
     - Santuario
     - Altar
 
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Lima Fría (Fabricante de armaduras)
+      No se acepta ningún encargo tras el anochecer, y la forja se cubre de ceniza entre murmullos casi de oración.
+      Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.
+    - El Dedal Paciente (Cantero)
+      El taller huele a virutas, cera y un ligero aroma a tostada quemada que nadie sabe explicar.
+      Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   afluencia de visitantes: -1
@@ -86,5 +95,10 @@ ESTABLECIMIENTOS:
 Tiendas: tejedor, herrero, taberna, sastre, joyero, fabricante de armaduras, panadero, herborista, alfarero, banco, artista, artesano del cuero, cantero, carpintero, torre del mago, escriba
 Servicios: posada, curandero, establos, mercenarios
 Lugares de culto: santuario, altar
+
+LUGARES DESTACADOS:
+La Lima Fría, un taller de armero, merece una mención. No se acepta ningún encargo tras el anochecer, y la forja se cubre de ceniza entre murmullos casi de oración. Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.
+
+El Dedal Paciente es un taller de cantería. El taller huele a virutas, cera y un ligero aroma a tostada quemada que nadie sabe explicar. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.
 
 ==========================================================================================
