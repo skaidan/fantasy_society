@@ -154,10 +154,8 @@ NOTABLE: tuple[HookTemplate, ...] = (
         "smith",
         ALL,
         (
-            "A bent nail from {place} is driven into the door of three houses of the "
-            "settlement, and nobody will say who put it there.",
-            "Un clavo torcido {of_place} está clavado en la puerta de tres casas del "
-            "asentamiento, y nadie dice quién lo puso.",
+            "A bent nail from {place} is driven into the door of three houses here, and nobody will say who put it there.",
+            "Un clavo torcido {of_place} está clavado en la puerta de tres casas de aquí, y nadie dice quién lo puso.",
             "The nails are marks left by a gang of burglars on houses with a good lock worth "
             "opening. Their leader chose that nail because everybody who knows the place can "
             "get one, and so the mark proves nothing. Warn the houses marked, or watch one "
@@ -183,7 +181,7 @@ NOTABLE: tuple[HookTemplate, ...] = (
             "it is certain to be used, and hides from those who hunt for the thief. "
             "Protect the sender, or sell the sender to the house.",
             "Los tarros contienen un ungüento hecho con una receta robada a una casa noble, que "
-            "la guarda sólo para la familia. Un antiguo criado de esa casa lo manda adonde seguro "
+            "la guarda solo para la familia. Un antiguo criado de esa casa lo manda adonde seguro "
             "se va a usar, y se esconde de quienes buscan al ladrón. Cabe proteger al remitente, "
             "o venderlo a la casa.",
         ),
@@ -254,11 +252,11 @@ NOTABLE: tuple[HookTemplate, ...] = (
             "everyone who left one dreams of the same door.",
             "Los anillos que se dejan en el cuenco {of_place} han empezado a desaparecer uno a "
             "uno, y todos los que dejaron uno sueñan con la misma puerta.",
-            "Seven rings are the keys of a sealed tomb in the hills, bound to each other so "
+            "Seven rings are the keys of a sealed tomb far away, bound to each other so "
             "that whoever holds one dreams of the door. A collector with an accomplice among the "
             "customers is gathering all seven, and has six. Find the seventh before the "
             "collector does, or learn what sleeps behind the door.",
-            "Siete anillos son las llaves de una tumba sellada en las colinas, ligados entre "
+            "Siete anillos son las llaves de una tumba sellada lejos de aquí, ligados entre "
             "sí de modo que quien lleva uno sueña con la puerta. Un coleccionista, con un "
             "cómplice entre los clientes, reúne los siete, y tiene seis. Cabe hallar el séptimo "
             "antes que el coleccionista, o averiguar qué duerme tras la puerta.",
@@ -348,9 +346,8 @@ NOTABLE: tuple[HookTemplate, ...] = (
         ALL,
         (
             "A commission refused at {place} for being rushed has been taken up by three other "
-            "workshops of the settlement, and none can deliver it.",
-            "Un encargo rechazado {in_place} por las prisas lo han aceptado otros tres talleres "
-            "del asentamiento, y ninguno logra entregarlo.",
+            "workshops here, and none can deliver it.",
+            "Un encargo rechazado {in_place} por las prisas lo han aceptado otros tres talleres de aquí, y ninguno logra entregarlo.",
             "The pieces are the parts of a forged royal seal, ordered one by one from different "
             "hands so that none sees the whole. The buyer is a fence for a forger, and the "
             "deadline is real: the seal is to be used at a signing. Gather the parts, or "
@@ -358,7 +355,7 @@ NOTABLE: tuple[HookTemplate, ...] = (
             "Las piezas son las partes de un sello real falso, encargadas una a una a manos "
             "distintas para que ninguna vea el conjunto. El comprador es el intermediario de un "
             "falsificador, y el plazo es real: el sello se usará en una firma. Cabe reunir las "
-            "piezas, o vender las piezas al comprador.",
+            "piezas, o vendérselas al comprador.",
         ),
     ),
     _place_hook(
@@ -392,7 +389,7 @@ NOTABLE: tuple[HookTemplate, ...] = (
             "of couriers carries its messages in them. A rival buyer of secrets has killed "
             "two couriers to take the books, and has not learned how to read them. Find the "
             "way to read them, or warn the next courier.",
-            "Los libros están escritos con una tinta que sólo se ve sobre una llama, y una red "
+            "Los libros están escritos con una tinta que solo se ve sobre una llama, y una red "
             "de correos lleva en ellos sus mensajes. Un comprador rival de secretos ha matado a "
             "dos correos para quedarse con los libros, y no ha aprendido a leerlos. Cabe "
             "descubrir cómo se leen, o avisar al próximo correo.",

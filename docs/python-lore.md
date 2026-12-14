@@ -340,7 +340,7 @@ fields it was drawn from (empty for a general hook). They are exported in the JS
   profile), so no other field depends on them and the lore draws no dice. The `*.vars.txt`
   goldens do not list the new field, which keeps them as proof that no field moved.
 - **Availability.** The catalogue (`hook_general.py`, `hook_people.py`, `hook_world.py`,
-  `hook_places.py`; 82 hooks, 14 of them general, 100 variants, plus the 18 that name a notable
+  `hook_places.py`; 82 hooks, 14 of them general, 100 variants, plus the 17 that name a notable
   place, below) is made of templates. A template
   holds when its type and its conditions hold: conditions compare `Entry` labels (never
   description text) or the items of a list, so a test checks every label against its table and a
@@ -366,7 +366,7 @@ fields it was drawn from (empty for a general hook). They are exported in the JS
   leaves the truths out. Because they live in `Hook.truth` and not in the lore, the copy is not
   cut from a text: the section is not rendered and the JSON drops the `truth` key of each hook.
   Everything else is identical. The interactive menu always shows the full copy.
-- **Hooks about a notable place** (`hook_notable.py`, 18 hooks). Each needs a place of one family
+- **Hooks about a notable place** (`hook_notable.py`, 17 hooks). Each needs a place of one family
   (`places.family_of`) among `notable_places` and cites it by its name in both languages, with
   `sources == ["notable_places"]`. English has `{place}` ("the Altar of the Soft Gate", "The Blue
   Cauldron"); Spanish has `{place}`, `{of_place}`, `{in_place}` and `{to_place}`. A name that opens
