@@ -484,3 +484,18 @@ def test_a_constrained_place_on_a_map_with_room_for_one_shares_a_family_or_says_
     for seed in range(1, 40):
         s = gen(T.VILLAGE, seed, tiny_profile(1, 1, 1, 1, 1, 1, 1, 1))
         assert s.society.people is not None
+
+
+def test_no_child_is_born_to_a_mother_over_forty_five(pool):
+    seen = 0
+    for s in pool:
+        for f in s.society.families:
+            parents = [m for m in f.members if m.kinship in ("head", "spouse")]
+            mothers = [m for m in parents if m.gender == "f"]
+            if len(mothers) != 1:
+                continue
+            for m in f.members:
+                if m.kinship == "child":
+                    seen += 1
+                    assert mothers[0].age - m.age <= 45, (s.settlement_type, s.seed, f.id)
+    assert seen > 100

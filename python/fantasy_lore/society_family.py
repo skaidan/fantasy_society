@@ -109,9 +109,13 @@ def _opposite_or_any(gender: str, rng: random.Random) -> str:
     return other if rng.random() < 0.88 else gender
 
 
-def _child_ages(count: int, ceiling: int, rng: random.Random) -> list[int]:
+MAX_MOTHER_AGE = 45  # the oldest a mother is when a child is born
+
+
+def _child_ages(count: int, floor: int, ceiling: int, rng: random.Random) -> list[int]:
     ceiling = max(ceiling, 0)
-    return sorted((rng.randint(0, ceiling) for _ in range(count)), reverse=True)
+    floor = min(max(floor, 0), ceiling)
+    return sorted((rng.randint(floor, ceiling) for _ in range(count)), reverse=True)
 
 
 def compose(
@@ -140,9 +144,18 @@ def compose(
         a = max(18, min(MAX_AGE, age + rng.randint(-6, 6)))
         return member("spouse", _opposite_or_any(gender, rng), a)
 
-    def kids(count: int, parents_age: int) -> list[FamilyMember]:
-        ceiling = parents_age - MIN_PARENT_GAP
-        return [member("child", rng.choice("fm"), a) for a in _child_ages(count, ceiling, rng)]
+    def kids(count: int, partner: FamilyMember | None) -> list[FamilyMember]:
+        """Children of the head and ``partner``: 16 years or more younger than both, and not
+        born when the only mother is past 45 (two mothers or none: no limit)."""
+        ceiling = min(age, partner.age if partner else age) - MIN_PARENT_GAP
+        mothers = [
+            a
+            for g, a in ((gender, age), (partner.gender, partner.age) if partner else ("", 0))
+            if g == "f"
+        ]
+        floor = mothers[0] - MAX_MOTHER_AGE if len(mothers) == 1 else 0
+        ages = _child_ages(count, floor, ceiling, rng)
+        return [member("child", rng.choice("fm"), a) for a in ages]
 
     shapes: list[tuple[int, str]] = []
     if max_size >= 2:
@@ -180,22 +193,36 @@ def compose(
     elif shape == "sibling":
         members = [member("sibling", rng.choice("fm"), max(18, age + rng.randint(-10, 10)))]
     elif shape == "adult_child":
-        members = [member("child", rng.choice("fm"), rng.randint(18, age - MIN_PARENT_GAP))]
+        members = [
+            member(
+                "child",
+                rng.choice("fm"),
+                rng.randint(
+                    max(18, age - MAX_MOTHER_AGE if gender == "f" else 18), age - MIN_PARENT_GAP
+                ),
+            )
+        ]
     elif shape == "couple_kids":
         partner = spouse()
         count = rng.randint(1, min(3, max_size - 2))
-        members = [partner, *kids(count, min(age, partner.age))]
+        members = [partner, *kids(count, partner)]
     elif shape == "single_parent":
-        members = kids(rng.randint(1, min(2, max_size - 1)), age)
+        members = kids(rng.randint(1, min(2, max_size - 1)), None)
     elif shape == "three_generations":
         partner = spouse()
         members = [
             partner,
-            *kids(1, min(age, partner.age)),
+            *kids(1, partner),
             member("parent", rng.choice("fm"), min(MAX_AGE, age + rng.randint(MIN_PARENT_GAP, 28))),
         ]
     elif shape == "grandchild":
-        child = member("child", rng.choice("fm"), rng.randint(18, age - MIN_PARENT_GAP))
+        child = member(
+            "child",
+            rng.choice("fm"),
+            rng.randint(
+                max(18, age - MAX_MOTHER_AGE if gender == "f" else 18), age - MIN_PARENT_GAP
+            ),
+        )
         grand_ceiling = child.age - MIN_PARENT_GAP
         if grand_ceiling >= 0:
             members = [child, member("grandchild", rng.choice("fm"), rng.randint(0, grand_ceiling))]
