@@ -340,7 +340,8 @@ fields it was drawn from (empty for a general hook). They are exported in the JS
   profile), so no other field depends on them and the lore draws no dice. The `*.vars.txt`
   goldens do not list the new field, which keeps them as proof that no field moved.
 - **Availability.** The catalogue (`hook_general.py`, `hook_people.py`, `hook_world.py`,
-  `hook_places.py`; 82 hooks, 14 of them general, 100 variants) is made of templates. A template
+  `hook_places.py`; 82 hooks, 14 of them general, 100 variants, plus the 18 that name a notable
+  place, below) is made of templates. A template
   holds when its type and its conditions hold: conditions compare `Entry` labels (never
   description text) or the items of a list, so a test checks every label against its table and a
   typo cannot make a dead hook. A few need a function instead (a poor and a rich district, a
@@ -365,8 +366,20 @@ fields it was drawn from (empty for a general hook). They are exported in the JS
   leaves the truths out. Because they live in `Hook.truth` and not in the lore, the copy is not
   cut from a text: the section is not rendered and the JSON drops the `truth` key of each hook.
   Everything else is identical. The interactive menu always shows the full copy.
-- **Stage 2** will add hooks that name a notable place of the settlement (a `{place}` slot with
-  a required family), once the places exist in the data.
+- **Hooks about a notable place** (`hook_notable.py`, 18 hooks). Each needs a place of one family
+  (`places.family_of`) among `notable_places` and cites it by its name in both languages, with
+  `sources == ["notable_places"]`. English has `{place}` ("the Altar of the Soft Gate", "The Blue
+  Cauldron"); Spanish has `{place}`, `{of_place}`, `{in_place}` and `{to_place}`. A name that opens
+  with its kind (temple, cathedral, chapel, shrine, altar) takes the article ("el Altar de la Puerta
+  Suave", "del Templo...", "de la Catedral..."); the other names are titles and stay as written
+  ("de El Caldero Azul", "en La Jarra Afortunada"), so a plural or feminine title never has to
+  agree with anything: the name is never the subject of a verb or an adjective and never opens a
+  sentence. They talk about customers, objects, rooms, debts and rivals, never about who runs the
+  place, its age or its size (the society step gives each place a keeper), and agree with every
+  trait and story of the family. At most one per settlement (two in a city and a capital), each
+  25 times as likely as a general hook, so most settlements with a covered family get one. A hook
+  about a kind of place (`place_inn`, `place_tavern`, `place_healer`, `place_worship`) and the
+  place hooks of the same family are never chosen together (`HookTemplate.families`).
 
 ## City profiles
 
