@@ -40,8 +40,8 @@ WORLD: tuple[HookTemplate, ...] = (
             "Prospectors from beyond are cutting a secret tunnel, and the slope above is "
             "weakening; a collapse will fall on whoever lives below. They will stop for a share "
             "of the find, or be driven out, but someone must climb up and see first.",
-            "Unos buscadores de fuera excavan un túnel en secreto, y la ladera se debilita; "
-            "un derrumbe caerá sobre quien viva debajo. Pararán a cambio de una parte del "
+            "Unos buscadores de fuera excavan un túnel en secreto, y la ladera se debilita: un "
+            "derrumbe caerá sobre quien viva debajo. Pararán a cambio de una parte del "
             "hallazgo, o se les expulsará, pero antes alguien tiene que subir a verlo.",
         ),
         when=(when("location", labels=("Mountains", "Mountain Pass")),),
@@ -69,7 +69,7 @@ WORLD: tuple[HookTemplate, ...] = (
             "The deer leads to a spring whose water heals, kept by a hermit who gives one cup "
             "to each who asks. Someone has begun to sell it in bottles, and the spring is "
             "running low. Protect the keeper, or take the seller's profit.",
-            "El ciervo lleva a un manantial de agua curativa, que cuida un ermitaño y da una "
+            "El ciervo lleva a un manantial de agua curativa que cuida un ermitaño, y él da una "
             "copa a quien se la pide. Alguien ha empezado a venderla embotellada, y el "
             "manantial mengua. Se puede proteger al ermitaño, o quedarse con el negocio del "
             "vendedor.",
@@ -103,7 +103,8 @@ WORLD: tuple[HookTemplate, ...] = (
             "agents to the wreck.",
             "Un naufragio yace en aguas someras y cada temporal suelta más carga. Los vecinos "
             "la rescatan en silencio, pero pertenece a un dueño lejano cuyos agentes acaban de "
-            "llegar. Los rescatadores pelearán por lo que queda: cabe mediar para repartir la carga, "
+            "llegar. Los rescatadores pelearán por lo que queda: cabe mediar para repartir la "
+            "carga, "
             "o llevar a los agentes hasta el casco.",
         ),
         when=(when("location", labels=tuple(sorted(WATER_LOCATIONS))),),
@@ -303,9 +304,9 @@ WORLD: tuple[HookTemplate, ...] = (
             "A smuggling ring uses the catch to carry messages and small gems, paying the "
             "fishers to keep quiet. The ring is losing a courier and needs new ones. Join them, "
             "or follow the fish to whoever opens them.",
-            "Una red de contrabando usa la pesca para llevar mensajes y gemas pequeñas, y paga "
-            "a los pescadores por callar. La red pierde un correo y necesita otros. Se puede "
-            "unirse a ellos, o seguir los peces hasta quien los abre.",
+            "Una red de contrabando usa la pesca para pasar mensajes y gemas pequeñas, y paga "
+            "a los pescadores por callar. La red pierde un correo y necesita otros. Cabe unirse a "
+            "ellos, o seguir los peces hasta quien los abre.",
         ),
         when=(when("specialty", labels=("Fishing",)),),
     ),
@@ -340,8 +341,8 @@ WORLD: tuple[HookTemplate, ...] = (
             "him.",
             "Un corredor tramposo vende una misma carga a varios compradores mientras sigue "
             "retenida por el camino. Cuando llegue, solo podrá entregársela a uno. Busca un "
-            "mensajero que le acelere la carga, o a alguien que cargue con la culpa. Se puede "
-            "unirse a él o atraparlo.",
+            "mensajero que le acelere la carga, o a alguien que cargue con la culpa. Cabe unirse a "
+            "él o atraparlo.",
         ),
         when=(when("specialty", labels=("Trade Hub", "Commercial Hub")),),
     ),
@@ -394,8 +395,8 @@ WORLD: tuple[HookTemplate, ...] = (
             "the buyer and they may reconcile, or take his side and share the spoils.",
             "Un forastero que compra tierras baratas gana cada vez que las familias se pelean, "
             "y ha pagado a un exaltado para avivarlo. Ambas familias tienen su razón y "
-            "ninguna lo sabe. Si se delata al comprador, quizá se reconcilien; o se puede "
-            "ponerse de su lado y repartirse el botín.",
+            "ninguna lo sabe. Si se delata al comprador, quizá se reconcilien; o cabe ponerse de "
+            "su lado y repartirse el botín.",
         ),
         when=(when("adversities", labels=("Conflict",)),),
     ),
@@ -443,11 +444,13 @@ WORLD: tuple[HookTemplate, ...] = (
             "Se dice que la enfermedad no ha terminado, solo duerme, y que una familia lleva "
             "semanas con la puerta atrancada.",
             "The family hides a survivor who carries the sickness without suffering it; the "
-            "village would drive them out. A travelling physician who saw the survivor believes the blood "
+            "village would drive them out. A travelling physician who saw the survivor believes "
+            "the blood "
             "could be a cure. The family will fight to protect them. Cure or quarantine.",
             "La familia esconde a un superviviente que porta la enfermedad sin sufrirla; el "
-            "pueblo lo expulsaría. Una médica ambulante que lo vio cree que su sangre podría ser un "
-            "remedio. La familia luchará por protegerlo. Curar, o aislar.",
+            "pueblo lo expulsaría. Una médica ambulante que lo vio cree que su sangre podría ser "
+            "un "
+            "remedio. La familia luchará por protegerlo. Hay que elegir entre curar y aislar.",
         ),
         when=(when("adversities", labels=("Plague",)),),
     ),

@@ -13,8 +13,8 @@ GENERAL: tuple[HookTemplate, ...] = (
         say(
             "A traveller paid for supper with a coin nobody here had ever seen, then asked who "
             "still remembers the old tolls.",
-            "Un viajero pagó la cena con una moneda que nadie había visto jamás, y luego "
-            "preguntó quién se acuerda todavía de los viejos portazgos.",
+            "Una viajera pagó la cena con una moneda que nadie había visto jamás, y luego preguntó "
+            "quién se acuerda todavía de los viejos portazgos.",
             "The traveller is the agent of a distant family that lost a strongbox near here "
             "generations ago; the coin is bait to find someone who knows the old routes. She pays "
             "well for guides, but a rival with the same clue and fewer scruples is a day behind "
@@ -23,7 +23,7 @@ GENERAL: tuple[HookTemplate, ...] = (
             "La viajera es enviada de una familia lejana que perdió un cofre por aquí cerca hace "
             "generaciones; la moneda es un cebo para dar con alguien que conozca los caminos "
             "viejos. Paga bien a los guías, pero un rival con la misma pista y menos escrúpulos "
-            "le sigue un día por detrás. Si nadie la ayuda, él excavará solo, y lo que haya "
+            "la sigue a un día de distancia. Si nadie la ayuda, él excavará solo, y lo que haya "
             "enterrado será para quien más pague.",
         ),
     ),
@@ -150,10 +150,10 @@ GENERAL: tuple[HookTemplate, ...] = (
             "body, which lies beside a ledger of old debts the hermit kept. The hermit's heirs, "
             "a quarrelsome pair, have heard of it and want the dog gone before anyone looks. "
             "Whoever follows it finds the ledger first and chooses whom to tell.",
-            "El perro era de un ermitaño que murió en una caída, y guía a la gente hasta el "
+            "Era de un ermitaño que murió en una caída, y guía a la gente hasta el "
             "cadáver, que aún custodia un libro de viejas deudas que el ermitaño llevaba. Los "
-            "herederos, una pareja pendenciera, se han enterado y quieren quitarse al perro "
-            "de encima antes de que alguien mire. Quien lo siga encontrará el libro primero y "
+            "herederos, una pareja pendenciera, se han enterado y quieren quitarse el perro de "
+            "encima antes de que alguien mire. Quien lo siga encontrará el libro primero y "
             "decidirá a quién se lo cuenta.",
         ),
     ),

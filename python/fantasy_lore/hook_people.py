@@ -171,7 +171,7 @@ PEOPLE: tuple[HookTemplate, ...] = (
             "take the reward.",
             "Buscan a un fugitivo que puede nombrar a un traidor en las alturas, y lo protegen "
             "familias corrientes. Cuando las patrullas registren casa por casa, esas familias "
-            "pagarán por ello. Se puede sacar al fugitivo a escondidas, o entregar al fugitivo y cobrar "
+            "pagarán por ello. Se puede sacar al fugitivo a escondidas, o entregarlo y cobrar "
             "la recompensa.",
         ),
         when=(
@@ -194,7 +194,8 @@ PEOPLE: tuple[HookTemplate, ...] = (
             "and a stranger who is buying up the community's debts. The coin is spent and she "
             "is terrified. Win her trust and she can name them both; if the buyer learns that "
             "she is talking, she will not be safe.",
-            "Le pagaron para que callara lo que vio en una reunión entre una figura destacada del lugar "
+            "Le pagaron para que callara lo que vio en una reunión entre una figura destacada del "
+            "lugar "
             "y un forastero que está comprando las deudas de la comunidad. El dinero está "
             "gastado y ella, aterrada. Si se gana su confianza, puede nombrar a los dos; si el "
             "comprador sabe que habla, no estará a salvo.",
@@ -330,7 +331,7 @@ PEOPLE: tuple[HookTemplate, ...] = (
             "Win them back, or break the stranger's stores before the siege is ready.",
             "El forastero acumula provisiones para una fuerza que piensa asediar el fuerte, y "
             "ha advertido a los vecinos de que dejen de comerciar con él. Unos tienen miedo, "
-            "otros cobran. Se les puede reconquistar, o destruir los almacenes del forastero "
+            "otros cobran. Se les puede volver a ganar, o destruir los almacenes del forastero "
             "antes de que el asedio esté listo.",
         ),
         when=(when("attitude", labels=("Hostile", "Tense")),),
@@ -573,8 +574,8 @@ PEOPLE: tuple[HookTemplate, ...] = (
             "commander to burn it for good and let the smuggling go on.",
             "El comandante descubrió que unos contrabandistas con respaldo de altos cargos usan "
             "el camino de suministros; cada borrador da nombres, y cada borrador es demasiado "
-            "peligroso para enviarlo. A quien lleve el informe definitivo lo perseguirán. Se "
-            "puede sacarlo a salvo, o convencer al comandante de quemarlo para siempre y dejar "
+            "peligroso para enviarlo. A quien lleve el informe definitivo lo perseguirán. Cabe "
+            "sacarlo a salvo, o convencer al comandante de quemarlo para siempre y dejar "
             "que el contrabando siga.",
         ),
         when=(when("leadership", labels=("Military Commander", "Royal Officer")),),
@@ -612,7 +613,7 @@ PEOPLE: tuple[HookTemplate, ...] = (
             "him.",
             "Quien manda ha dejado de enviar el informe que justifica la financiación del "
             "fuerte y falsea las cifras para aparentar una guarnición mayor. Se espera a un "
-            "inspector. Se puede llenar las filas con hombres contratados para engañarlo, o "
+            "inspector. Cabe llenar las filas con hombres contratados para engañarlo, o "
             "revelarle la estafa.",
         ),
         when=(when("leadership", labels=("Local Noble", "Elder/Leader", "Council", "Autonomous")),),
