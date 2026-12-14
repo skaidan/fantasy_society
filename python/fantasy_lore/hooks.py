@@ -14,6 +14,7 @@ import hashlib
 
 from .dice import derived_rng
 from .hook_general import GENERAL
+from .hook_notable import NOTABLE
 from .hook_people import PEOPLE
 from .hook_places import PLACES
 from .hook_types import HookTemplate, Slots, Variant
@@ -21,7 +22,7 @@ from .hook_world import WORLD
 from .i18n import LANGUAGES, Language, LocalizedText
 from .models import Hook, Settlement, SettlementType
 
-CATALOG: tuple[HookTemplate, ...] = (*GENERAL, *PEOPLE, *WORLD, *PLACES)
+CATALOG: tuple[HookTemplate, ...] = (*GENERAL, *PEOPLE, *WORLD, *PLACES, *NOTABLE)
 
 # Hooks per settlement
 HOOK_COUNT = {
@@ -36,6 +37,18 @@ HOOK_COUNT = {
 # A hook tied to the data is this many times more likely than a general one
 SPECIFIC_WEIGHT = 5
 
+# Hooks that name a notable place: at most this many per settlement, and each is this many
+# times more likely than a general hook (the places of a settlement make the best rumours)
+PLACE_LIMIT = {
+    SettlementType.VILLAGE: 1,
+    SettlementType.TRADING_POST: 1,
+    SettlementType.VILLA: 1,
+    SettlementType.FORTIFICATION: 1,
+    SettlementType.CITY: 2,
+    SettlementType.CAPITAL: 2,
+}
+PLACE_WEIGHT = 25
+
 RUMOURS_HEADING = {Language.EN: "RUMOURS", Language.ES: "RUMORES"}
 MASTER_HEADING = {Language.EN: "FOR THE GAME MASTER", Language.ES: "PARA EL MÁSTER"}
 MASTER_NOTE = {
@@ -48,7 +61,8 @@ def generate_hooks(settlement: Settlement) -> list[Hook]:
     """The hooks of a settlement, in order; the same data and seed always give the same ones.
 
     At least one is tied to the data when any is available; no two share a key or the same
-    main source field. Every settlement gets its full count: the general hooks fill what the
+    main source field (the hooks that name a notable place are capped by ``PLACE_LIMIT``
+    instead, and never come with another hook about the same kind of place). Every settlement gets its full count: the general hooks fill what the
     data cannot.
     """
     rng = derived_rng(settlement.seed or 0, "hooks")
@@ -60,19 +74,26 @@ def generate_hooks(settlement: Settlement) -> list[Hook]:
 
     chosen: list[tuple[HookTemplate, list[str]]] = []
     used_sources: set[str] = set()
+    limit = PLACE_LIMIT[settlement.settlement_type]
     for _ in range(HOOK_COUNT[settlement.settlement_type]):
+        places = sum(1 for c, _ in chosen if c.place_family)
+        families = {f for c, _ in chosen for f in c.families}
         pool = [
             (t, s)
             for t, s in available
-            if all(t is not c for c, _ in chosen) and not (s and s[0] in used_sources)
+            if all(t is not c for c, _ in chosen)
+            and not (s and s[0] in used_sources and not t.place_family)
+            and not (t.place_family and places >= limit)
+            and not families & set(t.families)
         ]
         specific = [(t, s) for t, s in pool if t.sources]
         if not chosen and specific:
             pool = specific
-        weights = [SPECIFIC_WEIGHT if t.sources else 1 for t, _ in pool]
+        weights = [_weight(t) for t, _ in pool]
         template, sources = rng.choices(pool, weights)[0]
         chosen.append((template, sources))
-        used_sources.update(sources[:1])
+        if not template.place_family:
+            used_sources.update(sources[:1])
 
     hooks = []
     for template, sources in chosen:
@@ -80,6 +101,12 @@ def generate_hooks(settlement: Settlement) -> list[Hook]:
         slots = template.slots(settlement, rng) if template.slots else None
         hooks.append(_render(template, variant, slots, sources))
     return hooks
+
+
+def _weight(template: HookTemplate) -> int:
+    if template.place_family:
+        return PLACE_WEIGHT
+    return SPECIFIC_WEIGHT if template.sources else 1
 
 
 def _order(settlement_type: SettlementType, key: str) -> str:
