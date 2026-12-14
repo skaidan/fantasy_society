@@ -11,7 +11,7 @@ from fantasy_lore import EnclaveGenerator, SettlementType, places, tables
 from fantasy_lore.city_profile import load_city_profile
 from fantasy_lore.dice import derived_rng, seed_from_text
 from fantasy_lore.formatting import settlement_full
-from fantasy_lore.i18n import Language
+from fantasy_lore.i18n import Language, LocalizedText
 from fantasy_lore.models import Settlement
 from fantasy_lore.places_names import NAMES
 from fantasy_lore.places_text import STORIES, TRAITS
@@ -295,3 +295,33 @@ def test_places_are_exported_in_both_languages():
     first = data["notable_places"][0]
     assert set(first) == {"kind", "group", "name", "trait", "story"}
     assert set(first["name"]) == {"en", "es"} and first["name"]["es"]
+
+
+def test_settlements_do_not_all_open_the_section_alike():
+    firsts = set()
+    for seed in range(1, 40):
+        s = _generate(SettlementType.CITY, seed)
+        name = s.notable_places[0].name.es
+        firsts.add(places.place_paragraphs(s.notable_places, ES)[0].split(name)[0])
+    assert len(firsts) >= 3
+    assert not any(first.startswith("Otro") for first in firsts)
+
+
+def test_a_name_that_opens_with_its_kind_takes_an_article():
+    text = {
+        (
+            "Catedral de la Aurora",
+            1,
+        ): "Cualquier visitante oirá hablar de la Catedral de la Aurora.",
+        ("Altar de la Aurora", 1): "Cualquier visitante oirá hablar del Altar de la Aurora.",
+        ("Capilla de la Aurora", 4): "La Capilla de la Aurora merece una mención.",
+    }
+    for (name, index), expected in text.items():
+        place = places.NotablePlace(
+            kind="Altar",
+            group="worship",
+            name=LocalizedText("X", name),
+            trait=LocalizedText("t", "t"),
+            story=LocalizedText("s", "s"),
+        )
+        assert places.place_paragraph(place, index, ES).startswith(expected)

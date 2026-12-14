@@ -221,25 +221,35 @@ OPENING_ES = [
     "{name} es {a_kind}.",
     "Cualquier visitante oirá hablar de {name}, {a_kind}.",
     "{A_kind} lleva el nombre de {name}.",
-    "Está también {name}, {a_kind}.",
+    "Otro nombre conocido es {name}, {a_kind}.",
     "{name}, {a_kind}, merece una mención.",
 ]
 # Entries whose name already says what they are ("Shrine of ..."): the opening does not repeat it
 NAMED_OPENING_EN = [
-    "{name} is a place of worship.",
-    "Visitors will hear of {name}.",
-    "{name} is a place the faithful know well.",
-    "Then there is {name}.",
-    "{name} deserves a mention.",
+    "The {name} is a place of worship.",
+    "Visitors will hear of the {name}.",
+    "The {name} is a place the faithful know well.",
+    "Then there is the {name}.",
+    "The {name} deserves a mention.",
 ]
 NAMED_OPENING_ES = [
-    "{name} es un lugar de culto.",
-    "Cualquier visitante oirá hablar de {name}.",
-    "{name} es un lugar que los fieles conocen bien.",
-    "Está también {name}.",
-    "{name} merece una mención.",
+    "{El} {name} es un lugar de culto.",
+    "Cualquier visitante oirá hablar {del} {name}.",
+    "{El} {name} es un lugar que los fieles conocen bien.",
+    "Otro lugar conocido es {el} {name}.",
+    "{El} {name} merece una mención.",
 ]
+FEMININE_PREFIXES = ("Catedral", "Capilla")
 OPENINGS = len(OPENING_EN)
+# "Then there is ..." cannot open the section
+FIRST_OPENINGS = (0, 1, 2, 4)
+
+
+def _articles_es(name: str) -> dict[str, str]:
+    """The article of a Spanish name that opens with its kind ("Templo de ...")."""
+    if name.startswith(FEMININE_PREFIXES):
+        return {"El": "La", "el": "la", "del": "de la"}
+    return {"El": "El", "el": "el", "del": "del"}
 
 
 def place_paragraph(place: NotablePlace, index: int, language: Language) -> str:
@@ -254,9 +264,15 @@ def place_paragraph(place: NotablePlace, index: int, language: Language) -> str:
         name=place.name.get(language),
         a_kind=a_kind,
         A_kind=a_kind[0].upper() + a_kind[1:],
+        **_articles_es(place.name.es),
     )
     return f"{opening} {place.trait.get(language)} {place.story.get(language)}"
 
 
 def place_paragraphs(places: list[NotablePlace], language: Language) -> list[str]:
-    return [place_paragraph(p, i, language) for i, p in enumerate(places)]
+    """One paragraph per place. The first opening depends on the first name, without dice, so
+    that settlements do not all introduce their places with the same sentences."""
+    if not places:
+        return []
+    start = FIRST_OPENINGS[sum(map(ord, places[0].name.en)) % len(FIRST_OPENINGS)]
+    return [place_paragraph(p, start + i, language) for i, p in enumerate(places)]
