@@ -89,7 +89,7 @@ In this order:
 
 - [x] Proper names: a settlement with no name given gets one that fits its type and location, instead of "Village #754"
 - [x] Notable places: some shops, services and worship places of each settlement get a name, a trait and a story
-- [ ] Rumours and adventure hooks, derived from the settlement's data (crime, adversities, morale, districts...), with the truth behind each one in a separate section for the game master
+- [ ] Rumours and adventure hooks, derived from the settlement's data (crime, adversities, morale, districts...), with the truth behind each one in a separate section for the game master (stage 1 done: hooks from the settlement's data; hooks naming notable places pending)
 - [ ] Society, step 1: people, families and key characters (who rules, who keeps order, who leads worship, who runs each notable place)
 - [ ] Society, step 2: factions and the relations between people, families and factions, with their secrets
 - [ ] Society, step 3: rumours about people and factions

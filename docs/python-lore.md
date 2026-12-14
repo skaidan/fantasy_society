@@ -154,6 +154,7 @@ fantasy-lore generate --type VILLAGE --count 5 --seed 100        # 5 summaries, 
 fantasy-lore generate --type CITY --seed 1 --format json         # same JSON as export_to_json
 fantasy-lore generate --type CITY --seed 1 --lang es             # only the Spanish version
 fantasy-lore generate --type CITY --seed 1 --format lore --lang both   # English then Spanish (default)
+fantasy-lore generate --type CITY --seed 1 --players            # copy for the players: no truths
 fantasy-lore interactive                                 # menu: generate, batch, view, export
 ```
 
@@ -163,7 +164,8 @@ fantasy-lore interactive                                 # menu: generate, batch
 settlement), `summary` (default with `--count` > 1) or `json` (an array when
 `--count` > 1). The seed is printed so any random result can be reproduced.
 
-A demo of all six types lives in `python/examples/settlement_demo.py`.
+`--players` leaves the truths behind the rumours out of every format (see *Rumours and
+adventure hooks*). A demo of all six types lives in `python/examples/settlement_demo.py`.
 
 ### Library
 
@@ -323,6 +325,46 @@ in the JSON.
   services and worship (in the fortification, after its services and before the overview), with
   one paragraph per place separated by blank lines; the full report lists them in its data part.
   The library of kinds of places (`fantasy-lore lore`) is unchanged.
+
+### Rumours and adventure hooks
+
+`Settlement.hooks` holds 2 hooks in a village, trading post, villa and fortification and 3 in a
+city and a capital. Each is a `Hook` with a stable `key`, the `rumour` people tell in the street
+and the `truth` for the game master (both `LocalizedText`; the truth says who wants what, what
+happens if nobody acts, or a twist), and `sources`, the names of the `Settlement` or `details`
+fields it was drawn from (empty for a general hook). They are exported in the JSON.
+
+- **Own random stream.** `derived_rng(seed, "hooks")`, once every field is final (after the
+  profile), so no other field depends on them and the lore draws no dice. The `*.vars.txt`
+  goldens do not list the new field, which keeps them as proof that no field moved.
+- **Availability.** The catalogue (`hook_general.py`, `hook_people.py`, `hook_world.py`,
+  `hook_places.py`; 82 hooks, 14 of them general, 100 variants) is made of templates. A template
+  holds when its type and its conditions hold: conditions compare `Entry` labels (never
+  description text) or the items of a list, so a test checks every label against its table and a
+  typo cannot make a dead hook. A few need a function instead (a poor and a rich district, a
+  district with 0 inhabitants, two with the same name, the regions of a capital). Hooks are drawn
+  from the final lists, so with a city profile the map wins: an innkeeper needs an inn, the sea
+  needs a coastal location. A lint test keeps buildings and trades (inn, tavern, temple, walls,
+  sea, mine, guard, bridge, farm, library) out of a text whose conditions do not guarantee them.
+- **Choice.** At least one hook tied to the data when any is available, never two with the same
+  key or the same main source (the first of `sources`), and a tied hook is five times as likely
+  as a general one. The 14 general hooks assert nothing, so every settlement gets its full count.
+  Common conditions (crime, wealth, attitude, visitors, age, a few locations) have 2 or 3
+  variants.
+- **Districts.** Their hooks cite the names through slots (`{poor}`, `{rich}`, `{empty}`,
+  `{twin}`): a name from a map as written, a rolled one with its article ("the Harbor", "el
+  puerto"). A slot is never preceded by "de", "a", "y" or "o" in Spanish. There is no adjacency
+  data, so "a poor district and a rich one" does not say they touch.
+- **The lore** ends with a RUMOURS / RUMORES section (numbered) after everything else, in all six
+  types. The truths are not in `lore`: `hooks.lore_text` renders them after it under FOR THE GAME
+  MASTER / PARA EL MÁSTER, with the same numbers, for `generate` in the text formats and for
+  `export_to_text`.
+- **`--players`** (`players=True` in `export_to_text`, `export_to_json`, `settlement_full`)
+  leaves the truths out. Because they live in `Hook.truth` and not in the lore, the copy is not
+  cut from a text: the section is not rendered and the JSON drops the `truth` key of each hook.
+  Everything else is identical. The interactive menu always shows the full copy.
+- **Stage 2** will add hooks that name a notable place of the settlement (a `{place}` slot with
+  a required family), once the places exist in the data.
 
 ## City profiles
 
