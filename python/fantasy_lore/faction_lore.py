@@ -17,6 +17,7 @@ from .society import agree
 from .society_lore import _a_en
 
 HEADING = {Language.EN: "FACTIONS", Language.ES: "FACCIONES"}
+TIES_HEADING = {Language.EN: "TIES", Language.ES: "LAZOS"}
 SECRET_RELATIONS_HEADING = {Language.EN: "SECRET RELATIONS", Language.ES: "RELACIONES SECRETAS"}
 HIDDEN_HEADING = {Language.EN: "FACTIONS AT WORK", Language.ES: "FACCIONES EN ACCIÓN"}
 
@@ -78,7 +79,7 @@ STRENGTH_EN = {
         "Few fear it, and a few rely on it.",
     ],
     3: [
-        "It counts for something in the settlement.",
+        "It carries some weight in the settlement.",
         "Anyone who wants to be heard here takes its opinion into account.",
         "It is neither the loudest voice nor the quietest.",
         "It has enough weight to tip a close decision.",
@@ -110,7 +111,7 @@ STRENGTH_ES = {
         "Pocos {lo|la} temen, y unos cuantos cuentan con {él|ella}.",
     ],
     3: [
-        "Cuenta para algo en el lugar.",
+        "Tiene su peso en el lugar.",
         "Quien quiere hacerse oír aquí suele tener en cuenta su opinión.",
         "No es la voz más fuerte ni la más débil.",
         "Pesa lo bastante para inclinar una decisión reñida.",
@@ -309,7 +310,8 @@ def factions_section(s: Settlement, language: Language) -> str:
         paragraphs.append(bonds)
     if not paragraphs:
         return ""
-    return f"{HEADING[language]}:\n" + "\n\n".join(paragraphs)
+    heading = HEADING[language] if public_factions(s) else TIES_HEADING[language]
+    return f"{heading}:\n" + "\n\n".join(paragraphs)
 
 
 # -- the game master -----------------------------------------------------------------------------
@@ -339,15 +341,15 @@ def factions_master(s: Settlement, language: Language) -> str:
             with_ = ""
             if others:
                 with_ = (" with " if en else " con ") + (join_en(others) if en else join_es(others))
-            goal = f.goal.get(language)
+            goal = f.goal.get(language) if en else _clause_es(f.goal.get(language))
             if en:
                 line = (
-                    f"- {f.name.en} (hidden: {kind}), led by {leader}{with_}. It wants to {goal} by {method}."
+                    f"- {f.name.en} (hidden: {kind}), led by {leader}{with_}. It wants to {goal}. It works by {method}."
                     f" Influence {f.influence} of 5."
                 )
             else:
                 line = (
-                    f"- {f.name.es} (oculta: {kind}), dirigida por {leader}{with_}. Quiere {goal}, {method}."
+                    f"- {f.name.es} (oculta: {kind}), dirigida por {leader}{with_}. Quiere {goal}. Actúa {method}."
                     f" Influencia {f.influence} de 5."
                 )
         lines.append(line)
