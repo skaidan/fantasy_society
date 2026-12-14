@@ -19,3 +19,8 @@ ESTABLISHMENTS:
 Shops: Weaver, Blacksmith, Tavern, Tailor, Jeweler, Armor Smith, Baker, Herbalist, Potter, Bank, Artist, Leatherworker, Mason, Carpenter, Mage's Tower, Scribe
 Services: Inn, Healer, Stables, Hired Blades
 Worship: Shrine, Altar
+
+NOTABLE PLACES:
+The Cold File, an armorer's forge, deserves a mention. No order is taken after dusk, and the forge is banked with a prayer-like muttering. A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.
+
+The Patient Thimble is a mason's yard. The workshop smells of shavings, wax and a faint hint of burnt toast that nobody can explain. A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.

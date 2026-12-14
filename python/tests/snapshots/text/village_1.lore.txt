@@ -20,3 +20,8 @@ ESTABLISHMENTS:
 Shops: Tinker, Baker, Scribe, Leatherworker, Healer, Tailor, Weaver, Carpenter, Mason, Alchemist, Potter
 Services: Stable
 Worship: Altar
+
+NOTABLE PLACES:
+The Open Sprig is a healer's house. A jar of honey sits on the counter, and every visitor is made to taste a spoonful whether they are ill or not. The first keeper here learned the trade from a patient who turned out to be a better physician than anyone had suspected.
+
+Visitors will hear of The Dusty Mare, a stable. A battered saddle hangs by the door and is never for sale, however much is offered. The first ostler won the place in a wager by taming a mule nobody else could mount.
