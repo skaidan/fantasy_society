@@ -96,7 +96,8 @@ def stage_en(age: int, gender: str) -> str:
         return f"an elderly {who}"
     part = "early" if age % 10 <= 3 else "mid" if age % 10 <= 6 else "late"
     tens = {3: "thirties", 4: "forties", 5: "fifties", 6: "sixties"}[age // 10]
-    return f"a {who} in {'her' if gender == 'f' else 'his'} {part} {tens}"
+    joint = "-" if part == "mid" else " "
+    return f"a {who} in {'her' if gender == 'f' else 'his'} {part}{joint}{tens}"
 
 
 _TENS_ES = {2: "veinte", 3: "treinta", 4: "cuarenta", 5: "cincuenta", 6: "sesenta", 7: "setenta"}
@@ -162,38 +163,39 @@ def household(person: Person, family: Family, language: Language) -> list[str]:
     return parts
 
 
-HOUSEHOLD_EN = [
-    "{He|She} shares a home with <list>.",
-    "At home {he|she} has <list>.",
-    "{He|She} goes home to <list>.",
+# Head of a family with relatives at home: family, standing, household and (<at>) district.
+HOME_EN = [
+    "{He|She} comes from the <surname> family, <standing>, and shares a home<at> with <list>.",
+    "{His|Her} people, the <surname> family, are <standing>. At home<at> {he|she} has <list>.",
+    "{He|She} was born into the <surname> family, <standing>, and lives<at> with <list>.",
 ]
-HOUSEHOLD_ES = [
-    "Comparte casa con <list>.",
-    "En casa tiene a <list>.",
-    "Vuelve a casa con <list>.",
+HOME_ES = [
+    "Es de la familia <surname>, <standing>, y comparte casa<at> con <list>.",
+    "Los <surname>, su familia, son <standing>. En su casa<at> tiene a <list>.",
+    "Nació en la familia <surname>, <standing>, y vive<at> con <list>.",
 ]
-FAMILY_EN = [
+# Somebody with no relatives at home: a note about it follows.
+ALONE_EN = [
     "{He|She} comes from the <surname> family, <standing>.",
-    "{His|Her} family, the <surname>, are <standing>.",
+    "{His|Her} people, the <surname> family, are <standing>.",
     "{He|She} was born into the <surname> family, <standing>.",
 ]
-FAMILY_ES = [
-    "{El|Ella} es de la familia <surname>, <standing>.",
-    "Su familia, los <surname>, son <standing>.",
+ALONE_ES = [
+    "Es de la familia <surname>, <standing>.",
+    "Los <surname>, su familia, son <standing>.",
     "Nació en la familia <surname>, <standing>.",
 ]
-# "{El|Ella}" is replaced by nothing in Spanish: the subject is dropped
 OPENINGS_EN = [
     "<name>, <age>, <pred>.",
-    "<Stage>, <name> <pred>.",
+    "<name>, <stage>, <pred>.",
     "<name> <pred>, and is <age> years old.",
     "At <age>, <name> <pred>.",
     "<name> <pred>. <He> is <stage>.",
 ]
 OPENINGS_ES = [
     "<name>, de <age> años, <pred>.",
-    "<Stage>, <name> <pred>.",
-    "<name> <pred> y tiene <age> años.",
+    "<name>, <stage>, <pred>.",
+    "<name> tiene <age> años y <pred>.",
     "A los <age> años, <name> <pred>.",
     "<name> <pred>. Es <stage>.",
 ]
@@ -250,12 +252,16 @@ def _pred(person: Person, s: Settlement, language: Language, variant: int) -> st
     if role == "councillor":
         return pick(
             [
-                f"is {a_prof} among those who govern {town}",
+                f"is one of those who govern {town}, as {a_prof}",
                 f"sits among the rulers of {town} as {a_prof}",
+                f"shares in the government of {town} as {a_prof}",
+                f"has a say in how {town} is governed, as {a_prof}",
             ],
             [
                 f"forma parte de quienes gobiernan {town} como {prof}",
                 f"se sienta entre quienes gobiernan {town} como {prof}",
+                f"comparte el gobierno de {town} como {prof}",
+                f"tiene voz en el gobierno de {town} como {prof}",
             ],
         )
     if role == "informal_leader":
@@ -270,14 +276,14 @@ def _pred(person: Person, s: Settlement, language: Language, variant: int) -> st
                 f"keeps order in {town} as {a_prof}",
             ],
             [
-                f"es {the_prof} y vela por el orden en {town}",
+                f"es {the_prof}, a cargo del orden en {town}",
                 f"mantiene el orden en {town} como {prof}",
             ],
         )
     if role == "officer":
         return pick(
             [f"serves as {a_prof} and answers to those who command {town}"],
-            [f"sirve como {prof} y responde ante quienes mandan en {town}"],
+            [f"sirve como {prof} a las órdenes de quienes mandan en {town}"],
         )
     if place is None:
         return pick(
@@ -289,7 +295,7 @@ def _pred(person: Person, s: Settlement, language: Language, variant: int) -> st
         if role == "worship":
             return pick(
                 [f"leads the worship at {ref}", f"tends {ref} and leads the worship there"],
-                [f"dirige el culto {of_ref}", f"cuida {ref} y dirige allí el culto"],
+                [f"dirige el culto {of_ref}", f"cuida {ref}, donde dirige el culto"],
             )
         return pick([f"tends {ref}", f"looks after {ref}"], [f"cuida {ref}", f"se ocupa {of_ref}"])
     if role == "worship":
@@ -324,6 +330,47 @@ def _fill(template: str, slots: dict[str, str], gender: str) -> str:
     return agree(text, gender)
 
 
+# The order of the sentences after the opening, so that neighbours differ in shape as well.
+ORDERS = [("trait", "want", "home"), ("home", "trait", "want"), ("trait", "home", "want")]
+
+
+def _home(s: Settlement, person: Person, family: Family, language: Language, v: int) -> str:
+    """Family, standing, household and district: what the person goes back to."""
+    en = language is Language.EN
+    g = person.gender
+    if person.id != family.head:
+        # the household and the district are told with the head, who is a key character too
+        head = next(m for m in family.members if m.person == family.head)
+        kinship = next(m.kinship for m in family.members if m.person == person.id)
+        word = KINSHIP_WORD[language][kinship][1 if g == "f" else 0]
+        text = (
+            f"{{He|She}} is the {word} of {head.name}, who heads the {family.surname} family."
+            if en
+            else f"Es {_art_es(g)} {word} de {head.name}, cabeza de la familia {family.surname}."
+        )
+        return agree(text, g)
+    where = ""
+    if person.district is not None and v % 2 == 0:
+        where = (" in " if en else " en ") + district_ref(s, person.district, language)
+    relatives = household(person, family, language)
+    slots = {
+        "surname": family.surname,
+        "standing": (STANDING_EN if en else STANDING_ES)[family.standing],
+        "at": where,
+        "list": _list(relatives, language),
+    }
+    if relatives:
+        return _fill((HOME_EN if en else HOME_ES)[v % 3], slots, g)
+    parts = [_fill((ALONE_EN if en else ALONE_ES)[v % 3], slots, g)]
+    if family.note:
+        note = agree(family.note.get(language), g)
+        subject = "She " if g == "f" else "He "
+        parts.append(f"{subject}{note}." if en else f"{note[:1].upper()}{note[1:]}.")
+    if where:
+        parts.append(agree(f"{{His|Her}} home is{where}.", g) if en else f"Su casa está{where}.")
+    return " ".join(parts)
+
+
 def person_paragraph(s: Settlement, index: int, language: Language) -> str:
     """The paragraph of the ``index``-th person."""
     person = s.society.people[index]
@@ -331,54 +378,28 @@ def person_paragraph(s: Settlement, index: int, language: Language) -> str:
     en = language is Language.EN
     g = person.gender
     v = index
-    name = person.name
-    stage = stage_en(person.age, g) if en else stage_es(person.age, g)
     trait = agree(person.trait.get(language), g)
-    want = agree(person.motivation.get(language), g)
     slots = {
-        "name": name, "age": str(person.age), "stage": stage, "Stage": stage[0].upper() + stage[1:],
-        "He": "She" if g == "f" else "He", "trait": trait,
-        "Trait": trait[:1].upper() + trait[1:], "want": want, "surname": family.surname,
-    }  # fmt: skip
+        "name": person.name,
+        "age": str(person.age),
+        "stage": stage_en(person.age, g) if en else stage_es(person.age, g),
+        "He": "She" if g == "f" else "He",
+        "trait": trait,
+        "Trait": trait[:1].upper() + trait[1:],
+        "want": agree(person.motivation.get(language), g),
+    }
     # the variant of each sentence rotates with the position, shifted per sentence
     opening = (OPENINGS_EN if en else OPENINGS_ES)[v % 5]
-    pred = _pred(person, s, language, v)
-    parts = [_fill(opening.replace("<pred>", pred), slots, g)]
-    parts.append(_fill((TRAIT_EN if en else TRAIT_ES)[(v + 1) % 4], slots, g))
-    parts.append(_fill((WANT_EN if en else WANT_ES)[(v + 2) % 5], slots, g))
-    standing = (STANDING_EN if en else STANDING_ES)[family.standing]
-    fam_slots = {**slots, "standing": standing}
-    fam_text = _fill((FAMILY_EN if en else FAMILY_ES)[(v + 3) % 3], fam_slots, g)
-    if not en:
-        fam_text = fam_text.replace("El es ", "Es ").replace("Ella es ", "Es ")
-    sentence = fam_text
-    if person.id != family.head:
-        head = next(m for m in family.members if m.person == family.head)
-        rel = KINSHIP_WORD[language][
-            next(m.kinship for m in family.members if m.person == person.id)
-        ]
-        word = rel[1 if g == "f" else 0]
-        sentence = (
-            f"{{He|She}} is the {word} of {head.name}, who heads the {family.surname} family."
-            if en
-            else f"Es {_art_es(g)} {word} de {head.name}, cabeza de la familia {family.surname}."
-        )
-        sentence = agree(sentence, g)
-    parts.append(sentence)
-    relatives = household(person, family, language)
-    if relatives and person.id == family.head:
-        tpl = (HOUSEHOLD_EN if en else HOUSEHOLD_ES)[(v + 1) % 3]
-        parts.append(_fill(tpl, {"list": _list(relatives, language)}, g))
-    elif not relatives and family.note:
-        note = agree(family.note.get(language), g)
-        if en:
-            parts.append(f"{'She' if g == 'f' else 'He'} {note}.")
-        else:
-            parts.append(f"{note[:1].upper()}{note[1:]}.")
-    if person.district is not None and v % 2 == 0:
-        where = district_ref(s, person.district, language)
-        parts.append(f"The family lives in {where}." if en else f"La familia vive en {where}.")
-    return " ".join(parts)
+    # the role is phrased by counting those who share it, so councillors in a row differ
+    same_role = sum(p.role == person.role for p in s.society.people[:index])
+    pred = _pred(person, s, language, same_role)
+    told = {
+        "trait": _fill((TRAIT_EN if en else TRAIT_ES)[(v + 1) % 4], slots, g),
+        "want": _fill((WANT_EN if en else WANT_ES)[(v + 2) % 5], slots, g),
+        "home": _home(s, person, family, language, v),
+    }
+    first = _fill(opening.replace("<pred>", pred), slots, g)
+    return " ".join([first, *(told[part] for part in ORDERS[(v + v // 3) % 3])])
 
 
 def people_section(s: Settlement, language: Language) -> str:
