@@ -202,8 +202,7 @@ def _places_missing(places, text: str, lang: Language) -> list[str]:
     """Name, kind, trait and story of every notable place, as one paragraph each, in order."""
     missing = []
     position = 0
-    for i, place in enumerate(places):
-        paragraph = places_module.place_paragraph(place, i, lang)
+    for place, paragraph in zip(places, places_module.place_paragraphs(places, lang), strict=True):
         where = text.find(paragraph, position)
         if where < 0:
             missing.append(f"{place.kind}: its paragraph, in order")
