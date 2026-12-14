@@ -111,6 +111,73 @@ class NotablePlace:
     story: LocalizedText
 
 
+@dataclass
+class Person:
+    """A key character of the settlement.
+
+    ``id`` is the slug of the name. ``gender`` is ``"f"`` or ``"m"``; ``role`` is one of
+    ``ruler``, ``councillor``, ``informal_leader``, ``law``, ``officer``, ``worship`` or
+    ``keeper``. ``district`` and ``place`` are indexes into ``Settlement.districts`` and
+    ``Settlement.notable_places`` (two districts can share a name); ``place`` is set for who
+    runs a notable place. ``secret`` is for the game master and is never part of the lore.
+    """
+
+    id: str
+    name: str
+    gender: str
+    age: int
+    family: str
+    profession: LocalizedText
+    role: str
+    trait: LocalizedText
+    motivation: LocalizedText
+    secret: LocalizedText
+    district: int | None = None
+    place: int | None = None
+
+
+@dataclass
+class FamilyMember:
+    """A listed member of a family. ``kinship`` is the relation to the family's head
+    (``head``, ``spouse``, ``child``, ``parent``, ``sibling`` or ``grandchild``); ``person`` is
+    the id of the key character when the member is one."""
+
+    name: str
+    gender: str
+    age: int
+    kinship: str
+    person: str | None = None
+
+
+@dataclass
+class Family:
+    """A family with one to six listed members.
+
+    ``standing`` is noble, merchant, craft, common or poor; ``head`` is a person id and
+    ``district`` an index into ``Settlement.districts``. ``note`` says why the head lives
+    alone, when that is the case.
+    """
+
+    id: str
+    surname: str
+    standing: str
+    head: str
+    members: list[FamilyMember] = field(default_factory=list)
+    district: int | None = None
+    note: LocalizedText = field(default_factory=LocalizedText)
+
+
+@dataclass
+class Society:
+    """The people of the settlement (step 1: key characters and their families)."""
+
+    people: list[Person] = field(default_factory=list)
+    families: list[Family] = field(default_factory=list)
+
+    def __bool__(self) -> bool:
+        return bool(self.people)
+
+
 @dataclass(frozen=True)
 class Hook:
     """A rumour people tell and the truth behind it, for the game master.
@@ -166,6 +233,9 @@ class Settlement:
 
     # A few of the places above, with a name, a trait and a story (own random stream)
     notable_places: list[NotablePlace] = field(default_factory=list)
+
+    # Key characters and their families (own random stream, drawn after the places)
+    society: Society = field(default_factory=Society)
 
     # Type-specific section (None for trading posts and villas)
     details: Details | None = None

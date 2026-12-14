@@ -123,21 +123,293 @@
       }
     }
   ],
+  "society": {
+    "people": [
+      {
+        "id": "renelle-lorrik",
+        "name": "Renelle Lorrik",
+        "gender": "f",
+        "age": 44,
+        "family": "family-lorrik",
+        "profession": {
+          "en": "lady",
+          "es": "señora"
+        },
+        "role": "ruler",
+        "trait": {
+          "en": "arrives last, leaves first and still seems to have heard everything",
+          "es": "llega el último, se va el primero y aun así parece haberse enterado de todo"
+        },
+        "motivation": {
+          "en": "settle a question of honour quietly",
+          "es": "zanjar en silencio una cuestión de honor"
+        },
+        "secret": {
+          "en": "cannot remember how she got the scar everyone asks about",
+          "es": "no recuerda cómo se hizo la cicatriz por la que todos preguntan"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "ferran-prestmar",
+        "name": "Ferran Prestmar",
+        "gender": "m",
+        "age": 28,
+        "family": "family-prestmar",
+        "profession": {
+          "en": "captain of the guard",
+          "es": "capitán de la guardia"
+        },
+        "role": "law",
+        "trait": {
+          "en": "eats an onion like an apple in front of everyone",
+          "es": "se come una cebolla como si fuera una manzana, delante de todos"
+        },
+        "motivation": {
+          "en": "keep a garden alive through one bad year",
+          "es": "mantener vivo un jardín durante un año malo"
+        },
+        "secret": {
+          "en": "once let go somebody who should have been brought in",
+          "es": "dejó marchar una vez a alguien al que debía detener"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "jovena-prestmar",
+        "name": "Jovena Prestmar",
+        "gender": "f",
+        "age": 31,
+        "family": "family-prestmar",
+        "profession": {
+          "en": "keeper of the shrine",
+          "es": "guardiana del santuario"
+        },
+        "role": "worship",
+        "trait": {
+          "en": "pauses at the end of each prayer as if listening for an answer",
+          "es": "se detiene al final de cada oración como si esperara una respuesta"
+        },
+        "motivation": {
+          "en": "finish a work of devotion that others abandoned",
+          "es": "terminar una obra de devoción que otros abandonaron"
+        },
+        "secret": {
+          "en": "once took the blame for a friend and regrets it",
+          "es": "cargó una vez con la culpa de un amigo y se arrepiente"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "elsbet-sarnmoor",
+        "name": "Elsbet Sarnmoor",
+        "gender": "f",
+        "age": 42,
+        "family": "family-sarnmoor",
+        "profession": {
+          "en": "armorer",
+          "es": "armera"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "never says no, only \"not at that price\"",
+          "es": "nunca dice que no, solo «a ese precio, no»"
+        },
+        "motivation": {
+          "en": "plant something that takes twenty years to bear fruit",
+          "es": "plantar algo que tarde veinte años en dar fruto"
+        },
+        "secret": {
+          "en": "is writing a book about everybody here and trusts nobody to read it",
+          "es": "escribe un libro sobre todos los de aquí y no se fía de nadie para enseñarlo"
+        },
+        "district": null,
+        "place": 0
+      },
+      {
+        "id": "ronan-adlerin",
+        "name": "Ronan Adlerin",
+        "gender": "m",
+        "age": 64,
+        "family": "family-adlerin",
+        "profession": {
+          "en": "mason",
+          "es": "albañil"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "never finishes a sentence that is about the future",
+          "es": "nunca termina una frase que hable del futuro"
+        },
+        "motivation": {
+          "en": "see the business grow beyond a single house",
+          "es": "ver crecer el negocio más allá de una sola casa"
+        },
+        "secret": {
+          "en": "has hidden a person from somebody who was looking for them",
+          "es": "ha escondido a una persona de alguien que la buscaba"
+        },
+        "district": null,
+        "place": 1
+      }
+    ],
+    "families": [
+      {
+        "id": "family-lorrik",
+        "surname": "Lorrik",
+        "standing": "noble",
+        "head": "renelle-lorrik",
+        "members": [
+          {
+            "name": "Renelle Lorrik",
+            "gender": "f",
+            "age": 44,
+            "kinship": "head",
+            "person": "renelle-lorrik"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "came here alone and has no family in the settlement",
+          "es": "llegó sola y no tiene aquí a nadie de su sangre"
+        }
+      },
+      {
+        "id": "family-prestmar",
+        "surname": "Prestmar",
+        "standing": "common",
+        "head": "ferran-prestmar",
+        "members": [
+          {
+            "name": "Ferran Prestmar",
+            "gender": "m",
+            "age": 28,
+            "kinship": "head",
+            "person": "ferran-prestmar"
+          },
+          {
+            "name": "Jovena Prestmar",
+            "gender": "f",
+            "age": 31,
+            "kinship": "spouse",
+            "person": "jovena-prestmar"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-sarnmoor",
+        "surname": "Sarnmoor",
+        "standing": "common",
+        "head": "elsbet-sarnmoor",
+        "members": [
+          {
+            "name": "Elsbet Sarnmoor",
+            "gender": "f",
+            "age": 42,
+            "kinship": "head",
+            "person": "elsbet-sarnmoor"
+          },
+          {
+            "name": "Kerrin Sarnmoor",
+            "gender": "m",
+            "age": 42,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Talbor Sarnmoor",
+            "gender": "m",
+            "age": 20,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Asmira Sarnmoor",
+            "gender": "f",
+            "age": 18,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Rurik Sarnmoor",
+            "gender": "m",
+            "age": 14,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-adlerin",
+        "surname": "Adlerin",
+        "standing": "craft",
+        "head": "ronan-adlerin",
+        "members": [
+          {
+            "name": "Ronan Adlerin",
+            "gender": "m",
+            "age": 64,
+            "kinship": "head",
+            "person": "ronan-adlerin"
+          },
+          {
+            "name": "Mirana Adlerin",
+            "gender": "f",
+            "age": 68,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Kessa Adlerin",
+            "gender": "f",
+            "age": 86,
+            "kinship": "parent",
+            "person": null
+          },
+          {
+            "name": "Esben Adlerin",
+            "gender": "m",
+            "age": 44,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      }
+    ]
+  },
   "details": null,
   "lore": {
-    "en": "Trading Post: Amberstand\n\nLOCATION: Desert - Arid, dry environment\nAGE: Recent\nSPECIALTY: Hospitality - Quality inn\n\nThis large trading post serves as a meeting place for travelers, and only small groups drop by now and then.\nThe settlement is well kept, and its people are distant, though they can be pleasant.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Wide distribution - 20% primary, rest mixed\n- Population Density: Balanced\n- Leadership: Hereditary ruler\n- Law Enforcement: Well-equipped guard\n- Crime Rate: Habitual crime\n- Population Wealth: Prosperous\n\nESTABLISHMENTS:\nShops: Weaver, Blacksmith, Tavern, Tailor, Jeweler, Armor Smith, Baker, Herbalist, Potter, Bank, Artist, Leatherworker, Mason, Carpenter, Mage's Tower, Scribe\nServices: Inn, Healer, Stables, Hired Blades\nWorship: Shrine, Altar\n\nNOTABLE PLACES:\nThe Cold File, an armorer's forge, deserves a mention. No order is taken after dusk, and the forge is banked with a prayer-like muttering. A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.\n\nThe Patient Thimble is a mason's yard. The workshop smells of shavings, wax and a faint hint of burnt toast that nobody can explain. A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.\n\nRUMOURS:\n1. The healer has been seen burying jars at night, far from any garden.\n2. Someone has ordered the same piece of work three times at The Cold File under three different names, and has refused every delivery.",
-    "es": "Puesto comercial: Amberstand\n\nUBICACIÓN: Desierto - Entorno árido y seco\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Hospitalidad - Posada de calidad\n\nEste puesto comercial, de tamaño grande, sirve de punto de encuentro a los viajeros, y solo lo frecuentan pequeños grupos de vez en cuando.\nEl asentamiento está bien cuidado, y sus habitantes son distantes, aunque pueden resultar agradables.\n\nPOBLACIÓN Y GOBIERNO:\n- Demografía: Distribución amplia - 20% de la raza principal, el resto mezclado\n- Densidad de población: Equilibrada\n- Liderazgo: Gobernante hereditario\n- Fuerzas del orden: Guardia bien equipada\n- Delincuencia: Habitual\n- Riqueza de la población: Próspera\n\nESTABLECIMIENTOS:\nTiendas: tejedor, herrero, taberna, sastre, joyero, fabricante de armaduras, panadero, herborista, alfarero, banco, artista, artesano del cuero, cantero, carpintero, torre del mago, escriba\nServicios: posada, curandero, establos, mercenarios\nLugares de culto: santuario, altar\n\nLUGARES DESTACADOS:\nLa Lima Fría, un taller de armero, merece una mención. No se acepta ningún encargo tras el anochecer, y la forja se cubre de ceniza entre murmullos casi de oración. Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.\n\nEl Dedal Paciente es un taller de cantería. El taller huele a virutas, cera y un ligero aroma a tostada quemada que nadie sabe explicar. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.\n\nRUMORES:\n1. Han visto al curandero enterrar tarros de noche, lejos de cualquier huerto.\n2. Alguien ha encargado tres veces la misma pieza en La Lima Fría con tres nombres distintos, y ha rechazado todas las entregas."
+    "en": "Trading Post: Amberstand\n\nLOCATION: Desert - Arid, dry environment\nAGE: Recent\nSPECIALTY: Hospitality - Quality inn\n\nThis large trading post serves as a meeting place for travelers, and only small groups drop by now and then.\nThe settlement is well kept, and its people are distant, though they can be pleasant.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Wide distribution - 20% primary, rest mixed\n- Population Density: Balanced\n- Leadership: Hereditary ruler\n- Law Enforcement: Well-equipped guard\n- Crime Rate: Habitual crime\n- Population Wealth: Prosperous\n\nESTABLISHMENTS:\nShops: Weaver, Blacksmith, Tavern, Tailor, Jeweler, Armor Smith, Baker, Herbalist, Potter, Bank, Artist, Leatherworker, Mason, Carpenter, Mage's Tower, Scribe\nServices: Inn, Healer, Stables, Hired Blades\nWorship: Shrine, Altar\n\nNOTABLE PLACES:\nThe Cold File, an armorer's forge, deserves a mention. No order is taken after dusk, and the forge is banked with a prayer-like muttering. A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.\n\nThe Patient Thimble is a mason's yard. The workshop smells of shavings, wax and a faint hint of burnt toast that nobody can explain. A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.\n\nPEOPLE:\nRenelle Lorrik, 44, is the lady of Amberstand. Those who meet her notice that she arrives last, leaves first and still seems to have heard everything. She hopes to settle a question of honour quietly. She comes from the Lorrik family, of noble stock. She came here alone and has no family in the settlement.\n\nFerran Prestmar, a young man, is the captain of the guard, in charge of keeping order in Amberstand. His people, the Prestmar family, are common folk. At home he has his wife. He eats an onion like an apple in front of everyone. He would give a great deal to keep a garden alive through one bad year.\n\nJovena Prestmar leads the worship of Amberstand as a keeper of the shrine, and is 31 years old. The first thing you notice is that she pauses at the end of each prayer as if listening for an answer. She is the wife of Ferran Prestmar, who heads the Prestmar family. She is determined to finish a work of devotion that others abandoned.\n\nAt 42, Elsbet Sarnmoor is the armorer of The Cold File. She comes from the Sarnmoor family, common folk, and shares a home with her husband and three children. She is someone who never says no, only \"not at that price\". She wants to plant something that takes twenty years to bear fruit.\n\nRonan Adlerin runs The Patient Thimble as a mason. He is a man in his mid-sixties. Those who meet him notice that he never finishes a sentence that is about the future. His people, the Adlerin family, are craftsfolk. At home he has his wife, his mother and a 44-year-old son. What he wants most is to see the business grow beyond a single house.\n\nRUMOURS:\n1. The healer has been seen burying jars at night, far from any garden.\n2. Someone has ordered the same piece of work three times at The Cold File under three different names, and has refused every delivery.",
+    "es": "Puesto comercial: Amberstand\n\nUBICACIÓN: Desierto - Entorno árido y seco\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Hospitalidad - Posada de calidad\n\nEste puesto comercial, de tamaño grande, sirve de punto de encuentro a los viajeros, y solo lo frecuentan pequeños grupos de vez en cuando.\nEl asentamiento está bien cuidado, y sus habitantes son distantes, aunque pueden resultar agradables.\n\nPOBLACIÓN Y GOBIERNO:\n- Demografía: Distribución amplia - 20% de la raza principal, el resto mezclado\n- Densidad de población: Equilibrada\n- Liderazgo: Gobernante hereditario\n- Fuerzas del orden: Guardia bien equipada\n- Delincuencia: Habitual\n- Riqueza de la población: Próspera\n\nESTABLECIMIENTOS:\nTiendas: tejedor, herrero, taberna, sastre, joyero, fabricante de armaduras, panadero, herborista, alfarero, banco, artista, artesano del cuero, cantero, carpintero, torre del mago, escriba\nServicios: posada, curandero, establos, mercenarios\nLugares de culto: santuario, altar\n\nLUGARES DESTACADOS:\nLa Lima Fría, un taller de armero, merece una mención. No se acepta ningún encargo tras el anochecer, y la forja se cubre de ceniza entre murmullos casi de oración. Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.\n\nEl Dedal Paciente es un taller de cantería. El taller huele a virutas, cera y un ligero aroma a tostada quemada que nadie sabe explicar. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.\n\nGENTE:\nRenelle Lorrik, de 44 años, es la señora de Amberstand. Quien la conoce nota que llega el último, se va el primero y aun así parece haberse enterado de todo. Aspira a zanjar en silencio una cuestión de honor. Es de la familia Lorrik, de sangre noble. Llegó sola y no tiene aquí a nadie de su sangre.\n\nFerran Prestmar, un hombre joven, es el capitán de la guardia, a cargo del orden en Amberstand. Los Prestmar, su familia, son gente corriente. En su casa tiene a su esposa. Se come una cebolla como si fuera una manzana, delante de todos. Daría lo que fuera por mantener vivo un jardín durante un año malo.\n\nJovena Prestmar tiene 31 años y dirige el culto de Amberstand como guardiana del santuario. Lo primero que se nota es que se detiene al final de cada oración como si esperara una respuesta. Es la esposa de Ferran Prestmar, cabeza de la familia Prestmar. Se ha propuesto terminar una obra de devoción que otros abandonaron.\n\nA los 42 años, Elsbet Sarnmoor es la armera de La Lima Fría. Es de la familia Sarnmoor, gente corriente, y comparte casa con su esposo y tres hijos. Es alguien que nunca dice que no, solo «a ese precio, no». Quiere plantar algo que tarde veinte años en dar fruto.\n\nRonan Adlerin lleva El Dedal Paciente como albañil. Es un hombre de unos sesenta y cinco. Quien lo conoce nota que nunca termina una frase que hable del futuro. Los Adlerin, su familia, son gente de oficio. En su casa tiene a su esposa, su madre y un hijo de 44 años. Lo que más desea es ver crecer el negocio más allá de una sola casa.\n\nRUMORES:\n1. Han visto enterrar tarros de noche, lejos de cualquier huerto, a quien se ocupa de curar.\n2. Alguien ha encargado tres veces la misma pieza en La Lima Fría con tres nombres distintos, y ha rechazado todas las entregas."
   },
   "hooks": [
     {
       "key": "place_healer",
       "rumour": {
         "en": "The healer has been seen burying jars at night, far from any garden.",
-        "es": "Han visto al curandero enterrar tarros de noche, lejos de cualquier huerto."
+        "es": "Han visto enterrar tarros de noche, lejos de cualquier huerto, a quien se ocupa de curar."
       },
       "truth": {
         "en": "The jars hold seeds of a rare herb that the healer tries to grow in secret, with money from a dying patron. The herb is running out nearby, and a rival wants the patch. Guard the buried stock, or reveal where the herb grows.",
-        "es": "Los tarros contienen semillas de una hierba rara que el curandero intenta cultivar en secreto, con el dinero de un paciente moribundo. La hierba escasea por la zona, y un rival quiere el sitio. Se puede vigilar lo enterrado, o revelar dónde crece la hierba."
+        "es": "Los tarros contienen semillas de una hierba rara que esa persona intenta cultivar en secreto, con el dinero de un paciente moribundo. La hierba escasea por la zona, y un rival quiere el sitio. Se puede vigilar lo enterrado, o revelar dónde crece la hierba."
       },
       "sources": [
         "services"

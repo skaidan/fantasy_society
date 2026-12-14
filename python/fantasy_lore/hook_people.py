@@ -109,7 +109,7 @@ PEOPLE: tuple[HookTemplate, ...] = (
             "before the sergeant silences the recruit.",
             "Un escribiente y un sargento se quedan con parte de la paga y venden la diferencia "
             "fuera; los oficiales que deberían notarlo cobran por mirar a otro lado. Un recluta "
-            "nuevo ha contado las monedas y corre peligro. Se puede avisar al comandante, que "
+            "nuevo ha contado las monedas y corre peligro. Se puede avisar a quien manda, que "
             "quizá esté metido en esto, o investigar en silencio antes de que el sargento haga "
             "callar al recluta.",
         ),
@@ -427,14 +427,14 @@ PEOPLE: tuple[HookTemplate, ...] = (
             "happens to be in the room.",
             "Aquí no manda nadie, pero cada vez que hay que decidir algo siempre está en la "
             "sala la misma persona discreta.",
-            "She is a retired official of a distant court who steers the community without a "
-            "title, as penance for an unjust decree she once signed. Her enemies are on her "
-            "trail. Protect her secret, or let the community learn it and lose its trust "
-            "in her.",
-            "Es una funcionaria retirada de una corte lejana que guía a la comunidad sin título, "
-            "como penitencia por un decreto injusto que firmó. Sus enemigos le siguen la pista. "
-            "Se puede proteger su secreto, o dejar que la comunidad lo descubra y pierda la "
-            "confianza en ella.",
+            "The quiet one is a retired official of a distant court who steers the community "
+            "without a title, as penance for an unjust decree signed long ago. Enemies are on "
+            "the trail. Protect the secret, or let the community learn it and lose its trust "
+            "in the quiet one.",
+            "Esa persona es un antiguo cargo de una corte lejana que guía a la comunidad sin "
+            "título, como penitencia por un decreto injusto firmado hace mucho. Sus enemigos le "
+            "siguen la pista. Se puede proteger el secreto, o dejar que la comunidad lo "
+            "descubra y pierda la confianza en esa persona.",
         ),
         when=(
             when(
@@ -448,16 +448,17 @@ PEOPLE: tuple[HookTemplate, ...] = (
         kinds(T.VILLAGE, T.TRADING_POST, T.VILLA, T.CITY),
         say(
             "The ruling family's youngest has refused to inherit, and was seen packing at dawn.",
-            "La menor de la familia que gobierna se niega a heredar, y la vieron hacer el "
-            "equipaje al amanecer.",
+            "Quien debía heredar en la familia que gobierna se niega a hacerlo, y se le vio "
+            "hacer el equipaje al amanecer.",
             "The heir found that the family's claim rests on a forged charter and wants to flee "
             "before it is exposed. The elders know and will do anything to keep the heir; a "
             "rival house holds the genuine charter. Help the heir leave, persuade them to "
             "reveal it, or sell the genuine charter.",
-            "La heredera descubrió que el derecho de su familia se apoya en una carta falsa y "
-            "quiere huir antes de que salga a la luz. Los mayores lo saben y harán cualquier "
-            "cosa por retenerla; una casa rival guarda la carta auténtica. Cabe ayudar a la "
-            "heredera a marcharse, convencerla de que lo cuente todo o vender la carta auténtica.",
+            "Quien debía heredar descubrió que el derecho de su familia se apoya en una carta "
+            "falsa y quiere huir antes de que salga a la luz. Los mayores lo saben y harán "
+            "cualquier cosa por retener a esa persona; una casa rival guarda la carta "
+            "auténtica. Cabe ayudar al heredero a marcharse, convencerle de que lo cuente todo "
+            "o vender la carta auténtica.",
         ),
         when=(
             when(
@@ -528,11 +529,11 @@ PEOPLE: tuple[HookTemplate, ...] = (
             "not seem to mind.",
             "Quienes cobran los peajes no llevan ninguna insignia, y a quienes pagan no parece "
             "importarles.",
-            "The outfit is nearly bankrupt after a lost cargo, and the real owner, a distant "
-            "and powerful merchant, has sent investigators. They need a patsy and will pay a "
+            "The outfit is nearly bankrupt after a lost cargo, and the backer who put up the "
+            "money, a distant and powerful merchant, has sent investigators. They need a patsy and will pay a "
             "stranger well to take the blame. Accept their coin, or give them to the "
             "investigators for a reward.",
-            "La banda está casi en la ruina tras perder un cargamento, y el verdadero dueño, un "
+            "La banda está casi en la ruina tras perder un cargamento, y quien puso el dinero, un "
             "mercader lejano y poderoso, ha enviado investigadores. Buscan un chivo expiatorio "
             "y pagarán bien a un forastero que cargue con la culpa. Se puede aceptar su dinero, "
             "o denunciarlos ante los investigadores por una recompensa.",
@@ -545,16 +546,16 @@ PEOPLE: tuple[HookTemplate, ...] = (
         say(
             "Nobody has seen the ruler in public for a season, and this year's coins all "
             "carry a different profile.",
-            "Hace una estación que nadie ve al soberano en público, y las monedas de este año "
-            "llevan todas otro perfil.",
-            "The ruler has died and the court hides it while two factions argue over the "
-            "successor; the new profile is a trial run. The chamberlain is losing control. "
-            "Whoever announces the death first claims the right to name the heir: choose a "
+            "Hace una estación que nadie ve en público a quien gobierna, y las monedas de este "
+            "año llevan todas otro perfil.",
+            "The ruler is gravely ill and the court hides it while two factions argue over a "
+            "regency; the new profile is a trial run. The chamberlain is losing control. "
+            "Whoever announces the illness first claims the right to name the regent: choose a "
             "side, press for the truth, or leave before the storm.",
-            "El soberano ha muerto y la corte lo oculta mientras dos facciones discuten la "
-            "sucesión; el nuevo perfil es una prueba. El chambelán pierde el control. Quien "
-            "anuncie primero la muerte reclamará el derecho de nombrar al heredero: se puede "
-            "tomar partido, exigir la verdad o marcharse antes de la tormenta.",
+            "Quien gobierna está gravemente enfermo y la corte lo oculta mientras dos facciones "
+            "discuten una regencia; el nuevo perfil es una prueba. El chambelán pierde el "
+            "control. Quien anuncie primero la enfermedad reclamará el derecho de nombrar a la "
+            "regencia: se puede tomar partido, exigir la verdad o marcharse antes de la tormenta.",
         ),
         when=(
             when("leadership", labels=("Absolute Monarchy", "Constitutional Monarchy", "Empire")),
@@ -566,16 +567,16 @@ PEOPLE: tuple[HookTemplate, ...] = (
         say(
             "The soldiers say the commander writes a report every night and burns it every "
             "morning.",
-            "Los soldados dicen que el comandante escribe un informe cada noche y lo quema cada "
+            "Los soldados dicen que quien manda escribe un informe cada noche y lo quema cada "
             "mañana.",
             "The commander found that the supply road is used by smugglers with senior backing; "
             "every draft names names, and every draft is too dangerous to send. A messenger "
             "carrying the final report would be hunted. Carry it out safely, or persuade the "
             "commander to burn it for good and let the smuggling go on.",
-            "El comandante descubrió que unos contrabandistas con respaldo de altos cargos usan "
+            "Quien manda descubrió que unos contrabandistas con respaldo de altos cargos usan "
             "el camino de suministros; cada borrador da nombres, y cada borrador es demasiado "
             "peligroso para enviarlo. A quien lleve el informe definitivo lo perseguirán. Cabe "
-            "sacarlo a salvo, o convencer al comandante de quemarlo para siempre y dejar "
+            "sacarlo a salvo, o convencer a quien manda de quemarlo para siempre y dejar "
             "que el contrabando siga.",
         ),
         when=(when("leadership", labels=("Military Commander", "Royal Officer")),),
@@ -590,11 +591,11 @@ PEOPLE: tuple[HookTemplate, ...] = (
             "cuando cambia la guardia.",
             "The stranger is the agent of a rival employer and offers triple pay for the fort "
             "and its keys. The captain knows and is deciding. The loyal sergeants will fight "
-            "for him if he is paid, and not otherwise. Find the money, or choose who gets the "
+            "for the captain if the company is paid, and not otherwise. Find the money, or choose who gets the "
             "fort.",
             "El forastero es agente de un empleador rival y ofrece triple paga por el fuerte y "
-            "sus llaves. El capitán lo sabe y está decidiendo. Los sargentos leales lucharán "
-            "por él si cobra, y no de otro modo. Hay que encontrar el dinero, o elegir quién "
+            "sus llaves. Quien manda la compañía lo sabe y está decidiendo. Los sargentos leales "
+            "lucharán por esa persona si la compañía cobra, y no de otro modo. Hay que encontrar el dinero, o elegir quién "
             "se queda con el fuerte.",
         ),
         when=(when("leadership", labels=("Mercenary Captain",)),),

@@ -98,11 +98,11 @@
       },
       "trait": {
         "en": "The maker works with the door open and talks to the work as if it could answer.",
-        "es": "El artesano trabaja con la puerta abierta y habla a la obra como si pudiera responder."
+        "es": "Quien lleva el taller trabaja con la puerta abierta y habla a la obra como si pudiera responder."
       },
       "story": {
         "en": "A rival once tried to hire away the maker's apprentice, and the apprentice declined on the grounds that the rival's tools were arranged badly.",
-        "es": "Un rival intentó una vez llevarse al aprendiz del artesano, y el aprendiz declinó alegando que las herramientas del rival estaban mal ordenadas."
+        "es": "Un rival intentó una vez llevarse al aprendiz de quien lleva el taller, y el aprendiz declinó alegando que las herramientas del rival estaban mal ordenadas."
       }
     },
     {
@@ -122,10 +122,254 @@
       }
     }
   ],
+  "society": {
+    "people": [
+      {
+        "id": "renelle-lorrik",
+        "name": "Renelle Lorrik",
+        "gender": "f",
+        "age": 46,
+        "family": "family-lorrik",
+        "profession": {
+          "en": "mayor",
+          "es": "alcaldesa"
+        },
+        "role": "ruler",
+        "trait": {
+          "en": "arrives last, leaves first and still seems to have heard everything",
+          "es": "llega el último, se va el primero y aun así parece haberse enterado de todo"
+        },
+        "motivation": {
+          "en": "settle a question of honour quietly",
+          "es": "zanjar en silencio una cuestión de honor"
+        },
+        "secret": {
+          "en": "cannot remember how she got the scar everyone asks about",
+          "es": "no recuerda cómo se hizo la cicatriz por la que todos preguntan"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "ferran-prestmar",
+        "name": "Ferran Prestmar",
+        "gender": "m",
+        "age": 26,
+        "family": "family-prestmar",
+        "profession": {
+          "en": "guard sergeant",
+          "es": "sargento de la guardia"
+        },
+        "role": "law",
+        "trait": {
+          "en": "eats an onion like an apple in front of everyone",
+          "es": "se come una cebolla como si fuera una manzana, delante de todos"
+        },
+        "motivation": {
+          "en": "keep a garden alive through one bad year",
+          "es": "mantener vivo un jardín durante un año malo"
+        },
+        "secret": {
+          "en": "once let go somebody who should have been brought in",
+          "es": "dejó marchar una vez a alguien al que debía detener"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "alenne-zelbrek",
+        "name": "Alenne Zelbrek",
+        "gender": "f",
+        "age": 68,
+        "family": "family-zelbrek",
+        "profession": {
+          "en": "priestess",
+          "es": "sacerdotisa"
+        },
+        "role": "worship",
+        "trait": {
+          "en": "laughs at serious things and goes quiet at jokes",
+          "es": "se ríe de lo serio y se queda en silencio ante los chistes"
+        },
+        "motivation": {
+          "en": "finish a task begun years ago",
+          "es": "terminar una tarea que empezó hace años"
+        },
+        "secret": {
+          "en": "keeps a private vow that contradicts a public one",
+          "es": "guarda un voto privado que contradice uno público"
+        },
+        "district": null,
+        "place": 2
+      },
+      {
+        "id": "jovena-prestmar",
+        "name": "Jovena Prestmar",
+        "gender": "f",
+        "age": 29,
+        "family": "family-prestmar",
+        "profession": {
+          "en": "smith",
+          "es": "herrera"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "gives a pinch of salt with every deal, for luck",
+          "es": "regala una pizca de sal con cada trato, para dar suerte"
+        },
+        "motivation": {
+          "en": "settle the one account that has stayed open for years",
+          "es": "cerrar la única cuenta que lleva años abierta"
+        },
+        "secret": {
+          "en": "keeps a second set of accounts that matches nothing",
+          "es": "lleva una segunda contabilidad que no coincide con nada"
+        },
+        "district": null,
+        "place": 0
+      },
+      {
+        "id": "torben-maldrake",
+        "name": "Torben Maldrake",
+        "gender": "m",
+        "age": 25,
+        "family": "family-maldrake",
+        "profession": {
+          "en": "leatherworker",
+          "es": "talabartero"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "opens the door before anyone has knocked",
+          "es": "abre la puerta antes de que nadie llame"
+        },
+        "motivation": {
+          "en": "take one long rest somewhere warm",
+          "es": "descansar una larga temporada en un lugar cálido"
+        },
+        "secret": {
+          "en": "was somebody else in another place and left that life behind",
+          "es": "fue otra persona en otro lugar y dejó esa vida atrás"
+        },
+        "district": null,
+        "place": 1
+      }
+    ],
+    "families": [
+      {
+        "id": "family-lorrik",
+        "surname": "Lorrik",
+        "standing": "common",
+        "head": "renelle-lorrik",
+        "members": [
+          {
+            "name": "Renelle Lorrik",
+            "gender": "f",
+            "age": 46,
+            "kinship": "head",
+            "person": "renelle-lorrik"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "lives alone since the children grew up and left",
+          "es": "vive sola desde que los hijos se hicieron mayores y se marcharon"
+        }
+      },
+      {
+        "id": "family-prestmar",
+        "surname": "Prestmar",
+        "standing": "common",
+        "head": "ferran-prestmar",
+        "members": [
+          {
+            "name": "Ferran Prestmar",
+            "gender": "m",
+            "age": 26,
+            "kinship": "head",
+            "person": "ferran-prestmar"
+          },
+          {
+            "name": "Jovena Prestmar",
+            "gender": "f",
+            "age": 29,
+            "kinship": "spouse",
+            "person": "jovena-prestmar"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-zelbrek",
+        "surname": "Zelbrek",
+        "standing": "poor",
+        "head": "alenne-zelbrek",
+        "members": [
+          {
+            "name": "Alenne Zelbrek",
+            "gender": "f",
+            "age": 68,
+            "kinship": "head",
+            "person": "alenne-zelbrek"
+          },
+          {
+            "name": "Otmar Zelbrek",
+            "gender": "m",
+            "age": 70,
+            "kinship": "sibling",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-maldrake",
+        "surname": "Maldrake",
+        "standing": "craft",
+        "head": "torben-maldrake",
+        "members": [
+          {
+            "name": "Torben Maldrake",
+            "gender": "m",
+            "age": 25,
+            "kinship": "head",
+            "person": "torben-maldrake"
+          },
+          {
+            "name": "Ilmara Maldrake",
+            "gender": "f",
+            "age": 5,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Karsa Maldrake",
+            "gender": "f",
+            "age": 3,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      }
+    ]
+  },
   "details": null,
   "lore": {
-    "en": "Villa: Drethwaste\n\nLOCATION: Desert\nAGE: Recent\nSPECIALTY: Craft - Artisan production\n\nThis small villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nCOMMUNITY:\n- Visitor Flow: High - Constant stream\n- Demographics: Mixed\n- Population Density: Very Dense\n- Leadership: Elected leader\n- Law Enforcement: Local guard\n- Crime Rate: Low\n- Wealth: Wealthy\n- Attitude: Unfriendly\n\nESTABLISHMENTS:\nShops: Stables, Armor Smith, Tailor, Jeweler, Potter, Scribe, Blacksmith, Leatherworker\nServices: Healer\nWorship: Temple\n\nNOTABLE PLACES:\nThe Silent Horseshoe is a smithy. Finished pieces are quenched in a trough that smells faintly of apples. The forge was lit with a coal carried from the founder's old workshop, and the owners swear it has never gone fully cold since.\n\nVisitors will hear of The Steady Thimble, a leatherworker's workshop. The maker works with the door open and talks to the work as if it could answer. A rival once tried to hire away the maker's apprentice, and the apprentice declined on the grounds that the rival's tools were arranged badly.\n\nThe Temple of the Open Bell is a place the faithful know well. The windows are filled with panes of different colours, none matching, mended over the years with whatever glass could be found. Beneath the altar lies a box that the congregation has agreed never to open, and the agreement is renewed with a new signature every generation.\n\nRUMOURS:\n1. They say the last stranger who asked too many questions was thanked politely, and nobody has seen him since.\n2. They say there is more gold here than the place can safely hold, and thieves from far away have started asking about it.",
-    "es": "Villa: Drethwaste\n\nUBICACIÓN: Desierto\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Artesanía - Producción artesanal\n\nEsta villa, de tamaño pequeño, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Alta - Flujo constante\n- Demografía: Mixta\n- Densidad de población: Muy densa\n- Liderazgo: Líder electo\n- Fuerzas del orden: Guardia local\n- Delincuencia: Baja\n- Riqueza: Pudiente\n- Actitud: Antipática\n\nESTABLECIMIENTOS:\nTiendas: establos, fabricante de armaduras, sastre, joyero, alfarero, escriba, herrero, artesano del cuero\nServicios: curandero\nLugares de culto: templo\n\nLUGARES DESTACADOS:\nLa Herradura Silenciosa es una herrería. Las piezas terminadas se templan en un abrevadero que huele ligeramente a manzana. La forja se encendió con un carbón traído del antiguo taller del fundador, y los dueños juran que desde entonces nunca se ha apagado del todo.\n\nCualquier visitante oirá hablar de El Dedal Firme, un taller de cuero. El artesano trabaja con la puerta abierta y habla a la obra como si pudiera responder. Un rival intentó una vez llevarse al aprendiz del artesano, y el aprendiz declinó alegando que las herramientas del rival estaban mal ordenadas.\n\nEl Templo de la Campana Abierta es un lugar que los fieles conocen bien. Las ventanas están llenas de cristales de colores distintos que no combinan, remendados con los años con el vidrio que se ha podido conseguir. Bajo el altar hay una caja que la comunidad ha acordado no abrir nunca, y el acuerdo se renueva con una firma nueva cada generación.\n\nRUMORES:\n1. Dicen que al último forastero que hizo demasiadas preguntas le dieron las gracias con mucha cortesía, y que desde entonces nadie lo ha vuelto a ver.\n2. Dicen que aquí hay más oro del que el lugar puede guardar con seguridad, y unos ladrones de lejos han empezado a preguntar por él."
+    "en": "Villa: Drethwaste\n\nLOCATION: Desert\nAGE: Recent\nSPECIALTY: Craft - Artisan production\n\nThis small villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nCOMMUNITY:\n- Visitor Flow: High - Constant stream\n- Demographics: Mixed\n- Population Density: Very Dense\n- Leadership: Elected leader\n- Law Enforcement: Local guard\n- Crime Rate: Low\n- Wealth: Wealthy\n- Attitude: Unfriendly\n\nESTABLISHMENTS:\nShops: Stables, Armor Smith, Tailor, Jeweler, Potter, Scribe, Blacksmith, Leatherworker\nServices: Healer\nWorship: Temple\n\nNOTABLE PLACES:\nThe Silent Horseshoe is a smithy. Finished pieces are quenched in a trough that smells faintly of apples. The forge was lit with a coal carried from the founder's old workshop, and the owners swear it has never gone fully cold since.\n\nVisitors will hear of The Steady Thimble, a leatherworker's workshop. The maker works with the door open and talks to the work as if it could answer. A rival once tried to hire away the maker's apprentice, and the apprentice declined on the grounds that the rival's tools were arranged badly.\n\nThe Temple of the Open Bell is a place the faithful know well. The windows are filled with panes of different colours, none matching, mended over the years with whatever glass could be found. Beneath the altar lies a box that the congregation has agreed never to open, and the agreement is renewed with a new signature every generation.\n\nPEOPLE:\nRenelle Lorrik, 46, is the mayor of Drethwaste. Those who meet her notice that she arrives last, leaves first and still seems to have heard everything. She hopes to settle a question of honour quietly. She comes from the Lorrik family, common folk. She lives alone since the children grew up and left.\n\nFerran Prestmar, a young man, is the guard sergeant, in charge of keeping order in Drethwaste. His people, the Prestmar family, are common folk. At home he has his wife. He eats an onion like an apple in front of everyone. He would give a great deal to keep a garden alive through one bad year.\n\nAlenne Zelbrek leads the worship at the Temple of the Open Bell as a priestess, and is 68 years old. The first thing you notice is that she laughs at serious things and goes quiet at jokes. She was born into the Zelbrek family, people of little means, and lives with her brother. She is determined to finish a task begun years ago.\n\nAt 29, Jovena Prestmar is the smith of The Silent Horseshoe. She is the wife of Ferran Prestmar, who heads the Prestmar family. She is someone who gives a pinch of salt with every deal, for luck. She wants to settle the one account that has stayed open for years.\n\nTorben Maldrake runs The Steady Thimble as a leatherworker. He is a young man. Those who meet him notice that he opens the door before anyone has knocked. His people, the Maldrake family, are craftsfolk. At home he has two daughters. What he wants most is to take one long rest somewhere warm.\n\nRUMOURS:\n1. They say the last stranger who asked too many questions was thanked politely, and nobody has seen him since.\n2. They say there is more gold here than the place can safely hold, and thieves from far away have started asking about it.",
+    "es": "Villa: Drethwaste\n\nUBICACIÓN: Desierto\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Artesanía - Producción artesanal\n\nEsta villa, de tamaño pequeño, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Alta - Flujo constante\n- Demografía: Mixta\n- Densidad de población: Muy densa\n- Liderazgo: Líder electo\n- Fuerzas del orden: Guardia local\n- Delincuencia: Baja\n- Riqueza: Pudiente\n- Actitud: Antipática\n\nESTABLECIMIENTOS:\nTiendas: establos, fabricante de armaduras, sastre, joyero, alfarero, escriba, herrero, artesano del cuero\nServicios: curandero\nLugares de culto: templo\n\nLUGARES DESTACADOS:\nLa Herradura Silenciosa es una herrería. Las piezas terminadas se templan en un abrevadero que huele ligeramente a manzana. La forja se encendió con un carbón traído del antiguo taller del fundador, y los dueños juran que desde entonces nunca se ha apagado del todo.\n\nCualquier visitante oirá hablar de El Dedal Firme, un taller de cuero. Quien lleva el taller trabaja con la puerta abierta y habla a la obra como si pudiera responder. Un rival intentó una vez llevarse al aprendiz de quien lleva el taller, y el aprendiz declinó alegando que las herramientas del rival estaban mal ordenadas.\n\nEl Templo de la Campana Abierta es un lugar que los fieles conocen bien. Las ventanas están llenas de cristales de colores distintos que no combinan, remendados con los años con el vidrio que se ha podido conseguir. Bajo el altar hay una caja que la comunidad ha acordado no abrir nunca, y el acuerdo se renueva con una firma nueva cada generación.\n\nGENTE:\nRenelle Lorrik, de 46 años, es la alcaldesa de Drethwaste. Quien la conoce nota que llega el último, se va el primero y aun así parece haberse enterado de todo. Aspira a zanjar en silencio una cuestión de honor. Es de la familia Lorrik, gente corriente. Vive sola desde que los hijos se hicieron mayores y se marcharon.\n\nFerran Prestmar, un hombre joven, es el sargento de la guardia, a cargo del orden en Drethwaste. Los Prestmar, su familia, son gente corriente. En su casa tiene a su esposa. Se come una cebolla como si fuera una manzana, delante de todos. Daría lo que fuera por mantener vivo un jardín durante un año malo.\n\nAlenne Zelbrek tiene 68 años y dirige el culto del Templo de la Campana Abierta como sacerdotisa. Lo primero que se nota es que se ríe de lo serio y se queda en silencio ante los chistes. Nació en la familia Zelbrek, gente de pocos recursos, y vive con su hermano. Se ha propuesto terminar una tarea que empezó hace años.\n\nA los 29 años, Jovena Prestmar es la herrera de La Herradura Silenciosa. Es la esposa de Ferran Prestmar, cabeza de la familia Prestmar. Es alguien que regala una pizca de sal con cada trato, para dar suerte. Quiere cerrar la única cuenta que lleva años abierta.\n\nTorben Maldrake lleva El Dedal Firme como talabartero. Es un hombre joven. Quien lo conoce nota que abre la puerta antes de que nadie llame. Los Maldrake, su familia, son gente de oficio. En su casa tiene a dos hijas. Lo que más desea es descansar una larga temporada en un lugar cálido.\n\nRUMORES:\n1. Dicen que al último forastero que hizo demasiadas preguntas le dieron las gracias con mucha cortesía, y que desde entonces nadie lo ha vuelto a ver.\n2. Dicen que aquí hay más oro del que el lugar puede guardar con seguridad, y unos ladrones de lejos han empezado a preguntar por él."
   },
   "hooks": [
     {

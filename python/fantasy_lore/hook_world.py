@@ -514,13 +514,13 @@ WORLD: tuple[HookTemplate, ...] = (
         say(
             "The innkeeper says the guest in the end room paid a year in advance and has not "
             "left it once.",
-            "El posadero dice que el huésped de la última habitación pagó un año por adelantado "
+            "Quien lleva la posada dice que el huésped de la última habitación pagó un año por adelantado "
             "y no ha salido ni una vez.",
             "The guest is a fugitive hidden by a protector who has missed the last payment. The "
             "innkeeper is deciding whether to keep quiet, ask for more, or sell the secret to "
             "the pursuers, who are a week away. Help the fugitive out, or collect the price.",
             "El huésped es un fugitivo al que esconde un protector que ha faltado al último "
-            "pago. El posadero decide si calla, pide más o vende el secreto a los perseguidores, "
+            "pago. Quien la lleva decide si calla, pide más o vende el secreto a los perseguidores, "
             "que están a una semana. Se puede ayudar al fugitivo a salir, o cobrar el precio.",
         ),
         when=(when("services", "shops", labels=tuple(sorted(INN_LIKE))),),
@@ -550,11 +550,11 @@ WORLD: tuple[HookTemplate, ...] = (
         kinds(T.VILLAGE, T.TRADING_POST, T.VILLA, T.CITY, T.CAPITAL, T.FORTIFICATION),
         say(
             "The healer has been seen burying jars at night, far from any garden.",
-            "Han visto al curandero enterrar tarros de noche, lejos de cualquier huerto.",
+            "Han visto enterrar tarros de noche, lejos de cualquier huerto, a quien se ocupa de curar.",
             "The jars hold seeds of a rare herb that the healer tries to grow in secret, with "
             "money from a dying patron. The herb is running out nearby, and a rival wants the "
             "patch. Guard the buried stock, or reveal where the herb grows.",
-            "Los tarros contienen semillas de una hierba rara que el curandero intenta cultivar "
+            "Los tarros contienen semillas de una hierba rara que esa persona intenta cultivar "
             "en secreto, con el dinero de un paciente moribundo. La hierba escasea por la zona, "
             "y un rival quiere el sitio. Se puede vigilar lo enterrado, o revelar dónde crece "
             "la hierba.",
@@ -573,9 +573,9 @@ WORLD: tuple[HookTemplate, ...] = (
             "The keeper takes the offerings to feed a hidden group of refugees in a cellar. "
             "The faithful would help if they knew, but the keeper fears whoever is hunting "
             "them. Back the keeper, or report the refugees and take the reward.",
-            "El guardián se lleva las ofrendas para alimentar a un grupo de refugiados "
-            "escondido en un sótano. Los fieles ayudarían si lo supieran, pero el guardián "
-            "teme a quienes los persiguen. Cabe apoyar al guardián, o denunciar a los refugiados y "
+            "Quien cuida el lugar se lleva las ofrendas para alimentar a un grupo de refugiados "
+            "escondido en un sótano. Los fieles ayudarían si lo supieran, pero esa persona "
+            "teme a quienes los persiguen. Cabe apoyar a quien cuida el lugar, o denunciar a los refugiados y "
             "cobrar la recompensa.",
         ),
         when=(when("worship_places"),),

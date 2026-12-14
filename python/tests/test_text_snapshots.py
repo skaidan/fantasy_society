@@ -74,6 +74,7 @@ def _vars_dump(settlement: Settlement) -> str:
     # The hooks came after these goldens: their text is in the lore and JSON goldens, and keeping
     # them out here keeps the file as proof that no other field moved.
     data.pop("hooks", None)
+    data.pop("society", None)  # the society came later, with its own tests
     details = data.pop("details", None)
     if details is not None:
         data.update(_fields(details))

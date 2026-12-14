@@ -53,6 +53,36 @@ LUGARES DESTACADOS
       Una sola vela arde en un nicho, protegida del viento por una caperuza de barro ennegrecida de hollín.
       Los viajeros creen que una moneda dejada aquí los trae de vuelta sanos, y cada año se vacía una bolsita para pagar el mantenimiento del lugar.
 
+GENTE
+------------------------------------------------------------------------------------------
+    - Teodor Iselbrek, señor (hombre, 42 años): gobierna
+      se pellizca el lóbulo de la oreja izquierda cuando piensa; quiere ver cuadrar las cuentas, aunque solo sea una vez, para todos
+    - Sabrel Edmoor, mariscal de la guardia (mujer, 35 años): mantiene el orden
+      se come una cebolla como si fuera una manzana, delante de todos; quiere atrapar a quien siempre se escurre
+    - Verran Edmoor, guardián del lugar de culto (hombre, 37 años): dirige el culto
+      La Semilla Luminosa
+      tiene una cicatriz en la palma y cada vez cuenta una historia distinta; quiere oír, por una vez, una opinión sincera sobre su trabajo
+    - Tirsa Malvane, guía (mujer, 31 años): lleva un lugar
+      El Mojón Temprano
+      recuerda cada nombre tras oírlo una vez y lo repite demasiado; quiere tener un caballo de los buenos
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Iselbrek (corriente)
+        Teodor Iselbrek, 42: cabeza de familia
+        Lucenne Iselbrek, 36: esposa
+        Caldra Iselbrek, 19: hija
+        Melchor Iselbrek, 16: hijo
+    - Edmoor (corriente)
+        Sabrel Edmoor, 35: cabeza de familia
+        Verran Edmoor, 37: esposo
+        Quenna Edmoor, 17: hija
+        Dalmira Edmoor, 8: hija
+        Valmira Edmoor, 4: hija
+    - Malvane (corriente)
+        Tirsa Malvane, 31: cabeza de familia
+        Osmund Malvane, 24: hermano
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   afluencia de visitantes: -1
@@ -89,12 +119,27 @@ Una casa de guías lleva el nombre de El Mojón Temprano. Una campana cuelga jun
 
 Otro nombre conocido es La Semilla Luminosa, un lugar de culto. Una sola vela arde en un nicho, protegida del viento por una caperuza de barro ennegrecida de hollín. Los viajeros creen que una moneda dejada aquí los trae de vuelta sanos, y cada año se vacía una bolsita para pagar el mantenimiento del lugar.
 
+GENTE:
+Teodor Iselbrek, de 42 años, es el señor de Quellweald. Quien lo conoce nota que se pellizca el lóbulo de la oreja izquierda cuando piensa. Aspira a ver cuadrar las cuentas, aunque solo sea una vez, para todos. Es de la familia Iselbrek, gente corriente, y comparte casa con su esposa y dos hijos.
+
+Sabrel Edmoor, una mujer de unos treinta y cinco, es la mariscal de la guardia, a cargo del orden en Quellweald. Los Edmoor, su familia, son gente corriente. En su casa tiene a su esposo y tres hijas. Se come una cebolla como si fuera una manzana, delante de todos. Daría lo que fuera por atrapar a quien siempre se escurre.
+
+Verran Edmoor tiene 37 años y dirige el culto de La Semilla Luminosa como guardián del lugar de culto. Lo primero que se nota es que tiene una cicatriz en la palma y cada vez cuenta una historia distinta. Es el esposo de Sabrel Edmoor, cabeza de la familia Edmoor. Se ha propuesto oír, por una vez, una opinión sincera sobre su trabajo.
+
+A los 31 años, Tirsa Malvane es la guía de El Mojón Temprano. Es de la familia Malvane, gente corriente, y comparte casa con su hermano. Es alguien que recuerda cada nombre tras oírlo una vez y lo repite demasiado. Quiere tener un caballo de los buenos.
+
 RUMORES:
 1. Quienes caminan entre los árboles dicen que siempre acaban en el mismo tocón anudado, por más vueltas que den.
 2. Entre las ofrendas que se dejan en La Semilla Luminosa aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre):
 1. Una banda de proscritos marca tocones para guiar a los suyos, y a quien encuentra uno lo vigilan. No quieren problemas, solo que alguien lleve un mensaje a una familia del lugar; si se niegan, empezarán a coger lo que necesiten.
 2. El santuario es un buzón secreto. Un testigo de un crimen, escondido, intercambia notas con un escribiente honrado de un magistrado, y las ofrendas pagan el pan del testigo. Un tercero ha empezado a leer las notas. Cabe proteger el intercambio, o encontrar antes al testigo.
+
+SECRETOS:
+- Teodor Iselbrek (señor): Teme que lo descubran incapaz y consulta cada decisión con un desconocido de confianza.
+- Sabrel Edmoor (mariscal de la guardia): Dejó marchar una vez a alguien al que debía detener.
+- Verran Edmoor (guardián del lugar de culto): Dio una bendición que no sentía.
+- Tirsa Malvane (guía): Posee una deuda capaz de arruinar a alguien respetado.
 
 ==========================================================================================

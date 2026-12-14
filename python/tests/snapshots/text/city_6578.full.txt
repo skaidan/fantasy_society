@@ -98,6 +98,53 @@ NOTABLE PLACES
       The air smells of beeswax and cold stone, and the priest speaks softly even outside the hours of service.
       A thief once hid in the rafters overnight and left at dawn, leaving behind everything he had stolen elsewhere; the goods were returned to their owners.
 
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Marek Tarravin, consul (man, 46 years): rules
+      Administrative Center
+      never decides anything before the second cup has gone cold; wants to learn what became of somebody he once travelled with
+    - Brenna Aldermir, captain of the watch (woman, 43 years): keeps order
+      Common District
+      looks at a stranger's boots before looking at the face; wants to catch the one who always slips away
+    - Jorund Aldermir, keeper of the shrine (man, 37 years): leads worship
+      The Shrine of the Open Candle; Common District
+      never accepts a gift without giving something small in return; wants to make peace with something said at a deathbed
+    - Petra Dunmar, librarian (woman, 33 years): runs a place
+      The Long Lamp; Merchant District
+      rubs the same brass button whenever the talk turns awkward; wants to spend one whole day without anyone bothering her
+    - Lorna Nordrake, tavern keeper (woman, 51 years): runs a place
+      The Nine Lanterns; Merchant District
+      never says no, only "not at that price"; wants to settle the one account that has stayed open for years
+    - Telvira Zandrake, mason (woman, 53 years): runs a place
+      The Fine Thimble; Merchant District
+      names a price and then looks away, as if it were embarrassing; wants to win the trust of the hardest client around
+    - Jorel Seldrake, prelate (man, 69 years): runs a place
+      The Cathedral of the Gentle Harvest; Common District
+      is never seen without ink on a finger; wants to answer a doubt that has outlasted every prayer
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Tarravin (noble) - Administrative Center
+        Marek Tarravin, 46: head of the family
+        Benna Tarravin, 52: sister
+    - Aldermir (common) - Common District
+        Brenna Aldermir, 43: head of the family
+        Jorund Aldermir, 37: husband
+        Faren Aldermir, 12: son
+        Lorvin Aldermir, 1: son
+    - Dunmar (craft) - Merchant District
+        Petra Dunmar, 33: head of the family
+        Emric Dunmar, 39: husband
+    - Nordrake (craft) - Merchant District
+        Lorna Nordrake, 51: head of the family
+        Dalmar Nordrake, 45: husband
+    - Zandrake (merchant) - Merchant District
+        Telvira Zandrake, 53: head of the family
+        lives alone, and the work takes all her time
+    - Seldrake (common) - Common District
+        Jorel Seldrake, 69: head of the family
+        Belmar Seldrake, 43: son
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 City: Nethfork
@@ -150,14 +197,38 @@ The Shrine of the Open Candle is a place the faithful know well. A faded cloth, 
 
 Then there is the Cathedral of the Gentle Harvest. The air smells of beeswax and cold stone, and the priest speaks softly even outside the hours of service. A thief once hid in the rafters overnight and left at dawn, leaving behind everything he had stolen elsewhere; the goods were returned to their owners.
 
+PEOPLE:
+Marek Tarravin, 46, is the consul of Nethfork. Those who meet him notice that he never decides anything before the second cup has gone cold. He hopes to learn what became of somebody he once travelled with. He comes from the Tarravin family, of noble stock, and shares a home in the Administrative Center with his sister.
+
+Brenna Aldermir, a woman in her early forties, is the captain of the watch, in charge of keeping order in Nethfork. Her people, the Aldermir family, are common folk. At home she has her husband and two sons. She looks at a stranger's boots before looking at the face. She would give a great deal to catch the one who always slips away.
+
+Jorund Aldermir leads the worship at the Shrine of the Open Candle, and is 37 years old. The first thing you notice is that he never accepts a gift without giving something small in return. He is the husband of Brenna Aldermir, who heads the Aldermir family. He is determined to make peace with something said at a deathbed.
+
+At 33, Petra Dunmar is the librarian of The Long Lamp. She comes from the Dunmar family, craftsfolk, and shares a home with her husband. She is someone who rubs the same brass button whenever the talk turns awkward. She wants to spend one whole day without anyone bothering her.
+
+Lorna Nordrake runs The Nine Lanterns as a tavern keeper. She is a woman in her early fifties. Those who meet her notice that she never says no, only "not at that price". Her people, the Nordrake family, are craftsfolk. At home in the Merchant District she has her husband. What she wants most is to settle the one account that has stayed open for years.
+
+Telvira Zandrake, 53, is in charge of The Fine Thimble as a mason. She names a price and then looks away, as if it were embarrassing. She hopes to win the trust of the hardest client around. She was born into the Zandrake family, merchants. She lives alone, and the work takes all her time.
+
+Jorel Seldrake, an elderly man, is the prelate of the Cathedral of the Gentle Harvest. The first thing you notice is that he is never seen without ink on a finger. He comes from the Seldrake family, common folk, and shares a home in the Common District with a 43-year-old son. He would give a great deal to answer a doubt that has outlasted every prayer.
+
 RUMOURS:
 1. A commission refused at The Fine Thimble for being rushed has been taken up by three other workshops here, and none can deliver it.
 2. Among the offerings left at the Shrine of the Open Candle, a folded note is found each dawn, and the offering beside it is gone.
 3. A shelf of the library is rearranged every night, and the librarians swear they have not touched it.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name):
 1. The pieces are the parts of a forged royal seal, ordered one by one from different hands so that none sees the whole. The buyer is a fence for a forger, and the deadline is real: the seal is to be used at a signing. Gather the parts, or sell them to the buyer.
 2. The shrine is a dead drop. A witness of a crime, in hiding, trades notes with a magistrate's honest clerk, and the offerings pay for the witness's bread. A third party has begun to read the notes. Guard the exchange, or find the witness first.
 3. A scholar who was banned from the library slips in at night and leaves coded messages for allies in the order of the books; the order points to a stolen manuscript. Catch the scholar, or join the chase for the manuscript.
+
+SECRETS:
+- Marek Tarravin (consul): Has never read the old laws in full.
+- Brenna Aldermir (captain of the watch): Once let go somebody who should have been brought in.
+- Jorund Aldermir (keeper of the shrine): Once took the blame for a friend and regrets it.
+- Petra Dunmar (librarian): Knows who really started an old quarrel, and it was not the one who is blamed.
+- Lorna Nordrake (tavern keeper): Gambles more than she admits and loses more than she gambles.
+- Telvira Zandrake (mason): Quietly overcharges whoever never checks.
+- Jorel Seldrake (prelate): Keeps the key to a house that is not his own.
 
 ==========================================================================================

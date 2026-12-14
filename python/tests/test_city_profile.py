@@ -340,6 +340,7 @@ CONSTRAINED = {
     "districts",
     "notable_places",
     "hooks",
+    "society",
     "lore",
 }
 
