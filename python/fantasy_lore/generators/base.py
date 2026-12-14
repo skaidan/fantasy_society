@@ -7,7 +7,7 @@ from ..city_profile import CityProfile
 from ..dice import DiceRoller
 from ..district_lore import district_paragraphs
 from ..faction_lore import factions_section
-from ..hooks import generate_hooks, with_rumours
+from ..hooks import generate_hooks, generate_society_hooks, with_rumours
 from ..i18n import Language, LocalizedText, entry_text, lower_first, translate
 from ..models import Entry, Settlement, SettlementType
 from ..names import generate_name
@@ -70,6 +70,8 @@ class SettlementGenerator(ABC):
         )
         # Factions and relations only read the people: step 1 stays as it was
         add_factions(self.settlement)
+        # The rumours about the society come last: they read the final people and factions
+        self.settlement.hooks += generate_society_hooks(self.settlement, self.settlement.hooks)
         lore = LocalizedText(en=self._lore_en(), es=self._lore_es())
         self.settlement.lore = with_rumours(lore, self.settlement.hooks)
 

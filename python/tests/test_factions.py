@@ -67,19 +67,22 @@ def test_nothing_else_moves(monkeypatch):
         assert plain.society.families == s.society.families
         assert plain.society.factions == [] and plain.society.relations == []
         for f in s.__dataclass_fields__:
-            if f not in ("society", "lore"):
+            if f == "hooks":
+                old = [h for h in s.hooks if h.sources != ["society"]]
+                assert old == [h for h in plain.hooks if h.sources != ["society"]]
+            elif f not in ("society", "lore"):
                 assert getattr(plain, f) == getattr(s, f), (t, sd, f)
-        for language in (Language.EN, Language.ES):
+        for language, rumours in ((Language.EN, "RUMOURS"), (Language.ES, "RUMORES")):
             section = faction_lore.factions_section(s, language)
-            text = s.lore.get(language)
+            text = s.lore.get(language).split(rumours)[0]
             stripped = text.replace(f"{section}\n\n", "", 1) if section else text
-            assert plain.lore.get(language) == stripped, (t, sd, language)
+            assert plain.lore.get(language).split(rumours)[0] == stripped, (t, sd, language)
     for (n, t, sd), s in profiled.items():
         plain = gen(t, sd, profile_of(n))
         assert plain.society.people == s.society.people
         assert plain.society.families == s.society.families
         for f in s.__dataclass_fields__:
-            if f not in ("society", "lore"):
+            if f not in ("society", "lore", "hooks"):
                 assert getattr(plain, f) == getattr(s, f), (n, f)
 
 

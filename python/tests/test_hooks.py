@@ -261,10 +261,12 @@ def test_every_settlement_gets_its_full_count_without_repeats(stype):
     }[stype]
     assert HOOK_COUNT[stype] == expected
     for s in _sweep(stype):
-        assert len(s.hooks) == expected, (stype, s.seed)
-        assert len({h.key for h in s.hooks}) == expected
+        # the rumours about the society come after these (see test_hooks_society)
+        hooks = [h for h in s.hooks if h.sources != ["society"]]
+        assert len(hooks) == expected, (stype, s.seed)
+        assert len({h.key for h in hooks}) == expected
         # the hooks that name a notable place are capped by PLACE_LIMIT instead (see its test)
-        mains = [h.sources[0] for h in s.hooks if h.sources and h.sources != ["notable_places"]]
+        mains = [h.sources[0] for h in hooks if h.sources and h.sources != ["notable_places"]]
         assert len(mains) == len(set(mains)), (stype, s.seed, mains)
 
 
@@ -410,6 +412,9 @@ def test_the_hooks_move_no_other_field(monkeypatch):
     def build(on: bool):
         if not on:
             monkeypatch.setattr("fantasy_lore.generators.base.generate_hooks", lambda s: [])
+            monkeypatch.setattr(
+                "fantasy_lore.generators.base.generate_society_hooks", lambda s, e: []
+            )
         else:
             monkeypatch.undo()
         out = []
@@ -442,7 +447,7 @@ def test_the_hooks_move_no_other_field(monkeypatch):
 
 def test_the_hooks_use_a_stream_of_their_own_and_are_deterministic():
     s = EnclaveGenerator().generate_settlement(T.CITY, seed=42)
-    assert generate_hooks(s) == s.hooks == generate_hooks(s)
+    assert generate_hooks(s) == s.hooks[: HOOK_COUNT[T.CITY]] == generate_hooks(s)
     other = dataclasses.replace(s, seed=43)
     assert generate_hooks(other)  # a different seed has a stream of its own
     assert derived_rng(42, "hooks").random() == derived_rng(42, "hooks").random()

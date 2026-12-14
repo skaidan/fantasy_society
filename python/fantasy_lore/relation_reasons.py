@@ -19,7 +19,7 @@ REASONS: dict[tuple[str, str], list[Reason]] = {}
 REASONS["alliance", "pp"] = [
     (
         "<a> and <b> served together through a hard winter and have backed each other ever since.",
-        "<a> y <b> pasaron juntos un invierno muy duro y desde entonces se respaldan.",
+        "<a> y <b> compartieron un invierno muy duro y desde entonces se respaldan.",
     ),
     (
         "<a> and <b> have closed deals on a handshake for years.",
@@ -43,7 +43,7 @@ REASONS["alliance", "pp"] = [
     ),
     (
         "<a> and <b> share out work that neither could carry alone, and each speaks well of the other.",
-        "<a> y <b> se reparten un trabajo que ninguno podría con él solo, y cada cual habla bien del otro.",
+        "<a> y <b> se reparten un trabajo que sería demasiado para una sola persona, y se elogian mutuamente.",
     ),
     (
         "<a> and <b> were both passed over for the same post and agreed that it would not happen again.",
@@ -119,7 +119,7 @@ REASONS["alliance", "fp"] = [
 REASONS["debt", "pp"] = [
     (
         "<a> owes <b> a large sum from a venture that went wrong, and both pretend it is small.",
-        "<a> debe a <b> una suma considerable de un negocio que salió mal, y ambos fingen que es poca cosa.",
+        "<a> debe a <b> una suma considerable de un negocio que salió mal, y hacen como si fuera poca cosa.",
     ),
     (
         "<b> paid for the burial of somebody dear to <a>, and {he|she} has been repaying it ever since.",
@@ -230,7 +230,7 @@ REASONS["rivalry", "pp"] = [
     ),
     (
         "<a> and <b> were equals until one of them prospered, and they have not been since.",
-        "<a> y <b> eran iguales hasta que a uno de los dos le fue mejor, y ya no lo son.",
+        "<a> y <b> iban a la par hasta que la suerte se inclinó de un lado, y desde entonces compiten.",
     ),
     (
         "<a> thinks <b> took the credit for work that was not [his|her].",
@@ -349,7 +349,7 @@ REASONS["love", "pp"] = [
     ),
     (
         "<a> and <b> were friends first, and nobody can say when that changed.",
-        "<a> y <b> fueron amigos primero, y nadie sabría decir cuándo cambió la cosa.",
+        "Lo de <a> y <b> empezó como una amistad, y nadie sabría decir cuándo cambió la cosa.",
     ),
     (
         "<a> and <b> dance the same dance at every feast and leave before the music ends.",
@@ -506,7 +506,7 @@ REASONS["old_grudge", "pp"] = [
     ),
     (
         "<a> and <b> were partners once, and how it ended is not discussed.",
-        "<a> y <b> fueron socios, y no se habla de cómo acabó.",
+        "<a> y <b> tuvieron un negocio en común, y no se habla de cómo acabó.",
     ),
     (
         "<b> sold something that had belonged to the one who taught <a>, and {he|she} has kept count of the years.",

@@ -166,7 +166,7 @@ Garrel Vendrake lleva El Crisol Rojo como herrero. Es un hombre de cincuenta y t
 FACCIONES:
 La Pica Blanca es una cofradía de veteranos que dirige Gerrin Halbrek, comandante. Hoy por hoy, ninguna voz del lugar suena más fuerte que la suya. Su objetivo declarado es levantar una piedra por los muertos del último asedio. Entre los suyos está Kendric Adlerin.
 
-Hay lazos entre vecinos que todo el mundo conoce. Garrel Vendrake y Gerrin Halbrek fueron socios, y no se habla de cómo acabó. Kendric Adlerin y Merrin Gerrane volvieron a encontrarse tras años de separación y se están dando una segunda oportunidad. Vanrel Varravin dio una primera oportunidad a Gerrin Halbrek cuando nadie más quiso, y él se lo agradece con lealtad. Kendric Adlerin no ha perdonado a Vanrel Varravin una palabra dura dicha en un entierro.
+Hay lazos entre vecinos que todo el mundo conoce. Garrel Vendrake y Gerrin Halbrek tuvieron un negocio en común, y no se habla de cómo acabó. Kendric Adlerin y Merrin Gerrane volvieron a encontrarse tras años de separación y se están dando una segunda oportunidad. Vanrel Varravin dio una primera oportunidad a Gerrin Halbrek cuando nadie más quiso, y él se lo agradece con lealtad. Kendric Adlerin no ha perdonado a Vanrel Varravin una palabra dura dicha en un entierro.
 
 RESUMEN:
 En resumen, esta fortificación de tipo fortaleza es una instalación militar importante que sobrelleva circunstancias manejables.
@@ -174,10 +174,12 @@ En resumen, esta fortificación de tipo fortaleza es una instalación militar im
 RUMORES:
 1. Los fieles dicen que el cepillo del lugar de culto está siempre vacío a la mañana siguiente de una gran asistencia.
 2. Un clavo torcido de El Crisol Rojo está clavado en la puerta de tres casas de aquí, y nadie dice quién lo puso.
+3. Oyeron a Vanrel Varravin discutir tras una puerta cerrada, y a la mañana siguiente estaba de servicio como si nada.
 
 PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
 1. Quien cuida el lugar se lleva las ofrendas para alimentar a un grupo de refugiados escondido en un sótano. Los fieles ayudarían si lo supieran, pero esa persona teme a quienes los persiguen. Cabe apoyar a quien cuida el lugar, o denunciar a los refugiados y cobrar la recompensa.
 2. Los clavos son marcas que deja una cuadrilla de ladrones en casas con una buena cerradura que merece la pena abrir. Su jefe eligió ese clavo porque cualquiera que conozca el sitio puede conseguir uno, y así la marca no prueba nada. Cabe avisar a las casas marcadas, o vigilar una y atrapar a los ladrones con las manos en la masa.
+3. Vanrel Varravin discutió por lo que más quiere, ver volver con vida a todos los suyos, y perdió. Fue una derrota amarga, y los oficiales amargados venden su silencio. Quien ofrezca a Vanrel Varravin un modo de ganar se hará con un soldado leal.
 
 SECRETOS:
 - Gerrin Halbrek (comandante): Debe un favor a alguien que algún día vendrá a cobrarlo.

@@ -521,6 +521,42 @@ Parses places (shops, services, worship places) from the two data files: the
 pregenerated enclaves in `enclaves.md`, and generates template-based narrative lore for each
 (63 places: 80 before the English and Spanish names of the same place were merged).
 
+
+#### Rumours about people and factions (society, step 3)
+
+After the hooks above, `Settlement.hooks` gains 1 more in a village, trading post, villa and
+fortification and 2 more in a city and a capital: ordinary `Hook` items, written once the
+society is final (`hooks.generate_society_hooks`, own stream `derived_rng(seed, "society-hooks")`).
+The existing hooks keep their key, text and position, and no other field moves (tests compare 6
+types x 200 seeds, with and without the 3 profiles). A settlement without key characters gets none.
+
+- **Catalogue** (`hook_society.py` for the machinery, `hook_society_catalog.py`, and the texts in
+  `hook_society_people.py` and `hook_society_factions.py`): 56 templates, each with 2 variants:
+  16 on relations (each of the 8 kinds, known and secret), 30 on factions (2 for each of the 14
+  kinds, and 2 for a hidden criminal group), 7 on roles and 3 that join two things (a faction
+  and the ruler, a faction and the place that one of its members runs, two families). A template
+  has a predicate on stored data (a relation of kind K and its `known` flag, a faction of kind K
+  and its `public` flag, a role) and a finder that returns its *subjects*; it compares keys and
+  flags, never prose.
+- **Choice.** A uniform draw among the templates with a subject. Two rumours of a settlement never
+  share a person, a faction or a relation, nor a field (`topics`) or a notable place, and none
+  concerns the field or the place of an existing hook.
+- **What a rumour may say.** Only what is public. A hidden faction or a secret relation is told as
+  a symptom (a light at night, a debt paid with no explanation) and the text names neither the
+  faction nor both ends of a secret relation. The finders also look at everybody the subject
+  touches: a friendly bond is not told between people whose groups are at odds, a hostile one
+  not between members of one group, and nobody under 18 is named.
+- **The truth** is the stored goal and method of the faction, the reason of the relation or the
+  motivation of the person, plus what is at stake. It is for the game master and never leaves
+  `--players`.
+- **Neutral key and sources.** The `--players` JSON keeps `key` and `sources` of every hook. A
+  society hook has `sources == ["society"]` and a key `society_<8 hex>` (a hash of the template),
+  so nothing there says "blackmail", "hidden" or the id of a hidden faction.
+- **Texts.** Slots `<a>`, `<b>` (people), `<f>`, `<f_de>`, `<f_a>` (faction), `<p>`, `<p_de>`
+  (place), `<goal>`, `<method>`, `<motive>`, `<reason>`; `{he|she}` agrees with `a`, `[he|she]`
+  with `b` and `<<m|f>>` with the faction in Spanish. Titles are never contracted ("de La Vela
+  Gris").
+
 ### Command line
 
 ```bash
