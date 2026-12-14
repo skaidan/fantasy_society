@@ -209,6 +209,8 @@ settlement. Rules:
 - `districts` is a list of `{name, population, character, id, type, inhabitants}` for every
   type: rolled for cities (with `id`, `type` and `inhabitants` null), empty for the rest unless a
   [city profile](#city-profiles) is given.
+- `hooks` is a list of `{key, rumour, truth, sources}` (`rumour` and `truth` are `{"en", "es"}`;
+  `--players` leaves `truth` out). The `lore` ends with the rumours; the truths are not in it.
 - `details` is `null` for trading posts and villas, otherwise an object:
 
 | Type | `details` fields |
