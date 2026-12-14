@@ -1,0 +1,327 @@
+"""The PEOPLE / GENTE section: one short paragraph per key character, in both languages.
+
+The text is written from the stored data and draws no dice. The variant of each sentence is
+chosen by counting (the position of the person and of their role), so neighbours do not read
+alike. Secrets are never told here: ``secrets_section`` renders them apart, for the game master.
+Templates use ``<name>``-style slots and ``{masculine|feminine}`` marks for what depends on the
+gender of the person (English pronouns, Spanish articles and clitics).
+"""
+
+from .district_lore import ROLLED
+from .i18n import Language, district_name, join_en, join_es
+from .models import Family, FamilyMember, NotablePlace, Person, Settlement
+from .places import PREFIXES, _articles_es
+from .society import agree
+
+HEADING = {Language.EN: "PEOPLE", Language.ES: "GENTE"}
+SECRETS_HEADING = {Language.EN: "SECRETS OF THE PEOPLE", Language.ES: "SECRETOS DE LA GENTE"}
+
+NUMBERS_EN = ["no", "one", "two", "three", "four", "five", "six"]
+NUMBERS_ES = ["ningún", "un", "dos", "tres", "cuatro", "cinco", "seis"]
+
+STANDING_EN = {
+    "noble": "of noble stock", "merchant": "merchants", "craft": "craftsfolk",
+    "common": "common folk", "poor": "people of little means",
+}  # fmt: skip
+STANDING_ES = {
+    "noble": "de sangre noble", "merchant": "mercaderes", "craft": "gente de oficio",
+    "common": "gente corriente", "poor": "gente de pocos recursos",
+}  # fmt: skip
+STANDING_WORD = {
+    Language.EN: {"noble": "noble", "merchant": "merchant", "craft": "craft", "common": "common", "poor": "poor"},
+    Language.ES: {"noble": "noble", "merchant": "mercantil", "craft": "artesana", "common": "corriente", "poor": "pobre"},
+}  # fmt: skip
+
+KINSHIP_WORD = {
+    Language.EN: {
+        "spouse": ("husband", "wife"), "child": ("son", "daughter"), "parent": ("father", "mother"),
+        "sibling": ("brother", "sister"), "grandchild": ("grandson", "granddaughter"),
+        "head": ("head of the family", "head of the family"),
+    },
+    Language.ES: {
+        "spouse": ("esposo", "esposa"), "child": ("hijo", "hija"), "parent": ("padre", "madre"),
+        "sibling": ("hermano", "hermana"), "grandchild": ("nieto", "nieta"),
+        "head": ("cabeza de familia", "cabeza de familia"),
+    },
+}  # fmt: skip
+
+
+def _a_en(text: str) -> str:
+    return ("an " if text[:1].lower() in "aeiou" else "a ") + text
+
+
+def _art_es(gender: str, definite: bool = True) -> str:
+    return ("la" if gender == "f" else "el") if definite else ("una" if gender == "f" else "un")
+
+
+def place_ref(place: NotablePlace, language: Language, *, start: bool = False) -> str:
+    """The name of a place inside a sentence: temples and shrines take their article, the
+    others are titles ("The Drunken Stag", "El Caldero Azul") and stay as they are."""
+    name = place.name.get(language)
+    if place.kind in PREFIXES:
+        article = "the" if language is Language.EN else _articles_es(name)["el"]
+        name = f"{article} {name}"
+    return name[:1].upper() + name[1:] if start else name
+
+
+def district_ref(settlement: Settlement, index: int, language: Language) -> str:
+    """"in the Harbor" / "en el Puerto" for a rolled district, the bare name for a map's."""
+    d = settlement.districts[index]
+    name = district_name(d, language)
+    if d.id is None and d.name in ROLLED:
+        article = ROLLED[d.name][1]
+        return f"the {name}" if language is Language.EN else f"{article.lower()} {name}"
+    return name
+
+
+def stage_en(age: int, gender: str) -> str:
+    who = "woman" if gender == "f" else "man"
+    if age < 30:
+        return f"a young {who}"
+    if age >= 65:
+        return f"an elderly {who}"
+    part = "early" if age % 10 <= 3 else "mid" if age % 10 <= 6 else "late"
+    tens = {3: "thirties", 4: "forties", 5: "fifties", 6: "sixties"}[age // 10]
+    return f"a {who} in {'her' if gender == 'f' else 'his'} {part} {tens}"
+
+
+_TENS_ES = {2: "veinte", 3: "treinta", 4: "cuarenta", 5: "cincuenta", 6: "sesenta", 7: "setenta"}
+
+
+def stage_es(age: int, gender: str) -> str:
+    who = "mujer" if gender == "f" else "hombre"
+    if age < 30:
+        return f"{who} joven"
+    if age >= 65:
+        return f"{who} ya mayor"
+    tens, unit = divmod(age, 10)
+    word = _TENS_ES[tens]
+    if unit <= 3:
+        return f"{who} de {word} y pocos"
+    if unit <= 6:
+        return f"{who} de unos {word} y cinco"
+    return f"{who} de {word} y tantos"
+
+
+def _list(items: list[str], language: Language) -> str:
+    return join_en(items) if language is Language.EN else join_es(items)
+
+
+def household(person: Person, family: Family, language: Language) -> list[str]:
+    """The relatives of the head, told with the words of the person: "his wife", "two sons"."""
+    en = language is Language.EN
+    words = KINSHIP_WORD[language]
+    poss = "su" if not en else ("her" if person.gender == "f" else "his")
+    others = [m for m in family.members if m.person != person.id]
+    parts: list[str] = []
+
+    def one(kind: str, m: FamilyMember) -> str:
+        w = words[kind][1 if m.gender == "f" else 0]
+        return f"{poss} {w}"
+
+    for kind in ("spouse", "parent", "sibling"):
+        parts += [one(kind, m) for m in others if m.kinship == kind]
+    kids = [m for m in others if m.kinship == "child"]
+    if len(kids) == 1:
+        w = words["child"][1 if kids[0].gender == "f" else 0]
+        if en:
+            parts.append(f"a {kids[0].age}-year-old {w}")
+        else:
+            parts.append(f"{_art_es(kids[0].gender, False)} {w} de {kids[0].age} años")
+    elif kids:
+        n = len(kids)
+        sexes = {k.gender for k in kids}
+        if en:
+            noun = "daughters" if sexes == {"f"} else "sons" if sexes == {"m"} else "children"
+            parts.append(f"{NUMBERS_EN[n]} {noun}")
+        else:
+            noun = "hijas" if sexes == {"f"} else "hijos"
+            parts.append(f"{NUMBERS_ES[n]} {noun}")
+    grand = [m for m in others if m.kinship == "grandchild"]
+    for m in grand:
+        w = words["grandchild"][1 if m.gender == "f" else 0]
+        parts.append(f"{'a' if en else _art_es(m.gender, False)} {w}")
+    return parts
+
+
+HOUSEHOLD_EN = [
+    "{He|She} shares a home with <list>.",
+    "At home {he|she} has <list>.",
+    "{He|She} goes home to <list>.",
+]
+HOUSEHOLD_ES = [
+    "Comparte casa con <list>.",
+    "En casa tiene a <list>.",
+    "Vuelve a casa con <list>.",
+]
+FAMILY_EN = [
+    "{He|She} comes from the <surname> family, <standing>.",
+    "{His|Her} family, the <surname>, are <standing>.",
+    "{He|She} was born into the <surname> family, <standing>.",
+]
+FAMILY_ES = [
+    "{El|Ella} es de la familia <surname>, <standing>.",
+    "Su familia, los <surname>, son <standing>.",
+    "Nació en la familia <surname>, <standing>.",
+]
+# "{El|Ella}" is replaced by nothing in Spanish: the subject is dropped
+OPENINGS_EN = [
+    "<name>, <age>, <pred>.",
+    "<Stage>, <name> <pred>.",
+    "<name> <pred>, and is <age> years old.",
+    "At <age>, <name> <pred>.",
+    "<name> <pred>. <He> is <stage>.",
+]
+OPENINGS_ES = [
+    "<name>, de <age> años, <pred>.",
+    "<Stage>, <name> <pred>.",
+    "<name> <pred> y tiene <age> años.",
+    "A los <age> años, <name> <pred>.",
+    "<name> <pred>. Es <stage>.",
+]
+TRAIT_EN = [
+    "{He|She} <trait>.",
+    "Those who meet {him|her} notice that {he|she} <trait>.",
+    "<name> <trait>.",
+    "The first thing you notice is that {he|she} <trait>.",
+]
+TRAIT_ES = [
+    "<Trait1>.",
+    "Quien {lo|la} conoce nota que <trait>.",
+    "<name> <trait>.",
+    "Lo primero que se nota es que <trait>.",
+]
+WANT_EN = [
+    "{He|She} wants to <want>.",
+    "What {he|she} wants most is to <want>.",
+    "{He|She} hopes to <want>.",
+    "{He|She} would give a great deal to <want>.",
+    "{He|She} is determined to <want>.",
+]
+WANT_ES = [
+    "Quiere <want>.",
+    "Lo que más desea es <want>.",
+    "Aspira a <want>.",
+    "Daría lo que fuera por <want>.",
+    "Se ha propuesto <want>.",
+]
+
+
+def _pred(person: Person, s: Settlement, language: Language, variant: int) -> str:
+    en = language is Language.EN
+    prof = person.profession.get(language)
+    g = person.gender
+    place = s.notable_places[person.place] if person.place is not None else None
+    town = s.name
+    if en:
+        a_prof, the_prof = _a_en(prof), f"the {prof}"
+    else:
+        a_prof, the_prof = f"{_art_es(g, False)} {prof}", f"{_art_es(g)} {prof}"
+    role = person.role
+    if role == "ruler":
+        return (f"is {the_prof} of {town}", f"is the {prof} who rules {town}")[variant % 2] if en else (
+            f"es {the_prof} de {town}", f"es {the_prof} que gobierna {town}")[variant % 2]
+    if role == "councillor":
+        return (f"is {a_prof} among those who govern {town}", f"sits among the rulers of {town} as {a_prof}")[variant % 2] if en else (
+            f"es {a_prof} de quienes gobiernan {town}", f"se sienta entre quienes gobiernan {town} como {prof}")[variant % 2]
+    if role == "informal_leader":
+        return f"holds no title in {town}, but as {a_prof} is the one people listen to" if en else (
+            f"no tiene cargo en {town}, pero, como {prof}, es a quien todos escuchan")
+    if role == "law":
+        return (f"is {the_prof}, in charge of keeping order in {town}", f"keeps order in {town} as {a_prof}")[variant % 2] if en else (
+            f"es {the_prof} y vela por el orden en {town}", f"mantiene el orden en {town} como {prof}")[variant % 2]
+    if role == "officer":
+        return f"serves as {a_prof} and answers to those who command {town}" if en else (
+            f"sirve como {prof} y responde ante quienes mandan en {town}")
+    if role == "worship" and place is None:
+        return f"leads the worship of {town} as {a_prof}" if en else f"dirige el culto de {town} como {prof}"
+    assert place is not None
+    ref = place_ref(place, language)
+    if role == "worship":
+        return (f"leads the worship at {ref} as {a_prof}", f"is {the_prof} of {ref}, where {{he|she}} leads the worship")[variant % 2] if en else (
+            f"dirige el culto de {ref} como {prof}", f"es {the_prof} de {ref}, donde dirige el culto")[variant % 2]
+    return (f"is {the_prof} of {ref}", f"runs {ref} as {a_prof}", f"keeps {ref}, as {the_prof} should")[variant % 3] if en else (
+        f"es {the_prof} de {ref}", f"lleva {ref} como {prof}", f"regenta {ref}, como corresponde a {a_prof}")[variant % 3]
+
+
+def _fill(template: str, slots: dict[str, str], gender: str) -> str:
+    text = template
+    for key, value in slots.items():
+        text = text.replace(f"<{key}>", value)
+    return agree(text, gender)
+
+
+def person_paragraph(s: Settlement, index: int, language: Language) -> str:
+    """The paragraph of the ``index``-th person."""
+    person = s.society.people[index]
+    family = next(f for f in s.society.families if f.id == person.family)
+    en = language is Language.EN
+    g = person.gender
+    v = index
+    name = person.name
+    stage = stage_en(person.age, g) if en else stage_es(person.age, g)
+    trait = agree(person.trait.get(language), g)
+    want = agree(person.motivation.get(language), g)
+    slots = {
+        "name": name, "age": str(person.age), "stage": stage, "Stage": stage[0].upper() + stage[1:],
+        "He": "She" if g == "f" else "He", "trait": trait,
+        "Trait1": (name + " " + trait), "want": want, "surname": family.surname,
+    }  # fmt: skip
+    # the variant of each sentence rotates with the position, shifted per sentence
+    opening = (OPENINGS_EN if en else OPENINGS_ES)[v % 5]
+    pred = _pred(person, s, language, v)
+    parts = [_fill(opening.replace("<pred>", pred), slots, g)]
+    parts.append(_fill((TRAIT_EN if en else TRAIT_ES)[(v + 1) % 4], slots, g))
+    parts.append(_fill((WANT_EN if en else WANT_ES)[(v + 2) % 5], slots, g))
+    standing = (STANDING_EN if en else STANDING_ES)[family.standing]
+    fam_slots = {**slots, "standing": standing}
+    fam_text = _fill((FAMILY_EN if en else FAMILY_ES)[(v + 3) % 3], fam_slots, g)
+    if not en:
+        fam_text = fam_text.replace("El es ", "Es ").replace("Ella es ", "Es ")
+    sentence = fam_text
+    if person.id != family.head:
+        head = next(m for m in family.members if m.person == family.head)
+        rel = KINSHIP_WORD[language][next(m.kinship for m in family.members if m.person == person.id)]
+        word = rel[1 if g == "f" else 0]
+        sentence = (
+            f"{{He|She}} is the {word} of {head.name}, who heads the {family.surname} family."
+            if en
+            else f"Es {_art_es(g)} {word} de {head.name}, cabeza de la familia {family.surname}."
+        )
+        sentence = agree(sentence, g)
+    parts.append(sentence)
+    relatives = household(person, family, language)
+    if relatives and person.id == family.head:
+        tpl = (HOUSEHOLD_EN if en else HOUSEHOLD_ES)[(v + 1) % 3]
+        parts.append(_fill(tpl, {"list": _list(relatives, language)}, g))
+    elif not relatives and family.note:
+        note = family.note.get(language)
+        parts.append(f"{'{He|She} ' if en else ''}{note}.".replace("{He|She}", "She" if g == "f" else "He"))
+    if person.district is not None and v % 2 == 0:
+        where = district_ref(s, person.district, language)
+        parts.append(
+            f"The family lives in {where}." if en else f"La familia vive en {where}."
+        )
+    return " ".join(parts)
+
+
+def people_section(s: Settlement, language: Language) -> str:
+    """Heading and one paragraph per key character; empty when there are none."""
+    if not s.society.people:
+        return ""
+    paragraphs = "\n\n".join(person_paragraph(s, i, language) for i in range(len(s.society.people)))
+    return f"{HEADING[language]}:\n{paragraphs}"
+
+
+def secrets_section(s: Settlement, language: Language) -> str:
+    """The secrets of the key characters, for the game master (never part of the lore).
+
+    Each line names the person as in the lore, so the two can be read together.
+    """
+    if not s.society.people:
+        return ""
+    lines = []
+    for p in s.society.people:
+        secret = p.secret.get(language)
+        lines.append(f"- {p.name} ({p.profession.get(language)}): {secret[:1].upper()}{secret[1:]}.")
+    return f"{SECRETS_HEADING[language]}:\n" + "\n".join(lines)
