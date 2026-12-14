@@ -426,14 +426,19 @@ def test_the_hooks_move_no_other_field(monkeypatch):
     for a, b in zip(with_hooks, without, strict=True):
         da, db = settlement_to_dict(a), settlement_to_dict(b)
         assert da["hooks"] and not db["hooks"]
-        for key in ("hooks", "lore"):
+        # the people are told what the rumours say (a ruling family has an heir): they may differ
+        for key in ("hooks", "lore", "society"):
             da.pop(key)
             db.pop(key)
         assert da == db
-        # the lore only gains the section of the rumours at its end
-        assert a.lore.en.startswith(b.lore.en) and a.lore.es.startswith(b.lore.es)
-        assert a.lore.en[len(b.lore.en) :].startswith("\n\nRUMOURS:\n1. ")
-        assert a.lore.es[len(b.lore.es) :].startswith("\n\nRUMORES:\n1. ")
+        # the lore is the same up to the people and gains the rumours at its end
+        for language, people, rumours in (
+            ("en", "PEOPLE:", "RUMOURS:"),
+            ("es", "GENTE:", "RUMORES:"),
+        ):
+            ta, tb = getattr(a.lore, language), getattr(b.lore, language)
+            assert ta.split(people)[0] == tb.split(people)[0]
+            assert f"\n\n{rumours}\n1. " in ta and rumours not in tb
 
 
 def test_the_hooks_use_a_stream_of_their_own_and_are_deterministic():
