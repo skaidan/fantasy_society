@@ -26,8 +26,8 @@ REASONS["alliance", "pp"] = [
         "<a> y <b> llevan años cerrando tratos con un apretón de manos.",
     ),
     (
-        "<a> spoke up for <b> when nobody else would, and <b> has returned the favour more than once.",
-        "<a> salió en defensa de <b> cuando nadie más lo hacía, y <b> ha devuelto el favor más de una vez.",
+        "<a> spoke up for <b> when nobody else would, and [he|she] has returned the favour more than once.",
+        "<a> salió en defensa de <b> cuando nadie más lo hacía, y [él|ella] ha devuelto el favor más de una vez.",
     ),
     (
         "<a> and <b> want the same things for the settlement and have learned to ask for them together.",
@@ -86,8 +86,8 @@ REASONS["alliance", "ff"] = [
 ]
 REASONS["alliance", "fp"] = [
     (
-        "<a> backs <b> in every vote, and <b> does not forget whose voice that is.",
-        "<a> apoya a <b> en cada votación, y <b> no olvida de quién es esa voz.",
+        "<a> backs <b> in every vote, and [he|she] does not forget whose voice that is.",
+        "<a> apoya a <b> en cada votación, y [él|ella] no olvida de quién es esa voz.",
     ),
     (
         "<b> has been a friend of <a_l> since before it had a name.",
@@ -102,8 +102,8 @@ REASONS["alliance", "fp"] = [
         "<b> y <a> tienen un rival en común, y con eso basta.",
     ),
     (
-        "<a> pays for <b>'s dinners, and <b> pays back in attention.",
-        "<a> paga las cenas de <b>, y <b> lo devuelve con atenciones.",
+        "<a> pays for <b>'s dinners, and [he|she] pays back in attention.",
+        "<a> paga las cenas de <b>, y [él|ella] lo devuelve con atenciones.",
     ),
     (
         "<b> once saved a member of <a_l> from a fine and never charged for it.",
@@ -122,8 +122,8 @@ REASONS["debt", "pp"] = [
         "<a> debe a <b> una suma considerable de un negocio que salió mal, y ambos fingen que es poca cosa.",
     ),
     (
-        "<b> paid for the burial of somebody dear to <a>, and <a> has been repaying it ever since.",
-        "<b> pagó el entierro de alguien querido para <a>, y <a> lleva años devolviéndolo.",
+        "<b> paid for the burial of somebody dear to <a>, and {he|she} has been repaying it ever since.",
+        "<b> pagó el entierro de alguien querido para <a>, y {él|ella} lleva años devolviéndolo.",
     ),
     (
         "<a> borrowed from <b> the money to start out and has not yet finished paying it back.",
@@ -138,11 +138,11 @@ REASONS["debt", "pp"] = [
         "<a> perdió una apuesta con <b> y va pagando un poco cada mes.",
     ),
     (
-        "<a> owes <b> a debt of honour for a lie that <b> once told on <a>'s behalf.",
-        "<a> está en deuda de honor con <b> por una mentira que <b> dijo una vez en su favor.",
+        "<a> owes <b> a debt of honour for a lie that [he|she] once told on {his|her} behalf.",
+        "<a> está en deuda de honor con <b> por una mentira que [él|ella] dijo una vez en su favor.",
     ),
     (
-        "<b> vouched for <a> when <a> arrived with nothing, and mentions it now and then.",
+        "<b> vouched for <a> when {he|she} arrived with nothing, and mentions it now and then.",
         "<b> respondió por <a> cuando llegó sin nada, y se lo recuerda de vez en cuando.",
     ),
     (
@@ -164,7 +164,7 @@ REASONS["debt", "pf"] = [
         "<a> debe un favor <b_a> de un mal invierno.",
     ),
     (
-        "<b> paid for <a>'s training and has been calling on <a> ever since.",
+        "<b> paid for <a>'s training and has been calling on {him|her} ever since.",
         "<b> pagó la formación de <a>, y desde entonces le pide cosas.",
     ),
     (
@@ -233,7 +233,7 @@ REASONS["rivalry", "pp"] = [
         "<a> y <b> eran iguales hasta que a uno de los dos le fue mejor, y ya no lo son.",
     ),
     (
-        "<a> thinks <b> took the credit for work that was not <b>'s.",
+        "<a> thinks <b> took the credit for work that was not [his|her].",
         "<a> cree que <b> se atribuyó un trabajo que no era suyo.",
     ),
     (
@@ -241,12 +241,12 @@ REASONS["rivalry", "pp"] = [
         "Cada año <a> y <b> compiten por poner la mejor mesa en la misma fiesta.",
     ),
     (
-        "<b> spoke against <a> at an important meeting, and <a> has the date written down.",
-        "<b> habló contra <a> en una reunión importante, y <a> tiene anotada la fecha.",
+        "<b> spoke against <a> at an important meeting, and {he|she} has the date written down.",
+        "<b> habló contra <a> en una reunión importante, y {él|ella} tiene anotada la fecha.",
     ),
     (
-        "<a> thinks <b> should have left the settlement long ago, and <b> thinks the same of <a>.",
-        "<a> cree que <b> debería haberse ido del lugar hace tiempo, y <b> piensa lo mismo de <a>.",
+        "<a> thinks <b> should have left the settlement long ago, and [he|she] thinks the same of {him|her}.",
+        "<a> cree que <b> debería haberse ido del lugar hace tiempo, y [él|ella] piensa lo mismo de {él|ella}.",
     ),
     (
         "The quarrel of <a> and <b> began as a joke at a wedding and no longer has a name.",
@@ -359,15 +359,15 @@ REASONS["love", "pp"] = [
 
 REASONS["blackmail", "pp"] = [
     (
-        "<a> knows what <b> did on a night years ago and reminds <b> of it whenever a favour is needed.",
+        "<a> knows what <b> did on a night years ago and reminds [him|her] of it whenever a favour is needed.",
         "<a> sabe lo que hizo <b> una noche de hace años y se lo recuerda cada vez que necesita un favor.",
     ),
     (
-        "<a> holds a letter in <b>'s hand that <b> would pay dearly to see burned.",
-        "<a> guarda una carta de puño y letra de <b> que <b> pagaría muy caro por ver quemada.",
+        "<a> holds a letter in <b>'s hand that [he|she] would pay dearly to see burned.",
+        "<a> guarda una carta de puño y letra de <b> que [él|ella] pagaría muy caro por ver quemada.",
     ),
     (
-        "<a> saw <b> take something that was not <b>'s and has kept quiet in return for small things.",
+        "<a> saw <b> take something that was not [his|her] and has kept quiet in return for small things.",
         "<a> vio a <b> llevarse algo que no era suyo y calla a cambio de pequeñas cosas.",
     ),
     (
@@ -379,16 +379,16 @@ REASONS["blackmail", "pp"] = [
         "<b> rompió una vez un juramento, y <a> es la única persona que puede probarlo.",
     ),
     (
-        "<a> knows who <b> really is, and <b> pays to keep it that way.",
-        "<a> sabe quién es en realidad <b>, y <b> paga para que siga siendo así.",
+        "<a> knows who <b> really is, and [he|she] pays to keep it that way.",
+        "<a> sabe quién es en realidad <b>, y [él|ella] paga para que siga siendo así.",
     ),
     (
         "<a> kept the note that <b> wrote in anger and brings it out when a vote is close.",
         "<a> guardó la nota que <b> escribió con rabia y la saca a relucir cuando una votación anda reñida.",
     ),
     (
-        "<a> will keep quiet about <b>'s lapse for as long as <b> votes as asked.",
-        "<a> callará el desliz de <b> mientras <b> vote como se le pide.",
+        "<a> will keep quiet about <b>'s lapse for as long as [he|she] votes as asked.",
+        "<a> callará el desliz de <b> mientras [él|ella] vote como se le pide.",
     ),
 ]
 REASONS["blackmail", "fp"] = [
@@ -417,19 +417,19 @@ REASONS["blackmail", "fp"] = [
         "<a> puede probar que <b> mintió sobre dónde estaba una noche concreta.",
     ),
     (
-        "<a> pays <b>'s debts, and <b> pays back in signatures and silence.",
-        "<a> paga las deudas de <b>, y <b> se las devuelve con firmas y silencio.",
+        "<a> pays <b>'s debts, and [he|she] pays back in signatures and silence.",
+        "<a> paga las deudas de <b>, y [él|ella] se las devuelve con firmas y silencio.",
     ),
     (
-        "<a> keeps a record of every promise <b> has broken and shows it only to <b>.",
-        "<a> lleva la cuenta de cada promesa que <b> ha roto y solo se la enseña a <b>.",
+        "<a> keeps a record of every promise <b> has broken and shows it only to [him|her].",
+        "<a> lleva la cuenta de cada promesa que <b> ha roto y solo se la enseña a [él|ella].",
     ),
 ]
 
 REASONS["loyalty", "pf"] = [
     (
-        "<b> fed <a> through a hard year, and <a> has not forgotten it.",
-        "<b> dio de comer a <a> en un año duro, y <a> no lo ha olvidado.",
+        "<b> fed <a> through a hard year, and {he|she} has not forgotten it.",
+        "<b> dio de comer a <a> en un año duro, y {él|ella} no lo ha olvidado.",
     ),
     (
         "<a> never joined <b_l>, but would speak up for it before anyone.",
@@ -440,8 +440,8 @@ REASONS["loyalty", "pf"] = [
         "<a> aprendió un oficio de un miembro <b_de> y habla bien de todos los demás.",
     ),
     (
-        "<b> defended <a> before the whole settlement once, and <a> has not forgotten it.",
-        "<b> defendió a <a> una vez ante todo el lugar, y <a> no lo ha olvidado.",
+        "<b> defended <a> before the whole settlement once, and {he|she} has not forgotten it.",
+        "<b> defendió a <a> una vez ante todo el lugar, y {él|ella} no lo ha olvidado.",
     ),
     (
         "<a> keeps the colours of <b_l> on the door and does not say why.",
@@ -466,8 +466,8 @@ REASONS["loyalty", "pp"] = [
         "<a> lleva muchos años al servicio de <b> y no concibe servir a nadie más.",
     ),
     (
-        "<b> gave <a> a first chance when nobody else would, and <a> repays it with loyalty.",
-        "<b> dio una primera oportunidad a <a> cuando nadie más quiso, y <a> se lo agradece con lealtad.",
+        "<b> gave <a> a first chance when nobody else would, and {he|she} repays it with loyalty.",
+        "<b> dio una primera oportunidad a <a> cuando nadie más quiso, y {él|ella} se lo agradece con lealtad.",
     ),
     (
         "<a> has stood at <b>'s side through two disasters, and will through the next.",
@@ -509,8 +509,8 @@ REASONS["old_grudge", "pp"] = [
         "<a> y <b> fueron socios, y no se habla de cómo acabó.",
     ),
     (
-        "<b> sold something that had belonged to the one who taught <a>, and <a> has kept count of the years.",
-        "<b> vendió algo que había sido de quien enseñó a <a>, y <a> lleva la cuenta de los años.",
+        "<b> sold something that had belonged to the one who taught <a>, and {he|she} has kept count of the years.",
+        "<b> vendió algo que había sido de quien enseñó a <a>, y {él|ella} lleva la cuenta de los años.",
     ),
     (
         "<a> was blamed for a fire that <b> could have prevented.",
@@ -525,7 +525,7 @@ REASONS["old_grudge", "pp"] = [
         "<a> y <b> se enemistaron por un libro prestado que nunca volvió.",
     ),
     (
-        "<a> thinks <b> should have spoken up for {him|her} at the hearing, and <b> did not.",
+        "<a> thinks <b> should have spoken up for {him|her} at the hearing, and [he|she] did not.",
         "<a> cree que <b> debió hablar en su favor en la vista, y no lo hizo.",
     ),
 ]
