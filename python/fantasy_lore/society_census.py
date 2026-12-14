@@ -47,7 +47,7 @@ RELATED_CHANCE = 0.3
 HOUSEHOLD_SIZES = (1, 2, 3, 4, 5, 6)
 HOUSEHOLD_WEIGHTS = (3, 8, 12, 20, 25, 32)
 # Ages of the head of a new household, as (lowest, highest, weight)
-HEAD_AGES = ((18, 29, 17), (30, 44, 35), (45, 59, 28), (60, 74, 16), (75, 88, 4))
+HEAD_AGES = ((18, 29, 17), (30, 44, 35), (45, 59, 28), (60, 74, 16), (75, 82, 4))
 # How likely each standing is, by the tier of the wealth of the village (0 destitute ... 4 rich)
 STANDING_WEIGHTS: dict[int, dict[str, int]] = {
     0: {"poor": 60, "common": 36, "craft": 4},
@@ -213,9 +213,11 @@ class _Census:
 
     def _household(self, district: int | None, room: int) -> Household:
         rng = self.rng
-        size = min(rng.choices(HOUSEHOLD_SIZES, HOUSEHOLD_WEIGHTS)[0], room)
+        wanted = rng.choices(HOUSEHOLD_SIZES, HOUSEHOLD_WEIGHTS)[0]
         low, high, _ = rng.choices(HEAD_AGES, [w for _, _, w in HEAD_AGES])[0]
         age = rng.randint(low, high)
+        # A young head has had few children yet: one more for every two years past 17
+        size = min(wanted, room, 2 + (age - 16) // 2)
         gender = rng.choice("fm")
         surname = self._surname()
         raising = size >= 3 and age <= RAISING_UNTIL and rng.random() < RAISING_CHANCE
