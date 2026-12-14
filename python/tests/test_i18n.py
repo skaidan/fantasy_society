@@ -37,6 +37,8 @@ SHARED_WORDS = {
     "local", "lore", "multicultural", "natural", "neutral", "no", "noble", "normal", "original",
     "pie", "plazas", "red", "regional", "regular", "rival", "sale", "sea", "sheriff", "tundra",
     "villa", "vital",
+    # cognates that the hooks use
+    "cargo", "cruel", "decide", "inspector", "legal", "protector", "real", "triple",
 }  # fmt: skip
 ENGLISH_STOPWORDS = {
     "the", "and", "of", "with", "is", "are", "for", "from", "its", "this", "that", "under",

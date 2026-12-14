@@ -178,6 +178,20 @@ class Society:
         return bool(self.people)
 
 
+@dataclass(frozen=True)
+class Hook:
+    """A rumour people tell and the truth behind it, for the game master.
+
+    ``key`` identifies the hook in the catalogue; ``sources`` names the ``Settlement`` or
+    ``details`` fields it was drawn from (empty for a general hook that needs none).
+    """
+
+    key: str
+    rumour: LocalizedText
+    truth: LocalizedText
+    sources: list[str] = field(default_factory=list)
+
+
 Details = VillageDetails | CityDetails | CapitalDetails | FortificationDetails
 
 
@@ -227,3 +241,6 @@ class Settlement:
     details: Details | None = None
     # Narrative text in English and Spanish, written from the same dice rolls
     lore: LocalizedText = field(default_factory=LocalizedText)
+    # Rumours and adventure hooks, drawn from the final data; their text is in ``lore`` (the
+    # rumours) and rendered after it (the truths, see ``hooks.master_section``)
+    hooks: list[Hook] = field(default_factory=list)
