@@ -339,6 +339,7 @@ CONSTRAINED = {
     "shops",
     "districts",
     "notable_places",
+    "hooks",
     "lore",
 }
 
