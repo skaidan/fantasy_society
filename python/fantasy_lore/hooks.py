@@ -1,0 +1,140 @@
+"""Rumours and adventure hooks: choose them from the final data and write their sections.
+
+``generate_hooks`` runs once all fields are final (after the city profile) with a random stream
+of its own, ``derived_rng(seed, "hooks")``, so it moves no other field. A hook is available
+only when the conditions of its template hold (see ``hook_types``); the catalogue lives in
+``hook_general``, ``hook_people``, ``hook_world`` and ``hook_places``.
+
+The rumours are part of ``Settlement.lore``. The truths are not: they live in ``Hook.truth`` and
+``master_section`` renders them for the game master, so a copy for the players is simply the
+lore without that section (``lore_text(..., players=True)``).
+"""
+
+import hashlib
+
+from .dice import derived_rng
+from .hook_general import GENERAL
+from .hook_people import PEOPLE
+from .hook_places import PLACES
+from .hook_types import HookTemplate, Slots, Variant
+from .hook_world import WORLD
+from .i18n import LANGUAGES, Language, LocalizedText
+from .models import Hook, Settlement, SettlementType
+
+CATALOG: tuple[HookTemplate, ...] = (*GENERAL, *PEOPLE, *WORLD, *PLACES)
+
+# Hooks per settlement
+HOOK_COUNT = {
+    SettlementType.VILLAGE: 2,
+    SettlementType.TRADING_POST: 2,
+    SettlementType.VILLA: 2,
+    SettlementType.FORTIFICATION: 2,
+    SettlementType.CITY: 3,
+    SettlementType.CAPITAL: 3,
+}
+
+# A hook tied to the data is this many times more likely than a general one
+SPECIFIC_WEIGHT = 5
+
+RUMOURS_HEADING = {Language.EN: "RUMOURS", Language.ES: "RUMORES"}
+MASTER_HEADING = {Language.EN: "FOR THE GAME MASTER", Language.ES: "PARA EL MÁSTER"}
+MASTER_NOTE = {
+    Language.EN: "the truth behind each rumour, with the same number",
+    Language.ES: "la verdad tras cada rumor, con el mismo número",
+}
+
+
+def generate_hooks(settlement: Settlement) -> list[Hook]:
+    """The hooks of a settlement, in order; the same data and seed always give the same ones.
+
+    At least one is tied to the data when any is available; no two share a key or the same
+    main source field. Every settlement gets its full count: the general hooks fill what the
+    data cannot.
+    """
+    rng = derived_rng(settlement.seed or 0, "hooks")
+    available: list[tuple[HookTemplate, list[str]]] = []
+    for template in sorted(CATALOG, key=lambda t: _order(settlement.settlement_type, t.key)):
+        sources = template.matched_sources(settlement)
+        if sources is not None:
+            available.append((template, sources))
+
+    chosen: list[tuple[HookTemplate, list[str]]] = []
+    used_sources: set[str] = set()
+    for _ in range(HOOK_COUNT[settlement.settlement_type]):
+        pool = [
+            (t, s)
+            for t, s in available
+            if all(t is not c for c, _ in chosen) and not (s and s[0] in used_sources)
+        ]
+        specific = [(t, s) for t, s in pool if t.sources]
+        if not chosen and specific:
+            pool = specific
+        weights = [SPECIFIC_WEIGHT if t.sources else 1 for t, _ in pool]
+        template, sources = rng.choices(pool, weights)[0]
+        chosen.append((template, sources))
+        used_sources.update(sources[:1])
+
+    hooks = []
+    for template, sources in chosen:
+        variant = rng.choice(template.variants)
+        slots = template.slots(settlement, rng) if template.slots else None
+        hooks.append(_render(template, variant, slots, sources))
+    return hooks
+
+
+def _order(settlement_type: SettlementType, key: str) -> str:
+    """A fixed order of the catalogue per type, so one seed does not pick the same hook everywhere."""
+    return hashlib.sha256(f"{settlement_type.value}:{key}".encode()).hexdigest()
+
+
+def _render(
+    template: HookTemplate, variant: Variant, slots: Slots | None, sources: list[str]
+) -> Hook:
+    def text(pair: tuple[str, str], language: Language) -> str:
+        raw = pair[0] if language is Language.EN else pair[1]
+        return raw.format(**slots[language]) if slots else raw
+
+    return Hook(
+        key=template.key,
+        rumour=LocalizedText(*(text(variant.rumour, lang) for lang in LANGUAGES)),
+        truth=LocalizedText(*(text(variant.truth, lang) for lang in LANGUAGES)),
+        sources=list(sources),
+    )
+
+
+def _numbered(texts: list[str]) -> str:
+    return "\n".join(f"{i}. {text}" for i, text in enumerate(texts, 1))
+
+
+def rumours_section(hooks: list[Hook], language: Language) -> str:
+    """The rumours, numbered, under their heading; empty without hooks."""
+    if not hooks:
+        return ""
+    body = _numbered([h.rumour.get(language) for h in hooks])
+    return f"{RUMOURS_HEADING[language]}:\n{body}"
+
+
+def master_section(hooks: list[Hook], language: Language) -> str:
+    """The truths for the game master, numbered like the rumours; empty without hooks."""
+    if not hooks:
+        return ""
+    body = _numbered([h.truth.get(language) for h in hooks])
+    return f"{MASTER_HEADING[language]} ({MASTER_NOTE[language]}):\n{body}"
+
+
+def with_rumours(lore: LocalizedText, hooks: list[Hook]) -> LocalizedText:
+    """The narrative followed by the rumours section, in both languages."""
+    if not hooks:
+        return lore
+    en, es = (f"{lore.get(lang)}\n\n{rumours_section(hooks, lang)}" for lang in LANGUAGES)
+    return LocalizedText(en=en, es=es)
+
+
+def lore_text(settlement: Settlement, language: Language, *, players: bool = False) -> str:
+    """The full lore of a settlement: the narrative with the rumours, then the truths.
+
+    With ``players`` the truths are left out; nothing else changes.
+    """
+    lore = settlement.lore.get(language)
+    master = "" if players else master_section(settlement.hooks, language)
+    return f"{lore}\n\n{master}" if master else lore
