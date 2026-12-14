@@ -393,12 +393,128 @@
           "es": ""
         }
       }
+    ],
+    "factions": [
+      {
+        "id": "faction-white-coin",
+        "kind": "merchants",
+        "name": {
+          "en": "The White Coin",
+          "es": "La Moneda Blanca"
+        },
+        "leader": "ronan-adlerin",
+        "members": [],
+        "goal": {
+          "en": "have the tolls lowered for its own caravans",
+          "es": "lograr que bajen los peajes para sus caravanas"
+        },
+        "method": {
+          "en": "hiring the carters that nobody else can find",
+          "es": "contratando a los carreteros que nadie más encuentra"
+        },
+        "influence": 4,
+        "public": true
+      },
+      {
+        "id": "faction-steady-banner",
+        "kind": "noble",
+        "name": {
+          "en": "The Steady Banner",
+          "es": "El Estandarte Firme"
+        },
+        "leader": "renelle-lorrik",
+        "members": [],
+        "goal": {
+          "en": "see an heir of the house confirmed before the year ends",
+          "es": "ver confirmado a un heredero de la casa antes de que acabe el año"
+        },
+        "method": {
+          "en": "threatening lawsuits that its rivals cannot afford",
+          "es": "amenazando con pleitos que sus rivales no pueden pagar"
+        },
+        "influence": 5,
+        "public": true
+      }
+    ],
+    "relations": [
+      {
+        "source": "faction-steady-banner",
+        "source_type": "faction",
+        "target": "faction-white-coin",
+        "target_type": "faction",
+        "kind": "debt",
+        "reason": {
+          "en": "The Steady Banner signed a paper for The White Coin that it now wishes it had read.",
+          "es": "El Estandarte Firme firmó con La Moneda Blanca un papel que ahora desearía haber leído."
+        },
+        "known": true
+      },
+      {
+        "source": "ferran-prestmar",
+        "source_type": "person",
+        "target": "ronan-adlerin",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "Ferran Prestmar and Ronan Adlerin have argued for years over a party wall, and neither will give an inch.",
+          "es": "Ferran Prestmar y Ronan Adlerin llevan años discutiendo por una pared medianera, y ninguno cede un palmo."
+        },
+        "known": true
+      },
+      {
+        "source": "elsbet-sarnmoor",
+        "source_type": "person",
+        "target": "faction-steady-banner",
+        "target_type": "faction",
+        "kind": "debt",
+        "reason": {
+          "en": "The Steady Banner paid for Elsbet Sarnmoor's training and has been calling on her ever since.",
+          "es": "El Estandarte Firme pagó la formación de Elsbet Sarnmoor, y desde entonces le pide cosas."
+        },
+        "known": false
+      },
+      {
+        "source": "faction-white-coin",
+        "source_type": "faction",
+        "target": "renelle-lorrik",
+        "target_type": "person",
+        "kind": "old_grudge",
+        "reason": {
+          "en": "Renelle Lorrik deserted The White Coin in a hard year, and has never been forgiven.",
+          "es": "Renelle Lorrik abandonó a La Moneda Blanca en un año duro, y nunca se lo han perdonado."
+        },
+        "known": false
+      },
+      {
+        "source": "faction-steady-banner",
+        "source_type": "faction",
+        "target": "jovena-prestmar",
+        "target_type": "person",
+        "kind": "old_grudge",
+        "reason": {
+          "en": "The Steady Banner has never forgiven Jovena Prestmar for a lawsuit that cost it a year's earnings.",
+          "es": "El Estandarte Firme no ha perdonado a Jovena Prestmar un pleito que le costó los ingresos de un año."
+        },
+        "known": true
+      },
+      {
+        "source": "elsbet-sarnmoor",
+        "source_type": "person",
+        "target": "jovena-prestmar",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "Elsbet Sarnmoor and Jovena Prestmar share out work that neither could carry alone, and each speaks well of the other.",
+          "es": "Elsbet Sarnmoor y Jovena Prestmar se reparten un trabajo que ninguno podría con él solo, y cada cual habla bien del otro."
+        },
+        "known": true
+      }
     ]
   },
   "details": null,
   "lore": {
-    "en": "Trading Post: Amberstand\n\nLOCATION: Desert - Arid, dry environment\nAGE: Recent\nSPECIALTY: Hospitality - Quality inn\n\nThis large trading post serves as a meeting place for travelers, and only small groups drop by now and then.\nThe settlement is well kept, and its people are distant, though they can be pleasant.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Wide distribution - 20% primary, rest mixed\n- Population Density: Balanced\n- Leadership: Hereditary ruler\n- Law Enforcement: Well-equipped guard\n- Crime Rate: Habitual crime\n- Population Wealth: Prosperous\n\nESTABLISHMENTS:\nShops: Weaver, Blacksmith, Tavern, Tailor, Jeweler, Armor Smith, Baker, Herbalist, Potter, Bank, Artist, Leatherworker, Mason, Carpenter, Mage's Tower, Scribe\nServices: Inn, Healer, Stables, Hired Blades\nWorship: Shrine, Altar\n\nNOTABLE PLACES:\nThe Cold File, an armorer's forge, deserves a mention. No order is taken after dusk, and the forge is banked with a prayer-like muttering. A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.\n\nThe Patient Thimble is a mason's yard. The workshop smells of shavings, wax and a faint hint of burnt toast that nobody can explain. A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.\n\nPEOPLE:\nRenelle Lorrik, 44, is the lady of Amberstand. Those who meet her notice that she arrives last, leaves first and still seems to have heard everything. She hopes to settle a question of honour quietly. She comes from the Lorrik family, of noble stock. She came here alone and has no family in the settlement.\n\nFerran Prestmar, a young man, is the captain of the guard, in charge of keeping order in Amberstand. His people, the Prestmar family, are common folk. At home he has his wife. He eats an onion like an apple in front of everyone. He would give a great deal to keep a garden alive through one bad year.\n\nJovena Prestmar leads the worship of Amberstand as a keeper of the shrine, and is 31 years old. The first thing you notice is that she pauses at the end of each prayer as if listening for an answer. She is the wife of Ferran Prestmar, who heads the Prestmar family. She is determined to finish a work of devotion that others abandoned.\n\nAt 42, Elsbet Sarnmoor is the armorer of The Cold File. She comes from the Sarnmoor family, common folk, and shares a home with her husband and three children. She is someone who never says no, only \"not at that price\". She wants to plant something that takes twenty years to bear fruit.\n\nRonan Adlerin runs The Patient Thimble as a mason. He is a man in his mid-sixties. Those who meet him notice that he never finishes a sentence that is about the future. His people, the Adlerin family, are craftsfolk. At home he has his wife, his mother and a 44-year-old son. What he wants most is to see the business grow beyond a single house.\n\nRUMOURS:\n1. The healer has been seen burying jars at night, far from any garden.\n2. Someone has ordered the same piece of work three times at The Cold File under three different names, and has refused every delivery.",
-    "es": "Puesto comercial: Amberstand\n\nUBICACIÓN: Desierto - Entorno árido y seco\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Hospitalidad - Posada de calidad\n\nEste puesto comercial, de tamaño grande, sirve de punto de encuentro a los viajeros, y solo lo frecuentan pequeños grupos de vez en cuando.\nEl asentamiento está bien cuidado, y sus habitantes son distantes, aunque pueden resultar agradables.\n\nPOBLACIÓN Y GOBIERNO:\n- Demografía: Distribución amplia - 20% de la raza principal, el resto mezclado\n- Densidad de población: Equilibrada\n- Liderazgo: Gobernante hereditario\n- Fuerzas del orden: Guardia bien equipada\n- Delincuencia: Habitual\n- Riqueza de la población: Próspera\n\nESTABLECIMIENTOS:\nTiendas: tejedor, herrero, taberna, sastre, joyero, fabricante de armaduras, panadero, herborista, alfarero, banco, artista, artesano del cuero, cantero, carpintero, torre del mago, escriba\nServicios: posada, curandero, establos, mercenarios\nLugares de culto: santuario, altar\n\nLUGARES DESTACADOS:\nLa Lima Fría, un taller de armero, merece una mención. No se acepta ningún encargo tras el anochecer, y la forja se cubre de ceniza entre murmullos casi de oración. Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.\n\nEl Dedal Paciente es un taller de cantería. El taller huele a virutas, cera y un ligero aroma a tostada quemada que nadie sabe explicar. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.\n\nGENTE:\nRenelle Lorrik, de 44 años, es la señora de Amberstand. Quien la conoce nota que llega el último, se va el primero y aun así parece haberse enterado de todo. Aspira a zanjar en silencio una cuestión de honor. Es de la familia Lorrik, de sangre noble. Llegó sola y no tiene aquí a nadie de su sangre.\n\nFerran Prestmar, un hombre joven, es el capitán de la guardia, a cargo del orden en Amberstand. Los Prestmar, su familia, son gente corriente. En su casa tiene a su esposa. Se come una cebolla como si fuera una manzana, delante de todos. Daría lo que fuera por mantener vivo un jardín durante un año malo.\n\nJovena Prestmar tiene 31 años y dirige el culto de Amberstand como guardiana del santuario. Lo primero que se nota es que se detiene al final de cada oración como si esperara una respuesta. Es la esposa de Ferran Prestmar, cabeza de la familia Prestmar. Se ha propuesto terminar una obra de devoción que otros abandonaron.\n\nA los 42 años, Elsbet Sarnmoor es la armera de La Lima Fría. Es de la familia Sarnmoor, gente corriente, y comparte casa con su esposo y tres hijos. Es alguien que nunca dice que no, solo «a ese precio, no». Quiere plantar algo que tarde veinte años en dar fruto.\n\nRonan Adlerin lleva El Dedal Paciente como albañil. Es un hombre de unos sesenta y cinco. Quien lo conoce nota que nunca termina una frase que hable del futuro. Los Adlerin, su familia, son gente de oficio. En su casa tiene a su esposa, su madre y un hijo de 44 años. Lo que más desea es ver crecer el negocio más allá de una sola casa.\n\nRUMORES:\n1. Han visto enterrar tarros de noche, lejos de cualquier huerto, a quien se ocupa de curar.\n2. Alguien ha encargado tres veces la misma pieza en La Lima Fría con tres nombres distintos, y ha rechazado todas las entregas."
+    "en": "Trading Post: Amberstand\n\nLOCATION: Desert - Arid, dry environment\nAGE: Recent\nSPECIALTY: Hospitality - Quality inn\n\nThis large trading post serves as a meeting place for travelers, and only small groups drop by now and then.\nThe settlement is well kept, and its people are distant, though they can be pleasant.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Wide distribution - 20% primary, rest mixed\n- Population Density: Balanced\n- Leadership: Hereditary ruler\n- Law Enforcement: Well-equipped guard\n- Crime Rate: Habitual crime\n- Population Wealth: Prosperous\n\nESTABLISHMENTS:\nShops: Weaver, Blacksmith, Tavern, Tailor, Jeweler, Armor Smith, Baker, Herbalist, Potter, Bank, Artist, Leatherworker, Mason, Carpenter, Mage's Tower, Scribe\nServices: Inn, Healer, Stables, Hired Blades\nWorship: Shrine, Altar\n\nNOTABLE PLACES:\nThe Cold File, an armorer's forge, deserves a mention. No order is taken after dusk, and the forge is banked with a prayer-like muttering. A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.\n\nThe Patient Thimble is a mason's yard. The workshop smells of shavings, wax and a faint hint of burnt toast that nobody can explain. A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.\n\nPEOPLE:\nRenelle Lorrik, 44, is the lady of Amberstand. Those who meet her notice that she arrives last, leaves first and still seems to have heard everything. She hopes to settle a question of honour quietly. She comes from the Lorrik family, of noble stock. She came here alone and has no family in the settlement.\n\nFerran Prestmar, a young man, is the captain of the guard, in charge of keeping order in Amberstand. His people, the Prestmar family, are common folk. At home he has his wife. He eats an onion like an apple in front of everyone. He would give a great deal to keep a garden alive through one bad year.\n\nJovena Prestmar leads the worship of Amberstand as a keeper of the shrine, and is 31 years old. The first thing you notice is that she pauses at the end of each prayer as if listening for an answer. She is the wife of Ferran Prestmar, who heads the Prestmar family. She is determined to finish a work of devotion that others abandoned.\n\nAt 42, Elsbet Sarnmoor is the armorer of The Cold File. She comes from the Sarnmoor family, common folk, and shares a home with her husband and three children. She is someone who never says no, only \"not at that price\". She wants to plant something that takes twenty years to bear fruit.\n\nRonan Adlerin runs The Patient Thimble as a mason. He is a man in his mid-sixties. Those who meet him notice that he never finishes a sentence that is about the future. His people, the Adlerin family, are craftsfolk. At home he has his wife, his mother and a 44-year-old son. What he wants most is to see the business grow beyond a single house.\n\nFACTIONS:\nThe White Coin is a company of merchants, led by Ronan Adlerin, a mason. Little is decided here without hearing it. Its declared aim is to have the tolls lowered for its own caravans. The Steady Banner signed a paper for The White Coin that it now wishes it had read.\n\nRenelle Lorrik, a lady, leads The Steady Banner, a noble house. For now it is working to see an heir of the house confirmed before the year ends. Everyone here has to reckon with it sooner or later. The Steady Banner has never forgiven Jovena Prestmar for a lawsuit that cost it a year's earnings.\n\nSome ties between neighbours are common knowledge. Ferran Prestmar and Ronan Adlerin have argued for years over a party wall, and neither will give an inch. Elsbet Sarnmoor and Jovena Prestmar share out work that neither could carry alone, and each speaks well of the other.\n\nRUMOURS:\n1. The healer has been seen burying jars at night, far from any garden.\n2. Someone has ordered the same piece of work three times at The Cold File under three different names, and has refused every delivery.",
+    "es": "Puesto comercial: Amberstand\n\nUBICACIÓN: Desierto - Entorno árido y seco\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Hospitalidad - Posada de calidad\n\nEste puesto comercial, de tamaño grande, sirve de punto de encuentro a los viajeros, y solo lo frecuentan pequeños grupos de vez en cuando.\nEl asentamiento está bien cuidado, y sus habitantes son distantes, aunque pueden resultar agradables.\n\nPOBLACIÓN Y GOBIERNO:\n- Demografía: Distribución amplia - 20% de la raza principal, el resto mezclado\n- Densidad de población: Equilibrada\n- Liderazgo: Gobernante hereditario\n- Fuerzas del orden: Guardia bien equipada\n- Delincuencia: Habitual\n- Riqueza de la población: Próspera\n\nESTABLECIMIENTOS:\nTiendas: tejedor, herrero, taberna, sastre, joyero, fabricante de armaduras, panadero, herborista, alfarero, banco, artista, artesano del cuero, cantero, carpintero, torre del mago, escriba\nServicios: posada, curandero, establos, mercenarios\nLugares de culto: santuario, altar\n\nLUGARES DESTACADOS:\nLa Lima Fría, un taller de armero, merece una mención. No se acepta ningún encargo tras el anochecer, y la forja se cubre de ceniza entre murmullos casi de oración. Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.\n\nEl Dedal Paciente es un taller de cantería. El taller huele a virutas, cera y un ligero aroma a tostada quemada que nadie sabe explicar. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.\n\nGENTE:\nRenelle Lorrik, de 44 años, es la señora de Amberstand. Quien la conoce nota que llega el último, se va el primero y aun así parece haberse enterado de todo. Aspira a zanjar en silencio una cuestión de honor. Es de la familia Lorrik, de sangre noble. Llegó sola y no tiene aquí a nadie de su sangre.\n\nFerran Prestmar, un hombre joven, es el capitán de la guardia, a cargo del orden en Amberstand. Los Prestmar, su familia, son gente corriente. En su casa tiene a su esposa. Se come una cebolla como si fuera una manzana, delante de todos. Daría lo que fuera por mantener vivo un jardín durante un año malo.\n\nJovena Prestmar tiene 31 años y dirige el culto de Amberstand como guardiana del santuario. Lo primero que se nota es que se detiene al final de cada oración como si esperara una respuesta. Es la esposa de Ferran Prestmar, cabeza de la familia Prestmar. Se ha propuesto terminar una obra de devoción que otros abandonaron.\n\nA los 42 años, Elsbet Sarnmoor es la armera de La Lima Fría. Es de la familia Sarnmoor, gente corriente, y comparte casa con su esposo y tres hijos. Es alguien que nunca dice que no, solo «a ese precio, no». Quiere plantar algo que tarde veinte años en dar fruto.\n\nRonan Adlerin lleva El Dedal Paciente como albañil. Es un hombre de unos sesenta y cinco. Quien lo conoce nota que nunca termina una frase que hable del futuro. Los Adlerin, su familia, son gente de oficio. En su casa tiene a su esposa, su madre y un hijo de 44 años. Lo que más desea es ver crecer el negocio más allá de una sola casa.\n\nFACCIONES:\nLa Moneda Blanca es una compañía de mercaderes que dirige Ronan Adlerin, albañil. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es que bajen los peajes para sus caravanas. El Estandarte Firme firmó con La Moneda Blanca un papel que ahora desearía haber leído.\n\nRenelle Lorrik, señora, dirige El Estandarte Firme, una casa noble. Por ahora trabaja para ver confirmado a un heredero de la casa antes de que acabe el año. Todo el mundo tiene que contar con ella tarde o temprano. El Estandarte Firme no ha perdonado a Jovena Prestmar un pleito que le costó los ingresos de un año.\n\nHay lazos entre vecinos que todo el mundo conoce. Ferran Prestmar y Ronan Adlerin llevan años discutiendo por una pared medianera, y ninguno cede un palmo. Elsbet Sarnmoor y Jovena Prestmar se reparten un trabajo que ninguno podría con él solo, y cada cual habla bien del otro.\n\nRUMORES:\n1. Han visto enterrar tarros de noche, lejos de cualquier huerto, a quien se ocupa de curar.\n2. Alguien ha encargado tres veces la misma pieza en La Lima Fría con tres nombres distintos, y ha rechazado todas las entregas."
   },
   "hooks": [
     {

@@ -656,6 +656,279 @@
           "es": ""
         }
       }
+    ],
+    "factions": [
+      {
+        "id": "faction-red-book",
+        "kind": "temple",
+        "name": {
+          "en": "The Red Book",
+          "es": "El Libro Rojo"
+        },
+        "leader": "kendric-adlerin",
+        "members": [],
+        "goal": {
+          "en": "collect the tithes that are three years overdue",
+          "es": "cobrar los diezmos atrasados desde hace tres años"
+        },
+        "method": {
+          "en": "refusing the rites to those who defy the order",
+          "es": "negando los ritos a quienes desafían a la orden"
+        },
+        "influence": 4,
+        "public": true
+      },
+      {
+        "id": "faction-quiet-wall",
+        "kind": "guard",
+        "name": {
+          "en": "The Quiet Wall",
+          "es": "El Muro Callado"
+        },
+        "leader": "vanrel-varravin",
+        "members": [],
+        "goal": {
+          "en": "stop the thefts that began this season",
+          "es": "acabar con los robos que empezaron esta temporada"
+        },
+        "method": {
+          "en": "training the young men of the settlement for nothing",
+          "es": "adiestrando gratis a los jóvenes del lugar"
+        },
+        "influence": 3,
+        "public": true
+      },
+      {
+        "id": "faction-silver-chisel",
+        "kind": "guild",
+        "name": {
+          "en": "The Silver Chisel",
+          "es": "El Cincel Plateado"
+        },
+        "leader": "merrin-gerrane",
+        "members": [],
+        "goal": {
+          "en": "recover the tools that were seized for an old debt",
+          "es": "recuperar las herramientas embargadas por una vieja deuda"
+        },
+        "method": {
+          "en": "slipping a coin to whoever checks the weights and measures",
+          "es": "untando a quien controla pesos y medidas"
+        },
+        "influence": 5,
+        "public": true
+      },
+      {
+        "id": "faction-white-coin",
+        "kind": "merchants",
+        "name": {
+          "en": "The White Coin",
+          "es": "La Moneda Blanca"
+        },
+        "leader": "malric-sernmar",
+        "members": [],
+        "goal": {
+          "en": "see one of its own named to the body that rules the market",
+          "es": "ver a uno de los suyos en el cuerpo que manda en el mercado"
+        },
+        "method": {
+          "en": "buying a rival's debts and holding them",
+          "es": "comprando las deudas de un rival y guardándolas"
+        },
+        "influence": 4,
+        "public": true
+      },
+      {
+        "id": "faction-grey-fox",
+        "kind": "criminal",
+        "name": {
+          "en": "The Grey Fox",
+          "es": "El Zorro Gris"
+        },
+        "leader": "aurelo-calvern",
+        "members": [
+          "liora-tarnmoor"
+        ],
+        "goal": {
+          "en": "get one of its own out of the cells before the trial",
+          "es": "sacar a uno de los suyos del calabozo antes del juicio"
+        },
+        "method": {
+          "en": "selling silence to the people it has seen",
+          "es": "vendiendo silencio a quienes ha visto hacer algo"
+        },
+        "influence": 4,
+        "public": true
+      },
+      {
+        "id": "faction-faithful-sceptre",
+        "kind": "court",
+        "name": {
+          "en": "The Faithful Sceptre",
+          "es": "El Cetro Fiel"
+        },
+        "leader": "herrin-casvane",
+        "members": [
+          "gerrin-halbrek",
+          "liora-tarnmoor"
+        ],
+        "goal": {
+          "en": "take over the collection of the realm's taxes in one province",
+          "es": "hacerse con el cobro de los impuestos de una provincia"
+        },
+        "method": {
+          "en": "keeping the sovereign amused and well informed",
+          "es": "manteniendo al soberano entretenido y bien informado"
+        },
+        "influence": 4,
+        "public": true
+      }
+    ],
+    "relations": [
+      {
+        "source": "faction-quiet-wall",
+        "source_type": "faction",
+        "target": "faction-red-book",
+        "target_type": "faction",
+        "kind": "debt",
+        "reason": {
+          "en": "The Quiet Wall borrowed heavily from The Red Book in a bad year and is still paying.",
+          "es": "El Muro Callado pidió mucho dinero prestado a El Libro Rojo en un mal año y aún sigue pagando."
+        },
+        "known": false
+      },
+      {
+        "source": "faction-faithful-sceptre",
+        "source_type": "faction",
+        "target": "faction-silver-chisel",
+        "target_type": "faction",
+        "kind": "alliance",
+        "reason": {
+          "en": "The Faithful Sceptre and The Silver Chisel divide the settlement between them and call it order.",
+          "es": "El Cetro Fiel y El Cincel Plateado se reparten el lugar y lo llaman orden."
+        },
+        "known": false
+      },
+      {
+        "source": "faction-grey-fox",
+        "source_type": "faction",
+        "target": "faction-white-coin",
+        "target_type": "faction",
+        "kind": "alliance",
+        "reason": {
+          "en": "The Grey Fox and The White Coin once faced the same threat and still keep the date.",
+          "es": "El Zorro Gris y La Moneda Blanca hicieron frente a una misma amenaza y todavía recuerdan la fecha."
+        },
+        "known": false
+      },
+      {
+        "source": "aurelo-calvern",
+        "source_type": "person",
+        "target": "malric-sernmar",
+        "target_type": "person",
+        "kind": "old_grudge",
+        "reason": {
+          "en": "Aurelo Calvern and Malric Sernmar fell out over a borrowed book that never came back.",
+          "es": "Aurelo Calvern y Malric Sernmar se enemistaron por un libro prestado que nunca volvió."
+        },
+        "known": true
+      },
+      {
+        "source": "vanrel-varravin",
+        "source_type": "person",
+        "target": "gerrin-halbrek",
+        "target_type": "person",
+        "kind": "debt",
+        "reason": {
+          "en": "Gerrin Halbrek vouched for Vanrel Varravin when she arrived with nothing, and mentions it now and then.",
+          "es": "Gerrin Halbrek respondió por Vanrel Varravin cuando llegó sin nada, y se lo recuerda de vez en cuando."
+        },
+        "known": true
+      },
+      {
+        "source": "herrin-casvane",
+        "source_type": "person",
+        "target": "kendric-adlerin",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "Herrin Casvane spoke up for Kendric Adlerin when nobody else would, and he has returned the favour more than once.",
+          "es": "Herrin Casvane salió en defensa de Kendric Adlerin cuando nadie más lo hacía, y él ha devuelto el favor más de una vez."
+        },
+        "known": true
+      },
+      {
+        "source": "liora-tarnmoor",
+        "source_type": "person",
+        "target": "merrin-gerrane",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "Liora Tarnmoor and Merrin Gerrane want the same customers and have said so in public.",
+          "es": "Liora Tarnmoor y Merrin Gerrane se disputan la misma clientela y lo han dicho en público."
+        },
+        "known": true
+      },
+      {
+        "source": "gerrin-halbrek",
+        "source_type": "person",
+        "target": "aurelo-calvern",
+        "target_type": "person",
+        "kind": "blackmail",
+        "reason": {
+          "en": "Aurelo Calvern once broke an oath, and Gerrin Halbrek is the only one who can prove it.",
+          "es": "Aurelo Calvern rompió una vez un juramento, y Gerrin Halbrek es la única persona que puede probarlo."
+        },
+        "known": false
+      },
+      {
+        "source": "faction-quiet-wall",
+        "source_type": "faction",
+        "target": "faction-silver-chisel",
+        "target_type": "faction",
+        "kind": "old_grudge",
+        "reason": {
+          "en": "The founders of The Quiet Wall and The Silver Chisel fell out, and the quarrel has outlived them.",
+          "es": "Quienes fundaron El Muro Callado y El Cincel Plateado se enemistaron, y la enemistad les ha sobrevivido."
+        },
+        "known": false
+      },
+      {
+        "source": "faction-grey-fox",
+        "source_type": "faction",
+        "target": "faction-silver-chisel",
+        "target_type": "faction",
+        "kind": "alliance",
+        "reason": {
+          "en": "The Grey Fox and The Silver Chisel have agreed not to meddle in each other's business, and the agreement has held.",
+          "es": "El Zorro Gris y El Cincel Plateado han acordado no meterse en los asuntos del otro, y el acuerdo se mantiene."
+        },
+        "known": true
+      },
+      {
+        "source": "aurelo-calvern",
+        "source_type": "person",
+        "target": "kendric-adlerin",
+        "target_type": "person",
+        "kind": "debt",
+        "reason": {
+          "en": "Aurelo Calvern lost a wager to Kendric Adlerin and pays a little every month.",
+          "es": "Aurelo Calvern perdió una apuesta con Kendric Adlerin y va pagando un poco cada mes."
+        },
+        "known": true
+      },
+      {
+        "source": "gerrin-halbrek",
+        "source_type": "person",
+        "target": "kendric-adlerin",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "Gerrin Halbrek thinks Kendric Adlerin should have left the settlement long ago, and the feeling is mutual.",
+          "es": "Gerrin Halbrek cree que Kendric Adlerin debería haberse ido del lugar hace tiempo, y el sentimiento es mutuo."
+        },
+        "known": false
+      }
     ]
   },
   "details": {
@@ -680,8 +953,8 @@
     ]
   },
   "lore": {
-    "en": "Capital: Narvbourne\n\nLOCATION: Confluence\nAGE: Historic\nGOVERNMENT: Constitutional Monarchy\nSIZE: Huge Imperial City\nSPECIALTY: Political Center - Seat of power\nREGIONAL INFLUENCE: Governs 6 regions\n\nThis enormous capital serves as the administrative and cultural center of a vast realm. The city combines governance infrastructure with grand architecture and extensive commerce.\n\nGOVERNMENT BUILDINGS:\nRoyal Palace, Parliament, Treasury, Courts of Law, Archives, Ministry Buildings\n\nMAJOR LANDMARKS:\nGates, Theater, Museum, Monument District, Harbor Complex, University, Grand Palace, Central Temple\n\nCOMMUNITY:\n- Visitor Flow: Extreme - International pilgrimage\n- Demographics: Mixed\n- Population Density: Extremely High - Dense urban core\n- Law Enforcement: Army garrison\n- Crime Rate: Very High\n- Wealth: Fabulously Rich\n- Attitude: Cold\n\nCOMMERCE & SERVICES:\nShops & Traders: Armor Smith, Baker, Bank, Blacksmith, Butcher, Carpenter, Herbalist, Inn, Jeweler, Leatherworker, Library, Mason, Potter, Scribe, Stables, Tailor, Tavern, Tinker, Weaver, Alchemist, Mage Shop, Artificer\nServices: Grand Inns, Stables, Master Healers, Banking Houses, Blacksmiths, Guard Companies, Information Network, Caravan Master, Mages Guild, Thieves Den, Scholars\nWorship Sites: Grand Cathedral, Temple District, Sacred Temples, Shrines, Altars, Monastic Communities, Holy Orders\n\nNOTABLE PLACES:\nThe Cold Nail, an armorer's forge, deserves a mention. The smith charges by weight for iron and by silence for repairs, giving a discount to customers who do not complain. The smith's grandfather once forged a bell for a hall that never paid, and kept it; it still rings under the rafters when the wind is right.\n\nThe Careful Seal is a bank. A tall clock ticks loudly in the hall, and customers say it is set five minutes slow so that no one feels rushed. The founder started with a single purse and a reputation for returning more than was lent, and the first ledger still lies open on the counter.\n\nVisitors will hear of The Nine Herbs, an herbalist's shop. The windows are covered in paper cut into small stars, so the light falls in speckles on the floor. A patient once left a sealed letter 'to be opened when I am forgotten,' and it sits unopened in a drawer.\n\nAn inn goes by the name of The Weary Wagon. The beams are hung with dried herbs and old keys, and guests are asked to add one of their own. It is said that the house once sheltered a stranger who left a seed in the garden, and the tree that grew from it bears fruit no one can name.\n\nThen there is The Wandering Cauldron, a mage's shop. Visitors are asked to leave their rings at the door, in a dish that is never emptied. A customer once paid in full for a charm that, he insisted, never worked, and has come back every year since to complain.\n\nThe Cathedral of the Patient Rain deserves a mention. Hymns are sung without instruments, and a dropped note is greeted with a gentle laugh rather than a frown. A choir that once quarrelled so badly it split in two now sings the same hymn from opposite ends of the hall, and the echo between them is considered holy.\n\nPEOPLE:\nGerrin Halbrek, 64, is the constitutional king of Narvbourne. Those who meet him notice that he receives petitioners standing, so that nobody lingers. He hopes to find somebody who left without saying why. He comes from the Halbrek family, of noble stock, and shares a home with his husband and three daughters.\n\nVanrel Varravin, a woman in her early sixties, is the garrison general, in charge of keeping order in Narvbourne. Her people, the Varravin family, are of noble stock. At home she has her father. She checks every door handle twice on the way home. She would give a great deal to get through a whole season without drawing a blade.\n\nKendric Adlerin leads the worship at the Cathedral of the Patient Rain as a prelate, and is 55 years old. The first thing you notice is that he chews a sprig of mint and points with it. He was born into the Adlerin family, common folk, and lives with a 29-year-old daughter and a granddaughter. He is determined to finish a work of devotion that others abandoned.\n\nAt 61, Merrin Gerrane is the armorer of The Cold Nail. She comes from the Gerrane family, craftsfolk. She came here alone and has no family in the settlement. She is someone who names a price and then looks away, as if it were embarrassing. She wants to make peace with a neighbour before it is too late.\n\nMalric Sernmar runs The Careful Seal as a banker. He is a man in his late forties. Those who meet him notice that he speaks of himself in the third person when annoyed. His people, the Sernmar family, are merchants. At home he has his mother. What he wants most is to see the business grow beyond a single house.\n\nHerrin Casvane, 34, is in charge of The Nine Herbs as a herbalist. She washes her hands between the sentences of bad news. She hopes to keep what she has built from falling into the wrong hands. She was born into the Casvane family, people of little means, and lives with her father.\n\nAurelo Calvern, a man in his late thirties, is the innkeeper of The Weary Wagon. The first thing you notice is that he knows the price of everything and the use of very little. He comes from the Calvern family, merchants, and shares a home with his wife and a 17-year-old daughter. He would give a great deal to close one deal that nobody else could match.\n\nLiora Tarnmoor runs The Wandering Cauldron as a mage, and is 69 years old. She is someone who opens the door before anyone has knocked. She is determined to write down everything she has seen. Her people, the Tarnmoor family, are merchants. At home she has her brother.\n\nRUMOURS:\n1. Every week a candle is lit at the Cathedral of the Patient Rain for a person nobody in the congregation has ever heard of, and never by the same hand.\n2. A bent nail from The Cold Nail is driven into the door of three houses here, and nobody will say who put it there.\n3. The actors say last night's play had a scene nobody wrote, and the audience wept.",
-    "es": "Capital: Narvbourne\n\nUBICACIÓN: Confluencia\nANTIGÜEDAD: Histórica\nGOBIERNO: Monarquía constitucional\nTAMAÑO: Enorme ciudad imperial\nESPECIALIDAD: Centro político - Sede del poder\nINFLUENCIA REGIONAL: Gobierna 6 regiones\n\nEsta enorme capital es el centro administrativo y cultural de un vasto reino. La ciudad combina una infraestructura de gobierno con una arquitectura grandiosa y un extenso comercio.\n\nEDIFICIOS GUBERNAMENTALES:\npalacio real, parlamento, tesorería, tribunales, archivos, edificios ministeriales\n\nLUGARES EMBLEMÁTICOS:\npuertas, teatro, museo, distrito de los monumentos, complejo portuario, universidad, gran palacio, templo central\n\nCOMUNIDAD:\n- Afluencia de visitantes: Extrema - Peregrinación internacional\n- Demografía: Mixta\n- Densidad de población: Extremadamente alta - Núcleo urbano denso\n- Fuerzas del orden: Guarnición del ejército\n- Delincuencia: Muy alta\n- Riqueza: Fabulosamente rica\n- Actitud: Fría\n\nCOMERCIO Y SERVICIOS:\nTiendas y comerciantes: fabricante de armaduras, panadero, banco, herrero, carnicero, carpintero, herborista, posada, joyero, artesano del cuero, librería, cantero, alfarero, escriba, establos, sastre, taberna, calderero, tejedor, alquimista, tienda de magia, artífice\nServicios: grandes posadas, establos, maestros curanderos, casas de banca, herreros, compañías de guardia, red de información, maestro de caravanas, gremio de magos, guarida de ladrones, eruditos\nLugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas\n\nLUGARES DESTACADOS:\nEl Clavo Frío, un taller de armero, merece una mención. Quien lleva la forja cobra el hierro por peso y las reparaciones por silencio, y hace descuento a quien no se queja. El abuelo de quien lleva la forja forjó una vez una campana para un salón que nunca pagó, y se la quedó; todavía suena bajo las vigas cuando el viento es propicio.\n\nEl Sello Cuidadoso es un banco. Un reloj alto marca con fuerza el tiempo en el vestíbulo, y los clientes dicen que va cinco minutos atrasado para que nadie se sienta apurado. El fundador empezó con una sola bolsa y fama de devolver más de lo prestado, y el primer libro de cuentas sigue abierto sobre el mostrador.\n\nCualquier visitante oirá hablar de Las Nueve Hierbas, una herboristería. Las ventanas están cubiertas de papel recortado en pequeñas estrellas, de modo que la luz cae en motas sobre el suelo. Un paciente dejó una vez una carta sellada «para abrir cuando me hayan olvidado», y descansa sin abrir en un cajón.\n\nUna posada lleva el nombre de La Carreta Cansada. De las vigas cuelgan hierbas secas y llaves viejas, y se pide a los huéspedes que añadan una propia. Se dice que la casa dio cobijo a un desconocido que dejó una semilla en el huerto, y el árbol que nació de ella da frutos que nadie sabe nombrar.\n\nOtro nombre conocido es El Caldero Errante, una tienda de magia. Se pide a los visitantes que dejen los anillos en la puerta, en un plato que nunca se vacía. Un cliente pagó una vez por completo un amuleto que, según insistía, nunca funcionó, y desde entonces vuelve cada año a quejarse.\n\nLa Catedral de la Lluvia Paciente merece una mención. Los himnos se cantan sin instrumentos, y una nota fallida se recibe con una risa suave en vez de un ceño fruncido. Un coro que se enemistó tanto que se dividió en dos canta ahora el mismo himno desde los extremos opuestos del salón, y el eco entre ambos se considera sagrado.\n\nGENTE:\nGerrin Halbrek, de 64 años, es el rey constitucional de Narvbourne. Quien lo conoce nota que recibe de pie a quien viene a pedir, para que nadie se eternice. Aspira a dar con alguien que se marchó sin decir por qué. Es de la familia Halbrek, de sangre noble, y comparte casa con su esposo y tres hijas.\n\nVanrel Varravin, una mujer de sesenta y pocos, es la general de la guarnición, a cargo del orden en Narvbourne. Los Varravin, su familia, son de sangre noble. En su casa tiene a su padre. Comprueba dos veces el pomo de cada puerta de camino a casa. Daría lo que fuera por pasar una temporada entera sin desenvainar.\n\nKendric Adlerin tiene 55 años y dirige el culto de la Catedral de la Lluvia Paciente como prelado. Lo primero que se nota es que mastica una ramita de menta y señala con ella. Nació en la familia Adlerin, gente corriente, y vive con una hija de 29 años y una nieta. Se ha propuesto terminar una obra de devoción que otros abandonaron.\n\nA los 61 años, Merrin Gerrane es la armera de El Clavo Frío. Es de la familia Gerrane, gente de oficio. Llegó sola y no tiene aquí a nadie de su sangre. Es alguien que dice un precio y mira hacia otro lado, como si le diera apuro. Quiere hacer las paces con un vecino antes de que sea tarde.\n\nMalric Sernmar lleva El Sello Cuidadoso como banquero. Es un hombre de cuarenta y tantos. Quien lo conoce nota que habla de sí en tercera persona cuando se enfada. Los Sernmar, su familia, son mercaderes. En su casa tiene a su madre. Lo que más desea es ver crecer el negocio más allá de una sola casa.\n\nHerrin Casvane, de 34 años, está al frente de Las Nueve Hierbas como herbolaria. Se lava las manos entre frase y frase cuando da malas noticias. Aspira a evitar que lo que ha levantado caiga en malas manos. Nació en la familia Casvane, gente de pocos recursos, y vive con su padre.\n\nAurelo Calvern, un hombre de treinta y tantos, es el posadero de La Carreta Cansada. Lo primero que se nota es que conoce el precio de todo y la utilidad de muy poco. Es de la familia Calvern, mercaderes, y comparte casa con su esposa y una hija de 17 años. Daría lo que fuera por cerrar un trato que nadie más pudiera igualar.\n\nLiora Tarnmoor tiene 69 años y lleva El Caldero Errante como maga. Es alguien que abre la puerta antes de que nadie llame. Se ha propuesto poner por escrito todo lo que ha visto. Los Tarnmoor, su familia, son mercaderes. En su casa tiene a su hermano.\n\nRUMORES:\n1. Cada semana se enciende una vela en la Catedral de la Lluvia Paciente por una persona que nadie de la congregación ha oído nombrar jamás, y nunca la enciende la misma mano.\n2. Un clavo torcido de El Clavo Frío está clavado en la puerta de tres casas de aquí, y nadie dice quién lo puso.\n3. Los actores dicen que la función de anoche tuvo una escena que nadie escribió, y el público lloró."
+    "en": "Capital: Narvbourne\n\nLOCATION: Confluence\nAGE: Historic\nGOVERNMENT: Constitutional Monarchy\nSIZE: Huge Imperial City\nSPECIALTY: Political Center - Seat of power\nREGIONAL INFLUENCE: Governs 6 regions\n\nThis enormous capital serves as the administrative and cultural center of a vast realm. The city combines governance infrastructure with grand architecture and extensive commerce.\n\nGOVERNMENT BUILDINGS:\nRoyal Palace, Parliament, Treasury, Courts of Law, Archives, Ministry Buildings\n\nMAJOR LANDMARKS:\nGates, Theater, Museum, Monument District, Harbor Complex, University, Grand Palace, Central Temple\n\nCOMMUNITY:\n- Visitor Flow: Extreme - International pilgrimage\n- Demographics: Mixed\n- Population Density: Extremely High - Dense urban core\n- Law Enforcement: Army garrison\n- Crime Rate: Very High\n- Wealth: Fabulously Rich\n- Attitude: Cold\n\nCOMMERCE & SERVICES:\nShops & Traders: Armor Smith, Baker, Bank, Blacksmith, Butcher, Carpenter, Herbalist, Inn, Jeweler, Leatherworker, Library, Mason, Potter, Scribe, Stables, Tailor, Tavern, Tinker, Weaver, Alchemist, Mage Shop, Artificer\nServices: Grand Inns, Stables, Master Healers, Banking Houses, Blacksmiths, Guard Companies, Information Network, Caravan Master, Mages Guild, Thieves Den, Scholars\nWorship Sites: Grand Cathedral, Temple District, Sacred Temples, Shrines, Altars, Monastic Communities, Holy Orders\n\nNOTABLE PLACES:\nThe Cold Nail, an armorer's forge, deserves a mention. The smith charges by weight for iron and by silence for repairs, giving a discount to customers who do not complain. The smith's grandfather once forged a bell for a hall that never paid, and kept it; it still rings under the rafters when the wind is right.\n\nThe Careful Seal is a bank. A tall clock ticks loudly in the hall, and customers say it is set five minutes slow so that no one feels rushed. The founder started with a single purse and a reputation for returning more than was lent, and the first ledger still lies open on the counter.\n\nVisitors will hear of The Nine Herbs, an herbalist's shop. The windows are covered in paper cut into small stars, so the light falls in speckles on the floor. A patient once left a sealed letter 'to be opened when I am forgotten,' and it sits unopened in a drawer.\n\nAn inn goes by the name of The Weary Wagon. The beams are hung with dried herbs and old keys, and guests are asked to add one of their own. It is said that the house once sheltered a stranger who left a seed in the garden, and the tree that grew from it bears fruit no one can name.\n\nThen there is The Wandering Cauldron, a mage's shop. Visitors are asked to leave their rings at the door, in a dish that is never emptied. A customer once paid in full for a charm that, he insisted, never worked, and has come back every year since to complain.\n\nThe Cathedral of the Patient Rain deserves a mention. Hymns are sung without instruments, and a dropped note is greeted with a gentle laugh rather than a frown. A choir that once quarrelled so badly it split in two now sings the same hymn from opposite ends of the hall, and the echo between them is considered holy.\n\nPEOPLE:\nGerrin Halbrek, 64, is the constitutional king of Narvbourne. Those who meet him notice that he receives petitioners standing, so that nobody lingers. He hopes to find somebody who left without saying why. He comes from the Halbrek family, of noble stock, and shares a home with his husband and three daughters.\n\nVanrel Varravin, a woman in her early sixties, is the garrison general, in charge of keeping order in Narvbourne. Her people, the Varravin family, are of noble stock. At home she has her father. She checks every door handle twice on the way home. She would give a great deal to get through a whole season without drawing a blade.\n\nKendric Adlerin leads the worship at the Cathedral of the Patient Rain as a prelate, and is 55 years old. The first thing you notice is that he chews a sprig of mint and points with it. He was born into the Adlerin family, common folk, and lives with a 29-year-old daughter and a granddaughter. He is determined to finish a work of devotion that others abandoned.\n\nAt 61, Merrin Gerrane is the armorer of The Cold Nail. She comes from the Gerrane family, craftsfolk. She came here alone and has no family in the settlement. She is someone who names a price and then looks away, as if it were embarrassing. She wants to make peace with a neighbour before it is too late.\n\nMalric Sernmar runs The Careful Seal as a banker. He is a man in his late forties. Those who meet him notice that he speaks of himself in the third person when annoyed. His people, the Sernmar family, are merchants. At home he has his mother. What he wants most is to see the business grow beyond a single house.\n\nHerrin Casvane, 34, is in charge of The Nine Herbs as a herbalist. She washes her hands between the sentences of bad news. She hopes to keep what she has built from falling into the wrong hands. She was born into the Casvane family, people of little means, and lives with her father.\n\nAurelo Calvern, a man in his late thirties, is the innkeeper of The Weary Wagon. The first thing you notice is that he knows the price of everything and the use of very little. He comes from the Calvern family, merchants, and shares a home with his wife and a 17-year-old daughter. He would give a great deal to close one deal that nobody else could match.\n\nLiora Tarnmoor runs The Wandering Cauldron as a mage, and is 69 years old. She is someone who opens the door before anyone has knocked. She is determined to write down everything she has seen. Her people, the Tarnmoor family, are merchants. At home she has her brother.\n\nFACTIONS:\nThe Red Book is a religious order, led by Kendric Adlerin, a prelate. Little is decided here without hearing it. Its declared aim is to collect the tithes that are three years overdue.\n\nVanrel Varravin, a garrison general, leads The Quiet Wall, a circle of the guard. For now it is working to stop the thefts that began this season. It carries some weight in the settlement.\n\nThe Silver Chisel, a guild of craftsfolk, is headed by Merrin Gerrane, an armorer. It wants to recover the tools that were seized for an old debt. It has the last word on most things that matter. The Grey Fox and The Silver Chisel have agreed not to meddle in each other's business, and the agreement has held.\n\nThe White Coin is a company of merchants, led by Malric Sernmar, a banker. Few dare to cross it openly. Its declared aim is to see one of its own named to the body that rules the market.\n\nAurelo Calvern, an innkeeper, leads The Grey Fox, a band of criminals. For now it is working to get one of its own out of the cells before the trial. Liora Tarnmoor is one of its people. It is one of the strongest voices in the settlement.\n\nThe Faithful Sceptre, a party of the court, is headed by Herrin Casvane, a herbalist. It counts Gerrin Halbrek and Liora Tarnmoor among its members. It wants to take over the collection of the realm's taxes in one province. It is listened to in most of the streets.\n\nSome ties between neighbours are common knowledge. Aurelo Calvern and Malric Sernmar fell out over a borrowed book that never came back. Gerrin Halbrek vouched for Vanrel Varravin when she arrived with nothing, and mentions it now and then. Herrin Casvane spoke up for Kendric Adlerin when nobody else would, and he has returned the favour more than once. Liora Tarnmoor and Merrin Gerrane want the same customers and have said so in public. Aurelo Calvern lost a wager to Kendric Adlerin and pays a little every month.\n\nRUMOURS:\n1. Every week a candle is lit at the Cathedral of the Patient Rain for a person nobody in the congregation has ever heard of, and never by the same hand.\n2. A bent nail from The Cold Nail is driven into the door of three houses here, and nobody will say who put it there.\n3. The actors say last night's play had a scene nobody wrote, and the audience wept.",
+    "es": "Capital: Narvbourne\n\nUBICACIÓN: Confluencia\nANTIGÜEDAD: Histórica\nGOBIERNO: Monarquía constitucional\nTAMAÑO: Enorme ciudad imperial\nESPECIALIDAD: Centro político - Sede del poder\nINFLUENCIA REGIONAL: Gobierna 6 regiones\n\nEsta enorme capital es el centro administrativo y cultural de un vasto reino. La ciudad combina una infraestructura de gobierno con una arquitectura grandiosa y un extenso comercio.\n\nEDIFICIOS GUBERNAMENTALES:\npalacio real, parlamento, tesorería, tribunales, archivos, edificios ministeriales\n\nLUGARES EMBLEMÁTICOS:\npuertas, teatro, museo, distrito de los monumentos, complejo portuario, universidad, gran palacio, templo central\n\nCOMUNIDAD:\n- Afluencia de visitantes: Extrema - Peregrinación internacional\n- Demografía: Mixta\n- Densidad de población: Extremadamente alta - Núcleo urbano denso\n- Fuerzas del orden: Guarnición del ejército\n- Delincuencia: Muy alta\n- Riqueza: Fabulosamente rica\n- Actitud: Fría\n\nCOMERCIO Y SERVICIOS:\nTiendas y comerciantes: fabricante de armaduras, panadero, banco, herrero, carnicero, carpintero, herborista, posada, joyero, artesano del cuero, librería, cantero, alfarero, escriba, establos, sastre, taberna, calderero, tejedor, alquimista, tienda de magia, artífice\nServicios: grandes posadas, establos, maestros curanderos, casas de banca, herreros, compañías de guardia, red de información, maestro de caravanas, gremio de magos, guarida de ladrones, eruditos\nLugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas\n\nLUGARES DESTACADOS:\nEl Clavo Frío, un taller de armero, merece una mención. Quien lleva la forja cobra el hierro por peso y las reparaciones por silencio, y hace descuento a quien no se queja. El abuelo de quien lleva la forja forjó una vez una campana para un salón que nunca pagó, y se la quedó; todavía suena bajo las vigas cuando el viento es propicio.\n\nEl Sello Cuidadoso es un banco. Un reloj alto marca con fuerza el tiempo en el vestíbulo, y los clientes dicen que va cinco minutos atrasado para que nadie se sienta apurado. El fundador empezó con una sola bolsa y fama de devolver más de lo prestado, y el primer libro de cuentas sigue abierto sobre el mostrador.\n\nCualquier visitante oirá hablar de Las Nueve Hierbas, una herboristería. Las ventanas están cubiertas de papel recortado en pequeñas estrellas, de modo que la luz cae en motas sobre el suelo. Un paciente dejó una vez una carta sellada «para abrir cuando me hayan olvidado», y descansa sin abrir en un cajón.\n\nUna posada lleva el nombre de La Carreta Cansada. De las vigas cuelgan hierbas secas y llaves viejas, y se pide a los huéspedes que añadan una propia. Se dice que la casa dio cobijo a un desconocido que dejó una semilla en el huerto, y el árbol que nació de ella da frutos que nadie sabe nombrar.\n\nOtro nombre conocido es El Caldero Errante, una tienda de magia. Se pide a los visitantes que dejen los anillos en la puerta, en un plato que nunca se vacía. Un cliente pagó una vez por completo un amuleto que, según insistía, nunca funcionó, y desde entonces vuelve cada año a quejarse.\n\nLa Catedral de la Lluvia Paciente merece una mención. Los himnos se cantan sin instrumentos, y una nota fallida se recibe con una risa suave en vez de un ceño fruncido. Un coro que se enemistó tanto que se dividió en dos canta ahora el mismo himno desde los extremos opuestos del salón, y el eco entre ambos se considera sagrado.\n\nGENTE:\nGerrin Halbrek, de 64 años, es el rey constitucional de Narvbourne. Quien lo conoce nota que recibe de pie a quien viene a pedir, para que nadie se eternice. Aspira a dar con alguien que se marchó sin decir por qué. Es de la familia Halbrek, de sangre noble, y comparte casa con su esposo y tres hijas.\n\nVanrel Varravin, una mujer de sesenta y pocos, es la general de la guarnición, a cargo del orden en Narvbourne. Los Varravin, su familia, son de sangre noble. En su casa tiene a su padre. Comprueba dos veces el pomo de cada puerta de camino a casa. Daría lo que fuera por pasar una temporada entera sin desenvainar.\n\nKendric Adlerin tiene 55 años y dirige el culto de la Catedral de la Lluvia Paciente como prelado. Lo primero que se nota es que mastica una ramita de menta y señala con ella. Nació en la familia Adlerin, gente corriente, y vive con una hija de 29 años y una nieta. Se ha propuesto terminar una obra de devoción que otros abandonaron.\n\nA los 61 años, Merrin Gerrane es la armera de El Clavo Frío. Es de la familia Gerrane, gente de oficio. Llegó sola y no tiene aquí a nadie de su sangre. Es alguien que dice un precio y mira hacia otro lado, como si le diera apuro. Quiere hacer las paces con un vecino antes de que sea tarde.\n\nMalric Sernmar lleva El Sello Cuidadoso como banquero. Es un hombre de cuarenta y tantos. Quien lo conoce nota que habla de sí en tercera persona cuando se enfada. Los Sernmar, su familia, son mercaderes. En su casa tiene a su madre. Lo que más desea es ver crecer el negocio más allá de una sola casa.\n\nHerrin Casvane, de 34 años, está al frente de Las Nueve Hierbas como herbolaria. Se lava las manos entre frase y frase cuando da malas noticias. Aspira a evitar que lo que ha levantado caiga en malas manos. Nació en la familia Casvane, gente de pocos recursos, y vive con su padre.\n\nAurelo Calvern, un hombre de treinta y tantos, es el posadero de La Carreta Cansada. Lo primero que se nota es que conoce el precio de todo y la utilidad de muy poco. Es de la familia Calvern, mercaderes, y comparte casa con su esposa y una hija de 17 años. Daría lo que fuera por cerrar un trato que nadie más pudiera igualar.\n\nLiora Tarnmoor tiene 69 años y lleva El Caldero Errante como maga. Es alguien que abre la puerta antes de que nadie llame. Se ha propuesto poner por escrito todo lo que ha visto. Los Tarnmoor, su familia, son mercaderes. En su casa tiene a su hermano.\n\nFACCIONES:\nEl Libro Rojo es una orden religiosa que dirige Kendric Adlerin, prelado. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es cobrar los diezmos atrasados desde hace tres años.\n\nVanrel Varravin, general de la guarnición, dirige El Muro Callado, un círculo de la guardia. Por ahora trabaja para acabar con los robos que empezaron esta temporada. Tiene su peso en el lugar.\n\nAl frente de El Cincel Plateado, un gremio de gente de oficio, está Merrin Gerrane, armera. Quiere recuperar las herramientas embargadas por una vieja deuda. Tiene la última palabra en casi todo lo que importa. El Zorro Gris y El Cincel Plateado han acordado no meterse en los asuntos del otro, y el acuerdo se mantiene.\n\nLa Moneda Blanca es una compañía de mercaderes que dirige Malric Sernmar, banquero. Pocos se atreven a plantarle cara. Su objetivo declarado es ver a uno de los suyos en el cuerpo que manda en el mercado.\n\nAurelo Calvern, posadero, dirige El Zorro Gris, una banda criminal. Por ahora trabaja para sacar a uno de los suyos del calabozo antes del juicio. Entre los suyos está Liora Tarnmoor. Es una de las voces más fuertes del lugar.\n\nAl frente de El Cetro Fiel, un partido de la corte, está Herrin Casvane, herbolaria. Cuenta con Gerrin Halbrek y Liora Tarnmoor entre sus miembros. Quiere hacerse con el cobro de los impuestos de una provincia. Se lo escucha en casi todas las calles.\n\nHay lazos entre vecinos que todo el mundo conoce. Aurelo Calvern y Malric Sernmar se enemistaron por un libro prestado que nunca volvió. Gerrin Halbrek respondió por Vanrel Varravin cuando llegó sin nada, y se lo recuerda de vez en cuando. Herrin Casvane salió en defensa de Kendric Adlerin cuando nadie más lo hacía, y él ha devuelto el favor más de una vez. Liora Tarnmoor y Merrin Gerrane se disputan la misma clientela y lo han dicho en público. Aurelo Calvern perdió una apuesta con Kendric Adlerin y va pagando un poco cada mes.\n\nRUMORES:\n1. Cada semana se enciende una vela en la Catedral de la Lluvia Paciente por una persona que nadie de la congregación ha oído nombrar jamás, y nunca la enciende la misma mano.\n2. Un clavo torcido de El Clavo Frío está clavado en la puerta de tres casas de aquí, y nadie dice quién lo puso.\n3. Los actores dicen que la función de anoche tuvo una escena que nadie escribió, y el público lloró."
   },
   "hooks": [
     {

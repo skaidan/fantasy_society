@@ -173,6 +173,32 @@ FAMILIES
         Liora Tarnmoor, 69: head of the family
         Nerval Tarnmoor, 62: brother
 
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Red Book (religious order; influence 4 of 5): led by Kendric Adlerin
+      Aim: collect the tithes that are three years overdue
+    - The Quiet Wall (circle of the guard; influence 3 of 5): led by Vanrel Varravin
+      Aim: stop the thefts that began this season
+    - The Silver Chisel (guild of craftsfolk; influence 5 of 5): led by Merrin Gerrane
+      Aim: recover the tools that were seized for an old debt
+    - The White Coin (company of merchants; influence 4 of 5): led by Malric Sernmar
+      Aim: see one of its own named to the body that rules the market
+    - The Grey Fox (band of criminals; influence 4 of 5): led by Aurelo Calvern
+      Members: Liora Tarnmoor
+      Aim: get one of its own out of the cells before the trial
+    - The Faithful Sceptre (party of the court; influence 4 of 5): led by Herrin Casvane
+      Members: Gerrin Halbrek, Liora Tarnmoor
+      Aim: take over the collection of the realm's taxes in one province
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Old grudge: Aurelo Calvern - Malric Sernmar
+    - Debt: Vanrel Varravin > Gerrin Halbrek
+    - Alliance: Herrin Casvane - Kendric Adlerin
+    - Rivalry: Liora Tarnmoor - Merrin Gerrane
+    - Alliance: The Grey Fox - The Silver Chisel
+    - Debt: Aurelo Calvern > Kendric Adlerin
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Capital: Narvbourne
@@ -236,12 +262,27 @@ Aurelo Calvern, a man in his late thirties, is the innkeeper of The Weary Wagon.
 
 Liora Tarnmoor runs The Wandering Cauldron as a mage, and is 69 years old. She is someone who opens the door before anyone has knocked. She is determined to write down everything she has seen. Her people, the Tarnmoor family, are merchants. At home she has her brother.
 
+FACTIONS:
+The Red Book is a religious order, led by Kendric Adlerin, a prelate. Little is decided here without hearing it. Its declared aim is to collect the tithes that are three years overdue.
+
+Vanrel Varravin, a garrison general, leads The Quiet Wall, a circle of the guard. For now it is working to stop the thefts that began this season. It carries some weight in the settlement.
+
+The Silver Chisel, a guild of craftsfolk, is headed by Merrin Gerrane, an armorer. It wants to recover the tools that were seized for an old debt. It has the last word on most things that matter. The Grey Fox and The Silver Chisel have agreed not to meddle in each other's business, and the agreement has held.
+
+The White Coin is a company of merchants, led by Malric Sernmar, a banker. Few dare to cross it openly. Its declared aim is to see one of its own named to the body that rules the market.
+
+Aurelo Calvern, an innkeeper, leads The Grey Fox, a band of criminals. For now it is working to get one of its own out of the cells before the trial. Liora Tarnmoor is one of its people. It is one of the strongest voices in the settlement.
+
+The Faithful Sceptre, a party of the court, is headed by Herrin Casvane, a herbalist. It counts Gerrin Halbrek and Liora Tarnmoor among its members. It wants to take over the collection of the realm's taxes in one province. It is listened to in most of the streets.
+
+Some ties between neighbours are common knowledge. Aurelo Calvern and Malric Sernmar fell out over a borrowed book that never came back. Gerrin Halbrek vouched for Vanrel Varravin when she arrived with nothing, and mentions it now and then. Herrin Casvane spoke up for Kendric Adlerin when nobody else would, and he has returned the favour more than once. Liora Tarnmoor and Merrin Gerrane want the same customers and have said so in public. Aurelo Calvern lost a wager to Kendric Adlerin and pays a little every month.
+
 RUMOURS:
 1. Every week a candle is lit at the Cathedral of the Patient Rain for a person nobody in the congregation has ever heard of, and never by the same hand.
 2. A bent nail from The Cold Nail is driven into the door of three houses here, and nobody will say who put it there.
 3. The actors say last night's play had a scene nobody wrote, and the audience wept.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
 1. The name is that of a child declared dead by a family to keep an inheritance. The servants of the house light the candle out of guilt, one at a time, and the child lives in a distant orphanage under another name. Find the child before the family hears of the candles, or expose the family.
 2. The nails are marks left by a gang of burglars on houses with a good lock worth opening. Their leader chose that nail because everybody who knows the place can get one, and so the mark proves nothing. Warn the houses marked, or watch one and take the thieves in the act.
 3. A playwright smuggles a dangerous truth into performances as an unscripted scene: an accusation against a powerful local. The powerful want it stopped and have sent men to find the author. Hide the playwright, or help to silence the play.
@@ -255,5 +296,21 @@ SECRETS:
 - Herrin Casvane (herbalist): Uses a remedy that is untested and has told nobody.
 - Aurelo Calvern (innkeeper): Holds a debt that could ruin somebody respected.
 - Liora Tarnmoor (mage): Sells small favours to anyone who asks.
+
+FACTIONS AT WORK:
+- The Red Book: works by refusing the rites to those who defy the order. Influence 4 of 5.
+- The Quiet Wall: works by training the young men of the settlement for nothing. Influence 3 of 5.
+- The Silver Chisel: works by slipping a coin to whoever checks the weights and measures. Influence 5 of 5.
+- The White Coin: works by buying a rival's debts and holding them. Influence 4 of 5.
+- The Grey Fox: works by selling silence to the people it has seen. Influence 4 of 5.
+- The Faithful Sceptre: works by keeping the sovereign amused and well informed. Influence 4 of 5.
+
+SECRET RELATIONS:
+- Debt: The Quiet Wall borrowed heavily from The Red Book in a bad year and is still paying.
+- Alliance: The Faithful Sceptre and The Silver Chisel divide the settlement between them and call it order.
+- Alliance: The Grey Fox and The White Coin once faced the same threat and still keep the date.
+- Blackmail: Aurelo Calvern once broke an oath, and Gerrin Halbrek is the only one who can prove it.
+- Old grudge: The founders of The Quiet Wall and The Silver Chisel fell out, and the quarrel has outlived them.
+- Rivalry: Gerrin Halbrek thinks Kendric Adlerin should have left the settlement long ago, and the feeling is mutual.
 
 ==========================================================================================

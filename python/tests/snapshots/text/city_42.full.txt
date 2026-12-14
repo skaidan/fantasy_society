@@ -163,6 +163,26 @@ FAMILIES
         Lavenne Quarrel, 25: daughter
         Dessa Quarrel, 22: daughter
 
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Black Gate (circle of the guard; influence 4 of 5): led by Aurelo Bevmoor
+      Aim: win back the pay that was cut last year
+    - The Quiet Star (religious order; influence 5 of 5): led by Calder Embrel
+      Aim: recover a book that went missing in the last generation
+    - The Grey Key (company of merchants; influence 4 of 5): led by Fabrel Ulbrek
+      Members: Ulrica Roslane, Sabrel Arbrek
+      Aim: see one of its own named to the body that rules the market
+    - The Silver Cobblestone (league of burghers; influence 4 of 5): led by Dalmar Bolverin
+      Members: Pelira Ostmar, Lorcan Quarrel
+      Aim: raise a fund for the families ruined by the last fire
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Alliance: The Black Gate - The Quiet Star
+    - Rivalry: The Grey Key - The Silver Cobblestone
+    - Debt: Pelira Ostmar > The Black Gate
+    - Debt: Lorcan Quarrel > Ulrica Roslane
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 City: Fernminster
@@ -230,12 +250,23 @@ Ulrica Roslane is in charge of The Careful Spindle as a weaver, and is 42 years 
 
 At 52, Lorcan Quarrel is the guildmaster of the mages of The Curious Moth. He was born into the Quarrel family, merchants, and lives in the Merchant District with his wife and three daughters. Those who meet him notice that he wears a coat far too warm for the season. He wants to teach what he knows to somebody willing to listen.
 
+FACTIONS:
+The Black Gate is a circle of the guard, led by Aurelo Bevmoor, a marshal of the guard. Little is decided here without hearing it. Its declared aim is to win back the pay that was cut last year. The Black Gate and The Quiet Star have agreed not to meddle in each other's business, and the agreement has held. The Black Gate paid for Pelira Ostmar's training and has been calling on her ever since.
+
+Calder Embrel, a senior priest, leads The Quiet Star, a religious order. For now it is working to recover a book that went missing in the last generation. Everyone here has to reckon with it sooner or later.
+
+The Grey Key, a company of merchants, is headed by Fabrel Ulbrek, an oligarch. Among its people are Ulrica Roslane and Sabrel Arbrek. It wants to see one of its own named to the body that rules the market. It is listened to in most of the streets. The Grey Key accuses The Silver Cobblestone of cheating and The Silver Cobblestone accuses The Grey Key of lying; both are partly right.
+
+The Silver Cobblestone is a league of burghers, led by Dalmar Bolverin, a herbalist. Few dare to cross it openly. Its declared aim is to raise a fund for the families ruined by the last fire. It counts Pelira Ostmar and Lorcan Quarrel among its members.
+
+Some ties between neighbours are common knowledge. Lorcan Quarrel owes Ulrica Roslane a debt of honour for a lie that she once told on his behalf.
+
 RUMOURS:
 1. Four people in a week have asked for the same letter at The Patient Inkwell, each addressed to a different person.
 2. Three nights running the night bell of The Steady Willow was rung and nobody was at the door; each morning a sealed jar waited on the step.
 3. The regulars at the tavern say the stranger who plays dice there never loses, and never wins more than a drink.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
 1. The letter claims an inheritance from a lord who never existed, and a swindler sells it for a fee to the hopeful. The first victims have already sold their possessions to pay the fee. Stop the swindler, or take a share of what was paid.
 2. The jars hold a salve made from a recipe stolen from a noble house, where it is kept for the family alone. A former servant of the house sends it to where it is certain to be used, and hides from those who hunt for the thief. Protect the sender, or sell the sender to the house.
 3. He is a courier for a ransom: the dice are code, and the drinks he wins are receipts for the keep of a kidnapped child held nearby. Some of the regulars he plays with are the captors. Find the child before the courier is missed.
@@ -250,5 +281,16 @@ SECRETS:
 - Dalmar Bolverin (herbalist): Does not believe in the cause he is known for.
 - Ulrica Roslane (weaver): Keeps a lucky charm so old that it is crumbling, and believes in it.
 - Lorcan Quarrel (guildmaster of the mages): Once ran away from something and lets others call it courage.
+
+FACTIONS AT WORK:
+- The Black Gate: works by walking the same streets at different hours. Influence 4 of 5.
+- The Quiet Star: works by refusing the rites to those who defy the order. Influence 5 of 5.
+- The Grey Key: works by sharing its profits with whoever signs on for a year. Influence 4 of 5.
+- The Silver Cobblestone: works by organising the neighbourhood watches itself. Influence 4 of 5.
+
+SECRET RELATIONS:
+- Blackmail: Dalmar Bolverin knows what Sabrel Arbrek did on a night years ago and reminds her of it whenever a favour is needed.
+- Blackmail: Calder Embrel kept the note that Aurelo Bevmoor wrote in anger and brings it out when a vote is close.
+- Blackmail: Lucenne Talbrek holds a letter in Fabrel Ulbrek's hand that she would pay dearly to see burned.
 
 ==========================================================================================

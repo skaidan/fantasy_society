@@ -113,6 +113,25 @@ FAMILIAS
         Nilda Dunmar, 51: cabeza de familia
         Zander Dunmar, 22: hijo
 
+FACCIONES
+------------------------------------------------------------------------------------------
+    - El León Callado (casa noble; influencia 5 de 5): dirige Lerrin Averin
+      Objetivo: poner a uno de los suyos al frente de la guardia
+    - El Cepillo Firme (gremio de gente de oficio; influencia 2 de 5): dirige Nilda Dunmar
+      Miembros: Brisen Venbrek
+      Objetivo: lograr que el día del patrón del gremio sea fiesta para todos
+    - La Despensa Roja (círculo de allegados; influencia 4 de 5): dirige Evanne Nordrake
+      Miembros: Marek Redbrake, Gerrin Halbrek, Brisen Venbrek, Ilvane Halbrek
+      Objetivo: conseguir que vuelvan a pagarse a tiempo los salarios de la casa
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Alianza: El León Callado - La Despensa Roja
+    - Deuda: El León Callado > El Cepillo Firme
+    - Alianza: El León Callado - Tilde Yorrimar
+    - Viejo rencor: Lerrin Averin - Marek Redbrake
+    - Rivalidad: Evanne Nordrake - Gerrin Halbrek
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Fairden
@@ -164,11 +183,20 @@ Brisen Venbrek tiene 56 años y es el herrero de La Cadena Honrada. Es alguien q
 
 A los 51 años, Nilda Dunmar lleva La Brújula Polvorienta como guía. Nació en la familia Dunmar, gente de oficio, y vive con un hijo de 22 años. Quien la conoce nota que escribe con la izquierda y come con la derecha, y presume de ello. Quiere ganarse la confianza del cliente más duro de la región.
 
+FACCIONES:
+El León Callado es una casa noble que dirige Lerrin Averin, oligarca. Por ahora, ninguna voz del lugar suena más fuerte que la suya. Su objetivo declarado es poner a uno de los suyos al frente de la guardia. El León Callado y La Despensa Roja se sientan a la misma mesa cuando hay algo que repartir. El León Callado firmó con El Cepillo Firme un papel que ahora desearía haber leído. Tilde Yorrimar y El León Callado quieren que se arregle el mismo camino.
+
+Nilda Dunmar, guía, dirige El Cepillo Firme, un gremio de gente de oficio. Por ahora trabaja para que el día del patrón del gremio sea fiesta para todos. Cuenta con Brisen Venbrek entre sus miembros. Pocos lo temen, y unos cuantos cuentan con él.
+
+Al frente de La Despensa Roja, un círculo de allegados, está Evanne Nordrake, oligarca. Entre los suyos están Marek Redbrake, Gerrin Halbrek, Brisen Venbrek e Ilvane Halbrek. Quiere que vuelvan a pagarse a tiempo los salarios de la casa. Se lo escucha en casi todas las calles.
+
+Hay lazos entre vecinos que todo el mundo conoce. Marek Redbrake vendió algo que había sido de quien enseñó a Lerrin Averin, y ella lleva la cuenta de los años. Evanne Nordrake cree que Gerrin Halbrek debería haberse ido del lugar hace tiempo, y el sentimiento es mutuo.
+
 RUMORES:
 1. Entre las ofrendas que se dejan en el Altar de las Dos Campanas aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido.
 2. Los parroquianos de la taberna dicen que el forastero que juega a los dados nunca pierde, y que nunca gana más que una copa.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
 1. El santuario es un buzón secreto. Un testigo de un crimen, escondido, intercambia notas con un escribiente honrado de un magistrado, y las ofrendas pagan el pan del testigo. Un tercero ha empezado a leer las notas. Cabe proteger el intercambio, o encontrar antes al testigo.
 2. Es el mensajero de un rescate: los dados son un código, y las copas que gana son recibos de la manutención de un niño secuestrado que está cerca. Algunos de los parroquianos con quienes juega son los captores. Hay que hallar al niño antes de que echen en falta al mensajero.
 
@@ -182,5 +210,15 @@ SECRETOS:
 - Hilmar Kasmoor (guardián del altar): Tiene dudas que crecen con cada oficio.
 - Brisen Venbrek (herrero): Escribe cartas a alguien que ya murió y nunca las envía.
 - Nilda Dunmar (guía): Tiene dinero de una fuente que no nombra.
+
+FACCIONES EN ACCIÓN:
+- El León Callado: actúa colocando a sus parientes en todos los cargos que quedan libres. Influencia 5 de 5.
+- El Cepillo Firme: actúa prestando herramientas sin cobrar a quien se une. Influencia 2 de 5.
+- La Despensa Roja: actúa recordando cada nombre y cada desaire. Influencia 4 de 5.
+
+RELACIONES SECRETAS:
+- Rivalidad: Cada año Brisen Venbrek y Hilmar Kasmoor compiten por poner la mejor mesa en la misma fiesta.
+- Secreto compartido: Ilvane Halbrek sabe lo que sabe Nilda Dunmar, y al revés, y se saludan con mucha educación.
+- Viejo rencor: Hilmar Kasmoor todavía cruza la calle para no encontrarse con Lerrin Averin, veinte años después.
 
 ==========================================================================================

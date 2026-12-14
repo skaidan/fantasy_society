@@ -400,12 +400,140 @@
           "es": ""
         }
       }
+    ],
+    "factions": [
+      {
+        "id": "faction-black-lion",
+        "kind": "noble",
+        "name": {
+          "en": "The Black Lion",
+          "es": "El León Negro"
+        },
+        "leader": "teodor-iselbrek",
+        "members": [],
+        "goal": {
+          "en": "put one of its own at the head of the guard",
+          "es": "poner a uno de los suyos al frente de la guardia"
+        },
+        "method": {
+          "en": "keeping a private list of who owes the house a kindness",
+          "es": "llevando una lista privada de quién debe un favor a la casa"
+        },
+        "influence": 5,
+        "public": true
+      },
+      {
+        "id": "faction-golden-compass",
+        "kind": "scholars",
+        "name": {
+          "en": "The Golden Compass",
+          "es": "El Compás Dorado"
+        },
+        "leader": "vidal-trebmar",
+        "members": [
+          "nikolo-karravin"
+        ],
+        "goal": {
+          "en": "sell its maps and almanacs to every traveller",
+          "es": "vender sus mapas y almanaques a todo viajero"
+        },
+        "method": {
+          "en": "testing newcomers with questions that have no good answer",
+          "es": "poniendo a prueba a los recién llegados con preguntas sin buena respuesta"
+        },
+        "influence": 3,
+        "public": true
+      },
+      {
+        "id": "faction-grey-key",
+        "kind": "household",
+        "name": {
+          "en": "The Grey Key",
+          "es": "La Llave Gris"
+        },
+        "leader": "olrina-karravin",
+        "members": [
+          "nikolo-karravin"
+        ],
+        "goal": {
+          "en": "see the household's wages paid on time again",
+          "es": "conseguir que vuelvan a pagarse a tiempo los salarios de la casa"
+        },
+        "method": {
+          "en": "spending the household's money slowly and in its own favour",
+          "es": "gastando el dinero de la casa despacio y en su provecho"
+        },
+        "influence": 4,
+        "public": true
+      }
+    ],
+    "relations": [
+      {
+        "source": "faction-black-lion",
+        "source_type": "faction",
+        "target": "faction-golden-compass",
+        "target_type": "faction",
+        "kind": "old_grudge",
+        "reason": {
+          "en": "The Black Lion still resents a promise that The Golden Compass broke a generation ago.",
+          "es": "El León Negro sigue guardando rencor por una promesa que El Compás Dorado rompió hace una generación."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-golden-compass",
+        "source_type": "faction",
+        "target": "faction-grey-key",
+        "target_type": "faction",
+        "kind": "debt",
+        "reason": {
+          "en": "The Golden Compass owes The Grey Key favours from the time it was weak, and The Grey Key has a long memory.",
+          "es": "El Compás Dorado debe favores a La Llave Gris de cuando era débil, y La Llave Gris tiene buena memoria."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-black-lion",
+        "source_type": "faction",
+        "target": "vidal-trebmar",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "Vidal Trebmar and The Black Lion share a rival, and that is enough.",
+          "es": "Vidal Trebmar y El León Negro tienen un rival en común, y con eso basta."
+        },
+        "known": false
+      },
+      {
+        "source": "nikolo-karravin",
+        "source_type": "person",
+        "target": "teodor-iselbrek",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "Nikolo Karravin thinks Teodor Iselbrek should have left the settlement long ago, and the feeling is mutual.",
+          "es": "Nikolo Karravin cree que Teodor Iselbrek debería haberse ido del lugar hace tiempo, y el sentimiento es mutuo."
+        },
+        "known": true
+      },
+      {
+        "source": "sabrel-edmoor",
+        "source_type": "person",
+        "target": "olrina-karravin",
+        "target_type": "person",
+        "kind": "loyalty",
+        "reason": {
+          "en": "Sabrel Edmoor would lie to anyone for Olrina Karravin, and has.",
+          "es": "Sabrel Edmoor mentiría a cualquiera por Olrina Karravin, y ya lo ha hecho."
+        },
+        "known": false
+      }
     ]
   },
   "details": null,
   "lore": {
-    "en": "Villa: Heddinholt\n\nLOCATION: Forest\nAGE: Recent\nSPECIALTY: Mixed - Balanced economy\n\nThis medium villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nCOMMUNITY:\n- Visitor Flow: Low - Occasional visitors\n- Demographics: Mostly Homogeneous\n- Population Density: Sparse\n- Leadership: Local lord/lady\n- Law Enforcement: Well-equipped guard\n- Crime Rate: Low\n- Wealth: Wealthy\n- Attitude: Friendly\n\nESTABLISHMENTS:\nShops: Armor Smith, Bank, Healer, Inn, Jeweler, Leatherworker, Alchemist, Tailor\nServices: Banking\nWorship: Shrine, Sacred Site\n\nNOTABLE PLACES:\nThe White Herb, a healer's house, deserves a mention. A brass scale on the counter weighs everything, even the keeper's tea, down to the last grain. The keeper's mother refused to charge anyone who could not walk in, and the custom has become a quiet rule of the house.\n\nThe Hidden Moth is an alchemist's workshop. Visitors are asked to leave their rings at the door, in a dish that is never emptied. A customer once paid in full for a charm that, he insisted, never worked, and has come back every year since to complain.\n\nVisitors will hear of the Shrine of the Forgotten Stone. A faded cloth, tied around it each year, forms a thick band the colour of the seasons. A craftsman carved the first figure after a dream and spent the rest of his life unable to remember its face, which he said was the point.\n\nPEOPLE:\nTeodor Iselbrek, 42, is the lord of Heddinholt. Those who meet him notice that he pinches his left earlobe when thinking. He hopes to see the accounts balance, just once, for everybody. He comes from the Iselbrek family, of noble stock, and shares a home with his wife and two children.\n\nSabrel Edmoor, a young woman, is the captain of the guard, in charge of keeping order in Heddinholt. Her people, the Edmoor family, are craftsfolk. At home she has her husband and three children. She pats horses and tables alike with the same two fingers. She would give a great deal to see a younger recruit do the job better.\n\nOlrina Karravin leads the worship at the Shrine of the Forgotten Stone, and is 45 years old. The first thing you notice is that she blesses things nobody asked to have blessed, such as boots and bread. She was born into the Karravin family, common folk, and lives with a 28-year-old son. She is determined to teach what she knows to somebody willing to listen.\n\nAt 28, Nikolo Karravin is the healer of The White Herb. He is the son of Olrina Karravin, who heads the Karravin family. He is someone who ties and unties a bit of string while others talk. He wants to see his name carved on something that will last.\n\nVidal Trebmar runs The Hidden Moth as an alchemist. He is a man in his mid-forties. Those who meet him notice that he walks with a slight limp that seems to depend on who is watching. His people, the Trebmar family, are craftsfolk. At home he has a 3-year-old daughter. What he wants most is to find a worthy successor.\n\nRUMOURS:\n1. The rings left in the dish at The Hidden Moth have begun to vanish one by one, and everyone who left one dreams of the same door.\n2. Half the people here have woken humming a tune nobody can name, and its last line changes every night.",
-    "es": "Villa: Heddinholt\n\nUBICACIÓN: Bosque\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Mixta - Economía equilibrada\n\nEsta villa, de tamaño mediano, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Baja - Visitantes ocasionales\n- Demografía: Mayormente homogénea\n- Densidad de población: Dispersa\n- Liderazgo: Señor o señora local\n- Fuerzas del orden: Guardia bien equipada\n- Delincuencia: Baja\n- Riqueza: Pudiente\n- Actitud: Amistosa\n\nESTABLECIMIENTOS:\nTiendas: fabricante de armaduras, banco, curandero, posada, joyero, artesano del cuero, alquimista, sastre\nServicios: servicios bancarios\nLugares de culto: santuario, lugar sagrado\n\nLUGARES DESTACADOS:\nLa Hierba Blanca, una casa de curandero, merece una mención. Una balanza de latón sobre el mostrador pesa todo, hasta el té de quien atiende la casa, hasta el último grano. La madre de quien atiende la casa se negaba a cobrar a quien no podía entrar por su propio pie, y la costumbre se ha convertido en una regla discreta de la casa.\n\nLa Polilla Oculta es un taller de alquimista. Se pide a los visitantes que dejen los anillos en la puerta, en un plato que nunca se vacía. Un cliente pagó una vez por completo un amuleto que, según insistía, nunca funcionó, y desde entonces vuelve cada año a quejarse.\n\nCualquier visitante oirá hablar del Santuario de la Piedra Olvidada. Una tela desvaída, atada cada año a su alrededor, forma una gruesa banda del color de las estaciones. Un artesano talló la primera figura tras un sueño y pasó el resto de su vida sin poder recordar su rostro, lo cual, decía, era la gracia.\n\nGENTE:\nTeodor Iselbrek, de 42 años, es el señor de Heddinholt. Quien lo conoce nota que se pellizca el lóbulo de la oreja izquierda cuando piensa. Aspira a ver cuadrar las cuentas, aunque solo sea una vez, para todos. Es de la familia Iselbrek, de sangre noble, y comparte casa con su esposa y dos hijos.\n\nSabrel Edmoor, una mujer joven, es la capitana de la guardia, a cargo del orden en Heddinholt. Los Edmoor, su familia, son gente de oficio. En su casa tiene a su esposo y tres hijos. Da palmaditas a caballos y mesas con los mismos dos dedos. Daría lo que fuera por ver a un recluta más joven hacer el trabajo mejor.\n\nOlrina Karravin tiene 45 años y dirige el culto del Santuario de la Piedra Olvidada. Lo primero que se nota es que bendice cosas que nadie ha pedido, como las botas o el pan. Nació en la familia Karravin, gente corriente, y vive con un hijo de 28 años. Se ha propuesto enseñar lo que sabe a alguien que quiera escuchar.\n\nA los 28 años, Nikolo Karravin es el curandero de La Hierba Blanca. Es el hijo de Olrina Karravin, cabeza de la familia Karravin. Es alguien que anuda y desanuda un trozo de cordel mientras los demás hablan. Quiere ver su nombre grabado en algo que dure.\n\nVidal Trebmar lleva La Polilla Oculta como alquimista. Es un hombre de unos cuarenta y cinco. Quien lo conoce nota que anda con un ligero cojeo que parece depender de quién mira. Los Trebmar, su familia, son gente de oficio. En su casa tiene a una hija de 3 años. Lo que más desea es encontrar a quien merezca tomar el relevo.\n\nRUMORES:\n1. Los anillos que se dejan en el cuenco de La Polilla Oculta han empezado a desaparecer uno a uno, y todos los que dejaron uno sueñan con la misma puerta.\n2. La mitad de la gente se ha despertado tarareando una melodía que nadie sabe nombrar, y el último verso cambia cada noche."
+    "en": "Villa: Heddinholt\n\nLOCATION: Forest\nAGE: Recent\nSPECIALTY: Mixed - Balanced economy\n\nThis medium villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nCOMMUNITY:\n- Visitor Flow: Low - Occasional visitors\n- Demographics: Mostly Homogeneous\n- Population Density: Sparse\n- Leadership: Local lord/lady\n- Law Enforcement: Well-equipped guard\n- Crime Rate: Low\n- Wealth: Wealthy\n- Attitude: Friendly\n\nESTABLISHMENTS:\nShops: Armor Smith, Bank, Healer, Inn, Jeweler, Leatherworker, Alchemist, Tailor\nServices: Banking\nWorship: Shrine, Sacred Site\n\nNOTABLE PLACES:\nThe White Herb, a healer's house, deserves a mention. A brass scale on the counter weighs everything, even the keeper's tea, down to the last grain. The keeper's mother refused to charge anyone who could not walk in, and the custom has become a quiet rule of the house.\n\nThe Hidden Moth is an alchemist's workshop. Visitors are asked to leave their rings at the door, in a dish that is never emptied. A customer once paid in full for a charm that, he insisted, never worked, and has come back every year since to complain.\n\nVisitors will hear of the Shrine of the Forgotten Stone. A faded cloth, tied around it each year, forms a thick band the colour of the seasons. A craftsman carved the first figure after a dream and spent the rest of his life unable to remember its face, which he said was the point.\n\nPEOPLE:\nTeodor Iselbrek, 42, is the lord of Heddinholt. Those who meet him notice that he pinches his left earlobe when thinking. He hopes to see the accounts balance, just once, for everybody. He comes from the Iselbrek family, of noble stock, and shares a home with his wife and two children.\n\nSabrel Edmoor, a young woman, is the captain of the guard, in charge of keeping order in Heddinholt. Her people, the Edmoor family, are craftsfolk. At home she has her husband and three children. She pats horses and tables alike with the same two fingers. She would give a great deal to see a younger recruit do the job better.\n\nOlrina Karravin leads the worship at the Shrine of the Forgotten Stone, and is 45 years old. The first thing you notice is that she blesses things nobody asked to have blessed, such as boots and bread. She was born into the Karravin family, common folk, and lives with a 28-year-old son. She is determined to teach what she knows to somebody willing to listen.\n\nAt 28, Nikolo Karravin is the healer of The White Herb. He is the son of Olrina Karravin, who heads the Karravin family. He is someone who ties and unties a bit of string while others talk. He wants to see his name carved on something that will last.\n\nVidal Trebmar runs The Hidden Moth as an alchemist. He is a man in his mid-forties. Those who meet him notice that he walks with a slight limp that seems to depend on who is watching. His people, the Trebmar family, are craftsfolk. At home he has a 3-year-old daughter. What he wants most is to find a worthy successor.\n\nFACTIONS:\nThe Black Lion is a noble house, led by Teodor Iselbrek, a lord. For now, no voice in the settlement is louder than its own. Its declared aim is to put one of its own at the head of the guard. The Black Lion still resents a promise that The Golden Compass broke a generation ago.\n\nVidal Trebmar, an alchemist, leads The Golden Compass, a circle of scholars. For now it is working to sell its maps and almanacs to every traveller. It counts Nikolo Karravin among its members. It carries some weight in the settlement. The Golden Compass owes The Grey Key favours from the time it was weak, and The Grey Key has a long memory.\n\nThe Grey Key, a circle of retainers, is headed by Olrina Karravin, a keeper of the shrine. Nikolo Karravin is one of its people. It wants to see the household's wages paid on time again. It is listened to in most of the streets.\n\nSome ties between neighbours are common knowledge. Nikolo Karravin thinks Teodor Iselbrek should have left the settlement long ago, and the feeling is mutual.\n\nRUMOURS:\n1. The rings left in the dish at The Hidden Moth have begun to vanish one by one, and everyone who left one dreams of the same door.\n2. Half the people here have woken humming a tune nobody can name, and its last line changes every night.",
+    "es": "Villa: Heddinholt\n\nUBICACIÓN: Bosque\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Mixta - Economía equilibrada\n\nEsta villa, de tamaño mediano, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Baja - Visitantes ocasionales\n- Demografía: Mayormente homogénea\n- Densidad de población: Dispersa\n- Liderazgo: Señor o señora local\n- Fuerzas del orden: Guardia bien equipada\n- Delincuencia: Baja\n- Riqueza: Pudiente\n- Actitud: Amistosa\n\nESTABLECIMIENTOS:\nTiendas: fabricante de armaduras, banco, curandero, posada, joyero, artesano del cuero, alquimista, sastre\nServicios: servicios bancarios\nLugares de culto: santuario, lugar sagrado\n\nLUGARES DESTACADOS:\nLa Hierba Blanca, una casa de curandero, merece una mención. Una balanza de latón sobre el mostrador pesa todo, hasta el té de quien atiende la casa, hasta el último grano. La madre de quien atiende la casa se negaba a cobrar a quien no podía entrar por su propio pie, y la costumbre se ha convertido en una regla discreta de la casa.\n\nLa Polilla Oculta es un taller de alquimista. Se pide a los visitantes que dejen los anillos en la puerta, en un plato que nunca se vacía. Un cliente pagó una vez por completo un amuleto que, según insistía, nunca funcionó, y desde entonces vuelve cada año a quejarse.\n\nCualquier visitante oirá hablar del Santuario de la Piedra Olvidada. Una tela desvaída, atada cada año a su alrededor, forma una gruesa banda del color de las estaciones. Un artesano talló la primera figura tras un sueño y pasó el resto de su vida sin poder recordar su rostro, lo cual, decía, era la gracia.\n\nGENTE:\nTeodor Iselbrek, de 42 años, es el señor de Heddinholt. Quien lo conoce nota que se pellizca el lóbulo de la oreja izquierda cuando piensa. Aspira a ver cuadrar las cuentas, aunque solo sea una vez, para todos. Es de la familia Iselbrek, de sangre noble, y comparte casa con su esposa y dos hijos.\n\nSabrel Edmoor, una mujer joven, es la capitana de la guardia, a cargo del orden en Heddinholt. Los Edmoor, su familia, son gente de oficio. En su casa tiene a su esposo y tres hijos. Da palmaditas a caballos y mesas con los mismos dos dedos. Daría lo que fuera por ver a un recluta más joven hacer el trabajo mejor.\n\nOlrina Karravin tiene 45 años y dirige el culto del Santuario de la Piedra Olvidada. Lo primero que se nota es que bendice cosas que nadie ha pedido, como las botas o el pan. Nació en la familia Karravin, gente corriente, y vive con un hijo de 28 años. Se ha propuesto enseñar lo que sabe a alguien que quiera escuchar.\n\nA los 28 años, Nikolo Karravin es el curandero de La Hierba Blanca. Es el hijo de Olrina Karravin, cabeza de la familia Karravin. Es alguien que anuda y desanuda un trozo de cordel mientras los demás hablan. Quiere ver su nombre grabado en algo que dure.\n\nVidal Trebmar lleva La Polilla Oculta como alquimista. Es un hombre de unos cuarenta y cinco. Quien lo conoce nota que anda con un ligero cojeo que parece depender de quién mira. Los Trebmar, su familia, son gente de oficio. En su casa tiene a una hija de 3 años. Lo que más desea es encontrar a quien merezca tomar el relevo.\n\nFACCIONES:\nEl León Negro es una casa noble que dirige Teodor Iselbrek, señor. Por ahora, ninguna voz del lugar suena más fuerte que la suya. Su objetivo declarado es poner a uno de los suyos al frente de la guardia. El León Negro sigue guardando rencor por una promesa que El Compás Dorado rompió hace una generación.\n\nVidal Trebmar, alquimista, dirige El Compás Dorado, un círculo de estudiosos. Por ahora trabaja para vender sus mapas y almanaques a todo viajero. Cuenta con Nikolo Karravin entre sus miembros. Tiene su peso en el lugar. El Compás Dorado debe favores a La Llave Gris de cuando era débil, y La Llave Gris tiene buena memoria.\n\nAl frente de La Llave Gris, un círculo de allegados, está Olrina Karravin, guardiana del santuario. Entre los suyos está Nikolo Karravin. Quiere que vuelvan a pagarse a tiempo los salarios de la casa. Se lo escucha en casi todas las calles.\n\nHay lazos entre vecinos que todo el mundo conoce. Nikolo Karravin cree que Teodor Iselbrek debería haberse ido del lugar hace tiempo, y el sentimiento es mutuo.\n\nRUMORES:\n1. Los anillos que se dejan en el cuenco de La Polilla Oculta han empezado a desaparecer uno a uno, y todos los que dejaron uno sueñan con la misma puerta.\n2. La mitad de la gente se ha despertado tarareando una melodía que nadie sabe nombrar, y el último verso cambia cada noche."
   },
   "hooks": [
     {

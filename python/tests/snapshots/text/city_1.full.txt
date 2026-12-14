@@ -167,6 +167,29 @@ FAMILIES
         Ronan Sundrake, 24: son
         Ludvik Sundrake, 23: son
 
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Golden Star (religious order; influence 3 of 5): led by Caldra Helmark
+      Aim: bring back to worship the families who stopped coming
+    - The Black Shuttle (guild of craftsfolk; influence 3 of 5): led by Halvira Berravel
+      Members: Lavenne Yenbrek, Teodor Juldrake
+      Aim: pass a rule that only members may take on apprentices
+    - The White Purse (company of merchants; influence 3 of 5): led by Lesbet Sundrake
+      Members: Casmira Embrel, Odelle Ovenmoor
+      Aim: see one of its own named to the body that rules the market
+    - The Golden Fountain (league of burghers; influence 4 of 5): led by Carine Yenbrek
+      Members: Odelle Ovenmoor, Norvane Berravel
+      Aim: have the watch answer to the burghers and not to the great houses
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Debt: The Black Shuttle > The Golden Fountain
+    - Alliance: Lesbet Sundrake - Odelle Ovenmoor
+    - Alliance: Carine Yenbrek - Norvane Berravel
+    - Alliance: Kelver Abrimar - Lavenne Yenbrek
+    - Alliance: The Black Shuttle - The Golden Star
+    - Alliance: The Golden Fountain - The Golden Star
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 City: Midcourt
@@ -240,12 +263,23 @@ At 25, Halvira Berravel is in charge of The Steady Thimble as a tinker. She is t
 
 Lesbet Sundrake is the banker of The Golden Scale. She is a woman in her early sixties. She stacks coins, cups or pebbles into neat towers while talking. What she wants most is to settle the one account that has stayed open for years. She comes from the Sundrake family, merchants, and shares a home with her husband and two sons.
 
+FACTIONS:
+The Golden Star is a religious order, led by Caldra Helmark, a keeper of the shrine. It has enough weight to tip a close decision. Its declared aim is to bring back to worship the families who stopped coming. The Black Shuttle and The Golden Star sit at the same table whenever something is to be shared out. The Golden Fountain lends its strength to The Golden Star in the market, and The Golden Star lends its name in return.
+
+Halvira Berravel, a tinker, leads The Black Shuttle, a guild of craftsfolk. For now it is working to pass a rule that only members may take on apprentices. It counts Lavenne Yenbrek and Teodor Juldrake among its members. It carries some weight in the settlement. The Golden Fountain supplied The Black Shuttle on credit through a hard winter.
+
+The White Purse, a company of merchants, is headed by Lesbet Sundrake, a banker. Among its people are Casmira Embrel and Odelle Ovenmoor. It wants to see one of its own named to the body that rules the market. Anyone who wants to be heard here takes its opinion into account.
+
+The Golden Fountain is a league of burghers, led by Carine Yenbrek, an oligarch. Few dare to cross it openly. Its declared aim is to have the watch answer to the burghers and not to the great houses. It counts Odelle Ovenmoor and Norvane Berravel among its members.
+
+Some ties between neighbours are common knowledge. Lesbet Sundrake and Odelle Ovenmoor have closed deals on a handshake for years. Carine Yenbrek and Norvane Berravel grew up on neighbouring streets and still settle their affairs over the same table. Kelver Abrimar spoke up for Lavenne Yenbrek when nobody else would, and she has returned the favour more than once.
+
 RUMOURS:
 1. Someone paid at The Golden Scale a debt written down generations ago, in the name of a family that no longer exists.
 2. A commission refused at The Steady Thimble for being rushed has been taken up by three other workshops here, and none can deliver it.
 3. The innkeeper says the guest in the end room paid a year in advance and has not left it once.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
 1. The payer is the last survivor of the family, under a false name. The receipt cancels a lien on ruined land that a noble now holds, and the noble's agents will pay well for it or for the payer's silence. Escort the survivor to court, or sell the receipt.
 2. The pieces are the parts of a forged royal seal, ordered one by one from different hands so that none sees the whole. The buyer is a fence for a forger, and the deadline is real: the seal is to be used at a signing. Gather the parts, or sell them to the buyer.
 3. The guest is a fugitive hidden by a protector who has missed the last payment. The innkeeper is deciding whether to keep quiet, ask for more, or sell the secret to the pursuers, who are a week away. Help the fugitive out, or collect the price.
@@ -261,5 +295,16 @@ SECRETS:
 - Teodor Juldrake (scribe): Is writing a book about everybody here and trusts nobody to read it.
 - Halvira Berravel (tinker): Once cheated a client and has been repaying it in secret.
 - Lesbet Sundrake (banker): Once took the blame for a friend and regrets it.
+
+FACTIONS AT WORK:
+- The Golden Star: works by giving alms to the poor and keeping count of them. Influence 3 of 5.
+- The Black Shuttle: works by slowing every order of those who stand apart. Influence 3 of 5.
+- The White Purse: works by underselling the others until they give in. Influence 3 of 5.
+- The Golden Fountain: works by paying for the repairs that the city will not. Influence 4 of 5.
+
+SECRET RELATIONS:
+- Old grudge: A fire once broke out where The Golden Star meets, and somebody from The White Purse was seen leaving.
+- Love: Halvira Berravel and Teodor Juldrake met again after years apart and are giving each other a second chance.
+- Shared secret: Caldra Helmark and Casmira Embrel both know where something was buried, and neither will say what.
 
 ==========================================================================================

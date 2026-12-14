@@ -126,6 +126,25 @@ FAMILIAS
         Lorcan Tavbrake, 41: cabeza de familia
         Telvira Tavbrake, 38: esposa
 
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Puerta Negra (orden religiosa; influencia 3 de 5): dirige Lorvin Umbrake
+      Objetivo: recuperar un libro que se perdió en la generación pasada
+    - La Carreta Callada (compañía de mercaderes; influencia 2 de 5): dirige Lorcan Tavbrake
+      Miembros: Isaura Umbrake, Dalmira Rendmar
+      Objetivo: comprar los almacenes que están vacíos
+    - La Escoba Vieja (círculo de allegados; influencia 4 de 5): dirige Brisel Kolvane
+      Miembros: Dalmira Rendmar
+      Objetivo: evitar que despidan a un mayordomo apreciado
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Deuda: La Carreta Callada > La Escoba Vieja
+    - Deuda: Lorvin Umbrake > Asmira Gerrane
+    - Rivalidad: La Puerta Negra - Melchor Penrake
+    - Alianza: Lorvin Umbrake - Melchor Penrake
+    - Alianza: Dalmira Rendmar - Lorvin Umbrake
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Underhill
@@ -206,11 +225,20 @@ Isaura Umbrake, una mujer de treinta y pocos, es la joyera de El Mazo Cuidadoso.
 
 Lorcan Tavbrake tiene 41 años y lleva La Brida Fiel como encargado de las cuadras. Es alguien que lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras. Se ha propuesto demostrar que un viejo rival estaba equivocado. Los Tavbrake, su familia, son gente corriente. En su casa tiene a su esposa.
 
+FACCIONES:
+La Puerta Negra es una orden religiosa que dirige Lorvin Umbrake, guardián del santuario. Pesa lo bastante para inclinar una decisión reñida. Su objetivo declarado es recuperar un libro que se perdió en la generación pasada. La Puerta Negra se ha puesto en contra de Melchor Penrake a la menor ocasión este año.
+
+Lorcan Tavbrake, encargado de las cuadras, dirige La Carreta Callada, una compañía de mercaderes. Por ahora trabaja para comprar los almacenes que están vacíos. Cuenta con Isaura Umbrake y Dalmira Rendmar entre sus miembros. Pocos la temen, y unos cuantos cuentan con ella. La Carreta Callada prometió un favor a La Escoba Vieja a cambio de un préstamo, y se acerca la fecha de pagarlo.
+
+Al frente de La Escoba Vieja, un círculo de allegados, está Brisel Kolvane, concejala. Entre los suyos está Dalmira Rendmar. Quiere evitar que despidan a un mayordomo apreciado. Se lo escucha en casi todas las calles.
+
+Hay lazos entre vecinos que todo el mundo conoce. Lorvin Umbrake sigue debiendo a Asmira Gerrane el precio de un cristal roto hace años, y la suma ha crecido. Lorvin Umbrake salió en defensa de Melchor Penrake cuando nadie más lo hacía, y él ha devuelto el favor más de una vez. Dalmira Rendmar y Lorvin Umbrake se criaron en calles vecinas y todavía arreglan sus asuntos en la misma mesa.
+
 RUMORES:
 1. Entre las ofrendas que se dejan en el Santuario de la Estrella Oculta aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido.
 2. Dos distritos se llaman igual, «North Docks», y las cartas siguen llegando al equivocado.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
 1. El santuario es un buzón secreto. Un testigo de un crimen, escondido, intercambia notas con un escribiente honrado de un magistrado, y las ofrendas pagan el pan del testigo. Un tercero ha empezado a leer las notas. Cabe proteger el intercambio, o encontrar antes al testigo.
 2. Un pasante de abogado se aprovecha del lío: las citaciones entregadas en el distrito equivocado le permiten reclamar derechos caducados sobre casas. Una familia ya ha perdido la suya. Si se prueba la confusión, la venta se anula, pero los patronos del pasante no lo perdonarán.
 
@@ -223,5 +251,17 @@ SECRETOS:
 - Lorvin Umbrake (guardián del santuario): Habla a solas con un amigo muerto.
 - Isaura Umbrake (joyera): Tiene un socio del que nadie sabe nada.
 - Lorcan Tavbrake (encargado de las cuadras): Tiene dinero de una fuente que no nombra.
+
+FACCIONES EN ACCIÓN:
+- La Puerta Negra: actúa bendiciendo el trabajo de quienes le son favorables. Influencia 3 de 5.
+- La Carreta Callada: actúa difundiendo que el género de un rival está estropeado. Influencia 2 de 5.
+- La Escoba Vieja: actúa haciéndose necesaria de cien pequeñas maneras. Influencia 4 de 5.
+
+RELACIONES SECRETAS:
+- Viejo rencor: La Puerta Negra y La Carreta Callada aún se disputan a quién pertenece una bandera.
+- Alianza: Isendra Baldmar libró de una multa a un miembro de La Carreta Callada y nunca cobró por ello.
+- Alianza: Un mal año unió a Isaura Umbrake y a Lorcan Tavbrake, y el acuerdo ha durado más que el año.
+- Secreto compartido: Brisel Kolvane sabe lo que sabe Dalmira Rendmar, y al revés, y se saludan con mucha educación.
+- Lealtad: Dalmira Rendmar ha estado al lado de Asmira Gerrane en dos desastres, y estará en el siguiente.
 
 ==========================================================================================

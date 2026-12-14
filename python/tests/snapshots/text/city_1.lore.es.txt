@@ -69,12 +69,23 @@ A los 25 años, Halvira Berravel está al frente de El Dedal Firme como calderer
 
 Lesbet Sundrake es la banquera de La Balanza Dorada. Es una mujer de sesenta y pocos. Apila monedas, tazas o guijarros en torres ordenadas mientras habla. Lo que más desea es cerrar la única cuenta que lleva años abierta. Es de la familia Sundrake, mercaderes, y comparte casa con su esposo y dos hijos.
 
+FACCIONES:
+La Estrella Dorada es una orden religiosa que dirige Caldra Helmark, guardiana del santuario. Pesa lo bastante para inclinar una decisión reñida. Su objetivo declarado es devolver al culto a las familias que dejaron de venir. La Lanzadera Negra y La Estrella Dorada se sientan a la misma mesa cuando hay algo que repartir. La Fuente Dorada presta su fuerza a La Estrella Dorada en el mercado, y a cambio La Estrella Dorada le presta su nombre.
+
+Halvira Berravel, calderera, dirige La Lanzadera Negra, un gremio de gente de oficio. Por ahora trabaja para lograr una norma que reserve a los socios el tomar aprendices. Cuenta con Lavenne Yenbrek y Teodor Juldrake entre sus miembros. Tiene su peso en el lugar. La Fuente Dorada abasteció a crédito a La Lanzadera Negra durante un invierno duro.
+
+Al frente de La Bolsa Blanca, una compañía de mercaderes, está Lesbet Sundrake, banquera. Entre los suyos están Casmira Embrel y Odelle Ovenmoor. Quiere ver a uno de los suyos en el cuerpo que manda en el mercado. Quien quiere hacerse oír aquí suele tener en cuenta su opinión.
+
+La Fuente Dorada es una liga de burgueses que dirige Carine Yenbrek, oligarca. Pocos se atreven a plantarle cara. Su objetivo declarado es que la guardia responda ante los vecinos y no ante las grandes casas. Cuenta con Odelle Ovenmoor y Norvane Berravel entre sus miembros.
+
+Hay lazos entre vecinos que todo el mundo conoce. Lesbet Sundrake y Odelle Ovenmoor llevan años cerrando tratos con un apretón de manos. Carine Yenbrek y Norvane Berravel se criaron en calles vecinas y todavía arreglan sus asuntos en la misma mesa. Kelver Abrimar salió en defensa de Lavenne Yenbrek cuando nadie más lo hacía, y ella ha devuelto el favor más de una vez.
+
 RUMORES:
 1. Alguien saldó en La Balanza Dorada una deuda anotada hace generaciones, a nombre de una familia que ya no existe.
 2. Un encargo rechazado en El Dedal Firme por las prisas lo han aceptado otros tres talleres de aquí, y ninguno logra entregarlo.
 3. Quien lleva la posada dice que el huésped de la última habitación pagó un año por adelantado y no ha salido ni una vez.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
 1. Quien pagó es la última superviviente de la familia, con un nombre falso. El recibo cancela un gravamen sobre unas tierras arruinadas que ahora tiene un noble, y los agentes del noble pagarán bien por él o por el silencio de la superviviente. Cabe acompañarla ante el tribunal, o vender el recibo.
 2. Las piezas son las partes de un sello real falso, encargadas una a una a manos distintas para que ninguna vea el conjunto. El comprador es el intermediario de un falsificador, y el plazo es real: el sello se usará en una firma. Cabe reunir las piezas, o vendérselas al comprador.
 3. El huésped es un fugitivo al que esconde un protector que ha faltado al último pago. Quien la lleva decide si calla, pide más o vende el secreto a los perseguidores, que están a una semana. Se puede ayudar al fugitivo a salir, o cobrar el precio.
@@ -90,3 +101,14 @@ SECRETOS:
 - Teodor Juldrake (escriba): Escribe un libro sobre todos los de aquí y no se fía de nadie para enseñarlo.
 - Halvira Berravel (calderera): Estafó una vez a un cliente y se lo devuelve en secreto.
 - Lesbet Sundrake (banquera): Cargó una vez con la culpa de un amigo y se arrepiente.
+
+FACCIONES EN ACCIÓN:
+- La Estrella Dorada: actúa dando limosna a los pobres y llevando la cuenta. Influencia 3 de 5.
+- La Lanzadera Negra: actúa retrasando todos los encargos de quienes se mantienen aparte. Influencia 3 de 5.
+- La Bolsa Blanca: actúa vendiendo por debajo del precio hasta que los demás ceden. Influencia 3 de 5.
+- La Fuente Dorada: actúa pagando las reparaciones que la ciudad no hace. Influencia 4 de 5.
+
+RELACIONES SECRETAS:
+- Viejo rencor: Una vez hubo un fuego donde se reúne La Estrella Dorada, y vieron salir de allí a alguien de La Bolsa Blanca.
+- Amor: Halvira Berravel y Teodor Juldrake volvieron a encontrarse tras años de separación y se están dando una segunda oportunidad.
+- Secreto compartido: Caldra Helmark y Casmira Embrel saben dónde se enterró algo, y ninguno dice qué.

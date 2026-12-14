@@ -43,11 +43,16 @@ Telvira Yorrimar, una mujer de cincuenta y pocos, es la panadera de El Saco Llen
 
 Nilda Varravin tiene 47 años y lleva El Hilo Afilado como albañil. Es alguien que recuerda cada nombre tras oírlo una vez y lo repite demasiado. Se ha propuesto evitar que lo que ha levantado caiga en malas manos. Los Varravin, su familia, son gente de oficio. En su casa tiene a un hijo de 27 años.
 
+FACCIONES:
+El Buey Callado es una liga de campesinos que dirige Gerrin Halbrek, anciano. Pesa lo bastante para inclinar una decisión reñida. Su objetivo declarado es saldar la deuda que todas las familias tienen con un mismo prestamista. Entre los suyos está Amris Tolvane.
+
+Hay lazos entre vecinos que todo el mundo conoce. Belmar Halbrek y Nilda Varravin se enemistaron por un libro prestado que nunca volvió. Amris Tolvane cree que Nilda Varravin debería haberse ido del lugar hace tiempo, y el sentimiento es mutuo. Gerrin Halbrek y Nilda Varravin se disputan la misma clientela y lo han dicho en público.
+
 RUMORES:
 1. Los labradores dicen que los cultivos han salido en hileras perfectas que nadie sembró, rectas como una raya.
 2. Han visto enterrar tarros de noche, lejos de cualquier huerto, a quien se ocupa de curar.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
 1. Un forastero siembra de noche una semilla veloz que cansa la tierra; quiere probarla antes de venderla a un terrateniente. La primera cosecha es buena, la segunda arruinará los campos. Cabe detener al forastero, o compartir la semilla y asumir el precio.
 2. Los tarros contienen semillas de una hierba rara que esa persona intenta cultivar en secreto, con el dinero de un paciente moribundo. La hierba escasea por la zona, y un rival quiere el sitio. Se puede vigilar lo enterrado, o revelar dónde crece la hierba.
 
@@ -60,3 +65,11 @@ SECRETOS:
 - Ilvane Halbrek (sacerdotisa): Guarda un voto privado que contradice uno público.
 - Telvira Yorrimar (panadera): Estafó una vez a un cliente y se lo devuelve en secreto.
 - Nilda Varravin (albañil): Tiene dinero de una fuente que no nombra.
+
+FACCIONES EN ACCIÓN:
+- El Buey Callado: actúa compartiendo bueyes y brazos en las épocas de más trabajo. Influencia 3 de 5.
+
+RELACIONES SECRETAS:
+- Rivalidad: El Buey Callado se ha puesto en contra de Hedra Redbrake a la menor ocasión este año.
+- Alianza: Ilvane Halbrek y Telvira Yorrimar quieren lo mismo para el lugar y han aprendido a pedirlo a la vez.
+- Viejo rencor: Gerrin Halbrek y Mattis Redbrake fueron socios, y no se habla de cómo acabó.

@@ -433,6 +433,138 @@
           "es": ""
         }
       }
+    ],
+    "factions": [
+      {
+        "id": "faction-quiet-awl",
+        "kind": "guild",
+        "name": {
+          "en": "The Quiet Awl",
+          "es": "La Lezna Callada"
+        },
+        "leader": "leofric-talbrek",
+        "members": [
+          "talbor-malvane"
+        ],
+        "goal": {
+          "en": "pass a rule that only members may take on apprentices",
+          "es": "lograr una norma que reserve a los socios el tomar aprendices"
+        },
+        "method": {
+          "en": "holding feasts that nobody in the trade can afford to miss",
+          "es": "dando banquetes a los que nadie del oficio puede faltar"
+        },
+        "influence": 3,
+        "public": true
+      },
+      {
+        "id": "faction-red-brazier",
+        "kind": "veterans",
+        "name": {
+          "en": "The Red Brazier",
+          "es": "El Brasero Rojo"
+        },
+        "leader": "zander-talbrek",
+        "members": [
+          "roderic-radbrake"
+        ],
+        "goal": {
+          "en": "recover the chest of pay that went missing on the road",
+          "es": "recuperar el cofre de la paga que desapareció en el camino"
+        },
+        "method": {
+          "en": "putting its own men on every duty that matters",
+          "es": "poniendo a los suyos en todos los servicios que importan"
+        },
+        "influence": 4,
+        "public": true
+      }
+    ],
+    "relations": [
+      {
+        "source": "faction-quiet-awl",
+        "source_type": "faction",
+        "target": "faction-red-brazier",
+        "target_type": "faction",
+        "kind": "alliance",
+        "reason": {
+          "en": "The Quiet Awl lends its strength to The Red Brazier in the market, and The Red Brazier lends its name in return.",
+          "es": "La Lezna Callada presta su fuerza a El Brasero Rojo en el mercado, y a cambio El Brasero Rojo le presta su nombre."
+        },
+        "known": false
+      },
+      {
+        "source": "aldis-radbrake",
+        "source_type": "person",
+        "target": "talbor-malvane",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "Aldis Radbrake and Talbor Malvane were both passed over for the same post and agreed that it would not happen again.",
+          "es": "Cuando pasaron por alto a Aldis Radbrake y a Talbor Malvane para el mismo puesto, se juraron que no volvería a ocurrir."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-red-brazier",
+        "source_type": "faction",
+        "target": "leofric-talbrek",
+        "target_type": "person",
+        "kind": "old_grudge",
+        "reason": {
+          "en": "Leofric Talbrek refused to join The Red Brazier when asked, and was shamed for it.",
+          "es": "Leofric Talbrek se negó a unirse a El Brasero Rojo cuando se lo pidieron, y lo avergonzaron por ello."
+        },
+        "known": true
+      },
+      {
+        "source": "zander-talbrek",
+        "source_type": "person",
+        "target": "roderic-radbrake",
+        "target_type": "person",
+        "kind": "debt",
+        "reason": {
+          "en": "Zander Talbrek borrowed from Roderic Radbrake the money to start out and has not yet finished paying it back.",
+          "es": "Zander Talbrek pidió prestado a Roderic Radbrake el dinero para empezar y aún no ha acabado de devolverlo."
+        },
+        "known": true
+      },
+      {
+        "source": "nadrine-malvane",
+        "source_type": "person",
+        "target": "faction-quiet-awl",
+        "target_type": "faction",
+        "kind": "debt",
+        "reason": {
+          "en": "Nadrine Malvane signed a note to The Quiet Awl that falls due at the next fair.",
+          "es": "Nadrine Malvane firmó un pagaré a La Lezna Callada que vence en la próxima feria."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-quiet-awl",
+        "source_type": "faction",
+        "target": "alenne-ardane",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "Alenne Ardane has been a friend of The Quiet Awl since before it had a name.",
+          "es": "Alenne Ardane es amiga de La Lezna Callada desde antes de que tuviera nombre."
+        },
+        "known": true
+      },
+      {
+        "source": "roderic-radbrake",
+        "source_type": "person",
+        "target": "talbor-malvane",
+        "target_type": "person",
+        "kind": "loyalty",
+        "reason": {
+          "en": "Roderic Radbrake has served Talbor Malvane for many years and cannot imagine serving anyone else.",
+          "es": "Roderic Radbrake lleva muchos años al servicio de Talbor Malvane y no concibe servir a nadie más."
+        },
+        "known": false
+      }
     ]
   },
   "details": {
@@ -467,8 +599,8 @@
     ]
   },
   "lore": {
-    "en": "Fortification: Skarnward - Long-standing well-established fortification\n\nLOCATION: River Crossing\n\nThis long-standing tower serves as a remote outpost. Its medium-sized garrison of 67 soldiers maintains order and security under the command of a council. Life inside is that of a disciplined military community. It is, in essence, a strategic garrison.\n\nSTRUCTURAL STATUS:\nThe fortification is in poor condition, with visible damage. Currently, morale is exceptional among the stationed forces.\n\nTACTICAL POSITION:\nIt maintains neutral relations with the surrounding settlements. Access is highly restricted: hardly anyone is let in.\n\nORDER & RESOURCES:\nDiscipline is strictly enforced and crime is very rare. Supplies are basic, with little to spare.\n\nMILITARY INFRASTRUCTURE:\nKey facilities include the barracks, the armory, the training grounds, the watchtowers, the walls, the gates and the stables for defensive operations, supplemented by the supply store for garrison support.\n\nSERVICES & AMENITIES:\nThe garrison relies on its armorer, blacksmith, healer, quartermaster and tavern for essential needs. Trade within the walls is handled by its weaponsmith. For spiritual comfort there is a chapel and a shrine.\n\nNOTABLE PLACES:\nVisitors will hear of The Red Flame, an armorer's forge. The smith charges by weight for iron and by silence for repairs, giving a discount to customers who do not complain. A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.\n\nA healer's house goes by the name of The Calm Dove. The keeper washes both hands in a bowl of vinegar before saying a single word. The keeper's apprentice once mixed two remedies by mistake and cured a cough that had lasted a decade, and was forbidden to repeat it.\n\nPEOPLE:\nAlenne Ardane, 53, is one of those who govern Skarnward, as an officer. Those who meet her notice that she speaks of herself in the third person when annoyed. She hopes to be believed the first time. She comes from the Ardane family, common folk, and shares a home with her father.\n\nZander Talbrek, a man in his mid-thirties, sits among the rulers of Skarnward as an officer. His people, the Talbrek family, are craftsfolk. At home he has his husband and a 12-year-old daughter. He keeps a tiny bell tied to a boot so that nobody is ever startled. He would give a great deal to train a unit that never needs to be told twice.\n\nRoderic Radbrake shares in the government of Skarnward as an officer, and is 52 years old. The first thing you notice is that he comes out with proverbs nobody has heard before and swears they are old. He was born into the Radbrake family, common folk, and lives with his wife and a 9-year-old son. He is determined to find somebody who left without saying why.\n\nAt 54, Aldis Radbrake serves as a garrison officer and answers to those who command Skarnward. She is the wife of Roderic Radbrake, who heads the Radbrake family. She is someone who will lend anything except her pen. She wants to recover something that was taken years ago.\n\nNadrine Malvane leads the worship of Skarnward as a chaplain. She is a woman in her early thirties. Those who meet her notice that she has a scar across one palm and tells a different story about it each time. Her people, the Malvane family, are common folk. At home she has her husband and three children. What she wants most is to see two old friends reconciled.\n\nLeofric Talbrek, 30, is the armorer of The Red Flame. He never says no, only \"not at that price\". He hopes to clear the last of a very old credit. He is the husband of Zander Talbrek, who heads the Talbrek family.\n\nTalbor Malvane, a man in his late thirties, runs The Calm Dove as a healer. The first thing you notice is that he answers every question with a story that ends up being about something else. He is the husband of Nadrine Malvane, who heads the Malvane family. He would give a great deal to get hold of a rare herb that grows far away.\n\nOVERVIEW:\nThis tower represents an important military installation, maintaining manageable circumstances.\n\nRUMOURS:\n1. The regulars at the tavern say the stranger who plays dice there never loses, and never wins more than a drink.\n2. The fort answers to nobody close by, and the soldiers have begun to wonder who will pay them next year.",
-    "es": "Fortificación: Skarnward - Fortificación consolidada con una larga trayectoria\n\nUBICACIÓN: Paso del río\n\nEsta fortificación, de tipo torreón y con una larga trayectoria, funciona como un puesto avanzado remoto. Su guarnición, de tamaño medio y compuesta por 67 soldados, vela por el orden y la seguridad bajo el mando de un consejo. La vida en su interior es la de una comunidad militar disciplinada. Es, en esencia, una guarnición estratégica.\n\nESTADO ESTRUCTURAL:\nLa fortificación se encuentra en mal estado, con daños visibles. Actualmente, la moral de las tropas acuarteladas es excepcional.\n\nPOSICIÓN TÁCTICA:\nMantiene relaciones neutrales con los asentamientos cercanos. El acceso está muy restringido: apenas se deja entrar a nadie.\n\nORDEN Y RECURSOS:\nLa disciplina se hace cumplir con rigor y el delito es muy raro. Los suministros son básicos y sobra poco.\n\nINFRAESTRUCTURA MILITAR:\nEntre sus instalaciones clave figuran los cuarteles, la armería, los campos de entrenamiento, las atalayas, las murallas, las puertas y los establos, pensadas para las operaciones defensivas, además del almacén de suministros como apoyo a la guarnición.\n\nSERVICIOS Y COMODIDADES:\nLa guarnición cubre sus necesidades básicas con el armero, el herrero, el curandero, el intendente y la taberna. El comercio dentro de sus muros corre a cargo del forjador de armas. Para el consuelo espiritual de la tropa hay una capilla y un santuario.\n\nLUGARES DESTACADOS:\nCualquier visitante oirá hablar de La Llama Roja, un taller de armero. Quien lleva la forja cobra el hierro por peso y las reparaciones por silencio, y hace descuento a quien no se queja. Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.\n\nUna casa de curandero lleva el nombre de La Paloma Serena. Quien atiende la casa se lava las dos manos en un cuenco de vinagre antes de pronunciar una sola palabra. La aprendiz de quien atiende la casa mezcló una vez dos remedios por error y curó una tos que duraba una década, y se le prohibió repetirlo.\n\nGENTE:\nAlenne Ardane, de 53 años, forma parte de quienes gobiernan Skarnward como oficial. Quien la conoce nota que habla de sí en tercera persona cuando se enfada. Aspira a lograr que le crean a la primera. Es de la familia Ardane, gente corriente, y comparte casa con su padre.\n\nZander Talbrek, un hombre de unos treinta y cinco, se sienta entre quienes gobiernan Skarnward como oficial. Los Talbrek, su familia, son gente de oficio. En su casa tiene a su esposo y una hija de 12 años. Lleva atado a una bota un cascabel diminuto para que nadie se sobresalte. Daría lo que fuera por adiestrar a una unidad que no necesite que le repitan las órdenes.\n\nRoderic Radbrake tiene 52 años y comparte el gobierno de Skarnward como oficial. Lo primero que se nota es que suelta refranes que nadie ha oído antes y jura que son antiguos. Nació en la familia Radbrake, gente corriente, y vive con su esposa y un hijo de 9 años. Se ha propuesto dar con alguien que se marchó sin decir por qué.\n\nA los 54 años, Aldis Radbrake sirve como oficial de la guarnición a las órdenes de quienes mandan en Skarnward. Es la esposa de Roderic Radbrake, cabeza de la familia Radbrake. Es alguien que presta cualquier cosa menos la pluma. Quiere recuperar algo que le quitaron hace años.\n\nNadrine Malvane dirige el culto de Skarnward como capellana. Es una mujer de treinta y pocos. Quien la conoce nota que tiene una cicatriz en la palma y cada vez cuenta una historia distinta. Los Malvane, su familia, son gente corriente. En su casa tiene a su esposo y tres hijos. Lo que más desea es ver reconciliarse a dos viejos amigos.\n\nLeofric Talbrek, de 30 años, es el armero de La Llama Roja. Nunca dice que no, solo «a ese precio, no». Aspira a saldar el último resto de un crédito muy antiguo. Es el esposo de Zander Talbrek, cabeza de la familia Talbrek.\n\nTalbor Malvane, un hombre de treinta y tantos, lleva La Paloma Serena como curandero. Lo primero que se nota es que responde a todo con una historia que acaba hablando de otra cosa. Es el esposo de Nadrine Malvane, cabeza de la familia Malvane. Daría lo que fuera por conseguir una hierba rara que crece muy lejos.\n\nRESUMEN:\nEn resumen, esta fortificación de tipo torreón es una instalación militar importante que sobrelleva circunstancias manejables.\n\nRUMORES:\n1. Los parroquianos de la taberna dicen que el forastero que juega a los dados nunca pierde, y que nunca gana más que una copa.\n2. El fuerte no responde ante nadie cercano, y los soldados empiezan a preguntarse quién les pagará el año que viene."
+    "en": "Fortification: Skarnward - Long-standing well-established fortification\n\nLOCATION: River Crossing\n\nThis long-standing tower serves as a remote outpost. Its medium-sized garrison of 67 soldiers maintains order and security under the command of a council. Life inside is that of a disciplined military community. It is, in essence, a strategic garrison.\n\nSTRUCTURAL STATUS:\nThe fortification is in poor condition, with visible damage. Currently, morale is exceptional among the stationed forces.\n\nTACTICAL POSITION:\nIt maintains neutral relations with the surrounding settlements. Access is highly restricted: hardly anyone is let in.\n\nORDER & RESOURCES:\nDiscipline is strictly enforced and crime is very rare. Supplies are basic, with little to spare.\n\nMILITARY INFRASTRUCTURE:\nKey facilities include the barracks, the armory, the training grounds, the watchtowers, the walls, the gates and the stables for defensive operations, supplemented by the supply store for garrison support.\n\nSERVICES & AMENITIES:\nThe garrison relies on its armorer, blacksmith, healer, quartermaster and tavern for essential needs. Trade within the walls is handled by its weaponsmith. For spiritual comfort there is a chapel and a shrine.\n\nNOTABLE PLACES:\nVisitors will hear of The Red Flame, an armorer's forge. The smith charges by weight for iron and by silence for repairs, giving a discount to customers who do not complain. A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.\n\nA healer's house goes by the name of The Calm Dove. The keeper washes both hands in a bowl of vinegar before saying a single word. The keeper's apprentice once mixed two remedies by mistake and cured a cough that had lasted a decade, and was forbidden to repeat it.\n\nPEOPLE:\nAlenne Ardane, 53, is one of those who govern Skarnward, as an officer. Those who meet her notice that she speaks of herself in the third person when annoyed. She hopes to be believed the first time. She comes from the Ardane family, common folk, and shares a home with her father.\n\nZander Talbrek, a man in his mid-thirties, sits among the rulers of Skarnward as an officer. His people, the Talbrek family, are craftsfolk. At home he has his husband and a 12-year-old daughter. He keeps a tiny bell tied to a boot so that nobody is ever startled. He would give a great deal to train a unit that never needs to be told twice.\n\nRoderic Radbrake shares in the government of Skarnward as an officer, and is 52 years old. The first thing you notice is that he comes out with proverbs nobody has heard before and swears they are old. He was born into the Radbrake family, common folk, and lives with his wife and a 9-year-old son. He is determined to find somebody who left without saying why.\n\nAt 54, Aldis Radbrake serves as a garrison officer and answers to those who command Skarnward. She is the wife of Roderic Radbrake, who heads the Radbrake family. She is someone who will lend anything except her pen. She wants to recover something that was taken years ago.\n\nNadrine Malvane leads the worship of Skarnward as a chaplain. She is a woman in her early thirties. Those who meet her notice that she has a scar across one palm and tells a different story about it each time. Her people, the Malvane family, are common folk. At home she has her husband and three children. What she wants most is to see two old friends reconciled.\n\nLeofric Talbrek, 30, is the armorer of The Red Flame. He never says no, only \"not at that price\". He hopes to clear the last of a very old credit. He is the husband of Zander Talbrek, who heads the Talbrek family.\n\nTalbor Malvane, a man in his late thirties, runs The Calm Dove as a healer. The first thing you notice is that he answers every question with a story that ends up being about something else. He is the husband of Nadrine Malvane, who heads the Malvane family. He would give a great deal to get hold of a rare herb that grows far away.\n\nFACTIONS:\nThe Quiet Awl is a guild of craftsfolk, led by Leofric Talbrek, an armorer. It has enough weight to tip a close decision. Its declared aim is to pass a rule that only members may take on apprentices. Talbor Malvane is one of its people. Nadrine Malvane signed a note to The Quiet Awl that falls due at the next fair. Alenne Ardane has been a friend of The Quiet Awl since before it had a name.\n\nZander Talbrek, an officer, leads The Red Brazier, a brotherhood of veterans. For now it is working to recover the chest of pay that went missing on the road. It counts Roderic Radbrake among its members. It is one of the strongest voices in the settlement. Leofric Talbrek refused to join The Red Brazier when asked, and was shamed for it.\n\nSome ties between neighbours are common knowledge. Aldis Radbrake and Talbor Malvane were both passed over for the same post and agreed that it would not happen again. Zander Talbrek borrowed from Roderic Radbrake the money to start out and has not yet finished paying it back.\n\nOVERVIEW:\nThis tower represents an important military installation, maintaining manageable circumstances.\n\nRUMOURS:\n1. The regulars at the tavern say the stranger who plays dice there never loses, and never wins more than a drink.\n2. The fort answers to nobody close by, and the soldiers have begun to wonder who will pay them next year.",
+    "es": "Fortificación: Skarnward - Fortificación consolidada con una larga trayectoria\n\nUBICACIÓN: Paso del río\n\nEsta fortificación, de tipo torreón y con una larga trayectoria, funciona como un puesto avanzado remoto. Su guarnición, de tamaño medio y compuesta por 67 soldados, vela por el orden y la seguridad bajo el mando de un consejo. La vida en su interior es la de una comunidad militar disciplinada. Es, en esencia, una guarnición estratégica.\n\nESTADO ESTRUCTURAL:\nLa fortificación se encuentra en mal estado, con daños visibles. Actualmente, la moral de las tropas acuarteladas es excepcional.\n\nPOSICIÓN TÁCTICA:\nMantiene relaciones neutrales con los asentamientos cercanos. El acceso está muy restringido: apenas se deja entrar a nadie.\n\nORDEN Y RECURSOS:\nLa disciplina se hace cumplir con rigor y el delito es muy raro. Los suministros son básicos y sobra poco.\n\nINFRAESTRUCTURA MILITAR:\nEntre sus instalaciones clave figuran los cuarteles, la armería, los campos de entrenamiento, las atalayas, las murallas, las puertas y los establos, pensadas para las operaciones defensivas, además del almacén de suministros como apoyo a la guarnición.\n\nSERVICIOS Y COMODIDADES:\nLa guarnición cubre sus necesidades básicas con el armero, el herrero, el curandero, el intendente y la taberna. El comercio dentro de sus muros corre a cargo del forjador de armas. Para el consuelo espiritual de la tropa hay una capilla y un santuario.\n\nLUGARES DESTACADOS:\nCualquier visitante oirá hablar de La Llama Roja, un taller de armero. Quien lleva la forja cobra el hierro por peso y las reparaciones por silencio, y hace descuento a quien no se queja. Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.\n\nUna casa de curandero lleva el nombre de La Paloma Serena. Quien atiende la casa se lava las dos manos en un cuenco de vinagre antes de pronunciar una sola palabra. La aprendiz de quien atiende la casa mezcló una vez dos remedios por error y curó una tos que duraba una década, y se le prohibió repetirlo.\n\nGENTE:\nAlenne Ardane, de 53 años, forma parte de quienes gobiernan Skarnward como oficial. Quien la conoce nota que habla de sí en tercera persona cuando se enfada. Aspira a lograr que le crean a la primera. Es de la familia Ardane, gente corriente, y comparte casa con su padre.\n\nZander Talbrek, un hombre de unos treinta y cinco, se sienta entre quienes gobiernan Skarnward como oficial. Los Talbrek, su familia, son gente de oficio. En su casa tiene a su esposo y una hija de 12 años. Lleva atado a una bota un cascabel diminuto para que nadie se sobresalte. Daría lo que fuera por adiestrar a una unidad que no necesite que le repitan las órdenes.\n\nRoderic Radbrake tiene 52 años y comparte el gobierno de Skarnward como oficial. Lo primero que se nota es que suelta refranes que nadie ha oído antes y jura que son antiguos. Nació en la familia Radbrake, gente corriente, y vive con su esposa y un hijo de 9 años. Se ha propuesto dar con alguien que se marchó sin decir por qué.\n\nA los 54 años, Aldis Radbrake sirve como oficial de la guarnición a las órdenes de quienes mandan en Skarnward. Es la esposa de Roderic Radbrake, cabeza de la familia Radbrake. Es alguien que presta cualquier cosa menos la pluma. Quiere recuperar algo que le quitaron hace años.\n\nNadrine Malvane dirige el culto de Skarnward como capellana. Es una mujer de treinta y pocos. Quien la conoce nota que tiene una cicatriz en la palma y cada vez cuenta una historia distinta. Los Malvane, su familia, son gente corriente. En su casa tiene a su esposo y tres hijos. Lo que más desea es ver reconciliarse a dos viejos amigos.\n\nLeofric Talbrek, de 30 años, es el armero de La Llama Roja. Nunca dice que no, solo «a ese precio, no». Aspira a saldar el último resto de un crédito muy antiguo. Es el esposo de Zander Talbrek, cabeza de la familia Talbrek.\n\nTalbor Malvane, un hombre de treinta y tantos, lleva La Paloma Serena como curandero. Lo primero que se nota es que responde a todo con una historia que acaba hablando de otra cosa. Es el esposo de Nadrine Malvane, cabeza de la familia Malvane. Daría lo que fuera por conseguir una hierba rara que crece muy lejos.\n\nFACCIONES:\nLa Lezna Callada es un gremio de gente de oficio que dirige Leofric Talbrek, armero. Pesa lo bastante para inclinar una decisión reñida. Su objetivo declarado es lograr una norma que reserve a los socios el tomar aprendices. Entre los suyos está Talbor Malvane. Nadrine Malvane firmó un pagaré a La Lezna Callada que vence en la próxima feria. Alenne Ardane es amiga de La Lezna Callada desde antes de que tuviera nombre.\n\nZander Talbrek, oficial, dirige El Brasero Rojo, una cofradía de veteranos. Por ahora trabaja para recuperar el cofre de la paga que desapareció en el camino. Cuenta con Roderic Radbrake entre sus miembros. Es una de las voces más fuertes del lugar. Leofric Talbrek se negó a unirse a El Brasero Rojo cuando se lo pidieron, y lo avergonzaron por ello.\n\nHay lazos entre vecinos que todo el mundo conoce. Cuando pasaron por alto a Aldis Radbrake y a Talbor Malvane para el mismo puesto, se juraron que no volvería a ocurrir. Zander Talbrek pidió prestado a Roderic Radbrake el dinero para empezar y aún no ha acabado de devolverlo.\n\nRESUMEN:\nEn resumen, esta fortificación de tipo torreón es una instalación militar importante que sobrelleva circunstancias manejables.\n\nRUMORES:\n1. Los parroquianos de la taberna dicen que el forastero que juega a los dados nunca pierde, y que nunca gana más que una copa.\n2. El fuerte no responde ante nadie cercano, y los soldados empiezan a preguntarse quién les pagará el año que viene."
   },
   "hooks": [
     {
