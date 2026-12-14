@@ -179,25 +179,24 @@ FACCIONES
       Objetivo: cobrar los diezmos atrasados desde hace tres años
     - El Muro Callado (círculo de la guardia; influencia 3 de 5): dirige Vanrel Varravin
       Objetivo: acabar con los robos que empezaron esta temporada
-    - El Cincel Plateado (gremio de gente de oficio; influencia 5 de 5): dirige Merrin Gerrane
+    - El Cincel Plateado (gremio de gente de oficio; influencia 4 de 5): dirige Merrin Gerrane
       Objetivo: recuperar las herramientas embargadas por una vieja deuda
-    - La Moneda Blanca (compañía de mercaderes; influencia 4 de 5): dirige Malric Sernmar
+    - La Moneda Blanca (compañía de mercaderes; influencia 3 de 5): dirige Malric Sernmar
       Objetivo: ver a uno de los suyos en el cuerpo que manda en el mercado
-    - El Zorro Gris (banda criminal; influencia 4 de 5): dirige Aurelo Calvern
-      Miembros: Liora Tarnmoor
-      Objetivo: sacar a uno de los suyos del calabozo antes del juicio
-    - El Cetro Fiel (partido de la corte; influencia 4 de 5): dirige Herrin Casvane
+    - El Cetro Fiel (partido de la corte; influencia 2 de 5): dirige Herrin Casvane
       Miembros: Gerrin Halbrek, Liora Tarnmoor
       Objetivo: hacerse con el cobro de los impuestos de una provincia
 
 VÍNCULOS CONOCIDOS
 ------------------------------------------------------------------------------------------
-    - Viejo rencor: Aurelo Calvern - Malric Sernmar
-    - Deuda: Vanrel Varravin > Gerrin Halbrek
-    - Alianza: Herrin Casvane - Kendric Adlerin
-    - Rivalidad: Liora Tarnmoor - Merrin Gerrane
-    - Alianza: El Zorro Gris - El Cincel Plateado
-    - Deuda: Aurelo Calvern > Kendric Adlerin
+    - Deuda: El Muro Callado > El Libro Rojo
+    - Alianza: El Cetro Fiel - El Cincel Plateado
+    - Viejo rencor: Aurelo Calvern - Vanrel Varravin
+    - Rivalidad: Gerrin Halbrek - Herrin Casvane
+    - Viejo rencor: Liora Tarnmoor - Malric Sernmar
+    - Deuda: El Muro Callado > El Cincel Plateado
+    - Alianza: El Libro Rojo - El Cincel Plateado
+    - Viejo rencor: Malric Sernmar - Vanrel Varravin
 
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
@@ -263,19 +262,17 @@ Aurelo Calvern, un hombre de treinta y tantos, es el posadero de La Carreta Cans
 Liora Tarnmoor tiene 69 años y lleva El Caldero Errante como maga. Es alguien que abre la puerta antes de que nadie llame. Se ha propuesto poner por escrito todo lo que ha visto. Los Tarnmoor, su familia, son mercaderes. En su casa tiene a su hermano.
 
 FACCIONES:
-El Libro Rojo es una orden religiosa que dirige Kendric Adlerin, prelado. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es cobrar los diezmos atrasados desde hace tres años.
+El Libro Rojo es una orden religiosa que dirige Kendric Adlerin, prelado. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es cobrar los diezmos atrasados desde hace tres años. El Libro Rojo abasteció a crédito a El Muro Callado durante un invierno duro. El Libro Rojo y El Cincel Plateado se necesitan para sacar adelante algo frente a quienes dicen que no.
 
-Vanrel Varravin, general de la guarnición, dirige El Muro Callado, un círculo de la guardia. Por ahora trabaja para acabar con los robos que empezaron esta temporada. Tiene su peso en el lugar.
+Vanrel Varravin, general de la guarnición, dirige El Muro Callado, un círculo de la guardia. Por ahora trabaja para acabar con los robos que empezaron esta temporada. Tiene su peso en el lugar. El Muro Callado paga cada año una parte a El Cincel Plateado y lo llama regalo.
 
-Al frente de El Cincel Plateado, un gremio de gente de oficio, está Merrin Gerrane, armera. Quiere recuperar las herramientas embargadas por una vieja deuda. Tiene la última palabra en casi todo lo que importa. El Zorro Gris y El Cincel Plateado han acordado no meterse en los asuntos del otro, y el acuerdo se mantiene.
+Al frente de El Cincel Plateado, un gremio de gente de oficio, está Merrin Gerrane, armera. Quiere recuperar las herramientas embargadas por una vieja deuda. Se le escucha en casi todas las calles. El Cetro Fiel y El Cincel Plateado hicieron frente a una misma amenaza y todavía recuerdan la fecha.
 
-La Moneda Blanca es una compañía de mercaderes que dirige Malric Sernmar, banquero. Pocos se atreven a plantarle cara. Su objetivo declarado es ver a uno de los suyos en el cuerpo que manda en el mercado.
+La Moneda Blanca es una compañía de mercaderes que dirige Malric Sernmar, banquero. No es la voz más fuerte ni la más débil. Su objetivo declarado es ver a uno de los suyos en el cuerpo que manda en el mercado.
 
-Aurelo Calvern, posadero, dirige El Zorro Gris, una banda criminal. Por ahora trabaja para sacar a uno de los suyos del calabozo antes del juicio. Entre los suyos está Liora Tarnmoor. Es una de las voces más fuertes del lugar.
+Herrin Casvane, herbolaria, dirige El Cetro Fiel, un partido de la corte. Por ahora trabaja para hacerse con el cobro de los impuestos de una provincia. Entre los suyos están Gerrin Halbrek y Liora Tarnmoor. Se le oye de vez en cuando y pocas veces se le obedece.
 
-Al frente de El Cetro Fiel, un partido de la corte, está Herrin Casvane, herbolaria. Cuenta con Gerrin Halbrek y Liora Tarnmoor entre sus miembros. Quiere hacerse con el cobro de los impuestos de una provincia. Se lo escucha en casi todas las calles.
-
-Hay lazos entre vecinos que todo el mundo conoce. Aurelo Calvern y Malric Sernmar se enemistaron por un libro prestado que nunca volvió. Gerrin Halbrek respondió por Vanrel Varravin cuando llegó sin nada, y se lo recuerda de vez en cuando. Herrin Casvane salió en defensa de Kendric Adlerin cuando nadie más lo hacía, y él ha devuelto el favor más de una vez. Liora Tarnmoor y Merrin Gerrane se disputan la misma clientela y lo han dicho en público. Aurelo Calvern perdió una apuesta con Kendric Adlerin y va pagando un poco cada mes.
+Hay lazos entre vecinos que todo el mundo conoce. Aurelo Calvern todavía cruza la calle para no encontrarse con Vanrel Varravin, veinte años después. La pelea entre Gerrin Halbrek y Herrin Casvane empezó como una broma en una boda y ya no tiene nombre. Liora Tarnmoor y Malric Sernmar fueron socios, y no se habla de cómo acabó. Culparon a Malric Sernmar de un incendio que Vanrel Varravin pudo evitar.
 
 RUMORES:
 1. Cada semana se enciende una vela en la Catedral de la Lluvia Paciente por una persona que nadie de la congregación ha oído nombrar jamás, y nunca la enciende la misma mano.
@@ -300,17 +297,15 @@ SECRETOS:
 FACCIONES EN ACCIÓN:
 - El Libro Rojo: actúa negando los ritos a quienes desafían a la orden. Influencia 4 de 5.
 - El Muro Callado: actúa adiestrando gratis a los jóvenes del lugar. Influencia 3 de 5.
-- El Cincel Plateado: actúa untando a quien controla pesos y medidas. Influencia 5 de 5.
-- La Moneda Blanca: actúa comprando las deudas de un rival y guardándolas. Influencia 4 de 5.
-- El Zorro Gris: actúa vendiendo silencio a quienes ha visto hacer algo. Influencia 4 de 5.
-- El Cetro Fiel: actúa manteniendo al soberano entretenido y bien informado. Influencia 4 de 5.
+- El Cincel Plateado: actúa untando a quien controla pesos y medidas. Influencia 4 de 5.
+- La Moneda Blanca: actúa comprando las deudas de un rival y guardándolas. Influencia 3 de 5.
+- El Zorro Gris (oculta: una banda criminal), dirigida por Aurelo Calvern con Liora Tarnmoor. Quiere quedarse con el dinero de la protección de los puestos del mercado. Actúa vendiendo silencio a quienes ha visto hacer algo. Influencia 5 de 5.
+- El Cetro Fiel: actúa manteniendo al soberano entretenido y bien informado. Influencia 2 de 5.
 
 RELACIONES SECRETAS:
-- Deuda: El Muro Callado pidió mucho dinero prestado a El Libro Rojo en un mal año y aún sigue pagando.
-- Alianza: El Cetro Fiel y El Cincel Plateado se reparten el lugar y lo llaman orden.
-- Alianza: El Zorro Gris y La Moneda Blanca hicieron frente a una misma amenaza y todavía recuerdan la fecha.
-- Chantaje: Aurelo Calvern rompió una vez un juramento, y Gerrin Halbrek es la única persona que puede probarlo.
-- Viejo rencor: Quienes fundaron El Muro Callado y El Cincel Plateado se enemistaron, y la enemistad les ha sobrevivido.
-- Rivalidad: Gerrin Halbrek cree que Kendric Adlerin debería haberse ido del lugar hace tiempo, y el sentimiento es mutuo.
+- Alianza: El Zorro Gris y La Moneda Blanca tienen un rival en común, y un rival común hace amistades rápidas.
+- Deuda: Merrin Gerrane prestó un caballo y un carro a Kendric Adlerin el peor día del año, y el favor sigue sin saldarse.
+- Alianza: El Cetro Fiel y El Zorro Gris se sientan a la misma mesa cuando hay algo que repartir.
+- Chantaje: Gerrin Halbrek guardó la nota que Aurelo Calvern escribió con rabia y la saca a relucir cuando una votación anda reñida.
 
 ==========================================================================================

@@ -22,6 +22,7 @@ KIND_WEIGHT = {
     "alliance": 3.0, "debt": 3.0, "rivalry": 3.0, "old_grudge": 2.0, "loyalty": 2.0,
     "love": 1.2, "blackmail": 1.0, "shared_secret": 1.0,
 }  # fmt: skip
+HOSTILE_KINDS = ("rivalry", "old_grudge", "blackmail")
 ADULT = 18
 PERSON, FACTION = "person", "faction"
 
@@ -117,6 +118,9 @@ class _Builder:
         kinds = [k for k in KIND_WEIGHT if "ff" in PAIRS[k]]
         if theme_of(f) != theme_of(g):
             kinds.remove("rivalry")
+        if {f.leader, *f.members} & {g.leader, *g.members}:
+            # nobody belongs to two groups that are at odds
+            kinds = [k for k in kinds if k not in HOSTILE_KINDS]
         return kinds
 
     def link_factions(self, f: Faction, g: Faction) -> bool:

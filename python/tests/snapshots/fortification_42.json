@@ -560,8 +560,8 @@
         "target_type": "person",
         "kind": "loyalty",
         "reason": {
-          "en": "Roderic Radbrake has served Talbor Malvane for many years and cannot imagine serving anyone else.",
-          "es": "Roderic Radbrake lleva muchos años al servicio de Talbor Malvane y no concibe servir a nadie más."
+          "en": "Roderic Radbrake has been on Talbor Malvane's side for many years and cannot imagine taking another.",
+          "es": "Roderic Radbrake lleva muchos años del lado de Talbor Malvane y no concibe estar en otro."
         },
         "known": false
       }

@@ -400,8 +400,7 @@ settlement with no key characters has no factions.
   scholars, popular movement, plus one typical of the type (farmers, caravan hands, veterans,
   household, burghers, court). Each has a predicate on labels of the tables
   (`society_factions.eligible`). Criminal groups follow the crime rate (none at the lowest, one at
-  the highest) and are hidden unless the data shows them (`Criminal/Underworld` leadership, a
-  Thieves Den). A goal is something to win or lose soon; a public faction states only goals it
+  the highest) and are hidden unless they rule (`Criminal/Underworld` leadership). A goal is something to win or lose soon; a public faction states only goals it
   would say aloud (`faction_goals.PRIVATE`).
 - `Relation`: `source`, `source_type`, `target`, `target_type` (`person` or `faction`), `kind`
   (alliance, debt, rivalry, love, blackmail, loyalty, old grudge, shared secret), `reason`

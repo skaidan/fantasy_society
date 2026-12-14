@@ -172,7 +172,7 @@ FACCIONES
     - La Llave Gris (compañía de mercaderes; influencia 4 de 5): dirige Fabrel Ulbrek
       Miembros: Ulrica Roslane, Sabrel Arbrek
       Objetivo: ver a uno de los suyos en el cuerpo que manda en el mercado
-    - El Adoquín Plateado (liga de burgueses; influencia 4 de 5): dirige Dalmar Bolverin
+    - El Adoquín Plateado (liga de burgueses; influencia 3 de 5): dirige Dalmar Bolverin
       Miembros: Pelira Ostmar, Lorcan Quarrel
       Objetivo: reunir una colecta para las familias arruinadas por el último incendio
 
@@ -257,7 +257,7 @@ Calder Embrel, sacerdote principal, dirige La Estrella Callada, una orden religi
 
 Al frente de La Llave Gris, una compañía de mercaderes, está Fabrel Ulbrek, oligarca. Entre los suyos están Ulrica Roslane y Sabrel Arbrek. Quiere ver a uno de los suyos en el cuerpo que manda en el mercado. Se la escucha en casi todas las calles. La Llave Gris acusa a El Adoquín Plateado de hacer trampas y El Adoquín Plateado acusa a La Llave Gris de mentir; las dos partes tienen algo de razón.
 
-El Adoquín Plateado es una liga de burgueses que dirige Dalmar Bolverin, herbolario. Pocos se atreven a plantarle cara. Su objetivo declarado es reunir una colecta para las familias arruinadas por el último incendio. Cuenta con Pelira Ostmar y Lorcan Quarrel entre sus miembros.
+El Adoquín Plateado es una liga de burgueses que dirige Dalmar Bolverin, herbolario. No es la voz más fuerte ni la más débil. Su objetivo declarado es reunir una colecta para las familias arruinadas por el último incendio. Cuenta con Pelira Ostmar y Lorcan Quarrel entre sus miembros.
 
 Hay lazos entre vecinos que todo el mundo conoce. Lorcan Quarrel está en deuda de honor con Ulrica Roslane por una mentira que ella dijo una vez en su favor.
 
@@ -286,11 +286,11 @@ FACCIONES EN ACCIÓN:
 - El Portón Negro: actúa recorriendo las mismas calles a horas distintas. Influencia 4 de 5.
 - La Estrella Callada: actúa negando los ritos a quienes desafían a la orden. Influencia 5 de 5.
 - La Llave Gris: actúa repartiendo beneficios con quien se compromete por un año. Influencia 4 de 5.
-- El Adoquín Plateado: actúa organizando por su cuenta las rondas de vecinos. Influencia 4 de 5.
+- El Adoquín Plateado: actúa organizando por su cuenta las rondas de vecinos. Influencia 3 de 5.
 
 RELACIONES SECRETAS:
 - Chantaje: Dalmar Bolverin sabe lo que hizo Sabrel Arbrek una noche de hace años y se lo recuerda cada vez que necesita un favor.
 - Chantaje: Calder Embrel guardó la nota que Aurelo Bevmoor escribió con rabia y la saca a relucir cuando una votación anda reñida.
-- Chantaje: Lucenne Talbrek guarda una carta de puño y letra de Fabrel Ulbrek que ella pagaría muy caro por ver quemada.
+- Chantaje: Fabrel Ulbrek pagaría muy caro por una carta de su puño y letra que Lucenne Talbrek guarda bajo llave.
 
 ==========================================================================================

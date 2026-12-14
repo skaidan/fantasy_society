@@ -179,25 +179,24 @@ FACTIONS
       Aim: collect the tithes that are three years overdue
     - The Quiet Wall (circle of the guard; influence 3 of 5): led by Vanrel Varravin
       Aim: stop the thefts that began this season
-    - The Silver Chisel (guild of craftsfolk; influence 5 of 5): led by Merrin Gerrane
+    - The Silver Chisel (guild of craftsfolk; influence 4 of 5): led by Merrin Gerrane
       Aim: recover the tools that were seized for an old debt
-    - The White Coin (company of merchants; influence 4 of 5): led by Malric Sernmar
+    - The White Coin (company of merchants; influence 3 of 5): led by Malric Sernmar
       Aim: see one of its own named to the body that rules the market
-    - The Grey Fox (band of criminals; influence 4 of 5): led by Aurelo Calvern
-      Members: Liora Tarnmoor
-      Aim: get one of its own out of the cells before the trial
-    - The Faithful Sceptre (party of the court; influence 4 of 5): led by Herrin Casvane
+    - The Faithful Sceptre (party of the court; influence 2 of 5): led by Herrin Casvane
       Members: Gerrin Halbrek, Liora Tarnmoor
       Aim: take over the collection of the realm's taxes in one province
 
 KNOWN BONDS
 ------------------------------------------------------------------------------------------
-    - Old grudge: Aurelo Calvern - Malric Sernmar
-    - Debt: Vanrel Varravin > Gerrin Halbrek
-    - Alliance: Herrin Casvane - Kendric Adlerin
-    - Rivalry: Liora Tarnmoor - Merrin Gerrane
-    - Alliance: The Grey Fox - The Silver Chisel
-    - Debt: Aurelo Calvern > Kendric Adlerin
+    - Debt: The Quiet Wall > The Red Book
+    - Alliance: The Faithful Sceptre - The Silver Chisel
+    - Old grudge: Aurelo Calvern - Vanrel Varravin
+    - Rivalry: Gerrin Halbrek - Herrin Casvane
+    - Old grudge: Liora Tarnmoor - Malric Sernmar
+    - Debt: The Quiet Wall > The Silver Chisel
+    - Alliance: The Red Book - The Silver Chisel
+    - Old grudge: Malric Sernmar - Vanrel Varravin
 
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
@@ -263,19 +262,17 @@ Aurelo Calvern, a man in his late thirties, is the innkeeper of The Weary Wagon.
 Liora Tarnmoor runs The Wandering Cauldron as a mage, and is 69 years old. She is someone who opens the door before anyone has knocked. She is determined to write down everything she has seen. Her people, the Tarnmoor family, are merchants. At home she has her brother.
 
 FACTIONS:
-The Red Book is a religious order, led by Kendric Adlerin, a prelate. Little is decided here without hearing it. Its declared aim is to collect the tithes that are three years overdue.
+The Red Book is a religious order, led by Kendric Adlerin, a prelate. Little is decided here without hearing it. Its declared aim is to collect the tithes that are three years overdue. The Red Book supplied The Quiet Wall on credit through a hard winter. The Red Book and The Silver Chisel need each other to get anything past those who say no.
 
-Vanrel Varravin, a garrison general, leads The Quiet Wall, a circle of the guard. For now it is working to stop the thefts that began this season. It carries some weight in the settlement.
+Vanrel Varravin, a garrison general, leads The Quiet Wall, a circle of the guard. For now it is working to stop the thefts that began this season. It carries some weight in the settlement. The Quiet Wall pays The Silver Chisel a share every year and calls it a gift.
 
-The Silver Chisel, a guild of craftsfolk, is headed by Merrin Gerrane, an armorer. It wants to recover the tools that were seized for an old debt. It has the last word on most things that matter. The Grey Fox and The Silver Chisel have agreed not to meddle in each other's business, and the agreement has held.
+The Silver Chisel, a guild of craftsfolk, is headed by Merrin Gerrane, an armorer. It wants to recover the tools that were seized for an old debt. It is listened to in most of the streets. The Faithful Sceptre and The Silver Chisel once faced the same threat and still keep the date.
 
-The White Coin is a company of merchants, led by Malric Sernmar, a banker. Few dare to cross it openly. Its declared aim is to see one of its own named to the body that rules the market.
+The White Coin is a company of merchants, led by Malric Sernmar, a banker. It is neither the loudest voice nor the quietest. Its declared aim is to see one of its own named to the body that rules the market.
 
-Aurelo Calvern, an innkeeper, leads The Grey Fox, a band of criminals. For now it is working to get one of its own out of the cells before the trial. Liora Tarnmoor is one of its people. It is one of the strongest voices in the settlement.
+Herrin Casvane, a herbalist, leads The Faithful Sceptre, a party of the court. For now it is working to take over the collection of the realm's taxes in one province. Among its people are Gerrin Halbrek and Liora Tarnmoor. It is heard now and then, and seldom obeyed.
 
-The Faithful Sceptre, a party of the court, is headed by Herrin Casvane, a herbalist. It counts Gerrin Halbrek and Liora Tarnmoor among its members. It wants to take over the collection of the realm's taxes in one province. It is listened to in most of the streets.
-
-Some ties between neighbours are common knowledge. Aurelo Calvern and Malric Sernmar fell out over a borrowed book that never came back. Gerrin Halbrek vouched for Vanrel Varravin when she arrived with nothing, and mentions it now and then. Herrin Casvane spoke up for Kendric Adlerin when nobody else would, and he has returned the favour more than once. Liora Tarnmoor and Merrin Gerrane want the same customers and have said so in public. Aurelo Calvern lost a wager to Kendric Adlerin and pays a little every month.
+Some ties between neighbours are common knowledge. Aurelo Calvern still crosses the street to avoid Vanrel Varravin, after twenty years. The quarrel of Gerrin Halbrek and Herrin Casvane began as a joke at a wedding and no longer has a name. Liora Tarnmoor and Malric Sernmar were partners once, and how it ended is not discussed. Malric Sernmar was blamed for a fire that Vanrel Varravin could have prevented.
 
 RUMOURS:
 1. Every week a candle is lit at the Cathedral of the Patient Rain for a person nobody in the congregation has ever heard of, and never by the same hand.
@@ -300,17 +297,15 @@ SECRETS:
 FACTIONS AT WORK:
 - The Red Book: works by refusing the rites to those who defy the order. Influence 4 of 5.
 - The Quiet Wall: works by training the young men of the settlement for nothing. Influence 3 of 5.
-- The Silver Chisel: works by slipping a coin to whoever checks the weights and measures. Influence 5 of 5.
-- The White Coin: works by buying a rival's debts and holding them. Influence 4 of 5.
-- The Grey Fox: works by selling silence to the people it has seen. Influence 4 of 5.
-- The Faithful Sceptre: works by keeping the sovereign amused and well informed. Influence 4 of 5.
+- The Silver Chisel: works by slipping a coin to whoever checks the weights and measures. Influence 4 of 5.
+- The White Coin: works by buying a rival's debts and holding them. Influence 3 of 5.
+- The Grey Fox (hidden: a band of criminals), led by Aurelo Calvern with Liora Tarnmoor. It wants to take the protection money of the market stalls. It works by selling silence to the people it has seen. Influence 5 of 5.
+- The Faithful Sceptre: works by keeping the sovereign amused and well informed. Influence 2 of 5.
 
 SECRET RELATIONS:
-- Debt: The Quiet Wall borrowed heavily from The Red Book in a bad year and is still paying.
-- Alliance: The Faithful Sceptre and The Silver Chisel divide the settlement between them and call it order.
-- Alliance: The Grey Fox and The White Coin once faced the same threat and still keep the date.
-- Blackmail: Aurelo Calvern once broke an oath, and Gerrin Halbrek is the only one who can prove it.
-- Old grudge: The founders of The Quiet Wall and The Silver Chisel fell out, and the quarrel has outlived them.
-- Rivalry: Gerrin Halbrek thinks Kendric Adlerin should have left the settlement long ago, and the feeling is mutual.
+- Alliance: The Grey Fox and The White Coin have a rival in common, and a common rival makes quick friends.
+- Debt: Merrin Gerrane lent Kendric Adlerin a horse and a cart on the worst day of the year, and the favour has not been settled.
+- Alliance: The Faithful Sceptre and The Grey Fox sit at the same table whenever something is to be shared out.
+- Blackmail: Gerrin Halbrek kept the note that Aurelo Calvern wrote in anger and brings it out when a vote is close.
 
 ==========================================================================================

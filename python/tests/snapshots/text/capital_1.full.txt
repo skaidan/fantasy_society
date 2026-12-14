@@ -183,25 +183,21 @@ FACTIONS
       Aim: collect the tithes that are three years overdue
     - The Silver Purse (company of merchants; influence 4 of 5): led by Rolan Abrimar
       Aim: have the tolls lowered for its own caravans
-    - The Golden Anvil (guild of craftsfolk; influence 4 of 5): led by Kerrin Denholt
+    - The Golden Anvil (guild of craftsfolk; influence 3 of 5): led by Kerrin Denholt
       Members: Rurik Albrane
       Aim: recover the tools that were seized for an old debt
-    - The Patient Fox (band of criminals; influence 2 of 5): led by Verran Evermar
-      Members: Rurik Albrane
-      Aim: get one of its own out of the cells before the trial
     - The Quiet Swan (party of the court; influence 5 of 5): led by Renelle Lorrik
       Aim: take over the collection of the realm's taxes in one province
-    - The Patient Fountain (league of burghers; influence 4 of 5): led by Fenna Orlbrek
+    - The Patient Fountain (league of burghers; influence 3 of 5): led by Fenna Orlbrek
       Aim: cut the taxes that fall on the workshops
 
 KNOWN BONDS
 ------------------------------------------------------------------------------------------
-    - Debt: The Patient Fox > The Grey Candle
+    - Alliance: The Golden Anvil - The Silver Purse
+    - Rivalry: The Patient Fountain - The Quiet Swan
+    - Alliance: Renelle Lorrik - Rolan Abrimar
+    - Debt: Kerrin Denholt > Fenna Orlbrek
     - Alliance: The Patient Fountain - The Silver Purse
-    - Rivalry: The Golden Anvil - The Quiet Swan
-    - Debt: Kerrin Denholt > Alenne Zelbrek
-    - Alliance: The Grey Candle - Verran Evermar
-    - Debt: Rolan Abrimar > Renelle Lorrik
 
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
@@ -267,19 +263,17 @@ Fenna Orlbrek, a woman in her mid-thirties, is the alchemist of The Wandering St
 Verran Evermar runs The Last Heron as an innkeeper, and is 41 years old. He is someone who has a laugh that can be heard from very far away. He is determined to settle the one account that has stayed open for years. His people, the Evermar family, are craftsfolk. At home he has two children.
 
 FACTIONS:
-The Grey Candle is a religious order, led by Alenne Zelbrek, a senior priestess. Little is decided here without hearing it. Its declared aim is to collect the tithes that are three years overdue. The Patient Fox owes The Grey Candle favours from the time it was weak, and The Grey Candle has a long memory. The Grey Candle backs Verran Evermar in every vote, and he does not forget whose voice that is.
+The Grey Candle is a religious order, led by Alenne Zelbrek, a senior priestess. Little is decided here without hearing it. Its declared aim is to collect the tithes that are three years overdue.
 
-Rolan Abrimar, a tinker, leads The Silver Purse, a company of merchants. For now it is working to have the tolls lowered for its own caravans. It is one of the strongest voices in the settlement. The Patient Fountain and The Silver Purse have agreed not to meddle in each other's business, and the agreement has held.
+Rolan Abrimar, a tinker, leads The Silver Purse, a company of merchants. For now it is working to have the tolls lowered for its own caravans. It is one of the strongest voices in the settlement. The Golden Anvil and The Silver Purse have a rival in common, and a common rival makes quick friends. The Patient Fountain and The Silver Purse once faced the same threat and still keep the date.
 
-The Golden Anvil, a guild of craftsfolk, is headed by Kerrin Denholt, a smith. Rurik Albrane is one of its people. It wants to recover the tools that were seized for an old debt. It is listened to in most of the streets. Members of The Golden Anvil and The Quiet Swan cross the street rather than greet each other.
+The Golden Anvil, a guild of craftsfolk, is headed by Kerrin Denholt, a smith. Rurik Albrane is one of its people. It wants to recover the tools that were seized for an old debt. Anyone who wants to be heard here takes its opinion into account.
 
-The Patient Fox is a band of criminals, led by Verran Evermar, an innkeeper. It is small, but it is not ignored. Its declared aim is to get one of its own out of the cells before the trial. It counts Rurik Albrane among its members.
+The Quiet Swan is a party of the court, led by Renelle Lorrik, a constitutional queen. Nothing of weight is decided here against its will. Its declared aim is to take over the collection of the realm's taxes in one province. The Patient Fountain and The Quiet Swan go after the same people, and each sees the other as the obstacle.
 
-Renelle Lorrik, a constitutional queen, leads The Quiet Swan, a party of the court. For now it is working to take over the collection of the realm's taxes in one province. For now, no voice in the settlement is louder than its own.
+Fenna Orlbrek, an alchemist, leads The Patient Fountain, a league of burghers. For now it is working to cut the taxes that fall on the workshops. It has enough weight to tip a close decision.
 
-The Patient Fountain, a league of burghers, is headed by Fenna Orlbrek, an alchemist. It wants to cut the taxes that fall on the workshops. Few dare to cross it openly.
-
-Some ties between neighbours are common knowledge. Kerrin Denholt borrowed from Alenne Zelbrek the money to start out and has not yet finished paying it back. Rolan Abrimar owes Renelle Lorrik a debt of honour for a lie that she once told on his behalf.
+Some ties between neighbours are common knowledge. Renelle Lorrik and Rolan Abrimar share out work that neither could carry alone, and each speaks well of the other. Fenna Orlbrek vouched for Kerrin Denholt when he arrived with nothing, and mentions it now and then.
 
 RUMOURS:
 1. The rings left in the dish at The Wandering Star have begun to vanish one by one, and everyone who left one dreams of the same door.
@@ -304,13 +298,15 @@ SECRETS:
 FACTIONS AT WORK:
 - The Grey Candle: works by refusing the rites to those who defy the order. Influence 4 of 5.
 - The Silver Purse: works by trading only through its own trusted agents. Influence 4 of 5.
-- The Golden Anvil: works by slipping a coin to whoever checks the weights and measures. Influence 4 of 5.
-- The Patient Fox: works by lending money at an interest nobody can pay. Influence 2 of 5.
+- The Golden Anvil: works by slipping a coin to whoever checks the weights and measures. Influence 3 of 5.
+- The Patient Fox (hidden: a band of criminals), led by Verran Evermar with Rurik Albrane. It wants to take the protection money of the market stalls. It works by lending money at an interest nobody can pay. Influence 2 of 5.
 - The Quiet Swan: works by granting pensions that must be earned again each year. Influence 5 of 5.
-- The Patient Fountain: works by petitioning in the same words every month. Influence 4 of 5.
+- The Patient Fountain: works by petitioning in the same words every month. Influence 3 of 5.
 
 SECRET RELATIONS:
-- Shared secret: Fenna Orlbrek and Renelle Lorrik were the only ones present at an event that nobody has ever explained.
-- Debt: Ferran Prestmar lost a wager to Rurik Albrane and pays a little every month.
+- Rivalry: Members of The Grey Candle and The Patient Fox cross the street rather than greet each other.
+- Shared secret: Verran Evermar knows what Ferran Prestmar knows, and the other way round, and they greet each other very politely.
+- Debt: Rurik Albrane owes Alenne Zelbrek a large sum from a venture that went wrong, and both pretend it is small.
+- Alliance: The Golden Anvil and The Grey Candle have agreed not to meddle in each other's business, and the agreement has held.
 
 ==========================================================================================

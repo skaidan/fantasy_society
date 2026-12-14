@@ -60,19 +60,17 @@ Fenna Orlbrek, una mujer de unos treinta y cinco, es la alquimista de La Estrell
 Verran Evermar tiene 41 años y lleva La Garza Última como posadero. Es alguien que tiene una carcajada que se oye desde muy lejos. Se ha propuesto cerrar la única cuenta que lleva años abierta. Los Evermar, su familia, son gente de oficio. En su casa tiene a dos hijos.
 
 FACCIONES:
-La Vela Gris es una orden religiosa que dirige Alenne Zelbrek, sacerdotisa principal. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es cobrar los diezmos atrasados desde hace tres años. El Zorro Paciente debe favores a La Vela Gris de cuando era débil, y La Vela Gris tiene buena memoria. La Vela Gris apoya a Verran Evermar en cada votación, y él no olvida de quién es esa voz.
+La Vela Gris es una orden religiosa que dirige Alenne Zelbrek, sacerdotisa principal. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es cobrar los diezmos atrasados desde hace tres años.
 
-Rolan Abrimar, calderero, dirige La Bolsa Plateada, una compañía de mercaderes. Por ahora trabaja para que bajen los peajes para sus caravanas. Es una de las voces más fuertes del lugar. La Fuente Paciente y La Bolsa Plateada han acordado no meterse en los asuntos del otro, y el acuerdo se mantiene.
+Rolan Abrimar, calderero, dirige La Bolsa Plateada, una compañía de mercaderes. Por ahora trabaja para que bajen los peajes para sus caravanas. Es una de las voces más fuertes del lugar. El Yunque Dorado y La Bolsa Plateada tienen un rival en común, y un rival común hace amistades rápidas. La Fuente Paciente y La Bolsa Plateada hicieron frente a una misma amenaza y todavía recuerdan la fecha.
 
-Al frente de El Yunque Dorado, un gremio de gente de oficio, está Kerrin Denholt, herrero. Entre los suyos está Rurik Albrane. Quiere recuperar las herramientas embargadas por una vieja deuda. Se lo escucha en casi todas las calles. Los miembros de El Yunque Dorado y de El Cisne Callado cruzan la calle antes que saludarse.
+Al frente de El Yunque Dorado, un gremio de gente de oficio, está Kerrin Denholt, herrero. Entre los suyos está Rurik Albrane. Quiere recuperar las herramientas embargadas por una vieja deuda. Quien quiere hacerse oír aquí suele tener en cuenta su opinión.
 
-El Zorro Paciente es una banda criminal que dirige Verran Evermar, posadero. Es pequeña, pero no pasa inadvertida. Su objetivo declarado es sacar a uno de los suyos del calabozo antes del juicio. Cuenta con Rurik Albrane entre sus miembros.
+El Cisne Callado es un partido de la corte que dirige Renelle Lorrik, reina constitucional. Nada importante se decide aquí contra su voluntad. Su objetivo declarado es hacerse con el cobro de los impuestos de una provincia. La Fuente Paciente y El Cisne Callado van detrás de la misma gente, y cada bando ve en el otro el estorbo.
 
-Renelle Lorrik, reina constitucional, dirige El Cisne Callado, un partido de la corte. Por ahora trabaja para hacerse con el cobro de los impuestos de una provincia. Por ahora, ninguna voz del lugar suena más fuerte que la suya.
+Fenna Orlbrek, alquimista, dirige La Fuente Paciente, una liga de burgueses. Por ahora trabaja para reducir los impuestos que pesan sobre los talleres. Pesa lo bastante para inclinar una decisión reñida.
 
-Al frente de La Fuente Paciente, una liga de burgueses, está Fenna Orlbrek, alquimista. Quiere reducir los impuestos que pesan sobre los talleres. Pocos se atreven a plantarle cara.
-
-Hay lazos entre vecinos que todo el mundo conoce. Kerrin Denholt pidió prestado a Alenne Zelbrek el dinero para empezar y aún no ha acabado de devolverlo. Rolan Abrimar está en deuda de honor con Renelle Lorrik por una mentira que ella dijo una vez en su favor.
+Hay lazos entre vecinos que todo el mundo conoce. Renelle Lorrik y Rolan Abrimar se reparten un trabajo que ninguno podría con él solo, y cada cual habla bien del otro. Fenna Orlbrek respondió por Kerrin Denholt cuando llegó sin nada, y se lo recuerda de vez en cuando.
 
 RUMORES:
 1. Los anillos que se dejan en el cuenco de La Estrella Errante han empezado a desaparecer uno a uno, y todos los que dejaron uno sueñan con la misma puerta.
@@ -97,11 +95,13 @@ SECRETOS:
 FACCIONES EN ACCIÓN:
 - La Vela Gris: actúa negando los ritos a quienes desafían a la orden. Influencia 4 de 5.
 - La Bolsa Plateada: actúa comerciando solo a través de sus propios agentes de confianza. Influencia 4 de 5.
-- El Yunque Dorado: actúa untando a quien controla pesos y medidas. Influencia 4 de 5.
-- El Zorro Paciente: actúa prestando dinero a un interés que nadie puede pagar. Influencia 2 de 5.
+- El Yunque Dorado: actúa untando a quien controla pesos y medidas. Influencia 3 de 5.
+- El Zorro Paciente (oculta: una banda criminal), dirigida por Verran Evermar con Rurik Albrane. Quiere quedarse con el dinero de la protección de los puestos del mercado. Actúa prestando dinero a un interés que nadie puede pagar. Influencia 2 de 5.
 - El Cisne Callado: actúa concediendo pensiones que hay que volver a ganar cada año. Influencia 5 de 5.
-- La Fuente Paciente: actúa presentando cada mes la misma petición con las mismas palabras. Influencia 4 de 5.
+- La Fuente Paciente: actúa presentando cada mes la misma petición con las mismas palabras. Influencia 3 de 5.
 
 RELACIONES SECRETAS:
-- Secreto compartido: Fenna Orlbrek y Renelle Lorrik fueron los únicos presentes en un suceso que nunca se ha explicado.
-- Deuda: Ferran Prestmar perdió una apuesta con Rurik Albrane y va pagando un poco cada mes.
+- Rivalidad: Los miembros de La Vela Gris y de El Zorro Paciente cruzan la calle antes que saludarse.
+- Secreto compartido: Verran Evermar sabe lo que sabe Ferran Prestmar, y al revés, y se saludan con mucha educación.
+- Deuda: Rurik Albrane debe a Alenne Zelbrek una suma considerable de un negocio que salió mal, y ambos fingen que es poca cosa.
+- Alianza: El Yunque Dorado y La Vela Gris han acordado no meterse en los asuntos del otro, y el acuerdo se mantiene.
