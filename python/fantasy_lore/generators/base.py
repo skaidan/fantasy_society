@@ -13,6 +13,7 @@ from ..names import generate_name
 from ..places import HEADING, choose_places, place_paragraphs
 from ..profile_rules import apply_profile
 from ..society import build_society
+from ..society_factions import add_factions
 from ..society_lore import people_section
 
 
@@ -66,6 +67,8 @@ class SettlementGenerator(ABC):
             profile.population if profile is not None else None,
             frozenset(h.key for h in self.settlement.hooks),
         )
+        # Factions and relations only read the people: step 1 stays as it was
+        add_factions(self.settlement)
         lore = LocalizedText(en=self._lore_en(), es=self._lore_es())
         self.settlement.lore = with_rumours(lore, self.settlement.hooks)
 
