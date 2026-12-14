@@ -1,0 +1,115 @@
+"""The building blocks of the hook catalogue: conditions, variants and templates.
+
+A template is available for a settlement only when every condition holds. A condition
+compares table labels (``Entry.label``) or the items of a list, never description text, so the
+tests can check each label against its table. Hooks that need more than labels (the districts,
+the number of regions) give a ``check`` function instead. The catalogue modules write every
+rumour and truth in English and Spanish side by side.
+"""
+
+from collections.abc import Callable
+from dataclasses import dataclass
+from random import Random
+
+from .i18n import Language
+from .models import Entry, Settlement, SettlementType
+
+ALL = frozenset(SettlementType)
+
+# Slots filled when a hook is rendered: language -> name -> text
+Slots = dict[Language, dict[str, str]]
+
+
+@dataclass(frozen=True)
+class Cond:
+    """Holds when the label of a field (or an item of a list field) is one of ``labels``.
+
+    With ``labels`` empty it holds when the list field has any item. ``fields`` are alternatives:
+    the condition holds if any of them matches (an inn can be listed as a shop or a service).
+    """
+
+    fields: tuple[str, ...]
+    labels: frozenset[str] = frozenset()
+
+    def matching_fields(self, settlement: Settlement) -> set[str]:
+        return {f for f in self.fields if self._holds(_values(settlement, f))}
+
+    def _holds(self, values: list[str]) -> bool:
+        return any(v in self.labels for v in values) if self.labels else bool(values)
+
+
+def _values(settlement: Settlement, name: str) -> list[str]:
+    """Labels of an entry field, or the items of a list field (adversities by kind)."""
+    holder = settlement if hasattr(settlement, name) else settlement.details
+    value = getattr(holder, name, None)
+    if isinstance(value, Entry):
+        return [value.label] if value.label else []
+    if isinstance(value, list):
+        if name == "adversities":
+            return [item.partition(" - ")[0] for item in value]
+        return [str(item) for item in value]
+    return []
+
+
+def when(*fields: str, labels: tuple[str, ...] = ()) -> Cond:
+    """Condition on one field, or on any of several (``when("shops", "services", labels=...)``)."""
+    return Cond(tuple(fields), frozenset(labels))
+
+
+@dataclass(frozen=True)
+class Variant:
+    """One rumour and its truth, each as an (English, Spanish) pair."""
+
+    rumour: tuple[str, str]
+    truth: tuple[str, str]
+
+
+@dataclass(frozen=True)
+class HookTemplate:
+    """A hook of the catalogue; ``sources`` is empty for a general one."""
+
+    key: str
+    types: frozenset[SettlementType]
+    variants: tuple[Variant, ...]
+    when: tuple[Cond, ...] = ()
+    sources: tuple[str, ...] = ()
+    check: Callable[[Settlement], bool] | None = None
+    slots: Callable[[Settlement, Random], Slots] | None = None
+
+    def matched_sources(self, settlement: Settlement) -> list[str] | None:
+        """The source fields that make it available, or ``None`` when it is not available."""
+        if settlement.settlement_type not in self.types:
+            return None
+        matched: set[str] = set()
+        for cond in self.when:
+            found = cond.matching_fields(settlement)
+            if not found:
+                return None
+            matched |= found
+        if self.check is not None and not self.check(settlement):
+            return None
+        return [f for f in self.sources if f in matched or self.check is not None]
+
+
+def hook(
+    key: str,
+    types: frozenset[SettlementType],
+    *variants: Variant,
+    when: tuple[Cond, ...] = (),
+    sources: tuple[str, ...] | None = None,
+    check: Callable[[Settlement], bool] | None = None,
+    slots: Callable[[Settlement, Random], Slots] | None = None,
+) -> HookTemplate:
+    """A template; its sources default to the fields of its conditions, in order."""
+    if sources is None:
+        sources = tuple(dict.fromkeys(f for cond in when for f in cond.fields))
+    return HookTemplate(key, types, variants, when, sources, check, slots)
+
+
+def kinds(*members: SettlementType) -> frozenset[SettlementType]:
+    return frozenset(members)
+
+
+def say(rumour_en: str, rumour_es: str, truth_en: str, truth_es: str) -> Variant:
+    """A variant written as rumour EN, rumour ES, truth EN, truth ES."""
+    return Variant((rumour_en, rumour_es), (truth_en, truth_es))

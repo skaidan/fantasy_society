@@ -112,7 +112,37 @@
     "adversities_count": 1
   },
   "lore": {
-    "en": "Village: Ildrenwood\n\nLOCATION: Forest - Woodland resources\nAGE: Recent\nSPECIALTY: Crafting - Artisan goods\n\nThis tiny village lives mostly from crafts and produces artisan goods.\nThe community is diverse and brings together many different backgrounds. Houses stand far apart from one another.\nMost people live in destitution. The villagers are hostile and suspicious of outsiders.\n\nThe village has suffered 1 adversity: a moderate incursion, an external attack.\n\nCOMMUNITY:\n- Visitor Flow: Very Low - Remote isolation\n- Leadership: Charismatic leader\n- Law Enforcement: Local watch\n- Crime Rate: Low - Infrequent crime\n- Population Wealth: Impoverished\n- Community Attitude: Hostile - Suspicious of outsiders\n\nESTABLISHMENTS:\nShops: Healer, Tailor\nServices: Miller\nWorship: Altar\n\nNOTABLE PLACES:\nA tailor's shop goes by the name of The Proud Spindle. The maker will not take a commission without first being told who it is for and what they are like. An old bench in the corner is said to have been carved by the maker's grandmother, and nobody has ever dared to lean on it.\n\nThen there is the Altar of the Three Bells. Coins are pressed into the cracks of the base, and the oldest are so worn their faces cannot be told. A promise whispered here is said to be kept more often than a promise written down.",
-    "es": "Pueblo: Ildrenwood\n\nUBICACIÓN: Bosque - Recursos forestales\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Artesanía - Productos artesanales\n\nEste pueblo, de tamaño diminuto, vive sobre todo de la artesanía y elabora productos artesanales.\nLa comunidad es diversa y reúne orígenes muy variados. Las casas quedan muy separadas unas de otras.\nLa mayoría vive en la miseria. Sus gentes son hostiles y desconfían de los forasteros.\n\nEl pueblo ha sufrido 1 adversidad: una incursión, un ataque externo, de gravedad moderada.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Muy baja - Aislamiento remoto\n- Liderazgo: Líder carismático\n- Fuerzas del orden: Vigilancia local\n- Delincuencia: Baja - Delincuencia infrecuente\n- Riqueza de la población: Empobrecida\n- Actitud de la comunidad: Hostil - Desconfía de los forasteros\n\nESTABLECIMIENTOS:\nTiendas: curandero, sastre\nServicios: molinero\nLugares de culto: altar\n\nLUGARES DESTACADOS:\nUna sastrería lleva el nombre de El Huso Orgulloso. El artesano no acepta un encargo sin que antes le digan para quién es y cómo es esa persona. Se dice que un viejo banco del rincón lo talló la abuela del artesano, y nadie se ha atrevido nunca a apoyarse en él.\n\nOtro lugar conocido es el Altar de las Tres Campanas. Las monedas se hunden en las grietas de la base, y las más viejas están tan gastadas que no se distingue su cara. Se dice que una promesa susurrada aquí se cumple con más frecuencia que una escrita."
-  }
+    "en": "Village: Ildrenwood\n\nLOCATION: Forest - Woodland resources\nAGE: Recent\nSPECIALTY: Crafting - Artisan goods\n\nThis tiny village lives mostly from crafts and produces artisan goods.\nThe community is diverse and brings together many different backgrounds. Houses stand far apart from one another.\nMost people live in destitution. The villagers are hostile and suspicious of outsiders.\n\nThe village has suffered 1 adversity: a moderate incursion, an external attack.\n\nCOMMUNITY:\n- Visitor Flow: Very Low - Remote isolation\n- Leadership: Charismatic leader\n- Law Enforcement: Local watch\n- Crime Rate: Low - Infrequent crime\n- Population Wealth: Impoverished\n- Community Attitude: Hostile - Suspicious of outsiders\n\nESTABLISHMENTS:\nShops: Healer, Tailor\nServices: Miller\nWorship: Altar\n\nNOTABLE PLACES:\nA tailor's shop goes by the name of The Proud Spindle. The maker will not take a commission without first being told who it is for and what they are like. An old bench in the corner is said to have been carved by the maker's grandmother, and nobody has ever dared to lean on it.\n\nThen there is the Altar of the Three Bells. Coins are pressed into the cracks of the base, and the oldest are so worn their faces cannot be told. A promise whispered here is said to be kept more often than a promise written down.\n\nRUMOURS:\n1. The healer has been seen burying jars at night, far from any garden.\n2. A widow from the poorest house paid an old debt in gold, and now she will not answer her door.",
+    "es": "Pueblo: Ildrenwood\n\nUBICACIÓN: Bosque - Recursos forestales\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Artesanía - Productos artesanales\n\nEste pueblo, de tamaño diminuto, vive sobre todo de la artesanía y elabora productos artesanales.\nLa comunidad es diversa y reúne orígenes muy variados. Las casas quedan muy separadas unas de otras.\nLa mayoría vive en la miseria. Sus gentes son hostiles y desconfían de los forasteros.\n\nEl pueblo ha sufrido 1 adversidad: una incursión, un ataque externo, de gravedad moderada.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Muy baja - Aislamiento remoto\n- Liderazgo: Líder carismático\n- Fuerzas del orden: Vigilancia local\n- Delincuencia: Baja - Delincuencia infrecuente\n- Riqueza de la población: Empobrecida\n- Actitud de la comunidad: Hostil - Desconfía de los forasteros\n\nESTABLECIMIENTOS:\nTiendas: curandero, sastre\nServicios: molinero\nLugares de culto: altar\n\nLUGARES DESTACADOS:\nUna sastrería lleva el nombre de El Huso Orgulloso. El artesano no acepta un encargo sin que antes le digan para quién es y cómo es esa persona. Se dice que un viejo banco del rincón lo talló la abuela del artesano, y nadie se ha atrevido nunca a apoyarse en él.\n\nOtro lugar conocido es el Altar de las Tres Campanas. Las monedas se hunden en las grietas de la base, y las más viejas están tan gastadas que no se distingue su cara. Se dice que una promesa susurrada aquí se cumple con más frecuencia que una escrita.\n\nRUMORES:\n1. Han visto al curandero enterrar tarros de noche, lejos de cualquier huerto.\n2. Una viuda de la casa más pobre saldó una vieja deuda con oro, y ahora no abre la puerta a nadie."
+  },
+  "hooks": [
+    {
+      "key": "place_healer",
+      "rumour": {
+        "en": "The healer has been seen burying jars at night, far from any garden.",
+        "es": "Han visto al curandero enterrar tarros de noche, lejos de cualquier huerto."
+      },
+      "truth": {
+        "en": "The jars hold seeds of a rare herb that the healer tries to grow in secret, with money from a dying patron. The herb is running out nearby, and a rival wants the patch. Guard the buried stock, or reveal where the herb grows.",
+        "es": "Los tarros contienen semillas de una hierba rara que el curandero intenta cultivar en secreto, con el dinero de un paciente moribundo. La hierba escasea por la zona, y un rival quiere el sitio. Se puede vigilar lo enterrado, o revelar dónde crece la hierba."
+      },
+      "sources": [
+        "shops"
+      ]
+    },
+    {
+      "key": "wealth_poor",
+      "rumour": {
+        "en": "A widow from the poorest house paid an old debt in gold, and now she will not answer her door.",
+        "es": "Una viuda de la casa más pobre saldó una vieja deuda con oro, y ahora no abre la puerta a nadie."
+      },
+      "truth": {
+        "en": "She was paid to keep quiet about a meeting she witnessed between a leading local and a stranger who is buying up the community's debts. The coin is spent and she is terrified. Win her trust and she can name them both; if the buyer learns that she is talking, she will not be safe.",
+        "es": "Le pagaron para que callara lo que vio en una reunión entre una figura destacada del lugar y un forastero que está comprando las deudas de la comunidad. El dinero está gastado y ella, aterrada. Si se gana su confianza, puede nombrar a los dos; si el comprador sabe que habla, no estará a salvo."
+      },
+      "sources": [
+        "wealth"
+      ]
+    }
+  ]
 }

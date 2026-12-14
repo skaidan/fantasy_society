@@ -8,19 +8,25 @@ from typing import Any
 from .city_profile import CityProfile
 from .dice import DiceRoller
 from .generators import GENERATORS
+from .hooks import lore_text
 from .i18n import Language, both_languages
 from .models import Settlement, SettlementType
 
 
-def settlement_to_dict(settlement: Settlement) -> dict[str, Any]:
+def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict[str, Any]:
     """Plain-data view of a settlement, ready for ``json.dumps``.
 
     The type becomes its snake_case value, table results become ``{"label", "description"}``
     objects, ``lore`` is a ``{"en", "es"}`` object with the narrative in both languages and
     ``details`` is the type-specific section (``null`` for types without one). Every other
     field is canonical English data: identifiers for code, not text meant to be read.
+
+    ``hooks`` carry each rumour with its truth; ``players`` leaves the truths out.
     """
     data = asdict(settlement)
+    if players:
+        for hook in data["hooks"]:
+            del hook["truth"]
     data["settlement_type"] = settlement.settlement_type.value
     return data
 
@@ -97,19 +103,26 @@ class EnclaveGenerator:
             for i in range(count)
         ]
 
-    def export_to_json(self, settlement: Settlement) -> str:
-        """Export settlement to JSON"""
-        return json.dumps(settlement_to_dict(settlement), indent=2, ensure_ascii=False)
+    def export_to_json(self, settlement: Settlement, *, players: bool = False) -> str:
+        """Export settlement to JSON (``players``: without the truths of the hooks)"""
+        data = settlement_to_dict(settlement, players=players)
+        return json.dumps(data, indent=2, ensure_ascii=False)
 
-    def export_to_text(self, settlement: Settlement, language: Language | None = None) -> str:
+    def export_to_text(
+        self, settlement: Settlement, language: Language | None = None, *, players: bool = False
+    ) -> str:
         """Export the lore of a settlement as text.
 
         ``language`` selects English or Spanish; ``None`` (the default) returns both,
-        English first, each under its own heading.
+        English first, each under its own heading. The lore ends with the rumours and the
+        truths for the game master; ``players`` leaves the truths out.
         """
         if language is not None:
-            return settlement.lore.get(language)
-        return both_languages(settlement.lore.en, settlement.lore.es)
+            return lore_text(settlement, language, players=players)
+        return both_languages(
+            lore_text(settlement, Language.EN, players=players),
+            lore_text(settlement, Language.ES, players=players),
+        )
 
     def export_to_both(self, settlement: Settlement) -> dict[str, str]:
         """Export in both formats"""

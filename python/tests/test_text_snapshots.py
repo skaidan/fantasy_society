@@ -71,6 +71,9 @@ def _vars_dump(settlement: Settlement) -> str:
     """Every runtime attribute, sorted; typed ``details`` are flattened into the top level."""
     data = dict(vars(settlement))
     data.pop("characteristics", None)  # dead field (always empty), removed in the model refactor
+    # The hooks came after these goldens: their text is in the lore and JSON goldens, and keeping
+    # them out here keeps the file as proof that no other field moved.
+    data.pop("hooks", None)
     details = data.pop("details", None)
     if details is not None:
         data.update(_fields(details))
