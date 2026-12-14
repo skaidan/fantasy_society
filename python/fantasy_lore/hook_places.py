@@ -365,8 +365,8 @@ PLACES: tuple[HookTemplate, ...] = (
             "engineer wants the repairs; the commander wants silence. Back either, or "
             "evacuate quietly.",
             "Las fechas cuentan las semanas que faltan para un derrumbe que predijo el "
-            "ingeniero. El dinero de las reparaciones fue a las comodidades del comandante, y "
-            "se espera una inspección. El ingeniero quiere reparar; el comandante, silencio. "
+            "ingeniero. El dinero de las reparaciones fue a las comodidades de quien manda, y "
+            "se espera una inspección. El ingeniero quiere reparar; quien manda, silencio. "
             "Se puede apoyar a uno u otro, o evacuar en silencio.",
         ),
         when=(when("condition", labels=("Poor",)),),
@@ -401,9 +401,9 @@ PLACES: tuple[HookTemplate, ...] = (
             "The enemy they watch has been negotiating with the commander's superiors, who "
             "mean to sell the fort's role. Orders to withdraw are coming, and the commander "
             "hides them. Warn the garrison, or help the commander slip away first.",
-            "El enemigo al que vigilan negocia con los superiores del comandante, que piensan "
-            "vender el papel del fuerte. Llegarán órdenes de retirada, y el comandante las "
-            "oculta. Se puede avisar a la guarnición, o ayudar al comandante a escabullirse "
+            "El enemigo al que vigilan negocia con los superiores de quien manda, que piensan "
+            "vender el papel del fuerte. Llegarán órdenes de retirada, y quien manda las "
+            "oculta. Se puede avisar a la guarnición, o ayudar a quien manda a escabullirse "
             "antes.",
         ),
         when=(when("purpose", labels=("Border Defense", "Strategic Position", "Outpost")),),
