@@ -120,7 +120,7 @@ PEOPLE
       smells of incense and candle wax even far from any altar; wants to bring back one of the faithful who stopped coming
     - Casmira Embrel, ostler (woman, 24 years): runs a place
       The Sure Hoof; Slums
-      gives a pinch of salt with every sale, for luck; wants to own a really good horse
+      gives a pinch of salt with every deal, for luck; wants to own a really good horse
     - Teodor Juldrake, scribe (man, 64 years): runs a place
       The Careful Candle; Merchant District
       wears one glove and will not say where the other went; wants to write down everything he has seen
@@ -129,7 +129,7 @@ PEOPLE
       clicks the beads of a small abacus even in the middle of a conversation; wants to close one deal that nobody else could match
     - Lesbet Sundrake, banker (woman, 61 years): runs a place
       The Golden Scale; Noble Quarter
-      stacks coins, cups or pebbles into neat towers while talking; wants to be rid of the goods that never sell
+      stacks coins, cups or pebbles into neat towers while talking; wants to settle the one account that has stayed open for years
 
 FAMILIES
 ------------------------------------------------------------------------------------------
@@ -232,13 +232,13 @@ Kelver Abrimar is the captain of the city guard, in charge of keeping order in M
 
 Caldra Helmark, 46, tends the Shrine of the Two Lamps and leads the worship there. She smells of incense and candle wax even far from any altar. She hopes to bring back one of the faithful who stopped coming. She was born into the Helmark family, people of little means. She shares a home with her sister.
 
-A young woman, Casmira Embrel is the ostler of The Sure Hoof. The first thing you notice is that she gives a pinch of salt with every sale, for luck. She would give a great deal to own a really good horse. She comes from the Embrel family, common folk. At home she has two sons. The family lives in the Slums.
+A young woman, Casmira Embrel is the ostler of The Sure Hoof. The first thing you notice is that she gives a pinch of salt with every deal, for luck. She would give a great deal to own a really good horse. She comes from the Embrel family, common folk. At home she has two sons. The family lives in the Slums.
 
 Teodor Juldrake runs The Careful Candle as a scribe, and is 64 years old. He is someone who wears one glove and will not say where the other went. He is determined to write down everything he has seen. His family, the Juldrake, are craftsfolk. He goes home to two daughters.
 
 At 25, Halvira Berravel is in charge of The Steady Thimble as a tinker. Those who meet her notice that she clicks the beads of a small abacus even in the middle of a conversation. She wants to close one deal that nobody else could match. She is the daughter of Norvane Berravel, who heads the Berravel family. The family lives in the Noble Quarter.
 
-Lesbet Sundrake is the banker of The Golden Scale. She is a woman in her early sixties. She stacks coins, cups or pebbles into neat towers while talking. What she wants most is to be rid of the goods that never sell. She comes from the Sundrake family, merchants. At home she has her husband and two sons.
+Lesbet Sundrake is the banker of The Golden Scale. She is a woman in her early sixties. She stacks coins, cups or pebbles into neat towers while talking. What she wants most is to settle the one account that has stayed open for years. She comes from the Sundrake family, merchants. At home she has her husband and two sons.
 
 RUMOURS:
 1. Someone paid at The Golden Scale a debt written down generations ago, in the name of a family that no longer exists.
@@ -259,7 +259,7 @@ SECRETS:
 - Caldra Helmark (keeper of the shrine): Keeps a private vow that contradicts a public one.
 - Casmira Embrel (ostler): Found a sum of money years ago and kept it.
 - Teodor Juldrake (scribe): Is writing a book about everybody here and trusts nobody to read it.
-- Halvira Berravel (tinker): Once cheated a buyer and has been repaying it in secret.
+- Halvira Berravel (tinker): Once cheated a client and has been repaying it in secret.
 - Lesbet Sundrake (banker): Once took the blame for a friend and regrets it.
 
 ==========================================================================================
