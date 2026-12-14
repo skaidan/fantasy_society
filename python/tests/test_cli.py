@@ -6,6 +6,8 @@ import pytest
 
 from fantasy_lore import EnclaveGenerator, SettlementType
 from fantasy_lore.cli import main
+from fantasy_lore.hooks import lore_text
+from fantasy_lore.i18n import Language
 from fantasy_lore.interactive import InteractiveSession
 from fantasy_lore.paths import analysis_md, enclaves_md, lore_output_dir
 
@@ -281,7 +283,7 @@ def test_format_lore(capsys):
     )
     s = EnclaveGenerator().generate_settlement(SettlementType.CITY, seed=3)
     assert code == 0
-    assert out.strip() == s.lore.en
+    assert out.strip() == lore_text(s, Language.EN)
 
 
 def test_format_lore_count_has_headers(capsys):

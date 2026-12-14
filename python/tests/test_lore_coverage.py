@@ -18,6 +18,7 @@ import pytest
 from fantasy_lore import EnclaveGenerator, SettlementType, district_lore, prose_en, prose_es
 from fantasy_lore import places as places_module
 from fantasy_lore.city_profile import load_city_profile
+from fantasy_lore.hooks import lore_text
 from fantasy_lore.i18n import Language, district_name, entry_text, translate
 from fantasy_lore.models import Entry, Settlement
 
@@ -140,7 +141,8 @@ def _item_missing(stype: SettlementType, field: str, item: str, lore: str, lang:
 def missing_facts(s: Settlement) -> list[str]:
     """Every field of ``s`` that its lore does not tell, as ``language: field (value)``."""
     problems = []
-    lore = {Language.EN: s.lore.en, Language.ES: s.lore.es}
+    # the narrative with the rumours, then the section of the truths for the game master
+    lore = {lang: lore_text(s, lang) for lang in (Language.EN, Language.ES)}
     holders: list[tuple[Any, list[dataclasses.Field]]] = [(s, list(dataclasses.fields(s)))]
     if s.details is not None:
         holders.append((s.details, list(dataclasses.fields(s.details))))
@@ -198,6 +200,19 @@ def _districts_missing(districts, text: str, lang: Language) -> list[str]:
     return missing
 
 
+def _hooks_missing(hooks, text: str, lang: Language) -> list[str]:
+    """Every rumour and every truth, numbered, in its own section and in order."""
+    missing = []
+    marker = "PARA EL MÁSTER" if lang is Language.ES else "FOR THE GAME MASTER"
+    rumours, _, truths = text.partition(marker)
+    for number, hook in enumerate(hooks, 1):
+        if f"{number}. {hook.rumour.get(lang)}" not in rumours:
+            missing.append(f"{hook.key}: rumour {number}")
+        if f"{number}. {hook.truth.get(lang)}" not in truths:
+            missing.append(f"{hook.key}: truth {number}")
+    return missing
+
+
 def _places_missing(places, text: str, lang: Language) -> list[str]:
     """Name, kind, trait and story of every notable place, as one paragraph each, in order."""
     missing = []
@@ -229,6 +244,8 @@ def _check(s: Settlement, field: str, value: Any, text: str, lang: Language) -> 
         return _districts_missing(value, text, lang)
     if field == "notable_places":
         return _places_missing(value, text, lang)
+    if field == "hooks":
+        return _hooks_missing(value, text, lang)
     if isinstance(value, Entry):
         miss = _entry_missing(stype, field, value, text, lang)
         return [miss] if miss else []
@@ -274,3 +291,10 @@ def test_the_coverage_check_notices_a_dropped_fact():
     v = EnclaveGenerator().generate_settlement(T.VILLAGE, seed=7)
     v.lore = dataclasses.replace(v.lore, en=v.lore.en.replace(v.visitor_flow.description, ""))
     assert any("visitor_flow" in p for p in missing_facts(v))
+
+
+def test_the_coverage_check_notices_a_dropped_hook():
+    s = EnclaveGenerator().generate_settlement(T.CITY, seed=42)
+    assert missing_facts(s) == [] and len(s.hooks) == 3
+    s.lore = dataclasses.replace(s.lore, en=s.lore.en.replace(s.hooks[1].rumour.en, ""))
+    assert any("hooks" in p and "rumour 2" in p for p in missing_facts(s))
