@@ -80,6 +80,17 @@ FAMILIAS
         Tirsa Malvane, 27: cabeza de familia
         Osmund Malvane, 20: hermano
 
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Hoz Firme (liga de campesinos; influencia 3 de 5): dirige Teodor Iselbrek
+      Miembros: Tirsa Malvane, Verran Edmoor
+      Objetivo: lograr que vuelva a cumplirse la vieja norma sobre el uso del agua
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Deuda: Tirsa Malvane > Verran Edmoor
+    - Lealtad: Sabrel Edmoor > Teodor Iselbrek
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   densidad de población: -7
@@ -128,11 +139,16 @@ Verran Edmoor tiene 29 años y dirige el culto del Altar de las Tres Campanas. L
 
 A los 27 años, Tirsa Malvane es la sastra de El Huso Orgulloso. Es de la familia Malvane, gente corriente, y comparte casa con su hermano. Es alguien que recuerda cada nombre tras oírlo una vez y lo repite demasiado. Quiere tener un caballo de los buenos.
 
+FACCIONES:
+La Hoz Firme es una liga de campesinos que dirige Teodor Iselbrek, líder carismático. Pesa lo bastante para inclinar una decisión reñida. Su objetivo declarado es que vuelva a cumplirse la vieja norma sobre el uso del agua. Entre los suyos están Tirsa Malvane y Verran Edmoor.
+
+Hay lazos entre vecinos que todo el mundo conoce. Tirsa Malvane perdió una apuesta con Verran Edmoor y va pagando un poco cada mes. Teodor Iselbrek dio una primera oportunidad a Sabrel Edmoor cuando nadie más quiso, y ella se lo agradece con lealtad.
+
 RUMORES:
 1. Entre las ofrendas que se dejan en el Altar de las Tres Campanas aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido.
 2. Una viuda de la casa más pobre saldó una vieja deuda con oro, y ahora no abre la puerta a nadie.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
 1. El santuario es un buzón secreto. Un testigo de un crimen, escondido, intercambia notas con un escribiente honrado de un magistrado, y las ofrendas pagan el pan del testigo. Un tercero ha empezado a leer las notas. Cabe proteger el intercambio, o encontrar antes al testigo.
 2. Le pagaron para que callara lo que vio en una reunión entre una figura destacada del lugar y un forastero que está comprando las deudas de la comunidad. El dinero está gastado y ella, aterrada. Si se gana su confianza, puede nombrar a los dos; si el comprador sabe que habla, no estará a salvo.
 
@@ -141,5 +157,12 @@ SECRETOS:
 - Sabrel Edmoor (sargento de la ronda): Dejó marchar una vez a alguien al que debía detener.
 - Verran Edmoor (guardián del altar): Dio una bendición que no sentía.
 - Tirsa Malvane (sastra): Posee una deuda capaz de arruinar a alguien respetado.
+
+FACCIONES EN ACCIÓN:
+- La Hoz Firme: actúa negándose a vender a quien estafe a uno de ellos. Influencia 3 de 5.
+
+RELACIONES SECRETAS:
+- Rivalidad: Sabrel Edmoor opina que La Hoz Firme tiene demasiado peso en el lugar, y lo dice.
+- Secreto compartido: Teodor Iselbrek y Verran Edmoor juraron no hablar nunca de la noche de la tormenta.
 
 ==========================================================================================

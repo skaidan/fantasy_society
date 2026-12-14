@@ -108,6 +108,23 @@ FAMILIES
         Gorvan Malvane, 9: son
         Caldra Malvane, 3: daughter
 
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Quiet Awl (guild of craftsfolk; influence 3 of 5): led by Leofric Talbrek
+      Members: Talbor Malvane
+      Aim: pass a rule that only members may take on apprentices
+    - The Red Brazier (brotherhood of veterans; influence 4 of 5): led by Zander Talbrek
+      Members: Roderic Radbrake
+      Aim: recover the chest of pay that went missing on the road
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Alliance: Aldis Radbrake - Talbor Malvane
+    - Old grudge: The Red Brazier - Leofric Talbrek
+    - Debt: Zander Talbrek > Roderic Radbrake
+    - Debt: Nadrine Malvane > The Quiet Awl
+    - Alliance: The Quiet Awl - Alenne Ardane
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Fortification: Skarnward - Long-standing well-established fortification
@@ -151,6 +168,13 @@ Leofric Talbrek, 30, is the armorer of The Red Flame. He never says no, only "no
 
 Talbor Malvane, a man in his late thirties, runs The Calm Dove as a healer. The first thing you notice is that he answers every question with a story that ends up being about something else. He is the husband of Nadrine Malvane, who heads the Malvane family. He would give a great deal to get hold of a rare herb that grows far away.
 
+FACTIONS:
+The Quiet Awl is a guild of craftsfolk, led by Leofric Talbrek, an armorer. It has enough weight to tip a close decision. Its declared aim is to pass a rule that only members may take on apprentices. Talbor Malvane is one of its people. Nadrine Malvane signed a note to The Quiet Awl that falls due at the next fair. Alenne Ardane has been a friend of The Quiet Awl since before it had a name.
+
+Zander Talbrek, an officer, leads The Red Brazier, a brotherhood of veterans. For now it is working to recover the chest of pay that went missing on the road. It counts Roderic Radbrake among its members. It is one of the strongest voices in the settlement. Leofric Talbrek refused to join The Red Brazier when asked, and was shamed for it.
+
+Some ties between neighbours are common knowledge. Aldis Radbrake and Talbor Malvane were both passed over for the same post and agreed that it would not happen again. Zander Talbrek borrowed from Roderic Radbrake the money to start out and has not yet finished paying it back.
+
 OVERVIEW:
 This tower represents an important military installation, maintaining manageable circumstances.
 
@@ -158,7 +182,7 @@ RUMOURS:
 1. The regulars at the tavern say the stranger who plays dice there never loses, and never wins more than a drink.
 2. The fort answers to nobody close by, and the soldiers have begun to wonder who will pay them next year.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
 1. He is a courier for a ransom: the dice are code, and the drinks he wins are receipts for the keep of a kidnapped child held nearby. Some of the regulars he plays with are the captors. Find the child before the courier is missed.
 2. Whoever commands has stopped sending the report that justifies the fort's funding, and has been forging its numbers to claim a larger garrison. An inspector is expected. Fill the ranks with hired men to deceive him, or reveal the swindle to him.
 
@@ -170,5 +194,13 @@ SECRETS:
 - Nadrine Malvane (chaplain): Takes something small from every house she visits.
 - Leofric Talbrek (armorer): Has memorised a map of a place nobody has found.
 - Talbor Malvane (healer): Owes a debt of honour to people who no longer remember it.
+
+FACTIONS AT WORK:
+- The Quiet Awl: works by holding feasts that nobody in the trade can afford to miss. Influence 3 of 5.
+- The Red Brazier: works by putting its own men on every duty that matters. Influence 4 of 5.
+
+SECRET RELATIONS:
+- Alliance: The Quiet Awl lends its strength to The Red Brazier in the market, and The Red Brazier lends its name in return.
+- Loyalty: Roderic Radbrake has served Talbor Malvane for many years and cannot imagine serving anyone else.
 
 ==========================================================================================

@@ -92,6 +92,23 @@ FAMILIES
         Vidal Trebmar, 46: head of the family
         Serafel Trebmar, 3: daughter
 
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Black Lion (noble house; influence 5 of 5): led by Teodor Iselbrek
+      Aim: put one of its own at the head of the guard
+    - The Golden Compass (circle of scholars; influence 3 of 5): led by Vidal Trebmar
+      Members: Nikolo Karravin
+      Aim: sell its maps and almanacs to every traveller
+    - The Grey Key (circle of retainers; influence 4 of 5): led by Olrina Karravin
+      Members: Nikolo Karravin
+      Aim: see the household's wages paid on time again
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Old grudge: The Black Lion - The Golden Compass
+    - Debt: The Golden Compass > The Grey Key
+    - Rivalry: Nikolo Karravin - Teodor Iselbrek
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Heddinholt
@@ -135,11 +152,20 @@ At 28, Nikolo Karravin is the healer of The White Herb. He is the son of Olrina 
 
 Vidal Trebmar runs The Hidden Moth as an alchemist. He is a man in his mid-forties. Those who meet him notice that he walks with a slight limp that seems to depend on who is watching. His people, the Trebmar family, are craftsfolk. At home he has a 3-year-old daughter. What he wants most is to find a worthy successor.
 
+FACTIONS:
+The Black Lion is a noble house, led by Teodor Iselbrek, a lord. For now, no voice in the settlement is louder than its own. Its declared aim is to put one of its own at the head of the guard. The Black Lion still resents a promise that The Golden Compass broke a generation ago.
+
+Vidal Trebmar, an alchemist, leads The Golden Compass, a circle of scholars. For now it is working to sell its maps and almanacs to every traveller. It counts Nikolo Karravin among its members. It carries some weight in the settlement. The Golden Compass owes The Grey Key favours from the time it was weak, and The Grey Key has a long memory.
+
+The Grey Key, a circle of retainers, is headed by Olrina Karravin, a keeper of the shrine. Nikolo Karravin is one of its people. It wants to see the household's wages paid on time again. It is listened to in most of the streets.
+
+Some ties between neighbours are common knowledge. Nikolo Karravin thinks Teodor Iselbrek should have left the settlement long ago, and the feeling is mutual.
+
 RUMOURS:
 1. The rings left in the dish at The Hidden Moth have begun to vanish one by one, and everyone who left one dreams of the same door.
 2. Half the people here have woken humming a tune nobody can name, and its last line changes every night.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
 1. Seven rings are the keys of a sealed tomb far away, bound to each other so that whoever holds one dreams of the door. A collector with an accomplice among the customers is gathering all seven, and has six. Find the seventh before the collector does, or learn what sleeps behind the door.
 2. A sleeper who cannot be woken, kept in a locked room by a family ashamed of the illness, is singing in dreams, and the tune is the way to something the family buried long ago. The family wants the sleeper left alone, the hummers want the song finished, and if the last line is ever sung the sleeper may stop breathing.
 
@@ -149,5 +175,14 @@ SECRETS:
 - Olrina Karravin (keeper of the shrine): Is not from here and has changed her accent to hide it.
 - Nikolo Karravin (healer): Is terrified of deep water.
 - Vidal Trebmar (alchemist): Is learning another trade in secret in order to leave this one.
+
+FACTIONS AT WORK:
+- The Black Lion: works by keeping a private list of who owes the house a kindness. Influence 5 of 5.
+- The Golden Compass: works by testing newcomers with questions that have no good answer. Influence 3 of 5.
+- The Grey Key: works by spending the household's money slowly and in its own favour. Influence 4 of 5.
+
+SECRET RELATIONS:
+- Alliance: Vidal Trebmar and The Black Lion share a rival, and that is enough.
+- Loyalty: Sabrel Edmoor would lie to anyone for Olrina Karravin, and has.
 
 ==========================================================================================

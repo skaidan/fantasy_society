@@ -113,6 +113,25 @@ FAMILIES
         Nilda Dunmar, 51: head of the family
         Zander Dunmar, 22: son
 
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Quiet Lion (noble house; influence 5 of 5): led by Lerrin Averin
+      Aim: put one of its own at the head of the guard
+    - The Steady Plane (guild of craftsfolk; influence 2 of 5): led by Nilda Dunmar
+      Members: Brisen Venbrek
+      Aim: make the guild's patron day a holiday for everybody
+    - The Red Pantry (circle of retainers; influence 4 of 5): led by Evanne Nordrake
+      Members: Marek Redbrake, Gerrin Halbrek, Brisen Venbrek, Ilvane Halbrek
+      Aim: see the household's wages paid on time again
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Alliance: The Quiet Lion - The Red Pantry
+    - Debt: The Quiet Lion > The Steady Plane
+    - Alliance: The Quiet Lion - Tilde Yorrimar
+    - Old grudge: Lerrin Averin - Marek Redbrake
+    - Rivalry: Evanne Nordrake - Gerrin Halbrek
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Fairden
@@ -164,11 +183,20 @@ Brisen Venbrek is the smith of The Honest Chain, and is 56 years old. He is some
 
 At 51, Nilda Dunmar runs The Dusty Compass as a guide. She was born into the Dunmar family, craftsfolk, and lives with a 22-year-old son. Those who meet her notice that she writes with the left hand and eats with the right, and is proud of it. She wants to win the trust of the hardest client around.
 
+FACTIONS:
+The Quiet Lion is a noble house, led by Lerrin Averin, an oligarch. For now, no voice in the settlement is louder than its own. Its declared aim is to put one of its own at the head of the guard. The Quiet Lion and The Red Pantry sit at the same table whenever something is to be shared out. The Quiet Lion signed a paper for The Steady Plane that it now wishes it had read. Tilde Yorrimar and The Quiet Lion want the same road mended.
+
+Nilda Dunmar, a guide, leads The Steady Plane, a guild of craftsfolk. For now it is working to make the guild's patron day a holiday for everybody. It counts Brisen Venbrek among its members. Few fear it, and a few rely on it.
+
+The Red Pantry, a circle of retainers, is headed by Evanne Nordrake, an oligarch. Among its people are Marek Redbrake, Gerrin Halbrek, Brisen Venbrek and Ilvane Halbrek. It wants to see the household's wages paid on time again. It is listened to in most of the streets.
+
+Some ties between neighbours are common knowledge. Marek Redbrake sold something that had belonged to the one who taught Lerrin Averin, and she has kept count of the years. Evanne Nordrake thinks Gerrin Halbrek should have left the settlement long ago, and the feeling is mutual.
+
 RUMOURS:
 1. Among the offerings left at the Altar of the Two Bells, a folded note is found each dawn, and the offering beside it is gone.
 2. The regulars at the tavern say the stranger who plays dice there never loses, and never wins more than a drink.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
 1. The shrine is a dead drop. A witness of a crime, in hiding, trades notes with a magistrate's honest clerk, and the offerings pay for the witness's bread. A third party has begun to read the notes. Guard the exchange, or find the witness first.
 2. He is a courier for a ransom: the dice are code, and the drinks he wins are receipts for the keep of a kidnapped child held nearby. Some of the regulars he plays with are the captors. Find the child before the courier is missed.
 
@@ -182,5 +210,15 @@ SECRETS:
 - Hilmar Kasmoor (keeper of the altar): Has doubts that grow with every service.
 - Brisen Venbrek (smith): Writes letters to somebody who has died and never sends them.
 - Nilda Dunmar (guide): Has money from a source she will not name.
+
+FACTIONS AT WORK:
+- The Quiet Lion: works by planting its relatives in every office that is open. Influence 5 of 5.
+- The Steady Plane: works by lending tools for nothing to whoever joins. Influence 2 of 5.
+- The Red Pantry: works by remembering every name and every slight. Influence 4 of 5.
+
+SECRET RELATIONS:
+- Rivalry: Brisen Venbrek and Hilmar Kasmoor compete every year to lay the best table at the same feast.
+- Shared secret: Ilvane Halbrek knows what Nilda Dunmar knows, and the other way round, and they greet each other very politely.
+- Old grudge: Hilmar Kasmoor still crosses the street to avoid Lerrin Averin, after twenty years.
 
 ==========================================================================================

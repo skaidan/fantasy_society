@@ -163,6 +163,26 @@ FAMILIAS
         Lavenne Quarrel, 25: hija
         Dessa Quarrel, 22: hija
 
+FACCIONES
+------------------------------------------------------------------------------------------
+    - El Portón Negro (círculo de la guardia; influencia 4 de 5): dirige Aurelo Bevmoor
+      Objetivo: recuperar la paga que se recortó el año pasado
+    - La Estrella Callada (orden religiosa; influencia 5 de 5): dirige Calder Embrel
+      Objetivo: recuperar un libro que se perdió en la generación pasada
+    - La Llave Gris (compañía de mercaderes; influencia 4 de 5): dirige Fabrel Ulbrek
+      Miembros: Ulrica Roslane, Sabrel Arbrek
+      Objetivo: ver a uno de los suyos en el cuerpo que manda en el mercado
+    - El Adoquín Plateado (liga de burgueses; influencia 4 de 5): dirige Dalmar Bolverin
+      Miembros: Pelira Ostmar, Lorcan Quarrel
+      Objetivo: reunir una colecta para las familias arruinadas por el último incendio
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Alianza: El Portón Negro - La Estrella Callada
+    - Rivalidad: La Llave Gris - El Adoquín Plateado
+    - Deuda: Pelira Ostmar > El Portón Negro
+    - Deuda: Lorcan Quarrel > Ulrica Roslane
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Ciudad: Fernminster
@@ -230,12 +250,23 @@ Ulrica Roslane tiene 42 años y está al frente de El Huso Cuidadoso como tejedo
 
 A los 52 años, Lorcan Quarrel es el maestro del gremio de magos de La Polilla Curiosa. Nació en la familia Quarrel, mercaderes, y vive en el Distrito mercantil con su esposa y tres hijas. Quien lo conoce nota que viste un abrigo demasiado grueso para la estación. Quiere enseñar lo que sabe a alguien que quiera escuchar.
 
+FACCIONES:
+El Portón Negro es un círculo de la guardia que dirige Aurelo Bevmoor, mariscal de la guardia. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es recuperar la paga que se recortó el año pasado. El Portón Negro y La Estrella Callada han acordado no meterse en los asuntos del otro, y el acuerdo se mantiene. El Portón Negro pagó la formación de Pelira Ostmar, y desde entonces le pide cosas.
+
+Calder Embrel, sacerdote principal, dirige La Estrella Callada, una orden religiosa. Por ahora trabaja para recuperar un libro que se perdió en la generación pasada. Todo el mundo tiene que contar con ella tarde o temprano.
+
+Al frente de La Llave Gris, una compañía de mercaderes, está Fabrel Ulbrek, oligarca. Entre los suyos están Ulrica Roslane y Sabrel Arbrek. Quiere ver a uno de los suyos en el cuerpo que manda en el mercado. Se la escucha en casi todas las calles. La Llave Gris acusa a El Adoquín Plateado de hacer trampas y El Adoquín Plateado acusa a La Llave Gris de mentir; las dos partes tienen algo de razón.
+
+El Adoquín Plateado es una liga de burgueses que dirige Dalmar Bolverin, herbolario. Pocos se atreven a plantarle cara. Su objetivo declarado es reunir una colecta para las familias arruinadas por el último incendio. Cuenta con Pelira Ostmar y Lorcan Quarrel entre sus miembros.
+
+Hay lazos entre vecinos que todo el mundo conoce. Lorcan Quarrel está en deuda de honor con Ulrica Roslane por una mentira que ella dijo una vez en su favor.
+
 RUMORES:
 1. Cuatro personas han encargado en una semana la misma carta en El Tintero Paciente, cada una dirigida a alguien distinto.
 2. Tres noches seguidas sonó la campana nocturna de El Sauce Firme y no había nadie en la puerta; cada mañana esperaba en el umbral un tarro sellado.
 3. Los parroquianos de la taberna dicen que el forastero que juega a los dados nunca pierde, y que nunca gana más que una copa.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
 1. La carta reclama una herencia de un señor que nunca existió, y un estafador la vende a cambio de una tasa a los ilusos. Las primeras víctimas ya han vendido sus bienes para pagar la tasa. Cabe detener al estafador, o quedarse con una parte de lo pagado.
 2. Los tarros contienen un ungüento hecho con una receta robada a una casa noble, que la guarda solo para la familia. Un antiguo criado de esa casa lo manda adonde seguro se va a usar, y se esconde de quienes buscan al ladrón. Cabe proteger al remitente, o venderlo a la casa.
 3. Es el mensajero de un rescate: los dados son un código, y las copas que gana son recibos de la manutención de un niño secuestrado que está cerca. Algunos de los parroquianos con quienes juega son los captores. Hay que hallar al niño antes de que echen en falta al mensajero.
@@ -250,5 +281,16 @@ SECRETOS:
 - Dalmar Bolverin (herbolario): No cree en la causa por la que todos lo conocen.
 - Ulrica Roslane (tejedora): Guarda un amuleto tan viejo que se deshace, y cree en él.
 - Lorcan Quarrel (maestro del gremio de magos): Huyó una vez de algo y deja que los demás lo llamen valor.
+
+FACCIONES EN ACCIÓN:
+- El Portón Negro: actúa recorriendo las mismas calles a horas distintas. Influencia 4 de 5.
+- La Estrella Callada: actúa negando los ritos a quienes desafían a la orden. Influencia 5 de 5.
+- La Llave Gris: actúa repartiendo beneficios con quien se compromete por un año. Influencia 4 de 5.
+- El Adoquín Plateado: actúa organizando por su cuenta las rondas de vecinos. Influencia 4 de 5.
+
+RELACIONES SECRETAS:
+- Chantaje: Dalmar Bolverin sabe lo que hizo Sabrel Arbrek una noche de hace años y se lo recuerda cada vez que necesita un favor.
+- Chantaje: Calder Embrel guardó la nota que Aurelo Bevmoor escribió con rabia y la saca a relucir cuando una votación anda reñida.
+- Chantaje: Lucenne Talbrek guarda una carta de puño y letra de Fabrel Ulbrek que ella pagaría muy caro por ver quemada.
 
 ==========================================================================================

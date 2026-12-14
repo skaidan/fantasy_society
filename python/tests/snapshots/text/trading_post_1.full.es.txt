@@ -100,6 +100,20 @@ FAMILIAS
         Kessa Adlerin, 86: madre
         Esben Adlerin, 44: hijo
 
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Moneda Blanca (compañía de mercaderes; influencia 4 de 5): dirige Ronan Adlerin
+      Objetivo: lograr que bajen los peajes para sus caravanas
+    - El Estandarte Firme (casa noble; influencia 5 de 5): dirige Renelle Lorrik
+      Objetivo: ver confirmado a un heredero de la casa antes de que acabe el año
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Deuda: El Estandarte Firme > La Moneda Blanca
+    - Rivalidad: Ferran Prestmar - Ronan Adlerin
+    - Viejo rencor: El Estandarte Firme - Jovena Prestmar
+    - Alianza: Elsbet Sarnmoor - Jovena Prestmar
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   afluencia de visitantes: -1
@@ -147,11 +161,18 @@ A los 42 años, Elsbet Sarnmoor es la armera de La Lima Fría. Es de la familia 
 
 Ronan Adlerin lleva El Dedal Paciente como albañil. Es un hombre de unos sesenta y cinco. Quien lo conoce nota que nunca termina una frase que hable del futuro. Los Adlerin, su familia, son gente de oficio. En su casa tiene a su esposa, su madre y un hijo de 44 años. Lo que más desea es ver crecer el negocio más allá de una sola casa.
 
+FACCIONES:
+La Moneda Blanca es una compañía de mercaderes que dirige Ronan Adlerin, albañil. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es que bajen los peajes para sus caravanas. El Estandarte Firme firmó con La Moneda Blanca un papel que ahora desearía haber leído.
+
+Renelle Lorrik, señora, dirige El Estandarte Firme, una casa noble. Por ahora trabaja para ver confirmado a un heredero de la casa antes de que acabe el año. Todo el mundo tiene que contar con ella tarde o temprano. El Estandarte Firme no ha perdonado a Jovena Prestmar un pleito que le costó los ingresos de un año.
+
+Hay lazos entre vecinos que todo el mundo conoce. Ferran Prestmar y Ronan Adlerin llevan años discutiendo por una pared medianera, y ninguno cede un palmo. Elsbet Sarnmoor y Jovena Prestmar se reparten un trabajo que ninguno podría con él solo, y cada cual habla bien del otro.
+
 RUMORES:
 1. Han visto enterrar tarros de noche, lejos de cualquier huerto, a quien se ocupa de curar.
 2. Alguien ha encargado tres veces la misma pieza en La Lima Fría con tres nombres distintos, y ha rechazado todas las entregas.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
 1. Los tarros contienen semillas de una hierba rara que esa persona intenta cultivar en secreto, con el dinero de un paciente moribundo. La hierba escasea por la zona, y un rival quiere el sitio. Se puede vigilar lo enterrado, o revelar dónde crece la hierba.
 2. El comprador es un agente de un señor que quiere una copia de una pieza de armería famosa y prueba a cada herrero de la región para dar con uno que la iguale. Las piezas rechazadas se amontonan en un sótano, y el agente ha empezado a plantearse a quién más conviene hacer callar. Cabe avisar a los herreros, o vender al señor lo que sabe cada uno.
 
@@ -161,5 +182,13 @@ SECRETOS:
 - Jovena Prestmar (guardiana del santuario): Cargó una vez con la culpa de un amigo y se arrepiente.
 - Elsbet Sarnmoor (armera): Escribe un libro sobre todos los de aquí y no se fía de nadie para enseñarlo.
 - Ronan Adlerin (albañil): Ha escondido a una persona de alguien que la buscaba.
+
+FACCIONES EN ACCIÓN:
+- La Moneda Blanca: actúa contratando a los carreteros que nadie más encuentra. Influencia 4 de 5.
+- El Estandarte Firme: actúa amenazando con pleitos que sus rivales no pueden pagar. Influencia 5 de 5.
+
+RELACIONES SECRETAS:
+- Deuda: El Estandarte Firme pagó la formación de Elsbet Sarnmoor, y desde entonces le pide cosas.
+- Viejo rencor: Renelle Lorrik abandonó a La Moneda Blanca en un año duro, y nunca se lo han perdonado.
 
 ==========================================================================================

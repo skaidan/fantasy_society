@@ -39,11 +39,20 @@ A los 29 años, Jovena Prestmar es la herrera de La Herradura Silenciosa. Es la 
 
 Torben Maldrake lleva El Dedal Firme como talabartero. Es un hombre joven. Quien lo conoce nota que abre la puerta antes de que nadie llame. Los Maldrake, su familia, son gente de oficio. En su casa tiene a dos hijas. Lo que más desea es descansar una larga temporada en un lugar cálido.
 
+FACCIONES:
+La Lámpara Firme es una orden religiosa que dirige Alenne Zelbrek, sacerdotisa. Pesa lo bastante para inclinar una decisión reñida. Su objetivo declarado es devolver al culto a las familias que dejaron de venir. El Cuerno Fiel acusa a La Lámpara Firme de hacer trampas y La Lámpara Firme acusa a El Cuerno Fiel de mentir; las dos partes tienen algo de razón.
+
+Ferran Prestmar, sargento de la guardia, dirige El Cuerno Fiel, un círculo de la guardia. Por ahora trabaja para que se honre cada año a los caídos de la guardia. Tiene su peso en el lugar. El Cuerno Fiel y El Yunque Verde se sientan a la misma mesa cuando hay algo que repartir.
+
+Al frente de El Yunque Verde, un gremio de gente de oficio, está Jovena Prestmar, herrera. Entre los suyos está Torben Maldrake. Quiere levantar una sede para el gremio antes de que acabe el año. Tiene poco peso, aunque hay quien le hace caso.
+
+Hay lazos entre vecinos que todo el mundo conoce. Alenne Zelbrek ha estado al lado de Ferran Prestmar en dos desastres, y estará en el siguiente. Ferran Prestmar y Torben Maldrake llevan años discutiendo por una pared medianera, y ninguno cede un palmo. Un mal año unió a Alenne Zelbrek y a Jovena Prestmar, y el acuerdo ha durado más que el año.
+
 RUMORES:
 1. Dicen que al último forastero que hizo demasiadas preguntas le dieron las gracias con mucha cortesía, y que desde entonces nadie lo ha vuelto a ver.
 2. Dicen que aquí hay más oro del que el lugar puede guardar con seguridad, y unos ladrones de lejos han empezado a preguntar por él.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
 1. Está vivo, encerrado en un sótano por una familia que lo tomó por el soplón de un recaudador. Solo es un agrimensor. Si se lo libera en silencio, lo olvidará; si se lo deja, sus superiores vendrán a buscarlo con hombres armados.
 2. Un hombre de confianza, el que guarda el dinero de la comunidad, vende la información a una banda para pagar sus deudas, convencido de que será un robo inofensivo. La banda piensa quemar las pruebas después, con el tesorero dentro. Si se avisa a la comunidad, se pierde el cebo; si se deja venir a la banda, se puede atrapar.
 
@@ -53,3 +62,12 @@ SECRETOS:
 - Alenne Zelbrek (sacerdotisa): Guarda un voto privado que contradice uno público.
 - Jovena Prestmar (herrera): Lleva una segunda contabilidad que no coincide con nada.
 - Torben Maldrake (talabartero): Fue otra persona en otro lugar y dejó esa vida atrás.
+
+FACCIONES EN ACCIÓN:
+- La Lámpara Firme: actúa guardando el único registro de nacimientos y entierros. Influencia 3 de 5.
+- El Cuerno Fiel: actúa registrando carros en las puertas sin avisar. Influencia 3 de 5.
+- El Yunque Verde: actúa pagando un pequeño fondo a los socios en apuros y pidiendo lealtad a cambio. Influencia 2 de 5.
+
+RELACIONES SECRETAS:
+- Rivalidad: La pelea entre Jovena Prestmar y Renelle Lorrik empezó como una broma en una boda y ya no tiene nombre.
+- Viejo rencor: La Lámpara Firme se quedó un contrato que El Yunque Verde llevaba un año intentando ganar.
