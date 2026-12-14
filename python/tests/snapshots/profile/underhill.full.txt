@@ -97,7 +97,7 @@ PEOPLE
       carries a little notebook and shows it to nobody; wants to finish a work of devotion that others abandoned
     - Isaura Umbrake, jeweler (woman, 31 years): runs a place
       The Careful Mallet; The Forge
-      bows slightly to every low doorway; wants to be rid of the goods that never sell
+      bows slightly to every low doorway; wants to settle the one account that has stayed open for years
     - Lorcan Tavbrake, ostler (man, 41 years): runs a place
       The Faithful Bridle; West Underhill
       keeps the accounts in a book full of little drawn animals instead of figures; wants to prove an old rival wrong
@@ -202,7 +202,7 @@ Isendra Baldmar is the captain of the guard, in charge of keeping order in Under
 
 Lorvin Umbrake, 26, tends the Shrine of the Hidden Star and leads the worship there. He carries a little notebook and shows it to nobody. He hopes to finish a work of devotion that others abandoned. He was born into the Umbrake family, common folk. He shares a home with his wife.
 
-A woman in her early thirties, Isaura Umbrake is the jeweler of The Careful Mallet. The first thing you notice is that she bows slightly to every low doorway. She would give a great deal to be rid of the goods that never sell. She is the wife of Lorvin Umbrake, who heads the Umbrake family. The family lives in The Forge.
+A woman in her early thirties, Isaura Umbrake is the jeweler of The Careful Mallet. The first thing you notice is that she bows slightly to every low doorway. She would give a great deal to settle the one account that has stayed open for years. She is the wife of Lorvin Umbrake, who heads the Umbrake family. The family lives in The Forge.
 
 Lorcan Tavbrake runs The Faithful Bridle as an ostler, and is 41 years old. He is someone who keeps the accounts in a book full of little drawn animals instead of figures. He is determined to prove an old rival wrong. His family, the Tavbrake, are common folk. He goes home to his wife.
 
@@ -222,6 +222,6 @@ SECRETS:
 - Isendra Baldmar (captain of the guard): Has a spare set of keys that is on no record.
 - Lorvin Umbrake (keeper of the shrine): Talks to a dead friend when alone.
 - Isaura Umbrake (jeweler): Has a partner whom nobody knows about.
-- Lorcan Tavbrake (ostler): Buys cheaper than he admits, from sources he will not name.
+- Lorcan Tavbrake (ostler): Has money from a source he will not name.
 
 ==========================================================================================

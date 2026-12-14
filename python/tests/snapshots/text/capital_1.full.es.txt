@@ -139,7 +139,7 @@ GENTE
       mastica una ramita de menta y señala con ella; quiere conocer a alguien que haya leído todos los libros que tiene
     - Verran Evermar, posadero (hombre, 41 años): lleva un lugar
       La Garza Última
-      tiene una carcajada que se oye desde muy lejos; quiere librarse de esa mercancía que nunca se vende
+      tiene una carcajada que se oye desde muy lejos; quiere cerrar la única cuenta que lleva años abierta
 
 FAMILIAS
 ------------------------------------------------------------------------------------------
@@ -230,7 +230,7 @@ Un hombre de treinta y tantos, Ferran Prestmar mantiene el orden en Svarora como
 
 Alenne Zelbrek dirige el culto del Templo de la Lluvia Fiel como sacerdotisa principal y tiene 68 años. Lo primero que se nota es que se ríe de lo serio y se queda en silencio ante los chistes. Se ha propuesto terminar una tarea que empezó hace años. Nació en la familia Zelbrek, gente de pocos recursos. Comparte casa con su hermano.
 
-A los 47 años, Kerrin Denholt es el herrero de El Crisol Negro. Es de esas personas que nunca dice que no, solo «a ese precio, no». Quiere poner por escrito todo lo que ha visto. Es de la familia Denholt, gente corriente. En casa tiene a su esposa y una hija de 23 años.
+A los 47 años, Kerrin Denholt es el herrero de El Crisol Negro. Es alguien que nunca dice que no, solo «a ese precio, no». Quiere poner por escrito todo lo que ha visto. Es de la familia Denholt, gente corriente. En casa tiene a su esposa y una hija de 23 años.
 
 Rurik Albrane lleva La Vela Cuidadosa como escriba. Es un hombre ya mayor. Quien lo conoce nota que tiene una cicatriz en la palma y cada vez cuenta una historia distinta. Lo que más desea es hacer las paces con un vecino antes de que sea tarde. Su familia, los Albrane, son gente de oficio. Vuelve a casa con su esposa, su madre y un hijo de 46 años.
 
@@ -238,7 +238,7 @@ Rolan Abrimar, de 51 años, está al frente de El Dedal Firme como calderero. Di
 
 Una mujer de unos treinta y cinco, Fenna Orlbrek es la alquimista de La Estrella Errante. Lo primero que se nota es que mastica una ramita de menta y señala con ella. Daría lo que fuera por conocer a alguien que haya leído todos los libros que tiene. Es de la familia Orlbrek, gente de oficio. En casa tiene a su esposo, su madre y una hija de 2 años.
 
-Verran Evermar lleva La Garza Última como posadero y tiene 41 años. Es de esas personas que tiene una carcajada que se oye desde muy lejos. Se ha propuesto librarse de esa mercancía que nunca se vende. Su familia, los Evermar, son gente de oficio. Vuelve a casa con dos hijos.
+Verran Evermar lleva La Garza Última como posadero y tiene 41 años. Es alguien que tiene una carcajada que se oye desde muy lejos. Se ha propuesto cerrar la única cuenta que lleva años abierta. Su familia, los Evermar, son gente de oficio. Vuelve a casa con dos hijos.
 
 RUMORES:
 1. Los anillos que se dejan en el cuenco de La Estrella Errante han empezado a desaparecer uno a uno, y todos los que dejaron uno sueñan con la misma puerta.
@@ -256,7 +256,7 @@ SECRETOS:
 - Alenne Zelbrek (sacerdotisa principal): Guarda un voto privado que contradice uno público.
 - Kerrin Denholt (herrero): Escribe un libro sobre todos los de aquí y no se fía de nadie para enseñarlo.
 - Rurik Albrane (escriba): Se reúne de noche con alguien al que nadie ha visto de día.
-- Rolan Abrimar (calderero): Compra más barato de lo que admite, a proveedores que no nombra.
+- Rolan Abrimar (calderero): Tiene dinero de una fuente que no nombra.
 - Fenna Orlbrek (alquimista): Fue otra persona en otro lugar y dejó esa vida atrás.
 - Verran Evermar (posadero): Debe un favor a alguien que algún día vendrá a cobrarlo.
 

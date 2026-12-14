@@ -97,7 +97,7 @@ GENTE
       lleva una libretita encima y no se la enseña a nadie; quiere terminar una obra de devoción que otros abandonaron
     - Isaura Umbrake, joyera (mujer, 31 años): lleva un lugar
       El Mazo Cuidadoso; The Forge
-      hace una pequeña reverencia ante cada puerta baja; quiere librarse de esa mercancía que nunca se vende
+      hace una pequeña reverencia ante cada puerta baja; quiere cerrar la única cuenta que lleva años abierta
     - Lorcan Tavbrake, encargado de las cuadras (hombre, 41 años): lleva un lugar
       La Brida Fiel; West Underhill
       lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras; quiere demostrar que un viejo rival estaba equivocado
@@ -196,15 +196,15 @@ Una mujer de sesenta y pocos, Asmira Gerrane se sienta entre quienes gobiernan U
 
 Melchor Penrake forma parte de quienes gobiernan Underhill como concejal y tiene 52 años. Lo primero que se nota es que pide a todo el que llega que repita su ruego con menos palabras. Se ha propuesto evitar que lo que ha levantado caiga en malas manos. Nació en la familia Penrake, gente de oficio. Comparte casa con un hijo de 23 años. La familia vive en Low Pass.
 
-A los 61 años, Dalmira Rendmar se sienta entre quienes gobiernan Underhill como concejala. Es de esas personas que recibe de pie a quien viene a pedir, para que nadie se eternice. Quiere cumplir una promesa hecha a alguien que ya no está. Es de la familia Rendmar, mercaderes. En casa tiene a su esposo.
+A los 61 años, Dalmira Rendmar se sienta entre quienes gobiernan Underhill como concejala. Es alguien que recibe de pie a quien viene a pedir, para que nadie se eternice. Quiere cumplir una promesa hecha a alguien que ya no está. Es de la familia Rendmar, mercaderes. En casa tiene a su esposo.
 
 Isendra Baldmar es la capitana de la guardia y vela por el orden en Underhill. Es una mujer de unos cincuenta y cinco. Quien la conoce nota que recuerda cada nombre tras oírlo una vez y lo repite demasiado. Lo que más desea es hacer las paces con un vecino antes de que sea tarde. Su familia, los Baldmar, son gente corriente. Vuelve a casa con su esposo. La familia vive en Low Pass.
 
 Lorvin Umbrake, de 26 años, cuida el Santuario de la Estrella Oculta y dirige allí el culto. Lleva una libretita encima y no se la enseña a nadie. Aspira a terminar una obra de devoción que otros abandonaron. Nació en la familia Umbrake, gente corriente. Comparte casa con su esposa.
 
-Una mujer de treinta y pocos, Isaura Umbrake es la joyera de El Mazo Cuidadoso. Lo primero que se nota es que hace una pequeña reverencia ante cada puerta baja. Daría lo que fuera por librarse de esa mercancía que nunca se vende. Es la esposa de Lorvin Umbrake, cabeza de la familia Umbrake. La familia vive en The Forge.
+Una mujer de treinta y pocos, Isaura Umbrake es la joyera de El Mazo Cuidadoso. Lo primero que se nota es que hace una pequeña reverencia ante cada puerta baja. Daría lo que fuera por cerrar la única cuenta que lleva años abierta. Es la esposa de Lorvin Umbrake, cabeza de la familia Umbrake. La familia vive en The Forge.
 
-Lorcan Tavbrake lleva La Brida Fiel como encargado de las cuadras y tiene 41 años. Es de esas personas que lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras. Se ha propuesto demostrar que un viejo rival estaba equivocado. Su familia, los Tavbrake, son gente corriente. Vuelve a casa con su esposa.
+Lorcan Tavbrake lleva La Brida Fiel como encargado de las cuadras y tiene 41 años. Es alguien que lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras. Se ha propuesto demostrar que un viejo rival estaba equivocado. Su familia, los Tavbrake, son gente corriente. Vuelve a casa con su esposa.
 
 RUMORES:
 1. Entre las ofrendas que se dejan en el Santuario de la Estrella Oculta aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido.
@@ -222,6 +222,6 @@ SECRETOS:
 - Isendra Baldmar (capitana de la guardia): Tiene un juego de llaves de repuesto que no consta en ningún registro.
 - Lorvin Umbrake (guardián del santuario): Habla a solas con un amigo muerto.
 - Isaura Umbrake (joyera): Tiene un socio del que nadie sabe nada.
-- Lorcan Tavbrake (encargado de las cuadras): Compra más barato de lo que admite, a proveedores que no nombra.
+- Lorcan Tavbrake (encargado de las cuadras): Tiene dinero de una fuente que no nombra.
 
 ==========================================================================================

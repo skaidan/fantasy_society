@@ -120,7 +120,7 @@ GENTE
       huele a incienso y a cera incluso lejos de cualquier altar; quiere recuperar a un fiel que dejó de venir
     - Casmira Embrel, encargada de las cuadras (mujer, 24 años): lleva un lugar
       El Casco Seguro; Barrios bajos
-      regala una pizca de sal con cada venta, para dar suerte; quiere tener un caballo de los buenos
+      regala una pizca de sal con cada trato, para dar suerte; quiere tener un caballo de los buenos
     - Teodor Juldrake, escriba (hombre, 64 años): lleva un lugar
       La Vela Cuidadosa; Distrito mercantil
       lleva un solo guante y no dice dónde está el otro; quiere poner por escrito todo lo que ha visto
@@ -129,7 +129,7 @@ GENTE
       hace chasquear las cuentas de un ábaco pequeño incluso en plena conversación; quiere cerrar un trato que nadie más pudiera igualar
     - Lesbet Sundrake, banquera (mujer, 61 años): lleva un lugar
       La Balanza Dorada; Barrio noble
-      apila monedas, tazas o guijarros en torres ordenadas mientras habla; quiere librarse de esa mercancía que nunca se vende
+      apila monedas, tazas o guijarros en torres ordenadas mientras habla; quiere cerrar la única cuenta que lleva años abierta
 
 FAMILIAS
 ------------------------------------------------------------------------------------------
@@ -226,19 +226,19 @@ Una mujer de cuarenta y pocos, Carine Yenbrek se sienta entre quienes gobiernan 
 
 Lavenne Yenbrek forma parte de quienes gobiernan Midcourt como oligarca y tiene 47 años. Lo primero que se nota es que sabe recitar el tiempo que hizo cada día del último año si se lo piden. Se ha propuesto dejar de temer a un camino concreto. Es la esposa de Carine Yenbrek, cabeza de la familia Yenbrek. La familia vive en el Distrito mercantil.
 
-A los 70 años, Norvane Berravel se sienta entre quienes gobiernan Midcourt como oligarca. Es de esas personas que pide a todo el que llega que repita su ruego con menos palabras. Quiere evitar que lo que ha levantado caiga en malas manos. Es de la familia Berravel, mercaderes. En casa tiene a dos hijos.
+A los 70 años, Norvane Berravel se sienta entre quienes gobiernan Midcourt como oligarca. Es alguien que pide a todo el que llega que repita su ruego con menos palabras. Quiere evitar que lo que ha levantado caiga en malas manos. Es de la familia Berravel, mercaderes. En casa tiene a dos hijos.
 
 Kelver Abrimar es el capitán de la guardia urbana y vela por el orden en Midcourt. Es un hombre de treinta y pocos. Quien lo conoce nota que lleva un silbato colgado de un cordón y solo se le ha oído usarlo una vez. Lo que más desea es terminar una tarea que empezó hace años. Su familia, los Abrimar, son gente corriente. Vuelve a casa con su esposa y dos hijos. La familia vive en la Plaza del mercado.
 
 Caldra Helmark, de 46 años, cuida el Santuario de las Dos Lámparas y dirige allí el culto. Huele a incienso y a cera incluso lejos de cualquier altar. Aspira a recuperar a un fiel que dejó de venir. Nació en la familia Helmark, gente de pocos recursos. Comparte casa con su hermana.
 
-Una mujer joven, Casmira Embrel es la encargada de las cuadras de El Casco Seguro. Lo primero que se nota es que regala una pizca de sal con cada venta, para dar suerte. Daría lo que fuera por tener un caballo de los buenos. Es de la familia Embrel, gente corriente. En casa tiene a dos hijos. La familia vive en los Barrios bajos.
+Una mujer joven, Casmira Embrel es la encargada de las cuadras de El Casco Seguro. Lo primero que se nota es que regala una pizca de sal con cada trato, para dar suerte. Daría lo que fuera por tener un caballo de los buenos. Es de la familia Embrel, gente corriente. En casa tiene a dos hijos. La familia vive en los Barrios bajos.
 
-Teodor Juldrake lleva La Vela Cuidadosa como escriba y tiene 64 años. Es de esas personas que lleva un solo guante y no dice dónde está el otro. Se ha propuesto poner por escrito todo lo que ha visto. Su familia, los Juldrake, son gente de oficio. Vuelve a casa con dos hijas.
+Teodor Juldrake lleva La Vela Cuidadosa como escriba y tiene 64 años. Es alguien que lleva un solo guante y no dice dónde está el otro. Se ha propuesto poner por escrito todo lo que ha visto. Su familia, los Juldrake, son gente de oficio. Vuelve a casa con dos hijas.
 
 A los 25 años, Halvira Berravel está al frente de El Dedal Firme como calderera. Quien la conoce nota que hace chasquear las cuentas de un ábaco pequeño incluso en plena conversación. Quiere cerrar un trato que nadie más pudiera igualar. Es la hija de Norvane Berravel, cabeza de la familia Berravel. La familia vive en el Barrio noble.
 
-Lesbet Sundrake es la banquera de La Balanza Dorada. Es una mujer de sesenta y pocos. Apila monedas, tazas o guijarros en torres ordenadas mientras habla. Lo que más desea es librarse de esa mercancía que nunca se vende. Es de la familia Sundrake, mercaderes. En casa tiene a su esposo y dos hijos.
+Lesbet Sundrake es la banquera de La Balanza Dorada. Es una mujer de sesenta y pocos. Apila monedas, tazas o guijarros en torres ordenadas mientras habla. Lo que más desea es cerrar la única cuenta que lleva años abierta. Es de la familia Sundrake, mercaderes. En casa tiene a su esposo y dos hijos.
 
 RUMORES:
 1. Alguien saldó en La Balanza Dorada una deuda anotada hace generaciones, a nombre de una familia que ya no existe.
@@ -259,7 +259,7 @@ SECRETOS:
 - Caldra Helmark (guardiana del santuario): Guarda un voto privado que contradice uno público.
 - Casmira Embrel (encargada de las cuadras): Encontró una suma de dinero hace años y se la quedó.
 - Teodor Juldrake (escriba): Escribe un libro sobre todos los de aquí y no se fía de nadie para enseñarlo.
-- Halvira Berravel (calderera): Estafó una vez a un comprador y se lo devuelve en secreto.
+- Halvira Berravel (calderera): Estafó una vez a un cliente y se lo devuelve en secreto.
 - Lesbet Sundrake (banquera): Cargó una vez con la culpa de un amigo y se arrepiente.
 
 ==========================================================================================
