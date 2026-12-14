@@ -15,7 +15,14 @@ from typing import Any
 
 import pytest
 
-from fantasy_lore import EnclaveGenerator, SettlementType, district_lore, prose_en, prose_es
+from fantasy_lore import (
+    EnclaveGenerator,
+    SettlementType,
+    district_lore,
+    prose_en,
+    prose_es,
+    society_lore,
+)
 from fantasy_lore import places as places_module
 from fantasy_lore.city_profile import load_city_profile
 from fantasy_lore.hooks import lore_text
@@ -233,6 +240,22 @@ def _places_missing(places, text: str, lang: Language) -> list[str]:
     return missing
 
 
+def _society_missing(s: Settlement, text: str, lang: Language) -> list[str]:
+    """One paragraph per key character, in order, with the name."""
+    missing = []
+    position = 0
+    for i, person in enumerate(s.society.people):
+        paragraph = society_lore.person_paragraph(s, i, lang)
+        where = text.find(paragraph, position)
+        if where < 0:
+            missing.append(f"{person.id}: its paragraph, in order")
+            continue
+        position = where + len(paragraph)
+        if person.name not in paragraph:
+            missing.append(f"{person.id}: name")
+    return missing
+
+
 def _check(s: Settlement, field: str, value: Any, text: str, lang: Language) -> list[str]:
     stype = s.settlement_type
     if field == "name":
@@ -246,6 +269,8 @@ def _check(s: Settlement, field: str, value: Any, text: str, lang: Language) -> 
         return _places_missing(value, text, lang)
     if field == "hooks":
         return _hooks_missing(value, text, lang)
+    if field == "society":
+        return _society_missing(s, text, lang)
     if isinstance(value, Entry):
         miss = _entry_missing(stype, field, value, text, lang)
         return [miss] if miss else []

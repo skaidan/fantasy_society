@@ -144,7 +144,7 @@ def household(person: Person, family: Family, language: Language) -> list[str]:
             parts.append(f"{_a_en(how)} {w}")
         else:
             how = "recién nacid" + ("a" if kids[0].gender == "f" else "o")
-            tail = how if age == 0 else "de un año" if age == 1 else f"de {age} años"
+            tail = how if age == 0 else "de 1 año" if age == 1 else f"de {age} años"
             parts.append(f"{_art_es(kids[0].gender, False)} {w} {tail}")
     elif kids:
         n = len(kids)
