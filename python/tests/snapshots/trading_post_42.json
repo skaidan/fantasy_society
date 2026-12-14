@@ -77,9 +77,43 @@
     "wealth": -3
   },
   "districts": [],
+  "notable_places": [
+    {
+      "kind": "Guides",
+      "group": "service",
+      "name": {
+        "en": "The Early Milestone",
+        "es": "El Mojón Temprano"
+      },
+      "trait": {
+        "en": "A bell hangs by the door and is rung once at every departure, whatever the hour.",
+        "es": "Una campana cuelga junto a la puerta y se toca una vez en cada partida, a cualquier hora."
+      },
+      "story": {
+        "en": "A ledger of every journey is kept, and the final page of each entry carries a single word chosen by the traveller on return.",
+        "es": "Se guarda un registro de cada viaje, y la última página de cada entrada lleva una sola palabra elegida por el viajero al volver."
+      }
+    },
+    {
+      "kind": "Cult Location",
+      "group": "worship",
+      "name": {
+        "en": "The Bright Seed",
+        "es": "La Semilla Luminosa"
+      },
+      "trait": {
+        "en": "A single candle burns in a niche, sheltered from the wind by a clay hood blackened with soot.",
+        "es": "Una sola vela arde en un nicho, protegida del viento por una caperuza de barro ennegrecida de hollín."
+      },
+      "story": {
+        "en": "Travellers believe a coin left here brings them home safely, and a small purse is emptied each year to pay for the upkeep of the place.",
+        "es": "Los viajeros creen que una moneda dejada aquí los trae de vuelta sanos, y cada año se vacía una bolsita para pagar el mantenimiento del lugar."
+      }
+    }
+  ],
   "details": null,
   "lore": {
-    "en": "Trading Post: Quellweald\n\nLOCATION: Forest - Among dense trees\nAGE: Recent\nSPECIALTY: Unscrupulous contractors - Mercenaries\n\nThis small trading post serves as a meeting place for travelers, and new faces turn up almost every day.\nThe settlement is dirty and run down, and its people are unfriendly, suspicious and fearful.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Single race - 100%\n- Population Density: Congested\n- Leadership: Hereditary ruler\n- Law Enforcement: Overwhelming presence\n- Crime Rate: Scarce crime\n- Population Wealth: No resources\n\nESTABLISHMENTS:\nShops: Butcher, Alchemist, Jeweler, Leatherworker, Blacksmith, Tailor\nServices: Guides, Stables\nWorship: Cult Location, Temple",
-    "es": "Puesto comercial: Quellweald\n\nUBICACIÓN: Bosque - Entre árboles frondosos\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Contratistas sin escrúpulos - Mercenarios\n\nEste puesto comercial, de tamaño pequeño, sirve de punto de encuentro a los viajeros, y casi a diario llegan caras nuevas.\nEl asentamiento está sucio y en mal estado, y sus habitantes se muestran antipáticos, desconfiados y temerosos.\n\nPOBLACIÓN Y GOBIERNO:\n- Demografía: Una sola raza - 100%\n- Densidad de población: Congestionada\n- Liderazgo: Gobernante hereditario\n- Fuerzas del orden: Presencia abrumadora\n- Delincuencia: Escasa\n- Riqueza de la población: Sin recursos\n\nESTABLECIMIENTOS:\nTiendas: carnicero, alquimista, joyero, artesano del cuero, herrero, sastre\nServicios: guías, establos\nLugares de culto: lugar de culto, templo"
+    "en": "Trading Post: Quellweald\n\nLOCATION: Forest - Among dense trees\nAGE: Recent\nSPECIALTY: Unscrupulous contractors - Mercenaries\n\nThis small trading post serves as a meeting place for travelers, and new faces turn up almost every day.\nThe settlement is dirty and run down, and its people are unfriendly, suspicious and fearful.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Single race - 100%\n- Population Density: Congested\n- Leadership: Hereditary ruler\n- Law Enforcement: Overwhelming presence\n- Crime Rate: Scarce crime\n- Population Wealth: No resources\n\nESTABLISHMENTS:\nShops: Butcher, Alchemist, Jeweler, Leatherworker, Blacksmith, Tailor\nServices: Guides, Stables\nWorship: Cult Location, Temple\n\nNOTABLE PLACES:\nA guides' lodge goes by the name of The Early Milestone. A bell hangs by the door and is rung once at every departure, whatever the hour. A ledger of every journey is kept, and the final page of each entry carries a single word chosen by the traveller on return.\n\nThen there is The Bright Seed, a cult site. A single candle burns in a niche, sheltered from the wind by a clay hood blackened with soot. Travellers believe a coin left here brings them home safely, and a small purse is emptied each year to pay for the upkeep of the place.",
+    "es": "Puesto comercial: Quellweald\n\nUBICACIÓN: Bosque - Entre árboles frondosos\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Contratistas sin escrúpulos - Mercenarios\n\nEste puesto comercial, de tamaño pequeño, sirve de punto de encuentro a los viajeros, y casi a diario llegan caras nuevas.\nEl asentamiento está sucio y en mal estado, y sus habitantes se muestran antipáticos, desconfiados y temerosos.\n\nPOBLACIÓN Y GOBIERNO:\n- Demografía: Una sola raza - 100%\n- Densidad de población: Congestionada\n- Liderazgo: Gobernante hereditario\n- Fuerzas del orden: Presencia abrumadora\n- Delincuencia: Escasa\n- Riqueza de la población: Sin recursos\n\nESTABLECIMIENTOS:\nTiendas: carnicero, alquimista, joyero, artesano del cuero, herrero, sastre\nServicios: guías, establos\nLugares de culto: lugar de culto, templo\n\nLUGARES DESTACADOS:\nUna casa de guías lleva el nombre de El Mojón Temprano. Una campana cuelga junto a la puerta y se toca una vez en cada partida, a cualquier hora. Se guarda un registro de cada viaje, y la última página de cada entrada lleva una sola palabra elegida por el viajero al volver.\n\nOtro nombre conocido es La Semilla Luminosa, un lugar de culto. Una sola vela arde en un nicho, protegida del viento por una caperuza de barro ennegrecida de hollín. Los viajeros creen que una moneda dejada aquí los trae de vuelta sanos, y cada año se vacía una bolsita para pagar el mantenimiento del lugar."
   }
 }

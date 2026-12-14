@@ -96,6 +96,21 @@ class FortificationDetails:
     support_features: list[str] = field(default_factory=list)
 
 
+@dataclass
+class NotablePlace:
+    """A shop, service or worship place of the settlement with a proper name and a story.
+
+    ``kind`` is the canonical entry it comes from ("Tavern") and ``group`` is ``"shop"``,
+    ``"service"`` or ``"worship"``. Name, trait and story are written in both languages.
+    """
+
+    kind: str
+    group: str
+    name: LocalizedText
+    trait: LocalizedText
+    story: LocalizedText
+
+
 @dataclass(frozen=True)
 class Hook:
     """A rumour people tell and the truth behind it, for the game master.
@@ -148,6 +163,9 @@ class Settlement:
 
     # Districts: rolled for cities, taken from the map when a city profile is given
     districts: list[District] = field(default_factory=list)
+
+    # A few of the places above, with a name, a trait and a story (own random stream)
+    notable_places: list[NotablePlace] = field(default_factory=list)
 
     # Type-specific section (None for trading posts and villas)
     details: Details | None = None

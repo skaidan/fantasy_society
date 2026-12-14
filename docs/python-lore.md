@@ -288,6 +288,42 @@ the first unused sentence of the type and wealth, preferring a different shape f
 paragraph, so neighbours differ and the English and Spanish texts use the same variants. A
 settlement without districts shows no section.
 
+### Notable places
+
+`Settlement.notable_places` holds a few of the settlement's shops, services and worship places
+as places with a proper name, a trait and a short story. Each is a `NotablePlace` with `kind`
+(the canonical entry, `"Tavern"`), `group` (`"shop"`, `"service"` or `"worship"`) and `name`,
+`trait` and `story` as `LocalizedText` (English and Spanish, the same pair). They are exported
+in the JSON.
+
+- **Own random stream.** They are chosen with `derived_rng(seed, "places")`, after the profile
+  is applied and only from the final lists, so a map with no tavern never has a notable one, and
+  no other field depends on them (the `*.vars.txt` goldens do not list the new field). The lore
+  draws no dice.
+- **How many:** village 2, trading post 2, fortification 2, villa 3, city 5, capital 6, or fewer
+  if the lists do not have enough families. With 3 or more a worship place is included when
+  there is one, and two places never share a family (a tavern and an inn do; a blacksmith and
+  blacksmiths do not). A plural entry such as "Shrines" gives one place. No place gives an empty
+  list and no section.
+- **Families.** `places.ENTRIES` maps every entry of every shop, service and worship table to a
+  family (tavern, inn, smith, healer, temple, shrine, grove, bank, scribe, library, mage, stables,
+  travel, food, stores, craft, guards, intrigue) and to the phrase that says what it is.
+  `places.NEVER_NOTABLE` lists the entries that are not a place or a business, each with its
+  reason ("Temple District", "Holy Orders"...). A test checks both against the tables.
+- **Names** (`places_names.py`) are common words, built from nouns with their gender and
+  adjectives with both Spanish forms, so the agreement is right ("The Drunken Stag" / "El Ciervo
+  Borracho", "The Three Crows" / "Los Tres Cuervos"). Temples and shrines are named with the kind
+  ("Shrine of the Three Candles" / "Santuario de las Tres Velas"). Names do not repeat within a
+  settlement. Spanish names have no quotes.
+- **Traits and stories** (`places_text.py`) are pairs written for each family: at least 12
+  traits and 12 stories for the six common ones and 8 for the others. They tell only about the
+  place and never about the settlement (size, wealth, water, walls, war, age, roads, other
+  establishments, guards), and name people only by role, so any trait goes with any story.
+- **The lore** has a NOTABLE PLACES / LUGARES DESTACADOS section after the lists of shops,
+  services and worship (in the fortification, after its services and before the overview), with
+  one paragraph per place separated by blank lines; the full report lists them in its data part.
+  The library of kinds of places (`fantasy-lore lore`) is unchanged.
+
 ## City profiles
 
 `fantasy-lore generate --profile FILE` (or `EnclaveGenerator.generate_settlement(profile=...)`)

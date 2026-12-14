@@ -200,6 +200,14 @@ def settlement_full(
     if lines[-1] == "":
         lines.pop()
 
+    if s.notable_places:
+        lines += _section(t("NOTABLE PLACES"))
+        for place in s.notable_places:
+            kind = _place_name(place.kind, language, place.group)
+            lines.append(f"    - {place.name.get(language)} ({kind})")
+            lines.append(f"      {place.trait.get(language)}")
+            lines.append(f"      {place.story.get(language)}")
+
     if s.modifiers:
         lines += _section(t("MODIFIERS"))
         lines.extend(f"  {t(key)}: {value:+d}" for key, value in s.modifiers.items())

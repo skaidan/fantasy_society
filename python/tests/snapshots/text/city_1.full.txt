@@ -80,6 +80,24 @@ STEP 3: ESTABLISHMENTS
     - Theater
     - Plazas
 
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Sure Hoof (Stables)
+      A water trough carved from a single block of stone stands in the yard, and nobody remembers how it got there.
+      A mare left here by a traveller who never returned is said to have raised three generations of foals, each with the same white sock.
+    - The Careful Candle (Scribe)
+      Letters are read aloud to those who cannot read, and the scribe never repeats what was said once the door has closed.
+      A stranger paid to have a blank page sealed and kept, and asked that it be handed over only to a person who could say what was written on it.
+    - The Steady Thimble (Tinker)
+      The maker will not take a commission without first being told who it is for and what they are like.
+      A fire once destroyed the shop's stock, and the neighbours came the next morning each carrying one thing for the maker to begin again.
+    - The Golden Scale (Bank)
+      A single stool is placed before the counter, and it is the owner's quiet way of telling borrowers to sit down.
+      A debtor once repaid a loan with a rare book rather than coin, and the book has remained in the vault, unread, ever since.
+    - Shrine of the Two Lamps (Shrines)
+      Coins are pressed into the cracks of the base, and the oldest are so worn their faces cannot be told.
+      Its first keeper was a child who said a voice asked her to look after it; she tended it for sixty years and never explained.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 City: Midcourt
@@ -120,5 +138,16 @@ ESTABLISHMENTS:
 Shops: Armor Smith, Tavern, Inn, Stables, Tailor, Jeweler, Blacksmith, Carpenter, Scribe, Library, Mason, Tinker, Butcher, Alchemist, Leatherworker, Weaver, Herbalist, Potter, Baker, Bank
 Services: Guard Hire, Information Broker, Guides, Blacksmith, Mages Guild, Stables, Healers, Caravan Master
 Worship: Sacred Sites, Altars, Shrines, Cathedral, Great Temple
+
+NOTABLE PLACES:
+The Sure Hoof is a stable. A water trough carved from a single block of stone stands in the yard, and nobody remembers how it got there. A mare left here by a traveller who never returned is said to have raised three generations of foals, each with the same white sock.
+
+Visitors will hear of The Careful Candle, a scribe's office. Letters are read aloud to those who cannot read, and the scribe never repeats what was said once the door has closed. A stranger paid to have a blank page sealed and kept, and asked that it be handed over only to a person who could say what was written on it.
+
+A tinker's workshop goes by the name of The Steady Thimble. The maker will not take a commission without first being told who it is for and what they are like. A fire once destroyed the shop's stock, and the neighbours came the next morning each carrying one thing for the maker to begin again.
+
+Then there is The Golden Scale, a bank. A single stool is placed before the counter, and it is the owner's quiet way of telling borrowers to sit down. A debtor once repaid a loan with a rare book rather than coin, and the book has remained in the vault, unread, ever since.
+
+The Shrine of the Two Lamps deserves a mention. Coins are pressed into the cracks of the base, and the oldest are so worn their faces cannot be told. Its first keeper was a child who said a voice asked her to look after it; she tended it for sixty years and never explained.
 
 ==========================================================================================

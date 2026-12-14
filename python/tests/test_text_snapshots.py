@@ -79,6 +79,8 @@ def _vars_dump(settlement: Settlement) -> str:
         data.update(_fields(details))
     # Districts moved from the city details to the settlement; the goldens predate that, so
     # they only list them for cities and only with the three original fields.
+    # The notable places came later and have their own tests: the goldens stay as they were.
+    data.pop("notable_places", None)
     districts = data.pop("districts", [])
     if settlement.settlement_type is SettlementType.CITY:
         data["districts"] = [
