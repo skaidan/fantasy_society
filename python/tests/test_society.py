@@ -91,7 +91,10 @@ def test_no_other_field_depends_on_the_society(stype, name, monkeypatch):
     assert not any(s.society.people for s in without)
     for a, b in zip(with_society, without, strict=True):
         for f in dataclasses.fields(Settlement):
-            if f.name not in ("society", "lore"):
+            if f.name == "hooks":
+                # the rumours about the society come after the others, which do not move
+                assert a.hooks[: len(b.hooks)] == b.hooks, (stype, a.seed)
+            elif f.name not in ("society", "lore"):
                 assert getattr(a, f.name) == getattr(b, f.name), (stype, a.seed, f.name)
 
 

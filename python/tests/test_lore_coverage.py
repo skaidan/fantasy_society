@@ -341,6 +341,6 @@ def test_the_coverage_check_notices_a_dropped_fact():
 
 def test_the_coverage_check_notices_a_dropped_hook():
     s = EnclaveGenerator().generate_settlement(T.CITY, seed=42)
-    assert missing_facts(s) == [] and len(s.hooks) == 3
+    assert missing_facts(s) == [] and len(s.hooks) >= 3
     s.lore = dataclasses.replace(s.lore, en=s.lore.en.replace(s.hooks[1].rumour.en, ""))
     assert any("hooks" in p and "rumour 2" in p for p in missing_facts(s))
