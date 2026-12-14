@@ -524,8 +524,20 @@ def add_factions(s: Settlement) -> None:
             )
         )
     _ruler_not_weakest(factions, infos)
+    _single_top(factions, infos)
     s.society.factions = factions
     s.society.relations = build_relations(s, rng, infos)
+
+
+def _single_top(factions: list[Faction], infos: dict[str, _Info]) -> None:
+    """At most one faction has influence 5 (the ruler's if it has it, else the first)."""
+    top = [f for f in factions if f.influence == 5]
+    if len(top) < 2:
+        return
+    keep = next((f for f in top if infos[f.leader].person.role == "ruler"), top[0])
+    for f in top:
+        if f is not keep:
+            f.influence = 4
 
 
 def _ruler_not_weakest(factions: list[Faction], infos: dict[str, _Info]) -> None:

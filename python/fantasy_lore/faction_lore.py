@@ -235,11 +235,6 @@ def faction_paragraph(
 
     openings = OPENINGS_EN if en else OPENINGS_ES
     level = faction.influence
-    if level == 5 and used is not None:
-        # only one faction can be the strongest of the settlement
-        if used["<top>"]:
-            level = 4
-        used["<top>"] += 1
     strengths = (STRENGTH_EN if en else STRENGTH_ES)[level]
     goals = GOAL_EN if en else GOAL_ES
     members = [people[m].name for m in faction.members]
