@@ -303,8 +303,8 @@ ROLE_TRAITS: dict[str, list[tuple[str, str]]] = {
             "huele a incienso y a cera incluso lejos de cualquier altar",
         ),
         (
-            "kneels easily, to children and to the old as readily as in prayer",
-            "se arrodilla con facilidad, ante niños y ancianos igual que en la oración",
+            "kneels easily, to the young and to the old as readily as in prayer",
+            "se arrodilla con facilidad, ante jóvenes y ancianos igual que en la oración",
         ),
     ],
     "trader": [
