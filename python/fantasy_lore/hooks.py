@@ -13,6 +13,7 @@ lore without that section (``lore_text(..., players=True)``).
 import hashlib
 
 from .dice import derived_rng
+from .faction_lore import master_blocks
 from .hook_general import GENERAL
 from .hook_notable import NOTABLE
 from .hook_people import PEOPLE
@@ -143,8 +144,8 @@ def rumours_section(hooks: list[Hook], language: Language) -> str:
 
 
 SECRETS_NOTE = {
-    Language.EN: "the secrets of the people, by name",
-    Language.ES: "los secretos de la gente, con su nombre",
+    Language.EN: "the secrets of the people, by name, and how the factions work and what ties them",
+    Language.ES: "los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une",
 }
 
 
@@ -177,5 +178,8 @@ def lore_text(settlement: Settlement, language: Language, *, players: bool = Fal
     """
     lore = settlement.lore.get(language)
     secrets = "" if players else secrets_section(settlement, language)
+    if secrets:
+        blocks = master_blocks(settlement, language)
+        secrets = f"{secrets}\n\n{blocks}" if blocks else secrets
     master = "" if players else master_section(settlement.hooks, language, secrets)
     return f"{lore}\n\n{master}" if master else lore

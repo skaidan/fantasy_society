@@ -6,6 +6,7 @@ from typing import ClassVar
 from ..city_profile import CityProfile
 from ..dice import DiceRoller
 from ..district_lore import district_paragraphs
+from ..faction_lore import factions_section
 from ..hooks import generate_hooks, with_rumours
 from ..i18n import Language, LocalizedText, entry_text, lower_first, translate
 from ..models import Entry, Settlement, SettlementType
@@ -111,8 +112,12 @@ class SettlementGenerator(ABC):
         return f"{HEADING[language]}:\n{paragraphs}"
 
     def _sections(self, language: Language) -> str:
-        """The notable places and then the people, as paragraphs of sections, or nothing."""
-        parts = [self._places_section(language), people_section(self.settlement, language)]
+        """The notable places, the people and the factions, as paragraphs of sections, or nothing."""
+        parts = [
+            self._places_section(language),
+            people_section(self.settlement, language),
+            factions_section(self.settlement, language),
+        ]
         return "\n\n".join(part for part in parts if part)
 
     def _sections_end(self, language: Language) -> str:

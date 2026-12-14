@@ -228,6 +228,8 @@ class _Builder:
     def secrecy(self) -> None:
         """Between a quarter and a half of the relations are secret."""
         rng = self.rng
+        while len(self.rels) < 2 and self.add_known():
+            pass
         n = len(self.rels)
         hidden_factions = {f.id for f in self.factions.values() if not f.public}
         forced = [
@@ -238,18 +240,24 @@ class _Builder:
             or (r.target_type == FACTION and r.target in hidden_factions)
         ]
         low, high = math.ceil(n / 4), n // 2
-        # too many secrets: the ones that do not hold the web together make way (blackmail and
-        # shared secrets first); the others stay
+        # too many secrets: blackmail and shared secrets turn into plain bonds, and when that
+        # is not enough there are more known relations between people
         while len(forced) > high:
-            droppable = [r for r in forced if r.kind in ALWAYS_SECRET and self.spare(r)]
-            if not droppable:
+            kept = [
+                r
+                for r in forced
+                if r.kind in ALWAYS_SECRET and (r.pair == "pp" or self.target_public(r))
+            ]
+            if kept:
+                r = rng.choice(kept)
+                self.soften(r)
+                forced.remove(r)
+                continue
+            if not self.add_known():
                 break
-            r = rng.choice(droppable)
-            self.rels.remove(r)
-            forced.remove(r)
-            n -= 1
+            n = len(self.rels)
             high = n // 2
-            low = math.ceil(n / 4)
+        low, high = math.ceil(n / 4), n // 2
         for r in forced:
             r.secret = True
         want = rng.randint(low, high) if low <= high else low
@@ -257,6 +265,44 @@ class _Builder:
         rng.shuffle(rest)
         for r in rest[: max(0, want - len(forced))]:
             r.secret = True
+
+    def target_public(self, r: _Rel) -> bool:
+        """A bond of a public faction (the only fp that can be softened)."""
+        return r.pair == "fp" and self.factions[r.source].public
+
+    def soften(self, r: _Rel) -> None:
+        """Turn a blackmail or a shared secret into a bond that can be known."""
+        if r.pair == "fp":
+            r.kind = self.rng.choice(("alliance", "rivalry", "old_grudge"))
+            return
+        a, b = self.people[r.source], self.people[r.target]
+        kinds = [
+            k
+            for k in KIND_WEIGHT
+            if "pp" in PAIRS[k] and k not in ALWAYS_SECRET and self.person_ok(k, a, b)
+        ]
+        r.kind = self.rng.choices(kinds, [KIND_WEIGHT[k] for k in kinds])[0]
+        if r.kind not in DIRECTED and r.source > r.target:
+            r.source, r.target = r.target, r.source
+
+    def add_known(self) -> bool:
+        """One more relation between two people, of a kind that is not a secret."""
+        people = list(self.people.values())
+        if len(people) < 2:
+            return False
+        for _ in range(40):
+            a, b = self.rng.sample(people, 2)
+            if not self.free((PERSON, a.id), (PERSON, b.id)) or a.family == b.family:
+                continue
+            kinds = [
+                k
+                for k in KIND_WEIGHT
+                if "pp" in PAIRS[k] and k not in ALWAYS_SECRET and self.person_ok(k, a, b)
+            ]
+            kind = self.rng.choices(kinds, [KIND_WEIGHT[k] for k in kinds])[0]
+            self.add(_Rel(a.id, PERSON, b.id, PERSON, kind, "pp"))
+            return True
+        return False
 
     def spare(self, r: _Rel) -> bool:
         """True when taking ``r`` away leaves everybody it joins with another bond."""
