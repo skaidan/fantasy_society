@@ -452,7 +452,7 @@ REASONS["loyalty", "pf"] = [
         "<a> hizo una promesa <b_a> un mal día y la cumple.",
     ),
     (
-        "<a> sends the best of everything [he|she] makes to <b_l>, for old times' sake.",
+        "<a> sends the best of everything {he|she} makes to <b_l>, for old times' sake.",
         "<a> manda lo mejor de lo que hace <b_a>, por los viejos tiempos.",
     ),
     (
@@ -486,7 +486,7 @@ REASONS["loyalty", "pp"] = [
         "<a> cree que <b> es la única persona que ve lo que necesita el lugar.",
     ),
     (
-        "<b> sat with <a> through the worst week of [his|her] life.",
+        "<b> sat with <a> through the worst week of {his|her} life.",
         "<b> acompañó a <a> durante la peor semana de su vida.",
     ),
     (
@@ -525,7 +525,7 @@ REASONS["old_grudge", "pp"] = [
         "<a> y <b> se enemistaron por un libro prestado que nunca volvió.",
     ),
     (
-        "<a> thinks <b> should have spoken up for [him|her] at the hearing, and <b> did not.",
+        "<a> thinks <b> should have spoken up for {him|her} at the hearing, and <b> did not.",
         "<a> cree que <b> debió hablar en su favor en la vista, y no lo hizo.",
     ),
 ]
