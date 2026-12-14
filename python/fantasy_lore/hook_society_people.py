@@ -123,9 +123,9 @@ RELATIONS: dict[tuple[str, bool], Texts] = {
             "Whenever <a> proposes something, <b> proposes the opposite, and people have started "
             "betting on it.",
             "Cuando <a> propone algo, <b> propone lo contrario, y ya hay quien apuesta por ello.",
-            "Beneath the habit there is a real grievance: <reason> Whoever settles that will have "
+            "Beneath the habit there is a real grievance. <reason> Whoever settles that will have "
             "both as friends; whoever uses it will have both as enemies.",
-            "Bajo la costumbre hay un agravio real: <reason> Quien lo resuelva tendrá a los dos "
+            "Bajo la costumbre hay un agravio real. <reason> Quien lo resuelva tendrá a los dos "
             "de amigos; quien lo aproveche los tendrá de enemigos.",
         ),
     ),
@@ -203,10 +203,10 @@ RELATIONS: dict[tuple[str, bool], Texts] = {
             "<a> has defended <b> in every argument for years, even when it cost {him|her}.",
             "<a> lleva años defendiendo a <b> en todas las discusiones, incluso cuando le ha "
             "costado caro.",
-            "The loyalty is real and old: <reason> <b> knows how much <a> would give and has "
+            "The loyalty is real and old. <reason> <b> knows how much <a> would give and has "
             "begun to ask for more than is fair. If <a> sees it, the loyalty will break hard; if "
             "<b> asks for something truly wrong, <a> will do it.",
-            "La lealtad es real y antigua: <reason> <b> sabe cuánto daría <a> y ha empezado a "
+            "La lealtad es real y antigua. <reason> <b> sabe cuánto daría <a> y ha empezado a "
             "pedir más de lo justo. Si <a> se da cuenta, la lealtad se romperá con violencia; si "
             "<b> pide algo muy injusto, <a> lo hará.",
         ),
@@ -253,10 +253,10 @@ RELATIONS: dict[tuple[str, bool], Texts] = {
             "remembers why it began.",
             "<a> y <b> aún cruzan la calle para no encontrarse, aunque casi nadie recuerda por "
             "qué empezó.",
-            "Both remember perfectly: <reason> Neither will make the first move. Whoever brings "
+            "Both remember perfectly. <reason> Neither will make the first move. Whoever brings "
             "them to one table earns a favour from both; whoever picks a side inherits the "
             "quarrel.",
-            "Los dos lo recuerdan perfectamente: <reason> Ninguno dará el primer paso. Quien los "
+            "Los dos lo recuerdan perfectamente. <reason> Ninguno dará el primer paso. Quien los "
             "siente a la misma mesa se ganará un favor de ambos; quien tome partido heredará la "
             "disputa.",
         ),
@@ -327,19 +327,19 @@ RELATIONS: dict[tuple[str, bool], Texts] = {
         (
             "<a> falls silent whenever a certain night of last year is mentioned.",
             "<a> se queda en silencio cada vez que alguien menciona cierta noche del año pasado.",
-            "<a> and <b> share what happened that night: <reason> Each depends on the other's "
+            "<a> and <b> share what happened that night. <reason> Each depends on the other's "
             "silence, and if one speaks both fall. Whoever gets one of them drunk or desperate "
             "may learn it.",
-            "<a> y <b> comparten lo que pasó aquella noche: <reason> Cada cual depende del "
+            "<a> y <b> comparten lo que pasó aquella noche. <reason> Cada cual depende del "
             "silencio del otro, y si uno habla, caen ambos. Quien consiga que uno de los dos "
             "beba de más o se desespere podrá enterarse.",
         ),
         (
             "<a> keeps a key to a locked place that nobody has ever seen opened.",
             "<a> guarda la llave de un lugar cerrado que nadie ha visto abrir.",
-            "<a> and <b> use it to meet, and what is inside binds them: <reason> If somebody "
+            "<a> and <b> use it to meet, and what is inside binds them. <reason> If somebody "
             "forces the lock, both will say it was always empty.",
-            "<a> y <b> lo usan para verse, y lo que hay dentro los une: <reason> Si alguien "
+            "<a> y <b> lo usan para verse, y lo que hay dentro los une. <reason> Si alguien "
             "fuerza la cerradura, los dos dirán que siempre estuvo vacío.",
         ),
     ),
@@ -353,9 +353,9 @@ RELATIONS_B: dict[str, Texts] = {
             "has been told why.",
             "<a> ha dejado de ir al sitio que visitaba cada semana, y a nadie le han dicho por "
             "qué.",
-            "<b> asked for it as part of a price: <reason> <a> obeys to keep the rest quiet. "
+            "<b> asked for it as part of a price. <reason> <a> obeys to keep the rest quiet. "
             "Whoever offers <a> a way out without exposing the secret will gain a loyal ally.",
-            "<b> lo pidió como parte de un precio: <reason> <a> obedece para que lo demás siga "
+            "<b> lo pidió como parte de un precio. <reason> <a> obedece para que lo demás siga "
             "callado. Quien ofrezca a <a> una salida sin exponer el secreto ganará un aliado "
             "leal.",
         ),
@@ -376,18 +376,18 @@ RELATIONS_B: dict[str, Texts] = {
         (
             "<a> answers every question about last winter with another question.",
             "<a> responde con otra pregunta a cualquier pregunta sobre el invierno pasado.",
-            "<a> and <b> agreed on what to say, and both keep to it: <reason> The story has one "
+            "<a> and <b> agreed on what to say, and both keep to it. <reason> The story has one "
             "weak point, and each fears the other will crack there first.",
-            "<a> y <b> acordaron qué decir, y ambos se atienen a ello: <reason> La historia tiene "
+            "<a> y <b> acordaron qué decir, y ambos se atienen a ello. <reason> La historia tiene "
             "un punto débil, y cada cual teme que el otro ceda primero ahí.",
         ),
         (
             "<a> burned something in the yard last week, and the smoke smelled of old paper.",
             "<a> quemó algo en el patio la semana pasada, y el humo olía a papel viejo.",
-            "It was proof of what <a> and <b> share: <reason> There was a second copy, and <b> "
+            "It was proof of what <a> and <b> share. <reason> There was a second copy, and <b> "
             "has it. Find it first and you hold them both; tell either and the other will hear "
             "before nightfall.",
-            "Era la prueba de lo que comparten <a> y <b>: <reason> Había una segunda copia, y la "
+            "Era la prueba de lo que comparten <a> y <b>. <reason> Había una segunda copia, y la "
             "tiene <b>. Quien la encuentre primero los tendrá a los dos; quien se lo cuente a "
             "uno, lo sabrá el otro antes del anochecer.",
         ),
@@ -473,12 +473,8 @@ ROLES: dict[str, Texts] = {
             "say why.",
             "A quien detuvieron la última vez lo soltaron esa misma noche, y la guardia no "
             "quiere decir por qué.",
-            "<a> let the prisoner go: the charge would have exposed the wrong person, or a "
-            "matter that <a> would rather leave closed. <a> wants to <motive> and bends the "
-            "rules toward it. If the matter is reopened, the watch splits.",
-            "<a> soltó al detenido: la acusación habría dejado al descubierto a la persona "
-            "equivocada, o un asunto que a <a> le conviene dejar cerrado. <a> quiere <motive> y "
-            "tuerce las normas en esa dirección. Si se reabre el caso, la guardia se dividirá.",
+            "<a> let the prisoner go, and the reason is bound up with what {he|she} wants most: to <motive>. The charge would have exposed the wrong person, or a matter better left closed. If it is reopened, the watch splits.",
+            "<a> soltó al detenido, y el motivo tiene que ver con lo que más desea: <motive>. La acusación habría dejado al descubierto a la persona equivocada, o un asunto mejor cerrado. Si se reabre, la guardia se dividirá.",
         ),
         (
             "<a> has begun to walk the rounds alone, at hours when nobody expects {him|her}.",
@@ -496,7 +492,7 @@ ROLES: dict[str, Texts] = {
             "The garrison says <a> has been drilling a handful of soldiers apart from the rest.",
             "En la guarnición dicen que <a> entrena aparte a un puñado de soldados.",
             "<a> is shaping a loyal core because {he|she} wants to <motive>, and does not trust "
-            "the orders from above to allow it. If the commander learns it, it counts as "
+            "the orders from above to allow it. If the commander learns of it, it counts as "
             "insubordination; if the core grows, as something worse.",
             "<a> forma un núcleo leal porque quiere <motive>, y no se fía de que las órdenes de "
             "arriba lo permitan. Si el mando se entera, será insubordinación; si el núcleo "
@@ -533,11 +529,10 @@ ROLES: dict[str, Texts] = {
             "<a> ha repartido este invierno más de lo que cubrían las ofrendas, y nadie ha "
             "contado la caja de limosnas.",
             "<a> pays the difference from {his|her} own purse, because {he|she} wants to "
-            "<motive> and sees no other way. The purse is nearly empty. Help quietly and <a> "
-            "remembers; leave it and <a> will accept help from worse hands.",
+            "<motive> and sees no other way. The purse is nearly empty. Help quietly and {he|she} will remember it; leave it and {he|she} will accept help from worse hands.",
             "<a> paga la diferencia de su bolsillo, porque quiere <motive> y no ve otra manera. "
             "El bolsillo está casi vacío. Quien ayude en silencio será recordado; quien lo "
-            "deje, verá cómo <a> acepta ayuda de peores manos.",
+            "deje, verá cómo se acepta ayuda de peores manos.",
         ),
     ),
     "keeper": (
@@ -546,10 +541,10 @@ ROLES: dict[str, Texts] = {
             "Quienes frecuentan <p> dicen que <a> ha empezado a cerrar temprano, sin dar motivo.",
             "<a> closes early to spend the evenings on what {he|she} most wants, which is to "
             "<motive>. The place loses custom and a rival has noticed. Buy the evenings or "
-            "bring the custom back, and <a> will remember it.",
+            "bring the custom back, and {he|she} will remember it.",
             "<a> cierra temprano para dedicar las tardes a lo que más desea, que es <motive>. El "
             "negocio pierde clientela y un rival se ha dado cuenta. Quien compre esas tardes o "
-            "devuelva la clientela será recordado por <a>.",
+            "devuelva la clientela será recordado.",
         ),
         (
             "Somebody has been leaving things at <p> at night, and <a>, who runs it, pretends "
@@ -601,7 +596,7 @@ JOINS: dict[str, Texts] = {
         ),
         (
             "A new lock was fitted to a back room of <p> and nobody will say who has the key.",
-            "Han puesto una cerradura nueva a una trastienda de <p> y nadie dice quién tiene la "
+            "Han puesto una cerradura nueva a una trastienda <p_de> y nadie dice quién tiene la "
             "llave.",
             "The key is held by <a>, who runs <p> and belongs to <f>; the room keeps what <f> "
             "uses to <goal>. A burglar would find something valuable and something dangerous; a "
@@ -618,10 +613,10 @@ JOINS: dict[str, Texts] = {
             "La gente vigila a las familias <fam_a> y <fam_b>: cuando una tiene un invitado, la "
             "otra lo sabe en menos de una hora.",
             "Each family keeps a servant who reports to the other, and each believes it is the "
-            "only one that listens. The tie between <a> and <b> is the reason: <reason> Use the "
+            "only one that listens. Behind it lies an old tie between <a> and <b>. <reason> Use the "
             "servants to carry a message, or turn them to carry a lie.",
             "Cada familia tiene un criado que informa a la otra, y cada una cree ser la única "
-            "que escucha. El vínculo entre <a> y <b> es la razón: <reason> Se puede usar a los "
+            "que escucha. Detrás hay un viejo vínculo entre <a> y <b>. <reason> Se puede usar a los "
             "criados para llevar un mensaje, o volverlos para llevar una mentira.",
         ),
         (
