@@ -355,3 +355,9 @@ def test_cli_census_above_a_thousand_fails(capsys):
     code, out, err = run(capsys, "generate", "-t", "VILLAGE", "--profile", str(path), "--census")
     assert code == 2 and not out
     assert "1000" in err
+
+
+def test_cli_census_without_a_type_makes_a_village(capsys):
+    code, out, _ = run(capsys, "generate", "-s", "5", "-f", "json", "--census")
+    data = json.loads(out)
+    assert code == 0 and data["settlement_type"] == "village" and data["society"]["census"]

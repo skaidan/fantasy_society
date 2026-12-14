@@ -124,7 +124,7 @@ def build_parser() -> argparse.ArgumentParser:
     gen.add_argument(
         "--census",
         action="store_true",
-        help="villages only: add every inhabitant, in households, with their ages and "
+        help="villages only (the default type with it): add every inhabitant, in households, with their ages and "
         "occupations (up to 1,000 people)",
     )
     gen.add_argument("--output", "-o", metavar="FILE", help="write the output to FILE (UTF-8)")
@@ -224,6 +224,8 @@ def cmd_generate(args: argparse.Namespace) -> int:
         raise CliError("--profile can only be used with a single settlement", 2)
 
     stype = parse_settlement_type(args.type) if args.type else None
+    if stype is None and args.census and not args.profile:
+        stype = SettlementType.VILLAGE  # only villages have a census
     seed = seed_from_text(args.seed_text) if args.seed_text is not None else args.seed
     fmt = args.format or ("full" if args.count == 1 else "summary")
 
