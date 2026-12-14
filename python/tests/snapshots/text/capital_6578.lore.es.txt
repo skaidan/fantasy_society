@@ -30,7 +30,7 @@ Servicios: grandes posadas, establos, maestros curanderos, casas de banca, herre
 Lugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas
 
 LUGARES DESTACADOS:
-El Clavo Frío, un taller de armero, merece una mención. El herrero cobra el hierro por peso y las reparaciones por silencio, y hace descuento a quien no se queja. El abuelo del herrero forjó una vez una campana para un salón que nunca pagó, y se la quedó; todavía suena bajo las vigas cuando el viento es propicio.
+El Clavo Frío, un taller de armero, merece una mención. Quien lleva la forja cobra el hierro por peso y las reparaciones por silencio, y hace descuento a quien no se queja. El abuelo de quien lleva la forja forjó una vez una campana para un salón que nunca pagó, y se la quedó; todavía suena bajo las vigas cuando el viento es propicio.
 
 El Sello Cuidadoso es un banco. Un reloj alto marca con fuerza el tiempo en el vestíbulo, y los clientes dicen que va cinco minutos atrasado para que nadie se sienta apurado. El fundador empezó con una sola bolsa y fama de devolver más de lo prestado, y el primer libro de cuentas sigue abierto sobre el mostrador.
 
@@ -42,12 +42,39 @@ Otro nombre conocido es El Caldero Errante, una tienda de magia. Se pide a los v
 
 La Catedral de la Lluvia Paciente merece una mención. Los himnos se cantan sin instrumentos, y una nota fallida se recibe con una risa suave en vez de un ceño fruncido. Un coro que se enemistó tanto que se dividió en dos canta ahora el mismo himno desde los extremos opuestos del salón, y el eco entre ambos se considera sagrado.
 
+GENTE:
+Gerrin Halbrek, de 64 años, es el rey constitucional de Narvbourne. Quien lo conoce nota que recibe de pie a quien viene a pedir, para que nadie se eternice. Aspira a dar con alguien que se marchó sin decir por qué. Es de la familia Halbrek, de sangre noble. En casa tiene a su esposo y tres hijas.
+
+Una mujer de sesenta y pocos, Vanrel Varravin mantiene el orden en Narvbourne como general de la guarnición. Comprueba dos veces el pomo de cada puerta de camino a casa. Daría lo que fuera por pasar una temporada entera sin desenvainar. Su familia, los Varravin, son de sangre noble. Vuelve a casa con su padre.
+
+Kendric Adlerin dirige el culto de la Catedral de la Lluvia Paciente como prelado y tiene 55 años. Lo primero que se nota es que mastica una ramita de menta y señala con ella. Se ha propuesto terminar una obra de devoción que otros abandonaron. Nació en la familia Adlerin, gente corriente. Comparte casa con una hija de 29 años y una nieta.
+
+A los 61 años, Merrin Gerrane es la armera de El Clavo Frío. Es de esas personas que dice un precio y mira hacia otro lado, como si le diera apuro. Quiere hacer las paces con un vecino antes de que sea tarde. Es de la familia Gerrane, gente de oficio. Llegó sola y no tiene aquí a nadie de su sangre.
+
+Malric Sernmar lleva El Sello Cuidadoso como banquero. Es un hombre de cuarenta y tantos. Quien lo conoce nota que habla de sí en tercera persona cuando se enfada. Lo que más desea es abrir un segundo mostrador. Su familia, los Sernmar, son mercaderes. Vuelve a casa con su madre.
+
+Herrin Casvane, de 34 años, está al frente de Las Nueve Hierbas como herbolaria. Se lava las manos entre frase y frase cuando da malas noticias. Aspira a evitar que lo que ha levantado caiga en malas manos. Nació en la familia Casvane, gente de pocos recursos. Comparte casa con su padre.
+
+Un hombre de treinta y tantos, Aurelo Calvern es el posadero de La Carreta Cansada. Lo primero que se nota es que conoce el precio de todo y la utilidad de muy poco. Daría lo que fuera por cerrar un trato que nadie más pudiera igualar. Es de la familia Calvern, mercaderes. En casa tiene a su esposa y una hija de 17 años.
+
+Liora Tarnmoor lleva El Caldero Errante como maga y tiene 69 años. Es de esas personas que abre la puerta antes de que nadie llame. Se ha propuesto poner por escrito todo lo que ha visto. Su familia, los Tarnmoor, son mercaderes. Vuelve a casa con su hermano.
+
 RUMORES:
 1. Cada semana se enciende una vela en la Catedral de la Lluvia Paciente por una persona que nadie de la congregación ha oído nombrar jamás, y nunca la enciende la misma mano.
 2. Un clavo torcido de El Clavo Frío está clavado en la puerta de tres casas de aquí, y nadie dice quién lo puso.
 3. Los actores dicen que la función de anoche tuvo una escena que nadie escribió, y el público lloró.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre):
 1. El nombre es el de un niño que una familia declaró muerto para quedarse con una herencia. Los criados de la casa encienden la vela por remordimiento, uno cada vez, y el niño vive en un orfanato lejano con otro nombre. Hay que encontrar al niño antes de que la familia sepa de las velas, o denunciar a la familia.
 2. Los clavos son marcas que deja una cuadrilla de ladrones en casas con una buena cerradura que merece la pena abrir. Su jefe eligió ese clavo porque cualquiera que conozca el sitio puede conseguir uno, y así la marca no prueba nada. Cabe avisar a las casas marcadas, o vigilar una y atrapar a los ladrones con las manos en la masa.
 3. Un dramaturgo cuela una verdad peligrosa en las funciones como escena improvisada: una acusación contra un poderoso del lugar. Los poderosos quieren que pare y han enviado a hombres a buscar al autor. Se puede esconder al dramaturgo, o ayudar a acallar la obra.
+
+SECRETOS:
+- Gerrin Halbrek (rey constitucional): Debe un favor a alguien que algún día vendrá a cobrarlo.
+- Vanrel Varravin (general de la guarnición): Sabe quién estaba detrás de un caso antiguo y no se lo ha dicho a nadie.
+- Kendric Adlerin (prelado): Guarda un voto privado que contradice uno público.
+- Merrin Gerrane (armera): Juega más de lo que confiesa y pierde más de lo que juega.
+- Malric Sernmar (banquero): Siente verdadero pánico al agua profunda.
+- Herrin Casvane (herbolaria): Usa un remedio sin probar y no se lo ha dicho a nadie.
+- Aurelo Calvern (posadero): Posee una deuda capaz de arruinar a alguien respetado.
+- Liora Tarnmoor (maga): Vende pequeños favores a quien se los pide.

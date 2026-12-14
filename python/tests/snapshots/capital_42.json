@@ -112,7 +112,7 @@
       },
       "trait": {
         "en": "A chalkboard lists today's goods in a hand that wobbles whenever the owner is in a good mood.",
-        "es": "Una pizarra enumera los productos del día con una letra que tiembla cada vez que el dueño está de buen humor."
+        "es": "Una pizarra enumera los productos del día con una letra que tiembla cada vez que quien lleva el negocio está de buen humor."
       },
       "story": {
         "en": "A feast was once ordered for a hundred guests with a single day's notice, and the owners still treat it as the finest week of their working lives.",
@@ -128,7 +128,7 @@
       },
       "trait": {
         "en": "The maker works with the door open and talks to the work as if it could answer.",
-        "es": "El artesano trabaja con la puerta abierta y habla a la obra como si pudiera responder."
+        "es": "Quien lleva el taller trabaja con la puerta abierta y habla a la obra como si pudiera responder."
       },
       "story": {
         "en": "It is said that a piece made here and lost long ago turns up in different places, and each time its owner swears they bought it new.",
@@ -144,7 +144,7 @@
       },
       "trait": {
         "en": "The tavern keeper greets strangers with a question instead of a drink and writes the answer on a slate.",
-        "es": "El tabernero recibe a los forasteros con una pregunta en vez de una bebida y anota la respuesta en una pizarra."
+        "es": "Quien atiende la taberna recibe a los forasteros con una pregunta en vez de una bebida y anota la respuesta en una pizarra."
       },
       "story": {
         "en": "A debt of one silver piece has passed from owner to owner for generations, and the book that records it is the best-kept thing in the house.",
@@ -196,10 +196,447 @@
       },
       "story": {
         "en": "A stranger once gave the temple a heavy book in a language nobody reads, and each priest takes a turn guessing what it says.",
-        "es": "Un desconocido regaló una vez al templo un libro pesado en una lengua que nadie lee, y cada sacerdote prueba por turnos a adivinar qué dice."
+        "es": "Un desconocido regaló una vez al templo un libro pesado en una lengua que nadie lee, y cada oficiante prueba por turnos a adivinar qué dice."
       }
     }
   ],
+  "society": {
+    "people": [
+      {
+        "id": "delric-prestmar",
+        "name": "Delric Prestmar",
+        "gender": "m",
+        "age": 63,
+        "family": "family-prestmar",
+        "profession": {
+          "en": "first magistrate",
+          "es": "primer magistrado"
+        },
+        "role": "ruler",
+        "trait": {
+          "en": "speaks of himself in the third person when annoyed",
+          "es": "habla de sí en tercera persona cuando se enfada"
+        },
+        "motivation": {
+          "en": "be believed the first time",
+          "es": "lograr que le crean a la primera"
+        },
+        "secret": {
+          "en": "is carrying an illness and tells nobody",
+          "es": "arrastra una enfermedad y no se lo cuenta a nadie"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "brannic-talbrek",
+        "name": "Brannic Talbrek",
+        "gender": "m",
+        "age": 33,
+        "family": "family-talbrek",
+        "profession": {
+          "en": "commander of the city watch",
+          "es": "comandante de la guardia urbana"
+        },
+        "role": "law",
+        "trait": {
+          "en": "keeps a tiny bell tied to a boot so that nobody is ever startled",
+          "es": "lleva atado a una bota un cascabel diminuto para que nadie se sobresalte"
+        },
+        "motivation": {
+          "en": "be thanked, once, by somebody who was in the wrong",
+          "es": "recibir las gracias, aunque sea una vez, de alguien que se equivocó"
+        },
+        "secret": {
+          "en": "has a spare set of keys that is on no record",
+          "es": "tiene un juego de llaves de repuesto que no consta en ningún registro"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "ronan-radbrake",
+        "name": "Ronan Radbrake",
+        "gender": "m",
+        "age": 66,
+        "family": "family-radbrake",
+        "profession": {
+          "en": "senior priest",
+          "es": "sacerdote principal"
+        },
+        "role": "worship",
+        "trait": {
+          "en": "comes out with proverbs nobody has heard before and swears they are old",
+          "es": "suelta refranes que nadie ha oído antes y jura que son antiguos"
+        },
+        "motivation": {
+          "en": "find somebody who left without saying why",
+          "es": "dar con alguien que se marchó sin decir por qué"
+        },
+        "secret": {
+          "en": "has doubts that grow with every service",
+          "es": "tiene dudas que crecen con cada oficio"
+        },
+        "district": null,
+        "place": 5
+      },
+      {
+        "id": "jorund-redbrake",
+        "name": "Jorund Redbrake",
+        "gender": "m",
+        "age": 37,
+        "family": "family-redbrake",
+        "profession": {
+          "en": "baker",
+          "es": "panadero"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "names a price and then looks away, as if it were embarrassing",
+          "es": "dice un precio y mira hacia otro lado, como si le diera apuro"
+        },
+        "motivation": {
+          "en": "open a second counter",
+          "es": "abrir un segundo mostrador"
+        },
+        "secret": {
+          "en": "quietly pays for the studies of a gifted stranger",
+          "es": "paga en silencio los estudios de un desconocido con talento"
+        },
+        "district": null,
+        "place": 0
+      },
+      {
+        "id": "radmar-dunmar",
+        "name": "Radmar Dunmar",
+        "gender": "m",
+        "age": 65,
+        "family": "family-dunmar",
+        "profession": {
+          "en": "potter",
+          "es": "alfarero"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "never finishes a sentence that is about the future",
+          "es": "nunca termina una frase que hable del futuro"
+        },
+        "motivation": {
+          "en": "close one deal that nobody else could match",
+          "es": "cerrar un trato que nadie más pudiera igualar"
+        },
+        "secret": {
+          "en": "buys cheaper than he admits, from sources he will not name",
+          "es": "compra más barato de lo que admite, a proveedores que no nombra"
+        },
+        "district": null,
+        "place": 1
+      },
+      {
+        "id": "hedric-valbrek",
+        "name": "Hedric Valbrek",
+        "gender": "m",
+        "age": 48,
+        "family": "family-valbrek",
+        "profession": {
+          "en": "tavern keeper",
+          "es": "tabernero"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "sniffs every cup before drinking and then drains it",
+          "es": "huele cada taza antes de beber y luego se la toma entera"
+        },
+        "motivation": {
+          "en": "pay off an old debt before the winter",
+          "es": "saldar una vieja deuda antes del invierno"
+        },
+        "secret": {
+          "en": "owes a favour to somebody who will one day come to collect",
+          "es": "debe un favor a alguien que algún día vendrá a cobrarlo"
+        },
+        "district": null,
+        "place": 2
+      },
+      {
+        "id": "telvira-edmoor",
+        "name": "Telvira Edmoor",
+        "gender": "f",
+        "age": 55,
+        "family": "family-edmoor",
+        "profession": {
+          "en": "caravan master",
+          "es": "maestra de caravanas"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "gives a pinch of salt with every sale, for luck",
+          "es": "regala una pizca de sal con cada venta, para dar suerte"
+        },
+        "motivation": {
+          "en": "learn what became of somebody she once travelled with",
+          "es": "saber qué fue de alguien con quien compartió camino"
+        },
+        "secret": {
+          "en": "has a partner whom nobody knows about",
+          "es": "tiene un socio del que nadie sabe nada"
+        },
+        "district": null,
+        "place": 3
+      },
+      {
+        "id": "arvel-hendrake",
+        "name": "Arvel Hendrake",
+        "gender": "m",
+        "age": 36,
+        "family": "family-hendrake",
+        "profession": {
+          "en": "guildmaster of the mages",
+          "es": "maestro del gremio de magos"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "carries a little notebook and shows it to nobody",
+          "es": "lleva una libretita encima y no se la enseña a nadie"
+        },
+        "motivation": {
+          "en": "make peace with a neighbour before it is too late",
+          "es": "hacer las paces con un vecino antes de que sea tarde"
+        },
+        "secret": {
+          "en": "does not believe in the cause he is known for",
+          "es": "no cree en la causa por la que todos lo conocen"
+        },
+        "district": null,
+        "place": 4
+      }
+    ],
+    "families": [
+      {
+        "id": "family-prestmar",
+        "surname": "Prestmar",
+        "standing": "noble",
+        "head": "delric-prestmar",
+        "members": [
+          {
+            "name": "Delric Prestmar",
+            "gender": "m",
+            "age": 63,
+            "kinship": "head",
+            "person": "delric-prestmar"
+          },
+          {
+            "name": "Lucenne Prestmar",
+            "gender": "f",
+            "age": 29,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Lemar Prestmar",
+            "gender": "m",
+            "age": 13,
+            "kinship": "grandchild",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-talbrek",
+        "surname": "Talbrek",
+        "standing": "common",
+        "head": "brannic-talbrek",
+        "members": [
+          {
+            "name": "Brannic Talbrek",
+            "gender": "m",
+            "age": 33,
+            "kinship": "head",
+            "person": "brannic-talbrek"
+          },
+          {
+            "name": "Lucan Talbrek",
+            "gender": "m",
+            "age": 28,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Asmira Talbrek",
+            "gender": "f",
+            "age": 12,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-radbrake",
+        "surname": "Radbrake",
+        "standing": "common",
+        "head": "ronan-radbrake",
+        "members": [
+          {
+            "name": "Ronan Radbrake",
+            "gender": "m",
+            "age": 66,
+            "kinship": "head",
+            "person": "ronan-radbrake"
+          },
+          {
+            "name": "Aldis Radbrake",
+            "gender": "f",
+            "age": 68,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Soren Radbrake",
+            "gender": "m",
+            "age": 23,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-redbrake",
+        "surname": "Redbrake",
+        "standing": "common",
+        "head": "jorund-redbrake",
+        "members": [
+          {
+            "name": "Jorund Redbrake",
+            "gender": "m",
+            "age": 37,
+            "kinship": "head",
+            "person": "jorund-redbrake"
+          },
+          {
+            "name": "Kaelin Redbrake",
+            "gender": "f",
+            "age": 37,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Halsa Redbrake",
+            "gender": "f",
+            "age": 18,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-dunmar",
+        "surname": "Dunmar",
+        "standing": "common",
+        "head": "radmar-dunmar",
+        "members": [
+          {
+            "name": "Radmar Dunmar",
+            "gender": "m",
+            "age": 65,
+            "kinship": "head",
+            "person": "radmar-dunmar"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "lives alone since the children grew up and left",
+          "es": "vive solo desde que los hijos se hicieron mayores y se marcharon"
+        }
+      },
+      {
+        "id": "family-valbrek",
+        "surname": "Valbrek",
+        "standing": "craft",
+        "head": "hedric-valbrek",
+        "members": [
+          {
+            "name": "Hedric Valbrek",
+            "gender": "m",
+            "age": 48,
+            "kinship": "head",
+            "person": "hedric-valbrek"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "has never married and lives alone",
+          "es": "nunca se casó y vive solo"
+        }
+      },
+      {
+        "id": "family-edmoor",
+        "surname": "Edmoor",
+        "standing": "craft",
+        "head": "telvira-edmoor",
+        "members": [
+          {
+            "name": "Telvira Edmoor",
+            "gender": "f",
+            "age": 55,
+            "kinship": "head",
+            "person": "telvira-edmoor"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "came here alone and has no family in the settlement",
+          "es": "llegó sola y no tiene aquí a nadie de su sangre"
+        }
+      },
+      {
+        "id": "family-hendrake",
+        "surname": "Hendrake",
+        "standing": "merchant",
+        "head": "arvel-hendrake",
+        "members": [
+          {
+            "name": "Arvel Hendrake",
+            "gender": "m",
+            "age": 36,
+            "kinship": "head",
+            "person": "arvel-hendrake"
+          },
+          {
+            "name": "Pelira Hendrake",
+            "gender": "f",
+            "age": 38,
+            "kinship": "spouse",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      }
+    ]
+  },
   "details": {
     "regions_influenced": 4,
     "government_buildings": [
@@ -222,8 +659,8 @@
     ]
   },
   "lore": {
-    "en": "Capital: Elsinalis\n\nLOCATION: Coastal Harbor\nAGE: Founded\nGOVERNMENT: Royal Republic\nSIZE: Huge Imperial City\nSPECIALTY: Religious Center - Spiritual capital\nREGIONAL INFLUENCE: Governs 4 regions\n\nThis enormous capital serves as the administrative and cultural center of a vast realm. The city combines governance infrastructure with grand architecture and extensive commerce.\n\nGOVERNMENT BUILDINGS:\nRoyal Palace, Parliament, Treasury, Courts of Law, Archives, Ministry Buildings\n\nMAJOR LANDMARKS:\nHarbor Complex, Grand Palace, Museum, Academy, Central Temple, Monument District, Gates, Great Library\n\nCOMMUNITY:\n- Visitor Flow: Extreme - International pilgrimage\n- Demographics: Mixed\n- Population Density: Extremely High - Dense urban core\n- Law Enforcement: Professional city watch\n- Crime Rate: Very High\n- Wealth: Prosperous\n- Attitude: Celebrating\n\nCOMMERCE & SERVICES:\nShops & Traders: Armor Smith, Baker, Bank, Blacksmith, Butcher, Carpenter, Herbalist, Inn, Jeweler, Leatherworker, Library, Mason, Potter, Scribe, Stables, Tailor, Tavern, Tinker, Weaver, Alchemist, Mage Shop, Artificer\nServices: Grand Inns, Stables, Master Healers, Banking Houses, Blacksmiths, Guard Companies, Information Network, Caravan Master, Mages Guild, Thieves Den, Scholars\nWorship Sites: Grand Cathedral, Temple District, Sacred Temples, Shrines, Altars, Monastic Communities, Holy Orders\n\nNOTABLE PLACES:\nVisitors will hear of The Fair Larder, a bakery. A chalkboard lists today's goods in a hand that wobbles whenever the owner is in a good mood. A feast was once ordered for a hundred guests with a single day's notice, and the owners still treat it as the finest week of their working lives.\n\nA pottery goes by the name of The Careful Thread. The maker works with the door open and talks to the work as if it could answer. It is said that a piece made here and lost long ago turns up in different places, and each time its owner swears they bought it new.\n\nThen there is The Two Crows, a tavern. The tavern keeper greets strangers with a question instead of a drink and writes the answer on a slate. A debt of one silver piece has passed from owner to owner for generations, and the book that records it is the best-kept thing in the house.\n\nThe Faithful Wagon, a caravan master's office, deserves a mention. A chalkboard lists the day's departures, and a thick line is drawn under the one that is never allowed to leave late. A ledger of every journey is kept, and the final page of each entry carries a single word chosen by the traveller on return.\n\nThe Curious Compass is a mages' guildhall. A faint smell of burnt sugar hangs in the air, and the candles burn a slightly different colour each hour. A feud with a neighbouring house of the trade ended when both sides discovered they had been writing the same book in secret.\n\nVisitors will hear of the Temple of the Three Stars. A single bell hangs in the hall, and it is rung only by whoever arrives first each morning. A stranger once gave the temple a heavy book in a language nobody reads, and each priest takes a turn guessing what it says.\n\nRUMOURS:\n1. The faithful say the offering box at the place of worship is always empty on the morning after a full house.\n2. Dockers say a ship berthed last week with every crate empty, and the captain was paid for the full cargo.\n3. A commission refused at The Careful Thread for being rushed has been taken up by three other workshops here, and none can deliver it.",
-    "es": "Capital: Elsinalis\n\nUBICACIÓN: Puerto costero\nANTIGÜEDAD: Recién fundada\nGOBIERNO: República real\nTAMAÑO: Enorme ciudad imperial\nESPECIALIDAD: Centro religioso - Capital espiritual\nINFLUENCIA REGIONAL: Gobierna 4 regiones\n\nEsta enorme capital es el centro administrativo y cultural de un vasto reino. La ciudad combina una infraestructura de gobierno con una arquitectura grandiosa y un extenso comercio.\n\nEDIFICIOS GUBERNAMENTALES:\npalacio real, parlamento, tesorería, tribunales, archivos, edificios ministeriales\n\nLUGARES EMBLEMÁTICOS:\ncomplejo portuario, gran palacio, museo, academia, templo central, distrito de los monumentos, puertas, gran biblioteca\n\nCOMUNIDAD:\n- Afluencia de visitantes: Extrema - Peregrinación internacional\n- Demografía: Mixta\n- Densidad de población: Extremadamente alta - Núcleo urbano denso\n- Fuerzas del orden: Vigilancia urbana profesional\n- Delincuencia: Muy alta\n- Riqueza: Próspera\n- Actitud: Festiva\n\nCOMERCIO Y SERVICIOS:\nTiendas y comerciantes: fabricante de armaduras, panadero, banco, herrero, carnicero, carpintero, herborista, posada, joyero, artesano del cuero, librería, cantero, alfarero, escriba, establos, sastre, taberna, calderero, tejedor, alquimista, tienda de magia, artífice\nServicios: grandes posadas, establos, maestros curanderos, casas de banca, herreros, compañías de guardia, red de información, maestro de caravanas, gremio de magos, guarida de ladrones, eruditos\nLugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas\n\nLUGARES DESTACADOS:\nCualquier visitante oirá hablar de La Despensa Justa, una panadería. Una pizarra enumera los productos del día con una letra que tiembla cada vez que el dueño está de buen humor. Una vez se encargó un banquete para cien invitados con un solo día de aviso, y los dueños aún lo tratan como la mejor semana de su vida laboral.\n\nUna alfarería lleva el nombre de El Hilo Cuidadoso. El artesano trabaja con la puerta abierta y habla a la obra como si pudiera responder. Se dice que una pieza hecha aquí y perdida hace mucho aparece en distintos lugares, y cada vez su dueño jura que la compró nueva.\n\nOtro nombre conocido es Los Dos Cuervos, una taberna. El tabernero recibe a los forasteros con una pregunta en vez de una bebida y anota la respuesta en una pizarra. Una deuda de una pieza de plata ha pasado de dueño a dueño durante generaciones, y el libro que la anota es lo mejor guardado de la casa.\n\nLa Carreta Fiel, una oficina de maestro de caravanas, merece una mención. Una pizarra enumera las salidas del día, y una línea gruesa subraya la que nunca puede salir con retraso. Se guarda un registro de cada viaje, y la última página de cada entrada lleva una sola palabra elegida por el viajero al volver.\n\nLa Brújula Curiosa es un gremio de magos. En el aire flota un leve olor a azúcar quemado, y las velas arden con un color ligeramente distinto cada hora. Una enemistad con otra casa del oficio terminó cuando ambas descubrieron que escribían en secreto el mismo libro.\n\nCualquier visitante oirá hablar del Templo de las Tres Estrellas. En el salón cuelga una única campana, que solo toca quien llega primero cada mañana. Un desconocido regaló una vez al templo un libro pesado en una lengua que nadie lee, y cada sacerdote prueba por turnos a adivinar qué dice.\n\nRUMORES:\n1. Los fieles dicen que el cepillo del lugar de culto está siempre vacío a la mañana siguiente de una gran asistencia.\n2. Los estibadores dicen que la semana pasada atracó un barco con todos los cajones vacíos, y que al capitán le pagaron la carga entera.\n3. Un encargo rechazado en El Hilo Cuidadoso por las prisas lo han aceptado otros tres talleres de aquí, y ninguno logra entregarlo."
+    "en": "Capital: Elsinalis\n\nLOCATION: Coastal Harbor\nAGE: Founded\nGOVERNMENT: Royal Republic\nSIZE: Huge Imperial City\nSPECIALTY: Religious Center - Spiritual capital\nREGIONAL INFLUENCE: Governs 4 regions\n\nThis enormous capital serves as the administrative and cultural center of a vast realm. The city combines governance infrastructure with grand architecture and extensive commerce.\n\nGOVERNMENT BUILDINGS:\nRoyal Palace, Parliament, Treasury, Courts of Law, Archives, Ministry Buildings\n\nMAJOR LANDMARKS:\nHarbor Complex, Grand Palace, Museum, Academy, Central Temple, Monument District, Gates, Great Library\n\nCOMMUNITY:\n- Visitor Flow: Extreme - International pilgrimage\n- Demographics: Mixed\n- Population Density: Extremely High - Dense urban core\n- Law Enforcement: Professional city watch\n- Crime Rate: Very High\n- Wealth: Prosperous\n- Attitude: Celebrating\n\nCOMMERCE & SERVICES:\nShops & Traders: Armor Smith, Baker, Bank, Blacksmith, Butcher, Carpenter, Herbalist, Inn, Jeweler, Leatherworker, Library, Mason, Potter, Scribe, Stables, Tailor, Tavern, Tinker, Weaver, Alchemist, Mage Shop, Artificer\nServices: Grand Inns, Stables, Master Healers, Banking Houses, Blacksmiths, Guard Companies, Information Network, Caravan Master, Mages Guild, Thieves Den, Scholars\nWorship Sites: Grand Cathedral, Temple District, Sacred Temples, Shrines, Altars, Monastic Communities, Holy Orders\n\nNOTABLE PLACES:\nVisitors will hear of The Fair Larder, a bakery. A chalkboard lists today's goods in a hand that wobbles whenever the owner is in a good mood. A feast was once ordered for a hundred guests with a single day's notice, and the owners still treat it as the finest week of their working lives.\n\nA pottery goes by the name of The Careful Thread. The maker works with the door open and talks to the work as if it could answer. It is said that a piece made here and lost long ago turns up in different places, and each time its owner swears they bought it new.\n\nThen there is The Two Crows, a tavern. The tavern keeper greets strangers with a question instead of a drink and writes the answer on a slate. A debt of one silver piece has passed from owner to owner for generations, and the book that records it is the best-kept thing in the house.\n\nThe Faithful Wagon, a caravan master's office, deserves a mention. A chalkboard lists the day's departures, and a thick line is drawn under the one that is never allowed to leave late. A ledger of every journey is kept, and the final page of each entry carries a single word chosen by the traveller on return.\n\nThe Curious Compass is a mages' guildhall. A faint smell of burnt sugar hangs in the air, and the candles burn a slightly different colour each hour. A feud with a neighbouring house of the trade ended when both sides discovered they had been writing the same book in secret.\n\nVisitors will hear of the Temple of the Three Stars. A single bell hangs in the hall, and it is rung only by whoever arrives first each morning. A stranger once gave the temple a heavy book in a language nobody reads, and each priest takes a turn guessing what it says.\n\nPEOPLE:\nDelric Prestmar, 63, is the first magistrate of Elsinalis. Those who meet him notice that he speaks of himself in the third person when annoyed. He hopes to be believed the first time. He comes from the Prestmar family, of noble stock. At home he has a 29-year-old daughter and a grandson.\n\nA man in his early thirties, Brannic Talbrek keeps order in Elsinalis as a commander of the city watch. He keeps a tiny bell tied to a boot so that nobody is ever startled. He would give a great deal to be thanked, once, by somebody who was in the wrong. His family, the Talbrek, are common folk. He goes home to his husband and a 12-year-old daughter.\n\nRonan Radbrake leads the worship at the Temple of the Three Stars as a senior priest, and is 66 years old. The first thing you notice is that he comes out with proverbs nobody has heard before and swears they are old. He is determined to find somebody who left without saying why. He was born into the Radbrake family, common folk. He shares a home with his wife and a 23-year-old son.\n\nAt 37, Jorund Redbrake is the baker of The Fair Larder. He is someone who names a price and then looks away, as if it were embarrassing. He wants to open a second counter. He comes from the Redbrake family, common folk. At home he has his wife and an 18-year-old daughter.\n\nRadmar Dunmar runs The Careful Thread as a potter. He is an elderly man. Those who meet him notice that he never finishes a sentence that is about the future. What he wants most is to close one deal that nobody else could match. His family, the Dunmar, are common folk. He lives alone since the children grew up and left.\n\nHedric Valbrek, 48, is in charge of The Two Crows as a tavern keeper. He sniffs every cup before drinking and then drains it. He hopes to pay off an old debt before the winter. He was born into the Valbrek family, craftsfolk. He has never married and lives alone.\n\nA woman in her mid fifties, Telvira Edmoor is the caravan master of The Faithful Wagon. The first thing you notice is that she gives a pinch of salt with every sale, for luck. She would give a great deal to learn what became of somebody she once travelled with. She comes from the Edmoor family, craftsfolk. She came here alone and has no family in the settlement.\n\nArvel Hendrake runs The Curious Compass as a guildmaster of the mages, and is 36 years old. He is someone who carries a little notebook and shows it to nobody. He is determined to make peace with a neighbour before it is too late. His family, the Hendrake, are merchants. He goes home to his wife.\n\nRUMOURS:\n1. The faithful say the offering box at the place of worship is always empty on the morning after a full house.\n2. Dockers say a ship berthed last week with every crate empty, and the captain was paid for the full cargo.\n3. A commission refused at The Careful Thread for being rushed has been taken up by three other workshops here, and none can deliver it.",
+    "es": "Capital: Elsinalis\n\nUBICACIÓN: Puerto costero\nANTIGÜEDAD: Recién fundada\nGOBIERNO: República real\nTAMAÑO: Enorme ciudad imperial\nESPECIALIDAD: Centro religioso - Capital espiritual\nINFLUENCIA REGIONAL: Gobierna 4 regiones\n\nEsta enorme capital es el centro administrativo y cultural de un vasto reino. La ciudad combina una infraestructura de gobierno con una arquitectura grandiosa y un extenso comercio.\n\nEDIFICIOS GUBERNAMENTALES:\npalacio real, parlamento, tesorería, tribunales, archivos, edificios ministeriales\n\nLUGARES EMBLEMÁTICOS:\ncomplejo portuario, gran palacio, museo, academia, templo central, distrito de los monumentos, puertas, gran biblioteca\n\nCOMUNIDAD:\n- Afluencia de visitantes: Extrema - Peregrinación internacional\n- Demografía: Mixta\n- Densidad de población: Extremadamente alta - Núcleo urbano denso\n- Fuerzas del orden: Vigilancia urbana profesional\n- Delincuencia: Muy alta\n- Riqueza: Próspera\n- Actitud: Festiva\n\nCOMERCIO Y SERVICIOS:\nTiendas y comerciantes: fabricante de armaduras, panadero, banco, herrero, carnicero, carpintero, herborista, posada, joyero, artesano del cuero, librería, cantero, alfarero, escriba, establos, sastre, taberna, calderero, tejedor, alquimista, tienda de magia, artífice\nServicios: grandes posadas, establos, maestros curanderos, casas de banca, herreros, compañías de guardia, red de información, maestro de caravanas, gremio de magos, guarida de ladrones, eruditos\nLugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas\n\nLUGARES DESTACADOS:\nCualquier visitante oirá hablar de La Despensa Justa, una panadería. Una pizarra enumera los productos del día con una letra que tiembla cada vez que quien lleva el negocio está de buen humor. Una vez se encargó un banquete para cien invitados con un solo día de aviso, y los dueños aún lo tratan como la mejor semana de su vida laboral.\n\nUna alfarería lleva el nombre de El Hilo Cuidadoso. Quien lleva el taller trabaja con la puerta abierta y habla a la obra como si pudiera responder. Se dice que una pieza hecha aquí y perdida hace mucho aparece en distintos lugares, y cada vez su dueño jura que la compró nueva.\n\nOtro nombre conocido es Los Dos Cuervos, una taberna. Quien atiende la taberna recibe a los forasteros con una pregunta en vez de una bebida y anota la respuesta en una pizarra. Una deuda de una pieza de plata ha pasado de dueño a dueño durante generaciones, y el libro que la anota es lo mejor guardado de la casa.\n\nLa Carreta Fiel, una oficina de maestro de caravanas, merece una mención. Una pizarra enumera las salidas del día, y una línea gruesa subraya la que nunca puede salir con retraso. Se guarda un registro de cada viaje, y la última página de cada entrada lleva una sola palabra elegida por el viajero al volver.\n\nLa Brújula Curiosa es un gremio de magos. En el aire flota un leve olor a azúcar quemado, y las velas arden con un color ligeramente distinto cada hora. Una enemistad con otra casa del oficio terminó cuando ambas descubrieron que escribían en secreto el mismo libro.\n\nCualquier visitante oirá hablar del Templo de las Tres Estrellas. En el salón cuelga una única campana, que solo toca quien llega primero cada mañana. Un desconocido regaló una vez al templo un libro pesado en una lengua que nadie lee, y cada oficiante prueba por turnos a adivinar qué dice.\n\nGENTE:\nDelric Prestmar, de 63 años, es el primer magistrado de Elsinalis. Quien lo conoce nota que habla de sí en tercera persona cuando se enfada. Aspira a lograr que le crean a la primera. Es de la familia Prestmar, de sangre noble. En casa tiene a una hija de 29 años y un nieto.\n\nUn hombre de treinta y pocos, Brannic Talbrek mantiene el orden en Elsinalis como comandante de la guardia urbana. Lleva atado a una bota un cascabel diminuto para que nadie se sobresalte. Daría lo que fuera por recibir las gracias, aunque sea una vez, de alguien que se equivocó. Su familia, los Talbrek, son gente corriente. Vuelve a casa con su esposo y una hija de 12 años.\n\nRonan Radbrake dirige el culto del Templo de las Tres Estrellas como sacerdote principal y tiene 66 años. Lo primero que se nota es que suelta refranes que nadie ha oído antes y jura que son antiguos. Se ha propuesto dar con alguien que se marchó sin decir por qué. Nació en la familia Radbrake, gente corriente. Comparte casa con su esposa y un hijo de 23 años.\n\nA los 37 años, Jorund Redbrake es el panadero de La Despensa Justa. Es de esas personas que dice un precio y mira hacia otro lado, como si le diera apuro. Quiere abrir un segundo mostrador. Es de la familia Redbrake, gente corriente. En casa tiene a su esposa y una hija de 18 años.\n\nRadmar Dunmar lleva El Hilo Cuidadoso como alfarero. Es un hombre ya mayor. Quien lo conoce nota que nunca termina una frase que hable del futuro. Lo que más desea es cerrar un trato que nadie más pudiera igualar. Su familia, los Dunmar, son gente corriente. Vive solo desde que los hijos se hicieron mayores y se marcharon.\n\nHedric Valbrek, de 48 años, está al frente de Los Dos Cuervos como tabernero. Huele cada taza antes de beber y luego se la toma entera. Aspira a saldar una vieja deuda antes del invierno. Nació en la familia Valbrek, gente de oficio. Nunca se casó y vive solo.\n\nUna mujer de unos cincuenta y cinco, Telvira Edmoor es la maestra de caravanas de La Carreta Fiel. Lo primero que se nota es que regala una pizca de sal con cada venta, para dar suerte. Daría lo que fuera por saber qué fue de alguien con quien compartió camino. Es de la familia Edmoor, gente de oficio. Llegó sola y no tiene aquí a nadie de su sangre.\n\nArvel Hendrake lleva La Brújula Curiosa como maestro del gremio de magos y tiene 36 años. Es de esas personas que lleva una libretita encima y no se la enseña a nadie. Se ha propuesto hacer las paces con un vecino antes de que sea tarde. Su familia, los Hendrake, son mercaderes. Vuelve a casa con su esposa.\n\nRUMORES:\n1. Los fieles dicen que el cepillo del lugar de culto está siempre vacío a la mañana siguiente de una gran asistencia.\n2. Los estibadores dicen que la semana pasada atracó un barco con todos los cajones vacíos, y que al capitán le pagaron la carga entera.\n3. Un encargo rechazado en El Hilo Cuidadoso por las prisas lo han aceptado otros tres talleres de aquí, y ninguno logra entregarlo."
   },
   "hooks": [
     {
@@ -234,7 +671,7 @@
       },
       "truth": {
         "en": "The keeper takes the offerings to feed a hidden group of refugees in a cellar. The faithful would help if they knew, but the keeper fears whoever is hunting them. Back the keeper, or report the refugees and take the reward.",
-        "es": "El guardián se lleva las ofrendas para alimentar a un grupo de refugiados escondido en un sótano. Los fieles ayudarían si lo supieran, pero el guardián teme a quienes los persiguen. Cabe apoyar al guardián, o denunciar a los refugiados y cobrar la recompensa."
+        "es": "Quien cuida el lugar se lleva las ofrendas para alimentar a un grupo de refugiados escondido en un sótano. Los fieles ayudarían si lo supieran, pero esa persona teme a quienes los persiguen. Cabe apoyar a quien cuida el lugar, o denunciar a los refugiados y cobrar la recompensa."
       },
       "sources": [
         "worship_places"
