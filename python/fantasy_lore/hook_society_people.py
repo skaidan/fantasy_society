@@ -598,11 +598,9 @@ JOINS: dict[str, Texts] = {
             "A new lock was fitted to a back room of <p> and nobody will say who has the key.",
             "Han puesto una cerradura nueva a una trastienda <p_de> y nadie dice quién tiene la "
             "llave.",
-            "The key is held by <a>, who runs <p> and belongs to <f>; the room keeps what <f> "
-            "uses to <goal>. A burglar would find something valuable and something dangerous; a "
+            "The key is held by <a>, who runs <p> and belongs to <f>; the room holds what <f> needs for its aim: to <goal>. A burglar would find something valuable and something dangerous; a "
             "friend would be asked to keep watch.",
-            "La llave la tiene <a>, que lleva <p> y pertenece a <f>; la sala guarda lo que <f> "
-            "usa para <goal>. Un ladrón encontraría algo valioso y algo peligroso; a un amigo le "
+            "La llave la tiene <a>, que lleva <p> y pertenece a <f>; la sala guarda lo que <f> necesita para su fin: <goal>. Un ladrón encontraría algo valioso y algo peligroso; a un amigo le "
             "pedirían que vigile.",
         ),
     ),
@@ -612,24 +610,16 @@ JOINS: dict[str, Texts] = {
             "knows within the hour.",
             "La gente vigila a las familias <fam_a> y <fam_b>: cuando una tiene un invitado, la "
             "otra lo sabe en menos de una hora.",
-            "Each family keeps a servant who reports to the other, and each believes it is the "
-            "only one that listens. Behind it lies an old tie between <a> and <b>. <reason> Use the "
-            "servants to carry a message, or turn them to carry a lie.",
-            "Cada familia tiene un criado que informa a la otra, y cada una cree ser la única "
-            "que escucha. Detrás hay un viejo vínculo entre <a> y <b>. <reason> Se puede usar a los "
-            "criados para llevar un mensaje, o volverlos para llevar una mentira.",
+            "Each family keeps a servant who reports to the other, and each believes it is the only one that listens. The tie between <a> and <b> is known to all, but not what each asks of the other in private. Use the servants to carry a message, or turn them to carry a lie.",
+            "Cada familia tiene un criado que informa a la otra, y cada una cree ser la única que escucha. El vínculo entre <a> y <b> lo conoce todo el mundo, pero no lo que cada cual le pide al otro en privado. Se puede usar a los criados para llevar un mensaje, o volverlos para llevar una mentira.",
         ),
         (
             "Both the <fam_a> and the <fam_b> families sent a gift to the same feast, and "
             "everybody has an opinion about which was better.",
             "Las familias <fam_a> y <fam_b> mandaron un regalo a la misma fiesta, y todo el "
             "mundo tiene una opinión sobre cuál fue mejor.",
-            "The gifts were a message between <a> and <b>, and only they understood it: "
-            "<reason> If a third party reads it right, it holds the key to both families; if it "
-            "reads it wrong, it may cause a quarrel between them.",
-            "Los regalos eran un mensaje entre <a> y <b>, y solo ellos lo entendieron: "
-            "<reason> Si un tercero lo interpreta bien, tendrá la llave de ambas familias; si lo "
-            "interpreta mal, puede provocar un enfrentamiento entre ellas.",
+            "The gifts were a message between <a> and <b>, and only they understood it. If a third party reads it right, it holds the key to both families; if it reads it wrong, it may cause a quarrel between them.",
+            "Los regalos eran un mensaje entre <a> y <b>, y solo ellos lo entendieron. Si un tercero lo interpreta bien, tendrá la llave de ambas familias; si lo interpreta mal, puede provocar un enfrentamiento entre ellas.",
         ),
     ),
 }
