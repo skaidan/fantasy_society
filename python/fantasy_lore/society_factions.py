@@ -41,14 +41,15 @@ COUNTS: dict[SettlementType, tuple[int, int]] = {
     T.CAPITAL: (5, 6),
 }
 # The kind that is typical of each type: it is always eligible, so the minimum can be filled
-TYPICAL: dict[SettlementType, str] = {
-    T.VILLAGE: "farmers",
-    T.TRADING_POST: "caravaneers",
-    T.FORTIFICATION: "veterans",
-    T.VILLA: "household",
-    T.CITY: "burghers",
-    T.CAPITAL: "court",
+TYPICALS: dict[SettlementType, tuple[str, ...]] = {
+    T.VILLAGE: ("farmers",),
+    T.TRADING_POST: ("caravaneers",),
+    T.FORTIFICATION: ("veterans",),
+    T.VILLA: ("household", "farmers"),
+    T.CITY: ("burghers",),
+    T.CAPITAL: ("court", "burghers"),
 }
+TYPICAL = {t: kinds[0] for t, kinds in TYPICALS.items()}
 SIZE_RANK = {
     T.VILLAGE: 0,
     T.TRADING_POST: 1,
@@ -153,7 +154,7 @@ def eligible(kind: str, s: Settlement) -> bool:
         return bool(stock & SCHOLAR_TRADES) or s.specialty.label in SCHOLAR_SPECIALTIES
     if kind == "popular":
         return _wealth_tier(s) <= 1 or s.attitude.label in HOSTILE
-    return TYPICAL[s.settlement_type] == kind
+    return kind in TYPICALS[s.settlement_type]
 
 
 # -- the people ---------------------------------------------------------------------------------
@@ -339,14 +340,25 @@ def _choose_kinds(s: Settlement, rng: random.Random, infos: dict[str, _Info]) ->
         kind = rng.choices(pool, [weights[k] for k in pool])[0]
         pool.remove(kind)
         chosen.append(kind)
+    spare = [k for k in kinds if k not in chosen]
+    rng.shuffle(spare)
     drafts: list[_Draft] = []
     leaders: set[str] = set()
-    for kind in chosen:
+
+    def candidates(kind: str) -> dict[str, int]:
         scores = {pid: fit(kind, i, s) for pid, i in infos.items() if pid not in leaders}
-        candidates = [pid for pid, score in scores.items() if score > 0]
-        if not candidates:
+        return {pid: score for pid, score in scores.items() if score > 0}
+
+    # the kinds with the fewest people to lead them choose first
+    queue = sorted(chosen, key=lambda k: len(candidates(k)))
+    while queue and len(drafts) < count:
+        kind = queue.pop(0)
+        options = candidates(kind)
+        if not options:
+            if spare:
+                queue.append(spare.pop())
             continue
-        leader = rng.choices(candidates, [scores[c] ** 2 for c in candidates])[0]
+        leader = rng.choices(list(options), [options[c] ** 2 for c in options])[0]
         leaders.add(leader)
         public = (
             kind != "criminal"
@@ -354,6 +366,8 @@ def _choose_kinds(s: Settlement, rng: random.Random, infos: dict[str, _Info]) ->
             or bool(set(s.services) & OPEN_UNDERWORLD_SERVICES)
         )
         drafts.append(_Draft(kind, leader, [], public))
+        if len(drafts) < low and not queue and spare:
+            queue.append(spare.pop())
     return drafts
 
 
@@ -365,7 +379,7 @@ def _members(
     for d in drafts:
         memberships[d.leader] += 1
     for d in drafts:
-        want = rng.choice([0, 1, 1, 2, 2, 3, 4])
+        want = min(rng.choice([0, 1, 1, 2, 2, 3, 4]), max(0, len(infos) - 2 - len(d.members)))
         leader_family = infos[d.leader].person.family
         pool: dict[str, int] = {}
         for pid, info in infos.items():
@@ -414,19 +428,14 @@ def _slug(en: str) -> str:
 
 
 def _forms(name: LocalizedText) -> dict[str, dict[str, str]]:
-    """The forms of a faction's name inside a sentence, for each language."""
+    """The forms of a faction's name inside a sentence, in each language.
 
-    def low(text: str) -> str:
-        return text[:1].lower() + text[1:]
-
-    es = name.es
-    low_es = low(es)
-    de = "del" + low_es[2:] if low_es.startswith("el ") else "de " + low_es
-    a = "al" + low_es[2:] if low_es.startswith("el ") else "a " + low_es
-    en = low(name.en)
+    Like the names of the notable places, a title is never contracted or lowered: "de El
+    Libro Gris", "to The Grey Ledger".
+    """
     return {
-        "en": {"": name.en, "_l": en, "_de": f"of {en}", "_a": f"to {en}"},
-        "es": {"": es, "_l": low_es, "_de": de, "_a": a},
+        "en": {"": name.en, "_l": name.en, "_de": f"of {name.en}", "_a": f"to {name.en}"},
+        "es": {"": name.es, "_l": name.es, "_de": f"de {name.es}", "_a": f"a {name.es}"},
     }
 
 
@@ -450,21 +459,6 @@ def allows(kind: str, person: Person, *, as_source: bool = True) -> bool:
     return not any(word in text for word in FORBIDDEN.get(kind, ()))
 
 
-def _place_name(text: str, slot: str, forms: dict[str, str]) -> str:
-    """Put a faction's name where ``<slot>`` is: as written when it opens a sentence, with its
-    article in lower case inside one."""
-    marker = f"<{slot}>"
-    out = []
-    position = 0
-    while (found := text.find(marker, position)) >= 0:
-        opens = found == 0 or text[:found].endswith((". ", "; "))
-        out.append(text[position:found])
-        out.append(forms[""] if opens else forms["_l"])
-        position = found + len(marker)
-    out.append(text[position:])
-    return "".join(out)
-
-
 def render_reason(
     kind: str,
     pair: str,
@@ -481,7 +475,7 @@ def render_reason(
                 text = texts[language]
                 for suffix in ("_l", "_de", "_a"):
                     text = text.replace(f"<{slot}{suffix}>", forms[suffix])
-                text = _place_name(text, slot, forms)
+                text = text.replace(f"<{slot}>", forms[""])
                 texts[language] = text
         else:
             for language in texts:
