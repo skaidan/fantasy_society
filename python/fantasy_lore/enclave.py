@@ -29,8 +29,23 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
             del hook["truth"]
         for person in data["society"]["people"]:
             del person["secret"]
+        _hide_factions(data["society"])
     data["settlement_type"] = settlement.settlement_type.value
     return data
+
+
+def _hide_factions(society: dict[str, Any]) -> None:
+    """Leave out of the players' copy the hidden factions, every secret relation, every relation
+    that touches a hidden faction and the method of the rest: nothing is left dangling."""
+    hidden = {f["id"] for f in society["factions"] if not f["public"]}
+    society["factions"] = [f for f in society["factions"] if f["public"]]
+    for faction in society["factions"]:
+        del faction["method"]
+    society["relations"] = [
+        r
+        for r in society["relations"]
+        if r["known"] and r["source"] not in hidden and r["target"] not in hidden
+    ]
 
 
 def type_for_population(population: int) -> SettlementType:
