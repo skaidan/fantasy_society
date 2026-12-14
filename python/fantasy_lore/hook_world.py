@@ -524,6 +524,7 @@ WORLD: tuple[HookTemplate, ...] = (
             "que están a una semana. Se puede ayudar al fugitivo a salir, o cobrar el precio.",
         ),
         when=(when("services", "shops", labels=tuple(sorted(INN_LIKE))),),
+        families=("inn",),
     ),
     hook(
         "place_tavern",
@@ -542,6 +543,7 @@ WORLD: tuple[HookTemplate, ...] = (
             "que echen en falta al mensajero.",
         ),
         when=(when("shops", "services", labels=("Tavern",)),),
+        families=("tavern",),
     ),
     hook(
         "place_healer",
@@ -558,6 +560,7 @@ WORLD: tuple[HookTemplate, ...] = (
             "la hierba.",
         ),
         when=(when("services", "shops", labels=HEALERS),),
+        families=("healer",),
     ),
     hook(
         "place_worship",
@@ -576,5 +579,6 @@ WORLD: tuple[HookTemplate, ...] = (
             "cobrar la recompensa.",
         ),
         when=(when("worship_places"),),
+        families=("temple", "shrine", "grove"),
     ),
 )

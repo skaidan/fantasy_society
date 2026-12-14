@@ -13,6 +13,7 @@ from random import Random
 
 from .i18n import Language
 from .models import Entry, Settlement, SettlementType
+from .places import family_of
 
 ALL = frozenset(SettlementType)
 
@@ -75,11 +76,19 @@ class HookTemplate:
     sources: tuple[str, ...] = ()
     check: Callable[[Settlement], bool] | None = None
     slots: Callable[[Settlement, Random], Slots] | None = None
+    # The family of the notable place the hook names (it needs one in ``notable_places``); a
+    # hook about a kind of place lists the families it speaks of in ``families``, and the
+    # hooks that share one are never chosen together
+    place_family: str = ""
+    families: tuple[str, ...] = ()
 
     def matched_sources(self, settlement: Settlement) -> list[str] | None:
         """The source fields that make it available, or ``None`` when it is not available."""
         if settlement.settlement_type not in self.types:
             return None
+        present = {family_of(place.kind) for place in settlement.notable_places}
+        if self.place_family:
+            return ["notable_places"] if self.place_family in present else None
         matched: set[str] = set()
         for cond in self.when:
             found = cond.matching_fields(settlement)
@@ -99,11 +108,23 @@ def hook(
     sources: tuple[str, ...] | None = None,
     check: Callable[[Settlement], bool] | None = None,
     slots: Callable[[Settlement, Random], Slots] | None = None,
+    place_family: str = "",
+    families: tuple[str, ...] = (),
 ) -> HookTemplate:
     """A template; its sources default to the fields of its conditions, in order."""
     if sources is None:
         sources = tuple(dict.fromkeys(f for cond in when for f in cond.fields))
-    return HookTemplate(key, types, variants, when, sources, check, slots)
+    return HookTemplate(
+        key,
+        types,
+        variants,
+        when,
+        sources,
+        check,
+        slots,
+        place_family,
+        families or ((place_family,) if place_family else ()),
+    )
 
 
 def kinds(*members: SettlementType) -> frozenset[SettlementType]:

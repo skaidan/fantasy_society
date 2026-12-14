@@ -160,7 +160,18 @@ def test_the_tables_used_above_match_what_the_generators_produce():
                 assert label in (_table(stype, field) or set()), (stype, field, label)
 
 
+# A hook that needs a notable place of a family may speak of that kind of place
+_FAMILIES_OF = {
+    frozenset(INN_LIKE): ("inn",),
+    frozenset({"Tavern"}): ("tavern",),
+    frozenset({"Healer", "Healers"}): ("healer",),
+    frozenset({"Library", "Great Library"}): ("library",),
+}
+
+
 def _guaranteed(template: HookTemplate, labels: frozenset[str], *fields: str) -> bool:
+    if template.place_family and template.place_family in _FAMILIES_OF.get(labels, ()):
+        return True
     return any(
         (not fields or set(c.fields) & set(fields)) and (c.labels & labels or not labels)
         for c in template.when
@@ -183,6 +194,7 @@ _LINT = [
                 ),
             )
             or _guaranteed(t, frozenset(), "worship_places")
+            or t.place_family in ("temple", "shrine")
         ),
     ),
     (r"\bwalls?\b", r"muros?\b|muralla", lambda t: _guaranteed(t, frozenset({"Walls"}))),
@@ -251,7 +263,8 @@ def test_every_settlement_gets_its_full_count_without_repeats(stype):
     for s in _sweep(stype):
         assert len(s.hooks) == expected, (stype, s.seed)
         assert len({h.key for h in s.hooks}) == expected
-        mains = [h.sources[0] for h in s.hooks if h.sources]
+        # the hooks that name a notable place are capped by PLACE_LIMIT instead (see its test)
+        mains = [h.sources[0] for h in s.hooks if h.sources and h.sources != ["notable_places"]]
         assert len(mains) == len(set(mains)), (stype, s.seed, mains)
 
 
