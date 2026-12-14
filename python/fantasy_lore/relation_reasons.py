@@ -245,8 +245,8 @@ REASONS["rivalry", "pp"] = [
         "<b> habló contra <a> en una reunión importante, y {él|ella} tiene anotada la fecha.",
     ),
     (
-        "<a> thinks <b> should have left the settlement long ago, and [he|she] thinks the same of {him|her}.",
-        "<a> cree que <b> debería haberse ido del lugar hace tiempo, y [él|ella] piensa lo mismo de {él|ella}.",
+        "<a> thinks <b> should have left the settlement long ago, and the feeling is mutual.",
+        "<a> cree que <b> debería haberse ido del lugar hace tiempo, y el sentimiento es mutuo.",
     ),
     (
         "The quarrel of <a> and <b> began as a joke at a wedding and no longer has a name.",

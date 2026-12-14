@@ -6,7 +6,7 @@ Grey Ledger" / "El Libro Gris", "The Red Door" / "La Puerta Roja"). Pair ``k`` o
 the same name in both languages.
 """
 
-from .places_names import Adj, Noun, _a, adjective_names, numbered_names
+from .places_names import Adj, Noun, _a, adjective_names
 
 ADJECTIVES: list[Adj] = [
     _a("Grey", "Gris"),
@@ -96,24 +96,6 @@ NOUNS: dict[str, list[Noun]] = {
     ],
 }  # fmt: skip
 
-PLURALS: dict[str, list[Noun]] = {
-    "guild": [("Hammers", "Martillos", "m")],
-    "merchants": [("Keys", "Llaves", "f")],
-    "noble": [("Roses", "Rosas", "f")],
-    "temple": [("Candles", "Velas", "f")],
-    "criminal": [("Ravens", "Cuervos", "m")],
-    "guard": [("Lanterns", "Linternas", "f")],
-    "scholars": [("Pages", "Páginas", "f")],
-    "popular": [("Torches", "Antorchas", "f")],
-    "farmers": [("Sheaves", "Gavillas", "f")],
-    "caravaneers": [("Wheels", "Ruedas", "f")],
-    "veterans": [("Scars", "Cicatrices", "f")],
-    "household": [("Keys", "Llaves", "f")],
-    "burghers": [("Bridges", "Puentes", "m")],
-    "court": [("Mirrors", "Espejos", "m")],
-}
-
 NAMES: dict[str, list[tuple[str, str]]] = {
-    kind: adjective_names(nouns, ADJECTIVES) + numbered_names(PLURALS[kind])
-    for kind, nouns in NOUNS.items()
+    kind: adjective_names(nouns, ADJECTIVES) for kind, nouns in NOUNS.items()
 }
