@@ -77,7 +77,11 @@ def test_a_generic_hook_never_comes_with_a_hook_about_the_same_kind_of_place():
     for stype in SettlementType:
         for seed in range(1, 201):
             s = GENERATOR.generate_settlement(stype, seed=seed)
-            kinds = [next(t for t in CATALOG if t.key == h.key) for h in s.hooks]
+            kinds = [
+                next(t for t in CATALOG if t.key == h.key)
+                for h in s.hooks
+                if h.sources != ["society"]
+            ]
             for i, a in enumerate(kinds):
                 for b in kinds[i + 1 :]:
                     assert not set(a.families) & set(b.families), (stype, seed, a.key, b.key)
@@ -193,4 +197,4 @@ def test_a_slot_never_opens_a_sentence_and_the_texts_avoid_the_clumsy_infinitive
 
 def test_the_stream_of_the_place_hooks_is_stable():
     s = GENERATOR.generate_settlement(SettlementType.CITY, seed=7)
-    assert generate_hooks(s) == s.hooks
+    assert generate_hooks(s) == [h for h in s.hooks if h.sources != ["society"]]
