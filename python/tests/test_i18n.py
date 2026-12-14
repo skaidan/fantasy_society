@@ -35,6 +35,7 @@ SHARED_WORDS = {
     "a", "altar", "animal", "base", "capital", "central", "control", "criminal", "cultural",
     "delta", "dice", "error", "etc", "extra", "formal", "funeral", "habitual", "hay", "imperial",
     "local", "lore", "multicultural", "natural", "neutral", "no", "noble", "normal", "original",
+    "popular",
     "pie", "plazas", "red", "regional", "regular", "rival", "sale", "sea", "sheriff", "tundra",
     "villa", "vital",
     # cognates that the hooks use

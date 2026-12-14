@@ -1119,7 +1119,7 @@ GOALS["burghers"] = [
     (
         "folk",
         "win a say in who is named to the city's offices",
-        "tener voz en quién ocupa los cargos de la ciudad",
+        "tener voz a la hora de repartir los cargos de la ciudad",
     ),
     (
         "land",
@@ -1279,3 +1279,22 @@ METHODS["court"] = [
 ]
 
 KINDS = tuple(GOALS)
+
+# Goals that a faction would not say in public (spying, ruin, a cover-up): only a hidden faction
+# has them, and the game master section tells them. Indexes into ``GOALS[kind]``.
+PRIVATE: dict[str, frozenset[int]] = {
+    "guild": frozenset({6}),
+    "merchants": frozenset({0, 4, 5, 7}),
+    "temple": frozenset({7}),
+    "criminal": frozenset({3, 5, 7, 8}),
+    "guard": frozenset({5, 9}),
+    "scholars": frozenset({4}),
+    "veterans": frozenset({4}),
+    "household": frozenset({2, 8, 9}),
+    "court": frozenset({2, 4}),
+}
+
+
+def public_goals(kind: str) -> list[tuple[str, str, str]]:
+    """The goals that a faction of this kind can state openly."""
+    return [g for i, g in enumerate(GOALS[kind]) if i not in PRIVATE.get(kind, frozenset())]

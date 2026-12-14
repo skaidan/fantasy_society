@@ -20,7 +20,7 @@ from dataclasses import dataclass
 
 from . import tables
 from .dice import derived_rng
-from .faction_goals import GOALS, KINDS, METHODS
+from .faction_goals import GOALS, KINDS, METHODS, public_goals
 from .faction_names import NAMES
 from .i18n import LocalizedText
 from .models import Entry, Faction, Person, Settlement, SettlementType
@@ -507,7 +507,7 @@ def add_factions(s: Settlement) -> None:
     for d in drafts:
         en, es = _name_of(d.kind, used, place_names, rng)
         used.add(en)
-        goals = GOALS[d.kind]
+        goals = public_goals(d.kind) if d.public else GOALS[d.kind]
         goal = rng.choice(goals)
         method = rng.choice(METHODS[d.kind])
         factions.append(

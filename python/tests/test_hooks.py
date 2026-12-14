@@ -14,13 +14,12 @@ from fantasy_lore import hooks as hooks_module
 from fantasy_lore.city_profile import load_city_profile
 from fantasy_lore.cli import main
 from fantasy_lore.dice import derived_rng
-from fantasy_lore.enclave import settlement_to_dict
+from fantasy_lore.enclave import _hide_factions, settlement_to_dict
 from fantasy_lore.hook_types import HookTemplate
 from fantasy_lore.hooks import CATALOG, HOOK_COUNT, generate_hooks, lore_text
 from fantasy_lore.i18n import Language
 from fantasy_lore.models import District, Entry, Hook, Settlement
 from fantasy_lore.profile_rules import INN_LIKE, RIVER_LOCATIONS, WATER_LOCATIONS
-from fantasy_lore.society_lore import secrets_section
 
 T = SettlementType
 PROFILE_DIR = Path(__file__).resolve().parents[2] / "data" / "city_profiles"
@@ -500,7 +499,7 @@ def test_players_leaves_no_truth_in_any_format(capsys, stype, fmt, lang):
         # nothing else changes: the copy is the full text without the section of the truths
         cut = master
         for language in shown:
-            section = hooks_module.master_section(s.hooks, language, secrets_section(s, language))
+            section = hooks_module.master_for(s, language)
             cut = cut.replace("\n\n" + section, "")
         assert cut == players
 
@@ -517,6 +516,7 @@ def test_the_players_json_is_the_full_json_without_the_truths(stype):
         del hook["truth"]
     for person in full["society"]["people"]:
         del person["secret"]
+    _hide_factions(full["society"])
     assert players == full
     assert "truth" not in system.export_to_json(s, players=True)
     assert '"secret"' not in system.export_to_json(s, players=True)

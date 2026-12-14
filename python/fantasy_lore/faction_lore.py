@@ -57,19 +57,19 @@ KIND_LABEL = {
 OPENINGS_EN = [
     "<name> <is> <kind>, led by <leader>, <aprof>.",
     "<leader>, <aprof>, leads <name>, <kind>.",
-    "<name>, <kind>, answers to <leader>, <aprof>.",
+    "<name>, <kind>, is headed by <leader>, <aprof>.",
 ]
 OPENINGS_ES = [
     "<name> <is> <kind> que dirige <leader>, <prof>.",
     "<leader>, <prof>, dirige <name>, <kind>.",
-    "<name>, <kind>, responde ante <leader>, <prof>.",
+    "Al frente de <name>, <kind>, está <leader>, <prof>.",
 ]
 STRENGTH_EN = {
     1: [
         "It hardly counts in the settlement.",
         "Its weight in the settlement is slight.",
         "Few outside its own walls give it a thought.",
-        "It is the smallest of the voices here.",
+        "It is among the smallest voices here.",
     ],
     2: [
         "It has little weight, though some listen to it.",
@@ -86,7 +86,7 @@ STRENGTH_EN = {
     4: [
         "Little is decided here without hearing it.",
         "It is one of the strongest voices in the settlement.",
-        "It can make itself obeyed in most of the streets.",
+        "It is listened to in most of the streets.",
         "Few dare to cross it openly.",
     ],
     5: [
@@ -101,7 +101,7 @@ STRENGTH_ES = {
         "Apenas cuenta en el lugar.",
         "Su peso en el lugar es escaso.",
         "Pocos fuera de sus puertas piensan en {él|ella}.",
-        "Es la voz más pequeña del lugar.",
+        "Es una de las voces más pequeñas del lugar.",
     ],
     2: [
         "Tiene poco peso, aunque hay quien le hace caso.",
@@ -118,7 +118,7 @@ STRENGTH_ES = {
     4: [
         "Aquí se decide poco sin escuchar su opinión.",
         "Es una de las voces más fuertes del lugar.",
-        "Logra que se {lo|la} obedezca en casi todas las calles.",
+        "Se {lo|la} escucha en casi todas las calles.",
         "Pocos se atreven a plantarle cara.",
     ],
     5: [
@@ -171,6 +171,14 @@ def known_relations(s: Settlement) -> list[Relation]:
 
 def _prof(person: Person, language: Language) -> str:
     return person.profession.get(language)
+
+
+def _clause_es(goal: str) -> str:
+    """A Spanish goal as a clause that follows "Quiere", "es" or "para": "lograr que x" -> "que x"."""
+    for lead in ("lograr que ", "conseguir que ", "hacer que "):
+        if goal.startswith(lead):
+            return "que " + goal[len(lead) :]
+    return goal
 
 
 def _least_used(phrases: list[str], start: int, used: Counter[str] | None) -> str:
@@ -226,13 +234,17 @@ def faction_paragraph(
         return template
 
     openings = OPENINGS_EN if en else OPENINGS_ES
-    strengths = (STRENGTH_EN if en else STRENGTH_ES)[faction.influence]
+    level = faction.influence
+    if level == 5 and used is not None:
+        # only one faction can be the strongest of the settlement
+        if used["<top>"]:
+            level = 4
+        used["<top>"] += 1
+    strengths = (STRENGTH_EN if en else STRENGTH_ES)[level]
     goals = GOAL_EN if en else GOAL_ES
     members = [people[m].name for m in faction.members]
     told = {
-        "strength": agree(
-            _least_used(strengths, index + faction.influence, used), _gender(faction)
-        ),
+        "strength": agree(_least_used(strengths, index + level, used), _gender(faction)),
         "goal": fill(goals[(index + 1) % len(goals)]),
         "members": "",
     }
@@ -275,13 +287,20 @@ def _relation_sentences(s: Settlement, faction: Faction, language: Language) -> 
     return out
 
 
+BONDS_LEAD = {
+    Language.EN: "Some ties between neighbours are common knowledge.",
+    Language.ES: "Hay lazos entre vecinos que todo el mundo conoce.",
+}
+
+
 def bonds_paragraph(s: Settlement, language: Language) -> str:
-    """The known bonds between people: one sentence each, in one paragraph."""
-    return " ".join(
+    """The known bonds between people: a lead-in and one sentence each, in one paragraph."""
+    reasons = [
         r.reason.get(language)
         for r in known_relations(s)
         if r.source_type == r.target_type == "person"
-    )
+    ]
+    return " ".join([BONDS_LEAD[language], *reasons]) if reasons else ""
 
 
 def factions_section(s: Settlement, language: Language) -> str:
