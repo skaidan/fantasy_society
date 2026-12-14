@@ -100,6 +100,20 @@ FAMILIAS
         Ilmara Maldrake, 5: hija
         Karsa Maldrake, 3: hija
 
+FACCIONES
+------------------------------------------------------------------------------------------
+    - El Roble Rojo (casa noble; influencia 5 de 5): dirige Renelle Lorrik
+      Miembros: Alenne Zelbrek
+      Objetivo: concertar un matrimonio que dé a la casa mejor nombre
+    - La Lanzadera Fiel (gremio de gente de oficio; influencia 3 de 5): dirige Torben Maldrake
+      Miembros: Jovena Prestmar
+      Objetivo: lograr una norma que reserve a los socios el tomar aprendices
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Viejo rencor: Alenne Zelbrek - Renelle Lorrik
+    - Viejo rencor: El Roble Rojo - Ferran Prestmar
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Fortificación: Durnwatch - Descomunal bastión de poder de construcción reciente
@@ -139,6 +153,13 @@ A los 29 años, Jovena Prestmar es la herrera de El Fuelle Rojo. Es la esposa de
 
 Torben Maldrake lleva El Cajón Paciente como intendente. Es un hombre joven. Quien lo conoce nota que abre la puerta antes de que nadie llame. Los Maldrake, su familia, son gente corriente. En su casa tiene a dos hijas. Lo que más desea es descansar una larga temporada en un lugar cálido.
 
+FACCIONES:
+El Roble Rojo es una casa noble que dirige Renelle Lorrik, alcaidesa. Hoy por hoy, ninguna voz del lugar suena más fuerte que la suya. Su objetivo declarado es concertar un matrimonio que dé a la casa mejor nombre. Entre los suyos está Alenne Zelbrek. Ferran Prestmar abandonó a El Roble Rojo en un año duro, y nunca se lo han perdonado.
+
+Torben Maldrake, intendente, dirige La Lanzadera Fiel, un gremio de gente de oficio. Por ahora trabaja para lograr una norma que reserve a los socios el tomar aprendices. Cuenta con Jovena Prestmar entre sus miembros. Tiene su peso en el lugar.
+
+Hay lazos entre vecinos que todo el mundo conoce. Alenne Zelbrek no ha perdonado a Renelle Lorrik una palabra dura dicha en un entierro.
+
 RESUMEN:
 En resumen, esta fortificación de tipo castillo es una instalación militar importante que lidia con circunstancias manejables.
 
@@ -146,7 +167,7 @@ RUMORES:
 1. Los fieles dicen que el cepillo del lugar de culto está siempre vacío a la mañana siguiente de una gran asistencia.
 2. Alguien ha encargado tres veces la misma pieza en El Fuelle Rojo con tres nombres distintos, y ha rechazado todas las entregas.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
 1. Quien cuida el lugar se lleva las ofrendas para alimentar a un grupo de refugiados escondido en un sótano. Los fieles ayudarían si lo supieran, pero esa persona teme a quienes los persiguen. Cabe apoyar a quien cuida el lugar, o denunciar a los refugiados y cobrar la recompensa.
 2. El comprador es un agente de un señor que quiere una copia de una pieza de armería famosa y prueba a cada herrero de la región para dar con uno que la iguale. Las piezas rechazadas se amontonan en un sótano, y el agente ha empezado a plantearse a quién más conviene hacer callar. Cabe avisar a los herreros, o vender al señor lo que sabe cada uno.
 
@@ -156,5 +177,13 @@ SECRETOS:
 - Alenne Zelbrek (capellana): Guarda un voto privado que contradice uno público.
 - Jovena Prestmar (herrera): Lleva una segunda contabilidad que no coincide con nada.
 - Torben Maldrake (intendente): Fue otra persona en otro lugar y dejó esa vida atrás.
+
+FACCIONES EN ACCIÓN:
+- El Roble Rojo: actúa cobrando favores que se remontan tres generaciones. Influencia 5 de 5.
+- La Lanzadera Fiel: actúa dando banquetes a los que nadie del oficio puede faltar. Influencia 3 de 5.
+
+RELACIONES SECRETAS:
+- Deuda: El Roble Rojo pagó los entierros de los miembros de La Lanzadera Fiel muertos en un mal año y aún no ha pedido que se lo devuelvan.
+- Rivalidad: La pelea entre Jovena Prestmar y Torben Maldrake empezó como una broma en una boda y ya no tiene nombre.
 
 ==========================================================================================

@@ -78,6 +78,17 @@ FAMILIAS
         Jovena Quarrel, 45: esposa
         Lurina Quarrel, 2: hija
 
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Torre Gris (casa noble; influencia 2 de 5): dirige Kalvira Kolvane
+      Miembros: Cedrin Kolvane
+      Objetivo: mantener el mando dentro de la familia
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Lealtad: Jovena Quarrel > La Torre Gris
+    - Deuda: Kalvira Kolvane > Jovena Quarrel
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   densidad de población: -5
@@ -123,11 +134,16 @@ Jovena Quarrel tiene 45 años y es la curandera de La Ramita Abierta. Lo primero
 
 A los 62 años, Cedrin Kolvane lleva La Yegua Polvorienta como encargado de las cuadras. Es el hijo de Kalvira Kolvane, cabeza de la familia Kolvane. Es alguien que nunca dice que no, solo «a ese precio, no». Quiere plantar algo que tarde veinte años en dar fruto.
 
+FACCIONES:
+La Torre Gris es una casa noble que dirige Kalvira Kolvane, anciana de linaje. Se la oye de vez en cuando y pocas veces se la obedece. Su objetivo declarado es mantener el mando dentro de la familia. Entre los suyos está Cedrin Kolvane. Jovena Quarrel ha rechazado todas las ofertas de los rivales de La Torre Gris.
+
+Hay lazos entre vecinos que todo el mundo conoce. Jovena Quarrel pagó el entierro de alguien querido para Kalvira Kolvane, y ella lleva años devolviéndolo.
+
 RUMORES:
 1. Una ladrona de bolsillos con un dedo menos ha aligerado a media docena de visitantes este mes, y nadie sabe adónde va después.
 2. Tres noches seguidas sonó la campana nocturna de La Ramita Abierta y no había nadie en la puerta; cada mañana esperaba en el umbral un tarro sellado.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
 1. Es una aprendiza fugada que roba solo para rescatar el contrato de su hermano pequeño, en manos de un maestro cruel. Lo devolvería todo a cambio de que se cancele esa deuda. El maestro ha oído hablar de ella y paga a alguien para atraparla, sin hacer preguntas.
 2. Los tarros contienen un ungüento hecho con una receta robada a una casa noble, que la guarda solo para la familia. Un antiguo criado de esa casa lo manda adonde seguro se va a usar, y se esconde de quienes buscan al ladrón. Cabe proteger al remitente, o venderlo a la casa.
 
@@ -136,5 +152,12 @@ SECRETOS:
 - Madrin Quarrel (guardián del altar): Lleva una segunda contabilidad que no coincide con nada.
 - Jovena Quarrel (curandera): Paga en silencio los estudios de un desconocido con talento.
 - Cedrin Kolvane (encargado de las cuadras): Guarda un amuleto tan viejo que se deshace, y cree en él.
+
+FACCIONES EN ACCIÓN:
+- La Torre Gris: actúa enviando regalos a cada boda y a cada entierro. Influencia 2 de 5.
+
+RELACIONES SECRETAS:
+- Lealtad: Madrin Quarrel cree que Kalvira Kolvane es la única persona que ve lo que necesita el lugar.
+- Chantaje: Cedrin Kolvane callará el desliz de Madrin Quarrel mientras él vote como se le pide.
 
 ==========================================================================================

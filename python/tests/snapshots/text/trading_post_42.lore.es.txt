@@ -34,11 +34,18 @@ Verran Edmoor tiene 37 años y dirige el culto de La Semilla Luminosa como guard
 
 A los 31 años, Tirsa Malvane es la guía de El Mojón Temprano. Es de la familia Malvane, gente corriente, y comparte casa con su hermano. Es alguien que recuerda cada nombre tras oírlo una vez y lo repite demasiado. Quiere tener un caballo de los buenos.
 
+FACCIONES:
+La Lámpara Blanca es una orden religiosa que dirige Verran Edmoor, guardián del lugar de culto. Su peso en el lugar es escaso. Su objetivo declarado es abrir una casa para enfermos y ancianos antes del invierno.
+
+Tirsa Malvane, guía, dirige El Hito Callado, una hermandad de caravaneros. Por ahora trabaja para acordar una tarifa única de transporte y hacer que todos la respeten. Pocos la temen, y unos cuantos cuentan con ella.
+
+Hay lazos entre vecinos que todo el mundo conoce. Sabrel Edmoor y Tirsa Malvane llevan años discutiendo por una pared medianera, y ninguno cede un palmo. Verran Edmoor habló contra Teodor Iselbrek en una reunión importante, y él tiene anotada la fecha.
+
 RUMORES:
 1. Quienes caminan entre los árboles dicen que siempre acaban en el mismo tocón anudado, por más vueltas que den.
 2. Entre las ofrendas que se dejan en La Semilla Luminosa aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
 1. Una banda de proscritos marca tocones para guiar a los suyos, y a quien encuentra uno lo vigilan. No quieren problemas, solo que alguien lleve un mensaje a una familia del lugar; si se niegan, empezarán a coger lo que necesiten.
 2. El santuario es un buzón secreto. Un testigo de un crimen, escondido, intercambia notas con un escribiente honrado de un magistrado, y las ofrendas pagan el pan del testigo. Un tercero ha empezado a leer las notas. Cabe proteger el intercambio, o encontrar antes al testigo.
 
@@ -47,3 +54,10 @@ SECRETOS:
 - Sabrel Edmoor (mariscal de la guardia): Dejó marchar una vez a alguien al que debía detener.
 - Verran Edmoor (guardián del lugar de culto): Dio una bendición que no sentía.
 - Tirsa Malvane (guía): Posee una deuda capaz de arruinar a alguien respetado.
+
+FACCIONES EN ACCIÓN:
+- La Lámpara Blanca: actúa enviando a sus novicios a enseñar a leer a los niños. Influencia 1 de 5.
+- El Hito Callado: actúa prestando una rueda de repuesto a quien lo recuerde después. Influencia 2 de 5.
+
+RELACIONES SECRETAS:
+- Deuda: La Lámpara Blanca pagó los entierros de los miembros de El Hito Callado muertos en un mal año y aún no ha pedido que se lo devuelvan.

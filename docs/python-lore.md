@@ -211,7 +211,7 @@ settlement. Rules:
   [city profile](#city-profiles) is given.
 - `hooks` is a list of `{key, rumour, truth, sources}` (`rumour` and `truth` are `{"en", "es"}`;
   `--players` leaves `truth` out). The `lore` ends with the rumours; the truths are not in it.
-- `society` is `{people, families}`, see [People, families and key characters](#people-families-and-key-characters); `--players` leaves out each person's `secret`.
+- `society` is `{people, families, factions, relations}`, see [People, families and key characters](#people-families-and-key-characters); `--players` leaves out each person's `secret`, the hidden factions, the secret relations and the `method` of the rest.
 - `details` is `null` for trading posts and villas, otherwise an object:
 
 | Type | `details` fields |
@@ -332,8 +332,8 @@ in the JSON.
 ### People, families and key characters
 
 `Settlement.society` (step 1 of the society) holds `people`, the key characters, and `families`,
-the households they belong to. Nothing else of the society exists yet (no factions, relations,
-census or rumours about people). Both are in the JSON.
+the households they belong to. Step 2 adds [factions and relations](#factions-and-relations); the census and rumours about
+people do not exist yet. All of it is in the JSON.
 
 - `Person`: `id` (readable and stable, `"soren-belcast"`), `name`, `gender` (`"f"` or `"m"`),
   `age`, `family` (id), `profession`, `role`, `trait`, `motivation` and `secret` (all
@@ -384,6 +384,36 @@ census or rumours about people). Both are in the JSON.
   MASTER, by name, and `--players` drops them from every format, the JSON included (the
   `secret` of each person, like the `truth` of each hook). The full report lists the people and
   the families in its data part.
+
+### Factions and relations
+
+Step 2 of the society adds `Society.factions` and `Society.relations`, from its own random stream
+(`derived_rng(seed, "factions")`): the people and families of step 1 and every other field of the
+settlement are the same as without them (a test compares 6 types x 200 seeds, with and without
+the profiles). No new people are created: leaders and members are key characters that exist, so a
+settlement with no key characters has no factions.
+
+- `Faction`: `id` (`"faction-grey-ledger"`), `kind`, `name`, `goal` and `method` (`LocalizedText`),
+  `leader` and `members` (person ids), `influence` (1 to 5, and at most one faction has 5) and
+  `public`. Number: village 0-1, trading post 1-2, fortification 1-2, villa 2-3, city 3-4,
+  capital 5-6. Kinds: craft guild, merchants, noble house, temple, criminal group, guard,
+  scholars, popular movement, plus one typical of the type (farmers, caravan hands, veterans,
+  household, burghers, court). Each has a predicate on labels of the tables
+  (`society_factions.eligible`). Criminal groups follow the crime rate (none at the lowest, one at
+  the highest) and are hidden unless they rule (`Criminal/Underworld` leadership). A goal is something to win or lose soon; a public faction states only goals it
+  would say aloud (`faction_goals.PRIVATE`).
+- `Relation`: `source`, `source_type`, `target`, `target_type` (`person` or `faction`), `kind`
+  (alliance, debt, rivalry, love, blackmail, loyalty, old grudge, shared secret), `reason`
+  (`LocalizedText`, from `relation_reasons`, agreeing with the genders) and `known`. Symmetric
+  kinds are stored once; debt, blackmail and loyalty go from the source to the target. Every
+  faction has a relation, every key character too when somebody lives outside the family, and
+  there are at most two per faction plus one per key character. Between a quarter and a half are
+  secret (`known = false`), always blackmail and shared secrets. No love between relatives, with
+  anyone under 18 or with a married household.
+- The lore has a FACTIONS / FACCIONES section after PEOPLE / GENTE: a paragraph per public faction
+  with its known relations, then the known ties between people. Hidden factions, methods and
+  secret relations appear only in the section for the game master. The full report lists the
+  public factions and known bonds.
 
 ### Rumours and adventure hooks
 

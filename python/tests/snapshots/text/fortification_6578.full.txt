@@ -111,6 +111,19 @@ FAMILIES
         Mirel Vendrake, 61: wife
         Elsbet Vendrake, 37: daughter
 
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The White Pike (brotherhood of veterans; influence 5 of 5): led by Gerrin Halbrek
+      Members: Kendric Adlerin
+      Aim: raise a stone for the dead of the last siege
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Old grudge: Garrel Vendrake - Gerrin Halbrek
+    - Love: Kendric Adlerin - Merrin Gerrane
+    - Loyalty: Gerrin Halbrek > Vanrel Varravin
+    - Old grudge: Kendric Adlerin - Vanrel Varravin
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Fortification: Hayburg - Newly constructed modest stronghold
@@ -150,6 +163,11 @@ At 63, Merrin Gerrane is the tavern keeper of The Laughing Owl. She comes from t
 
 Garrel Vendrake runs The Red Crucible as a smith. He is a man in his late fifties. Those who meet him notice that he laughs a moment late, as if the joke had to travel first. His people, the Vendrake family, are craftsfolk. At home he has his wife and a 37-year-old daughter. What he wants most is to settle the one account that has stayed open for years.
 
+FACTIONS:
+The White Pike is a brotherhood of veterans, led by Gerrin Halbrek, a commander. At present no voice in the settlement is louder than its own. Its declared aim is to raise a stone for the dead of the last siege. Kendric Adlerin is one of its people.
+
+Some ties between neighbours are common knowledge. Garrel Vendrake and Gerrin Halbrek were partners once, and how it ended is not discussed. Kendric Adlerin and Merrin Gerrane met again after years apart and are giving each other a second chance. Vanrel Varravin gave Gerrin Halbrek a first chance when nobody else would, and he repays it with loyalty. Kendric Adlerin has not forgiven Vanrel Varravin for a harsh word said at a funeral.
+
 OVERVIEW:
 This fortress represents an important military installation, maintaining manageable circumstances.
 
@@ -157,7 +175,7 @@ RUMOURS:
 1. The faithful say the offering box at the place of worship is always empty on the morning after a full house.
 2. A bent nail from The Red Crucible is driven into the door of three houses here, and nobody will say who put it there.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
 1. The keeper takes the offerings to feed a hidden group of refugees in a cellar. The faithful would help if they knew, but the keeper fears whoever is hunting them. Back the keeper, or report the refugees and take the reward.
 2. The nails are marks left by a gang of burglars on houses with a good lock worth opening. Their leader chose that nail because everybody who knows the place can get one, and so the mark proves nothing. Warn the houses marked, or watch one and take the thieves in the act.
 
@@ -167,5 +185,13 @@ SECRETS:
 - Kendric Adlerin (chaplain): Keeps a private vow that contradicts a public one.
 - Merrin Gerrane (tavern keeper): Has money from a source she will not name.
 - Garrel Vendrake (smith): Quietly overcharges whoever never checks.
+
+FACTIONS AT WORK:
+- The Grey Mask (hidden: a band of criminals), led by Merrin Gerrane with Garrel Vendrake. It wants to get hold of a ledger that names its friends. It works by keeping the favour of the people nobody else helps. Influence 4 of 5.
+- The White Pike: works by putting its own men on every duty that matters. Influence 5 of 5.
+
+SECRET RELATIONS:
+- Old grudge: A fire once broke out where The Grey Mask meets, and somebody from The White Pike was seen leaving.
+- Blackmail: The Grey Mask holds a signed paper that Vanrel Varravin would rather nobody read.
 
 ==========================================================================================

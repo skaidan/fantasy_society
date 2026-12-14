@@ -100,6 +100,20 @@ FAMILIES
         Kessa Adlerin, 86: mother
         Esben Adlerin, 44: son
 
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The White Coin (company of merchants; influence 4 of 5): led by Ronan Adlerin
+      Aim: have the tolls lowered for its own caravans
+    - The Steady Banner (noble house; influence 5 of 5): led by Renelle Lorrik
+      Aim: see an heir of the house confirmed before the year ends
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Debt: The Steady Banner > The White Coin
+    - Rivalry: Ferran Prestmar - Ronan Adlerin
+    - Old grudge: The Steady Banner - Jovena Prestmar
+    - Alliance: Elsbet Sarnmoor - Jovena Prestmar
+
 MODIFIERS
 ------------------------------------------------------------------------------------------
   visitor_flow: -1
@@ -147,11 +161,18 @@ At 42, Elsbet Sarnmoor is the armorer of The Cold File. She comes from the Sarnm
 
 Ronan Adlerin runs The Patient Thimble as a mason. He is a man in his mid-sixties. Those who meet him notice that he never finishes a sentence that is about the future. His people, the Adlerin family, are craftsfolk. At home he has his wife, his mother and a 44-year-old son. What he wants most is to see the business grow beyond a single house.
 
+FACTIONS:
+The White Coin is a company of merchants, led by Ronan Adlerin, a mason. Little is decided here without hearing it. Its declared aim is to have the tolls lowered for its own caravans. The Steady Banner signed a paper for The White Coin that it now wishes it had read.
+
+Renelle Lorrik, a lady, leads The Steady Banner, a noble house. For now it is working to see an heir of the house confirmed before the year ends. Everyone here has to reckon with it sooner or later. The Steady Banner has never forgiven Jovena Prestmar for a lawsuit that cost it a year's earnings.
+
+Some ties between neighbours are common knowledge. Ferran Prestmar and Ronan Adlerin have argued for years over a party wall, and neither will give an inch. Elsbet Sarnmoor and Jovena Prestmar share out work that neither could carry alone, and each speaks well of the other.
+
 RUMOURS:
 1. The healer has been seen burying jars at night, far from any garden.
 2. Someone has ordered the same piece of work three times at The Cold File under three different names, and has refused every delivery.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
 1. The jars hold seeds of a rare herb that the healer tries to grow in secret, with money from a dying patron. The herb is running out nearby, and a rival wants the patch. Guard the buried stock, or reveal where the herb grows.
 2. The buyer is an agent of a lord who wants a copy of a famous piece of arms and tests every smith of the region to find one who can match it. The rejected pieces pile up in a cellar, and the agent has begun to wonder who else should be kept quiet. Warn the smiths, or sell the lord what each one knows.
 
@@ -161,5 +182,13 @@ SECRETS:
 - Jovena Prestmar (keeper of the shrine): Once took the blame for a friend and regrets it.
 - Elsbet Sarnmoor (armorer): Is writing a book about everybody here and trusts nobody to read it.
 - Ronan Adlerin (mason): Has hidden a person from somebody who was looking for them.
+
+FACTIONS AT WORK:
+- The White Coin: works by hiring the carters that nobody else can find. Influence 4 of 5.
+- The Steady Banner: works by threatening lawsuits that its rivals cannot afford. Influence 5 of 5.
+
+SECRET RELATIONS:
+- Debt: The Steady Banner paid for Elsbet Sarnmoor's training and has been calling on her ever since.
+- Old grudge: Renelle Lorrik deserted The White Coin in a hard year, and has never been forgiven.
 
 ==========================================================================================

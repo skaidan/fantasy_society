@@ -172,6 +172,28 @@ FAMILIES
         Arvel Hendrake, 36: head of the family
         Pelira Hendrake, 38: wife
 
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Patient Scroll (circle of scholars; influence 3 of 5): led by Arvel Hendrake
+      Aim: sell its maps and almanacs to every traveller
+    - The Old Banner (noble house; influence 5 of 5): led by Delric Prestmar
+      Aim: have the house's founder honoured with a feast day
+    - The White Seal (company of merchants; influence 4 of 5): led by Hedric Valbrek
+      Aim: have the tolls lowered for its own caravans
+    - The Silver Plane (guild of craftsfolk; influence 3 of 5): led by Jorund Redbrake
+      Aim: keep outsiders from selling cheap goods in the market
+    - The Golden Plume (party of the court; influence 2 of 5): led by Radmar Dunmar
+      Members: Ronan Radbrake
+      Aim: win the sole right to supply the court's table
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Old grudge: The Old Banner - The White Seal
+    - Alliance: The Golden Plume - The Silver Plane
+    - Alliance: Hedric Valbrek - Jorund Redbrake
+    - Loyalty: Ronan Radbrake > Arvel Hendrake
+    - Old grudge: Delric Prestmar - Radmar Dunmar
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Capital: Elsinalis
@@ -235,12 +257,25 @@ Telvira Edmoor, a woman in her mid-fifties, is the caravan master of The Faithfu
 
 Arvel Hendrake runs The Curious Compass as a guildmaster of the mages, and is 36 years old. He is someone who carries a little notebook and shows it to nobody. He is determined to make peace with a neighbour before it is too late. His people, the Hendrake family, are merchants. At home he has his wife.
 
+FACTIONS:
+The Patient Scroll is a circle of scholars, led by Arvel Hendrake, a guildmaster of the mages. It has enough weight to tip a close decision. Its declared aim is to sell its maps and almanacs to every traveller.
+
+Delric Prestmar, a first magistrate, leads The Old Banner, a noble house. For now it is working to have the house's founder honoured with a feast day. Everyone here has to reckon with it sooner or later. The Old Banner still resents a promise that The White Seal broke a generation ago.
+
+The White Seal, a company of merchants, is headed by Hedric Valbrek, a tavern keeper. It wants to have the tolls lowered for its own caravans. It is listened to in most of the streets.
+
+The Silver Plane is a guild of craftsfolk, led by Jorund Redbrake, a baker. It is neither the loudest voice nor the quietest. Its declared aim is to keep outsiders from selling cheap goods in the market. The Golden Plume and The Silver Plane sit at the same table whenever something is to be shared out.
+
+Radmar Dunmar, a potter, leads The Golden Plume, a party of the court. For now it is working to win the sole right to supply the court's table. Ronan Radbrake is one of its people. It is heard now and then, and seldom obeyed.
+
+Some ties between neighbours are common knowledge. Hedric Valbrek and Jorund Redbrake want the same things for the settlement and have learned to ask for them together. Ronan Radbrake believes that Arvel Hendrake is the only one who sees what the settlement needs. Delric Prestmar still crosses the street to avoid Radmar Dunmar, after twenty years.
+
 RUMOURS:
 1. The faithful say the offering box at the place of worship is always empty on the morning after a full house.
 2. Dockers say a ship berthed last week with every crate empty, and the captain was paid for the full cargo.
 3. A commission refused at The Careful Thread for being rushed has been taken up by three other workshops here, and none can deliver it.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
 1. The keeper takes the offerings to feed a hidden group of refugees in a cellar. The faithful would help if they knew, but the keeper fears whoever is hunting them. Back the keeper, or report the refugees and take the reward.
 2. The cargo vanished at sea, taken by the captain's partners. The owner arrives at the end of the week and the captain needs a scapegoat. Find the cargo, or the partners, or let the blame fall on whoever is handy.
 3. The pieces are the parts of a forged royal seal, ordered one by one from different hands so that none sees the whole. The buyer is a fence for a forger, and the deadline is real: the seal is to be used at a signing. Gather the parts, or sell them to the buyer.
@@ -254,5 +289,18 @@ SECRETS:
 - Hedric Valbrek (tavern keeper): Owes a favour to somebody who will one day come to collect.
 - Telvira Edmoor (caravan master): Has a partner whom nobody knows about.
 - Arvel Hendrake (guildmaster of the mages): Does not believe in the cause he is known for.
+
+FACTIONS AT WORK:
+- The Patient Scroll: works by keeping the best sources to itself. Influence 3 of 5.
+- The Old Banner: works by threatening lawsuits that its rivals cannot afford. Influence 5 of 5.
+- The White Seal: works by marrying its children into families with good roads. Influence 4 of 5.
+- The Silver Plane: works by slowing every order of those who stand apart. Influence 3 of 5.
+- The Black Dagger (hidden: a band of criminals), led by Telvira Edmoor. It wants to get one of its own out of the cells before the trial. It works by never taking more from one house than it can bear. Influence 4 of 5.
+- The Golden Plume: works by hosting the foreign envoys before the others can. Influence 2 of 5.
+
+SECRET RELATIONS:
+- Debt: The Black Dagger owes The Patient Scroll favours from the time it was weak, and The Patient Scroll has a long memory.
+- Blackmail: Telvira Edmoor knows what Brannic Talbrek did on a night years ago and reminds him of it whenever a favour is needed.
+- Blackmail: Radmar Dunmar has the proof that Telvira Edmoor's accounts do not add up and asks for only a little at a time.
 
 ==========================================================================================

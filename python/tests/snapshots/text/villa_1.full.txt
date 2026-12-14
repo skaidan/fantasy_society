@@ -87,6 +87,24 @@ FAMILIES
         Ilmara Maldrake, 5: daughter
         Karsa Maldrake, 3: daughter
 
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Steady Lamp (religious order; influence 3 of 5): led by Alenne Zelbrek
+      Aim: bring back to worship the families who stopped coming
+    - The Faithful Horn (circle of the guard; influence 3 of 5): led by Ferran Prestmar
+      Aim: have the watch's fallen honoured every year
+    - The Green Anvil (guild of craftsfolk; influence 2 of 5): led by Jovena Prestmar
+      Members: Torben Maldrake
+      Aim: raise a hall for the guild before the year is out
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Rivalry: The Faithful Horn - The Steady Lamp
+    - Alliance: The Faithful Horn - The Green Anvil
+    - Loyalty: Alenne Zelbrek > Ferran Prestmar
+    - Rivalry: Ferran Prestmar - Torben Maldrake
+    - Alliance: Alenne Zelbrek - Jovena Prestmar
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Drethwaste
@@ -130,11 +148,20 @@ At 29, Jovena Prestmar is the smith of The Silent Horseshoe. She is the wife of 
 
 Torben Maldrake runs The Steady Thimble as a leatherworker. He is a young man. Those who meet him notice that he opens the door before anyone has knocked. His people, the Maldrake family, are craftsfolk. At home he has two daughters. What he wants most is to take one long rest somewhere warm.
 
+FACTIONS:
+The Steady Lamp is a religious order, led by Alenne Zelbrek, a priestess. It has enough weight to tip a close decision. Its declared aim is to bring back to worship the families who stopped coming. The Faithful Horn accuses The Steady Lamp of cheating and The Steady Lamp accuses The Faithful Horn of lying; both are partly right.
+
+Ferran Prestmar, a guard sergeant, leads The Faithful Horn, a circle of the guard. For now it is working to have the watch's fallen honoured every year. It carries some weight in the settlement. The Faithful Horn and The Green Anvil sit at the same table whenever something is to be shared out.
+
+The Green Anvil, a guild of craftsfolk, is headed by Jovena Prestmar, a smith. Torben Maldrake is one of its people. It wants to raise a hall for the guild before the year is out. It has little weight, though some listen to it.
+
+Some ties between neighbours are common knowledge. Alenne Zelbrek has stood at Ferran Prestmar's side through two disasters, and will through the next. Ferran Prestmar and Torben Maldrake have argued for years over a party wall, and neither will give an inch. A bad year brought Alenne Zelbrek and Jovena Prestmar together, and the arrangement has outlasted it.
+
 RUMOURS:
 1. They say the last stranger who asked too many questions was thanked politely, and nobody has seen him since.
 2. They say there is more gold here than the place can safely hold, and thieves from far away have started asking about it.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
 1. He is alive, locked in a cellar by a family that took him for the informer of a tax collector. He is only a surveyor. Free him quietly and he will forget it; leave him and his masters will come looking with armed men.
 2. A trusted local, the one who keeps the community's money, is selling the information to a band to pay his own debts, believing it will be a harmless theft. The band means to burn the evidence afterwards, with the keeper inside. Warn the community and lose the bait, or let the band come and catch it.
 
@@ -144,5 +171,14 @@ SECRETS:
 - Alenne Zelbrek (priestess): Keeps a private vow that contradicts a public one.
 - Jovena Prestmar (smith): Keeps a second set of accounts that matches nothing.
 - Torben Maldrake (leatherworker): Was somebody else in another place and left that life behind.
+
+FACTIONS AT WORK:
+- The Steady Lamp: works by keeping the only record of births and burials. Influence 3 of 5.
+- The Faithful Horn: works by searching carts at the gates without notice. Influence 3 of 5.
+- The Green Anvil: works by paying a small fund to members in need and asking loyalty in return. Influence 2 of 5.
+
+SECRET RELATIONS:
+- Rivalry: The quarrel of Jovena Prestmar and Renelle Lorrik began as a joke at a wedding and no longer has a name.
+- Old grudge: The Steady Lamp took a contract that The Green Anvil had spent a year trying to win.
 
 ==========================================================================================

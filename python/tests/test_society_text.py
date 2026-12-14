@@ -7,7 +7,7 @@ import pytest
 
 from fantasy_lore import EnclaveGenerator, SettlementType, society_names
 from fantasy_lore.cli import main
-from fantasy_lore.enclave import settlement_to_dict
+from fantasy_lore.enclave import _hide_factions, settlement_to_dict
 from fantasy_lore.formatting import settlement_full, settlement_summary
 from fantasy_lore.hooks import lore_text
 from fantasy_lore.i18n import Language
@@ -388,6 +388,7 @@ def test_the_json_players_copy_is_the_full_json_without_the_secrets():
         del p["secret"]
     for hook in full["hooks"]:
         del hook["truth"]
+    _hide_factions(full["society"])
     assert players == full
     json.dumps(players)
 

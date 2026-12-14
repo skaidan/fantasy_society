@@ -6,6 +6,7 @@ from typing import ClassVar
 from ..city_profile import CityProfile
 from ..dice import DiceRoller
 from ..district_lore import district_paragraphs
+from ..faction_lore import factions_section
 from ..hooks import generate_hooks, with_rumours
 from ..i18n import Language, LocalizedText, entry_text, lower_first, translate
 from ..models import Entry, Settlement, SettlementType
@@ -13,6 +14,7 @@ from ..names import generate_name
 from ..places import HEADING, choose_places, place_paragraphs
 from ..profile_rules import apply_profile
 from ..society import build_society
+from ..society_factions import add_factions
 from ..society_lore import people_section
 
 
@@ -66,6 +68,8 @@ class SettlementGenerator(ABC):
             profile.population if profile is not None else None,
             frozenset(h.key for h in self.settlement.hooks),
         )
+        # Factions and relations only read the people: step 1 stays as it was
+        add_factions(self.settlement)
         lore = LocalizedText(en=self._lore_en(), es=self._lore_es())
         self.settlement.lore = with_rumours(lore, self.settlement.hooks)
 
@@ -108,8 +112,12 @@ class SettlementGenerator(ABC):
         return f"{HEADING[language]}:\n{paragraphs}"
 
     def _sections(self, language: Language) -> str:
-        """The notable places and then the people, as paragraphs of sections, or nothing."""
-        parts = [self._places_section(language), people_section(self.settlement, language)]
+        """The notable places, the people and the factions, as paragraphs of sections, or nothing."""
+        parts = [
+            self._places_section(language),
+            people_section(self.settlement, language),
+            factions_section(self.settlement, language),
+        ]
         return "\n\n".join(part for part in parts if part)
 
     def _sections_end(self, language: Language) -> str:
