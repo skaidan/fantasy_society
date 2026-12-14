@@ -1,0 +1,299 @@
+==========================================================================================
+                                   ENCLAVE: Ildrenwood
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Pueblo
+  Semilla:                   42
+  Ubicación:                 Bosque - Recursos forestales
+  Tamaño:                    Diminuto
+  Antigüedad:                Reciente
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Artesanía - Productos artesanales
+  Afluencia de visitantes:   Muy baja - Aislamiento remoto
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Diversa - Orígenes muy variados
+  Densidad de población:     Muy dispersa
+  Liderazgo:                 Líder carismático
+  Fuerzas del orden:         Vigilancia local
+  Actitud:                   Hostil - Desconfía de los forasteros
+  Delincuencia:              Baja - Delincuencia infrecuente
+  Riqueza:                   Empobrecida
+
+ADVERSIDADES
+------------------------------------------------------------------------------------------
+    - Incursión - Ataque externo (gravedad moderada)
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (2):
+    - Curandero
+    - Sastre
+
+  Servicios (1):
+    - Molinero
+
+  Lugares de culto (1):
+    - Altar
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - El Huso Orgulloso (Sastre)
+      Quien lleva el taller no acepta un encargo sin que antes le digan para quién es y cómo es esa persona.
+      Se dice que un viejo banco del rincón lo talló la abuela de quien lleva el taller, y nadie se ha atrevido nunca a apoyarse en él.
+    - Altar de las Tres Campanas (Altar)
+      Las monedas se hunden en las grietas de la base, y las más viejas están tan gastadas que no se distingue su cara.
+      Se dice que una promesa susurrada aquí se cumple con más frecuencia que una escrita.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Teodor Iselbrek, líder carismático (hombre, 40 años): gobierna
+      se pellizca el lóbulo de la oreja izquierda cuando piensa; quiere ver cuadrar las cuentas, aunque solo sea una vez, para todos
+    - Sabrel Edmoor, sargento de la ronda (mujer, 27 años): mantiene el orden
+      se come una cebolla como si fuera una manzana, delante de todos; quiere atrapar a quien siempre se escurre
+    - Verran Edmoor, guardián del altar (hombre, 29 años): dirige el culto
+      El Altar de las Tres Campanas
+      tiene una cicatriz en la palma y cada vez cuenta una historia distinta; quiere oír, por una vez, una opinión sincera sobre su trabajo
+    - Tirsa Malvane, sastra (mujer, 27 años): lleva un lugar
+      El Huso Orgulloso
+      recuerda cada nombre tras oírlo una vez y lo repite demasiado; quiere tener un caballo de los buenos
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Iselbrek (corriente)
+        Teodor Iselbrek, 40: cabeza de familia
+        Lucenne Iselbrek, 34: esposa
+        Caldra Iselbrek, 18: hija
+        Melchor Iselbrek, 16: hijo
+    - Edmoor (corriente)
+        Sabrel Edmoor, 27: cabeza de familia
+        Verran Edmoor, 29: esposo
+        Quenna Edmoor, 8: hija
+        Dalmira Edmoor, 4: hija
+        Valmira Edmoor, 2: hija
+    - Malvane (corriente)
+        Tirsa Malvane, 27: cabeza de familia
+        Osmund Malvane, 20: hermano
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Hoz Firme (liga de campesinos; influencia 3 de 5): dirige Teodor Iselbrek
+      Miembros: Tirsa Malvane, Verran Edmoor
+      Objetivo: lograr que vuelva a cumplirse la vieja norma sobre el uso del agua
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Deuda: Tirsa Malvane > Verran Edmoor
+    - Lealtad: Sabrel Edmoor > Teodor Iselbrek
+
+CENSO
+------------------------------------------------------------------------------------------
+    Personas: 87    Hogares: 26
+    Por edad:
+        niños 0-11: 24; jóvenes 12-17: 6; adultos 18-49: 40; mayores 50-64: 8;
+        ancianos 65+: 9
+    Por oficio:
+        labrador 9; leñador 9; jornalero 8; carbonero 7; cazador 7; retirado 5;
+        criado 5; carretero 3; recolector 2; peón 2; líder carismático 1; curandero 1;
+        guardián del altar 1; molinero 1; sastre 1; sargento de la ronda 1
+
+    HOGARES
+    - Bellrake (corriente)
+        Velmar Bellrake, 22: cabeza de familia, carretero
+        Halsa Bellrake, 26: esposa, leñadora
+        Branko Bellrake, 5: hijo
+        Rovena Bellrake, 4: hija
+    - Bolverin (corriente)
+        Derrin Bolverin, 30: cabeza de familia, cazadora
+    - Corbel (pobre)
+        Emric Corbel, 61: cabeza de familia, jornalero
+    - Corrimar (corriente)
+        Ermina Corrimar, 65: cabeza de familia, labradora
+        Kaspar Corrimar, 60: esposo, leñador
+        Melchor Corrimar, 25: hijo, leñador
+    - Ebbrake (pobre)
+        Korvan Ebbrake, 51: cabeza de familia, jornalero
+        Yvanne Ebbrake, 49: esposa, leñadora
+        Marden Ebbrake, 78: padre, jornalero
+        Elbren Ebbrake, 21: hijo, jornalero
+    - Edmoor (corriente)
+        Sabrel Edmoor, 27: cabeza de familia, sargento de la ronda
+        Verran Edmoor, 29: esposo, guardián del altar
+        Quenna Edmoor, 8: hija
+        Dalmira Edmoor, 4: hija
+        Valmira Edmoor, 2: hija
+    - Edmoor (pobre)
+        Maelis Edmoor, 21: cabeza de familia, jornalera
+        Quillan Edmoor, 27: esposo, jornalero
+        Evanne Edmoor, 4: hija
+        Randel Edmoor, 1: hijo
+    - Eldrin (corriente)
+        Harlan Eldrin, 35: cabeza de familia, labrador
+        Arvel Eldrin, 19: hijo, leñador
+        Leona Eldrin, 15: hija, criada
+        Kelmira Eldrin, 12: hija, criada
+        Nerval Eldrin, 7: hijo
+        Odmar Eldrin, 2: hijo
+    - Garrimar (corriente)
+        Derric Garrimar, 23: cabeza de familia, carbonero
+        Lorna Garrimar, 29: esposa, leñadora
+    - Gorsten (pobre)
+        Kaelin Gorsten, 43: cabeza de familia, peona
+        Elmar Gorsten, 39: esposo, jornalero
+        Telvira Gorsten, 8: hija
+        Talvine Gorsten, 1: hija
+    - Halmoor (pobre)
+        Dorrel Halmoor, 74: cabeza de familia, cazador
+    - Ildermar (corriente)
+        Quenna Ildermar, 58: cabeza de familia, cazadora
+        Torben Ildermar, 34: hijo, leñador
+        Elvane Ildermar, 17: hija, carretera
+    - Iselbrek (corriente)
+        Teodor Iselbrek, 40: cabeza de familia, líder carismático
+        Lucenne Iselbrek, 34: esposa, labradora
+        Caldra Iselbrek, 18: hija, leñadora
+        Melchor Iselbrek, 16: hijo, carbonero
+    - Kolvane (pobre)
+        Aldis Kolvane, 22: cabeza de familia, peona
+        Davor Kolvane, 23: esposo, cazador
+        Bartol Kolvane, 5: hijo
+        Edrina Kolvane, 1: hija
+        Ingvar Kolvane, 1: hijo
+    - Lanvik (corriente)
+        Darrek Lanvik, 73: cabeza de familia, carbonero
+        Merric Lanvik, 90: padre, retirado
+    - Larrimer (corriente)
+        Delric Larrimer, 62: cabeza de familia, curandero
+        Kessa Larrimer, 60: esposa, carretera
+        Jorund Larrimer, 44: hijo, cazador
+        Odelle Larrimer, 23: hija, cazadora
+        Ulric Larrimer, 20: hijo, labrador
+    - Lundmar (corriente)
+        Selmar Lundmar, 29: cabeza de familia, labrador
+        Hilmar Lundmar, 29: esposo, labrador
+        Corbin Lundmar, 46: padre, labrador
+        Calder Lundmar, 2: hijo
+        Herlan Lundmar, 1: hijo
+        Serafel Lundmar, 0: hija
+    - Lundmar (pobre)
+        Mattis Lundmar, 31: cabeza de familia, carbonero
+        Ulmar Lundmar, 15: hijo, criado
+        Felmar Lundmar, 7: hijo
+        Garmina Lundmar, 4: hija
+        Marvin Lundmar, 3: hijo
+        Savrin Lundmar, 0: hijo
+    - Lundmar (pobre)
+        Jovena Lundmar, 24: cabeza de familia, criada
+        Carine Lundmar, 20: esposa, recolectora
+    - Malvane (corriente)
+        Tirsa Malvane, 27: cabeza de familia, sastra
+        Osmund Malvane, 20: hermano, labrador
+    - Merrimoor (corriente)
+        Esben Merrimoor, 31: cabeza de familia, carbonero
+        Brisen Merrimoor, 36: esposo, cazador
+        Benric Merrimoor, 58: padre, labrador
+        Brevin Merrimoor, 12: hija, criada
+        Armine Merrimoor, 1: hija
+    - Penrake (pobre)
+        Ivonne Penrake, 38: cabeza de familia, jornalera
+        Kerrin Penrake, 38: hermano, recolector
+    - Sandrake (pobre)
+        Roderic Sandrake, 79: cabeza de familia, retirado
+        Virena Sandrake, 76: esposa, retirada
+    - Trebmar (pobre)
+        Ronan Trebmar, 65: cabeza de familia, retirado
+        Liora Trebmar, 70: hermana, retirada
+    - Volfmar (pobre)
+        Dorina Volfmar, 52: cabeza de familia, molinera
+        Lorcan Volfmar, 19: hijo, leñador
+    - Zelbrek (corriente)
+        Osmund Zelbrek, 37: cabeza de familia, carbonero
+        Brenna Zelbrek, 34: esposa, carbonera
+        Garrel Zelbrek, 7: hijo
+        Alenne Zelbrek, 5: hija
+
+MODIFICADORES
+------------------------------------------------------------------------------------------
+  densidad de población: -7
+  adversidades: -4
+  riqueza: -2
+  delincuencia: +2
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Pueblo: Ildrenwood
+
+UBICACIÓN: Bosque - Recursos forestales
+ANTIGÜEDAD: Reciente
+ESPECIALIDAD: Artesanía - Productos artesanales
+
+Este pueblo, de tamaño diminuto, vive sobre todo de la artesanía y elabora productos artesanales.
+La comunidad es diversa y reúne orígenes muy variados. Las casas quedan muy separadas unas de otras.
+La mayoría vive en la miseria. Sus gentes son hostiles y desconfían de los forasteros.
+
+El pueblo ha sufrido 1 adversidad: una incursión, un ataque externo, de gravedad moderada.
+
+COMUNIDAD:
+- Afluencia de visitantes: Muy baja - Aislamiento remoto
+- Liderazgo: Líder carismático
+- Fuerzas del orden: Vigilancia local
+- Delincuencia: Baja - Delincuencia infrecuente
+- Riqueza de la población: Empobrecida
+- Actitud de la comunidad: Hostil - Desconfía de los forasteros
+
+ESTABLECIMIENTOS:
+Tiendas: curandero, sastre
+Servicios: molinero
+Lugares de culto: altar
+
+LUGARES DESTACADOS:
+Una sastrería lleva el nombre de El Huso Orgulloso. Quien lleva el taller no acepta un encargo sin que antes le digan para quién es y cómo es esa persona. Se dice que un viejo banco del rincón lo talló la abuela de quien lleva el taller, y nadie se ha atrevido nunca a apoyarse en él.
+
+Otro lugar conocido es el Altar de las Tres Campanas. Las monedas se hunden en las grietas de la base, y las más viejas están tan gastadas que no se distingue su cara. Se dice que una promesa susurrada aquí se cumple con más frecuencia que una escrita.
+
+GENTE:
+Teodor Iselbrek, de 40 años, es el líder carismático de Ildrenwood. Quien lo conoce nota que se pellizca el lóbulo de la oreja izquierda cuando piensa. Aspira a ver cuadrar las cuentas, aunque solo sea una vez, para todos. Es de la familia Iselbrek, gente corriente, y comparte casa con su esposa y dos hijos.
+
+Sabrel Edmoor, una mujer joven, es la sargento de la ronda, a cargo del orden en Ildrenwood. Los Edmoor, su familia, son gente corriente. En su casa tiene a su esposo y tres hijas. Se come una cebolla como si fuera una manzana, delante de todos. Daría lo que fuera por atrapar a quien siempre se escurre.
+
+Verran Edmoor tiene 29 años y dirige el culto del Altar de las Tres Campanas. Lo primero que se nota es que tiene una cicatriz en la palma y cada vez cuenta una historia distinta. Es el esposo de Sabrel Edmoor, cabeza de la familia Edmoor. Se ha propuesto oír, por una vez, una opinión sincera sobre su trabajo.
+
+A los 27 años, Tirsa Malvane es la sastra de El Huso Orgulloso. Es de la familia Malvane, gente corriente, y comparte casa con su hermano. Es alguien que recuerda cada nombre tras oírlo una vez y lo repite demasiado. Quiere tener un caballo de los buenos.
+
+FACCIONES:
+La Hoz Firme es una liga de campesinos que dirige Teodor Iselbrek, líder carismático. Pesa lo bastante para inclinar una decisión reñida. Su objetivo declarado es que vuelva a cumplirse la vieja norma sobre el uso del agua. Entre los suyos están Tirsa Malvane y Verran Edmoor.
+
+Hay lazos entre vecinos que todo el mundo conoce. Tirsa Malvane perdió una apuesta con Verran Edmoor y va pagando un poco cada mes. Teodor Iselbrek dio una primera oportunidad a Sabrel Edmoor cuando nadie más quiso, y ella se lo agradece con lealtad.
+
+CENSO:
+El censo cuenta 87 personas repartidas en 26 hogares, y 24 no han cumplido doce años. El oficio más común es el de labrador, con 9 personas.
+
+RUMORES:
+1. Entre las ofrendas que se dejan en el Altar de las Tres Campanas aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido.
+2. Una viuda de la casa más pobre saldó una vieja deuda con oro, y ahora no abre la puerta a nadie.
+3. Los fieles dicen que Verran Edmoor ha cambiado el orden del oficio, y nadie se atreve a preguntar por qué.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. El santuario es un buzón secreto. Un testigo de un crimen, escondido, intercambia notas con un escribiente honrado de un magistrado, y las ofrendas pagan el pan del testigo. Un tercero ha empezado a leer las notas. Cabe proteger el intercambio, o encontrar antes al testigo.
+2. Le pagaron para que callara lo que vio en una reunión entre una figura destacada del lugar y un forastero que está comprando las deudas de la comunidad. El dinero está gastado y ella, aterrada. Si se gana su confianza, puede nombrar a los dos; si el comprador sabe que habla, no estará a salvo.
+3. Verran Edmoor quiere oír, por una vez, una opinión sincera sobre su trabajo, y el nuevo orden sirve a ese fin. Algunos mayores ven herejía y otros alivio. Si el cambio se mantiene, un rival de la fe lo aprovechará; si se deshace, Verran Edmoor perderá la confianza de los fieles.
+
+SECRETOS:
+- Teodor Iselbrek (líder carismático): Teme que lo descubran incapaz y consulta cada decisión con un desconocido de confianza.
+- Sabrel Edmoor (sargento de la ronda): Dejó marchar una vez a alguien al que debía detener.
+- Verran Edmoor (guardián del altar): Dio una bendición que no sentía.
+- Tirsa Malvane (sastra): Posee una deuda capaz de arruinar a alguien respetado.
+
+FACCIONES EN ACCIÓN:
+- La Hoz Firme: actúa negándose a vender a quien estafe a uno de ellos. Influencia 3 de 5.
+
+RELACIONES SECRETAS:
+- Rivalidad: Sabrel Edmoor opina que La Hoz Firme tiene demasiado peso en el lugar, y lo dice.
+- Secreto compartido: Teodor Iselbrek y Verran Edmoor juraron no hablar nunca de la noche de la tormenta.
+
+==========================================================================================
