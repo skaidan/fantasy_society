@@ -46,6 +46,15 @@ PASO 3: LUGARES DE INTERÉS
   Lugares de culto (1):
     - Altar
 
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Ramita Abierta (Curandero)
+      Un tarro de miel descansa en el mostrador, y todo visitante debe probar una cucharada esté enfermo o no.
+      La primera encargada de aquí aprendió el oficio de una paciente que resultó ser mejor médica de lo que nadie sospechaba.
+    - La Yegua Polvorienta (Establo)
+      Una silla de montar maltrecha cuelga junto a la puerta y nunca está en venta, por mucho que se ofrezca.
+      El primer mozo ganó el lugar en una apuesta domando una mula que nadie más lograba montar.
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   densidad de población: -5
@@ -76,5 +85,10 @@ ESTABLECIMIENTOS:
 Tiendas: calderero, panadero, escriba, artesano del cuero, curandero, sastre, tejedor, carpintero, cantero, alquimista, alfarero
 Servicios: establo
 Lugares de culto: altar
+
+LUGARES DESTACADOS:
+La Ramita Abierta es una casa de curandero. Un tarro de miel descansa en el mostrador, y todo visitante debe probar una cucharada esté enfermo o no. La primera encargada de aquí aprendió el oficio de una paciente que resultó ser mejor médica de lo que nadie sospechaba.
+
+Cualquier visitante oirá hablar de La Yegua Polvorienta, un establo. Una silla de montar maltrecha cuelga junto a la puerta y nunca está en venta, por mucho que se ofrezca. El primer mozo ganó el lugar en una apuesta domando una mula que nadie más lograba montar.
 
 ==========================================================================================

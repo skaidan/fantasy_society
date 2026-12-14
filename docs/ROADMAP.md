@@ -88,7 +88,7 @@ stream derived from the seed, so the fields generated today do not change.
 In this order:
 
 - [x] Proper names: a settlement with no name given gets one that fits its type and location, instead of "Village #754"
-- [ ] Notable places: some shops, services and worship places of each settlement get a name, a trait and a story
+- [x] Notable places: some shops, services and worship places of each settlement get a name, a trait and a story
 - [ ] Rumours and adventure hooks, derived from the settlement's data (crime, adversities, morale, districts...), with the truth behind each one in a separate section for the game master
 - [ ] Society, step 1: people, families and key characters (who rules, who keeps order, who leads worship, who runs each notable place)
 - [ ] Society, step 2: factions and the relations between people, families and factions, with their secrets

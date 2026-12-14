@@ -16,6 +16,7 @@ from typing import Any
 import pytest
 
 from fantasy_lore import EnclaveGenerator, SettlementType, district_lore, prose_en, prose_es
+from fantasy_lore import places as places_module
 from fantasy_lore.city_profile import load_city_profile
 from fantasy_lore.hooks import lore_text
 from fantasy_lore.i18n import Language, district_name, entry_text, translate
@@ -212,6 +213,26 @@ def _hooks_missing(hooks, text: str, lang: Language) -> list[str]:
     return missing
 
 
+def _places_missing(places, text: str, lang: Language) -> list[str]:
+    """Name, kind, trait and story of every notable place, as one paragraph each, in order."""
+    missing = []
+    position = 0
+    for place, paragraph in zip(places, places_module.place_paragraphs(places, lang), strict=True):
+        where = text.find(paragraph, position)
+        if where < 0:
+            missing.append(f"{place.kind}: its paragraph, in order")
+            continue
+        position = where + len(paragraph)
+        for part in ("name", "trait", "story"):
+            if getattr(place, part).get(lang) not in paragraph:
+                missing.append(f"{place.kind}: {part}")
+        if place.kind not in places_module.PREFIXES:
+            kind = places_module.ENTRIES[place.kind][1 if lang is Language.EN else 2]
+            if kind.lower() not in paragraph.lower():
+                missing.append(f"{place.kind}: kind")
+    return missing
+
+
 def _check(s: Settlement, field: str, value: Any, text: str, lang: Language) -> list[str]:
     stype = s.settlement_type
     if field == "name":
@@ -221,6 +242,8 @@ def _check(s: Settlement, field: str, value: Any, text: str, lang: Language) -> 
         return [a for a in value if not _has(text, found(a))]
     if field == "districts":
         return _districts_missing(value, text, lang)
+    if field == "notable_places":
+        return _places_missing(value, text, lang)
     if field == "hooks":
         return _hooks_missing(value, text, lang)
     if isinstance(value, Entry):
