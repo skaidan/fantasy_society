@@ -354,3 +354,50 @@ def master_blocks(s: Settlement, language: Language) -> str:
     """The factions and secret relations for the game master, or nothing without either."""
     blocks = [factions_master(s, language), relations_master(s, language)]
     return "\n\n".join(b for b in blocks if b)
+
+
+# -- the full report -----------------------------------------------------------------------------
+
+FULL_HEADING = {
+    Language.EN: ("FACTIONS", "KNOWN BONDS"),
+    Language.ES: ("FACCIONES", "VÍNCULOS CONOCIDOS"),
+}
+LEADER_WORD = {Language.EN: "led by", Language.ES: "dirige"}
+INFLUENCE_WORD = {Language.EN: "influence {n} of 5", Language.ES: "influencia {n} de 5"}
+
+
+def _end_name(s: Settlement, kind: str, ident: str, language: Language) -> str:
+    if kind == "person":
+        return _people(s)[ident].name
+    return next(f.name.get(language) for f in s.society.factions if f.id == ident)
+
+
+def faction_lines(s: Settlement, language: Language) -> list[str]:
+    """The public factions and the known bonds for the full report (no methods, no secrets)."""
+    factions = public_factions(s)
+    if not factions:
+        return []
+    people = _people(s)
+    en = language is Language.EN
+    title, bonds_title = FULL_HEADING[language]
+    lines = ["", title, "-" * 90]
+    for f in factions:
+        kind = KIND_PHRASE[language][f.kind].split(" ", 1)[1]
+        who = [people[f.leader].name] + [people[m].name for m in f.members]
+        lines.append(
+            f"    - {f.name.get(language)} ({kind}; {INFLUENCE_WORD[language].format(n=f.influence)})"
+            f": {LEADER_WORD[language]} {people[f.leader].name}"
+        )
+        if f.members:
+            lines.append(f"      {'Members' if en else 'Miembros'}: {', '.join(who[1:])}")
+        lines.append(f"      {'Aim' if en else 'Objetivo'}: {f.goal.get(language)}")
+    relations = known_relations(s)
+    if relations:
+        labels = KIND_LABEL[language]
+        lines += ["", bonds_title, "-" * 90]
+        for r in relations:
+            a = _end_name(s, r.source_type, r.source, language)
+            b = _end_name(s, r.target_type, r.target, language)
+            link = " > " if r.kind in ("debt", "blackmail", "loyalty") else " - "
+            lines.append(f"    - {labels[r.kind]}: {a}{link}{b}")
+    return lines
