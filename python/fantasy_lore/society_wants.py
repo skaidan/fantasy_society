@@ -236,8 +236,8 @@ SECRETS: list[tuple[str, str]] = [
         "dio un nombre falso al llegar y lo ha usado desde entonces",
     ),
     (
-        "quietly pays for the schooling of a stranger's child",
-        "paga en silencio la escuela del hijo de un desconocido",
+        "quietly pays for the studies of a gifted stranger",
+        "paga en silencio los estudios de un desconocido con talento",
     ),
     ("is terrified of deep water", "siente verdadero pánico al agua profunda"),
     (

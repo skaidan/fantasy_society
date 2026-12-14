@@ -206,6 +206,7 @@ def key_specs(
     for i, place in enumerate(s.notable_places):
         if i != merged:
             specs.append(_keeper_spec(place, i))
+    _adapt_to_hooks(specs, s, hook_keys)
     return specs
 
 
