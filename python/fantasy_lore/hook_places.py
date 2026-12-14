@@ -168,8 +168,8 @@ PLACES: tuple[HookTemplate, ...] = (
             "A forger balances the books every night with coin borrowed from a banking house "
             "that now owns the debt. Any audit would reveal it. The forger wants out and "
             "will name the bankers if protected.",
-            "Un falsificador cuadra los libros cada noche con dinero prestado por una casa "
-            "de banca que ahora es dueña de la deuda. Cualquier auditoría lo revelaría. El "
+            "Un falsificador cuadra los libros cada noche con dinero prestado por una casa de "
+            "banca, que ahora lo tiene en sus manos. Cualquier auditoría lo revelaría. El "
             "falsificador quiere salirse y nombrará a los banqueros si lo protegen.",
         ),
         when=(when("government_buildings", labels=("Treasury",)),),
@@ -258,7 +258,8 @@ PLACES: tuple[HookTemplate, ...] = (
             "families could still redeem the key pieces, but not at that price. Recover them, "
             "or let them go.",
             "El carro lleva objetos empeñados: un prestamista que vive en {rich} compra lo que "
-            "empeñaron las familias que viven en {poor} y venderá todo a un coleccionista extranjero. Las "
+            "empeñaron las familias que viven en {poor} y venderá todo a un coleccionista "
+            "extranjero. Las "
             "familias aún podrían rescatar las piezas clave, pero no a ese precio. Se pueden "
             "recuperar, o dejar que se vayan.",
         ),
@@ -276,8 +277,8 @@ PLACES: tuple[HookTemplate, ...] = (
             "A group of exiles hides there, kept off the records by clerks who write down zero "
             "inhabitants for a bribe. The next count will find them. Help them leave, "
             "shelter them, or turn them in.",
-            "Un grupo de desterrados se esconde allí, fuera de los registros por unos "
-            "escribientes que anotan cero habitantes a cambio de soborno. El próximo "
+            "Un grupo de desterrados se esconde allí, borrado de los registros por unos "
+            "escribientes que anotan cero habitantes a cambio de un soborno. El próximo "
             "recuento los hallará. Cabe ayudar a los desterrados a marcharse, darles cobijo o "
             "entregarlos.",
         ),
@@ -328,8 +329,8 @@ PLACES: tuple[HookTemplate, ...] = (
             "him quiet, or end the haunting by showing the garrison the truth.",
             "Un desertor se esconde cerca del fuerte y llama en voz baja para pedir comida. La "
             "guarnición cree que son los muertos, y la moral se hunde. Un capitán lo "
-            "ahorcaría. Cabe dar de comer al desertor y mantenerlo callado, o acabar con el embrujo "
-            "mostrando la verdad a la guarnición.",
+            "ahorcaría. Cabe dar de comer al desertor y mantenerlo callado, o romper el hechizo "
+            "enseñando la verdad a la guarnición.",
         ),
         when=(when("morale", labels=("Low",)),),
     ),
