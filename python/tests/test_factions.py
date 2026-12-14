@@ -175,6 +175,12 @@ def test_criminal_groups_follow_the_crime_rate():
     assert shown[False] > 0
 
 
+def test_at_most_one_faction_of_influence_five():
+    for t, sd in all_cases():
+        top = [f for f in cached(t, sd).society.factions if f.influence == 5]
+        assert len(top) <= 1, (t, sd)
+
+
 def test_leaders():
     for t, sd in all_cases():
         so = cached(t, sd).society
@@ -379,3 +385,16 @@ def test_spanish_agreement_marks_resolved():
             para = faction_lore.faction_paragraph(s, f, 0, Language.ES)
             assert "{" not in para and "|" not in para
     assert agree("{a|b}", "f") == "b"
+
+
+def test_public_factions_state_only_presentable_goals():
+    from fantasy_lore.faction_goals import PRIVATE
+
+    for t, sd in all_cases():
+        for f in cached(t, sd).society.factions:
+            if f.public:
+                private = {GOALS[f.kind][i][1] for i in PRIVATE.get(f.kind, ())}
+                assert f.goal.en not in private, (t, sd, f.goal.en)
+    for kind, indexes in PRIVATE.items():
+        assert all(0 <= i < len(GOALS[kind]) for i in indexes)
+        assert len(GOALS[kind]) - len(indexes) >= 5
