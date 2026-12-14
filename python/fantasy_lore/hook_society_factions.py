@@ -341,10 +341,8 @@ FACTIONS: dict[str, Texts] = {
         (
             "The stones that mark the boundary of a field were moved in the night.",
             "Han movido de noche las piedras que marcan el lindero de un campo.",
-            "It was <f>, testing whether the old line will be defended. Nobody has noticed "
-            "yet, and the first to notice will have to choose between neighbours.",
-            "Fue <f>, para ver si se defiende la vieja linde. Aún nadie se ha dado cuenta, y el "
-            "primero que lo haga tendrá que elegir entre vecinos.",
+            "It was <f>, testing whether the old line will be defended. Nobody has linked it to <f> yet, and the first to do so will have to choose between neighbours.",
+            "Fue <f>, para ver si se defiende la vieja linde. Aún nadie lo ha relacionado con <f>, y el primero que lo haga tendrá que elegir entre vecinos.",
         ),
         (
             "A cart of seed went missing from the common barn, and <f> has called a meeting.",
