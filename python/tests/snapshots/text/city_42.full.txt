@@ -91,11 +91,77 @@ NOTABLE PLACES
       Half-finished work covers the benches, and every piece wears a tag with the name of the person who asked for it.
       A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.
     - The Curious Moth (Mages Guild)
-      Questions are answered with a question, and the master of the house keeps a tally of how many were truly useful.
+      Questions are answered with a question, and the head of the house keeps a tally of how many were truly useful.
       A feud with a neighbouring house of the trade ended when both sides discovered they had been writing the same book in secret.
     - Temple of the Faithful Door (Great Temple)
       An old tapestry covers one wall, so faded that the faithful tell three different versions of what it shows.
       A stranger once gave the temple a heavy book in a language nobody reads, and each priest takes a turn guessing what it says.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Lucenne Talbrek, oligarch (woman, 36 years): sits on the council
+      Administrative Center
+      comes out with proverbs nobody has heard before and swears they are old; wants to plant something that takes twenty years to bear fruit
+    - Fabrel Ulbrek, oligarch (woman, 41 years): sits on the council
+      Administrative Center
+      goes out alone at dawn and pretends it is a secret; wants to keep the peace for one more year
+    - Sabrel Arbrek, oligarch (woman, 47 years): sits on the council
+      Merchant District
+      signs with a flourish that takes longer than the decision itself; wants to see the accounts balance, just once, for everybody
+    - Aurelo Bevmoor, marshal of the guard (man, 43 years): keeps order
+      Administrative Center
+      eats an onion like an apple in front of everyone; wants to see his name carved on something that will last
+    - Calder Embrel, senior priest (man, 53 years): leads worship
+      The Temple of the Faithful Door; Merchant District
+      sniffs every cup before drinking and then drains it; wants to learn to read a language that is not his own
+    - Pelira Ostmar, scribe (woman, 47 years): runs a place
+      The Patient Inkwell; Common District
+      leaves a coin on every windowsill she passes; wants to be forgiven for something without having to say what it was
+    - Dalmar Bolverin, herbalist (man, 48 years): runs a place
+      The Steady Willow; Temple Quarter
+      washes his hands between the sentences of bad news; wants to leave behind the memory of one good deed
+    - Ulrica Roslane, weaver (woman, 42 years): runs a place
+      The Careful Spindle; Common District
+      gives a pinch of salt with every sale, for luck; wants to find a worthy successor
+    - Lorcan Quarrel, guildmaster of the mages (man, 52 years): runs a place
+      The Curious Moth; Merchant District
+      wears a coat far too warm for the season; wants to teach what he knows to somebody willing to listen
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Talbrek (merchant) - Administrative Center
+        Lucenne Talbrek, 36: head of the family
+        has lived alone since a spouse died
+    - Ulbrek (merchant) - Administrative Center
+        Fabrel Ulbrek, 41: head of the family
+        Zander Ulbrek, 1: son
+    - Arbrek (merchant) - Merchant District
+        Sabrel Arbrek, 47: head of the family
+        Valdra Arbrek, 26: daughter
+        Arlen Arbrek, 23: daughter
+    - Bevmoor (common) - Administrative Center
+        Aurelo Bevmoor, 43: head of the family
+        Petra Bevmoor, 41: wife
+    - Embrel (craft) - Merchant District
+        Calder Embrel, 53: head of the family
+        Lorvin Embrel, 36: son
+    - Ostmar (craft) - Common District
+        Pelira Ostmar, 47: head of the family
+        Brevin Ostmar, 24: daughter
+    - Bolverin (craft) - Temple Quarter
+        Dalmar Bolverin, 48: head of the family
+        Kirsel Bolverin, 42: wife
+    - Roslane (common) - Common District
+        Ulrica Roslane, 42: head of the family
+        Carine Roslane, 39: wife
+        Rolan Roslane, 66: father
+        Lemar Roslane, 22: son
+    - Quarrel (merchant) - Merchant District
+        Lorcan Quarrel, 52: head of the family
+        Marsia Quarrel, 51: wife
+        Lurina Quarrel, 34: daughter
+        Lavenne Quarrel, 25: daughter
+        Dessa Quarrel, 22: daughter
 
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
@@ -141,18 +207,48 @@ Visitors will hear of The Steady Willow, an herbalist's shop. Patients wait on a
 
 A weaver's workshop goes by the name of The Careful Spindle. Half-finished work covers the benches, and every piece wears a tag with the name of the person who asked for it. A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.
 
-Then there is The Curious Moth, a mages' guildhall. Questions are answered with a question, and the master of the house keeps a tally of how many were truly useful. A feud with a neighbouring house of the trade ended when both sides discovered they had been writing the same book in secret.
+Then there is The Curious Moth, a mages' guildhall. Questions are answered with a question, and the head of the house keeps a tally of how many were truly useful. A feud with a neighbouring house of the trade ended when both sides discovered they had been writing the same book in secret.
 
 The Temple of the Faithful Door deserves a mention. An old tapestry covers one wall, so faded that the faithful tell three different versions of what it shows. A stranger once gave the temple a heavy book in a language nobody reads, and each priest takes a turn guessing what it says.
+
+PEOPLE:
+Lucenne Talbrek, 36, is an oligarch among those who govern Fernminster. Those who meet her notice that she comes out with proverbs nobody has heard before and swears they are old. She hopes to plant something that takes twenty years to bear fruit. She comes from the Talbrek family, merchants. She has lived alone since a spouse died. The family lives in the Administrative Center.
+
+A woman in her early forties, Fabrel Ulbrek sits among the rulers of Fernminster as an oligarch. She goes out alone at dawn and pretends it is a secret. She would give a great deal to keep the peace for one more year. Her family, the Ulbrek, are merchants. She goes home to a 1-year-old son.
+
+Sabrel Arbrek is an oligarch among those who govern Fernminster, and is 47 years old. The first thing you notice is that she signs with a flourish that takes longer than the decision itself. She is determined to see the accounts balance, just once, for everybody. She was born into the Arbrek family, merchants. She shares a home with two daughters. The family lives in the Merchant District.
+
+At 43, Aurelo Bevmoor keeps order in Fernminster as a marshal of the guard. He is someone who eats an onion like an apple in front of everyone. He wants to see his name carved on something that will last. He comes from the Bevmoor family, common folk. At home he has his wife.
+
+Calder Embrel leads the worship at the Temple of the Faithful Door as a senior priest. He is a man in his early fifties. Those who meet him notice that he sniffs every cup before drinking and then drains it. What he wants most is to learn to read a language that is not his own. His family, the Embrel, are craftsfolk. He goes home to a 36-year-old son. The family lives in the Merchant District.
+
+Pelira Ostmar, 47, is in charge of The Patient Inkwell as a scribe. She leaves a coin on every windowsill she passes. She hopes to be forgiven for something without having to say what it was. She was born into the Ostmar family, craftsfolk. She shares a home with a 24-year-old daughter.
+
+A man in his late forties, Dalmar Bolverin is the herbalist of The Steady Willow. The first thing you notice is that he washes his hands between the sentences of bad news. He would give a great deal to leave behind the memory of one good deed. He comes from the Bolverin family, craftsfolk. At home he has his wife. The family lives in the Temple Quarter.
+
+Ulrica Roslane runs The Careful Spindle as a weaver, and is 42 years old. She is someone who gives a pinch of salt with every sale, for luck. She is determined to find a worthy successor. Her family, the Roslane, are common folk. She goes home to her wife, her father and a 22-year-old son.
+
+At 52, Lorcan Quarrel is in charge of The Curious Moth as a guildmaster of the mages. Those who meet him notice that he wears a coat far too warm for the season. He wants to teach what he knows to somebody willing to listen. He was born into the Quarrel family, merchants. He shares a home with his wife and three daughters. The family lives in the Merchant District.
 
 RUMOURS:
 1. Four people in a week have asked for the same letter at The Patient Inkwell, each addressed to a different person.
 2. Three nights running the night bell of The Steady Willow was rung and nobody was at the door; each morning a sealed jar waited on the step.
 3. The regulars at the tavern say the stranger who plays dice there never loses, and never wins more than a drink.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name):
 1. The letter claims an inheritance from a lord who never existed, and a swindler sells it for a fee to the hopeful. The first victims have already sold their possessions to pay the fee. Stop the swindler, or take a share of what was paid.
 2. The jars hold a salve made from a recipe stolen from a noble house, where it is kept for the family alone. A former servant of the house sends it to where it is certain to be used, and hides from those who hunt for the thief. Protect the sender, or sell the sender to the house.
 3. He is a courier for a ransom: the dice are code, and the drinks he wins are receipts for the keep of a kidnapped child held nearby. Some of the regulars he plays with are the captors. Find the child before the courier is missed.
+
+SECRETS:
+- Lucenne Talbrek (oligarch): Has memorised a map of a place nobody has found.
+- Fabrel Ulbrek (oligarch): Was somebody else in another place and left that life behind.
+- Sabrel Arbrek (oligarch): Talks to a dead friend when alone.
+- Aurelo Bevmoor (marshal of the guard): Quietly pays for the studies of a gifted stranger.
+- Calder Embrel (senior priest): Once lied to the faithful for their own good.
+- Pelira Ostmar (scribe): Sells small favours to anyone who asks.
+- Dalmar Bolverin (herbalist): Does not believe in the cause he is known for.
+- Ulrica Roslane (weaver): Keeps a lucky charm so old that it is crumbling, and believes in it.
+- Lorcan Quarrel (guildmaster of the mages): Once ran away from something and lets others call it courage.
 
 ==========================================================================================

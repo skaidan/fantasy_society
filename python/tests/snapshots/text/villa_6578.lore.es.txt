@@ -22,16 +22,46 @@ Servicios: herrero, establos, guías
 Lugares de culto: altar, lugar sagrado
 
 LUGARES DESTACADOS:
-Cualquier visitante oirá hablar de La Cadena Honrada, una herrería. Cada hoja sale de la forja con una marca diminuta escondida junto a la empuñadura, y el herrero no quiere decir qué significa. Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.
+Cualquier visitante oirá hablar de La Cadena Honrada, una herrería. Cada hoja sale de la forja con una marca diminuta escondida junto a la empuñadura, y quien lleva la forja no quiere decir qué significa. Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.
 
 Una casa de guías lleva el nombre de La Brújula Polvorienta. En el mostrador hay un pequeño altar a los viajeros perdidos: una lámpara, una copa y un trozo de tela doblado. La casa nació cuando dos desconocidos discreparon sobre una ruta con tanta cortesía que acabaron tomando las dos, por turnos.
 
 Otro lugar conocido es el Altar de las Dos Campanas. Cada mañana aparecen flores frescas, y todos están seguros de que las deja otro. Un hombre que la movió tres veces encontró la piedra de nuevo en su sitio cada primavera, y acabó levantando una cerca a su alrededor.
 
+GENTE:
+Gerrin Halbrek, de 70 años, forma parte de quienes gobiernan Fairden como oligarca. Quien lo conoce nota que viste siempre del mismo gris y presume de los remiendos. Aspira a ofrecer, una sola vez, un banquete como Dios manda. Es de la familia Halbrek, mercaderes. En casa tiene a su esposo y tres hijos.
+
+Una mujer de cincuenta y tantos, Lerrin Averin se sienta entre quienes gobiernan Fairden como oligarca. Nunca decide nada antes de que se enfríe la segunda taza. Daría lo que fuera por devolver un favor que le hizo un desconocido. Su familia, los Averin, son de sangre noble. Vuelve a casa con su hermano.
+
+Ilvane Halbrek forma parte de quienes gobiernan Fairden como oligarca y tiene 49 años. Lo primero que se nota es que recibe de pie a quien viene a pedir, para que nadie se eternice. Se ha propuesto averiguar qué dice una carta que sigue sellada. Es la hija de Gerrin Halbrek, cabeza de la familia Halbrek.
+
+A los 66 años, Marek Redbrake se sienta entre quienes gobiernan Fairden como oligarca. Es de esas personas que anuda y desanuda un trozo de cordel mientras los demás hablan. Quiere saber de quién fiarse entre quienes lo adulan. Es de la familia Redbrake, mercaderes. En casa tiene a su esposa y un hijo de 19 años.
+
+Evanne Nordrake forma parte de quienes gobiernan Fairden como oligarca. Es una mujer de sesenta y pocos. Quien la conoce nota que pide a todo el que llega que repita su ruego con menos palabras. Lo que más desea es ver cuadrar las cuentas, aunque solo sea una vez, para todos. Su familia, los Nordrake, son mercaderes. Vuelve a casa con su esposo.
+
+Tilde Yorrimar, de 42 años, mantiene el orden en Fairden como capitana de la guardia. Comprueba dos veces el pomo de cada puerta de camino a casa. Aspira a demostrar que una vieja sospecha era cierta. Nació en la familia Yorrimar, gente corriente. Vive sola desde que enviudó.
+
+Un hombre de unos cuarenta y cinco, Hilmar Kasmoor dirige el culto del Altar de las Dos Campanas. Lo primero que se nota es que huele a incienso y a cera incluso lejos de cualquier altar. Daría lo que fuera por terminar una obra de devoción que otros abandonaron. Es de la familia Kasmoor, gente corriente. En casa tiene a una hija de 28 años.
+
+Brisen Venbrek lleva La Cadena Honrada como herrero y tiene 56 años. Es de esas personas que dice un precio y mira hacia otro lado, como si le diera apuro. Se ha propuesto abrir un segundo mostrador. Su familia, los Venbrek, son gente corriente. Vuelve a casa con una hija de 29 años y una nieta.
+
+A los 51 años, Nilda Dunmar está al frente de La Brújula Polvorienta como guía. Quien la conoce nota que escribe con la izquierda y come con la derecha, y presume de ello. Quiere ganarse la confianza del comprador más duro de la región. Nació en la familia Dunmar, gente de oficio. Comparte casa con un hijo de 22 años.
+
 RUMORES:
 1. Entre las ofrendas que se dejan en el Altar de las Dos Campanas aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido.
 2. Los parroquianos de la taberna dicen que el forastero que juega a los dados nunca pierde, y que nunca gana más que una copa.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre):
 1. El santuario es un buzón secreto. Un testigo de un crimen, escondido, intercambia notas con un escribiente honrado de un magistrado, y las ofrendas pagan el pan del testigo. Un tercero ha empezado a leer las notas. Cabe proteger el intercambio, o encontrar antes al testigo.
 2. Es el mensajero de un rescate: los dados son un código, y las copas que gana son recibos de la manutención de un niño secuestrado que está cerca. Algunos de los parroquianos con quienes juega son los captores. Hay que hallar al niño antes de que echen en falta al mensajero.
+
+SECRETOS:
+- Gerrin Halbrek (oligarca): Rompió un juramento una vez y aún conserva los pedazos.
+- Lerrin Averin (oligarca): Cambió en silencio una decisión después de anunciarla.
+- Ilvane Halbrek (oligarca): Se reúne de noche con alguien al que nadie ha visto de día.
+- Marek Redbrake (oligarca): Ocultó un error propio bajo la excusa de la tradición.
+- Evanne Nordrake (oligarca): Teme que lo descubran incapaz y consulta cada decisión con un desconocido de confianza.
+- Tilde Yorrimar (capitana de la guardia): Dejó marchar una vez a alguien al que debía detener.
+- Hilmar Kasmoor (guardián del altar): Tiene dudas que crecen con cada oficio.
+- Brisen Venbrek (herrero): Escribe cartas a alguien que ya murió y nunca las envía.
+- Nilda Dunmar (guía): Compra más barato de lo que admite, a proveedores que no nombra.

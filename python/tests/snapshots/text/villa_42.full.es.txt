@@ -47,14 +47,50 @@ PASO 3: LUGARES DE INTERÉS
 LUGARES DESTACADOS
 ------------------------------------------------------------------------------------------
     - La Hierba Blanca (Curandero)
-      Una balanza de latón sobre el mostrador pesa todo, hasta el té de la encargada, hasta el último grano.
-      La madre de la encargada se negaba a cobrar a quien no podía entrar por su propio pie, y la costumbre se ha convertido en una regla discreta de la casa.
+      Una balanza de latón sobre el mostrador pesa todo, hasta el té de quien atiende la casa, hasta el último grano.
+      La madre de quien atiende la casa se negaba a cobrar a quien no podía entrar por su propio pie, y la costumbre se ha convertido en una regla discreta de la casa.
     - La Polilla Oculta (Alquimista)
       Se pide a los visitantes que dejen los anillos en la puerta, en un plato que nunca se vacía.
       Un cliente pagó una vez por completo un amuleto que, según insistía, nunca funcionó, y desde entonces vuelve cada año a quejarse.
     - Santuario de la Piedra Olvidada (Santuario)
       Una tela desvaída, atada cada año a su alrededor, forma una gruesa banda del color de las estaciones.
       Un artesano talló la primera figura tras un sueño y pasó el resto de su vida sin poder recordar su rostro, lo cual, decía, era la gracia.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Teodor Iselbrek, señor (hombre, 42 años): gobierna
+      se pellizca el lóbulo de la oreja izquierda cuando piensa; quiere ver cuadrar las cuentas, aunque solo sea una vez, para todos
+    - Sabrel Edmoor, capitana de la guardia (mujer, 29 años): mantiene el orden
+      da palmaditas a caballos y mesas con los mismos dos dedos; quiere ver a un recluta más joven hacer el trabajo mejor
+    - Olrina Karravin, guardiana del santuario (mujer, 45 años): dirige el culto
+      El Santuario de la Piedra Olvidada
+      bendice cosas que nadie ha pedido, como las botas o el pan; quiere enseñar lo que sabe a alguien que quiera escuchar
+    - Nikolo Karravin, curandero (hombre, 28 años): lleva un lugar
+      La Hierba Blanca
+      anuda y desanuda un trozo de cordel mientras los demás hablan; quiere ver su nombre grabado en algo que dure
+    - Vidal Trebmar, alquimista (hombre, 46 años): lleva un lugar
+      La Polilla Oculta
+      anda con un ligero cojeo que parece depender de quién mira; quiere encontrar a quien merezca tomar el relevo
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Iselbrek (noble)
+        Teodor Iselbrek, 42: cabeza de familia
+        Lucenne Iselbrek, 36: esposa
+        Caldra Iselbrek, 19: hija
+        Melchor Iselbrek, 16: hijo
+    - Edmoor (artesana)
+        Sabrel Edmoor, 29: cabeza de familia
+        Verran Edmoor, 31: esposo
+        Delric Edmoor, 13: hijo
+        Madrin Edmoor, 8: hijo
+        Hedra Edmoor, 2: hija
+    - Karravin (corriente)
+        Olrina Karravin, 45: cabeza de familia
+        Nikolo Karravin, 28: hijo
+    - Trebmar (artesana)
+        Vidal Trebmar, 46: cabeza de familia
+        Serafel Trebmar, 3: hija
 
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
@@ -82,18 +118,36 @@ Servicios: servicios bancarios
 Lugares de culto: santuario, lugar sagrado
 
 LUGARES DESTACADOS:
-La Hierba Blanca, una casa de curandero, merece una mención. Una balanza de latón sobre el mostrador pesa todo, hasta el té de la encargada, hasta el último grano. La madre de la encargada se negaba a cobrar a quien no podía entrar por su propio pie, y la costumbre se ha convertido en una regla discreta de la casa.
+La Hierba Blanca, una casa de curandero, merece una mención. Una balanza de latón sobre el mostrador pesa todo, hasta el té de quien atiende la casa, hasta el último grano. La madre de quien atiende la casa se negaba a cobrar a quien no podía entrar por su propio pie, y la costumbre se ha convertido en una regla discreta de la casa.
 
 La Polilla Oculta es un taller de alquimista. Se pide a los visitantes que dejen los anillos en la puerta, en un plato que nunca se vacía. Un cliente pagó una vez por completo un amuleto que, según insistía, nunca funcionó, y desde entonces vuelve cada año a quejarse.
 
 Cualquier visitante oirá hablar del Santuario de la Piedra Olvidada. Una tela desvaída, atada cada año a su alrededor, forma una gruesa banda del color de las estaciones. Un artesano talló la primera figura tras un sueño y pasó el resto de su vida sin poder recordar su rostro, lo cual, decía, era la gracia.
 
+GENTE:
+Teodor Iselbrek, de 42 años, es el señor de Heddinholt. Quien lo conoce nota que se pellizca el lóbulo de la oreja izquierda cuando piensa. Aspira a ver cuadrar las cuentas, aunque solo sea una vez, para todos. Es de la familia Iselbrek, de sangre noble. En casa tiene a su esposa y dos hijos.
+
+Una mujer joven, Sabrel Edmoor mantiene el orden en Heddinholt como capitana de la guardia. Da palmaditas a caballos y mesas con los mismos dos dedos. Daría lo que fuera por ver a un recluta más joven hacer el trabajo mejor. Su familia, los Edmoor, son gente de oficio. Vuelve a casa con su esposo y tres hijos.
+
+Olrina Karravin dirige el culto del Santuario de la Piedra Olvidada y tiene 45 años. Lo primero que se nota es que bendice cosas que nadie ha pedido, como las botas o el pan. Se ha propuesto enseñar lo que sabe a alguien que quiera escuchar. Nació en la familia Karravin, gente corriente. Comparte casa con un hijo de 28 años.
+
+A los 28 años, Nikolo Karravin es el curandero de La Hierba Blanca. Es de esas personas que anuda y desanuda un trozo de cordel mientras los demás hablan. Quiere ver su nombre grabado en algo que dure. Es el hijo de Olrina Karravin, cabeza de la familia Karravin.
+
+Vidal Trebmar lleva La Polilla Oculta como alquimista. Es un hombre de unos cuarenta y cinco. Quien lo conoce nota que anda con un ligero cojeo que parece depender de quién mira. Lo que más desea es encontrar a quien merezca tomar el relevo. Su familia, los Trebmar, son gente de oficio. Vuelve a casa con una hija de 3 años.
+
 RUMORES:
 1. Los anillos que se dejan en el cuenco de La Polilla Oculta han empezado a desaparecer uno a uno, y todos los que dejaron uno sueñan con la misma puerta.
 2. La mitad de la gente se ha despertado tarareando una melodía que nadie sabe nombrar, y el último verso cambia cada noche.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre):
 1. Siete anillos son las llaves de una tumba sellada lejos de aquí, ligados entre sí de modo que quien lleva uno sueña con la puerta. Un coleccionista, con un cómplice entre los clientes, reúne los siete, y tiene seis. Cabe hallar el séptimo antes que el coleccionista, o averiguar qué duerme tras la puerta.
 2. Una durmiente que no despierta, encerrada por una familia que se avergüenza de su mal, canta en sueños, y la melodía es el camino hacia algo que la familia enterró hace mucho. La familia quiere que la dejen en paz, quienes tararean quieren que la canción se acabe, y si alguien llega a cantar el último verso, la durmiente podría dejar de respirar.
+
+SECRETOS:
+- Teodor Iselbrek (señor): Teme que lo descubran incapaz y consulta cada decisión con un desconocido de confianza.
+- Sabrel Edmoor (capitana de la guardia): Escribe cartas a alguien que ya murió y nunca las envía.
+- Olrina Karravin (guardiana del santuario): No es de aquí y ha cambiado de acento para disimularlo.
+- Nikolo Karravin (curandero): Siente verdadero pánico al agua profunda.
+- Vidal Trebmar (alquimista): Aprende otro oficio en secreto para dejar el actual.
 
 ==========================================================================================

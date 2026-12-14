@@ -80,7 +80,7 @@
       },
       "trait": {
         "en": "The smith charges by weight for iron and by silence for repairs, giving a discount to customers who do not complain.",
-        "es": "El herrero cobra el hierro por peso y las reparaciones por silencio, y hace descuento a quien no se queja."
+        "es": "Quien lleva la forja cobra el hierro por peso y las reparaciones por silencio, y hace descuento a quien no se queja."
       },
       "story": {
         "en": "A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.",
@@ -104,6 +104,250 @@
       }
     }
   ],
+  "society": {
+    "people": [
+      {
+        "id": "renelle-lorrik",
+        "name": "Renelle Lorrik",
+        "gender": "f",
+        "age": 44,
+        "family": "family-lorrik",
+        "profession": {
+          "en": "castellan",
+          "es": "alcaidesa"
+        },
+        "role": "ruler",
+        "trait": {
+          "en": "arrives last, leaves first and still seems to have heard everything",
+          "es": "llega el último, se va el primero y aun así parece haberse enterado de todo"
+        },
+        "motivation": {
+          "en": "settle a question of honour quietly",
+          "es": "zanjar en silencio una cuestión de honor"
+        },
+        "secret": {
+          "en": "cannot remember how she got the scar everyone asks about",
+          "es": "no recuerda cómo se hizo la cicatriz por la que todos preguntan"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "ferran-prestmar",
+        "name": "Ferran Prestmar",
+        "gender": "m",
+        "age": 26,
+        "family": "family-prestmar",
+        "profession": {
+          "en": "garrison officer",
+          "es": "oficial de la guarnición"
+        },
+        "role": "officer",
+        "trait": {
+          "en": "eats an onion like an apple in front of everyone",
+          "es": "se come una cebolla como si fuera una manzana, delante de todos"
+        },
+        "motivation": {
+          "en": "keep a garden alive through one bad year",
+          "es": "mantener vivo un jardín durante un año malo"
+        },
+        "secret": {
+          "en": "ran from a battle once and nobody has questioned the official story",
+          "es": "huyó una vez de una batalla y nadie ha cuestionado la versión oficial"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "alenne-zelbrek",
+        "name": "Alenne Zelbrek",
+        "gender": "f",
+        "age": 68,
+        "family": "family-zelbrek",
+        "profession": {
+          "en": "chaplain",
+          "es": "capellana"
+        },
+        "role": "worship",
+        "trait": {
+          "en": "laughs at serious things and goes quiet at jokes",
+          "es": "se ríe de lo serio y se queda en silencio ante los chistes"
+        },
+        "motivation": {
+          "en": "finish a task begun years ago",
+          "es": "terminar una tarea que empezó hace años"
+        },
+        "secret": {
+          "en": "keeps a private vow that contradicts a public one",
+          "es": "guarda un voto privado que contradice uno público"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "jovena-prestmar",
+        "name": "Jovena Prestmar",
+        "gender": "f",
+        "age": 29,
+        "family": "family-prestmar",
+        "profession": {
+          "en": "smith",
+          "es": "herrera"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "gives a pinch of salt with every sale, for luck",
+          "es": "regala una pizca de sal con cada venta, para dar suerte"
+        },
+        "motivation": {
+          "en": "be rid of the goods that never sell",
+          "es": "librarse de esa mercancía que nunca se vende"
+        },
+        "secret": {
+          "en": "keeps a second set of accounts that matches nothing",
+          "es": "lleva una segunda contabilidad que no coincide con nada"
+        },
+        "district": null,
+        "place": 0
+      },
+      {
+        "id": "torben-maldrake",
+        "name": "Torben Maldrake",
+        "gender": "m",
+        "age": 29,
+        "family": "family-maldrake",
+        "profession": {
+          "en": "quartermaster",
+          "es": "intendente"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "opens the door before anyone has knocked",
+          "es": "abre la puerta antes de que nadie llame"
+        },
+        "motivation": {
+          "en": "take one long rest somewhere warm",
+          "es": "descansar una larga temporada en un lugar cálido"
+        },
+        "secret": {
+          "en": "was somebody else in another place and left that life behind",
+          "es": "fue otra persona en otro lugar y dejó esa vida atrás"
+        },
+        "district": null,
+        "place": 1
+      }
+    ],
+    "families": [
+      {
+        "id": "family-lorrik",
+        "surname": "Lorrik",
+        "standing": "noble",
+        "head": "renelle-lorrik",
+        "members": [
+          {
+            "name": "Renelle Lorrik",
+            "gender": "f",
+            "age": 44,
+            "kinship": "head",
+            "person": "renelle-lorrik"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "came here alone and has no family in the settlement",
+          "es": "llegó sola y no tiene aquí a nadie de su sangre"
+        }
+      },
+      {
+        "id": "family-prestmar",
+        "surname": "Prestmar",
+        "standing": "common",
+        "head": "ferran-prestmar",
+        "members": [
+          {
+            "name": "Ferran Prestmar",
+            "gender": "m",
+            "age": 26,
+            "kinship": "head",
+            "person": "ferran-prestmar"
+          },
+          {
+            "name": "Jovena Prestmar",
+            "gender": "f",
+            "age": 29,
+            "kinship": "spouse",
+            "person": "jovena-prestmar"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-zelbrek",
+        "surname": "Zelbrek",
+        "standing": "noble",
+        "head": "alenne-zelbrek",
+        "members": [
+          {
+            "name": "Alenne Zelbrek",
+            "gender": "f",
+            "age": 68,
+            "kinship": "head",
+            "person": "alenne-zelbrek"
+          },
+          {
+            "name": "Otmar Zelbrek",
+            "gender": "m",
+            "age": 70,
+            "kinship": "sibling",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-maldrake",
+        "surname": "Maldrake",
+        "standing": "common",
+        "head": "torben-maldrake",
+        "members": [
+          {
+            "name": "Torben Maldrake",
+            "gender": "m",
+            "age": 29,
+            "kinship": "head",
+            "person": "torben-maldrake"
+          },
+          {
+            "name": "Ilmara Maldrake",
+            "gender": "f",
+            "age": 5,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Karsa Maldrake",
+            "gender": "f",
+            "age": 3,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      }
+    ]
+  },
   "details": {
     "fortification_type": {
       "label": "Castle",
@@ -136,8 +380,8 @@
     ]
   },
   "lore": {
-    "en": "Fortification: Durnwatch - Newly constructed towering bastion of power\n\nLOCATION: River Crossing\n\nThis newly constructed castle maintains strict control over regional trade. Its large garrison of 270 soldiers maintains order and security under the command of a local noble. Life inside is that of a disciplined military community. It is, in essence, a strategic garrison.\n\nSTRUCTURAL STATUS:\nThe fortification is in excellent condition, with recent repairs. Currently, morale is concerning among the stationed forces.\n\nTACTICAL POSITION:\nIt maintains neutral relations with the surrounding settlements. The flow of visitors is regulated.\n\nORDER & RESOURCES:\nSome petty crime goes on within the ranks. Its resources are abundant.\n\nMILITARY INFRASTRUCTURE:\nKey facilities include the barracks, the armory, the training grounds, the watchtowers, the walls, the gates and the stables for defensive operations.\n\nSERVICES & AMENITIES:\nThe garrison relies on its healer, armorer, tavern, blacksmith and quartermaster for essential needs. For spiritual comfort there is a chapel and a shrine.\n\nNOTABLE PLACES:\nThe Red Bellows is a smithy. The smith charges by weight for iron and by silence for repairs, giving a discount to customers who do not complain. A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.\n\nVisitors will hear of The Patient Crate, a quartermaster's store. A brass scale and a notched ruler hang at the door, and no one is exempt from being measured. A shipment once arrived with a single extra crate nobody had ordered; it has been opened three times and always held something different.\n\nOVERVIEW:\nThis castle represents an important military installation, struggling with manageable circumstances.\n\nRUMOURS:\n1. The faithful say the offering box at the place of worship is always empty on the morning after a full house.\n2. Someone has ordered the same piece of work three times at The Red Bellows under three different names, and has refused every delivery.",
-    "es": "Fortificación: Durnwatch - Descomunal bastión de poder de construcción reciente\n\nUBICACIÓN: Paso del río\n\nEsta fortificación, de tipo castillo y de construcción reciente, mantiene un control estricto sobre el comercio de la región. Su guarnición, numerosa y compuesta por 270 soldados, vela por el orden y la seguridad bajo el mando de un noble local. La vida en su interior es la de una comunidad militar disciplinada. Es, en esencia, una guarnición estratégica.\n\nESTADO ESTRUCTURAL:\nLa fortificación se halla en excelente estado, con reparaciones recientes. Actualmente, la moral de las tropas acuarteladas es preocupante.\n\nPOSICIÓN TÁCTICA:\nMantiene relaciones neutrales con los asentamientos cercanos. La afluencia de visitantes está regulada.\n\nORDEN Y RECURSOS:\nEntre las filas se cometen pequeños delitos. Sus recursos son abundantes.\n\nINFRAESTRUCTURA MILITAR:\nEntre sus instalaciones clave figuran los cuarteles, la armería, los campos de entrenamiento, las atalayas, las murallas, las puertas y los establos, pensadas para las operaciones defensivas.\n\nSERVICIOS Y COMODIDADES:\nLa guarnición cubre sus necesidades básicas con el curandero, el armero, la taberna, el herrero y el intendente. Para el consuelo espiritual de la tropa hay una capilla y un santuario.\n\nLUGARES DESTACADOS:\nEl Fuelle Rojo es una herrería. El herrero cobra el hierro por peso y las reparaciones por silencio, y hace descuento a quien no se queja. Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.\n\nCualquier visitante oirá hablar de El Cajón Paciente, un almacén de intendencia. Una balanza de latón y una regla con muescas cuelgan en la puerta, y nadie se libra de ser medido. Una vez llegó un envío con un cajón extra que nadie había pedido; se ha abierto tres veces y cada vez contenía algo distinto.\n\nRESUMEN:\nEn resumen, esta fortificación de tipo castillo es una instalación militar importante que lidia con circunstancias manejables.\n\nRUMORES:\n1. Los fieles dicen que el cepillo del lugar de culto está siempre vacío a la mañana siguiente de una gran asistencia.\n2. Alguien ha encargado tres veces la misma pieza en El Fuelle Rojo con tres nombres distintos, y ha rechazado todas las entregas."
+    "en": "Fortification: Durnwatch - Newly constructed towering bastion of power\n\nLOCATION: River Crossing\n\nThis newly constructed castle maintains strict control over regional trade. Its large garrison of 270 soldiers maintains order and security under the command of a local noble. Life inside is that of a disciplined military community. It is, in essence, a strategic garrison.\n\nSTRUCTURAL STATUS:\nThe fortification is in excellent condition, with recent repairs. Currently, morale is concerning among the stationed forces.\n\nTACTICAL POSITION:\nIt maintains neutral relations with the surrounding settlements. The flow of visitors is regulated.\n\nORDER & RESOURCES:\nSome petty crime goes on within the ranks. Its resources are abundant.\n\nMILITARY INFRASTRUCTURE:\nKey facilities include the barracks, the armory, the training grounds, the watchtowers, the walls, the gates and the stables for defensive operations.\n\nSERVICES & AMENITIES:\nThe garrison relies on its healer, armorer, tavern, blacksmith and quartermaster for essential needs. For spiritual comfort there is a chapel and a shrine.\n\nNOTABLE PLACES:\nThe Red Bellows is a smithy. The smith charges by weight for iron and by silence for repairs, giving a discount to customers who do not complain. A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.\n\nVisitors will hear of The Patient Crate, a quartermaster's store. A brass scale and a notched ruler hang at the door, and no one is exempt from being measured. A shipment once arrived with a single extra crate nobody had ordered; it has been opened three times and always held something different.\n\nPEOPLE:\nRenelle Lorrik, 44, is the castellan of Durnwatch. Those who meet her notice that she arrives last, leaves first and still seems to have heard everything. She hopes to settle a question of honour quietly. She comes from the Lorrik family, of noble stock. She came here alone and has no family in the settlement.\n\nA young man, Ferran Prestmar serves as a garrison officer and answers to those who command Durnwatch. He eats an onion like an apple in front of everyone. He would give a great deal to keep a garden alive through one bad year. His family, the Prestmar, are common folk. He goes home to his wife.\n\nAlenne Zelbrek leads the worship of Durnwatch as a chaplain, and is 68 years old. The first thing you notice is that she laughs at serious things and goes quiet at jokes. She is determined to finish a task begun years ago. She was born into the Zelbrek family, of noble stock. She shares a home with her brother.\n\nAt 29, Jovena Prestmar is the smith of The Red Bellows. She is someone who gives a pinch of salt with every sale, for luck. She wants to be rid of the goods that never sell. She is the wife of Ferran Prestmar, who heads the Prestmar family.\n\nTorben Maldrake runs The Patient Crate as a quartermaster. He is a young man. Those who meet him notice that he opens the door before anyone has knocked. What he wants most is to take one long rest somewhere warm. His family, the Maldrake, are common folk. He goes home to two daughters.\n\nOVERVIEW:\nThis castle represents an important military installation, struggling with manageable circumstances.\n\nRUMOURS:\n1. The faithful say the offering box at the place of worship is always empty on the morning after a full house.\n2. Someone has ordered the same piece of work three times at The Red Bellows under three different names, and has refused every delivery.",
+    "es": "Fortificación: Durnwatch - Descomunal bastión de poder de construcción reciente\n\nUBICACIÓN: Paso del río\n\nEsta fortificación, de tipo castillo y de construcción reciente, mantiene un control estricto sobre el comercio de la región. Su guarnición, numerosa y compuesta por 270 soldados, vela por el orden y la seguridad bajo el mando de un noble local. La vida en su interior es la de una comunidad militar disciplinada. Es, en esencia, una guarnición estratégica.\n\nESTADO ESTRUCTURAL:\nLa fortificación se halla en excelente estado, con reparaciones recientes. Actualmente, la moral de las tropas acuarteladas es preocupante.\n\nPOSICIÓN TÁCTICA:\nMantiene relaciones neutrales con los asentamientos cercanos. La afluencia de visitantes está regulada.\n\nORDEN Y RECURSOS:\nEntre las filas se cometen pequeños delitos. Sus recursos son abundantes.\n\nINFRAESTRUCTURA MILITAR:\nEntre sus instalaciones clave figuran los cuarteles, la armería, los campos de entrenamiento, las atalayas, las murallas, las puertas y los establos, pensadas para las operaciones defensivas.\n\nSERVICIOS Y COMODIDADES:\nLa guarnición cubre sus necesidades básicas con el curandero, el armero, la taberna, el herrero y el intendente. Para el consuelo espiritual de la tropa hay una capilla y un santuario.\n\nLUGARES DESTACADOS:\nEl Fuelle Rojo es una herrería. Quien lleva la forja cobra el hierro por peso y las reparaciones por silencio, y hace descuento a quien no se queja. Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.\n\nCualquier visitante oirá hablar de El Cajón Paciente, un almacén de intendencia. Una balanza de latón y una regla con muescas cuelgan en la puerta, y nadie se libra de ser medido. Una vez llegó un envío con un cajón extra que nadie había pedido; se ha abierto tres veces y cada vez contenía algo distinto.\n\nGENTE:\nRenelle Lorrik, de 44 años, es la alcaidesa de Durnwatch. Quien la conoce nota que llega el último, se va el primero y aun así parece haberse enterado de todo. Aspira a zanjar en silencio una cuestión de honor. Es de la familia Lorrik, de sangre noble. Llegó sola y no tiene aquí a nadie de su sangre.\n\nUn hombre joven, Ferran Prestmar sirve como oficial de la guarnición y responde ante quienes mandan en Durnwatch. Se come una cebolla como si fuera una manzana, delante de todos. Daría lo que fuera por mantener vivo un jardín durante un año malo. Su familia, los Prestmar, son gente corriente. Vuelve a casa con su esposa.\n\nAlenne Zelbrek dirige el culto de Durnwatch como capellana y tiene 68 años. Lo primero que se nota es que se ríe de lo serio y se queda en silencio ante los chistes. Se ha propuesto terminar una tarea que empezó hace años. Nació en la familia Zelbrek, de sangre noble. Comparte casa con su hermano.\n\nA los 29 años, Jovena Prestmar es la herrera de El Fuelle Rojo. Es de esas personas que regala una pizca de sal con cada venta, para dar suerte. Quiere librarse de esa mercancía que nunca se vende. Es la esposa de Ferran Prestmar, cabeza de la familia Prestmar.\n\nTorben Maldrake lleva El Cajón Paciente como intendente. Es un hombre joven. Quien lo conoce nota que abre la puerta antes de que nadie llame. Lo que más desea es descansar una larga temporada en un lugar cálido. Su familia, los Maldrake, son gente corriente. Vuelve a casa con dos hijas.\n\nRESUMEN:\nEn resumen, esta fortificación de tipo castillo es una instalación militar importante que lidia con circunstancias manejables.\n\nRUMORES:\n1. Los fieles dicen que el cepillo del lugar de culto está siempre vacío a la mañana siguiente de una gran asistencia.\n2. Alguien ha encargado tres veces la misma pieza en El Fuelle Rojo con tres nombres distintos, y ha rechazado todas las entregas."
   },
   "hooks": [
     {
@@ -148,7 +392,7 @@
       },
       "truth": {
         "en": "The keeper takes the offerings to feed a hidden group of refugees in a cellar. The faithful would help if they knew, but the keeper fears whoever is hunting them. Back the keeper, or report the refugees and take the reward.",
-        "es": "El guardián se lleva las ofrendas para alimentar a un grupo de refugiados escondido en un sótano. Los fieles ayudarían si lo supieran, pero el guardián teme a quienes los persiguen. Cabe apoyar al guardián, o denunciar a los refugiados y cobrar la recompensa."
+        "es": "Quien cuida el lugar se lleva las ofrendas para alimentar a un grupo de refugiados escondido en un sótano. Los fieles ayudarían si lo supieran, pero esa persona teme a quienes los persiguen. Cabe apoyar a quien cuida el lugar, o denunciar a los refugiados y cobrar la recompensa."
       },
       "sources": [
         "worship_places"

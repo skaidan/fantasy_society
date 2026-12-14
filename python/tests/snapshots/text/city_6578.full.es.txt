@@ -90,13 +90,60 @@ LUGARES DESTACADOS
       La cerveza de la casa sigue una receta que la primera dueña juraba haber comprado a un desconocido a cambio de una promesa que nunca explicó.
     - El Dedal Fino (Cantero)
       Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió.
-      Un fuego destruyó una vez las existencias del taller, y a la mañana siguiente los vecinos llegaron cada uno con una cosa para que el artesano empezara de nuevo.
+      Un fuego destruyó una vez las existencias del taller, y a la mañana siguiente los vecinos llegaron cada uno con una cosa para que quien lleva el taller empezara de nuevo.
     - Santuario de la Vela Abierta (Santuarios)
       Una tela desvaída, atada cada año a su alrededor, forma una gruesa banda del color de las estaciones.
       Una vez al año la gente de los alrededores se reúne aquí para compartir una comida, y el primer bocado se aparta siempre para quien falta.
     - Catedral de la Cosecha Suave (Catedral)
-      El aire huele a cera de abeja y a piedra fría, y el sacerdote habla en voz baja incluso fuera de las horas del culto.
+      El aire huele a cera de abeja y a piedra fría, y quien oficia habla en voz baja incluso fuera de las horas del culto.
       Un ladrón se escondió una vez entre las vigas durante la noche y se fue al amanecer, dejando todo lo que había robado en otra parte; los bienes fueron devueltos a sus dueños.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Marek Tarravin, cónsul (hombre, 46 años): gobierna
+      Centro administrativo
+      nunca decide nada antes de que se enfríe la segunda taza; quiere saber qué fue de alguien con quien compartió camino
+    - Brenna Aldermir, capitana de la ronda (mujer, 43 años): mantiene el orden
+      Barrio popular
+      se fija en las botas de cada forastero antes que en su cara; quiere atrapar a quien siempre se escurre
+    - Jorund Aldermir, guardián del santuario (hombre, 37 años): dirige el culto
+      El Santuario de la Vela Abierta; Barrio popular
+      nunca acepta un regalo sin dar algo pequeño a cambio; quiere hacer las paces con algo que se dijo junto a un lecho de muerte
+    - Petra Dunmar, bibliotecaria (mujer, 33 años): lleva un lugar
+      La Lámpara Larga; Distrito mercantil
+      frota siempre el mismo botón de latón cuando la conversación se pone incómoda; quiere pasar un día entero sin que nadie la moleste
+    - Lorna Nordrake, tabernera (mujer, 51 años): lleva un lugar
+      Las Nueve Linternas; Distrito mercantil
+      nunca dice que no, solo «a ese precio, no»; quiere librarse de esa mercancía que nunca se vende
+    - Telvira Zandrake, albañil (mujer, 53 años): lleva un lugar
+      El Dedal Fino; Distrito mercantil
+      dice un precio y mira hacia otro lado, como si le diera apuro; quiere ganarse la confianza del comprador más duro de la región
+    - Jorel Seldrake, prelado (hombre, 69 años): lleva un lugar
+      La Catedral de la Cosecha Suave; Barrio popular
+      nunca se le ve sin tinta en algún dedo; quiere responder a una duda que ha sobrevivido a todas las oraciones
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Tarravin (noble) - Centro administrativo
+        Marek Tarravin, 46: cabeza de familia
+        Benna Tarravin, 52: hermana
+    - Aldermir (corriente) - Barrio popular
+        Brenna Aldermir, 43: cabeza de familia
+        Jorund Aldermir, 37: esposo
+        Faren Aldermir, 12: hijo
+        Lorvin Aldermir, 1: hijo
+    - Dunmar (artesana) - Distrito mercantil
+        Petra Dunmar, 33: cabeza de familia
+        Emric Dunmar, 39: esposo
+    - Nordrake (artesana) - Distrito mercantil
+        Lorna Nordrake, 51: cabeza de familia
+        Dalmar Nordrake, 45: esposo
+    - Zandrake (mercantil) - Distrito mercantil
+        Telvira Zandrake, 53: cabeza de familia
+        vive sola, y el trabajo le ocupa todo el tiempo
+    - Seldrake (corriente) - Barrio popular
+        Jorel Seldrake, 69: cabeza de familia
+        Belmar Seldrake, 43: hijo
 
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
@@ -144,20 +191,44 @@ La Lámpara Larga, una biblioteca, merece una mención. Los estantes suben hasta
 
 Las Nueve Linternas es una taberna. Cada silla tiene las patas de un largo distinto, y los habituales saben cuál elegir. La cerveza de la casa sigue una receta que la primera dueña juraba haber comprado a un desconocido a cambio de una promesa que nunca explicó.
 
-Cualquier visitante oirá hablar de El Dedal Fino, un taller de cantería. Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió. Un fuego destruyó una vez las existencias del taller, y a la mañana siguiente los vecinos llegaron cada uno con una cosa para que el artesano empezara de nuevo.
+Cualquier visitante oirá hablar de El Dedal Fino, un taller de cantería. Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió. Un fuego destruyó una vez las existencias del taller, y a la mañana siguiente los vecinos llegaron cada uno con una cosa para que quien lleva el taller empezara de nuevo.
 
 El Santuario de la Vela Abierta es un lugar que los fieles conocen bien. Una tela desvaída, atada cada año a su alrededor, forma una gruesa banda del color de las estaciones. Una vez al año la gente de los alrededores se reúne aquí para compartir una comida, y el primer bocado se aparta siempre para quien falta.
 
-Otro lugar conocido es la Catedral de la Cosecha Suave. El aire huele a cera de abeja y a piedra fría, y el sacerdote habla en voz baja incluso fuera de las horas del culto. Un ladrón se escondió una vez entre las vigas durante la noche y se fue al amanecer, dejando todo lo que había robado en otra parte; los bienes fueron devueltos a sus dueños.
+Otro lugar conocido es la Catedral de la Cosecha Suave. El aire huele a cera de abeja y a piedra fría, y quien oficia habla en voz baja incluso fuera de las horas del culto. Un ladrón se escondió una vez entre las vigas durante la noche y se fue al amanecer, dejando todo lo que había robado en otra parte; los bienes fueron devueltos a sus dueños.
+
+GENTE:
+Marek Tarravin, de 46 años, es el cónsul de Nethfork. Quien lo conoce nota que nunca decide nada antes de que se enfríe la segunda taza. Aspira a saber qué fue de alguien con quien compartió camino. Es de la familia Tarravin, de sangre noble. En casa tiene a su hermana. La familia vive en el Centro administrativo.
+
+Una mujer de cuarenta y pocos, Brenna Aldermir mantiene el orden en Nethfork como capitana de la ronda. Se fija en las botas de cada forastero antes que en su cara. Daría lo que fuera por atrapar a quien siempre se escurre. Su familia, los Aldermir, son gente corriente. Vuelve a casa con su esposo y dos hijos.
+
+Jorund Aldermir dirige el culto del Santuario de la Vela Abierta y tiene 37 años. Lo primero que se nota es que nunca acepta un regalo sin dar algo pequeño a cambio. Se ha propuesto hacer las paces con algo que se dijo junto a un lecho de muerte. Es el esposo de Brenna Aldermir, cabeza de la familia Aldermir. La familia vive en el Barrio popular.
+
+A los 33 años, Petra Dunmar es la bibliotecaria de La Lámpara Larga. Es de esas personas que frota siempre el mismo botón de latón cuando la conversación se pone incómoda. Quiere pasar un día entero sin que nadie la moleste. Es de la familia Dunmar, gente de oficio. En casa tiene a su esposo.
+
+Lorna Nordrake lleva Las Nueve Linternas como tabernera. Es una mujer de cincuenta y pocos. Quien la conoce nota que nunca dice que no, solo «a ese precio, no». Lo que más desea es librarse de esa mercancía que nunca se vende. Su familia, los Nordrake, son gente de oficio. Vuelve a casa con su esposo. La familia vive en el Distrito mercantil.
+
+Telvira Zandrake, de 53 años, está al frente de El Dedal Fino como albañil. Dice un precio y mira hacia otro lado, como si le diera apuro. Aspira a ganarse la confianza del comprador más duro de la región. Nació en la familia Zandrake, mercaderes. Vive sola, y el trabajo le ocupa todo el tiempo.
+
+Un hombre ya mayor, Jorel Seldrake es el prelado de la Catedral de la Cosecha Suave. Lo primero que se nota es que nunca se le ve sin tinta en algún dedo. Daría lo que fuera por responder a una duda que ha sobrevivido a todas las oraciones. Es de la familia Seldrake, gente corriente. En casa tiene a un hijo de 43 años. La familia vive en el Barrio popular.
 
 RUMORES:
 1. Un encargo rechazado en El Dedal Fino por las prisas lo han aceptado otros tres talleres de aquí, y ninguno logra entregarlo.
 2. Entre las ofrendas que se dejan en el Santuario de la Vela Abierta aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido.
 3. Una estantería de la biblioteca amanece reordenada cada noche, y los bibliotecarios juran que no la han tocado.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre):
 1. Las piezas son las partes de un sello real falso, encargadas una a una a manos distintas para que ninguna vea el conjunto. El comprador es el intermediario de un falsificador, y el plazo es real: el sello se usará en una firma. Cabe reunir las piezas, o vendérselas al comprador.
 2. El santuario es un buzón secreto. Un testigo de un crimen, escondido, intercambia notas con un escribiente honrado de un magistrado, y las ofrendas pagan el pan del testigo. Un tercero ha empezado a leer las notas. Cabe proteger el intercambio, o encontrar antes al testigo.
 3. Un erudito al que vetaron la entrada se cuela de noche y deja mensajes cifrados a sus aliados en el orden de los libros; ese orden señala un manuscrito robado. Se puede atrapar al erudito, o unirse a la búsqueda del manuscrito.
+
+SECRETOS:
+- Marek Tarravin (cónsul): Nunca ha leído las leyes antiguas enteras.
+- Brenna Aldermir (capitana de la ronda): Dejó marchar una vez a alguien al que debía detener.
+- Jorund Aldermir (guardián del santuario): Cargó una vez con la culpa de un amigo y se arrepiente.
+- Petra Dunmar (bibliotecaria): Sabe quién empezó de verdad una vieja disputa, y no fue a quien se culpa.
+- Lorna Nordrake (tabernera): Juega más de lo que confiesa y pierde más de lo que juega.
+- Telvira Zandrake (albañil): Vende algunos géneros con etiquetas falsas.
+- Jorel Seldrake (prelado): Guarda la llave de una casa que no es suya.
 
 ==========================================================================================

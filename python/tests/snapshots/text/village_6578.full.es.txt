@@ -57,6 +57,49 @@ LUGARES DESTACADOS
       Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió.
       Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.
 
+GENTE
+------------------------------------------------------------------------------------------
+    - Gerrin Halbrek, anciano (hombre, 72 años): forma parte del consejo
+      viste siempre del mismo gris y presume de los remiendos; quiere ofrecer, una sola vez, un banquete como Dios manda
+    - Amris Tolvane, anciana (mujer, 77 años): forma parte del consejo
+      nunca decide nada antes de que se enfríe la segunda taza; quiere devolver un favor que le hizo un desconocido
+    - Belmar Halbrek, anciano (hombre, 75 años): forma parte del consejo
+      recibe de pie a quien viene a pedir, para que nadie se eternice; quiere averiguar qué dice una carta que sigue sellada
+    - Mattis Redbrake, anciano (hombre, 70 años): forma parte del consejo
+      anuda y desanuda un trozo de cordel mientras los demás hablan; quiere saber de quién fiarse entre quienes lo adulan
+    - Hedra Redbrake, anciana (mujer, 65 años): forma parte del consejo
+      llega el último, se va el primero y aun así parece haberse enterado de todo; quiere ver cuadrar las cuentas, aunque solo sea una vez, para todos
+    - Ilvane Halbrek, sacerdotisa (mujer, 49 años): dirige el culto
+      nunca acepta un regalo sin dar algo pequeño a cambio; quiere descansar una larga temporada en un lugar cálido
+    - Telvira Yorrimar, panadera (mujer, 53 años): lleva un lugar
+      El Saco Lleno
+      regala una pizca de sal con cada venta, para dar suerte; quiere hacer una sola cosa verdaderamente excelente antes del final
+    - Nilda Varravin, albañil (mujer, 47 años): lleva un lugar
+      El Hilo Afilado
+      recuerda cada nombre tras oírlo una vez y lo repite demasiado; quiere evitar que lo que ha levantado caiga en malas manos
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Halbrek (corriente)
+        Gerrin Halbrek, 72: cabeza de familia
+        Belmar Halbrek, 75: esposo
+        Ilvane Halbrek, 49: hija
+        Rolan Halbrek, 7: hijo
+        Adrel Halbrek, 3: hija
+    - Tolvane (artesana)
+        Amris Tolvane, 77: cabeza de familia
+        Arlo Tolvane, 80: hermano
+    - Redbrake (corriente)
+        Mattis Redbrake, 70: cabeza de familia
+        Hedra Redbrake, 65: esposa
+        Benric Redbrake, 23: hijo
+    - Yorrimar (artesana)
+        Telvira Yorrimar, 53: cabeza de familia
+        vive sola, y el trabajo le ocupa todo el tiempo
+    - Varravin (artesana)
+        Nilda Varravin, 47: cabeza de familia
+        Hilmar Varravin, 27: hijo
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   densidad de población: +0
@@ -93,12 +136,39 @@ Una panadería lleva el nombre de El Saco Lleno. Un banco junto a la puerta se r
 
 Otro nombre conocido es El Hilo Afilado, un taller de cantería. Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.
 
+GENTE:
+Gerrin Halbrek, de 72 años, forma parte de quienes gobiernan Dorrinworth como anciano. Quien lo conoce nota que viste siempre del mismo gris y presume de los remiendos. Aspira a ofrecer, una sola vez, un banquete como Dios manda. Es de la familia Halbrek, gente corriente. En casa tiene a su esposo y tres hijos.
+
+Una mujer ya mayor, Amris Tolvane se sienta entre quienes gobiernan Dorrinworth como anciana. Nunca decide nada antes de que se enfríe la segunda taza. Daría lo que fuera por devolver un favor que le hizo un desconocido. Su familia, los Tolvane, son gente de oficio. Vuelve a casa con su hermano.
+
+Belmar Halbrek forma parte de quienes gobiernan Dorrinworth como anciano y tiene 75 años. Lo primero que se nota es que recibe de pie a quien viene a pedir, para que nadie se eternice. Se ha propuesto averiguar qué dice una carta que sigue sellada. Es el esposo de Gerrin Halbrek, cabeza de la familia Halbrek.
+
+A los 70 años, Mattis Redbrake se sienta entre quienes gobiernan Dorrinworth como anciano. Es de esas personas que anuda y desanuda un trozo de cordel mientras los demás hablan. Quiere saber de quién fiarse entre quienes lo adulan. Es de la familia Redbrake, gente corriente. En casa tiene a su esposa y un hijo de 23 años.
+
+Hedra Redbrake forma parte de quienes gobiernan Dorrinworth como anciana. Es una mujer ya mayor. Quien la conoce nota que llega el último, se va el primero y aun así parece haberse enterado de todo. Lo que más desea es ver cuadrar las cuentas, aunque solo sea una vez, para todos. Es la esposa de Mattis Redbrake, cabeza de la familia Redbrake.
+
+Ilvane Halbrek, de 49 años, dirige el culto de Dorrinworth como sacerdotisa. Nunca acepta un regalo sin dar algo pequeño a cambio. Aspira a descansar una larga temporada en un lugar cálido. Es la hija de Gerrin Halbrek, cabeza de la familia Halbrek.
+
+Una mujer de cincuenta y pocos, Telvira Yorrimar es la panadera de El Saco Lleno. Lo primero que se nota es que regala una pizca de sal con cada venta, para dar suerte. Daría lo que fuera por hacer una sola cosa verdaderamente excelente antes del final. Es de la familia Yorrimar, gente de oficio. Vive sola, y el trabajo le ocupa todo el tiempo.
+
+Nilda Varravin lleva El Hilo Afilado como albañil y tiene 47 años. Es de esas personas que recuerda cada nombre tras oírlo una vez y lo repite demasiado. Se ha propuesto evitar que lo que ha levantado caiga en malas manos. Su familia, los Varravin, son gente de oficio. Vuelve a casa con un hijo de 27 años.
+
 RUMORES:
 1. Los labradores dicen que los cultivos han salido en hileras perfectas que nadie sembró, rectas como una raya.
-2. Han visto al curandero enterrar tarros de noche, lejos de cualquier huerto.
+2. Han visto enterrar tarros de noche, lejos de cualquier huerto, a quien se ocupa de curar.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre):
 1. Un forastero siembra de noche una semilla veloz que cansa la tierra; quiere probarla antes de venderla a un terrateniente. La primera cosecha es buena, la segunda arruinará los campos. Cabe detener al forastero, o compartir la semilla y asumir el precio.
-2. Los tarros contienen semillas de una hierba rara que el curandero intenta cultivar en secreto, con el dinero de un paciente moribundo. La hierba escasea por la zona, y un rival quiere el sitio. Se puede vigilar lo enterrado, o revelar dónde crece la hierba.
+2. Los tarros contienen semillas de una hierba rara que esa persona intenta cultivar en secreto, con el dinero de un paciente moribundo. La hierba escasea por la zona, y un rival quiere el sitio. Se puede vigilar lo enterrado, o revelar dónde crece la hierba.
+
+SECRETOS:
+- Gerrin Halbrek (anciano): Rompió un juramento una vez y aún conserva los pedazos.
+- Amris Tolvane (anciana): Cambió en silencio una decisión después de anunciarla.
+- Belmar Halbrek (anciano): Se reúne de noche con alguien al que nadie ha visto de día.
+- Mattis Redbrake (anciano): Ocultó un error propio bajo la excusa de la tradición.
+- Hedra Redbrake (anciana): Guarda una lista de quienes verían con gusto su caída.
+- Ilvane Halbrek (sacerdotisa): Guarda un voto privado que contradice uno público.
+- Telvira Yorrimar (panadera): Estafó una vez a un comprador y se lo devuelve en secreto.
+- Nilda Varravin (albañil): Compra más barato de lo que admite, a proveedores que no nombra.
 
 ==========================================================================================

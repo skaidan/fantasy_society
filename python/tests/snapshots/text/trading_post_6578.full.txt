@@ -60,6 +60,29 @@ NOTABLE PLACES
       Small figures of clay, no bigger than a thumb, are left in rows on a ledge, each one a little different.
       Travellers believe a coin left here brings them home safely, and a small purse is emptied each year to pay for the upkeep of the place.
 
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Gerrin Halbrek, mayor (man, 66 years): rules
+      wears the same grey every day and is proud of the mending; wants to give one really good feast
+    - Amris Tolvane, keeper of the cult site (woman, 70 years): leads worship
+      The Humble Candle
+      never accepts a gift without giving something small in return; wants to repay a favour once done by a stranger
+    - Belmar Halbrek, healer (man, 69 years): runs a place
+      The Calm Poppy
+      washes his hands between the sentences of bad news; wants to find out what a sealed letter says
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Halbrek (common)
+        Gerrin Halbrek, 66: head of the family
+        Belmar Halbrek, 69: husband
+        Ilvane Halbrek, 49: daughter
+        Rolan Halbrek, 7: son
+        Adrel Halbrek, 3: daughter
+    - Tolvane (poor)
+        Amris Tolvane, 70: head of the family
+        Arlo Tolvane, 92: father
+
 MODIFIERS
 ------------------------------------------------------------------------------------------
   visitor_flow: +2
@@ -96,12 +119,24 @@ A healer's house goes by the name of The Calm Poppy. Bills are paid in whatever 
 
 Then there is The Humble Candle, a cult site. Small figures of clay, no bigger than a thumb, are left in rows on a ledge, each one a little different. Travellers believe a coin left here brings them home safely, and a small purse is emptied each year to pay for the upkeep of the place.
 
+PEOPLE:
+Gerrin Halbrek, 66, is the mayor of Tarnwick. Those who meet him notice that he wears the same grey every day and is proud of the mending. He hopes to give one really good feast. He comes from the Halbrek family, common folk. At home he has his husband and three children.
+
+An elderly woman, Amris Tolvane is the keeper of the cult site of The Humble Candle, where she leads the worship. She never accepts a gift without giving something small in return. She would give a great deal to repay a favour once done by a stranger. Her family, the Tolvane, are people of little means. She goes home to her father.
+
+Belmar Halbrek is in charge of The Calm Poppy as a healer, and is 69 years old. The first thing you notice is that he washes his hands between the sentences of bad news. He is determined to find out what a sealed letter says. He is the husband of Gerrin Halbrek, who heads the Halbrek family.
+
 RUMOURS:
 1. The faithful say the offering box at the place of worship is always empty on the morning after a full house.
 2. Three nights running the night bell of The Calm Poppy was rung and nobody was at the door; each morning a sealed jar waited on the step.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name):
 1. The keeper takes the offerings to feed a hidden group of refugees in a cellar. The faithful would help if they knew, but the keeper fears whoever is hunting them. Back the keeper, or report the refugees and take the reward.
 2. The jars hold a salve made from a recipe stolen from a noble house, where it is kept for the family alone. A former servant of the house sends it to where it is certain to be used, and hides from those who hunt for the thief. Protect the sender, or sell the sender to the house.
+
+SECRETS:
+- Gerrin Halbrek (mayor): Broke a vow once and still keeps the pieces.
+- Amris Tolvane (keeper of the cult site): Gave a blessing she did not mean.
+- Belmar Halbrek (healer): Was somebody else in another place and left that life behind.
 
 ==========================================================================================
