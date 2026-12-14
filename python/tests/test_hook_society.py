@@ -15,7 +15,7 @@ from fantasy_lore.faction_goals import KINDS as FACTION_KINDS
 from fantasy_lore.hook_society import Ctx, fill, neutral_key, slots_for
 from fantasy_lore.hook_society_catalog import TEMPLATES
 from fantasy_lore.hooks import CATALOG, SOCIETY_HOOK_COUNT, generate_society_hooks, lore_text
-from fantasy_lore.i18n import LANGUAGES, Language
+from fantasy_lore.i18n import LANGUAGES, Language, euphony_es
 from fantasy_lore.models import Settlement
 from fantasy_lore.places import family_of
 from fantasy_lore.relation_reasons import KINDS as RELATION_KINDS
@@ -86,7 +86,7 @@ def test_every_template_is_reachable_and_renders_in_both_languages():
                         # every gender combination of the people and of the faction
                         for ga, gb, gf in itertools.product("fm", repeat=3):
                             out = fill(text, slots, ga, gb, gf, language)
-                            assert not re.search(r"[<>{}\[\]|]", out), (template.key, out)
+                            assert not re.search(r"[<>{}\[\]|]|\(\(|\)\)", out), (template.key, out)
                             if language is Language.ES:
                                 assert not re.search(r"\b(de|a) el\b", out), out
                                 assert not re.search(r"\bdel (La|Las|El|Los)\b", out), out
@@ -287,3 +287,16 @@ def test_no_rumour_without_people(stype):
         cached(stype, 5), society=dataclasses.replace(cached(stype, 5).society, people=[])
     )
     assert generate_society_hooks(s, []) == []
+
+
+def test_spanish_and_before_a_name_in_i():
+    assert (
+        euphony_es("Davor y Ingrel, y Ilmara y Hierro y Ana")
+        == "Davor e Ingrel, e Ilmara y Hierro y Ana"
+    )
+    for t_, sd in cases():
+        s = cached(t_, sd)
+        texts = [x for h in s.hooks for x in (h.rumour.es, h.truth.es)]
+        texts += [r.reason.es for r in s.society.relations]
+        for text in texts:
+            assert euphony_es(text) == text

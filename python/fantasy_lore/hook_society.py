@@ -13,7 +13,8 @@ never names the faction nor both ends of a secret relation. The truth is for the
 is drawn from the stored goal, method, reason and motivation.
 
 Marks inside a text: ``<name>`` slots (see ``slots_for``); ``{he|she}`` agrees with the person
-``a``, ``[he|she]`` with the person ``b`` and ``<<m|f>>`` (Spanish) with the faction ``f``.
+``a``, ``[he|she]`` with the person ``b`` and ``<<m|f>>`` (Spanish) with the faction ``f``;
+``((los dos|las dos))`` (Spanish) is feminine when both people are women.
 """
 
 import re
@@ -23,7 +24,7 @@ from dataclasses import dataclass, field
 from .faction_lore import _clause_es, _gender
 from .hook_notable import place_slots
 from .hook_types import ALL, Variant
-from .i18n import LANGUAGES, Language, LocalizedText
+from .i18n import LANGUAGES, Language, LocalizedText, euphony_es
 from .models import Faction, Hook, Person, Relation, Settlement
 
 ADULT = 18
@@ -138,12 +139,17 @@ def faction_finder(kind: str, public: bool) -> Finder:
     return find
 
 
+def _business(c: Ctx, p: Person) -> bool:
+    """Whether the person runs a shop or a service: a shrine has no customers or back room."""
+    return p.place is not None and c.s.notable_places[p.place].group != "worship"
+
+
 def role_finder(role: str) -> Finder:
     def find(c: Ctx) -> list[Subject]:
         return [
             Subject(people=(p.id,), place=p.place if role == "keeper" else None)
             for p in c.people.values()
-            if p.role == role and p.age >= ADULT and (role != "keeper" or p.place is not None)
+            if p.role == role and p.age >= ADULT and (role != "keeper" or _business(c, p))
         ]
 
     return find
@@ -180,7 +186,7 @@ def find_member_place(c: Ctx) -> list[Subject]:
             continue
         for pid in (f.leader, *f.members):
             p = c.people[pid]
-            if p.place is not None and c.adult(pid):
+            if _business(c, p) and c.adult(pid):
                 out.append(Subject(people=(pid, f.leader), factions=(f.id,), place=p.place))
     return out
 
@@ -203,6 +209,7 @@ def find_two_families(c: Ctx) -> list[Subject]:
 _SLOT = re.compile(r"<([a-z_]+)>")
 _A = re.compile(r"\{([^|{}]*)\|([^|{}]*)\}")
 _B = re.compile(r"\[([^|\[\]]*)\|([^|\[\]]*)\]")
+_PAIR = re.compile(r"\(\(([^|()]*)\|([^|()]*)\)\)")
 _F = re.compile(r"<<([^|<>]*)\|([^|<>]*)>>")
 
 
@@ -246,9 +253,11 @@ def fill(text: str, slots: dict[str, str], ga: str, gb: str, gf: str, language: 
         return slots[m.group(1)]
 
     text = _F.sub(lambda m: m.group(2) if gf == "f" else m.group(1), text)
+    text = _PAIR.sub(lambda m: m.group(2) if ga == gb == "f" else m.group(1), text)
     text = _SLOT.sub(slot, text)
     text = _A.sub(lambda m: m.group(2) if ga == "f" else m.group(1), text)
-    return _B.sub(lambda m: m.group(2) if gb == "f" else m.group(1), text)
+    text = _B.sub(lambda m: m.group(2) if gb == "f" else m.group(1), text)
+    return euphony_es(text) if language is Language.ES else text
 
 
 def genders(c: Ctx, subject: Subject) -> tuple[str, str, str]:
