@@ -22,7 +22,7 @@ from . import tables
 from .dice import derived_rng
 from .faction_goals import GOALS, KINDS, METHODS, public_goals
 from .faction_names import NAMES
-from .i18n import LocalizedText
+from .i18n import LocalizedText, euphony_es
 from .models import Entry, Faction, Person, Settlement, SettlementType
 from .places import family_of
 from .relation_reasons import REASONS
@@ -484,7 +484,7 @@ def render_reason(
             r"\[([^|\[\]]*)\|([^|\[\]]*)\]", lambda m: m.group(2) if gt == "f" else m.group(1), text
         )
         texts[language] = text
-    return LocalizedText(texts["en"], texts["es"])
+    return LocalizedText(texts["en"], euphony_es(texts["es"]))
 
 
 def add_factions(s: Settlement) -> None:

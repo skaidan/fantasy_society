@@ -553,7 +553,7 @@
         "kind": "old_grudge",
         "reason": {
           "en": "Gerrin Halbrek and Mattis Redbrake were partners once, and how it ended is not discussed.",
-          "es": "Gerrin Halbrek y Mattis Redbrake fueron socios, y no se habla de cómo acabó."
+          "es": "Gerrin Halbrek y Mattis Redbrake tuvieron un negocio en común, y no se habla de cómo acabó."
         },
         "known": false
       },
@@ -627,8 +627,8 @@
         "es": "Han movido de noche las piedras que marcan el lindero de un campo."
       },
       "truth": {
-        "en": "Gerrin Halbrek leads The Quiet Ox with a single aim: to pay off the debt that all the families owe to one lender. It works by sharing the oxen and the labour at the busy times. It was The Quiet Ox, testing whether the old line will be defended. Nobody has linked it to The Quiet Ox yet, and the first to do so will have to choose between neighbours.",
-        "es": "Gerrin Halbrek dirige El Buey Callado con un solo objetivo: saldar la deuda que todas las familias tienen con un mismo prestamista. Actúa compartiendo bueyes y brazos en las épocas de más trabajo. Fue El Buey Callado, para ver si se defiende la vieja linde. Aún nadie lo ha relacionado con El Buey Callado, y el primero que lo haga tendrá que elegir entre vecinos."
+        "en": "Gerrin Halbrek leads The Quiet Ox with a single aim: to pay off the debt that all the families owe to one lender. It works by sharing the oxen and the labour at the busy times. It moved the stones itself, to see whether anybody defends the old line. Nobody has made the connection yet, and the first to do so will have to choose between neighbours.",
+        "es": "Gerrin Halbrek dirige El Buey Callado con un solo objetivo: saldar la deuda que todas las familias tienen con un mismo prestamista. Actúa compartiendo bueyes y brazos en las épocas de más trabajo. Las piedras las movió su gente, para ver si alguien defiende la vieja linde. Aún nadie ha atado cabos, y el primero que lo haga tendrá que elegir entre vecinos."
       },
       "sources": [
         "society"
