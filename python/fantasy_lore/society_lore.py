@@ -204,7 +204,7 @@ TRAIT_EN = [
     "The first thing you notice is that {he|she} <trait>.",
 ]
 TRAIT_ES = [
-    "Es de esas personas que <trait>.",
+    "Es alguien que <trait>.",
     "Quien {lo|la} conoce nota que <trait>.",
     "<Trait>.",
     "Lo primero que se nota es que <trait>.",

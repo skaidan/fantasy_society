@@ -326,8 +326,8 @@ ROLE_TRAITS: dict[str, list[tuple[str, str]]] = {
             "lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras",
         ),
         (
-            "gives a pinch of salt with every sale, for luck",
-            "regala una pizca de sal con cada venta, para dar suerte",
+            "gives a pinch of salt with every deal, for luck",
+            "regala una pizca de sal con cada trato, para dar suerte",
         ),
     ],
     "healer": [
