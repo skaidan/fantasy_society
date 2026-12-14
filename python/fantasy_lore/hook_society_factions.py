@@ -200,10 +200,8 @@ FACTIONS: dict[str, Texts] = {
             "Fewer drinkers every week in the taverns that do not pay <f>.",
             "Cada semana hay menos bebedores en las tabernas que no pagan a <f>.",
             "<f> is starving them of custom until they pay. One tavern keeper has thought of "
-            "a way out that would hurt <f>; help or betray her and the quarter will take sides.",
-            "<f> los ahoga quitándoles clientela hasta que paguen. Un tabernero ha pensado una "
-            "salida que perjudicaría a <f>; ayudarle o traicionarle hará que el barrio tome "
-            "partido.",
+            "a way out that would hurt <f>; help or betray that keeper and the quarter will take sides.",
+            "<f> los ahoga quitándoles clientela hasta que paguen. Alguien que lleva una taberna ha pensado una salida que perjudicaría a <f>; ayudar o traicionar a esa persona hará que el barrio tome partido.",
         ),
         (
             "Somebody is paying for the funerals of the poor, and the poor say it was <f>.",
@@ -570,39 +568,29 @@ HIDDEN: dict[str, Texts] = {
             "bark.",
             "Entre los viejos almacenes se ven luces extrañas después de medianoche, y los "
             "perros no ladran.",
-            "<f> uses the storehouses to move its goods, and it wants to <goal>. If the watch "
-            "closes in the goods vanish; if the neighbours talk, they pay.",
-            "<f> usa los almacenes para mover su mercancía, y quiere <goal>. Si la guardia "
-            "aprieta, la mercancía desaparece; si los vecinos hablan, lo pagan.",
+            "The storehouses are where it keeps and moves its goods. If the watch closes in the goods vanish; if the neighbours talk, they pay.",
+            "En los almacenes guarda y mueve su mercancía. Si la guardia aprieta, la mercancía desaparece; si los vecinos hablan, lo pagan.",
         ),
         (
             "A carter swears he delivered the same crates to the same door twice in a week.",
             "Un carretero jura que entregó las mismas cajas en la misma puerta dos veces en una "
             "semana.",
-            "<f>, led by <a>, hides its stock in plain sight and moves it back and forth; its "
-            "method is <method>. A cart that is followed would lead to the real storehouse, "
-            "and somebody pays to stop it.",
-            "<f>, que dirige <a>, esconde su género a la vista y lo mueve de un lado a otro; "
-            "actúa <method>. Un carro al que se siga llevaría al almacén verdadero, y hay quien "
-            "paga para impedirlo.",
+            "It hides its stock in plain sight and moves it back and forth. A cart that is followed would lead to the real storehouse, and somebody pays to stop it.",
+            "Esconde su género a la vista y lo mueve de un lado a otro. Un carro al que se siga llevaría al almacén verdadero, y hay quien paga para impedirlo.",
         ),
         (
             "Three people this month were told by letter to stay away from a certain street, "
             "and none will say which.",
             "Tres personas han recibido este mes una carta que les pide no acercarse a cierta "
             "calle, y ninguna dice cuál.",
-            "The street is where <f> meets. <a>, who leads it, wants to <goal>, and cannot "
-            "afford a witness; the letters are polite for now.",
-            "En esa calle se reúne <f>. <a>, que la dirige, quiere <goal>, y no puede permitirse "
-            "un testigo; las cartas son corteses por ahora.",
+            "The street is where it meets, and it cannot afford a witness; the letters are polite for now.",
+            "En esa calle se reúne, y no puede permitirse un testigo; las cartas son corteses por ahora.",
         ),
         (
             "A coin of a kind nobody knows keeps turning up in the market.",
             "En el mercado no dejan de aparecer monedas de un tipo que nadie conoce.",
-            "<f> pays its people in foreign coin so that nothing can be traced; it works by "
-            "<method>. Those who accept the coin become part of its network without knowing it.",
-            "<f> paga a los suyos con moneda extranjera para que nada pueda rastrearse; actúa "
-            "<method>. Quienes aceptan la moneda pasan a formar parte de su red sin saberlo.",
+            "It pays its people in foreign coin so that nothing can be traced. Those who accept the coin become part of its network without knowing it.",
+            "Paga a los suyos con moneda extranjera para que nada pueda rastrearse. Quienes aceptan la moneda pasan a formar parte de su red sin saberlo.",
         ),
     ),
 }
