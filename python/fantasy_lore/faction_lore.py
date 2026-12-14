@@ -92,7 +92,7 @@ STRENGTH_EN = {
     ],
     5: [
         "Nothing of weight is decided here against its will.",
-        "For now, no voice in the settlement is louder than its own.",
+        "At present no voice in the settlement is louder than its own.",
         "Everyone here has to reckon with it sooner or later.",
         "It has the last word on most things that matter.",
     ],
@@ -107,7 +107,7 @@ STRENGTH_ES = {
     2: [
         "Tiene poco peso, aunque hay quien le hace caso.",
         "Es {pequeño|pequeña}, pero no pasa {inadvertido|inadvertida}.",
-        "Se {lo|la} oye de vez en cuando y pocas veces se {lo|la} obedece.",
+        "Se {le|la} oye de vez en cuando y pocas veces se {le|la} obedece.",
         "Pocos {lo|la} temen, y unos cuantos cuentan con {él|ella}.",
     ],
     3: [
@@ -119,12 +119,12 @@ STRENGTH_ES = {
     4: [
         "Aquí se decide poco sin escuchar su opinión.",
         "Es una de las voces más fuertes del lugar.",
-        "Se {lo|la} escucha en casi todas las calles.",
+        "Se {le|la} escucha en casi todas las calles.",
         "Pocos se atreven a plantarle cara.",
     ],
     5: [
         "Nada importante se decide aquí contra su voluntad.",
-        "Por ahora, ninguna voz del lugar suena más fuerte que la suya.",
+        "Hoy por hoy, ninguna voz del lugar suena más fuerte que la suya.",
         "Todo el mundo tiene que contar con {él|ella} tarde o temprano.",
         "Tiene la última palabra en casi todo lo que importa.",
     ],

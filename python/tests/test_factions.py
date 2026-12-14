@@ -17,6 +17,7 @@ from fantasy_lore.i18n import Language, LocalizedText
 from fantasy_lore.models import Entry, Faction, Person, Settlement
 from fantasy_lore.relation_reasons import ALWAYS_SECRET, PAIRS, REASONS
 from fantasy_lore.society import agree
+from fantasy_lore.society_relations import HOSTILE_KINDS
 
 T = SettlementType
 SEEDS = range(1, 201)
@@ -129,7 +130,6 @@ def test_predicates_use_real_labels():
         "GUARD_SERVICES",
         "NOBLE_RULERS",
         "HOSTILE",
-        "OPEN_UNDERWORLD_SERVICES",
     ]:
         missing = set(getattr(sf, name)) - known
         assert not missing, (name, missing)
@@ -167,18 +167,25 @@ def test_criminal_groups_follow_the_crime_rate():
         if level == 4 and s.society.factions:
             assert crim, (t, sd)
         for f in crim:
-            open_ = s.leadership.label == sf.UNDERWORLD or bool(
-                set(s.services) & sf.OPEN_UNDERWORLD_SERVICES
-            )
-            assert f.public == open_, (t, sd)
+            assert f.public == (s.leadership.label == sf.UNDERWORLD), (t, sd)
             shown[f.public] += 1
     assert shown[False] > 0
 
 
-def test_at_most_one_faction_of_influence_five():
+def test_influence_tells_the_factions_apart():
     for t, sd in all_cases():
-        top = [f for f in cached(t, sd).society.factions if f.influence == 5]
-        assert len(top) <= 1, (t, sd)
+        levels = Counter(f.influence for f in cached(t, sd).society.factions)
+        assert levels[5] <= 1, (t, sd)
+        assert all(levels[n] <= 2 for n in (2, 3, 4)), (t, sd)
+
+
+def test_factions_that_share_people_are_not_at_odds():
+    for t, sd in all_cases():
+        so = cached(t, sd).society
+        groups = {f.id: {f.leader, *f.members} for f in so.factions}
+        for r in so.relations:
+            if r.source_type == r.target_type == "faction" and r.kind in HOSTILE_KINDS:
+                assert not groups[r.source] & groups[r.target], (t, sd, r)
 
 
 def test_leaders():

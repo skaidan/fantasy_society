@@ -363,8 +363,8 @@ REASONS["blackmail", "pp"] = [
         "<a> sabe lo que hizo <b> una noche de hace años y se lo recuerda cada vez que necesita un favor.",
     ),
     (
-        "<a> holds a letter in <b>'s hand that [he|she] would pay dearly to see burned.",
-        "<a> guarda una carta de puño y letra de <b> que [él|ella] pagaría muy caro por ver quemada.",
+        "<b> would pay dearly for a letter in [his|her] own hand that <a> keeps locked away.",
+        "<b> pagaría muy caro por una carta de su puño y letra que <a> guarda bajo llave.",
     ),
     (
         "<a> saw <b> take something that was not [his|her] and has kept quiet in return for small things.",
@@ -462,8 +462,8 @@ REASONS["loyalty", "pf"] = [
 ]
 REASONS["loyalty", "pp"] = [
     (
-        "<a> has served <b> for many years and cannot imagine serving anyone else.",
-        "<a> lleva muchos años al servicio de <b> y no concibe servir a nadie más.",
+        "<a> has been on <b>'s side for many years and cannot imagine taking another.",
+        "<a> lleva muchos años del lado de <b> y no concibe estar en otro.",
     ),
     (
         "<b> gave <a> a first chance when nobody else would, and {he|she} repays it with loyalty.",

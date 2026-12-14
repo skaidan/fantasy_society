@@ -8,8 +8,8 @@ are people that already exist, and no person is created.
 A kind of faction has a predicate on the data (``ELIGIBLE``, which compares labels from the
 tables, never their descriptions) and a fit for each person (``fit``): the leader is the person
 who fits best, and nobody leads two factions. The number of factions follows the type
-(``COUNTS``). A criminal group follows the crime rate (``crime_level``) and is hidden unless the
-data says otherwise. Relations are chosen after the factions: each faction gets one, each key
+(``COUNTS``). A criminal group follows the crime rate (``crime_level``) and is hidden unless it
+is the underworld that rules. Relations are chosen after the factions: each faction gets one, each key
 character gets one with somebody outside the family, and the total stays near two per faction
 plus one per key character.
 """
@@ -112,7 +112,6 @@ NOBLE_RULERS = frozenset({
 })  # fmt: skip
 HOSTILE = frozenset({"Hostile", "Unfriendly", "Cold"})
 UNDERWORLD = "Criminal/Underworld"
-OPEN_UNDERWORLD_SERVICES = frozenset({"Thieves Den"})
 
 
 def _stock(s: Settlement) -> set[str]:
@@ -360,11 +359,8 @@ def _choose_kinds(s: Settlement, rng: random.Random, infos: dict[str, _Info]) ->
             continue
         leader = rng.choices(list(options), [options[c] ** 2 for c in options])[0]
         leaders.add(leader)
-        public = (
-            kind != "criminal"
-            or s.leadership.label == UNDERWORLD
-            or bool(set(s.services) & OPEN_UNDERWORLD_SERVICES)
-        )
+        # a den of thieves is known to exist; who runs the gang behind it is not
+        public = kind != "criminal" or s.leadership.label == UNDERWORLD
         drafts.append(_Draft(kind, leader, [], public))
         if len(drafts) < low and not queue and spare:
             queue.append(spare.pop())
@@ -524,20 +520,27 @@ def add_factions(s: Settlement) -> None:
             )
         )
     _ruler_not_weakest(factions, infos)
-    _single_top(factions, infos)
+    _spread_influence(factions, infos, crime_level(s))
     s.society.factions = factions
     s.society.relations = build_relations(s, rng, infos)
 
 
-def _single_top(factions: list[Faction], infos: dict[str, _Info]) -> None:
-    """At most one faction has influence 5 (the ruler's if it has it, else the first)."""
-    top = [f for f in factions if f.influence == 5]
-    if len(top) < 2:
-        return
-    keep = next((f for f in top if infos[f.leader].person.role == "ruler"), top[0])
-    for f in top:
-        if f is not keep:
-            f.influence = 4
+def _spread_influence(factions: list[Faction], infos: dict[str, _Info], crime: int) -> None:
+    """At most one faction has influence 5 and two share any other level above the lowest.
+
+    Those that do not fit go down a level. The faction of the ruler keeps its place before the
+    rest, then the criminals where crime is at its highest, then the order of the list.
+    """
+
+    def rank(f: Faction) -> int:
+        if infos[f.leader].person.role == "ruler":
+            return 0
+        return 1 if f.kind == "criminal" and crime == 4 else 2
+
+    for level in range(5, 1, -1):
+        here = sorted((f for f in factions if f.influence == level), key=rank)
+        for f in here[1 if level == 5 else 2 :]:
+            f.influence = level - 1
 
 
 def _ruler_not_weakest(factions: list[Faction], infos: dict[str, _Info]) -> None:

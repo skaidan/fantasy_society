@@ -62,17 +62,15 @@ Arvel Hendrake tiene 36 años y lleva La Brújula Curiosa como maestro del gremi
 FACCIONES:
 El Pergamino Paciente es un círculo de estudiosos que dirige Arvel Hendrake, maestro del gremio de magos. Pesa lo bastante para inclinar una decisión reñida. Su objetivo declarado es vender sus mapas y almanaques a todo viajero.
 
-Delric Prestmar, primer magistrado, dirige El Estandarte Viejo, una casa noble. Por ahora trabaja para que se honre al fundador de la casa con una fiesta. Todo el mundo tiene que contar con ella tarde o temprano.
+Delric Prestmar, primer magistrado, dirige El Estandarte Viejo, una casa noble. Por ahora trabaja para que se honre al fundador de la casa con una fiesta. Todo el mundo tiene que contar con ella tarde o temprano. El Estandarte Viejo sigue guardando rencor por una promesa que El Sello Blanco rompió hace una generación.
 
 Al frente de El Sello Blanco, una compañía de mercaderes, está Hedric Valbrek, tabernero. Quiere que bajen los peajes para sus caravanas. Se la escucha en casi todas las calles.
 
-El Cepillo Plateado es un gremio de gente de oficio que dirige Jorund Redbrake, panadero. Pocos se atreven a plantarle cara. Su objetivo declarado es impedir que los forasteros vendan género barato en el mercado. La Pluma Dorada y El Cepillo Plateado han acordado no meterse en los asuntos del otro, y el acuerdo se mantiene.
+El Cepillo Plateado es un gremio de gente de oficio que dirige Jorund Redbrake, panadero. No es la voz más fuerte ni la más débil. Su objetivo declarado es impedir que los forasteros vendan género barato en el mercado. La Pluma Dorada y El Cepillo Plateado se sientan a la misma mesa cuando hay algo que repartir.
 
-Telvira Edmoor, maestra de caravanas, dirige La Daga Negra, una banda criminal. Por ahora trabaja para controlar todos los juegos de azar antes de la próxima feria. Aquí se decide poco sin escuchar su opinión.
+Radmar Dunmar, alfarero, dirige La Pluma Dorada, un partido de la corte. Por ahora trabaja para ganar el derecho exclusivo de abastecer la mesa de la corte. Entre los suyos está Ronan Radbrake. Se le oye de vez en cuando y pocas veces se le obedece.
 
-Al frente de La Pluma Dorada, un partido de la corte, está Radmar Dunmar, alfarero. Cuenta con Ronan Radbrake entre sus miembros. Quiere ganar el derecho exclusivo de abastecer la mesa de la corte. Es una de las voces más fuertes del lugar.
-
-Hay lazos entre vecinos que todo el mundo conoce. Ronan Radbrake está en deuda de honor con Delric Prestmar por una mentira que él dijo una vez en su favor. Telvira Edmoor lleva muchos años al servicio de Jorund Redbrake y no concibe servir a nadie más. Radmar Dunmar perdió una apuesta con Hedric Valbrek y va pagando un poco cada mes. Brannic Talbrek cree que Radmar Dunmar debería haberse ido del lugar hace tiempo, y el sentimiento es mutuo.
+Hay lazos entre vecinos que todo el mundo conoce. Hedric Valbrek y Jorund Redbrake quieren lo mismo para el lugar y han aprendido a pedirlo a la vez. Ronan Radbrake cree que Arvel Hendrake es la única persona que ve lo que necesita el lugar. Delric Prestmar todavía cruza la calle para no encontrarse con Radmar Dunmar, veinte años después.
 
 RUMORES:
 1. Los fieles dicen que el cepillo del lugar de culto está siempre vacío a la mañana siguiente de una gran asistencia.
@@ -98,13 +96,11 @@ FACCIONES EN ACCIÓN:
 - El Pergamino Paciente: actúa guardándose las mejores fuentes. Influencia 3 de 5.
 - El Estandarte Viejo: actúa amenazando con pleitos que sus rivales no pueden pagar. Influencia 5 de 5.
 - El Sello Blanco: actúa casando a sus hijos con familias que tienen buenos caminos. Influencia 4 de 5.
-- El Cepillo Plateado: actúa retrasando todos los encargos de quienes se mantienen aparte. Influencia 4 de 5.
-- La Daga Negra: actúa no sacando nunca a una casa más de lo que puede soportar. Influencia 4 de 5.
-- La Pluma Dorada: actúa recibiendo a los enviados extranjeros antes que los demás. Influencia 4 de 5.
+- El Cepillo Plateado: actúa retrasando todos los encargos de quienes se mantienen aparte. Influencia 3 de 5.
+- La Daga Negra (oculta: una banda criminal), dirigida por Telvira Edmoor. Quiere sacar a uno de los suyos del calabozo antes del juicio. Actúa no sacando nunca a una casa más de lo que puede soportar. Influencia 4 de 5.
+- La Pluma Dorada: actúa recibiendo a los enviados extranjeros antes que los demás. Influencia 2 de 5.
 
 RELACIONES SECRETAS:
-- Deuda: La Daga Negra paga cada año una parte a El Pergamino Paciente y lo llama regalo.
-- Viejo rencor: El Estandarte Viejo y El Sello Blanco se separaron hace mucho, y cada parte lo cuenta de otra manera.
-- Deuda: Brannic Talbrek sigue debiendo a Arvel Hendrake el precio de un cristal roto hace años, y la suma ha crecido.
-- Viejo rencor: Brannic Talbrek y Delric Prestmar fueron socios, y no se habla de cómo acabó.
-- Alianza: La Pluma Dorada y El Sello Blanco se reparten el lugar y lo llaman orden.
+- Deuda: La Daga Negra debe favores a El Pergamino Paciente de cuando era débil, y El Pergamino Paciente tiene buena memoria.
+- Chantaje: Telvira Edmoor sabe lo que hizo Brannic Talbrek una noche de hace años y se lo recuerda cada vez que necesita un favor.
+- Chantaje: Radmar Dunmar tiene la prueba de que las cuentas de Telvira Edmoor no cuadran, y solo le pide un poco cada vez.
