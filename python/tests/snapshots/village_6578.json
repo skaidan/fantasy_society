@@ -81,12 +81,46 @@
     "crime": -2
   },
   "districts": [],
+  "notable_places": [
+    {
+      "kind": "Baker",
+      "group": "shop",
+      "name": {
+        "en": "The Full Sack",
+        "es": "El Saco Lleno"
+      },
+      "trait": {
+        "en": "A bench by the door is reserved for anyone who has nothing to pay, and they are served last but never least.",
+        "es": "Un banco junto a la puerta se reserva para quien no tiene con qué pagar, a quien se sirve el último pero nunca el peor."
+      },
+      "story": {
+        "en": "A traveller once gave a handful of unfamiliar seeds in payment, and what grew from them still flavours one of the house's dishes.",
+        "es": "Un viajero pagó una vez con un puñado de semillas desconocidas, y lo que creció de ellas aún da sabor a uno de los platos de la casa."
+      }
+    },
+    {
+      "kind": "Mason",
+      "group": "shop",
+      "name": {
+        "en": "The Sharp Thread",
+        "es": "El Hilo Afilado"
+      },
+      "trait": {
+        "en": "A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most.",
+        "es": "Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió."
+      },
+      "story": {
+        "en": "A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.",
+        "es": "Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto."
+      }
+    }
+  ],
   "details": {
     "adversities": [],
     "adversities_count": 0
   },
   "lore": {
-    "en": "Village: Dorrinworth\n\nLOCATION: Valley - Protected lowlands\nAGE: Long-lived\nSPECIALTY: Agriculture - Grain and crops\n\nThis large village lives mostly from farming, its grain and its crops.\nSeveral cultures live side by side in the community. Houses stand close together.\nMost people have enough to get by. The villagers are neutral and tolerate outsiders.\n\nCOMMUNITY:\n- Visitor Flow: Very Low - Remote isolation\n- Leadership: Council of elders\n- Law Enforcement: None\n- Crime Rate: High - Common crime\n- Population Wealth: Average\n- Community Attitude: Neutral - Tolerant\n\nESTABLISHMENTS:\nShops: Blacksmith, Scribe, Weaver, Alchemist, Healer, Tinker, Potter, Carpenter, Baker, Mason, Tailor, Leatherworker\nServices: Inn\nWorship: Temple, Sacred Grove",
-    "es": "Pueblo: Dorrinworth\n\nUBICACIÓN: Valle - Tierras bajas protegidas\nANTIGÜEDAD: Longeva\nESPECIALIDAD: Agricultura - Cereales y cultivos\n\nEste pueblo, de tamaño grande, vive sobre todo de la agricultura y de sus cereales y cultivos.\nEn la comunidad conviven varias culturas. Las casas están muy juntas.\nLa mayoría tiene lo suficiente para vivir. Sus gentes son neutrales y toleran a los forasteros.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Muy baja - Aislamiento remoto\n- Liderazgo: Consejo de ancianos\n- Fuerzas del orden: Ninguna\n- Delincuencia: Alta - Delincuencia común\n- Riqueza de la población: Media\n- Actitud de la comunidad: Neutral - Tolerante\n\nESTABLECIMIENTOS:\nTiendas: herrero, escriba, tejedor, alquimista, curandero, calderero, alfarero, carpintero, panadero, cantero, sastre, artesano del cuero\nServicios: posada\nLugares de culto: templo, arboleda sagrada"
+    "en": "Village: Dorrinworth\n\nLOCATION: Valley - Protected lowlands\nAGE: Long-lived\nSPECIALTY: Agriculture - Grain and crops\n\nThis large village lives mostly from farming, its grain and its crops.\nSeveral cultures live side by side in the community. Houses stand close together.\nMost people have enough to get by. The villagers are neutral and tolerate outsiders.\n\nCOMMUNITY:\n- Visitor Flow: Very Low - Remote isolation\n- Leadership: Council of elders\n- Law Enforcement: None\n- Crime Rate: High - Common crime\n- Population Wealth: Average\n- Community Attitude: Neutral - Tolerant\n\nESTABLISHMENTS:\nShops: Blacksmith, Scribe, Weaver, Alchemist, Healer, Tinker, Potter, Carpenter, Baker, Mason, Tailor, Leatherworker\nServices: Inn\nWorship: Temple, Sacred Grove\n\nNOTABLE PLACES:\nA bakery goes by the name of The Full Sack. A bench by the door is reserved for anyone who has nothing to pay, and they are served last but never least. A traveller once gave a handful of unfamiliar seeds in payment, and what grew from them still flavours one of the house's dishes.\n\nThen there is The Sharp Thread, a mason's yard. A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most. A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.",
+    "es": "Pueblo: Dorrinworth\n\nUBICACIÓN: Valle - Tierras bajas protegidas\nANTIGÜEDAD: Longeva\nESPECIALIDAD: Agricultura - Cereales y cultivos\n\nEste pueblo, de tamaño grande, vive sobre todo de la agricultura y de sus cereales y cultivos.\nEn la comunidad conviven varias culturas. Las casas están muy juntas.\nLa mayoría tiene lo suficiente para vivir. Sus gentes son neutrales y toleran a los forasteros.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Muy baja - Aislamiento remoto\n- Liderazgo: Consejo de ancianos\n- Fuerzas del orden: Ninguna\n- Delincuencia: Alta - Delincuencia común\n- Riqueza de la población: Media\n- Actitud de la comunidad: Neutral - Tolerante\n\nESTABLECIMIENTOS:\nTiendas: herrero, escriba, tejedor, alquimista, curandero, calderero, alfarero, carpintero, panadero, cantero, sastre, artesano del cuero\nServicios: posada\nLugares de culto: templo, arboleda sagrada\n\nLUGARES DESTACADOS:\nUna panadería lleva el nombre de El Saco Lleno. Un banco junto a la puerta se reserva para quien no tiene con qué pagar, a quien se sirve el último pero nunca el peor. Un viajero pagó una vez con un puñado de semillas desconocidas, y lo que creció de ellas aún da sabor a uno de los platos de la casa.\n\nOtro nombre conocido es El Hilo Afilado, un taller de cantería. Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto."
   }
 }

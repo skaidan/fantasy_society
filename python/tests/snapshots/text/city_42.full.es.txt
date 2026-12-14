@@ -79,6 +79,24 @@ PASO 3: LUGARES DE INTERÉS
     - Gran templo
     - Monumentos
 
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - El Tintero Paciente (Escriba)
+      Todas las superficies están cubiertas de hojas sujetas con piedras, y el escriba encuentra cualquiera sin levantar la vista.
+      Un desconocido pagó para que se sellara y guardara una página en blanco, y pidió que solo se entregara a quien supiera decir qué ponía en ella.
+    - El Sauce Firme (Herborista)
+      Los pacientes esperan en un banco grabado con los nombres de los males que la casa ha curado, y algunos están tachados.
+      Un médico itinerante que se burlaba de las hierbas se quedó una semana, se fue con la tos curada, y desde entonces escribe cartas de disculpa.
+    - El Huso Cuidadoso (Tejedor)
+      Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó.
+      Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.
+    - La Polilla Curiosa (Gremio de magos)
+      Las preguntas se responden con otra pregunta, y el maestro de la casa lleva la cuenta de cuántas fueron realmente útiles.
+      Una enemistad con otra casa del oficio terminó cuando ambas descubrieron que escribían en secreto el mismo libro.
+    - Templo de la Puerta Fiel (Gran templo)
+      Un viejo tapiz cubre un muro, tan desvaído que los fieles cuentan tres versiones distintas de lo que representa.
+      Un desconocido regaló una vez al templo un libro pesado en una lengua que nadie lee, y cada sacerdote prueba por turnos a adivinar qué dice.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Ciudad: Fernminster
@@ -115,5 +133,16 @@ ESTABLECIMIENTOS:
 Tiendas: carpintero, escriba, librería, joyero, carnicero, herrero, alfarero, alquimista, panadero, cantero, herborista, calderero, tejedor, artesano del cuero, banco, sastre, posada, fabricante de armaduras, taberna, establos
 Servicios: guías, establos, herrero, gremio de magos, alquiler de guardias, maestro de caravanas, curanderos, servicios bancarios
 Lugares de culto: catedral, gran templo, altares, santuarios, lugares sagrados
+
+LUGARES DESTACADOS:
+El Tintero Paciente es un despacho de escriba. Todas las superficies están cubiertas de hojas sujetas con piedras, y el escriba encuentra cualquiera sin levantar la vista. Un desconocido pagó para que se sellara y guardara una página en blanco, y pidió que solo se entregara a quien supiera decir qué ponía en ella.
+
+Cualquier visitante oirá hablar de El Sauce Firme, una herboristería. Los pacientes esperan en un banco grabado con los nombres de los males que la casa ha curado, y algunos están tachados. Un médico itinerante que se burlaba de las hierbas se quedó una semana, se fue con la tos curada, y desde entonces escribe cartas de disculpa.
+
+Un taller de tejedor lleva el nombre de El Huso Cuidadoso. Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.
+
+Otro nombre conocido es La Polilla Curiosa, un gremio de magos. Las preguntas se responden con otra pregunta, y el maestro de la casa lleva la cuenta de cuántas fueron realmente útiles. Una enemistad con otra casa del oficio terminó cuando ambas descubrieron que escribían en secreto el mismo libro.
+
+El Templo de la Puerta Fiel merece una mención. Un viejo tapiz cubre un muro, tan desvaído que los fieles cuentan tres versiones distintas de lo que representa. Un desconocido regaló una vez al templo un libro pesado en una lengua que nadie lee, y cada sacerdote prueba por turnos a adivinar qué dice.
 
 ==========================================================================================
