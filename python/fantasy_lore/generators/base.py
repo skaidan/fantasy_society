@@ -6,6 +6,7 @@ from typing import ClassVar
 from ..city_profile import CityProfile
 from ..dice import DiceRoller
 from ..district_lore import district_paragraphs
+from ..hooks import generate_hooks, with_rumours
 from ..i18n import Language, LocalizedText, entry_text, lower_first, translate
 from ..models import Entry, Settlement, SettlementType
 from ..names import generate_name
@@ -54,7 +55,9 @@ class SettlementGenerator(ABC):
             self.settlement.name = generate_name(
                 self.settlement_type, self.settlement.location.label, self.roller.seed
             )
-        self.settlement.lore = LocalizedText(en=self._lore_en(), es=self._lore_es())
+        self.settlement.hooks = generate_hooks(self.settlement)
+        lore = LocalizedText(en=self._lore_en(), es=self._lore_es())
+        self.settlement.lore = with_rumours(lore, self.settlement.hooks)
 
         return self.settlement
 

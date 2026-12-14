@@ -2,6 +2,7 @@
 
 from typing import Any
 
+from .hooks import lore_text
 from .i18n import Language, district_name, entry_text, translate, translate_adversity
 from .models import (
     CapitalDetails,
@@ -75,8 +76,13 @@ def settlement_summary(settlement: Settlement, language: Language = Language.EN)
     return "\n".join(lines)
 
 
-def settlement_full(settlement: Settlement, language: Language = Language.EN) -> str:
-    """The complete report: every field, every list and the narrative lore."""
+def settlement_full(
+    settlement: Settlement, language: Language = Language.EN, *, players: bool = False
+) -> str:
+    """The complete report: every field, every list and the narrative lore.
+
+    With ``players`` the truths of the hooks are left out of the lore.
+    """
     s = settlement
     pad = _PAD[language]
 
@@ -200,7 +206,7 @@ def settlement_full(settlement: Settlement, language: Language = Language.EN) ->
 
     if s.lore:
         lines += _section(t("NARRATIVE (LORE)"))
-        lines.append(s.lore.get(language))
+        lines.append(lore_text(s, language, players=players))
 
     lines += ["", "=" * WIDTH]
     return "\n".join(lines)
