@@ -94,6 +94,9 @@ class Spec:
     together: bool = False
     children: bool = False
     worship: bool = False
+    heir: bool = False
+    forbid_trait: tuple[str, ...] = ()
+    forbid_secret: tuple[str, ...] = ()
 
 
 def _leadership_specs(s: Settlement, rng: random.Random) -> list[Spec]:

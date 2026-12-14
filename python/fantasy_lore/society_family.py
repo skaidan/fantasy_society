@@ -125,6 +125,7 @@ def compose(
     together: bool = False,
     children: bool = False,
     worship: bool = False,
+    heir: bool = False,
 ) -> Draft:
     """The other members of the family of a head of ``gender`` and ``age``.
 
@@ -161,6 +162,8 @@ def compose(
         shapes = [s for s in shapes if s[1] in keep]
         if not shapes and max_size >= 2:
             shapes = [(1, "single_parent")]
+    if heir and max_size >= 2 and age >= 40:
+        shapes = [(1, "adult_child")]
     if not shapes:
         shapes = [(1, "alone")]
     shape = rng.choices([s[1] for s in shapes], [s[0] for s in shapes])[0]
