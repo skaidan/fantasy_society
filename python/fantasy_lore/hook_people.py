@@ -194,7 +194,7 @@ PEOPLE: tuple[HookTemplate, ...] = (
             "and a stranger who is buying up the community's debts. The coin is spent and she "
             "is terrified. Win her trust and she can name them both; if the buyer learns that "
             "she is talking, she will not be safe.",
-            "Le pagaron para que callara lo que vio en una reunión entre un notable del lugar "
+            "Le pagaron para que callara lo que vio en una reunión entre una figura destacada del lugar "
             "y un forastero que está comprando las deudas de la comunidad. El dinero está "
             "gastado y ella, aterrada. Si se gana su confianza, puede nombrar a los dos; si el "
             "comprador sabe que habla, no estará a salvo.",
