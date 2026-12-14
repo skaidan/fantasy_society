@@ -2,6 +2,7 @@
 
 from typing import Any
 
+from .census_lore import census_lines
 from .faction_lore import faction_lines
 from .hooks import lore_text
 from .i18n import Language, district_name, entry_text, translate, translate_adversity
@@ -212,6 +213,7 @@ def settlement_full(
 
     lines += people_lines(s, language)
     lines += faction_lines(s, language)
+    lines += census_lines(s, language)
 
     if s.modifiers:
         lines += _section(t("MODIFIERS"))

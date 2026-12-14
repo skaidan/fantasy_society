@@ -11,6 +11,7 @@ from .generators import GENERATORS
 from .hooks import lore_text
 from .i18n import Language, both_languages
 from .models import Settlement, SettlementType
+from .society_census import check_request
 
 
 def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict[str, Any]:
@@ -30,6 +31,8 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
         for person in data["society"]["people"]:
             del person["secret"]
         _hide_factions(data["society"])
+    if not data["society"]["census"]:
+        del data["society"]["census"]
     data["settlement_type"] = settlement.settlement_type.value
     return data
 
@@ -71,12 +74,16 @@ class EnclaveGenerator:
         name: str | None = None,
         seed: int | None = None,
         profile: CityProfile | None = None,
+        census: bool = False,
     ) -> Settlement:
         """Generate a settlement of given type.
 
         With a city ``profile`` the map wins over the dice (see ``profile_rules``). An explicit
         ``settlement_type``, ``name`` or ``seed`` beats the profile's; otherwise the name and
         seed come from the profile and the type is inferred from its population.
+
+        ``census`` adds every inhabitant of a village, in households, to its society; it raises
+        ``CensusError`` (a ``ValueError``) for any other type and above 1,000 inhabitants.
         """
         if profile is not None:
             name = name or profile.name
@@ -94,17 +101,20 @@ class EnclaveGenerator:
         if settlement_type not in self.generators:
             raise NotImplementedError(f"Generator for {settlement_type} not yet implemented")
 
+        if census:
+            check_request(settlement_type, profile)
         roller = DiceRoller(seed=seed)
         generator_class = self.generators[settlement_type]
         generator = generator_class(roller)
 
-        return generator.generate(name=name, profile=profile)
+        return generator.generate(name=name, profile=profile, census=census)
 
     def generate_multiple(
         self,
         count: int,
         settlement_type: SettlementType | None = None,
         seed: int | None = None,
+        census: bool = False,
     ) -> list[Settlement]:
         """Generate multiple settlements.
 
@@ -116,6 +126,7 @@ class EnclaveGenerator:
             self.generate_settlement(
                 settlement_type=settlement_type,
                 seed=None if seed is None else seed + i,
+                census=census,
             )
             for i in range(count)
         ]

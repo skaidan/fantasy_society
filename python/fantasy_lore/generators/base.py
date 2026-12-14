@@ -3,6 +3,7 @@
 from abc import ABC, abstractmethod
 from typing import ClassVar
 
+from ..census_lore import census_section
 from ..city_profile import CityProfile
 from ..dice import DiceRoller
 from ..district_lore import district_paragraphs
@@ -14,6 +15,7 @@ from ..names import generate_name
 from ..places import HEADING, choose_places, place_paragraphs
 from ..profile_rules import apply_profile
 from ..society import build_society
+from ..society_census import build_census
 from ..society_factions import add_factions
 from ..society_lore import people_section
 
@@ -34,7 +36,9 @@ class SettlementGenerator(ABC):
         self.roller = roller
         self.settlement: Settlement
 
-    def generate(self, name: str | None = None, profile: CityProfile | None = None) -> Settlement:
+    def generate(
+        self, name: str | None = None, profile: CityProfile | None = None, census: bool = False
+    ) -> Settlement:
         """Generate a complete settlement.
 
         With a ``profile`` the dice are rolled exactly as without one (the number that used to
@@ -72,6 +76,9 @@ class SettlementGenerator(ABC):
         add_factions(self.settlement)
         # The rumours about the society come last: they read the final people and factions
         self.settlement.hooks += generate_society_hooks(self.settlement, self.settlement.hooks)
+        # The census only adds to the society: it reads the final people and draws on its own
+        if census:
+            self.settlement.society.census = build_census(self.settlement)
         lore = LocalizedText(en=self._lore_en(), es=self._lore_es())
         self.settlement.lore = with_rumours(lore, self.settlement.hooks)
 
@@ -114,11 +121,12 @@ class SettlementGenerator(ABC):
         return f"{HEADING[language]}:\n{paragraphs}"
 
     def _sections(self, language: Language) -> str:
-        """The notable places, the people and the factions, as paragraphs of sections, or nothing."""
+        """The notable places, the people, the factions and the census, as paragraphs of sections, or nothing."""
         parts = [
             self._places_section(language),
             people_section(self.settlement, language),
             factions_section(self.settlement, language),
+            census_section(self.settlement, language),
         ]
         return "\n\n".join(part for part in parts if part)
 
