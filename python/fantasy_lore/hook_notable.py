@@ -87,7 +87,7 @@ NOTABLE: tuple[HookTemplate, ...] = (
             "the band the name of the merchant.",
             "Una banda de contrabandistas trae moneda extranjera por la frontera y la gasta en "
             "pequeñas cantidades, en la taberna y en otros sitios, antes de que la rastreen. Un "
-            "mercader a quien pagaron con ella quiere que den con la banda. Cabe seguir las "
+            "mercader a quien pagaron con ella quiere encontrar a la banda. Cabe seguir las "
             "monedas hasta su origen, o vender a la banda el nombre del mercader.",
         ),
     ),
