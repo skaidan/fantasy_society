@@ -222,10 +222,10 @@ PLACES: tuple[HookTemplate, ...] = (
             "cortés, y nadie dice qué contiene.",
             "The letters announce a league that will break away at the end of the year. Officials "
             "scramble to offer concessions, but one would rather provoke the break to justify "
-            "force. Support the concessions, or the hawk, or warn the leagues' leaders.",
+            "force. Support the concessions, or the hawk, or warn the league's leaders.",
             "Las cartas anuncian una liga que se separará a final de año. Los funcionarios "
             "corren a ofrecer concesiones, pero uno preferiría provocar la ruptura para "
-            "justificar la fuerza. Se puede apoyar las concesiones, al halcón, o avisar a los "
+            "justificar la fuerza. Cabe apoyar las concesiones o al halcón, o avisar a los "
             "líderes de la liga.",
         ),
         sources=("regions_influenced",),
