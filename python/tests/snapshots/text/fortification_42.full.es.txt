@@ -108,6 +108,23 @@ FAMILIAS
         Gorvan Malvane, 9: hijo
         Caldra Malvane, 3: hija
 
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Lezna Callada (gremio de gente de oficio; influencia 3 de 5): dirige Leofric Talbrek
+      Miembros: Talbor Malvane
+      Objetivo: lograr una norma que reserve a los socios el tomar aprendices
+    - El Brasero Rojo (cofradía de veteranos; influencia 4 de 5): dirige Zander Talbrek
+      Miembros: Roderic Radbrake
+      Objetivo: recuperar el cofre de la paga que desapareció en el camino
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Alianza: Aldis Radbrake - Talbor Malvane
+    - Viejo rencor: El Brasero Rojo - Leofric Talbrek
+    - Deuda: Zander Talbrek > Roderic Radbrake
+    - Deuda: Nadrine Malvane > La Lezna Callada
+    - Alianza: La Lezna Callada - Alenne Ardane
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Fortificación: Skarnward - Fortificación consolidada con una larga trayectoria
@@ -151,6 +168,13 @@ Leofric Talbrek, de 30 años, es el armero de La Llama Roja. Nunca dice que no, 
 
 Talbor Malvane, un hombre de treinta y tantos, lleva La Paloma Serena como curandero. Lo primero que se nota es que responde a todo con una historia que acaba hablando de otra cosa. Es el esposo de Nadrine Malvane, cabeza de la familia Malvane. Daría lo que fuera por conseguir una hierba rara que crece muy lejos.
 
+FACCIONES:
+La Lezna Callada es un gremio de gente de oficio que dirige Leofric Talbrek, armero. Pesa lo bastante para inclinar una decisión reñida. Su objetivo declarado es lograr una norma que reserve a los socios el tomar aprendices. Entre los suyos está Talbor Malvane. Nadrine Malvane firmó un pagaré a La Lezna Callada que vence en la próxima feria. Alenne Ardane es amiga de La Lezna Callada desde antes de que tuviera nombre.
+
+Zander Talbrek, oficial, dirige El Brasero Rojo, una cofradía de veteranos. Por ahora trabaja para recuperar el cofre de la paga que desapareció en el camino. Cuenta con Roderic Radbrake entre sus miembros. Es una de las voces más fuertes del lugar. Leofric Talbrek se negó a unirse a El Brasero Rojo cuando se lo pidieron, y lo avergonzaron por ello.
+
+Hay lazos entre vecinos que todo el mundo conoce. Cuando pasaron por alto a Aldis Radbrake y a Talbor Malvane para el mismo puesto, se juraron que no volvería a ocurrir. Zander Talbrek pidió prestado a Roderic Radbrake el dinero para empezar y aún no ha acabado de devolverlo.
+
 RESUMEN:
 En resumen, esta fortificación de tipo torreón es una instalación militar importante que sobrelleva circunstancias manejables.
 
@@ -158,7 +182,7 @@ RUMORES:
 1. Los parroquianos de la taberna dicen que el forastero que juega a los dados nunca pierde, y que nunca gana más que una copa.
 2. El fuerte no responde ante nadie cercano, y los soldados empiezan a preguntarse quién les pagará el año que viene.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
 1. Es el mensajero de un rescate: los dados son un código, y las copas que gana son recibos de la manutención de un niño secuestrado que está cerca. Algunos de los parroquianos con quienes juega son los captores. Hay que hallar al niño antes de que echen en falta al mensajero.
 2. Quien manda ha dejado de enviar el informe que justifica la financiación del fuerte y falsea las cifras para aparentar una guarnición mayor. Se espera a un inspector. Cabe llenar las filas con hombres contratados para engañarlo, o revelarle la estafa.
 
@@ -170,5 +194,13 @@ SECRETOS:
 - Nadrine Malvane (capellana): Se lleva algo pequeño de cada casa que visita.
 - Leofric Talbrek (armero): Se sabe de memoria el mapa de un lugar que nadie ha encontrado.
 - Talbor Malvane (curandero): Tiene una deuda de honor con gente que ya ni la recuerda.
+
+FACCIONES EN ACCIÓN:
+- La Lezna Callada: actúa dando banquetes a los que nadie del oficio puede faltar. Influencia 3 de 5.
+- El Brasero Rojo: actúa poniendo a los suyos en todos los servicios que importan. Influencia 4 de 5.
+
+RELACIONES SECRETAS:
+- Alianza: La Lezna Callada presta su fuerza a El Brasero Rojo en el mercado, y a cambio El Brasero Rojo le presta su nombre.
+- Lealtad: Roderic Radbrake lleva muchos años del lado de Talbor Malvane y no concibe estar en otro.
 
 ==========================================================================================

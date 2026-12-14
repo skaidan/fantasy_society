@@ -168,11 +168,54 @@ class Family:
 
 
 @dataclass
+class Faction:
+    """A group with a leader, a goal and a way of reaching it (step 2 of the society).
+
+    ``leader`` and ``members`` are person ids. ``goal`` is what it wants to do soon (an
+    infinitive: "buy every stall before the fair") and ``method`` how it goes about it (a
+    gerund: "lending small sums that nobody can repay"). ``influence`` runs from 1 to 5.
+    A faction that is not ``public`` is known only to the game master, and so is every
+    ``method``.
+    """
+
+    id: str
+    kind: str
+    name: LocalizedText
+    leader: str
+    members: list[str] = field(default_factory=list)
+    goal: LocalizedText = field(default_factory=LocalizedText)
+    method: LocalizedText = field(default_factory=LocalizedText)
+    influence: int = 1
+    public: bool = True
+
+
+@dataclass
+class Relation:
+    """A bond between two people, two factions or a faction and a person.
+
+    ``source_type`` and ``target_type`` are ``person`` or ``faction`` and name what the ids
+    refer to. A symmetric kind (alliance, rivalry, love, old_grudge, shared_secret) is stored
+    once; in the others the direction counts: ``source`` owes (debt), blackmails (blackmail)
+    or is loyal to (loyalty) ``target``. A relation that is not ``known`` is a secret.
+    """
+
+    source: str
+    source_type: str
+    target: str
+    target_type: str
+    kind: str
+    reason: LocalizedText
+    known: bool = True
+
+
+@dataclass
 class Society:
-    """The people of the settlement (step 1: key characters and their families)."""
+    """The people of the settlement, their families, factions and relations (steps 1 and 2)."""
 
     people: list[Person] = field(default_factory=list)
     families: list[Family] = field(default_factory=list)
+    factions: list[Faction] = field(default_factory=list)
+    relations: list[Relation] = field(default_factory=list)
 
     def __bool__(self) -> bool:
         return bool(self.people)

@@ -35,6 +35,13 @@ At 29, Jovena Prestmar is the smith of The Red Bellows. She is the wife of Ferra
 
 Torben Maldrake runs The Patient Crate as a quartermaster. He is a young man. Those who meet him notice that he opens the door before anyone has knocked. His people, the Maldrake family, are common folk. At home he has two daughters. What he wants most is to take one long rest somewhere warm.
 
+FACTIONS:
+The Red Oak is a noble house, led by Renelle Lorrik, a castellan. At present no voice in the settlement is louder than its own. Its declared aim is to arrange a marriage that brings the house a better name. Alenne Zelbrek is one of its people. Ferran Prestmar deserted The Red Oak in a hard year, and has never been forgiven.
+
+Torben Maldrake, a quartermaster, leads The Faithful Shuttle, a guild of craftsfolk. For now it is working to pass a rule that only members may take on apprentices. It counts Jovena Prestmar among its members. It carries some weight in the settlement.
+
+Some ties between neighbours are common knowledge. Alenne Zelbrek has not forgiven Renelle Lorrik for a harsh word said at a funeral.
+
 OVERVIEW:
 This castle represents an important military installation, struggling with manageable circumstances.
 
@@ -42,7 +49,7 @@ RUMOURS:
 1. The faithful say the offering box at the place of worship is always empty on the morning after a full house.
 2. Someone has ordered the same piece of work three times at The Red Bellows under three different names, and has refused every delivery.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
 1. The keeper takes the offerings to feed a hidden group of refugees in a cellar. The faithful would help if they knew, but the keeper fears whoever is hunting them. Back the keeper, or report the refugees and take the reward.
 2. The buyer is an agent of a lord who wants a copy of a famous piece of arms and tests every smith of the region to find one who can match it. The rejected pieces pile up in a cellar, and the agent has begun to wonder who else should be kept quiet. Warn the smiths, or sell the lord what each one knows.
 
@@ -52,3 +59,11 @@ SECRETS:
 - Alenne Zelbrek (chaplain): Keeps a private vow that contradicts a public one.
 - Jovena Prestmar (smith): Keeps a second set of accounts that matches nothing.
 - Torben Maldrake (quartermaster): Was somebody else in another place and left that life behind.
+
+FACTIONS AT WORK:
+- The Red Oak: works by calling in favours that go back three generations. Influence 5 of 5.
+- The Faithful Shuttle: works by holding feasts that nobody in the trade can afford to miss. Influence 3 of 5.
+
+SECRET RELATIONS:
+- Debt: The Red Oak covered the funeral costs of those The Faithful Shuttle lost in a bad year and has not yet asked for repayment.
+- Rivalry: The quarrel of Jovena Prestmar and Torben Maldrake began as a joke at a wedding and no longer has a name.

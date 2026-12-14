@@ -10,6 +10,7 @@ other value must appear as written (``label - description``, or the translated o
 import dataclasses
 import enum
 import re
+from collections import Counter
 from pathlib import Path
 from typing import Any
 
@@ -19,6 +20,7 @@ from fantasy_lore import (
     EnclaveGenerator,
     SettlementType,
     district_lore,
+    faction_lore,
     prose_en,
     prose_es,
     society_lore,
@@ -253,6 +255,25 @@ def _society_missing(s: Settlement, text: str, lang: Language) -> list[str]:
         position = where + len(paragraph)
         if person.name not in paragraph:
             missing.append(f"{person.id}: name")
+    missing += _factions_missing(s, text, lang)
+    return missing
+
+
+def _factions_missing(s: Settlement, text: str, lang: Language) -> list[str]:
+    """One paragraph per public faction, in order; nothing of a hidden one."""
+    missing = []
+    position = 0
+    used: Counter[str] = Counter()
+    for i, faction in enumerate(faction_lore.public_factions(s)):
+        paragraph = faction_lore.faction_paragraph(s, faction, i, lang, used)
+        where = text.find(paragraph, position)
+        if where < 0:
+            missing.append(f"{faction.id}: its paragraph, in order")
+            continue
+        position = where + len(paragraph)
+    for faction in s.society.factions:
+        if not faction.public and faction.name.get(lang) in lore_text(s, lang, players=True):
+            missing.append(f"{faction.id}: hidden, yet named")
     return missing
 
 

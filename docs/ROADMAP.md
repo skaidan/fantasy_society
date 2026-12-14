@@ -91,7 +91,7 @@ In this order:
 - [x] Notable places: some shops, services and worship places of each settlement get a name, a trait and a story
 - [x] Rumours and adventure hooks, derived from the settlement's data (crime, adversities, morale, districts...) and from its notable places, with the truth behind each one in a separate section for the game master
 - [x] Society, step 1: people, families and key characters (who rules, who keeps order, who leads worship, who runs each notable place)
-- [ ] Society, step 2: factions and the relations between people, families and factions, with their secrets
+- [x] Society, step 2: factions and the relations between people, families and factions, with their secrets
 - [ ] Society, step 3: rumours about people and factions
 - [ ] Society, step 4: optional census with every inhabitant of a village
 

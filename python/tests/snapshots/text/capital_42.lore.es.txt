@@ -59,12 +59,25 @@ Telvira Edmoor, una mujer de unos cincuenta y cinco, es la maestra de caravanas 
 
 Arvel Hendrake tiene 36 años y lleva La Brújula Curiosa como maestro del gremio de magos. Es alguien que lleva una libretita encima y no se la enseña a nadie. Se ha propuesto hacer las paces con un vecino antes de que sea tarde. Los Hendrake, su familia, son mercaderes. En su casa tiene a su esposa.
 
+FACCIONES:
+El Pergamino Paciente es un círculo de estudiosos que dirige Arvel Hendrake, maestro del gremio de magos. Pesa lo bastante para inclinar una decisión reñida. Su objetivo declarado es vender sus mapas y almanaques a todo viajero.
+
+Delric Prestmar, primer magistrado, dirige El Estandarte Viejo, una casa noble. Por ahora trabaja para que se honre al fundador de la casa con una fiesta. Todo el mundo tiene que contar con ella tarde o temprano. El Estandarte Viejo sigue guardando rencor por una promesa que El Sello Blanco rompió hace una generación.
+
+Al frente de El Sello Blanco, una compañía de mercaderes, está Hedric Valbrek, tabernero. Quiere que bajen los peajes para sus caravanas. Se la escucha en casi todas las calles.
+
+El Cepillo Plateado es un gremio de gente de oficio que dirige Jorund Redbrake, panadero. No es la voz más fuerte ni la más débil. Su objetivo declarado es impedir que los forasteros vendan género barato en el mercado. La Pluma Dorada y El Cepillo Plateado se sientan a la misma mesa cuando hay algo que repartir.
+
+Radmar Dunmar, alfarero, dirige La Pluma Dorada, un partido de la corte. Por ahora trabaja para ganar el derecho exclusivo de abastecer la mesa de la corte. Entre los suyos está Ronan Radbrake. Se le oye de vez en cuando y pocas veces se le obedece.
+
+Hay lazos entre vecinos que todo el mundo conoce. Hedric Valbrek y Jorund Redbrake quieren lo mismo para el lugar y han aprendido a pedirlo a la vez. Ronan Radbrake cree que Arvel Hendrake es la única persona que ve lo que necesita el lugar. Delric Prestmar todavía cruza la calle para no encontrarse con Radmar Dunmar, veinte años después.
+
 RUMORES:
 1. Los fieles dicen que el cepillo del lugar de culto está siempre vacío a la mañana siguiente de una gran asistencia.
 2. Los estibadores dicen que la semana pasada atracó un barco con todos los cajones vacíos, y que al capitán le pagaron la carga entera.
 3. Un encargo rechazado en El Hilo Cuidadoso por las prisas lo han aceptado otros tres talleres de aquí, y ninguno logra entregarlo.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
 1. Quien cuida el lugar se lleva las ofrendas para alimentar a un grupo de refugiados escondido en un sótano. Los fieles ayudarían si lo supieran, pero esa persona teme a quienes los persiguen. Cabe apoyar a quien cuida el lugar, o denunciar a los refugiados y cobrar la recompensa.
 2. La carga desapareció en el mar, robada por los socios del capitán. El dueño llega a finales de semana y el capitán necesita un cabeza de turco. Se puede buscar la carga, o a los socios, o dejar que la culpa recaiga en quien esté a mano.
 3. Las piezas son las partes de un sello real falso, encargadas una a una a manos distintas para que ninguna vea el conjunto. El comprador es el intermediario de un falsificador, y el plazo es real: el sello se usará en una firma. Cabe reunir las piezas, o vendérselas al comprador.
@@ -78,3 +91,16 @@ SECRETOS:
 - Hedric Valbrek (tabernero): Debe un favor a alguien que algún día vendrá a cobrarlo.
 - Telvira Edmoor (maestra de caravanas): Tiene un socio del que nadie sabe nada.
 - Arvel Hendrake (maestro del gremio de magos): No cree en la causa por la que todos lo conocen.
+
+FACCIONES EN ACCIÓN:
+- El Pergamino Paciente: actúa guardándose las mejores fuentes. Influencia 3 de 5.
+- El Estandarte Viejo: actúa amenazando con pleitos que sus rivales no pueden pagar. Influencia 5 de 5.
+- El Sello Blanco: actúa casando a sus hijos con familias que tienen buenos caminos. Influencia 4 de 5.
+- El Cepillo Plateado: actúa retrasando todos los encargos de quienes se mantienen aparte. Influencia 3 de 5.
+- La Daga Negra (oculta: una banda criminal), dirigida por Telvira Edmoor. Quiere sacar a uno de los suyos del calabozo antes del juicio. Actúa no sacando nunca a una casa más de lo que puede soportar. Influencia 4 de 5.
+- La Pluma Dorada: actúa recibiendo a los enviados extranjeros antes que los demás. Influencia 2 de 5.
+
+RELACIONES SECRETAS:
+- Deuda: La Daga Negra debe favores a El Pergamino Paciente de cuando era débil, y El Pergamino Paciente tiene buena memoria.
+- Chantaje: Telvira Edmoor sabe lo que hizo Brannic Talbrek una noche de hace años y se lo recuerda cada vez que necesita un favor.
+- Chantaje: Radmar Dunmar tiene la prueba de que las cuentas de Telvira Edmoor no cuadran, y solo le pide un poco cada vez.

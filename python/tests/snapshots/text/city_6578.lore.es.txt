@@ -63,12 +63,21 @@ Telvira Zandrake, de 53 años, está al frente de El Dedal Fino como albañil. D
 
 Jorel Seldrake, un hombre ya mayor, es el prelado de la Catedral de la Cosecha Suave. Lo primero que se nota es que nunca se le ve sin tinta en algún dedo. Es de la familia Seldrake, gente corriente, y comparte casa en el Barrio popular con un hijo de 43 años. Daría lo que fuera por responder a una duda que ha sobrevivido a todas las oraciones.
 
+FACCIONES:
+La Estrella Callada es una orden religiosa que dirige Jorund Aldermir, guardián del santuario. Hoy por hoy, ninguna voz del lugar suena más fuerte que la suya. Su objetivo declarado es poner fin a una enemistad entre dos familias antes de la próxima fiesta.
+
+Telvira Zandrake, albañil, dirige El Yunque Firme, un gremio de gente de oficio. Por ahora trabaja para obligar a los mercaderes a pagar el precio de siempre por la obra acabada. Cuenta con Petra Dunmar entre sus miembros. Es una de las voces más fuertes del lugar. La Veleta Roja y El Yunque Firme se intercambian favores en una cuenta que ninguno lleva del todo limpia.
+
+Al frente de La Veleta Roja, una liga de burgueses, está Lorna Nordrake, tabernera. Entre los suyos está Marek Tarravin. Quiere evitar que se acorten las viejas fiestas de la ciudad. Quien quiere hacerse oír aquí suele tener en cuenta su opinión.
+
+Hay lazos entre vecinos que todo el mundo conoce. Lorna Nordrake y Petra Dunmar llevan años discutiendo por una pared medianera, y ninguno cede un palmo. Jorund Aldermir salió en defensa de Telvira Zandrake cuando nadie más lo hacía, y ella ha devuelto el favor más de una vez. Marek Tarravin cree que Brenna Aldermir es la única persona que ve lo que necesita el lugar.
+
 RUMORES:
 1. Un encargo rechazado en El Dedal Fino por las prisas lo han aceptado otros tres talleres de aquí, y ninguno logra entregarlo.
 2. Entre las ofrendas que se dejan en el Santuario de la Vela Abierta aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido.
 3. Una estantería de la biblioteca amanece reordenada cada noche, y los bibliotecarios juran que no la han tocado.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
 1. Las piezas son las partes de un sello real falso, encargadas una a una a manos distintas para que ninguna vea el conjunto. El comprador es el intermediario de un falsificador, y el plazo es real: el sello se usará en una firma. Cabe reunir las piezas, o vendérselas al comprador.
 2. El santuario es un buzón secreto. Un testigo de un crimen, escondido, intercambia notas con un escribiente honrado de un magistrado, y las ofrendas pagan el pan del testigo. Un tercero ha empezado a leer las notas. Cabe proteger el intercambio, o encontrar antes al testigo.
 3. Un erudito al que vetaron la entrada se cuela de noche y deja mensajes cifrados a sus aliados en el orden de los libros; ese orden señala un manuscrito robado. Se puede atrapar al erudito, o unirse a la búsqueda del manuscrito.
@@ -81,3 +90,13 @@ SECRETOS:
 - Lorna Nordrake (tabernera): Juega más de lo que confiesa y pierde más de lo que juega.
 - Telvira Zandrake (albañil): Cobra de más, sin hacer ruido, a quien nunca comprueba.
 - Jorel Seldrake (prelado): Guarda la llave de una casa que no es suya.
+
+FACCIONES EN ACCIÓN:
+- La Estrella Callada: actúa ayunando en público hasta que se oigan sus peticiones. Influencia 5 de 5.
+- El Yunque Firme: actúa pagando un pequeño fondo a los socios en apuros y pidiendo lealtad a cambio. Influencia 4 de 5.
+- La Daga Gris (oculta: una banda criminal), dirigida por Jorel Seldrake con Petra Dunmar. Quiere ocupar las casas vacías de las afueras. Actúa enterrando sus cosas en lugares de aspecto inocente. Influencia 4 de 5.
+- La Veleta Roja: actúa alabando a los cargos en voz alta y vigilándolos en voz baja. Influencia 3 de 5.
+
+RELACIONES SECRETAS:
+- Deuda: La Daga Gris ocupa su lugar de reunión en las condiciones que fijó La Estrella Callada.
+- Chantaje: Jorel Seldrake guardó la nota que Brenna Aldermir escribió con rabia y la saca a relucir cuando una votación anda reñida.

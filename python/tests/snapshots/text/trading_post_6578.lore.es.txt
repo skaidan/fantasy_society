@@ -32,11 +32,16 @@ Amris Tolvane, una mujer ya mayor, dirige el culto de La Vela Humilde como guard
 
 Belmar Halbrek tiene 69 años y es el curandero de La Amapola Serena. Lo primero que se nota es que se lava las manos entre frase y frase cuando da malas noticias. Es el esposo de Gerrin Halbrek, cabeza de la familia Halbrek. Se ha propuesto averiguar qué dice una carta que sigue sellada.
 
+FACCIONES:
+La Brújula Blanca es una hermandad de caravaneros que dirige Gerrin Halbrek, alcalde. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es averiguar qué rutas han usado los bandidos. Entre los suyos está Amris Tolvane.
+
+Hay lazos entre vecinos que todo el mundo conoce. Belmar Halbrek habló contra Amris Tolvane en una reunión importante, y ella tiene anotada la fecha. Amris Tolvane pidió prestado a Gerrin Halbrek el dinero para empezar y aún no ha acabado de devolverlo.
+
 RUMORES:
 1. Los fieles dicen que el cepillo del lugar de culto está siempre vacío a la mañana siguiente de una gran asistencia.
 2. Tres noches seguidas sonó la campana nocturna de La Amapola Serena y no había nadie en la puerta; cada mañana esperaba en el umbral un tarro sellado.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
 1. Quien cuida el lugar se lleva las ofrendas para alimentar a un grupo de refugiados escondido en un sótano. Los fieles ayudarían si lo supieran, pero esa persona teme a quienes los persiguen. Cabe apoyar a quien cuida el lugar, o denunciar a los refugiados y cobrar la recompensa.
 2. Los tarros contienen un ungüento hecho con una receta robada a una casa noble, que la guarda solo para la familia. Un antiguo criado de esa casa lo manda adonde seguro se va a usar, y se esconde de quienes buscan al ladrón. Cabe proteger al remitente, o venderlo a la casa.
 
@@ -44,3 +49,11 @@ SECRETOS:
 - Gerrin Halbrek (alcalde): Rompió un juramento una vez y aún conserva los pedazos.
 - Amris Tolvane (guardiana del lugar de culto): Dio una bendición que no sentía.
 - Belmar Halbrek (curandero): Fue otra persona en otro lugar y dejó esa vida atrás.
+
+FACCIONES EN ACCIÓN:
+- La Máscara Gris (oculta: una banda criminal), dirigida por Belmar Halbrek. Quiere hacerse con un libro de cuentas que nombra a sus amigos. Actúa ganándose el favor de la gente a la que nadie más ayuda. Influencia 3 de 5.
+- La Brújula Blanca: actúa pagando una parte a quien la guía por las colinas. Influencia 4 de 5.
+
+RELACIONES SECRETAS:
+- Rivalidad: Ni La Máscara Gris ni La Brújula Blanca dudan de que el otro bando habrá desaparecido en un año.
+- Deuda: La Máscara Gris ayudó a Gerrin Halbrek a montar su negocio y espera que no se lo olvide.

@@ -80,6 +80,17 @@ FAMILIES
         Tirsa Malvane, 27: head of the family
         Osmund Malvane, 20: brother
 
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Steady Scythe (league of farmers; influence 3 of 5): led by Teodor Iselbrek
+      Members: Tirsa Malvane, Verran Edmoor
+      Aim: have the village's old rule on water use obeyed again
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Debt: Tirsa Malvane > Verran Edmoor
+    - Loyalty: Sabrel Edmoor > Teodor Iselbrek
+
 MODIFIERS
 ------------------------------------------------------------------------------------------
   density: -7
@@ -128,11 +139,16 @@ Verran Edmoor leads the worship at the Altar of the Three Bells, and is 29 years
 
 At 27, Tirsa Malvane is the tailor of The Proud Spindle. She comes from the Malvane family, common folk, and shares a home with her brother. She is someone who remembers every name after hearing it once and says it back far too often. She wants to own a really good horse.
 
+FACTIONS:
+The Steady Scythe is a league of farmers, led by Teodor Iselbrek, a charismatic leader. It has enough weight to tip a close decision. Its declared aim is to have the village's old rule on water use obeyed again. Among its people are Tirsa Malvane and Verran Edmoor.
+
+Some ties between neighbours are common knowledge. Tirsa Malvane lost a wager to Verran Edmoor and pays a little every month. Teodor Iselbrek gave Sabrel Edmoor a first chance when nobody else would, and she repays it with loyalty.
+
 RUMOURS:
 1. Among the offerings left at the Altar of the Three Bells, a folded note is found each dawn, and the offering beside it is gone.
 2. A widow from the poorest house paid an old debt in gold, and now she will not answer her door.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
 1. The shrine is a dead drop. A witness of a crime, in hiding, trades notes with a magistrate's honest clerk, and the offerings pay for the witness's bread. A third party has begun to read the notes. Guard the exchange, or find the witness first.
 2. She was paid to keep quiet about a meeting she witnessed between a leading local and a stranger who is buying up the community's debts. The coin is spent and she is terrified. Win her trust and she can name them both; if the buyer learns that she is talking, she will not be safe.
 
@@ -141,5 +157,12 @@ SECRETS:
 - Sabrel Edmoor (watch sergeant): Once let go somebody who should have been brought in.
 - Verran Edmoor (keeper of the altar): Gave a blessing he did not mean.
 - Tirsa Malvane (tailor): Holds a debt that could ruin somebody respected.
+
+FACTIONS AT WORK:
+- The Steady Scythe: works by refusing to sell to any buyer who cheats one of them. Influence 3 of 5.
+
+SECRET RELATIONS:
+- Rivalry: Sabrel Edmoor thinks The Steady Scythe has too much say in the settlement, and says so.
+- Shared secret: Teodor Iselbrek and Verran Edmoor swore never to speak of the night of the storm.
 
 ==========================================================================================
