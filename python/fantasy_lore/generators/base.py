@@ -12,6 +12,8 @@ from ..models import Entry, Settlement, SettlementType
 from ..names import generate_name
 from ..places import HEADING, choose_places, place_paragraphs
 from ..profile_rules import apply_profile
+from ..society import build_society
+from ..society_lore import people_section
 
 
 class SettlementGenerator(ABC):
@@ -58,6 +60,12 @@ class SettlementGenerator(ABC):
             )
         self.settlement.notable_places = choose_places(self.settlement)
         self.settlement.hooks = generate_hooks(self.settlement)
+        # The people come after the places and the rumours (they must not contradict either)
+        self.settlement.society = build_society(
+            self.settlement,
+            profile.population if profile is not None else None,
+            frozenset(h.key for h in self.settlement.hooks),
+        )
         lore = LocalizedText(en=self._lore_en(), es=self._lore_es())
         self.settlement.lore = with_rumours(lore, self.settlement.hooks)
 
@@ -99,14 +107,19 @@ class SettlementGenerator(ABC):
         paragraphs = "\n\n".join(place_paragraphs(places, language))
         return f"{HEADING[language]}:\n{paragraphs}"
 
-    def _places_end(self, language: Language) -> str:
-        """The section as the end of a lore (with its leading blank line), or nothing."""
-        section = self._places_section(language)
+    def _sections(self, language: Language) -> str:
+        """The notable places and then the people, as paragraphs of sections, or nothing."""
+        parts = [self._places_section(language), people_section(self.settlement, language)]
+        return "\n\n".join(part for part in parts if part)
+
+    def _sections_end(self, language: Language) -> str:
+        """The sections as the end of a lore (with their leading blank line), or nothing."""
+        section = self._sections(language)
         return f"\n\n{section}" if section else ""
 
-    def _places_before(self, language: Language) -> str:
-        """The section followed by a blank line, to sit before another section."""
-        section = self._places_section(language)
+    def _sections_before(self, language: Language) -> str:
+        """The sections followed by a blank line, to sit before another section."""
+        section = self._sections(language)
         return f"{section}\n\n" if section else ""
 
     def _districts_en(self) -> str:

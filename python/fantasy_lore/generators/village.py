@@ -195,7 +195,7 @@ This {str(s.size).lower()} village {VILLAGE_PRODUCTION_EN[s.specialty.label]}.
 ESTABLISHMENTS:
 Shops: {self._names(s.shops)}
 Services: {self._names(s.services)}
-Worship: {self._names(s.worship_places)}{self._places_end(Language.EN)}""".strip()
+Worship: {self._names(s.worship_places)}{self._sections_end(Language.EN)}""".strip()
 
     def _lore_es(self) -> str:
         """Spanish narrative"""
@@ -228,4 +228,4 @@ Este pueblo, de tamaño {self._es_prose(s.size, "size")}, {VILLAGE_PRODUCTION_ES
 ESTABLECIMIENTOS:
 Tiendas: {self._names_es(self._es_items(s.shops, "shop"))}
 Servicios: {self._names_es(self._es_items(s.services, "service"))}
-Lugares de culto: {self._names_es(self._es_items(s.worship_places, "worship"))}{self._places_end(Language.ES)}""".strip()
+Lugares de culto: {self._names_es(self._es_items(s.worship_places, "worship"))}{self._sections_end(Language.ES)}""".strip()
