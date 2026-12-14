@@ -9,6 +9,8 @@ The text draws no dice. The shape of each paragraph and the wording of each sent
 by counting (the position of the faction, its influence), so neighbours do not read alike.
 """
 
+from collections import Counter
+
 from .i18n import Language, join_en, join_es
 from .models import Faction, Person, Relation, Settlement
 from .society import agree
@@ -16,7 +18,7 @@ from .society_lore import _a_en
 
 HEADING = {Language.EN: "FACTIONS", Language.ES: "FACCIONES"}
 SECRET_RELATIONS_HEADING = {Language.EN: "SECRET RELATIONS", Language.ES: "RELACIONES SECRETAS"}
-HIDDEN_HEADING = {Language.EN: "FACTIONS", Language.ES: "FACCIONES"}
+HIDDEN_HEADING = {Language.EN: "FACTIONS AT WORK", Language.ES: "FACCIONES EN ACCIÓN"}
 
 KIND_PHRASE = {
     Language.EN: {
@@ -53,34 +55,79 @@ KIND_LABEL = {
 }  # fmt: skip
 
 OPENINGS_EN = [
-    "<name> is <kind>, led by <leader>, <prof>.",
+    "<name> <is> <kind>, led by <leader>, <aprof>.",
     "<leader>, <aprof>, leads <name>, <kind>.",
     "<name>, <kind>, answers to <leader>, <aprof>.",
 ]
 OPENINGS_ES = [
-    "<name> es <kind> que dirige <leader>, <prof>.",
+    "<name> <is> <kind> que dirige <leader>, <prof>.",
     "<leader>, <prof>, dirige <name>, <kind>.",
     "<name>, <kind>, responde ante <leader>, <prof>.",
 ]
 STRENGTH_EN = {
-    1: ["It hardly counts in the settlement.", "Its weight in the settlement is slight."],
-    2: ["It has little weight, though some listen to it.", "It is small, but it is not ignored."],
-    3: ["It counts for something in the settlement.",
-        "Anyone who wants to be heard here takes its opinion into account."],
-    4: ["Little is decided here without hearing it.",
-        "It is one of the strongest voices in the settlement."],
-    5: ["Nothing of weight is decided here against its will.",
-        "For now, no voice in the settlement is louder than its own."],
-}  # fmt: skip
+    1: [
+        "It hardly counts in the settlement.",
+        "Its weight in the settlement is slight.",
+        "Few outside its own walls give it a thought.",
+        "It is the smallest of the voices here.",
+    ],
+    2: [
+        "It has little weight, though some listen to it.",
+        "It is small, but it is not ignored.",
+        "It is heard now and then, and seldom obeyed.",
+        "Few fear it, and a few rely on it.",
+    ],
+    3: [
+        "It counts for something in the settlement.",
+        "Anyone who wants to be heard here takes its opinion into account.",
+        "It is neither the loudest voice nor the quietest.",
+        "It has enough weight to tip a close decision.",
+    ],
+    4: [
+        "Little is decided here without hearing it.",
+        "It is one of the strongest voices in the settlement.",
+        "It can make itself obeyed in most of the streets.",
+        "Few dare to cross it openly.",
+    ],
+    5: [
+        "Nothing of weight is decided here against its will.",
+        "For now, no voice in the settlement is louder than its own.",
+        "Everyone here has to reckon with it sooner or later.",
+        "It has the last word on most things that matter.",
+    ],
+}
 STRENGTH_ES = {
-    1: ["Apenas cuenta en el lugar.", "Su peso en el lugar es escaso."],
-    2: ["Tiene poco peso, aunque hay quien le hace caso.", "Es pequeña, pero no pasa inadvertida."],
-    3: ["Cuenta para algo en el lugar.",
-        "Quien quiere hacerse oír aquí suele tener en cuenta su opinión."],
-    4: ["Aquí se decide poco sin escuchar su opinión.", "Es una de las voces más fuertes del lugar."],
-    5: ["Nada importante se decide aquí contra su voluntad.",
-        "Por ahora, ninguna voz del lugar suena más fuerte que la suya."],
-}  # fmt: skip
+    1: [
+        "Apenas cuenta en el lugar.",
+        "Su peso en el lugar es escaso.",
+        "Pocos fuera de sus puertas piensan en {él|ella}.",
+        "Es la voz más pequeña del lugar.",
+    ],
+    2: [
+        "Tiene poco peso, aunque hay quien le hace caso.",
+        "Es {pequeño|pequeña}, pero no pasa {inadvertido|inadvertida}.",
+        "Se {lo|la} oye de vez en cuando y pocas veces se {lo|la} obedece.",
+        "Pocos {lo|la} temen, y unos cuantos cuentan con {él|ella}.",
+    ],
+    3: [
+        "Cuenta para algo en el lugar.",
+        "Quien quiere hacerse oír aquí suele tener en cuenta su opinión.",
+        "No es la voz más fuerte ni la más débil.",
+        "Pesa lo bastante para inclinar una decisión reñida.",
+    ],
+    4: [
+        "Aquí se decide poco sin escuchar su opinión.",
+        "Es una de las voces más fuertes del lugar.",
+        "Logra que se {lo|la} obedezca en casi todas las calles.",
+        "Pocos se atreven a plantarle cara.",
+    ],
+    5: [
+        "Nada importante se decide aquí contra su voluntad.",
+        "Por ahora, ninguna voz del lugar suena más fuerte que la suya.",
+        "Todo el mundo tiene que contar con {él|ella} tarde o temprano.",
+        "Tiene la última palabra en casi todo lo que importa.",
+    ],
+}
 GOAL_EN = [
     "It wants to <goal>.",
     "Its declared aim is to <goal>.",
@@ -92,7 +139,9 @@ GOAL_ES = [
     "Por ahora trabaja para <goal>.",
 ]
 MEMBERS_EN = ["Among its people are <list>.", "It counts <list> among its members."]
+MEMBERS_ONE_EN = ["<list> is one of its people.", "It counts <list> among its members."]
 MEMBERS_ES = ["Entre los suyos están <list>.", "Cuenta con <list> entre sus miembros."]
+MEMBERS_ONE_ES = ["Entre los suyos está <list>.", "Cuenta con <list> entre sus miembros."]
 # the order of the parts, so that neighbours differ in shape
 ORDERS = [
     ("strength", "goal", "members"),
@@ -124,14 +173,46 @@ def _prof(person: Person, language: Language) -> str:
     return person.profession.get(language)
 
 
-def faction_paragraph(s: Settlement, faction: Faction, index: int, language: Language) -> str:
-    """The paragraph of a public faction (``index`` is its position among the public ones)."""
+def _least_used(phrases: list[str], start: int, used: Counter[str] | None) -> str:
+    """The phrase told least so far (the first from ``start`` on among equals), noted as used."""
+    n = len(phrases)
+    order = [phrases[(start + k) % n] for k in range(n)]
+    best = min(order, key=lambda p: used[p] if used is not None else 0)
+    if used is not None:
+        used[best] += 1
+    return best
+
+
+def _be(faction: Faction, language: Language) -> str:
+    """The verb "to be" for the name: plural when the Spanish name is ("Los Nueve Martillos")."""
+    plural = faction.name.es.split()[0] in ("Los", "Las")
+    if language is Language.ES:
+        return "son" if plural else "es"
+    return "are" if plural else "is"
+
+
+def _gender(faction: Faction) -> str:
+    """The grammatical gender of a faction in Spanish, from the article of its kind."""
+    return "m" if KIND_PHRASE[Language.ES][faction.kind].startswith("un ") else "f"
+
+
+def faction_paragraph(
+    s: Settlement,
+    faction: Faction,
+    index: int,
+    language: Language,
+    used: Counter[str] | None = None,
+) -> str:
+    """The paragraph of a public faction (``index`` is its position among the public ones).
+
+    ``used`` counts the phrases of the strength already told, so that neighbours differ."""
     en = language is Language.EN
     people = _people(s)
     leader = people[faction.leader]
     prof = _prof(leader, language)
     slots = {
         "name": faction.name.get(language),
+        "is": _be(faction, language),
         "kind": KIND_PHRASE[language][faction.kind],
         "leader": leader.name,
         "prof": prof,
@@ -149,13 +230,21 @@ def faction_paragraph(s: Settlement, faction: Faction, index: int, language: Lan
     goals = GOAL_EN if en else GOAL_ES
     members = [people[m].name for m in faction.members]
     told = {
-        "strength": strengths[(index + faction.influence) % len(strengths)],
+        "strength": agree(
+            _least_used(strengths, index + faction.influence, used), _gender(faction)
+        ),
         "goal": fill(goals[(index + 1) % len(goals)]),
         "members": "",
     }
     if members:
         joined = join_en(members) if en else join_es(members)
-        template = (MEMBERS_EN if en else MEMBERS_ES)[index % 2]
+        one = len(members) == 1
+        templates = (
+            (MEMBERS_ONE_EN if one else MEMBERS_EN)
+            if en
+            else (MEMBERS_ONE_ES if one else MEMBERS_ES)
+        )
+        template = templates[index % 2]
         told["members"] = template.replace("<list>", joined)
     parts = [fill(openings[index % 3])]
     parts += [told[k] for k in ORDERS[(index + index // 3) % len(ORDERS)] if told[k]]
@@ -197,7 +286,10 @@ def bonds_paragraph(s: Settlement, language: Language) -> str:
 
 def factions_section(s: Settlement, language: Language) -> str:
     """Heading and one paragraph per public faction, then the known bonds of the people."""
-    paragraphs = [faction_paragraph(s, f, i, language) for i, f in enumerate(public_factions(s))]
+    used: Counter[str] = Counter()
+    paragraphs = [
+        faction_paragraph(s, f, i, language, used) for i, f in enumerate(public_factions(s))
+    ]
     bonds = bonds_paragraph(s, language)
     if bonds:
         paragraphs.append(bonds)
@@ -222,7 +314,7 @@ def factions_master(s: Settlement, language: Language) -> str:
         if f.public:
             line = (
                 f"- {f.name.get(language)}: "
-                + (f"goes about it by {method}" if en else f"lo intenta {method}")
+                + (f"works by {method}" if en else f"actúa {method}")
                 + "."
                 + (f" Influence {f.influence} of 5." if en else f" Influencia {f.influence} de 5.")
             )
