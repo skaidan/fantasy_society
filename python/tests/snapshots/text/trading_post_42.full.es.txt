@@ -44,6 +44,15 @@ PASO 3: LUGARES DE INTERÉS
     - Lugar de culto
     - Templo
 
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - El Mojón Temprano (Guías)
+      Una campana cuelga junto a la puerta y se toca una vez en cada partida, a cualquier hora.
+      Se guarda un registro de cada viaje, y la última página de cada entrada lleva una sola palabra elegida por el viajero al volver.
+    - La Semilla Luminosa (Lugar de culto)
+      Una sola vela arde en un nicho, protegida del viento por una caperuza de barro ennegrecida de hollín.
+      Los viajeros creen que una moneda dejada aquí los trae de vuelta sanos, y cada año se vacía una bolsita para pagar el mantenimiento del lugar.
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   afluencia de visitantes: -1
@@ -74,5 +83,10 @@ ESTABLECIMIENTOS:
 Tiendas: carnicero, alquimista, joyero, artesano del cuero, herrero, sastre
 Servicios: guías, establos
 Lugares de culto: lugar de culto, templo
+
+LUGARES DESTACADOS:
+Una casa de guías lleva el nombre de El Mojón Temprano. Una campana cuelga junto a la puerta y se toca una vez en cada partida, a cualquier hora. Se guarda un registro de cada viaje, y la última página de cada entrada lleva una sola palabra elegida por el viajero al volver.
+
+Otro nombre conocido es La Semilla Luminosa, un lugar de culto. Una sola vela arde en un nicho, protegida del viento por una caperuza de barro ennegrecida de hollín. Los viajeros creen que una moneda dejada aquí los trae de vuelta sanos, y cada año se vacía una bolsita para pagar el mantenimiento del lugar.
 
 ==========================================================================================

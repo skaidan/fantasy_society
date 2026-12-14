@@ -71,6 +71,40 @@
     "crime": 2
   },
   "districts": [],
+  "notable_places": [
+    {
+      "kind": "Tailor",
+      "group": "shop",
+      "name": {
+        "en": "The Proud Spindle",
+        "es": "El Huso Orgulloso"
+      },
+      "trait": {
+        "en": "The maker will not take a commission without first being told who it is for and what they are like.",
+        "es": "El artesano no acepta un encargo sin que antes le digan para quién es y cómo es esa persona."
+      },
+      "story": {
+        "en": "An old bench in the corner is said to have been carved by the maker's grandmother, and nobody has ever dared to lean on it.",
+        "es": "Se dice que un viejo banco del rincón lo talló la abuela del artesano, y nadie se ha atrevido nunca a apoyarse en él."
+      }
+    },
+    {
+      "kind": "Altar",
+      "group": "worship",
+      "name": {
+        "en": "Altar of the Three Bells",
+        "es": "Altar de las Tres Campanas"
+      },
+      "trait": {
+        "en": "Coins are pressed into the cracks of the base, and the oldest are so worn their faces cannot be told.",
+        "es": "Las monedas se hunden en las grietas de la base, y las más viejas están tan gastadas que no se distingue su cara."
+      },
+      "story": {
+        "en": "A promise whispered here is said to be kept more often than a promise written down.",
+        "es": "Se dice que una promesa susurrada aquí se cumple con más frecuencia que una escrita."
+      }
+    }
+  ],
   "details": {
     "adversities": [
       "Incursion - External attack (Moderate)"
@@ -78,7 +112,7 @@
     "adversities_count": 1
   },
   "lore": {
-    "en": "Village: Ildrenwood\n\nLOCATION: Forest - Woodland resources\nAGE: Recent\nSPECIALTY: Crafting - Artisan goods\n\nThis tiny village lives mostly from crafts and produces artisan goods.\nThe community is diverse and brings together many different backgrounds. Houses stand far apart from one another.\nMost people live in destitution. The villagers are hostile and suspicious of outsiders.\n\nThe village has suffered 1 adversity: a moderate incursion, an external attack.\n\nCOMMUNITY:\n- Visitor Flow: Very Low - Remote isolation\n- Leadership: Charismatic leader\n- Law Enforcement: Local watch\n- Crime Rate: Low - Infrequent crime\n- Population Wealth: Impoverished\n- Community Attitude: Hostile - Suspicious of outsiders\n\nESTABLISHMENTS:\nShops: Healer, Tailor\nServices: Miller\nWorship: Altar",
-    "es": "Pueblo: Ildrenwood\n\nUBICACIÓN: Bosque - Recursos forestales\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Artesanía - Productos artesanales\n\nEste pueblo, de tamaño diminuto, vive sobre todo de la artesanía y elabora productos artesanales.\nLa comunidad es diversa y reúne orígenes muy variados. Las casas quedan muy separadas unas de otras.\nLa mayoría vive en la miseria. Sus gentes son hostiles y desconfían de los forasteros.\n\nEl pueblo ha sufrido 1 adversidad: una incursión, un ataque externo, de gravedad moderada.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Muy baja - Aislamiento remoto\n- Liderazgo: Líder carismático\n- Fuerzas del orden: Vigilancia local\n- Delincuencia: Baja - Delincuencia infrecuente\n- Riqueza de la población: Empobrecida\n- Actitud de la comunidad: Hostil - Desconfía de los forasteros\n\nESTABLECIMIENTOS:\nTiendas: curandero, sastre\nServicios: molinero\nLugares de culto: altar"
+    "en": "Village: Ildrenwood\n\nLOCATION: Forest - Woodland resources\nAGE: Recent\nSPECIALTY: Crafting - Artisan goods\n\nThis tiny village lives mostly from crafts and produces artisan goods.\nThe community is diverse and brings together many different backgrounds. Houses stand far apart from one another.\nMost people live in destitution. The villagers are hostile and suspicious of outsiders.\n\nThe village has suffered 1 adversity: a moderate incursion, an external attack.\n\nCOMMUNITY:\n- Visitor Flow: Very Low - Remote isolation\n- Leadership: Charismatic leader\n- Law Enforcement: Local watch\n- Crime Rate: Low - Infrequent crime\n- Population Wealth: Impoverished\n- Community Attitude: Hostile - Suspicious of outsiders\n\nESTABLISHMENTS:\nShops: Healer, Tailor\nServices: Miller\nWorship: Altar\n\nNOTABLE PLACES:\nA tailor's shop goes by the name of The Proud Spindle. The maker will not take a commission without first being told who it is for and what they are like. An old bench in the corner is said to have been carved by the maker's grandmother, and nobody has ever dared to lean on it.\n\nThen there is the Altar of the Three Bells. Coins are pressed into the cracks of the base, and the oldest are so worn their faces cannot be told. A promise whispered here is said to be kept more often than a promise written down.",
+    "es": "Pueblo: Ildrenwood\n\nUBICACIÓN: Bosque - Recursos forestales\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Artesanía - Productos artesanales\n\nEste pueblo, de tamaño diminuto, vive sobre todo de la artesanía y elabora productos artesanales.\nLa comunidad es diversa y reúne orígenes muy variados. Las casas quedan muy separadas unas de otras.\nLa mayoría vive en la miseria. Sus gentes son hostiles y desconfían de los forasteros.\n\nEl pueblo ha sufrido 1 adversidad: una incursión, un ataque externo, de gravedad moderada.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Muy baja - Aislamiento remoto\n- Liderazgo: Líder carismático\n- Fuerzas del orden: Vigilancia local\n- Delincuencia: Baja - Delincuencia infrecuente\n- Riqueza de la población: Empobrecida\n- Actitud de la comunidad: Hostil - Desconfía de los forasteros\n\nESTABLECIMIENTOS:\nTiendas: curandero, sastre\nServicios: molinero\nLugares de culto: altar\n\nLUGARES DESTACADOS:\nUna sastrería lleva el nombre de El Huso Orgulloso. El artesano no acepta un encargo sin que antes le digan para quién es y cómo es esa persona. Se dice que un viejo banco del rincón lo talló la abuela del artesano, y nadie se ha atrevido nunca a apoyarse en él.\n\nOtro lugar conocido es el Altar de las Tres Campanas. Las monedas se hunden en las grietas de la base, y las más viejas están tan gastadas que no se distingue su cara. Se dice que una promesa susurrada aquí se cumple con más frecuencia que una escrita."
   }
 }

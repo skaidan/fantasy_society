@@ -45,6 +45,18 @@ STEP 3: ESTABLISHMENTS
     - Altar
     - Sacred Site
 
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Honest Chain (Blacksmith)
+      Every blade leaves the forge with a tiny mark hidden near the hilt, and the smith will not say what it means.
+      A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.
+    - The Dusty Compass (Guides)
+      A small shrine to lost travellers sits on the counter: a lamp, a cup and a folded scrap of cloth.
+      The firm began when a pair of strangers disagreed over a route so politely that they ended up taking both, in turns.
+    - Altar of the Two Bells (Altar)
+      Fresh flowers appear every morning, and everyone is certain somebody else is leaving them.
+      A man who moved it three times found the stone back in place each spring, and eventually built a fence around it.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Fairden
@@ -69,5 +81,12 @@ ESTABLISHMENTS:
 Shops: Tailor, Bank, Tavern, Alchemist, Baker, Scribe, Potter
 Services: Blacksmith, Stables, Guides
 Worship: Altar, Sacred Site
+
+NOTABLE PLACES:
+Visitors will hear of The Honest Chain, a smithy. Every blade leaves the forge with a tiny mark hidden near the hilt, and the smith will not say what it means. A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.
+
+A guides' lodge goes by the name of The Dusty Compass. A small shrine to lost travellers sits on the counter: a lamp, a cup and a folded scrap of cloth. The firm began when a pair of strangers disagreed over a route so politely that they ended up taking both, in turns.
+
+Then there is the Altar of the Two Bells. Fresh flowers appear every morning, and everyone is certain somebody else is leaving them. A man who moved it three times found the stone back in place each spring, and eventually built a fence around it.
 
 ==========================================================================================

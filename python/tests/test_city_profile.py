@@ -331,7 +331,16 @@ def test_a_location_that_already_fits_is_kept():
 # -- reproducibility -----------------------------------------------------------
 
 EMPTY_LABEL = r"^(Shops|Services|Worship|Tiendas|Servicios|Lugares de culto):\s*$"
-CONSTRAINED = {"name", "location", "worship_places", "services", "shops", "districts", "lore"}
+CONSTRAINED = {
+    "name",
+    "location",
+    "worship_places",
+    "services",
+    "shops",
+    "districts",
+    "notable_places",
+    "lore",
+}
 
 
 @pytest.mark.parametrize("stype", list(SettlementType))

@@ -79,6 +79,24 @@ STEP 3: ESTABLISHMENTS
     - Grand Temple
     - Monuments
 
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Patient Inkwell (Scribe)
+      Every surface is covered in sheets of paper held down by stones, and the scribe can find any of them without looking up.
+      A stranger paid to have a blank page sealed and kept, and asked that it be handed over only to a person who could say what was written on it.
+    - The Steady Willow (Herbalist)
+      Patients wait on a bench carved with the names of the ailments the house has cured, and a few are crossed out.
+      A traveling doctor who sneered at the herbs stayed a week, left with a cough cured, and has been writing letters of apology ever since.
+    - The Careful Spindle (Weaver)
+      Half-finished work covers the benches, and every piece wears a tag with the name of the person who asked for it.
+      A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.
+    - The Curious Moth (Mages Guild)
+      Questions are answered with a question, and the master of the house keeps a tally of how many were truly useful.
+      A feud with a neighbouring house of the trade ended when both sides discovered they had been writing the same book in secret.
+    - Temple of the Faithful Door (Great Temple)
+      An old tapestry covers one wall, so faded that the faithful tell three different versions of what it shows.
+      A stranger once gave the temple a heavy book in a language nobody reads, and each priest takes a turn guessing what it says.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 City: Fernminster
@@ -115,5 +133,16 @@ ESTABLISHMENTS:
 Shops: Carpenter, Scribe, Library, Jeweler, Butcher, Blacksmith, Potter, Alchemist, Baker, Mason, Herbalist, Tinker, Weaver, Leatherworker, Bank, Tailor, Inn, Armor Smith, Tavern, Stables
 Services: Guides, Stables, Blacksmith, Mages Guild, Guard Hire, Caravan Master, Healers, Banking
 Worship: Cathedral, Great Temple, Altars, Shrines, Sacred Sites
+
+NOTABLE PLACES:
+The Patient Inkwell is a scribe's office. Every surface is covered in sheets of paper held down by stones, and the scribe can find any of them without looking up. A stranger paid to have a blank page sealed and kept, and asked that it be handed over only to a person who could say what was written on it.
+
+Visitors will hear of The Steady Willow, an herbalist's shop. Patients wait on a bench carved with the names of the ailments the house has cured, and a few are crossed out. A traveling doctor who sneered at the herbs stayed a week, left with a cough cured, and has been writing letters of apology ever since.
+
+A weaver's workshop goes by the name of The Careful Spindle. Half-finished work covers the benches, and every piece wears a tag with the name of the person who asked for it. A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.
+
+Then there is The Curious Moth, a mages' guildhall. Questions are answered with a question, and the master of the house keeps a tally of how many were truly useful. A feud with a neighbouring house of the trade ended when both sides discovered they had been writing the same book in secret.
+
+The Temple of the Faithful Door deserves a mention. An old tapestry covers one wall, so faded that the faithful tell three different versions of what it shows. A stranger once gave the temple a heavy book in a language nobody reads, and each priest takes a turn guessing what it says.
 
 ==========================================================================================

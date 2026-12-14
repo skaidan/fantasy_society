@@ -1,5 +1,6 @@
 """Generate a Villa settlement - hybrid between Trading Post and Village."""
 
+from ..i18n import Language
 from ..models import SettlementType
 from ..tables import (
     COMMON_CRIME_RATE,
@@ -122,7 +123,7 @@ This {str(self.settlement.size).lower()} villa combines commerce and community. 
 ESTABLISHMENTS:
 Shops: {self._names(self.settlement.shops)}
 Services: {self._names(self.settlement.services)}
-Worship: {self._names(self.settlement.worship_places)}
+Worship: {self._names(self.settlement.worship_places)}{self._places_end(Language.EN)}
         """.strip()
         return lore
 
@@ -150,4 +151,4 @@ Esta villa, de tamaño {self._es_prose(s.size, "size")}, combina comercio y comu
 ESTABLECIMIENTOS:
 Tiendas: {self._names_es(self._es_items(s.shops, "shop"))}
 Servicios: {self._names_es(self._es_items(s.services, "service"))}
-Lugares de culto: {self._names_es(self._es_items(s.worship_places, "worship"))}""".strip()
+Lugares de culto: {self._names_es(self._es_items(s.worship_places, "worship"))}{self._places_end(Language.ES)}""".strip()
