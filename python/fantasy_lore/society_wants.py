@@ -159,12 +159,18 @@ ROLE_MOTIVATIONS: dict[str, list[tuple[str, str]]] = {
             "cerrar un trato que nadie más pudiera igualar",
         ),
         ("clear the last of a very old credit", "saldar el último resto de un crédito muy antiguo"),
-        ("open a second counter", "abrir un segundo mostrador"),
         (
-            "win the trust of the hardest buyer around",
-            "ganarse la confianza del comprador más duro de la región",
+            "see the business grow beyond a single house",
+            "ver crecer el negocio más allá de una sola casa",
         ),
-        ("be rid of the goods that never sell", "librarse de esa mercancía que nunca se vende"),
+        (
+            "win the trust of the hardest client around",
+            "ganarse la confianza del cliente más duro de la región",
+        ),
+        (
+            "settle the one account that has stayed open for years",
+            "cerrar la única cuenta que lleva años abierta",
+        ),
     ],
     "healer": [
         (
@@ -412,19 +418,22 @@ ROLE_SECRETS: dict[str, list[tuple[str, str]]] = {
         ),
     ],
     "trader": [
-        ("sells some goods under false labels", "vende algunos géneros con etiquetas falsas"),
+        (
+            "quietly overcharges whoever never checks",
+            "cobra de más, sin hacer ruido, a quien nunca comprueba",
+        ),
         ("has a partner whom nobody knows about", "tiene un socio del que nadie sabe nada"),
         (
             "holds a debt that could ruin somebody respected",
             "posee una deuda capaz de arruinar a alguien respetado",
         ),
         (
-            "once cheated a buyer and has been repaying it in secret",
-            "estafó una vez a un comprador y se lo devuelve en secreto",
+            "once cheated a client and has been repaying it in secret",
+            "estafó una vez a un cliente y se lo devuelve en secreto",
         ),
         (
-            "buys cheaper than {he|she} admits, from sources {he|she} will not name",
-            "compra más barato de lo que admite, a proveedores que no nombra",
+            "has money from a source {he|she} will not name",
+            "tiene dinero de una fuente que no nombra",
         ),
     ],
     "healer": [
