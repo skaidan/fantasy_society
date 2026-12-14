@@ -211,6 +211,7 @@ settlement. Rules:
   [city profile](#city-profiles) is given.
 - `hooks` is a list of `{key, rumour, truth, sources}` (`rumour` and `truth` are `{"en", "es"}`;
   `--players` leaves `truth` out). The `lore` ends with the rumours; the truths are not in it.
+- `society` is `{people, families}`, see [People, families and key characters](#people-families-and-key-characters); `--players` leaves out each person's `secret`.
 - `details` is `null` for trading posts and villas, otherwise an object:
 
 | Type | `details` fields |
@@ -327,6 +328,62 @@ in the JSON.
   services and worship (in the fortification, after its services and before the overview), with
   one paragraph per place separated by blank lines; the full report lists them in its data part.
   The library of kinds of places (`fantasy-lore lore`) is unchanged.
+
+### People, families and key characters
+
+`Settlement.society` (step 1 of the society) holds `people`, the key characters, and `families`,
+the households they belong to. Nothing else of the society exists yet (no factions, relations,
+census or rumours about people). Both are in the JSON.
+
+- `Person`: `id` (readable and stable, `"soren-belcast"`), `name`, `gender` (`"f"` or `"m"`),
+  `age`, `family` (id), `profession`, `role`, `trait`, `motivation` and `secret` (all
+  `LocalizedText`), `district` (an index into `Settlement.districts`, never a name, because two
+  districts can share one) and `place` (index into `notable_places` when the person runs one).
+- `role`: `ruler`, `councillor` (a council has 3 to 5), `informal_leader` (no title, but the one
+  people listen to), `law`, `officer` (a fortification: an officer under the commander), `worship`
+  and `keeper` (exactly one owner or keeper per notable place; the worship leader is the keeper
+  of the worship place when there is one). Nobody holds two of these roles.
+- `Family`: `id`, `surname`, `standing` (`noble`, `merchant`, `craft`, `common`, `poor`), `head`
+  (a person id), `members` (1 to 6 listed, each with `name`, `gender`, `age`, `kinship` to the head
+  and `person`, the id when the member is a key character), `district` and `note` (why the head
+  lives alone, when so). Other relatives exist only as data and are never given a paragraph.
+- **Own random stream.** `derived_rng(seed, "society")`, after the notable places and the hooks
+  and before the lore, which draws no dice. No other field moves: a test compares 6 types x 200
+  seeds, with and without each profile, against a run without the society.
+- **Who.** `society_roles.py` has an explicit table for every label of the leadership,
+  government and commander tables, of the law enforcement tables ("None" has nobody), of the
+  worship places and of every kind of notable place; a test checks them against `tables.py` and
+  `places.ENTRIES`. Each rule gives the professions (both genders, in both languages), the
+  standings, the ages and the role pools of text.
+- **Homes.** A family lives in one district, chosen by the standing (nobles in rich or
+  administrative districts, the poor in poor ones). Nobody lives in a district with 0 inhabitants
+  and, with a profile, the listed people never outnumber the inhabitants of the district nor of
+  the map; a very small map leaves the last keepers out, never the ruler.
+- **Names** (`society_names.py`): invented, the same in both languages, 131 feminine, 127
+  masculine and 200 surnames (a test checks the size, the shape, that none repeats or hides a
+  rejected word and that none comes from known fiction). A full name never repeats in a
+  settlement and a given name only once the pool is spent.
+- **Text** (`society_traits.py`, `society_wants.py`): 61 traits, 40 motivations and 39 secrets,
+  and 6 role pools (ruler, guard, priest, trader, healer, soldier) of each. They are written to
+  fit in any combination and say nothing about the household, so they cannot contradict the
+  data. A Spanish text has gender marks (`{solo|sola}`) that `society.agree` resolves; a test
+  renders every pair for both genders. A text never repeats in a settlement while the pool has
+  more.
+- **Stories of the places.** The Spanish of `places_text.py` says "quien lleva la posada"
+  instead of a noun with a gender, so any keeper fits. What a story implies about the household
+  ("the owners still lay the table", "the innkeeper's children") is a constraint in
+  `society_constraints.py` (`together`: two or more members; `children`: at least one child), and
+  a test makes every text with a word of family either constrained or listed as about somebody
+  else. The key characters are also kept true to the rumours of their settlement
+  (`society._adapt_to_hooks`): the ruler of a `leader_family` has an adult heir, the ruler of a
+  `leader_crown` has no public habits, and whoever reads for a living is never illiterate.
+- **The lore** has a PEOPLE / GENTE section after NOTABLE PLACES and before RUMOURS, with one
+  paragraph per key character (name, age, role, trait, motivation, family and household) in
+  constructions that rotate with the position. Secrets are never in `lore` nor in the full
+  report: `hooks.lore_text` renders them under SECRETS / SECRETOS at the end of FOR THE GAME
+  MASTER, by name, and `--players` drops them from every format, the JSON included (the
+  `secret` of each person, like the `truth` of each hook). The full report lists the people and
+  the families in its data part.
 
 ### Rumours and adventure hooks
 

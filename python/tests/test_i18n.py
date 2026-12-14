@@ -39,6 +39,8 @@ SHARED_WORDS = {
     "villa", "vital",
     # cognates that the hooks use
     "cargo", "cruel", "decide", "inspector", "legal", "protector", "real", "triple",
+    # cognates that the people use ("son" is a child in English and the verb "to be" in Spanish)
+    "son", "oligarca", "final", "paces", "general", "come", "mayor",
 }  # fmt: skip
 ENGLISH_STOPWORDS = {
     "the", "and", "of", "with", "is", "are", "for", "from", "its", "this", "that", "under",
@@ -166,14 +168,25 @@ def test_no_missing_translation_in_generated_output(
     assert not missing, sorted(set(missing))
 
 
+def _without_names(s: Settlement, text: str) -> str:
+    """Without the name of the settlement and the invented names of its people (the same in
+    both languages by design)."""
+    text = text.replace(s.name, "")
+    names = {m.name for f in s.society.families for m in f.members}
+    names |= {f.surname for f in s.society.families}
+    for name in sorted(names, key=len, reverse=True):
+        text = text.replace(name, "")
+    return text
+
+
 def test_spanish_lore_has_no_leftover_english(settlements: list[Settlement]) -> None:
     for s in settlements:
         for text in (s.lore.es, settlement_full(s, Language.ES)):
             # the name is the same in both languages by design, and may hold English words
-            words = _tokens(text.replace(s.name, ""))
+            words = _tokens(_without_names(s, text))
             assert not words & ENGLISH_STOPWORDS, (s.name, s.seed, words & ENGLISH_STOPWORDS)
             # words that read the same in both languages must be known cognates
-            same = _tokens(s.lore.en.replace(s.name, "")) & words - SHARED_WORDS
+            same = _tokens(_without_names(s, s.lore.en)) & words - SHARED_WORDS
             assert not same, (s.settlement_type.name, s.seed, same)
 
 

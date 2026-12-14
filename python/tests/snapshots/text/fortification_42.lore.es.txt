@@ -20,9 +20,24 @@ SERVICIOS Y COMODIDADES:
 La guarnición cubre sus necesidades básicas con el armero, el herrero, el curandero, el intendente y la taberna. El comercio dentro de sus muros corre a cargo del forjador de armas. Para el consuelo espiritual de la tropa hay una capilla y un santuario.
 
 LUGARES DESTACADOS:
-Cualquier visitante oirá hablar de La Llama Roja, un taller de armero. El herrero cobra el hierro por peso y las reparaciones por silencio, y hace descuento a quien no se queja. Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.
+Cualquier visitante oirá hablar de La Llama Roja, un taller de armero. Quien lleva la forja cobra el hierro por peso y las reparaciones por silencio, y hace descuento a quien no se queja. Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.
 
-Una casa de curandero lleva el nombre de La Paloma Serena. La encargada se lava las dos manos en un cuenco de vinagre antes de pronunciar una sola palabra. La aprendiz de la encargada mezcló una vez dos remedios por error y curó una tos que duraba una década, y se le prohibió repetirlo.
+Una casa de curandero lleva el nombre de La Paloma Serena. Quien atiende la casa se lava las dos manos en un cuenco de vinagre antes de pronunciar una sola palabra. La aprendiz de quien atiende la casa mezcló una vez dos remedios por error y curó una tos que duraba una década, y se le prohibió repetirlo.
+
+GENTE:
+Alenne Ardane, de 53 años, forma parte de quienes gobiernan Skarnward como oficial. Quien la conoce nota que habla de sí en tercera persona cuando se enfada. Aspira a lograr que le crean a la primera. Es de la familia Ardane, gente corriente, y comparte casa con su padre.
+
+Zander Talbrek, un hombre de unos treinta y cinco, se sienta entre quienes gobiernan Skarnward como oficial. Los Talbrek, su familia, son gente de oficio. En su casa tiene a su esposo y una hija de 12 años. Lleva atado a una bota un cascabel diminuto para que nadie se sobresalte. Daría lo que fuera por adiestrar a una unidad que no necesite que le repitan las órdenes.
+
+Roderic Radbrake tiene 52 años y comparte el gobierno de Skarnward como oficial. Lo primero que se nota es que suelta refranes que nadie ha oído antes y jura que son antiguos. Nació en la familia Radbrake, gente corriente, y vive con su esposa y un hijo de 9 años. Se ha propuesto dar con alguien que se marchó sin decir por qué.
+
+A los 54 años, Aldis Radbrake sirve como oficial de la guarnición a las órdenes de quienes mandan en Skarnward. Es la esposa de Roderic Radbrake, cabeza de la familia Radbrake. Es alguien que presta cualquier cosa menos la pluma. Quiere recuperar algo que le quitaron hace años.
+
+Nadrine Malvane dirige el culto de Skarnward como capellana. Es una mujer de treinta y pocos. Quien la conoce nota que tiene una cicatriz en la palma y cada vez cuenta una historia distinta. Los Malvane, su familia, son gente corriente. En su casa tiene a su esposo y tres hijos. Lo que más desea es ver reconciliarse a dos viejos amigos.
+
+Leofric Talbrek, de 30 años, es el armero de La Llama Roja. Nunca dice que no, solo «a ese precio, no». Aspira a saldar el último resto de un crédito muy antiguo. Es el esposo de Zander Talbrek, cabeza de la familia Talbrek.
+
+Talbor Malvane, un hombre de treinta y tantos, lleva La Paloma Serena como curandero. Lo primero que se nota es que responde a todo con una historia que acaba hablando de otra cosa. Es el esposo de Nadrine Malvane, cabeza de la familia Malvane. Daría lo que fuera por conseguir una hierba rara que crece muy lejos.
 
 RESUMEN:
 En resumen, esta fortificación de tipo torreón es una instalación militar importante que sobrelleva circunstancias manejables.
@@ -31,6 +46,15 @@ RUMORES:
 1. Los parroquianos de la taberna dicen que el forastero que juega a los dados nunca pierde, y que nunca gana más que una copa.
 2. El fuerte no responde ante nadie cercano, y los soldados empiezan a preguntarse quién les pagará el año que viene.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre):
 1. Es el mensajero de un rescate: los dados son un código, y las copas que gana son recibos de la manutención de un niño secuestrado que está cerca. Algunos de los parroquianos con quienes juega son los captores. Hay que hallar al niño antes de que echen en falta al mensajero.
 2. Quien manda ha dejado de enviar el informe que justifica la financiación del fuerte y falsea las cifras para aparentar una guarnición mayor. Se espera a un inspector. Cabe llenar las filas con hombres contratados para engañarlo, o revelarle la estafa.
+
+SECRETOS:
+- Alenne Ardane (oficial): Arrastra una enfermedad y no se lo cuenta a nadie.
+- Zander Talbrek (oficial): Teme que lo descubran incapaz y consulta cada decisión con un desconocido de confianza.
+- Roderic Radbrake (oficial): Nunca ha leído las leyes antiguas enteras.
+- Aldis Radbrake (oficial de la guarnición): Escribió a casa que todo iba bien cuando no era cierto.
+- Nadrine Malvane (capellana): Se lleva algo pequeño de cada casa que visita.
+- Leofric Talbrek (armero): Se sabe de memoria el mapa de un lugar que nadie ha encontrado.
+- Talbor Malvane (curandero): Tiene una deuda de honor con gente que ya ni la recuerda.

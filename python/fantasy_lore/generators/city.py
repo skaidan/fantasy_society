@@ -152,7 +152,7 @@ MAJOR LANDMARKS:
 ESTABLISHMENTS:
 Shops: {self._names(self.settlement.shops)}
 Services: {self._names(self.settlement.services)}
-Worship: {self._names(self.settlement.worship_places)}{self._places_end(Language.EN)}
+Worship: {self._names(self.settlement.worship_places)}{self._sections_end(Language.EN)}
         """.strip()
         return lore
 
@@ -189,4 +189,4 @@ LUGARES EMBLEMÁTICOS:
 ESTABLECIMIENTOS:
 Tiendas: {self._names_es(self._es_items(s.shops, "shop"))}
 Servicios: {self._names_es(self._es_items(s.services, "service"))}
-Lugares de culto: {self._names_es(self._es_items(s.worship_places, "worship"))}{self._places_end(Language.ES)}""".strip()
+Lugares de culto: {self._names_es(self._es_items(s.worship_places, "worship"))}{self._sections_end(Language.ES)}""".strip()

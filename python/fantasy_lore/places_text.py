@@ -17,7 +17,7 @@ TRAITS["tavern"] = [
     ),
     (
         "The tavern keeper rings a cracked bell once for every stranger who walks in.",
-        "El tabernero toca una campana rajada una vez por cada forastero que entra.",
+        "Quien atiende la taberna toca una campana rajada una vez por cada forastero que entra.",
     ),
     (
         "Nobody drinks standing: a stool is pushed under you before you can order.",
@@ -57,7 +57,7 @@ TRAITS["tavern"] = [
     ),
     (
         "The tavern keeper greets strangers with a question instead of a drink and writes the answer on a slate.",
-        "El tabernero recibe a los forasteros con una pregunta en vez de una bebida y anota la respuesta en una pizarra.",
+        "Quien atiende la taberna recibe a los forasteros con una pregunta en vez de una bebida y anota la respuesta en una pizarra.",
     ),
 ]
 STORIES["tavern"] = [
@@ -87,7 +87,7 @@ STORIES["tavern"] = [
     ),
     (
         "The tavern keeper's grandmother is said to have talked a bandit out of robbing the place by serving him dinner; he came back every year to eat.",
-        "Se cuenta que la abuela del tabernero disuadió a un bandido de robar el local sirviéndole la cena; él volvió cada año a comer.",
+        "Se cuenta que la abuela de quien atiende la taberna disuadió a un bandido de robar el local sirviéndole la cena; él volvió cada año a comer.",
     ),
     (
         "Under one floorboard lies a purse that belonged to nobody. The owners leave it where it is and say it keeps the luck of the house.",
@@ -114,7 +114,7 @@ STORIES["tavern"] = [
 TRAITS["inn"] = [
     (
         "The innkeeper never rents the room at the end of the corridor, and charges double to anyone who asks why.",
-        "La posadera nunca alquila la habitación del fondo del pasillo, y cobra el doble a quien pregunta por qué.",
+        "Quien lleva la posada nunca alquila la habitación del fondo del pasillo, y cobra el doble a quien pregunta por qué.",
     ),
     (
         "Every guest finds a candle and a pinch of salt on the pillow, and the house insists they be left untouched until morning.",
@@ -126,11 +126,11 @@ TRAITS["inn"] = [
     ),
     (
         "Boots are left at the door in a long row, and the innkeeper knows whose is whose without looking.",
-        "Las botas se dejan en la puerta en una larga hilera, y la posadera sabe de quién es cada par sin mirar.",
+        "Las botas se dejan en la puerta en una larga hilera, y quien lleva la posada sabe de quién es cada par sin mirar.",
     ),
     (
         "A lamp burns in the window all night, and the innkeeper refuses to say who it is for.",
-        "Una lámpara arde toda la noche en la ventana, y la posadera se niega a decir para quién.",
+        "Una lámpara arde toda la noche en la ventana, y quien lleva la posada se niega a decir para quién.",
     ),
     (
         "Beds are priced by how close they sit to the hearth, and the cheapest is under the stairs.",
@@ -154,11 +154,11 @@ TRAITS["inn"] = [
     ),
     (
         "Quiet falls at the stroke of the third hour past dusk, and the innkeeper counts it by tapping a spoon on a jug.",
-        "El silencio llega a la tercera hora tras el anochecer, y la posadera lo marca golpeando una cuchara contra una jarra.",
+        "El silencio llega a la tercera hora tras el anochecer, y quien lleva la posada lo marca golpeando una cuchara contra una jarra.",
     ),
     (
         "The innkeeper keeps a guest book in which the last page is always left blank on purpose.",
-        "La posadera guarda un libro de huéspedes cuya última página siempre se deja en blanco a propósito.",
+        "Quien lleva la posada guarda un libro de huéspedes cuya última página siempre se deja en blanco a propósito.",
     ),
 ]
 STORIES["inn"] = [
@@ -172,7 +172,7 @@ STORIES["inn"] = [
     ),
     (
         "A scholar rented one room for a single night and stayed a winter, paying in lessons for the innkeeper's children.",
-        "Una erudita alquiló una habitación por una sola noche y se quedó todo un invierno, pagando con lecciones para los hijos de la posadera.",
+        "Una erudita alquiló una habitación por una sola noche y se quedó todo un invierno, pagando con lecciones para los hijos de quien lleva la posada.",
     ),
     (
         "The hearthstone came from a ruin the first owner would never name, and guests who sleep close to it often dream of the same long staircase.",
@@ -192,7 +192,7 @@ STORIES["inn"] = [
     ),
     (
         "The innkeeper's family has kept the same ledger for four generations, and in it every guest's name is followed by a single word describing them.",
-        "La familia de la posadera lleva el mismo libro de cuentas desde hace cuatro generaciones, y en él cada nombre de huésped va seguido de una sola palabra que lo describe.",
+        "La familia de quien lleva la posada mantiene el mismo libro de cuentas desde hace cuatro generaciones, y en él cada nombre de huésped va seguido de una sola palabra que lo describe.",
     ),
     (
         "A wedding was held in the common room when a downpour spoiled the feast planned outdoors, and the couple return every year to sleep in the same bed.",
@@ -223,7 +223,7 @@ TRAITS["smith"] = [
     ),
     (
         "The smith works with the shutters open and answers questions only between two strikes.",
-        "El herrero trabaja con las contraventanas abiertas y solo responde entre dos golpes.",
+        "Quien lleva la forja trabaja con las contraventanas abiertas y solo responde entre dos golpes.",
     ),
     (
         "Finished pieces are quenched in a trough that smells faintly of apples.",
@@ -231,7 +231,7 @@ TRAITS["smith"] = [
     ),
     (
         "Every blade leaves the forge with a tiny mark hidden near the hilt, and the smith will not say what it means.",
-        "Cada hoja sale de la forja con una marca diminuta escondida junto a la empuñadura, y el herrero no quiere decir qué significa.",
+        "Cada hoja sale de la forja con una marca diminuta escondida junto a la empuñadura, y quien lleva la forja no quiere decir qué significa.",
     ),
     (
         "An anvil older than the building sits in the yard, and children are dared to lift its rusted chain.",
@@ -239,11 +239,11 @@ TRAITS["smith"] = [
     ),
     (
         "Charcoal is stacked to the rafters, and the smith sorts it by size in a ritual nobody else may help with.",
-        "El carbón se apila hasta las vigas, y el herrero lo clasifica por tamaños en un rito en el que nadie más puede ayudar.",
+        "El carbón se apila hasta las vigas, y quien lleva la forja lo clasifica por tamaños en un rito en el que nadie más puede ayudar.",
     ),
     (
         "The apprentice sweeps the same patch of floor every hour, and the smith insists it is not for cleanliness.",
-        "El aprendiz barre el mismo trozo de suelo cada hora, y el herrero insiste en que no es por limpieza.",
+        "El aprendiz barre el mismo trozo de suelo cada hora, y quien lleva la forja insiste en que no es por limpieza.",
     ),
     (
         "A row of bent nails hangs by the door, each labelled with the name of the mistake that made it.",
@@ -255,11 +255,11 @@ TRAITS["smith"] = [
     ),
     (
         "The smith charges by weight for iron and by silence for repairs, giving a discount to customers who do not complain.",
-        "El herrero cobra el hierro por peso y las reparaciones por silencio, y hace descuento a quien no se queja.",
+        "Quien lleva la forja cobra el hierro por peso y las reparaciones por silencio, y hace descuento a quien no se queja.",
     ),
     (
         "Every tool in the shop hangs from its own carved peg, and a missing one is noticed before the customer is.",
-        "Cada herramienta del taller cuelga de su propia clavija tallada, y el herrero nota si falta una antes que al cliente.",
+        "Cada herramienta del taller cuelga de su propia clavija tallada, y quien lleva la forja nota si falta una antes que al cliente.",
     ),
 ]
 STORIES["smith"] = [
@@ -273,11 +273,11 @@ STORIES["smith"] = [
     ),
     (
         "The smith's grandfather once forged a bell for a hall that never paid, and kept it; it still rings under the rafters when the wind is right.",
-        "El abuelo del herrero forjó una vez una campana para un salón que nunca pagó, y se la quedó; todavía suena bajo las vigas cuando el viento es propicio.",
+        "El abuelo de quien lleva la forja forjó una vez una campana para un salón que nunca pagó, y se la quedó; todavía suena bajo las vigas cuando el viento es propicio.",
     ),
     (
         "A stranger left an unfinished sword on the anvil and promised to return; the smith has oiled it every season since and refuses to touch the blade's edge.",
-        "Un desconocido dejó una espada sin acabar sobre el yunque y prometió volver; el herrero la ha engrasado cada temporada desde entonces y se niega a tocar el filo.",
+        "Un desconocido dejó una espada sin acabar sobre el yunque y prometió volver; quien lleva la forja la ha engrasado cada temporada desde entonces y se niega a tocar el filo.",
     ),
     (
         "The family rule says that no tool is ever sold new: each hammer is lent for a year first, so the owner can learn whether the hand fits the haft.",
@@ -285,7 +285,7 @@ STORIES["smith"] = [
     ),
     (
         "Once, a fire in the next building was stopped when the smith opened the quench trough and let it run through the street.",
-        "Una vez un fuego en el edificio vecino se detuvo cuando el herrero abrió el abrevadero y dejó correr el agua por la calle.",
+        "Una vez un fuego en el edificio vecino se detuvo cuando quien lleva la forja abrió el abrevadero y dejó correr el agua por la calle.",
     ),
     (
         "A set of iron hinges here was made for a door that no longer exists, and the owners keep them oiled in case it is ever found.",
@@ -301,7 +301,7 @@ STORIES["smith"] = [
     ),
     (
         "The smith's family always keeps one finished piece unsold on the wall, saying it belongs to a customer who has not been born yet.",
-        "La familia del herrero guarda siempre una pieza terminada sin vender en la pared, y dice que pertenece a un cliente que todavía no ha nacido.",
+        "La familia de quien lleva la forja guarda siempre una pieza terminada sin vender en la pared, y dice que pertenece a un cliente que todavía no ha nacido.",
     ),
     (
         "A clumsy apprentice once dropped a glowing bar into the water barrel, and the odd grey shine it took is now the forge's trademark.",
@@ -324,7 +324,7 @@ TRAITS["healer"] = [
     ),
     (
         "The keeper washes both hands in a bowl of vinegar before saying a single word.",
-        "La encargada se lava las dos manos en un cuenco de vinagre antes de pronunciar una sola palabra.",
+        "Quien atiende la casa se lava las dos manos en un cuenco de vinagre antes de pronunciar una sola palabra.",
     ),
     (
         "A jar of honey sits on the counter, and every visitor is made to taste a spoonful whether they are ill or not.",
@@ -344,19 +344,19 @@ TRAITS["healer"] = [
     ),
     (
         "A brass scale on the counter weighs everything, even the keeper's tea, down to the last grain.",
-        "Una balanza de latón sobre el mostrador pesa todo, hasta el té de la encargada, hasta el último grano.",
+        "Una balanza de latón sobre el mostrador pesa todo, hasta el té de quien atiende la casa, hasta el último grano.",
     ),
     (
         "The keeper hums while working and stops only when the news is bad.",
-        "La encargada tararea mientras trabaja y solo se detiene cuando las noticias son malas.",
+        "Quien atiende la casa tararea mientras trabaja y solo se detiene cuando las noticias son malas.",
     ),
     (
         "Shelves of unlabelled jars line the walls, and the keeper finds the right one in the dark without hesitation.",
-        "Las paredes están cubiertas de estantes con tarros sin etiqueta, y la encargada encuentra el correcto a oscuras sin dudar.",
+        "Las paredes están cubiertas de estantes con tarros sin etiqueta, y quien atiende la casa encuentra el correcto a oscuras sin dudar.",
     ),
     (
         "No one is turned away at night, but a bell must be rung three times, and the keeper answers only the third.",
-        "Nadie es rechazado de noche, pero hay que tocar la campana tres veces, y la encargada solo responde a la tercera.",
+        "Nadie es rechazado de noche, pero hay que tocar la campana tres veces, y quien atiende la casa solo responde a la tercera.",
     ),
     (
         "A cot always stands ready by the stove, made up with fresh linen that has never been used.",
@@ -370,11 +370,11 @@ STORIES["healer"] = [
     ),
     (
         "A fever once spread through the neighbouring houses, and the keeper is said to have gone door to door for nine nights without sleeping.",
-        "Una fiebre se extendió una vez por las casas vecinas, y se dice que la encargada fue de puerta en puerta durante nueve noches sin dormir.",
+        "Una fiebre se extendió una vez por las casas vecinas, y se dice que quien atiende la casa fue de puerta en puerta durante nueve noches sin dormir.",
     ),
     (
         "The recipe for the house tonic has been copied many times, and every copy fails: the keeper says it needs the hands as well as the herbs.",
-        "La receta del tónico de la casa se ha copiado muchas veces, y todas las copias fallan: la encargada dice que hacen falta las manos además de las hierbas.",
+        "La receta del tónico de la casa se ha copiado muchas veces, y todas las copias fallan: quien atiende la casa dice que hacen falta las manos además de las hierbas.",
     ),
     (
         "A patient once left a sealed letter 'to be opened when I am forgotten,' and it sits unopened in a drawer.",
@@ -382,7 +382,7 @@ STORIES["healer"] = [
     ),
     (
         "The keeper's mother refused to charge anyone who could not walk in, and the custom has become a quiet rule of the house.",
-        "La madre de la encargada se negaba a cobrar a quien no podía entrar por su propio pie, y la costumbre se ha convertido en una regla discreta de la casa.",
+        "La madre de quien atiende la casa se negaba a cobrar a quien no podía entrar por su propio pie, y la costumbre se ha convertido en una regla discreta de la casa.",
     ),
     (
         "A wanderer once paid with a single seed that grew into the tall shrub by the door; its leaves are used in the house's most sought remedy.",
@@ -390,7 +390,7 @@ STORIES["healer"] = [
     ),
     (
         "It is said that the keeper once set a bone so cleanly that the patient, a juggler, went back to work the same evening.",
-        "Se cuenta que la encargada recompuso una vez un hueso con tanta limpieza que el paciente, un malabarista, volvió a trabajar esa misma tarde.",
+        "Se cuenta que quien atiende la casa recompuso una vez un hueso con tanta limpieza que el paciente, un malabarista, volvió a trabajar esa misma tarde.",
     ),
     (
         "A ledger of every illness treated here is kept, but the pages are written in a cipher that only three people ever learned.",
@@ -402,7 +402,7 @@ STORIES["healer"] = [
     ),
     (
         "The keeper's apprentice once mixed two remedies by mistake and cured a cough that had lasted a decade, and was forbidden to repeat it.",
-        "La aprendiz de la encargada mezcló una vez dos remedios por error y curó una tos que duraba una década, y se le prohibió repetirlo.",
+        "La aprendiz de quien atiende la casa mezcló una vez dos remedios por error y curó una tos que duraba una década, y se le prohibió repetirlo.",
     ),
     (
         "A traveling doctor who sneered at the herbs stayed a week, left with a cough cured, and has been writing letters of apology ever since.",
@@ -429,7 +429,7 @@ TRAITS["temple"] = [
     ),
     (
         "The air smells of beeswax and cold stone, and the priest speaks softly even outside the hours of service.",
-        "El aire huele a cera de abeja y a piedra fría, y el sacerdote habla en voz baja incluso fuera de las horas del culto.",
+        "El aire huele a cera de abeja y a piedra fría, y quien oficia habla en voz baja incluso fuera de las horas del culto.",
     ),
     (
         "Candles are lit in rows, one for each person the congregation has promised to remember, and the rows grow longer each year.",
@@ -437,7 +437,7 @@ TRAITS["temple"] = [
     ),
     (
         "A wooden chest by the door takes offerings of any kind, and the priest records each one in a small book.",
-        "Un cofre de madera junto a la puerta recibe ofrendas de cualquier clase, y el sacerdote anota cada una en un librito.",
+        "Un cofre de madera junto a la puerta recibe ofrendas de cualquier clase, y quien oficia anota cada una en un librito.",
     ),
     (
         "The windows are filled with panes of different colours, none matching, mended over the years with whatever glass could be found.",
@@ -445,7 +445,7 @@ TRAITS["temple"] = [
     ),
     (
         "Visitors are asked to say one true thing aloud before entering, and the priest never comments on it.",
-        "Se pide a los visitantes que digan en voz alta una cosa verdadera antes de entrar, y el sacerdote nunca la comenta.",
+        "Se pide a los visitantes que digan en voz alta una cosa verdadera antes de entrar, y quien oficia nunca la comenta.",
     ),
     (
         "A stone bench along the wall is kept free for the weary, and no one is asked why they are there.",
@@ -479,11 +479,11 @@ STORIES["temple"] = [
     ),
     (
         "A lamp here has been kept burning since before the oldest priest was born, and a sacristan's only duty is to trim it.",
-        "Aquí se mantiene una lámpara encendida desde antes de que naciera el sacerdote más anciano, y la única tarea del sacristán es despabilarla.",
+        "Aquí se mantiene una lámpara encendida desde antes de que naciera la persona de más edad que oficia, y la única tarea del sacristán es despabilarla.",
     ),
     (
         "A stranger once gave the temple a heavy book in a language nobody reads, and each priest takes a turn guessing what it says.",
-        "Un desconocido regaló una vez al templo un libro pesado en una lengua que nadie lee, y cada sacerdote prueba por turnos a adivinar qué dice.",
+        "Un desconocido regaló una vez al templo un libro pesado en una lengua que nadie lee, y cada oficiante prueba por turnos a adivinar qué dice.",
     ),
     (
         "A storm tore the roof away one night, and the faithful held the service in the open air; the custom of a yearly outdoor day began that morning.",
@@ -499,7 +499,7 @@ STORIES["temple"] = [
     ),
     (
         "The priest's robe is patched with cloth from every family of the congregation, so that nobody is ever missing from the service.",
-        "La túnica del sacerdote está remendada con tela de todas las familias de la comunidad, para que nadie falte nunca al oficio.",
+        "La túnica de quien oficia está remendada con tela de todas las familias de la comunidad, para que nadie falte nunca al oficio.",
     ),
     (
         "A thief once hid in the rafters overnight and left at dawn, leaving behind everything he had stolen elsewhere; the goods were returned to their owners.",
@@ -612,7 +612,7 @@ STORIES["shrine"] = [
     ),
     (
         "The keeper changes with every generation, chosen not by blood but by whoever is found sitting beside it one dawn.",
-        "El guardián cambia con cada generación, elegido no por la sangre sino por quien se encuentra sentado a su lado un amanecer.",
+        "Cada generación cambia quien cuida el santuario, y no se elige por la sangre sino por quien se encuentra sentado a su lado un amanecer.",
     ),
 ]
 
@@ -673,7 +673,7 @@ STORIES["grove"] = [
     ),
     (
         "Each newborn in the keeper's family has a sapling planted for them, and the grove has never once refused one.",
-        "Por cada recién nacido de la familia del guardián se planta un retoño, y la arboleda no ha rechazado ninguno jamás.",
+        "Por cada recién nacido de la familia de quien cuida la arboleda se planta un retoño, y la arboleda no ha rechazado ninguno jamás.",
     ),
     (
         "Songs sung here are said to be heard again a year later, hummed by someone who never learned them.",
@@ -712,11 +712,11 @@ TRAITS["bank"] = [
     ),
     (
         "Receipts are written in two colours of ink, and the owner is proud of knowing which shade belongs to which year.",
-        "Los recibos se escriben con dos colores de tinta, y el dueño se enorgullece de saber qué tono corresponde a cada año.",
+        "Los recibos se escriben con dos colores de tinta, y quien lleva el banco se enorgullece de saber qué tono corresponde a cada año.",
     ),
     (
         "A single stool is placed before the counter, and it is the owner's quiet way of telling borrowers to sit down.",
-        "Un único taburete se coloca ante el mostrador, y es la manera discreta del dueño de decir a los deudores que se sienten.",
+        "Un único taburete se coloca ante el mostrador, y es la manera discreta de quien lleva el banco de decir a los deudores que se sienten.",
     ),
 ]
 STORIES["bank"] = [
@@ -738,7 +738,7 @@ STORIES["bank"] = [
     ),
     (
         "A forged note was once passed here so skilfully that the owner framed it, and a placard beside it reads 'better than ours'.",
-        "Aquí se coló una vez un pagaré falso con tanta habilidad que el dueño lo enmarcó, y un cartel a su lado dice «mejor que los nuestros».",
+        "Aquí se coló una vez un pagaré falso con tanta habilidad que quien lleva el banco lo enmarcó, y un cartel a su lado dice «mejor que los nuestros».",
     ),
     (
         "It is said that the vault holds a pledge so old that nobody remembers who gave it or what it was meant to secure.",
@@ -750,18 +750,18 @@ STORIES["bank"] = [
     ),
     (
         "A fire once threatened the building, and the owner saved the ledgers first and the furniture after, a choice the neighbours still discuss.",
-        "Un incendio amenazó una vez el edificio, y el dueño salvó primero los libros de cuentas y después los muebles, una decisión que los vecinos aún comentan.",
+        "Un incendio amenazó una vez el edificio, y quien lleva el banco salvó primero los libros de cuentas y después los muebles, una decisión que los vecinos aún comentan.",
     ),
 ]
 
 TRAITS["scribe"] = [
     (
         "Every surface is covered in sheets of paper held down by stones, and the scribe can find any of them without looking up.",
-        "Todas las superficies están cubiertas de hojas sujetas con piedras, y el escriba encuentra cualquiera sin levantar la vista.",
+        "Todas las superficies están cubiertas de hojas sujetas con piedras, y quien lleva el despacho encuentra cualquiera sin levantar la vista.",
     ),
     (
         "The scribe writes with a left hand stained blue to the wrist and refuses to explain why.",
-        "El escriba escribe con la mano izquierda teñida de azul hasta la muñeca y se niega a explicar por qué.",
+        "Quien lleva el despacho escribe con la mano izquierda teñida de azul hasta la muñeca y se niega a explicar por qué.",
     ),
     (
         "A jar of quills, each trimmed differently, stands by the door, and each customer is invited to choose one.",
@@ -773,7 +773,7 @@ TRAITS["scribe"] = [
     ),
     (
         "Letters are read aloud to those who cannot read, and the scribe never repeats what was said once the door has closed.",
-        "Las cartas se leen en voz alta a quien no sabe leer, y el escriba nunca repite lo dicho una vez cerrada la puerta.",
+        "Las cartas se leen en voz alta a quien no sabe leer, y quien lleva el despacho nunca repite lo dicho una vez cerrada la puerta.",
     ),
     (
         "Charges depend on the length of the message and on whether it is good news; bad news costs a little more.",
@@ -803,7 +803,7 @@ STORIES["scribe"] = [
     ),
     (
         "It is said that one shelf holds copies of letters never delivered, and that the scribe keeps them out of stubbornness rather than hope.",
-        "Se dice que un estante guarda copias de cartas nunca entregadas, y que el escriba las conserva por terquedad más que por esperanza.",
+        "Se dice que un estante guarda copias de cartas nunca entregadas, y que quien lleva el despacho las conserva por terquedad más que por esperanza.",
     ),
     (
         "A love letter written here in one language, for a lover who spoke another, was reportedly answered by the post in a third.",
@@ -842,7 +842,7 @@ TRAITS["library"] = [
     ),
     (
         "Books are chained to the shelves in one corner and freely lent in another, and the librarian will not explain the difference.",
-        "En un rincón los libros están encadenados a los estantes y en otro se prestan libremente, y la bibliotecaria no explica la diferencia.",
+        "En un rincón los libros están encadenados a los estantes y en otro se prestan libremente, y quien lleva la biblioteca no explica la diferencia.",
     ),
     (
         "A hand-drawn map of the shelves hangs by the door, and half of it is crossed out and redrawn.",
@@ -894,8 +894,8 @@ STORIES["library"] = [
 
 TRAITS["mage"] = [
     (
-        "Jars of coloured powder line the windowsill, and the master of the house forbids anyone from shaking them.",
-        "Tarros de polvos de colores alinean el alféizar, y el maestro de la casa prohíbe que nadie los agite.",
+        "Jars of coloured powder line the windowsill, and the head of the house forbids anyone from shaking them.",
+        "Tarros de polvos de colores alinean el alféizar, y quien dirige la casa prohíbe que nadie los agite.",
     ),
     (
         "A faint smell of burnt sugar hangs in the air, and the candles burn a slightly different colour each hour.",
@@ -914,16 +914,16 @@ TRAITS["mage"] = [
         "Se pide a los visitantes que dejen los anillos en la puerta, en un plato que nunca se vacía.",
     ),
     (
-        "A stuffed owl in the corner has a slightly different expression every day, and the master of the house says it is a coincidence.",
-        "Una lechuza disecada en el rincón tiene cada día una expresión algo distinta, y el maestro de la casa dice que es casualidad.",
+        "A stuffed owl in the corner has a slightly different expression every day, and the head of the house says it is a coincidence.",
+        "Una lechuza disecada en el rincón tiene cada día una expresión algo distinta, y quien dirige la casa dice que es casualidad.",
     ),
     (
         "A chalk circle is drawn on the floor each morning and scrubbed away each night, and nobody may step inside it.",
         "Cada mañana se traza un círculo de tiza en el suelo y cada noche se borra, y nadie puede pisar dentro.",
     ),
     (
-        "Questions are answered with a question, and the master of the house keeps a tally of how many were truly useful.",
-        "Las preguntas se responden con otra pregunta, y el maestro de la casa lleva la cuenta de cuántas fueron realmente útiles.",
+        "Questions are answered with a question, and the head of the house keeps a tally of how many were truly useful.",
+        "Las preguntas se responden con otra pregunta, y quien dirige la casa lleva la cuenta de cuántas fueron realmente útiles.",
     ),
 ]
 STORIES["mage"] = [
@@ -948,8 +948,8 @@ STORIES["mage"] = [
         "Una enemistad con otra casa del oficio terminó cuando ambas descubrieron que escribían en secreto el mismo libro.",
     ),
     (
-        "The master's predecessor vanished one afternoon, leaving a half-finished spell on the table; it has been added to by each successor and is still unfinished.",
-        "El predecesor del maestro desapareció una tarde dejando un hechizo a medias sobre la mesa; cada sucesor ha añadido algo y sigue inacabado.",
+        "The previous head of the house vanished one afternoon, leaving a half-finished spell on the table; it has been added to by each successor and is still unfinished.",
+        "Quien dirigía la casa antes desapareció una tarde dejando un hechizo a medias sobre la mesa; cada relevo ha añadido algo y sigue inacabado.",
     ),
     (
         "A child's lost tooth was turned into a ring here once, and the ring is still said to bring a particular kind of luck.",
@@ -968,7 +968,7 @@ TRAITS["stables"] = [
     ),
     (
         "The air smells of hay and warm leather, and the ostler hums a different tune to every animal.",
-        "El aire huele a heno y a cuero tibio, y el mozo canturrea una melodía distinta a cada animal.",
+        "El aire huele a heno y a cuero tibio, y quien cuida las cuadras canturrea una melodía distinta a cada animal.",
     ),
     (
         "A battered saddle hangs by the door and is never for sale, however much is offered.",
@@ -976,7 +976,7 @@ TRAITS["stables"] = [
     ),
     (
         "Every animal is groomed before being fed, and the ostler says that anyone who rushes the order will be refused service.",
-        "A cada animal se le cepilla antes de darle de comer, y el mozo dice que a quien altere el orden se le negará el servicio.",
+        "A cada animal se le cepilla antes de darle de comer, y quien cuida las cuadras dice que a quien altere el orden se le negará el servicio.",
     ),
     (
         "A line of horseshoes nailed along the beam records every beast that has died here of old age.",
@@ -992,7 +992,7 @@ TRAITS["stables"] = [
     ),
     (
         "The ostler knows each animal by its footfall alone and calls its name before it comes through the gate.",
-        "El mozo reconoce a cada animal solo por sus pasos y dice su nombre antes de que cruce la puerta.",
+        "Quien cuida las cuadras reconoce a cada animal solo por sus pasos y dice su nombre antes de que cruce la puerta.",
     ),
 ]
 STORIES["stables"] = [
@@ -1026,7 +1026,7 @@ STORIES["stables"] = [
     ),
     (
         "The ostler's family has a rule that no animal is ever sold without being asked how it feels about it, and the buyers have learned to wait for the answer.",
-        "La familia del mozo tiene como norma que ningún animal se vende sin preguntarle qué opina, y los compradores han aprendido a esperar la respuesta.",
+        "La familia de quien cuida las cuadras tiene como norma que ningún animal se vende sin preguntarle qué opina, y los compradores han aprendido a esperar la respuesta.",
     ),
 ]
 
@@ -1045,7 +1045,7 @@ TRAITS["travel"] = [
     ),
     (
         "The guide's boots, resoled so many times that nobody knows their original leather, sit on a shelf like a trophy.",
-        "Las botas del guía, remontadas tantas veces que nadie conoce su cuero original, descansan en un estante como un trofeo.",
+        "Las botas de quien guía a los viajeros, remontadas tantas veces que nadie conoce su cuero original, descansan en un estante como un trofeo.",
     ),
     (
         "A chalkboard lists the day's departures, and a thick line is drawn under the one that is never allowed to leave late.",
@@ -1106,7 +1106,7 @@ TRAITS["food"] = [
     ),
     (
         "A chalkboard lists today's goods in a hand that wobbles whenever the owner is in a good mood.",
-        "Una pizarra enumera los productos del día con una letra que tiembla cada vez que el dueño está de buen humor.",
+        "Una pizarra enumera los productos del día con una letra que tiembla cada vez que quien lleva el negocio está de buen humor.",
     ),
     (
         "Every customer is given a taste of something before being asked what they want.",
@@ -1117,8 +1117,8 @@ TRAITS["food"] = [
         "De los ganchos cuelgan jamones, trenzas de cebolla y ristras de pimientos secos tan apretados que los visitantes altos deben agacharse.",
     ),
     (
-        "The owner weighs everything twice, once for the customer and once, quietly, for herself.",
-        "La dueña lo pesa todo dos veces, una para el cliente y otra, discretamente, para sí misma.",
+        "The owner weighs everything twice, once for the customer and once, quietly, for the house.",
+        "Quien lleva el negocio lo pesa todo dos veces, una para el cliente y otra, discretamente, para la casa.",
     ),
     (
         "A bench by the door is reserved for anyone who has nothing to pay, and they are served last but never least.",
@@ -1156,11 +1156,11 @@ STORIES["food"] = [
     ),
     (
         "A child's bet that she could eat more than the owner led to a contest still told every year, and the owner has never admitted the result.",
-        "La apuesta de una niña de que comería más que el dueño dio lugar a un concurso que se cuenta cada año, y el dueño nunca ha admitido el resultado.",
+        "La apuesta de una niña de que comería más que quien lleva el negocio dio lugar a un concurso que se cuenta cada año, y esa persona nunca ha admitido el resultado.",
     ),
     (
         "A fire in the oven once burned for three days without being tended, and the owner swears the bread that came out of it was the best ever made.",
-        "Un fuego del horno ardió una vez tres días sin atenderse, y el dueño jura que el pan que salió de él fue el mejor jamás hecho.",
+        "Un fuego del horno ardió una vez tres días sin atenderse, y quien lleva el negocio jura que el pan que salió de él fue el mejor jamás hecho.",
     ),
     (
         "A traveller once gave a handful of unfamiliar seeds in payment, and what grew from them still flavours one of the house's dishes.",
@@ -1171,11 +1171,11 @@ STORIES["food"] = [
 TRAITS["stores"] = [
     (
         "Every shelf is labelled in two hands, and the quartermaster notes the difference as a matter of pride.",
-        "Cada estante está rotulado con dos letras distintas, y el intendente señala la diferencia con orgullo.",
+        "Cada estante está rotulado con dos letras distintas, y quien lleva el almacén señala la diferencia con orgullo.",
     ),
     (
         "Goods are signed out in a thick book, and the quartermaster reads the previous entry aloud before writing a new one.",
-        "Los pertrechos se entregan contra firma en un libro grueso, y el intendente lee en voz alta la entrada anterior antes de escribir una nueva.",
+        "Los pertrechos se entregan contra firma en un libro grueso, y quien lleva el almacén lee en voz alta la entrada anterior antes de escribir una nueva.",
     ),
     (
         "The air smells of oiled leather and tallow, and lanterns hang from every beam in orderly rows.",
@@ -1195,11 +1195,11 @@ TRAITS["stores"] = [
     ),
     (
         "The quartermaster counts everything twice and never trusts a number that came out the same way both times.",
-        "El intendente lo cuenta todo dos veces y nunca se fía de un número que haya salido igual en ambas.",
+        "Quien lleva el almacén lo cuenta todo dos veces y nunca se fía de un número que haya salido igual en ambas.",
     ),
     (
         "A chart on the wall shows where each item is stored, and the quartermaster is the only one who understands it.",
-        "Un cuadro en la pared muestra dónde está cada cosa, y el intendente es el único que lo entiende.",
+        "Un cuadro en la pared muestra dónde está cada cosa, y quien lleva el almacén es el único que lo entiende.",
     ),
 ]
 STORIES["stores"] = [
@@ -1225,15 +1225,15 @@ STORIES["stores"] = [
     ),
     (
         "A locked cupboard holds the quartermaster's private ledger, and it is said that no two entries agree on the price of salt.",
-        "Un armario cerrado guarda el libro privado del intendente, y se dice que no hay dos anotaciones que coincidan en el precio de la sal.",
+        "Un armario cerrado guarda el libro privado de quien lleva el almacén, y se dice que no hay dos anotaciones que coincidan en el precio de la sal.",
     ),
     (
         "The quartermaster's rule that nothing leaves without a signature once held up a visiting dignitary for an hour, to everyone's quiet delight.",
-        "La norma del intendente de que nada sale sin firma retuvo una vez una hora a un dignatario de visita, para deleite silencioso de todos.",
+        "La norma de quien lleva el almacén de que nada sale sin firma retuvo una vez una hora a un dignatario de visita, para deleite silencioso de todos.",
     ),
     (
         "A spare key to everything hangs on a nail, and the quartermaster has refused for years to say what it opens.",
-        "Una llave maestra cuelga de un clavo, y el intendente lleva años negándose a decir qué abre.",
+        "Una llave maestra cuelga de un clavo, y quien lleva el almacén se niega desde hace años a decir qué abre.",
     ),
 ]
 
@@ -1244,7 +1244,7 @@ TRAITS["craft"] = [
     ),
     (
         "The maker works with the door open and talks to the work as if it could answer.",
-        "El artesano trabaja con la puerta abierta y habla a la obra como si pudiera responder.",
+        "Quien lleva el taller trabaja con la puerta abierta y habla a la obra como si pudiera responder.",
     ),
     (
         "A shelf of rejected pieces stands above the bench, kept as a reminder, and every one of them is better than most things for sale elsewhere.",
@@ -1256,7 +1256,7 @@ TRAITS["craft"] = [
     ),
     (
         "The maker will not take a commission without first being told who it is for and what they are like.",
-        "El artesano no acepta un encargo sin que antes le digan para quién es y cómo es esa persona.",
+        "Quien lleva el taller no acepta un encargo sin que antes le digan para quién es y cómo es esa persona.",
     ),
     (
         "A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most.",
@@ -1282,15 +1282,15 @@ STORIES["craft"] = [
     ),
     (
         "A rival once tried to hire away the maker's apprentice, and the apprentice declined on the grounds that the rival's tools were arranged badly.",
-        "Un rival intentó una vez llevarse al aprendiz del artesano, y el aprendiz declinó alegando que las herramientas del rival estaban mal ordenadas.",
+        "Un rival intentó una vez llevarse al aprendiz de quien lleva el taller, y el aprendiz declinó alegando que las herramientas del rival estaban mal ordenadas.",
     ),
     (
         "An old bench in the corner is said to have been carved by the maker's grandmother, and nobody has ever dared to lean on it.",
-        "Se dice que un viejo banco del rincón lo talló la abuela del artesano, y nadie se ha atrevido nunca a apoyarse en él.",
+        "Se dice que un viejo banco del rincón lo talló la abuela de quien lleva el taller, y nadie se ha atrevido nunca a apoyarse en él.",
     ),
     (
         "A fire once destroyed the shop's stock, and the neighbours came the next morning each carrying one thing for the maker to begin again.",
-        "Un fuego destruyó una vez las existencias del taller, y a la mañana siguiente los vecinos llegaron cada uno con una cosa para que el artesano empezara de nuevo.",
+        "Un fuego destruyó una vez las existencias del taller, y a la mañana siguiente los vecinos llegaron cada uno con una cosa para que quien lleva el taller empezara de nuevo.",
     ),
     (
         "It is said that a piece made here and lost long ago turns up in different places, and each time its owner swears they bought it new.",
@@ -1298,7 +1298,7 @@ STORIES["craft"] = [
     ),
     (
         "The maker once refused an enormous commission because the customer insisted on being rushed, and the story of the refusal is now the shop's best advertisement.",
-        "El artesano rechazó una vez un encargo enorme porque el cliente insistía en que se hiciera con prisa, y la historia del rechazo es hoy el mejor anuncio del taller.",
+        "Quien lleva el taller rechazó una vez un encargo enorme porque el cliente insistía en que se hiciera con prisa, y la historia del rechazo es hoy el mejor anuncio del taller.",
     ),
     (
         "The first thing ever made here was an apology, in the form of a small carved box, to a neighbour who never opened it.",
@@ -1313,7 +1313,7 @@ TRAITS["guards"] = [
     ),
     (
         "The recruiter asks every client three questions and writes down only the answer to the third.",
-        "El reclutador hace tres preguntas a cada cliente y solo anota la respuesta a la tercera.",
+        "Quien dirige la compañía hace tres preguntas a cada cliente y solo anota la respuesta a la tercera.",
     ),
     (
         "A battered drum stands in the corner and is struck once at the start of every contract.",
@@ -1321,7 +1321,7 @@ TRAITS["guards"] = [
     ),
     (
         "Each hired hand carries a small wooden token with a number, and the recruiter knows every token by weight.",
-        "Cada contratado lleva una pequeña ficha de madera con un número, y el reclutador reconoce cada ficha por el peso.",
+        "Cada contratado lleva una pequeña ficha de madera con un número, y quien dirige la compañía reconoce cada ficha por el peso.",
     ),
     (
         "Boots are polished to a shine in the entrance, and the polish is applied in full view of every customer.",
@@ -1329,7 +1329,7 @@ TRAITS["guards"] = [
     ),
     (
         "A chart of rotations covers one wall, and the recruiter will only discuss it with clients who have read it first.",
-        "Un cuadro de turnos cubre una pared, y el reclutador solo lo comenta con los clientes que lo han leído antes.",
+        "Un cuadro de turnos cubre una pared, y quien dirige la compañía solo lo comenta con los clientes que lo han leído antes.",
     ),
     (
         "A list of rules hangs by the counter, and the first of them is that no job is ever started on an empty stomach.",
@@ -1337,7 +1337,7 @@ TRAITS["guards"] = [
     ),
     (
         "A tin cup sits on the counter for tips, and the recruiter swears every coin in it goes to a different cause each week.",
-        "Una taza de hojalata está sobre el mostrador para las propinas, y el reclutador jura que cada moneda va a una causa distinta cada semana.",
+        "Una taza de hojalata está sobre el mostrador para las propinas, y quien dirige la compañía jura que cada moneda va a una causa distinta cada semana.",
     ),
 ]
 STORIES["guards"] = [
@@ -1355,7 +1355,7 @@ STORIES["guards"] = [
     ),
     (
         "A client once tried to hire the whole company to guard a rumour, and the recruiter took the money and wrote a very good rumour in return.",
-        "Un cliente intentó una vez contratar a toda la compañía para custodiar un rumor, y el reclutador aceptó el dinero y escribió a cambio un muy buen rumor.",
+        "Un cliente intentó una vez contratar a toda la compañía para custodiar un rumor, y quien dirige la compañía aceptó el dinero y escribió a cambio un muy buen rumor.",
     ),
     (
         "The first captain is said to have carried the same worn pouch for thirty years, and nobody knows what it held, because it was buried with her.",
@@ -1367,7 +1367,7 @@ STORIES["guards"] = [
     ),
     (
         "A refused job is recorded in a book of its own, and the recruiter reads from it aloud each year as a kind of warning.",
-        "Un trabajo rechazado se anota en un libro aparte, y el reclutador lo lee en voz alta cada año como una especie de advertencia.",
+        "Un trabajo rechazado se anota en un libro aparte, y quien dirige la compañía lo lee en voz alta cada año como una especie de advertencia.",
     ),
     (
         "Once, a company ghost story was told so often that a new recruit was found guarding an empty room, certain somebody had told him to.",
@@ -1402,17 +1402,17 @@ TRAITS["intrigue"] = [
     ),
     (
         "A tidy shelf of identical grey books stands by the door, and the owner says each one is blank.",
-        "Junto a la puerta hay un estante ordenado de libros grises idénticos, y el dueño dice que todos están en blanco.",
+        "Junto a la puerta hay un estante ordenado de libros grises idénticos, y quien regenta el local dice que todos están en blanco.",
     ),
     (
         "The owner wears gloves indoors and out, and keeps a cat that is said to know all the secrets of the house.",
-        "El dueño lleva guantes dentro y fuera, y tiene un gato que, según se dice, conoce todos los secretos de la casa.",
+        "Quien regenta el local usa guantes dentro y fuera, y tiene un gato que, según se dice, conoce todos los secretos de la casa.",
     ),
 ]
 STORIES["intrigue"] = [
     (
         "The house began as an ordinary shop and grew into something else when the owner got in the habit of listening more than selling.",
-        "La casa empezó como una tienda corriente y se convirtió en otra cosa cuando el dueño se acostumbró a escuchar más que a vender.",
+        "La casa empezó como una tienda corriente y se convirtió en otra cosa cuando quien regenta el local se acostumbró a escuchar más que a vender.",
     ),
     (
         "A well-known liar once came here to buy a lie for a friend, and left with the truth, free of charge, which he considered an insult.",
@@ -1420,7 +1420,7 @@ STORIES["intrigue"] = [
     ),
     (
         "It is said that the owner has never forgotten a face and has never spoken a name aloud, and that the two facts are related.",
-        "Se dice que el dueño no ha olvidado nunca un rostro ni ha pronunciado nunca un nombre en voz alta, y que ambos hechos están relacionados.",
+        "Se dice que quien regenta el local no ha olvidado nunca un rostro ni ha pronunciado nunca un nombre en voz alta, y que ambos hechos están relacionados.",
     ),
     (
         "A burglar who broke in one night found nothing to steal but a note on the table that read 'next time, use the door', and has been a regular since.",

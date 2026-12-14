@@ -223,7 +223,7 @@ Key facilities include {join_en([f"the {f.lower()}" for f in d.military_features
 SERVICES & AMENITIES:
 {" ".join(provisions)}
 
-{self._places_before(Language.EN)}OVERVIEW:
+{self._sections_before(Language.EN)}OVERVIEW:
 This {fort_type} represents {critical} military installation, {struggling} {difficult} circumstances.""".strip()
 
     def _lore_es(self) -> str:
@@ -297,5 +297,5 @@ Entre sus instalaciones clave figuran {join_es([FORTIFICATION_FEATURES_ES[f] for
 SERVICIOS Y COMODIDADES:
 {" ".join(provisions)}
 
-{self._places_before(Language.ES)}RESUMEN:
+{self._sections_before(Language.ES)}RESUMEN:
 En resumen, esta fortificación de tipo {fort_type} es una instalación militar {critical} que {circumstances}."""

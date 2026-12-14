@@ -72,6 +72,45 @@ LUGARES DESTACADOS
       Junto a la puerta cuelga una hilera de clavos torcidos, cada uno con una etiqueta que nombra el error que lo torció.
       Aquí se forjó de nuevo una llave perdida a partir de un dibujo hecho en una servilleta, y la cerradura que abría nunca apareció.
 
+GENTE
+------------------------------------------------------------------------------------------
+    - Gerrin Halbrek, comandante (hombre, 53 años): gobierna
+      recibe de pie a quien viene a pedir, para que nadie se eternice; quiere dar con alguien que se marchó sin decir por qué
+    - Vanrel Varravin, oficial de la guarnición (mujer, 50 años): oficial a las órdenes del mando
+      se mantiene recto como una lanza incluso en descanso; quiere ver volver con vida a todos los suyos
+    - Kendric Adlerin, capellán (hombre, 55 años): dirige el culto
+      mastica una ramita de menta y señala con ella; quiere terminar una obra de devoción que otros abandonaron
+    - Merrin Gerrane, tabernera (mujer, 63 años): lleva un lugar
+      La Lechuza Risueña
+      silba por un hueco entre los dientes; quiere ganarse la confianza del cliente más duro de la región
+    - Garrel Vendrake, herrero (hombre, 59 años): lleva un lugar
+      El Crisol Rojo
+      se ríe un instante tarde, como si el chiste tuviera que viajar primero; quiere cerrar la única cuenta que lleva años abierta
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Halbrek (artesana)
+        Gerrin Halbrek, 53: cabeza de familia
+        Belmar Halbrek, 56: esposo
+        Serafel Halbrek, 14: hija
+        Adrel Halbrek, 7: hija
+        Maelis Halbrek, 3: hija
+    - Varravin (corriente)
+        Vanrel Varravin, 50: cabeza de familia
+        Vidal Varravin, 73: padre
+    - Adlerin (corriente)
+        Kendric Adlerin, 55: cabeza de familia
+        Belmira Adlerin, 29: hija
+        Ermina Adlerin, 1: nieta
+    - Gerrane (artesana)
+        Merrin Gerrane, 63: cabeza de familia
+        Erlan Gerrane, 40: hijo
+        Amelin Gerrane, 14: nieta
+    - Vendrake (artesana)
+        Garrel Vendrake, 59: cabeza de familia
+        Mirel Vendrake, 61: esposa
+        Elsbet Vendrake, 37: hija
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Fortificación: Hayburg - Puesto fortificado modesto de construcción reciente
@@ -100,6 +139,17 @@ Una taberna lleva el nombre de La Lechuza Risueña. Los dados están prohibidos,
 
 Otro nombre conocido es El Crisol Rojo, una herrería. Junto a la puerta cuelga una hilera de clavos torcidos, cada uno con una etiqueta que nombra el error que lo torció. Aquí se forjó de nuevo una llave perdida a partir de un dibujo hecho en una servilleta, y la cerradura que abría nunca apareció.
 
+GENTE:
+Gerrin Halbrek, de 53 años, es el comandante de Hayburg. Quien lo conoce nota que recibe de pie a quien viene a pedir, para que nadie se eternice. Aspira a dar con alguien que se marchó sin decir por qué. Es de la familia Halbrek, gente de oficio, y comparte casa con su esposo y tres hijas.
+
+Vanrel Varravin, una mujer de cincuenta y pocos, sirve como oficial de la guarnición a las órdenes de quienes mandan en Hayburg. Los Varravin, su familia, son gente corriente. En su casa tiene a su padre. Se mantiene recto como una lanza incluso en descanso. Daría lo que fuera por ver volver con vida a todos los suyos.
+
+Kendric Adlerin tiene 55 años y dirige el culto de Hayburg como capellán. Lo primero que se nota es que mastica una ramita de menta y señala con ella. Nació en la familia Adlerin, gente corriente, y vive con una hija de 29 años y una nieta. Se ha propuesto terminar una obra de devoción que otros abandonaron.
+
+A los 63 años, Merrin Gerrane es la tabernera de La Lechuza Risueña. Es de la familia Gerrane, gente de oficio, y comparte casa con un hijo de 40 años y una nieta. Es alguien que silba por un hueco entre los dientes. Quiere ganarse la confianza del cliente más duro de la región.
+
+Garrel Vendrake lleva El Crisol Rojo como herrero. Es un hombre de cincuenta y tantos. Quien lo conoce nota que se ríe un instante tarde, como si el chiste tuviera que viajar primero. Los Vendrake, su familia, son gente de oficio. En su casa tiene a su esposa y una hija de 37 años. Lo que más desea es cerrar la única cuenta que lleva años abierta.
+
 RESUMEN:
 En resumen, esta fortificación de tipo fortaleza es una instalación militar importante que sobrelleva circunstancias manejables.
 
@@ -107,8 +157,15 @@ RUMORES:
 1. Los fieles dicen que el cepillo del lugar de culto está siempre vacío a la mañana siguiente de una gran asistencia.
 2. Un clavo torcido de El Crisol Rojo está clavado en la puerta de tres casas de aquí, y nadie dice quién lo puso.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número):
-1. El guardián se lleva las ofrendas para alimentar a un grupo de refugiados escondido en un sótano. Los fieles ayudarían si lo supieran, pero el guardián teme a quienes los persiguen. Cabe apoyar al guardián, o denunciar a los refugiados y cobrar la recompensa.
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre):
+1. Quien cuida el lugar se lleva las ofrendas para alimentar a un grupo de refugiados escondido en un sótano. Los fieles ayudarían si lo supieran, pero esa persona teme a quienes los persiguen. Cabe apoyar a quien cuida el lugar, o denunciar a los refugiados y cobrar la recompensa.
 2. Los clavos son marcas que deja una cuadrilla de ladrones en casas con una buena cerradura que merece la pena abrir. Su jefe eligió ese clavo porque cualquiera que conozca el sitio puede conseguir uno, y así la marca no prueba nada. Cabe avisar a las casas marcadas, o vigilar una y atrapar a los ladrones con las manos en la masa.
+
+SECRETOS:
+- Gerrin Halbrek (comandante): Debe un favor a alguien que algún día vendrá a cobrarlo.
+- Vanrel Varravin (oficial de la guarnición): Desobedeció una orden una vez y tenía razón.
+- Kendric Adlerin (capellán): Guarda un voto privado que contradice uno público.
+- Merrin Gerrane (tabernera): Tiene dinero de una fuente que no nombra.
+- Garrel Vendrake (herrero): Cobra de más, sin hacer ruido, a quien nunca comprueba.
 
 ==========================================================================================

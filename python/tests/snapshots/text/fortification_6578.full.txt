@@ -72,6 +72,45 @@ NOTABLE PLACES
       A row of bent nails hangs by the door, each labelled with the name of the mistake that made it.
       A lost key was forged anew here from a drawing made on a napkin, and the lock it opened was never found.
 
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Gerrin Halbrek, commander (man, 53 years): rules
+      receives petitioners standing, so that nobody lingers; wants to find somebody who left without saying why
+    - Vanrel Varravin, garrison officer (woman, 50 years): officer under the command
+      stands straight as a spear even at ease; wants to see every one of her people home alive
+    - Kendric Adlerin, chaplain (man, 55 years): leads worship
+      chews a sprig of mint and points with it; wants to finish a work of devotion that others abandoned
+    - Merrin Gerrane, tavern keeper (woman, 63 years): runs a place
+      The Laughing Owl
+      whistles through a gap in her teeth; wants to win the trust of the hardest client around
+    - Garrel Vendrake, smith (man, 59 years): runs a place
+      The Red Crucible
+      laughs a moment late, as if the joke had to travel first; wants to settle the one account that has stayed open for years
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Halbrek (craft)
+        Gerrin Halbrek, 53: head of the family
+        Belmar Halbrek, 56: husband
+        Serafel Halbrek, 14: daughter
+        Adrel Halbrek, 7: daughter
+        Maelis Halbrek, 3: daughter
+    - Varravin (common)
+        Vanrel Varravin, 50: head of the family
+        Vidal Varravin, 73: father
+    - Adlerin (common)
+        Kendric Adlerin, 55: head of the family
+        Belmira Adlerin, 29: daughter
+        Ermina Adlerin, 1: granddaughter
+    - Gerrane (craft)
+        Merrin Gerrane, 63: head of the family
+        Erlan Gerrane, 40: son
+        Amelin Gerrane, 14: granddaughter
+    - Vendrake (craft)
+        Garrel Vendrake, 59: head of the family
+        Mirel Vendrake, 61: wife
+        Elsbet Vendrake, 37: daughter
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Fortification: Hayburg - Newly constructed modest stronghold
@@ -100,6 +139,17 @@ A tavern goes by the name of The Laughing Owl. Dice are forbidden, but there is 
 
 Then there is The Red Crucible, a smithy. A row of bent nails hangs by the door, each labelled with the name of the mistake that made it. A lost key was forged anew here from a drawing made on a napkin, and the lock it opened was never found.
 
+PEOPLE:
+Gerrin Halbrek, 53, is the commander of Hayburg. Those who meet him notice that he receives petitioners standing, so that nobody lingers. He hopes to find somebody who left without saying why. He comes from the Halbrek family, craftsfolk, and shares a home with his husband and three daughters.
+
+Vanrel Varravin, a woman in her early fifties, serves as a garrison officer and answers to those who command Hayburg. Her people, the Varravin family, are common folk. At home she has her father. She stands straight as a spear even at ease. She would give a great deal to see every one of her people home alive.
+
+Kendric Adlerin leads the worship of Hayburg as a chaplain, and is 55 years old. The first thing you notice is that he chews a sprig of mint and points with it. He was born into the Adlerin family, common folk, and lives with a 29-year-old daughter and a granddaughter. He is determined to finish a work of devotion that others abandoned.
+
+At 63, Merrin Gerrane is the tavern keeper of The Laughing Owl. She comes from the Gerrane family, craftsfolk, and shares a home with a 40-year-old son and a granddaughter. She is someone who whistles through a gap in her teeth. She wants to win the trust of the hardest client around.
+
+Garrel Vendrake runs The Red Crucible as a smith. He is a man in his late fifties. Those who meet him notice that he laughs a moment late, as if the joke had to travel first. His people, the Vendrake family, are craftsfolk. At home he has his wife and a 37-year-old daughter. What he wants most is to settle the one account that has stayed open for years.
+
 OVERVIEW:
 This fortress represents an important military installation, maintaining manageable circumstances.
 
@@ -107,8 +157,15 @@ RUMOURS:
 1. The faithful say the offering box at the place of worship is always empty on the morning after a full house.
 2. A bent nail from The Red Crucible is driven into the door of three houses here, and nobody will say who put it there.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name):
 1. The keeper takes the offerings to feed a hidden group of refugees in a cellar. The faithful would help if they knew, but the keeper fears whoever is hunting them. Back the keeper, or report the refugees and take the reward.
 2. The nails are marks left by a gang of burglars on houses with a good lock worth opening. Their leader chose that nail because everybody who knows the place can get one, and so the mark proves nothing. Warn the houses marked, or watch one and take the thieves in the act.
+
+SECRETS:
+- Gerrin Halbrek (commander): Owes a favour to somebody who will one day come to collect.
+- Vanrel Varravin (garrison officer): Disobeyed an order once and was right.
+- Kendric Adlerin (chaplain): Keeps a private vow that contradicts a public one.
+- Merrin Gerrane (tavern keeper): Has money from a source she will not name.
+- Garrel Vendrake (smith): Quietly overcharges whoever never checks.
 
 ==========================================================================================

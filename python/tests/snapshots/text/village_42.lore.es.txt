@@ -24,14 +24,29 @@ Servicios: molinero
 Lugares de culto: altar
 
 LUGARES DESTACADOS:
-Una sastrería lleva el nombre de El Huso Orgulloso. El artesano no acepta un encargo sin que antes le digan para quién es y cómo es esa persona. Se dice que un viejo banco del rincón lo talló la abuela del artesano, y nadie se ha atrevido nunca a apoyarse en él.
+Una sastrería lleva el nombre de El Huso Orgulloso. Quien lleva el taller no acepta un encargo sin que antes le digan para quién es y cómo es esa persona. Se dice que un viejo banco del rincón lo talló la abuela de quien lleva el taller, y nadie se ha atrevido nunca a apoyarse en él.
 
 Otro lugar conocido es el Altar de las Tres Campanas. Las monedas se hunden en las grietas de la base, y las más viejas están tan gastadas que no se distingue su cara. Se dice que una promesa susurrada aquí se cumple con más frecuencia que una escrita.
+
+GENTE:
+Teodor Iselbrek, de 40 años, es el líder carismático de Ildrenwood. Quien lo conoce nota que se pellizca el lóbulo de la oreja izquierda cuando piensa. Aspira a ver cuadrar las cuentas, aunque solo sea una vez, para todos. Es de la familia Iselbrek, gente corriente, y comparte casa con su esposa y dos hijos.
+
+Sabrel Edmoor, una mujer joven, es la sargento de la ronda, a cargo del orden en Ildrenwood. Los Edmoor, su familia, son gente corriente. En su casa tiene a su esposo y tres hijas. Se come una cebolla como si fuera una manzana, delante de todos. Daría lo que fuera por atrapar a quien siempre se escurre.
+
+Verran Edmoor tiene 29 años y dirige el culto del Altar de las Tres Campanas. Lo primero que se nota es que tiene una cicatriz en la palma y cada vez cuenta una historia distinta. Es el esposo de Sabrel Edmoor, cabeza de la familia Edmoor. Se ha propuesto oír, por una vez, una opinión sincera sobre su trabajo.
+
+A los 27 años, Tirsa Malvane es la sastra de El Huso Orgulloso. Es de la familia Malvane, gente corriente, y comparte casa con su hermano. Es alguien que recuerda cada nombre tras oírlo una vez y lo repite demasiado. Quiere tener un caballo de los buenos.
 
 RUMORES:
 1. Entre las ofrendas que se dejan en el Altar de las Tres Campanas aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido.
 2. Una viuda de la casa más pobre saldó una vieja deuda con oro, y ahora no abre la puerta a nadie.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre):
 1. El santuario es un buzón secreto. Un testigo de un crimen, escondido, intercambia notas con un escribiente honrado de un magistrado, y las ofrendas pagan el pan del testigo. Un tercero ha empezado a leer las notas. Cabe proteger el intercambio, o encontrar antes al testigo.
 2. Le pagaron para que callara lo que vio en una reunión entre una figura destacada del lugar y un forastero que está comprando las deudas de la comunidad. El dinero está gastado y ella, aterrada. Si se gana su confianza, puede nombrar a los dos; si el comprador sabe que habla, no estará a salvo.
+
+SECRETOS:
+- Teodor Iselbrek (líder carismático): Teme que lo descubran incapaz y consulta cada decisión con un desconocido de confianza.
+- Sabrel Edmoor (sargento de la ronda): Dejó marchar una vez a alguien al que debía detener.
+- Verran Edmoor (guardián del altar): Dio una bendición que no sentía.
+- Tirsa Malvane (sastra): Posee una deuda capaz de arruinar a alguien respetado.

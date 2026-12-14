@@ -27,6 +27,8 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
     if players:
         for hook in data["hooks"]:
             del hook["truth"]
+        for person in data["society"]["people"]:
+            del person["secret"]
     data["settlement_type"] = settlement.settlement_type.value
     return data
 

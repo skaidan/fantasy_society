@@ -21,6 +21,7 @@ from .hook_types import HookTemplate, Slots, Variant
 from .hook_world import WORLD
 from .i18n import LANGUAGES, Language, LocalizedText
 from .models import Hook, Settlement, SettlementType
+from .society_lore import secrets_section
 
 CATALOG: tuple[HookTemplate, ...] = (*GENERAL, *PEOPLE, *WORLD, *PLACES, *NOTABLE)
 
@@ -141,12 +142,24 @@ def rumours_section(hooks: list[Hook], language: Language) -> str:
     return f"{RUMOURS_HEADING[language]}:\n{body}"
 
 
-def master_section(hooks: list[Hook], language: Language) -> str:
-    """The truths for the game master, numbered like the rumours; empty without hooks."""
-    if not hooks:
+SECRETS_NOTE = {
+    Language.EN: "the secrets of the people, by name",
+    Language.ES: "los secretos de la gente, con su nombre",
+}
+
+
+def master_section(hooks: list[Hook], language: Language, secrets: str = "") -> str:
+    """The truths for the game master, numbered like the rumours, then ``secrets`` (the
+    people's, already under their own subheading); empty without either."""
+    if not hooks and not secrets:
         return ""
-    body = _numbered([h.truth.get(language) for h in hooks])
-    return f"{MASTER_HEADING[language]} ({MASTER_NOTE[language]}):\n{body}"
+    notes = [MASTER_NOTE[language]] if hooks else []
+    if secrets:
+        notes.append(SECRETS_NOTE[language])
+    body = [_numbered([h.truth.get(language) for h in hooks])] if hooks else []
+    if secrets:
+        body.append(secrets)
+    return f"{MASTER_HEADING[language]} ({'; '.join(notes)}):\n" + "\n\n".join(body)
 
 
 def with_rumours(lore: LocalizedText, hooks: list[Hook]) -> LocalizedText:
@@ -163,5 +176,6 @@ def lore_text(settlement: Settlement, language: Language, *, players: bool = Fal
     With ``players`` the truths are left out; nothing else changes.
     """
     lore = settlement.lore.get(language)
-    master = "" if players else master_section(settlement.hooks, language)
+    secrets = "" if players else secrets_section(settlement, language)
+    master = "" if players else master_section(settlement.hooks, language, secrets)
     return f"{lore}\n\n{master}" if master else lore
