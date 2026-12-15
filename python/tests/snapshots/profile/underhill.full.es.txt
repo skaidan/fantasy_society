@@ -62,32 +62,32 @@ MAPA
 PASO 3: LUGARES DE INTERÉS
 ------------------------------------------------------------------------------------------
   Tiendas (10):
-    - Tejedor
-    - Carpintero
-    - Alfarero
-    - Banco
-    - Joyero
-    - Calderero
-    - Curandero
-    - Artesano del cuero
-    - Sastre
-    - Taberna
+    - Tejedor (en Green Mire)
+    - Carpintero (en North Docks)
+    - Alfarero (en The Forge)
+    - Banco (en West Underhill)
+    - Joyero (en Iron Court)
+    - Calderero (en Greyway Road)
+    - Curandero (en West Underhill)
+    - Artesano del cuero (en North Docks)
+    - Sastre (en Wine Shade)
+    - Taberna (en West Underhill)
 
   Servicios (1):
-    - Establos
+    - Establos (en Wine Shade)
 
   Lugares de culto (1):
-    - Santuario
+    - Santuario (en Green Mire)
 
 LUGARES DESTACADOS
 ------------------------------------------------------------------------------------------
-    - El Mazo Cuidadoso (Joyero)
+    - El Mazo Cuidadoso (Joyero, en Iron Court)
       Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó.
       Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.
-    - La Brida Fiel (Establos)
+    - La Brida Fiel (Establos, en Wine Shade)
       A cada animal se le cepilla antes de darle de comer, y quien cuida las cuadras dice que a quien altere el orden se le negará el servicio.
       Un jinete pagó una vez un mes de pienso con una caja sellada y no volvió; los dueños nunca la han abierto.
-    - Santuario de la Estrella Oculta (Santuario)
+    - Santuario de la Estrella Oculta (Santuario, en Green Mire)
       Nadie habla en voz alta a pocos pasos de allí, y hasta los perros parecen bajar la voz.
       Se dice que marca el lugar donde un desconocido se sentó una vez a descansar y no se le vio levantarse, aunque nadie se pone de acuerdo sobre de dónde vino.
 
@@ -115,7 +115,7 @@ GENTE
       El Mazo Cuidadoso; The Forge
       hace una pequeña reverencia ante cada puerta baja; quiere cerrar la única cuenta que lleva años abierta
     - Lorcan Tavbrake, encargado de las cuadras (hombre, 41 años): lleva un lugar
-      La Brida Fiel; West Underhill
+      La Brida Fiel; Wine Shade
       lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras; quiere demostrar que un viejo rival estaba equivocado
 
 FAMILIAS
@@ -138,7 +138,7 @@ FAMILIAS
     - Umbrake (corriente) - The Forge
         Lorvin Umbrake, 26: cabeza de familia
         Isaura Umbrake, 31: esposa
-    - Tavbrake (corriente) - West Underhill
+    - Tavbrake (corriente) - Wine Shade
         Lorcan Tavbrake, 41: cabeza de familia
         Telvira Tavbrake, 38: esposa
 
@@ -174,15 +174,15 @@ Esta villa, de tamaño mediano, combina comercio y comunidad. El asentamiento re
 Una muralla rodea Underhill. Tiene mercados en casi todos los barrios, casas mercantiles a lo largo de las calles principales y talleres por todas partes. Además, tiene puestos de guardia en muchas esquinas, un buen número de edificios administrativos y no pocas casas señoriales.
 
 DISTRITOS:
-Green Mire, de 174 habitantes, mezcla viviendas, talleres y comercio sin que nada destaque.
+Green Mire, de 174 habitantes, mezcla viviendas, talleres y comercio sin que nada destaque. El Santuario de la Estrella Oculta se alza aquí.
 
 Fortress es donde se despacha el papeleo; tiene 5 habitantes.
 
-Iron Court, de 545 habitantes, vive a la sombra de sus títulos, y el dinero se nota por todas partes.
+Iron Court, de 545 habitantes, vive a la sombra de sus títulos, y el dinero se nota por todas partes. Aquí se encuentra El Mazo Cuidadoso.
 
 Downkey Water tiene un poco de todo; allí viven 513 personas.
 
-Wine Shade, de 667 habitantes, no es ni una cosa ni la otra, y va tirando.
+Wine Shade, de 667 habitantes, no es ni una cosa ni la otra, y va tirando. Aquí está La Brida Fiel.
 
 Cherry Fair se gana la vida comprando y vendiendo, sin enriquecerse; cuenta con 20 habitantes.
 
@@ -220,11 +220,11 @@ Servicios: establos
 Lugares de culto: santuario
 
 LUGARES DESTACADOS:
-Una joyería lleva el nombre de El Mazo Cuidadoso. Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.
+Una joyería lleva el nombre de El Mazo Cuidadoso. Se alza en Iron Court. Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.
 
-Otro nombre conocido es La Brida Fiel, un establo. A cada animal se le cepilla antes de darle de comer, y quien cuida las cuadras dice que a quien altere el orden se le negará el servicio. Un jinete pagó una vez un mes de pienso con una caja sellada y no volvió; los dueños nunca la han abierto.
+Otro nombre conocido es La Brida Fiel, un establo. Queda en Wine Shade. A cada animal se le cepilla antes de darle de comer, y quien cuida las cuadras dice que a quien altere el orden se le negará el servicio. Un jinete pagó una vez un mes de pienso con una caja sellada y no volvió; los dueños nunca la han abierto.
 
-El Santuario de la Estrella Oculta merece una mención. Nadie habla en voz alta a pocos pasos de allí, y hasta los perros parecen bajar la voz. Se dice que marca el lugar donde un desconocido se sentó una vez a descansar y no se le vio levantarse, aunque nadie se pone de acuerdo sobre de dónde vino.
+El Santuario de la Estrella Oculta merece una mención. Está en Green Mire. Nadie habla en voz alta a pocos pasos de allí, y hasta los perros parecen bajar la voz. Se dice que marca el lugar donde un desconocido se sentó una vez a descansar y no se le vio levantarse, aunque nadie se pone de acuerdo sobre de dónde vino.
 
 GENTE:
 Brisel Kolvane, de 59 años, forma parte de quienes gobiernan Underhill como concejala. Quien la conoce nota que firma con un garabato que lleva más tiempo que la propia decisión. Aspira a saber de quién fiarse entre quienes lo adulan. Es de la familia Kolvane, gente corriente, y comparte casa en North Docks con un hijo de 19 años.

@@ -52,9 +52,66 @@
       }
     },
     "buildings": {
+      "$ref": "#/$defs/buildingCounts",
+      "description": "Count per building type; only types present in the city."
+    },
+    "districts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "type",
+          "wealth",
+          "population"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "type": {
+            "enum": [
+              "noble",
+              "merchant",
+              "craftsman",
+              "residential",
+              "mixed",
+              "industrial",
+              "temple",
+              "administrative"
+            ]
+          },
+          "wealth": {
+            "enum": [
+              "poor",
+              "moderate",
+              "wealthy"
+            ]
+          },
+          "population": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "buildings": {
+            "$ref": "#/$defs/buildingCounts",
+            "description": "Optional. Count per building type inside the district; only types present. The sum over the districts can be lower than the top-level count: buildings outside every district are only counted there."
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "buildingCounts": {
       "type": "object",
       "additionalProperties": false,
-      "description": "Count per building type; only types present in the city.",
+      "description": "Count per building type; only types present.",
       "properties": {
         "noble_estate": {
           "type": "integer",
@@ -115,53 +172,6 @@
         "other": {
           "type": "integer",
           "minimum": 1
-        }
-      }
-    },
-    "districts": {
-      "type": "array",
-      "items": {
-        "type": "object",
-        "additionalProperties": false,
-        "required": [
-          "id",
-          "name",
-          "type",
-          "wealth",
-          "population"
-        ],
-        "properties": {
-          "id": {
-            "type": "string",
-            "minLength": 1
-          },
-          "name": {
-            "type": "string",
-            "minLength": 1
-          },
-          "type": {
-            "enum": [
-              "noble",
-              "merchant",
-              "craftsman",
-              "residential",
-              "mixed",
-              "industrial",
-              "temple",
-              "administrative"
-            ]
-          },
-          "wealth": {
-            "enum": [
-              "poor",
-              "moderate",
-              "wealthy"
-            ]
-          },
-          "population": {
-            "type": "integer",
-            "minimum": 0
-          }
         }
       }
     }

@@ -55,6 +55,23 @@ describe.each(SAMPLES)('city profile: $file', ({ file, name, population }) => {
     expect(sum).toBeGreaterThan(0);
   });
 
+  it('counts the buildings of each district, never more than the city has', () => {
+    const total = profile.buildings as Record<string, number>;
+    const sums: Record<string, number> = {};
+    for (const d of profile.districts) {
+      for (const [type, count] of Object.entries(d.buildings ?? {})) {
+        expect(Number.isInteger(count)).toBe(true);
+        expect(count).toBeGreaterThanOrEqual(1);
+        expect(total[type]).toBeDefined();
+        sums[type] = (sums[type] ?? 0) + (count as number);
+      }
+    }
+    for (const [type, sum] of Object.entries(sums)) {
+      expect(sum).toBeLessThanOrEqual(total[type]);
+    }
+    expect(Object.keys(sums).length).toBeGreaterThan(0);
+  });
+
   it('keeps one entry per district with a unique id', () => {
     const ids = profile.districts.map((d) => d.id);
     expect(new Set(ids).size).toBe(ids.length);
@@ -101,6 +118,36 @@ describe('city profile content', () => {
     expect(validate({ ...profile, districts: [{ ...profile.districts[0], type: 'bogus' }] })).toBe(
       false
     );
+  });
+
+  it('rejects district buildings that are unknown, zero or not integers', () => {
+    const profile = buildCityProfile(loadCity('moonlight'), {
+      name: 'M',
+      population: 2000,
+      seed: SEED,
+    });
+    const district = (buildings: unknown) => ({
+      ...profile,
+      districts: [{ ...profile.districts[0], buildings }],
+    });
+    expect(validate(district({ temple: 1 }))).toBe(true);
+    expect(validate(district({ castle: 1 }))).toBe(false);
+    expect(validate(district({ temple: 0 }))).toBe(false);
+    expect(validate(district({ temple: 1.5 }))).toBe(false);
+    expect(
+      validate({ ...profile, districts: [{ ...profile.districts[0], buildings: undefined }] })
+    ).toBe(true);
+  });
+
+  it('leaves a district with no buildings without the field', () => {
+    const profile = buildCityProfile(loadCity('greenway_wharf'), {
+      name: 'G',
+      population: 1800,
+      seed: SEED,
+    });
+    const empty = profile.districts.filter((d) => d.population === 0);
+    expect(empty.length).toBeGreaterThan(0);
+    for (const d of empty) expect(d.buildings).toBeUndefined();
   });
 });
 

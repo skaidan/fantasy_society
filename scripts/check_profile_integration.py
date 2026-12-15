@@ -43,8 +43,36 @@ def check(profile: dict[str, Any], settlement: dict[str, Any]) -> list[str]:
     if not wanted and location in RIVER_LOCATIONS | WATER_LOCATIONS:
         problems.append(f"location {location!r} needs a river or water the map does not have")
 
+    problems += check_places(profile, settlement)
+
     if not settlement["lore"]["en"].strip() or not settlement["lore"]["es"].strip():
         problems.append("empty lore")
+    return problems
+
+
+def check_places(profile: dict[str, Any], settlement: dict[str, Any]) -> list[str]:
+    """The counts of each district are the profile's, and every place stands in a real district
+    of the map that has people (or a temple) and the building it needs."""
+    problems = []
+    districts = settlement["districts"]
+    if profile["districts"]:
+        for mine, theirs in zip(districts, profile["districts"], strict=False):
+            if mine.get("buildings", {}) != theirs.get("buildings", {}):
+                problems.append(f"district {mine['name']!r}: the building counts differ")
+    placed = [(p["kind"], p["district"]) for p in settlement["notable_places"] if "district" in p]
+    for group, sites in settlement.get("place_districts", {}).items():
+        placed += list(sites.items())
+        if group not in ("shops", "services", "worship"):
+            problems.append(f"place_districts: unknown group {group!r}")
+    if placed and not any(d.get("buildings") for d in districts):
+        problems.append("places have a district but the map has no counts per district")
+    for kind, index in placed:
+        if not isinstance(index, int) or not 0 <= index < len(districts):
+            problems.append(f"{kind}: district {index!r} is not one of the districts")
+        elif districts[index].get("inhabitants") == 0 and "temple" not in districts[index].get(
+            "buildings", {}
+        ):
+            problems.append(f"{kind}: stands in {districts[index]['name']!r}, where nobody lives")
     return problems
 
 
