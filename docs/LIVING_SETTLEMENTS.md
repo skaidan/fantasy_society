@@ -109,7 +109,8 @@ the people, a goal, and at least one relation with another faction or with who r
 Without a map, the population of a village is drawn from its size, up to 1,000. With a map
 it is the sum of its districts; above 1,000 there is no census. The census is optional
 because a full village makes a large JSON. It adds people and changes none of those that are
-always generated.
+always generated. The ranges by size are in the table of *The census of a village* in
+`python-lore.md`.
 
 ### From the map
 

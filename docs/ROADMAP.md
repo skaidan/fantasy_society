@@ -93,7 +93,7 @@ In this order:
 - [x] Society, step 1: people, families and key characters (who rules, who keeps order, who leads worship, who runs each notable place)
 - [x] Society, step 2: factions and the relations between people, families and factions, with their secrets
 - [x] Society, step 3: rumours about people and factions
-- [ ] Society, step 4: optional census with every inhabitant of a village
+- [x] Society, step 4: optional census with every inhabitant of a village
 
 ## Phase 6 — Make more of the map
 

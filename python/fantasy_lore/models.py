@@ -168,6 +168,37 @@ class Family:
 
 
 @dataclass
+class Resident:
+    """One person of a household in the census (step 4 of the society).
+
+    ``kinship`` is to the head of the household; ``occupation`` is empty for a child.
+    ``person`` is the id of the key character this resident is, when they are one.
+    """
+
+    name: str
+    gender: str
+    age: int
+    kinship: str
+    occupation: LocalizedText = field(default_factory=LocalizedText)
+    person: str | None = None
+
+
+@dataclass
+class Household:
+    """A household of the census: the families of the key characters plus everybody else.
+
+    ``id`` is the id of the family when it comes from step 1; ``district`` is an index into
+    ``Settlement.districts`` and is ``None`` without districts. ``members`` start with the head.
+    """
+
+    id: str
+    surname: str
+    standing: str
+    members: list[Resident] = field(default_factory=list)
+    district: int | None = None
+
+
+@dataclass
 class Faction:
     """A group with a leader, a goal and a way of reaching it (step 2 of the society).
 
@@ -216,6 +247,7 @@ class Society:
     families: list[Family] = field(default_factory=list)
     factions: list[Faction] = field(default_factory=list)
     relations: list[Relation] = field(default_factory=list)
+    census: list[Household] = field(default_factory=list)
 
     def __bool__(self) -> bool:
         return bool(self.people)

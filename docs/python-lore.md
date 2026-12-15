@@ -155,6 +155,7 @@ fantasy-lore generate --type CITY --seed 1 --format json         # same JSON as 
 fantasy-lore generate --type CITY --seed 1 --lang es             # only the Spanish version
 fantasy-lore generate --type CITY --seed 1 --format lore --lang both   # English then Spanish (default)
 fantasy-lore generate --type CITY --seed 1 --players            # copy for the players: no truths
+fantasy-lore generate --type VILLAGE --seed 42 --census        # villages only: every inhabitant
 fantasy-lore interactive                                 # menu: generate, batch, view, export
 ```
 
@@ -165,7 +166,9 @@ settlement), `summary` (default with `--count` > 1) or `json` (an array when
 `--count` > 1). The seed is printed so any random result can be reproduced.
 
 `--players` leaves the truths behind the rumours out of every format (see *Rumours and
-adventure hooks*). A demo of all six types lives in `python/examples/settlement_demo.py`.
+adventure hooks*). `--census` adds every inhabitant of a village (see *The census of a
+village*); for any other type, and for a map above 1,000 people, the command fails with exit
+status 2. A demo of all six types lives in `python/examples/settlement_demo.py`.
 
 ### Library
 
@@ -211,7 +214,7 @@ settlement. Rules:
   [city profile](#city-profiles) is given.
 - `hooks` is a list of `{key, rumour, truth, sources}` (`rumour` and `truth` are `{"en", "es"}`;
   `--players` leaves `truth` out). The `lore` ends with the rumours; the truths are not in it.
-- `society` is `{people, families, factions, relations}`, see [People, families and key characters](#people-families-and-key-characters); `--players` leaves out each person's `secret`, the hidden factions, the secret relations and the `method` of the rest.
+- `society` is `{people, families, factions, relations}` (and `census` with `--census`), see [People, families and key characters](#people-families-and-key-characters); `--players` leaves out each person's `secret`, the hidden factions, the secret relations and the `method` of the rest; the `census` has no secrets and stays.
 - `details` is `null` for trading posts and villas, otherwise an object:
 
 | Type | `details` fields |
@@ -467,6 +470,49 @@ fields it was drawn from (empty for a general hook). They are exported in the JS
   25 times as likely as a general hook, so most settlements with a covered family get one. A hook
   about a kind of place (`place_inn`, `place_tavern`, `place_healer`, `place_worship`) and the
   place hooks of the same family are never chosen together (`HookTemplate.families`).
+
+### The census of a village
+
+`--census` (`generate_settlement(..., census=True)`) adds every inhabitant of a **village** to
+`Settlement.society.census`, a list of households. It is off by default: without it the output
+of every format is what it was (the field is left out of the JSON when it is empty). For any
+other type, and for a map with more than 1,000 inhabitants, the command fails (exit status 2)
+and the call raises `CensusError`, a `ValueError`.
+
+- **Own random stream.** `derived_rng(seed, "census")`, run after everything else (`society_census.py`).
+  The key characters, their families, the factions, the relations and every rumour are the same
+  with and without it; the census only adds, and the lore gains a `CENSUS` / `CENSO` paragraph
+  with two sentences (the totals and the commonest occupation), never the list. Tests compare
+  every other field and the JSON.
+- **How many people.** With a [city profile](#city-profiles), the sum of the inhabitants of its
+  districts, each district holding exactly its own and nobody living in an empty one. Without a
+  map, drawn from the size of the village (`society_census.POPULATION_RANGES`, never above 1,000;
+  if the families of the key characters already hold more, that is the population):
+
+  | Size | Tiny | Small | Medium | Large | Very Large | Huge |
+  |---|---|---|---|---|---|---|
+  | People | 40-100 | 100-200 | 200-350 | 350-550 | 550-800 | 800-1,000 |
+
+  The total is exact. A thousand people take well under two seconds.
+- **Households.** `Household` is `{id, surname, standing, district, members}` and each member a
+  `Resident` `{name, gender, age, kinship, occupation, person}` (`occupation` is `{"en", "es"}`,
+  empty for a child; `person` is the id of the key character, when it is one). The families of
+  the key characters are households as they are, with the same ids and people; the rest are
+  new, sized as in a pre-industrial village (about 3.5 people on average, a quarter of them
+  under twelve), with the shapes and ages of `society_family.compose` (a parent at least 16 years
+  older than a child, no mother past 45 at a birth, nobody past 92) and a young head with fewer
+  children. Standings follow the wealth of the village and the flavour and character of the
+  district. Full names never repeat; the surname repeats inside a household and among related
+  households (`family-<surname>-2` for a second household of the same surname).
+- **Work.** The key characters keep their profession. Every shop, service and place of worship
+  that nobody runs yet gets a worker, drawn among adults of the craft, merchant and common
+  households (`society_census._staff`); the rest work the land, the water or a craft according
+  to the location, what the village produces and the standing (`society_work.py`). Under 12
+  there is no occupation, from 12 to 15 a young person's job, and from 65 on some are retired
+  (nearly all from 75).
+- **Output.** JSON: `society.census`. The full report has a CENSUS / CENSO section (people,
+  households, by age band, by occupation and, with a map, by district) and the households, one
+  line per person; the lore only the two sentences. The `--players` copy keeps it all.
 
 ## City profiles
 

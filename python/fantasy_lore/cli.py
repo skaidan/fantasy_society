@@ -17,6 +17,7 @@ from .interactive import InteractiveSession
 from .lore_builder import DEFAULT_LORE_SEED, LoreLibrary, Place, PlaceType, place_to_dict
 from .models import Settlement, SettlementType
 from .paths import analysis_md, enclaves_md, lore_output_dir
+from .society_census import CensusError
 
 FORMATS = ("summary", "full", "json", "lore")
 LANG_CHOICES = ("en", "es", "both")
@@ -120,6 +121,12 @@ def build_parser() -> argparse.ArgumentParser:
         help="a copy for the players: the truths behind the rumours are left out of every "
         "format (text, full and json)",
     )
+    gen.add_argument(
+        "--census",
+        action="store_true",
+        help="villages only (the default type with it): add every inhabitant, in households, with their ages and "
+        "occupations (up to 1,000 people)",
+    )
     gen.add_argument("--output", "-o", metavar="FILE", help="write the output to FILE (UTF-8)")
     _add_lang_option(gen, "; json always carries both languages and ignores --lang")
     gen.set_defaults(func=cmd_generate)
@@ -217,6 +224,8 @@ def cmd_generate(args: argparse.Namespace) -> int:
         raise CliError("--profile can only be used with a single settlement", 2)
 
     stype = parse_settlement_type(args.type) if args.type else None
+    if stype is None and args.census and not args.profile:
+        stype = SettlementType.VILLAGE  # only villages have a census
     seed = seed_from_text(args.seed_text) if args.seed_text is not None else args.seed
     fmt = args.format or ("full" if args.count == 1 else "summary")
 
@@ -228,12 +237,19 @@ def cmd_generate(args: argparse.Namespace) -> int:
             raise CliError(f"invalid city profile: {exc}") from exc
 
     generator = EnclaveGenerator()
-    if args.count == 1:
-        settlements = [
-            generator.generate_settlement(stype, name=args.name, seed=seed, profile=profile)
-        ]
-    else:
-        settlements = generator.generate_multiple(args.count, stype, seed=seed)
+    try:
+        if args.count == 1:
+            settlements = [
+                generator.generate_settlement(
+                    stype, name=args.name, seed=seed, profile=profile, census=args.census
+                )
+            ]
+        else:
+            settlements = generator.generate_multiple(
+                args.count, stype, seed=seed, census=args.census
+            )
+    except CensusError as exc:
+        raise CliError(f"--census: {exc}", 2) from exc
 
     if fmt == "json":
         # JSON always carries both languages: --lang does not apply to it
