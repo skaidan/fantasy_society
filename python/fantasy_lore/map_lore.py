@@ -126,7 +126,7 @@ def clause(prefix: str, verb: int, kinds: list[str], s: Settlement, language: La
     if have:
         text = f"{head} {join_es(have)}"
         if none:
-            text += f", pero {nope} {_join_or(none, language)}"
+            text += f", pero sin {_join_or(none, language)}"
     else:
         text = f"{prefix}{nope}" if prefix else nope.capitalize()
         text += f" {_join_or(none, language)}"
