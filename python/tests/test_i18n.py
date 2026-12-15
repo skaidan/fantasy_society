@@ -4,6 +4,7 @@ import logging
 import re
 
 import pytest
+from book import needs_book  # type: ignore[import-not-found]
 
 from fantasy_lore import tables
 from fantasy_lore.enclave import EnclaveGenerator, settlement_to_dict
@@ -407,6 +408,7 @@ def test_every_place_has_a_spanish_phrase_and_closing() -> None:
         assert phrase.startswith(("el ", "la ", "los ", "las ")), phrase
 
 
+@needs_book
 def test_place_lore_in_spanish_has_no_quoted_known_places() -> None:
     from fantasy_lore import LoreLibrary
     from fantasy_lore.paths import analysis_md, enclaves_md

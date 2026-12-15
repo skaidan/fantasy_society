@@ -6,7 +6,8 @@ The repository holds two independent subprojects that share a `data/` folder.
 
 ```
 data/         shared inputs and generated output
-  enclaves.md, ENCLAVE_ANALYSIS.md   source tables for the lore tools
+  ENCLAVE_ANALYSIS.md                source tables for the lore tools
+                                     (the source book, enclaves.md, is not distributed: see below)
   samples/                           example city exports (watabou JSON)
   enclave_lore/                      generated lore (JSON + Markdown)
 python/       fantasy_lore: enclave settlement generator and lore builder
@@ -67,6 +68,11 @@ Or in one command line, piping the profile (`--profile -` reads it from standard
 ```bash
 node typescript/dist/cli.js profile data/samples/underhill.json --name Underhill --population 5000 --seed 12345 | fantasy-lore generate --profile - --format lore
 ```
+
+The source book, *Enclaves Espectaculares* (the Spanish edition of *Spectacular Settlements*),
+is not part of the repository. The settlement generator does not need it. Only the `lore`
+commands, which rebuild `data/enclave_lore/`, read it: put your own copy at `data/enclaves.md`
+(the path is git-ignored). Without it, the tests that read the book are skipped.
 
 The quality and architecture plan, and what was done in each phase, is in
 [docs/ROADMAP.md](docs/ROADMAP.md).
