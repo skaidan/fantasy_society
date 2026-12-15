@@ -534,9 +534,12 @@ From the repository root:
 node typescript/dist/cli.js profile data/samples/underhill.json --name Underhill --population 5000 --seed 12345 --output underhill-profile.json
 (cd python && pip install -e .)
 fantasy-lore generate --profile underhill-profile.json --format json
+
+# or in one command line (--profile - reads standard input)
+node typescript/dist/cli.js profile data/samples/underhill.json --name Underhill --population 5000 --seed 12345 | fantasy-lore generate --profile - --format json
 ```
 
-- `city_profile.py`: `load_city_profile(path)` and `parse_city_profile(data)` validate the
+- `city_profile.py`: `load_city_profile(path)`, `read_city_profile(text)` (used for `--profile -`) and `parse_city_profile(data)` validate the
   profile in plain Python and raise `ProfileError` naming the field (`districts[0].wealth: ...`).
   The tests give the same verdict as the JSON Schema (`jsonschema` is a dev dependency only).
 - The name and seed come from the profile unless `--name` / `--seed` are given. The type is
