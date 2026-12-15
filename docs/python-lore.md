@@ -214,6 +214,7 @@ settlement. Rules:
   [city profile](#city-profiles) is given.
 - `hooks` is a list of `{key, rumour, truth, sources}` (`rumour` and `truth` are `{"en", "es"}`;
   `--players` leaves `truth` out). The `lore` ends with the rumours; the truths are not in it.
+- `map` is `{features, buildings}` with a city profile and absent without one, see [The rest of the map](#the-rest-of-the-map-phase-6-step-1).
 - `society` is `{people, families, factions, relations}` (and `census` with `--census`), see [People, families and key characters](#people-families-and-key-characters); `--players` leaves out each person's `secret`, the hidden factions, the secret relations and the `method` of the rest; the `census` has no secrets and stays.
 - `details` is `null` for trading posts and villas, otherwise an object:
 
@@ -557,8 +558,42 @@ fantasy-lore generate --profile underhill-profile.json --format json
     entries are excluded. A location that fits is kept; otherwise the replacement is picked
     from the position of the rolled entry, so no extra dice roll is consumed. (With a profile
     the number that used to name the settlement is drawn even when the name is given, for the same reason.)
+  - Phase 6, step 1: the rest of the map (walls, markets, guardhouses, noble estates, workshops,
+    merchant houses and administrative buildings) is kept in `Settlement.map` and fits more
+    fields, with the same rule (no new dice: the entry at the same position among those that
+    fit). See *The rest of the map* below and the table in `docs/INTEGRATION_DESIGN.md`.
 - Districts are stored for every type in `Settlement.districts` and narrated in the lore of
   every type (see "Districts").
+
+### The rest of the map (phase 6, step 1)
+
+`Settlement.map` is `None` without a profile (and then absent from the JSON, which does not
+change) and otherwise `{features: {walls, river, water}, buildings: {type: count}}` as in the
+profile (a type the map lacks is absent). `map_rules.apply_map` fits the rolled fields to it:
+
+| The map says | What changes |
+|---|---|
+| no walls | no `Gates` among the landmarks of a city or capital; no `Walls` or `Gates` among the military features of a fortification |
+| walls | a fortification lists `Walls` |
+| no market | no `Market Hall` landmark; a rolled `Market Square` district becomes another kind; no rumour, goal, reason that speaks of a market (no notable place story does) |
+| no guardhouse | the law enforcement is never the strongest entry of its type (`STRONGEST_LAW`) |
+| a guardhouse | the law enforcement is never `None` (trading post and village) |
+| no noble estate | no noble government (`NOBLE_GOVERNMENTS`: monarchies, hereditary rulers, lords, houses), no family of noble standing, no `noble`, `court` or `household` faction, no `Castle/Fortress` or `Grand Palace` landmark, no `Royal Palace` |
+| noble estates | a councillor, officer or informal leader founds a noble family with a chance of 5% plus 1% for each estate (at most 30%), drawn from its own stream `society-noble` so the rest of the society does not move |
+| no workshop / no merchant house | no `guild` / no `merchants` faction |
+| administrative buildings | a capital lists no more government buildings than the map has |
+
+Gates, walls and markets that a text claims are found by `map_rules.CLAIMS` (patterns on the
+English source of the catalogues): a hook variant, a faction goal or method, a relation reason
+that matches one the map denies is left out of the choice (and a rumour with no variant left is
+unavailable). The lists keep their order, so a settlement the map denies nothing keeps every
+draw. Without a profile nothing changes.
+
+The lore gains one paragraph (`map_lore.map_paragraph`) before the districts: walls, then what
+the map has of markets, merchant houses and workshops, then guardhouses, administrative
+buildings and noble estates, in words for the size of each count relative to the inhabitants
+(exact for one, two or three; a fortification does not mention guardhouses or an open place).
+The full report has a `MAP` / `MAPA` section with the flags and the exact counts.
 
 ## 2. Lore builder
 

@@ -10,7 +10,8 @@ from dataclasses import dataclass
 
 from . import district_lore
 from .i18n import LocalizedText
-from .models import District, FamilyMember
+from .map_rules import noble_denied
+from .models import District, FamilyMember, Settlement
 from .society_names import FEMININE, MASCULINE, SURNAMES
 
 MAX_MEMBERS = 6
@@ -31,6 +32,13 @@ def standing_cap(wealth_label: str) -> int:
     """The highest standing rank compatible with the wealth: no nobles where it is poor."""
     tier = WEALTH_TIER.get(wealth_label, 2)
     return 1 if tier == 0 else 3 if tier == 1 else 4
+
+
+def settlement_cap(s: Settlement) -> int:
+    """The highest standing rank of the settlement: its wealth allows it and, with a map, the
+    map has noble estates for a noble family to live in."""
+    cap = standing_cap(s.wealth.label)
+    return min(cap, STANDING_RANK["merchant"]) if noble_denied(s) else cap
 
 
 def allowed_standings(preferred: tuple[str, ...], cap: int) -> list[str]:

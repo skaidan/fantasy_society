@@ -14,6 +14,7 @@ from dataclasses import dataclass
 
 from .faction_goals import GOALS
 from .i18n import LocalizedText
+from .map_rules import allowed
 from .models import Faction, Person, Relation, Settlement
 from .relation_reasons import ALWAYS_SECRET, DIRECTED, PAIRS, REASONS
 
@@ -339,8 +340,9 @@ def build_relations(s: Settlement, rng: random.Random, infos: dict) -> list[Rela
     for r in drafts:
         source = people[r.source] if r.source_type == PERSON else factions[r.source]
         target = people[r.target] if r.target_type == PERSON else factions[r.target]
-        count = len(REASONS[r.kind, r.pair])
-        fresh = [i for i in range(count) if (r.kind, r.pair, i) not in taken] or list(range(count))
+        reasons = REASONS[r.kind, r.pair]
+        usable = [i for i, text in enumerate(reasons) if allowed(s, text[0])]
+        fresh = [i for i in usable if (r.kind, r.pair, i) not in taken] or usable
         index = rng.choice(fresh)
         taken.add((r.kind, r.pair, index))
         reason: LocalizedText = render_reason(r.kind, r.pair, index, source, target)
