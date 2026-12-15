@@ -26,6 +26,11 @@ The lore builder reads `enclaves.md` and `ENCLAVE_ANALYSIS.md` and writes to
 `enclave_lore/`. The directory holding them is resolved by `fantasy_lore/paths.py`
 (`data_dir()`, `enclaves_md()`, `analysis_md()`, `lore_output_dir()`) in this order:
 
+`enclaves.md` is the source book and is not distributed with the repository: the lore
+builder needs your own copy (at `data/enclaves.md`, which git ignores, or in the data
+directory). The settlement generator never reads it. Without it, the lore-builder tests that
+read the book are skipped (`tests/book.py`).
+
 1. the `--data-dir PATH` option of the CLI (or the argument of the path functions),
 2. the `FANTASY_LORE_DATA_DIR` environment variable,
 3. the repository's `data/` folder, which only exists in a repository checkout

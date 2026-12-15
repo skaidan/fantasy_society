@@ -107,6 +107,8 @@ def test_name_with_count_rejected(capsys):
 @pytest.fixture
 def lore_data(tmp_path):
     """A private copy of the data files so builds never touch the repository."""
+    if not enclaves_md().is_file():
+        pytest.skip("data/enclaves.md (the source book) is not distributed")
     shutil.copy(enclaves_md(), tmp_path / "enclaves.md")
     shutil.copy(analysis_md(), tmp_path / "ENCLAVE_ANALYSIS.md")
     return tmp_path
