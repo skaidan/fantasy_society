@@ -394,3 +394,12 @@ def test_only_the_constrained_fields_differ_from_a_run_without_the_map_rules(sty
                 if key not in CONSTRAINED:
                     assert a[key] == b[key], (stype, name, key)
             assert "map" not in b
+
+
+def test_a_fortification_without_walls_does_not_speak_of_its_walls():
+    for seed in range(1, 31):
+        s = gen(T.FORTIFICATION, "no_walls", seed)
+        assert "walls" not in s.lore.en.lower().replace("it has no walls", "")
+        assert "muros" not in s.lore.es and "murallas" not in s.lore.es.replace(
+            "No tiene murallas", ""
+        ).replace("Ninguna muralla", "")

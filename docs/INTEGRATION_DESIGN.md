@@ -84,6 +84,8 @@ output stays exactly as it is today.
 | `worship_places` | Count limited by the number of temples; none if the map has none. A fortification's rolled `Chapel` support feature is also dropped when there is no temple |
 | `services`, `shops` | Inn-like entries only if the map has inns, Tavern only if it has taverns |
 | `location` | River entries need `features.river`, coast entries `features.water`; with water on the map only matching entries are chosen, without it they are excluded. Chosen from the same roll, no extra draw |
+| `map` | The flags and the building counts of the profile, kept as they are (see Phase 6) |
+| `leadership`, `law_enforcement`, `details` (landmarks, government buildings, military features), `society`, `hooks` | Fitted to walls, markets, guardhouses, noble estates, workshops, merchant houses and administrative buildings (see Phase 6) |
 | Everything else | Rolled on the tables, as today |
 
 Population to type follows `data/ENCLAVE_ANALYSIS.md`: up to 1,000 village, up
@@ -116,6 +118,36 @@ profile to stdout, or writes it with `--output FILE`. Exit codes: 0 ok, 1 error
 2. **Done on the TypeScript side.** Shared contract: a JSON Schema in `data/city_profiles/`, plus one committed profile per sample city. The TypeScript tests check that built profiles equal the committed ones and validate; the Python tests should validate the same files.
 3. **Done.** Python: `city_profile.py` (strict validation, tested against the JSON Schema) and `profile_rules.py` (the table above, applied after the rolls). Existing text snapshots do not change; the JSON snapshots gained the top-level `districts`.
 4. **Done.** `fantasy-city profile` has a CI step that diffs its output against the committed Underhill profile, and the `integration` job builds the TypeScript CLI, creates the Underhill profile, generates the settlement with Python and checks name, district names and worship count (`scripts/check_profile_integration.py`).
+
+## Phase 6, step 1: the rest of the profile
+
+Python used the counts of temples, taverns and inns and the river and water flags, and ignored
+the rest. It now keeps `features` and `buildings` in `Settlement.map` (absent from the JSON
+without a profile) and fits more fields under the same rule: the map wins over the dice, after
+the rolls and with no new dice. A constrained field keeps its roll when it fits; otherwise it
+takes the entry at the same position among the entries that fit (`map_rules.constrained_entry`),
+so every field the rules do not touch stays as it was. The profile contract does not change.
+
+| Map says | Rule | Where |
+|---|---|---|
+| no walls | no `Gates` landmark (city, capital); no `Walls` or `Gates` military feature (fortification) | `details` |
+| walls | a fortification lists `Walls` | `details` |
+| no market | no `Market Hall` landmark; a rolled `Market Square` district becomes another type; no rumour variant, faction goal or method, relation reason or notable place that speaks of a market | `details`, `districts`, texts |
+| no guardhouse | the law is not one of the strongest entries of its type | `law_enforcement` |
+| guardhouses | the law is not `None` (trading post, village) | `law_enforcement` |
+| no noble estate | no noble government (monarchy, hereditary ruler, lord, council of houses, castellan), no noble family, no `noble` / `court` / `household` faction, no `Castle/Fortress` or `Grand Palace` landmark, no `Royal Palace` | `leadership`, `society`, `details` |
+| noble estates | a noble family is possible for a councillor, officer or informal leader (5% + 1% per estate, at most 30%, own stream) | `society` |
+| no workshop, no merchant house | no `guild`, no `merchants` faction | `society` |
+| administrative buildings | a capital lists at most that many government buildings | `details` |
+
+Decisions: a text that says "market", "gates" or the walls of a city is left out of the choice
+when the map has none (`map_rules.CLAIMS`, a pattern on the English source of each catalogue,
+checked by a test against every hook, goal, reason and notable place); noble standing needs an
+estate on the map, so the governments that are noble by definition are excluded without one; the
+profile's district types are the map's own words and are told as they are; the paragraph that
+tells the map takes the size of each count from the inhabitants of the districts (a thousand
+without districts). Not done here: buildings per district (step 2 of the phase, a contract
+change) and the one-command pipeline (step 3).
 
 ## Decisions
 
