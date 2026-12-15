@@ -94,7 +94,11 @@ def test_no_other_field_depends_on_the_society(stype, name, monkeypatch):
             if f.name == "hooks":
                 # the rumours about the society come after the others, which do not move
                 assert a.hooks[: len(b.hooks)] == b.hooks, (stype, a.seed)
-            elif f.name not in ("society", "lore"):
+            elif f.name == "notable_places":
+                # a place whose story needs the household stands where the family lives
+                strip = lambda places: [dataclasses.replace(p, district=None) for p in places]  # noqa: E731
+                assert strip(a.notable_places) == strip(b.notable_places), (stype, a.seed)
+            elif f.name not in ("society", "lore", "place_districts"):
                 assert getattr(a, f.name) == getattr(b, f.name), (stype, a.seed, f.name)
 
 
