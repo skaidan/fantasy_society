@@ -26,105 +26,224 @@
       "name": "Green Mire",
       "type": "mixed",
       "wealth": "moderate",
-      "population": 174
+      "population": 174,
+      "buildings": {
+        "noble_estate": 2,
+        "merchant_house": 2,
+        "craftsman_workshop": 20,
+        "common_house": 135,
+        "temple": 1,
+        "tavern": 2,
+        "inn": 1,
+        "guardhouse": 3
+      }
     },
     {
       "id": "district_1",
       "name": "Fortress",
       "type": "administrative",
       "wealth": "moderate",
-      "population": 5
+      "population": 5,
+      "buildings": {
+        "noble_estate": 1
+      }
     },
     {
       "id": "district_2",
       "name": "Iron Court",
       "type": "noble",
       "wealth": "wealthy",
-      "population": 545
+      "population": 545,
+      "buildings": {
+        "noble_estate": 2,
+        "merchant_house": 20,
+        "craftsman_workshop": 60,
+        "common_house": 397,
+        "temple": 3,
+        "tavern": 2,
+        "inn": 2,
+        "market": 6,
+        "guardhouse": 4,
+        "administrative": 3
+      }
     },
     {
       "id": "district_3",
       "name": "Downkey Water",
       "type": "mixed",
       "wealth": "moderate",
-      "population": 513
+      "population": 513,
+      "buildings": {
+        "noble_estate": 2,
+        "merchant_house": 20,
+        "craftsman_workshop": 65,
+        "common_house": 407,
+        "temple": 2,
+        "inn": 1,
+        "guardhouse": 1,
+        "administrative": 1
+      }
     },
     {
       "id": "district_4",
       "name": "Wine Shade",
       "type": "mixed",
       "wealth": "moderate",
-      "population": 667
+      "population": 667,
+      "buildings": {
+        "noble_estate": 1,
+        "merchant_house": 6,
+        "craftsman_workshop": 84,
+        "common_house": 527,
+        "tavern": 8,
+        "inn": 5,
+        "market": 6,
+        "guardhouse": 6,
+        "administrative": 1
+      }
     },
     {
       "id": "district_5",
       "name": "Cherry Fair",
       "type": "merchant",
       "wealth": "moderate",
-      "population": 20
+      "population": 20,
+      "buildings": {
+        "noble_estate": 2,
+        "craftsman_workshop": 2,
+        "common_house": 9
+      }
     },
     {
       "id": "district_6",
       "name": "Low Pass",
       "type": "mixed",
       "wealth": "moderate",
-      "population": 133
+      "population": 133,
+      "buildings": {
+        "noble_estate": 1,
+        "craftsman_workshop": 15,
+        "common_house": 119,
+        "tavern": 1
+      }
     },
     {
       "id": "district_7",
       "name": "Greyway Road",
       "type": "mixed",
       "wealth": "moderate",
-      "population": 485
+      "population": 485,
+      "buildings": {
+        "noble_estate": 2,
+        "craftsman_workshop": 55,
+        "common_house": 444
+      }
     },
     {
       "id": "district_8",
       "name": "West Underhill",
       "type": "mixed",
       "wealth": "moderate",
-      "population": 689
+      "population": 689,
+      "buildings": {
+        "noble_estate": 2,
+        "merchant_house": 27,
+        "craftsman_workshop": 74,
+        "common_house": 559,
+        "temple": 1,
+        "tavern": 2,
+        "market": 1,
+        "guardhouse": 3
+      }
     },
     {
       "id": "district_9",
       "name": "North Docks",
       "type": "merchant",
       "wealth": "moderate",
-      "population": 83
+      "population": 83,
+      "buildings": {
+        "noble_estate": 1,
+        "merchant_house": 2,
+        "craftsman_workshop": 11,
+        "common_house": 66
+      }
     },
     {
       "id": "district_10",
       "name": "Deep Docks",
       "type": "merchant",
       "wealth": "moderate",
-      "population": 47
+      "population": 47,
+      "buildings": {
+        "noble_estate": 2,
+        "merchant_house": 1,
+        "craftsman_workshop": 6,
+        "common_house": 31
+      }
     },
     {
       "id": "district_11",
       "name": "The Forge",
       "type": "craftsman",
       "wealth": "moderate",
-      "population": 184
+      "population": 184,
+      "buildings": {
+        "noble_estate": 2,
+        "merchant_house": 7,
+        "craftsman_workshop": 20,
+        "common_house": 129,
+        "temple": 1,
+        "inn": 1,
+        "market": 2,
+        "administrative": 3
+      }
     },
     {
       "id": "district_12",
       "name": "North Docks",
       "type": "merchant",
       "wealth": "moderate",
-      "population": 431
+      "population": 431,
+      "buildings": {
+        "noble_estate": 1,
+        "merchant_house": 4,
+        "craftsman_workshop": 47,
+        "common_house": 365,
+        "temple": 3,
+        "market": 3,
+        "guardhouse": 1,
+        "administrative": 2
+      }
     },
     {
       "id": "district_13",
       "name": "Noon Docks",
       "type": "merchant",
       "wealth": "moderate",
-      "population": 185
+      "population": 185,
+      "buildings": {
+        "noble_estate": 2,
+        "merchant_house": 2,
+        "craftsman_workshop": 18,
+        "common_house": 154,
+        "temple": 1,
+        "inn": 4,
+        "administrative": 2
+      }
     },
     {
       "id": "district_14",
       "name": "Blue Bank",
       "type": "mixed",
       "wealth": "moderate",
-      "population": 804
+      "population": 804,
+      "buildings": {
+        "noble_estate": 1,
+        "merchant_house": 32,
+        "craftsman_workshop": 80,
+        "common_house": 688
+      }
     }
   ]
 }
