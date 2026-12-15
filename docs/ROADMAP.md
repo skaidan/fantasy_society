@@ -104,7 +104,7 @@ In this order:
 ## Phase 7 — Output and distribution
 
 - [ ] Export a settlement as Markdown and HTML, ready to print or to use in Obsidian
-- [ ] Review the rights to the content taken from *Enclaves Espectaculares* (`data/enclaves.md` and what derives from it) before publishing any package
+- [ ] Review the rights to the content taken from *Enclaves Espectaculares* before publishing any package. Done: the book (`data/enclaves.md`) is no longer in the repository. Pending: what derives from it (the tables and names in `tables.py`, `ENCLAVE_ANALYSIS.md`, `data/enclave_lore/`)
 - [ ] Installable packages on PyPI and npm; the Python package must find its data without a repository checkout
 - [ ] Web page: upload a map and see it next to its lore
 

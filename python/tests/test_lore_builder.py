@@ -1,14 +1,16 @@
 import re
 
+from book import needs_book  # type: ignore[import-not-found]
+
 from fantasy_lore import LoreBuilder, LoreLibrary
 from fantasy_lore.paths import analysis_md, enclaves_md
 
 
-def test_data_files_exist():
+def test_analysis_file_exists():
     assert analysis_md().is_file()
-    assert enclaves_md().is_file()
 
 
+@needs_book
 def test_build_library_from_data():
     lib = LoreLibrary(str(analysis_md()), str(enclaves_md()))
     places = lib.build()
@@ -28,6 +30,7 @@ def test_missing_file_raises(tmp_path):
         EnclavesMarkdownExtractor(str(missing))
 
 
+@needs_book
 def test_lore_builder_is_reproducible_with_seed():
     def lore(seed):
         lib = LoreLibrary(str(analysis_md()), str(enclaves_md()), seed=seed)
@@ -36,6 +39,7 @@ def test_lore_builder_is_reproducible_with_seed():
     assert lore(42) == lore(42)
 
 
+@needs_book
 def test_committed_lore_matches_seeded_build(tmp_path):
     import json
 
@@ -66,6 +70,7 @@ def test_analysis_places_are_parsed_from_paso_3():
     assert len(by_name) == len(places)
 
 
+@needs_book
 def test_pregenerated_places_are_names_not_prose():
     from fantasy_lore import EnclavesMarkdownExtractor, PlaceType
 
@@ -90,6 +95,10 @@ def test_secret_worship_size_is_not_a_place(tmp_path):
         "_Lugar de culto:_\n- **Tamaño:** _Templo_ .Un gran edificio.\n"
     )
     assert [p.name.es for p in _extract(tmp_path, text)] == ["Templo"]
+
+
+@needs_book
+def test_the_book_names_no_secret_worship_place():
     names = {p.name.es for p in _extract_real()}
     assert "Secreto" not in names
 
@@ -122,6 +131,7 @@ def test_dice_instructions_are_not_places(tmp_path):
     assert names == ["Herrero"]
 
 
+@needs_book
 def test_plural_singular_and_languages_are_one_place():
     lib = LoreLibrary(str(analysis_md()), str(enclaves_md()))
     places = lib.build()
@@ -143,6 +153,7 @@ def test_plural_singular_and_languages_are_one_place():
     assert len(places) == 63  # was 80 before the names of both languages were merged
 
 
+@needs_book
 def test_every_extracted_place_is_translated(caplog):
     import logging
 
@@ -179,6 +190,7 @@ def test_place_templates_match_in_both_languages():
         )
 
 
+@needs_book
 def test_place_lore_uses_one_roll_for_both_languages():
     lib = LoreLibrary(str(analysis_md()), str(enclaves_md()), seed=3)
     builder = lib.lore_builder
@@ -191,6 +203,7 @@ def test_place_lore_uses_one_roll_for_both_languages():
         assert place.lore.es.startswith(prefix)
 
 
+@needs_book
 def test_colon_names_read_naturally_in_spanish():
     lib = LoreLibrary(str(analysis_md()), str(enclaves_md()), seed=3)
     mercenaries = [p for p in lib.build() if p.name.es.startswith("Mercenarios: ")]
