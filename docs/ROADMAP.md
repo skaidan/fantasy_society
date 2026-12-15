@@ -104,8 +104,8 @@ In this order:
 ## Phase 7 — Output and distribution
 
 - [x] Export a settlement as Markdown and HTML, ready to print or to use in Obsidian
-- [ ] Review the rights to the content taken from *Enclaves Espectaculares* before publishing any package. Done: the book (`data/enclaves.md`) is no longer in the repository. Pending: what derives from it (the tables and names in `tables.py`, `ENCLAVE_ANALYSIS.md`, `data/enclave_lore/`)
-- [ ] Installable packages on PyPI and npm; the Python package must find its data without a repository checkout
+- [x] Review the rights to the content taken from the source book before publishing any package: the book is no longer in the repository; no prose or proper name of it is copied (checked for runs of five words or more); the dice tables are Open Game Content under OGL 1.0a, designated with the license and its notice in `LICENSE-OGL.txt`
+- [ ] Installable packages on PyPI and npm; the Python package must find its data without a repository checkout, and both packages must ship `LICENSE` and `LICENSE-OGL.txt` (the OGL must go with every copy of the tables)
 - [ ] Web page: upload a map and see it next to its lore
 
 ## Phase 8 — Coherence
