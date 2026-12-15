@@ -191,7 +191,8 @@ class FortificationGenerator(SettlementGenerator):
                 f"The garrison relies on its {join_en(services)} for essential needs."
             )
         if trades:
-            provisions.append(f"Trade within the walls is handled by its {join_en(trades)}.")
+            inside = "the walls" if "Walls" in d.military_features else "the fortification"
+            provisions.append(f"Trade within {inside} is handled by its {join_en(trades)}.")
         if not provisions:
             provisions.append("The garrison has no services or shops of its own.")
         if s.worship_places:
@@ -255,14 +256,13 @@ This {fort_type} represents {critical} military installation, {struggling} {diff
             if FORTIFICATION_PROVISIONS_ES[x] not in services
         ]
         provisions = []
+        inside = "sus muros" if "Walls" in d.military_features else "la fortificación"
         if services:
             provisions.append(
                 f"La guarnición cubre sus necesidades básicas con {join_es(services)}."
             )
         if trades:
-            provisions.append(
-                f"El comercio dentro de sus muros corre a cargo de {join_es(trades)}."
-            )
+            provisions.append(f"El comercio dentro de {inside} corre a cargo de {join_es(trades)}.")
         if not provisions:
             provisions.append("La guarnición no cuenta con servicios ni comercios propios.")
         if s.worship_places:
