@@ -8,7 +8,8 @@ profile, and the lore (written afterwards) tells the corrected story.
 
 from . import tables
 from .city_profile import CityProfile
-from .models import District, Entry, FortificationDetails, Settlement, SettlementType
+from .map_rules import apply_map
+from .models import District, Entry, FortificationDetails, MapInfo, Settlement, SettlementType
 
 _WEALTH_TO_CHARACTER = {"wealthy": "Rich", "moderate": "Moderate", "poor": "Poor"}
 
@@ -45,6 +46,14 @@ def apply_profile(settlement: Settlement, profile: CityProfile) -> None:
     settlement.services = [s for s in settlement.services if s not in missing]
     settlement.shops = [s for s in settlement.shops if s not in missing]
     settlement.location = constrained_location(settlement, profile)
+    features = profile.features
+    apply_map(
+        settlement,
+        MapInfo(
+            {"walls": features.walls, "river": features.river, "water": features.water},
+            dict(profile.buildings),
+        ),
+    )
 
 
 def _missing(profile: CityProfile) -> frozenset[str]:

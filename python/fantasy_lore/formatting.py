@@ -6,6 +6,7 @@ from .census_lore import census_lines
 from .faction_lore import faction_lines
 from .hooks import lore_text
 from .i18n import Language, district_name, entry_text, translate, translate_adversity
+from .map_lore import map_lines
 from .models import (
     CapitalDetails,
     CityDetails,
@@ -171,6 +172,8 @@ def settlement_full(
                 lines.append(f"    - {name}: {population}, {character}")
             else:
                 lines.append(f"    - {name}: población {population.lower()}, carácter {character}")
+
+    lines += map_lines(s, language)
 
     landmarks: list[str] = []
     government_buildings: list[str] = []

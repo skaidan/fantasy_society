@@ -29,6 +29,7 @@ from fantasy_lore import places as places_module
 from fantasy_lore.city_profile import load_city_profile
 from fantasy_lore.hooks import lore_text
 from fantasy_lore.i18n import Language, district_name, entry_text, translate
+from fantasy_lore.map_lore import map_paragraph
 from fantasy_lore.models import Entry, Settlement
 
 PROFILE_DIR = Path(__file__).resolve().parents[2] / "data" / "city_profiles"
@@ -290,6 +291,9 @@ def _check(s: Settlement, field: str, value: Any, text: str, lang: Language) -> 
         return _places_missing(value, text, lang)
     if field == "hooks":
         return _hooks_missing(value, text, lang)
+    if field == "map":
+        paragraph = map_paragraph(s, lang)
+        return [] if value is None or paragraph in text else [paragraph]
     if field == "society":
         return _society_missing(s, text, lang)
     if isinstance(value, Entry):

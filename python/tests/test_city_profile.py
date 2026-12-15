@@ -342,7 +342,13 @@ CONSTRAINED = {
     "hooks",
     "society",
     "lore",
+    # phase 6: what the rest of the map decides (see test_map_rules.py)
+    "map",
+    "leadership",
+    "law_enforcement",
 }
+# The parts of ``details`` that the map constrains
+MAP_DETAILS = ("support_features", "landmarks", "government_buildings", "military_features")
 
 
 @pytest.mark.parametrize("stype", list(SettlementType))
@@ -360,10 +366,11 @@ def test_unconstrained_fields_equal_those_without_a_profile(stype):
                 system.generate_settlement(stype, seed=seed, profile=profile)
             )
             for key in free:
-                if key == "details" and free[key] and "support_features" in free[key]:
-                    # a fortification loses its chapel when the map has no temple
-                    rest = {k: v for k, v in free[key].items() if k != "support_features"}
-                    assert {k: v for k, v in mapped[key].items() if k != "support_features"} == rest
+                if key == "details" and free[key]:
+                    # a fortification loses its chapel when the map has no temple, and the
+                    # landmarks and buildings follow the map
+                    rest = {k: v for k, v in free[key].items() if k not in MAP_DETAILS}
+                    assert {k: v for k, v in mapped[key].items() if k not in MAP_DETAILS} == rest
                 elif key not in CONSTRAINED:
                     assert mapped[key] == free[key], (stype, seed, key)
 

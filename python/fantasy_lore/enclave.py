@@ -31,6 +31,8 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
         for person in data["society"]["people"]:
             del person["secret"]
         _hide_factions(data["society"])
+    if data["map"] is None:
+        del data["map"]
     if not data["society"]["census"]:
         del data["society"]["census"]
     data["settlement_type"] = settlement.settlement_type.value

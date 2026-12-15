@@ -23,6 +23,7 @@ from .dice import derived_rng
 from .faction_goals import GOALS, KINDS, METHODS, public_goals
 from .faction_names import NAMES
 from .i18n import LocalizedText, euphony_es
+from .map_rules import NOBLE_FACTIONS, allowed, lacks, noble_denied
 from .models import Entry, Faction, Person, Settlement, SettlementType
 from .places import family_of
 from .relation_reasons import REASONS
@@ -129,10 +130,12 @@ def _noble_people(s: Settlement) -> bool:
 def eligible(kind: str, s: Settlement) -> bool:
     """Whether the data of the settlement supports a faction of this kind."""
     stock = _stock(s)
+    if kind in NOBLE_FACTIONS and noble_denied(s):
+        return False  # no noble house on the map: no house, no court, no household
     if kind == "guild":
-        return bool(stock & CRAFT_TRADES)
+        return bool(stock & CRAFT_TRADES) and not lacks(s, "craftsman_workshop")
     if kind == "merchants":
-        return (
+        return not lacks(s, "merchant_house") and (
             bool(stock & MONEY_TRADES)
             or s.specialty.label in MONEY_SPECIALTIES
             or (s.leadership.label == "Merchant prince")
@@ -504,8 +507,9 @@ def add_factions(s: Settlement) -> None:
         en, es = _name_of(d.kind, used, place_names, rng)
         used.add(en)
         goals = public_goals(d.kind) if d.public else GOALS[d.kind]
+        goals = [g for g in goals if allowed(s, g[1])]
         goal = rng.choice(goals)
-        method = rng.choice(METHODS[d.kind])
+        method = rng.choice([m for m in METHODS[d.kind] if allowed(s, m[0])])
         factions.append(
             Faction(
                 id=_slug(en),

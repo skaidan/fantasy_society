@@ -75,6 +75,7 @@ def _vars_dump(settlement: Settlement) -> str:
     # them out here keeps the file as proof that no other field moved.
     data.pop("hooks", None)
     data.pop("society", None)  # the society came later, with its own tests
+    data.pop("map", None)  # so did the map (phase 6): its own tests, and None without a profile
     details = data.pop("details", None)
     if details is not None:
         data.update(_fields(details))
