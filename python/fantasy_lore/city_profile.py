@@ -7,7 +7,7 @@ dependencies, and gives the same verdict as the schema; the tests check both tog
 
 import json
 from collections.abc import Mapping
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
@@ -65,6 +65,13 @@ class ProfileDistrict:
     type: str
     wealth: str
     population: int
+    # Count of each building type inside the district (absent types are 0). Empty when the
+    # profile does not carry the per-district counts (older profiles).
+    buildings: Mapping[str, int] = field(default_factory=dict)
+
+    def count(self, building: str) -> int:
+        """Number of buildings of a type inside the district."""
+        return self.buildings.get(building, 0)
 
 
 @dataclass(frozen=True)
@@ -166,12 +173,16 @@ def parse_city_profile(data: Any) -> CityProfile:
     raw_districts = root["districts"]
     if not isinstance(raw_districts, list):
         raise ProfileError("districts: must be a list")
-    keys = ("id", "name", "type", "wealth", "population")
+    required = ("id", "name", "type", "wealth", "population")
+    keys = (*required, "buildings")
     districts = []
     for i, item in enumerate(raw_districts):
         where = f"districts[{i}]"
-        raw = _object(item, where, keys)
+        raw = _object(item, where, required)
         _no_extra(raw, where, keys)
+        raw_counts = _object(raw.get("buildings", {}), f"{where}.buildings", ())
+        _no_extra(raw_counts, f"{where}.buildings", BUILDING_TYPES)
+        counts = {k: _integer(v, f"{where}.buildings.{k}", 1) for k, v in raw_counts.items()}
         districts.append(
             ProfileDistrict(
                 id=_text(raw["id"], f"{where}.id"),
@@ -179,6 +190,7 @@ def parse_city_profile(data: Any) -> CityProfile:
                 type=_choice(raw["type"], f"{where}.type", DISTRICT_TYPES),
                 wealth=_choice(raw["wealth"], f"{where}.wealth", DISTRICT_WEALTH),
                 population=_integer(raw["population"], f"{where}.population", 0),
+                buildings=counts,
             )
         )
 

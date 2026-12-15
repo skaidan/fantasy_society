@@ -364,7 +364,7 @@ def test_the_full_report_has_a_map_section_with_the_exact_counts():
 
 CONSTRAINED = {
     "map", "leadership", "law_enforcement", "details", "districts", "location", "worship_places",
-    "services", "shops", "notable_places", "hooks", "society", "lore",
+    "services", "shops", "notable_places", "hooks", "society", "lore", "place_districts",
 }  # fmt: skip
 
 

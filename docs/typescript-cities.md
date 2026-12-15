@@ -104,7 +104,9 @@ is reproducible.
 
 `buildCityProfile` summarises a city for the Python generator: features
 (walls, river, water, each present and non-empty), building counts, and
-districts with `type`, `wealth` and population. The format and the district
+districts with `type`, `wealth`, population and the count of each building type inside
+them (`buildings`, omitted for a district with no buildings; the per-type sum can be lower than
+the total because of buildings that lie in no district). The format and the district
 rules are in [INTEGRATION_DESIGN.md](INTEGRATION_DESIGN.md); the contract is
 `data/city_profiles/city-profile.schema.json`. `population` is the requested
 total, so the districts can add up to less.

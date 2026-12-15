@@ -103,6 +103,15 @@ def _variants() -> list[tuple[str, dict]]:
     broken("district population bool", lambda d: d["districts"][0].update(population=False))
     broken("district population string", lambda d: d["districts"][0].update(population="5"))
     broken("district extra", lambda d: d["districts"][0].update(color="red"))
+    broken("district buildings list", lambda d: d["districts"][0].update(buildings=[]))
+    broken(
+        "district buildings unknown", lambda d: d["districts"][0].update(buildings={"castle": 1})
+    )
+    broken("district buildings zero", lambda d: d["districts"][0].update(buildings={"temple": 0}))
+    broken("district buildings negative", lambda d: d["districts"][0].update(buildings={"inn": -2}))
+    broken("district buildings float", lambda d: d["districts"][0].update(buildings={"inn": 1.5}))
+    broken("district buildings bool", lambda d: d["districts"][0].update(buildings={"inn": True}))
+    broken("district buildings string", lambda d: d["districts"][0].update(buildings={"inn": "2"}))
     cases.append(("not an object", []))  # type: ignore[arg-type]
     return cases
 
@@ -138,6 +147,9 @@ def test_valid_variants_get_the_same_verdict_as_the_schema():
         lambda d: d.update(districts=[]),
         lambda d: d.update(buildings={}),
         lambda d: d["districts"][0].update(population=0),
+        lambda d: d["districts"][0].update(buildings={}),
+        lambda d: d["districts"][0].pop("buildings", None),  # profiles from before the field
+        lambda d: d["districts"][0].update(buildings={"inn": 2.0, "temple": 1}),
         lambda d: d.update(population=5000.0),  # an integer written with a decimal point
     ):
         data = raw()
@@ -151,6 +163,10 @@ def test_errors_name_the_field():
         "districts[0].wealth": lambda d: d["districts"][0].update(wealth="rich"),
         "features.river": lambda d: d["features"].update(river=1),
         "buildings.temple": lambda d: d["buildings"].update(temple=True),
+        "districts[0].buildings.inn": lambda d: d["districts"][0].update(buildings={"inn": 0}),
+        "districts[0].buildings.castle: unknown field": lambda d: d["districts"][0].update(
+            buildings={"castle": 1}
+        ),
         "extra: unknown field": lambda d: d.update(extra=1),
         "population": lambda d: d.update(population=-1),
         "name: missing": lambda d: d.pop("name"),
@@ -405,6 +421,7 @@ def test_districts_are_stored_for_every_type():
             "id",
             "type",
             "inhabitants",
+            "buildings",
         }
         full = settlement_full(s, Language.EN)
         assert "DISTRICTS" in full and profile.districts[0].name in full
@@ -574,3 +591,20 @@ def test_underhill_profile_goldens():
             continue
         assert path.exists(), f"{name} is missing; run with UPDATE_SNAPSHOTS=1"
         assert text == path.read_text(encoding="utf-8").replace("\r\n", "\n"), name
+
+
+@pytest.mark.parametrize("name", NAMES)
+def test_district_counts_are_read_and_never_exceed_the_total(name):
+    profile = parse_city_profile(raw(name))
+    assert any(d.buildings for d in profile.districts)
+    for kind, total in profile.buildings.items():
+        assert sum(d.count(kind) for d in profile.districts) <= total
+    assert all(set(d.buildings) <= set(profile.buildings) for d in profile.districts)
+
+
+def test_a_profile_without_district_counts_reads_as_zero():
+    data = raw()
+    for district in data["districts"]:
+        district.pop("buildings", None)
+    profile = parse_city_profile(data)
+    assert all(d.buildings == {} and d.count("temple") == 0 for d in profile.districts)

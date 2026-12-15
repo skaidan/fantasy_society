@@ -6,14 +6,14 @@ from typing import ClassVar
 from ..census_lore import census_section
 from ..city_profile import CityProfile
 from ..dice import DiceRoller
-from ..district_lore import district_paragraphs
 from ..faction_lore import factions_section
 from ..hooks import generate_hooks, generate_society_hooks, with_rumours
 from ..i18n import Language, LocalizedText, entry_text, lower_first, translate
 from ..map_lore import map_paragraph
+from ..map_places import keep_households_at_home, place_in_districts
 from ..models import Entry, Settlement, SettlementType
 from ..names import generate_name
-from ..places import HEADING, choose_places, place_paragraphs
+from ..places import HEADING, choose_places, districts_with_places, place_paragraphs
 from ..profile_rules import apply_profile
 from ..society import build_society
 from ..society_census import build_census
@@ -66,6 +66,8 @@ class SettlementGenerator(ABC):
                 self.settlement_type, self.settlement.location.label, self.roller.seed
             )
         self.settlement.notable_places = choose_places(self.settlement)
+        # With the counts of each district, the places get a district (a stream of its own)
+        place_in_districts(self.settlement)
         self.settlement.hooks = generate_hooks(self.settlement)
         # The people come after the places and the rumours (they must not contradict either)
         self.settlement.society = build_society(
@@ -73,6 +75,7 @@ class SettlementGenerator(ABC):
             profile.population if profile is not None else None,
             frozenset(h.key for h in self.settlement.hooks),
         )
+        keep_households_at_home(self.settlement)
         # Factions and relations only read the people: step 1 stays as it was
         add_factions(self.settlement)
         # The rumours about the society come last: they read the final people and factions
@@ -110,7 +113,9 @@ class SettlementGenerator(ABC):
         districts = self.settlement.districts
         if not districts:
             return self._map_block(language)
-        paragraphs = "\n\n".join(district_paragraphs(districts, language))
+        paragraphs = "\n\n".join(
+            districts_with_places(districts, language, self.settlement.notable_places)
+        )
         return f"{self._map_block(language)}{heading}:\n{paragraphs}\n\n"
 
     def _map_block(self, language: Language) -> str:
@@ -123,7 +128,7 @@ class SettlementGenerator(ABC):
         places = self.settlement.notable_places
         if not places:
             return ""
-        paragraphs = "\n\n".join(place_paragraphs(places, language))
+        paragraphs = "\n\n".join(place_paragraphs(places, language, self.settlement.districts))
         return f"{HEADING[language]}:\n{paragraphs}"
 
     def _sections(self, language: Language) -> str:

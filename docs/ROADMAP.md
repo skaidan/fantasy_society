@@ -98,7 +98,7 @@ In this order:
 ## Phase 6 — Make more of the map
 
 - [x] Use the rest of the city profile: walls, markets, guardhouses, noble estates and workshops are exported today but ignored by Python
-- [ ] Place shops, services and temples in their district; needs building counts per district in the profile
+- [x] Place shops, services and temples in their district; needs building counts per district in the profile
 - [ ] One command from the watabou JSON to the finished lore (today it takes two tools)
 
 ## Phase 7 — Output and distribution
