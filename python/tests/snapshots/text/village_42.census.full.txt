@@ -1,0 +1,299 @@
+==========================================================================================
+                                  SETTLEMENT: Ildrenwood
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                VILLAGE
+  Seed:                42
+  Location:            Forest - Woodland resources
+  Size:                Tiny
+  Age:                 Recent
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Crafting - Artisan goods
+  Visitor Flow:        Very Low - Remote isolation
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Diverse - Many different backgrounds
+  Population:          Very Sparse
+  Leadership:          Charismatic leader
+  Law Enforcement:     Local watch
+  Attitude:            Hostile - Suspicious of outsiders
+  Crime Rate:          Low - Infrequent crime
+  Wealth:              Impoverished
+
+ADVERSITIES
+------------------------------------------------------------------------------------------
+    - Incursion - External attack (Moderate)
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (2):
+    - Healer
+    - Tailor
+
+  Services (1):
+    - Miller
+
+  Worship Places (1):
+    - Altar
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Proud Spindle (Tailor)
+      The maker will not take a commission without first being told who it is for and what they are like.
+      An old bench in the corner is said to have been carved by the maker's grandmother, and nobody has ever dared to lean on it.
+    - Altar of the Three Bells (Altar)
+      Coins are pressed into the cracks of the base, and the oldest are so worn their faces cannot be told.
+      A promise whispered here is said to be kept more often than a promise written down.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Teodor Iselbrek, charismatic leader (man, 40 years): rules
+      pinches his left earlobe when thinking; wants to see the accounts balance, just once, for everybody
+    - Sabrel Edmoor, watch sergeant (woman, 27 years): keeps order
+      eats an onion like an apple in front of everyone; wants to catch the one who always slips away
+    - Verran Edmoor, keeper of the altar (man, 29 years): leads worship
+      The Altar of the Three Bells
+      has a scar across one palm and tells a different story about it each time; wants to hear one honest opinion about his work
+    - Tirsa Malvane, tailor (woman, 27 years): runs a place
+      The Proud Spindle
+      remembers every name after hearing it once and says it back far too often; wants to own a really good horse
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Iselbrek (common)
+        Teodor Iselbrek, 40: head of the family
+        Lucenne Iselbrek, 34: wife
+        Caldra Iselbrek, 18: daughter
+        Melchor Iselbrek, 16: son
+    - Edmoor (common)
+        Sabrel Edmoor, 27: head of the family
+        Verran Edmoor, 29: husband
+        Quenna Edmoor, 8: daughter
+        Dalmira Edmoor, 4: daughter
+        Valmira Edmoor, 2: daughter
+    - Malvane (common)
+        Tirsa Malvane, 27: head of the family
+        Osmund Malvane, 20: brother
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Steady Scythe (league of farmers; influence 3 of 5): led by Teodor Iselbrek
+      Members: Tirsa Malvane, Verran Edmoor
+      Aim: have the village's old rule on water use obeyed again
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Debt: Tirsa Malvane > Verran Edmoor
+    - Loyalty: Sabrel Edmoor > Teodor Iselbrek
+
+CENSUS
+------------------------------------------------------------------------------------------
+    People: 87    Households: 26
+    By age:
+        children 0-11: 24; young people 12-17: 6; adults 18-49: 40;
+        older adults 50-64: 8; elders 65+: 9
+    By occupation:
+        farmer 9; woodcutter 9; farm hand 8; charcoal burner 7; hunter 7; retired 5;
+        servant 5; carter 3; forager 2; labourer 2; charismatic leader 1; healer 1;
+        keeper of the altar 1; miller 1; tailor 1; watch sergeant 1
+
+    HOUSEHOLDS
+    - Bellrake (common)
+        Velmar Bellrake, 22: head of the family, carter
+        Halsa Bellrake, 26: wife, woodcutter
+        Branko Bellrake, 5: son
+        Rovena Bellrake, 4: daughter
+    - Bolverin (common)
+        Derrin Bolverin, 30: head of the family, hunter
+    - Corbel (poor)
+        Emric Corbel, 61: head of the family, farm hand
+    - Corrimar (common)
+        Ermina Corrimar, 65: head of the family, farmer
+        Kaspar Corrimar, 60: husband, woodcutter
+        Melchor Corrimar, 25: son, woodcutter
+    - Ebbrake (poor)
+        Korvan Ebbrake, 51: head of the family, farm hand
+        Yvanne Ebbrake, 49: wife, woodcutter
+        Marden Ebbrake, 78: father, farm hand
+        Elbren Ebbrake, 21: son, farm hand
+    - Edmoor (common)
+        Sabrel Edmoor, 27: head of the family, watch sergeant
+        Verran Edmoor, 29: husband, keeper of the altar
+        Quenna Edmoor, 8: daughter
+        Dalmira Edmoor, 4: daughter
+        Valmira Edmoor, 2: daughter
+    - Edmoor (poor)
+        Maelis Edmoor, 21: head of the family, farm hand
+        Quillan Edmoor, 27: husband, farm hand
+        Evanne Edmoor, 4: daughter
+        Randel Edmoor, 1: son
+    - Eldrin (common)
+        Harlan Eldrin, 35: head of the family, farmer
+        Arvel Eldrin, 19: son, woodcutter
+        Leona Eldrin, 15: daughter, servant
+        Kelmira Eldrin, 12: daughter, servant
+        Nerval Eldrin, 7: son
+        Odmar Eldrin, 2: son
+    - Garrimar (common)
+        Derric Garrimar, 23: head of the family, charcoal burner
+        Lorna Garrimar, 29: wife, woodcutter
+    - Gorsten (poor)
+        Kaelin Gorsten, 43: head of the family, labourer
+        Elmar Gorsten, 39: husband, farm hand
+        Telvira Gorsten, 8: daughter
+        Talvine Gorsten, 1: daughter
+    - Halmoor (poor)
+        Dorrel Halmoor, 74: head of the family, hunter
+    - Ildermar (common)
+        Quenna Ildermar, 58: head of the family, hunter
+        Torben Ildermar, 34: son, woodcutter
+        Elvane Ildermar, 17: daughter, carter
+    - Iselbrek (common)
+        Teodor Iselbrek, 40: head of the family, charismatic leader
+        Lucenne Iselbrek, 34: wife, farmer
+        Caldra Iselbrek, 18: daughter, woodcutter
+        Melchor Iselbrek, 16: son, charcoal burner
+    - Kolvane (poor)
+        Aldis Kolvane, 22: head of the family, labourer
+        Davor Kolvane, 23: husband, hunter
+        Bartol Kolvane, 5: son
+        Edrina Kolvane, 1: daughter
+        Ingvar Kolvane, 1: son
+    - Lanvik (common)
+        Darrek Lanvik, 73: head of the family, charcoal burner
+        Merric Lanvik, 90: father, retired
+    - Larrimer (common)
+        Delric Larrimer, 62: head of the family, healer
+        Kessa Larrimer, 60: wife, carter
+        Jorund Larrimer, 44: son, hunter
+        Odelle Larrimer, 23: daughter, hunter
+        Ulric Larrimer, 20: son, farmer
+    - Lundmar (common)
+        Selmar Lundmar, 29: head of the family, farmer
+        Hilmar Lundmar, 29: husband, farmer
+        Corbin Lundmar, 46: father, farmer
+        Calder Lundmar, 2: son
+        Herlan Lundmar, 1: son
+        Serafel Lundmar, 0: daughter
+    - Lundmar (poor)
+        Mattis Lundmar, 31: head of the family, charcoal burner
+        Ulmar Lundmar, 15: son, servant
+        Felmar Lundmar, 7: son
+        Garmina Lundmar, 4: daughter
+        Marvin Lundmar, 3: son
+        Savrin Lundmar, 0: son
+    - Lundmar (poor)
+        Jovena Lundmar, 24: head of the family, servant
+        Carine Lundmar, 20: wife, forager
+    - Malvane (common)
+        Tirsa Malvane, 27: head of the family, tailor
+        Osmund Malvane, 20: brother, farmer
+    - Merrimoor (common)
+        Esben Merrimoor, 31: head of the family, charcoal burner
+        Brisen Merrimoor, 36: husband, hunter
+        Benric Merrimoor, 58: father, farmer
+        Brevin Merrimoor, 12: daughter, servant
+        Armine Merrimoor, 1: daughter
+    - Penrake (poor)
+        Ivonne Penrake, 38: head of the family, farm hand
+        Kerrin Penrake, 38: brother, forager
+    - Sandrake (poor)
+        Roderic Sandrake, 79: head of the family, retired
+        Virena Sandrake, 76: wife, retired
+    - Trebmar (poor)
+        Ronan Trebmar, 65: head of the family, retired
+        Liora Trebmar, 70: sister, retired
+    - Volfmar (poor)
+        Dorina Volfmar, 52: head of the family, miller
+        Lorcan Volfmar, 19: son, woodcutter
+    - Zelbrek (common)
+        Osmund Zelbrek, 37: head of the family, charcoal burner
+        Brenna Zelbrek, 34: wife, charcoal burner
+        Garrel Zelbrek, 7: son
+        Alenne Zelbrek, 5: daughter
+
+MODIFIERS
+------------------------------------------------------------------------------------------
+  density: -7
+  adversity: -4
+  wealth: -2
+  crime: +2
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Village: Ildrenwood
+
+LOCATION: Forest - Woodland resources
+AGE: Recent
+SPECIALTY: Crafting - Artisan goods
+
+This tiny village lives mostly from crafts and produces artisan goods.
+The community is diverse and brings together many different backgrounds. Houses stand far apart from one another.
+Most people live in destitution. The villagers are hostile and suspicious of outsiders.
+
+The village has suffered 1 adversity: a moderate incursion, an external attack.
+
+COMMUNITY:
+- Visitor Flow: Very Low - Remote isolation
+- Leadership: Charismatic leader
+- Law Enforcement: Local watch
+- Crime Rate: Low - Infrequent crime
+- Population Wealth: Impoverished
+- Community Attitude: Hostile - Suspicious of outsiders
+
+ESTABLISHMENTS:
+Shops: Healer, Tailor
+Services: Miller
+Worship: Altar
+
+NOTABLE PLACES:
+A tailor's shop goes by the name of The Proud Spindle. The maker will not take a commission without first being told who it is for and what they are like. An old bench in the corner is said to have been carved by the maker's grandmother, and nobody has ever dared to lean on it.
+
+Then there is the Altar of the Three Bells. Coins are pressed into the cracks of the base, and the oldest are so worn their faces cannot be told. A promise whispered here is said to be kept more often than a promise written down.
+
+PEOPLE:
+Teodor Iselbrek, 40, is the charismatic leader of Ildrenwood. Those who meet him notice that he pinches his left earlobe when thinking. He hopes to see the accounts balance, just once, for everybody. He comes from the Iselbrek family, common folk, and shares a home with his wife and two children.
+
+Sabrel Edmoor, a young woman, is the watch sergeant, in charge of keeping order in Ildrenwood. Her people, the Edmoor family, are common folk. At home she has her husband and three daughters. She eats an onion like an apple in front of everyone. She would give a great deal to catch the one who always slips away.
+
+Verran Edmoor leads the worship at the Altar of the Three Bells, and is 29 years old. The first thing you notice is that he has a scar across one palm and tells a different story about it each time. He is the husband of Sabrel Edmoor, who heads the Edmoor family. He is determined to hear one honest opinion about his work.
+
+At 27, Tirsa Malvane is the tailor of The Proud Spindle. She comes from the Malvane family, common folk, and shares a home with her brother. She is someone who remembers every name after hearing it once and says it back far too often. She wants to own a really good horse.
+
+FACTIONS:
+The Steady Scythe is a league of farmers, led by Teodor Iselbrek, a charismatic leader. It has enough weight to tip a close decision. Its declared aim is to have the village's old rule on water use obeyed again. Among its people are Tirsa Malvane and Verran Edmoor.
+
+Some ties between neighbours are common knowledge. Tirsa Malvane lost a wager to Verran Edmoor and pays a little every month. Teodor Iselbrek gave Sabrel Edmoor a first chance when nobody else would, and she repays it with loyalty.
+
+CENSUS:
+The census counts 87 people in 26 households, 24 of them under twelve. The most common occupation is farmer, with 9.
+
+RUMOURS:
+1. Among the offerings left at the Altar of the Three Bells, a folded note is found each dawn, and the offering beside it is gone.
+2. A widow from the poorest house paid an old debt in gold, and now she will not answer her door.
+3. The faithful say Verran Edmoor has changed the order of the service, and nobody dares ask why.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The shrine is a dead drop. A witness of a crime, in hiding, trades notes with a magistrate's honest clerk, and the offerings pay for the witness's bread. A third party has begun to read the notes. Guard the exchange, or find the witness first.
+2. She was paid to keep quiet about a meeting she witnessed between a leading local and a stranger who is buying up the community's debts. The coin is spent and she is terrified. Win her trust and she can name them both; if the buyer learns that she is talking, she will not be safe.
+3. Verran Edmoor wants to hear one honest opinion about his work, and the new order serves that aim. Some elders see heresy, others relief. If the change stands, a rival of the faith will use it; if it is undone, Verran Edmoor will lose the faithful's trust.
+
+SECRETS:
+- Teodor Iselbrek (charismatic leader): Fears being found unfit and checks every decision with a trusted stranger.
+- Sabrel Edmoor (watch sergeant): Once let go somebody who should have been brought in.
+- Verran Edmoor (keeper of the altar): Gave a blessing he did not mean.
+- Tirsa Malvane (tailor): Holds a debt that could ruin somebody respected.
+
+FACTIONS AT WORK:
+- The Steady Scythe: works by refusing to sell to any buyer who cheats one of them. Influence 3 of 5.
+
+SECRET RELATIONS:
+- Rivalry: Sabrel Edmoor thinks The Steady Scythe has too much say in the settlement, and says so.
+- Shared secret: Teodor Iselbrek and Verran Edmoor swore never to speak of the night of the storm.
+
+==========================================================================================
