@@ -23,6 +23,7 @@ from .hook_society_catalog import TEMPLATES as SOCIETY_CATALOG
 from .hook_types import HookTemplate, Slots, Variant
 from .hook_world import WORLD
 from .i18n import LANGUAGES, Language, LocalizedText
+from .map_rules import allowed
 from .models import Hook, Settlement, SettlementType
 from .places import family_of
 from .society_lore import secrets_section
@@ -112,7 +113,7 @@ def generate_hooks(settlement: Settlement) -> list[Hook]:
 
     hooks = []
     for template, sources in chosen:
-        variant = rng.choice(template.variants)
+        variant = rng.choice(template.usable_variants(settlement))
         slots = template.slots(settlement, rng) if template.slots else None
         hooks.append(_render(template, variant, slots, sources))
     return hooks
@@ -144,6 +145,8 @@ def generate_society_hooks(settlement: Settlement, existing: list[Hook]) -> list
     ):
         if settlement.settlement_type not in template.types or set(template.topics) & topics:
             continue
+        if not _usable(template, settlement):
+            continue
         subjects = [s for s in template.find(ctx) if family(s) not in families]
         if subjects:
             found.append((template, subjects))
@@ -169,9 +172,14 @@ def generate_society_hooks(settlement: Settlement, existing: list[Hook]) -> list
         used_topics |= set(template.topics)
         used_families |= {family(subject)} - {""}
     return [
-        render(ctx, template, rng.choice(template.variants), subject)  # type: ignore[arg-type]
+        render(ctx, template, rng.choice(_usable(template, settlement)), subject)  # type: ignore[arg-type]
         for template, subject in chosen
     ]
+
+
+def _usable(template: SocietyTemplate, settlement: Settlement) -> tuple[Variant, ...]:
+    """The variants of a society rumour that say nothing the map denies."""
+    return tuple(v for v in template.variants if allowed(settlement, v.rumour[0], v.truth[0]))
 
 
 def _weight(template: HookTemplate) -> int:

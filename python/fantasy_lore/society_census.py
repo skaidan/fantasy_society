@@ -23,8 +23,8 @@ from .society_family import (
     NamePool,
     compose,
     district_fit,
+    settlement_cap,
     sort_members,
-    standing_cap,
 )
 from .society_roles import KEEPERS, Prof
 from .society_work import RETIRED, YOUTH, choose, pool_for
@@ -109,7 +109,7 @@ class _Census:
         self.rng = derived_rng(s.seed if s.seed is not None else 0, "census")
         self.names = NamePool(self.rng)
         self.tier = WEALTH_TIER.get(s.wealth.label, 2)
-        self.cap = standing_cap(s.wealth.label)
+        self.cap = settlement_cap(s)
         self.households: list[Household] = []
         self.entries: list[_Entry] = []
         self.used: set[str] = set()

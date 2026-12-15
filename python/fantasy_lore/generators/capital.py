@@ -122,7 +122,7 @@ GOVERNMENT BUILDINGS:
 {self._names(self.details.government_buildings)}
 
 MAJOR LANDMARKS:
-{", ".join(self.details.landmarks)}
+{self._names(self.details.landmarks)}
 
 {self._districts_en()}COMMUNITY:
 - Visitor Flow: {self.settlement.visitor_flow}
@@ -156,10 +156,10 @@ INFLUENCIA REGIONAL: Gobierna {d.regions_influenced} regiones
 Esta enorme capital es el centro administrativo y cultural de un vasto reino. La ciudad combina una infraestructura de gobierno con una arquitectura grandiosa y un extenso comercio.
 
 EDIFICIOS GUBERNAMENTALES:
-{", ".join(self._es_items(d.government_buildings, "government_building"))}
+{self._names_es(self._es_items(d.government_buildings, "government_building"))}
 
 LUGARES EMBLEMÁTICOS:
-{", ".join(self._es_items(d.landmarks, "landmark"))}
+{self._names_es(self._es_items(d.landmarks, "landmark"))}
 
 {self._districts_es()}COMUNIDAD:
 - Afluencia de visitantes: {self._es(s.visitor_flow, "visitor_flow")}

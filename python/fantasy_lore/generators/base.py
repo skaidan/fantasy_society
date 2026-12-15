@@ -10,6 +10,7 @@ from ..district_lore import district_paragraphs
 from ..faction_lore import factions_section
 from ..hooks import generate_hooks, generate_society_hooks, with_rumours
 from ..i18n import Language, LocalizedText, entry_text, lower_first, translate
+from ..map_lore import map_paragraph
 from ..models import Entry, Settlement, SettlementType
 from ..names import generate_name
 from ..places import HEADING, choose_places, place_paragraphs
@@ -108,9 +109,14 @@ class SettlementGenerator(ABC):
         """The districts section (heading and one paragraph each), or nothing without districts."""
         districts = self.settlement.districts
         if not districts:
-            return ""
+            return self._map_block(language)
         paragraphs = "\n\n".join(district_paragraphs(districts, language))
-        return f"{heading}:\n{paragraphs}\n\n"
+        return f"{self._map_block(language)}{heading}:\n{paragraphs}\n\n"
+
+    def _map_block(self, language: Language) -> str:
+        """The paragraph that tells the map, with its blank line, or nothing without a map."""
+        paragraph = map_paragraph(self.settlement, language)
+        return f"{paragraph}\n\n" if paragraph else ""
 
     def _places_section(self, language: Language) -> str:
         """The notable places section (heading and one paragraph each), or nothing."""

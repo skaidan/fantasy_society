@@ -60,6 +60,21 @@ class District:
 
 
 @dataclass
+class MapInfo:
+    """What the city profile says about the map, as it is in the profile (phase 6).
+
+    ``features`` are the flags ``walls``, ``river`` and ``water``; ``buildings`` the count of
+    each type of building the map has (a type the map lacks is absent, which means none).
+    """
+
+    features: dict[str, bool] = field(default_factory=dict)
+    buildings: dict[str, int] = field(default_factory=dict)
+
+    def count(self, building: str) -> int:
+        return self.buildings.get(building, 0)
+
+
+@dataclass
 class VillageDetails:
     """Adversities suffered by a village."""
 
@@ -305,6 +320,9 @@ class Settlement:
 
     # Districts: rolled for cities, taken from the map when a city profile is given
     districts: list[District] = field(default_factory=list)
+
+    # What the map says (None without a city profile); the rolled fields were fitted to it
+    map: MapInfo | None = None
 
     # A few of the places above, with a name, a trait and a story (own random stream)
     notable_places: list[NotablePlace] = field(default_factory=list)
