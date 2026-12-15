@@ -119,12 +119,15 @@ one field does not change the unrelated ones.
 ```bash
 npx fantasy-city profile underhill.json --name Underhill --population 5000 --seed 12345 > city-profile.json
 fantasy-lore generate --profile city-profile.json --format full
+
+# or in one command line: --profile - reads the profile from standard input
+npx fantasy-city profile underhill.json --name Underhill --population 5000 --seed 12345 | fantasy-lore generate --profile - --format full
 ```
 
 `fantasy-city profile` (installed as the `fantasy-city` bin, `dist/cli.js`) prints the
 profile to stdout, or writes it with `--output FILE`. Exit codes: 0 ok, 1 error
 (file, JSON, city), 2 usage error (including invalid name, population or seed).
-`fantasy-lore generate --profile FILE` accepts `--type`, `--name`, `--seed`, `--format`, `--lang` and `--output` (explicit arguments beat the profile) and rejects `--count` above 1. An invalid profile exits with 1 and names the field.
+`fantasy-lore generate --profile FILE` accepts `--type`, `--name`, `--seed`, `--format`, `--lang` and `--output` (explicit arguments beat the profile) and rejects `--count` above 1. `--profile -` reads the profile from standard input as UTF-8 (a BOM is dropped), so the two tools chain in one pipe; the result is identical to reading the same profile from a file. An invalid profile exits with 1 and names the field.
 
 ## Steps
 

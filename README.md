@@ -62,6 +62,12 @@ node typescript/dist/cli.js profile data/samples/underhill.json --name Underhill
 cd python && pip install -e . && fantasy-lore generate --profile ../profile.json --format json
 ```
 
+Or in one command line, piping the profile (`--profile -` reads it from standard input):
+
+```bash
+node typescript/dist/cli.js profile data/samples/underhill.json --name Underhill --population 5000 --seed 12345 | fantasy-lore generate --profile - --format lore
+```
+
 The quality and architecture plan, and what was done in each phase, is in
 [docs/ROADMAP.md](docs/ROADMAP.md).
 

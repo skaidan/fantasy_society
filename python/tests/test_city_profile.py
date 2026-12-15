@@ -608,3 +608,28 @@ def test_a_profile_without_district_counts_reads_as_zero():
         district.pop("buildings", None)
     profile = parse_city_profile(data)
     assert all(d.buildings == {} and d.count("temple") == 0 for d in profile.districts)
+
+
+def test_the_profile_can_come_from_standard_input(monkeypatch, capsys):
+    """`fantasy-city profile ... | fantasy-lore generate --profile -` gives what the file gives."""
+    import io
+
+    from fantasy_lore.cli import main
+
+    path = PROFILE_DIR / "underhill.json"
+    assert main(["generate", "--profile", str(path), "-f", "json"]) == 0
+    from_file = capsys.readouterr().out
+    stdin = io.TextIOWrapper(io.BytesIO(path.read_bytes()), encoding="utf-8")
+    monkeypatch.setattr("sys.stdin", stdin)
+    assert main(["generate", "--profile", "-", "-f", "json"]) == 0
+    assert capsys.readouterr().out == from_file
+
+
+def test_a_broken_profile_on_standard_input_is_named(monkeypatch, capsys):
+    import io
+
+    from fantasy_lore.cli import main
+
+    monkeypatch.setattr("sys.stdin", io.TextIOWrapper(io.BytesIO(b"{not json"), encoding="utf-8"))
+    assert main(["generate", "--profile", "-"]) == 1
+    assert "standard input" in capsys.readouterr().err
