@@ -7,7 +7,7 @@ import sys
 from collections.abc import Callable
 from pathlib import Path
 
-from .city_profile import ProfileError, load_city_profile
+from .city_profile import ProfileError, load_city_profile, read_city_profile
 from .dice import seed_from_text
 from .enclave import EnclaveGenerator
 from .formatting import settlement_full, settlement_summary
@@ -106,7 +106,7 @@ def build_parser() -> argparse.ArgumentParser:
         metavar="FILE",
         help="city profile (from `fantasy-city profile`): the map decides the districts, "
         "worship, inns and location; name, seed and type default to the profile's "
-        "(single settlement only)",
+        "(single settlement only); - reads it from standard input",
     )
     gen.add_argument("--count", "-n", type=int, default=1, help="how many to generate (default 1)")
     gen.add_argument(
@@ -214,6 +214,14 @@ def _render(settlement: Settlement, fmt: str, lang: str, players: bool = False) 
     return both_languages(texts[Language.EN], texts[Language.ES])
 
 
+def _read_stdin() -> str:
+    """Standard input as UTF-8 text, whatever the console encoding (a BOM is dropped)."""
+    try:
+        return sys.stdin.buffer.read().decode("utf-8-sig")
+    except UnicodeDecodeError as exc:
+        raise ProfileError(f"the profile on standard input is not UTF-8: {exc}") from exc
+
+
 def cmd_generate(args: argparse.Namespace) -> int:
     if args.count < 1:
         raise CliError("--count must be at least 1", 2)
@@ -232,7 +240,11 @@ def cmd_generate(args: argparse.Namespace) -> int:
     profile = None
     if args.profile:
         try:
-            profile = load_city_profile(args.profile)
+            if args.profile == "-":
+                # a pipe from `fantasy-city profile`: the map to the lore in one command line
+                profile = read_city_profile(_read_stdin(), "the profile on standard input")
+            else:
+                profile = load_city_profile(args.profile)
         except ProfileError as exc:
             raise CliError(f"invalid city profile: {exc}") from exc
 

@@ -212,8 +212,13 @@ def load_city_profile(path: str | Path) -> CityProfile:
         text = Path(path).read_text(encoding="utf-8")
     except OSError as exc:
         raise ProfileError(f"cannot read the profile {path}: {exc.strerror or exc}") from exc
+    return read_city_profile(text, str(path))
+
+
+def read_city_profile(text: str, source: str = "the profile") -> CityProfile:
+    """Validate a profile given as JSON text (``source`` names it in the errors)."""
     try:
         data = json.loads(text)
     except ValueError as exc:
-        raise ProfileError(f"{path} is not valid JSON: {exc}") from exc
+        raise ProfileError(f"{source} is not valid JSON: {exc}") from exc
     return parse_city_profile(data)
