@@ -76,6 +76,7 @@ def _vars_dump(settlement: Settlement) -> str:
     data.pop("hooks", None)
     data.pop("society", None)  # the society came later, with its own tests
     data.pop("map", None)  # so did the map (phase 6): its own tests, and None without a profile
+    data.pop("place_districts", None)  # and where the places stand (phase 6, step 2)
     details = data.pop("details", None)
     if details is not None:
         data.update(_fields(details))

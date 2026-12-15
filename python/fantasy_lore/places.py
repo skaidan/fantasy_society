@@ -9,8 +9,9 @@ written from the stored data and draws nothing.
 import re
 
 from .dice import derived_rng
-from .i18n import Language, LocalizedText
-from .models import NotablePlace, Settlement, SettlementType
+from .district_lore import ROLLED, district_paragraphs
+from .i18n import Language, LocalizedText, district_name
+from .models import District, NotablePlace, Settlement, SettlementType
 from .places_names import NAMES
 from .places_text import STORIES, TRAITS
 
@@ -252,8 +253,69 @@ def _articles_es(name: str) -> dict[str, str]:
     return {"El": "El", "el": "el", "del": "del"}
 
 
-def place_paragraph(place: NotablePlace, index: int, language: Language) -> str:
-    """The paragraph of one place: its name and kind, its trait and its story."""
+def place_ref(
+    place: NotablePlace, language: Language, *, start: bool = False, of: bool = False
+) -> str:
+    """The name of a place inside a sentence: temples and shrines take their article, the
+    others are titles ("The Drunken Stag", "El Caldero Azul") and stay as they are.
+
+    With ``of`` the Spanish form follows "de": "del Altar de la Puerta Suave", but "de El
+    Caldero Azul" (a title is never contracted). English ignores it ("of the Altar", "of The").
+    """
+    name = place.name.get(language)
+    es = language is Language.ES
+    if place.kind in PREFIXES:
+        articles = _articles_es(name)
+        article = "the" if not es else articles["del" if of else "el"]
+        name = f"{article} {name}"
+    elif of:
+        name = f"de {name}" if es else name
+    return name[:1].upper() + name[1:] if start else name
+
+
+# Where a place stands, said once in its own paragraph ({d} is the district with its article)
+WHERE_EN = [
+    "It stands in {d}.",
+    "It lies in {d}.",
+    "{D} is where it stands.",
+    "It is to be found in {d}.",
+]
+WHERE_ES = [
+    "Está en {d}.",
+    "Se encuentra en {d}.",
+    "Se alza en {d}.",
+    "Queda en {d}.",
+]
+
+
+def district_phrase(district: District, language: Language) -> str:
+    """A district inside a sentence: rolled names take their article, a map's are bare."""
+    name = district_name(district, language)
+    if district.id is None and district.name in ROLLED:
+        article = ROLLED[district.name][1]
+        return f"the {name}" if language is Language.EN else f"{article.lower()} {name}"
+    return name
+
+
+def where_sentence(
+    place: NotablePlace, index: int, districts: list[District], language: Language
+) -> str:
+    """The sentence that tells the district of a place, or nothing when it has none."""
+    if place.district is None:
+        return ""
+    where = district_phrase(districts[place.district], language)
+    templates = WHERE_EN if language is Language.EN else WHERE_ES
+    return templates[index % len(templates)].format(d=where, D=where[:1].upper() + where[1:])
+
+
+def place_paragraph(
+    place: NotablePlace,
+    index: int,
+    language: Language,
+    districts: list[District] | None = None,
+) -> str:
+    """The paragraph of one place: its name and kind, where it stands (when the map says),
+    its trait and its story."""
     en = language is Language.EN
     a_kind = ENTRIES[place.kind][1 if en else 2]
     if place.kind in PREFIXES:
@@ -266,13 +328,71 @@ def place_paragraph(place: NotablePlace, index: int, language: Language) -> str:
         A_kind=a_kind[0].upper() + a_kind[1:],
         **_articles_es(place.name.es),
     )
-    return f"{opening} {place.trait.get(language)} {place.story.get(language)}"
+    where = where_sentence(place, index, districts, language) if districts else ""
+    parts = [opening, where, place.trait.get(language), place.story.get(language)]
+    return " ".join(part for part in parts if part)
 
 
-def place_paragraphs(places: list[NotablePlace], language: Language) -> list[str]:
+def place_paragraphs(
+    places: list[NotablePlace], language: Language, districts: list[District] | None = None
+) -> list[str]:
     """One paragraph per place. The first opening depends on the first name, without dice, so
     that settlements do not all introduce their places with the same sentences."""
     if not places:
         return []
     start = FIRST_OPENINGS[sum(map(ord, places[0].name.en)) % len(FIRST_OPENINGS)]
-    return [place_paragraph(p, start + i, language) for i, p in enumerate(places)]
+    return [place_paragraph(p, start + i, language, districts) for i, p in enumerate(places)]
+
+
+# What a district paragraph adds for the places that stand there: the first, then the others
+STAND_EN = [
+    "{P} stands here.",
+    "Here stands {P}.",
+    "{P} is found here.",
+    "Here one finds {P}.",
+]
+ALSO_EN = [
+    "{P} also stands here.",
+    "Close by stands {P}.",
+    "{P} is here too.",
+]
+STAND_ES = [
+    "{P} se alza aquí.",
+    "Aquí se encuentra {P}.",
+    "Aquí está {P}.",
+    "En este distrito se encuentra {P}.",
+]
+ALSO_ES = [
+    "También se alza aquí {P}.",
+    "Muy cerca se encuentra {P}.",
+    "Aquí está también {P}.",
+]
+
+
+def district_place_sentences(places: list[NotablePlace], language: Language, variant: int) -> str:
+    """What a district paragraph says of the notable places in it: one sentence for each, with
+    the variant counted (never rolled) so neighbouring districts do not read alike."""
+    en = language is Language.EN
+    first, more = (STAND_EN, ALSO_EN) if en else (STAND_ES, ALSO_ES)
+    sentences = []
+    for i, place in enumerate(places):
+        templates = first if i == 0 else more
+        template = templates[(variant + i) % len(templates)]
+        ref = place_ref(place, language, start=template.startswith("{P}"))
+        sentences.append(template.format(P=ref))
+    return " ".join(sentences)
+
+
+def districts_with_places(
+    districts: list[District], language: Language, places: list[NotablePlace]
+) -> list[str]:
+    """One paragraph per district, with a sentence for each notable place that stands in it;
+    a district with no place says nothing new."""
+    paragraphs = district_paragraphs(districts, language)
+    counted = 0
+    for index in range(len(districts)):
+        here = [p for p in places if p.district == index]
+        if here:
+            paragraphs[index] += " " + district_place_sentences(here, language, counted)
+            counted += 1
+    return paragraphs

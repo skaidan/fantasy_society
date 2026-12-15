@@ -302,7 +302,18 @@ class _Builder:
             weight = district_fit(standing, spec.role, d)
             if weight > 0:
                 found.append((i, weight))
+        # a household that lives where the keeper works (the story says so), when it can
+        home = self._workplace(spec)
+        if home is not None and any(i == home for i, _ in found):
+            return [(i, w) for i, w in found if i == home]
         return found
+
+    def _workplace(self, spec: Spec) -> int | None:
+        """The district of the place whose story needs the keeper's household, if the map
+        says where the place is."""
+        if spec.place is None or not (spec.together or spec.children):
+            return None
+        return self.s.notable_places[spec.place].district
 
     def _place_family(
         self, spec: Spec, standings: list[str], need: int, reserve: int
@@ -378,8 +389,9 @@ class _Builder:
             return False
         allowed = allowed_standings(spec.standings, self.cap)
         candidates: list[tuple[Family, FamilyMember]] = []
+        home = self._workplace(spec)
         for family in self.families:
-            if family.standing not in allowed:
+            if family.standing not in allowed or (home is not None and family.district != home):
                 continue
             for m in family.members:
                 if m.person is not None or m.kinship in ("head", "grandchild"):

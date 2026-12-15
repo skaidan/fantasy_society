@@ -7,6 +7,7 @@ from .faction_lore import faction_lines
 from .hooks import lore_text
 from .i18n import Language, district_name, entry_text, translate, translate_adversity
 from .map_lore import map_lines
+from .map_places import GROUP_KEYS
 from .models import (
     CapitalDetails,
     CityDetails,
@@ -189,6 +190,15 @@ def settlement_full(
         support_features = details.support_features
 
     lines += _section(t("STEP 3: ESTABLISHMENTS"))
+    in_word = "in" if language is Language.EN else "en"
+
+    def where(context: str, item: str) -> str:
+        """The district in brackets when the map says where a shop, service or temple stands."""
+        index = s.place_districts.get(GROUP_KEYS.get(context, ""), {}).get(item)
+        if index is None:
+            return ""
+        return f" ({in_word} {district_name(s.districts[index], language)})"
+
     for title, items, context in (
         ("Shops", s.shops, "shop"),
         ("Services", s.services, "service"),
@@ -199,7 +209,9 @@ def settlement_full(
         ("Support Features", support_features, "support_feature"),
     ):
         if items:
-            lines += _bullets(t(title), [_place_name(i, language, context) for i in items])
+            lines += _bullets(
+                t(title), [_place_name(i, language, context) + where(context, i) for i in items]
+            )
             lines.append("")
         elif title in ("Shops", "Services", "Worship Places"):
             lines += [f"  {t(title)}: {t('None')}", ""]
@@ -210,7 +222,10 @@ def settlement_full(
         lines += _section(t("NOTABLE PLACES"))
         for place in s.notable_places:
             kind = _place_name(place.kind, language, place.group)
-            lines.append(f"    - {place.name.get(language)} ({kind})")
+            site = ""
+            if place.district is not None:
+                site = f", {in_word} {district_name(s.districts[place.district], language)}"
+            lines.append(f"    - {place.name.get(language)} ({kind}{site})")
             lines.append(f"      {place.trait.get(language)}")
             lines.append(f"      {place.story.get(language)}")
 

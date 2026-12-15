@@ -40,6 +40,8 @@ EXCLUDED = {
     "seed": "the seed is how the settlement was rolled, not something that exists in the world",
     "modifiers": "dice modifiers: scratch state of the generation",
     "lore": "it is the lore itself",
+    "place_districts": "the lore tells where each notable place stands (notable_places); the "
+    "full report lists the districts of the shops and services",
     "settlement_type": "told by the heading and the first sentence of every lore",
 }
 
@@ -170,7 +172,7 @@ def missing_facts(s: Settlement) -> list[str]:
     return problems
 
 
-def _districts_missing(districts, text: str, lang: Language) -> list[str]:
+def _districts_missing(districts, places, text: str, lang: Language) -> list[str]:
     """Name, type flavour, wealth and inhabitants (or size) of every district, in order."""
     en = lang is Language.EN
     sizes = district_lore.SIZE_WORD_EN if en else district_lore.SIZE_WORD_ES
@@ -179,13 +181,20 @@ def _districts_missing(districts, text: str, lang: Language) -> list[str]:
     kinds = district_lore.KIND_EN if en else district_lore.KIND_ES
     missing = []
     position = 0
-    for d, plan in zip(districts, district_lore.plan_districts(districts), strict=True):
+    for i, (d, plan) in enumerate(
+        zip(districts, district_lore.plan_districts(districts), strict=True)
+    ):
         paragraph = district_lore.district_paragraph(d, plan, lang)
         where = text.find(paragraph, position)
         if where < 0:
             missing.append(f"{d.name}: its paragraph, in order")
             continue
         position = where + len(paragraph)
+        # the notable places that stand here are told in the same paragraph
+        whole = text[where:].split("\n\n")[0]
+        for place in places:
+            if place.district == i and place.name.get(lang) not in whole:
+                missing.append(f"{d.name}: {place.kind} stands here")
         if not _has(paragraph, district_name(d, lang)):
             missing.append(f"{d.name}: name")
         flavour = district_lore.flavour_of(d)
@@ -223,11 +232,13 @@ def _hooks_missing(hooks, text: str, lang: Language) -> list[str]:
     return missing
 
 
-def _places_missing(places, text: str, lang: Language) -> list[str]:
+def _places_missing(places, districts, text: str, lang: Language) -> list[str]:
     """Name, kind, trait and story of every notable place, as one paragraph each, in order."""
     missing = []
     position = 0
-    for place, paragraph in zip(places, places_module.place_paragraphs(places, lang), strict=True):
+    for place, paragraph in zip(
+        places, places_module.place_paragraphs(places, lang, districts), strict=True
+    ):
         where = text.find(paragraph, position)
         if where < 0:
             missing.append(f"{place.kind}: its paragraph, in order")
@@ -286,9 +297,9 @@ def _check(s: Settlement, field: str, value: Any, text: str, lang: Language) -> 
         found = prose_en.adversity_phrase_en if lang is Language.EN else prose_es.adversity_phrase
         return [a for a in value if not _has(text, found(a))]
     if field == "districts":
-        return _districts_missing(value, text, lang)
+        return _districts_missing(value, s.notable_places, text, lang)
     if field == "notable_places":
-        return _places_missing(value, text, lang)
+        return _places_missing(value, s.districts, text, lang)
     if field == "hooks":
         return _hooks_missing(value, text, lang)
     if field == "map":

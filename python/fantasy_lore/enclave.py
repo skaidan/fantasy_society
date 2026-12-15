@@ -35,6 +35,14 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
         del data["map"]
     if not data["society"]["census"]:
         del data["society"]["census"]
+    if not data["place_districts"]:
+        del data["place_districts"]
+    for district in data["districts"]:
+        if not district["buildings"]:
+            del district["buildings"]
+    for place in data["notable_places"]:
+        if place["district"] is None:
+            del place["district"]
     data["settlement_type"] = settlement.settlement_type.value
     return data
 
