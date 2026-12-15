@@ -4,6 +4,11 @@ Vocabulary follows the source rulebook (data/enclaves.md): "puesto comercial", "
 "villa", "ciudad", "capital", "fortificación", "afluencia de visitantes", "fuerzas del orden",
 "lugar de culto", and so on.
 
+Open Game Content: the Spanish labels of the dice tables (the result labels of
+``tables.py``) are Open Game Content and may only be Used under and in terms of the Open
+Game License 1.0a (see LICENSE-OGL.txt at the repository root). The rest of this module is
+not Open Game Content.
+
 ``CATALOG`` maps one English string to one Spanish string. A few English words need a
 different Spanish form depending on the field they describe (gender and number must agree
 with the field: "Estado: Bueno" but "Moral: Buena"); those live in ``CONTEXTUAL`` keyed by
