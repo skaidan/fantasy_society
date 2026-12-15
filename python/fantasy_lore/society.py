@@ -243,6 +243,8 @@ class _Builder:
         self.s = s
         self.rng = derived_rng(s.seed if s.seed is not None else 0, "society")
         self.names = NamePool(self.rng)
+        # the chance of a noble family has a stream of its own: the society moves only where one is founded
+        self.noble_rng = derived_rng(s.seed if s.seed is not None else 0, "society-noble")
         self.cap = settlement_cap(s)
         self.used: dict[str, set[tuple[str, str]]] = {
             "trait": set(),
@@ -399,14 +401,14 @@ class _Builder:
 
     def _may_be_noble(self, spec: Spec, standings: list[str]) -> bool:
         """With noble estates on the map, a family of noble standing is possible for a role
-        that would not give one (the dice are drawn only then, so no map and no estates leave
-        the stream as it was)."""
+        that would not give one (drawn from a stream of its own, so the rest of the society
+        moves only where a noble family is founded)."""
         m = self.s.map
         if m is None or not m.count("noble_estate") or spec.role not in NOBLE_ROLES:
             return False
         if "noble" in standings or self.cap < STANDING_RANK["noble"]:
             return False
-        return self.rng.random() < noble_chance(m.count("noble_estate"))
+        return self.noble_rng.random() < noble_chance(m.count("noble_estate"))
 
     def _found_family(self, spec: Spec, reserve: int, *, relaxed: bool = False) -> bool:
         need = 2 if (spec.together or spec.children) and not relaxed else 1
