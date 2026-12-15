@@ -180,7 +180,7 @@ TRAITS: list[tuple[str, str]] = [
     ("will lend anything except {his|her} pen", "presta cualquier cosa menos la pluma"),
     (
         "arrives last, leaves first and still seems to have heard everything",
-        "llega el último, se va el primero y aun así parece haberse enterado de todo",
+        "llega {el último|la última}, se va {el primero|la primera} y aun así parece haberse enterado de todo",
     ),
     (
         "eats an onion like an apple in front of everyone",
@@ -365,6 +365,6 @@ ROLE_TRAITS: dict[str, list[tuple[str, str]]] = {
             "starts every story with the weather of that day",
             "empieza cada historia por el tiempo que hacía ese día",
         ),
-        ("eats last and eats fast", "come el último y come deprisa"),
+        ("eats last and eats fast", "come {el último|la última} y come deprisa"),
     ],
 }

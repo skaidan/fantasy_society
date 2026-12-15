@@ -11,6 +11,7 @@ from dataclasses import dataclass
 
 from .i18n import Language, join_en, join_es, translate
 from .models import Settlement, SettlementType
+from .report import Fields, Section
 
 # Count per thousand inhabitants (administrative buildings: per thousand too) at which a kind of
 # building passes from "hardly any" to "a few", from "a few" to "a good many" and from "a good
@@ -195,17 +196,19 @@ FEATURE_NAMES = {
 YES_NO = {Language.EN: ("yes", "no"), Language.ES: ("sí", "no")}
 
 
-def map_lines(s: Settlement, language: Language) -> list[str]:
+def map_report_section(s: Settlement, language: Language) -> Section | None:
     """The MAP / MAPA section of the full report: the flags and the exact counts."""
     if s.map is None:
-        return []
+        return None
     yes, no = YES_NO[language]
-    lines = ["", HEADING[language], "-" * 90]
-    for key, name in FEATURE_NAMES[language].items():
-        lines.append(f"    {name}: {yes if s.map.features.get(key, False) else no}")
+    rows = [
+        (name, yes if s.map.features.get(key, False) else no)
+        for key, name in FEATURE_NAMES[language].items()
+    ]
     names = BUILDING_NAMES[language]
-    for key in names:
-        lines.append(f"    {names[key]}: {s.map.count(key)}")
-    for key in sorted(set(s.map.buildings) - set(names)):
-        lines.append(f"    {translate(key, language)}: {s.map.count(key)}")
-    return lines
+    rows += [(names[key], str(s.map.count(key))) for key in names]
+    rows += [
+        (translate(key, language), str(s.map.count(key)))
+        for key in sorted(set(s.map.buildings) - set(names))
+    ]
+    return Section(HEADING[language], (Fields(tuple(rows), "plain4"),))

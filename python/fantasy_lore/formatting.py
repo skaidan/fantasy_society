@@ -2,11 +2,11 @@
 
 from typing import Any
 
-from .census_lore import census_lines
-from .faction_lore import faction_lines
-from .hooks import lore_text
+from .census_lore import census_report_section
+from .faction_lore import faction_report_sections
+from .hooks import master_for
 from .i18n import Language, district_name, entry_text, translate, translate_adversity
-from .map_lore import map_lines
+from .map_lore import map_report_section
 from .map_places import GROUP_KEYS
 from .models import (
     CapitalDetails,
@@ -15,26 +15,24 @@ from .models import (
     Settlement,
     VillageDetails,
 )
-from .society_lore import people_lines
+from .report import (
+    PAD,
+    Block,
+    Fields,
+    Item,
+    Items,
+    Lore,
+    Report,
+    Section,
+    render_text,
+)
+from .society_lore import people_report_sections
 
-WIDTH = 90
-
-# Spanish labels are longer ("Afluencia de visitantes:"), so the value column starts further right
-_PAD = {Language.EN: 21, Language.ES: 27}
+_PAD = PAD
 
 
 def _field(label: str, value: Any, indent: int = 2, pad: int = 21) -> str:
     return f"{' ' * indent}{label + ':':<{pad}}{value}"
-
-
-def _section(title: str) -> list[str]:
-    return ["", title, "-" * WIDTH]
-
-
-def _bullets(title: str, items: list[Any]) -> list[str]:
-    lines = [f"  {title} ({len(items)}):"]
-    lines.extend(f"    - {item}" for item in items)
-    return lines
 
 
 def _type_name(settlement: Settlement, language: Language) -> str:
@@ -81,15 +79,15 @@ def settlement_summary(settlement: Settlement, language: Language = Language.EN)
     return "\n".join(lines)
 
 
-def settlement_full(
+def settlement_report(
     settlement: Settlement, language: Language = Language.EN, *, players: bool = False
-) -> str:
-    """The complete report: every field, every list and the narrative lore.
+) -> Report:
+    """The content of the complete report: every field, every list and the narrative lore.
 
-    With ``players`` the truths of the hooks are left out of the lore.
+    It is built once and written by ``render_text`` (``settlement_full``), ``render_markdown``
+    and ``render_html``. With ``players`` the truths for the game master are left out.
     """
     s = settlement
-    pad = _PAD[language]
 
     def t(text: str) -> str:
         return translate(text, language)
@@ -97,38 +95,38 @@ def settlement_full(
     def e(entry: Any, context: str) -> str:
         return entry_text(entry, language, context)
 
-    def field(label: str, value: Any) -> str:
-        return _field(t(label), value, pad=pad)
+    def fields(*rows: tuple[str, Any], layout: str = "padded") -> Fields:
+        return Fields(tuple((t(label), str(value)) for label, value in rows), layout)
 
-    lines = [
-        "=" * WIDTH,
-        f"{t('SETTLEMENT')}: {s.name}".center(WIDTH).rstrip(),
-        "=" * WIDTH,
-    ]
+    sections: list[Section] = []
 
-    lines += _section(t("BASIC INFORMATION"))
-    lines += [
-        field("Type", _type_name(s, language)),
-        field("Seed", s.seed),
-        field("Location", e(s.location, "location")),
-        field("Size", e(s.size, "size")),
-        field("Age", e(s.age, "age")),
-    ]
+    sections.append(
+        Section(
+            t("BASIC INFORMATION"),
+            (
+                fields(
+                    ("Type", _type_name(s, language)),
+                    ("Seed", s.seed),
+                    ("Location", e(s.location, "location")),
+                    ("Size", e(s.size, "size")),
+                    ("Age", e(s.age, "age")),
+                ),
+            ),
+        )
+    )
 
-    lines += _section(t("STEP 1: BASIC DETAILS"))
-    lines += [
-        field("Specialty", e(s.specialty, "specialty")),
-        field("Visitor Flow", e(s.visitor_flow, "visitor_flow")),
+    step1: list[tuple[str, Any]] = [
+        ("Specialty", e(s.specialty, "specialty")),
+        ("Visitor Flow", e(s.visitor_flow, "visitor_flow")),
     ]
     if s.condition:
-        lines.append(field("Condition", e(s.condition, "condition")))
+        step1.append(("Condition", e(s.condition, "condition")))
     details = s.details
     if isinstance(details, FortificationDetails) and details.fortification_type:
-        lines.append(
-            field("Fortification Type", e(details.fortification_type, "fortification_type"))
-        )
+        step1.append(("Fortification Type", e(details.fortification_type, "fortification_type")))
+    sections.append(Section(t("STEP 1: BASIC DETAILS"), (fields(*step1),)))
 
-    lines += _section(t("STEP 2: COMMUNITY CHARACTERISTICS"))
+    step2 = []
     for label, value, context in (
         ("Demographics", s.demographics, "demographics"),
         ("Population", s.population_density, "population_density"),
@@ -136,45 +134,65 @@ def settlement_full(
         ("Law Enforcement", s.law_enforcement, "law_enforcement"),
     ):
         if value:
-            lines.append(field(label, e(value, context)))
-    lines += [
-        field("Attitude", e(s.attitude, "attitude")),
-        field("Crime Rate", e(s.crime_rate, "crime_rate")),
-        field("Wealth", e(s.wealth, "wealth")),
+            step2.append((label, e(value, context)))
+    step2 += [
+        ("Attitude", e(s.attitude, "attitude")),
+        ("Crime Rate", e(s.crime_rate, "crime_rate")),
+        ("Wealth", e(s.wealth, "wealth")),
     ]
+    sections.append(Section(t("STEP 2: COMMUNITY CHARACTERISTICS"), (fields(*step2),)))
 
     if isinstance(details, FortificationDetails) and details.garrison_size:
-        lines += _section(t("MILITARY INFORMATION"))
-        lines.append(field("Garrison Size", e(details.garrison_size, "garrison_size")))
-        military: tuple[tuple[str, Any, str], ...] = (
+        military: list[tuple[str, Any]] = [
+            ("Garrison Size", e(details.garrison_size, "garrison_size"))
+        ]
+        extra: tuple[tuple[str, Any, str], ...] = (
             ("Soldiers", details.garrison_soldiers, ""),
             ("Purpose", details.purpose, "purpose"),
             ("Morale", details.morale, "morale"),
         )
-        for label, value, context in military:
-            if value:
-                lines.append(field(label, value if label == "Soldiers" else e(value, context)))
+        for label, item, context in extra:
+            if item:
+                military.append((label, item if label == "Soldiers" else e(item, context)))
+        sections.append(Section(t("MILITARY INFORMATION"), (fields(*military),)))
 
     if isinstance(details, CapitalDetails) and details.regions_influenced:
-        lines += _section(t("REGIONAL INFLUENCE"))
-        lines.append(field("Regions Governed", details.regions_influenced))
+        sections.append(
+            Section(
+                t("REGIONAL INFLUENCE"),
+                (fields(("Regions Governed", details.regions_influenced)),),
+            )
+        )
 
     if isinstance(details, VillageDetails) and details.adversities:
-        lines += _section(t("ADVERSITIES"))
-        lines.extend(f"    - {translate_adversity(a, language)}" for a in details.adversities)
+        sections.append(
+            Section(
+                t("ADVERSITIES"),
+                (
+                    Items(
+                        tuple(Item(translate_adversity(a, language)) for a in details.adversities)
+                    ),
+                ),
+            )
+        )
 
     if settlement.districts:
-        lines += _section(t("DISTRICTS"))
+        entries = []
         for district in settlement.districts:
             name = district_name(district, language)
             population = translate(district.population, language, "district_population")
             character = translate(district.character, language, "district_character")
             if language is Language.EN:
-                lines.append(f"    - {name}: {population}, {character}")
+                entries.append(Item(f"{name}: {population}, {character}"))
             else:
-                lines.append(f"    - {name}: población {population.lower()}, carácter {character}")
+                entries.append(
+                    Item(f"{name}: población {population.lower()}, carácter {character}")
+                )
+        sections.append(Section(t("DISTRICTS"), (Items(tuple(entries)),)))
 
-    lines += map_lines(s, language)
+    map_section = map_report_section(s, language)
+    if map_section is not None:
+        sections.append(map_section)
 
     landmarks: list[str] = []
     government_buildings: list[str] = []
@@ -189,7 +207,6 @@ def settlement_full(
         military_features = details.military_features
         support_features = details.support_features
 
-    lines += _section(t("STEP 3: ESTABLISHMENTS"))
     in_word = "in" if language is Language.EN else "en"
 
     def where(context: str, item: str) -> str:
@@ -199,6 +216,7 @@ def settlement_full(
             return ""
         return f" ({in_word} {district_name(s.districts[index], language)})"
 
+    lists: list[Block] = []
     for title, items, context in (
         ("Shops", s.shops, "shop"),
         ("Services", s.services, "service"),
@@ -209,37 +227,69 @@ def settlement_full(
         ("Support Features", support_features, "support_feature"),
     ):
         if items:
-            lines += _bullets(
-                t(title), [_place_name(i, language, context) + where(context, i) for i in items]
+            found = tuple(
+                Item(_place_name(i, language, context) + where(context, i)) for i in items
             )
-            lines.append("")
+            lists.append(Items(found, t(title), "count"))
         elif title in ("Shops", "Services", "Worship Places"):
-            lines += [f"  {t(title)}: {t('None')}", ""]
-    if lines[-1] == "":
-        lines.pop()
+            lists.append(Items((), t(title), "count", empty=t("None")))
+    sections.append(Section(t("STEP 3: ESTABLISHMENTS"), tuple(lists)))
 
     if s.notable_places:
-        lines += _section(t("NOTABLE PLACES"))
+        places = []
         for place in s.notable_places:
             kind = _place_name(place.kind, language, place.group)
             site = ""
             if place.district is not None:
                 site = f", {in_word} {district_name(s.districts[place.district], language)}"
-            lines.append(f"    - {place.name.get(language)} ({kind}{site})")
-            lines.append(f"      {place.trait.get(language)}")
-            lines.append(f"      {place.story.get(language)}")
+            places.append(
+                Item(
+                    f"{place.name.get(language)} ({kind}{site})",
+                    (place.trait.get(language), place.story.get(language)),
+                )
+            )
+        sections.append(Section(t("NOTABLE PLACES"), (Items(tuple(places)),)))
 
-    lines += people_lines(s, language)
-    lines += faction_lines(s, language)
-    lines += census_lines(s, language)
+    sections += people_report_sections(s, language)
+    sections += faction_report_sections(s, language)
+    census = census_report_section(s, language)
+    if census is not None:
+        sections.append(census)
 
     if s.modifiers:
-        lines += _section(t("MODIFIERS"))
-        lines.extend(f"  {t(key)}: {value:+d}" for key, value in s.modifiers.items())
+        sections.append(
+            Section(
+                t("MODIFIERS"),
+                (
+                    Fields(
+                        tuple((t(key), f"{value:+d}") for key, value in s.modifiers.items()),
+                        "plain2",
+                    ),
+                ),
+            )
+        )
 
     if s.lore:
-        lines += _section(t("NARRATIVE (LORE)"))
-        lines.append(lore_text(s, language, players=players))
+        master = "" if players else master_for(s, language)
+        sections.append(Section(t("NARRATIVE (LORE)"), (Lore(s.lore.get(language), master),)))
 
-    lines += ["", "=" * WIDTH]
-    return "\n".join(lines)
+    return Report(
+        heading=t("SETTLEMENT"),
+        name=s.name,
+        language=language,
+        kind=s.settlement_type.value,
+        seed=s.seed,
+        location=e(s.location, "location"),
+        size=e(s.size, "size"),
+        sections=tuple(sections),
+    )
+
+
+def settlement_full(
+    settlement: Settlement, language: Language = Language.EN, *, players: bool = False
+) -> str:
+    """The complete report as text: every field, every list and the narrative lore.
+
+    With ``players`` the truths of the hooks are left out of the lore.
+    """
+    return render_text(settlement_report(settlement, language, players=players))

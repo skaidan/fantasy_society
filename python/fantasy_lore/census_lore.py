@@ -10,6 +10,7 @@ from functools import cache
 from . import society_roles, society_work
 from .i18n import Language, district_name
 from .models import Settlement
+from .report import Fields, Item, Items, Section
 from .society_lore import KINSHIP_WORD, STANDING_NAME
 
 HEADING = {Language.EN: "CENSUS", Language.ES: "CENSO"}
@@ -101,63 +102,65 @@ def census_section(s: Settlement, language: Language) -> str:
     return f"{HEADING[language]}:\n" + " ".join(parts)
 
 
-def _wrap(items: list[str], indent: str, width: int = 88) -> list[str]:
-    lines: list[str] = []
-    line = ""
-    for item in items:
-        if line and len(indent) + len(line) + len(item) + 2 > width:
-            lines.append(indent + line.rstrip(";") + ";")
-            line = ""
-        line += (" " if line else "") + item + ";"
-    if line:
-        lines.append(indent + line.rstrip(";"))
-    return lines
-
-
-def census_lines(s: Settlement, language: Language) -> list[str]:
+def census_report_section(s: Settlement, language: Language) -> Section | None:
     """The census for the full report: totals, then the households one person per line."""
     if not s.society.census:
-        return []
+        return None
     en = language is Language.EN
     houses = s.society.census
     people = sum(len(h.members) for h in houses)
-    lines = ["", HEADING[language], "-" * 90]
-    lines.append(
-        f"    {'People' if en else 'Personas'}: {people}"
-        f"    {'Households' if en else 'Hogares'}: {len(houses)}"
-    )
+    blocks: list[Fields | Items] = [
+        Fields(
+            (
+                ("People" if en else "Personas", str(people)),
+                ("Households" if en else "Hogares", str(len(houses))),
+            ),
+            "inline",
+        )
+    ]
     ages = [
         f"{band[2] if en else band[3]} {band[0]}{'+' if band[1] is None else f'-{band[1]}'}: {n}"
         for band, n in zip(AGE_BANDS, age_counts(s), strict=True)
     ]
-    lines.append(f"    {'By age' if en else 'Por edad'}:")
-    lines += _wrap(ages, "        ")
-    lines.append(f"    {'By occupation' if en else 'Por oficio'}:")
-    lines += _wrap([f"{o[0] if en else o[1]} {o[2]}" for o in occupation_counts(s)], "        ")
+    blocks.append(Items(tuple(map(Item, ages)), "By age" if en else "Por edad", "colon", "wrapped"))
+    jobs = [f"{o[0] if en else o[1]} {o[2]}" for o in occupation_counts(s)]
+    blocks.append(
+        Items(tuple(map(Item, jobs)), "By occupation" if en else "Por oficio", "colon", "wrapped")
+    )
     if s.districts:
-        lines.append(f"    {'By district' if en else 'Por distrito'}:")
         by_district: Counter[int | None] = Counter()
         for h in houses:
             by_district[h.district] += len(h.members)
-        lines += _wrap(
-            [
-                f"{district_name(d, language)} {by_district[i]}"
-                for i, d in enumerate(s.districts)
-                if by_district[i]
-            ],
-            "        ",
+        places = [
+            f"{district_name(d, language)} {by_district[i]}"
+            for i, d in enumerate(s.districts)
+            if by_district[i]
+        ]
+        blocks.append(
+            Items(
+                tuple(map(Item, places)),
+                "By district" if en else "Por distrito",
+                "colon",
+                "wrapped",
+            )
         )
-    lines += ["", f"    {'HOUSEHOLDS' if en else 'HOGARES'}"]
     word = KINSHIP_WORD[language]
+    households = []
     for h in houses:
         where = (
             f" - {district_name(s.districts[h.district], language)}"
             if h.district is not None
             else ""
         )
-        lines.append(f"    - {h.surname} ({STANDING_NAME[language][h.standing]}){where}")
+        members = []
         for m in h.members:
             kin = word[m.kinship][1 if m.gender == "f" else 0]
             work = m.occupation.get(language)
-            lines.append(f"        {m.name}, {m.age}: {kin}" + (f", {work}" if work else ""))
-    return lines
+            members.append(f"{m.name}, {m.age}: {kin}" + (f", {work}" if work else ""))
+        households.append(
+            Item(f"{h.surname} ({STANDING_NAME[language][h.standing]}){where}", tuple(members))
+        )
+    blocks.append(
+        Items(tuple(households), "HOUSEHOLDS" if en else "HOGARES", "bare", detail_indent=8)
+    )
+    return Section(HEADING[language], tuple(blocks))

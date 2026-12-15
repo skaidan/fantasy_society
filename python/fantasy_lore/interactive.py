@@ -7,6 +7,7 @@ from pathlib import Path
 
 from .dice import seed_from_text
 from .enclave import EnclaveGenerator
+from .export import settlement_markdown, settlements_html
 from .formatting import settlement_full, settlement_line
 from .i18n import Language, both_languages
 from .models import Settlement, SettlementType
@@ -139,15 +140,20 @@ class InteractiveSession:
             return
         print(
             "\nEXPORT FORMAT (the lore is exported in English and Spanish):\n"
-            "  1. JSON\n  2. Text (lore)\n  3. Both\n  0. Cancel"
+            "  1. JSON\n  2. Text (lore)\n  3. Both\n  4. Markdown (full report)\n"
+            "  5. HTML (full report)\n  0. Cancel"
         )
-        choice = self._ask("Select format (0-3): ")
+        choice = self._ask("Select format (0-5): ")
         stem = file_stem(settlement.name)
         written: list[Path] = []
         if choice in ("1", "3"):
             written.append(self._write(f"{stem}.json", self.generator.export_to_json(settlement)))
         if choice in ("2", "3"):
             written.append(self._write(f"{stem}.txt", self.generator.export_to_text(settlement)))
+        if choice == "4":
+            written.append(self._write(f"{stem}.md", settlement_markdown(settlement)))
+        if choice == "5":
+            written.append(self._write(f"{stem}.html", settlements_html([settlement])))
         if not written:
             print("Cancelled." if choice == "0" else "Invalid selection.")
             return
