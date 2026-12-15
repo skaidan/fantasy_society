@@ -74,6 +74,15 @@ is not part of the repository. The settlement generator does not need it. Only t
 commands, which rebuild `data/enclave_lore/`, read it: put your own copy at `data/enclaves.md`
 (the path is git-ignored). Without it, the tests that read the book are skipped.
 
+To print or keep a settlement, write it as Markdown (with Obsidian front matter) or as one
+self-contained HTML page; the content is that of `--format full`, and `--players` leaves out
+the game master's truths:
+
+```bash
+fantasy-lore generate --type city --seed 42 --format markdown --output ciudad.md
+fantasy-lore generate --type city --seed 42 --format html --lang es --output ciudad.html
+```
+
 The quality and architecture plan, and what was done in each phase, is in
 [docs/ROADMAP.md](docs/ROADMAP.md).
 
