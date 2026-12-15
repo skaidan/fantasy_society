@@ -211,7 +211,12 @@ settlement. Rules:
   text in both languages.
 - `districts` is a list of `{name, population, character, id, type, inhabitants}` for every
   type: rolled for cities (with `id`, `type` and `inhabitants` null), empty for the rest unless a
-  [city profile](#city-profiles) is given.
+  [city profile](#city-profiles) is given. A district of a profile with per-district counts also
+  has `buildings` (`{type: count}`, absent otherwise).
+- `notable_places[].district` (index into `districts`) and `place_districts`
+  (`{"shops" | "services" | "worship": {entry: district index}}`) say where the places stand; both are
+  absent from the JSON unless the profile has per-district counts, see
+  [Places in their district](#places-in-their-district-phase-6-step-2).
 - `hooks` is a list of `{key, rumour, truth, sources}` (`rumour` and `truth` are `{"en", "es"}`;
   `--players` leaves `truth` out). The `lore` ends with the rumours; the truths are not in it.
 - `map` is `{features, buildings}` with a city profile and absent without one, see [The rest of the map](#the-rest-of-the-map-phase-6-step-1).
@@ -594,6 +599,32 @@ the map has of markets, merchant houses and workshops, then guardhouses, adminis
 buildings and noble estates, in words for the size of each count relative to the inhabitants
 (exact for one, two or three; a fortification does not mention guardhouses or an open place).
 The full report has a `MAP` / `MAPA` section with the flags and the exact counts.
+
+### Places in their district (phase 6, step 2)
+
+With a profile whose districts carry `buildings`, `map_places.place_in_districts` gives every
+notable place, shop, service and worship place a district (`NotablePlace.district`,
+`Settlement.place_districts`). It runs after `choose_places` and before the society, with its own
+stream `derived_rng(seed, "map-places")`: a weighted choice among the districts that have the
+building the place needs (the weight is how many), else among the districts of a suitable type
+(twice as likely when the wealth suits). The table "kind of place -> building type or district
+type" is in the docstring of `map_places.py` and in INTEGRATION_DESIGN.md; labels are compared,
+never descriptions. Nobody lives in a district with 0 inhabitants, so only temples and shrines
+may stand there. Without a profile, or with a profile without the counts, nothing is placed and
+the JSON is as before (a test compares 6 types x 200 seeds x 3 profiles).
+
+- **People follow.** A keeper whose place story needs the household (`together`, `children`)
+  lives in the district of the place when it has room; the other homes stay as the society chose
+  them. If the household still ends up elsewhere, `keep_households_at_home` moves the place to the
+  district where the family lives when a place of its kind may stand there, and otherwise leaves
+  it without a district. The rumours do not name districts.
+- **Lore.** The paragraph of a district gains one sentence for each notable place that stands in
+  it ("The Sharp Mallet stands here. Close by stands The Restless Compass."), and the paragraph of
+  each notable place gets its own sentence with the district ("It stands in North Docks."),
+  between the opening and the trait. A district with no place says nothing new. The wording
+  rotates by counting, never by dice (`places.districts_with_places`, `places.where_sentence`).
+- **Full report.** Each notable place shows its district, and so does each shop, service and
+  worship place for which the map says where it is.
 
 ## 2. Lore builder
 

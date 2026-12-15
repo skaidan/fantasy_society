@@ -34,7 +34,10 @@ Alternatives rejected:
   "features": { "walls": true, "river": true, "water": true },
   "buildings": { "temple": 12, "tavern": 15, "market": 18, "common_house": 4068 },
   "districts": [
-    { "id": "district_0", "name": "Old Town", "type": "merchant", "wealth": "wealthy", "population": 640 }
+    {
+      "id": "district_0", "name": "Old Town", "type": "merchant", "wealth": "wealthy", "population": 640,
+      "buildings": { "temple": 1, "tavern": 3, "market": 2, "common_house": 310 }
+    }
   ]
 }
 ```
@@ -46,6 +49,7 @@ Alternatives rejected:
 | `buildings` | Count per `BuildingType` from `BuildingClassifier` |
 | `districts[].id`, `name` | `CityAnalyzer.getDistricts()`; the names come from the watabou export |
 | `districts[].population` | `generateStatistics().byDistrict` |
+| `districts[].buildings` | Count per `BuildingType` of the buildings that lie inside the district (optional; see below) |
 | `districts[].type`, `wealth` | `services/districtCharacter.ts`. `getDistricts()` still returns the fixed `mixed` / `moderate`; the profile derives both (see below) |
 
 **District type and wealth.** The classifier gives every district nearly the same
@@ -64,6 +68,15 @@ edge of a map lie in no district, so the districts' populations can add up to
 less (Underhill: 4,965 of 5,000). A district with no buildings has population 0
 (Greenway Wharf's "Castle"). District names can repeat (Underhill has two "North
 Docks"); keep both, the `id` tells them apart.
+
+**Buildings per district.** `districts[].buildings` has the same keys and rules as the
+top-level `buildings` (only the types the district has, integers of at least 1) and is
+omitted for a district with no buildings. It is optional: profiles written before it still
+validate and mean "the map does not say" (Python then places nothing). `profileVersion`
+stays 1, because nothing was removed or changed in meaning. The per-type sum over the
+districts can be lower than the top-level total: the same few buildings at the edge of the
+map that lie in no district (see Population) count in the city and in no district, and
+they are never assigned to one.
 
 The contract is `data/city_profiles/city-profile.schema.json` (JSON Schema 2020-12,
 no extra fields). One profile per sample city is committed next to it.
@@ -84,6 +97,7 @@ output stays exactly as it is today.
 | `worship_places` | Count limited by the number of temples; none if the map has none. A fortification's rolled `Chapel` support feature is also dropped when there is no temple |
 | `services`, `shops` | Inn-like entries only if the map has inns, Tavern only if it has taverns |
 | `location` | River entries need `features.river`, coast entries `features.water`; with water on the map only matching entries are chosen, without it they are excluded. Chosen from the same roll, no extra draw |
+| `districts[].buildings`, `notable_places[].district`, `place_districts` | Where the shops, services and worship places stand, from the counts of each district (see Phase 6, step 2); absent from the JSON when the profile has no per-district counts |
 | `map` | The flags and the building counts of the profile, kept as they are (see Phase 6) |
 | `leadership`, `law_enforcement`, `details` (landmarks, government buildings, military features), `society`, `hooks` | Fitted to walls, markets, guardhouses, noble estates, workshops, merchant houses and administrative buildings (see Phase 6) |
 | Everything else | Rolled on the tables, as today |
@@ -146,8 +160,59 @@ checked by a test against every hook, goal, reason and notable place); noble sta
 estate on the map, so the governments that are noble by definition are excluded without one; the
 profile's district types are the map's own words and are told as they are; the paragraph that
 tells the map takes the size of each count from the inhabitants of the districts (a thousand
-without districts). Not done here: buildings per district (step 2 of the phase, a contract
-change) and the one-command pipeline (step 3).
+without districts). Not done here: the one-command pipeline (step 3).
+
+## Phase 6, step 2: shops, services and temples in their district
+
+The contract gains `districts[].buildings` (see above). With it, every shop, service and
+worship place that needs a building is given a district of the map. It runs after the notable
+places are chosen and before the people are built, with its own stream
+(`derived_rng(seed, "map-places")`), so no other field moves. Without a profile, or with a
+profile that has no per-district counts, nothing is placed and the JSON is as before.
+
+Every kind of place has a rule (`map_places.py`, found by the family of the entry and, for a few
+entries, by the label). The choice is weighted by the number of matching buildings in each
+district; when no district has any, by district type (twice as likely when its wealth suits).
+Labels are compared, never descriptions.
+
+| Kind of place | Building types (weight: how many) | Else district type (wealth) |
+|---|---|---|
+| temple, cathedral, chapel | `temple` | temple |
+| shrine, altar, cult or sacred site | `temple` | temple, residential, mixed |
+| sacred grove | - | residential, mixed, craftsman (poor, moderate) |
+| tavern | `tavern` | mixed, residential, merchant (poor, moderate) |
+| inn, lodging, grand inns | `inn` | merchant, mixed |
+| stables | `inn`, `warehouse` | merchant, mixed, industrial |
+| baker, butcher | `market` | residential, mixed, craftsman |
+| miller | `mill` | industrial, craftsman |
+| smiths and armorers | `forge`, `craftsman_workshop` | craftsman, industrial |
+| other crafts | `craftsman_workshop` | craftsman, industrial, mixed |
+| mages, alchemists, artificers | - | merchant, noble, administrative, mixed (wealthy) |
+| banks, moneylenders | `merchant_house` | merchant, noble (wealthy) |
+| healers, herbalists | - | residential, mixed, temple (poor, moderate) |
+| library, scribe | `administrative` | administrative, merchant, noble, temple |
+| caravan master, guides | `merchant_house`, `warehouse` | merchant, mixed |
+| guard hire, hired blades | `guardhouse` | administrative, mixed |
+| information broker, thieves den | - | mixed, residential, industrial (poor) |
+| quartermaster | `warehouse`, `guardhouse` | administrative, mixed, industrial |
+
+A district where nobody lives gets only a temple or a shrine. An entry that is an area or
+people (`Temple District`, `Holy Orders`, `Monastic Communities`, `Scholars`, `Information
+Network`) is never placed. A kind that the map has only outside every district (the building
+exists in the total but in no district) is left without a district: the list and the lore
+stay as they were.
+
+Where it is stored: `District.buildings`, `NotablePlace.district` (index into `districts`) and
+`Settlement.place_districts` (`{"shops" | "services" | "worship": {entry: index}}`); each
+appears in the JSON only when set, and a notable place and its entry in the lists agree.
+People follow: a keeper whose place story needs the household (`together`, `children`) lives in
+the district of the place when it has room (otherwise the place moves to where the family lives,
+if a place of its kind may stand there, or is left without a district); every other home stays
+as step 1 chose it. The lore tells where each notable place stands twice and in different words:
+the district paragraph adds a sentence for the places in it, and the paragraph of the place says
+its district. The full report lists the district beside each shop, service and place. The
+rumours do not name districts: they never contradict where a place stands because they never
+say it.
 
 ## Decisions
 
