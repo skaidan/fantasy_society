@@ -18,8 +18,8 @@ docs/         guides, roadmap and design notes
 ## Python (lore only)
 
 Generates procedural settlements (trading posts, villages, villas, cities,
-capitals, fortifications) and background lore for places, based on the tables in
-*Enclaves Espectaculares*.
+capitals, fortifications) and background lore for places. The dice tables are Open Game
+Content (see [License](#license)).
 
 ```bash
 cd python
@@ -69,8 +69,7 @@ Or in one command line, piping the profile (`--profile -` reads it from standard
 node typescript/dist/cli.js profile data/samples/underhill.json --name Underhill --population 5000 --seed 12345 | fantasy-lore generate --profile - --format lore
 ```
 
-The source book, *Enclaves Espectaculares* (the Spanish edition of *Spectacular Settlements*),
-is not part of the repository. The settlement generator does not need it. Only the `lore`
+The source book of the tables is not part of the repository. The settlement generator does not need it. Only the `lore`
 commands, which rebuild `data/enclave_lore/`, read it: put your own copy at `data/enclaves.md`
 (the path is git-ignored). Without it, the tests that read the book are skipped.
 
@@ -88,4 +87,9 @@ The quality and architecture plan, and what was done in each phase, is in
 
 ## License
 
-See [LICENSE](LICENSE).
+- The code is under the MIT License: [LICENSE](LICENSE).
+- The dice tables of the settlement generator (the rolls, ranges, probabilities, modifiers
+  and result labels in `python/fantasy_lore/tables.py`, and their Spanish labels in
+  `translations_es.py`) are Open Game Content under the Open Game License 1.0a:
+  [LICENSE-OGL.txt](LICENSE-OGL.txt) has the designation, the license and its copyright
+  notice. Nothing else in the repository is Open Game Content.
