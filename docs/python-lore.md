@@ -160,6 +160,8 @@ fantasy-lore generate --type CITY --seed 1 --format json         # same JSON as 
 fantasy-lore generate --type CITY --seed 1 --lang es             # only the Spanish version
 fantasy-lore generate --type CITY --seed 1 --format lore --lang both   # English then Spanish (default)
 fantasy-lore generate --type CITY --seed 1 --players            # copy for the players: no truths
+fantasy-lore generate --type CITY --seed 42 --format markdown -o ciudad.md    # Obsidian note
+fantasy-lore generate --type CITY --seed 42 --format html --lang es -o ciudad.html   # printable page
 fantasy-lore generate --type VILLAGE --seed 42 --census        # villages only: every inhabitant
 fantasy-lore interactive                                 # menu: generate, batch, view, export
 ```
@@ -167,8 +169,30 @@ fantasy-lore interactive                                 # menu: generate, batch
 `--lang` is `en`, `es` or `both` (default); see *Bilingual lore* above.
 `--type` is a case-insensitive `SettlementType` name or value (`CITY` or `city`,
 `TRADING_POST` or `trading_post`). `--format` is `full` (default for one
-settlement), `summary` (default with `--count` > 1) or `json` (an array when
-`--count` > 1). The seed is printed so any random result can be reproduced.
+settlement), `summary` (default with `--count` > 1), `lore`, `json` (an array when
+`--count` > 1), `markdown` or `html` (see *Markdown and HTML*). The seed is printed so any random result can be reproduced.
+
+### Markdown and HTML
+
+`formatting.settlement_report(settlement, language, players=...)` builds the content of the full
+report once, as a `report.Report` (sections of `Fields`, `Items` and `Lore`; the game-master part
+is kept apart from the lore). Three renderers write it: `render_text` (the full report, byte for
+byte as before), `export_markdown.render_markdown` and `export_html.render_html`. They add and
+drop nothing; only the presentation differs. `--players` leaves the master part out of all of them.
+
+- **Markdown** (`--format markdown`): YAML front matter (`name`, `type` as the English snake_case
+  key, `seed`, `location`, `size`, `language` `en`/`es`/`both`, `tags: [settlement, <type>]`,
+  every string double-quoted), `# Name`, `## Section`, fields as `- **Label:** value`, lists as
+  `- item` with the lines of an item nested under it, the lore as paragraphs and the game-master
+  part under its own heading (`FOR THE GAME MASTER` / `PARA EL MÁSTER`). Markdown specials in
+  generated text are backslash-escaped. No wikilinks. With `--lang both` there is one front matter,
+  the English sections, then `# Name (español)` and the Spanish ones.
+- **HTML** (`--format html`): one page with an inline print-friendly style, no scripts and nothing
+  loaded from outside; every piece of text goes through `html.escape`; each language is an
+  `<article lang="...">`; the game-master part is a `<section class="master">`.
+- With `--count` > 1 each settlement is written under its own `#` heading with no front matter
+  (Markdown), or as its own `<article>` on the same page (HTML). The interactive export menu has
+  both formats too. The output has no dates and is deterministic.
 
 `--players` leaves the truths behind the rumours out of every format (see *Rumours and
 adventure hooks*). `--census` adds every inhabitant of a village (see *The census of a

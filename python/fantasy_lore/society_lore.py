@@ -11,6 +11,7 @@ from .district_lore import ROLLED
 from .i18n import Language, district_name, join_en, join_es
 from .models import Family, FamilyMember, Person, Settlement
 from .places import place_ref
+from .report import Item, Items, Section
 from .society import agree
 
 HEADING = {Language.EN: "PEOPLE", Language.ES: "GENTE"}
@@ -425,13 +426,13 @@ ROLE_NAME = {
 }  # fmt: skip
 
 
-def people_lines(s: Settlement, language: Language) -> list[str]:
-    """The people and families for the full report (no secrets): a section of two lists."""
+def people_report_sections(s: Settlement, language: Language) -> list[Section]:
+    """The people and the families for the full report (no secrets): two sections of lists."""
     if not s.society.people:
         return []
     en = language is Language.EN
     people_title, families_title = FULL_HEADING[language]
-    lines = ["", people_title, "-" * 90]
+    people = []
     for p in s.society.people:
         sex = (
             ("woman" if p.gender == "f" else "man")
@@ -439,25 +440,29 @@ def people_lines(s: Settlement, language: Language) -> list[str]:
             else ("mujer" if p.gender == "f" else "hombre")
         )
         age = f"{p.age} " + ("years" if en else "años")
-        lines.append(
-            f"    - {p.name}, {p.profession.get(language)} ({sex}, {age}): {ROLE_NAME[language][p.role]}"
-        )
+        details = []
         extras = []
         if p.place is not None:
             extras.append(place_ref(s.notable_places[p.place], language, start=True))
         if p.district is not None:
             extras.append(district_name(s.districts[p.district], language))
         if extras:
-            lines.append(f"      {'; '.join(extras)}")
-        lines.append(
-            f"      {p.trait.get(language)}; "
+            details.append("; ".join(extras))
+        details.append(
+            f"{p.trait.get(language)}; "
             + (
                 f"wants to {p.motivation.get(language)}"
                 if en
                 else f"quiere {p.motivation.get(language)}"
             )
         )
-    lines += ["", families_title, "-" * 90]
+        people.append(
+            Item(
+                f"{p.name}, {p.profession.get(language)} ({sex}, {age}): {ROLE_NAME[language][p.role]}",
+                tuple(details),
+            )
+        )
+    families = []
     word = KINSHIP_WORD[language]
     for f in s.society.families:
         standing = STANDING_NAME[language][f.standing]
@@ -466,10 +471,13 @@ def people_lines(s: Settlement, language: Language) -> list[str]:
             if f.district is not None
             else ""
         )
-        lines.append(f"    - {f.surname} ({standing}){where}")
-        for m in f.members:
-            kin = word[m.kinship][1 if m.gender == "f" else 0]
-            lines.append(f"        {m.name}, {m.age}: {kin}")
+        details = [
+            f"{m.name}, {m.age}: {word[m.kinship][1 if m.gender == 'f' else 0]}" for m in f.members
+        ]
         if f.note:
-            lines.append(f"        {f.note.get(language)}")
-    return lines
+            details.append(f.note.get(language))
+        families.append(Item(f"{f.surname} ({standing}){where}", tuple(details)))
+    return [
+        Section(people_title, (Items(tuple(people)),)),
+        Section(families_title, (Items(tuple(families), detail_indent=8),)),
+    ]
