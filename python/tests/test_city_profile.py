@@ -421,6 +421,7 @@ def test_districts_are_stored_for_every_type():
             "id",
             "type",
             "inhabitants",
+            "buildings",
         }
         full = settlement_full(s, Language.EN)
         assert "DISTRICTS" in full and profile.districts[0].name in full

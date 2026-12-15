@@ -48,7 +48,8 @@ class District:
     ``population`` is Small / Medium / Large and ``character`` Rich / Moderate / Poor, either
     rolled or derived from a city profile. Only districts that come from a profile have
     ``id`` (the map's identifier), ``type`` (noble, merchant...) and ``inhabitants``; their
-    ``name`` is a proper name from the map and is never translated.
+    ``name`` is a proper name from the map and is never translated. ``buildings`` counts the
+    buildings of each type inside the district when the profile says so (empty otherwise).
     """
 
     name: str
@@ -57,6 +58,7 @@ class District:
     id: str | None = None
     type: str | None = None
     inhabitants: int | None = None
+    buildings: dict[str, int] = field(default_factory=dict)
 
 
 @dataclass
@@ -117,6 +119,8 @@ class NotablePlace:
 
     ``kind`` is the canonical entry it comes from ("Tavern") and ``group`` is ``"shop"``,
     ``"service"`` or ``"worship"``. Name, trait and story are written in both languages.
+    ``district`` is the index into ``Settlement.districts`` of where it stands (None when the
+    map does not say).
     """
 
     kind: str
@@ -124,6 +128,7 @@ class NotablePlace:
     name: LocalizedText
     trait: LocalizedText
     story: LocalizedText
+    district: int | None = None
 
 
 @dataclass
@@ -323,6 +328,11 @@ class Settlement:
 
     # What the map says (None without a city profile); the rolled fields were fitted to it
     map: MapInfo | None = None
+
+    # Where the shops, services and worship places stand, when the map says what each district
+    # has: {"shops" | "services" | "worship": {entry: index into ``districts``}}. Entries that
+    # the map gives no district to are absent; empty without per-district building counts.
+    place_districts: dict[str, dict[str, int]] = field(default_factory=dict)
 
     # A few of the places above, with a name, a trait and a story (own random stream)
     notable_places: list[NotablePlace] = field(default_factory=list)

@@ -9,8 +9,8 @@ gender of the person (English pronouns, Spanish articles and clitics).
 
 from .district_lore import ROLLED
 from .i18n import Language, district_name, join_en, join_es
-from .models import Family, FamilyMember, NotablePlace, Person, Settlement
-from .places import PREFIXES, _articles_es
+from .models import Family, FamilyMember, Person, Settlement
+from .places import place_ref
 from .society import agree
 
 HEADING = {Language.EN: "PEOPLE", Language.ES: "GENTE"}
@@ -56,26 +56,6 @@ def _art_es(gender: str, definite: bool = True) -> str:
 
 
 TENDED = {"Shrine", "Shrines", "Altar", "Altars", "Sacred Grove", "Sacred Site", "Sacred Sites"}
-
-
-def place_ref(
-    place: NotablePlace, language: Language, *, start: bool = False, of: bool = False
-) -> str:
-    """The name of a place inside a sentence: temples and shrines take their article, the
-    others are titles ("The Drunken Stag", "El Caldero Azul") and stay as they are.
-
-    With ``of`` the Spanish form follows "de": "del Altar de la Puerta Suave", but "de El
-    Caldero Azul" (a title is never contracted). English ignores it ("of the Altar", "of The").
-    """
-    name = place.name.get(language)
-    es = language is Language.ES
-    if place.kind in PREFIXES:
-        articles = _articles_es(name)
-        article = "the" if not es else articles["del" if of else "el"]
-        name = f"{article} {name}"
-    elif of:
-        name = f"de {name}" if es else name
-    return name[:1].upper() + name[1:] if start else name
 
 
 def district_ref(settlement: Settlement, index: int, language: Language) -> str:
