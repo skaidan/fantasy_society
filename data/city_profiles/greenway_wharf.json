@@ -26,7 +26,18 @@
       "name": "Old City",
       "type": "mixed",
       "wealth": "moderate",
-      "population": 691
+      "population": 691,
+      "buildings": {
+        "noble_estate": 2,
+        "merchant_house": 2,
+        "craftsman_workshop": 29,
+        "common_house": 196,
+        "temple": 1,
+        "tavern": 3,
+        "inn": 2,
+        "guardhouse": 1,
+        "administrative": 3
+      }
     },
     {
       "id": "district_1",
@@ -40,49 +51,95 @@
       "name": "Silkgate",
       "type": "mixed",
       "wealth": "moderate",
-      "population": 164
+      "population": 164,
+      "buildings": {
+        "noble_estate": 2,
+        "merchant_house": 2,
+        "craftsman_workshop": 5,
+        "common_house": 34,
+        "inn": 1,
+        "market": 1
+      }
     },
     {
       "id": "district_3",
       "name": "Bright Bank",
       "type": "mixed",
       "wealth": "moderate",
-      "population": 179
+      "population": 179,
+      "buildings": {
+        "noble_estate": 2,
+        "merchant_house": 2,
+        "craftsman_workshop": 7,
+        "common_house": 38,
+        "market": 1
+      }
     },
     {
       "id": "district_4",
       "name": "White Docks",
       "type": "merchant",
       "wealth": "moderate",
-      "population": 213
+      "population": 213,
+      "buildings": {
+        "noble_estate": 1,
+        "merchant_house": 1,
+        "craftsman_workshop": 9,
+        "common_house": 54,
+        "temple": 1,
+        "guardhouse": 2
+      }
     },
     {
       "id": "district_5",
       "name": "North Docks",
       "type": "merchant",
       "wealth": "moderate",
-      "population": 78
+      "population": 78,
+      "buildings": {
+        "noble_estate": 2,
+        "merchant_house": 1,
+        "craftsman_workshop": 2,
+        "common_house": 13,
+        "administrative": 1
+      }
     },
     {
       "id": "district_6",
       "name": "Dark Heath",
       "type": "mixed",
       "wealth": "moderate",
-      "population": 74
+      "population": 74,
+      "buildings": {
+        "noble_estate": 1,
+        "craftsman_workshop": 3,
+        "common_house": 19
+      }
     },
     {
       "id": "district_7",
       "name": "Northern Slums",
       "type": "residential",
       "wealth": "poor",
-      "population": 240
+      "population": 240,
+      "buildings": {
+        "noble_estate": 2,
+        "craftsman_workshop": 9,
+        "common_house": 69
+      }
     },
     {
       "id": "district_8",
       "name": "North Hill",
       "type": "mixed",
       "wealth": "moderate",
-      "population": 148
+      "population": 148,
+      "buildings": {
+        "noble_estate": 2,
+        "merchant_house": 2,
+        "craftsman_workshop": 5,
+        "common_house": 35
+      }
     }
   ]
 }

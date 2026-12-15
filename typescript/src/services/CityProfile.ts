@@ -45,6 +45,12 @@ export interface CityProfileDistrict {
   type: DistrictType;
   wealth: DistrictCharacter['wealth'];
   population: number;
+  /**
+   * Count per building type inside the district; only types present, so the object is left out
+   * of a district with no buildings. The sum over the districts can be lower than the top-level
+   * count: buildings outside every district are only counted there.
+   */
+  buildings?: Partial<Record<BuildingType, number>>;
 }
 
 export interface CityProfile {
@@ -141,13 +147,23 @@ export function buildCityProfile(city: City, options: CityProfileOptions): CityP
       districtCounts.get(district.id) ?? {},
       cityCounts
     );
-    return {
+    const entry: CityProfileDistrict = {
       id: district.id,
       name: district.name,
       type: character.type,
       wealth: character.wealth,
       population: stats.byDistrict[district.id]?.population ?? 0,
     };
+    const counts = districtCounts.get(district.id);
+    if (counts) {
+      const own: NonNullable<CityProfileDistrict['buildings']> = {};
+      for (const type of BUILDING_TYPES) {
+        const count = counts[type];
+        if (count) own[type] = count;
+      }
+      if (Object.keys(own).length > 0) entry.buildings = own;
+    }
+    return entry;
   });
 
   return {
