@@ -10,6 +10,7 @@ from pathlib import Path
 from .city_profile import ProfileError, load_city_profile, read_city_profile
 from .dice import seed_from_text
 from .enclave import EnclaveGenerator
+from .export import settlement_markdown, settlements_html
 from .formatting import settlement_full, settlement_summary
 from .hooks import lore_text
 from .i18n import Language, both_languages
@@ -19,7 +20,7 @@ from .models import Settlement, SettlementType
 from .paths import analysis_md, enclaves_md, lore_output_dir
 from .society_census import CensusError
 
-FORMATS = ("summary", "full", "json", "lore")
+FORMATS = ("summary", "full", "json", "lore", "markdown", "html")
 LANG_CHOICES = ("en", "es", "both")
 
 
@@ -113,13 +114,14 @@ def build_parser() -> argparse.ArgumentParser:
         "--format",
         "-f",
         choices=FORMATS,
-        help="output format (default: full for one settlement, summary for several)",
+        help="output format (default: full for one settlement, summary for several); markdown "
+        "(Obsidian front matter) and html (one printable page) have the content of full",
     )
     gen.add_argument(
         "--players",
         action="store_true",
         help="a copy for the players: the truths behind the rumours are left out of every "
-        "format (text, full and json)",
+        "format (text, full, markdown, html and json)",
     )
     gen.add_argument(
         "--census",
@@ -269,6 +271,18 @@ def cmd_generate(args: argparse.Namespace) -> int:
     elif fmt == "lore" and len(settlements) > 1:
         text = "\n\n".join(
             f"# {s.name}\n{_render(s, fmt, args.lang, args.players)}" for s in settlements
+        )
+    elif fmt == "markdown":
+        # one settlement: front matter first; several: each under its own heading, none
+        text = "\n".join(
+            settlement_markdown(
+                s, _languages(args.lang), players=args.players, front_matter=len(settlements) == 1
+            )
+            for s in settlements
+        ).rstrip("\n")
+    elif fmt == "html":
+        text = settlements_html(settlements, _languages(args.lang), players=args.players).rstrip(
+            "\n"
         )
     else:
         text = "\n\n".join(_render(s, fmt, args.lang, args.players) for s in settlements)

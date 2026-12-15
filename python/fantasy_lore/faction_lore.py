@@ -13,6 +13,7 @@ from collections import Counter
 
 from .i18n import Language, join_en, join_es
 from .models import Faction, Person, Relation, Settlement
+from .report import Item, Items, Section
 from .society import agree
 from .society_lore import _a_en
 
@@ -379,7 +380,7 @@ def _end_name(s: Settlement, kind: str, ident: str, language: Language) -> str:
     return next(f.name.get(language) for f in s.society.factions if f.id == ident)
 
 
-def faction_lines(s: Settlement, language: Language) -> list[str]:
+def faction_report_sections(s: Settlement, language: Language) -> list[Section]:
     """The public factions and the known bonds for the full report (no methods, no secrets)."""
     factions = public_factions(s)
     if not factions:
@@ -387,24 +388,30 @@ def faction_lines(s: Settlement, language: Language) -> list[str]:
     people = _people(s)
     en = language is Language.EN
     title, bonds_title = FULL_HEADING[language]
-    lines = ["", title, "-" * 90]
+    entries = []
     for f in factions:
         kind = KIND_PHRASE[language][f.kind].split(" ", 1)[1]
         who = [people[f.leader].name] + [people[m].name for m in f.members]
-        lines.append(
-            f"    - {f.name.get(language)} ({kind}; {INFLUENCE_WORD[language].format(n=f.influence)})"
-            f": {LEADER_WORD[language]} {people[f.leader].name}"
-        )
+        details = []
         if f.members:
-            lines.append(f"      {'Members' if en else 'Miembros'}: {', '.join(who[1:])}")
-        lines.append(f"      {'Aim' if en else 'Objetivo'}: {f.goal.get(language)}")
+            details.append(f"{'Members' if en else 'Miembros'}: {', '.join(who[1:])}")
+        details.append(f"{'Aim' if en else 'Objetivo'}: {f.goal.get(language)}")
+        entries.append(
+            Item(
+                f"{f.name.get(language)} ({kind}; {INFLUENCE_WORD[language].format(n=f.influence)})"
+                f": {LEADER_WORD[language]} {people[f.leader].name}",
+                tuple(details),
+            )
+        )
+    sections = [Section(title, (Items(tuple(entries)),))]
     relations = known_relations(s)
     if relations:
         labels = KIND_LABEL[language]
-        lines += ["", bonds_title, "-" * 90]
+        bonds = []
         for r in relations:
             a = _end_name(s, r.source_type, r.source, language)
             b = _end_name(s, r.target_type, r.target, language)
             link = " > " if r.kind in ("debt", "blackmail", "loyalty") else " - "
-            lines.append(f"    - {labels[r.kind]}: {a}{link}{b}")
-    return lines
+            bonds.append(Item(f"{labels[r.kind]}: {a}{link}{b}"))
+        sections.append(Section(bonds_title, (Items(tuple(bonds)),)))
+    return sections
