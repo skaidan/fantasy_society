@@ -133,7 +133,7 @@ GOVERNMENT: {self.settlement.leadership}
 SIZE: Large Urban Center
 SPECIALTY: {self.settlement.specialty}
 
-This large city is divided into {len(self.settlement.districts)} distinct districts:
+{self._map_block(Language.EN)}This large city is divided into {len(self.settlement.districts)} distinct districts:
 
 {district_desc}
 
@@ -147,7 +147,7 @@ COMMUNITY:
 - Attitude: {self.settlement.attitude}
 
 MAJOR LANDMARKS:
-{", ".join(self.details.landmarks)}
+{self._names(self.details.landmarks)}
 
 ESTABLISHMENTS:
 Shops: {self._names(self.settlement.shops)}
@@ -170,7 +170,7 @@ GOBIERNO: {self._es(s.leadership, "leadership")}
 TAMAÑO: Gran centro urbano
 ESPECIALIDAD: {self._es(s.specialty, "specialty")}
 
-Esta gran ciudad se divide en {len(s.districts)} distritos diferenciados:
+{self._map_block(Language.ES)}Esta gran ciudad se divide en {len(s.districts)} distritos diferenciados:
 
 {district_desc}
 
@@ -184,7 +184,7 @@ COMUNIDAD:
 - Actitud: {self._es(s.attitude, "attitude")}
 
 LUGARES EMBLEMÁTICOS:
-{", ".join(self._es_items(d.landmarks, "landmark"))}
+{self._names_es(self._es_items(d.landmarks, "landmark"))}
 
 ESTABLECIMIENTOS:
 Tiendas: {self._names_es(self._es_items(s.shops, "shop"))}

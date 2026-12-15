@@ -17,6 +17,7 @@ from dataclasses import dataclass, field
 
 from .dice import derived_rng
 from .i18n import LocalizedText
+from .map_rules import NOBLE_ROLES, noble_chance
 from .models import (
     Family,
     FamilyMember,
@@ -36,9 +37,9 @@ from .society_family import (
     alone_reason,
     compose,
     district_fit,
+    settlement_cap,
     slug,
     sort_members,
-    standing_cap,
 )
 from .society_roles import (
     FAMILY_RULES,
@@ -242,7 +243,7 @@ class _Builder:
         self.s = s
         self.rng = derived_rng(s.seed if s.seed is not None else 0, "society")
         self.names = NamePool(self.rng)
-        self.cap = standing_cap(s.wealth.label)
+        self.cap = settlement_cap(s)
         self.used: dict[str, set[tuple[str, str]]] = {
             "trait": set(),
             "want": set(),
@@ -396,9 +397,22 @@ class _Builder:
         self.people.append(self._make_person(spec, member, family, family.district))
         return True
 
+    def _may_be_noble(self, spec: Spec, standings: list[str]) -> bool:
+        """With noble estates on the map, a family of noble standing is possible for a role
+        that would not give one (the dice are drawn only then, so no map and no estates leave
+        the stream as it was)."""
+        m = self.s.map
+        if m is None or not m.count("noble_estate") or spec.role not in NOBLE_ROLES:
+            return False
+        if "noble" in standings or self.cap < STANDING_RANK["noble"]:
+            return False
+        return self.rng.random() < noble_chance(m.count("noble_estate"))
+
     def _found_family(self, spec: Spec, reserve: int, *, relaxed: bool = False) -> bool:
         need = 2 if (spec.together or spec.children) and not relaxed else 1
         standings = allowed_standings(spec.standings, self.cap)
+        if self._may_be_noble(spec, standings):
+            standings.append("noble")
         placed = self._place_family(spec, standings, need, reserve)
         if placed is None:
             return False

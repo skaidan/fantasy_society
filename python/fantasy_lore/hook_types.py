@@ -12,6 +12,7 @@ from dataclasses import dataclass
 from random import Random
 
 from .i18n import Language
+from .map_rules import allowed
 from .models import Entry, Settlement, SettlementType
 from .places import family_of
 
@@ -82,9 +83,13 @@ class HookTemplate:
     place_family: str = ""
     families: tuple[str, ...] = ()
 
+    def usable_variants(self, settlement: Settlement) -> tuple[Variant, ...]:
+        """The variants that say nothing the map of the settlement denies (a market, gates)."""
+        return tuple(v for v in self.variants if allowed(settlement, v.rumour[0], v.truth[0]))
+
     def matched_sources(self, settlement: Settlement) -> list[str] | None:
         """The source fields that make it available, or ``None`` when it is not available."""
-        if settlement.settlement_type not in self.types:
+        if settlement.settlement_type not in self.types or not self.usable_variants(settlement):
             return None
         present = {family_of(place.kind) for place in settlement.notable_places}
         if self.place_family:
