@@ -290,7 +290,8 @@ def _build_library(args: argparse.Namespace) -> LoreLibrary:
             raise CliError(
                 f"file not found: {path}\n"
                 "For the lore data, point --data-dir (or FANTASY_LORE_DATA_DIR) at a folder "
-                "containing enclaves.md and ENCLAVE_ANALYSIS.md."
+                "containing enclaves.md and ENCLAVE_ANALYSIS.md. The source book (enclaves.md) is "
+                "not distributed with fantasy-lore: use your own copy."
             )
     library = LoreLibrary(str(analysis), str(enclaves), seed=DEFAULT_LORE_SEED)
     library.build()

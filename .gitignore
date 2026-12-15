@@ -238,3 +238,6 @@ city_enclaves.json
 node_modules/
 dist/
 coverage/
+
+# The source book is not distributed with the repository; a local copy stays local
+data/enclaves.md
