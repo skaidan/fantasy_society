@@ -106,7 +106,7 @@ def _join_or(items: list[str], language: Language) -> str:
 def clause(prefix: str, verb: int, kinds: list[str], s: Settlement, language: Language) -> str:
     """ "It has A and B, but no C": the buildings that the map has, then those it lacks.
 
-    ``prefix`` opens the sentence ("" or "As for order and rank, ") and ``verb`` picks one of the
+    ``prefix`` opens the sentence ("" or "Besides, ") and ``verb`` picks one of the
     ways to say "has".
     """
     assert s.map is not None
@@ -153,15 +153,15 @@ def map_paragraph(s: Settlement, language: Language) -> str:
     pick = (s.seed or 0) % (2 if fort else 3)
     rule = [k for k in RULE if not (fort and k == "guardhouse")]
     if language is Language.EN:
-        first = ("A wall rings the settlement.", "Walls enclose the settlement.",
+        first = (f"A wall rings {s.name}.", "Walls enclose the settlement.",
                  "It is a walled place.")[pick] if walls else (
             "It has no walls.", "No wall encloses the settlement.", "It is an open place, with no walls.")[pick]  # fmt: skip
-        prefix = ("As for order and rank, ", "For order and rank, ")[pick % 2]
+        prefix = ("Besides, ", "Beyond that, ")[pick % 2]
     else:
-        first = ("Una muralla rodea el lugar.", "Unas murallas cierran el recinto.",
+        first = (f"Una muralla rodea {s.name}.", "Unas murallas cierran el recinto.",
                  "Es un lugar amurallado.")[pick] if walls else (
             "No tiene murallas.", "Ninguna muralla cierra el recinto.", "Es un lugar abierto, sin murallas.")[pick]  # fmt: skip
-        prefix = ("En cuanto al orden y el rango, ", "Para el orden y el rango, ")[pick % 2]
+        prefix = ("Además, ", "Por lo demás, ")[pick % 2]
     return " ".join(
         [
             first,
