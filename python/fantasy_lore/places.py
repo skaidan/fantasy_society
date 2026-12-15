@@ -278,7 +278,7 @@ WHERE_EN = [
     "It stands in {d}.",
     "It lies in {d}.",
     "{D} is where it stands.",
-    "It is to be found in {d}.",
+    "It is in {d}.",
 ]
 WHERE_ES = [
     "Está en {d}.",
@@ -349,11 +349,11 @@ STAND_EN = [
     "{P} stands here.",
     "Here stands {P}.",
     "{P} is found here.",
-    "Here one finds {P}.",
+    "You will find {P} here.",
 ]
 ALSO_EN = [
     "{P} also stands here.",
-    "Close by stands {P}.",
+    "In the same district stands {P}.",
     "{P} is here too.",
 ]
 STAND_ES = [
@@ -364,7 +364,7 @@ STAND_ES = [
 ]
 ALSO_ES = [
     "También se alza aquí {P}.",
-    "Muy cerca se encuentra {P}.",
+    "En el mismo distrito está {P}.",
     "Aquí está también {P}.",
 ]
 
