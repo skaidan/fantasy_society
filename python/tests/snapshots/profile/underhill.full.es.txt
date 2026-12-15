@@ -43,6 +43,22 @@ DISTRITOS
     - Noon Docks: población mediana, carácter moderado
     - Blue Bank: población grande, carácter moderado
 
+MAPA
+------------------------------------------------------------------------------------------
+    Murallas: sí
+    Río: sí
+    Agua abierta: sí
+    Casas señoriales: 24
+    Casas mercantiles: 123
+    Talleres de oficio: 557
+    Casas del común: 4068
+    Templos: 12
+    Tabernas: 15
+    Posadas: 14
+    Mercados: 18
+    Puestos de guardia: 18
+    Edificios administrativos: 12
+
 PASO 3: LUGARES DE INTERÉS
 ------------------------------------------------------------------------------------------
   Tiendas (10):
@@ -154,6 +170,8 @@ ANTIGÜEDAD: Consolidada
 ESPECIALIDAD: Artesanía - Producción artesanal
 
 Esta villa, de tamaño mediano, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.
+
+Una muralla rodea el lugar. Tiene mercados en casi todos los barrios, casas mercantiles a lo largo de las calles principales y talleres por todas partes. En cuanto al orden y el rango, tiene puestos de guardia en muchas esquinas, un buen número de edificios administrativos y no pocas casas señoriales.
 
 DISTRITOS:
 Green Mire, de 174 habitantes, mezcla viviendas, talleres y comercio sin que nada destaque.
