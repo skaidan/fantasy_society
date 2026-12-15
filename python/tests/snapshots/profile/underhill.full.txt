@@ -62,32 +62,32 @@ MAP
 STEP 3: ESTABLISHMENTS
 ------------------------------------------------------------------------------------------
   Shops (10):
-    - Weaver
-    - Carpenter
-    - Potter
-    - Bank
-    - Jeweler
-    - Tinker
-    - Healer
-    - Leatherworker
-    - Tailor
-    - Tavern
+    - Weaver (in Green Mire)
+    - Carpenter (in North Docks)
+    - Potter (in The Forge)
+    - Bank (in West Underhill)
+    - Jeweler (in Iron Court)
+    - Tinker (in Greyway Road)
+    - Healer (in West Underhill)
+    - Leatherworker (in North Docks)
+    - Tailor (in Wine Shade)
+    - Tavern (in West Underhill)
 
   Services (1):
-    - Stables
+    - Stables (in Wine Shade)
 
   Worship Places (1):
-    - Shrine
+    - Shrine (in Green Mire)
 
 NOTABLE PLACES
 ------------------------------------------------------------------------------------------
-    - The Careful Mallet (Jeweler)
+    - The Careful Mallet (Jeweler, in Iron Court)
       Half-finished work covers the benches, and every piece wears a tag with the name of the person who asked for it.
       A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.
-    - The Faithful Bridle (Stables)
+    - The Faithful Bridle (Stables, in Wine Shade)
       Every animal is groomed before being fed, and the ostler says that anyone who rushes the order will be refused service.
       A rider once paid for a month's feed with a sealed box and never came back; the owners have never opened it.
-    - Shrine of the Hidden Star (Shrine)
+    - Shrine of the Hidden Star (Shrine, in Green Mire)
       Nobody speaks aloud within a few paces of it, and even the dogs seem to lower their voices.
       It is said to mark the spot where a stranger once sat down to rest and was never seen to rise, though no one agrees on which direction he came from.
 
@@ -115,7 +115,7 @@ PEOPLE
       The Careful Mallet; The Forge
       bows slightly to every low doorway; wants to settle the one account that has stayed open for years
     - Lorcan Tavbrake, ostler (man, 41 years): runs a place
-      The Faithful Bridle; West Underhill
+      The Faithful Bridle; Wine Shade
       keeps the accounts in a book full of little drawn animals instead of figures; wants to prove an old rival wrong
 
 FAMILIES
@@ -138,7 +138,7 @@ FAMILIES
     - Umbrake (common) - The Forge
         Lorvin Umbrake, 26: head of the family
         Isaura Umbrake, 31: wife
-    - Tavbrake (common) - West Underhill
+    - Tavbrake (common) - Wine Shade
         Lorcan Tavbrake, 41: head of the family
         Telvira Tavbrake, 38: wife
 
@@ -174,15 +174,15 @@ This medium villa combines commerce and community. The settlement features both 
 A wall rings Underhill. It has markets in most quarters, merchant houses along the main streets and workshops on every side. Besides, it has guardhouses at many corners, a fair number of administrative buildings and quite a few noble estates.
 
 DISTRICTS:
-Green Mire, with 174 inhabitants, mixes homes, workshops and trade without any of them standing out.
+Green Mire, with 174 inhabitants, mixes homes, workshops and trade without any of them standing out. The Shrine of the Hidden Star stands here.
 
 Fortress is where the paperwork gets done; it has 5 inhabitants.
 
-Iron Court, with 545 inhabitants, lives in the shadow of old titles, and money shows plainly.
+Iron Court, with 545 inhabitants, lives in the shadow of old titles, and money shows plainly. Here stands The Careful Mallet.
 
 Downkey Water has a little of everything; 513 people live there.
 
-Wine Shade, with 667 inhabitants, is neither one thing nor another, and gets by.
+Wine Shade, with 667 inhabitants, is neither one thing nor another, and gets by. The Faithful Bridle is found here.
 
 Cherry Fair makes its living from buying and selling, without getting rich; it is home to 20 people.
 
@@ -220,11 +220,11 @@ Services: Stables
 Worship: Shrine
 
 NOTABLE PLACES:
-A jeweler's workshop goes by the name of The Careful Mallet. Half-finished work covers the benches, and every piece wears a tag with the name of the person who asked for it. A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.
+A jeweler's workshop goes by the name of The Careful Mallet. Iron Court is where it stands. Half-finished work covers the benches, and every piece wears a tag with the name of the person who asked for it. A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.
 
-Then there is The Faithful Bridle, a stable. Every animal is groomed before being fed, and the ostler says that anyone who rushes the order will be refused service. A rider once paid for a month's feed with a sealed box and never came back; the owners have never opened it.
+Then there is The Faithful Bridle, a stable. It is to be found in Wine Shade. Every animal is groomed before being fed, and the ostler says that anyone who rushes the order will be refused service. A rider once paid for a month's feed with a sealed box and never came back; the owners have never opened it.
 
-The Shrine of the Hidden Star deserves a mention. Nobody speaks aloud within a few paces of it, and even the dogs seem to lower their voices. It is said to mark the spot where a stranger once sat down to rest and was never seen to rise, though no one agrees on which direction he came from.
+The Shrine of the Hidden Star deserves a mention. It stands in Green Mire. Nobody speaks aloud within a few paces of it, and even the dogs seem to lower their voices. It is said to mark the spot where a stranger once sat down to rest and was never seen to rise, though no one agrees on which direction he came from.
 
 PEOPLE:
 Brisel Kolvane, 59, is one of those who govern Underhill, as a councillor. Those who meet her notice that she signs with a flourish that takes longer than the decision itself. She hopes to learn whom to trust among those who flatter. She comes from the Kolvane family, common folk, and shares a home in North Docks with a 19-year-old son.
