@@ -1,8 +1,7 @@
 # Python: enclave settlements and city lore
 
-The `python/` project (package `fantasy_lore`) holds two related tools. Both are
-based on the Spanish RPG supplement *Enclaves Espectaculares* and use the data
-files in `data/`.
+The `python/` project (package `fantasy_lore`) holds two related tools. Both use
+the data files in `data/`; the dice tables are Open Game Content (`LICENSE-OGL.txt`).
 
 | Tool | Module | Input | Output |
 |---|---|---|---|

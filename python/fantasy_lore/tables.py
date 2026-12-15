@@ -2,6 +2,9 @@
 
 Tables are lists of ``(max_roll, value)`` pairs consumed by ``DiceRoller.select_from_table``.
 Tables shared by several generators are prefixed ``COMMON_``.
+
+Open Game Content: the tables of this module are Open Game Content and may only be Used
+under and in terms of the Open Game License 1.0a (see LICENSE-OGL.txt at the repository root).
 """
 
 from .models import Entry
