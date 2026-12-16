@@ -131,6 +131,10 @@ the story.
 - [ ] The city map on the page is drawn upside down: what should be at the bottom is at the top, as if south were north. Find where the flip happens (most likely watabou's coordinates grow upwards and SVG's grow downwards) and draw the map the way watabou shows it, with a test that pins the orientation
 - [ ] Redesign the web page: today it works but looks poor. A new visual design (layout, typography, colours, the map and the report side by side, mobile), with the help of a design skill or tool where one fits, keeping the page static and every current feature
 
+## Phase 11 — Much more lore
+
+- [ ] Many more options everywhere the lore draws from: narrative sentences, people (traits, wants, secrets, roles), families, factions and their goals, relations, rumours and their truths, notable places, districts and names, in English and Spanish. Count today's variants per pool first, find the ones players see repeated soonest, and grow them by an order of magnitude. A new option in a dice table changes what an existing seed gives, so decide first how to keep old seeds (a content version in the output, or new options only in pools that are not dice tables)
+
 ## Decisions
 
 | Decision | Status |
