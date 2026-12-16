@@ -66,6 +66,11 @@ class Variant:
     truth: tuple[str, str]
 
 
+def usable_variants(variants: tuple[Variant, ...], settlement: Settlement) -> tuple[Variant, ...]:
+    """The variants that say nothing the map of the settlement denies (a market, gates)."""
+    return tuple(v for v in variants if allowed(settlement, v.rumour[0], v.truth[0]))
+
+
 @dataclass(frozen=True)
 class HookTemplate:
     """A hook of the catalogue; ``sources`` is empty for a general one."""
@@ -85,7 +90,7 @@ class HookTemplate:
 
     def usable_variants(self, settlement: Settlement) -> tuple[Variant, ...]:
         """The variants that say nothing the map of the settlement denies (a market, gates)."""
-        return tuple(v for v in self.variants if allowed(settlement, v.rumour[0], v.truth[0]))
+        return usable_variants(self.variants, settlement)
 
     def matched_sources(self, settlement: Settlement) -> list[str] | None:
         """The source fields that make it available, or ``None`` when it is not available."""
@@ -134,6 +139,16 @@ def hook(
 
 def kinds(*members: SettlementType) -> frozenset[SettlementType]:
     return frozenset(members)
+
+
+# The settlements that are not a fortification: most hooks are told of them
+CIVIL = kinds(
+    SettlementType.VILLAGE,
+    SettlementType.TRADING_POST,
+    SettlementType.VILLA,
+    SettlementType.CITY,
+    SettlementType.CAPITAL,
+)
 
 
 def say(rumour_en: str, rumour_es: str, truth_en: str, truth_es: str) -> Variant:

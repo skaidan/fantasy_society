@@ -17,8 +17,9 @@ from .i18n import LocalizedText
 from .map_rules import allowed
 from .models import Faction, Person, Relation, Settlement
 from .relation_reasons import ALWAYS_SECRET, DIRECTED, PAIRS, REASONS
+from .relation_render import allows, render_reason
 
-# The kinds that need the texts of the people to allow them, see ``society_factions.FORBIDDEN``
+# The kinds that need the texts of the people to allow them, see ``relation_render.FORBIDDEN``
 KIND_WEIGHT = {
     "alliance": 3.0, "debt": 3.0, "rivalry": 3.0, "old_grudge": 2.0, "loyalty": 2.0,
     "love": 1.2, "blackmail": 1.0, "shared_secret": 1.0,
@@ -50,8 +51,6 @@ def _key(r: _Rel) -> frozenset:
 
 class _Builder:
     def __init__(self, s: Settlement, rng: random.Random, infos: dict) -> None:
-        from .society_factions import allows  # noqa: PLC0415 - shares the filters
-
         self.allows = allows
         self.s = s
         self.rng = rng
@@ -330,8 +329,6 @@ class _Builder:
 
 def build_relations(s: Settlement, rng: random.Random, infos: dict) -> list[Relation]:
     """The relations of the settlement, with their reasons and whether they are known."""
-    from .society_factions import render_reason  # noqa: PLC0415 - shares the renderer
-
     builder = _Builder(s, rng, infos)
     drafts = builder.build()
     people, factions = builder.people, builder.factions

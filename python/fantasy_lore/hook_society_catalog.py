@@ -12,7 +12,7 @@ from .hook_society import (
 )
 from .hook_society_factions import FACTIONS, FRAMES, HIDDEN
 from .hook_society_people import JOINS, RELATIONS, RELATIONS_B, ROLES
-from .hook_types import Variant
+from .hook_types import Variant, say
 
 # Fields of the settlement that a template speaks of, to keep clear of an existing rumour
 FACTION_TOPICS = {
@@ -38,7 +38,7 @@ def _variants(texts, framed: bool = False) -> tuple[Variant, ...]:
         if framed:
             frame_en, frame_es = FRAMES[i % len(FRAMES)]
             t_en, t_es = f"{frame_en} {t_en}", f"{frame_es} {t_es}"
-        out.append(Variant((r_en, r_es), (t_en, t_es)))
+        out.append(say(r_en, r_es, t_en, t_es))
     return tuple(out)
 
 

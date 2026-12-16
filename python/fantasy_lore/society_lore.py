@@ -8,7 +8,16 @@ gender of the person (English pronouns, Spanish articles and clitics).
 """
 
 from .district_lore import ROLLED
-from .i18n import Language, district_name, join_en, join_es
+from .i18n import (
+    NUMBERS_EN,
+    NUMBERS_ES,
+    Language,
+    a_en,
+    article_es,
+    district_name,
+    join_list,
+    upper_first,
+)
 from .models import Family, FamilyMember, Person, Settlement
 from .places import place_ref
 from .report import Item, Items, Section
@@ -16,9 +25,6 @@ from .society import agree
 
 HEADING = {Language.EN: "PEOPLE", Language.ES: "GENTE"}
 SECRETS_HEADING = {Language.EN: "SECRETS", Language.ES: "SECRETOS"}
-
-NUMBERS_EN = ["no", "one", "two", "three", "four", "five", "six"]
-NUMBERS_ES = ["ningún", "un", "dos", "tres", "cuatro", "cinco", "seis"]
 
 STANDING_EN = {
     "noble": "of noble stock", "merchant": "merchants", "craft": "craftsfolk",
@@ -45,15 +51,6 @@ KINSHIP_WORD = {
         "head": ("cabeza de familia", "cabeza de familia"),
     },
 }  # fmt: skip
-
-
-def _a_en(text: str) -> str:
-    vowel = text[:1].lower() in "aeiou" or text.startswith(("8", "11-", "18-"))
-    return ("an " if vowel else "a ") + text
-
-
-def _art_es(gender: str, definite: bool = True) -> str:
-    return ("la" if gender == "f" else "el") if definite else ("una" if gender == "f" else "un")
 
 
 TENDED = {"Shrine", "Shrines", "Altar", "Altars", "Sacred Grove", "Sacred Site", "Sacred Sites"}
@@ -99,10 +96,6 @@ def stage_es(age: int, gender: str) -> str:
     return f"{who} de {word} y tantos"
 
 
-def _list(items: list[str], language: Language) -> str:
-    return join_en(items) if language is Language.EN else join_es(items)
-
-
 def household(person: Person, family: Family, language: Language) -> list[str]:
     """The relatives of the head, told with the words of the person: "his wife", "two sons"."""
     en = language is Language.EN
@@ -123,11 +116,11 @@ def household(person: Person, family: Family, language: Language) -> list[str]:
         age = kids[0].age
         if en:
             how = "newborn" if age == 0 else f"{age}-year-old"
-            parts.append(f"{_a_en(how)} {w}")
+            parts.append(f"{a_en(how)} {w}")
         else:
             how = "recién nacid" + ("a" if kids[0].gender == "f" else "o")
             tail = how if age == 0 else "de 1 año" if age == 1 else f"de {age} años"
-            parts.append(f"{_art_es(kids[0].gender, False)} {w} {tail}")
+            parts.append(f"{article_es(kids[0].gender, definite=False)} {w} {tail}")
     elif kids:
         n = len(kids)
         sexes = {k.gender for k in kids}
@@ -140,7 +133,7 @@ def household(person: Person, family: Family, language: Language) -> list[str]:
     grand = [m for m in others if m.kinship == "grandchild"]
     for m in grand:
         w = words["grandchild"][1 if m.gender == "f" else 0]
-        parts.append(f"{'a' if en else _art_es(m.gender, False)} {w}")
+        parts.append(f"{'a' if en else article_es(m.gender, definite=False)} {w}")
     return parts
 
 
@@ -216,9 +209,9 @@ def _pred(person: Person, s: Settlement, language: Language, variant: int) -> st
     place = s.notable_places[person.place] if person.place is not None else None
     town = s.name
     if en:
-        a_prof, the_prof = _a_en(prof), f"the {prof}"
+        a_prof, the_prof = a_en(prof), f"the {prof}"
     else:
-        a_prof, the_prof = f"{_art_es(g, False)} {prof}", f"{_art_es(g)} {prof}"
+        a_prof, the_prof = f"{article_es(g, definite=False)} {prof}", f"{article_es(g)} {prof}"
     role = person.role
 
     def pick(options_en: list[str], options_es: list[str]) -> str:
@@ -327,7 +320,7 @@ def _home(s: Settlement, person: Person, family: Family, language: Language, v: 
         text = (
             f"{{He|She}} is the {word} of {head.name}, who heads the {family.surname} family."
             if en
-            else f"Es {_art_es(g)} {word} de {head.name}, cabeza de la familia {family.surname}."
+            else f"Es {article_es(g)} {word} de {head.name}, cabeza de la familia {family.surname}."
         )
         return agree(text, g)
     where = ""
@@ -338,7 +331,7 @@ def _home(s: Settlement, person: Person, family: Family, language: Language, v: 
         "surname": family.surname,
         "standing": (STANDING_EN if en else STANDING_ES)[family.standing],
         "at": where,
-        "list": _list(relatives, language),
+        "list": join_list(relatives, language),
     }
     if relatives:
         return _fill((HOME_EN if en else HOME_ES)[v % 3], slots, g)
@@ -346,7 +339,7 @@ def _home(s: Settlement, person: Person, family: Family, language: Language, v: 
     if family.note:
         note = agree(family.note.get(language), g)
         subject = "She " if g == "f" else "He "
-        parts.append(f"{subject}{note}." if en else f"{note[:1].upper()}{note[1:]}.")
+        parts.append(f"{subject}{note}." if en else f"{upper_first(note)}.")
     if where:
         parts.append(agree(f"{{His|Her}} home is{where}.", g) if en else f"Su casa está{where}.")
     return " ".join(parts)
@@ -366,7 +359,7 @@ def person_paragraph(s: Settlement, index: int, language: Language) -> str:
         "stage": stage_en(person.age, g) if en else stage_es(person.age, g),
         "He": "She" if g == "f" else "He",
         "trait": trait,
-        "Trait": trait[:1].upper() + trait[1:],
+        "Trait": upper_first(trait),
         "want": agree(person.motivation.get(language), g),
     }
     # the variant of each sentence rotates with the position, shifted per sentence
@@ -401,9 +394,7 @@ def secrets_section(s: Settlement, language: Language) -> str:
     lines = []
     for p in s.society.people:
         secret = p.secret.get(language)
-        lines.append(
-            f"- {p.name} ({p.profession.get(language)}): {secret[:1].upper()}{secret[1:]}."
-        )
+        lines.append(f"- {p.name} ({p.profession.get(language)}): {upper_first(secret)}.")
     return f"{SECRETS_HEADING[language]}:\n" + "\n".join(lines)
 
 

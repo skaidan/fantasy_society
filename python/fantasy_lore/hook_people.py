@@ -4,10 +4,8 @@ A hook that mentions the watch, a guard or a commander is tied to a ``law_enforc
 ``leadership`` label that guarantees one; the others speak only of what people do.
 """
 
-from .hook_types import HookTemplate, hook, kinds, say, when
+from .hook_types import CIVIL, HookTemplate, hook, kinds, say, when
 from .models import SettlementType as T
-
-CIVIL = kinds(T.VILLAGE, T.TRADING_POST, T.VILLA, T.CITY, T.CAPITAL)
 
 PEOPLE: tuple[HookTemplate, ...] = (
     # -- crime ---------------------------------------------------------------------------------

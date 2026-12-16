@@ -8,7 +8,6 @@ from .hook_types import HookTemplate, hook, kinds, say, when
 from .models import SettlementType as T
 from .profile_rules import INN_LIKE, RIVER_LOCATIONS, WATER_LOCATIONS
 
-CIVIL = kinds(T.VILLAGE, T.TRADING_POST, T.VILLA, T.CITY, T.CAPITAL)
 SMALL = kinds(T.VILLAGE, T.TRADING_POST, T.VILLA)
 WILD = kinds(T.VILLAGE, T.TRADING_POST, T.VILLA, T.CITY, T.FORTIFICATION)
 

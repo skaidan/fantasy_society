@@ -110,7 +110,7 @@ SPECIALTY: {self.settlement.specialty}
 
 This {str(self.settlement.size).lower()} villa combines commerce and community. The settlement features both merchant activity and established community structures.
 
-{self._districts_en()}COMMUNITY:
+{self._districts(Language.EN)}COMMUNITY:
 - Visitor Flow: {self.settlement.visitor_flow}
 - Demographics: {self.settlement.demographics}
 - Population Density: {self.settlement.population_density}
@@ -138,7 +138,7 @@ ESPECIALIDAD: {self._es(s.specialty, "specialty")}
 
 Esta villa, de tamaño {self._es_prose(s.size, "size")}, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.
 
-{self._districts_es()}COMUNIDAD:
+{self._districts(Language.ES)}COMUNIDAD:
 - Afluencia de visitantes: {self._es(s.visitor_flow, "visitor_flow")}
 - Demografía: {self._es(s.demographics, "demographics")}
 - Densidad de población: {self._es(s.population_density, "population_density")}
@@ -149,6 +149,6 @@ Esta villa, de tamaño {self._es_prose(s.size, "size")}, combina comercio y comu
 - Actitud: {self._es(s.attitude, "attitude")}
 
 ESTABLECIMIENTOS:
-Tiendas: {self._names_es(self._es_items(s.shops, "shop"))}
-Servicios: {self._names_es(self._es_items(s.services, "service"))}
-Lugares de culto: {self._names_es(self._es_items(s.worship_places, "worship"))}{self._sections_end(Language.ES)}""".strip()
+Tiendas: {self._names(self._es_items(s.shops, "shop"), Language.ES)}
+Servicios: {self._names(self._es_items(s.services, "service"), Language.ES)}
+Lugares de culto: {self._names(self._es_items(s.worship_places, "worship"), Language.ES)}{self._sections_end(Language.ES)}""".strip()
