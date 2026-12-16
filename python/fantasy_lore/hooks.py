@@ -21,10 +21,9 @@ from .hook_people import PEOPLE
 from .hook_places import PLACES
 from .hook_society import Ctx, SocietyTemplate, render
 from .hook_society_catalog import TEMPLATES as SOCIETY_CATALOG
-from .hook_types import HookTemplate, Slots, Variant
+from .hook_types import HookTemplate, Slots, Variant, usable_variants
 from .hook_world import WORLD
 from .i18n import LANGUAGES, Language, LocalizedText
-from .map_rules import allowed
 from .models import Hook, Settlement, SettlementType
 from .places import family_of
 from .society_lore import secrets_section
@@ -180,7 +179,7 @@ def generate_society_hooks(settlement: Settlement, existing: list[Hook]) -> list
 
 def _usable(template: SocietyTemplate, settlement: Settlement) -> tuple[Variant, ...]:
     """The variants of a society rumour that say nothing the map denies."""
-    return tuple(v for v in template.variants if allowed(settlement, v.rumour[0], v.truth[0]))
+    return usable_variants(template.variants, settlement)
 
 
 def _weight(template: HookTemplate) -> int:
