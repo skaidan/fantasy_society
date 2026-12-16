@@ -17,7 +17,12 @@ export {
   CITY_PROFILE_VERSION,
   BUILDING_TYPES,
 } from './CityProfile';
-export type { CityProfile, CityProfileDistrict, CityProfileOptions } from './CityProfile';
+export type {
+  CityProfile,
+  CityProfileDistrict,
+  CityProfileOptions,
+  ProfileSource,
+} from './CityProfile';
 export {
   deriveDistrictCharacter,
   characterFromName,
