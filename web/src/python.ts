@@ -1,0 +1,60 @@
+/** Python in the page: Pyodide runs the `fantasy_lore` package, which is read from a zip. */
+
+import { PACKAGE_DIR, PACKAGE_ZIP, PYODIDE_BASE_URL } from './config';
+
+/** The part of Pyodide that the page uses. */
+interface PyodideApi {
+  unpackArchive(data: ArrayBuffer, format: string, options?: { extractDir?: string }): void;
+  runPython(code: string): unknown;
+  pyimport(name: string): { render(...args: unknown[]): string };
+}
+
+interface PyodideModule {
+  loadPyodide(options: { indexURL: string }): Promise<PyodideApi>;
+}
+
+export interface Renderer {
+  /** What `fantasy-lore generate --profile - --format F --lang L [--players]` prints. */
+  render(profileJson: string, format: string, lang: string, players: boolean): string;
+}
+
+/** Python's error text reduced to the message the command line would print. */
+export function pythonMessage(error: unknown): string {
+  const text = error instanceof Error ? error.message : String(error);
+  const lines = text.split('\n').filter((line) => line.trim() !== '');
+  const last = lines[lines.length - 1] ?? text;
+  return last.replace(/^[\w.]*(Error|Exception):\s*/, '');
+}
+
+let loading: Promise<Renderer> | undefined;
+
+/** Start Python once; later calls get the same promise. A failure can be tried again. */
+export function loadRenderer(): Promise<Renderer> {
+  loading ??= start().catch((error: unknown) => {
+    loading = undefined;
+    throw error;
+  });
+  return loading;
+}
+
+async function start(): Promise<Renderer> {
+  // The URL is a variable on purpose: the bundler leaves this import to the browser.
+  const url = `${PYODIDE_BASE_URL}pyodide.mjs`;
+  const pyodideModule = (await import(/* webpackIgnore: true */ url)) as PyodideModule;
+  const [pyodide, zip] = await Promise.all([
+    pyodideModule.loadPyodide({ indexURL: PYODIDE_BASE_URL }),
+    fetch(PACKAGE_ZIP).then((response) => {
+      if (!response.ok) throw new Error(`${PACKAGE_ZIP}: HTTP ${response.status}`);
+      return response.arrayBuffer();
+    }),
+  ]);
+  pyodide.unpackArchive(zip, 'zip', { extractDir: PACKAGE_DIR });
+  pyodide.runPython(
+    `import sys\nif ${JSON.stringify(PACKAGE_DIR)} not in sys.path:\n    sys.path.insert(0, ${JSON.stringify(PACKAGE_DIR)})`
+  );
+  const bridge = pyodide.pyimport('fantasy_lore.web');
+  return {
+    render: (profileJson, format, lang, players) =>
+      bridge.render(profileJson, format, lang, players),
+  };
+}
