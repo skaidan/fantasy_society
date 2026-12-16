@@ -1,5 +1,6 @@
 /** Python in the page: Pyodide runs the `fantasy_lore` package, which is read from a zip. */
 
+import { errorMessage } from './lib';
 import { PACKAGE_DIR, PACKAGE_ZIP, PYODIDE_BASE_URL } from './config';
 
 /** The part of Pyodide that the page uses. */
@@ -26,7 +27,7 @@ export interface Renderer {
 
 /** Python's error text reduced to the message the command line would print. */
 export function pythonMessage(error: unknown): string {
-  const text = error instanceof Error ? error.message : String(error);
+  const text = errorMessage(error);
   const lines = text.split('\n').filter((line) => line.trim() !== '');
   const last = lines[lines.length - 1] ?? text;
   return last.replace(/^[\w.]*(Error|Exception):\s*/, '');
