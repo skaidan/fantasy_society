@@ -115,7 +115,8 @@ fantasy-lore generate --type city --seed 42 --format html --lang es --output ciu
 ```
 
 The quality and architecture plan, and what was done in each phase, is in
-[docs/ROADMAP.md](docs/ROADMAP.md).
+[docs/ROADMAP.md](docs/ROADMAP.md). A study of what Azgaar's Fantasy Map Generator exports and what it can add to the lore:
+[docs/AZGAAR_STUDY.md](docs/AZGAAR_STUDY.md).
 
 ## License
 
