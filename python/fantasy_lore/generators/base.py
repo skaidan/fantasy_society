@@ -1,6 +1,8 @@
 """Base class that fixes the generation flow shared by all settlement types."""
 
 from abc import ABC, abstractmethod
+from collections.abc import Sequence
+from dataclasses import dataclass
 from typing import ClassVar
 
 from ..census_lore import census_section
@@ -21,6 +23,20 @@ from ..society_census import build_census
 from ..society_factions import add_factions
 from ..society_lore import people_section
 from ..world_lore import add_faith, world_paragraph
+from .labels import label
+
+
+@dataclass(frozen=True)
+class Fixed:
+    """A header field with a text of its own instead of an entry of the settlement."""
+
+    key: str
+    en: str
+    es: str
+
+
+# An entry of the settlement (its label is the attribute's), or (attribute, label key)
+FieldSpec = str | tuple[str, str] | Fixed
 
 
 class SettlementGenerator(ABC):
@@ -33,6 +49,8 @@ class SettlementGenerator(ABC):
     """
 
     settlement_type: ClassVar[SettlementType]
+    header_fields: ClassVar[tuple[FieldSpec, ...]] = ()
+    community_fields: ClassVar[tuple[FieldSpec, ...]] = ()
     name_range: ClassVar[tuple[int, int]]  # the number drawn where "Village #754" used to be
 
     def __init__(self, roller: DiceRoller):
@@ -114,12 +132,91 @@ class SettlementGenerator(ABC):
         """Shops, services, worship places and type-specific features"""
 
     @abstractmethod
-    def _lore_en(self) -> str:
-        """English narrative built from the generated fields (no dice)"""
+    def _lore(self, language: Language) -> str:
+        """The narrative in ``language``, built from the generated fields (no dice)"""
 
-    @abstractmethod
+    def _lore_en(self) -> str:
+        """English narrative"""
+        return self._lore(Language.EN)
+
     def _lore_es(self) -> str:
-        """Spanish narrative built from the same fields (no dice)"""
+        """Spanish narrative"""
+        return self._lore(Language.ES)
+
+    # -- The layout shared by the lores built from blocks -----------------------
+
+    def _compose(self, language: Language, blocks: list[str]) -> str:
+        """The non-empty blocks, a blank line apart, and the sections at the end."""
+        text = "\n\n".join(block for block in blocks if block)
+        return (text + self._sections_end(language)).strip()
+
+    def _heading(self, language: Language) -> str:
+        """First line of the lore: the type and the name, which is never translated."""
+        if language is Language.ES:
+            return self._heading_es()
+        return f"{self.settlement_type.name.replace('_', ' ').title()}: {self.settlement.name}"
+
+    def _value(self, attr: str, language: Language) -> str:
+        """The entry ``attr`` of the settlement as it is told in ``language``."""
+        entry = getattr(self.settlement, attr)
+        return f"{entry}" if language is Language.EN else self._es(entry, attr)
+
+    def _fields(self, specs: Sequence[FieldSpec], language: Language) -> list[tuple[str, str]]:
+        """``(label, value)`` of each field: an entry of the settlement or a fixed text."""
+        fields = []
+        for spec in specs:
+            if isinstance(spec, Fixed):
+                fields.append(
+                    (label(spec.key, language), spec.en if language is Language.EN else spec.es)
+                )
+                continue
+            attr, key = (spec, spec) if isinstance(spec, str) else spec
+            fields.append((label(key, language), self._value(attr, language)))
+        return fields
+
+    def _districts_text(self, language: Language) -> str:
+        """The map and districts as a block of its own (nothing without either)."""
+        return self._districts(language).removesuffix("\n\n")
+
+    def _header(self, language: Language) -> str:
+        """``LABEL: value`` lines under the heading."""
+        return "\n".join(
+            f"{name.upper()}: {value}" for name, value in self._fields(self.header_fields, language)
+        )
+
+    def _community_block(self, language: Language, title: str = "community") -> str:
+        """The titled list of community fields."""
+        items = "\n".join(
+            f"- {name}: {value}" for name, value in self._fields(self.community_fields, language)
+        )
+        return f"{label(title, language).upper()}:\n{items}"
+
+    def _list_block(self, title: str, items: list[str], context: str, language: Language) -> str:
+        """A titled comma-separated list (the items are translated in Spanish)."""
+        if language is Language.ES:
+            items = self._es_items(items, context)
+        return f"{label(title, language).upper()}:\n{self._names(items, language)}"
+
+    def _establishments(
+        self,
+        language: Language,
+        title: str = "establishments",
+        shops: str = "shops",
+        worship: str = "worship",
+    ) -> str:
+        """Shops, services and worship places under a title."""
+        s = self.settlement
+        lists = [
+            (shops, s.shops, "shop"),
+            ("services", s.services, "service"),
+            (worship, s.worship_places, "worship"),
+        ]
+        lines = []
+        for key, items, context in lists:
+            if language is Language.ES:
+                items = self._es_items(items, context)
+            lines.append(f"{label(key, language)}: {self._names(items, language)}")
+        return f"{label(title, language).upper()}:\n" + "\n".join(lines)
 
     def _districts_block(self, language: Language, heading: str) -> str:
         """The districts section (heading and one paragraph each), or nothing without districts."""

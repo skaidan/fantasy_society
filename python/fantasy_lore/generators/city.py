@@ -21,7 +21,7 @@ from ..tables import (
     CITY_WORSHIP_PLACES,
     COMMON_CRIME_RATE,
 )
-from .base import SettlementGenerator
+from .base import Fixed, SettlementGenerator
 
 
 class CityGenerator(SettlementGenerator):
@@ -121,78 +121,39 @@ class CityGenerator(SettlementGenerator):
             CITY_WORSHIP_PLACES, min(5, len(CITY_WORSHIP_PLACES))
         )
 
-    def _lore_en(self) -> str:
-        """English narrative"""
-        district_desc = "\n\n".join(
-            districts_with_places(
-                self.settlement.districts, Language.EN, self.settlement.notable_places
-            )
-        )
+    header_fields = (
+        "location",
+        "age",
+        ("leadership", "government"),
+        Fixed("size", "Large Urban Center", "Gran centro urbano"),
+        "specialty",
+    )
+    community_fields = (
+        "visitor_flow",
+        "demographics",
+        "population_density",
+        "law_enforcement",
+        "crime_rate",
+        "wealth",
+        "attitude",
+    )
 
-        lore = f"""City: {self.settlement.name}
-
-LOCATION: {self.settlement.location}
-AGE: {self.settlement.age}
-GOVERNMENT: {self.settlement.leadership}
-SIZE: Large Urban Center
-SPECIALTY: {self.settlement.specialty}
-
-{self._map_block(Language.EN)}This large city is divided into {len(self.settlement.districts)} distinct districts:
-
-{district_desc}
-
-COMMUNITY:
-- Visitor Flow: {self.settlement.visitor_flow}
-- Demographics: {self.settlement.demographics}
-- Population Density: {self.settlement.population_density}
-- Law Enforcement: {self.settlement.law_enforcement}
-- Crime Rate: {self.settlement.crime_rate}
-- Wealth: {self.settlement.wealth}
-- Attitude: {self.settlement.attitude}
-
-MAJOR LANDMARKS:
-{self._names(self.details.landmarks)}
-
-ESTABLISHMENTS:
-Shops: {self._names(self.settlement.shops)}
-Services: {self._names(self.settlement.services)}
-Worship: {self._names(self.settlement.worship_places)}{self._sections_end(Language.EN)}
-        """.strip()
-        return lore
-
-    def _lore_es(self) -> str:
-        """Spanish narrative"""
+    def _lore(self, language: Language) -> str:
+        """The narrative in English or Spanish"""
         s = self.settlement
-        d = self.details
-        district_desc = "\n\n".join(
-            districts_with_places(s.districts, Language.ES, s.notable_places)
+        districts = "\n\n".join(districts_with_places(s.districts, language, s.notable_places))
+        if language is Language.EN:
+            intro = f"This large city is divided into {len(s.districts)} distinct districts:"
+        else:
+            intro = f"Esta gran ciudad se divide en {len(s.districts)} distritos diferenciados:"
+        return self._compose(
+            language,
+            [
+                self._heading(language),
+                self._header(language),
+                f"{self._map_block(language)}{intro}\n\n{districts}",
+                self._community_block(language),
+                self._list_block("landmarks", self.details.landmarks, "landmark", language),
+                self._establishments(language),
+            ],
         )
-
-        return f"""{self._heading_es()}
-
-UBICACIÓN: {self._es(s.location, "location")}
-ANTIGÜEDAD: {self._es(s.age, "age")}
-GOBIERNO: {self._es(s.leadership, "leadership")}
-TAMAÑO: Gran centro urbano
-ESPECIALIDAD: {self._es(s.specialty, "specialty")}
-
-{self._map_block(Language.ES)}Esta gran ciudad se divide en {len(s.districts)} distritos diferenciados:
-
-{district_desc}
-
-COMUNIDAD:
-- Afluencia de visitantes: {self._es(s.visitor_flow, "visitor_flow")}
-- Demografía: {self._es(s.demographics, "demographics")}
-- Densidad de población: {self._es(s.population_density, "population_density")}
-- Fuerzas del orden: {self._es(s.law_enforcement, "law_enforcement")}
-- Delincuencia: {self._es(s.crime_rate, "crime_rate")}
-- Riqueza: {self._es(s.wealth, "wealth")}
-- Actitud: {self._es(s.attitude, "attitude")}
-
-LUGARES EMBLEMÁTICOS:
-{self._names(self._es_items(d.landmarks, "landmark"), Language.ES)}
-
-ESTABLECIMIENTOS:
-Tiendas: {self._names(self._es_items(s.shops, "shop"), Language.ES)}
-Servicios: {self._names(self._es_items(s.services, "service"), Language.ES)}
-Lugares de culto: {self._names(self._es_items(s.worship_places, "worship"), Language.ES)}{self._sections_end(Language.ES)}""".strip()
