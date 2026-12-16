@@ -119,7 +119,7 @@ worlds, and the towns inside them (burgs) open in watabou's city generator with 
 format we read. The goal: from a world to the lore of each of its towns, with the world shaping
 the story.
 
-- [ ] watabou URLs as an input: `fantasy-city fetch <url>` and `fantasy-city profile --url <url>` (watabou's own `export=json` option), the URL kept in the profile as its source; on the web page, a URL field that fills the settings and opens the export (in progress)
+- [x] watabou URLs as an input: `fantasy-city fetch <url>` and `fantasy-city profile --url <url>` (watabou's own `export=json` option; the URL needs a `size`), the URL kept in the profile as its source; on the web page, a URL field that fills the settings and opens the export
 - [ ] Study what Azgaar gives us before building on it: the information of each burg's sheet in the editor (population, type, culture, religion, state, province, coat of arms, features, notes and legends), every export format (the `.map` save, the JSON exports) and any API or URL parameters it offers. Write down, field by field, what is there, how stable it is across versions, and what it can add to our lore
 - [ ] Read an Azgaar world export: its burgs (name, population, position, flags such as capital, port, walls, temple) and, for each, the watabou URL Azgaar builds for it (to confirm against Azgaar's code and exports when we start), so every town of a world goes through the URL input
 - [ ] Use the world around each burg in its lore: state and its government, culture, religion, biome and neighbours. As with the map, the world wins over the dice
