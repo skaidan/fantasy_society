@@ -14,8 +14,14 @@ interface PyodideModule {
 }
 
 export interface Renderer {
-  /** What `fantasy-lore generate --profile - --format F --lang L [--players]` prints. */
-  render(profileJson: string, format: string, lang: string, players: boolean): string;
+  /** What `fantasy-lore generate --profile - --format F --lang L [--players] [--coherent]` prints. */
+  render(
+    profileJson: string,
+    format: string,
+    lang: string,
+    players: boolean,
+    coherent: boolean
+  ): string;
 }
 
 /** Python's error text reduced to the message the command line would print. */
@@ -54,7 +60,7 @@ async function start(): Promise<Renderer> {
   );
   const bridge = pyodide.pyimport('fantasy_lore.web');
   return {
-    render: (profileJson, format, lang, players) =>
-      bridge.render(profileJson, format, lang, players),
+    render: (profileJson, format, lang, players, coherent) =>
+      bridge.render(profileJson, format, lang, players, coherent),
   };
 }

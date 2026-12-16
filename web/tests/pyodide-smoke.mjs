@@ -25,7 +25,7 @@ const python =
   process.env.PYTHON ?? (spawnSync('python3', ['--version']).status === 0 ? 'python3' : 'python');
 const profile = readFileSync(join(root, 'data', 'city_profiles', 'underhill.json'), 'utf-8');
 
-function cli(format, lang, players) {
+function cli(format, lang, players, coherent = false) {
   const args = [
     '-m',
     'fantasy_lore',
@@ -38,6 +38,7 @@ function cli(format, lang, players) {
     lang,
   ];
   if (players) args.push('--players');
+  if (coherent) args.push('--coherent');
   const run = spawnSync(python, args, {
     cwd: join(root, 'python'),
     input: profile,
@@ -58,18 +59,20 @@ pyodide.runPython(`import sys\nsys.path.insert(0, ${JSON.stringify(DIR)})`);
 const bridge = pyodide.pyimport('fantasy_lore.web');
 
 let failures = 0;
-for (const [format, lang, players] of [
+for (const [format, lang, players, coherent = false] of [
   ['html', 'en', false],
   ['html', 'es', true],
   ['markdown', 'es', false],
   ['markdown', 'en', true],
   ['json', 'en', false],
+  ['json', 'en', false, true],
+  ['html', 'es', false, true],
 ]) {
-  const got = bridge.render(profile, format, lang, players);
-  const want = cli(format, lang, players);
-  const same = got === want;
+  const got = bridge.render(profile, format, lang, players, coherent);
+  const want = cli(format, lang, players, coherent);
+  const same = got === want && (format !== 'json' || got.includes('"coherent": true') === coherent);
   console.log(
-    `${same ? 'ok  ' : 'FAIL'} ${format} ${lang}${players ? ' players' : ''} (${got.length} chars)`
+    `${same ? 'ok  ' : 'FAIL'} ${format} ${lang}${players ? ' players' : ''}${coherent ? ' coherent' : ''} (${got.length} chars)`
   );
   if (!same) failures++;
 }
