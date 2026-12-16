@@ -77,6 +77,8 @@ def _vars_dump(settlement: Settlement) -> str:
     data.pop("society", None)  # the society came later, with its own tests
     data.pop("map", None)  # so did the map (phase 6): its own tests, and None without a profile
     data.pop("place_districts", None)  # and where the places stand (phase 6, step 2)
+    data.pop("world", None)  # the world around a burg (phase 9): None without a profile, own tests
+    data.pop("world_set", None)  # and the fields it fixed
     data.pop("coherent", None)  # the coherence option (phase 8) is off here: no change in the data
     details = data.pop("details", None)
     if details is not None:
