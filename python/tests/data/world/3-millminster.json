@@ -1,0 +1,61 @@
+{
+  "profileVersion": 1,
+  "name": "Millminster",
+  "seed": 1234567890003,
+  "population": 13751,
+  "features": {
+    "walls": true,
+    "river": true,
+    "water": false
+  },
+  "buildings": {
+    "market": 1
+  },
+  "districts": [],
+  "mapless": true,
+  "world": {
+    "generator": "azgaar",
+    "version": "1.162.0",
+    "group": "capital",
+    "state": {
+      "name": "Launland",
+      "fullName": "Kingdom of Launland",
+      "form": "Monarchy",
+      "formName": "Kingdom"
+    },
+    "province": {
+      "name": "Millminster",
+      "fullName": "Millminster County"
+    },
+    "culture": {
+      "name": "Kentian"
+    },
+    "religion": {
+      "name": "Faith of the God of Time",
+      "type": "Organized",
+      "form": "Syncretism",
+      "deity": "Swein, The Wise"
+    },
+    "biome": "Temperate deciduous forest",
+    "height": 21,
+    "port": false,
+    "coast": false,
+    "river": true,
+    "island": true,
+    "capitalOfState": true,
+    "neighbours": [
+      {
+        "name": "Jimarhaesh",
+        "relation": "Suzerain"
+      },
+      {
+        "name": "Rhaesh Titi",
+        "relation": "Rival"
+      },
+      {
+        "name": "Oxshire",
+        "relation": "Suzerain"
+      }
+    ]
+  }
+}

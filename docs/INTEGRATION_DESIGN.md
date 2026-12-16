@@ -229,6 +229,17 @@ its district. The full report lists the district beside each shop, service and p
 rumours do not name districts: they never contradict where a place stands because they never
 say it.
 
+## Phase 9, step 4: the world around a burg
+
+`fantasy-city world` writes two more optional things in the profile (`profileVersion` stays 1):
+`world`, what the Azgaar world says about the burg (state, form of government, province, culture,
+religion, biome, height, port, coast, river, island, capital of its state, neighbouring states and
+their relation), and `mapless: true` for a burg with no watabou map. Both are in the schema and
+validated the same way on both sides; `fantasy-city profile` and `--url` write neither. Python
+applies them after the map: the group decides the type, the form of the state the government, the
+land the location, and the lore gains a paragraph, a `WORLD` section, the faith in the places of
+worship and rumours about the neighbours. The tables are in [AZGAAR_MAPPINGS.md](AZGAAR_MAPPINGS.md).
+
 ## Decisions
 
 - **Districts are stored for every settlement type**, in a top-level `Settlement.districts` (not inside the details of one type). A district keeps `name`, `population` (Small / Medium / Large) and `character` (Rich / Moderate / Poor) and gains optional `id`, `type` and `inhabitants`, which are `null` when the district was rolled. Map names are proper names: they are never translated.

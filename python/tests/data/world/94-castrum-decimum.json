@@ -1,0 +1,55 @@
+{
+  "profileVersion": 1,
+  "name": "Castrum Decimum",
+  "seed": 1234567890094,
+  "population": 954,
+  "features": {
+    "walls": false,
+    "river": false,
+    "water": true
+  },
+  "buildings": {},
+  "districts": [],
+  "mapless": true,
+  "world": {
+    "generator": "azgaar",
+    "version": "1.162.0",
+    "group": "fort",
+    "state": {
+      "name": "Vicia",
+      "fullName": "Vician Theocracy",
+      "form": "Theocracy",
+      "formName": "Theocracy"
+    },
+    "province": {
+      "name": "Humile Forum",
+      "fullName": "Humile Forum Parish"
+    },
+    "culture": {
+      "name": "Romian"
+    },
+    "religion": {
+      "name": "Colonese Religion",
+      "type": "Organized",
+      "form": "Deism",
+      "deity": "Flavia, The Pure"
+    },
+    "biome": "Temperate rainforest",
+    "height": 21,
+    "port": false,
+    "coast": true,
+    "river": false,
+    "island": false,
+    "capitalOfState": false,
+    "neighbours": [
+      {
+        "name": "Blesia",
+        "relation": "Suspicion"
+      },
+      {
+        "name": "Runjord",
+        "relation": "Suspicion"
+      }
+    ]
+  }
+}

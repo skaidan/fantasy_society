@@ -256,6 +256,7 @@ CATALOG: dict[str, str] = {
     "Local council": "Consejo local",
     "Elected leader": "Líder electo",
     "Anarcho-syndicalist commune": "Comuna anarcosindicalista",
+    "Cooperative": "Cooperativa",
     "No formal leader": "Sin líder formal",
     "Hereditary elder": "Anciano hereditario",
     "Council of elders": "Consejo de ancianos",

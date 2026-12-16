@@ -689,6 +689,29 @@ buildings and noble estates, in words for the size of each count relative to the
 (exact for one, two or three; a fortification does not mention guardhouses or an open place).
 The full report has a `MAP` / `MAPA` section with the flags and the exact counts.
 
+### The world around a burg (phase 9, step 4)
+
+A profile written by `fantasy-city world` also has an optional `world` block (the state and its
+form, province, culture, religion, biome, height, neighbouring states) and, for a burg with no
+watabou map, `mapless: true`. `world_rules.apply_world` runs after the map rules and the world
+wins over the dice, with no new dice on the main streams: the group gives the settlement type
+(`enclave.generate_settlement`; a monastery is a villa with the focus Religious), the form of the
+state gives the government of a city or capital (Anarchy is the world-only entry "Cooperative"
+of any city, capital, villa or village), and the land gives the location and the production of
+a village. `Settlement.world_set` lists the fields it fixed; `--coherent` never moves them.
+
+The lore gains a paragraph about the world (`world_lore.world_paragraph`, before the map
+paragraph) and the full report a `WORLD` / `MUNDO` section after `MAP`. The faith of the world is
+told in the story of every notable place of worship and names the religious order. Five hooks
+(`hook_diplomacy.py`) name a neighbouring state that is an ally or friend, a rival or suspected,
+an enemy, a suzerain or a vassal; they exist only when the profile has such a neighbour.
+
+A `mapless` profile has no counts to trust: the places keep their rolls, the MAP section says
+"City map: none" and the rules that read an absence as a fact (`map_rules.lacks`, `denied`) do
+not apply, while walls, river, water and a temple or market flag of the sheet still do. A profile
+without `world` and `mapless` gives the output it always gave (a test compares 6 types x 200
+seeds x 3 profiles). The tables are in [AZGAAR_MAPPINGS.md](AZGAAR_MAPPINGS.md).
+
 ### Places in their district (phase 6, step 2)
 
 With a profile whose districts carry `buildings`, `map_places.place_in_districts` gives every

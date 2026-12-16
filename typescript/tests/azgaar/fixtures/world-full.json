@@ -97,8 +97,8 @@
   "pack": {
     "features": [
       0,
-      { "i": 2, "type": "island", "cells": 2366 },
-      { "i": 5, "type": "island", "cells": 683 }
+      { "i": 2, "type": "island", "subtype": "continent", "cells": 2366 },
+      { "i": 5, "type": "island", "subtype": "island", "cells": 683 }
     ],
     "biomes": [
       { "i": 0, "name": "Marine" },

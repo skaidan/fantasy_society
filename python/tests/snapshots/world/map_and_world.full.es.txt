@@ -1,0 +1,349 @@
+==========================================================================================
+                                    ENCLAVE: Underhill
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Ciudad
+  Semilla:                   12345
+  Ubicación:                 Costa
+  Tamaño:                    Grande
+  Antigüedad:                Madura
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Centro militar - Guarnición estratégica
+  Afluencia de visitantes:   Muy alta - Destino de primer orden
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Homogénea
+  Densidad de población:     Alta - Densidad urbana
+  Liderazgo:                 Monarquía
+  Fuerzas del orden:         Abrumadoras
+  Actitud:                   Acogedora
+  Delincuencia:              Alta
+  Riqueza:                   Muy pudiente
+
+DISTRITOS
+------------------------------------------------------------------------------------------
+    - Green Mire: población mediana, carácter moderado
+    - Fortress: población pequeña, carácter moderado
+    - Iron Court: población grande, carácter acomodado
+    - Downkey Water: población grande, carácter moderado
+    - Wine Shade: población grande, carácter moderado
+    - Cherry Fair: población pequeña, carácter moderado
+    - Low Pass: población pequeña, carácter moderado
+    - Greyway Road: población mediana, carácter moderado
+    - West Underhill: población grande, carácter moderado
+    - North Docks: población pequeña, carácter moderado
+    - Deep Docks: población pequeña, carácter moderado
+    - The Forge: población mediana, carácter moderado
+    - North Docks: población mediana, carácter moderado
+    - Noon Docks: población mediana, carácter moderado
+    - Blue Bank: población grande, carácter moderado
+
+MAPA
+------------------------------------------------------------------------------------------
+    Murallas: sí
+    Río: sí
+    Agua abierta: sí
+    Casas señoriales: 24
+    Casas mercantiles: 123
+    Talleres de oficio: 557
+    Casas del común: 4068
+    Templos: 12
+    Tabernas: 15
+    Posadas: 14
+    Mercados: 18
+    Puestos de guardia: 18
+    Edificios administrativos: 12
+
+MUNDO
+------------------------------------------------------------------------------------------
+    Grupo del burgo: city
+    Estado: Blesian Empire
+    Forma de gobierno: monarquía (Empire)
+    Provincia: Condica County
+    Cultura: Romian
+    Religión: Romian Beliefs (Folk, Shamanism)
+    Deidad: Lepidus, The Teal Antelope
+    Bioma: selva templada
+    Vecinos: Flubuz (buenas relaciones); Shas'nek (recelo); Rhaesh Mahrisi (guerra); Runjord (rivalidad); Vicia (recelo)
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (20):
+    - Librería (en North Docks)
+    - Alquimista (en Wine Shade)
+    - Fabricante de armaduras (en Greyway Road)
+    - Establos (en Noon Docks)
+    - Tejedor (en North Docks)
+    - Calderero (en Wine Shade)
+    - Joyero (en Blue Bank)
+    - Cantero (en North Docks)
+    - Alfarero (en Blue Bank)
+    - Herborista (en Green Mire)
+    - Taberna (en Green Mire)
+    - Artesano del cuero (en Low Pass)
+    - Banco (en West Underhill)
+    - Sastre (en West Underhill)
+    - Carnicero (en The Forge)
+    - Panadero (en Iron Court)
+    - Posada (en Noon Docks)
+    - Escriba (en Noon Docks)
+    - Carpintero (en Iron Court)
+    - Herrero (en Downkey Water)
+
+  Servicios (8):
+    - Gremio de magos (en Fortress)
+    - Curanderos (en West Underhill)
+    - Guías (en West Underhill)
+    - Establos (en Green Mire)
+    - Herrero (en Wine Shade)
+    - Alquiler de guardias (en Iron Court)
+    - Corredor de información (en Green Mire)
+    - Posada (en Downkey Water)
+
+  Lugares de culto (5):
+    - Catedral (en West Underhill)
+    - Gran templo (en North Docks)
+    - Lugares sagrados (en Downkey Water)
+    - Altares (en North Docks)
+    - Santuarios (en West Underhill)
+
+  Lugares emblemáticos (4):
+    - Mercado cubierto
+    - Teatro
+    - Castillo o fortaleza
+    - Puentes
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Venda Firme (Herborista, en Green Mire)
+      Un tarro de miel descansa en el mostrador, y todo visitante debe probar una cucharada esté enfermo o no.
+      La receta del tónico de la casa se ha copiado muchas veces, y todas las copias fallan: quien atiende la casa dice que hacen falta las manos además de las hierbas.
+    - El Mazo Fino (Artesano del cuero, en Low Pass)
+      Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó.
+      Se dice que una pieza hecha aquí y perdida hace mucho aparece en distintos lugares, y cada vez su dueño jura que la compró nueva.
+    - El Cristal Plateado (Gremio de magos, en Fortress)
+      En un estante tictaquea un instrumento de latón con demasiados diales, y sus lecturas se anotan cada día en una pizarra.
+      Un cliente pagó una vez por completo un amuleto que, según insistía, nunca funcionó, y desde entonces vuelve cada año a quejarse.
+    - El Potro Paciente (Establos, en Green Mire)
+      En el patio hay un abrevadero tallado en un solo bloque de piedra, y nadie recuerda cómo llegó allí.
+      Un jinete pagó una vez un mes de pienso con una caja sellada y no volvió; los dueños nunca la han abierto.
+    - Altar de la Lluvia Luminosa (Altares, en North Docks)
+      Figuritas de barro, no mayores que un pulgar, se dejan en hilera en una repisa, cada una un poco distinta.
+      Una vez al año la gente de los alrededores se reúne aquí para compartir una comida, y el primer bocado se aparta siempre para quien falta. Sus guardianes siguen Romian Beliefs, que venera a Lepidus, The Teal Antelope.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Brisel Kolvane, reina (mujer, 55 años): gobierna
+      Noon Docks
+      firma con un garabato que lleva más tiempo que la propia decisión; quiere saber de quién fiarse entre quienes lo adulan
+    - Asmira Gerrane, mariscal de la guardia (mujer, 47 años): mantiene el orden
+      Downkey Water
+      se ríe de lo serio y se queda en silencio ante los chistes; quiere oír, por una vez, una opinión sincera sobre su trabajo
+    - Savrin Penrake, prelado (hombre, 71 años): dirige el culto
+      Low Pass
+      huele a incienso y a cera incluso lejos de cualquier altar; quiere evitar que lo que ha levantado caiga en malas manos
+    - Melvina Bellrake, herbolaria (mujer, 65 años): lleva un lugar
+      La Venda Firme; Greyway Road
+      prueba cada remedio antes de darlo; quiere dormir una noche entera sin que la llamen
+    - Alvira Jarvane, talabartera (mujer, 50 años): lleva un lugar
+      El Mazo Fino; North Docks
+      entrecierra los ojos ante todo el mundo, como si fuera letra pequeña; quiere saldar el último resto de un crédito muy antiguo
+    - Ulvane Bressin, maestra del gremio de magos (mujer, 72 años): lleva un lugar
+      El Cristal Plateado; Low Pass
+      lleva una libretita encima y no se la enseña a nadie; quiere pasar un año entero sin deber un favor a nadie
+    - Naldo Albrane, encargado de las cuadras (hombre, 57 años): lleva un lugar
+      El Potro Paciente; Green Mire
+      lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras; quiere cerrar la única cuenta que lleva años abierta
+    - Nerval Baldmar, guardián del altar (hombre, 45 años): lleva un lugar
+      El Altar de la Lluvia Luminosa; Fortress
+      se detiene al final de cada oración como si esperara una respuesta; quiere ser escuchado por alguien que no cree
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Kolvane (noble) - Noon Docks
+        Brisel Kolvane, 55: cabeza de familia
+        Finlo Kolvane, 19: hijo
+    - Gerrane (corriente) - Downkey Water
+        Asmira Gerrane, 47: cabeza de familia
+        vive sola desde que enviudó
+    - Penrake (corriente) - Low Pass
+        Savrin Penrake, 71: cabeza de familia
+        Anselm Penrake, 23: hijo
+    - Bellrake (corriente) - Greyway Road
+        Melvina Bellrake, 65: cabeza de familia
+        Arlo Bellrake, 59: esposo
+        Kalvira Bellrake, 36: hija
+    - Jarvane (artesana) - North Docks
+        Alvira Jarvane, 50: cabeza de familia
+        Carvel Jarvane, 44: esposo
+    - Bressin (mercantil) - Low Pass
+        Ulvane Bressin, 72: cabeza de familia
+        vive sola desde que los hijos se hicieron mayores y se marcharon
+    - Albrane (corriente) - Green Mire
+        Naldo Albrane, 57: cabeza de familia
+        Derrin Albrane, 60: esposa
+    - Baldmar (corriente) - Fortress
+        Nerval Baldmar, 45: cabeza de familia
+        Atrel Baldmar, 50: esposa
+        Aurelo Baldmar, 19: hijo
+        Tirsa Baldmar, 7: hija
+        Quillan Baldmar, 5: hijo
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Estrella Callada (orden religiosa; influencia 3 de 5): dirige Savrin Penrake
+      Objetivo: poner fin a una enemistad entre dos familias antes de la próxima fiesta
+    - El Compás Viejo (círculo de estudiosos; influencia 4 de 5): dirige Ulvane Bressin
+      Miembros: Melvina Bellrake
+      Objetivo: descifrar un texto que nadie de aquí ha podido leer
+    - La Moneda Plateada (compañía de mercaderes; influencia 4 de 5): dirige Alvira Jarvane
+      Miembros: Naldo Albrane
+      Objetivo: comprar los almacenes que están vacíos
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Deuda: El Compás Viejo > La Moneda Plateada
+    - Deuda: Ulvane Bressin > Naldo Albrane
+    - Deuda: Alvira Jarvane > Asmira Gerrane
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Ciudad: Underhill
+
+UBICACIÓN: Costa
+ANTIGÜEDAD: Madura
+GOBIERNO: Monarquía
+TAMAÑO: Gran centro urbano
+ESPECIALIDAD: Centro militar - Guarnición estratégica
+
+Underhill es la capital del estado de Blesian Empire. Se halla en Condica County, y el paisaje de alrededor es de selva templada. Su gente pertenece a la cultura Romian, y la fe de aquí es Romian Beliefs, que venera a Lepidus, The Teal Antelope. Blesia tiene buenas relaciones con Flubuz, desconfía de Shas'nek y Vicia, es rival de Runjord y está en guerra con Rhaesh Mahrisi.
+
+Una muralla rodea Underhill. Tiene mercados en casi todos los barrios, casas mercantiles a lo largo de las calles principales y talleres por todas partes. Además, tiene puestos de guardia en muchas esquinas, un buen número de edificios administrativos y no pocas casas señoriales.
+
+Esta gran ciudad se divide en 15 distritos diferenciados:
+
+Green Mire, de 174 habitantes, mezcla viviendas, talleres y comercio sin que nada destaque. La Venda Firme se alza aquí. En el mismo distrito está El Potro Paciente.
+
+Fortress es donde se despacha el papeleo; tiene 5 habitantes. Aquí se encuentra El Cristal Plateado.
+
+Iron Court, de 545 habitantes, vive a la sombra de sus títulos, y el dinero se nota por todas partes.
+
+Downkey Water tiene un poco de todo; allí viven 513 personas.
+
+Wine Shade, de 667 habitantes, no es ni una cosa ni la otra, y va tirando.
+
+Cherry Fair se gana la vida comprando y vendiendo, sin enriquecerse; cuenta con 20 habitantes.
+
+Low Pass, de 133 habitantes, da trabajo corriente a gente corriente. Aquí está El Mazo Fino.
+
+Greyway Road vive de un poco de todo; tiene 485 habitantes.
+
+West Underhill, de 689 habitantes, es un mosaico de usos donde la vida es sencilla pero llevadera.
+
+North Docks compra y vende por un beneficio razonable; allí viven 83 personas.
+
+Deep Docks, de 47 habitantes, hace negocios sin sobresaltos y se mantiene a flote.
+
+The Forge trabaja con las manos y cobra un jornal modesto pero seguro; cuenta con 184 habitantes.
+
+Otro distrito llamado North Docks, de 431 habitantes, comercia con regularidad y vive de ello sin apuros. En este distrito se encuentra el Altar de la Lluvia Luminosa.
+
+Noon Docks vive del comercio y de beneficios corrientes; tiene 185 habitantes.
+
+Blue Bank, de 804 habitantes, es sencillo y trajinado, con lo suficiente para vivir.
+
+COMUNIDAD:
+- Afluencia de visitantes: Muy alta - Destino de primer orden
+- Demografía: Homogénea
+- Densidad de población: Alta - Densidad urbana
+- Fuerzas del orden: Abrumadoras
+- Delincuencia: Alta
+- Riqueza: Muy pudiente
+- Actitud: Acogedora
+
+LUGARES EMBLEMÁTICOS:
+mercado cubierto, teatro, castillo o fortaleza, puentes
+
+ESTABLECIMIENTOS:
+Tiendas: librería, alquimista, fabricante de armaduras, establos, tejedor, calderero, joyero, cantero, alfarero, herborista, taberna, artesano del cuero, banco, sastre, carnicero, panadero, posada, escriba, carpintero, herrero
+Servicios: gremio de magos, curanderos, guías, establos, herrero, alquiler de guardias, corredor de información, posada
+Lugares de culto: catedral, gran templo, lugares sagrados, altares, santuarios
+
+LUGARES DESTACADOS:
+Cualquier visitante oirá hablar de La Venda Firme, una herboristería. Se encuentra en Green Mire. Un tarro de miel descansa en el mostrador, y todo visitante debe probar una cucharada esté enfermo o no. La receta del tónico de la casa se ha copiado muchas veces, y todas las copias fallan: quien atiende la casa dice que hacen falta las manos además de las hierbas.
+
+Un taller de cuero lleva el nombre de El Mazo Fino. Se alza en Low Pass. Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó. Se dice que una pieza hecha aquí y perdida hace mucho aparece en distintos lugares, y cada vez su dueño jura que la compró nueva.
+
+Otro nombre conocido es El Cristal Plateado, un gremio de magos. Queda en Fortress. En un estante tictaquea un instrumento de latón con demasiados diales, y sus lecturas se anotan cada día en una pizarra. Un cliente pagó una vez por completo un amuleto que, según insistía, nunca funcionó, y desde entonces vuelve cada año a quejarse.
+
+El Potro Paciente, un establo, merece una mención. Está en Green Mire. En el patio hay un abrevadero tallado en un solo bloque de piedra, y nadie recuerda cómo llegó allí. Un jinete pagó una vez un mes de pienso con una caja sellada y no volvió; los dueños nunca la han abierto.
+
+El Altar de la Lluvia Luminosa es un lugar de culto. Se encuentra en North Docks. Figuritas de barro, no mayores que un pulgar, se dejan en hilera en una repisa, cada una un poco distinta. Una vez al año la gente de los alrededores se reúne aquí para compartir una comida, y el primer bocado se aparta siempre para quien falta. Sus guardianes siguen Romian Beliefs, que venera a Lepidus, The Teal Antelope.
+
+GENTE:
+Brisel Kolvane, de 55 años, es la reina de Underhill. Quien la conoce nota que firma con un garabato que lleva más tiempo que la propia decisión. Aspira a saber de quién fiarse entre quienes lo adulan. Es de la familia Kolvane, de sangre noble, y comparte casa en Noon Docks con un hijo de 19 años.
+
+Asmira Gerrane, una mujer de cuarenta y tantos, es la mariscal de la guardia, a cargo del orden en Underhill. Los Gerrane, su familia, son gente corriente. Vive sola desde que enviudó. Se ríe de lo serio y se queda en silencio ante los chistes. Daría lo que fuera por oír, por una vez, una opinión sincera sobre su trabajo.
+
+Savrin Penrake tiene 71 años y dirige el culto de Underhill como prelado. Lo primero que se nota es que huele a incienso y a cera incluso lejos de cualquier altar. Nació en la familia Penrake, gente corriente, y vive en Low Pass con un hijo de 23 años. Se ha propuesto evitar que lo que ha levantado caiga en malas manos.
+
+A los 65 años, Melvina Bellrake es la herbolaria de La Venda Firme. Es de la familia Bellrake, gente corriente, y comparte casa con su esposo y una hija de 36 años. Es alguien que prueba cada remedio antes de darlo. Quiere dormir una noche entera sin que la llamen.
+
+Alvira Jarvane lleva El Mazo Fino como talabartera. Es una mujer de cincuenta y pocos. Quien la conoce nota que entrecierra los ojos ante todo el mundo, como si fuera letra pequeña. Los Jarvane, su familia, son gente de oficio. En su casa en North Docks tiene a su esposo. Lo que más desea es saldar el último resto de un crédito muy antiguo.
+
+Ulvane Bressin, de 72 años, está al frente de El Cristal Plateado como maestra del gremio de magos. Lleva una libretita encima y no se la enseña a nadie. Aspira a pasar un año entero sin deber un favor a nadie. Nació en la familia Bressin, mercaderes. Vive sola desde que los hijos se hicieron mayores y se marcharon.
+
+Naldo Albrane, un hombre de cincuenta y tantos, es el encargado de las cuadras de El Potro Paciente. Lo primero que se nota es que lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras. Es de la familia Albrane, gente corriente, y comparte casa en Green Mire con su esposa. Daría lo que fuera por cerrar la única cuenta que lleva años abierta.
+
+Nerval Baldmar tiene 45 años y cuida el Altar de la Lluvia Luminosa. Es alguien que se detiene al final de cada oración como si esperara una respuesta. Se ha propuesto ser escuchado por alguien que no cree. Los Baldmar, su familia, son gente corriente. En su casa tiene a su esposa y tres hijos.
+
+FACCIONES:
+La Estrella Callada es una orden religiosa de Romian Beliefs que dirige Savrin Penrake, prelado. Pesa lo bastante para inclinar una decisión reñida. Su objetivo declarado es poner fin a una enemistad entre dos familias antes de la próxima fiesta.
+
+Ulvane Bressin, maestra del gremio de magos, dirige El Compás Viejo, un círculo de estudiosos. Por ahora trabaja para descifrar un texto que nadie de aquí ha podido leer. Cuenta con Melvina Bellrake entre sus miembros. Es una de las voces más fuertes del lugar. El Compás Viejo prometió un favor a La Moneda Plateada a cambio de un préstamo, y se acerca la fecha de pagarlo.
+
+Al frente de La Moneda Plateada, una compañía de mercaderes, está Alvira Jarvane, talabartera. Entre los suyos está Naldo Albrane. Quiere comprar los almacenes que están vacíos. Se la escucha en casi todas las calles.
+
+Hay lazos entre vecinos que todo el mundo conoce. Ulvane Bressin debe a Naldo Albrane una suma considerable de un negocio que salió mal, y hacen como si fuera poca cosa. Alvira Jarvane pidió prestado a Asmira Gerrane el dinero para empezar y aún no ha acabado de devolverlo.
+
+RUMORES:
+1. Los anillos que se dejan en el cuenco de El Cristal Plateado han empezado a desaparecer uno a uno, y todos los que dejaron uno sueñan con la misma puerta.
+2. Un caballo guardado en El Potro Paciente vuelve cada amanecer sudado y embarrado hasta la cincha, con la tierra de un lugar a un día de camino.
+3. Dicen que el camino a Flubuz es seguro ahora y que quienes lo recorren vuelven más ricos.
+4. La caja de limosnas de La Estrella Callada está cada semana más vacía, aunque los fieles dicen que dan como siempre.
+5. En las ventanas de El Compás Viejo hay luz toda la noche, y los vecinos se quejan del olor.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. Siete anillos son las llaves de una tumba sellada lejos de aquí, ligados entre sí de modo que quien lleva uno sueña con la puerta. Un coleccionista, con un cómplice entre los clientes, reúne los siete, y tiene seis. Cabe hallar el séptimo antes que el coleccionista, o averiguar qué duerme tras la puerta.
+2. Un correo de contrabandistas paga el establo por adelantado y saca el caballo de noche hasta un escondite, de vuelta antes de que empiece la jornada. El escondite guarda bienes robados a una caravana, y el mercader que la perdió ya pregunta qué cuadras alojan caballos de desconocidos. Cabe seguir al caballo hasta el escondite, o esperar al correo al alba.
+3. La amistad es real, pero el camino lo mantienen seguro unos bandidos a sueldo que cobran a cada viajero en beneficio de un cargo del lugar. Si se denuncia al cargo, el camino vuelve a ser peligroso; si se calla, se comparte la ganancia.
+4. Savrin Penrake dirige La Estrella Callada con un solo objetivo: poner fin a una enemistad entre dos familias antes de la próxima fiesta. Actúa bendiciendo el trabajo de quienes le son favorables. Alguien de dentro se queda con la diferencia, o La Estrella Callada la gasta de un modo que no puede confesar. Quien lo averigüe primero tendrá en sus manos la confianza de los fieles.
+5. El Compás Viejo, que dirige Ulvane Bressin, quiere descifrar un texto que nadie de aquí ha podido leer. Actúa prestando libros a quienes quedarán en deuda por ellos. Un experimento ha ido más lejos de lo previsto por El Compás Viejo y no puede detenerse sin pérdidas. Si se ayuda, se comparte el resultado; si se estorba, se cargará con las consecuencias.
+
+SECRETOS:
+- Brisel Kolvane (reina): Guarda la llave de una casa que no es suya.
+- Asmira Gerrane (mariscal de la guardia): Se sabe de memoria el mapa de un lugar que nadie ha encontrado.
+- Savrin Penrake (prelado): Mintió una vez a los fieles por su propio bien.
+- Melvina Bellrake (herbolaria): Prometió algo a un desconocido moribundo y no lo ha cumplido.
+- Alvira Jarvane (talabartera): Se reúne de noche con alguien al que nadie ha visto de día.
+- Ulvane Bressin (maestra del gremio de magos): Fue otra persona en otro lugar y dejó esa vida atrás.
+- Naldo Albrane (encargado de las cuadras): Tiene dinero de una fuente que no nombra.
+- Nerval Baldmar (guardián del altar): Se lleva algo pequeño de cada casa que visita.
+
+FACCIONES EN ACCIÓN:
+- La Estrella Callada: actúa bendiciendo el trabajo de quienes le son favorables. Influencia 3 de 5.
+- El Compás Viejo: actúa prestando libros a quienes quedarán en deuda por ellos. Influencia 4 de 5.
+- La Moneda Plateada: actúa casando a sus hijos con familias que tienen buenos caminos. Influencia 4 de 5.
+- La Máscara Negra (oculta: una banda criminal), dirigida por Nerval Baldmar con Naldo Albrane y Melvina Bellrake. Quiere controlar todos los juegos de azar antes de la próxima feria. Actúa disfrazando a los suyos de carreteros y lavanderos. Influencia 3 de 5.
+
+RELACIONES SECRETAS:
+- Alianza: La Máscara Negra y La Estrella Callada tienen un rival en común, y un rival común hace amistades rápidas.
+- Lealtad: Nerval Baldmar cumple las órdenes de Melvina Bellrake antes de que acaben de darse.
+- Viejo rencor: Brisel Kolvane y Savrin Penrake se enemistaron por un libro prestado que nunca volvió.
+
+==========================================================================================

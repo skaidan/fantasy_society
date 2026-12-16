@@ -20,6 +20,7 @@ from ..society import build_society
 from ..society_census import build_census
 from ..society_factions import add_factions
 from ..society_lore import people_section
+from ..world_lore import add_faith, world_paragraph
 
 
 class SettlementGenerator(ABC):
@@ -77,6 +78,7 @@ class SettlementGenerator(ABC):
                 self.settlement_type, self.settlement.location.label, self.roller.seed
             )
         self.settlement.notable_places = choose_places(self.settlement)
+        add_faith(self.settlement, self.settlement.notable_places)
         # With the counts of each district, the places get a district (a stream of its own)
         place_in_districts(self.settlement)
         self.settlement.hooks = generate_hooks(self.settlement)
@@ -130,9 +132,13 @@ class SettlementGenerator(ABC):
         return f"{self._map_block(language)}{heading}:\n{paragraphs}\n\n"
 
     def _map_block(self, language: Language) -> str:
-        """The paragraph that tells the map, with its blank line, or nothing without a map."""
-        paragraph = map_paragraph(self.settlement, language)
-        return f"{paragraph}\n\n" if paragraph else ""
+        """The paragraphs that tell the world and the map, each with its blank line, or nothing
+        without either."""
+        paragraphs = [
+            world_paragraph(self.settlement, language),
+            map_paragraph(self.settlement, language),
+        ]
+        return "".join(f"{p}\n\n" for p in paragraphs if p)
 
     def _places_section(self, language: Language) -> str:
         """The notable places section (heading and one paragraph each), or nothing."""

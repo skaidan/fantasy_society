@@ -2,9 +2,10 @@ import fs from 'fs';
 import os from 'os';
 import path from 'path';
 import Ajv2020 from 'ajv/dist/2020';
-import { readWorld, type World } from '../../src/azgaar';
+import { cleanText, readWorld, worldBlock, type World } from '../../src/azgaar';
 import { burgProfileSeed, maplessProfile, worldProfiles } from '../../src/azgaar/profiles';
 import { runCli } from '../../src/cli';
+import { serializeCityProfile } from '../../src/services/CityProfile';
 import type { BrowserLauncher } from '../../src/watabou/fetch';
 
 const ROOT = path.join(__dirname, '..', '..', '..');
@@ -56,6 +57,7 @@ describe('maplessProfile', () => {
       features: { walls: true, river: false, water: true },
       buildings: {},
       districts: [],
+      mapless: true,
     });
   });
 
@@ -208,5 +210,167 @@ describe('fantasy-city world', () => {
     expect(result.code).toBe(1);
     expect(result.err).toMatch(/^Error: /);
     expect((await run(['world', path.join(tmp(), 'missing.json')])).code).toBe(1);
+  });
+});
+
+describe('the world block', () => {
+  const minimal = readWorld(fs.readFileSync(path.join(FIXTURES, 'world-minimal.json')));
+  const map = readWorld(fs.readFileSync(path.join(FIXTURES, 'world.map')));
+  const data = () => JSON.parse(fs.readFileSync(path.join(FIXTURES, 'world-full.json'), 'utf-8'));
+
+  it('has the state, province, culture, religion, biome and neighbours of the capital', () => {
+    expect(worldBlock(world, burg(1))).toEqual({
+      generator: 'azgaar',
+      version: '1.162.0',
+      group: 'capital',
+      state: {
+        name: "Shas'nek",
+        fullName: "Shas'nek Theocracy",
+        form: 'Theocracy',
+        formName: 'Theocracy',
+      },
+      province: { name: "Lal'raz", fullName: "Lal'raz Parish" },
+      culture: { name: "Aj'Snaga" },
+      religion: {
+        name: "Lal'raz Faith",
+        type: 'Organized',
+        form: 'Syncretism',
+        deity: 'Kassesh, The White Transcendent',
+      },
+      biome: 'Temperate deciduous forest',
+      height: 21,
+      port: true,
+      coast: true,
+      river: false,
+      island: false,
+      capitalOfState: true,
+      neighbours: [{ name: 'Blesia', relation: 'Suspicion' }],
+    });
+  });
+
+  it('writes the keys in a fixed order', () => {
+    expect(Object.keys(worldBlock(world, burg(1)))).toEqual([
+      'generator',
+      'version',
+      'group',
+      'state',
+      'province',
+      'culture',
+      'religion',
+      'biome',
+      'height',
+      'port',
+      'coast',
+      'river',
+      'island',
+      'capitalOfState',
+      'neighbours',
+    ]);
+  });
+
+  it('knows the island of a burg that is on one', () => {
+    expect(worldBlock(world, burg(20)).island).toBe(true);
+  });
+
+  it('leaves out what a Minimal JSON and a .map do not carry', () => {
+    const small = worldBlock(minimal, minimal.burgs[0]);
+    for (const key of ['province', 'religion', 'biome', 'height', 'coast', 'river', 'island']) {
+      expect(small).not.toHaveProperty(key);
+    }
+    expect(small.state?.name).toBe("Shas'nek");
+    const saved = worldBlock(map, map.burgs[0]);
+    for (const key of ['height', 'coast', 'island']) expect(saved).not.toHaveProperty(key);
+    expect(saved.river).toBe(false);
+    expect(saved.religion?.name).toBe("Lal'raz Faith");
+  });
+
+  it('validates against the schema, in every format, for every burg', () => {
+    for (const w of [world, minimal, map]) {
+      for (const b of w.burgs) {
+        const profile = maplessProfile(b, w);
+        expect(validate(profile)).toBe(true);
+        expect(profile.world).toEqual(worldBlock(w, b));
+      }
+    }
+  });
+
+  it('says nothing of neutral lands, province 0 or the default culture', () => {
+    const raw = data();
+    raw.pack.burgs[1].state = 0;
+    raw.pack.burgs[1].culture = 0;
+    const w = readWorld(JSON.stringify(raw));
+    const block = worldBlock(w, burg2(w, 1));
+    expect(block).not.toHaveProperty('state');
+    expect(block).not.toHaveProperty('culture');
+    expect(block.neighbours).toEqual([]);
+    expect(validate(maplessProfile(burg2(w, 1), w))).toBe(true);
+  });
+
+  it('cleans the text of the file: control characters, white space, length', () => {
+    expect(cleanText('  a\u0000b\u001f \n c\u007fd  ')).toBe('a b c d');
+    expect(cleanText('\u0000\u0001 ')).toBeUndefined();
+    expect(cleanText(undefined)).toBeUndefined();
+    expect(Array.from(cleanText('x'.repeat(500)) as string)).toHaveLength(120);
+    expect(cleanText('<b>Ünï &amp; "x"</b>')).toBe('<b>Ünï &amp; "x"</b>');
+    const raw = data();
+    raw.pack.states[1].name = `Evil\u0007${'y'.repeat(300)}`;
+    raw.pack.states[1].fullName = '\u0001';
+    raw.pack.religions[raw.pack.cells[0].religion ?? 0].deity = 'a\nb';
+    const w = readWorld(JSON.stringify(raw));
+    const block = worldBlock(w, burg2(w, 1));
+    expect(block.state?.name).toHaveLength(120);
+    expect(block.state).not.toHaveProperty('fullName');
+    expect(validate(maplessProfile(burg2(w, 1), w))).toBe(true);
+  });
+
+  it('keeps only the neighbours and relations the contract knows, at most twelve', () => {
+    const raw = data();
+    const states = raw.pack.states;
+    states[1].neighbors = [2, 0, 1, 99, 3];
+    states[1].diplomacy = ['x', 'x', 'Enemy', 'Strange', 'x'];
+    const w = readWorld(JSON.stringify(raw));
+    expect(worldBlock(w, burg2(w, 1)).neighbours).toEqual([
+      { name: states[2].name, relation: 'Enemy' },
+    ]);
+    for (let i = 0; i < 20; i++) {
+      states.push({ i: states.length, name: `S${i}`, neighbors: [], diplomacy: [], provinces: [] });
+    }
+    states[1].neighbors = states.slice(2).map((s: { i: number }) => s.i);
+    states[1].diplomacy = states.map(() => 'Ally');
+    const many = readWorld(JSON.stringify(raw));
+    expect(worldBlock(many, burg2(many, 1)).neighbours).toHaveLength(12);
+  });
+
+  it('is on the profile of a fetched burg too, after the source', async () => {
+    const { launcher } = fake(RAW);
+    const results = await worldProfiles(world, {
+      fetch: true,
+      launcher,
+      select: (b) => b.id === 1,
+    });
+    const { profile } = results[0];
+    expect(Object.keys(profile).slice(-2)).toEqual(['source', 'world']);
+    expect(profile).not.toHaveProperty('mapless');
+    expect(profile.world).toEqual(worldBlock(world, burg(1)));
+    expect(validate(profile)).toBe(true);
+  });
+});
+
+function burg2(w: World, id: number) {
+  return w.burgs.find((b) => b.id === id)!;
+}
+
+describe('the profiles the Python tests read', () => {
+  const DIR = path.join(ROOT, 'python', 'tests', 'data', 'world');
+
+  it('are exactly what the world command writes for the fixture world', () => {
+    const files = fs.readdirSync(DIR).sort();
+    expect(files).toHaveLength(world.burgs.length);
+    for (const b of world.burgs) {
+      const file = files.find((f) => f.startsWith(`${b.id}-`));
+      expect(file).toBeDefined();
+      const committed = fs.readFileSync(path.join(DIR, file as string), 'utf-8');
+      expect(serializeCityProfile(maplessProfile(b, world))).toBe(committed);
+    }
   });
 });

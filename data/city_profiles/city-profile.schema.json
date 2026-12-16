@@ -132,6 +132,238 @@
           "description": "The generator version."
         }
       }
+    },
+    "mapless": {
+      "const": true,
+      "description": "Optional. True when no city map was read for this burg (a burg of an Azgaar world with no watabou map): the districts and the building counts are not facts about the town, only what the sheet gives (walls, river, water, a temple, a market). Leave it out when a map was read."
+    },
+    "world": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "generator",
+        "version",
+        "port",
+        "capitalOfState"
+      ],
+      "description": "Optional. The world around the burg, from an Azgaar Fantasy Map Generator export (fantasy-city world). A field the export does not carry is left out. Every text is the user's own and untrusted: at most 120 characters, no control characters. See docs/AZGAAR_MAPPINGS.md.",
+      "properties": {
+        "generator": {
+          "const": "azgaar"
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "not": {
+            "pattern": "[\\u0000-\\u001f\\u007f]"
+          },
+          "description": "The Azgaar version that wrote the export."
+        },
+        "group": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "not": {
+            "pattern": "[\\u0000-\\u001f\\u007f]"
+          },
+          "description": "The burg group: capital, city, town, village, hamlet, fort, trading_post, caravanserai, monastery, or one the user made."
+        },
+        "state": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120,
+              "not": {
+                "pattern": "[\\u0000-\\u001f\\u007f]"
+              }
+            },
+            "fullName": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120,
+              "not": {
+                "pattern": "[\\u0000-\\u001f\\u007f]"
+              }
+            },
+            "form": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120,
+              "not": {
+                "pattern": "[\\u0000-\\u001f\\u007f]"
+              },
+              "description": "Monarchy, Republic, Union, Theocracy, Anarchy..."
+            },
+            "formName": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120,
+              "not": {
+                "pattern": "[\\u0000-\\u001f\\u007f]"
+              },
+              "description": "Kingdom, Empire, Oligarchy..."
+            }
+          }
+        },
+        "province": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120,
+              "not": {
+                "pattern": "[\\u0000-\\u001f\\u007f]"
+              }
+            },
+            "fullName": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120,
+              "not": {
+                "pattern": "[\\u0000-\\u001f\\u007f]"
+              }
+            }
+          }
+        },
+        "culture": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120,
+              "not": {
+                "pattern": "[\\u0000-\\u001f\\u007f]"
+              }
+            }
+          }
+        },
+        "religion": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120,
+              "not": {
+                "pattern": "[\\u0000-\\u001f\\u007f]"
+              }
+            },
+            "type": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120,
+              "not": {
+                "pattern": "[\\u0000-\\u001f\\u007f]"
+              }
+            },
+            "form": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120,
+              "not": {
+                "pattern": "[\\u0000-\\u001f\\u007f]"
+              }
+            },
+            "deity": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120,
+              "not": {
+                "pattern": "[\\u0000-\\u001f\\u007f]"
+              }
+            }
+          }
+        },
+        "biome": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "not": {
+            "pattern": "[\\u0000-\\u001f\\u007f]"
+          },
+          "description": "Azgaar's name of the biome of the burg's cell."
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Azgaar's height of the cell (20 is sea level)."
+        },
+        "port": {
+          "type": "boolean"
+        },
+        "coast": {
+          "type": "boolean",
+          "description": "Only when the export has the geometry of the cells."
+        },
+        "river": {
+          "type": "boolean",
+          "description": "Only when the export has the cells."
+        },
+        "island": {
+          "type": "boolean",
+          "description": "Only when the export has the features of the map."
+        },
+        "capitalOfState": {
+          "type": "boolean"
+        },
+        "neighbours": {
+          "type": "array",
+          "maxItems": 12,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "relation"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120,
+                "not": {
+                  "pattern": "[\\u0000-\\u001f\\u007f]"
+                }
+              },
+              "relation": {
+                "enum": [
+                  "Ally",
+                  "Friendly",
+                  "Neutral",
+                  "Suspicion",
+                  "Enemy",
+                  "Unknown",
+                  "Rival",
+                  "Vassal",
+                  "Suzerain"
+                ]
+              }
+            }
+          }
+        }
+      }
     }
   },
   "$defs": {

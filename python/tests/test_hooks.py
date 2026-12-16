@@ -20,6 +20,7 @@ from fantasy_lore.hooks import CATALOG, HOOK_COUNT, generate_hooks, lore_text
 from fantasy_lore.i18n import Language
 from fantasy_lore.models import District, Entry, Hook, Settlement
 from fantasy_lore.profile_rules import INN_LIKE, RIVER_LOCATIONS, WATER_LOCATIONS
+from fantasy_lore.world_info import RELATIONS, ProfileWorld, WorldNeighbour
 
 T = SettlementType
 PROFILE_DIR = Path(__file__).resolve().parents[2] / "data" / "city_profiles"
@@ -290,10 +291,19 @@ def _constructed_districts(s: Settlement) -> list[Settlement]:
     ]
 
 
+def _in_a_world(s: Settlement) -> Settlement:
+    """The settlement with a world that has a neighbour of every relation (the diplomacy hooks)."""
+    neighbours = tuple(WorldNeighbour("Zorbia", relation) for relation in RELATIONS)
+    world = ProfileWorld("azgaar", "1.162.0", False, False, neighbours=neighbours)
+    return dataclasses.replace(s, world=world)
+
+
 def _available_settlements(template: HookTemplate) -> list[Settlement]:
     found = []
     for stype in sorted(template.types, key=lambda t: t.value):
         for s in _sweep(stype, range(1, 400)):
+            if template.key.startswith("world_"):
+                s = _in_a_world(s)
             if template.matched_sources(s) is not None:
                 found.append(s)
                 break

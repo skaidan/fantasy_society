@@ -1,0 +1,59 @@
+{
+  "profileVersion": 1,
+  "name": "Hamon's Tor",
+  "seed": 1234567890020,
+  "population": 1105,
+  "features": {
+    "walls": false,
+    "river": false,
+    "water": true
+  },
+  "buildings": {},
+  "districts": [],
+  "mapless": true,
+  "world": {
+    "generator": "azgaar",
+    "version": "1.162.0",
+    "group": "village",
+    "state": {
+      "name": "Launland",
+      "fullName": "Kingdom of Launland",
+      "form": "Monarchy",
+      "formName": "Kingdom"
+    },
+    "province": {
+      "name": "Houndshire",
+      "fullName": "Houndshire County"
+    },
+    "culture": {
+      "name": "Kentian"
+    },
+    "religion": {
+      "name": "Redwald Deities",
+      "type": "Organized",
+      "form": "Polytheism",
+      "deity": "Offa, The Friendly"
+    },
+    "biome": "Temperate deciduous forest",
+    "height": 21,
+    "port": false,
+    "coast": true,
+    "river": false,
+    "island": true,
+    "capitalOfState": false,
+    "neighbours": [
+      {
+        "name": "Jimarhaesh",
+        "relation": "Suzerain"
+      },
+      {
+        "name": "Rhaesh Titi",
+        "relation": "Rival"
+      },
+      {
+        "name": "Oxshire",
+        "relation": "Suzerain"
+      }
+    ]
+  }
+}

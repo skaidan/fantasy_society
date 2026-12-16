@@ -102,8 +102,9 @@ def noble_chance(estates: int) -> float:
 
 
 def lacks(s: Settlement, building: str) -> bool:
-    """Whether there is a map and it has no building of this type."""
-    return s.map is not None and s.map.count(building) == 0
+    """Whether there is a map and it has no building of this type (a map-less burg has no map,
+    so it lacks nothing: its counts are not facts)."""
+    return s.map is not None and not s.map.mapless and s.map.count(building) == 0
 
 
 def noble_denied(s: Settlement) -> bool:
@@ -115,7 +116,7 @@ def denied(s: Settlement) -> frozenset[str]:
     if s.map is None:
         return frozenset()
     found = set()
-    if not s.map.count("market"):
+    if not s.map.mapless and not s.map.count("market"):
         found.add("market")
     if not s.map.features.get("walls", False):
         found |= {"gates", "walls"}
@@ -152,7 +153,7 @@ def constrained_entry(current: Entry, entries: list[Entry], fits: Callable[[str]
 
 
 def _fit_leadership(s: Settlement, m: MapInfo) -> None:
-    if m.count("noble_estate"):
+    if m.mapless or m.count("noble_estate"):
         return
     entries = _entries(LEADERSHIP_TABLES[s.settlement_type])
     s.leadership = constrained_entry(s.leadership, entries, lambda x: x not in NOBLE_GOVERNMENTS)
@@ -160,7 +161,7 @@ def _fit_leadership(s: Settlement, m: MapInfo) -> None:
 
 def _fit_law(s: Settlement, m: MapInfo) -> None:
     table = LAW_TABLES.get(s.settlement_type)
-    if table is None or not s.law_enforcement.label:
+    if m.mapless or table is None or not s.law_enforcement.label:
         return
     strongest = STRONGEST_LAW[s.settlement_type]
     if m.count("guardhouse"):
@@ -172,7 +173,7 @@ def _fit_law(s: Settlement, m: MapInfo) -> None:
 
 def _fit_rolled_districts(s: Settlement, m: MapInfo) -> None:
     """A rolled district called "Market Square" needs a market: it becomes another kind."""
-    if m.count("market"):
+    if m.mapless or m.count("market"):
         return
     names = tables.CITY_DISTRICT_TYPES
     for d in s.districts:
@@ -190,8 +191,9 @@ def _without(items: list[str], names: frozenset[str]) -> list[str]:
 
 def _fit_features(s: Settlement, m: MapInfo) -> None:
     walls = m.features.get("walls", False)
-    market = bool(m.count("market"))
-    noble = bool(m.count("noble_estate"))
+    known = not m.mapless  # the counts of a map-less burg are not facts
+    market = bool(m.count("market")) or not known
+    noble = bool(m.count("noble_estate")) or not known
     details = s.details
     if isinstance(details, (CityDetails, CapitalDetails)):
         if not walls:
@@ -204,7 +206,10 @@ def _fit_features(s: Settlement, m: MapInfo) -> None:
         buildings = details.government_buildings
         if not noble:
             buildings = _without(buildings, NOBLE_GOVERNMENT_BUILDINGS)
-        details.government_buildings = buildings[: m.count("administrative")]
+        if known:
+            details.government_buildings = buildings[: m.count("administrative")]
+        else:
+            details.government_buildings = buildings
     if isinstance(details, FortificationDetails):
         if not walls:
             details.military_features = _without(details.military_features, WALL_FEATURES)

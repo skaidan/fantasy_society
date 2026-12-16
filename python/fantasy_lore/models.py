@@ -4,6 +4,7 @@ from dataclasses import dataclass, field
 from enum import Enum
 
 from .i18n import LocalizedText
+from .world_info import ProfileWorld
 
 
 class SettlementType(Enum):
@@ -83,6 +84,9 @@ class MapInfo:
     buildings: dict[str, int] = field(default_factory=dict)
     # Only when the profile says where the map came from; left out of the JSON otherwise
     source: MapSource | None = None
+    # True when no map was read (a burg of an Azgaar world with no watabou map): the counts are
+    # then not facts. Only the flags of the sheet are (walls, river, water, a temple, a market).
+    mapless: bool = False
 
     def count(self, building: str) -> int:
         return self.buildings.get(building, 0)
@@ -351,6 +355,12 @@ class Settlement:
 
     # Key characters and their families (own random stream, drawn after the places)
     society: Society = field(default_factory=Society)
+
+    # The world around the burg (Azgaar), when the profile has it; the rolled fields were fitted
+    world: ProfileWorld | None = None
+    # The fields the world fixed (``location``, ``leadership``, ``specialty``): the coherence rules
+    # never move them. Not part of the exported data.
+    world_set: list[str] = field(default_factory=list)
 
     # Type-specific section (None for trading posts and villas)
     details: Details | None = None

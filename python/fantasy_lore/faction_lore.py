@@ -16,6 +16,7 @@ from .models import Faction, Person, Relation, Settlement
 from .report import Item, Items, Section
 from .society import agree
 from .society_lore import _a_en
+from .world_lore import faction_kind
 
 HEADING = {Language.EN: "FACTIONS", Language.ES: "FACCIONES"}
 TIES_HEADING = {Language.EN: "TIES", Language.ES: "LAZOS"}
@@ -214,7 +215,7 @@ def faction_paragraph(
     prof = _prof(leader, language)
     slots = {
         "name": faction.name.get(language),
-        "kind": KIND_PHRASE[language][faction.kind],
+        "kind": faction_kind(s, faction.kind, KIND_PHRASE[language][faction.kind], language),
         "leader": leader.name,
         "prof": prof,
         "aprof": _a_en(prof) if en else prof,
@@ -329,7 +330,7 @@ def factions_master(s: Settlement, language: Language) -> str:
         else:
             leader = people[f.leader].name
             others = [people[m].name for m in f.members]
-            kind = KIND_PHRASE[language][f.kind]
+            kind = faction_kind(s, f.kind, KIND_PHRASE[language][f.kind], language)
             with_ = ""
             if others:
                 with_ = (" with " if en else " con ") + (join_en(others) if en else join_es(others))

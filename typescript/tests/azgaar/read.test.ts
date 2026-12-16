@@ -70,6 +70,7 @@ describe('readWorld: the Full JSON', () => {
       seed: '1234567890001',
       biome: 'Temperate deciduous forest',
       coast: true,
+      island: false,
       height: 21,
       temperature: 4,
     });
@@ -93,6 +94,12 @@ describe('readWorld: the Full JSON', () => {
     expect(b.coa).toMatchObject({ t1: 'azure', shield: 'fantasy1' });
     expect(b.meaning).toMatchObject({ pattern: 'modifier-generic', tokens: ['red', 'meadow'] });
     expect(b.river).toBeUndefined();
+  });
+
+  it('says whether a burg is on an island, from the features of the map', () => {
+    expect(burg(full, 20).island).toBe(true);
+    expect(burg(map, 20).island).toBeUndefined();
+    expect(burg(minimal, 20).island).toBeUndefined();
   });
 
   it('gives the river of a burg on one', () => {
@@ -204,6 +211,7 @@ describe('readWorld: the .map save', () => {
             ...b,
             link: undefined,
             coast: undefined,
+            island: undefined,
             height: undefined,
             temperature: undefined,
           })),
@@ -469,6 +477,7 @@ const LIVE = process.env.FANTASY_CITY_AZGAAR_DIR;
             ...x,
             link: undefined,
             coast: undefined,
+            island: undefined,
             height: undefined,
             temperature: undefined,
           })),

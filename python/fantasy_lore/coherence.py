@@ -10,6 +10,9 @@ Stage: after the rolls and after the map rules (``apply_profile``), before the n
 places, the rumours, the society and the lore, so everything written afterwards tells the
 corrected story.
 
+The world (``world_rules``) wins too: a field it fixed (the location, the leadership of a state's
+city, the specialty it sets) is never moved, and the rule that would move it is skipped.
+
 The map wins. The rules run after the map rules and never change what the map fixed (the
 location, the districts, the worship places, the inns and taverns, the walls, markets and noble
 estates): a rule that meets such a field moves the other side of the contradiction. When a rule
@@ -147,8 +150,9 @@ def _leadership_fits(s: Settlement) -> Callable[[str], bool]:
 def _law_fits(s: Settlement) -> Callable[[str], bool]:
     strongest = STRONGEST_LAW.get(s.settlement_type, frozenset())
     ruled = s.leadership.label not in NO_RULER
-    guardhouse = s.map is not None and s.map.count("guardhouse") > 0
-    no_guardhouse = s.map is not None and not guardhouse
+    counted = s.map is not None and not s.map.mapless  # a map-less burg has no counts to trust
+    guardhouse = counted and s.map is not None and s.map.count("guardhouse") > 0
+    no_guardhouse = counted and not guardhouse
 
     def fits(label: str) -> bool:
         if not ruled and label in strongest:
@@ -312,9 +316,15 @@ RULES: tuple[Rule, ...] = (
 )
 
 
+def _held(s: Settlement, rule: Rule) -> bool:
+    """Whether the world fixed every field the rule would move: then the world wins."""
+    return bool(s.world_set) and all(f in s.world_set for f in rule.fields)
+
+
 def violations(s: Settlement) -> list[str]:
-    """The ids of the rules the settlement breaks (empty after ``apply_coherence``)."""
-    return [rule.id for rule in RULES if rule.broken(s)]
+    """The ids of the rules the settlement breaks (empty after ``apply_coherence``, except for
+    a rule about a field the world fixed: the world wins and the rule is not held against it)."""
+    return [rule.id for rule in RULES if rule.broken(s) and not _held(s, rule)]
 
 
 def apply_coherence(s: Settlement) -> list[str]:
@@ -322,7 +332,7 @@ def apply_coherence(s: Settlement) -> list[str]:
     that changed something, in order."""
     changed = []
     for rule in RULES:
-        if rule.broken(s):
+        if rule.broken(s) and not _held(s, rule):
             rule.fix(s)
             changed.append(rule.id)
     return changed

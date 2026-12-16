@@ -1,0 +1,55 @@
+{
+  "profileVersion": 1,
+  "name": "Vigdiszar",
+  "seed": 1234567890069,
+  "population": 4279,
+  "features": {
+    "walls": false,
+    "river": false,
+    "water": false
+  },
+  "buildings": {},
+  "districts": [],
+  "mapless": true,
+  "world": {
+    "generator": "azgaar",
+    "version": "1.162.0",
+    "group": "town",
+    "state": {
+      "name": "Vicia",
+      "fullName": "Vician Theocracy",
+      "form": "Theocracy",
+      "formName": "Theocracy"
+    },
+    "province": {
+      "name": "Vigdiszar",
+      "fullName": "Vigdiszar Parish"
+    },
+    "culture": {
+      "name": "Durinn"
+    },
+    "religion": {
+      "name": "Colonese Religion",
+      "type": "Organized",
+      "form": "Deism",
+      "deity": "Flavia, The Pure"
+    },
+    "biome": "Temperate deciduous forest",
+    "height": 25,
+    "port": false,
+    "coast": false,
+    "river": false,
+    "island": false,
+    "capitalOfState": false,
+    "neighbours": [
+      {
+        "name": "Blesia",
+        "relation": "Suspicion"
+      },
+      {
+        "name": "Runjord",
+        "relation": "Suspicion"
+      }
+    ]
+  }
+}

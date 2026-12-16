@@ -1,0 +1,960 @@
+{
+  "settlement_type": "city",
+  "name": "Millminster",
+  "seed": 1234567890003,
+  "location": {
+    "label": "River",
+    "description": ""
+  },
+  "age": {
+    "label": "Mature",
+    "description": ""
+  },
+  "specialty": {
+    "label": "Trade Hub",
+    "description": "Major commerce"
+  },
+  "visitor_flow": {
+    "label": "Very High",
+    "description": "Major destination"
+  },
+  "condition": {
+    "label": "",
+    "description": ""
+  },
+  "size": {
+    "label": "Large",
+    "description": ""
+  },
+  "demographics": {
+    "label": "Mixed",
+    "description": ""
+  },
+  "attitude": {
+    "label": "Neutral",
+    "description": ""
+  },
+  "population_density": {
+    "label": "High",
+    "description": "Urban density"
+  },
+  "leadership": {
+    "label": "Monarchy",
+    "description": ""
+  },
+  "law_enforcement": {
+    "label": "Overwhelming",
+    "description": ""
+  },
+  "crime_rate": {
+    "label": "Moderate",
+    "description": ""
+  },
+  "wealth": {
+    "label": "Prosperous",
+    "description": ""
+  },
+  "shops": [
+    "Herbalist",
+    "Carpenter",
+    "Alchemist",
+    "Inn",
+    "Butcher",
+    "Library",
+    "Tavern",
+    "Mason",
+    "Tinker",
+    "Bank",
+    "Tailor",
+    "Blacksmith",
+    "Weaver",
+    "Baker",
+    "Stables",
+    "Leatherworker",
+    "Potter",
+    "Armor Smith",
+    "Scribe",
+    "Jeweler"
+  ],
+  "services": [
+    "Mages Guild",
+    "Information Broker",
+    "Guard Hire",
+    "Guides",
+    "Blacksmith",
+    "Banking",
+    "Healers",
+    "Stables"
+  ],
+  "worship_places": [
+    "Great Temple",
+    "Shrines",
+    "Sacred Sites",
+    "Cathedral",
+    "Altars"
+  ],
+  "modifiers": {},
+  "districts": [
+    {
+      "name": "Common District",
+      "population": "Medium",
+      "character": "Poor",
+      "id": null,
+      "type": null,
+      "inhabitants": null
+    },
+    {
+      "name": "Harbor",
+      "population": "Medium",
+      "character": "Poor",
+      "id": null,
+      "type": null,
+      "inhabitants": null
+    },
+    {
+      "name": "Administrative Center",
+      "population": "Large",
+      "character": "Moderate",
+      "id": null,
+      "type": null,
+      "inhabitants": null
+    },
+    {
+      "name": "Slums",
+      "population": "Small",
+      "character": "Rich",
+      "id": null,
+      "type": null,
+      "inhabitants": null
+    },
+    {
+      "name": "Merchant District",
+      "population": "Small",
+      "character": "Poor",
+      "id": null,
+      "type": null,
+      "inhabitants": null
+    }
+  ],
+  "map": {
+    "features": {
+      "walls": true,
+      "river": true,
+      "water": false
+    },
+    "buildings": {
+      "market": 1
+    },
+    "mapless": true
+  },
+  "notable_places": [
+    {
+      "kind": "Blacksmith",
+      "group": "shop",
+      "name": {
+        "en": "The Stubborn Flame",
+        "es": "La Llama Terca"
+      },
+      "trait": {
+        "en": "A horseshoe nailed above the door is worn smooth, because every customer touches it on the way in.",
+        "es": "Una herradura clavada sobre la puerta está lisa de desgaste, porque todo el que entra la toca."
+      },
+      "story": {
+        "en": "Once, a fire in the next building was stopped when the smith opened the quench trough and let it run through the street.",
+        "es": "Una vez un fuego en el edificio vecino se detuvo cuando quien lleva la forja abrió el abrevadero y dejó correr el agua por la calle."
+      }
+    },
+    {
+      "kind": "Weaver",
+      "group": "shop",
+      "name": {
+        "en": "The Patient Spindle",
+        "es": "El Huso Paciente"
+      },
+      "trait": {
+        "en": "Tools hang on a board in the exact shape of their own outline, so that a missing one leaves a plain gap.",
+        "es": "Las herramientas cuelgan de un tablero con el contorno dibujado de cada una, de modo que si falta alguna queda un hueco evidente."
+      },
+      "story": {
+        "en": "A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.",
+        "es": "Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto."
+      }
+    },
+    {
+      "kind": "Mages Guild",
+      "group": "service",
+      "name": {
+        "en": "The Silver Comet",
+        "es": "El Cometa Plateado"
+      },
+      "trait": {
+        "en": "The door has three different handles, and only one of them opens it.",
+        "es": "La puerta tiene tres tiradores distintos, y solo uno de ellos la abre."
+      },
+      "story": {
+        "en": "The house was founded by a student who failed an examination elsewhere and set out to prove the examiners wrong; the examiners still send letters.",
+        "es": "La casa la fundó un estudiante que suspendió un examen en otro sitio y se propuso demostrar que los examinadores se equivocaban; los examinadores aún escriben cartas."
+      }
+    },
+    {
+      "kind": "Guides",
+      "group": "service",
+      "name": {
+        "en": "The Faithful Compass",
+        "es": "La Brújula Fiel"
+      },
+      "trait": {
+        "en": "The guide's boots, resoled so many times that nobody knows their original leather, sit on a shelf like a trophy.",
+        "es": "Las botas de quien guía a los viajeros, remontadas tantas veces que nadie conoce su cuero original, descansan en un estante como un trofeo."
+      },
+      "story": {
+        "en": "An argument between two guides over a shortcut ended in a challenge to a race, and the loser has paid for the winner's supper ever since.",
+        "es": "Una discusión entre dos guías por un atajo acabó en un reto de carrera, y el perdedor paga desde entonces la cena del ganador."
+      }
+    },
+    {
+      "kind": "Shrines",
+      "group": "worship",
+      "name": {
+        "en": "Shrine of the Three Candles",
+        "es": "Santuario de las Tres Velas"
+      },
+      "trait": {
+        "en": "Small figures of clay, no bigger than a thumb, are left in rows on a ledge, each one a little different.",
+        "es": "Figuritas de barro, no mayores que un pulgar, se dejan en hilera en una repisa, cada una un poco distinta."
+      },
+      "story": {
+        "en": "A man who moved it three times found the stone back in place each spring, and eventually built a fence around it. Its keepers follow Faith of the God of Time, which honours Swein, The Wise.",
+        "es": "Un hombre que la movió tres veces encontró la piedra de nuevo en su sitio cada primavera, y acabó levantando una cerca a su alrededor. Sus guardianes siguen Faith of the God of Time, que venera a Swein, The Wise."
+      }
+    }
+  ],
+  "society": {
+    "people": [
+      {
+        "id": "benna-benvane",
+        "name": "Benna Benvane",
+        "gender": "f",
+        "age": 64,
+        "family": "family-benvane",
+        "profession": {
+          "en": "queen",
+          "es": "reina"
+        },
+        "role": "ruler",
+        "trait": {
+          "en": "has a laugh that can be heard from very far away",
+          "es": "tiene una carcajada que se oye desde muy lejos"
+        },
+        "motivation": {
+          "en": "settle a question of honour quietly",
+          "es": "zanjar en silencio una cuestión de honor"
+        },
+        "secret": {
+          "en": "talks to a dead friend when alone",
+          "es": "habla a solas con un amigo muerto"
+        },
+        "district": 2,
+        "place": null
+      },
+      {
+        "id": "selmar-darbrek",
+        "name": "Selmar Darbrek",
+        "gender": "m",
+        "age": 44,
+        "family": "family-darbrek",
+        "profession": {
+          "en": "marshal of the guard",
+          "es": "mariscal de la guardia"
+        },
+        "role": "law",
+        "trait": {
+          "en": "has a scar across one palm and tells a different story about it each time",
+          "es": "tiene una cicatriz en la palma y cada vez cuenta una historia distinta"
+        },
+        "motivation": {
+          "en": "see a younger recruit do the job better",
+          "es": "ver a un recluta más joven hacer el trabajo mejor"
+        },
+        "secret": {
+          "en": "is terrified of deep water",
+          "es": "siente verdadero pánico al agua profunda"
+        },
+        "district": 3,
+        "place": null
+      },
+      {
+        "id": "mirana-ardane",
+        "name": "Mirana Ardane",
+        "gender": "f",
+        "age": 67,
+        "family": "family-ardane",
+        "profession": {
+          "en": "senior priestess",
+          "es": "sacerdotisa principal"
+        },
+        "role": "worship",
+        "trait": {
+          "en": "pats horses and tables alike with the same two fingers",
+          "es": "da palmaditas a caballos y mesas con los mismos dos dedos"
+        },
+        "motivation": {
+          "en": "be forgiven for something without having to say what it was",
+          "es": "obtener perdón por algo sin tener que decir qué fue"
+        },
+        "secret": {
+          "en": "keeps a forbidden book hidden in a bread box",
+          "es": "guarda un libro prohibido escondido en una panera"
+        },
+        "district": 4,
+        "place": null
+      },
+      {
+        "id": "dorina-delmore",
+        "name": "Dorina Delmore",
+        "gender": "f",
+        "age": 32,
+        "family": "family-delmore",
+        "profession": {
+          "en": "smith",
+          "es": "herrera"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "carries a little notebook and shows it to nobody",
+          "es": "lleva una libretita encima y no se la enseña a nadie"
+        },
+        "motivation": {
+          "en": "see the business grow beyond a single house",
+          "es": "ver crecer el negocio más allá de una sola casa"
+        },
+        "secret": {
+          "en": "has memorised a map of a place nobody has found",
+          "es": "se sabe de memoria el mapa de un lugar que nadie ha encontrado"
+        },
+        "district": 3,
+        "place": 0
+      },
+      {
+        "id": "hedric-aspendrake",
+        "name": "Hedric Aspendrake",
+        "gender": "m",
+        "age": 50,
+        "family": "family-aspendrake",
+        "profession": {
+          "en": "weaver",
+          "es": "tejedor"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "always gets the day of the month wrong, and nobody has dared to correct it",
+          "es": "se equivoca siempre con el día del mes, y nadie se ha atrevido a corregirlo"
+        },
+        "motivation": {
+          "en": "plant something that takes twenty years to bear fruit",
+          "es": "plantar algo que tarde veinte años en dar fruto"
+        },
+        "secret": {
+          "en": "is not from here and has changed his accent to hide it",
+          "es": "no es de aquí y ha cambiado de acento para disimularlo"
+        },
+        "district": 2,
+        "place": 1
+      },
+      {
+        "id": "camrin-holvane",
+        "name": "Camrin Holvane",
+        "gender": "m",
+        "age": 48,
+        "family": "family-holvane",
+        "profession": {
+          "en": "guildmaster of the mages",
+          "es": "maestro del gremio de magos"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "writes with the left hand and eats with the right, and is proud of it",
+          "es": "escribe con la izquierda y come con la derecha, y presume de ello"
+        },
+        "motivation": {
+          "en": "see an apprentice become a master",
+          "es": "ver cómo un aprendiz llega a maestro"
+        },
+        "secret": {
+          "en": "meets by night somebody nobody has ever seen by day",
+          "es": "se reúne de noche con alguien al que nadie ha visto de día"
+        },
+        "district": 0,
+        "place": 2
+      },
+      {
+        "id": "pelira-kerrmoor",
+        "name": "Pelira Kerrmoor",
+        "gender": "f",
+        "age": 56,
+        "family": "family-kerrmoor",
+        "profession": {
+          "en": "guide",
+          "es": "guía"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "gives a pinch of salt with every deal, for luck",
+          "es": "regala una pizca de sal con cada trato, para dar suerte"
+        },
+        "motivation": {
+          "en": "settle the one account that has stayed open for years",
+          "es": "cerrar la única cuenta que lleva años abierta"
+        },
+        "secret": {
+          "en": "once cheated a client and has been repaying it in secret",
+          "es": "estafó una vez a un cliente y se lo devuelve en secreto"
+        },
+        "district": 2,
+        "place": 3
+      },
+      {
+        "id": "irena-berravel",
+        "name": "Irena Berravel",
+        "gender": "f",
+        "age": 62,
+        "family": "family-berravel",
+        "profession": {
+          "en": "keeper of the shrine",
+          "es": "guardiana del santuario"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "squares every paper on the table before beginning to speak",
+          "es": "alinea los papeles de la mesa antes de empezar a hablar"
+        },
+        "motivation": {
+          "en": "see two old friends reconciled",
+          "es": "ver reconciliarse a dos viejos amigos"
+        },
+        "secret": {
+          "en": "keeps a private vow that contradicts a public one",
+          "es": "guarda un voto privado que contradice uno público"
+        },
+        "district": 1,
+        "place": 4
+      }
+    ],
+    "families": [
+      {
+        "id": "family-benvane",
+        "surname": "Benvane",
+        "standing": "noble",
+        "head": "benna-benvane",
+        "members": [
+          {
+            "name": "Benna Benvane",
+            "gender": "f",
+            "age": 64,
+            "kinship": "head",
+            "person": "benna-benvane"
+          },
+          {
+            "name": "Edrina Benvane",
+            "gender": "f",
+            "age": 87,
+            "kinship": "parent",
+            "person": null
+          }
+        ],
+        "district": 2,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-darbrek",
+        "surname": "Darbrek",
+        "standing": "common",
+        "head": "selmar-darbrek",
+        "members": [
+          {
+            "name": "Selmar Darbrek",
+            "gender": "m",
+            "age": 44,
+            "kinship": "head",
+            "person": "selmar-darbrek"
+          },
+          {
+            "name": "Varek Darbrek",
+            "gender": "m",
+            "age": 26,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": 3,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-ardane",
+        "surname": "Ardane",
+        "standing": "craft",
+        "head": "mirana-ardane",
+        "members": [
+          {
+            "name": "Mirana Ardane",
+            "gender": "f",
+            "age": 67,
+            "kinship": "head",
+            "person": "mirana-ardane"
+          },
+          {
+            "name": "Aldis Ardane",
+            "gender": "f",
+            "age": 31,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": 4,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-delmore",
+        "surname": "Delmore",
+        "standing": "craft",
+        "head": "dorina-delmore",
+        "members": [
+          {
+            "name": "Dorina Delmore",
+            "gender": "f",
+            "age": 32,
+            "kinship": "head",
+            "person": "dorina-delmore"
+          },
+          {
+            "name": "Lisenne Delmore",
+            "gender": "f",
+            "age": 54,
+            "kinship": "parent",
+            "person": null
+          }
+        ],
+        "district": 3,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-aspendrake",
+        "surname": "Aspendrake",
+        "standing": "craft",
+        "head": "hedric-aspendrake",
+        "members": [
+          {
+            "name": "Hedric Aspendrake",
+            "gender": "m",
+            "age": 50,
+            "kinship": "head",
+            "person": "hedric-aspendrake"
+          },
+          {
+            "name": "Vanrel Aspendrake",
+            "gender": "f",
+            "age": 46,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Rurik Aspendrake",
+            "gender": "m",
+            "age": 21,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": 2,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-holvane",
+        "surname": "Holvane",
+        "standing": "craft",
+        "head": "camrin-holvane",
+        "members": [
+          {
+            "name": "Camrin Holvane",
+            "gender": "m",
+            "age": 48,
+            "kinship": "head",
+            "person": "camrin-holvane"
+          },
+          {
+            "name": "Bartol Holvane",
+            "gender": "m",
+            "age": 77,
+            "kinship": "parent",
+            "person": null
+          }
+        ],
+        "district": 0,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-kerrmoor",
+        "surname": "Kerrmoor",
+        "standing": "merchant",
+        "head": "pelira-kerrmoor",
+        "members": [
+          {
+            "name": "Pelira Kerrmoor",
+            "gender": "f",
+            "age": 56,
+            "kinship": "head",
+            "person": "pelira-kerrmoor"
+          },
+          {
+            "name": "Lorvin Kerrmoor",
+            "gender": "m",
+            "age": 37,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": 2,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-berravel",
+        "surname": "Berravel",
+        "standing": "common",
+        "head": "irena-berravel",
+        "members": [
+          {
+            "name": "Irena Berravel",
+            "gender": "f",
+            "age": 62,
+            "kinship": "head",
+            "person": "irena-berravel"
+          },
+          {
+            "name": "Eldric Berravel",
+            "gender": "m",
+            "age": 65,
+            "kinship": "spouse",
+            "person": null
+          }
+        ],
+        "district": 1,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      }
+    ],
+    "factions": [
+      {
+        "id": "faction-red-compass",
+        "kind": "scholars",
+        "name": {
+          "en": "The Red Compass",
+          "es": "El Compás Rojo"
+        },
+        "leader": "camrin-holvane",
+        "members": [],
+        "goal": {
+          "en": "be allowed to advise on the rules that the settlement makes",
+          "es": "que se le permita aconsejar sobre las normas que dicta el lugar"
+        },
+        "method": {
+          "en": "meeting at night to read what is not meant for all",
+          "es": "reuniéndose de noche para leer lo que no es para todos"
+        },
+        "influence": 4,
+        "public": true
+      },
+      {
+        "id": "faction-faithful-coin",
+        "kind": "merchants",
+        "name": {
+          "en": "The Faithful Coin",
+          "es": "La Moneda Fiel"
+        },
+        "leader": "hedric-aspendrake",
+        "members": [
+          "pelira-kerrmoor"
+        ],
+        "goal": {
+          "en": "take over the best sites along the main road",
+          "es": "hacerse con los mejores solares junto al camino principal"
+        },
+        "method": {
+          "en": "paying the guards of the market to look elsewhere",
+          "es": "pagando a los vigilantes del mercado para que miren a otro lado"
+        },
+        "influence": 4,
+        "public": true
+      },
+      {
+        "id": "faction-red-plane",
+        "kind": "guild",
+        "name": {
+          "en": "The Red Plane",
+          "es": "El Cepillo Rojo"
+        },
+        "leader": "dorina-delmore",
+        "members": [],
+        "goal": {
+          "en": "pass a rule that only members may take on apprentices",
+          "es": "lograr una norma que reserve a los socios el tomar aprendices"
+        },
+        "method": {
+          "en": "shaming rule-breakers in front of the whole market",
+          "es": "señalando ante todo el mercado a quien rompe las normas"
+        },
+        "influence": 3,
+        "public": true
+      }
+    ],
+    "relations": [
+      {
+        "source": "faction-red-plane",
+        "source_type": "faction",
+        "target": "faction-red-compass",
+        "target_type": "faction",
+        "kind": "debt",
+        "reason": {
+          "en": "The Red Plane pays The Red Compass a share every year and calls it a gift.",
+          "es": "El Cepillo Rojo paga cada año una parte a El Compás Rojo y lo llama regalo."
+        },
+        "known": false
+      },
+      {
+        "source": "faction-faithful-coin",
+        "source_type": "faction",
+        "target": "faction-red-compass",
+        "target_type": "faction",
+        "kind": "alliance",
+        "reason": {
+          "en": "The Faithful Coin and The Red Compass need each other to get anything past those who say no.",
+          "es": "La Moneda Fiel y El Compás Rojo se necesitan para sacar adelante algo frente a quienes dicen que no."
+        },
+        "known": true
+      },
+      {
+        "source": "hedric-aspendrake",
+        "source_type": "person",
+        "target": "dorina-delmore",
+        "target_type": "person",
+        "kind": "loyalty",
+        "reason": {
+          "en": "Hedric Aspendrake carries out Dorina Delmore's orders before they are fully given.",
+          "es": "Hedric Aspendrake cumple las órdenes de Dorina Delmore antes de que acaben de darse."
+        },
+        "known": true
+      },
+      {
+        "source": "irena-berravel",
+        "source_type": "person",
+        "target": "selmar-darbrek",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "Irena Berravel and Selmar Darbrek want the same things for the settlement and have learned to ask for them together.",
+          "es": "Irena Berravel y Selmar Darbrek quieren lo mismo para el lugar y han aprendido a pedirlo a la vez."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-red-compass",
+        "source_type": "faction",
+        "target": "pelira-kerrmoor",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "Pelira Kerrmoor and The Red Compass share a rival, and that is enough.",
+          "es": "Pelira Kerrmoor y El Compás Rojo tienen un rival en común, y con eso basta."
+        },
+        "known": false
+      },
+      {
+        "source": "camrin-holvane",
+        "source_type": "person",
+        "target": "faction-red-plane",
+        "target_type": "faction",
+        "kind": "debt",
+        "reason": {
+          "en": "The Red Plane helped Camrin Holvane to set up in business and expects not to be forgotten.",
+          "es": "El Cepillo Rojo ayudó a Camrin Holvane a montar su negocio y espera que no se lo olvide."
+        },
+        "known": false
+      },
+      {
+        "source": "benna-benvane",
+        "source_type": "person",
+        "target": "mirana-ardane",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "Benna Benvane and Mirana Ardane have closed deals on a handshake for years.",
+          "es": "Benna Benvane y Mirana Ardane llevan años cerrando tratos con un apretón de manos."
+        },
+        "known": true
+      },
+      {
+        "source": "camrin-holvane",
+        "source_type": "person",
+        "target": "benna-benvane",
+        "target_type": "person",
+        "kind": "debt",
+        "reason": {
+          "en": "Camrin Holvane owes Benna Benvane a large sum from a venture that went wrong, and both pretend it is small.",
+          "es": "Camrin Holvane debe a Benna Benvane una suma considerable de un negocio que salió mal, y hacen como si fuera poca cosa."
+        },
+        "known": true
+      }
+    ]
+  },
+  "world": {
+    "generator": "azgaar",
+    "version": "1.162.0",
+    "port": false,
+    "capital_of_state": true,
+    "group": "city",
+    "state": {
+      "name": "Launland",
+      "full_name": "Kingdom of Launland",
+      "form": "Monarchy",
+      "form_name": "Kingdom"
+    },
+    "province": {
+      "name": "Millminster",
+      "full_name": "Millminster County"
+    },
+    "culture": "Kentian",
+    "religion": {
+      "name": "Faith of the God of Time",
+      "type": "Organized",
+      "form": "Syncretism",
+      "deity": "Swein, The Wise"
+    },
+    "biome": "Temperate deciduous forest",
+    "height": 21,
+    "coast": false,
+    "river": true,
+    "island": true,
+    "neighbours": [
+      {
+        "name": "Jimarhaesh",
+        "relation": "Suzerain"
+      },
+      {
+        "name": "Rhaesh Titi",
+        "relation": "Rival"
+      },
+      {
+        "name": "Oxshire",
+        "relation": "Suzerain"
+      }
+    ]
+  },
+  "details": {
+    "landmarks": [
+      "Gates",
+      "Academy",
+      "Grand Temple",
+      "Theater",
+      "Bridges",
+      "Library"
+    ]
+  },
+  "lore": {
+    "en": "City: Millminster\n\nLOCATION: River\nAGE: Mature\nGOVERNMENT: Monarchy\nSIZE: Large Urban Center\nSPECIALTY: Trade Hub - Major commerce\n\nMillminster is the capital of the Kingdom of Launland. It lies in Millminster County, and the country around it is temperate deciduous forest. Its people are of the Kentian culture, and the faith here is Faith of the God of Time, which honours Swein, The Wise. Launland is a rival of Rhaesh Titi and suzerain over Jimarhaesh and Oxshire.\n\nA wall rings Millminster. No map of its streets and buildings exists, so they are left to the storyteller.\n\nThis large city is divided into 5 distinct districts:\n\nThe Common District, with a middling population, gives shelter to people with very little money.\n\nThe Harbor is a seafaring district with little money; it has a middling population.\n\nThe Administrative Center, with a large population, lives by administration and official business, on a steady salary.\n\nThe Slums offer comfortable living to those who can afford it; their population is small.\n\nThe Merchant District, with a small population, depends on trade, but there is little profit in it.\n\nCOMMUNITY:\n- Visitor Flow: Very High - Major destination\n- Demographics: Mixed\n- Population Density: High - Urban density\n- Law Enforcement: Overwhelming\n- Crime Rate: Moderate\n- Wealth: Prosperous\n- Attitude: Neutral\n\nMAJOR LANDMARKS:\nGates, Academy, Grand Temple, Theater, Bridges, Library\n\nESTABLISHMENTS:\nShops: Herbalist, Carpenter, Alchemist, Inn, Butcher, Library, Tavern, Mason, Tinker, Bank, Tailor, Blacksmith, Weaver, Baker, Stables, Leatherworker, Potter, Armor Smith, Scribe, Jeweler\nServices: Mages Guild, Information Broker, Guard Hire, Guides, Blacksmith, Banking, Healers, Stables\nWorship: Great Temple, Shrines, Sacred Sites, Cathedral, Altars\n\nNOTABLE PLACES:\nVisitors will hear of The Stubborn Flame, a smithy. A horseshoe nailed above the door is worn smooth, because every customer touches it on the way in. Once, a fire in the next building was stopped when the smith opened the quench trough and let it run through the street.\n\nA weaver's workshop goes by the name of The Patient Spindle. Tools hang on a board in the exact shape of their own outline, so that a missing one leaves a plain gap. A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.\n\nThen there is The Silver Comet, a mages' guildhall. The door has three different handles, and only one of them opens it. The house was founded by a student who failed an examination elsewhere and set out to prove the examiners wrong; the examiners still send letters.\n\nThe Faithful Compass, a guides' lodge, deserves a mention. The guide's boots, resoled so many times that nobody knows their original leather, sit on a shelf like a trophy. An argument between two guides over a shortcut ended in a challenge to a race, and the loser has paid for the winner's supper ever since.\n\nThe Shrine of the Three Candles is a place of worship. Small figures of clay, no bigger than a thumb, are left in rows on a ledge, each one a little different. A man who moved it three times found the stone back in place each spring, and eventually built a fence around it. Its keepers follow Faith of the God of Time, which honours Swein, The Wise.\n\nPEOPLE:\nBenna Benvane, 64, is the queen of Millminster. Those who meet her notice that she has a laugh that can be heard from very far away. She hopes to settle a question of honour quietly. She comes from the Benvane family, of noble stock, and shares a home in the Administrative Center with her mother.\n\nSelmar Darbrek, a man in his mid-forties, is the marshal of the guard, in charge of keeping order in Millminster. His people, the Darbrek family, are common folk. At home he has a 26-year-old son. He has a scar across one palm and tells a different story about it each time. He would give a great deal to see a younger recruit do the job better.\n\nMirana Ardane leads the worship of Millminster as a senior priestess, and is 67 years old. The first thing you notice is that she pats horses and tables alike with the same two fingers. She was born into the Ardane family, craftsfolk, and lives in the Merchant District with a 31-year-old daughter. She is determined to be forgiven for something without having to say what it was.\n\nAt 32, Dorina Delmore is the smith of The Stubborn Flame. She comes from the Delmore family, craftsfolk, and shares a home with her mother. She is someone who carries a little notebook and shows it to nobody. She wants to see the business grow beyond a single house.\n\nHedric Aspendrake runs The Patient Spindle as a weaver. He is a man in his early fifties. Those who meet him notice that he always gets the day of the month wrong, and nobody has dared to correct it. His people, the Aspendrake family, are craftsfolk. At home in the Administrative Center he has his wife and a 21-year-old son. What he wants most is to plant something that takes twenty years to bear fruit.\n\nCamrin Holvane, 48, is in charge of The Silver Comet as a guildmaster of the mages. He writes with the left hand and eats with the right, and is proud of it. He hopes to see an apprentice become a master. He was born into the Holvane family, craftsfolk, and lives with his father.\n\nPelira Kerrmoor, a woman in her mid-fifties, is the guide of The Faithful Compass. The first thing you notice is that she gives a pinch of salt with every deal, for luck. She comes from the Kerrmoor family, merchants, and shares a home in the Administrative Center with a 37-year-old son. She would give a great deal to settle the one account that has stayed open for years.\n\nIrena Berravel tends the Shrine of the Three Candles, and is 62 years old. She is someone who squares every paper on the table before beginning to speak. She is determined to see two old friends reconciled. Her people, the Berravel family, are common folk. At home she has her husband.\n\nFACTIONS:\nThe Red Compass is a circle of scholars, led by Camrin Holvane, a guildmaster of the mages. Little is decided here without hearing it. Its declared aim is to be allowed to advise on the rules that the settlement makes. The Faithful Coin and The Red Compass need each other to get anything past those who say no.\n\nHedric Aspendrake, a weaver, leads The Faithful Coin, a company of merchants. For now it is working to take over the best sites along the main road. It counts Pelira Kerrmoor among its members. It is one of the strongest voices in the settlement.\n\nThe Red Plane, a guild of craftsfolk, is headed by Dorina Delmore, a smith. It wants to pass a rule that only members may take on apprentices. Anyone who wants to be heard here takes its opinion into account.\n\nSome ties between neighbours are common knowledge. Hedric Aspendrake carries out Dorina Delmore's orders before they are fully given. Irena Berravel and Selmar Darbrek want the same things for the settlement and have learned to ask for them together. Benna Benvane and Mirana Ardane have closed deals on a handshake for years. Camrin Holvane owes Benna Benvane a large sum from a venture that went wrong, and both pretend it is small.\n\nRUMOURS:\n1. The rings left in the dish at The Silver Comet have begun to vanish one by one, and everyone who left one dreams of the same door.\n2. People say the third arch of the oldest bridge sings when a liar crosses it.\n3. Someone has ordered the same piece of work three times at The Stubborn Flame under three different names, and has refused every delivery.\n4. The weights in the market were changed overnight, and the inspector saw nothing.\n5. Apprentices of The Red Plane have been seen carrying tools from shop to shop after dark.",
+    "es": "Ciudad: Millminster\n\nUBICACIÓN: Río\nANTIGÜEDAD: Madura\nGOBIERNO: Monarquía\nTAMAÑO: Gran centro urbano\nESPECIALIDAD: Nudo comercial - Gran actividad comercial\n\nMillminster es la capital del estado de Kingdom of Launland. Se halla en Millminster County, y el paisaje de alrededor es de bosque caducifolio templado. Su gente pertenece a la cultura Kentian, y la fe de aquí es Faith of the God of Time, que venera a Swein, The Wise. Launland es rival de Rhaesh Titi y ejerce el señorío sobre Jimarhaesh y Oxshire.\n\nUna muralla rodea Millminster. No existe un mapa de sus calles y edificios, así que quedan en manos del narrador.\n\nEsta gran ciudad se divide en 5 distritos diferenciados:\n\nEl Barrio popular, de población mediana, da techo a gente con muy poco dinero.\n\nEl Puerto es un distrito marinero con poco dinero; tiene una población mediana.\n\nEl Centro administrativo, de población numerosa, vive de la administración y los asuntos oficiales, con sueldo fijo.\n\nLos Barrios bajos ofrecen una vida cómoda a quien puede pagarla; su población es pequeña.\n\nEl Distrito mercantil, de población pequeña, depende del comercio, que le deja poco beneficio.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Muy alta - Destino de primer orden\n- Demografía: Mixta\n- Densidad de población: Alta - Densidad urbana\n- Fuerzas del orden: Abrumadoras\n- Delincuencia: Moderada\n- Riqueza: Próspera\n- Actitud: Neutral\n\nLUGARES EMBLEMÁTICOS:\npuertas, academia, gran templo, teatro, puentes, biblioteca\n\nESTABLECIMIENTOS:\nTiendas: herborista, carpintero, alquimista, posada, carnicero, librería, taberna, cantero, calderero, banco, sastre, herrero, tejedor, panadero, establos, artesano del cuero, alfarero, fabricante de armaduras, escriba, joyero\nServicios: gremio de magos, corredor de información, alquiler de guardias, guías, herrero, servicios bancarios, curanderos, establos\nLugares de culto: gran templo, santuarios, lugares sagrados, catedral, altares\n\nLUGARES DESTACADOS:\nCualquier visitante oirá hablar de La Llama Terca, una herrería. Una herradura clavada sobre la puerta está lisa de desgaste, porque todo el que entra la toca. Una vez un fuego en el edificio vecino se detuvo cuando quien lleva la forja abrió el abrevadero y dejó correr el agua por la calle.\n\nUn taller de tejedor lleva el nombre de El Huso Paciente. Las herramientas cuelgan de un tablero con el contorno dibujado de cada una, de modo que si falta alguna queda un hueco evidente. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.\n\nOtro nombre conocido es El Cometa Plateado, un gremio de magos. La puerta tiene tres tiradores distintos, y solo uno de ellos la abre. La casa la fundó un estudiante que suspendió un examen en otro sitio y se propuso demostrar que los examinadores se equivocaban; los examinadores aún escriben cartas.\n\nLa Brújula Fiel, una casa de guías, merece una mención. Las botas de quien guía a los viajeros, remontadas tantas veces que nadie conoce su cuero original, descansan en un estante como un trofeo. Una discusión entre dos guías por un atajo acabó en un reto de carrera, y el perdedor paga desde entonces la cena del ganador.\n\nEl Santuario de las Tres Velas es un lugar de culto. Figuritas de barro, no mayores que un pulgar, se dejan en hilera en una repisa, cada una un poco distinta. Un hombre que la movió tres veces encontró la piedra de nuevo en su sitio cada primavera, y acabó levantando una cerca a su alrededor. Sus guardianes siguen Faith of the God of Time, que venera a Swein, The Wise.\n\nGENTE:\nBenna Benvane, de 64 años, es la reina de Millminster. Quien la conoce nota que tiene una carcajada que se oye desde muy lejos. Aspira a zanjar en silencio una cuestión de honor. Es de la familia Benvane, de sangre noble, y comparte casa en el Centro administrativo con su madre.\n\nSelmar Darbrek, un hombre de unos cuarenta y cinco, es el mariscal de la guardia, a cargo del orden en Millminster. Los Darbrek, su familia, son gente corriente. En su casa tiene a un hijo de 26 años. Tiene una cicatriz en la palma y cada vez cuenta una historia distinta. Daría lo que fuera por ver a un recluta más joven hacer el trabajo mejor.\n\nMirana Ardane tiene 67 años y dirige el culto de Millminster como sacerdotisa principal. Lo primero que se nota es que da palmaditas a caballos y mesas con los mismos dos dedos. Nació en la familia Ardane, gente de oficio, y vive en el Distrito mercantil con una hija de 31 años. Se ha propuesto obtener perdón por algo sin tener que decir qué fue.\n\nA los 32 años, Dorina Delmore es la herrera de La Llama Terca. Es de la familia Delmore, gente de oficio, y comparte casa con su madre. Es alguien que lleva una libretita encima y no se la enseña a nadie. Quiere ver crecer el negocio más allá de una sola casa.\n\nHedric Aspendrake lleva El Huso Paciente como tejedor. Es un hombre de cincuenta y pocos. Quien lo conoce nota que se equivoca siempre con el día del mes, y nadie se ha atrevido a corregirlo. Los Aspendrake, su familia, son gente de oficio. En su casa en el Centro administrativo tiene a su esposa y un hijo de 21 años. Lo que más desea es plantar algo que tarde veinte años en dar fruto.\n\nCamrin Holvane, de 48 años, está al frente de El Cometa Plateado como maestro del gremio de magos. Escribe con la izquierda y come con la derecha, y presume de ello. Aspira a ver cómo un aprendiz llega a maestro. Nació en la familia Holvane, gente de oficio, y vive con su padre.\n\nPelira Kerrmoor, una mujer de unos cincuenta y cinco, es la guía de La Brújula Fiel. Lo primero que se nota es que regala una pizca de sal con cada trato, para dar suerte. Es de la familia Kerrmoor, mercaderes, y comparte casa en el Centro administrativo con un hijo de 37 años. Daría lo que fuera por cerrar la única cuenta que lleva años abierta.\n\nIrena Berravel tiene 62 años y cuida el Santuario de las Tres Velas. Es alguien que alinea los papeles de la mesa antes de empezar a hablar. Se ha propuesto ver reconciliarse a dos viejos amigos. Los Berravel, su familia, son gente corriente. En su casa tiene a su esposo.\n\nFACCIONES:\nEl Compás Rojo es un círculo de estudiosos que dirige Camrin Holvane, maestro del gremio de magos. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es que se le permita aconsejar sobre las normas que dicta el lugar. La Moneda Fiel y El Compás Rojo se necesitan para sacar adelante algo frente a quienes dicen que no.\n\nHedric Aspendrake, tejedor, dirige La Moneda Fiel, una compañía de mercaderes. Por ahora trabaja para hacerse con los mejores solares junto al camino principal. Cuenta con Pelira Kerrmoor entre sus miembros. Es una de las voces más fuertes del lugar.\n\nAl frente de El Cepillo Rojo, un gremio de gente de oficio, está Dorina Delmore, herrera. Quiere lograr una norma que reserve a los socios el tomar aprendices. Quien quiere hacerse oír aquí suele tener en cuenta su opinión.\n\nHay lazos entre vecinos que todo el mundo conoce. Hedric Aspendrake cumple las órdenes de Dorina Delmore antes de que acaben de darse. Irena Berravel y Selmar Darbrek quieren lo mismo para el lugar y han aprendido a pedirlo a la vez. Benna Benvane y Mirana Ardane llevan años cerrando tratos con un apretón de manos. Camrin Holvane debe a Benna Benvane una suma considerable de un negocio que salió mal, y hacen como si fuera poca cosa.\n\nRUMORES:\n1. Los anillos que se dejan en el cuenco de El Cometa Plateado han empezado a desaparecer uno a uno, y todos los que dejaron uno sueñan con la misma puerta.\n2. La gente dice que el tercer arco del puente más viejo canta cuando lo cruza un mentiroso.\n3. Alguien ha encargado tres veces la misma pieza en La Llama Terca con tres nombres distintos, y ha rechazado todas las entregas.\n4. Las pesas del mercado cambiaron de la noche a la mañana, y el inspector no vio nada.\n5. Se ha visto a aprendices de El Cepillo Rojo llevando herramientas de taller en taller al caer la noche."
+  },
+  "hooks": [
+    {
+      "key": "np_mage_rings",
+      "rumour": {
+        "en": "The rings left in the dish at The Silver Comet have begun to vanish one by one, and everyone who left one dreams of the same door.",
+        "es": "Los anillos que se dejan en el cuenco de El Cometa Plateado han empezado a desaparecer uno a uno, y todos los que dejaron uno sueñan con la misma puerta."
+      },
+      "truth": {
+        "en": "Seven rings are the keys of a sealed tomb far away, bound to each other so that whoever holds one dreams of the door. A collector with an accomplice among the customers is gathering all seven, and has six. Find the seventh before the collector does, or learn what sleeps behind the door.",
+        "es": "Siete anillos son las llaves de una tumba sellada lejos de aquí, ligados entre sí de modo que quien lleva uno sueña con la puerta. Un coleccionista, con un cómplice entre los clientes, reúne los siete, y tiene seis. Cabe hallar el séptimo antes que el coleccionista, o averiguar qué duerme tras la puerta."
+      },
+      "sources": [
+        "notable_places"
+      ]
+    },
+    {
+      "key": "land_bridges",
+      "rumour": {
+        "en": "People say the third arch of the oldest bridge sings when a liar crosses it.",
+        "es": "La gente dice que el tercer arco del puente más viejo canta cuando lo cruza un mentiroso."
+      },
+      "truth": {
+        "en": "The song is wind through a crack that widens every season. The engineer who measured it has been ignored for a year. The bridge will fail soon, with a crowd on it, unless someone acts; the repairs need stone that a guild withholds for a price.",
+        "es": "El canto es el viento en una grieta que se ensancha cada temporada. Al ingeniero que la midió lo ignoran desde hace un año. El puente cederá pronto, con gente encima, si nadie hace nada; la reparación necesita piedra que un gremio retiene para cobrarla cara."
+      },
+      "sources": [
+        "landmarks"
+      ]
+    },
+    {
+      "key": "np_smith_orders",
+      "rumour": {
+        "en": "Someone has ordered the same piece of work three times at The Stubborn Flame under three different names, and has refused every delivery.",
+        "es": "Alguien ha encargado tres veces la misma pieza en La Llama Terca con tres nombres distintos, y ha rechazado todas las entregas."
+      },
+      "truth": {
+        "en": "The buyer is an agent of a lord who wants a copy of a famous piece of arms and tests every smith of the region to find one who can match it. The rejected pieces pile up in a cellar, and the agent has begun to wonder who else should be kept quiet. Warn the smiths, or sell the lord what each one knows.",
+        "es": "El comprador es un agente de un señor que quiere una copia de una pieza de armería famosa y prueba a cada herrero de la región para dar con uno que la iguale. Las piezas rechazadas se amontonan en un sótano, y el agente ha empezado a plantearse a quién más conviene hacer callar. Cabe avisar a los herreros, o vender al señor lo que sabe cada uno."
+      },
+      "sources": [
+        "notable_places"
+      ]
+    },
+    {
+      "key": "society_403daf3f",
+      "rumour": {
+        "en": "The weights in the market were changed overnight, and the inspector saw nothing.",
+        "es": "Las pesas del mercado cambiaron de la noche a la mañana, y el inspector no vio nada."
+      },
+      "truth": {
+        "en": "The Faithful Coin, led by Hedric Aspendrake, wants to take over the best sites along the main road, and it goes about it by paying the guards of the market to look elsewhere. The inspector is paid by The Faithful Coin, whose profit depends on it. If the fraud is proved, The Faithful Coin will sacrifice the inspector; if it is not, the next change will be bigger.",
+        "es": "La Moneda Fiel, que dirige Hedric Aspendrake, quiere hacerse con los mejores solares junto al camino principal. Actúa pagando a los vigilantes del mercado para que miren a otro lado. El inspector cobra de La Moneda Fiel, cuyos beneficios dependen de ello. Si se prueba el fraude, La Moneda Fiel sacrificará al inspector; si no, el próximo cambio será mayor."
+      },
+      "sources": [
+        "society"
+      ]
+    },
+    {
+      "key": "society_098b7162",
+      "rumour": {
+        "en": "Apprentices of The Red Plane have been seen carrying tools from shop to shop after dark.",
+        "es": "Se ha visto a aprendices de El Cepillo Rojo llevando herramientas de taller en taller al caer la noche."
+      },
+      "truth": {
+        "en": "The Red Plane, led by Dorina Delmore, wants to pass a rule that only members may take on apprentices, and it goes about it by shaming rule-breakers in front of the whole market. Whatever The Red Plane wants decides who may open a workshop here. If nobody steps in, the small shops will be bought or closed within the season.",
+        "es": "El Cepillo Rojo, que dirige Dorina Delmore, quiere lograr una norma que reserve a los socios el tomar aprendices. Actúa señalando ante todo el mercado a quien rompe las normas. Lo que quiera El Cepillo Rojo decide quién puede abrir taller aquí. Si nadie interviene, los talleres pequeños se comprarán o cerrarán esta misma temporada."
+      },
+      "sources": [
+        "society"
+      ]
+    }
+  ]
+}

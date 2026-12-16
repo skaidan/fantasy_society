@@ -1,0 +1,310 @@
+==========================================================================================
+                                 SETTLEMENT: Millminster
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CITY
+  Seed:                1234567890003
+  Location:            River
+  Size:                Large
+  Age:                 Mature
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Trade Hub - Major commerce
+  Visitor Flow:        Very High - Major destination
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Mixed
+  Population:          High - Urban density
+  Leadership:          Monarchy
+  Law Enforcement:     Overwhelming
+  Attitude:            Neutral
+  Crime Rate:          Moderate
+  Wealth:              Prosperous
+
+DISTRICTS
+------------------------------------------------------------------------------------------
+    - Common District: Medium, Poor
+    - Harbor: Medium, Poor
+    - Administrative Center: Large, Moderate
+    - Slums: Small, Rich
+    - Merchant District: Small, Poor
+
+MAP
+------------------------------------------------------------------------------------------
+    Walls: yes
+    River: yes
+    Open water: no
+    City map: none: the buildings are not known
+    Markets: 1
+
+WORLD
+------------------------------------------------------------------------------------------
+    Burg group: city
+    State: Kingdom of Launland
+    Form of government: monarchy (Kingdom)
+    Province: Millminster County
+    Culture: Kentian
+    Religion: Faith of the God of Time (Organized, Syncretism)
+    Deity: Swein, The Wise
+    Biome: temperate deciduous forest
+    Neighbours: Jimarhaesh (suzerain of); Rhaesh Titi (rival); Oxshire (suzerain of)
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (20):
+    - Herbalist
+    - Carpenter
+    - Alchemist
+    - Inn
+    - Butcher
+    - Library
+    - Tavern
+    - Mason
+    - Tinker
+    - Bank
+    - Tailor
+    - Blacksmith
+    - Weaver
+    - Baker
+    - Stables
+    - Leatherworker
+    - Potter
+    - Armor Smith
+    - Scribe
+    - Jeweler
+
+  Services (8):
+    - Mages Guild
+    - Information Broker
+    - Guard Hire
+    - Guides
+    - Blacksmith
+    - Banking
+    - Healers
+    - Stables
+
+  Worship Places (5):
+    - Great Temple
+    - Shrines
+    - Sacred Sites
+    - Cathedral
+    - Altars
+
+  Landmarks (6):
+    - Gates
+    - Academy
+    - Grand Temple
+    - Theater
+    - Bridges
+    - Library
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Stubborn Flame (Blacksmith)
+      A horseshoe nailed above the door is worn smooth, because every customer touches it on the way in.
+      Once, a fire in the next building was stopped when the smith opened the quench trough and let it run through the street.
+    - The Patient Spindle (Weaver)
+      Tools hang on a board in the exact shape of their own outline, so that a missing one leaves a plain gap.
+      A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.
+    - The Silver Comet (Mages Guild)
+      The door has three different handles, and only one of them opens it.
+      The house was founded by a student who failed an examination elsewhere and set out to prove the examiners wrong; the examiners still send letters.
+    - The Faithful Compass (Guides)
+      The guide's boots, resoled so many times that nobody knows their original leather, sit on a shelf like a trophy.
+      An argument between two guides over a shortcut ended in a challenge to a race, and the loser has paid for the winner's supper ever since.
+    - Shrine of the Three Candles (Shrines)
+      Small figures of clay, no bigger than a thumb, are left in rows on a ledge, each one a little different.
+      A man who moved it three times found the stone back in place each spring, and eventually built a fence around it. Its keepers follow Faith of the God of Time, which honours Swein, The Wise.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Benna Benvane, queen (woman, 64 years): rules
+      Administrative Center
+      has a laugh that can be heard from very far away; wants to settle a question of honour quietly
+    - Selmar Darbrek, marshal of the guard (man, 44 years): keeps order
+      Slums
+      has a scar across one palm and tells a different story about it each time; wants to see a younger recruit do the job better
+    - Mirana Ardane, senior priestess (woman, 67 years): leads worship
+      Merchant District
+      pats horses and tables alike with the same two fingers; wants to be forgiven for something without having to say what it was
+    - Dorina Delmore, smith (woman, 32 years): runs a place
+      The Stubborn Flame; Slums
+      carries a little notebook and shows it to nobody; wants to see the business grow beyond a single house
+    - Hedric Aspendrake, weaver (man, 50 years): runs a place
+      The Patient Spindle; Administrative Center
+      always gets the day of the month wrong, and nobody has dared to correct it; wants to plant something that takes twenty years to bear fruit
+    - Camrin Holvane, guildmaster of the mages (man, 48 years): runs a place
+      The Silver Comet; Common District
+      writes with the left hand and eats with the right, and is proud of it; wants to see an apprentice become a master
+    - Pelira Kerrmoor, guide (woman, 56 years): runs a place
+      The Faithful Compass; Administrative Center
+      gives a pinch of salt with every deal, for luck; wants to settle the one account that has stayed open for years
+    - Irena Berravel, keeper of the shrine (woman, 62 years): runs a place
+      The Shrine of the Three Candles; Harbor
+      squares every paper on the table before beginning to speak; wants to see two old friends reconciled
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Benvane (noble) - Administrative Center
+        Benna Benvane, 64: head of the family
+        Edrina Benvane, 87: mother
+    - Darbrek (common) - Slums
+        Selmar Darbrek, 44: head of the family
+        Varek Darbrek, 26: son
+    - Ardane (craft) - Merchant District
+        Mirana Ardane, 67: head of the family
+        Aldis Ardane, 31: daughter
+    - Delmore (craft) - Slums
+        Dorina Delmore, 32: head of the family
+        Lisenne Delmore, 54: mother
+    - Aspendrake (craft) - Administrative Center
+        Hedric Aspendrake, 50: head of the family
+        Vanrel Aspendrake, 46: wife
+        Rurik Aspendrake, 21: son
+    - Holvane (craft) - Common District
+        Camrin Holvane, 48: head of the family
+        Bartol Holvane, 77: father
+    - Kerrmoor (merchant) - Administrative Center
+        Pelira Kerrmoor, 56: head of the family
+        Lorvin Kerrmoor, 37: son
+    - Berravel (common) - Harbor
+        Irena Berravel, 62: head of the family
+        Eldric Berravel, 65: husband
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Red Compass (circle of scholars; influence 4 of 5): led by Camrin Holvane
+      Aim: be allowed to advise on the rules that the settlement makes
+    - The Faithful Coin (company of merchants; influence 4 of 5): led by Hedric Aspendrake
+      Members: Pelira Kerrmoor
+      Aim: take over the best sites along the main road
+    - The Red Plane (guild of craftsfolk; influence 3 of 5): led by Dorina Delmore
+      Aim: pass a rule that only members may take on apprentices
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Alliance: The Faithful Coin - The Red Compass
+    - Loyalty: Hedric Aspendrake > Dorina Delmore
+    - Alliance: Irena Berravel - Selmar Darbrek
+    - Alliance: Benna Benvane - Mirana Ardane
+    - Debt: Camrin Holvane > Benna Benvane
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+City: Millminster
+
+LOCATION: River
+AGE: Mature
+GOVERNMENT: Monarchy
+SIZE: Large Urban Center
+SPECIALTY: Trade Hub - Major commerce
+
+Millminster is the capital of the Kingdom of Launland. It lies in Millminster County, and the country around it is temperate deciduous forest. Its people are of the Kentian culture, and the faith here is Faith of the God of Time, which honours Swein, The Wise. Launland is a rival of Rhaesh Titi and suzerain over Jimarhaesh and Oxshire.
+
+A wall rings Millminster. No map of its streets and buildings exists, so they are left to the storyteller.
+
+This large city is divided into 5 distinct districts:
+
+The Common District, with a middling population, gives shelter to people with very little money.
+
+The Harbor is a seafaring district with little money; it has a middling population.
+
+The Administrative Center, with a large population, lives by administration and official business, on a steady salary.
+
+The Slums offer comfortable living to those who can afford it; their population is small.
+
+The Merchant District, with a small population, depends on trade, but there is little profit in it.
+
+COMMUNITY:
+- Visitor Flow: Very High - Major destination
+- Demographics: Mixed
+- Population Density: High - Urban density
+- Law Enforcement: Overwhelming
+- Crime Rate: Moderate
+- Wealth: Prosperous
+- Attitude: Neutral
+
+MAJOR LANDMARKS:
+Gates, Academy, Grand Temple, Theater, Bridges, Library
+
+ESTABLISHMENTS:
+Shops: Herbalist, Carpenter, Alchemist, Inn, Butcher, Library, Tavern, Mason, Tinker, Bank, Tailor, Blacksmith, Weaver, Baker, Stables, Leatherworker, Potter, Armor Smith, Scribe, Jeweler
+Services: Mages Guild, Information Broker, Guard Hire, Guides, Blacksmith, Banking, Healers, Stables
+Worship: Great Temple, Shrines, Sacred Sites, Cathedral, Altars
+
+NOTABLE PLACES:
+Visitors will hear of The Stubborn Flame, a smithy. A horseshoe nailed above the door is worn smooth, because every customer touches it on the way in. Once, a fire in the next building was stopped when the smith opened the quench trough and let it run through the street.
+
+A weaver's workshop goes by the name of The Patient Spindle. Tools hang on a board in the exact shape of their own outline, so that a missing one leaves a plain gap. A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.
+
+Then there is The Silver Comet, a mages' guildhall. The door has three different handles, and only one of them opens it. The house was founded by a student who failed an examination elsewhere and set out to prove the examiners wrong; the examiners still send letters.
+
+The Faithful Compass, a guides' lodge, deserves a mention. The guide's boots, resoled so many times that nobody knows their original leather, sit on a shelf like a trophy. An argument between two guides over a shortcut ended in a challenge to a race, and the loser has paid for the winner's supper ever since.
+
+The Shrine of the Three Candles is a place of worship. Small figures of clay, no bigger than a thumb, are left in rows on a ledge, each one a little different. A man who moved it three times found the stone back in place each spring, and eventually built a fence around it. Its keepers follow Faith of the God of Time, which honours Swein, The Wise.
+
+PEOPLE:
+Benna Benvane, 64, is the queen of Millminster. Those who meet her notice that she has a laugh that can be heard from very far away. She hopes to settle a question of honour quietly. She comes from the Benvane family, of noble stock, and shares a home in the Administrative Center with her mother.
+
+Selmar Darbrek, a man in his mid-forties, is the marshal of the guard, in charge of keeping order in Millminster. His people, the Darbrek family, are common folk. At home he has a 26-year-old son. He has a scar across one palm and tells a different story about it each time. He would give a great deal to see a younger recruit do the job better.
+
+Mirana Ardane leads the worship of Millminster as a senior priestess, and is 67 years old. The first thing you notice is that she pats horses and tables alike with the same two fingers. She was born into the Ardane family, craftsfolk, and lives in the Merchant District with a 31-year-old daughter. She is determined to be forgiven for something without having to say what it was.
+
+At 32, Dorina Delmore is the smith of The Stubborn Flame. She comes from the Delmore family, craftsfolk, and shares a home with her mother. She is someone who carries a little notebook and shows it to nobody. She wants to see the business grow beyond a single house.
+
+Hedric Aspendrake runs The Patient Spindle as a weaver. He is a man in his early fifties. Those who meet him notice that he always gets the day of the month wrong, and nobody has dared to correct it. His people, the Aspendrake family, are craftsfolk. At home in the Administrative Center he has his wife and a 21-year-old son. What he wants most is to plant something that takes twenty years to bear fruit.
+
+Camrin Holvane, 48, is in charge of The Silver Comet as a guildmaster of the mages. He writes with the left hand and eats with the right, and is proud of it. He hopes to see an apprentice become a master. He was born into the Holvane family, craftsfolk, and lives with his father.
+
+Pelira Kerrmoor, a woman in her mid-fifties, is the guide of The Faithful Compass. The first thing you notice is that she gives a pinch of salt with every deal, for luck. She comes from the Kerrmoor family, merchants, and shares a home in the Administrative Center with a 37-year-old son. She would give a great deal to settle the one account that has stayed open for years.
+
+Irena Berravel tends the Shrine of the Three Candles, and is 62 years old. She is someone who squares every paper on the table before beginning to speak. She is determined to see two old friends reconciled. Her people, the Berravel family, are common folk. At home she has her husband.
+
+FACTIONS:
+The Red Compass is a circle of scholars, led by Camrin Holvane, a guildmaster of the mages. Little is decided here without hearing it. Its declared aim is to be allowed to advise on the rules that the settlement makes. The Faithful Coin and The Red Compass need each other to get anything past those who say no.
+
+Hedric Aspendrake, a weaver, leads The Faithful Coin, a company of merchants. For now it is working to take over the best sites along the main road. It counts Pelira Kerrmoor among its members. It is one of the strongest voices in the settlement.
+
+The Red Plane, a guild of craftsfolk, is headed by Dorina Delmore, a smith. It wants to pass a rule that only members may take on apprentices. Anyone who wants to be heard here takes its opinion into account.
+
+Some ties between neighbours are common knowledge. Hedric Aspendrake carries out Dorina Delmore's orders before they are fully given. Irena Berravel and Selmar Darbrek want the same things for the settlement and have learned to ask for them together. Benna Benvane and Mirana Ardane have closed deals on a handshake for years. Camrin Holvane owes Benna Benvane a large sum from a venture that went wrong, and both pretend it is small.
+
+RUMOURS:
+1. The rings left in the dish at The Silver Comet have begun to vanish one by one, and everyone who left one dreams of the same door.
+2. People say the third arch of the oldest bridge sings when a liar crosses it.
+3. Someone has ordered the same piece of work three times at The Stubborn Flame under three different names, and has refused every delivery.
+4. The weights in the market were changed overnight, and the inspector saw nothing.
+5. Apprentices of The Red Plane have been seen carrying tools from shop to shop after dark.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. Seven rings are the keys of a sealed tomb far away, bound to each other so that whoever holds one dreams of the door. A collector with an accomplice among the customers is gathering all seven, and has six. Find the seventh before the collector does, or learn what sleeps behind the door.
+2. The song is wind through a crack that widens every season. The engineer who measured it has been ignored for a year. The bridge will fail soon, with a crowd on it, unless someone acts; the repairs need stone that a guild withholds for a price.
+3. The buyer is an agent of a lord who wants a copy of a famous piece of arms and tests every smith of the region to find one who can match it. The rejected pieces pile up in a cellar, and the agent has begun to wonder who else should be kept quiet. Warn the smiths, or sell the lord what each one knows.
+4. The Faithful Coin, led by Hedric Aspendrake, wants to take over the best sites along the main road, and it goes about it by paying the guards of the market to look elsewhere. The inspector is paid by The Faithful Coin, whose profit depends on it. If the fraud is proved, The Faithful Coin will sacrifice the inspector; if it is not, the next change will be bigger.
+5. The Red Plane, led by Dorina Delmore, wants to pass a rule that only members may take on apprentices, and it goes about it by shaming rule-breakers in front of the whole market. Whatever The Red Plane wants decides who may open a workshop here. If nobody steps in, the small shops will be bought or closed within the season.
+
+SECRETS:
+- Benna Benvane (queen): Talks to a dead friend when alone.
+- Selmar Darbrek (marshal of the guard): Is terrified of deep water.
+- Mirana Ardane (senior priestess): Keeps a forbidden book hidden in a bread box.
+- Dorina Delmore (smith): Has memorised a map of a place nobody has found.
+- Hedric Aspendrake (weaver): Is not from here and has changed his accent to hide it.
+- Camrin Holvane (guildmaster of the mages): Meets by night somebody nobody has ever seen by day.
+- Pelira Kerrmoor (guide): Once cheated a client and has been repaying it in secret.
+- Irena Berravel (keeper of the shrine): Keeps a private vow that contradicts a public one.
+
+FACTIONS AT WORK:
+- The Red Compass: works by meeting at night to read what is not meant for all. Influence 4 of 5.
+- The Faithful Coin: works by paying the guards of the market to look elsewhere. Influence 4 of 5.
+- The Red Plane: works by shaming rule-breakers in front of the whole market. Influence 3 of 5.
+
+SECRET RELATIONS:
+- Debt: The Red Plane pays The Red Compass a share every year and calls it a gift.
+- Alliance: Pelira Kerrmoor and The Red Compass share a rival, and that is enough.
+- Debt: The Red Plane helped Camrin Holvane to set up in business and expects not to be forgotten.
+
+==========================================================================================

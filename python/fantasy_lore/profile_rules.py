@@ -18,6 +18,7 @@ from .models import (
     Settlement,
     SettlementType,
 )
+from .world_rules import apply_world
 
 _WEALTH_TO_CHARACTER = {"wealthy": "Rich", "moderate": "Moderate", "poor": "Poor"}
 
@@ -45,14 +46,15 @@ def apply_profile(settlement: Settlement, profile: CityProfile) -> None:
     """Override ``settlement`` with what the map says (in place)."""
     if profile.districts:  # a map with no districts says nothing about them: keep the rolled ones
         settlement.districts = districts_from_profile(profile)
-    settlement.worship_places = settlement.worship_places[: profile.count("temple")]
-    if isinstance(settlement.details, FortificationDetails) and not profile.count("temple"):
-        support = settlement.details.support_features
-        settlement.details.support_features = [f for f in support if f != "Chapel"]
+    if not profile.mapless:  # without a map the counts are not facts: the rolled places stand
+        settlement.worship_places = settlement.worship_places[: profile.count("temple")]
+        if isinstance(settlement.details, FortificationDetails) and not profile.count("temple"):
+            support = settlement.details.support_features
+            settlement.details.support_features = [f for f in support if f != "Chapel"]
 
-    missing = _missing(profile)
-    settlement.services = [s for s in settlement.services if s not in missing]
-    settlement.shops = [s for s in settlement.shops if s not in missing]
+        missing = _missing(profile)
+        settlement.services = [s for s in settlement.services if s not in missing]
+        settlement.shops = [s for s in settlement.shops if s not in missing]
     settlement.location = constrained_location(settlement, profile)
     features = profile.features
     apply_map(
@@ -63,8 +65,12 @@ def apply_profile(settlement: Settlement, profile: CityProfile) -> None:
             MapSource(profile.source.url, profile.source.generator, profile.source.version)
             if profile.source is not None
             else None,
+            mapless=profile.mapless,
         ),
     )
+    # The world is the last word: it decides the fields it has a table for (see world_rules)
+    if profile.world is not None:
+        apply_world(settlement, profile.world)
 
 
 def _missing(profile: CityProfile) -> frozenset[str]:

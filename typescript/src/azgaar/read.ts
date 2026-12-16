@@ -33,12 +33,17 @@ export const MAX_WORLD_BYTES = 64 * 1024 * 1024;
 /** The most burgs read; the rest are left out with a warning. */
 export const MAX_BURGS = 20_000;
 
+/** The subtypes of an Azgaar land feature that are not the continent. */
+const ISLAND_SUBTYPES = ['island', 'isle', 'lake_island'];
+
 /** The cells of a map as the readers see them, whatever the file. */
 interface RawCells extends LinkCells {
   religion(cell: number): number | undefined;
   province(cell: number): number | undefined;
   /** The cell touches water. */
   isCoast(cell: number): boolean | undefined;
+  /** The cell is on an island, an isle or a lake island (not on the continent). */
+  isIsland(cell: number): boolean | undefined;
   height(cell: number): number | undefined;
 }
 
@@ -199,7 +204,11 @@ function jsonCells(pack: unknown, grid: unknown): RawCells | undefined {
   const cells = byId(packCells);
   const gridCells = byId(list(grid, 'cells'));
   const groupOf = routeGroups(list(pack, 'routes'));
-  const sizeOf = featureSizes(list(pack, 'features'));
+  const features = list(pack, 'features');
+  const sizeOf = featureSizes(features);
+  const featureById = byId(features);
+  const subtypeOf = (feature: number): string | undefined =>
+    str(featureById.get(feature), 'subtype');
   const read = (cell: number, key: string): number | undefined => num(cells.get(cell), key);
   return {
     hasCells: true,
@@ -229,6 +238,11 @@ function jsonCells(pack: unknown, grid: unknown): RawCells | undefined {
     isCoast: (cell) => {
       const t = read(cell, 't');
       return t === undefined ? undefined : t === 1;
+    },
+    isIsland: (cell) => {
+      const feature = read(cell, 'f');
+      const subtype = feature === undefined ? undefined : subtypeOf(feature);
+      return subtype === undefined ? undefined : ISLAND_SUBTYPES.includes(subtype);
     },
     height: (cell) => read(cell, 'h'),
   };
@@ -267,6 +281,7 @@ function mapCells(records: string[], routes: unknown[]): RawCells | undefined {
     religion: (cell) => religion?.[cell],
     province: (cell) => province?.[cell],
     isCoast: () => undefined,
+    isIsland: () => undefined,
     height: () => undefined,
   };
 }
@@ -518,6 +533,8 @@ function readBurgs(raw: Raw, warnings: string[]) {
       }
       const coast = cells.isCoast(cell);
       if (coast !== undefined) burg.coast = coast;
+      const island = cells.isIsland(cell);
+      if (island !== undefined) burg.island = island;
       const height = cells.height(cell);
       if (height !== undefined) burg.height = height;
       const temperature = cells.temperature(cell);

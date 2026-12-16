@@ -1,0 +1,66 @@
+{
+  "profileVersion": 1,
+  "name": "Zassen",
+  "seed": 1234567890016,
+  "population": 5579,
+  "features": {
+    "walls": false,
+    "river": false,
+    "water": true
+  },
+  "buildings": {},
+  "districts": [],
+  "mapless": true,
+  "world": {
+    "generator": "azgaar",
+    "version": "1.162.0",
+    "group": "town",
+    "state": {
+      "name": "Blesia",
+      "fullName": "Blesian Empire",
+      "form": "Monarchy",
+      "formName": "Empire"
+    },
+    "province": {
+      "name": "Osshishass",
+      "fullName": "Osshishass County"
+    },
+    "culture": {
+      "name": "Aj'Snaga"
+    },
+    "religion": {
+      "name": "Serpents Spirits",
+      "type": "Folk",
+      "form": "Animism"
+    },
+    "biome": "Temperate deciduous forest",
+    "height": 21,
+    "port": true,
+    "coast": true,
+    "river": false,
+    "island": false,
+    "capitalOfState": false,
+    "neighbours": [
+      {
+        "name": "Flubuz",
+        "relation": "Friendly"
+      },
+      {
+        "name": "Shas'nek",
+        "relation": "Suspicion"
+      },
+      {
+        "name": "Rhaesh Mahrisi",
+        "relation": "Enemy"
+      },
+      {
+        "name": "Runjord",
+        "relation": "Rival"
+      },
+      {
+        "name": "Vicia",
+        "relation": "Suspicion"
+      }
+    ]
+  }
+}

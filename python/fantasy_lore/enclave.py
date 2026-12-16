@@ -12,6 +12,7 @@ from .hooks import lore_text
 from .i18n import Language, both_languages
 from .models import Settlement, SettlementType
 from .society_census import check_request
+from .world_rules import world_settlement_type
 
 
 def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict[str, Any]:
@@ -33,8 +34,16 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
         _hide_factions(data["society"])
     if data["map"] is None:
         del data["map"]
-    elif data["map"]["source"] is None:
-        del data["map"]["source"]
+    else:
+        if data["map"]["source"] is None:
+            del data["map"]["source"]
+        if not data["map"]["mapless"]:
+            del data["map"]["mapless"]
+    del data["world_set"]
+    if data["world"] is None:
+        del data["world"]
+    else:
+        data["world"] = _without_none(data["world"])
     if not data["coherent"]:
         del data["coherent"]
     if not data["society"]["census"]:
@@ -49,6 +58,15 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
             del place["district"]
     data["settlement_type"] = settlement.settlement_type.value
     return data
+
+
+def _without_none(value: Any) -> Any:
+    """A decoded block without its ``None`` values (a field the world does not carry)."""
+    if isinstance(value, dict):
+        return {k: _without_none(v) for k, v in value.items() if v is not None}
+    if isinstance(value, (list, tuple)):
+        return [_without_none(v) for v in value]
+    return value
 
 
 def _hide_factions(society: dict[str, Any]) -> None:
@@ -107,7 +125,9 @@ class EnclaveGenerator:
             name = name or profile.name
             seed = profile.seed if seed is None else seed
             if settlement_type is None:
-                settlement_type = type_for_population(profile.population)
+                settlement_type = world_settlement_type(profile.world) or type_for_population(
+                    profile.population
+                )
 
         if settlement_type is None:
             if seed is not None:

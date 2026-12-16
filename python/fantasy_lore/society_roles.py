@@ -106,6 +106,14 @@ LEADERSHIP: dict[str, Rule] = {
         "council", [COUNCILLOR], ["craft", "common", "merchant"], (34, 68), ["ruler"]
     ),
     "Elected leader": _r("ruler", [MAYOR], ["common", "craft", "merchant"], (32, 66), ["ruler"]),
+    # only ever from a world (the form Anarchy); in no dice table
+    "Cooperative": _r(
+        "council",
+        [p("steward of the cooperative", "gestor de la cooperativa", "gestora de la cooperativa")],
+        ["common", "craft", "merchant"],
+        (34, 66),
+        ["ruler"],
+    ),
     "Anarcho-syndicalist commune": _r(
         "informal",
         [p("spokesperson of the commune", "portavoz de la comuna")],
