@@ -171,6 +171,50 @@ fantasy-city profile --url "<url>" | fantasy-lore generate --profile - --format 
 - Tests use a fake browser. A live test runs only with `FANTASY_CITY_LIVE=1`
   (`FANTASY_CITY_LIVE=1 npx jest tests/watabou/fetch`).
 
+### From an Azgaar world (`world`)
+
+```bash
+fantasy-city world <file> [--burg ID|NAME]
+fantasy-city world <file> --profiles DIR [--fetch] [--burg ID|NAME] [--timeout SECONDS]
+```
+
+`readWorld(bytes | text)` (exported from the package root, with `buildLink`, `burgSeed` and the
+`World` types) turns an Azgaar export into a `World`: the burgs with the context Azgaar knows for
+each (state, province, culture, religion, biome, river, height, temperature, coat of arms, note)
+and the watabou preview link.
+
+- Formats, detected from the content: Full JSON, Minimal JSON, and the `.map` save (plain text,
+  base64, or gzip, as Azgaar's own loader detects them). A JSON that is only `PackCells` or
+  `GridCells` is refused. Minimal has no cell data, so the burg has no religion, biome, province,
+  river, height, temperature or coast, and no exact link (the world carries a warning). A `.map`
+  stores the cell arrays (biome, religion, province, river, routes) but not the geometry (the
+  cell points, height, coast, harbour), so it gives no height or temperature, and no exact link
+  for a port or a village.
+- The link is rebuilt in our code (`links.ts`) from Azgaar's `createWatabouCityLinks`,
+  `createWatabouVillageLinks` and `createWatabouDwellingLinks`, so it needs no browser. Its
+  `kind` is `city`, `village`, `dwelling`, `custom` (a link the user set on the burg that is
+  none of those) or `none` (a group with no preview, such as a fort). A user `burg.link` (http or
+  https) wins. Against a live world of 637 burgs, the Full JSON gives the 621 links Azgaar wrote
+  byte for byte (296 city, 325 village; 16 burgs have none).
+- A burg's seed is the map seed plus its id padded to four digits (13 digits), or the burg's
+  `MFCG` seed when set. People are `population * populationRate * urbanization`.
+- `worldProfiles(world, { fetch, launcher, select, onProfile, onProgress })`. With `--fetch`, a
+  burg with an exact city link goes through the watabou fetch (one at a time, progress on
+  standard error) and gets the full profile with `source`. Everything else (no `--fetch`, a
+  village, no link, a link the file cannot give, a failed fetch) gets a map-less profile: name,
+  seed, population, `features {walls, river, water}`, a temple or a market from the burg's
+  flags, `districts: []` and no `source`, because no map was read. After three fetches fail in
+  a row the rest are map-less. The Python generator takes `districts: []` and treats the counts
+  as facts, so a map-less town has no taverns, inns or markets in its MAP section; the world
+  context step is where that gets fixed.
+- Files are `<id>-<slug>.json` in `--profiles DIR`.
+- Limits: 64 MiB before and after gunzip (a gzip bomb stops at the limit), 20,000 burgs, no
+  `eval`, keys such as `__proto__` are dropped. A note is carried as raw text; nothing renders it.
+- No world context is put in the lore yet.
+- Tests: `tests/azgaar/` with small trimmed fixtures (`tests/azgaar/fixtures/README.md`). With
+  `FANTASY_CITY_AZGAAR_DIR=<folder with world-Full.json, world-123456789.map and burg-links.json>`
+  the live test compares every link byte for byte.
+
 ### Planned
 
 Profession mapping (buildings to professions). The unfinished society/faction/NPC generators were removed; the
