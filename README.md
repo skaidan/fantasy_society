@@ -51,6 +51,9 @@ Guide: [docs/typescript-cities.md](docs/typescript-cities.md). Export format:
 
 ## Web page
 
+Online at https://skaidan.github.io/fantasy_society/ (published from `main` by
+`.github/workflows/pages.yml`).
+
 A static page that takes a watabou map and shows it next to its settlement, with Markdown,
 HTML and JSON downloads. Python runs in the browser (Pyodide) and the map never leaves it.
 See [web/README.md](web/README.md).
