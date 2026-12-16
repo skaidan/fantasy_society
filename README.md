@@ -16,6 +16,16 @@ web/          static page: upload a map and see it next to its lore
 docs/         guides, roadmap and design notes
 ```
 
+## Install
+
+```bash
+pip install fantasy-lore          # the fantasy-lore command (Python 3.10+)
+npm install -g fantasy-society    # the fantasy-city command (Node 20+)
+```
+
+Not published yet: both packages are ready and wait for the first release
+([docs/RELEASING.md](docs/RELEASING.md)). Until then, use a checkout as described below.
+
 ## Python (lore only)
 
 Generates procedural settlements (trading posts, villages, villas, cities,

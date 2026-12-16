@@ -151,3 +151,40 @@ jobs:
       - name: Pyodide smoke test (the page's Python gives what the command line gives)
         if: ${{ !cancelled() && steps.build.outcome == 'success' }}
         run: npm run smoke
+
+  packages:
+    # Build both packages and try them out as a user would: nothing is published here
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Set up Node 22
+        uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: typescript/package-lock.json
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Install the build tools
+        id: tools
+        run: pip install build twine
+      - name: Build the Python package (sdist and wheel)
+        id: py_build
+        if: ${{ !cancelled() && steps.tools.outcome == 'success' }}
+        working-directory: python
+        run: python -m build
+      - name: twine check
+        if: ${{ !cancelled() && steps.py_build.outcome == 'success' }}
+        run: twine check python/dist/*
+      - name: The wheel and the sdist work in a fresh venv
+        if: ${{ !cancelled() && steps.py_build.outcome == 'success' }}
+        run: python scripts/check_python_package.py python/dist/*.whl python/dist/*.tar.gz
+      - name: Install the TypeScript dependencies
+        id: npm_install
+        working-directory: typescript
+        run: npm ci
+      - name: The npm tarball works when installed
+        if: ${{ !cancelled() && steps.npm_install.outcome == 'success' }}
+        run: node scripts/check_npm_package.mjs
