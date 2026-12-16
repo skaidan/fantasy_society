@@ -1,0 +1,92 @@
+// Loads dist/fantasy_lore.zip in Pyodide (Node) and checks the bridge prints what the real
+// command line prints. Run `npm run build` first. PYTHON picks the interpreter (default python3/python).
+import { spawnSync } from 'node:child_process';
+import { readFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { loadPyodide } from 'pyodide';
+
+const here = dirname(fileURLToPath(import.meta.url));
+const web = join(here, '..');
+const root = join(web, '..');
+const DIR = '/home/pyodide/lib';
+
+// the version in src/config.ts must be the one this test runs
+const config = readFileSync(join(web, 'src', 'config.ts'), 'utf-8');
+const version = /PYODIDE_VERSION = '([^']+)'/.exec(config)?.[1];
+const installed = JSON.parse(
+  readFileSync(join(web, 'node_modules', 'pyodide', 'package.json'), 'utf-8')
+).version;
+if (version !== installed) {
+  throw new Error(`src/config.ts says Pyodide ${version} but node_modules has ${installed}`);
+}
+
+const python =
+  process.env.PYTHON ?? (spawnSync('python3', ['--version']).status === 0 ? 'python3' : 'python');
+const profile = readFileSync(join(root, 'data', 'city_profiles', 'underhill.json'), 'utf-8');
+
+function cli(format, lang, players) {
+  const args = [
+    '-m',
+    'fantasy_lore',
+    'generate',
+    '--profile',
+    '-',
+    '--format',
+    format,
+    '--lang',
+    lang,
+  ];
+  if (players) args.push('--players');
+  const run = spawnSync(python, args, {
+    cwd: join(root, 'python'),
+    input: profile,
+    encoding: 'utf-8',
+    env: { ...process.env, PYTHONIOENCODING: 'utf-8', PYTHONUTF8: '1' },
+    maxBuffer: 64 * 1024 * 1024,
+  });
+  if (run.status !== 0) throw new Error(`the command line failed (${run.status}): ${run.stderr}`);
+  // Windows consoles turn \n into \r\n in a pipe; the bytes the command writes to a file are \n
+  return run.stdout.replace(/\r\n/g, '\n');
+}
+
+const pyodide = await loadPyodide();
+// a plain Uint8Array: Pyodide does not know Node's Buffer subclass
+const zip = new Uint8Array(readFileSync(join(web, 'dist', 'fantasy_lore.zip')));
+pyodide.unpackArchive(zip, 'zip', { extractDir: DIR });
+pyodide.runPython(`import sys\nsys.path.insert(0, ${JSON.stringify(DIR)})`);
+const bridge = pyodide.pyimport('fantasy_lore.web');
+
+let failures = 0;
+for (const [format, lang, players] of [
+  ['html', 'en', false],
+  ['html', 'es', true],
+  ['markdown', 'es', false],
+  ['markdown', 'en', true],
+  ['json', 'en', false],
+]) {
+  const got = bridge.render(profile, format, lang, players);
+  const want = cli(format, lang, players);
+  const same = got === want;
+  console.log(
+    `${same ? 'ok  ' : 'FAIL'} ${format} ${lang}${players ? ' players' : ''} (${got.length} chars)`
+  );
+  if (!same) failures++;
+}
+
+// an invalid profile gives the command line's message
+try {
+  bridge.render('{}', 'html', 'en', false);
+  console.log('FAIL invalid profile was accepted');
+  failures++;
+} catch (error) {
+  const ok = /invalid city profile/.test(String(error.message));
+  console.log(`${ok ? 'ok  ' : 'FAIL'} invalid profile is refused`);
+  if (!ok) failures++;
+}
+
+if (failures > 0) {
+  console.error(`${failures} check(s) failed`);
+  process.exit(1);
+}
+console.log(`Pyodide ${installed}: the bridge matches the command line`);

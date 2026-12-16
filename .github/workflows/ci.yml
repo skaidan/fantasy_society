@@ -110,3 +110,44 @@ jobs:
         run: |
           node typescript/dist/cli.js profile data/samples/underhill.json --name Underhill --population 5000 --seed 12345 | python -m fantasy_lore generate --profile - --format json --output "$RUNNER_TEMP/underhill-piped.json"
           diff "$RUNNER_TEMP/underhill-settlement.json" "$RUNNER_TEMP/underhill-piped.json"
+
+  web:
+    # The static page: build it, test it and run its Python through Pyodide in Node
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v5
+      - name: Set up Node 22
+        uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Install dependencies
+        id: install
+        run: npm ci
+      - name: Build
+        id: build
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
+        run: npm run build
+      - name: Type check
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
+        run: npm run typecheck
+      - name: Lint
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
+        run: npm run lint
+      - name: Format check
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
+        run: npm run format:check
+      - name: Test
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
+        run: npm test -- --ci
+      - name: Pyodide smoke test (the page's Python gives what the command line gives)
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        run: npm run smoke
