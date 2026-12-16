@@ -126,6 +126,11 @@ the story.
 - [ ] Enrich the lore with each burg's own sheet: what Azgaar already knows about a town (its religion and culture names, its coat of arms, its notes and legends, what it is known for) fills our fields and feeds the stories, instead of being rolled again
 - [ ] A whole world (or one state) at once: one settlement per burg, people and factions that know the neighbouring towns, and an index in Markdown and HTML
 
+## Phase 10 — The web page
+
+- [ ] The city map on the page is drawn upside down: what should be at the bottom is at the top, as if south were north. Find where the flip happens (most likely watabou's coordinates grow upwards and SVG's grow downwards) and draw the map the way watabou shows it, with a test that pins the orientation
+- [ ] Redesign the web page: today it works but looks poor. A new visual design (layout, typography, colours, the map and the report side by side, mobile), with the help of a design skill or tool where one fits, keeping the page static and every current feature
+
 ## Decisions
 
 | Decision | Status |
