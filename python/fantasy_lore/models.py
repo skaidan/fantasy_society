@@ -347,3 +347,5 @@ class Settlement:
     # Rumours and adventure hooks, drawn from the final data; their text is in ``lore`` (the
     # rumours) and rendered after it (the truths, see ``hooks.master_section``)
     hooks: list[Hook] = field(default_factory=list)
+    # True when the coherence rules were applied (see ``coherence``); left out of the JSON when off
+    coherent: bool = False

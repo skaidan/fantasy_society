@@ -48,3 +48,27 @@ def test_settlement_snapshot(stype: SettlementType, seed: int) -> None:
         f"Output for {stype.name} seed={seed} differs from {path.name}. "
         "If the change is intentional, regenerate with UPDATE_SNAPSHOTS=1."
     )
+
+
+COHERENT_CASES = [(SettlementType.VILLAGE, 29), (SettlementType.TRADING_POST, 2)]
+
+
+@pytest.mark.parametrize(
+    ("stype", "seed"), COHERENT_CASES, ids=[f"{s.name.lower()}_{n}" for s, n in COHERENT_CASES]
+)
+def test_coherent_settlement_snapshot(stype: SettlementType, seed: int) -> None:
+    """The settlements of ``--coherent``: the same seeds as above would differ in a few fields."""
+    system = EnclaveGenerator()
+    text = _normalize(
+        system.export_to_json(system.generate_settlement(stype, seed=seed, coherent=True))
+    )
+    path = SNAPSHOT_DIR / "coherent" / f"{stype.name.lower()}_{seed}.json"
+    if os.environ.get("UPDATE_SNAPSHOTS") == "1":
+        path.parent.mkdir(parents=True, exist_ok=True)
+        with open(path, "w", encoding="utf-8", newline="\n") as f:
+            f.write(text)
+        return
+    assert path.exists(), f"Snapshot {path.name} is missing: UPDATE_SNAPSHOTS=1 regenerates it"
+    assert text == _normalize(path.read_text(encoding="utf-8"))
+    plain = system.export_to_json(system.generate_settlement(stype, seed=seed))
+    assert text != _normalize(plain), "the chosen seed no longer shows a rule at work"

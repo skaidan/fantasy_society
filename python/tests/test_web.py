@@ -16,10 +16,19 @@ PROFILES = Path(__file__).resolve().parents[2] / "data" / "city_profiles"
 NAMES = ("underhill", "moonlight", "greenway_wharf")
 
 
-def _cli(profile: str, fmt: str, lang: str, players: bool, capsys: pytest.CaptureFixture) -> str:
+def _cli(
+    profile: str,
+    fmt: str,
+    lang: str,
+    players: bool,
+    capsys: pytest.CaptureFixture,
+    coherent: bool = False,
+) -> str:
     argv = ["generate", "--profile", "-", "--format", fmt, "--lang", lang]
     if players:
         argv.append("--players")
+    if coherent:
+        argv.append("--coherent")
     real = sys.stdin
     sys.stdin = io.TextIOWrapper(io.BytesIO(profile.encode("utf-8")), encoding="utf-8")
     try:
@@ -30,17 +39,26 @@ def _cli(profile: str, fmt: str, lang: str, players: bool, capsys: pytest.Captur
 
 
 @pytest.mark.parametrize(
-    ("name", "fmt", "lang", "players"),
+    ("name", "fmt", "lang", "players", "coherent"),
     [
-        (n, f, lang, p)
-        for n, f, lang, p in itertools.product(
-            NAMES, ("markdown", "html", "json"), ("en", "es"), (False, True)
+        (n, f, lang, p, c)
+        for n, f, lang, p, c in itertools.product(
+            NAMES, ("markdown", "html", "json"), ("en", "es"), (False, True), (False, True)
         )
     ],
 )
-def test_render_is_the_command_line_output(name, fmt, lang, players, capsys):
+def test_render_is_the_command_line_output(name, fmt, lang, players, coherent, capsys):
     profile = (PROFILES / f"{name}.json").read_text(encoding="utf-8")
-    assert render(profile, fmt, lang, players) == _cli(profile, fmt, lang, players, capsys)
+    assert render(profile, fmt, lang, players, coherent) == _cli(
+        profile, fmt, lang, players, capsys, coherent
+    )
+
+
+def test_coherent_is_passed_through_to_the_settlement():
+    profile = (PROFILES / "underhill.json").read_text(encoding="utf-8")
+    assert '"coherent": true' in render(profile, "json", "en", False, True)
+    assert '"coherent"' not in render(profile, "json", "en", False, False)
+    assert '"coherent"' not in render(profile, "json", "en")
 
 
 def test_every_format_is_accepted():

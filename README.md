@@ -31,6 +31,8 @@ fantasy-lore lore build                         # build the place lore library
 fantasy-lore interactive                        # interactive generator menu
 ```
 
+`--coherent` fixes odd combinations (a poor town with a bank, a fishing village in the desert); it is off by default.
+
 All lore is produced in English and Spanish at the same time (`--lang en|es|both`, default `both`).
 
 Guide: [docs/python-lore.md](docs/python-lore.md)

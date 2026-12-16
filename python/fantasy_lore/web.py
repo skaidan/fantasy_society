@@ -19,16 +19,21 @@ class RenderError(ValueError):
     """The profile or the options were refused; the message is the command line's."""
 
 
-def render(profile_json: str, fmt: str, lang: str, players: bool = False) -> str:
+def render(
+    profile_json: str, fmt: str, lang: str, players: bool = False, coherent: bool = False
+) -> str:
     """The settlement of a city profile, formatted like ``fantasy-lore generate --profile -``.
 
     ``fmt`` is one of the CLI formats (``html``, ``markdown``, ``json`` ...) and ``lang`` is
     ``en``, ``es`` or ``both``. The text ends with a newline, as the command's output does.
+    ``players`` and ``coherent`` are the command's ``--players`` and ``--coherent``.
     Raises ``RenderError`` with the command's error message when it fails.
     """
     argv = ["generate", "--profile", "-", "--format", fmt, "--lang", lang]
     if players:
         argv.append("--players")
+    if coherent:
+        argv.append("--coherent")
     stdin = io.TextIOWrapper(io.BytesIO(profile_json.encode("utf-8")), encoding="utf-8")
     stdout = io.StringIO()
     stderr = io.StringIO()
