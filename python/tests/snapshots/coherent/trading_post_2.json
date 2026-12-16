@@ -1,0 +1,437 @@
+{
+  "settlement_type": "trading_post",
+  "name": "Packmart",
+  "seed": 2,
+  "location": {
+    "label": "Coast",
+    "description": "Near water and maritime trade"
+  },
+  "age": {
+    "label": "Recent",
+    "description": ""
+  },
+  "specialty": {
+    "label": "Unusual shipping methods",
+    "description": ""
+  },
+  "visitor_flow": {
+    "label": "Clusters",
+    "description": "Regular visitors"
+  },
+  "condition": {
+    "label": "Poor",
+    "description": ""
+  },
+  "size": {
+    "label": "Medium",
+    "description": ""
+  },
+  "demographics": {
+    "label": "Two races",
+    "description": "60/40"
+  },
+  "attitude": {
+    "label": "Open",
+    "description": "Welcoming, visitors celebrated"
+  },
+  "population_density": {
+    "label": "Balanced",
+    "description": ""
+  },
+  "leadership": {
+    "label": "Anarcho-syndicalist commune",
+    "description": ""
+  },
+  "law_enforcement": {
+    "label": "None",
+    "description": ""
+  },
+  "crime_rate": {
+    "label": "Average crime",
+    "description": ""
+  },
+  "wealth": {
+    "label": "Impoverished",
+    "description": ""
+  },
+  "shops": [
+    "Mage's Tower",
+    "Leatherworker",
+    "Tavern",
+    "Tailor",
+    "Potter",
+    "Blacksmith",
+    "Scribe",
+    "Herbalist",
+    "Mason",
+    "Alchemist",
+    "Healer",
+    "Cooper"
+  ],
+  "services": [
+    "Moneylender",
+    "Stables"
+  ],
+  "worship_places": [
+    "Temple"
+  ],
+  "modifiers": {
+    "visitor_flow": -1,
+    "size": 4,
+    "crime": -8,
+    "wealth": -3
+  },
+  "districts": [],
+  "notable_places": [
+    {
+      "kind": "Scribe",
+      "group": "shop",
+      "name": {
+        "en": "The Quiet Raven",
+        "es": "El Cuervo Callado"
+      },
+      "trait": {
+        "en": "Charges depend on the length of the message and on whether it is good news; bad news costs a little more.",
+        "es": "El precio depende de la longitud del mensaje y de si es buena noticia; las malas cuestan un poco más."
+      },
+      "story": {
+        "en": "A stranger paid to have a blank page sealed and kept, and asked that it be handed over only to a person who could say what was written on it.",
+        "es": "Un desconocido pagó para que se sellara y guardara una página en blanco, y pidió que solo se entregara a quien supiera decir qué ponía en ella."
+      }
+    },
+    {
+      "kind": "Alchemist",
+      "group": "shop",
+      "name": {
+        "en": "The Curious Mirror",
+        "es": "El Espejo Curioso"
+      },
+      "trait": {
+        "en": "A brass instrument with too many dials ticks on a shelf, and its readings are written daily on a slate.",
+        "es": "En un estante tictaquea un instrumento de latón con demasiados diales, y sus lecturas se anotan cada día en una pizarra."
+      },
+      "story": {
+        "en": "The house was founded by a student who failed an examination elsewhere and set out to prove the examiners wrong; the examiners still send letters.",
+        "es": "La casa la fundó un estudiante que suspendió un examen en otro sitio y se propuso demostrar que los examinadores se equivocaban; los examinadores aún escriben cartas."
+      }
+    }
+  ],
+  "society": {
+    "people": [
+      {
+        "id": "radmar-merbrek",
+        "name": "Radmar Merbrek",
+        "gender": "m",
+        "age": 58,
+        "family": "family-merbrek",
+        "profession": {
+          "en": "spokesperson of the commune",
+          "es": "portavoz de la comuna"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "rubs the same brass button whenever the talk turns awkward",
+          "es": "frota siempre el mismo botón de latón cuando la conversación se pone incómoda"
+        },
+        "motivation": {
+          "en": "stop being afraid of one particular road",
+          "es": "dejar de temer a un camino concreto"
+        },
+        "secret": {
+          "en": "gave a false name on arriving and has used it ever since",
+          "es": "dio un nombre falso al llegar y lo ha usado desde entonces"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "branko-nordrake",
+        "name": "Branko Nordrake",
+        "gender": "m",
+        "age": 66,
+        "family": "family-nordrake",
+        "profession": {
+          "en": "priest",
+          "es": "sacerdote"
+        },
+        "role": "worship",
+        "trait": {
+          "en": "kneels easily, to the young and to the old as readily as in prayer",
+          "es": "se arrodilla con facilidad, ante jóvenes y ancianos igual que en la oración"
+        },
+        "motivation": {
+          "en": "leave behind the memory of one good deed",
+          "es": "dejar el recuerdo de una buena obra"
+        },
+        "secret": {
+          "en": "cannot remember how he got the scar everyone asks about",
+          "es": "no recuerda cómo se hizo la cicatriz por la que todos preguntan"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "halvira-merbrek",
+        "name": "Halvira Merbrek",
+        "gender": "f",
+        "age": 63,
+        "family": "family-merbrek",
+        "profession": {
+          "en": "scribe",
+          "es": "escriba"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "refuses the first cup that is offered and always accepts the second",
+          "es": "rechaza la primera taza que le ofrecen y acepta siempre la segunda"
+        },
+        "motivation": {
+          "en": "hear one honest opinion about her work",
+          "es": "oír, por una vez, una opinión sincera sobre su trabajo"
+        },
+        "secret": {
+          "en": "talks to a dead friend when alone",
+          "es": "habla a solas con un amigo muerto"
+        },
+        "district": null,
+        "place": 0
+      },
+      {
+        "id": "ilvane-nordrake",
+        "name": "Ilvane Nordrake",
+        "gender": "f",
+        "age": 71,
+        "family": "family-nordrake",
+        "profession": {
+          "en": "alchemist",
+          "es": "alquimista"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "sniffs every cup before drinking and then drains it",
+          "es": "huele cada taza antes de beber y luego se la toma entera"
+        },
+        "motivation": {
+          "en": "pay off an old debt before the winter",
+          "es": "saldar una vieja deuda antes del invierno"
+        },
+        "secret": {
+          "en": "takes a long walk each month to a place she tells nobody about",
+          "es": "una vez al mes hace una larga caminata a un lugar que no cuenta a nadie"
+        },
+        "district": null,
+        "place": 1
+      }
+    ],
+    "families": [
+      {
+        "id": "family-merbrek",
+        "surname": "Merbrek",
+        "standing": "common",
+        "head": "radmar-merbrek",
+        "members": [
+          {
+            "name": "Radmar Merbrek",
+            "gender": "m",
+            "age": 58,
+            "kinship": "head",
+            "person": "radmar-merbrek"
+          },
+          {
+            "name": "Halvira Merbrek",
+            "gender": "f",
+            "age": 63,
+            "kinship": "spouse",
+            "person": "halvira-merbrek"
+          },
+          {
+            "name": "Sarnia Merbrek",
+            "gender": "f",
+            "age": 36,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Quilla Merbrek",
+            "gender": "f",
+            "age": 30,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Hilmar Merbrek",
+            "gender": "m",
+            "age": 18,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-nordrake",
+        "surname": "Nordrake",
+        "standing": "common",
+        "head": "branko-nordrake",
+        "members": [
+          {
+            "name": "Branko Nordrake",
+            "gender": "m",
+            "age": 66,
+            "kinship": "head",
+            "person": "branko-nordrake"
+          },
+          {
+            "name": "Ilvane Nordrake",
+            "gender": "f",
+            "age": 71,
+            "kinship": "spouse",
+            "person": "ilvane-nordrake"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      }
+    ],
+    "factions": [
+      {
+        "id": "faction-faithful-quill",
+        "kind": "scholars",
+        "name": {
+          "en": "The Faithful Quill",
+          "es": "La Pluma Fiel"
+        },
+        "leader": "ilvane-nordrake",
+        "members": [
+          "halvira-merbrek"
+        ],
+        "goal": {
+          "en": "open a school for the children of the poor",
+          "es": "abrir una escuela para los hijos de los pobres"
+        },
+        "method": {
+          "en": "quarrelling in public about trifles to hide what matters",
+          "es": "disputando en público por nimiedades para ocultar lo importante"
+        },
+        "influence": 1,
+        "public": true
+      },
+      {
+        "id": "faction-steady-yoke",
+        "kind": "caravaneers",
+        "name": {
+          "en": "The Steady Yoke",
+          "es": "El Yugo Firme"
+        },
+        "leader": "branko-nordrake",
+        "members": [
+          "radmar-merbrek",
+          "halvira-merbrek"
+        ],
+        "goal": {
+          "en": "agree one rate for carrying goods and make every driver keep it",
+          "es": "acordar una tarifa única de transporte y hacer que todos la respeten"
+        },
+        "method": {
+          "en": "paying a share to whoever guides it through the hills",
+          "es": "pagando una parte a quien la guía por las colinas"
+        },
+        "influence": 1,
+        "public": true
+      }
+    ],
+    "relations": [
+      {
+        "source": "faction-faithful-quill",
+        "source_type": "faction",
+        "target": "faction-steady-yoke",
+        "target_type": "faction",
+        "kind": "alliance",
+        "reason": {
+          "en": "The Faithful Quill and The Steady Yoke have agreed not to meddle in each other's business, and the agreement has held.",
+          "es": "La Pluma Fiel y El Yugo Firme han acordado no meterse en los asuntos del otro, y el acuerdo se mantiene."
+        },
+        "known": false
+      },
+      {
+        "source": "branko-nordrake",
+        "source_type": "person",
+        "target": "radmar-merbrek",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "Branko Nordrake thinks Radmar Merbrek should have left the settlement long ago, and the feeling is mutual.",
+          "es": "Branko Nordrake cree que Radmar Merbrek debería haberse ido del lugar hace tiempo, y el sentimiento es mutuo."
+        },
+        "known": true
+      },
+      {
+        "source": "halvira-merbrek",
+        "source_type": "person",
+        "target": "ilvane-nordrake",
+        "target_type": "person",
+        "kind": "debt",
+        "reason": {
+          "en": "Halvira Merbrek owes Ilvane Nordrake a debt of honour for a lie that she once told on her behalf.",
+          "es": "Halvira Merbrek está en deuda de honor con Ilvane Nordrake por una mentira que ella dijo una vez en su favor."
+        },
+        "known": true
+      }
+    ]
+  },
+  "details": null,
+  "lore": {
+    "en": "Trading Post: Packmart\n\nLOCATION: Coast - Near water and maritime trade\nAGE: Recent\nSPECIALTY: Unusual shipping methods\n\nThis medium trading post serves as a meeting place for travelers, and new faces turn up almost every day.\nThe settlement is dirty and run down, and its people are open and celebrate the arrival of visitors.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Two races - 60/40\n- Population Density: Balanced\n- Leadership: Anarcho-syndicalist commune\n- Law Enforcement: None\n- Crime Rate: Average crime\n- Population Wealth: Impoverished\n\nESTABLISHMENTS:\nShops: Mage's Tower, Leatherworker, Tavern, Tailor, Potter, Blacksmith, Scribe, Herbalist, Mason, Alchemist, Healer, Cooper\nServices: Moneylender, Stables\nWorship: Temple\n\nNOTABLE PLACES:\nVisitors will hear of The Quiet Raven, a scribe's office. Charges depend on the length of the message and on whether it is good news; bad news costs a little more. A stranger paid to have a blank page sealed and kept, and asked that it be handed over only to a person who could say what was written on it.\n\nAn alchemist's workshop goes by the name of The Curious Mirror. A brass instrument with too many dials ticks on a shelf, and its readings are written daily on a slate. The house was founded by a student who failed an examination elsewhere and set out to prove the examiners wrong; the examiners still send letters.\n\nPEOPLE:\nRadmar Merbrek, 58, holds no title in Packmart, but as a spokesperson of the commune is the one people listen to. Those who meet him notice that he rubs the same brass button whenever the talk turns awkward. He hopes to stop being afraid of one particular road. He comes from the Merbrek family, common folk, and shares a home with his wife and three children.\n\nBranko Nordrake, an elderly man, leads the worship of Packmart as a priest. His people, the Nordrake family, are common folk. At home he has his wife. He kneels easily, to the young and to the old as readily as in prayer. He would give a great deal to leave behind the memory of one good deed.\n\nHalvira Merbrek is the scribe of The Quiet Raven, and is 63 years old. The first thing you notice is that she refuses the first cup that is offered and always accepts the second. She is the wife of Radmar Merbrek, who heads the Merbrek family. She is determined to hear one honest opinion about her work.\n\nAt 71, Ilvane Nordrake runs The Curious Mirror as an alchemist. She is the wife of Branko Nordrake, who heads the Nordrake family. She is someone who sniffs every cup before drinking and then drains it. She wants to pay off an old debt before the winter.\n\nFACTIONS:\nThe Faithful Quill is a circle of scholars, led by Ilvane Nordrake, an alchemist. Its weight in the settlement is slight. Its declared aim is to open a school for the children of the poor. Halvira Merbrek is one of its people.\n\nBranko Nordrake, a priest, leads The Steady Yoke, a league of caravan hands. For now it is working to agree one rate for carrying goods and make every driver keep it. It counts Radmar Merbrek and Halvira Merbrek among its members. Few outside its own walls give it a thought.\n\nSome ties between neighbours are common knowledge. Branko Nordrake thinks Radmar Merbrek should have left the settlement long ago, and the feeling is mutual. Halvira Merbrek owes Ilvane Nordrake a debt of honour for a lie that she once told on her behalf.\n\nRUMOURS:\n1. Folk say the elders have drawn lots to decide who must leave, to ease the hunger.\n2. Whoever walks alone after dark says someone whistles a few steps behind, and the whistling stops when they turn.\n3. Members of The Steady Yoke are seen at The Quiet Raven every evening, whatever the weather.",
+    "es": "Puesto comercial: Packmart\n\nUBICACIÓN: Costa - Cerca del agua y del comercio marítimo\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Métodos de envío atípicos\n\nEste puesto comercial, de tamaño mediano, sirve de punto de encuentro a los viajeros, y casi a diario llegan caras nuevas.\nEl asentamiento está sucio y en mal estado, y sus habitantes son abiertos y celebran la llegada de visitantes.\n\nPOBLACIÓN Y GOBIERNO:\n- Demografía: Dos razas - 60/40\n- Densidad de población: Equilibrada\n- Liderazgo: Comuna anarcosindicalista\n- Fuerzas del orden: Ninguna\n- Delincuencia: Media\n- Riqueza de la población: Empobrecida\n\nESTABLECIMIENTOS:\nTiendas: torre del mago, artesano del cuero, taberna, sastre, alfarero, herrero, escriba, herborista, cantero, alquimista, curandero, tonelero\nServicios: prestamista, establos\nLugares de culto: templo\n\nLUGARES DESTACADOS:\nCualquier visitante oirá hablar de El Cuervo Callado, un despacho de escriba. El precio depende de la longitud del mensaje y de si es buena noticia; las malas cuestan un poco más. Un desconocido pagó para que se sellara y guardara una página en blanco, y pidió que solo se entregara a quien supiera decir qué ponía en ella.\n\nUn taller de alquimista lleva el nombre de El Espejo Curioso. En un estante tictaquea un instrumento de latón con demasiados diales, y sus lecturas se anotan cada día en una pizarra. La casa la fundó un estudiante que suspendió un examen en otro sitio y se propuso demostrar que los examinadores se equivocaban; los examinadores aún escriben cartas.\n\nGENTE:\nRadmar Merbrek, de 58 años, no tiene cargo en Packmart, pero, como portavoz de la comuna, es a quien todos escuchan. Quien lo conoce nota que frota siempre el mismo botón de latón cuando la conversación se pone incómoda. Aspira a dejar de temer a un camino concreto. Es de la familia Merbrek, gente corriente, y comparte casa con su esposa y tres hijos.\n\nBranko Nordrake, un hombre ya mayor, dirige el culto de Packmart como sacerdote. Los Nordrake, su familia, son gente corriente. En su casa tiene a su esposa. Se arrodilla con facilidad, ante jóvenes y ancianos igual que en la oración. Daría lo que fuera por dejar el recuerdo de una buena obra.\n\nHalvira Merbrek tiene 63 años y es la escriba de El Cuervo Callado. Lo primero que se nota es que rechaza la primera taza que le ofrecen y acepta siempre la segunda. Es la esposa de Radmar Merbrek, cabeza de la familia Merbrek. Se ha propuesto oír, por una vez, una opinión sincera sobre su trabajo.\n\nA los 71 años, Ilvane Nordrake lleva El Espejo Curioso como alquimista. Es la esposa de Branko Nordrake, cabeza de la familia Nordrake. Es alguien que huele cada taza antes de beber y luego se la toma entera. Quiere saldar una vieja deuda antes del invierno.\n\nFACCIONES:\nLa Pluma Fiel es un círculo de estudiosos que dirige Ilvane Nordrake, alquimista. Su peso en el lugar es escaso. Su objetivo declarado es abrir una escuela para los hijos de los pobres. Entre los suyos está Halvira Merbrek.\n\nBranko Nordrake, sacerdote, dirige El Yugo Firme, una hermandad de caravaneros. Por ahora trabaja para acordar una tarifa única de transporte y hacer que todos la respeten. Cuenta con Radmar Merbrek y Halvira Merbrek entre sus miembros. Pocos fuera de sus puertas piensan en ella.\n\nHay lazos entre vecinos que todo el mundo conoce. Branko Nordrake cree que Radmar Merbrek debería haberse ido del lugar hace tiempo, y el sentimiento es mutuo. Halvira Merbrek está en deuda de honor con Ilvane Nordrake por una mentira que ella dijo una vez en su favor.\n\nRUMORES:\n1. Se dice que los ancianos han echado suertes para decidir quién tiene que marcharse y aliviar el hambre.\n2. Quien camina solo de noche dice que alguien silba unos pasos por detrás, y que el silbido se corta en cuanto se vuelve.\n3. Cada tarde se ve a miembros de El Yugo Firme en El Cuervo Callado, haga el tiempo que haga."
+  },
+  "hooks": [
+    {
+      "key": "wealth_poor",
+      "rumour": {
+        "en": "Folk say the elders have drawn lots to decide who must leave, to ease the hunger.",
+        "es": "Se dice que los ancianos han echado suertes para decidir quién tiene que marcharse y aliviar el hambre."
+      },
+      "truth": {
+        "en": "There was no lot: a loud faction rigged it to be rid of those who criticise it. Every name drawn belongs to one family that wanted to speak at the next gathering. Expose the fraud and the faction turns on whoever exposed it; look away and the place loses the last voices that speak plainly.",
+        "es": "No hubo sorteo: una facción ruidosa lo amañó para librarse de quienes la critican. Todos los nombres sacados son de una familia que quería hablar en la próxima asamblea. Si se denuncia el fraude, la facción irá contra el denunciante; si se mira a otro lado, el lugar pierde las últimas voces que hablan claro."
+      },
+      "sources": [
+        "wealth"
+      ]
+    },
+    {
+      "key": "whistler",
+      "rumour": {
+        "en": "Whoever walks alone after dark says someone whistles a few steps behind, and the whistling stops when they turn.",
+        "es": "Quien camina solo de noche dice que alguien silba unos pasos por detrás, y que el silbido se corta en cuanto se vuelve."
+      },
+      "truth": {
+        "en": "A deserter is hiding nearby and whistles to keep his courage up. He is terrified, not dangerous, and he knows of a plot to ambush someone important that he is too afraid to report. Hand him in and he may hang; hear him out and the victim can be warned, but the plotters will come looking for him.",
+        "es": "Un desertor se esconde por aquí cerca y silba para darse ánimos. Está aterrado, no es peligroso, y conoce un plan para tender una emboscada a alguien importante que no se atreve a denunciar. Si lo entregan quizá lo ahorquen; si lo escuchan, se puede avisar a la víctima, pero los conspiradores irán a buscarlo."
+      },
+      "sources": []
+    },
+    {
+      "key": "society_438d4061",
+      "rumour": {
+        "en": "Members of The Steady Yoke are seen at The Quiet Raven every evening, whatever the weather.",
+        "es": "Cada tarde se ve a miembros de El Yugo Firme en El Cuervo Callado, haga el tiempo que haga."
+      },
+      "truth": {
+        "en": "Halvira Merbrek belongs to The Steady Yoke and runs The Quiet Raven, and the evening meetings serve its aim: to agree one rate for carrying goods and make every driver keep it. The place is a convenient front. If it closes or changes hands, The Steady Yoke must find another, and its rivals would be glad.",
+        "es": "Halvira Merbrek pertenece a El Yugo Firme y lleva El Cuervo Callado, y las reuniones de la tarde sirven a su fin: acordar una tarifa única de transporte y hacer que todos la respeten. El local es una tapadera cómoda. Si cierra o cambia de manos, El Yugo Firme tendrá que buscar otro, y sus rivales se alegrarían."
+      },
+      "sources": [
+        "society"
+      ]
+    }
+  ],
+  "coherent": true
+}
