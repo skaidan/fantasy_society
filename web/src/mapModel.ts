@@ -195,23 +195,125 @@ export function pointInRing(point: Position, ring: Position[]): boolean {
   return inside;
 }
 
-/** Where to write a name inside a district, or null when it would not fit. */
-export function placeLabel(ring: Position[], name: string, span = DEFAULT_SPAN): MapLabel | null {
+/** Area of a ring (always positive). */
+export function ringArea(ring: Position[]): number {
+  let area = 0;
+  for (let i = 0; i < ring.length; i++) {
+    const [x0, y0] = ring[i];
+    const [x1, y1] = ring[(i + 1) % ring.length];
+    area += x0 * y1 - x1 * y0;
+  }
+  return Math.abs(area) / 2;
+}
+
+function distanceToSegment(point: Position, a: Position, b: Position): number {
+  const [px, py] = point;
+  const [ax, ay] = a;
+  const [bx, by] = b;
+  const dx = bx - ax;
+  const dy = by - ay;
+  const length2 = dx * dx + dy * dy;
+  const t =
+    length2 === 0 ? 0 : Math.max(0, Math.min(1, ((px - ax) * dx + (py - ay) * dy) / length2));
+  return Math.hypot(px - (ax + t * dx), py - (ay + t * dy));
+}
+
+/** How far a point is from the nearest edge of any of the rings. */
+function clearance(point: Position, rings: Position[][]): number {
+  let best = Infinity;
+  for (const ring of rings) {
+    for (let i = 0; i < ring.length; i++) {
+      best = Math.min(best, distanceToSegment(point, ring[i], ring[(i + 1) % ring.length]));
+    }
+  }
+  return best;
+}
+
+/** Steps per side of the grid searched when the middle of a district is not free. */
+const SEARCH_STEPS = 24;
+
+/**
+ * Where to write a name inside a district, or null when it would not fit.
+ *
+ * `others` are the districts drawn inside this one (a castle inside an old town): the name
+ * goes where none of them is, so two names never sit on top of each other.
+ */
+export function placeLabel(
+  ring: Position[],
+  name: string,
+  span = DEFAULT_SPAN,
+  others: Position[][] = []
+): MapLabel | null {
   const bounds = boundsOf(ring);
   if (bounds === null || name.trim() === '') return null;
   const width = bounds.maxX - bounds.minX;
   const height = bounds.maxY - bounds.minY;
-  let point = ringCentroid(ring);
-  if (!pointInRing(point, ring)) {
-    // a bent district: the middle of its box, when that is inside, else no label
-    point = [(bounds.minX + bounds.maxX) / 2, (bounds.minY + bounds.maxY) / 2];
-    if (!pointInRing(point, ring)) return null;
-  }
   const letters = Math.max(name.length, 1);
+  const free = (p: Position): boolean =>
+    pointInRing(p, ring) && !others.some((other) => pointInRing(p, other));
   // as large as the box allows, within a range that reads at the size of the whole map
-  const fontSize = Math.min(width / (letters * LETTER_EM), height / 3, span * MAX_FONT);
+  let fontSize = Math.min(width / (letters * LETTER_EM), height / 3, span * MAX_FONT);
+
+  let point = ringCentroid(ring);
+  if (!free(point)) {
+    // a bent district: the middle of its box, when that is free
+    point = [(bounds.minX + bounds.maxX) / 2, (bounds.minY + bounds.maxY) / 2];
+  }
+  if (!free(point)) {
+    // else the free point with the most room around it, and a size that fits that room
+    let room = 0;
+    for (let i = 1; i < SEARCH_STEPS; i++) {
+      for (let j = 1; j < SEARCH_STEPS; j++) {
+        const candidate: Position = [
+          bounds.minX + (width * i) / SEARCH_STEPS,
+          bounds.minY + (height * j) / SEARCH_STEPS,
+        ];
+        if (!free(candidate)) continue;
+        const space = clearance(candidate, [ring, ...others]);
+        if (space > room) {
+          room = space;
+          point = candidate;
+        }
+      }
+    }
+    if (room === 0) return null;
+    fontSize = Math.min(fontSize, (2 * room) / (letters * LETTER_EM), room);
+  }
   if (!(fontSize >= span * MIN_FONT)) return null;
   return { x: point[0], y: point[1], fontSize };
+}
+
+/** The box a label covers, roughly (the letters are about LETTER_EM wide). */
+function labelBox(label: MapLabel, name: string): Bounds {
+  const half = (label.fontSize * Math.max(name.length, 1) * LETTER_EM) / 2;
+  return {
+    minX: label.x - half,
+    maxX: label.x + half,
+    minY: label.y - label.fontSize / 2,
+    maxY: label.y + label.fontSize / 2,
+  };
+}
+
+function overlap(a: Bounds, b: Bounds): boolean {
+  return a.minX < b.maxX && b.minX < a.maxX && a.minY < b.maxY && b.minY < a.maxY;
+}
+
+/**
+ * Drop the labels that would still cover another one, keeping the larger names first; a
+ * district without a label still shows its name on hover.
+ */
+function withoutCollisions(districts: MapDistrict[]): MapDistrict[] {
+  const order = districts
+    .filter((d) => d.label !== null)
+    .sort((a, b) => (b.label?.fontSize ?? 0) - (a.label?.fontSize ?? 0) || a.index - b.index);
+  const kept: Bounds[] = [];
+  const dropped = new Set<number>();
+  for (const district of order) {
+    const box = labelBox(district.label as MapLabel, district.name);
+    if (kept.some((other) => overlap(box, other))) dropped.add(district.index);
+    else kept.push(box);
+  }
+  return districts.map((d) => (dropped.has(d.index) ? { ...d, label: null } : d));
 }
 
 function pathsOf(feature: Record<string, unknown> | undefined, kind: 'ring' | 'line'): MapPath[] {
@@ -299,24 +401,40 @@ export function buildMapModel(
     boundsOf(pointsOf(feature('earth')));
   const span = fit === null ? DEFAULT_SPAN : Math.max(fit.maxX - fit.minX, fit.maxY - fit.minY, 1);
 
-  const districts: MapDistrict[] = [];
+  const rings = geometriesOf(feature('districts')).map((geometry) => outerRings(geometry)[0]);
+  /** The districts drawn inside the `index`-th one: smaller, and with their middle in it. */
+  const inside = (index: number): Position[][] => {
+    const ring = rings[index];
+    if (ring === undefined) return [];
+    const area = ringArea(ring);
+    return rings.filter(
+      (other, j): other is Position[] =>
+        j !== index &&
+        other !== undefined &&
+        ringArea(other) < area &&
+        pointInRing(ringCentroid(other), ring)
+    );
+  };
+
+  const placed: MapDistrict[] = [];
   geometriesOf(feature('districts')).forEach((geometry, index) => {
-    const ring = outerRings(geometry)[0];
+    const ring = rings[index];
     if (ring === undefined) return;
     const info = infoFor(index, infos);
     const name =
       (typeof geometry.name === 'string' && geometry.name.trim() !== ''
         ? geometry.name
         : info.name) ?? `District ${index + 1}`;
-    districts.push({
+    placed.push({
       index,
       name,
       d: ringPath(ring, true),
       tone: index % PALETTE_SIZE,
-      label: placeLabel(ring, name, span),
+      label: placeLabel(ring, name, span, inside(index)),
       info: { ...info, name },
     });
   });
+  const districts = withoutCollisions(placed);
 
   const drawn = layers.some((layer) => layer.paths.length > 0) || districts.length > 0;
   if (fit === null || !drawn) return { ...EMPTY, layers: [], districts: [] };
