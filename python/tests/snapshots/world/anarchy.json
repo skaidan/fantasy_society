@@ -1,0 +1,1299 @@
+{
+  "settlement_type": "capital",
+  "name": "Ad Ostia",
+  "seed": 1234567890002,
+  "location": {
+    "label": "Coastal Harbor",
+    "description": ""
+  },
+  "age": {
+    "label": "Ancient",
+    "description": ""
+  },
+  "specialty": {
+    "label": "Religious Center",
+    "description": "Spiritual capital"
+  },
+  "visitor_flow": {
+    "label": "Extreme",
+    "description": "International pilgrimage"
+  },
+  "condition": {
+    "label": "",
+    "description": ""
+  },
+  "size": {
+    "label": "Huge",
+    "description": ""
+  },
+  "demographics": {
+    "label": "Extremely Diverse",
+    "description": ""
+  },
+  "attitude": {
+    "label": "Cold",
+    "description": ""
+  },
+  "population_density": {
+    "label": "Extremely High",
+    "description": "Dense urban core"
+  },
+  "leadership": {
+    "label": "Cooperative",
+    "description": ""
+  },
+  "law_enforcement": {
+    "label": "Army garrison",
+    "description": ""
+  },
+  "crime_rate": {
+    "label": "Moderate",
+    "description": ""
+  },
+  "wealth": {
+    "label": "Prosperous",
+    "description": ""
+  },
+  "shops": [
+    "Armor Smith",
+    "Baker",
+    "Bank",
+    "Blacksmith",
+    "Butcher",
+    "Carpenter",
+    "Herbalist",
+    "Inn",
+    "Jeweler",
+    "Leatherworker",
+    "Library",
+    "Mason",
+    "Potter",
+    "Scribe",
+    "Stables",
+    "Tailor",
+    "Tavern",
+    "Tinker",
+    "Weaver",
+    "Alchemist",
+    "Mage Shop",
+    "Artificer"
+  ],
+  "services": [
+    "Grand Inns",
+    "Stables",
+    "Master Healers",
+    "Banking Houses",
+    "Blacksmiths",
+    "Guard Companies",
+    "Information Network",
+    "Caravan Master",
+    "Mages Guild",
+    "Thieves Den",
+    "Scholars"
+  ],
+  "worship_places": [
+    "Grand Cathedral",
+    "Temple District",
+    "Sacred Temples",
+    "Shrines",
+    "Altars",
+    "Monastic Communities",
+    "Holy Orders"
+  ],
+  "modifiers": {},
+  "districts": [],
+  "map": {
+    "features": {
+      "walls": true,
+      "river": true,
+      "water": true
+    },
+    "buildings": {
+      "market": 1
+    },
+    "mapless": true
+  },
+  "notable_places": [
+    {
+      "kind": "Baker",
+      "group": "shop",
+      "name": {
+        "en": "The Warm Ladle",
+        "es": "El Cucharón Cálido"
+      },
+      "trait": {
+        "en": "A small iron bell announces fresh goods, and a rival bell somewhere nearby always answers a moment later.",
+        "es": "Una pequeña campana de hierro anuncia lo recién hecho, y una campana rival, en algún lugar cercano, siempre responde un instante después."
+      },
+      "story": {
+        "en": "A traveller once gave a handful of unfamiliar seeds in payment, and what grew from them still flavours one of the house's dishes.",
+        "es": "Un viajero pagó una vez con un puñado de semillas desconocidas, y lo que creció de ellas aún da sabor a uno de los platos de la casa."
+      }
+    },
+    {
+      "kind": "Tailor",
+      "group": "shop",
+      "name": {
+        "en": "The Steady Loom",
+        "es": "El Telar Firme"
+      },
+      "trait": {
+        "en": "The maker works with the door open and talks to the work as if it could answer.",
+        "es": "Quien lleva el taller trabaja con la puerta abierta y habla a la obra como si pudiera responder."
+      },
+      "story": {
+        "en": "A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.",
+        "es": "Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto."
+      }
+    },
+    {
+      "kind": "Tavern",
+      "group": "shop",
+      "name": {
+        "en": "The Drunken Stag",
+        "es": "El Ciervo Borracho"
+      },
+      "trait": {
+        "en": "The ale comes in mismatched mugs, and each regular has one that nobody else may touch.",
+        "es": "La cerveza llega en jarras desparejadas, y cada habitual tiene una que nadie más puede tocar."
+      },
+      "story": {
+        "en": "The back room is kept for a family that stopped coming years ago, and the owners still lay the table on the first night of every month.",
+        "es": "El reservado se guarda para una familia que dejó de venir hace años, y los dueños aún ponen la mesa la primera noche de cada mes."
+      }
+    },
+    {
+      "kind": "Stables",
+      "group": "service",
+      "name": {
+        "en": "The Dusty Mare",
+        "es": "La Yegua Polvorienta"
+      },
+      "trait": {
+        "en": "The ostler knows each animal by its footfall alone and calls its name before it comes through the gate.",
+        "es": "Quien cuida las cuadras reconoce a cada animal solo por sus pasos y dice su nombre antes de que cruce la puerta."
+      },
+      "story": {
+        "en": "A rider once paid for a month's feed with a sealed box and never came back; the owners have never opened it.",
+        "es": "Un jinete pagó una vez un mes de pienso con una caja sellada y no volvió; los dueños nunca la han abierto."
+      }
+    },
+    {
+      "kind": "Blacksmiths",
+      "group": "service",
+      "name": {
+        "en": "The Red Ember",
+        "es": "La Brasa Roja"
+      },
+      "trait": {
+        "en": "An anvil older than the building sits in the yard, and children are dared to lift its rusted chain.",
+        "es": "En el patio hay un yunque más viejo que el edificio, y a los niños los retan a levantar su cadena oxidada."
+      },
+      "story": {
+        "en": "A stranger left an unfinished sword on the anvil and promised to return; the smith has oiled it every season since and refuses to touch the blade's edge.",
+        "es": "Un desconocido dejó una espada sin acabar sobre el yunque y prometió volver; quien lleva la forja la ha engrasado cada temporada desde entonces y se niega a tocar el filo."
+      }
+    },
+    {
+      "kind": "Altars",
+      "group": "worship",
+      "name": {
+        "en": "Altar of the Forgotten Stone",
+        "es": "Altar de la Piedra Olvidada"
+      },
+      "trait": {
+        "en": "Fresh flowers appear every morning, and everyone is certain somebody else is leaving them.",
+        "es": "Cada mañana aparecen flores frescas, y todos están seguros de que las deja otro."
+      },
+      "story": {
+        "en": "A man who moved it three times found the stone back in place each spring, and eventually built a fence around it. Its keepers follow Romian Beliefs, which honours Lepidus, The Teal Antelope.",
+        "es": "Un hombre que la movió tres veces encontró la piedra de nuevo en su sitio cada primavera, y acabó levantando una cerca a su alrededor. Sus guardianes siguen Romian Beliefs, que venera a Lepidus, The Teal Antelope."
+      }
+    }
+  ],
+  "society": {
+    "people": [
+      {
+        "id": "amris-lundmar",
+        "name": "Amris Lundmar",
+        "gender": "f",
+        "age": 54,
+        "family": "family-lundmar",
+        "profession": {
+          "en": "steward of the cooperative",
+          "es": "gestora de la cooperativa"
+        },
+        "role": "councillor",
+        "trait": {
+          "en": "never decides anything before the second cup has gone cold",
+          "es": "nunca decide nada antes de que se enfríe la segunda taza"
+        },
+        "motivation": {
+          "en": "leave one decision to somebody else",
+          "es": "dejar una decisión en manos de otra persona"
+        },
+        "secret": {
+          "en": "meets by night somebody nobody has ever seen by day",
+          "es": "se reúne de noche con alguien al que nadie ha visto de día"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "soren-salvane",
+        "name": "Soren Salvane",
+        "gender": "m",
+        "age": 59,
+        "family": "family-salvane",
+        "profession": {
+          "en": "steward of the cooperative",
+          "es": "gestor de la cooperativa"
+        },
+        "role": "councillor",
+        "trait": {
+          "en": "speaks of himself in the third person when annoyed",
+          "es": "habla de sí en tercera persona cuando se enfada"
+        },
+        "motivation": {
+          "en": "see the accounts balance, just once, for everybody",
+          "es": "ver cuadrar las cuentas, aunque solo sea una vez, para todos"
+        },
+        "secret": {
+          "en": "is slowly going deaf and reads lips to hide it",
+          "es": "va perdiendo el oído y lee los labios para disimularlo"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "barrel-brannel",
+        "name": "Barrel Brannel",
+        "gender": "m",
+        "age": 43,
+        "family": "family-brannel",
+        "profession": {
+          "en": "steward of the cooperative",
+          "es": "gestor de la cooperativa"
+        },
+        "role": "councillor",
+        "trait": {
+          "en": "whistles through a gap in his teeth",
+          "es": "silba por un hueco entre los dientes"
+        },
+        "motivation": {
+          "en": "learn whom to trust among those who flatter",
+          "es": "saber de quién fiarse entre quienes lo adulan"
+        },
+        "secret": {
+          "en": "has never read the old laws in full",
+          "es": "nunca ha leído las leyes antiguas enteras"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "rurik-prestmar",
+        "name": "Rurik Prestmar",
+        "gender": "m",
+        "age": 55,
+        "family": "family-prestmar",
+        "profession": {
+          "en": "garrison general",
+          "es": "general de la guarnición"
+        },
+        "role": "law",
+        "trait": {
+          "en": "has a scar across one palm and tells a different story about it each time",
+          "es": "tiene una cicatriz en la palma y cada vez cuenta una historia distinta"
+        },
+        "motivation": {
+          "en": "get through a whole season without drawing a blade",
+          "es": "pasar una temporada entera sin desenvainar"
+        },
+        "secret": {
+          "en": "is terrified of deep water",
+          "es": "siente verdadero pánico al agua profunda"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "edrina-elmarin",
+        "name": "Edrina Elmarin",
+        "gender": "f",
+        "age": 53,
+        "family": "family-elmarin",
+        "profession": {
+          "en": "prelate",
+          "es": "prelada"
+        },
+        "role": "worship",
+        "trait": {
+          "en": "pauses at the end of each prayer as if listening for an answer",
+          "es": "se detiene al final de cada oración como si esperara una respuesta"
+        },
+        "motivation": {
+          "en": "repay a favour once done by a stranger",
+          "es": "devolver un favor que le hizo un desconocido"
+        },
+        "secret": {
+          "en": "keeps a second set of accounts that matches nothing",
+          "es": "lleva una segunda contabilidad que no coincide con nada"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "jorund-tarnmoor",
+        "name": "Jorund Tarnmoor",
+        "gender": "m",
+        "age": 46,
+        "family": "family-tarnmoor",
+        "profession": {
+          "en": "baker",
+          "es": "panadero"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "weighs every coin in the palm before putting it away",
+          "es": "sopesa cada moneda en la palma antes de guardarla"
+        },
+        "motivation": {
+          "en": "settle the one account that has stayed open for years",
+          "es": "cerrar la única cuenta que lleva años abierta"
+        },
+        "secret": {
+          "en": "has a partner whom nobody knows about",
+          "es": "tiene un socio del que nadie sabe nada"
+        },
+        "district": null,
+        "place": 0
+      },
+      {
+        "id": "tarsa-armoor",
+        "name": "Tarsa Armoor",
+        "gender": "f",
+        "age": 33,
+        "family": "family-armoor",
+        "profession": {
+          "en": "tailor",
+          "es": "sastra"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "names a price and then looks away, as if it were embarrassing",
+          "es": "dice un precio y mira hacia otro lado, como si le diera apuro"
+        },
+        "motivation": {
+          "en": "win the trust of the hardest client around",
+          "es": "ganarse la confianza del cliente más duro de la región"
+        },
+        "secret": {
+          "en": "saved a life once and never told anyone because of what it cost",
+          "es": "salvó una vida una vez y nunca lo ha contado por lo que costó"
+        },
+        "district": null,
+        "place": 1
+      },
+      {
+        "id": "marsia-lorbrek",
+        "name": "Marsia Lorbrek",
+        "gender": "f",
+        "age": 49,
+        "family": "family-lorbrek",
+        "profession": {
+          "en": "tavern keeper",
+          "es": "tabernera"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "counts the coins twice and writes nothing down",
+          "es": "cuenta las monedas dos veces y no apunta nada"
+        },
+        "motivation": {
+          "en": "build something that will outlast her",
+          "es": "levantar algo que le sobreviva"
+        },
+        "secret": {
+          "en": "quietly overcharges whoever never checks",
+          "es": "cobra de más, sin hacer ruido, a quien nunca comprueba"
+        },
+        "district": null,
+        "place": 2
+      },
+      {
+        "id": "orlan-kerrmoor",
+        "name": "Orlan Kerrmoor",
+        "gender": "m",
+        "age": 37,
+        "family": "family-kerrmoor",
+        "profession": {
+          "en": "ostler",
+          "es": "encargado de las cuadras"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "comes out with proverbs nobody has heard before and swears they are old",
+          "es": "suelta refranes que nadie ha oído antes y jura que son antiguos"
+        },
+        "motivation": {
+          "en": "see the business grow beyond a single house",
+          "es": "ver crecer el negocio más allá de una sola casa"
+        },
+        "secret": {
+          "en": "quietly pays for the studies of a gifted stranger",
+          "es": "paga en silencio los estudios de un desconocido con talento"
+        },
+        "district": null,
+        "place": 3
+      },
+      {
+        "id": "roderic-malvane",
+        "name": "Roderic Malvane",
+        "gender": "m",
+        "age": 39,
+        "family": "family-malvane",
+        "profession": {
+          "en": "smith",
+          "es": "herrero"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "knows the price of everything and the use of very little",
+          "es": "conoce el precio de todo y la utilidad de muy poco"
+        },
+        "motivation": {
+          "en": "put right a mistake nobody else remembers",
+          "es": "enmendar un error que nadie más recuerda"
+        },
+        "secret": {
+          "en": "has money from a source he will not name",
+          "es": "tiene dinero de una fuente que no nombra"
+        },
+        "district": null,
+        "place": 4
+      },
+      {
+        "id": "nilda-hornbrek",
+        "name": "Nilda Hornbrek",
+        "gender": "f",
+        "age": 58,
+        "family": "family-hornbrek",
+        "profession": {
+          "en": "keeper of the altar",
+          "es": "guardiana del altar"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "answers every question with a story that ends up being about something else",
+          "es": "responde a todo con una historia que acaba hablando de otra cosa"
+        },
+        "motivation": {
+          "en": "answer a doubt that has outlasted every prayer",
+          "es": "responder a una duda que ha sobrevivido a todas las oraciones"
+        },
+        "secret": {
+          "en": "keeps a lock of hair in a locket and says it is a charm",
+          "es": "guarda un mechón de pelo en un medallón y dice que es un amuleto"
+        },
+        "district": null,
+        "place": 5
+      }
+    ],
+    "families": [
+      {
+        "id": "family-lundmar",
+        "surname": "Lundmar",
+        "standing": "common",
+        "head": "amris-lundmar",
+        "members": [
+          {
+            "name": "Amris Lundmar",
+            "gender": "f",
+            "age": 54,
+            "kinship": "head",
+            "person": "amris-lundmar"
+          },
+          {
+            "name": "Ferrisa Lundmar",
+            "gender": "f",
+            "age": 20,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-salvane",
+        "surname": "Salvane",
+        "standing": "craft",
+        "head": "soren-salvane",
+        "members": [
+          {
+            "name": "Soren Salvane",
+            "gender": "m",
+            "age": 59,
+            "kinship": "head",
+            "person": "soren-salvane"
+          },
+          {
+            "name": "Elsbet Salvane",
+            "gender": "f",
+            "age": 53,
+            "kinship": "spouse",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-brannel",
+        "surname": "Brannel",
+        "standing": "craft",
+        "head": "barrel-brannel",
+        "members": [
+          {
+            "name": "Barrel Brannel",
+            "gender": "m",
+            "age": 43,
+            "kinship": "head",
+            "person": "barrel-brannel"
+          },
+          {
+            "name": "Soraya Brannel",
+            "gender": "f",
+            "age": 38,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Marek Brannel",
+            "gender": "m",
+            "age": 19,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Brandel Brannel",
+            "gender": "m",
+            "age": 6,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Nadrine Brannel",
+            "gender": "f",
+            "age": 6,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-prestmar",
+        "surname": "Prestmar",
+        "standing": "craft",
+        "head": "rurik-prestmar",
+        "members": [
+          {
+            "name": "Rurik Prestmar",
+            "gender": "m",
+            "age": 55,
+            "kinship": "head",
+            "person": "rurik-prestmar"
+          },
+          {
+            "name": "Sabrel Prestmar",
+            "gender": "f",
+            "age": 50,
+            "kinship": "spouse",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-elmarin",
+        "surname": "Elmarin",
+        "standing": "common",
+        "head": "edrina-elmarin",
+        "members": [
+          {
+            "name": "Edrina Elmarin",
+            "gender": "f",
+            "age": 53,
+            "kinship": "head",
+            "person": "edrina-elmarin"
+          },
+          {
+            "name": "Danvel Elmarin",
+            "gender": "m",
+            "age": 51,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Faren Elmarin",
+            "gender": "m",
+            "age": 30,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Naldo Elmarin",
+            "gender": "m",
+            "age": 9,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-tarnmoor",
+        "surname": "Tarnmoor",
+        "standing": "common",
+        "head": "jorund-tarnmoor",
+        "members": [
+          {
+            "name": "Jorund Tarnmoor",
+            "gender": "m",
+            "age": 46,
+            "kinship": "head",
+            "person": "jorund-tarnmoor"
+          },
+          {
+            "name": "Petra Tarnmoor",
+            "gender": "f",
+            "age": 40,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Aldis Tarnmoor",
+            "gender": "f",
+            "age": 19,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Hadrel Tarnmoor",
+            "gender": "m",
+            "age": 8,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-armoor",
+        "surname": "Armoor",
+        "standing": "common",
+        "head": "tarsa-armoor",
+        "members": [
+          {
+            "name": "Tarsa Armoor",
+            "gender": "f",
+            "age": 33,
+            "kinship": "head",
+            "person": "tarsa-armoor"
+          },
+          {
+            "name": "Calder Armoor",
+            "gender": "m",
+            "age": 30,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Elvane Armoor",
+            "gender": "f",
+            "age": 12,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Gorvan Armoor",
+            "gender": "m",
+            "age": 1,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-lorbrek",
+        "surname": "Lorbrek",
+        "standing": "craft",
+        "head": "marsia-lorbrek",
+        "members": [
+          {
+            "name": "Marsia Lorbrek",
+            "gender": "f",
+            "age": 49,
+            "kinship": "head",
+            "person": "marsia-lorbrek"
+          },
+          {
+            "name": "Delmira Lorbrek",
+            "gender": "f",
+            "age": 55,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Merrin Lorbrek",
+            "gender": "f",
+            "age": 17,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Rilda Lorbrek",
+            "gender": "f",
+            "age": 8,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-kerrmoor",
+        "surname": "Kerrmoor",
+        "standing": "common",
+        "head": "orlan-kerrmoor",
+        "members": [
+          {
+            "name": "Orlan Kerrmoor",
+            "gender": "m",
+            "age": 37,
+            "kinship": "head",
+            "person": "orlan-kerrmoor"
+          },
+          {
+            "name": "Stellan Kerrmoor",
+            "gender": "m",
+            "age": 61,
+            "kinship": "parent",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-malvane",
+        "surname": "Malvane",
+        "standing": "craft",
+        "head": "roderic-malvane",
+        "members": [
+          {
+            "name": "Roderic Malvane",
+            "gender": "m",
+            "age": 39,
+            "kinship": "head",
+            "person": "roderic-malvane"
+          },
+          {
+            "name": "Fenna Malvane",
+            "gender": "f",
+            "age": 43,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Torben Malvane",
+            "gender": "m",
+            "age": 10,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-hornbrek",
+        "surname": "Hornbrek",
+        "standing": "common",
+        "head": "nilda-hornbrek",
+        "members": [
+          {
+            "name": "Nilda Hornbrek",
+            "gender": "f",
+            "age": 58,
+            "kinship": "head",
+            "person": "nilda-hornbrek"
+          },
+          {
+            "name": "Viktor Hornbrek",
+            "gender": "m",
+            "age": 37,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      }
+    ],
+    "factions": [
+      {
+        "id": "faction-steady-book",
+        "kind": "temple",
+        "name": {
+          "en": "The Steady Book",
+          "es": "El Libro Firme"
+        },
+        "leader": "edrina-elmarin",
+        "members": [],
+        "goal": {
+          "en": "recover a book that went missing in the last generation",
+          "es": "recuperar un libro que se perdió en la generación pasada"
+        },
+        "method": {
+          "en": "fasting in public until its demands are heard",
+          "es": "ayunando en público hasta que se oigan sus peticiones"
+        },
+        "influence": 5,
+        "public": true
+      },
+      {
+        "id": "faction-steady-hound",
+        "kind": "guard",
+        "name": {
+          "en": "The Steady Hound",
+          "es": "El Perro Firme"
+        },
+        "leader": "rurik-prestmar",
+        "members": [],
+        "goal": {
+          "en": "stop the thefts that began this season",
+          "es": "acabar con los robos que empezaron esta temporada"
+        },
+        "method": {
+          "en": "holding every suspect until the next market day",
+          "es": "reteniendo a todo sospechoso hasta el siguiente día de mercado"
+        },
+        "influence": 4,
+        "public": true
+      },
+      {
+        "id": "faction-old-wagon",
+        "kind": "merchants",
+        "name": {
+          "en": "The Old Wagon",
+          "es": "La Carreta Vieja"
+        },
+        "leader": "jorund-tarnmoor",
+        "members": [
+          "marsia-lorbrek"
+        ],
+        "goal": {
+          "en": "have the tolls lowered for its own caravans",
+          "es": "lograr que bajen los peajes para sus caravanas"
+        },
+        "method": {
+          "en": "underselling the others until they give in",
+          "es": "vendiendo por debajo del precio hasta que los demás ceden"
+        },
+        "influence": 4,
+        "public": true
+      },
+      {
+        "id": "faction-red-chisel",
+        "kind": "guild",
+        "name": {
+          "en": "The Red Chisel",
+          "es": "El Cincel Rojo"
+        },
+        "leader": "tarsa-armoor",
+        "members": [],
+        "goal": {
+          "en": "win a seat where the rules of the place are made",
+          "es": "conseguir un puesto donde se dictan las normas del lugar"
+        },
+        "method": {
+          "en": "shaming rule-breakers in front of the whole market",
+          "es": "señalando ante todo el mercado a quien rompe las normas"
+        },
+        "influence": 3,
+        "public": true
+      },
+      {
+        "id": "faction-old-torch",
+        "kind": "popular",
+        "name": {
+          "en": "The Old Torch",
+          "es": "La Antorcha Vieja"
+        },
+        "leader": "orlan-kerrmoor",
+        "members": [
+          "amris-lundmar",
+          "marsia-lorbrek"
+        ],
+        "goal": {
+          "en": "choose one of its own to speak for the poor",
+          "es": "elegir a uno de los suyos para hablar en nombre de los pobres"
+        },
+        "method": {
+          "en": "writing its demands on the walls at night",
+          "es": "escribiendo sus demandas en las paredes por la noche"
+        },
+        "influence": 3,
+        "public": true
+      },
+      {
+        "id": "faction-faithful-sceptre",
+        "kind": "court",
+        "name": {
+          "en": "The Faithful Sceptre",
+          "es": "El Cetro Fiel"
+        },
+        "leader": "nilda-hornbrek",
+        "members": [
+          "amris-lundmar",
+          "soren-salvane"
+        ],
+        "goal": {
+          "en": "be granted the lands of a family that has fallen from favour",
+          "es": "recibir las tierras de una familia caída en desgracia"
+        },
+        "method": {
+          "en": "keeping the sovereign amused and well informed",
+          "es": "manteniendo al soberano entretenido y bien informado"
+        },
+        "influence": 2,
+        "public": true
+      }
+    ],
+    "relations": [
+      {
+        "source": "faction-steady-book",
+        "source_type": "faction",
+        "target": "faction-steady-hound",
+        "target_type": "faction",
+        "kind": "debt",
+        "reason": {
+          "en": "The Steady Hound covered the funeral costs of those The Steady Book lost in a bad year and has not yet asked for repayment.",
+          "es": "El Perro Firme pagó los entierros de los miembros de El Libro Firme muertos en un mal año y aún no ha pedido que se lo devuelvan."
+        },
+        "known": false
+      },
+      {
+        "source": "faction-faithful-sceptre",
+        "source_type": "faction",
+        "target": "faction-old-wagon",
+        "target_type": "faction",
+        "kind": "debt",
+        "reason": {
+          "en": "The Faithful Sceptre borrowed heavily from The Old Wagon in a bad year and is still paying.",
+          "es": "El Cetro Fiel pidió mucho dinero prestado a La Carreta Vieja en un mal año y aún sigue pagando."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-old-torch",
+        "source_type": "faction",
+        "target": "faction-red-chisel",
+        "target_type": "faction",
+        "kind": "rivalry",
+        "reason": {
+          "en": "Neither The Old Torch nor The Red Chisel doubts that the other will be gone within a year.",
+          "es": "Ni La Antorcha Vieja ni El Cincel Rojo dudan de que el otro bando habrá desaparecido en un año."
+        },
+        "known": false
+      },
+      {
+        "source": "barrel-brannel",
+        "source_type": "person",
+        "target": "marsia-lorbrek",
+        "target_type": "person",
+        "kind": "debt",
+        "reason": {
+          "en": "Marsia Lorbrek paid for the burial of somebody dear to Barrel Brannel, and he has been repaying it ever since.",
+          "es": "Marsia Lorbrek pagó el entierro de alguien querido para Barrel Brannel, y él lleva años devolviéndolo."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-old-wagon",
+        "source_type": "faction",
+        "target": "soren-salvane",
+        "target_type": "person",
+        "kind": "blackmail",
+        "reason": {
+          "en": "The Old Wagon knows an old debt of Soren Salvane that would shame him before the whole settlement.",
+          "es": "La Carreta Vieja conoce una vieja deuda de Soren Salvane que lo avergonzaría ante todo el lugar."
+        },
+        "known": false
+      },
+      {
+        "source": "edrina-elmarin",
+        "source_type": "person",
+        "target": "nilda-hornbrek",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "Edrina Elmarin and Nilda Hornbrek have argued for years over a party wall, and neither will give an inch.",
+          "es": "Edrina Elmarin y Nilda Hornbrek llevan años discutiendo por una pared medianera, y ninguno cede un palmo."
+        },
+        "known": false
+      },
+      {
+        "source": "faction-old-wagon",
+        "source_type": "faction",
+        "target": "orlan-kerrmoor",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "Orlan Kerrmoor once saved a member of The Old Wagon from a fine and never charged for it.",
+          "es": "Orlan Kerrmoor libró de una multa a un miembro de La Carreta Vieja y nunca cobró por ello."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-old-torch",
+        "source_type": "faction",
+        "target": "rurik-prestmar",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "The Old Torch and Rurik Prestmar compete to be the first resort of the people.",
+          "es": "La Antorcha Vieja y Rurik Prestmar compiten por ser el primer recurso de la gente."
+        },
+        "known": true
+      },
+      {
+        "source": "jorund-tarnmoor",
+        "source_type": "person",
+        "target": "tarsa-armoor",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "Jorund Tarnmoor thinks Tarsa Armoor took the credit for work that was not her.",
+          "es": "Jorund Tarnmoor cree que Tarsa Armoor se atribuyó un trabajo que no era suyo."
+        },
+        "known": true
+      },
+      {
+        "source": "amris-lundmar",
+        "source_type": "person",
+        "target": "roderic-malvane",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "The quarrel of Amris Lundmar and Roderic Malvane began as a joke at a wedding and no longer has a name.",
+          "es": "La pelea entre Amris Lundmar y Roderic Malvane empezó como una broma en una boda y ya no tiene nombre."
+        },
+        "known": false
+      },
+      {
+        "source": "faction-old-torch",
+        "source_type": "faction",
+        "target": "faction-steady-hound",
+        "target_type": "faction",
+        "kind": "alliance",
+        "reason": {
+          "en": "The Old Torch and The Steady Hound divide the settlement between them and call it order.",
+          "es": "La Antorcha Vieja y El Perro Firme se reparten el lugar y lo llaman orden."
+        },
+        "known": true
+      }
+    ]
+  },
+  "world": {
+    "generator": "azgaar",
+    "version": "1.162.0",
+    "port": true,
+    "capital_of_state": true,
+    "group": "capital",
+    "state": {
+      "name": "Vrask",
+      "full_name": "Free Territory of Vrask",
+      "form": "Anarchy",
+      "form_name": "Free Territory"
+    },
+    "province": {
+      "name": "Condica",
+      "full_name": "Condica County"
+    },
+    "culture": "Romian",
+    "religion": {
+      "name": "Romian Beliefs",
+      "type": "Folk",
+      "form": "Shamanism",
+      "deity": "Lepidus, The Teal Antelope"
+    },
+    "biome": "Temperate rainforest",
+    "height": 23,
+    "coast": true,
+    "river": true,
+    "island": false,
+    "neighbours": [
+      {
+        "name": "Flubuz",
+        "relation": "Friendly"
+      },
+      {
+        "name": "Shas'nek",
+        "relation": "Suspicion"
+      },
+      {
+        "name": "Rhaesh Mahrisi",
+        "relation": "Enemy"
+      },
+      {
+        "name": "Runjord",
+        "relation": "Rival"
+      },
+      {
+        "name": "Vicia",
+        "relation": "Suspicion"
+      }
+    ]
+  },
+  "details": {
+    "regions_influenced": 6,
+    "government_buildings": [
+      "Royal Palace",
+      "Parliament",
+      "Treasury",
+      "Courts of Law",
+      "Archives",
+      "Ministry Buildings"
+    ],
+    "landmarks": [
+      "Theater",
+      "Gates",
+      "University",
+      "Museum",
+      "Central Temple",
+      "Academy",
+      "Great Library",
+      "Harbor Complex"
+    ]
+  },
+  "lore": {
+    "en": "Capital: Ad Ostia\n\nLOCATION: Coastal Harbor\nAGE: Ancient\nGOVERNMENT: Cooperative\nSIZE: Huge Imperial City\nSPECIALTY: Religious Center - Spiritual capital\nREGIONAL INFLUENCE: Governs 6 regions\n\nThis enormous capital serves as the administrative and cultural center of a vast realm. The city combines governance infrastructure with grand architecture and extensive commerce.\n\nGOVERNMENT BUILDINGS:\nRoyal Palace, Parliament, Treasury, Courts of Law, Archives, Ministry Buildings\n\nMAJOR LANDMARKS:\nTheater, Gates, University, Museum, Central Temple, Academy, Great Library, Harbor Complex\n\nAd Ostia is the capital of the Free Territory of Vrask. It lies in Condica County, and the country around it is temperate rainforest. Its people are of the Romian culture, and the faith here is Romian Beliefs, which honours Lepidus, The Teal Antelope. Vrask is on friendly terms with Flubuz, wary of Shas'nek and Vicia, a rival of Runjord and at war with Rhaesh Mahrisi.\n\nIt is a walled place. No map of its streets and buildings exists, so they are left to the storyteller.\n\nCOMMUNITY:\n- Visitor Flow: Extreme - International pilgrimage\n- Demographics: Extremely Diverse\n- Population Density: Extremely High - Dense urban core\n- Law Enforcement: Army garrison\n- Crime Rate: Moderate\n- Wealth: Prosperous\n- Attitude: Cold\n\nCOMMERCE & SERVICES:\nShops & Traders: Armor Smith, Baker, Bank, Blacksmith, Butcher, Carpenter, Herbalist, Inn, Jeweler, Leatherworker, Library, Mason, Potter, Scribe, Stables, Tailor, Tavern, Tinker, Weaver, Alchemist, Mage Shop, Artificer\nServices: Grand Inns, Stables, Master Healers, Banking Houses, Blacksmiths, Guard Companies, Information Network, Caravan Master, Mages Guild, Thieves Den, Scholars\nWorship Sites: Grand Cathedral, Temple District, Sacred Temples, Shrines, Altars, Monastic Communities, Holy Orders\n\nNOTABLE PLACES:\nA bakery goes by the name of The Warm Ladle. A small iron bell announces fresh goods, and a rival bell somewhere nearby always answers a moment later. A traveller once gave a handful of unfamiliar seeds in payment, and what grew from them still flavours one of the house's dishes.\n\nThen there is The Steady Loom, a tailor's shop. The maker works with the door open and talks to the work as if it could answer. A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.\n\nThe Drunken Stag, a tavern, deserves a mention. The ale comes in mismatched mugs, and each regular has one that nobody else may touch. The back room is kept for a family that stopped coming years ago, and the owners still lay the table on the first night of every month.\n\nThe Dusty Mare is a stable. The ostler knows each animal by its footfall alone and calls its name before it comes through the gate. A rider once paid for a month's feed with a sealed box and never came back; the owners have never opened it.\n\nVisitors will hear of The Red Ember, a smithy. An anvil older than the building sits in the yard, and children are dared to lift its rusted chain. A stranger left an unfinished sword on the anvil and promised to return; the smith has oiled it every season since and refuses to touch the blade's edge.\n\nThe Altar of the Forgotten Stone is a place the faithful know well. Fresh flowers appear every morning, and everyone is certain somebody else is leaving them. A man who moved it three times found the stone back in place each spring, and eventually built a fence around it. Its keepers follow Romian Beliefs, which honours Lepidus, The Teal Antelope.\n\nPEOPLE:\nAmris Lundmar, 54, is one of those who govern Ad Ostia, as a steward of the cooperative. Those who meet her notice that she never decides anything before the second cup has gone cold. She hopes to leave one decision to somebody else. She comes from the Lundmar family, common folk, and shares a home with a 20-year-old daughter.\n\nSoren Salvane, a man in his late fifties, sits among the rulers of Ad Ostia as a steward of the cooperative. His people, the Salvane family, are craftsfolk. At home he has his wife. He speaks of himself in the third person when annoyed. He would give a great deal to see the accounts balance, just once, for everybody.\n\nBarrel Brannel shares in the government of Ad Ostia as a steward of the cooperative, and is 43 years old. The first thing you notice is that he whistles through a gap in his teeth. He was born into the Brannel family, craftsfolk, and lives with his wife and three children. He is determined to learn whom to trust among those who flatter.\n\nAt 55, Rurik Prestmar is the garrison general, in charge of keeping order in Ad Ostia. He comes from the Prestmar family, craftsfolk, and shares a home with his wife. He is someone who has a scar across one palm and tells a different story about it each time. He wants to get through a whole season without drawing a blade.\n\nEdrina Elmarin leads the worship of Ad Ostia as a prelate. She is a woman in her early fifties. Those who meet her notice that she pauses at the end of each prayer as if listening for an answer. Her people, the Elmarin family, are common folk. At home she has her husband and two sons. What she wants most is to repay a favour once done by a stranger.\n\nJorund Tarnmoor, 46, is the baker of The Warm Ladle. He weighs every coin in the palm before putting it away. He hopes to settle the one account that has stayed open for years. He was born into the Tarnmoor family, common folk, and lives with his wife and two children.\n\nTarsa Armoor, a woman in her early thirties, runs The Steady Loom as a tailor. The first thing you notice is that she names a price and then looks away, as if it were embarrassing. She comes from the Armoor family, common folk, and shares a home with her husband and two children. She would give a great deal to win the trust of the hardest client around.\n\nMarsia Lorbrek is in charge of The Drunken Stag as a tavern keeper, and is 49 years old. She is someone who counts the coins twice and writes nothing down. She is determined to build something that will outlast her. Her people, the Lorbrek family, are craftsfolk. At home she has her wife and two daughters.\n\nAt 37, Orlan Kerrmoor is the ostler of The Dusty Mare. He was born into the Kerrmoor family, common folk, and lives with his father. Those who meet him notice that he comes out with proverbs nobody has heard before and swears they are old. He wants to see the business grow beyond a single house.\n\nRoderic Malvane runs The Red Ember as a smith. He is a man in his late thirties. He knows the price of everything and the use of very little. What he wants most is to put right a mistake nobody else remembers. He comes from the Malvane family, craftsfolk, and shares a home with his wife and a 10-year-old son.\n\nNilda Hornbrek, 58, looks after the Altar of the Forgotten Stone. Her people, the Hornbrek family, are common folk. At home she has a 37-year-old son. The first thing you notice is that she answers every question with a story that ends up being about something else. She hopes to answer a doubt that has outlasted every prayer.\n\nFACTIONS:\nThe Steady Book is a religious order of Romian Beliefs, led by Edrina Elmarin, a prelate. At present no voice in the settlement is louder than its own. Its declared aim is to recover a book that went missing in the last generation.\n\nRurik Prestmar, a garrison general, leads The Steady Hound, a circle of the guard. For now it is working to stop the thefts that began this season. It is one of the strongest voices in the settlement. The Old Torch and The Steady Hound divide the settlement between them and call it order.\n\nThe Old Wagon, a company of merchants, is headed by Jorund Tarnmoor, a baker. Marsia Lorbrek is one of its people. It wants to have the tolls lowered for its own caravans. It is listened to in most of the streets. The Faithful Sceptre borrowed heavily from The Old Wagon in a bad year and is still paying. Orlan Kerrmoor once saved a member of The Old Wagon from a fine and never charged for it.\n\nThe Red Chisel is a guild of craftsfolk, led by Tarsa Armoor, a tailor. It is neither the loudest voice nor the quietest. Its declared aim is to win a seat where the rules of the place are made.\n\nOrlan Kerrmoor, an ostler, leads The Old Torch, a popular movement. For now it is working to choose one of its own to speak for the poor. Among its people are Amris Lundmar and Marsia Lorbrek. It has enough weight to tip a close decision. The Old Torch and Rurik Prestmar compete to be the first resort of the people.\n\nThe Faithful Sceptre, a party of the court, is headed by Nilda Hornbrek, a keeper of the altar. It counts Amris Lundmar and Soren Salvane among its members. It wants to be granted the lands of a family that has fallen from favour. Few fear it, and a few rely on it.\n\nSome ties between neighbours are common knowledge. Marsia Lorbrek paid for the burial of somebody dear to Barrel Brannel, and he has been repaying it ever since. Jorund Tarnmoor thinks Tarsa Armoor took the credit for work that was not her.\n\nRUMOURS:\n1. The actors say last night's play had a scene nobody wrote, and the audience wept.\n2. A song nobody knew a month ago is sung every night at The Drunken Stag, and its second verse names a ford, a day and an hour.\n3. They say the road to Flubuz is safe now, and that those who take it come back richer.\n4. Both the Brannel and the Lorbrek families sent a gift to the same feast, and everybody has an opinion about which was better.\n5. The faithful say Edrina Elmarin has changed the order of the service, and nobody dares ask why.",
+    "es": "Capital: Ad Ostia\n\nUBICACIÓN: Puerto costero\nANTIGÜEDAD: Antigua\nGOBIERNO: Cooperativa\nTAMAÑO: Enorme ciudad imperial\nESPECIALIDAD: Centro religioso - Capital espiritual\nINFLUENCIA REGIONAL: Gobierna 6 regiones\n\nEsta enorme capital es el centro administrativo y cultural de un vasto reino. La ciudad combina una infraestructura de gobierno con una arquitectura grandiosa y un extenso comercio.\n\nEDIFICIOS GUBERNAMENTALES:\npalacio real, parlamento, tesorería, tribunales, archivos, edificios ministeriales\n\nLUGARES EMBLEMÁTICOS:\nteatro, puertas, universidad, museo, templo central, academia, gran biblioteca, complejo portuario\n\nAd Ostia es la capital del estado de Free Territory of Vrask. Se halla en Condica County, y el paisaje de alrededor es de selva templada. Su gente pertenece a la cultura Romian, y la fe de aquí es Romian Beliefs, que venera a Lepidus, The Teal Antelope. Vrask tiene buenas relaciones con Flubuz, desconfía de Shas'nek y Vicia, es rival de Runjord y está en guerra con Rhaesh Mahrisi.\n\nEs un lugar amurallado. No existe un mapa de sus calles y edificios, así que quedan en manos del narrador.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Extrema - Peregrinación internacional\n- Demografía: Extremadamente diversa\n- Densidad de población: Extremadamente alta - Núcleo urbano denso\n- Fuerzas del orden: Guarnición del ejército\n- Delincuencia: Moderada\n- Riqueza: Próspera\n- Actitud: Fría\n\nCOMERCIO Y SERVICIOS:\nTiendas y comerciantes: fabricante de armaduras, panadero, banco, herrero, carnicero, carpintero, herborista, posada, joyero, artesano del cuero, librería, cantero, alfarero, escriba, establos, sastre, taberna, calderero, tejedor, alquimista, tienda de magia, artífice\nServicios: grandes posadas, establos, maestros curanderos, casas de banca, herreros, compañías de guardia, red de información, maestro de caravanas, gremio de magos, guarida de ladrones, eruditos\nLugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas\n\nLUGARES DESTACADOS:\nUna panadería lleva el nombre de El Cucharón Cálido. Una pequeña campana de hierro anuncia lo recién hecho, y una campana rival, en algún lugar cercano, siempre responde un instante después. Un viajero pagó una vez con un puñado de semillas desconocidas, y lo que creció de ellas aún da sabor a uno de los platos de la casa.\n\nOtro nombre conocido es El Telar Firme, una sastrería. Quien lleva el taller trabaja con la puerta abierta y habla a la obra como si pudiera responder. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.\n\nEl Ciervo Borracho, una taberna, merece una mención. La cerveza llega en jarras desparejadas, y cada habitual tiene una que nadie más puede tocar. El reservado se guarda para una familia que dejó de venir hace años, y los dueños aún ponen la mesa la primera noche de cada mes.\n\nLa Yegua Polvorienta es un establo. Quien cuida las cuadras reconoce a cada animal solo por sus pasos y dice su nombre antes de que cruce la puerta. Un jinete pagó una vez un mes de pienso con una caja sellada y no volvió; los dueños nunca la han abierto.\n\nCualquier visitante oirá hablar de La Brasa Roja, una herrería. En el patio hay un yunque más viejo que el edificio, y a los niños los retan a levantar su cadena oxidada. Un desconocido dejó una espada sin acabar sobre el yunque y prometió volver; quien lleva la forja la ha engrasado cada temporada desde entonces y se niega a tocar el filo.\n\nEl Altar de la Piedra Olvidada es un lugar que los fieles conocen bien. Cada mañana aparecen flores frescas, y todos están seguros de que las deja otro. Un hombre que la movió tres veces encontró la piedra de nuevo en su sitio cada primavera, y acabó levantando una cerca a su alrededor. Sus guardianes siguen Romian Beliefs, que venera a Lepidus, The Teal Antelope.\n\nGENTE:\nAmris Lundmar, de 54 años, forma parte de quienes gobiernan Ad Ostia como gestora de la cooperativa. Quien la conoce nota que nunca decide nada antes de que se enfríe la segunda taza. Aspira a dejar una decisión en manos de otra persona. Es de la familia Lundmar, gente corriente, y comparte casa con una hija de 20 años.\n\nSoren Salvane, un hombre de cincuenta y tantos, se sienta entre quienes gobiernan Ad Ostia como gestor de la cooperativa. Los Salvane, su familia, son gente de oficio. En su casa tiene a su esposa. Habla de sí en tercera persona cuando se enfada. Daría lo que fuera por ver cuadrar las cuentas, aunque solo sea una vez, para todos.\n\nBarrel Brannel tiene 43 años y comparte el gobierno de Ad Ostia como gestor de la cooperativa. Lo primero que se nota es que silba por un hueco entre los dientes. Nació en la familia Brannel, gente de oficio, y vive con su esposa y tres hijos. Se ha propuesto saber de quién fiarse entre quienes lo adulan.\n\nA los 55 años, Rurik Prestmar es el general de la guarnición, a cargo del orden en Ad Ostia. Es de la familia Prestmar, gente de oficio, y comparte casa con su esposa. Es alguien que tiene una cicatriz en la palma y cada vez cuenta una historia distinta. Quiere pasar una temporada entera sin desenvainar.\n\nEdrina Elmarin dirige el culto de Ad Ostia como prelada. Es una mujer de cincuenta y pocos. Quien la conoce nota que se detiene al final de cada oración como si esperara una respuesta. Los Elmarin, su familia, son gente corriente. En su casa tiene a su esposo y dos hijos. Lo que más desea es devolver un favor que le hizo un desconocido.\n\nJorund Tarnmoor, de 46 años, es el panadero de El Cucharón Cálido. Sopesa cada moneda en la palma antes de guardarla. Aspira a cerrar la única cuenta que lleva años abierta. Nació en la familia Tarnmoor, gente corriente, y vive con su esposa y dos hijos.\n\nTarsa Armoor, una mujer de treinta y pocos, lleva El Telar Firme como sastra. Lo primero que se nota es que dice un precio y mira hacia otro lado, como si le diera apuro. Es de la familia Armoor, gente corriente, y comparte casa con su esposo y dos hijos. Daría lo que fuera por ganarse la confianza del cliente más duro de la región.\n\nMarsia Lorbrek tiene 49 años y está al frente de El Ciervo Borracho como tabernera. Es alguien que cuenta las monedas dos veces y no apunta nada. Se ha propuesto levantar algo que le sobreviva. Los Lorbrek, su familia, son gente de oficio. En su casa tiene a su esposa y dos hijas.\n\nA los 37 años, Orlan Kerrmoor es el encargado de las cuadras de La Yegua Polvorienta. Nació en la familia Kerrmoor, gente corriente, y vive con su padre. Quien lo conoce nota que suelta refranes que nadie ha oído antes y jura que son antiguos. Quiere ver crecer el negocio más allá de una sola casa.\n\nRoderic Malvane lleva La Brasa Roja como herrero. Es un hombre de treinta y tantos. Conoce el precio de todo y la utilidad de muy poco. Lo que más desea es enmendar un error que nadie más recuerda. Es de la familia Malvane, gente de oficio, y comparte casa con su esposa y un hijo de 10 años.\n\nNilda Hornbrek, de 58 años, se ocupa del Altar de la Piedra Olvidada. Los Hornbrek, su familia, son gente corriente. En su casa tiene a un hijo de 37 años. Lo primero que se nota es que responde a todo con una historia que acaba hablando de otra cosa. Aspira a responder a una duda que ha sobrevivido a todas las oraciones.\n\nFACCIONES:\nEl Libro Firme es una orden religiosa de Romian Beliefs que dirige Edrina Elmarin, prelada. Hoy por hoy, ninguna voz del lugar suena más fuerte que la suya. Su objetivo declarado es recuperar un libro que se perdió en la generación pasada.\n\nRurik Prestmar, general de la guarnición, dirige El Perro Firme, un círculo de la guardia. Por ahora trabaja para acabar con los robos que empezaron esta temporada. Es una de las voces más fuertes del lugar. La Antorcha Vieja y El Perro Firme se reparten el lugar y lo llaman orden.\n\nAl frente de La Carreta Vieja, una compañía de mercaderes, está Jorund Tarnmoor, panadero. Entre los suyos está Marsia Lorbrek. Quiere que bajen los peajes para sus caravanas. Se la escucha en casi todas las calles. El Cetro Fiel pidió mucho dinero prestado a La Carreta Vieja en un mal año y aún sigue pagando. Orlan Kerrmoor libró de una multa a un miembro de La Carreta Vieja y nunca cobró por ello.\n\nEl Cincel Rojo es un gremio de gente de oficio que dirige Tarsa Armoor, sastra. No es la voz más fuerte ni la más débil. Su objetivo declarado es conseguir un puesto donde se dictan las normas del lugar.\n\nOrlan Kerrmoor, encargado de las cuadras, dirige La Antorcha Vieja, un movimiento popular. Por ahora trabaja para elegir a uno de los suyos para hablar en nombre de los pobres. Entre los suyos están Amris Lundmar y Marsia Lorbrek. Pesa lo bastante para inclinar una decisión reñida. La Antorcha Vieja y Rurik Prestmar compiten por ser el primer recurso de la gente.\n\nAl frente de El Cetro Fiel, un partido de la corte, está Nilda Hornbrek, guardiana del altar. Cuenta con Amris Lundmar y Soren Salvane entre sus miembros. Quiere recibir las tierras de una familia caída en desgracia. Pocos lo temen, y unos cuantos cuentan con él.\n\nHay lazos entre vecinos que todo el mundo conoce. Marsia Lorbrek pagó el entierro de alguien querido para Barrel Brannel, y él lleva años devolviéndolo. Jorund Tarnmoor cree que Tarsa Armoor se atribuyó un trabajo que no era suyo.\n\nRUMORES:\n1. Los actores dicen que la función de anoche tuvo una escena que nadie escribió, y el público lloró.\n2. Hace un mes nadie conocía una canción que ahora se canta cada noche en El Ciervo Borracho, y su segundo verso nombra un vado, un día y una hora.\n3. Dicen que el camino a Flubuz es seguro ahora y que quienes lo recorren vuelven más ricos.\n4. Las familias Brannel y Lorbrek mandaron un regalo a la misma fiesta, y todo el mundo tiene una opinión sobre cuál fue mejor.\n5. Los fieles dicen que Edrina Elmarin ha cambiado el orden del oficio, y nadie se atreve a preguntar por qué."
+  },
+  "hooks": [
+    {
+      "key": "land_theater",
+      "rumour": {
+        "en": "The actors say last night's play had a scene nobody wrote, and the audience wept.",
+        "es": "Los actores dicen que la función de anoche tuvo una escena que nadie escribió, y el público lloró."
+      },
+      "truth": {
+        "en": "A playwright smuggles a dangerous truth into performances as an unscripted scene: an accusation against a powerful local. The powerful want it stopped and have sent men to find the author. Hide the playwright, or help to silence the play.",
+        "es": "Un dramaturgo cuela una verdad peligrosa en las funciones como escena improvisada: una acusación contra un poderoso del lugar. Los poderosos quieren que pare y han enviado a hombres a buscar al autor. Se puede esconder al dramaturgo, o ayudar a acallar la obra."
+      },
+      "sources": [
+        "landmarks"
+      ]
+    },
+    {
+      "key": "np_tavern_song",
+      "rumour": {
+        "en": "A song nobody knew a month ago is sung every night at The Drunken Stag, and its second verse names a ford, a day and an hour.",
+        "es": "Hace un mes nadie conocía una canción que ahora se canta cada noche en El Ciervo Borracho, y su segundo verso nombra un vado, un día y una hora."
+      },
+      "truth": {
+        "en": "A deserter wrote it to warn the family left behind: a force of hired blades will cross that ford on that day to seize their land. The deserter dares not return, and the family does not know the song is about them. Carry the warning, or learn who pays the blades.",
+        "es": "Un desertor la compuso para avisar a la familia que dejó atrás: una tropa de mercenarios cruzará ese vado ese día para quedarse con sus tierras. El desertor no se atreve a volver, y la familia no sabe que la canción habla de ella. Cabe llevar el aviso, o averiguar quién paga a los mercenarios."
+      },
+      "sources": [
+        "notable_places"
+      ]
+    },
+    {
+      "key": "world_friendship",
+      "rumour": {
+        "en": "They say the road to Flubuz is safe now, and that those who take it come back richer.",
+        "es": "Dicen que el camino a Flubuz es seguro ahora y que quienes lo recorren vuelven más ricos."
+      },
+      "truth": {
+        "en": "The friendship is real, but the road is kept safe by paid bandits who tax every traveller for the benefit of an official here. Expose the official and the road turns dangerous again; keep silent and share the profit.",
+        "es": "La amistad es real, pero el camino lo mantienen seguro unos bandidos a sueldo que cobran a cada viajero en beneficio de un cargo del lugar. Si se denuncia al cargo, el camino vuelve a ser peligroso; si se calla, se comparte la ganancia."
+      },
+      "sources": [
+        "world"
+      ]
+    },
+    {
+      "key": "society_f99efa54",
+      "rumour": {
+        "en": "Both the Brannel and the Lorbrek families sent a gift to the same feast, and everybody has an opinion about which was better.",
+        "es": "Las familias Brannel y Lorbrek mandaron un regalo a la misma fiesta, y todo el mundo tiene una opinión sobre cuál fue mejor."
+      },
+      "truth": {
+        "en": "The gifts were a message between Barrel Brannel and Marsia Lorbrek, and only they understood it. If a third party reads it right, it holds the key to both families; if it reads it wrong, it may cause a quarrel between them.",
+        "es": "Los regalos eran un mensaje entre Barrel Brannel y Marsia Lorbrek, y nadie más lo entendió. Si un tercero lo interpreta bien, tendrá la llave de ambas familias; si lo interpreta mal, puede provocar un enfrentamiento entre ellas."
+      },
+      "sources": [
+        "society"
+      ]
+    },
+    {
+      "key": "society_d249305c",
+      "rumour": {
+        "en": "The faithful say Edrina Elmarin has changed the order of the service, and nobody dares ask why.",
+        "es": "Los fieles dicen que Edrina Elmarin ha cambiado el orden del oficio, y nadie se atreve a preguntar por qué."
+      },
+      "truth": {
+        "en": "Edrina Elmarin wants to repay a favour once done by a stranger, and the new order serves that aim. Some elders see heresy, others relief. If the change stands, a rival of the faith will use it; if it is undone, Edrina Elmarin will lose the faithful's trust.",
+        "es": "Edrina Elmarin quiere devolver un favor que le hizo un desconocido, y el nuevo orden sirve a ese fin. Algunos mayores ven herejía y otros alivio. Si el cambio se mantiene, un rival de la fe lo aprovechará; si se deshace, Edrina Elmarin perderá la confianza de los fieles."
+      },
+      "sources": [
+        "society"
+      ]
+    }
+  ]
+}

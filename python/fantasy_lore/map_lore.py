@@ -144,6 +144,16 @@ TRADE = ["market", "merchant_house", "craftsman_workshop"]
 RULE = ["guardhouse", "administrative", "noble_estate"]
 
 
+NO_MAP_SENTENCE = {
+    Language.EN: "No map of its streets and buildings exists, so they are left to the storyteller.",
+    Language.ES: "No existe un mapa de sus calles y edificios, así que quedan en manos del narrador.",
+}
+NO_MAP_ROW = {
+    Language.EN: ("City map", "none: the buildings are not known"),
+    Language.ES: ("Mapa de la ciudad", "ninguno: no se conocen los edificios"),
+}
+
+
 def map_paragraph(s: Settlement, language: Language) -> str:
     """The paragraph for the lore; empty without a map."""
     if s.map is None:
@@ -163,6 +173,9 @@ def map_paragraph(s: Settlement, language: Language) -> str:
                  "Es un lugar amurallado.")[pick] if walls else (
             "No tiene murallas.", "Ninguna muralla cierra el recinto.", "Es un lugar abierto, sin murallas.")[pick]  # fmt: skip
         prefix = ("Además, ", "Por lo demás, ")[pick % 2]
+    if s.map.mapless:
+        # no map was read: the walls are a fact of the sheet, the buildings are not known
+        return f"{first} {NO_MAP_SENTENCE[language]}"
     return " ".join(
         [
             first,
@@ -207,11 +220,16 @@ def map_report_section(s: Settlement, language: Language) -> Section | None:
         for key, name in FEATURE_NAMES[language].items()
     ]
     names = BUILDING_NAMES[language]
-    rows += [(names[key], str(s.map.count(key))) for key in names]
-    rows += [
-        (translate(key, language), str(s.map.count(key)))
-        for key in sorted(set(s.map.buildings) - set(names))
-    ]
+    if s.map.mapless:
+        rows.append(NO_MAP_ROW[language])
+        # only what the sheet says (a temple, a market) is a fact
+        rows += [(names[key], str(s.map.count(key))) for key in names if s.map.count(key)]
+    else:
+        rows += [(names[key], str(s.map.count(key))) for key in names]
+        rows += [
+            (translate(key, language), str(s.map.count(key)))
+            for key in sorted(set(s.map.buildings) - set(names))
+        ]
     blocks: tuple[Fields | Source, ...] = (Fields(tuple(rows), "plain4"),)
     if s.map.source is not None:
         blocks += (Source(SOURCE_LABEL[language], s.map.source.url),)

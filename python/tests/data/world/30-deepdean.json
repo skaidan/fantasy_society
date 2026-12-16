@@ -1,0 +1,50 @@
+{
+  "profileVersion": 1,
+  "name": "Deepdean",
+  "seed": 1234567890030,
+  "population": 1439,
+  "features": {
+    "walls": false,
+    "river": false,
+    "water": true
+  },
+  "buildings": {},
+  "districts": [],
+  "mapless": true,
+  "world": {
+    "generator": "azgaar",
+    "version": "1.162.0",
+    "group": "village",
+    "state": {
+      "name": "Thornland",
+      "fullName": "Principality of Thornland",
+      "form": "Monarchy",
+      "formName": "Principality"
+    },
+    "province": {
+      "name": "Edredia",
+      "fullName": "Edredia County"
+    },
+    "culture": {
+      "name": "Angshire"
+    },
+    "religion": {
+      "name": "Angshire Spirits",
+      "type": "Folk",
+      "form": "Animism"
+    },
+    "biome": "Temperate rainforest",
+    "height": 21,
+    "port": true,
+    "coast": true,
+    "river": false,
+    "island": false,
+    "capitalOfState": false,
+    "neighbours": [
+      {
+        "name": "Runjord",
+        "relation": "Friendly"
+      }
+    ]
+  }
+}

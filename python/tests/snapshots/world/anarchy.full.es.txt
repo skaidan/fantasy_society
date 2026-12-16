@@ -1,0 +1,376 @@
+==========================================================================================
+                                    ENCLAVE: Ad Ostia
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Capital
+  Semilla:                   1234567890002
+  Ubicación:                 Puerto costero
+  Tamaño:                    Enorme
+  Antigüedad:                Antigua
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Centro religioso - Capital espiritual
+  Afluencia de visitantes:   Extrema - Peregrinación internacional
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Extremadamente diversa
+  Densidad de población:     Extremadamente alta - Núcleo urbano denso
+  Liderazgo:                 Cooperativa
+  Fuerzas del orden:         Guarnición del ejército
+  Actitud:                   Fría
+  Delincuencia:              Moderada
+  Riqueza:                   Próspera
+
+INFLUENCIA REGIONAL
+------------------------------------------------------------------------------------------
+  Regiones gobernadas:       6
+
+MAPA
+------------------------------------------------------------------------------------------
+    Murallas: sí
+    Río: sí
+    Agua abierta: sí
+    Mapa de la ciudad: ninguno: no se conocen los edificios
+    Mercados: 1
+
+MUNDO
+------------------------------------------------------------------------------------------
+    Grupo del burgo: capital
+    Estado: Free Territory of Vrask
+    Forma de gobierno: anarquía (Free Territory)
+    Provincia: Condica County
+    Cultura: Romian
+    Religión: Romian Beliefs (Folk, Shamanism)
+    Deidad: Lepidus, The Teal Antelope
+    Bioma: selva templada
+    Altura: 23
+    Vecinos: Flubuz (buenas relaciones); Shas'nek (recelo); Rhaesh Mahrisi (guerra); Runjord (rivalidad); Vicia (recelo)
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (22):
+    - Fabricante de armaduras
+    - Panadero
+    - Banco
+    - Herrero
+    - Carnicero
+    - Carpintero
+    - Herborista
+    - Posada
+    - Joyero
+    - Artesano del cuero
+    - Librería
+    - Cantero
+    - Alfarero
+    - Escriba
+    - Establos
+    - Sastre
+    - Taberna
+    - Calderero
+    - Tejedor
+    - Alquimista
+    - Tienda de magia
+    - Artífice
+
+  Servicios (11):
+    - Grandes posadas
+    - Establos
+    - Maestros curanderos
+    - Casas de banca
+    - Herreros
+    - Compañías de guardia
+    - Red de información
+    - Maestro de caravanas
+    - Gremio de magos
+    - Guarida de ladrones
+    - Eruditos
+
+  Lugares de culto (7):
+    - Gran catedral
+    - Distrito de los templos
+    - Templos sagrados
+    - Santuarios
+    - Altares
+    - Comunidades monásticas
+    - Órdenes sagradas
+
+  Lugares emblemáticos (8):
+    - Teatro
+    - Puertas
+    - Universidad
+    - Museo
+    - Templo central
+    - Academia
+    - Gran biblioteca
+    - Complejo portuario
+
+  Edificios gubernamentales (6):
+    - Palacio real
+    - Parlamento
+    - Tesorería
+    - Tribunales
+    - Archivos
+    - Edificios ministeriales
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - El Cucharón Cálido (Panadero)
+      Una pequeña campana de hierro anuncia lo recién hecho, y una campana rival, en algún lugar cercano, siempre responde un instante después.
+      Un viajero pagó una vez con un puñado de semillas desconocidas, y lo que creció de ellas aún da sabor a uno de los platos de la casa.
+    - El Telar Firme (Sastre)
+      Quien lleva el taller trabaja con la puerta abierta y habla a la obra como si pudiera responder.
+      Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.
+    - El Ciervo Borracho (Taberna)
+      La cerveza llega en jarras desparejadas, y cada habitual tiene una que nadie más puede tocar.
+      El reservado se guarda para una familia que dejó de venir hace años, y los dueños aún ponen la mesa la primera noche de cada mes.
+    - La Yegua Polvorienta (Establos)
+      Quien cuida las cuadras reconoce a cada animal solo por sus pasos y dice su nombre antes de que cruce la puerta.
+      Un jinete pagó una vez un mes de pienso con una caja sellada y no volvió; los dueños nunca la han abierto.
+    - La Brasa Roja (Herreros)
+      En el patio hay un yunque más viejo que el edificio, y a los niños los retan a levantar su cadena oxidada.
+      Un desconocido dejó una espada sin acabar sobre el yunque y prometió volver; quien lleva la forja la ha engrasado cada temporada desde entonces y se niega a tocar el filo.
+    - Altar de la Piedra Olvidada (Altares)
+      Cada mañana aparecen flores frescas, y todos están seguros de que las deja otro.
+      Un hombre que la movió tres veces encontró la piedra de nuevo en su sitio cada primavera, y acabó levantando una cerca a su alrededor. Sus guardianes siguen Romian Beliefs, que venera a Lepidus, The Teal Antelope.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Amris Lundmar, gestora de la cooperativa (mujer, 54 años): forma parte del consejo
+      nunca decide nada antes de que se enfríe la segunda taza; quiere dejar una decisión en manos de otra persona
+    - Soren Salvane, gestor de la cooperativa (hombre, 59 años): forma parte del consejo
+      habla de sí en tercera persona cuando se enfada; quiere ver cuadrar las cuentas, aunque solo sea una vez, para todos
+    - Barrel Brannel, gestor de la cooperativa (hombre, 43 años): forma parte del consejo
+      silba por un hueco entre los dientes; quiere saber de quién fiarse entre quienes lo adulan
+    - Rurik Prestmar, general de la guarnición (hombre, 55 años): mantiene el orden
+      tiene una cicatriz en la palma y cada vez cuenta una historia distinta; quiere pasar una temporada entera sin desenvainar
+    - Edrina Elmarin, prelada (mujer, 53 años): dirige el culto
+      se detiene al final de cada oración como si esperara una respuesta; quiere devolver un favor que le hizo un desconocido
+    - Jorund Tarnmoor, panadero (hombre, 46 años): lleva un lugar
+      El Cucharón Cálido
+      sopesa cada moneda en la palma antes de guardarla; quiere cerrar la única cuenta que lleva años abierta
+    - Tarsa Armoor, sastra (mujer, 33 años): lleva un lugar
+      El Telar Firme
+      dice un precio y mira hacia otro lado, como si le diera apuro; quiere ganarse la confianza del cliente más duro de la región
+    - Marsia Lorbrek, tabernera (mujer, 49 años): lleva un lugar
+      El Ciervo Borracho
+      cuenta las monedas dos veces y no apunta nada; quiere levantar algo que le sobreviva
+    - Orlan Kerrmoor, encargado de las cuadras (hombre, 37 años): lleva un lugar
+      La Yegua Polvorienta
+      suelta refranes que nadie ha oído antes y jura que son antiguos; quiere ver crecer el negocio más allá de una sola casa
+    - Roderic Malvane, herrero (hombre, 39 años): lleva un lugar
+      La Brasa Roja
+      conoce el precio de todo y la utilidad de muy poco; quiere enmendar un error que nadie más recuerda
+    - Nilda Hornbrek, guardiana del altar (mujer, 58 años): lleva un lugar
+      El Altar de la Piedra Olvidada
+      responde a todo con una historia que acaba hablando de otra cosa; quiere responder a una duda que ha sobrevivido a todas las oraciones
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Lundmar (corriente)
+        Amris Lundmar, 54: cabeza de familia
+        Ferrisa Lundmar, 20: hija
+    - Salvane (artesana)
+        Soren Salvane, 59: cabeza de familia
+        Elsbet Salvane, 53: esposa
+    - Brannel (artesana)
+        Barrel Brannel, 43: cabeza de familia
+        Soraya Brannel, 38: esposa
+        Marek Brannel, 19: hijo
+        Brandel Brannel, 6: hijo
+        Nadrine Brannel, 6: hija
+    - Prestmar (artesana)
+        Rurik Prestmar, 55: cabeza de familia
+        Sabrel Prestmar, 50: esposa
+    - Elmarin (corriente)
+        Edrina Elmarin, 53: cabeza de familia
+        Danvel Elmarin, 51: esposo
+        Faren Elmarin, 30: hijo
+        Naldo Elmarin, 9: hijo
+    - Tarnmoor (corriente)
+        Jorund Tarnmoor, 46: cabeza de familia
+        Petra Tarnmoor, 40: esposa
+        Aldis Tarnmoor, 19: hija
+        Hadrel Tarnmoor, 8: hijo
+    - Armoor (corriente)
+        Tarsa Armoor, 33: cabeza de familia
+        Calder Armoor, 30: esposo
+        Elvane Armoor, 12: hija
+        Gorvan Armoor, 1: hijo
+    - Lorbrek (artesana)
+        Marsia Lorbrek, 49: cabeza de familia
+        Delmira Lorbrek, 55: esposa
+        Merrin Lorbrek, 17: hija
+        Rilda Lorbrek, 8: hija
+    - Kerrmoor (corriente)
+        Orlan Kerrmoor, 37: cabeza de familia
+        Stellan Kerrmoor, 61: padre
+    - Malvane (artesana)
+        Roderic Malvane, 39: cabeza de familia
+        Fenna Malvane, 43: esposa
+        Torben Malvane, 10: hijo
+    - Hornbrek (corriente)
+        Nilda Hornbrek, 58: cabeza de familia
+        Viktor Hornbrek, 37: hijo
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - El Libro Firme (orden religiosa; influencia 5 de 5): dirige Edrina Elmarin
+      Objetivo: recuperar un libro que se perdió en la generación pasada
+    - El Perro Firme (círculo de la guardia; influencia 4 de 5): dirige Rurik Prestmar
+      Objetivo: acabar con los robos que empezaron esta temporada
+    - La Carreta Vieja (compañía de mercaderes; influencia 4 de 5): dirige Jorund Tarnmoor
+      Miembros: Marsia Lorbrek
+      Objetivo: lograr que bajen los peajes para sus caravanas
+    - El Cincel Rojo (gremio de gente de oficio; influencia 3 de 5): dirige Tarsa Armoor
+      Objetivo: conseguir un puesto donde se dictan las normas del lugar
+    - La Antorcha Vieja (movimiento popular; influencia 3 de 5): dirige Orlan Kerrmoor
+      Miembros: Amris Lundmar, Marsia Lorbrek
+      Objetivo: elegir a uno de los suyos para hablar en nombre de los pobres
+    - El Cetro Fiel (partido de la corte; influencia 2 de 5): dirige Nilda Hornbrek
+      Miembros: Amris Lundmar, Soren Salvane
+      Objetivo: recibir las tierras de una familia caída en desgracia
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Deuda: El Cetro Fiel > La Carreta Vieja
+    - Deuda: Barrel Brannel > Marsia Lorbrek
+    - Alianza: La Carreta Vieja - Orlan Kerrmoor
+    - Rivalidad: La Antorcha Vieja - Rurik Prestmar
+    - Rivalidad: Jorund Tarnmoor - Tarsa Armoor
+    - Alianza: La Antorcha Vieja - El Perro Firme
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Capital: Ad Ostia
+
+UBICACIÓN: Puerto costero
+ANTIGÜEDAD: Antigua
+GOBIERNO: Cooperativa
+TAMAÑO: Enorme ciudad imperial
+ESPECIALIDAD: Centro religioso - Capital espiritual
+INFLUENCIA REGIONAL: Gobierna 6 regiones
+
+Esta enorme capital es el centro administrativo y cultural de un vasto reino. La ciudad combina una infraestructura de gobierno con una arquitectura grandiosa y un extenso comercio.
+
+EDIFICIOS GUBERNAMENTALES:
+palacio real, parlamento, tesorería, tribunales, archivos, edificios ministeriales
+
+LUGARES EMBLEMÁTICOS:
+teatro, puertas, universidad, museo, templo central, academia, gran biblioteca, complejo portuario
+
+Ad Ostia es la capital del estado de Free Territory of Vrask. Se halla en Condica County, y el paisaje de alrededor es de selva templada. Su gente pertenece a la cultura Romian, y la fe de aquí es Romian Beliefs, que venera a Lepidus, The Teal Antelope. Vrask tiene buenas relaciones con Flubuz, desconfía de Shas'nek y Vicia, es rival de Runjord y está en guerra con Rhaesh Mahrisi.
+
+Es un lugar amurallado. No existe un mapa de sus calles y edificios, así que quedan en manos del narrador.
+
+COMUNIDAD:
+- Afluencia de visitantes: Extrema - Peregrinación internacional
+- Demografía: Extremadamente diversa
+- Densidad de población: Extremadamente alta - Núcleo urbano denso
+- Fuerzas del orden: Guarnición del ejército
+- Delincuencia: Moderada
+- Riqueza: Próspera
+- Actitud: Fría
+
+COMERCIO Y SERVICIOS:
+Tiendas y comerciantes: fabricante de armaduras, panadero, banco, herrero, carnicero, carpintero, herborista, posada, joyero, artesano del cuero, librería, cantero, alfarero, escriba, establos, sastre, taberna, calderero, tejedor, alquimista, tienda de magia, artífice
+Servicios: grandes posadas, establos, maestros curanderos, casas de banca, herreros, compañías de guardia, red de información, maestro de caravanas, gremio de magos, guarida de ladrones, eruditos
+Lugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas
+
+LUGARES DESTACADOS:
+Una panadería lleva el nombre de El Cucharón Cálido. Una pequeña campana de hierro anuncia lo recién hecho, y una campana rival, en algún lugar cercano, siempre responde un instante después. Un viajero pagó una vez con un puñado de semillas desconocidas, y lo que creció de ellas aún da sabor a uno de los platos de la casa.
+
+Otro nombre conocido es El Telar Firme, una sastrería. Quien lleva el taller trabaja con la puerta abierta y habla a la obra como si pudiera responder. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.
+
+El Ciervo Borracho, una taberna, merece una mención. La cerveza llega en jarras desparejadas, y cada habitual tiene una que nadie más puede tocar. El reservado se guarda para una familia que dejó de venir hace años, y los dueños aún ponen la mesa la primera noche de cada mes.
+
+La Yegua Polvorienta es un establo. Quien cuida las cuadras reconoce a cada animal solo por sus pasos y dice su nombre antes de que cruce la puerta. Un jinete pagó una vez un mes de pienso con una caja sellada y no volvió; los dueños nunca la han abierto.
+
+Cualquier visitante oirá hablar de La Brasa Roja, una herrería. En el patio hay un yunque más viejo que el edificio, y a los niños los retan a levantar su cadena oxidada. Un desconocido dejó una espada sin acabar sobre el yunque y prometió volver; quien lleva la forja la ha engrasado cada temporada desde entonces y se niega a tocar el filo.
+
+El Altar de la Piedra Olvidada es un lugar que los fieles conocen bien. Cada mañana aparecen flores frescas, y todos están seguros de que las deja otro. Un hombre que la movió tres veces encontró la piedra de nuevo en su sitio cada primavera, y acabó levantando una cerca a su alrededor. Sus guardianes siguen Romian Beliefs, que venera a Lepidus, The Teal Antelope.
+
+GENTE:
+Amris Lundmar, de 54 años, forma parte de quienes gobiernan Ad Ostia como gestora de la cooperativa. Quien la conoce nota que nunca decide nada antes de que se enfríe la segunda taza. Aspira a dejar una decisión en manos de otra persona. Es de la familia Lundmar, gente corriente, y comparte casa con una hija de 20 años.
+
+Soren Salvane, un hombre de cincuenta y tantos, se sienta entre quienes gobiernan Ad Ostia como gestor de la cooperativa. Los Salvane, su familia, son gente de oficio. En su casa tiene a su esposa. Habla de sí en tercera persona cuando se enfada. Daría lo que fuera por ver cuadrar las cuentas, aunque solo sea una vez, para todos.
+
+Barrel Brannel tiene 43 años y comparte el gobierno de Ad Ostia como gestor de la cooperativa. Lo primero que se nota es que silba por un hueco entre los dientes. Nació en la familia Brannel, gente de oficio, y vive con su esposa y tres hijos. Se ha propuesto saber de quién fiarse entre quienes lo adulan.
+
+A los 55 años, Rurik Prestmar es el general de la guarnición, a cargo del orden en Ad Ostia. Es de la familia Prestmar, gente de oficio, y comparte casa con su esposa. Es alguien que tiene una cicatriz en la palma y cada vez cuenta una historia distinta. Quiere pasar una temporada entera sin desenvainar.
+
+Edrina Elmarin dirige el culto de Ad Ostia como prelada. Es una mujer de cincuenta y pocos. Quien la conoce nota que se detiene al final de cada oración como si esperara una respuesta. Los Elmarin, su familia, son gente corriente. En su casa tiene a su esposo y dos hijos. Lo que más desea es devolver un favor que le hizo un desconocido.
+
+Jorund Tarnmoor, de 46 años, es el panadero de El Cucharón Cálido. Sopesa cada moneda en la palma antes de guardarla. Aspira a cerrar la única cuenta que lleva años abierta. Nació en la familia Tarnmoor, gente corriente, y vive con su esposa y dos hijos.
+
+Tarsa Armoor, una mujer de treinta y pocos, lleva El Telar Firme como sastra. Lo primero que se nota es que dice un precio y mira hacia otro lado, como si le diera apuro. Es de la familia Armoor, gente corriente, y comparte casa con su esposo y dos hijos. Daría lo que fuera por ganarse la confianza del cliente más duro de la región.
+
+Marsia Lorbrek tiene 49 años y está al frente de El Ciervo Borracho como tabernera. Es alguien que cuenta las monedas dos veces y no apunta nada. Se ha propuesto levantar algo que le sobreviva. Los Lorbrek, su familia, son gente de oficio. En su casa tiene a su esposa y dos hijas.
+
+A los 37 años, Orlan Kerrmoor es el encargado de las cuadras de La Yegua Polvorienta. Nació en la familia Kerrmoor, gente corriente, y vive con su padre. Quien lo conoce nota que suelta refranes que nadie ha oído antes y jura que son antiguos. Quiere ver crecer el negocio más allá de una sola casa.
+
+Roderic Malvane lleva La Brasa Roja como herrero. Es un hombre de treinta y tantos. Conoce el precio de todo y la utilidad de muy poco. Lo que más desea es enmendar un error que nadie más recuerda. Es de la familia Malvane, gente de oficio, y comparte casa con su esposa y un hijo de 10 años.
+
+Nilda Hornbrek, de 58 años, se ocupa del Altar de la Piedra Olvidada. Los Hornbrek, su familia, son gente corriente. En su casa tiene a un hijo de 37 años. Lo primero que se nota es que responde a todo con una historia que acaba hablando de otra cosa. Aspira a responder a una duda que ha sobrevivido a todas las oraciones.
+
+FACCIONES:
+El Libro Firme es una orden religiosa de Romian Beliefs que dirige Edrina Elmarin, prelada. Hoy por hoy, ninguna voz del lugar suena más fuerte que la suya. Su objetivo declarado es recuperar un libro que se perdió en la generación pasada.
+
+Rurik Prestmar, general de la guarnición, dirige El Perro Firme, un círculo de la guardia. Por ahora trabaja para acabar con los robos que empezaron esta temporada. Es una de las voces más fuertes del lugar. La Antorcha Vieja y El Perro Firme se reparten el lugar y lo llaman orden.
+
+Al frente de La Carreta Vieja, una compañía de mercaderes, está Jorund Tarnmoor, panadero. Entre los suyos está Marsia Lorbrek. Quiere que bajen los peajes para sus caravanas. Se la escucha en casi todas las calles. El Cetro Fiel pidió mucho dinero prestado a La Carreta Vieja en un mal año y aún sigue pagando. Orlan Kerrmoor libró de una multa a un miembro de La Carreta Vieja y nunca cobró por ello.
+
+El Cincel Rojo es un gremio de gente de oficio que dirige Tarsa Armoor, sastra. No es la voz más fuerte ni la más débil. Su objetivo declarado es conseguir un puesto donde se dictan las normas del lugar.
+
+Orlan Kerrmoor, encargado de las cuadras, dirige La Antorcha Vieja, un movimiento popular. Por ahora trabaja para elegir a uno de los suyos para hablar en nombre de los pobres. Entre los suyos están Amris Lundmar y Marsia Lorbrek. Pesa lo bastante para inclinar una decisión reñida. La Antorcha Vieja y Rurik Prestmar compiten por ser el primer recurso de la gente.
+
+Al frente de El Cetro Fiel, un partido de la corte, está Nilda Hornbrek, guardiana del altar. Cuenta con Amris Lundmar y Soren Salvane entre sus miembros. Quiere recibir las tierras de una familia caída en desgracia. Pocos lo temen, y unos cuantos cuentan con él.
+
+Hay lazos entre vecinos que todo el mundo conoce. Marsia Lorbrek pagó el entierro de alguien querido para Barrel Brannel, y él lleva años devolviéndolo. Jorund Tarnmoor cree que Tarsa Armoor se atribuyó un trabajo que no era suyo.
+
+RUMORES:
+1. Los actores dicen que la función de anoche tuvo una escena que nadie escribió, y el público lloró.
+2. Hace un mes nadie conocía una canción que ahora se canta cada noche en El Ciervo Borracho, y su segundo verso nombra un vado, un día y una hora.
+3. Dicen que el camino a Flubuz es seguro ahora y que quienes lo recorren vuelven más ricos.
+4. Las familias Brannel y Lorbrek mandaron un regalo a la misma fiesta, y todo el mundo tiene una opinión sobre cuál fue mejor.
+5. Los fieles dicen que Edrina Elmarin ha cambiado el orden del oficio, y nadie se atreve a preguntar por qué.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. Un dramaturgo cuela una verdad peligrosa en las funciones como escena improvisada: una acusación contra un poderoso del lugar. Los poderosos quieren que pare y han enviado a hombres a buscar al autor. Se puede esconder al dramaturgo, o ayudar a acallar la obra.
+2. Un desertor la compuso para avisar a la familia que dejó atrás: una tropa de mercenarios cruzará ese vado ese día para quedarse con sus tierras. El desertor no se atreve a volver, y la familia no sabe que la canción habla de ella. Cabe llevar el aviso, o averiguar quién paga a los mercenarios.
+3. La amistad es real, pero el camino lo mantienen seguro unos bandidos a sueldo que cobran a cada viajero en beneficio de un cargo del lugar. Si se denuncia al cargo, el camino vuelve a ser peligroso; si se calla, se comparte la ganancia.
+4. Los regalos eran un mensaje entre Barrel Brannel y Marsia Lorbrek, y nadie más lo entendió. Si un tercero lo interpreta bien, tendrá la llave de ambas familias; si lo interpreta mal, puede provocar un enfrentamiento entre ellas.
+5. Edrina Elmarin quiere devolver un favor que le hizo un desconocido, y el nuevo orden sirve a ese fin. Algunos mayores ven herejía y otros alivio. Si el cambio se mantiene, un rival de la fe lo aprovechará; si se deshace, Edrina Elmarin perderá la confianza de los fieles.
+
+SECRETOS:
+- Amris Lundmar (gestora de la cooperativa): Se reúne de noche con alguien al que nadie ha visto de día.
+- Soren Salvane (gestor de la cooperativa): Va perdiendo el oído y lee los labios para disimularlo.
+- Barrel Brannel (gestor de la cooperativa): Nunca ha leído las leyes antiguas enteras.
+- Rurik Prestmar (general de la guarnición): Siente verdadero pánico al agua profunda.
+- Edrina Elmarin (prelada): Lleva una segunda contabilidad que no coincide con nada.
+- Jorund Tarnmoor (panadero): Tiene un socio del que nadie sabe nada.
+- Tarsa Armoor (sastra): Salvó una vida una vez y nunca lo ha contado por lo que costó.
+- Marsia Lorbrek (tabernera): Cobra de más, sin hacer ruido, a quien nunca comprueba.
+- Orlan Kerrmoor (encargado de las cuadras): Paga en silencio los estudios de un desconocido con talento.
+- Roderic Malvane (herrero): Tiene dinero de una fuente que no nombra.
+- Nilda Hornbrek (guardiana del altar): Guarda un mechón de pelo en un medallón y dice que es un amuleto.
+
+FACCIONES EN ACCIÓN:
+- El Libro Firme: actúa ayunando en público hasta que se oigan sus peticiones. Influencia 5 de 5.
+- El Perro Firme: actúa reteniendo a todo sospechoso hasta el siguiente día de mercado. Influencia 4 de 5.
+- La Carreta Vieja: actúa vendiendo por debajo del precio hasta que los demás ceden. Influencia 4 de 5.
+- El Cincel Rojo: actúa señalando ante todo el mercado a quien rompe las normas. Influencia 3 de 5.
+- La Antorcha Vieja: actúa escribiendo sus demandas en las paredes por la noche. Influencia 3 de 5.
+- El Cetro Fiel: actúa manteniendo al soberano entretenido y bien informado. Influencia 2 de 5.
+
+RELACIONES SECRETAS:
+- Deuda: El Perro Firme pagó los entierros de los miembros de El Libro Firme muertos en un mal año y aún no ha pedido que se lo devuelvan.
+- Rivalidad: Ni La Antorcha Vieja ni El Cincel Rojo dudan de que el otro bando habrá desaparecido en un año.
+- Chantaje: La Carreta Vieja conoce una vieja deuda de Soren Salvane que lo avergonzaría ante todo el lugar.
+- Rivalidad: Edrina Elmarin y Nilda Hornbrek llevan años discutiendo por una pared medianera, y ninguno cede un palmo.
+- Rivalidad: La pelea entre Amris Lundmar y Roderic Malvane empezó como una broma en una boda y ya no tiene nombre.
+
+==========================================================================================

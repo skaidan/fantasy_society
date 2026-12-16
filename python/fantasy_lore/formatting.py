@@ -27,6 +27,7 @@ from .report import (
     render_text,
 )
 from .society_lore import people_report_sections
+from .world_lore import world_report_section
 
 _PAD = PAD
 
@@ -193,6 +194,9 @@ def settlement_report(
     map_section = map_report_section(s, language)
     if map_section is not None:
         sections.append(map_section)
+    world_section = world_report_section(s, language)
+    if world_section is not None:
+        sections.append(world_section)
 
     landmarks: list[str] = []
     government_buildings: list[str] = []

@@ -1,0 +1,502 @@
+{
+  "settlement_type": "village",
+  "name": "Hamon's Tor",
+  "seed": 1234567890020,
+  "location": {
+    "label": "Coast",
+    "description": "Near water and maritime trade"
+  },
+  "age": {
+    "label": "Old",
+    "description": ""
+  },
+  "specialty": {
+    "label": "Fishing",
+    "description": "Aquatic resources"
+  },
+  "visitor_flow": {
+    "label": "Very Low",
+    "description": "Remote isolation"
+  },
+  "condition": {
+    "label": "",
+    "description": ""
+  },
+  "size": {
+    "label": "Tiny",
+    "description": ""
+  },
+  "demographics": {
+    "label": "Homogeneous",
+    "description": "Single dominant culture"
+  },
+  "attitude": {
+    "label": "Neutral",
+    "description": "Tolerant"
+  },
+  "population_density": {
+    "label": "Sparse",
+    "description": ""
+  },
+  "leadership": {
+    "label": "No formal leader",
+    "description": ""
+  },
+  "law_enforcement": {
+    "label": "Organized guard",
+    "description": ""
+  },
+  "crime_rate": {
+    "label": "Very High",
+    "description": "Constant crime"
+  },
+  "wealth": {
+    "label": "Poor",
+    "description": ""
+  },
+  "shops": [
+    "Healer",
+    "Tailor",
+    "Baker",
+    "Tinker"
+  ],
+  "services": [
+    "Blacksmith"
+  ],
+  "worship_places": [
+    "Temple",
+    "Shrine"
+  ],
+  "modifiers": {
+    "density": -13,
+    "adversity": 2,
+    "wealth": -13,
+    "crime": 4
+  },
+  "districts": [],
+  "map": {
+    "features": {
+      "walls": false,
+      "river": false,
+      "water": true
+    },
+    "buildings": {},
+    "mapless": true
+  },
+  "notable_places": [
+    {
+      "kind": "Baker",
+      "group": "shop",
+      "name": {
+        "en": "The Generous Ladle",
+        "es": "El Cucharón Generoso"
+      },
+      "trait": {
+        "en": "Hooks, hams, braids of onions and strings of dried peppers hang so thickly that tall visitors must duck.",
+        "es": "De los ganchos cuelgan jamones, trenzas de cebolla y ristras de pimientos secos tan apretados que los visitantes altos deben agacharse."
+      },
+      "story": {
+        "en": "A thief who broke in one night left a note thanking the owners for the pie he found on the table, and a coin to pay for it.",
+        "es": "Un ladrón que entró una noche dejó una nota agradeciendo a los dueños el pastel hallado en la mesa, y una moneda para pagarlo."
+      }
+    },
+    {
+      "kind": "Blacksmith",
+      "group": "service",
+      "name": {
+        "en": "The Silent Horseshoe",
+        "es": "La Herradura Silenciosa"
+      },
+      "trait": {
+        "en": "A row of bent nails hangs by the door, each labelled with the name of the mistake that made it.",
+        "es": "Junto a la puerta cuelga una hilera de clavos torcidos, cada uno con una etiqueta que nombra el error que lo torció."
+      },
+      "story": {
+        "en": "A lost key was forged anew here from a drawing made on a napkin, and the lock it opened was never found.",
+        "es": "Aquí se forjó de nuevo una llave perdida a partir de un dibujo hecho en una servilleta, y la cerradura que abría nunca apareció."
+      }
+    }
+  ],
+  "society": {
+    "people": [
+      {
+        "id": "ronan-fenvik",
+        "name": "Ronan Fenvik",
+        "gender": "m",
+        "age": 61,
+        "family": "family-fenvik",
+        "profession": {
+          "en": "respected neighbour",
+          "es": "vecino respetado"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "squares every paper on the table before beginning to speak",
+          "es": "alinea los papeles de la mesa antes de empezar a hablar"
+        },
+        "motivation": {
+          "en": "have the last word with an old friend",
+          "es": "tener la última palabra con un viejo amigo"
+        },
+        "secret": {
+          "en": "writes letters to somebody who has died and never sends them",
+          "es": "escribe cartas a alguien que ya murió y nunca las envía"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "marsia-keldrake",
+        "name": "Marsia Keldrake",
+        "gender": "f",
+        "age": 31,
+        "family": "family-keldrake",
+        "profession": {
+          "en": "captain of the guard",
+          "es": "capitana de la guardia"
+        },
+        "role": "law",
+        "trait": {
+          "en": "opens the door before anyone has knocked",
+          "es": "abre la puerta antes de que nadie llame"
+        },
+        "motivation": {
+          "en": "recover something that was taken years ago",
+          "es": "recuperar algo que le quitaron hace años"
+        },
+        "secret": {
+          "en": "once ran away from something and lets others call it courage",
+          "es": "huyó una vez de algo y deja que los demás lo llamen valor"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "casmira-selbrek",
+        "name": "Casmira Selbrek",
+        "gender": "f",
+        "age": 49,
+        "family": "family-selbrek",
+        "profession": {
+          "en": "priestess",
+          "es": "sacerdotisa"
+        },
+        "role": "worship",
+        "trait": {
+          "en": "can recite the weather of every day of the past year if asked",
+          "es": "sabe recitar el tiempo que hizo cada día del último año si se lo piden"
+        },
+        "motivation": {
+          "en": "answer a doubt that has outlasted every prayer",
+          "es": "responder a una duda que ha sobrevivido a todas las oraciones"
+        },
+        "secret": {
+          "en": "keeps a forbidden book hidden in a bread box",
+          "es": "guarda un libro prohibido escondido en una panera"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "nilda-fenvik",
+        "name": "Nilda Fenvik",
+        "gender": "f",
+        "age": 34,
+        "family": "family-fenvik",
+        "profession": {
+          "en": "baker",
+          "es": "panadera"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "gives a pinch of salt with every deal, for luck",
+          "es": "regala una pizca de sal con cada trato, para dar suerte"
+        },
+        "motivation": {
+          "en": "see two old friends reconciled",
+          "es": "ver reconciliarse a dos viejos amigos"
+        },
+        "secret": {
+          "en": "once cheated a client and has been repaying it in secret",
+          "es": "estafó una vez a un cliente y se lo devuelve en secreto"
+        },
+        "district": null,
+        "place": 0
+      },
+      {
+        "id": "virena-varrik",
+        "name": "Virena Varrik",
+        "gender": "f",
+        "age": 51,
+        "family": "family-varrik",
+        "profession": {
+          "en": "smith",
+          "es": "herrera"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "writes with the left hand and eats with the right, and is proud of it",
+          "es": "escribe con la izquierda y come con la derecha, y presume de ello"
+        },
+        "motivation": {
+          "en": "see the business grow beyond a single house",
+          "es": "ver crecer el negocio más allá de una sola casa"
+        },
+        "secret": {
+          "en": "quietly overcharges whoever never checks",
+          "es": "cobra de más, sin hacer ruido, a quien nunca comprueba"
+        },
+        "district": null,
+        "place": 1
+      }
+    ],
+    "families": [
+      {
+        "id": "family-fenvik",
+        "surname": "Fenvik",
+        "standing": "common",
+        "head": "ronan-fenvik",
+        "members": [
+          {
+            "name": "Ronan Fenvik",
+            "gender": "m",
+            "age": 61,
+            "kinship": "head",
+            "person": "ronan-fenvik"
+          },
+          {
+            "name": "Nilda Fenvik",
+            "gender": "f",
+            "age": 34,
+            "kinship": "child",
+            "person": "nilda-fenvik"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-keldrake",
+        "surname": "Keldrake",
+        "standing": "craft",
+        "head": "marsia-keldrake",
+        "members": [
+          {
+            "name": "Marsia Keldrake",
+            "gender": "f",
+            "age": 31,
+            "kinship": "head",
+            "person": "marsia-keldrake"
+          },
+          {
+            "name": "Brisen Keldrake",
+            "gender": "m",
+            "age": 36,
+            "kinship": "spouse",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-selbrek",
+        "surname": "Selbrek",
+        "standing": "craft",
+        "head": "casmira-selbrek",
+        "members": [
+          {
+            "name": "Casmira Selbrek",
+            "gender": "f",
+            "age": 49,
+            "kinship": "head",
+            "person": "casmira-selbrek"
+          },
+          {
+            "name": "Zinna Selbrek",
+            "gender": "f",
+            "age": 9,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-varrik",
+        "surname": "Varrik",
+        "standing": "common",
+        "head": "virena-varrik",
+        "members": [
+          {
+            "name": "Virena Varrik",
+            "gender": "f",
+            "age": 51,
+            "kinship": "head",
+            "person": "virena-varrik"
+          },
+          {
+            "name": "Herlan Varrik",
+            "gender": "m",
+            "age": 50,
+            "kinship": "spouse",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      }
+    ],
+    "factions": [],
+    "relations": [
+      {
+        "source": "marsia-keldrake",
+        "source_type": "person",
+        "target": "ronan-fenvik",
+        "target_type": "person",
+        "kind": "shared_secret",
+        "reason": {
+          "en": "Marsia Keldrake and Ronan Fenvik each have a key to a place that is officially closed.",
+          "es": "Marsia Keldrake y Ronan Fenvik tienen cada uno llave de un lugar que oficialmente está cerrado."
+        },
+        "known": false
+      },
+      {
+        "source": "casmira-selbrek",
+        "source_type": "person",
+        "target": "nilda-fenvik",
+        "target_type": "person",
+        "kind": "debt",
+        "reason": {
+          "en": "Casmira Selbrek owes Nilda Fenvik a large sum from a venture that went wrong, and both pretend it is small.",
+          "es": "Casmira Selbrek debe a Nilda Fenvik una suma considerable de un negocio que salió mal, y hacen como si fuera poca cosa."
+        },
+        "known": true
+      },
+      {
+        "source": "nilda-fenvik",
+        "source_type": "person",
+        "target": "virena-varrik",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "Nilda Fenvik and Virena Varrik were equals until one of them prospered, and they have not been since.",
+          "es": "Nilda Fenvik y Virena Varrik iban a la par hasta que la suerte se inclinó de un lado, y desde entonces compiten."
+        },
+        "known": true
+      }
+    ]
+  },
+  "world": {
+    "generator": "azgaar",
+    "version": "1.162.0",
+    "port": false,
+    "capital_of_state": false,
+    "group": "village",
+    "state": {
+      "name": "Launland",
+      "full_name": "Kingdom of Launland",
+      "form": "Monarchy",
+      "form_name": "Kingdom"
+    },
+    "province": {
+      "name": "Houndshire",
+      "full_name": "Houndshire County"
+    },
+    "culture": "Kentian",
+    "religion": {
+      "name": "Redwald Deities",
+      "type": "Organized",
+      "form": "Polytheism",
+      "deity": "Offa, The Friendly"
+    },
+    "biome": "Temperate deciduous forest",
+    "height": 21,
+    "coast": true,
+    "river": false,
+    "island": true,
+    "neighbours": [
+      {
+        "name": "Jimarhaesh",
+        "relation": "Suzerain"
+      },
+      {
+        "name": "Rhaesh Titi",
+        "relation": "Rival"
+      },
+      {
+        "name": "Oxshire",
+        "relation": "Suzerain"
+      }
+    ]
+  },
+  "details": {
+    "adversities": [
+      "Famine - Food shortage (Catastrophic)",
+      "Betrayal - Treachery or theft (Severe)",
+      "Plague - Disease outbreak (Catastrophic)"
+    ],
+    "adversities_count": 3
+  },
+  "lore": {
+    "en": "Village: Hamon's Tor\n\nLOCATION: Coast - Near water and maritime trade\nAGE: Old\nSPECIALTY: Fishing - Aquatic resources\n\nThis tiny village lives mostly from fishing and the resources of the water.\nThe community is homogeneous and shares a single dominant culture. Houses are somewhat spread out.\nMost people live in poverty. The villagers are neutral and tolerate outsiders.\n\nThe village has suffered 3 adversities: a catastrophic famine caused by a food shortage, a severe betrayal through treachery or theft and a catastrophic plague after an outbreak of disease.\n\nHamon's Tor belongs to the Kingdom of Launland. It lies in Houndshire County, and the country around it is temperate deciduous forest. Its people are of the Kentian culture, and the faith here is Redwald Deities, which honours Offa, The Friendly. Launland is a rival of Rhaesh Titi and suzerain over Jimarhaesh and Oxshire.\n\nIt is an open place, with no walls. No map of its streets and buildings exists, so they are left to the storyteller.\n\nCOMMUNITY:\n- Visitor Flow: Very Low - Remote isolation\n- Leadership: No formal leader\n- Law Enforcement: Organized guard\n- Crime Rate: Very High - Constant crime\n- Population Wealth: Poor\n- Community Attitude: Neutral - Tolerant\n\nESTABLISHMENTS:\nShops: Healer, Tailor, Baker, Tinker\nServices: Blacksmith\nWorship: Temple, Shrine\n\nNOTABLE PLACES:\nThe Generous Ladle, a bakery, deserves a mention. Hooks, hams, braids of onions and strings of dried peppers hang so thickly that tall visitors must duck. A thief who broke in one night left a note thanking the owners for the pie he found on the table, and a coin to pay for it.\n\nThe Silent Horseshoe is a smithy. A row of bent nails hangs by the door, each labelled with the name of the mistake that made it. A lost key was forged anew here from a drawing made on a napkin, and the lock it opened was never found.\n\nPEOPLE:\nRonan Fenvik, 61, holds no title in Hamon's Tor, but as a respected neighbour is the one people listen to. Those who meet him notice that he squares every paper on the table before beginning to speak. He hopes to have the last word with an old friend. He comes from the Fenvik family, common folk, and shares a home with a 34-year-old daughter.\n\nMarsia Keldrake, a woman in her early thirties, is the captain of the guard, in charge of keeping order in Hamon's Tor. Her people, the Keldrake family, are craftsfolk. At home she has her husband. She opens the door before anyone has knocked. She would give a great deal to recover something that was taken years ago.\n\nCasmira Selbrek leads the worship of Hamon's Tor as a priestess, and is 49 years old. The first thing you notice is that she can recite the weather of every day of the past year if asked. She was born into the Selbrek family, craftsfolk, and lives with a 9-year-old daughter. She is determined to answer a doubt that has outlasted every prayer.\n\nAt 34, Nilda Fenvik is the baker of The Generous Ladle. She is the daughter of Ronan Fenvik, who heads the Fenvik family. She is someone who gives a pinch of salt with every deal, for luck. She wants to see two old friends reconciled.\n\nVirena Varrik runs The Silent Horseshoe as a smith. She is a woman in her early fifties. Those who meet her notice that she writes with the left hand and eats with the right, and is proud of it. Her people, the Varrik family, are common folk. At home she has her husband. What she wants most is to see the business grow beyond a single house.\n\nTIES:\nSome ties between neighbours are common knowledge. Casmira Selbrek owes Nilda Fenvik a large sum from a venture that went wrong, and both pretend it is small. Nilda Fenvik and Virena Varrik were equals until one of them prospered, and they have not been since.\n\nRUMOURS:\n1. Someone has ordered the same piece of work three times at The Silent Horseshoe under three different names, and has refused every delivery.\n2. The tide keeps bringing in cargo from a wreck, and each time a different person claims it.\n3. Marsia Keldrake falls silent whenever a certain night of last year is mentioned.",
+    "es": "Pueblo: Hamon's Tor\n\nUBICACIÓN: Costa - Cerca del agua y del comercio marítimo\nANTIGÜEDAD: Vieja\nESPECIALIDAD: Pesca - Recursos acuáticos\n\nEste pueblo, de tamaño diminuto, vive sobre todo de la pesca y de los recursos acuáticos.\nLa comunidad es homogénea y comparte una única cultura dominante. Las casas quedan algo separadas entre sí.\nLa mayoría vive en la pobreza. Sus gentes son neutrales y toleran a los forasteros.\n\nEl pueblo ha sufrido 3 adversidades: una hambruna por escasez de alimentos de gravedad catastrófica, una traición por deslealtad o robo de gravedad alta y una peste a raíz de un brote de enfermedad de gravedad catastrófica.\n\nHamon's Tor pertenece al estado de Kingdom of Launland. Se halla en Houndshire County, y el paisaje de alrededor es de bosque caducifolio templado. Su gente pertenece a la cultura Kentian, y la fe de aquí es Redwald Deities, que venera a Offa, The Friendly. Launland es rival de Rhaesh Titi y ejerce el señorío sobre Jimarhaesh y Oxshire.\n\nEs un lugar abierto, sin murallas. No existe un mapa de sus calles y edificios, así que quedan en manos del narrador.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Muy baja - Aislamiento remoto\n- Liderazgo: Sin líder formal\n- Fuerzas del orden: Guardia organizada\n- Delincuencia: Muy alta - Delincuencia constante\n- Riqueza de la población: Pobre\n- Actitud de la comunidad: Neutral - Tolerante\n\nESTABLECIMIENTOS:\nTiendas: curandero, sastre, panadero, calderero\nServicios: herrero\nLugares de culto: templo, santuario\n\nLUGARES DESTACADOS:\nEl Cucharón Generoso, una panadería, merece una mención. De los ganchos cuelgan jamones, trenzas de cebolla y ristras de pimientos secos tan apretados que los visitantes altos deben agacharse. Un ladrón que entró una noche dejó una nota agradeciendo a los dueños el pastel hallado en la mesa, y una moneda para pagarlo.\n\nLa Herradura Silenciosa es una herrería. Junto a la puerta cuelga una hilera de clavos torcidos, cada uno con una etiqueta que nombra el error que lo torció. Aquí se forjó de nuevo una llave perdida a partir de un dibujo hecho en una servilleta, y la cerradura que abría nunca apareció.\n\nGENTE:\nRonan Fenvik, de 61 años, no tiene cargo en Hamon's Tor, pero, como vecino respetado, es a quien todos escuchan. Quien lo conoce nota que alinea los papeles de la mesa antes de empezar a hablar. Aspira a tener la última palabra con un viejo amigo. Es de la familia Fenvik, gente corriente, y comparte casa con una hija de 34 años.\n\nMarsia Keldrake, una mujer de treinta y pocos, es la capitana de la guardia, a cargo del orden en Hamon's Tor. Los Keldrake, su familia, son gente de oficio. En su casa tiene a su esposo. Abre la puerta antes de que nadie llame. Daría lo que fuera por recuperar algo que le quitaron hace años.\n\nCasmira Selbrek tiene 49 años y dirige el culto de Hamon's Tor como sacerdotisa. Lo primero que se nota es que sabe recitar el tiempo que hizo cada día del último año si se lo piden. Nació en la familia Selbrek, gente de oficio, y vive con una hija de 9 años. Se ha propuesto responder a una duda que ha sobrevivido a todas las oraciones.\n\nA los 34 años, Nilda Fenvik es la panadera de El Cucharón Generoso. Es la hija de Ronan Fenvik, cabeza de la familia Fenvik. Es alguien que regala una pizca de sal con cada trato, para dar suerte. Quiere ver reconciliarse a dos viejos amigos.\n\nVirena Varrik lleva La Herradura Silenciosa como herrera. Es una mujer de cincuenta y pocos. Quien la conoce nota que escribe con la izquierda y come con la derecha, y presume de ello. Los Varrik, su familia, son gente corriente. En su casa tiene a su esposo. Lo que más desea es ver crecer el negocio más allá de una sola casa.\n\nLAZOS:\nHay lazos entre vecinos que todo el mundo conoce. Casmira Selbrek debe a Nilda Fenvik una suma considerable de un negocio que salió mal, y hacen como si fuera poca cosa. Nilda Fenvik y Virena Varrik iban a la par hasta que la suerte se inclinó de un lado, y desde entonces compiten.\n\nRUMORES:\n1. Alguien ha encargado tres veces la misma pieza en La Herradura Silenciosa con tres nombres distintos, y ha rechazado todas las entregas.\n2. La marea sigue trayendo carga de un naufragio, y cada vez la reclama alguien distinto.\n3. Marsia Keldrake se queda en silencio cada vez que alguien menciona cierta noche del año pasado."
+  },
+  "hooks": [
+    {
+      "key": "np_smith_orders",
+      "rumour": {
+        "en": "Someone has ordered the same piece of work three times at The Silent Horseshoe under three different names, and has refused every delivery.",
+        "es": "Alguien ha encargado tres veces la misma pieza en La Herradura Silenciosa con tres nombres distintos, y ha rechazado todas las entregas."
+      },
+      "truth": {
+        "en": "The buyer is an agent of a lord who wants a copy of a famous piece of arms and tests every smith of the region to find one who can match it. The rejected pieces pile up in a cellar, and the agent has begun to wonder who else should be kept quiet. Warn the smiths, or sell the lord what each one knows.",
+        "es": "El comprador es un agente de un señor que quiere una copia de una pieza de armería famosa y prueba a cada herrero de la región para dar con uno que la iguale. Las piezas rechazadas se amontonan en un sótano, y el agente ha empezado a plantearse a quién más conviene hacer callar. Cabe avisar a los herreros, o vender al señor lo que sabe cada uno."
+      },
+      "sources": [
+        "notable_places"
+      ]
+    },
+    {
+      "key": "loc_coast",
+      "rumour": {
+        "en": "The tide keeps bringing in cargo from a wreck, and each time a different person claims it.",
+        "es": "La marea sigue trayendo carga de un naufragio, y cada vez la reclama alguien distinto."
+      },
+      "truth": {
+        "en": "A wreck lies in shallow water and every storm loosens more of its cargo. Locals are quietly salvaging it, but it belongs to a distant owner whose agents have just arrived. The salvagers will fight to keep the rest: mediate a share, or lead the agents to the wreck.",
+        "es": "Un naufragio yace en aguas someras y cada temporal suelta más carga. Los vecinos la rescatan en silencio, pero pertenece a un dueño lejano cuyos agentes acaban de llegar. Los rescatadores pelearán por lo que queda: cabe mediar para repartir la carga, o llevar a los agentes hasta el casco."
+      },
+      "sources": [
+        "location"
+      ]
+    },
+    {
+      "key": "society_7cb3f744",
+      "rumour": {
+        "en": "Marsia Keldrake falls silent whenever a certain night of last year is mentioned.",
+        "es": "Marsia Keldrake se queda en silencio cada vez que alguien menciona cierta noche del año pasado."
+      },
+      "truth": {
+        "en": "Marsia Keldrake and Ronan Fenvik share what happened that night. Marsia Keldrake and Ronan Fenvik each have a key to a place that is officially closed. Each depends on the other's silence, and if one speaks both fall. Whoever gets one of them drunk or desperate may learn it.",
+        "es": "Marsia Keldrake y Ronan Fenvik saben lo que pasó aquella noche. Marsia Keldrake y Ronan Fenvik tienen cada uno llave de un lugar que oficialmente está cerrado. Dependen de su mutuo silencio: si Marsia Keldrake habla, Ronan Fenvik cae también, y al revés. Quien consiga que Marsia Keldrake o Ronan Fenvik beba de más podrá enterarse."
+      },
+      "sources": [
+        "society"
+      ]
+    }
+  ]
+}

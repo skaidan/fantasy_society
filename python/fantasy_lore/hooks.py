@@ -14,6 +14,7 @@ import hashlib
 
 from .dice import derived_rng
 from .faction_lore import master_blocks
+from .hook_diplomacy import DIPLOMACY
 from .hook_general import GENERAL
 from .hook_notable import NOTABLE
 from .hook_people import PEOPLE
@@ -28,7 +29,7 @@ from .models import Hook, Settlement, SettlementType
 from .places import family_of
 from .society_lore import secrets_section
 
-CATALOG: tuple[HookTemplate, ...] = (*GENERAL, *PEOPLE, *WORLD, *PLACES, *NOTABLE)
+CATALOG: tuple[HookTemplate, ...] = (*GENERAL, *PEOPLE, *WORLD, *PLACES, *NOTABLE, *DIPLOMACY)
 
 # Hooks per settlement
 HOOK_COUNT = {

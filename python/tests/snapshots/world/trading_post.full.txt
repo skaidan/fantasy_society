@@ -1,0 +1,212 @@
+==========================================================================================
+                                   SETTLEMENT: Deepdean
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                TRADING_POST
+  Seed:                1234567890030
+  Location:            Coast - Near water and maritime trade
+  Size:                Huge
+  Age:                 Established
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Unusual shipping methods
+  Visitor Flow:        Masses - Constant flow
+  Condition:           Decent
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Single race - 100%
+  Population:          Balanced
+  Leadership:          Elected leader
+  Law Enforcement:     Small guard
+  Attitude:            Open - Welcoming, visitors celebrated
+  Crime Rate:          Average crime
+  Wealth:              Impoverished
+
+MAP
+------------------------------------------------------------------------------------------
+    Walls: no
+    River: no
+    Open water: yes
+    City map: none: the buildings are not known
+
+WORLD
+------------------------------------------------------------------------------------------
+    Burg group: trading_post
+    State: Principality of Thornland
+    Form of government: monarchy (Principality)
+    Province: Edredia County
+    Culture: Angshire
+    Religion: Angshire Spirits (Folk, Animism)
+    Biome: temperate rainforest
+    Height: 21
+    Neighbours: Runjord (friendly)
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (15):
+    - Mage's Tower
+    - Alchemist
+    - Tavern
+    - Cooper
+    - Carpenter
+    - Leatherworker
+    - Weaver
+    - Mason
+    - Bank
+    - Artist
+    - Potter
+    - Armor Smith
+    - Scribe
+    - Herbalist
+    - Blacksmith
+
+  Services (3):
+    - Stables
+    - Caravan Master
+    - Inn
+
+  Worship Places (1):
+    - Cult Location
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Silver Prism (Mage's Tower)
+      A faint smell of burnt sugar hangs in the air, and the candles burn a slightly different colour each hour.
+      An experiment gone wrong once turned every candle in the house blue for a month, and the owners kept the blue candles as a precaution.
+    - The Steady Shuttle (Weaver)
+      A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most.
+      The founder's masterpiece was sold on the day it was finished to a buyer who paid in cash and never gave a name, and the founder has been trying to make another like it ever since.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Danvel Hendrake, mayor (man, 65 years): rules
+      chews a sprig of mint and points with it; wants to leave one decision to somebody else
+    - Melvina Kendmoor, captain of the guard (woman, 39 years): keeps order
+      wears a whistle on a cord and has been heard to blow it only once; wants to put right a mistake nobody else remembers
+    - Marvela Hendrake, keeper of the cult site (woman, 71 years): leads worship
+      will lend anything except her pen; wants to answer a doubt that has outlasted every prayer
+    - Edrina Pellmoor, tower mage (woman, 43 years): runs a place
+      The Silver Prism
+      ties and unties a bit of string while others talk; wants to make peace with a neighbour before it is too late
+    - Ilmar Selmoor, weaver (man, 27 years): runs a place
+      The Steady Shuttle
+      never sits with his back to a door; wants to close one deal that nobody else could match
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Hendrake (common)
+        Danvel Hendrake, 65: head of the family
+        Marvela Hendrake, 71: sister
+    - Kendmoor (common)
+        Melvina Kendmoor, 39: head of the family
+        Kelmira Kendmoor, 2: daughter
+        Harlan Kendmoor, 0: son
+    - Pellmoor (common)
+        Edrina Pellmoor, 43: head of the family
+        Ulmar Pellmoor, 37: husband
+        Felmar Pellmoor, 64: father
+        Merrin Pellmoor, 6: daughter
+    - Selmoor (common)
+        Ilmar Selmoor, 27: head of the family
+        Isaura Selmoor, 24: wife
+        Delric Selmoor, 8: son
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Red Chisel (guild of craftsfolk; influence 1 of 5): led by Ilmar Selmoor
+      Aim: win a seat where the rules of the place are made
+    - The Patient Lens (circle of scholars; influence 1 of 5): led by Edrina Pellmoor
+      Aim: recover the notes of a master who died without heirs
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Alliance: The Patient Lens - The Red Chisel
+    - Alliance: The Patient Lens - Melvina Kendmoor
+    - Alliance: The Patient Lens - Marvela Hendrake
+
+MODIFIERS
+------------------------------------------------------------------------------------------
+  visitor_flow: +0
+  size: +6
+  crime: -2
+  wealth: +0
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Trading Post: Deepdean
+
+LOCATION: Coast - Near water and maritime trade
+AGE: Established
+SPECIALTY: Unusual shipping methods
+
+This huge trading post serves as a meeting place for travelers, and it is always full of people coming and going.
+The settlement is clean and soberly decorated, and its people are open and celebrate the arrival of visitors.
+
+Deepdean belongs to the Principality of Thornland. It lies in Edredia County, and the country around it is temperate rainforest. Its people are of the Angshire culture, and the faith here is Angshire Spirits. Thornland is on friendly terms with Runjord.
+
+It has no walls. No map of its streets and buildings exists, so they are left to the storyteller.
+
+POPULATION & GOVERNANCE:
+- Demographics: Single race - 100%
+- Population Density: Balanced
+- Leadership: Elected leader
+- Law Enforcement: Small guard
+- Crime Rate: Average crime
+- Population Wealth: Impoverished
+
+ESTABLISHMENTS:
+Shops: Mage's Tower, Alchemist, Tavern, Cooper, Carpenter, Leatherworker, Weaver, Mason, Bank, Artist, Potter, Armor Smith, Scribe, Herbalist, Blacksmith
+Services: Stables, Caravan Master, Inn
+Worship: Cult Location
+
+NOTABLE PLACES:
+Visitors will hear of The Silver Prism, a mage's tower. A faint smell of burnt sugar hangs in the air, and the candles burn a slightly different colour each hour. An experiment gone wrong once turned every candle in the house blue for a month, and the owners kept the blue candles as a precaution.
+
+A weaver's workshop goes by the name of The Steady Shuttle. A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most. The founder's masterpiece was sold on the day it was finished to a buyer who paid in cash and never gave a name, and the founder has been trying to make another like it ever since.
+
+PEOPLE:
+Danvel Hendrake, 65, is the mayor of Deepdean. Those who meet him notice that he chews a sprig of mint and points with it. He hopes to leave one decision to somebody else. He comes from the Hendrake family, common folk, and shares a home with his sister.
+
+Melvina Kendmoor, a woman in her late thirties, is the captain of the guard, in charge of keeping order in Deepdean. Her people, the Kendmoor family, are common folk. At home she has two children. She wears a whistle on a cord and has been heard to blow it only once. She would give a great deal to put right a mistake nobody else remembers.
+
+Marvela Hendrake leads the worship of Deepdean as a keeper of the cult site, and is 71 years old. The first thing you notice is that she will lend anything except her pen. She is the sister of Danvel Hendrake, who heads the Hendrake family. She is determined to answer a doubt that has outlasted every prayer.
+
+At 43, Edrina Pellmoor is the tower mage of The Silver Prism. She comes from the Pellmoor family, common folk, and shares a home with her husband, her father and a 6-year-old daughter. She is someone who ties and unties a bit of string while others talk. She wants to make peace with a neighbour before it is too late.
+
+Ilmar Selmoor runs The Steady Shuttle as a weaver. He is a young man. Those who meet him notice that he never sits with his back to a door. His people, the Selmoor family, are common folk. At home he has his wife and an 8-year-old son. What he wants most is to close one deal that nobody else could match.
+
+FACTIONS:
+The Red Chisel is a guild of craftsfolk, led by Ilmar Selmoor, a weaver. Its weight in the settlement is slight. Its declared aim is to win a seat where the rules of the place are made. The Patient Lens and The Red Chisel have agreed not to meddle in each other's business, and the agreement has held.
+
+Edrina Pellmoor, a tower mage, leads The Patient Lens, a circle of scholars. For now it is working to recover the notes of a master who died without heirs. Few outside its own walls give it a thought. Melvina Kendmoor once saved a member of The Patient Lens from a fine and never charged for it. The Patient Lens has made Marvela Hendrake its voice with those who rule.
+
+RUMOURS:
+1. A commission refused at The Steady Shuttle for being rushed has been taken up by three other workshops here, and none can deliver it.
+2. Somebody chalks a tally mark on a doorpost every morning, one more each day, and nobody admits to having seen who does it.
+3. The faithful say Marvela Hendrake has changed the order of the service, and nobody dares ask why.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The pieces are the parts of a forged royal seal, ordered one by one from different hands so that none sees the whole. The buyer is a fence for a forger, and the deadline is real: the seal is to be used at a signing. Gather the parts, or sell them to the buyer.
+2. The marks count the days to the end of a bargain struck long ago with something that comes to collect. The one who chalks them is a clerk who made the bargain on everybody's behalf and is too ashamed to say so. The last day is close: the place can renegotiate, hand over what was promised, or flee.
+3. Marvela Hendrake wants to answer a doubt that has outlasted every prayer, and the new order serves that aim. Some elders see heresy, others relief. If the change stands, a rival of the faith will use it; if it is undone, Marvela Hendrake will lose the faithful's trust.
+
+SECRETS:
+- Danvel Hendrake (mayor): Has never read the old laws in full.
+- Melvina Kendmoor (captain of the guard): Takes small gifts for looking the other way and calls them thanks.
+- Marvela Hendrake (keeper of the cult site): Keeps a forbidden book hidden in a bread box.
+- Edrina Pellmoor (tower mage): Is slowly going deaf and reads lips to hide it.
+- Ilmar Selmoor (weaver): Quietly overcharges whoever never checks.
+
+FACTIONS AT WORK:
+- The Red Chisel: works by slipping a coin to whoever checks the weights and measures. Influence 1 of 5.
+- The Patient Lens: works by offering its learning to both sides of a quarrel. Influence 1 of 5.
+
+SECRET RELATIONS:
+- Blackmail: Ilmar Selmoor kept the note that Danvel Hendrake wrote in anger and brings it out when a vote is close.
+- Blackmail: Edrina Pellmoor would pay dearly for a letter in her own hand that Marvela Hendrake keeps locked away.
+
+==========================================================================================

@@ -12,6 +12,8 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
+from .world_info import ProfileWorld, WorldError, parse_world
+
 PROFILE_VERSION = 1
 
 BUILDING_TYPES = (
@@ -102,6 +104,10 @@ class CityProfile:
     districts: tuple[ProfileDistrict, ...]
     profile_version: int = PROFILE_VERSION
     source: ProfileSource | None = None
+    # What the Azgaar world says about the burg (``fantasy-city world``); None for a map alone
+    world: ProfileWorld | None = None
+    # True when no city map was read: the districts and the building counts are not facts
+    mapless: bool = False
 
     def count(self, building: str) -> int:
         """Number of buildings of a type (0 when the map has none)."""
@@ -189,7 +195,7 @@ def parse_city_profile(data: Any) -> CityProfile:
         raise ProfileError(
             f"profileVersion: unknown version {version!r} (this package reads {PROFILE_VERSION})"
         )
-    _no_extra(root, "", (*top, "source"))
+    _no_extra(root, "", (*top, "source", "world", "mapless"))
 
     name = _text(root["name"], "name")
     seed = _integer(root["seed"], "seed", None)
@@ -229,6 +235,17 @@ def parse_city_profile(data: Any) -> CityProfile:
         )
 
     source = _source(root["source"]) if "source" in root else None
+    world = None
+    if "world" in root:
+        try:
+            world = parse_world(root["world"])
+        except WorldError as exc:
+            raise ProfileError(str(exc)) from exc
+    mapless = False
+    if "mapless" in root:
+        if root["mapless"] is not True:
+            raise ProfileError("mapless: must be true (leave it out when a map was read)")
+        mapless = True
 
     return CityProfile(
         name=name,
@@ -238,6 +255,8 @@ def parse_city_profile(data: Any) -> CityProfile:
         buildings=buildings,
         districts=tuple(districts),
         source=source,
+        world=world,
+        mapless=mapless,
     )
 
 

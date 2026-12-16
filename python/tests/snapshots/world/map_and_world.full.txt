@@ -1,0 +1,350 @@
+==========================================================================================
+                                  SETTLEMENT: Underhill
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CITY
+  Seed:                12345
+  Location:            Coast
+  Size:                Large
+  Age:                 Mature
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Military Center - Strategic garrison
+  Visitor Flow:        Very High - Major destination
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Homogeneous
+  Population:          High - Urban density
+  Leadership:          Monarchy
+  Law Enforcement:     Overwhelming
+  Attitude:            Welcoming
+  Crime Rate:          High
+  Wealth:              Very Wealthy
+
+DISTRICTS
+------------------------------------------------------------------------------------------
+    - Green Mire: Medium, Moderate
+    - Fortress: Small, Moderate
+    - Iron Court: Large, Rich
+    - Downkey Water: Large, Moderate
+    - Wine Shade: Large, Moderate
+    - Cherry Fair: Small, Moderate
+    - Low Pass: Small, Moderate
+    - Greyway Road: Medium, Moderate
+    - West Underhill: Large, Moderate
+    - North Docks: Small, Moderate
+    - Deep Docks: Small, Moderate
+    - The Forge: Medium, Moderate
+    - North Docks: Medium, Moderate
+    - Noon Docks: Medium, Moderate
+    - Blue Bank: Large, Moderate
+
+MAP
+------------------------------------------------------------------------------------------
+    Walls: yes
+    River: yes
+    Open water: yes
+    Noble estates: 24
+    Merchant houses: 123
+    Craftsman workshops: 557
+    Common houses: 4068
+    Temples: 12
+    Taverns: 15
+    Inns: 14
+    Markets: 18
+    Guardhouses: 18
+    Administrative buildings: 12
+
+WORLD
+------------------------------------------------------------------------------------------
+    Burg group: city
+    State: Blesian Empire
+    Form of government: monarchy (Empire)
+    Province: Condica County
+    Culture: Romian
+    Religion: Romian Beliefs (Folk, Shamanism)
+    Deity: Lepidus, The Teal Antelope
+    Biome: temperate rainforest
+    Height: 23
+    Neighbours: Flubuz (friendly); Shas'nek (suspicion); Rhaesh Mahrisi (enemy); Runjord (rival); Vicia (suspicion)
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (20):
+    - Library (in North Docks)
+    - Alchemist (in Wine Shade)
+    - Armor Smith (in Greyway Road)
+    - Stables (in Noon Docks)
+    - Weaver (in North Docks)
+    - Tinker (in Wine Shade)
+    - Jeweler (in Blue Bank)
+    - Mason (in North Docks)
+    - Potter (in Blue Bank)
+    - Herbalist (in Green Mire)
+    - Tavern (in Green Mire)
+    - Leatherworker (in Low Pass)
+    - Bank (in West Underhill)
+    - Tailor (in West Underhill)
+    - Butcher (in The Forge)
+    - Baker (in Iron Court)
+    - Inn (in Noon Docks)
+    - Scribe (in Noon Docks)
+    - Carpenter (in Iron Court)
+    - Blacksmith (in Downkey Water)
+
+  Services (8):
+    - Mages Guild (in Fortress)
+    - Healers (in West Underhill)
+    - Guides (in West Underhill)
+    - Stables (in Green Mire)
+    - Blacksmith (in Wine Shade)
+    - Guard Hire (in Iron Court)
+    - Information Broker (in Green Mire)
+    - Inn (in Downkey Water)
+
+  Worship Places (5):
+    - Cathedral (in West Underhill)
+    - Great Temple (in North Docks)
+    - Sacred Sites (in Downkey Water)
+    - Altars (in North Docks)
+    - Shrines (in West Underhill)
+
+  Landmarks (4):
+    - Market Hall
+    - Theater
+    - Castle/Fortress
+    - Bridges
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Steady Bandage (Herbalist, in Green Mire)
+      A jar of honey sits on the counter, and every visitor is made to taste a spoonful whether they are ill or not.
+      The recipe for the house tonic has been copied many times, and every copy fails: the keeper says it needs the hands as well as the herbs.
+    - The Fine Mallet (Leatherworker, in Low Pass)
+      Half-finished work covers the benches, and every piece wears a tag with the name of the person who asked for it.
+      It is said that a piece made here and lost long ago turns up in different places, and each time its owner swears they bought it new.
+    - The Silver Crystal (Mages Guild, in Fortress)
+      A brass instrument with too many dials ticks on a shelf, and its readings are written daily on a slate.
+      A customer once paid in full for a charm that, he insisted, never worked, and has come back every year since to complain.
+    - The Patient Colt (Stables, in Green Mire)
+      A water trough carved from a single block of stone stands in the yard, and nobody remembers how it got there.
+      A rider once paid for a month's feed with a sealed box and never came back; the owners have never opened it.
+    - Altar of the Bright Rain (Altars, in North Docks)
+      Small figures of clay, no bigger than a thumb, are left in rows on a ledge, each one a little different.
+      Once a year, the people nearby gather here to share a meal, and the first mouthful is always set aside for whoever is absent. Its keepers follow Romian Beliefs, which honours Lepidus, The Teal Antelope.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Brisel Kolvane, queen (woman, 55 years): rules
+      Noon Docks
+      signs with a flourish that takes longer than the decision itself; wants to learn whom to trust among those who flatter
+    - Asmira Gerrane, marshal of the guard (woman, 47 years): keeps order
+      Downkey Water
+      laughs at serious things and goes quiet at jokes; wants to hear one honest opinion about her work
+    - Savrin Penrake, prelate (man, 71 years): leads worship
+      Low Pass
+      smells of incense and candle wax even far from any altar; wants to keep what he has built from falling into the wrong hands
+    - Melvina Bellrake, herbalist (woman, 65 years): runs a place
+      The Steady Bandage; Greyway Road
+      tastes every remedy before giving it; wants to sleep one night without being sent for
+    - Alvira Jarvane, leatherworker (woman, 50 years): runs a place
+      The Fine Mallet; North Docks
+      squints at everyone as if they were small print; wants to clear the last of a very old credit
+    - Ulvane Bressin, guildmaster of the mages (woman, 72 years): runs a place
+      The Silver Crystal; Low Pass
+      carries a little notebook and shows it to nobody; wants to go a whole year without owing a favour to anyone
+    - Naldo Albrane, ostler (man, 57 years): runs a place
+      The Patient Colt; Green Mire
+      keeps the accounts in a book full of little drawn animals instead of figures; wants to settle the one account that has stayed open for years
+    - Nerval Baldmar, keeper of the altar (man, 45 years): runs a place
+      The Altar of the Bright Rain; Fortress
+      pauses at the end of each prayer as if listening for an answer; wants to be heard by somebody who does not believe
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Kolvane (noble) - Noon Docks
+        Brisel Kolvane, 55: head of the family
+        Finlo Kolvane, 19: son
+    - Gerrane (common) - Downkey Water
+        Asmira Gerrane, 47: head of the family
+        has lived alone since a spouse died
+    - Penrake (common) - Low Pass
+        Savrin Penrake, 71: head of the family
+        Anselm Penrake, 23: son
+    - Bellrake (common) - Greyway Road
+        Melvina Bellrake, 65: head of the family
+        Arlo Bellrake, 59: husband
+        Kalvira Bellrake, 36: daughter
+    - Jarvane (craft) - North Docks
+        Alvira Jarvane, 50: head of the family
+        Carvel Jarvane, 44: husband
+    - Bressin (merchant) - Low Pass
+        Ulvane Bressin, 72: head of the family
+        lives alone since the children grew up and left
+    - Albrane (common) - Green Mire
+        Naldo Albrane, 57: head of the family
+        Derrin Albrane, 60: wife
+    - Baldmar (common) - Fortress
+        Nerval Baldmar, 45: head of the family
+        Atrel Baldmar, 50: wife
+        Aurelo Baldmar, 19: son
+        Tirsa Baldmar, 7: daughter
+        Quillan Baldmar, 5: son
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Quiet Star (religious order; influence 3 of 5): led by Savrin Penrake
+      Aim: settle a feud between two families before the next feast
+    - The Old Compass (circle of scholars; influence 4 of 5): led by Ulvane Bressin
+      Members: Melvina Bellrake
+      Aim: decipher a text that nobody here has been able to read
+    - The Silver Coin (company of merchants; influence 4 of 5): led by Alvira Jarvane
+      Members: Naldo Albrane
+      Aim: buy the warehouses that stand empty
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Debt: The Old Compass > The Silver Coin
+    - Debt: Ulvane Bressin > Naldo Albrane
+    - Debt: Alvira Jarvane > Asmira Gerrane
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+City: Underhill
+
+LOCATION: Coast
+AGE: Mature
+GOVERNMENT: Monarchy
+SIZE: Large Urban Center
+SPECIALTY: Military Center - Strategic garrison
+
+Underhill is the capital of the Blesian Empire. It lies in Condica County, and the country around it is temperate rainforest. Its people are of the Romian culture, and the faith here is Romian Beliefs, which honours Lepidus, The Teal Antelope. Blesia is on friendly terms with Flubuz, wary of Shas'nek and Vicia, a rival of Runjord and at war with Rhaesh Mahrisi.
+
+A wall rings Underhill. It has markets in most quarters, merchant houses along the main streets and workshops on every side. Besides, it has guardhouses at many corners, a fair number of administrative buildings and quite a few noble estates.
+
+This large city is divided into 15 distinct districts:
+
+Green Mire, with 174 inhabitants, mixes homes, workshops and trade without any of them standing out. The Steady Bandage stands here. In the same district stands The Patient Colt.
+
+Fortress is where the paperwork gets done; it has 5 inhabitants. Here stands The Silver Crystal.
+
+Iron Court, with 545 inhabitants, lives in the shadow of old titles, and money shows plainly.
+
+Downkey Water has a little of everything; 513 people live there.
+
+Wine Shade, with 667 inhabitants, is neither one thing nor another, and gets by.
+
+Cherry Fair makes its living from buying and selling, without getting rich; it is home to 20 people.
+
+Low Pass, with 133 inhabitants, gives ordinary people ordinary work. The Fine Mallet is found here.
+
+Greyway Road lives off a little of everything; it has 485 inhabitants.
+
+West Underhill, with 689 inhabitants, is a patchwork of uses where life is plain but bearable.
+
+North Docks buys and sells for a fair return; 83 people live there.
+
+Deep Docks, with 47 inhabitants, does steady business and keeps its head above water.
+
+The Forge works with its hands and earns a modest, steady wage; it is home to 184 people.
+
+A second district called North Docks, with 431 inhabitants, trades steadily and lives comfortably enough on it. You will find the Altar of the Bright Rain here.
+
+Noon Docks lives on commerce and ordinary profits; it has 185 inhabitants.
+
+Blue Bank, with 804 inhabitants, is plain and busy, with enough to live on.
+
+COMMUNITY:
+- Visitor Flow: Very High - Major destination
+- Demographics: Homogeneous
+- Population Density: High - Urban density
+- Law Enforcement: Overwhelming
+- Crime Rate: High
+- Wealth: Very Wealthy
+- Attitude: Welcoming
+
+MAJOR LANDMARKS:
+Market Hall, Theater, Castle/Fortress, Bridges
+
+ESTABLISHMENTS:
+Shops: Library, Alchemist, Armor Smith, Stables, Weaver, Tinker, Jeweler, Mason, Potter, Herbalist, Tavern, Leatherworker, Bank, Tailor, Butcher, Baker, Inn, Scribe, Carpenter, Blacksmith
+Services: Mages Guild, Healers, Guides, Stables, Blacksmith, Guard Hire, Information Broker, Inn
+Worship: Cathedral, Great Temple, Sacred Sites, Altars, Shrines
+
+NOTABLE PLACES:
+Visitors will hear of The Steady Bandage, an herbalist's shop. It lies in Green Mire. A jar of honey sits on the counter, and every visitor is made to taste a spoonful whether they are ill or not. The recipe for the house tonic has been copied many times, and every copy fails: the keeper says it needs the hands as well as the herbs.
+
+A leatherworker's workshop goes by the name of The Fine Mallet. Low Pass is where it stands. Half-finished work covers the benches, and every piece wears a tag with the name of the person who asked for it. It is said that a piece made here and lost long ago turns up in different places, and each time its owner swears they bought it new.
+
+Then there is The Silver Crystal, a mages' guildhall. It is in Fortress. A brass instrument with too many dials ticks on a shelf, and its readings are written daily on a slate. A customer once paid in full for a charm that, he insisted, never worked, and has come back every year since to complain.
+
+The Patient Colt, a stable, deserves a mention. It stands in Green Mire. A water trough carved from a single block of stone stands in the yard, and nobody remembers how it got there. A rider once paid for a month's feed with a sealed box and never came back; the owners have never opened it.
+
+The Altar of the Bright Rain is a place of worship. It lies in North Docks. Small figures of clay, no bigger than a thumb, are left in rows on a ledge, each one a little different. Once a year, the people nearby gather here to share a meal, and the first mouthful is always set aside for whoever is absent. Its keepers follow Romian Beliefs, which honours Lepidus, The Teal Antelope.
+
+PEOPLE:
+Brisel Kolvane, 55, is the queen of Underhill. Those who meet her notice that she signs with a flourish that takes longer than the decision itself. She hopes to learn whom to trust among those who flatter. She comes from the Kolvane family, of noble stock, and shares a home in Noon Docks with a 19-year-old son.
+
+Asmira Gerrane, a woman in her late forties, is the marshal of the guard, in charge of keeping order in Underhill. Her people, the Gerrane family, are common folk. She has lived alone since a spouse died. She laughs at serious things and goes quiet at jokes. She would give a great deal to hear one honest opinion about her work.
+
+Savrin Penrake leads the worship of Underhill as a prelate, and is 71 years old. The first thing you notice is that he smells of incense and candle wax even far from any altar. He was born into the Penrake family, common folk, and lives in Low Pass with a 23-year-old son. He is determined to keep what he has built from falling into the wrong hands.
+
+At 65, Melvina Bellrake is the herbalist of The Steady Bandage. She comes from the Bellrake family, common folk, and shares a home with her husband and a 36-year-old daughter. She is someone who tastes every remedy before giving it. She wants to sleep one night without being sent for.
+
+Alvira Jarvane runs The Fine Mallet as a leatherworker. She is a woman in her early fifties. Those who meet her notice that she squints at everyone as if they were small print. Her people, the Jarvane family, are craftsfolk. At home in North Docks she has her husband. What she wants most is to clear the last of a very old credit.
+
+Ulvane Bressin, 72, is in charge of The Silver Crystal as a guildmaster of the mages. She carries a little notebook and shows it to nobody. She hopes to go a whole year without owing a favour to anyone. She was born into the Bressin family, merchants. She lives alone since the children grew up and left.
+
+Naldo Albrane, a man in his late fifties, is the ostler of The Patient Colt. The first thing you notice is that he keeps the accounts in a book full of little drawn animals instead of figures. He comes from the Albrane family, common folk, and shares a home in Green Mire with his wife. He would give a great deal to settle the one account that has stayed open for years.
+
+Nerval Baldmar tends the Altar of the Bright Rain, and is 45 years old. He is someone who pauses at the end of each prayer as if listening for an answer. He is determined to be heard by somebody who does not believe. His people, the Baldmar family, are common folk. At home he has his wife and three children.
+
+FACTIONS:
+The Quiet Star is a religious order of Romian Beliefs, led by Savrin Penrake, a prelate. It has enough weight to tip a close decision. Its declared aim is to settle a feud between two families before the next feast.
+
+Ulvane Bressin, a guildmaster of the mages, leads The Old Compass, a circle of scholars. For now it is working to decipher a text that nobody here has been able to read. It counts Melvina Bellrake among its members. It is one of the strongest voices in the settlement. The Old Compass promised The Silver Coin a favour in return for a loan, and the day to pay is near.
+
+The Silver Coin, a company of merchants, is headed by Alvira Jarvane, a leatherworker. Naldo Albrane is one of its people. It wants to buy the warehouses that stand empty. It is listened to in most of the streets.
+
+Some ties between neighbours are common knowledge. Ulvane Bressin owes Naldo Albrane a large sum from a venture that went wrong, and both pretend it is small. Alvira Jarvane borrowed from Asmira Gerrane the money to start out and has not yet finished paying it back.
+
+RUMOURS:
+1. The rings left in the dish at The Silver Crystal have begun to vanish one by one, and everyone who left one dreams of the same door.
+2. A horse stabled at The Patient Colt comes back every dawn lathered and muddy to the girth, with the earth of a place a day's ride away.
+3. They say the road to Flubuz is safe now, and that those who take it come back richer.
+4. The alms box of The Quiet Star is emptier every week, though the faithful say they give as always.
+5. The windows of The Old Compass are lit all night, and the neighbours complain of the smell.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. Seven rings are the keys of a sealed tomb far away, bound to each other so that whoever holds one dreams of the door. A collector with an accomplice among the customers is gathering all seven, and has six. Find the seventh before the collector does, or learn what sleeps behind the door.
+2. A smuggler's courier pays the stall in advance and rides the horse out at night to a hidden cache, back before the day's work begins. The cache holds goods stolen from a caravan, and the merchant who lost it is already asking which stables lodge the horses of strangers. Follow the horse to the cache, or wait for the courier at dawn.
+3. The friendship is real, but the road is kept safe by paid bandits who tax every traveller for the benefit of an official here. Expose the official and the road turns dangerous again; keep silent and share the profit.
+4. Savrin Penrake leads The Quiet Star with a single aim: to settle a feud between two families before the next feast. It works by blessing the work of those who are friendly to it. Someone inside is taking the difference, or The Quiet Star is spending it in a way that it cannot confess. Find out first and hold the congregation's trust in your hands.
+5. The Old Compass, led by Ulvane Bressin, wants to decipher a text that nobody here has been able to read, and it goes about it by lending books to those who will owe a debt for them. An experiment has gone further than The Old Compass planned and cannot be stopped without loss. Help and share the result; hinder and bear the consequences.
+
+SECRETS:
+- Brisel Kolvane (queen): Keeps the key to a house that is not her own.
+- Asmira Gerrane (marshal of the guard): Has memorised a map of a place nobody has found.
+- Savrin Penrake (prelate): Once lied to the faithful for their own good.
+- Melvina Bellrake (herbalist): Promised something to a dying stranger and has not kept the promise.
+- Alvira Jarvane (leatherworker): Meets by night somebody nobody has ever seen by day.
+- Ulvane Bressin (guildmaster of the mages): Was somebody else in another place and left that life behind.
+- Naldo Albrane (ostler): Has money from a source he will not name.
+- Nerval Baldmar (keeper of the altar): Takes something small from every house he visits.
+
+FACTIONS AT WORK:
+- The Quiet Star: works by blessing the work of those who are friendly to it. Influence 3 of 5.
+- The Old Compass: works by lending books to those who will owe a debt for them. Influence 4 of 5.
+- The Silver Coin: works by marrying its children into families with good roads. Influence 4 of 5.
+- The Black Mask (hidden: a band of criminals), led by Nerval Baldmar with Naldo Albrane and Melvina Bellrake. It wants to control every game of chance before the next fair. It works by dressing its people as carters and washers. Influence 3 of 5.
+
+SECRET RELATIONS:
+- Alliance: The Black Mask and The Quiet Star have a rival in common, and a common rival makes quick friends.
+- Loyalty: Nerval Baldmar carries out Melvina Bellrake's orders before they are fully given.
+- Old grudge: Brisel Kolvane and Savrin Penrake fell out over a borrowed book that never came back.
+
+==========================================================================================

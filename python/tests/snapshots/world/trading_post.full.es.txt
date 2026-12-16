@@ -1,0 +1,212 @@
+==========================================================================================
+                                    ENCLAVE: Deepdean
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Puesto comercial
+  Semilla:                   1234567890030
+  Ubicación:                 Costa - Cerca del agua y del comercio marítimo
+  Tamaño:                    Enorme
+  Antigüedad:                Consolidada
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Métodos de envío atípicos
+  Afluencia de visitantes:   Masas - Flujo constante
+  Estado:                    Decente
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Una sola raza - 100%
+  Densidad de población:     Equilibrada
+  Liderazgo:                 Líder electo
+  Fuerzas del orden:         Pequeña guardia local
+  Actitud:                   Abierta - Acogedora; celebra a los visitantes
+  Delincuencia:              Media
+  Riqueza:                   Empobrecida
+
+MAPA
+------------------------------------------------------------------------------------------
+    Murallas: no
+    Río: no
+    Agua abierta: sí
+    Mapa de la ciudad: ninguno: no se conocen los edificios
+
+MUNDO
+------------------------------------------------------------------------------------------
+    Grupo del burgo: trading_post
+    Estado: Principality of Thornland
+    Forma de gobierno: monarquía (Principality)
+    Provincia: Edredia County
+    Cultura: Angshire
+    Religión: Angshire Spirits (Folk, Animism)
+    Bioma: selva templada
+    Altura: 21
+    Vecinos: Runjord (buenas relaciones)
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (15):
+    - Torre del mago
+    - Alquimista
+    - Taberna
+    - Tonelero
+    - Carpintero
+    - Artesano del cuero
+    - Tejedor
+    - Cantero
+    - Banco
+    - Artista
+    - Alfarero
+    - Fabricante de armaduras
+    - Escriba
+    - Herborista
+    - Herrero
+
+  Servicios (3):
+    - Establos
+    - Maestro de caravanas
+    - Posada
+
+  Lugares de culto (1):
+    - Lugar de culto
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - El Prisma Plateado (Torre del mago)
+      En el aire flota un leve olor a azúcar quemado, y las velas arden con un color ligeramente distinto cada hora.
+      Un experimento fallido volvió azules todas las velas de la casa durante un mes, y los dueños conservaron las velas azules por precaución.
+    - La Lanzadera Firme (Tejedor)
+      Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió.
+      La obra maestra de la fundadora se vendió el día en que se terminó a un comprador que pagó en efectivo y no dio nombre, y desde entonces intenta hacer otra igual.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Danvel Hendrake, alcalde (hombre, 65 años): gobierna
+      mastica una ramita de menta y señala con ella; quiere dejar una decisión en manos de otra persona
+    - Melvina Kendmoor, capitana de la guardia (mujer, 39 años): mantiene el orden
+      lleva un silbato colgado de un cordón y solo se le ha oído usarlo una vez; quiere enmendar un error que nadie más recuerda
+    - Marvela Hendrake, guardiana del lugar de culto (mujer, 71 años): dirige el culto
+      presta cualquier cosa menos la pluma; quiere responder a una duda que ha sobrevivido a todas las oraciones
+    - Edrina Pellmoor, maga de la torre (mujer, 43 años): lleva un lugar
+      El Prisma Plateado
+      anuda y desanuda un trozo de cordel mientras los demás hablan; quiere hacer las paces con un vecino antes de que sea tarde
+    - Ilmar Selmoor, tejedor (hombre, 27 años): lleva un lugar
+      La Lanzadera Firme
+      nunca se sienta de espaldas a una puerta; quiere cerrar un trato que nadie más pudiera igualar
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Hendrake (corriente)
+        Danvel Hendrake, 65: cabeza de familia
+        Marvela Hendrake, 71: hermana
+    - Kendmoor (corriente)
+        Melvina Kendmoor, 39: cabeza de familia
+        Kelmira Kendmoor, 2: hija
+        Harlan Kendmoor, 0: hijo
+    - Pellmoor (corriente)
+        Edrina Pellmoor, 43: cabeza de familia
+        Ulmar Pellmoor, 37: esposo
+        Felmar Pellmoor, 64: padre
+        Merrin Pellmoor, 6: hija
+    - Selmoor (corriente)
+        Ilmar Selmoor, 27: cabeza de familia
+        Isaura Selmoor, 24: esposa
+        Delric Selmoor, 8: hijo
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - El Cincel Rojo (gremio de gente de oficio; influencia 1 de 5): dirige Ilmar Selmoor
+      Objetivo: conseguir un puesto donde se dictan las normas del lugar
+    - La Lente Paciente (círculo de estudiosos; influencia 1 de 5): dirige Edrina Pellmoor
+      Objetivo: recuperar los apuntes de un maestro que murió sin herederos
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Alianza: La Lente Paciente - El Cincel Rojo
+    - Alianza: La Lente Paciente - Melvina Kendmoor
+    - Alianza: La Lente Paciente - Marvela Hendrake
+
+MODIFICADORES
+------------------------------------------------------------------------------------------
+  afluencia de visitantes: +0
+  tamaño: +6
+  delincuencia: -2
+  riqueza: +0
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Puesto comercial: Deepdean
+
+UBICACIÓN: Costa - Cerca del agua y del comercio marítimo
+ANTIGÜEDAD: Consolidada
+ESPECIALIDAD: Métodos de envío atípicos
+
+Este puesto comercial, de tamaño enorme, sirve de punto de encuentro a los viajeros, y siempre está lleno de gente que va y viene.
+El asentamiento está limpio y decorado con sobriedad, y sus habitantes son abiertos y celebran la llegada de visitantes.
+
+Deepdean pertenece al estado de Principality of Thornland. Se halla en Edredia County, y el paisaje de alrededor es de selva templada. Su gente pertenece a la cultura Angshire, y la fe de aquí es Angshire Spirits. Thornland tiene buenas relaciones con Runjord.
+
+No tiene murallas. No existe un mapa de sus calles y edificios, así que quedan en manos del narrador.
+
+POBLACIÓN Y GOBIERNO:
+- Demografía: Una sola raza - 100%
+- Densidad de población: Equilibrada
+- Liderazgo: Líder electo
+- Fuerzas del orden: Pequeña guardia local
+- Delincuencia: Media
+- Riqueza de la población: Empobrecida
+
+ESTABLECIMIENTOS:
+Tiendas: torre del mago, alquimista, taberna, tonelero, carpintero, artesano del cuero, tejedor, cantero, banco, artista, alfarero, fabricante de armaduras, escriba, herborista, herrero
+Servicios: establos, maestro de caravanas, posada
+Lugares de culto: lugar de culto
+
+LUGARES DESTACADOS:
+Cualquier visitante oirá hablar de El Prisma Plateado, una torre de mago. En el aire flota un leve olor a azúcar quemado, y las velas arden con un color ligeramente distinto cada hora. Un experimento fallido volvió azules todas las velas de la casa durante un mes, y los dueños conservaron las velas azules por precaución.
+
+Un taller de tejedor lleva el nombre de La Lanzadera Firme. Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió. La obra maestra de la fundadora se vendió el día en que se terminó a un comprador que pagó en efectivo y no dio nombre, y desde entonces intenta hacer otra igual.
+
+GENTE:
+Danvel Hendrake, de 65 años, es el alcalde de Deepdean. Quien lo conoce nota que mastica una ramita de menta y señala con ella. Aspira a dejar una decisión en manos de otra persona. Es de la familia Hendrake, gente corriente, y comparte casa con su hermana.
+
+Melvina Kendmoor, una mujer de treinta y tantos, es la capitana de la guardia, a cargo del orden en Deepdean. Los Kendmoor, su familia, son gente corriente. En su casa tiene a dos hijos. Lleva un silbato colgado de un cordón y solo se le ha oído usarlo una vez. Daría lo que fuera por enmendar un error que nadie más recuerda.
+
+Marvela Hendrake tiene 71 años y dirige el culto de Deepdean como guardiana del lugar de culto. Lo primero que se nota es que presta cualquier cosa menos la pluma. Es la hermana de Danvel Hendrake, cabeza de la familia Hendrake. Se ha propuesto responder a una duda que ha sobrevivido a todas las oraciones.
+
+A los 43 años, Edrina Pellmoor es la maga de la torre de El Prisma Plateado. Es de la familia Pellmoor, gente corriente, y comparte casa con su esposo, su padre y una hija de 6 años. Es alguien que anuda y desanuda un trozo de cordel mientras los demás hablan. Quiere hacer las paces con un vecino antes de que sea tarde.
+
+Ilmar Selmoor lleva La Lanzadera Firme como tejedor. Es un hombre joven. Quien lo conoce nota que nunca se sienta de espaldas a una puerta. Los Selmoor, su familia, son gente corriente. En su casa tiene a su esposa y un hijo de 8 años. Lo que más desea es cerrar un trato que nadie más pudiera igualar.
+
+FACCIONES:
+El Cincel Rojo es un gremio de gente de oficio que dirige Ilmar Selmoor, tejedor. Su peso en el lugar es escaso. Su objetivo declarado es conseguir un puesto donde se dictan las normas del lugar. La Lente Paciente y El Cincel Rojo han acordado no meterse en los asuntos del otro, y el acuerdo se mantiene.
+
+Edrina Pellmoor, maga de la torre, dirige La Lente Paciente, un círculo de estudiosos. Por ahora trabaja para recuperar los apuntes de un maestro que murió sin herederos. Pocos fuera de sus puertas piensan en él. Melvina Kendmoor libró de una multa a un miembro de La Lente Paciente y nunca cobró por ello. La Lente Paciente ha hecho de Marvela Hendrake su voz ante quienes mandan.
+
+RUMORES:
+1. Un encargo rechazado en La Lanzadera Firme por las prisas lo han aceptado otros tres talleres de aquí, y ninguno logra entregarlo.
+2. Alguien dibuja con tiza una raya en un marco de puerta cada mañana, una más cada día, y nadie reconoce haber visto quién es.
+3. Los fieles dicen que Marvela Hendrake ha cambiado el orden del oficio, y nadie se atreve a preguntar por qué.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. Las piezas son las partes de un sello real falso, encargadas una a una a manos distintas para que ninguna vea el conjunto. El comprador es el intermediario de un falsificador, y el plazo es real: el sello se usará en una firma. Cabe reunir las piezas, o vendérselas al comprador.
+2. Las rayas cuentan los días que faltan para el final de un pacto sellado hace tiempo con algo que viene a cobrar. Quien las traza es un escribiente que cerró el trato en nombre de todos y le da vergüenza confesarlo. El último día se acerca: se puede renegociar, entregar lo prometido o huir.
+3. Marvela Hendrake quiere responder a una duda que ha sobrevivido a todas las oraciones, y el nuevo orden sirve a ese fin. Algunos mayores ven herejía y otros alivio. Si el cambio se mantiene, un rival de la fe lo aprovechará; si se deshace, Marvela Hendrake perderá la confianza de los fieles.
+
+SECRETOS:
+- Danvel Hendrake (alcalde): Nunca ha leído las leyes antiguas enteras.
+- Melvina Kendmoor (capitana de la guardia): Acepta pequeños regalos por mirar hacia otro lado y los llama agradecimientos.
+- Marvela Hendrake (guardiana del lugar de culto): Guarda un libro prohibido escondido en una panera.
+- Edrina Pellmoor (maga de la torre): Va perdiendo el oído y lee los labios para disimularlo.
+- Ilmar Selmoor (tejedor): Cobra de más, sin hacer ruido, a quien nunca comprueba.
+
+FACCIONES EN ACCIÓN:
+- El Cincel Rojo: actúa untando a quien controla pesos y medidas. Influencia 1 de 5.
+- La Lente Paciente: actúa ofreciendo su saber a ambos lados de una disputa. Influencia 1 de 5.
+
+RELACIONES SECRETAS:
+- Chantaje: Ilmar Selmoor guardó la nota que Danvel Hendrake escribió con rabia y la saca a relucir cuando una votación anda reñida.
+- Chantaje: Edrina Pellmoor pagaría muy caro por una carta de su puño y letra que Marvela Hendrake guarda bajo llave.
+
+==========================================================================================

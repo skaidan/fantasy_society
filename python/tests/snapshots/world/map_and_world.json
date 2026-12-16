@@ -1,0 +1,1227 @@
+{
+  "settlement_type": "city",
+  "name": "Underhill",
+  "seed": 12345,
+  "location": {
+    "label": "Coast",
+    "description": ""
+  },
+  "age": {
+    "label": "Mature",
+    "description": ""
+  },
+  "specialty": {
+    "label": "Military Center",
+    "description": "Strategic garrison"
+  },
+  "visitor_flow": {
+    "label": "Very High",
+    "description": "Major destination"
+  },
+  "condition": {
+    "label": "",
+    "description": ""
+  },
+  "size": {
+    "label": "Large",
+    "description": ""
+  },
+  "demographics": {
+    "label": "Homogeneous",
+    "description": ""
+  },
+  "attitude": {
+    "label": "Welcoming",
+    "description": ""
+  },
+  "population_density": {
+    "label": "High",
+    "description": "Urban density"
+  },
+  "leadership": {
+    "label": "Monarchy",
+    "description": ""
+  },
+  "law_enforcement": {
+    "label": "Overwhelming",
+    "description": ""
+  },
+  "crime_rate": {
+    "label": "High",
+    "description": ""
+  },
+  "wealth": {
+    "label": "Very Wealthy",
+    "description": ""
+  },
+  "shops": [
+    "Library",
+    "Alchemist",
+    "Armor Smith",
+    "Stables",
+    "Weaver",
+    "Tinker",
+    "Jeweler",
+    "Mason",
+    "Potter",
+    "Herbalist",
+    "Tavern",
+    "Leatherworker",
+    "Bank",
+    "Tailor",
+    "Butcher",
+    "Baker",
+    "Inn",
+    "Scribe",
+    "Carpenter",
+    "Blacksmith"
+  ],
+  "services": [
+    "Mages Guild",
+    "Healers",
+    "Guides",
+    "Stables",
+    "Blacksmith",
+    "Guard Hire",
+    "Information Broker",
+    "Inn"
+  ],
+  "worship_places": [
+    "Cathedral",
+    "Great Temple",
+    "Sacred Sites",
+    "Altars",
+    "Shrines"
+  ],
+  "modifiers": {},
+  "districts": [
+    {
+      "name": "Green Mire",
+      "population": "Medium",
+      "character": "Moderate",
+      "id": "district_0",
+      "type": "mixed",
+      "inhabitants": 174,
+      "buildings": {
+        "noble_estate": 2,
+        "merchant_house": 2,
+        "craftsman_workshop": 20,
+        "common_house": 135,
+        "temple": 1,
+        "tavern": 2,
+        "inn": 1,
+        "guardhouse": 3
+      }
+    },
+    {
+      "name": "Fortress",
+      "population": "Small",
+      "character": "Moderate",
+      "id": "district_1",
+      "type": "administrative",
+      "inhabitants": 5,
+      "buildings": {
+        "noble_estate": 1
+      }
+    },
+    {
+      "name": "Iron Court",
+      "population": "Large",
+      "character": "Rich",
+      "id": "district_2",
+      "type": "noble",
+      "inhabitants": 545,
+      "buildings": {
+        "noble_estate": 2,
+        "merchant_house": 20,
+        "craftsman_workshop": 60,
+        "common_house": 397,
+        "temple": 3,
+        "tavern": 2,
+        "inn": 2,
+        "market": 6,
+        "guardhouse": 4,
+        "administrative": 3
+      }
+    },
+    {
+      "name": "Downkey Water",
+      "population": "Large",
+      "character": "Moderate",
+      "id": "district_3",
+      "type": "mixed",
+      "inhabitants": 513,
+      "buildings": {
+        "noble_estate": 2,
+        "merchant_house": 20,
+        "craftsman_workshop": 65,
+        "common_house": 407,
+        "temple": 2,
+        "inn": 1,
+        "guardhouse": 1,
+        "administrative": 1
+      }
+    },
+    {
+      "name": "Wine Shade",
+      "population": "Large",
+      "character": "Moderate",
+      "id": "district_4",
+      "type": "mixed",
+      "inhabitants": 667,
+      "buildings": {
+        "noble_estate": 1,
+        "merchant_house": 6,
+        "craftsman_workshop": 84,
+        "common_house": 527,
+        "tavern": 8,
+        "inn": 5,
+        "market": 6,
+        "guardhouse": 6,
+        "administrative": 1
+      }
+    },
+    {
+      "name": "Cherry Fair",
+      "population": "Small",
+      "character": "Moderate",
+      "id": "district_5",
+      "type": "merchant",
+      "inhabitants": 20,
+      "buildings": {
+        "noble_estate": 2,
+        "craftsman_workshop": 2,
+        "common_house": 9
+      }
+    },
+    {
+      "name": "Low Pass",
+      "population": "Small",
+      "character": "Moderate",
+      "id": "district_6",
+      "type": "mixed",
+      "inhabitants": 133,
+      "buildings": {
+        "noble_estate": 1,
+        "craftsman_workshop": 15,
+        "common_house": 119,
+        "tavern": 1
+      }
+    },
+    {
+      "name": "Greyway Road",
+      "population": "Medium",
+      "character": "Moderate",
+      "id": "district_7",
+      "type": "mixed",
+      "inhabitants": 485,
+      "buildings": {
+        "noble_estate": 2,
+        "craftsman_workshop": 55,
+        "common_house": 444
+      }
+    },
+    {
+      "name": "West Underhill",
+      "population": "Large",
+      "character": "Moderate",
+      "id": "district_8",
+      "type": "mixed",
+      "inhabitants": 689,
+      "buildings": {
+        "noble_estate": 2,
+        "merchant_house": 27,
+        "craftsman_workshop": 74,
+        "common_house": 559,
+        "temple": 1,
+        "tavern": 2,
+        "market": 1,
+        "guardhouse": 3
+      }
+    },
+    {
+      "name": "North Docks",
+      "population": "Small",
+      "character": "Moderate",
+      "id": "district_9",
+      "type": "merchant",
+      "inhabitants": 83,
+      "buildings": {
+        "noble_estate": 1,
+        "merchant_house": 2,
+        "craftsman_workshop": 11,
+        "common_house": 66
+      }
+    },
+    {
+      "name": "Deep Docks",
+      "population": "Small",
+      "character": "Moderate",
+      "id": "district_10",
+      "type": "merchant",
+      "inhabitants": 47,
+      "buildings": {
+        "noble_estate": 2,
+        "merchant_house": 1,
+        "craftsman_workshop": 6,
+        "common_house": 31
+      }
+    },
+    {
+      "name": "The Forge",
+      "population": "Medium",
+      "character": "Moderate",
+      "id": "district_11",
+      "type": "craftsman",
+      "inhabitants": 184,
+      "buildings": {
+        "noble_estate": 2,
+        "merchant_house": 7,
+        "craftsman_workshop": 20,
+        "common_house": 129,
+        "temple": 1,
+        "inn": 1,
+        "market": 2,
+        "administrative": 3
+      }
+    },
+    {
+      "name": "North Docks",
+      "population": "Medium",
+      "character": "Moderate",
+      "id": "district_12",
+      "type": "merchant",
+      "inhabitants": 431,
+      "buildings": {
+        "noble_estate": 1,
+        "merchant_house": 4,
+        "craftsman_workshop": 47,
+        "common_house": 365,
+        "temple": 3,
+        "market": 3,
+        "guardhouse": 1,
+        "administrative": 2
+      }
+    },
+    {
+      "name": "Noon Docks",
+      "population": "Medium",
+      "character": "Moderate",
+      "id": "district_13",
+      "type": "merchant",
+      "inhabitants": 185,
+      "buildings": {
+        "noble_estate": 2,
+        "merchant_house": 2,
+        "craftsman_workshop": 18,
+        "common_house": 154,
+        "temple": 1,
+        "inn": 4,
+        "administrative": 2
+      }
+    },
+    {
+      "name": "Blue Bank",
+      "population": "Large",
+      "character": "Moderate",
+      "id": "district_14",
+      "type": "mixed",
+      "inhabitants": 804,
+      "buildings": {
+        "noble_estate": 1,
+        "merchant_house": 32,
+        "craftsman_workshop": 80,
+        "common_house": 688
+      }
+    }
+  ],
+  "map": {
+    "features": {
+      "walls": true,
+      "river": true,
+      "water": true
+    },
+    "buildings": {
+      "noble_estate": 24,
+      "merchant_house": 123,
+      "craftsman_workshop": 557,
+      "common_house": 4068,
+      "temple": 12,
+      "tavern": 15,
+      "inn": 14,
+      "market": 18,
+      "guardhouse": 18,
+      "administrative": 12
+    }
+  },
+  "place_districts": {
+    "shops": {
+      "Library": 12,
+      "Alchemist": 4,
+      "Armor Smith": 7,
+      "Stables": 13,
+      "Weaver": 9,
+      "Tinker": 4,
+      "Jeweler": 14,
+      "Mason": 12,
+      "Potter": 14,
+      "Herbalist": 0,
+      "Tavern": 0,
+      "Leatherworker": 6,
+      "Bank": 8,
+      "Tailor": 8,
+      "Butcher": 11,
+      "Baker": 2,
+      "Inn": 13,
+      "Scribe": 13,
+      "Carpenter": 2,
+      "Blacksmith": 3
+    },
+    "services": {
+      "Mages Guild": 1,
+      "Healers": 8,
+      "Guides": 8,
+      "Stables": 0,
+      "Blacksmith": 4,
+      "Guard Hire": 2,
+      "Information Broker": 0,
+      "Inn": 3
+    },
+    "worship": {
+      "Cathedral": 8,
+      "Great Temple": 12,
+      "Sacred Sites": 3,
+      "Altars": 12,
+      "Shrines": 8
+    }
+  },
+  "notable_places": [
+    {
+      "kind": "Herbalist",
+      "group": "shop",
+      "name": {
+        "en": "The Steady Bandage",
+        "es": "La Venda Firme"
+      },
+      "trait": {
+        "en": "A jar of honey sits on the counter, and every visitor is made to taste a spoonful whether they are ill or not.",
+        "es": "Un tarro de miel descansa en el mostrador, y todo visitante debe probar una cucharada esté enfermo o no."
+      },
+      "story": {
+        "en": "The recipe for the house tonic has been copied many times, and every copy fails: the keeper says it needs the hands as well as the herbs.",
+        "es": "La receta del tónico de la casa se ha copiado muchas veces, y todas las copias fallan: quien atiende la casa dice que hacen falta las manos además de las hierbas."
+      },
+      "district": 0
+    },
+    {
+      "kind": "Leatherworker",
+      "group": "shop",
+      "name": {
+        "en": "The Fine Mallet",
+        "es": "El Mazo Fino"
+      },
+      "trait": {
+        "en": "Half-finished work covers the benches, and every piece wears a tag with the name of the person who asked for it.",
+        "es": "Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó."
+      },
+      "story": {
+        "en": "It is said that a piece made here and lost long ago turns up in different places, and each time its owner swears they bought it new.",
+        "es": "Se dice que una pieza hecha aquí y perdida hace mucho aparece en distintos lugares, y cada vez su dueño jura que la compró nueva."
+      },
+      "district": 6
+    },
+    {
+      "kind": "Mages Guild",
+      "group": "service",
+      "name": {
+        "en": "The Silver Crystal",
+        "es": "El Cristal Plateado"
+      },
+      "trait": {
+        "en": "A brass instrument with too many dials ticks on a shelf, and its readings are written daily on a slate.",
+        "es": "En un estante tictaquea un instrumento de latón con demasiados diales, y sus lecturas se anotan cada día en una pizarra."
+      },
+      "story": {
+        "en": "A customer once paid in full for a charm that, he insisted, never worked, and has come back every year since to complain.",
+        "es": "Un cliente pagó una vez por completo un amuleto que, según insistía, nunca funcionó, y desde entonces vuelve cada año a quejarse."
+      },
+      "district": 1
+    },
+    {
+      "kind": "Stables",
+      "group": "service",
+      "name": {
+        "en": "The Patient Colt",
+        "es": "El Potro Paciente"
+      },
+      "trait": {
+        "en": "A water trough carved from a single block of stone stands in the yard, and nobody remembers how it got there.",
+        "es": "En el patio hay un abrevadero tallado en un solo bloque de piedra, y nadie recuerda cómo llegó allí."
+      },
+      "story": {
+        "en": "A rider once paid for a month's feed with a sealed box and never came back; the owners have never opened it.",
+        "es": "Un jinete pagó una vez un mes de pienso con una caja sellada y no volvió; los dueños nunca la han abierto."
+      },
+      "district": 0
+    },
+    {
+      "kind": "Altars",
+      "group": "worship",
+      "name": {
+        "en": "Altar of the Bright Rain",
+        "es": "Altar de la Lluvia Luminosa"
+      },
+      "trait": {
+        "en": "Small figures of clay, no bigger than a thumb, are left in rows on a ledge, each one a little different.",
+        "es": "Figuritas de barro, no mayores que un pulgar, se dejan en hilera en una repisa, cada una un poco distinta."
+      },
+      "story": {
+        "en": "Once a year, the people nearby gather here to share a meal, and the first mouthful is always set aside for whoever is absent. Its keepers follow Romian Beliefs, which honours Lepidus, The Teal Antelope.",
+        "es": "Una vez al año la gente de los alrededores se reúne aquí para compartir una comida, y el primer bocado se aparta siempre para quien falta. Sus guardianes siguen Romian Beliefs, que venera a Lepidus, The Teal Antelope."
+      },
+      "district": 12
+    }
+  ],
+  "society": {
+    "people": [
+      {
+        "id": "brisel-kolvane",
+        "name": "Brisel Kolvane",
+        "gender": "f",
+        "age": 55,
+        "family": "family-kolvane",
+        "profession": {
+          "en": "queen",
+          "es": "reina"
+        },
+        "role": "ruler",
+        "trait": {
+          "en": "signs with a flourish that takes longer than the decision itself",
+          "es": "firma con un garabato que lleva más tiempo que la propia decisión"
+        },
+        "motivation": {
+          "en": "learn whom to trust among those who flatter",
+          "es": "saber de quién fiarse entre quienes lo adulan"
+        },
+        "secret": {
+          "en": "keeps the key to a house that is not her own",
+          "es": "guarda la llave de una casa que no es suya"
+        },
+        "district": 13,
+        "place": null
+      },
+      {
+        "id": "asmira-gerrane",
+        "name": "Asmira Gerrane",
+        "gender": "f",
+        "age": 47,
+        "family": "family-gerrane",
+        "profession": {
+          "en": "marshal of the guard",
+          "es": "mariscal de la guardia"
+        },
+        "role": "law",
+        "trait": {
+          "en": "laughs at serious things and goes quiet at jokes",
+          "es": "se ríe de lo serio y se queda en silencio ante los chistes"
+        },
+        "motivation": {
+          "en": "hear one honest opinion about her work",
+          "es": "oír, por una vez, una opinión sincera sobre su trabajo"
+        },
+        "secret": {
+          "en": "has memorised a map of a place nobody has found",
+          "es": "se sabe de memoria el mapa de un lugar que nadie ha encontrado"
+        },
+        "district": 3,
+        "place": null
+      },
+      {
+        "id": "savrin-penrake",
+        "name": "Savrin Penrake",
+        "gender": "m",
+        "age": 71,
+        "family": "family-penrake",
+        "profession": {
+          "en": "prelate",
+          "es": "prelado"
+        },
+        "role": "worship",
+        "trait": {
+          "en": "smells of incense and candle wax even far from any altar",
+          "es": "huele a incienso y a cera incluso lejos de cualquier altar"
+        },
+        "motivation": {
+          "en": "keep what he has built from falling into the wrong hands",
+          "es": "evitar que lo que ha levantado caiga en malas manos"
+        },
+        "secret": {
+          "en": "once lied to the faithful for their own good",
+          "es": "mintió una vez a los fieles por su propio bien"
+        },
+        "district": 6,
+        "place": null
+      },
+      {
+        "id": "melvina-bellrake",
+        "name": "Melvina Bellrake",
+        "gender": "f",
+        "age": 65,
+        "family": "family-bellrake",
+        "profession": {
+          "en": "herbalist",
+          "es": "herbolaria"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "tastes every remedy before giving it",
+          "es": "prueba cada remedio antes de darlo"
+        },
+        "motivation": {
+          "en": "sleep one night without being sent for",
+          "es": "dormir una noche entera sin que la llamen"
+        },
+        "secret": {
+          "en": "promised something to a dying stranger and has not kept the promise",
+          "es": "prometió algo a un desconocido moribundo y no lo ha cumplido"
+        },
+        "district": 7,
+        "place": 0
+      },
+      {
+        "id": "alvira-jarvane",
+        "name": "Alvira Jarvane",
+        "gender": "f",
+        "age": 50,
+        "family": "family-jarvane",
+        "profession": {
+          "en": "leatherworker",
+          "es": "talabartera"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "squints at everyone as if they were small print",
+          "es": "entrecierra los ojos ante todo el mundo, como si fuera letra pequeña"
+        },
+        "motivation": {
+          "en": "clear the last of a very old credit",
+          "es": "saldar el último resto de un crédito muy antiguo"
+        },
+        "secret": {
+          "en": "meets by night somebody nobody has ever seen by day",
+          "es": "se reúne de noche con alguien al que nadie ha visto de día"
+        },
+        "district": 9,
+        "place": 1
+      },
+      {
+        "id": "ulvane-bressin",
+        "name": "Ulvane Bressin",
+        "gender": "f",
+        "age": 72,
+        "family": "family-bressin",
+        "profession": {
+          "en": "guildmaster of the mages",
+          "es": "maestra del gremio de magos"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "carries a little notebook and shows it to nobody",
+          "es": "lleva una libretita encima y no se la enseña a nadie"
+        },
+        "motivation": {
+          "en": "go a whole year without owing a favour to anyone",
+          "es": "pasar un año entero sin deber un favor a nadie"
+        },
+        "secret": {
+          "en": "was somebody else in another place and left that life behind",
+          "es": "fue otra persona en otro lugar y dejó esa vida atrás"
+        },
+        "district": 6,
+        "place": 2
+      },
+      {
+        "id": "naldo-albrane",
+        "name": "Naldo Albrane",
+        "gender": "m",
+        "age": 57,
+        "family": "family-albrane",
+        "profession": {
+          "en": "ostler",
+          "es": "encargado de las cuadras"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "keeps the accounts in a book full of little drawn animals instead of figures",
+          "es": "lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras"
+        },
+        "motivation": {
+          "en": "settle the one account that has stayed open for years",
+          "es": "cerrar la única cuenta que lleva años abierta"
+        },
+        "secret": {
+          "en": "has money from a source he will not name",
+          "es": "tiene dinero de una fuente que no nombra"
+        },
+        "district": 0,
+        "place": 3
+      },
+      {
+        "id": "nerval-baldmar",
+        "name": "Nerval Baldmar",
+        "gender": "m",
+        "age": 45,
+        "family": "family-baldmar",
+        "profession": {
+          "en": "keeper of the altar",
+          "es": "guardián del altar"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "pauses at the end of each prayer as if listening for an answer",
+          "es": "se detiene al final de cada oración como si esperara una respuesta"
+        },
+        "motivation": {
+          "en": "be heard by somebody who does not believe",
+          "es": "ser escuchado por alguien que no cree"
+        },
+        "secret": {
+          "en": "takes something small from every house he visits",
+          "es": "se lleva algo pequeño de cada casa que visita"
+        },
+        "district": 1,
+        "place": 4
+      }
+    ],
+    "families": [
+      {
+        "id": "family-kolvane",
+        "surname": "Kolvane",
+        "standing": "noble",
+        "head": "brisel-kolvane",
+        "members": [
+          {
+            "name": "Brisel Kolvane",
+            "gender": "f",
+            "age": 55,
+            "kinship": "head",
+            "person": "brisel-kolvane"
+          },
+          {
+            "name": "Finlo Kolvane",
+            "gender": "m",
+            "age": 19,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": 13,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-gerrane",
+        "surname": "Gerrane",
+        "standing": "common",
+        "head": "asmira-gerrane",
+        "members": [
+          {
+            "name": "Asmira Gerrane",
+            "gender": "f",
+            "age": 47,
+            "kinship": "head",
+            "person": "asmira-gerrane"
+          }
+        ],
+        "district": 3,
+        "note": {
+          "en": "has lived alone since a spouse died",
+          "es": "vive sola desde que enviudó"
+        }
+      },
+      {
+        "id": "family-penrake",
+        "surname": "Penrake",
+        "standing": "common",
+        "head": "savrin-penrake",
+        "members": [
+          {
+            "name": "Savrin Penrake",
+            "gender": "m",
+            "age": 71,
+            "kinship": "head",
+            "person": "savrin-penrake"
+          },
+          {
+            "name": "Anselm Penrake",
+            "gender": "m",
+            "age": 23,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": 6,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-bellrake",
+        "surname": "Bellrake",
+        "standing": "common",
+        "head": "melvina-bellrake",
+        "members": [
+          {
+            "name": "Melvina Bellrake",
+            "gender": "f",
+            "age": 65,
+            "kinship": "head",
+            "person": "melvina-bellrake"
+          },
+          {
+            "name": "Arlo Bellrake",
+            "gender": "m",
+            "age": 59,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Kalvira Bellrake",
+            "gender": "f",
+            "age": 36,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": 7,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-jarvane",
+        "surname": "Jarvane",
+        "standing": "craft",
+        "head": "alvira-jarvane",
+        "members": [
+          {
+            "name": "Alvira Jarvane",
+            "gender": "f",
+            "age": 50,
+            "kinship": "head",
+            "person": "alvira-jarvane"
+          },
+          {
+            "name": "Carvel Jarvane",
+            "gender": "m",
+            "age": 44,
+            "kinship": "spouse",
+            "person": null
+          }
+        ],
+        "district": 9,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-bressin",
+        "surname": "Bressin",
+        "standing": "merchant",
+        "head": "ulvane-bressin",
+        "members": [
+          {
+            "name": "Ulvane Bressin",
+            "gender": "f",
+            "age": 72,
+            "kinship": "head",
+            "person": "ulvane-bressin"
+          }
+        ],
+        "district": 6,
+        "note": {
+          "en": "lives alone since the children grew up and left",
+          "es": "vive sola desde que los hijos se hicieron mayores y se marcharon"
+        }
+      },
+      {
+        "id": "family-albrane",
+        "surname": "Albrane",
+        "standing": "common",
+        "head": "naldo-albrane",
+        "members": [
+          {
+            "name": "Naldo Albrane",
+            "gender": "m",
+            "age": 57,
+            "kinship": "head",
+            "person": "naldo-albrane"
+          },
+          {
+            "name": "Derrin Albrane",
+            "gender": "f",
+            "age": 60,
+            "kinship": "spouse",
+            "person": null
+          }
+        ],
+        "district": 0,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-baldmar",
+        "surname": "Baldmar",
+        "standing": "common",
+        "head": "nerval-baldmar",
+        "members": [
+          {
+            "name": "Nerval Baldmar",
+            "gender": "m",
+            "age": 45,
+            "kinship": "head",
+            "person": "nerval-baldmar"
+          },
+          {
+            "name": "Atrel Baldmar",
+            "gender": "f",
+            "age": 50,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Aurelo Baldmar",
+            "gender": "m",
+            "age": 19,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Tirsa Baldmar",
+            "gender": "f",
+            "age": 7,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Quillan Baldmar",
+            "gender": "m",
+            "age": 5,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": 1,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      }
+    ],
+    "factions": [
+      {
+        "id": "faction-quiet-star",
+        "kind": "temple",
+        "name": {
+          "en": "The Quiet Star",
+          "es": "La Estrella Callada"
+        },
+        "leader": "savrin-penrake",
+        "members": [],
+        "goal": {
+          "en": "settle a feud between two families before the next feast",
+          "es": "poner fin a una enemistad entre dos familias antes de la próxima fiesta"
+        },
+        "method": {
+          "en": "blessing the work of those who are friendly to it",
+          "es": "bendiciendo el trabajo de quienes le son favorables"
+        },
+        "influence": 3,
+        "public": true
+      },
+      {
+        "id": "faction-old-compass",
+        "kind": "scholars",
+        "name": {
+          "en": "The Old Compass",
+          "es": "El Compás Viejo"
+        },
+        "leader": "ulvane-bressin",
+        "members": [
+          "melvina-bellrake"
+        ],
+        "goal": {
+          "en": "decipher a text that nobody here has been able to read",
+          "es": "descifrar un texto que nadie de aquí ha podido leer"
+        },
+        "method": {
+          "en": "lending books to those who will owe a debt for them",
+          "es": "prestando libros a quienes quedarán en deuda por ellos"
+        },
+        "influence": 4,
+        "public": true
+      },
+      {
+        "id": "faction-silver-coin",
+        "kind": "merchants",
+        "name": {
+          "en": "The Silver Coin",
+          "es": "La Moneda Plateada"
+        },
+        "leader": "alvira-jarvane",
+        "members": [
+          "naldo-albrane"
+        ],
+        "goal": {
+          "en": "buy the warehouses that stand empty",
+          "es": "comprar los almacenes que están vacíos"
+        },
+        "method": {
+          "en": "marrying its children into families with good roads",
+          "es": "casando a sus hijos con familias que tienen buenos caminos"
+        },
+        "influence": 4,
+        "public": true
+      },
+      {
+        "id": "faction-black-mask",
+        "kind": "criminal",
+        "name": {
+          "en": "The Black Mask",
+          "es": "La Máscara Negra"
+        },
+        "leader": "nerval-baldmar",
+        "members": [
+          "naldo-albrane",
+          "melvina-bellrake"
+        ],
+        "goal": {
+          "en": "control every game of chance before the next fair",
+          "es": "controlar todos los juegos de azar antes de la próxima feria"
+        },
+        "method": {
+          "en": "dressing its people as carters and washers",
+          "es": "disfrazando a los suyos de carreteros y lavanderos"
+        },
+        "influence": 3,
+        "public": false
+      }
+    ],
+    "relations": [
+      {
+        "source": "faction-black-mask",
+        "source_type": "faction",
+        "target": "faction-quiet-star",
+        "target_type": "faction",
+        "kind": "alliance",
+        "reason": {
+          "en": "The Black Mask and The Quiet Star have a rival in common, and a common rival makes quick friends.",
+          "es": "La Máscara Negra y La Estrella Callada tienen un rival en común, y un rival común hace amistades rápidas."
+        },
+        "known": false
+      },
+      {
+        "source": "faction-old-compass",
+        "source_type": "faction",
+        "target": "faction-silver-coin",
+        "target_type": "faction",
+        "kind": "debt",
+        "reason": {
+          "en": "The Old Compass promised The Silver Coin a favour in return for a loan, and the day to pay is near.",
+          "es": "El Compás Viejo prometió un favor a La Moneda Plateada a cambio de un préstamo, y se acerca la fecha de pagarlo."
+        },
+        "known": true
+      },
+      {
+        "source": "nerval-baldmar",
+        "source_type": "person",
+        "target": "melvina-bellrake",
+        "target_type": "person",
+        "kind": "loyalty",
+        "reason": {
+          "en": "Nerval Baldmar carries out Melvina Bellrake's orders before they are fully given.",
+          "es": "Nerval Baldmar cumple las órdenes de Melvina Bellrake antes de que acaben de darse."
+        },
+        "known": false
+      },
+      {
+        "source": "ulvane-bressin",
+        "source_type": "person",
+        "target": "naldo-albrane",
+        "target_type": "person",
+        "kind": "debt",
+        "reason": {
+          "en": "Ulvane Bressin owes Naldo Albrane a large sum from a venture that went wrong, and both pretend it is small.",
+          "es": "Ulvane Bressin debe a Naldo Albrane una suma considerable de un negocio que salió mal, y hacen como si fuera poca cosa."
+        },
+        "known": true
+      },
+      {
+        "source": "alvira-jarvane",
+        "source_type": "person",
+        "target": "asmira-gerrane",
+        "target_type": "person",
+        "kind": "debt",
+        "reason": {
+          "en": "Alvira Jarvane borrowed from Asmira Gerrane the money to start out and has not yet finished paying it back.",
+          "es": "Alvira Jarvane pidió prestado a Asmira Gerrane el dinero para empezar y aún no ha acabado de devolverlo."
+        },
+        "known": true
+      },
+      {
+        "source": "brisel-kolvane",
+        "source_type": "person",
+        "target": "savrin-penrake",
+        "target_type": "person",
+        "kind": "old_grudge",
+        "reason": {
+          "en": "Brisel Kolvane and Savrin Penrake fell out over a borrowed book that never came back.",
+          "es": "Brisel Kolvane y Savrin Penrake se enemistaron por un libro prestado que nunca volvió."
+        },
+        "known": false
+      }
+    ]
+  },
+  "world": {
+    "generator": "azgaar",
+    "version": "1.162.0",
+    "port": true,
+    "capital_of_state": true,
+    "group": "city",
+    "state": {
+      "name": "Blesia",
+      "full_name": "Blesian Empire",
+      "form": "Monarchy",
+      "form_name": "Empire"
+    },
+    "province": {
+      "name": "Condica",
+      "full_name": "Condica County"
+    },
+    "culture": "Romian",
+    "religion": {
+      "name": "Romian Beliefs",
+      "type": "Folk",
+      "form": "Shamanism",
+      "deity": "Lepidus, The Teal Antelope"
+    },
+    "biome": "Temperate rainforest",
+    "height": 23,
+    "coast": true,
+    "river": true,
+    "island": false,
+    "neighbours": [
+      {
+        "name": "Flubuz",
+        "relation": "Friendly"
+      },
+      {
+        "name": "Shas'nek",
+        "relation": "Suspicion"
+      },
+      {
+        "name": "Rhaesh Mahrisi",
+        "relation": "Enemy"
+      },
+      {
+        "name": "Runjord",
+        "relation": "Rival"
+      },
+      {
+        "name": "Vicia",
+        "relation": "Suspicion"
+      }
+    ]
+  },
+  "details": {
+    "landmarks": [
+      "Market Hall",
+      "Theater",
+      "Castle/Fortress",
+      "Bridges"
+    ]
+  },
+  "lore": {
+    "en": "City: Underhill\n\nLOCATION: Coast\nAGE: Mature\nGOVERNMENT: Monarchy\nSIZE: Large Urban Center\nSPECIALTY: Military Center - Strategic garrison\n\nUnderhill is the capital of the Blesian Empire. It lies in Condica County, and the country around it is temperate rainforest. Its people are of the Romian culture, and the faith here is Romian Beliefs, which honours Lepidus, The Teal Antelope. Blesia is on friendly terms with Flubuz, wary of Shas'nek and Vicia, a rival of Runjord and at war with Rhaesh Mahrisi.\n\nA wall rings Underhill. It has markets in most quarters, merchant houses along the main streets and workshops on every side. Besides, it has guardhouses at many corners, a fair number of administrative buildings and quite a few noble estates.\n\nThis large city is divided into 15 distinct districts:\n\nGreen Mire, with 174 inhabitants, mixes homes, workshops and trade without any of them standing out. The Steady Bandage stands here. In the same district stands The Patient Colt.\n\nFortress is where the paperwork gets done; it has 5 inhabitants. Here stands The Silver Crystal.\n\nIron Court, with 545 inhabitants, lives in the shadow of old titles, and money shows plainly.\n\nDownkey Water has a little of everything; 513 people live there.\n\nWine Shade, with 667 inhabitants, is neither one thing nor another, and gets by.\n\nCherry Fair makes its living from buying and selling, without getting rich; it is home to 20 people.\n\nLow Pass, with 133 inhabitants, gives ordinary people ordinary work. The Fine Mallet is found here.\n\nGreyway Road lives off a little of everything; it has 485 inhabitants.\n\nWest Underhill, with 689 inhabitants, is a patchwork of uses where life is plain but bearable.\n\nNorth Docks buys and sells for a fair return; 83 people live there.\n\nDeep Docks, with 47 inhabitants, does steady business and keeps its head above water.\n\nThe Forge works with its hands and earns a modest, steady wage; it is home to 184 people.\n\nA second district called North Docks, with 431 inhabitants, trades steadily and lives comfortably enough on it. You will find the Altar of the Bright Rain here.\n\nNoon Docks lives on commerce and ordinary profits; it has 185 inhabitants.\n\nBlue Bank, with 804 inhabitants, is plain and busy, with enough to live on.\n\nCOMMUNITY:\n- Visitor Flow: Very High - Major destination\n- Demographics: Homogeneous\n- Population Density: High - Urban density\n- Law Enforcement: Overwhelming\n- Crime Rate: High\n- Wealth: Very Wealthy\n- Attitude: Welcoming\n\nMAJOR LANDMARKS:\nMarket Hall, Theater, Castle/Fortress, Bridges\n\nESTABLISHMENTS:\nShops: Library, Alchemist, Armor Smith, Stables, Weaver, Tinker, Jeweler, Mason, Potter, Herbalist, Tavern, Leatherworker, Bank, Tailor, Butcher, Baker, Inn, Scribe, Carpenter, Blacksmith\nServices: Mages Guild, Healers, Guides, Stables, Blacksmith, Guard Hire, Information Broker, Inn\nWorship: Cathedral, Great Temple, Sacred Sites, Altars, Shrines\n\nNOTABLE PLACES:\nVisitors will hear of The Steady Bandage, an herbalist's shop. It lies in Green Mire. A jar of honey sits on the counter, and every visitor is made to taste a spoonful whether they are ill or not. The recipe for the house tonic has been copied many times, and every copy fails: the keeper says it needs the hands as well as the herbs.\n\nA leatherworker's workshop goes by the name of The Fine Mallet. Low Pass is where it stands. Half-finished work covers the benches, and every piece wears a tag with the name of the person who asked for it. It is said that a piece made here and lost long ago turns up in different places, and each time its owner swears they bought it new.\n\nThen there is The Silver Crystal, a mages' guildhall. It is in Fortress. A brass instrument with too many dials ticks on a shelf, and its readings are written daily on a slate. A customer once paid in full for a charm that, he insisted, never worked, and has come back every year since to complain.\n\nThe Patient Colt, a stable, deserves a mention. It stands in Green Mire. A water trough carved from a single block of stone stands in the yard, and nobody remembers how it got there. A rider once paid for a month's feed with a sealed box and never came back; the owners have never opened it.\n\nThe Altar of the Bright Rain is a place of worship. It lies in North Docks. Small figures of clay, no bigger than a thumb, are left in rows on a ledge, each one a little different. Once a year, the people nearby gather here to share a meal, and the first mouthful is always set aside for whoever is absent. Its keepers follow Romian Beliefs, which honours Lepidus, The Teal Antelope.\n\nPEOPLE:\nBrisel Kolvane, 55, is the queen of Underhill. Those who meet her notice that she signs with a flourish that takes longer than the decision itself. She hopes to learn whom to trust among those who flatter. She comes from the Kolvane family, of noble stock, and shares a home in Noon Docks with a 19-year-old son.\n\nAsmira Gerrane, a woman in her late forties, is the marshal of the guard, in charge of keeping order in Underhill. Her people, the Gerrane family, are common folk. She has lived alone since a spouse died. She laughs at serious things and goes quiet at jokes. She would give a great deal to hear one honest opinion about her work.\n\nSavrin Penrake leads the worship of Underhill as a prelate, and is 71 years old. The first thing you notice is that he smells of incense and candle wax even far from any altar. He was born into the Penrake family, common folk, and lives in Low Pass with a 23-year-old son. He is determined to keep what he has built from falling into the wrong hands.\n\nAt 65, Melvina Bellrake is the herbalist of The Steady Bandage. She comes from the Bellrake family, common folk, and shares a home with her husband and a 36-year-old daughter. She is someone who tastes every remedy before giving it. She wants to sleep one night without being sent for.\n\nAlvira Jarvane runs The Fine Mallet as a leatherworker. She is a woman in her early fifties. Those who meet her notice that she squints at everyone as if they were small print. Her people, the Jarvane family, are craftsfolk. At home in North Docks she has her husband. What she wants most is to clear the last of a very old credit.\n\nUlvane Bressin, 72, is in charge of The Silver Crystal as a guildmaster of the mages. She carries a little notebook and shows it to nobody. She hopes to go a whole year without owing a favour to anyone. She was born into the Bressin family, merchants. She lives alone since the children grew up and left.\n\nNaldo Albrane, a man in his late fifties, is the ostler of The Patient Colt. The first thing you notice is that he keeps the accounts in a book full of little drawn animals instead of figures. He comes from the Albrane family, common folk, and shares a home in Green Mire with his wife. He would give a great deal to settle the one account that has stayed open for years.\n\nNerval Baldmar tends the Altar of the Bright Rain, and is 45 years old. He is someone who pauses at the end of each prayer as if listening for an answer. He is determined to be heard by somebody who does not believe. His people, the Baldmar family, are common folk. At home he has his wife and three children.\n\nFACTIONS:\nThe Quiet Star is a religious order of Romian Beliefs, led by Savrin Penrake, a prelate. It has enough weight to tip a close decision. Its declared aim is to settle a feud between two families before the next feast.\n\nUlvane Bressin, a guildmaster of the mages, leads The Old Compass, a circle of scholars. For now it is working to decipher a text that nobody here has been able to read. It counts Melvina Bellrake among its members. It is one of the strongest voices in the settlement. The Old Compass promised The Silver Coin a favour in return for a loan, and the day to pay is near.\n\nThe Silver Coin, a company of merchants, is headed by Alvira Jarvane, a leatherworker. Naldo Albrane is one of its people. It wants to buy the warehouses that stand empty. It is listened to in most of the streets.\n\nSome ties between neighbours are common knowledge. Ulvane Bressin owes Naldo Albrane a large sum from a venture that went wrong, and both pretend it is small. Alvira Jarvane borrowed from Asmira Gerrane the money to start out and has not yet finished paying it back.\n\nRUMOURS:\n1. The rings left in the dish at The Silver Crystal have begun to vanish one by one, and everyone who left one dreams of the same door.\n2. A horse stabled at The Patient Colt comes back every dawn lathered and muddy to the girth, with the earth of a place a day's ride away.\n3. They say the road to Flubuz is safe now, and that those who take it come back richer.\n4. The alms box of The Quiet Star is emptier every week, though the faithful say they give as always.\n5. The windows of The Old Compass are lit all night, and the neighbours complain of the smell.",
+    "es": "Ciudad: Underhill\n\nUBICACIÓN: Costa\nANTIGÜEDAD: Madura\nGOBIERNO: Monarquía\nTAMAÑO: Gran centro urbano\nESPECIALIDAD: Centro militar - Guarnición estratégica\n\nUnderhill es la capital del estado de Blesian Empire. Se halla en Condica County, y el paisaje de alrededor es de selva templada. Su gente pertenece a la cultura Romian, y la fe de aquí es Romian Beliefs, que venera a Lepidus, The Teal Antelope. Blesia tiene buenas relaciones con Flubuz, desconfía de Shas'nek y Vicia, es rival de Runjord y está en guerra con Rhaesh Mahrisi.\n\nUna muralla rodea Underhill. Tiene mercados en casi todos los barrios, casas mercantiles a lo largo de las calles principales y talleres por todas partes. Además, tiene puestos de guardia en muchas esquinas, un buen número de edificios administrativos y no pocas casas señoriales.\n\nEsta gran ciudad se divide en 15 distritos diferenciados:\n\nGreen Mire, de 174 habitantes, mezcla viviendas, talleres y comercio sin que nada destaque. La Venda Firme se alza aquí. En el mismo distrito está El Potro Paciente.\n\nFortress es donde se despacha el papeleo; tiene 5 habitantes. Aquí se encuentra El Cristal Plateado.\n\nIron Court, de 545 habitantes, vive a la sombra de sus títulos, y el dinero se nota por todas partes.\n\nDownkey Water tiene un poco de todo; allí viven 513 personas.\n\nWine Shade, de 667 habitantes, no es ni una cosa ni la otra, y va tirando.\n\nCherry Fair se gana la vida comprando y vendiendo, sin enriquecerse; cuenta con 20 habitantes.\n\nLow Pass, de 133 habitantes, da trabajo corriente a gente corriente. Aquí está El Mazo Fino.\n\nGreyway Road vive de un poco de todo; tiene 485 habitantes.\n\nWest Underhill, de 689 habitantes, es un mosaico de usos donde la vida es sencilla pero llevadera.\n\nNorth Docks compra y vende por un beneficio razonable; allí viven 83 personas.\n\nDeep Docks, de 47 habitantes, hace negocios sin sobresaltos y se mantiene a flote.\n\nThe Forge trabaja con las manos y cobra un jornal modesto pero seguro; cuenta con 184 habitantes.\n\nOtro distrito llamado North Docks, de 431 habitantes, comercia con regularidad y vive de ello sin apuros. En este distrito se encuentra el Altar de la Lluvia Luminosa.\n\nNoon Docks vive del comercio y de beneficios corrientes; tiene 185 habitantes.\n\nBlue Bank, de 804 habitantes, es sencillo y trajinado, con lo suficiente para vivir.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Muy alta - Destino de primer orden\n- Demografía: Homogénea\n- Densidad de población: Alta - Densidad urbana\n- Fuerzas del orden: Abrumadoras\n- Delincuencia: Alta\n- Riqueza: Muy pudiente\n- Actitud: Acogedora\n\nLUGARES EMBLEMÁTICOS:\nmercado cubierto, teatro, castillo o fortaleza, puentes\n\nESTABLECIMIENTOS:\nTiendas: librería, alquimista, fabricante de armaduras, establos, tejedor, calderero, joyero, cantero, alfarero, herborista, taberna, artesano del cuero, banco, sastre, carnicero, panadero, posada, escriba, carpintero, herrero\nServicios: gremio de magos, curanderos, guías, establos, herrero, alquiler de guardias, corredor de información, posada\nLugares de culto: catedral, gran templo, lugares sagrados, altares, santuarios\n\nLUGARES DESTACADOS:\nCualquier visitante oirá hablar de La Venda Firme, una herboristería. Se encuentra en Green Mire. Un tarro de miel descansa en el mostrador, y todo visitante debe probar una cucharada esté enfermo o no. La receta del tónico de la casa se ha copiado muchas veces, y todas las copias fallan: quien atiende la casa dice que hacen falta las manos además de las hierbas.\n\nUn taller de cuero lleva el nombre de El Mazo Fino. Se alza en Low Pass. Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó. Se dice que una pieza hecha aquí y perdida hace mucho aparece en distintos lugares, y cada vez su dueño jura que la compró nueva.\n\nOtro nombre conocido es El Cristal Plateado, un gremio de magos. Queda en Fortress. En un estante tictaquea un instrumento de latón con demasiados diales, y sus lecturas se anotan cada día en una pizarra. Un cliente pagó una vez por completo un amuleto que, según insistía, nunca funcionó, y desde entonces vuelve cada año a quejarse.\n\nEl Potro Paciente, un establo, merece una mención. Está en Green Mire. En el patio hay un abrevadero tallado en un solo bloque de piedra, y nadie recuerda cómo llegó allí. Un jinete pagó una vez un mes de pienso con una caja sellada y no volvió; los dueños nunca la han abierto.\n\nEl Altar de la Lluvia Luminosa es un lugar de culto. Se encuentra en North Docks. Figuritas de barro, no mayores que un pulgar, se dejan en hilera en una repisa, cada una un poco distinta. Una vez al año la gente de los alrededores se reúne aquí para compartir una comida, y el primer bocado se aparta siempre para quien falta. Sus guardianes siguen Romian Beliefs, que venera a Lepidus, The Teal Antelope.\n\nGENTE:\nBrisel Kolvane, de 55 años, es la reina de Underhill. Quien la conoce nota que firma con un garabato que lleva más tiempo que la propia decisión. Aspira a saber de quién fiarse entre quienes lo adulan. Es de la familia Kolvane, de sangre noble, y comparte casa en Noon Docks con un hijo de 19 años.\n\nAsmira Gerrane, una mujer de cuarenta y tantos, es la mariscal de la guardia, a cargo del orden en Underhill. Los Gerrane, su familia, son gente corriente. Vive sola desde que enviudó. Se ríe de lo serio y se queda en silencio ante los chistes. Daría lo que fuera por oír, por una vez, una opinión sincera sobre su trabajo.\n\nSavrin Penrake tiene 71 años y dirige el culto de Underhill como prelado. Lo primero que se nota es que huele a incienso y a cera incluso lejos de cualquier altar. Nació en la familia Penrake, gente corriente, y vive en Low Pass con un hijo de 23 años. Se ha propuesto evitar que lo que ha levantado caiga en malas manos.\n\nA los 65 años, Melvina Bellrake es la herbolaria de La Venda Firme. Es de la familia Bellrake, gente corriente, y comparte casa con su esposo y una hija de 36 años. Es alguien que prueba cada remedio antes de darlo. Quiere dormir una noche entera sin que la llamen.\n\nAlvira Jarvane lleva El Mazo Fino como talabartera. Es una mujer de cincuenta y pocos. Quien la conoce nota que entrecierra los ojos ante todo el mundo, como si fuera letra pequeña. Los Jarvane, su familia, son gente de oficio. En su casa en North Docks tiene a su esposo. Lo que más desea es saldar el último resto de un crédito muy antiguo.\n\nUlvane Bressin, de 72 años, está al frente de El Cristal Plateado como maestra del gremio de magos. Lleva una libretita encima y no se la enseña a nadie. Aspira a pasar un año entero sin deber un favor a nadie. Nació en la familia Bressin, mercaderes. Vive sola desde que los hijos se hicieron mayores y se marcharon.\n\nNaldo Albrane, un hombre de cincuenta y tantos, es el encargado de las cuadras de El Potro Paciente. Lo primero que se nota es que lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras. Es de la familia Albrane, gente corriente, y comparte casa en Green Mire con su esposa. Daría lo que fuera por cerrar la única cuenta que lleva años abierta.\n\nNerval Baldmar tiene 45 años y cuida el Altar de la Lluvia Luminosa. Es alguien que se detiene al final de cada oración como si esperara una respuesta. Se ha propuesto ser escuchado por alguien que no cree. Los Baldmar, su familia, son gente corriente. En su casa tiene a su esposa y tres hijos.\n\nFACCIONES:\nLa Estrella Callada es una orden religiosa de Romian Beliefs que dirige Savrin Penrake, prelado. Pesa lo bastante para inclinar una decisión reñida. Su objetivo declarado es poner fin a una enemistad entre dos familias antes de la próxima fiesta.\n\nUlvane Bressin, maestra del gremio de magos, dirige El Compás Viejo, un círculo de estudiosos. Por ahora trabaja para descifrar un texto que nadie de aquí ha podido leer. Cuenta con Melvina Bellrake entre sus miembros. Es una de las voces más fuertes del lugar. El Compás Viejo prometió un favor a La Moneda Plateada a cambio de un préstamo, y se acerca la fecha de pagarlo.\n\nAl frente de La Moneda Plateada, una compañía de mercaderes, está Alvira Jarvane, talabartera. Entre los suyos está Naldo Albrane. Quiere comprar los almacenes que están vacíos. Se la escucha en casi todas las calles.\n\nHay lazos entre vecinos que todo el mundo conoce. Ulvane Bressin debe a Naldo Albrane una suma considerable de un negocio que salió mal, y hacen como si fuera poca cosa. Alvira Jarvane pidió prestado a Asmira Gerrane el dinero para empezar y aún no ha acabado de devolverlo.\n\nRUMORES:\n1. Los anillos que se dejan en el cuenco de El Cristal Plateado han empezado a desaparecer uno a uno, y todos los que dejaron uno sueñan con la misma puerta.\n2. Un caballo guardado en El Potro Paciente vuelve cada amanecer sudado y embarrado hasta la cincha, con la tierra de un lugar a un día de camino.\n3. Dicen que el camino a Flubuz es seguro ahora y que quienes lo recorren vuelven más ricos.\n4. La caja de limosnas de La Estrella Callada está cada semana más vacía, aunque los fieles dicen que dan como siempre.\n5. En las ventanas de El Compás Viejo hay luz toda la noche, y los vecinos se quejan del olor."
+  },
+  "hooks": [
+    {
+      "key": "np_mage_rings",
+      "rumour": {
+        "en": "The rings left in the dish at The Silver Crystal have begun to vanish one by one, and everyone who left one dreams of the same door.",
+        "es": "Los anillos que se dejan en el cuenco de El Cristal Plateado han empezado a desaparecer uno a uno, y todos los que dejaron uno sueñan con la misma puerta."
+      },
+      "truth": {
+        "en": "Seven rings are the keys of a sealed tomb far away, bound to each other so that whoever holds one dreams of the door. A collector with an accomplice among the customers is gathering all seven, and has six. Find the seventh before the collector does, or learn what sleeps behind the door.",
+        "es": "Siete anillos son las llaves de una tumba sellada lejos de aquí, ligados entre sí de modo que quien lleva uno sueña con la puerta. Un coleccionista, con un cómplice entre los clientes, reúne los siete, y tiene seis. Cabe hallar el séptimo antes que el coleccionista, o averiguar qué duerme tras la puerta."
+      },
+      "sources": [
+        "notable_places"
+      ]
+    },
+    {
+      "key": "np_stables_horse",
+      "rumour": {
+        "en": "A horse stabled at The Patient Colt comes back every dawn lathered and muddy to the girth, with the earth of a place a day's ride away.",
+        "es": "Un caballo guardado en El Potro Paciente vuelve cada amanecer sudado y embarrado hasta la cincha, con la tierra de un lugar a un día de camino."
+      },
+      "truth": {
+        "en": "A smuggler's courier pays the stall in advance and rides the horse out at night to a hidden cache, back before the day's work begins. The cache holds goods stolen from a caravan, and the merchant who lost it is already asking which stables lodge the horses of strangers. Follow the horse to the cache, or wait for the courier at dawn.",
+        "es": "Un correo de contrabandistas paga el establo por adelantado y saca el caballo de noche hasta un escondite, de vuelta antes de que empiece la jornada. El escondite guarda bienes robados a una caravana, y el mercader que la perdió ya pregunta qué cuadras alojan caballos de desconocidos. Cabe seguir al caballo hasta el escondite, o esperar al correo al alba."
+      },
+      "sources": [
+        "notable_places"
+      ]
+    },
+    {
+      "key": "world_friendship",
+      "rumour": {
+        "en": "They say the road to Flubuz is safe now, and that those who take it come back richer.",
+        "es": "Dicen que el camino a Flubuz es seguro ahora y que quienes lo recorren vuelven más ricos."
+      },
+      "truth": {
+        "en": "The friendship is real, but the road is kept safe by paid bandits who tax every traveller for the benefit of an official here. Expose the official and the road turns dangerous again; keep silent and share the profit.",
+        "es": "La amistad es real, pero el camino lo mantienen seguro unos bandidos a sueldo que cobran a cada viajero en beneficio de un cargo del lugar. Si se denuncia al cargo, el camino vuelve a ser peligroso; si se calla, se comparte la ganancia."
+      },
+      "sources": [
+        "world"
+      ]
+    },
+    {
+      "key": "society_0777fce5",
+      "rumour": {
+        "en": "The alms box of The Quiet Star is emptier every week, though the faithful say they give as always.",
+        "es": "La caja de limosnas de La Estrella Callada está cada semana más vacía, aunque los fieles dicen que dan como siempre."
+      },
+      "truth": {
+        "en": "Savrin Penrake leads The Quiet Star with a single aim: to settle a feud between two families before the next feast. It works by blessing the work of those who are friendly to it. Someone inside is taking the difference, or The Quiet Star is spending it in a way that it cannot confess. Find out first and hold the congregation's trust in your hands.",
+        "es": "Savrin Penrake dirige La Estrella Callada con un solo objetivo: poner fin a una enemistad entre dos familias antes de la próxima fiesta. Actúa bendiciendo el trabajo de quienes le son favorables. Alguien de dentro se queda con la diferencia, o La Estrella Callada la gasta de un modo que no puede confesar. Quien lo averigüe primero tendrá en sus manos la confianza de los fieles."
+      },
+      "sources": [
+        "society"
+      ]
+    },
+    {
+      "key": "society_2a91a53c",
+      "rumour": {
+        "en": "The windows of The Old Compass are lit all night, and the neighbours complain of the smell.",
+        "es": "En las ventanas de El Compás Viejo hay luz toda la noche, y los vecinos se quejan del olor."
+      },
+      "truth": {
+        "en": "The Old Compass, led by Ulvane Bressin, wants to decipher a text that nobody here has been able to read, and it goes about it by lending books to those who will owe a debt for them. An experiment has gone further than The Old Compass planned and cannot be stopped without loss. Help and share the result; hinder and bear the consequences.",
+        "es": "El Compás Viejo, que dirige Ulvane Bressin, quiere descifrar un texto que nadie de aquí ha podido leer. Actúa prestando libros a quienes quedarán en deuda por ellos. Un experimento ha ido más lejos de lo previsto por El Compás Viejo y no puede detenerse sin pérdidas. Si se ayuda, se comparte el resultado; si se estorba, se cargará con las consecuencias."
+      },
+      "sources": [
+        "society"
+      ]
+    }
+  ]
+}
