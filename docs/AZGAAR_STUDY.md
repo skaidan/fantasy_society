@@ -258,8 +258,8 @@ routes of its cell); it is the only JSON with the cells. **Minimal JSON** is eno
 state, culture, province and diplomacy, but cannot give the religion, biome or climate of a burg
 (they live on the cell). The `.map` holds the same plus more, but needs a parser for the 57 records,
 and its layout follows the app version. Recommendation: read **Full JSON** first, accept Minimal with a
-clear "no cell data" warning, leave `.map` for later. The coordinator may prefer the `.map` because
-it is the file users actually keep; the JSON is the one the menu calls "export".
+clear "no cell data" warning, leave `.map` for later. The `.map` has a case too: it is the file users actually
+keep, while the JSON is the one the menu calls "export".
 
 ### 5.4 Minimal example (one burg and what it points at)
 
@@ -495,8 +495,8 @@ the name's **meaning** are the only authored prose.
   `river`, `routes`) and the `city-generator` URL.
 - The URL: take it from `FMG.Burgs.getPreview`'s rule rebuilt in our code (section 6.1), **not** from
   the file: the JSON does not hold links except `burg.link`. Keep a test that rebuilds the live example's
-  296 links (we have the list), and goes through `parseWatabouUrl`. The coordinator asked to confirm against
-  Azgaar's code and exports when we start: this study did that for 1.162.0.
+  296 links (we have the list), and goes through `parseWatabouUrl`. The roadmap asked to confirm the link against
+  Azgaar's code and exports: this study did that for 1.162.0.
 - The `.map` reader later (57 records, section 5.1), if users keep `.map` and not JSON.
 - Refuse files with a version we have not tested **softly** (warn, read what is there). Skip
   `removed` burgs and the `0` placeholder.
