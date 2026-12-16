@@ -184,7 +184,7 @@ This {str(s.size).lower()} village {VILLAGE_PRODUCTION_EN[s.specialty.label]}.
 {VILLAGE_DEMOGRAPHICS_EN[s.demographics.label]} {VILLAGE_DENSITY_EN[s.population_density.label]}
 {VILLAGE_WEALTH_EN[s.wealth.label]} {VILLAGE_ATTITUDE_EN[s.attitude.label]}{adversity_text}
 
-{self._districts_en()}COMMUNITY:
+{self._districts(Language.EN)}COMMUNITY:
 - Visitor Flow: {s.visitor_flow}
 - Leadership: {s.leadership}
 - Law Enforcement: {s.law_enforcement}
@@ -217,7 +217,7 @@ Este pueblo, de tamaño {self._es_prose(s.size, "size")}, {VILLAGE_PRODUCTION_ES
 {VILLAGE_DEMOGRAPHICS_ES[s.demographics.label]} {VILLAGE_DENSITY_ES[s.population_density.label]}
 {VILLAGE_WEALTH_ES[s.wealth.label]} {VILLAGE_ATTITUDE_ES[s.attitude.label]}{adversity_text}
 
-{self._districts_es()}COMUNIDAD:
+{self._districts(Language.ES)}COMUNIDAD:
 - Afluencia de visitantes: {self._es(s.visitor_flow, "visitor_flow")}
 - Liderazgo: {self._es(s.leadership, "leadership")}
 - Fuerzas del orden: {self._es(s.law_enforcement, "law_enforcement")}
@@ -226,6 +226,6 @@ Este pueblo, de tamaño {self._es_prose(s.size, "size")}, {VILLAGE_PRODUCTION_ES
 - Actitud de la comunidad: {self._es(s.attitude, "attitude")}
 
 ESTABLECIMIENTOS:
-Tiendas: {self._names_es(self._es_items(s.shops, "shop"))}
-Servicios: {self._names_es(self._es_items(s.services, "service"))}
-Lugares de culto: {self._names_es(self._es_items(s.worship_places, "worship"))}{self._sections_end(Language.ES)}""".strip()
+Tiendas: {self._names(self._es_items(s.shops, "shop"), Language.ES)}
+Servicios: {self._names(self._es_items(s.services, "service"), Language.ES)}
+Lugares de culto: {self._names(self._es_items(s.worship_places, "worship"), Language.ES)}{self._sections_end(Language.ES)}""".strip()

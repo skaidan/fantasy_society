@@ -190,9 +190,9 @@ COMUNIDAD:
 - Actitud: {self._es(s.attitude, "attitude")}
 
 LUGARES EMBLEMÁTICOS:
-{self._names_es(self._es_items(d.landmarks, "landmark"))}
+{self._names(self._es_items(d.landmarks, "landmark"), Language.ES)}
 
 ESTABLECIMIENTOS:
-Tiendas: {self._names_es(self._es_items(s.shops, "shop"))}
-Servicios: {self._names_es(self._es_items(s.services, "service"))}
-Lugares de culto: {self._names_es(self._es_items(s.worship_places, "worship"))}{self._sections_end(Language.ES)}""".strip()
+Tiendas: {self._names(self._es_items(s.shops, "shop"), Language.ES)}
+Servicios: {self._names(self._es_items(s.services, "service"), Language.ES)}
+Lugares de culto: {self._names(self._es_items(s.worship_places, "worship"), Language.ES)}{self._sections_end(Language.ES)}""".strip()

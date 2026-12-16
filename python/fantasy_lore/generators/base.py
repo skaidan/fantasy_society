@@ -168,20 +168,16 @@ class SettlementGenerator(ABC):
         section = self._sections(language)
         return f"{section}\n\n" if section else ""
 
-    def _districts_en(self) -> str:
-        return self._districts_block(Language.EN, "DISTRICTS")
-
-    def _districts_es(self) -> str:
-        return self._districts_block(Language.ES, "DISTRITOS")
+    def _districts(self, language: Language) -> str:
+        """The districts block, headed in the language."""
+        return self._districts_block(
+            language, "DISTRICTS" if language is Language.EN else "DISTRITOS"
+        )
 
     @staticmethod
-    def _names(items: list[str]) -> str:
+    def _names(items: list[str], language: Language = Language.EN) -> str:
         """Comma-separated list for the lore; a map without such places has none."""
-        return ", ".join(items) or "none"
-
-    @staticmethod
-    def _names_es(items: list[str]) -> str:
-        return ", ".join(items) or "ninguno"
+        return ", ".join(items) or ("none" if language is Language.EN else "ninguno")
 
     # -- Spanish helpers ---------------------------------------------------
 

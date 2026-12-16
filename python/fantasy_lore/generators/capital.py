@@ -124,7 +124,7 @@ GOVERNMENT BUILDINGS:
 MAJOR LANDMARKS:
 {self._names(self.details.landmarks)}
 
-{self._districts_en()}COMMUNITY:
+{self._districts(Language.EN)}COMMUNITY:
 - Visitor Flow: {self.settlement.visitor_flow}
 - Demographics: {self.settlement.demographics}
 - Population Density: {self.settlement.population_density}
@@ -156,12 +156,12 @@ INFLUENCIA REGIONAL: Gobierna {d.regions_influenced} regiones
 Esta enorme capital es el centro administrativo y cultural de un vasto reino. La ciudad combina una infraestructura de gobierno con una arquitectura grandiosa y un extenso comercio.
 
 EDIFICIOS GUBERNAMENTALES:
-{self._names_es(self._es_items(d.government_buildings, "government_building"))}
+{self._names(self._es_items(d.government_buildings, "government_building"), Language.ES)}
 
 LUGARES EMBLEMÁTICOS:
-{self._names_es(self._es_items(d.landmarks, "landmark"))}
+{self._names(self._es_items(d.landmarks, "landmark"), Language.ES)}
 
-{self._districts_es()}COMUNIDAD:
+{self._districts(Language.ES)}COMUNIDAD:
 - Afluencia de visitantes: {self._es(s.visitor_flow, "visitor_flow")}
 - Demografía: {self._es(s.demographics, "demographics")}
 - Densidad de población: {self._es(s.population_density, "population_density")}
@@ -171,6 +171,6 @@ LUGARES EMBLEMÁTICOS:
 - Actitud: {self._es(s.attitude, "attitude")}
 
 COMERCIO Y SERVICIOS:
-Tiendas y comerciantes: {self._names_es(self._es_items(s.shops, "shop"))}
-Servicios: {self._names_es(self._es_items(s.services, "service"))}
-Lugares de culto: {self._names_es(self._es_items(s.worship_places, "worship"))}{self._sections_end(Language.ES)}""".strip()
+Tiendas y comerciantes: {self._names(self._es_items(s.shops, "shop"), Language.ES)}
+Servicios: {self._names(self._es_items(s.services, "service"), Language.ES)}
+Lugares de culto: {self._names(self._es_items(s.worship_places, "worship"), Language.ES)}{self._sections_end(Language.ES)}""".strip()

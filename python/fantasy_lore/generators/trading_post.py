@@ -159,7 +159,7 @@ SPECIALTY: {self.settlement.specialty}
 This {str(self.settlement.size).lower()} trading post serves as a meeting place for travelers, and {TRADING_POST_VISITORS_EN[self.settlement.visitor_flow.label]}.
 The settlement {TRADING_POST_CONDITION_EN[self.settlement.condition.label]}, and {TRADING_POST_ATTITUDE_EN[self.settlement.attitude.label]}.
 
-{self._districts_en()}POPULATION & GOVERNANCE:
+{self._districts(Language.EN)}POPULATION & GOVERNANCE:
 - Demographics: {self.settlement.demographics}
 - Population Density: {self.settlement.population_density}
 - Leadership: {self.settlement.leadership}
@@ -186,7 +186,7 @@ ESPECIALIDAD: {self._es(s.specialty, "specialty")}
 Este puesto comercial, de tamaño {self._es_prose(s.size, "size")}, sirve de punto de encuentro a los viajeros, y {TRADING_POST_VISITORS_ES[s.visitor_flow.label]}.
 El asentamiento {TRADING_POST_CONDITION_ES[s.condition.label]}, y {TRADING_POST_ATTITUDE_ES[s.attitude.label]}.
 
-{self._districts_es()}POBLACIÓN Y GOBIERNO:
+{self._districts(Language.ES)}POBLACIÓN Y GOBIERNO:
 - Demografía: {self._es(s.demographics, "demographics")}
 - Densidad de población: {self._es(s.population_density, "population_density")}
 - Liderazgo: {self._es(s.leadership, "leadership")}
@@ -195,6 +195,6 @@ El asentamiento {TRADING_POST_CONDITION_ES[s.condition.label]}, y {TRADING_POST_
 - Riqueza de la población: {self._es(s.wealth, "wealth")}
 
 ESTABLECIMIENTOS:
-Tiendas: {self._names_es(self._es_items(s.shops, "shop"))}
-Servicios: {self._names_es(self._es_items(s.services, "service"))}
-Lugares de culto: {self._names_es(self._es_items(s.worship_places, "worship"))}{self._sections_end(Language.ES)}""".strip()
+Tiendas: {self._names(self._es_items(s.shops, "shop"), Language.ES)}
+Servicios: {self._names(self._es_items(s.services, "service"), Language.ES)}
+Lugares de culto: {self._names(self._es_items(s.worship_places, "worship"), Language.ES)}{self._sections_end(Language.ES)}""".strip()
