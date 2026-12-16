@@ -2,6 +2,17 @@
   "name": "fantasy-society",
   "version": "0.1.0",
   "description": "Parse, classify and populate cities from watabou's Medieval Fantasy City Generator",
+  "author": "Manuel Calzado Vidal",
+  "license": "MIT",
+  "homepage": "https://skaidan.github.io/fantasy_society/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/skaidan/fantasy_society.git",
+    "directory": "typescript"
+  },
+  "bugs": {
+    "url": "https://github.com/skaidan/fantasy_society/issues"
+  },
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "bin": {
@@ -11,16 +22,20 @@
     ".": {
       "types": "./dist/index.d.ts",
       "default": "./dist/index.js"
-    }
+    },
+    "./city-profile.schema.json": "./dist/city-profile.schema.json",
+    "./package.json": "./package.json"
   },
   "files": [
-    "dist"
+    "dist",
+    "README.md",
+    "LICENSE"
   ],
   "engines": {
     "node": ">=20"
   },
   "scripts": {
-    "build": "tsc",
+    "build": "tsc && node scripts/copy-schema.mjs",
     "dev": "ts-node src/index.ts",
     "lint": "eslint src tests examples",
     "lint:fix": "eslint src tests examples --fix",
@@ -31,7 +46,7 @@
     "test:coverage": "jest --coverage",
     "docs": "typedoc",
     "typecheck": "tsc -p tsconfig.test.json",
-    "prepublishOnly": "npm run clean && npm run build",
+    "prepublishOnly": "npm run clean && npm run build && npm test",
     "clean": "rimraf dist coverage"
   },
   "keywords": [
@@ -42,8 +57,6 @@
     "rpg",
     "procedural-generation"
   ],
-  "author": "skaidan",
-  "license": "MIT",
   "devDependencies": {
     "@eslint/js": "^9.39.5",
     "@types/jest": "^29.5.11",
