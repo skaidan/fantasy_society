@@ -56,6 +56,8 @@ jobs:
         run: echo "::error::PyPI did not accept the upload. Check that the trusted publisher is set up for this repository, the workflow release.yml and the environment pypi (docs/RELEASING.md). Nothing was published."
 
   publish-npm:
+    # After the Python checks, so a release with a wrong tag publishes neither package
+    needs: build-python
     runs-on: ubuntu-latest
     environment: npm
     permissions:
