@@ -13,4 +13,4 @@
   is the source of the library; the book is not needed.
 - `fantasy_lore.lore_builder` is now `fantasy_lore.lore_library`. New `LoreLibrary.load`,
   `place_from_dict` and `paths.lore_json`; `LoreLibrary.export_json` is its exact inverse.
-- Removed `LoreLibrary.export_markdown`; `data/enclave_lore/enclave_lore.md` is no longer generated.
+- Removed `LoreLibrary.export_markdown`; `data/enclave_lore/enclave_lore.md` is no longer generated and was removed.
