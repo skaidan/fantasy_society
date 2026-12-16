@@ -5,6 +5,10 @@ population, seed and language, press Generate, and read the settlement next to i
 The Markdown, HTML and JSON downloads are the bytes that
 `fantasy-city profile ... | fantasy-lore generate --profile - --format X --lang L` writes.
 
+Online at https://skaidan.github.io/fantasy_society/. The workflow
+`.github/workflows/pages.yml` builds this folder and publishes `dist/` on GitHub Pages each
+time `main` changes the page, the city library, the Python package or the samples.
+
 ## Privacy
 
 Nothing is uploaded. The map is read in the browser, the profile is built in the browser and
