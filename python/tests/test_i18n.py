@@ -4,6 +4,7 @@ import logging
 import re
 
 import pytest
+from support import generate
 
 from fantasy_lore import tables
 from fantasy_lore.enclave import EnclaveGenerator, settlement_to_dict
@@ -47,11 +48,6 @@ ENGLISH_STOPWORDS = {
     "the", "and", "of", "with", "is", "are", "for", "from", "its", "this", "that", "under",
     "which", "by", "in", "at", "an", "has", "have", "was", "or", "to",
 }  # fmt: skip
-
-
-@pytest.fixture(scope="module")
-def system() -> EnclaveGenerator:
-    return EnclaveGenerator()
 
 
 def _tokens(text: str) -> set[str]:
@@ -147,22 +143,18 @@ def test_spanish_catalog_has_no_obvious_english_leftovers() -> None:
 # -- generated settlements -----------------------------------------------------
 
 
-def _generate_all(system: EnclaveGenerator) -> list[Settlement]:
-    return [
-        system.generate_settlement(stype, seed=seed) for stype in SettlementType for seed in SEEDS
-    ]
+def _generate_all() -> list[Settlement]:
+    return [generate(stype, seed) for stype in SettlementType for seed in SEEDS]
 
 
 @pytest.fixture(scope="module")
-def settlements(system: EnclaveGenerator) -> list[Settlement]:
-    return _generate_all(system)
+def settlements() -> list[Settlement]:
+    return _generate_all()
 
 
-def test_no_missing_translation_in_generated_output(
-    caplog: pytest.LogCaptureFixture, system: EnclaveGenerator
-) -> None:
+def test_no_missing_translation_in_generated_output(caplog: pytest.LogCaptureFixture) -> None:
     with caplog.at_level(logging.WARNING):
-        for s in _generate_all(system):
+        for s in _generate_all():
             settlement_full(s, Language.ES)
             settlement_summary(s, Language.ES)
     missing = [r.getMessage() for r in caplog.records if "missing translation" in r.getMessage()]

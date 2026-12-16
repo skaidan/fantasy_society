@@ -11,10 +11,10 @@ import dataclasses
 import enum
 import re
 from collections import Counter
-from pathlib import Path
 from typing import Any
 
 import pytest
+from support import PROFILES, generate
 
 from fantasy_lore import (
     EnclaveGenerator,
@@ -26,13 +26,11 @@ from fantasy_lore import (
     society_lore,
 )
 from fantasy_lore import places as places_module
-from fantasy_lore.city_profile import load_city_profile
 from fantasy_lore.hooks import lore_text
 from fantasy_lore.i18n import Language, district_name, entry_text, translate
 from fantasy_lore.map_lore import map_paragraph
 from fantasy_lore.models import Entry, Settlement
 
-PROFILE_DIR = Path(__file__).resolve().parents[2] / "data" / "city_profiles"
 T = SettlementType
 
 # Fields the lore does not tell, each with its reason
@@ -328,19 +326,16 @@ def test_every_field_is_told_or_excluded_with_a_reason():
 
 @pytest.mark.parametrize("stype", list(SettlementType))
 def test_the_lore_tells_every_field(stype):
-    system = EnclaveGenerator()
     for seed in range(1, 61):
-        s = system.generate_settlement(stype, seed=seed)
+        s = generate(stype, seed)
         assert missing_facts(s) == [], (stype, seed)
 
 
 @pytest.mark.parametrize("stype", list(SettlementType))
 def test_the_lore_tells_every_field_with_a_profile(stype):
-    system = EnclaveGenerator()
-    for name in ("underhill", "moonlight", "greenway_wharf"):
-        profile = load_city_profile(PROFILE_DIR / f"{name}.json")
+    for name in PROFILES:
         for seed in range(1, 21):
-            s = system.generate_settlement(stype, seed=seed, profile=profile)
+            s = generate(stype, seed, name)
             assert missing_facts(s) == [], (stype, name, seed)
 
 

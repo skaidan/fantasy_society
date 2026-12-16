@@ -38,7 +38,7 @@ Issues = "https://github.com/skaidan/fantasy_society/issues"
 fantasy-lore = "fantasy_lore.cli:run"
 
 [project.optional-dependencies]
-dev = ["pytest", "ruff", "mypy", "jsonschema", "build", "twine"]
+dev = ["pytest", "pytest-xdist", "ruff", "mypy", "jsonschema", "build", "twine"]
 
 [tool.setuptools.packages.find]
 include = ["fantasy_lore*"]

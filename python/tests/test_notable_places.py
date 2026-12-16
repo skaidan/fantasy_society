@@ -3,12 +3,11 @@
 import dataclasses
 import json
 import re
-from pathlib import Path
 
 import pytest
+from support import generate, generate_uncached
 
 from fantasy_lore import EnclaveGenerator, SettlementType, places, tables
-from fantasy_lore.city_profile import load_city_profile
 from fantasy_lore.dice import derived_rng, seed_from_text
 from fantasy_lore.formatting import settlement_full
 from fantasy_lore.i18n import Language, LocalizedText
@@ -17,7 +16,6 @@ from fantasy_lore.places_names import NAMES
 from fantasy_lore.places_text import STORIES, TRAITS
 
 EN, ES = Language.EN, Language.ES
-PROFILE_DIR = Path(__file__).resolve().parents[2] / "data" / "city_profiles"
 SEEDS = range(1, 41)
 COMMON = ("tavern", "inn", "smith", "healer", "temple", "shrine")
 
@@ -36,8 +34,8 @@ def _families() -> set[str]:
     return {family for family, _, _ in places.ENTRIES.values()}
 
 
-def _generate(stype, seed, **kwargs):
-    return EnclaveGenerator().generate_settlement(stype, seed=seed, **kwargs)
+def _generate(stype, seed):
+    return generate(stype, seed)
 
 
 # -- the stream ------------------------------------------------------------------
@@ -56,7 +54,7 @@ def test_no_other_field_depends_on_the_places(stype, monkeypatch):
     with_places = _generate(stype, 42)
     monkeypatch.setattr(places, "choose_places", lambda settlement: [])
     monkeypatch.setattr("fantasy_lore.generators.base.choose_places", lambda settlement: [])
-    without = _generate(stype, 42)
+    without = generate_uncached(stype, 42)
     assert with_places.notable_places and not without.notable_places
     fields = [
         f.name
@@ -69,7 +67,7 @@ def test_no_other_field_depends_on_the_places(stype, monkeypatch):
 
 @pytest.mark.parametrize("stype", list(SettlementType))
 def test_the_same_seed_gives_the_same_places(stype):
-    assert _generate(stype, 9).notable_places == _generate(stype, 9).notable_places
+    assert generate_uncached(stype, 9).notable_places == generate_uncached(stype, 9).notable_places
 
 
 # -- the tables are complete -----------------------------------------------------------
@@ -216,10 +214,9 @@ def test_plural_entries_give_one_place_and_variety_is_preferred():
 
 
 def test_a_map_without_a_tavern_or_temple_has_none_notable():
-    profile = load_city_profile(PROFILE_DIR / "underhill.json")
     for seed in range(1, 25):
         for stype in SettlementType:
-            s = EnclaveGenerator().generate_settlement(stype, seed=seed, profile=profile)
+            s = generate(stype, seed, "underhill")
             have = set(s.shops) | set(s.services) | set(s.worship_places)
             assert all(p.kind in have for p in s.notable_places)
 

@@ -1,14 +1,13 @@
 """The paragraph of every district: completeness of the phrase tables and the edge cases."""
 
-import json
 import logging
 import re
-from pathlib import Path
 
 import pytest
+from support import profile_of, raw_profile
 
 from fantasy_lore import EnclaveGenerator, SettlementType, district_lore
-from fantasy_lore.city_profile import DISTRICT_TYPES, load_city_profile, parse_city_profile
+from fantasy_lore.city_profile import DISTRICT_TYPES, parse_city_profile
 from fantasy_lore.i18n import Language
 from fantasy_lore.models import District
 from fantasy_lore.tables import (
@@ -17,7 +16,6 @@ from fantasy_lore.tables import (
     CITY_DISTRICT_TYPES,
 )
 
-PROFILE_DIR = Path(__file__).resolve().parents[2] / "data" / "city_profiles"
 PROFILES = ["underhill", "greenway_wharf", "moonlight"]
 EN, ES = Language.EN, Language.ES
 
@@ -195,7 +193,7 @@ def _sentences(text: str) -> list[str]:
 @pytest.mark.parametrize("name", PROFILES)
 @pytest.mark.parametrize("language", [EN, ES])
 def test_districts_of_a_map_do_not_repeat(name, language):
-    profile = load_city_profile(PROFILE_DIR / f"{name}.json")
+    profile = profile_of(name)
     s = EnclaveGenerator().generate_settlement(SettlementType.CITY, profile=profile)
     texts = [
         _normalised(t, d)
@@ -211,7 +209,7 @@ def test_districts_of_a_map_do_not_repeat(name, language):
 
 @pytest.mark.parametrize("name", PROFILES)
 def test_neighbours_do_not_take_the_same_shape(name):
-    profile = load_city_profile(PROFILE_DIR / f"{name}.json")
+    profile = profile_of(name)
     s = EnclaveGenerator().generate_settlement(SettlementType.CITY, profile=profile)
     plans = district_lore.plan_districts(s.districts)
     for a, b, da, db in zip(plans, plans[1:], s.districts, s.districts[1:], strict=False):
@@ -248,7 +246,7 @@ def test_variation_survives_a_dozen_districts_of_one_kind():
 
 @pytest.mark.parametrize("stype", list(SettlementType))
 def test_every_type_gets_the_section_in_the_same_place_in_both_languages(stype):
-    profile = load_city_profile(PROFILE_DIR / "greenway_wharf.json")
+    profile = profile_of("greenway_wharf")
     s = EnclaveGenerator().generate_settlement(stype, seed=3, profile=profile)
 
     def headings(lore, marker):
@@ -288,7 +286,7 @@ def test_without_districts_there_is_no_section():
         if stype is SettlementType.CITY:
             continue
         assert "DISTRICTS" not in s.lore.en and "DISTRITOS" not in s.lore.es
-    data = json.loads((PROFILE_DIR / "underhill.json").read_text(encoding="utf-8"))
+    data = raw_profile("underhill")
     data["districts"] = []
     profile = parse_city_profile(data)
     villa = system.generate_settlement(SettlementType.VILLA, seed=2, profile=profile)
@@ -298,7 +296,7 @@ def test_without_districts_there_is_no_section():
 
 
 def test_the_same_seed_gives_the_same_text():
-    profile = load_city_profile(PROFILE_DIR / "underhill.json")
+    profile = profile_of("underhill")
     a = EnclaveGenerator().generate_settlement(SettlementType.CITY, profile=profile)
     b = EnclaveGenerator().generate_settlement(SettlementType.CITY, profile=profile)
     assert a.lore == b.lore

@@ -18,6 +18,15 @@ from pathlib import Path
 from typing import Any
 
 import pytest
+from support import (
+    GOLDEN_CASES,
+    GOLDEN_IDS,
+    check_golden,
+    lf,
+    read_golden,
+    updating,
+    write_golden,
+)
 
 from fantasy_lore import EnclaveGenerator, SettlementType
 from fantasy_lore.formatting import settlement_full
@@ -25,9 +34,6 @@ from fantasy_lore.i18n import Language, LocalizedText
 from fantasy_lore.models import Entry, Settlement
 
 TEXT_DIR = Path(__file__).parent / "snapshots" / "text"
-SEEDS = [1, 42, 6578]
-CASES = [(stype, seed) for stype in SettlementType for seed in SEEDS]
-IDS = [f"{s.name.lower()}_{n}" for s, n in CASES]
 
 
 def _plain(value: Any) -> Any:
@@ -111,30 +117,26 @@ def _outputs(stype: SettlementType, seed: int) -> dict[str, str]:
     }
 
 
-@pytest.mark.parametrize(("stype", "seed"), CASES, ids=IDS)
+@pytest.mark.parametrize(("stype", "seed"), GOLDEN_CASES, ids=GOLDEN_IDS)
 def test_text_snapshots(stype: SettlementType, seed: int) -> None:
     outputs = _outputs(stype, seed)
     assert outputs == _outputs(stype, seed), "Generation is not deterministic"
 
     for kind, text in outputs.items():
-        text = text.replace("\r\n", "\n")
+        text = lf(text)
         path = TEXT_DIR / f"{stype.name.lower()}_{seed}.{kind}.txt"
         # ``vars`` proves the data did not change: only its name line can be rewritten (below)
         english = os.environ.get("UPDATE_ENGLISH_NARRATIVE") == "1"
         rewritable = kind.endswith(".es") or (english and kind in ("lore", "full"))
-        if os.environ.get("UPDATE_SNAPSHOTS") == "1" and rewritable:
-            TEXT_DIR.mkdir(parents=True, exist_ok=True)
-            with open(path, "w", encoding="utf-8", newline="\n") as f:
-                f.write(text)
-            continue
-        if not path.exists():
-            pytest.fail(f"Golden {path.name} is missing; run with UPDATE_SNAPSHOTS=1")
-        expected = path.read_text(encoding="utf-8").replace("\r\n", "\n")
-        if kind == "vars" and english and os.environ.get("UPDATE_SNAPSHOTS") == "1":
+        if kind == "vars" and english and updating() and path.exists():
+            expected = read_golden(path)
             assert _without_name(text) == _without_name(expected), f"data changed in {path.name}"
-            with open(path, "w", encoding="utf-8", newline="\n") as f:
-                f.write(_with_name_of(expected, text))
+            write_golden(path, _with_name_of(expected, text))
             continue
-        if kind == "vars":
-            text, expected = _without_lore(text), _without_lore(expected)
-        assert text == expected, f"{kind} output differs from {path.name}"
+        check_golden(
+            path,
+            text,
+            rewritable=rewritable,
+            compare=_without_lore if kind == "vars" else (lambda t: t),
+            message=f"{kind} output differs from {path.name}",
+        )

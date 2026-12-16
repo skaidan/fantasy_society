@@ -3,15 +3,15 @@
 import re
 
 import pytest
+from support import generate
 
-from fantasy_lore import EnclaveGenerator, SettlementType
+from fantasy_lore import SettlementType
 from fantasy_lore.hook_notable import NOTABLE, place_of, place_slots
 from fantasy_lore.hooks import CATALOG, PLACE_LIMIT, generate_hooks
 from fantasy_lore.i18n import Language, LocalizedText
 from fantasy_lore.models import NotablePlace
 from fantasy_lore.places import ENTRIES, PREFIXES, _name_pair, family_of
 
-GENERATOR = EnclaveGenerator()
 SEEDS = range(1, 61)
 FAMILIES = {t.place_family for t in NOTABLE}
 
@@ -37,7 +37,7 @@ def test_there_are_fifteen_to_twenty_place_hooks_covering_the_main_families():
 def test_a_place_hook_needs_a_place_of_its_family():
     for stype in SettlementType:
         for seed in SEEDS:
-            s = GENERATOR.generate_settlement(stype, seed=seed)
+            s = generate(stype, seed)
             present = {family_of(p.kind) for p in s.notable_places}
             for template in NOTABLE:
                 available = template.matched_sources(s) is not None
@@ -53,7 +53,7 @@ def test_the_limit_of_place_hooks_per_settlement():
     assert PLACE_LIMIT[SettlementType.CITY] == PLACE_LIMIT[SettlementType.CAPITAL] == 2
     for stype in SettlementType:
         for seed in SEEDS:
-            s = GENERATOR.generate_settlement(stype, seed=seed)
+            s = generate(stype, seed)
             named = [h for h in s.hooks if h.key.startswith("np_")]
             assert len(named) <= PLACE_LIMIT[stype], (stype, seed)
             families = [next(t for t in NOTABLE if t.key == h.key).place_family for h in named]
@@ -64,7 +64,7 @@ def test_most_settlements_with_a_covered_place_get_a_place_hook():
     for stype in SettlementType:
         covered = got = 0
         for seed in range(1, 121):
-            s = GENERATOR.generate_settlement(stype, seed=seed)
+            s = generate(stype, seed)
             if any(family_of(p.kind) in FAMILIES for p in s.notable_places):
                 covered += 1
                 got += any(h.key.startswith("np_") for h in s.hooks)
@@ -76,7 +76,7 @@ def test_a_generic_hook_never_comes_with_a_hook_about_the_same_kind_of_place():
     assert set(generic) == {"place_inn", "place_tavern", "place_healer", "place_worship"}
     for stype in SettlementType:
         for seed in range(1, 201):
-            s = GENERATOR.generate_settlement(stype, seed=seed)
+            s = generate(stype, seed)
             kinds = [
                 next(t for t in CATALOG if t.key == h.key)
                 for h in s.hooks
@@ -162,7 +162,7 @@ def test_every_hook_renders_with_every_prefix_and_with_plural_titles(template):
 def test_the_name_of_the_place_is_in_the_rumour_in_both_languages():
     for stype in SettlementType:
         for seed in SEEDS:
-            s = GENERATOR.generate_settlement(stype, seed=seed)
+            s = generate(stype, seed)
             for hook in s.hooks:
                 if hook.key.startswith("np_"):
                     template = next(t for t in NOTABLE if t.key == hook.key)
@@ -196,5 +196,5 @@ def test_a_slot_never_opens_a_sentence_and_the_texts_avoid_the_clumsy_infinitive
 
 
 def test_the_stream_of_the_place_hooks_is_stable():
-    s = GENERATOR.generate_settlement(SettlementType.CITY, seed=7)
+    s = generate(SettlementType.CITY, 7)
     assert generate_hooks(s) == [h for h in s.hooks if h.sources != ["society"]]

@@ -2,13 +2,13 @@
 
 import html
 import json
-import os
 import re
 from html.parser import HTMLParser
 from pathlib import Path
 
 import pytest
-from test_society import PROFILES, gen, profile_of
+from support import PROFILES, check_goldens, profile_of
+from support import generate as gen
 
 from fantasy_lore import EnclaveGenerator, SettlementType
 from fantasy_lore.cli import main
@@ -468,15 +468,7 @@ def golden_outputs() -> dict[str, str]:
 
 
 def test_export_goldens():
-    for name, text in golden_outputs().items():
-        path = GOLDEN_DIR / name
-        if os.environ.get("UPDATE_SNAPSHOTS") == "1":
-            GOLDEN_DIR.mkdir(parents=True, exist_ok=True)
-            with open(path, "w", encoding="utf-8", newline="\n") as f:
-                f.write(text)
-            continue
-        assert path.exists(), f"{name} is missing; run with UPDATE_SNAPSHOTS=1"
-        assert text == path.read_text(encoding="utf-8").replace("\r\n", "\n"), name
+    check_goldens(GOLDEN_DIR, golden_outputs())
 
 
 def test_lore_groups_keep_every_line():

@@ -1,14 +1,14 @@
 """Society, step 1: key characters and their families (structure, references, maps)."""
 
 import dataclasses
-import json
 from collections import Counter
-from pathlib import Path
 
 import pytest
+from support import PROFILES, generate_uncached, profile_of, raw_profile, tiny_profile
+from support import generate as gen
 
-from fantasy_lore import EnclaveGenerator, SettlementType, tables
-from fantasy_lore.city_profile import load_city_profile, parse_city_profile
+from fantasy_lore import SettlementType, tables
+from fantasy_lore.city_profile import parse_city_profile
 from fantasy_lore.dice import derived_rng
 from fantasy_lore.models import Settlement, Society
 from fantasy_lore.places import ENTRIES, family_of
@@ -29,36 +29,7 @@ from fantasy_lore.society_roles import (
 )
 
 T = SettlementType
-PROFILE_DIR = Path(__file__).resolve().parents[2] / "data" / "city_profiles"
-PROFILES = ["underhill", "moonlight", "greenway_wharf"]
-SYSTEM = EnclaveGenerator()
 EXCLUSIVE = ("ruler", "councillor", "informal_leader", "law", "officer", "worship")
-
-
-def gen(stype, seed, profile=None) -> Settlement:
-    return SYSTEM.generate_settlement(stype, seed=seed, profile=profile)
-
-
-def profile_of(name):
-    return load_city_profile(PROFILE_DIR / f"{name}.json")
-
-
-def tiny_profile(*populations, name="Tiny"):
-    """A map whose districts have the given inhabitants."""
-    data = json.loads((PROFILE_DIR / "underhill.json").read_text(encoding="utf-8"))
-    data["name"] = name
-    data["population"] = max(1, sum(populations))
-    data["districts"] = [
-        {
-            "id": f"district_{i}",
-            "name": f"Quarter {i}",
-            "type": "mixed",
-            "wealth": "moderate",
-            "population": n,
-        }
-        for i, n in enumerate(populations)
-    ]
-    return parse_city_profile(data)
 
 
 # -- the stream ------------------------------------------------------------------------------
@@ -75,7 +46,7 @@ def test_the_stream_is_deterministic_and_separate():
 @pytest.mark.parametrize("stype", list(T))
 def test_the_same_seed_gives_the_same_society(stype):
     for seed in (1, 7, 42, 6578):
-        assert gen(stype, seed).society == gen(stype, seed).society
+        assert generate_uncached(stype, seed).society == generate_uncached(stype, seed).society
 
 
 @pytest.mark.parametrize("stype", list(T))
@@ -86,7 +57,7 @@ def test_no_other_field_depends_on_the_society(stype, name, monkeypatch):
     with_society = [gen(stype, seed, profile) for seed in range(1, 201)]
     empty = lambda *args, **kwargs: Society()  # noqa: E731
     monkeypatch.setattr("fantasy_lore.generators.base.build_society", empty)
-    without = [gen(stype, seed, profile) for seed in range(1, 201)]
+    without = [generate_uncached(stype, seed, profile) for seed in range(1, 201)]
     assert all(s.society.people for s in with_society)
     assert not any(s.society.people for s in without)
     for a, b in zip(with_society, without, strict=True):
@@ -415,7 +386,7 @@ def test_greenway_wharf_has_a_district_without_people():
 
 def test_two_districts_with_the_same_name_are_told_apart_by_index():
     profile = tiny_profile(40, 30, 20)
-    data = json.loads((PROFILE_DIR / "underhill.json").read_text(encoding="utf-8"))
+    data = raw_profile("underhill")
     data["districts"] = [
         {"id": "a", "name": "Same", "type": "mixed", "wealth": "moderate", "population": 400},
         {"id": "b", "name": "Same", "type": "mixed", "wealth": "poor", "population": 300},

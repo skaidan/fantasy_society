@@ -3,10 +3,9 @@
 import json
 import math
 from collections import Counter
-from functools import cache
 
 import pytest
-from test_society import PROFILES, gen, profile_of  # type: ignore[import-not-found]
+from support import PROFILES, generate, generate_uncached, profile_of
 
 from fantasy_lore import EnclaveGenerator, SettlementType, faction_lore, tables
 from fantasy_lore import society_factions as sf
@@ -32,11 +31,6 @@ RANGES = {
 }
 
 
-@cache
-def cached(stype: T, seed: int) -> Settlement:
-    return gen(stype, seed)
-
-
 def all_cases():
     return [(t, sd) for t in T for sd in SEEDS]
 
@@ -44,7 +38,7 @@ def all_cases():
 def test_counts_per_type():
     seen = {t: Counter() for t in T}
     for t, sd in all_cases():
-        seen[t][len(cached(t, sd).society.factions)] += 1
+        seen[t][len(generate(t, sd).society.factions)] += 1
     for t, (low, high) in RANGES.items():
         assert set(seen[t]) <= set(range(low, high + 1)), (t, seen[t])
         assert len(seen[t]) >= 1
@@ -52,18 +46,18 @@ def test_counts_per_type():
 
 def test_determinism():
     for t in T:
-        a, b = gen(t, 5), gen(t, 5)
+        a, b = generate_uncached(t, 5), generate_uncached(t, 5)
         assert a.society == b.society
         assert lore_text(a, Language.EN) == lore_text(b, Language.EN)
 
 
 def test_nothing_else_moves(monkeypatch):
     """The stream of the factions is its own: with no factions every other field is the same."""
-    with_ = {(t, sd): cached(t, sd) for t, sd in all_cases()}
-    profiled = {(n, t, 3): gen(t, 3, profile_of(n)) for n in PROFILES for t in (T.CITY,)}
+    with_ = {(t, sd): generate(t, sd) for t, sd in all_cases()}
+    profiled = {(n, t, 3): generate(t, 3, profile_of(n)) for n in PROFILES for t in (T.CITY,)}
     monkeypatch.setattr("fantasy_lore.generators.base.add_factions", lambda s: None)
     for (t, sd), s in with_.items():
-        plain = gen(t, sd)
+        plain = generate_uncached(t, sd)
         assert plain.society.people == s.society.people
         assert plain.society.families == s.society.families
         assert plain.society.factions == [] and plain.society.relations == []
@@ -79,7 +73,7 @@ def test_nothing_else_moves(monkeypatch):
             stripped = text.replace(f"{section}\n\n", "", 1) if section else text
             assert plain.lore.get(language).split(rumours)[0] == stripped, (t, sd, language)
     for (n, t, sd), s in profiled.items():
-        plain = gen(t, sd, profile_of(n))
+        plain = generate_uncached(t, sd, profile_of(n))
         assert plain.society.people == s.society.people
         assert plain.society.families == s.society.families
         for f in s.__dataclass_fields__:
@@ -89,7 +83,7 @@ def test_nothing_else_moves(monkeypatch):
 
 def test_references_resolve():
     for t, sd in all_cases():
-        so = cached(t, sd).society
+        so = generate(t, sd).society
         people = {p.id for p in so.people}
         fams = {f.id for f in so.families}
         facs = {f.id for f in so.factions}
@@ -145,7 +139,7 @@ def test_crime_labels_cover_the_tables():
         assert len(order) >= 2 and len(set(order)) == len(order)
         levels = []
         for label in order:
-            s = cached(t, 1)
+            s = generate(t, 1)
             probe = Settlement.__new__(Settlement)
             probe.__dict__.update(s.__dict__)
             probe.crime_rate = Entry(label, "")
@@ -156,14 +150,14 @@ def test_crime_labels_cover_the_tables():
 def test_every_kind_is_reachable():
     reached = set()
     for t, sd in all_cases():
-        reached |= {f.kind for f in cached(t, sd).society.factions}
+        reached |= {f.kind for f in generate(t, sd).society.factions}
     assert reached == set(KINDS)
 
 
 def test_criminal_groups_follow_the_crime_rate():
     shown = Counter()
     for t, sd in all_cases():
-        s = cached(t, sd)
+        s = generate(t, sd)
         level = sf.crime_level(s)
         crim = [f for f in s.society.factions if f.kind == "criminal"]
         if level == 0:
@@ -178,14 +172,14 @@ def test_criminal_groups_follow_the_crime_rate():
 
 def test_influence_tells_the_factions_apart():
     for t, sd in all_cases():
-        levels = Counter(f.influence for f in cached(t, sd).society.factions)
+        levels = Counter(f.influence for f in generate(t, sd).society.factions)
         assert levels[5] <= 1, (t, sd)
         assert all(levels[n] <= 2 for n in (2, 3, 4)), (t, sd)
 
 
 def test_factions_that_share_people_are_not_at_odds():
     for t, sd in all_cases():
-        so = cached(t, sd).society
+        so = generate(t, sd).society
         groups = {f.id: {f.leader, *f.members} for f in so.factions}
         for r in so.relations:
             if r.source_type == r.target_type == "faction" and r.kind in HOSTILE_KINDS:
@@ -194,11 +188,11 @@ def test_factions_that_share_people_are_not_at_odds():
 
 def test_leaders():
     for t, sd in all_cases():
-        so = cached(t, sd).society
+        so = generate(t, sd).society
         leaders = [f.leader for f in so.factions]
         assert len(set(leaders)) == len(leaders), (t, sd)
         for f in so.factions:
-            assert sf.fit(f.kind, sf._infos(cached(t, sd))[f.leader], cached(t, sd)) > 0
+            assert sf.fit(f.kind, sf._infos(generate(t, sd))[f.leader], generate(t, sd)) > 0
         people = {p.id: p for p in so.people}
         law = {p.id for p in so.people if p.role == "law"}
         for f in so.factions:
@@ -214,7 +208,7 @@ def test_leaders():
 
 def test_ruler_faction_is_not_the_weakest():
     for t, sd in all_cases():
-        so = cached(t, sd).society
+        so = generate(t, sd).society
         rulers = {p.id for p in so.people if p.role == "ruler"}
         mine = [f for f in so.factions if f.leader in rulers]
         others = [f for f in so.factions if f not in mine]
@@ -228,7 +222,7 @@ def test_ruler_faction_is_not_the_weakest():
 
 def test_relations_invariants():
     for t, sd in all_cases():
-        s = cached(t, sd)
+        s = generate(t, sd)
         so = s.society
         people = {p.id: p for p in so.people}
         n = len(so.relations)
@@ -278,7 +272,7 @@ def test_names_goals_methods_reasons_have_enough():
 
 def test_names_do_not_repeat_a_place():
     for t, sd in all_cases():
-        s = cached(t, sd)
+        s = generate(t, sd)
         places = {p.name.en for p in s.notable_places} | {p.name.es for p in s.notable_places}
         for f in s.society.factions:
             assert f.name.en not in places and f.name.es not in places
@@ -333,7 +327,7 @@ def _secret_strings(s: Settlement, language: Language) -> list[str]:
 
 def test_no_leak_in_the_public_text():
     for t, sd in all_cases()[::7]:
-        s = cached(t, sd)
+        s = generate(t, sd)
         for language in (Language.EN, Language.ES):
             public = lore_text(s, language, players=True)
             for secret in _secret_strings(s, language):
@@ -347,7 +341,7 @@ def test_no_leak_in_the_public_text():
 def test_players_json_has_no_hidden_data():
     g = EnclaveGenerator()
     for t, sd in all_cases()[::5]:
-        s = cached(t, sd)
+        s = generate(t, sd)
         data = json.loads(g.export_to_json(s, players=True))["society"]
         hidden = {f.id for f in s.society.factions if not f.public}
         text = json.dumps(data)
@@ -370,13 +364,13 @@ def test_players_json_has_no_hidden_data():
 
 
 def test_hidden_factions_exist_somewhere():
-    assert any(not f.public for t, sd in all_cases() for f in cached(t, sd).society.factions)
+    assert any(not f.public for t, sd in all_cases() for f in generate(t, sd).society.factions)
 
 
 @pytest.mark.parametrize("language", [Language.EN, Language.ES])
 def test_section_follows_people_and_precedes_rumours(language):
     for t, sd in all_cases()[::9]:
-        s = cached(t, sd)
+        s = generate(t, sd)
         text = s.lore.get(language)
         section = faction_lore.factions_section(s, language)
         if not section:
@@ -391,7 +385,7 @@ def test_section_follows_people_and_precedes_rumours(language):
 
 def test_spanish_agreement_marks_resolved():
     for t, sd in all_cases()[::4]:
-        s = cached(t, sd)
+        s = generate(t, sd)
         for f in faction_lore.public_factions(s):
             para = faction_lore.faction_paragraph(s, f, 0, Language.ES)
             assert "{" not in para and "|" not in para
@@ -402,7 +396,7 @@ def test_public_factions_state_only_presentable_goals():
     from fantasy_lore.faction_goals import PRIVATE
 
     for t, sd in all_cases():
-        for f in cached(t, sd).society.factions:
+        for f in generate(t, sd).society.factions:
             if f.public:
                 private = {GOALS[f.kind][i][1] for i in PRIVATE.get(f.kind, ())}
                 assert f.goal.en not in private, (t, sd, f.goal.en)

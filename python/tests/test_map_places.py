@@ -1,10 +1,11 @@
 """Phase 6, step 2: shops, services and worship places in their district."""
 
 import copy
-import json
+from functools import cache
 
 import pytest
-from test_society import PROFILE_DIR, PROFILES, gen, profile_of
+from support import PROFILES, generate_uncached, profile_of, raw_profile
+from support import generate as gen
 
 from fantasy_lore import SettlementType, tables
 from fantasy_lore.city_profile import (
@@ -36,8 +37,9 @@ SEEDS = range(1, 201)
 WEALTH_WORDS = {"Rich", "Moderate", "Poor"}
 
 
+@cache
 def without_counts(name):
-    data = json.loads((PROFILE_DIR / f"{name}.json").read_text(encoding="utf-8"))
+    data = raw_profile(name)
     for district in data["districts"]:
         district.pop("buildings", None)
     return parse_city_profile(data)
@@ -204,8 +206,8 @@ def test_the_counts_do_not_change_the_rest_of_the_settlement():
 
 def test_the_placing_is_deterministic_and_has_its_own_stream():
     profile = profile_of("underhill")
-    a = settlement_to_dict(gen(T.CITY, 11, profile))
-    b = settlement_to_dict(gen(T.CITY, 11, profile))
+    a = settlement_to_dict(generate_uncached(T.CITY, 11, profile))
+    b = settlement_to_dict(generate_uncached(T.CITY, 11, profile))
     assert a == b
     from fantasy_lore.dice import derived_rng
 
