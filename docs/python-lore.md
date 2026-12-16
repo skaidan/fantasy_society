@@ -162,6 +162,7 @@ fantasy-lore generate --type CITY --seed 1 --players            # copy for the p
 fantasy-lore generate --type CITY --seed 42 --format markdown -o ciudad.md    # Obsidian note
 fantasy-lore generate --type CITY --seed 42 --format html --lang es -o ciudad.html   # printable page
 fantasy-lore generate --type VILLAGE --seed 42 --census        # villages only: every inhabitant
+fantasy-lore generate --type CITY --seed 1 --coherent          # no odd combinations (a poor town with a bank)
 fantasy-lore interactive                                 # menu: generate, batch, view, export
 ```
 
@@ -247,6 +248,7 @@ settlement. Rules:
   [Places in their district](#places-in-their-district-phase-6-step-2).
 - `hooks` is a list of `{key, rumour, truth, sources}` (`rumour` and `truth` are `{"en", "es"}`;
   `--players` leaves `truth` out). The `lore` ends with the rumours; the truths are not in it.
+- `coherent` is `true` with `--coherent` and absent otherwise, see [Coherence rules](#coherence-rules-phase-8).
 - `map` is `{features, buildings}` with a city profile and absent without one, see [The rest of the map](#the-rest-of-the-map-phase-6-step-1).
 - `society` is `{people, families, factions, relations}` (and `census` with `--census`), see [People, families and key characters](#people-families-and-key-characters); `--players` leaves out each person's `secret`, the hidden factions, the secret relations and the `method` of the rest; the `census` has no secrets and stays.
 - `details` is `null` for trading posts and villas, otherwise an object:
@@ -547,6 +549,48 @@ and the call raises `CensusError`, a `ValueError`.
 - **Output.** JSON: `society.census`. The full report has a CENSUS / CENSO section (people,
   households, by age band, by occupation and, with a map, by district) and the households, one
   line per person; the lore only the two sentences. The `--players` copy keeps it all.
+
+### Coherence rules (phase 8)
+
+The tables are rolled one field at a time, so they can disagree: a poor town with a bank, a
+fishing village in the desert. `--coherent` (`coherent=True` in `generate_settlement` and
+`generate_multiple`; the web page has a checkbox) fixes the clear contradictions. It is off by
+default because it changes the data of a seed; without it every output is exactly as before.
+
+How it works:
+
+- Everything is rolled exactly as without the option. Then `coherence.apply_coherence` runs, at
+  the same stage as the map rules (after the rolls and the map, before the name, the places, the
+  rumours, the society and the lore), so everything written afterwards tells the corrected story.
+- It rolls no dice. A field that breaks a rule moves to the nearest allowed entry of its own
+  table (`constrained_entry`, the same function as the map rules); a list item that breaks a rule
+  is dropped. A field no rule touches is identical to the same seed without the option.
+- **The map wins.** The rules run after the map rules and never change what the map fixed (the
+  location, districts, worship places, inns and taverns). A rule that meets such a field moves
+  the other side: a fishing village on a map without water changes its production, not its
+  location. When a rule moves the leadership or the law it also keeps the map rules (no noble
+  government without a noble estate, no law "None" with a guardhouse, no strongest law without
+  one).
+- The rules run in the order below. A rule that moves a field only picks entries that every rule
+  about that field accepts, so a later rule never breaks an earlier one; after `apply_coherence`
+  `violations(settlement)` is empty.
+- The JSON has `"coherent": true` when the option is on, and no `coherent` key otherwise.
+
+| Id | What | Why |
+|---|---|---|
+| `theocracy_needs_worship` | A theocracy has a place of worship; if not, the government moves | A faith that rules has somewhere to pray (only happens when a map has no temple) |
+| `no_ruler_no_strong_law` | Without a ruler (no leader, commune) the law is not one of the strongest entries | Nobody rules, so nobody pays for the strongest guard |
+| `poor_no_luxury` | A poor place (trading post "No resources"/"Impoverished", villa or city "Poor") has no Jeweler, Bank, Banking, Banking Houses or Grand Inns | There is no money for them |
+| `religious_needs_worship` | A religious specialty (villa "Religious", city "Religious Capital", capital "Religious Center") has a place of worship; if not, the specialty moves | A place known for its faith has somewhere to worship (only with a map that has no temple) |
+| `specialty_needs_places` | A trading post known for "Hospitality" has an Inn, Lodging or Tavern; "Food and beverage" a Baker, Butcher or Tavern; if not, the specialty moves | The specialty needs its places |
+| `fishing_needs_water` | A fishing village is on the coast, a river or a swamp; if not, the production moves | Fish need water |
+| `mining_needs_rock` | A mining village is in the mountains, a valley or underground | Ore lies in rock |
+| `forestry_needs_forest` | A forestry village is not in a desert, on the tundra or underground | No timber there |
+| `harbor_needs_water` | A capital's "Harbor Complex" landmark needs a river or sea location (the sets of `profile_rules`); if not, it is dropped | A harbour needs water |
+
+Everything else was left alone on purpose: the survey of 6000 settlements showed contradictions
+that were a matter of taste (a poor fort in excellent condition, a "Border patrol" fort whose
+purpose is trade control), and the rules only change clear ones.
 
 ## City profiles
 

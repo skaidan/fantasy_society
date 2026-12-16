@@ -53,8 +53,11 @@ interpreter) and compares it with what the zipped package prints in Pyodide.
   browser), unpacks the zip and calls `fantasy_lore.web.render`. That function runs the
   `generate --profile -` command itself, so its output and its error messages are the command
   line's.
-- Changing the language or the players' copy renders again from the same profile and seed:
-  the settlement does not change.
+- The "Coherent settlement" checkbox is the command's `--coherent` (see
+  [Coherence rules](../docs/python-lore.md#coherence-rules-phase-8)); the bridge passes it on.
+- Changing the language or the players' copy renders again from the same profile and seed: the
+  settlement does not change. The coherent option changes the settlement the way the command
+  does (same seed, a few fields fixed).
 - The report is shown in `<iframe sandbox srcdoc>` with an empty `sandbox`: no scripts and no
   same origin. A sandboxed frame cannot be printed from the page, so to print the report
   download the HTML and print it from the browser.

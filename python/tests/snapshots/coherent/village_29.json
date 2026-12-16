@@ -1,0 +1,389 @@
+{
+  "settlement_type": "village",
+  "name": "Elmley",
+  "seed": 29,
+  "location": {
+    "label": "Forest",
+    "description": "Woodland resources"
+  },
+  "age": {
+    "label": "Long-lived",
+    "description": ""
+  },
+  "specialty": {
+    "label": "Agriculture",
+    "description": "Grain and crops"
+  },
+  "visitor_flow": {
+    "label": "Moderate",
+    "description": "Some travelers"
+  },
+  "condition": {
+    "label": "",
+    "description": ""
+  },
+  "size": {
+    "label": "Tiny",
+    "description": ""
+  },
+  "demographics": {
+    "label": "Mostly Homogeneous",
+    "description": "80/20 split"
+  },
+  "attitude": {
+    "label": "Friendly",
+    "description": "Welcoming"
+  },
+  "population_density": {
+    "label": "Sparse",
+    "description": ""
+  },
+  "leadership": {
+    "label": "No formal leader",
+    "description": ""
+  },
+  "law_enforcement": {
+    "label": "None",
+    "description": ""
+  },
+  "crime_rate": {
+    "label": "High",
+    "description": "Common crime"
+  },
+  "wealth": {
+    "label": "Average",
+    "description": ""
+  },
+  "shops": [
+    "Alchemist",
+    "Healer",
+    "Scribe"
+  ],
+  "services": [
+    "Healer"
+  ],
+  "worship_places": [
+    "Altar",
+    "Sacred Grove"
+  ],
+  "modifiers": {
+    "density": -8,
+    "adversity": 0,
+    "wealth": -8,
+    "crime": 4
+  },
+  "districts": [],
+  "notable_places": [
+    {
+      "kind": "Altar",
+      "group": "worship",
+      "name": {
+        "en": "Altar of the Gentle Hand",
+        "es": "Altar de la Mano Suave"
+      },
+      "trait": {
+        "en": "Nobody speaks aloud within a few paces of it, and even the dogs seem to lower their voices.",
+        "es": "Nadie habla en voz alta a pocos pasos de allí, y hasta los perros parecen bajar la voz."
+      },
+      "story": {
+        "en": "The keeper changes with every generation, chosen not by blood but by whoever is found sitting beside it one dawn.",
+        "es": "Cada generación cambia quien cuida el santuario, y no se elige por la sangre sino por quien se encuentra sentado a su lado un amanecer."
+      }
+    },
+    {
+      "kind": "Sacred Grove",
+      "group": "worship",
+      "name": {
+        "en": "The Tall Maple",
+        "es": "El Arce Alto"
+      },
+      "trait": {
+        "en": "A hollow trunk serves as a cupboard for candle stubs, flints and folded notes, and nobody has ever stolen from it.",
+        "es": "Un tronco hueco hace de alacena para cabos de vela, pedernales y notas dobladas, y nadie ha robado nunca de él."
+      },
+      "story": {
+        "en": "Each newborn in the keeper's family has a sapling planted for them, and the grove has never once refused one.",
+        "es": "Por cada recién nacido de la familia de quien cuida la arboleda se planta un retoño, y la arboleda no ha rechazado ninguno jamás."
+      }
+    }
+  ],
+  "society": {
+    "people": [
+      {
+        "id": "ilvane-sernmar",
+        "name": "Ilvane Sernmar",
+        "gender": "f",
+        "age": 48,
+        "family": "family-sernmar",
+        "profession": {
+          "en": "respected neighbour",
+          "es": "vecina respetada"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "writes every promise on the back of her hand",
+          "es": "se apunta cada promesa en el dorso de la mano"
+        },
+        "motivation": {
+          "en": "have the last word with an old friend",
+          "es": "tener la última palabra con un viejo amigo"
+        },
+        "secret": {
+          "en": "does not believe in the cause she is known for",
+          "es": "no cree en la causa por la que todos la conocen"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "enrel-talbrek",
+        "name": "Enrel Talbrek",
+        "gender": "m",
+        "age": 59,
+        "family": "family-talbrek",
+        "profession": {
+          "en": "keeper of the altar",
+          "es": "guardián del altar"
+        },
+        "role": "worship",
+        "trait": {
+          "en": "kneels easily, to the young and to the old as readily as in prayer",
+          "es": "se arrodilla con facilidad, ante jóvenes y ancianos igual que en la oración"
+        },
+        "motivation": {
+          "en": "answer a doubt that has outlasted every prayer",
+          "es": "responder a una duda que ha sobrevivido a todas las oraciones"
+        },
+        "secret": {
+          "en": "found a sum of money years ago and kept it",
+          "es": "encontró una suma de dinero hace años y se la quedó"
+        },
+        "district": null,
+        "place": 0
+      },
+      {
+        "id": "torben-sernmar",
+        "name": "Torben Sernmar",
+        "gender": "m",
+        "age": 46,
+        "family": "family-sernmar",
+        "profession": {
+          "en": "keeper of the grove",
+          "es": "guardián de la arboleda"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "blesses things nobody asked to have blessed, such as boots and bread",
+          "es": "bendice cosas que nadie ha pedido, como las botas o el pan"
+        },
+        "motivation": {
+          "en": "write down everything he has seen",
+          "es": "poner por escrito todo lo que ha visto"
+        },
+        "secret": {
+          "en": "keeps a lucky charm so old that it is crumbling, and believes in it",
+          "es": "guarda un amuleto tan viejo que se deshace, y cree en él"
+        },
+        "district": null,
+        "place": 1
+      }
+    ],
+    "families": [
+      {
+        "id": "family-sernmar",
+        "surname": "Sernmar",
+        "standing": "common",
+        "head": "ilvane-sernmar",
+        "members": [
+          {
+            "name": "Ilvane Sernmar",
+            "gender": "f",
+            "age": 48,
+            "kinship": "head",
+            "person": "ilvane-sernmar"
+          },
+          {
+            "name": "Torben Sernmar",
+            "gender": "m",
+            "age": 46,
+            "kinship": "spouse",
+            "person": "torben-sernmar"
+          },
+          {
+            "name": "Quenna Sernmar",
+            "gender": "f",
+            "age": 4,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-talbrek",
+        "surname": "Talbrek",
+        "standing": "craft",
+        "head": "enrel-talbrek",
+        "members": [
+          {
+            "name": "Enrel Talbrek",
+            "gender": "m",
+            "age": 59,
+            "kinship": "head",
+            "person": "enrel-talbrek"
+          },
+          {
+            "name": "Orsela Talbrek",
+            "gender": "f",
+            "age": 59,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Stellan Talbrek",
+            "gender": "m",
+            "age": 23,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Delmira Talbrek",
+            "gender": "f",
+            "age": 16,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      }
+    ],
+    "factions": [
+      {
+        "id": "faction-red-scythe",
+        "kind": "farmers",
+        "name": {
+          "en": "The Red Scythe",
+          "es": "La Hoz Roja"
+        },
+        "leader": "ilvane-sernmar",
+        "members": [
+          "torben-sernmar"
+        ],
+        "goal": {
+          "en": "hold the harvest feast on the old day, not the new one",
+          "es": "celebrar la fiesta de la cosecha en el día de siempre y no en el nuevo"
+        },
+        "method": {
+          "en": "lending seed and tools to those who join",
+          "es": "prestando semillas y aperos a quien se une"
+        },
+        "influence": 2,
+        "public": true
+      }
+    ],
+    "relations": [
+      {
+        "source": "enrel-talbrek",
+        "source_type": "person",
+        "target": "faction-red-scythe",
+        "target_type": "faction",
+        "kind": "debt",
+        "reason": {
+          "en": "Enrel Talbrek promised The Red Scythe a share of the next good year and has not yet had one.",
+          "es": "Enrel Talbrek prometió a La Hoz Roja una parte del próximo buen año, y todavía no ha tenido ninguno."
+        },
+        "known": true
+      },
+      {
+        "source": "enrel-talbrek",
+        "source_type": "person",
+        "target": "torben-sernmar",
+        "target_type": "person",
+        "kind": "blackmail",
+        "reason": {
+          "en": "Enrel Talbrek will keep quiet about Torben Sernmar's lapse for as long as he votes as asked.",
+          "es": "Enrel Talbrek callará el desliz de Torben Sernmar mientras él vote como se le pide."
+        },
+        "known": false
+      },
+      {
+        "source": "enrel-talbrek",
+        "source_type": "person",
+        "target": "ilvane-sernmar",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "Enrel Talbrek and Ilvane Sernmar want the same things for the settlement and have learned to ask for them together.",
+          "es": "Enrel Talbrek e Ilvane Sernmar quieren lo mismo para el lugar y han aprendido a pedirlo a la vez."
+        },
+        "known": true
+      }
+    ]
+  },
+  "details": {
+    "adversities": [
+      "Plague - Disease outbreak (Minor)",
+      "Betrayal - Treachery or theft (Severe)",
+      "Natural Disaster - Flood, storm, etc. (Severe)",
+      "Conflict - Internal strife (Minor)"
+    ],
+    "adversities_count": 4
+  },
+  "lore": {
+    "en": "Village: Elmley\n\nLOCATION: Forest - Woodland resources\nAGE: Long-lived\nSPECIALTY: Agriculture - Grain and crops\n\nThis tiny village lives mostly from farming, its grain and its crops.\nThe community is mostly homogeneous, split roughly 80/20. Houses are somewhat spread out.\nMost people have enough to get by. The villagers are friendly and welcoming.\n\nThe village has suffered 4 adversities: a minor plague after an outbreak of disease, a severe betrayal through treachery or theft, a severe natural disaster, such as a flood or a storm and a minor conflict born of internal strife.\n\nCOMMUNITY:\n- Visitor Flow: Moderate - Some travelers\n- Leadership: No formal leader\n- Law Enforcement: None\n- Crime Rate: High - Common crime\n- Population Wealth: Average\n- Community Attitude: Friendly - Welcoming\n\nESTABLISHMENTS:\nShops: Alchemist, Healer, Scribe\nServices: Healer\nWorship: Altar, Sacred Grove\n\nNOTABLE PLACES:\nThe Altar of the Gentle Hand is a place of worship. Nobody speaks aloud within a few paces of it, and even the dogs seem to lower their voices. The keeper changes with every generation, chosen not by blood but by whoever is found sitting beside it one dawn.\n\nVisitors will hear of The Tall Maple, a sacred grove. A hollow trunk serves as a cupboard for candle stubs, flints and folded notes, and nobody has ever stolen from it. Each newborn in the keeper's family has a sapling planted for them, and the grove has never once refused one.\n\nPEOPLE:\nIlvane Sernmar, 48, holds no title in Elmley, but as a respected neighbour is the one people listen to. Those who meet her notice that she writes every promise on the back of her hand. She hopes to have the last word with an old friend. She comes from the Sernmar family, common folk, and shares a home with her husband and a 4-year-old daughter.\n\nEnrel Talbrek, a man in his late fifties, leads the worship at the Altar of the Gentle Hand. His people, the Talbrek family, are craftsfolk. At home he has his wife and two children. He kneels easily, to the young and to the old as readily as in prayer. He would give a great deal to answer a doubt that has outlasted every prayer.\n\nTorben Sernmar tends The Tall Maple, and is 46 years old. The first thing you notice is that he blesses things nobody asked to have blessed, such as boots and bread. He is the husband of Ilvane Sernmar, who heads the Sernmar family. He is determined to write down everything he has seen.\n\nFACTIONS:\nThe Red Scythe is a league of farmers, led by Ilvane Sernmar, a respected neighbour. It is heard now and then, and seldom obeyed. Its declared aim is to hold the harvest feast on the old day, not the new one. Torben Sernmar is one of its people. Enrel Talbrek promised The Red Scythe a share of the next good year and has not yet had one.\n\nSome ties between neighbours are common knowledge. Enrel Talbrek and Ilvane Sernmar want the same things for the settlement and have learned to ask for them together.\n\nRUMOURS:\n1. Nobody is in charge here, yet whenever a decision is needed the same quiet person happens to be in the room.\n2. The faithful say the offering box at the place of worship is always empty on the morning after a full house.\n3. Both the Talbrek and the Sernmar families sent a gift to the same feast, and everybody has an opinion about which was better.",
+    "es": "Pueblo: Elmley\n\nUBICACIÓN: Bosque - Recursos forestales\nANTIGÜEDAD: Longeva\nESPECIALIDAD: Agricultura - Cereales y cultivos\n\nEste pueblo, de tamaño diminuto, vive sobre todo de la agricultura y de sus cereales y cultivos.\nLa comunidad es mayormente homogénea, con un reparto de 80/20. Las casas quedan algo separadas entre sí.\nLa mayoría tiene lo suficiente para vivir. Sus gentes son amistosas y acogedoras.\n\nEl pueblo ha sufrido 4 adversidades: una peste a raíz de un brote de enfermedad de gravedad leve, una traición por deslealtad o robo de gravedad alta, un desastre natural, como una inundación o una tormenta, de gravedad alta y un conflicto por disputas internas de gravedad leve.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Moderada - Algunos viajeros\n- Liderazgo: Sin líder formal\n- Fuerzas del orden: Ninguna\n- Delincuencia: Alta - Delincuencia común\n- Riqueza de la población: Media\n- Actitud de la comunidad: Amistosa - Acogedora\n\nESTABLECIMIENTOS:\nTiendas: alquimista, curandero, escriba\nServicios: curandero\nLugares de culto: altar, arboleda sagrada\n\nLUGARES DESTACADOS:\nEl Altar de la Mano Suave es un lugar de culto. Nadie habla en voz alta a pocos pasos de allí, y hasta los perros parecen bajar la voz. Cada generación cambia quien cuida el santuario, y no se elige por la sangre sino por quien se encuentra sentado a su lado un amanecer.\n\nCualquier visitante oirá hablar de El Arce Alto, una arboleda sagrada. Un tronco hueco hace de alacena para cabos de vela, pedernales y notas dobladas, y nadie ha robado nunca de él. Por cada recién nacido de la familia de quien cuida la arboleda se planta un retoño, y la arboleda no ha rechazado ninguno jamás.\n\nGENTE:\nIlvane Sernmar, de 48 años, no tiene cargo en Elmley, pero, como vecina respetada, es a quien todos escuchan. Quien la conoce nota que se apunta cada promesa en el dorso de la mano. Aspira a tener la última palabra con un viejo amigo. Es de la familia Sernmar, gente corriente, y comparte casa con su esposo y una hija de 4 años.\n\nEnrel Talbrek, un hombre de cincuenta y tantos, dirige el culto del Altar de la Mano Suave. Los Talbrek, su familia, son gente de oficio. En su casa tiene a su esposa y dos hijos. Se arrodilla con facilidad, ante jóvenes y ancianos igual que en la oración. Daría lo que fuera por responder a una duda que ha sobrevivido a todas las oraciones.\n\nTorben Sernmar tiene 46 años y cuida El Arce Alto. Lo primero que se nota es que bendice cosas que nadie ha pedido, como las botas o el pan. Es el esposo de Ilvane Sernmar, cabeza de la familia Sernmar. Se ha propuesto poner por escrito todo lo que ha visto.\n\nFACCIONES:\nLa Hoz Roja es una liga de campesinos que dirige Ilvane Sernmar, vecina respetada. Se la oye de vez en cuando y pocas veces se la obedece. Su objetivo declarado es celebrar la fiesta de la cosecha en el día de siempre y no en el nuevo. Entre los suyos está Torben Sernmar. Enrel Talbrek prometió a La Hoz Roja una parte del próximo buen año, y todavía no ha tenido ninguno.\n\nHay lazos entre vecinos que todo el mundo conoce. Enrel Talbrek e Ilvane Sernmar quieren lo mismo para el lugar y han aprendido a pedirlo a la vez.\n\nRUMORES:\n1. Aquí no manda nadie, pero cada vez que hay que decidir algo siempre está en la sala la misma persona discreta.\n2. Los fieles dicen que el cepillo del lugar de culto está siempre vacío a la mañana siguiente de una gran asistencia.\n3. Las familias Talbrek y Sernmar mandaron un regalo a la misma fiesta, y todo el mundo tiene una opinión sobre cuál fue mejor."
+  },
+  "hooks": [
+    {
+      "key": "leader_none",
+      "rumour": {
+        "en": "Nobody is in charge here, yet whenever a decision is needed the same quiet person happens to be in the room.",
+        "es": "Aquí no manda nadie, pero cada vez que hay que decidir algo siempre está en la sala la misma persona discreta."
+      },
+      "truth": {
+        "en": "The quiet one is a retired official of a distant court who steers the community without a title, as penance for an unjust decree signed long ago. Enemies are on the trail. Protect the secret, or let the community learn it and lose its trust in the quiet one.",
+        "es": "Esa persona es un antiguo cargo de una corte lejana que guía a la comunidad sin título, como penitencia por un decreto injusto firmado hace mucho. Sus enemigos le siguen la pista. Se puede proteger el secreto, o dejar que la comunidad lo descubra y pierda la confianza en esa persona."
+      },
+      "sources": [
+        "leadership"
+      ]
+    },
+    {
+      "key": "place_worship",
+      "rumour": {
+        "en": "The faithful say the offering box at the place of worship is always empty on the morning after a full house.",
+        "es": "Los fieles dicen que el cepillo del lugar de culto está siempre vacío a la mañana siguiente de una gran asistencia."
+      },
+      "truth": {
+        "en": "The keeper takes the offerings to feed a hidden group of refugees in a cellar. The faithful would help if they knew, but the keeper fears whoever is hunting them. Back the keeper, or report the refugees and take the reward.",
+        "es": "Quien cuida el lugar se lleva las ofrendas para alimentar a un grupo de refugiados escondido en un sótano. Los fieles ayudarían si lo supieran, pero esa persona teme a quienes los persiguen. Cabe apoyar a quien cuida el lugar, o denunciar a los refugiados y cobrar la recompensa."
+      },
+      "sources": [
+        "worship_places"
+      ]
+    },
+    {
+      "key": "society_f99efa54",
+      "rumour": {
+        "en": "Both the Talbrek and the Sernmar families sent a gift to the same feast, and everybody has an opinion about which was better.",
+        "es": "Las familias Talbrek y Sernmar mandaron un regalo a la misma fiesta, y todo el mundo tiene una opinión sobre cuál fue mejor."
+      },
+      "truth": {
+        "en": "The gifts were a message between Enrel Talbrek and Ilvane Sernmar, and only they understood it. If a third party reads it right, it holds the key to both families; if it reads it wrong, it may cause a quarrel between them.",
+        "es": "Los regalos eran un mensaje entre Enrel Talbrek e Ilvane Sernmar, y nadie más lo entendió. Si un tercero lo interpreta bien, tendrá la llave de ambas familias; si lo interpreta mal, puede provocar un enfrentamiento entre ellas."
+      },
+      "sources": [
+        "society"
+      ]
+    }
+  ],
+  "coherent": true
+}

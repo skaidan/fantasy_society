@@ -21,6 +21,7 @@ const els = {
   seed: byId<HTMLInputElement>('seed'),
   lang: byId<HTMLSelectElement>('lang'),
   players: byId<HTMLInputElement>('players'),
+  coherent: byId<HTMLInputElement>('coherent'),
   form: byId<HTMLFormElement>('form'),
   generate: byId<HTMLButtonElement>('generate'),
   status: byId<HTMLElement>('status'),
@@ -169,7 +170,13 @@ async function ensureRenderer(): Promise<Renderer> {
 
 function render(format: Format): string {
   if (renderer === undefined || built === undefined) throw new Error('nothing generated yet');
-  return renderer.render(built.profileJson, format, lang(), els.players.checked);
+  return renderer.render(
+    built.profileJson,
+    format,
+    lang(),
+    els.players.checked,
+    els.coherent.checked
+  );
 }
 
 /** Show the report of the current profile, in the current language. */
@@ -258,6 +265,7 @@ function start(): void {
   els.sample.addEventListener('change', () => void loadSample(els.sample.value));
   els.lang.addEventListener('change', refresh);
   els.players.addEventListener('change', refresh);
+  els.coherent.addEventListener('change', refresh);
   for (const format of Object.keys(EXTENSIONS) as Format[]) {
     els.downloads[format].addEventListener('click', () => download(format));
   }
