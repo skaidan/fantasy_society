@@ -18,7 +18,8 @@ from ..tables import (
     CAPITAL_WORSHIP_PLACES,
     COMMON_CRIME_RATE,
 )
-from .base import SettlementGenerator
+from .base import Fixed, SettlementGenerator
+from .labels import label
 
 
 class CapitalGenerator(SettlementGenerator):
@@ -105,72 +106,59 @@ class CapitalGenerator(SettlementGenerator):
         # Major worship
         self.settlement.worship_places = list(CAPITAL_WORSHIP_PLACES)
 
-    def _lore_en(self) -> str:
-        """English narrative"""
-        lore = f"""Capital: {self.settlement.name}
+    header_fields = (
+        "location",
+        "age",
+        ("leadership", "government"),
+        Fixed("size", "Huge Imperial City", "Enorme ciudad imperial"),
+        "specialty",
+    )
+    community_fields = (
+        "visitor_flow",
+        "demographics",
+        "population_density",
+        "law_enforcement",
+        "crime_rate",
+        "wealth",
+        "attitude",
+    )
 
-LOCATION: {self.settlement.location}
-AGE: {self.settlement.age}
-GOVERNMENT: {self.settlement.leadership}
-SIZE: Huge Imperial City
-SPECIALTY: {self.settlement.specialty}
-REGIONAL INFLUENCE: Governs {self.details.regions_influenced} regions
+    def _header(self, language: Language) -> str:
+        """The shared header and the regions the capital governs"""
+        regions = self.details.regions_influenced
+        if language is Language.EN:
+            influence = f"Governs {regions} regions"
+        else:
+            influence = f"Gobierna {regions} regiones"
+        return f"{super()._header(language)}\n{label('regional_influence', language).upper()}: {influence}"
 
-This enormous capital serves as the administrative and cultural center of a vast realm. The city combines governance infrastructure with grand architecture and extensive commerce.
-
-GOVERNMENT BUILDINGS:
-{self._names(self.details.government_buildings)}
-
-MAJOR LANDMARKS:
-{self._names(self.details.landmarks)}
-
-{self._districts(Language.EN)}COMMUNITY:
-- Visitor Flow: {self.settlement.visitor_flow}
-- Demographics: {self.settlement.demographics}
-- Population Density: {self.settlement.population_density}
-- Law Enforcement: {self.settlement.law_enforcement}
-- Crime Rate: {self.settlement.crime_rate}
-- Wealth: {self.settlement.wealth}
-- Attitude: {self.settlement.attitude}
-
-COMMERCE & SERVICES:
-Shops & Traders: {self._names(self.settlement.shops)}
-Services: {self._names(self.settlement.services)}
-Worship Sites: {self._names(self.settlement.worship_places)}{self._sections_end(Language.EN)}
-        """.strip()
-        return lore
-
-    def _lore_es(self) -> str:
-        """Spanish narrative"""
-        s = self.settlement
+    def _lore(self, language: Language) -> str:
+        """The narrative in English or Spanish"""
         d = self.details
-        return f"""{self._heading_es()}
-
-UBICACIÓN: {self._es(s.location, "location")}
-ANTIGÜEDAD: {self._es(s.age, "age")}
-GOBIERNO: {self._es(s.leadership, "leadership")}
-TAMAÑO: Enorme ciudad imperial
-ESPECIALIDAD: {self._es(s.specialty, "specialty")}
-INFLUENCIA REGIONAL: Gobierna {d.regions_influenced} regiones
-
-Esta enorme capital es el centro administrativo y cultural de un vasto reino. La ciudad combina una infraestructura de gobierno con una arquitectura grandiosa y un extenso comercio.
-
-EDIFICIOS GUBERNAMENTALES:
-{self._names(self._es_items(d.government_buildings, "government_building"), Language.ES)}
-
-LUGARES EMBLEMÁTICOS:
-{self._names(self._es_items(d.landmarks, "landmark"), Language.ES)}
-
-{self._districts(Language.ES)}COMUNIDAD:
-- Afluencia de visitantes: {self._es(s.visitor_flow, "visitor_flow")}
-- Demografía: {self._es(s.demographics, "demographics")}
-- Densidad de población: {self._es(s.population_density, "population_density")}
-- Fuerzas del orden: {self._es(s.law_enforcement, "law_enforcement")}
-- Delincuencia: {self._es(s.crime_rate, "crime_rate")}
-- Riqueza: {self._es(s.wealth, "wealth")}
-- Actitud: {self._es(s.attitude, "attitude")}
-
-COMERCIO Y SERVICIOS:
-Tiendas y comerciantes: {self._names(self._es_items(s.shops, "shop"), Language.ES)}
-Servicios: {self._names(self._es_items(s.services, "service"), Language.ES)}
-Lugares de culto: {self._names(self._es_items(s.worship_places, "worship"), Language.ES)}{self._sections_end(Language.ES)}""".strip()
+        if language is Language.EN:
+            intro = (
+                "This enormous capital serves as the administrative and cultural center of a "
+                "vast realm. The city combines governance infrastructure with grand "
+                "architecture and extensive commerce."
+            )
+        else:
+            intro = (
+                "Esta enorme capital es el centro administrativo y cultural de un vasto reino. "
+                "La ciudad combina una infraestructura de gobierno con una arquitectura "
+                "grandiosa y un extenso comercio."
+            )
+        return self._compose(
+            language,
+            [
+                self._heading(language),
+                self._header(language),
+                intro,
+                self._list_block(
+                    "government_buildings", d.government_buildings, "government_building", language
+                ),
+                self._list_block("landmarks", d.landmarks, "landmark", language),
+                self._districts_text(language),
+                self._community_block(language),
+                self._establishments(language, "commerce", "shops_traders", "worship_sites"),
+            ],
+        )

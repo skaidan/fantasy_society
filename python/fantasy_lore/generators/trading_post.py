@@ -147,54 +147,41 @@ class TradingPostGenerator(SettlementGenerator):
             TRADING_POST_WORSHIP_PLACES, min(worship_count, len(TRADING_POST_WORSHIP_PLACES))
         )
 
-    def _lore_en(self) -> str:
-        """English narrative lore"""
-        lore = f"""
-Trading Post: {self.settlement.name}
+    header_fields = ("location", "age", "specialty")
+    community_fields = (
+        "demographics",
+        "population_density",
+        "leadership",
+        "law_enforcement",
+        "crime_rate",
+        ("wealth", "population_wealth"),
+    )
 
-LOCATION: {self.settlement.location}
-AGE: {self.settlement.age}
-SPECIALTY: {self.settlement.specialty}
-
-This {str(self.settlement.size).lower()} trading post serves as a meeting place for travelers, and {TRADING_POST_VISITORS_EN[self.settlement.visitor_flow.label]}.
-The settlement {TRADING_POST_CONDITION_EN[self.settlement.condition.label]}, and {TRADING_POST_ATTITUDE_EN[self.settlement.attitude.label]}.
-
-{self._districts(Language.EN)}POPULATION & GOVERNANCE:
-- Demographics: {self.settlement.demographics}
-- Population Density: {self.settlement.population_density}
-- Leadership: {self.settlement.leadership}
-- Law Enforcement: {self.settlement.law_enforcement}
-- Crime Rate: {self.settlement.crime_rate}
-- Population Wealth: {self.settlement.wealth}
-
-ESTABLISHMENTS:
-Shops: {self._names(self.settlement.shops)}
-Services: {self._names(self.settlement.services)}
-Worship: {self._names(self.settlement.worship_places)}{self._sections_end(Language.EN)}
-        """.strip()
-        return lore
-
-    def _lore_es(self) -> str:
-        """Spanish narrative"""
+    def _lore(self, language: Language) -> str:
+        """The narrative in English or Spanish"""
         s = self.settlement
-        return f"""{self._heading_es()}
-
-UBICACIÓN: {self._es(s.location, "location")}
-ANTIGÜEDAD: {self._es(s.age, "age")}
-ESPECIALIDAD: {self._es(s.specialty, "specialty")}
-
-Este puesto comercial, de tamaño {self._es_prose(s.size, "size")}, sirve de punto de encuentro a los viajeros, y {TRADING_POST_VISITORS_ES[s.visitor_flow.label]}.
-El asentamiento {TRADING_POST_CONDITION_ES[s.condition.label]}, y {TRADING_POST_ATTITUDE_ES[s.attitude.label]}.
-
-{self._districts(Language.ES)}POBLACIÓN Y GOBIERNO:
-- Demografía: {self._es(s.demographics, "demographics")}
-- Densidad de población: {self._es(s.population_density, "population_density")}
-- Liderazgo: {self._es(s.leadership, "leadership")}
-- Fuerzas del orden: {self._es(s.law_enforcement, "law_enforcement")}
-- Delincuencia: {self._es(s.crime_rate, "crime_rate")}
-- Riqueza de la población: {self._es(s.wealth, "wealth")}
-
-ESTABLECIMIENTOS:
-Tiendas: {self._names(self._es_items(s.shops, "shop"), Language.ES)}
-Servicios: {self._names(self._es_items(s.services, "service"), Language.ES)}
-Lugares de culto: {self._names(self._es_items(s.worship_places, "worship"), Language.ES)}{self._sections_end(Language.ES)}""".strip()
+        if language is Language.EN:
+            intro = (
+                f"This {str(s.size).lower()} trading post serves as a meeting place for "
+                f"travelers, and {TRADING_POST_VISITORS_EN[s.visitor_flow.label]}.\n"
+                f"The settlement {TRADING_POST_CONDITION_EN[s.condition.label]}, and "
+                f"{TRADING_POST_ATTITUDE_EN[s.attitude.label]}."
+            )
+        else:
+            intro = (
+                f"Este puesto comercial, de tamaño {self._es_prose(s.size, 'size')}, sirve de "
+                f"punto de encuentro a los viajeros, y {TRADING_POST_VISITORS_ES[s.visitor_flow.label]}.\n"
+                f"El asentamiento {TRADING_POST_CONDITION_ES[s.condition.label]}, y "
+                f"{TRADING_POST_ATTITUDE_ES[s.attitude.label]}."
+            )
+        return self._compose(
+            language,
+            [
+                self._heading(language),
+                self._header(language),
+                intro,
+                self._districts_text(language),
+                self._community_block(language, "population_governance"),
+                self._establishments(language),
+            ],
+        )

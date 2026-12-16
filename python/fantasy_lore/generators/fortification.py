@@ -166,7 +166,11 @@ class FortificationGenerator(SettlementGenerator):
         # Worship
         self.settlement.worship_places = list(FORTIFICATION_WORSHIP_PLACES)
 
-    def _lore_en(self) -> str:
+    def _lore(self, language: Language) -> str:
+        """The narrative in English or Spanish; its sections are told in prose, not as lists"""
+        return self._lore_text_en() if language is Language.EN else self._lore_text_es()
+
+    def _lore_text_en(self) -> str:
         """English narrative: every generated fact, as sentences"""
         s = self.settlement
         d = self.details
@@ -227,7 +231,7 @@ SERVICES & AMENITIES:
 {self._sections_before(Language.EN)}OVERVIEW:
 This {fort_type} represents {critical} military installation, {struggling} {difficult} circumstances.""".strip()
 
-    def _lore_es(self) -> str:
+    def _lore_text_es(self) -> str:
         """Spanish narrative"""
         s = self.settlement
         d = self.details
