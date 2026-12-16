@@ -1,0 +1,203 @@
+==========================================================================================
+                                 SETTLEMENT: Ad Traiectum
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                VILLA
+  Seed:                1234567890013
+  Location:            Coast
+  Size:                Medium
+  Age:                 Recent
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Agriculture - Community farming
+  Visitor Flow:        Moderate - Regular flow
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Homogeneous
+  Population:          Sparse
+  Leadership:          Elected leader
+  Law Enforcement:     Militia
+  Attitude:            Unfriendly
+  Crime Rate:          Very High
+  Wealth:              Poor
+
+MAP
+------------------------------------------------------------------------------------------
+    Walls: no
+    River: no
+    Open water: yes
+    Noble estates: 0
+    Merchant houses: 0
+    Craftsman workshops: 0
+    Common houses: 0
+    Temples: 1
+    Taverns: 0
+    Inns: 0
+    Markets: 0
+    Guardhouses: 0
+    Administrative buildings: 0
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (13):
+    - Tinker
+    - Bank
+    - Carpenter
+    - Leatherworker
+    - Scribe
+    - Blacksmith
+    - Butcher
+    - Mason
+    - Baker
+    - Tailor
+    - Weaver
+    - Stables
+    - Healer
+
+  Services: None
+
+  Worship Places (1):
+    - Sacred Site
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Stubborn Spark (Blacksmith)
+      A horseshoe nailed above the door is worn smooth, because every customer touches it on the way in.
+      The family rule says that no tool is ever sold new: each hammer is lent for a year first, so the owner can learn whether the hand fits the haft.
+    - The Seven Herbs (Healer)
+      A cot always stands ready by the stove, made up with fresh linen that has never been used.
+      The keeper's apprentice once mixed two remedies by mistake and cured a cough that had lasted a decade, and was forbidden to repeat it.
+    - The Gentle Door (Sacred Site)
+      A faded cloth, tied around it each year, forms a thick band the colour of the seasons.
+      Travellers believe a coin left here brings them home safely, and a small purse is emptied each year to pay for the upkeep of the place.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Arlen Cellarin, mayor (woman, 35 years): rules
+      arrives last, leaves first and still seems to have heard everything; wants to see the accounts balance, just once, for everybody
+    - Jaspen Galbrake, militia captain (man, 49 years): keeps order
+      checks every door handle twice on the way home; wants to go a whole year without owing a favour to anyone
+    - Lavenne Embrel, keeper of the sacred site (woman, 73 years): leads worship
+      The Gentle Door
+      leaves one chair empty at every table and will not say for whom; wants to bring back one of the faithful who stopped coming
+    - Harlan Dunbrek, smith (man, 47 years): runs a place
+      The Stubborn Spark
+      leaves a coin on every windowsill he passes; wants to win the trust of the hardest client around
+    - Ilmar Pellmoor, healer (man, 29 years): runs a place
+      The Seven Herbs
+      carries a little notebook and shows it to nobody; wants to own a really good horse
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Cellarin (craft)
+        Arlen Cellarin, 35: head of the family
+        Ralvik Cellarin, 31: husband
+        Rolan Cellarin, 12: son
+        Eldric Cellarin, 12: son
+        Emric Cellarin, 2: son
+    - Galbrake (craft)
+        Jaspen Galbrake, 49: head of the family
+        Corisa Galbrake, 52: wife
+    - Embrel (common)
+        Lavenne Embrel, 73: head of the family
+        Helmer Embrel, 77: husband
+        Melvina Embrel, 91: mother
+        Valdra Embrel, 56: daughter
+    - Dunbrek (craft)
+        Harlan Dunbrek, 47: head of the family
+        Zander Dunbrek, 53: husband
+    - Pellmoor (common)
+        Ilmar Pellmoor, 29: head of the family
+        Carvel Pellmoor, 57: father
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Faithful Candle (religious order; influence 2 of 5): led by Lavenne Embrel
+      Aim: settle a feud between two families before the next feast
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Debt: Ilmar Pellmoor > Jaspen Galbrake
+    - Loyalty: Arlen Cellarin > Harlan Dunbrek
+    - Rivalry: Arlen Cellarin - Ilmar Pellmoor
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Villa: Ad Traiectum
+
+LOCATION: Coast
+AGE: Recent
+SPECIALTY: Agriculture - Community farming
+
+This medium villa combines commerce and community. The settlement features both merchant activity and established community structures.
+
+No wall encloses the settlement. It has no market, merchant house or workshop. Beyond that, it has no guardhouse, administrative building or noble estate.
+
+COMMUNITY:
+- Visitor Flow: Moderate - Regular flow
+- Demographics: Homogeneous
+- Population Density: Sparse
+- Leadership: Elected leader
+- Law Enforcement: Militia
+- Crime Rate: Very High
+- Wealth: Poor
+- Attitude: Unfriendly
+
+ESTABLISHMENTS:
+Shops: Tinker, Bank, Carpenter, Leatherworker, Scribe, Blacksmith, Butcher, Mason, Baker, Tailor, Weaver, Stables, Healer
+Services: none
+Worship: Sacred Site
+
+NOTABLE PLACES:
+Visitors will hear of The Stubborn Spark, a smithy. A horseshoe nailed above the door is worn smooth, because every customer touches it on the way in. The family rule says that no tool is ever sold new: each hammer is lent for a year first, so the owner can learn whether the hand fits the haft.
+
+A healer's house goes by the name of The Seven Herbs. A cot always stands ready by the stove, made up with fresh linen that has never been used. The keeper's apprentice once mixed two remedies by mistake and cured a cough that had lasted a decade, and was forbidden to repeat it.
+
+Then there is The Gentle Door, a sacred site. A faded cloth, tied around it each year, forms a thick band the colour of the seasons. Travellers believe a coin left here brings them home safely, and a small purse is emptied each year to pay for the upkeep of the place.
+
+PEOPLE:
+Arlen Cellarin, 35, is the mayor of Ad Traiectum. Those who meet her notice that she arrives last, leaves first and still seems to have heard everything. She hopes to see the accounts balance, just once, for everybody. She comes from the Cellarin family, craftsfolk, and shares a home with her husband and three sons.
+
+Jaspen Galbrake, a man in his late forties, is the militia captain, in charge of keeping order in Ad Traiectum. His people, the Galbrake family, are craftsfolk. At home he has his wife. He checks every door handle twice on the way home. He would give a great deal to go a whole year without owing a favour to anyone.
+
+Lavenne Embrel leads the worship at The Gentle Door, and is 73 years old. The first thing you notice is that she leaves one chair empty at every table and will not say for whom. She was born into the Embrel family, common folk, and lives with her husband, her mother and a 56-year-old daughter. She is determined to bring back one of the faithful who stopped coming.
+
+At 47, Harlan Dunbrek is the smith of The Stubborn Spark. He comes from the Dunbrek family, craftsfolk, and shares a home with his husband. He is someone who leaves a coin on every windowsill he passes. He wants to win the trust of the hardest client around.
+
+Ilmar Pellmoor runs The Seven Herbs as a healer. He is a young man. Those who meet him notice that he carries a little notebook and shows it to nobody. His people, the Pellmoor family, are common folk. At home he has his father. What he wants most is to own a really good horse.
+
+FACTIONS:
+The Faithful Candle is a religious order, led by Lavenne Embrel, a keeper of the sacred site. It is heard now and then, and seldom obeyed. Its declared aim is to settle a feud between two families before the next feast.
+
+Some ties between neighbours are common knowledge. Jaspen Galbrake vouched for Ilmar Pellmoor when he arrived with nothing, and mentions it now and then. Arlen Cellarin carries out Harlan Dunbrek's orders before they are fully given. The quarrel of Arlen Cellarin and Ilmar Pellmoor began as a joke at a wedding and no longer has a name.
+
+RUMOURS:
+1. Someone has ordered the same piece of work three times at The Stubborn Spark under three different names, and has refused every delivery.
+2. A widow from the poorest house paid an old debt in gold, and now she will not answer her door.
+3. Those who go to The Seven Herbs say Ilmar Pellmoor has started closing early, and gives no reason.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The buyer is an agent of a lord who wants a copy of a famous piece of arms and tests every smith of the region to find one who can match it. The rejected pieces pile up in a cellar, and the agent has begun to wonder who else should be kept quiet. Warn the smiths, or sell the lord what each one knows.
+2. She was paid to keep quiet about a meeting she witnessed between a leading local and a stranger who is buying up the community's debts. The coin is spent and she is terrified. Win her trust and she can name them both; if the buyer learns that she is talking, she will not be safe.
+3. Ilmar Pellmoor closes early to spend the evenings on what he most wants, which is to own a really good horse. The place loses custom and a rival has noticed. Whoever finds help for the counter, or brings the custom back, will be remembered.
+
+SECRETS:
+- Arlen Cellarin (mayor): Keeps a list of those who would gladly see her gone.
+- Jaspen Galbrake (militia captain): Is not from here and has changed his accent to hide it.
+- Lavenne Embrel (keeper of the sacred site): Owes a debt of honour to people who no longer remember it.
+- Harlan Dunbrek (smith): Found a sum of money years ago and kept it.
+- Ilmar Pellmoor (healer): Treats somebody in secret by night.
+
+FACTIONS AT WORK:
+- The Faithful Candle: works by giving alms to the poor and keeping count of them. Influence 2 of 5.
+- The White Shadow (hidden: a band of criminals), led by Ilmar Pellmoor with Harlan Dunbrek. It wants to find out who has been informing on its shipments. It works by burying its goods in places that look innocent. Influence 5 of 5.
+
+SECRET RELATIONS:
+- Alliance: The Faithful Candle and The White Shadow need each other to get anything past those who say no.
+- Old grudge: Lavenne Embrel refused to join The White Shadow when asked, and was shamed for it.
+
+==========================================================================================

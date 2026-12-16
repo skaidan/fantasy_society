@@ -803,3 +803,68 @@ def test_underhill_with_source_goldens():
             continue
         assert path.exists(), f"{name} is missing; run with UPDATE_SNAPSHOTS=1"
         assert text == path.read_text(encoding="utf-8").replace("\r\n", "\n"), name
+
+
+# -- map-less profiles: a burg of an Azgaar world that has no city map --------------------------
+
+MAPLESS = {
+    "profileVersion": 1,
+    "name": "Ad Traiectum",
+    "seed": 1234567890013,
+    "population": 2744,
+    "features": {"walls": False, "river": False, "water": True},
+    "buildings": {"temple": 1},
+    "districts": [],
+}
+
+
+def test_a_mapless_profile_loads_and_has_no_source():
+    profile = parse_city_profile(MAPLESS)
+    assert profile.districts == ()
+    assert profile.source is None
+    assert profile.name == "Ad Traiectum"
+    assert profile.population == 2744
+    assert profile.features.water is True
+    assert _schema_accepts(MAPLESS)
+
+
+def test_a_mapless_profile_generates_in_both_languages():
+    system = EnclaveGenerator()
+    s = system.generate_settlement(profile=parse_city_profile(MAPLESS))
+    assert s.name == "Ad Traiectum"
+    for language in (Language.EN, Language.ES):
+        assert "Ad Traiectum" in settlement_full(s, language)
+    again = EnclaveGenerator().generate_settlement(profile=parse_city_profile(MAPLESS))
+    assert settlement_to_dict(again) == settlement_to_dict(s)
+
+
+def test_mapless_profiles_without_buildings_are_valid_too():
+    data = copy.deepcopy(MAPLESS)
+    data["buildings"] = {}
+    assert _schema_accepts(data)
+    parse_city_profile(data)
+
+
+def test_ad_traiectum_mapless_goldens():
+    import os
+
+    from fantasy_lore.export import settlement_markdown, settlements_html
+
+    system = EnclaveGenerator()
+    s = system.generate_settlement(profile=parse_city_profile(MAPLESS))
+    outputs = {
+        "mapless.json": system.export_to_json(s),
+        "mapless.full.txt": settlement_full(s, Language.EN),
+        "mapless.full.es.txt": settlement_full(s, Language.ES),
+        "mapless.md": settlement_markdown(s),
+        "mapless.html": settlements_html([s]),
+    }
+    for name, text in outputs.items():
+        text = text.replace("\r\n", "\n")
+        path = SOURCE_GOLDEN_DIR / name
+        if os.environ.get("UPDATE_SNAPSHOTS") == "1":
+            with open(path, "w", encoding="utf-8", newline="\n") as f:
+                f.write(text)
+            continue
+        assert path.exists(), f"{name} is missing; run with UPDATE_SNAPSHOTS=1"
+        assert text == path.read_text(encoding="utf-8").replace("\r\n", "\n"), name
