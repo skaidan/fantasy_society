@@ -1,16 +1,16 @@
 import fs from 'fs';
 import os from 'os';
 import path from 'path';
-import { main, USAGE } from '../src/cli';
+import { runCli, USAGE } from '../src/cli';
 
 const DATA = path.join(__dirname, '..', '..', 'data');
 const SAMPLE = path.join(DATA, 'samples', 'moonlight.json');
 const COMMITTED = fs.readFileSync(path.join(DATA, 'city_profiles', 'moonlight.json'), 'utf-8');
 
-function run(argv: string[]) {
+async function run(argv: string[]) {
   let out = '';
   let err = '';
-  const code = main(argv, {
+  const code = await runCli(argv, {
     stdout: (t) => (out += t),
     stderr: (t) => (err += t),
   });
@@ -28,50 +28,50 @@ describe('fantasy-city profile', () => {
     fs.rmSync(dir, { recursive: true, force: true });
   });
 
-  it('prints the profile to stdout with a trailing newline', () => {
-    const { code, out, err } = run(['profile', SAMPLE, ...OPTIONS]);
+  it('prints the profile to stdout with a trailing newline', async () => {
+    const { code, out, err } = await run(['profile', SAMPLE, ...OPTIONS]);
     expect(code).toBe(0);
     expect(err).toBe('');
     expect(out).toBe(COMMITTED);
     expect(out.endsWith('}\n')).toBe(true);
   });
 
-  it('writes to --output and prints nothing', () => {
+  it('writes to --output and prints nothing', async () => {
     const file = path.join(dir, 'out.json');
-    const { code, out } = run(['profile', SAMPLE, ...OPTIONS, '--output', file]);
+    const { code, out } = await run(['profile', SAMPLE, ...OPTIONS, '--output', file]);
     expect(code).toBe(0);
     expect(out).toBe('');
     expect(fs.readFileSync(file, 'utf-8')).toBe(COMMITTED);
   });
 
-  it('prints help with exit 0', () => {
-    expect(run(['--help'])).toEqual({ code: 0, out: USAGE, err: '' });
-    expect(run(['profile', '--help']).code).toBe(0);
+  it('prints help with exit 0', async () => {
+    expect(await run(['--help'])).toEqual({ code: 0, out: USAGE, err: '' });
+    expect((await run(['profile', '--help'])).code).toBe(0);
   });
 
-  it('fails with exit 1 on a missing file', () => {
-    const { code, out, err } = run(['profile', path.join(dir, 'nope.json'), ...OPTIONS]);
+  it('fails with exit 1 on a missing file', async () => {
+    const { code, out, err } = await run(['profile', path.join(dir, 'nope.json'), ...OPTIONS]);
     expect(code).toBe(1);
     expect(out).toBe('');
     expect(err).toMatch(/^Error: cannot read /);
   });
 
-  it('fails with exit 1 on invalid JSON', () => {
+  it('fails with exit 1 on invalid JSON', async () => {
     const file = path.join(dir, 'bad.json');
     fs.writeFileSync(file, '{ not json');
-    const { code, err } = run(['profile', file, ...OPTIONS]);
+    const { code, err } = await run(['profile', file, ...OPTIONS]);
     expect(code).toBe(1);
     expect(err).toMatch(/^Error: /);
   });
 
-  it('fails with exit 1 on JSON that is not a city', () => {
+  it('fails with exit 1 on JSON that is not a city', async () => {
     const file = path.join(dir, 'empty.json');
     fs.writeFileSync(file, '{}');
-    expect(run(['profile', file, ...OPTIONS]).code).toBe(1);
+    expect((await run(['profile', file, ...OPTIONS])).code).toBe(1);
   });
 
-  it('fails with exit 1 when the output cannot be written', () => {
-    const { code, err } = run(['profile', SAMPLE, ...OPTIONS, '--output', dir]);
+  it('fails with exit 1 when the output cannot be written', async () => {
+    const { code, err } = await run(['profile', SAMPLE, ...OPTIONS, '--output', dir]);
     expect(code).toBe(1);
     expect(err).toMatch(/^Error: cannot write /);
   });
@@ -100,8 +100,8 @@ describe('fantasy-city profile', () => {
     ],
     ['non-numeric seed', ['profile', SAMPLE, '--name', 'X', '--population', '5', '--seed', 'x']],
     ['empty name', ['profile', SAMPLE, '--name', '', '--population', '5', '--seed', '1']],
-  ])('usage error (exit 2): %s', (_label, argv) => {
-    const { code, out, err } = run(argv);
+  ])('usage error (exit 2): %s', async (_label, argv) => {
+    const { code, out, err } = await run(argv);
     expect(code).toBe(2);
     expect(out).toBe('');
     expect(err).toMatch(/^Error: |^Usage: /);
@@ -110,7 +110,6 @@ describe('fantasy-city profile', () => {
 
 // -- URLs: `fetch` and `profile --url`, with a fake browser (no network) --------------------------
 
-import { runCli } from '../src/cli';
 import type { BrowserLauncher } from '../src/watabou/fetch';
 
 const RAW = fs.readFileSync(SAMPLE, 'utf-8');
@@ -195,16 +194,18 @@ describe('fantasy-city profile --url', () => {
     expect(profile.source).toEqual({ url: URL_FULL, generator: 'mfcg', version: '0.11.5' });
     // everything but the name, seed and source is the profile of the file
     const fromFile = JSON.parse(
-      run([
-        'profile',
-        SAMPLE,
-        '--name',
-        'Moon Light',
-        '--population',
-        '2000',
-        '--seed',
-        '9596342540477',
-      ]).out
+      (
+        await run([
+          'profile',
+          SAMPLE,
+          '--name',
+          'Moon Light',
+          '--population',
+          '2000',
+          '--seed',
+          '9596342540477',
+        ])
+      ).out
     );
     delete profile.source;
     expect(profile).toEqual(fromFile);

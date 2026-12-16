@@ -8,25 +8,20 @@
  *   fantasy-city world <azgaar export> [--profiles DIR [--fetch] [--burg ID|NAME]]
  *
  * Exit codes: 0 ok, 1 runtime error (file, JSON, city, write), 2 usage error.
- * `main` does the work and returns the exit code; only the bottom of this file
+ * `runCli` does the work and returns the exit code; only the bottom of this file
  * touches `process`. The library entry (`index.ts`) does not import this file.
  */
 
 import fs from 'fs';
 import { parseArgs } from 'util';
-import { City } from './models/City';
-import { CityJsonParser } from './parsers/CityJsonParser';
 import {
-  buildCityProfile,
   InvalidProfileOptionsError,
+  profileFromJson,
   serializeCityProfile,
+  type CityProfileOptions,
 } from './services/CityProfile';
-import {
-  DEFAULT_TIMEOUT_MS,
-  fetchWatabouMap,
-  WatabouFetchError,
-  type BrowserLauncher,
-} from './watabou/fetch';
+import { errorMessage } from './utils/errors';
+import { DEFAULT_TIMEOUT_MS, fetchWatabouMap, type BrowserLauncher } from './watabou/fetch';
 import { profileSeed, WatabouUrlError } from './watabou/url';
 import {
   AzgaarFormatError,
@@ -35,7 +30,7 @@ import {
   type World,
   type WorldBurg,
 } from './azgaar';
-import { worldProfiles } from './azgaar/profiles';
+import { worldProfiles, type MapFetcher } from './azgaar/profiles';
 import path from 'path';
 
 export interface CliIo {
@@ -86,63 +81,33 @@ function parseInteger(option: string, value: string): number {
   return Number(value);
 }
 
-function errorMessage(error: unknown): string {
-  return error instanceof Error ? error.message : String(error);
+export interface CliDeps {
+  /** The browser used to fetch a URL (tests give a fake one). */
+  launcher?: BrowserLauncher;
 }
 
-function runProfile(args: string[], io: CliIo): number {
+type OptionSet = Record<string, { type: 'string' | 'boolean'; short?: string }>;
+
+/**
+ * Parse the arguments of a command. Returns undefined when it asked for help (printed here):
+ * the one help check of every command.
+ */
+function parseCommand<T extends OptionSet>(args: string[], options: T, io: CliIo) {
   let parsed;
   try {
     parsed = parseArgs({
       args,
       allowPositionals: true,
-      options: {
-        name: { type: 'string' },
-        population: { type: 'string' },
-        seed: { type: 'string' },
-        output: { type: 'string' },
-        help: { type: 'boolean', short: 'h' },
-      },
+      options: { ...options, help: { type: 'boolean', short: 'h' } },
     });
   } catch (error) {
     throw new UsageError(errorMessage(error));
   }
-  const { values, positionals } = parsed;
-
-  if (values.help) {
+  if ((parsed.values as { help?: boolean }).help) {
     io.stdout(USAGE);
-    return 0;
+    return undefined;
   }
-  if (positionals.length !== 1) {
-    throw new UsageError('expected exactly one input file');
-  }
-  for (const required of ['name', 'population', 'seed'] as const) {
-    if (values[required] === undefined) throw new UsageError(`missing --${required}`);
-  }
-  const population = parseInteger('population', values.population as string);
-  const seed = parseInteger('seed', values.seed as string);
-
-  let raw: string;
-  try {
-    raw = fs.readFileSync(positionals[0], 'utf-8');
-  } catch (error) {
-    io.stderr(`Error: cannot read ${positionals[0]}: ${errorMessage(error)}\n`);
-    return 1;
-  }
-
-  let output: string;
-  try {
-    const city = new City(new CityJsonParser().parse(raw));
-    output = serializeCityProfile(
-      buildCityProfile(city, { name: values.name as string, population, seed })
-    );
-  } catch (error) {
-    if (error instanceof InvalidProfileOptionsError) throw new UsageError(error.message);
-    io.stderr(`Error: ${errorMessage(error)}\n`);
-    return 1;
-  }
-
-  return emit(output, values.output, io);
+  return parsed;
 }
 
 /** Print the text, or write it to a file. */
@@ -160,11 +125,6 @@ function emit(output: string, file: string | undefined, io: CliIo): number {
   return 0;
 }
 
-export interface CliDeps {
-  /** The browser used to fetch a URL (tests give a fake one). */
-  launcher?: BrowserLauncher;
-}
-
 function timeoutMs(value: string | undefined): number {
   if (value === undefined) return DEFAULT_TIMEOUT_MS;
   const seconds = parseInteger('timeout', value);
@@ -172,27 +132,63 @@ function timeoutMs(value: string | undefined): number {
   return seconds * 1000;
 }
 
-function parseOptions<T extends Record<string, { type: 'string' | 'boolean'; short?: string }>>(
-  args: string[],
-  options: T
-) {
+/** The profile of the export `text`, printed or written; the one pipeline of both profile modes. */
+function emitProfile(
+  text: string,
+  options: CityProfileOptions,
+  file: string | undefined,
+  io: CliIo
+): number {
+  let output: string;
   try {
-    return parseArgs({ args, allowPositionals: true, options });
+    output = serializeCityProfile(profileFromJson(text, options).profile);
   } catch (error) {
-    throw new UsageError(errorMessage(error));
+    if (error instanceof InvalidProfileOptionsError) throw new UsageError(error.message);
+    io.stderr(`Error: ${errorMessage(error)}\n`);
+    return 1;
   }
+  return emit(output, file, io);
+}
+
+const PROFILE_OPTIONS = {
+  name: { type: 'string' },
+  population: { type: 'string' },
+  seed: { type: 'string' },
+  output: { type: 'string' },
+} as const;
+
+function runProfile(args: string[], io: CliIo): number {
+  const parsed = parseCommand(args, PROFILE_OPTIONS, io);
+  if (parsed === undefined) return 0;
+  const { values, positionals } = parsed;
+
+  if (positionals.length !== 1) {
+    throw new UsageError('expected exactly one input file');
+  }
+  for (const required of ['name', 'population', 'seed'] as const) {
+    if (values[required] === undefined) throw new UsageError(`missing --${required}`);
+  }
+  const population = parseInteger('population', values.population as string);
+  const seed = parseInteger('seed', values.seed as string);
+
+  let raw: string;
+  try {
+    raw = fs.readFileSync(positionals[0], 'utf-8');
+  } catch (error) {
+    io.stderr(`Error: cannot read ${positionals[0]}: ${errorMessage(error)}\n`);
+    return 1;
+  }
+  return emitProfile(raw, { name: values.name as string, population, seed }, values.output, io);
 }
 
 async function runFetch(args: string[], io: CliIo, deps: CliDeps): Promise<number> {
-  const { values, positionals } = parseOptions(args, {
-    output: { type: 'string' },
-    timeout: { type: 'string' },
-    help: { type: 'boolean', short: 'h' },
-  });
-  if (values.help) {
-    io.stdout(USAGE);
-    return 0;
-  }
+  const parsed = parseCommand(
+    args,
+    { output: { type: 'string' }, timeout: { type: 'string' } },
+    io
+  );
+  if (parsed === undefined) return 0;
+  const { values, positionals } = parsed;
   if (positionals.length !== 1) throw new UsageError('expected exactly one URL');
   const { json } = await fetchWatabouMap(positionals[0], {
     launcher: deps.launcher,
@@ -202,25 +198,23 @@ async function runFetch(args: string[], io: CliIo, deps: CliDeps): Promise<numbe
 }
 
 async function runProfileUrl(args: string[], io: CliIo, deps: CliDeps): Promise<number> {
-  const { values, positionals } = parseOptions(args, {
-    url: { type: 'string' },
-    name: { type: 'string' },
-    population: { type: 'string' },
-    seed: { type: 'string' },
-    output: { type: 'string' },
-    timeout: { type: 'string' },
-    help: { type: 'boolean', short: 'h' },
-  });
-  if (values.help) {
-    io.stdout(USAGE);
-    return 0;
-  }
+  const parsed = parseCommand(
+    args,
+    { ...PROFILE_OPTIONS, url: { type: 'string' }, timeout: { type: 'string' } },
+    io
+  );
+  if (parsed === undefined) return 0;
+  const { values, positionals } = parsed;
   if (positionals.length > 0) throw new UsageError('give a file or --url, not both');
-  const { json, parsed, source } = await fetchWatabouMap(values.url as string, {
+  const {
+    json,
+    parsed: url,
+    source,
+  } = await fetchWatabouMap(values.url as string, {
     launcher: deps.launcher,
     timeoutMs: timeoutMs(values.timeout),
   });
-  const { params } = parsed;
+  const { params } = url;
 
   const name = values.name ?? params.name;
   if (name === undefined) throw new UsageError('the URL has no name: give --name');
@@ -234,7 +228,7 @@ async function runProfileUrl(args: string[], io: CliIo, deps: CliDeps): Promise<
   if (values.seed !== undefined) {
     seed = parseInteger('seed', values.seed);
   } else {
-    seed = profileSeed(parsed);
+    seed = profileSeed(url);
     if (params.seed === undefined) {
       io.stderr(
         params.seedText === undefined
@@ -243,17 +237,13 @@ async function runProfileUrl(args: string[], io: CliIo, deps: CliDeps): Promise<
       );
     }
   }
+  return emitProfile(json, { name, population, seed, source }, values.output, io);
+}
 
-  let output: string;
-  try {
-    const city = new City(new CityJsonParser().parse(json));
-    output = serializeCityProfile(buildCityProfile(city, { name, population, seed, source }));
-  } catch (error) {
-    if (error instanceof InvalidProfileOptionsError) throw new UsageError(error.message);
-    io.stderr(`Error: ${errorMessage(error)}\n`);
-    return 1;
-  }
-  return emit(output, values.output, io);
+/** `profile`: a file, or `--url` for a watabou URL (which needs the browser). */
+function profileCommand(args: string[], io: CliIo, deps: CliDeps): number | Promise<number> {
+  const isUrl = args.some((arg) => arg === '--url' || arg.startsWith('--url='));
+  return isUrl ? runProfileUrl(args, io, deps) : runProfile(args, io);
 }
 
 function slug(name: string): string {
@@ -275,49 +265,40 @@ function selectBurg(world: World, wanted: string): (burg: WorldBurg) => boolean 
   return matches;
 }
 
-async function runWorld(args: string[], io: CliIo, deps: CliDeps): Promise<number> {
-  const { values, positionals } = parseOptions(args, {
-    burg: { type: 'string' },
-    profiles: { type: 'string' },
-    fetch: { type: 'boolean' },
-    timeout: { type: 'string' },
-    help: { type: 'boolean', short: 'h' },
-  });
-  if (values.help) {
-    io.stdout(USAGE);
-    return 0;
-  }
-  if (positionals.length !== 1) throw new UsageError('expected exactly one Azgaar export file');
-  if (values.fetch && values.profiles === undefined)
-    throw new UsageError('--fetch needs --profiles');
-  const timeout = timeoutMs(values.timeout);
-
-  let world: World;
+/** Read the Azgaar export at `file`; undefined (the error printed) when it cannot be read. */
+function readWorldFile(file: string, io: CliIo): World | undefined {
   try {
-    if (fs.statSync(positionals[0]).size > MAX_WORLD_BYTES) {
+    if (fs.statSync(file).size > MAX_WORLD_BYTES) {
       throw new AzgaarFormatError(`the file is larger than ${MAX_WORLD_BYTES / 1024 / 1024} MiB`);
     }
-    world = readWorld(fs.readFileSync(positionals[0]));
+    return readWorld(fs.readFileSync(file));
   } catch (error) {
     if (error instanceof AzgaarFormatError) {
       io.stderr(`Error: ${error.message}\n`);
     } else {
-      io.stderr(`Error: cannot read ${positionals[0]}: ${errorMessage(error)}\n`);
+      io.stderr(`Error: cannot read ${file}: ${errorMessage(error)}\n`);
     }
-    return 1;
+    return undefined;
   }
-  for (const warning of world.warnings) io.stderr(`Warning: ${warning}\n`);
-  const select = values.burg === undefined ? undefined : selectBurg(world, values.burg);
+}
 
-  if (values.profiles === undefined) {
-    const burgs = select === undefined ? world.burgs : world.burgs.filter(select);
-    const kinds: Record<string, number> = {};
-    for (const burg of burgs) kinds[burg.link.kind] = (kinds[burg.link.kind] ?? 0) + 1;
-    const summary = { ...world, burgs, counts: { burgs: burgs.length, links: kinds } };
-    return emit(`${JSON.stringify(summary, null, 2)}\n`, undefined, io);
-  }
+/** `world` without `--profiles`: the burgs with the world around them, as JSON. */
+function printWorld(world: World, select: ((burg: WorldBurg) => boolean) | undefined, io: CliIo) {
+  const burgs = select === undefined ? world.burgs : world.burgs.filter(select);
+  const kinds: Record<string, number> = {};
+  for (const burg of burgs) kinds[burg.link.kind] = (kinds[burg.link.kind] ?? 0) + 1;
+  const summary = { ...world, burgs, counts: { burgs: burgs.length, links: kinds } };
+  return emit(`${JSON.stringify(summary, null, 2)}\n`, undefined, io);
+}
 
-  const dir = values.profiles;
+/** `world --profiles DIR`: one profile file per burg. */
+async function writeWorldProfiles(
+  world: World,
+  dir: string,
+  mapFetcher: MapFetcher | undefined,
+  select: ((burg: WorldBurg) => boolean) | undefined,
+  io: CliIo
+): Promise<number> {
   try {
     fs.mkdirSync(dir, { recursive: true });
   } catch (error) {
@@ -328,9 +309,7 @@ async function runWorld(args: string[], io: CliIo, deps: CliDeps): Promise<numbe
   let mapless = 0;
   let writeError: string | undefined;
   await worldProfiles(world, {
-    fetch: values.fetch === true,
-    launcher: deps.launcher,
-    timeoutMs: timeout,
+    fetchMap: mapFetcher,
     select,
     onProgress: (line) => io.stderr(`${line}\n`),
     onProfile: (result) => {
@@ -357,61 +336,72 @@ async function runWorld(args: string[], io: CliIo, deps: CliDeps): Promise<numbe
   return 0;
 }
 
-/** Run the CLI. Returns the exit code. */
-export function main(argv: string[], io: CliIo): number {
-  try {
-    const [command, ...rest] = argv;
-    if (command === undefined || command === '--help' || command === '-h') {
-      if (command === undefined) {
-        io.stderr(USAGE);
-        return 2;
-      }
-      io.stdout(USAGE);
-      return 0;
-    }
-    if (command !== 'profile') {
-      throw new UsageError(`unknown command "${command}"`);
-    }
-    return runProfile(rest, io);
-  } catch (error) {
-    if (error instanceof UsageError) {
-      io.stderr(`Error: ${error.message}\n\n${USAGE}`);
-      return 2;
-    }
-    io.stderr(`Error: ${errorMessage(error)}\n`);
-    return 1;
-  }
+async function runWorld(args: string[], io: CliIo, deps: CliDeps): Promise<number> {
+  const parsed = parseCommand(
+    args,
+    {
+      burg: { type: 'string' },
+      profiles: { type: 'string' },
+      fetch: { type: 'boolean' },
+      timeout: { type: 'string' },
+    },
+    io
+  );
+  if (parsed === undefined) return 0;
+  const { values, positionals } = parsed;
+  if (positionals.length !== 1) throw new UsageError('expected exactly one Azgaar export file');
+  if (values.fetch && values.profiles === undefined)
+    throw new UsageError('--fetch needs --profiles');
+  const timeout = timeoutMs(values.timeout);
+
+  const world = readWorldFile(positionals[0], io);
+  if (world === undefined) return 1;
+  for (const warning of world.warnings) io.stderr(`Warning: ${warning}\n`);
+  const select = values.burg === undefined ? undefined : selectBurg(world, values.burg);
+
+  if (values.profiles === undefined) return printWorld(world, select, io);
+  const mapFetcher: MapFetcher | undefined = values.fetch
+    ? (url) => fetchWatabouMap(url, { launcher: deps.launcher, timeoutMs: timeout })
+    : undefined;
+  return writeWorldProfiles(world, values.profiles, mapFetcher, select, io);
 }
 
+const COMMANDS: Record<
+  string,
+  (args: string[], io: CliIo, deps: CliDeps) => number | Promise<number>
+> = {
+  profile: profileCommand,
+  fetch: runFetch,
+  world: runWorld,
+};
+
 /**
- * Run the CLI, including the commands that need a browser (`fetch`, `profile --url`).
- * Returns the exit code; every other command is `main`.
+ * Run the CLI: the one dispatcher. Returns the exit code: 0 ok, 1 runtime error, 2 usage error
+ * (a `UsageError`, or a `WatabouUrlError`: the URL is not one we accept).
  */
 export async function runCli(argv: string[], io: CliIo, deps: CliDeps = {}): Promise<number> {
   const [command, ...rest] = argv;
-  const isUrlProfile =
-    command === 'profile' && rest.some((arg) => arg === '--url' || arg.startsWith('--url='));
-  if (command !== 'fetch' && command !== 'world' && !isUrlProfile) return main(argv, io);
+  if (command === undefined) {
+    io.stderr(USAGE);
+    return 2;
+  }
+  if (command === '--help' || command === '-h') {
+    io.stdout(USAGE);
+    return 0;
+  }
   try {
-    if (command === 'world') return await runWorld(rest, io, deps);
-    return command === 'fetch'
-      ? await runFetch(rest, io, deps)
-      : await runProfileUrl(rest, io, deps);
+    const run = Object.prototype.hasOwnProperty.call(COMMANDS, command)
+      ? COMMANDS[command]
+      : undefined;
+    if (run === undefined) throw new UsageError(`unknown command "${command}"`);
+    return await run(rest, io, deps);
   } catch (error) {
     if (error instanceof UsageError) {
       io.stderr(`Error: ${error.message}\n\n${USAGE}`);
       return 2;
     }
-    if (error instanceof WatabouUrlError) {
-      io.stderr(`Error: ${error.message}\n`);
-      return 2;
-    }
-    if (error instanceof WatabouFetchError) {
-      io.stderr(`Error: ${error.message}\n`);
-      return 1;
-    }
     io.stderr(`Error: ${errorMessage(error)}\n`);
-    return 1;
+    return error instanceof WatabouUrlError ? 2 : 1;
   }
 }
 
