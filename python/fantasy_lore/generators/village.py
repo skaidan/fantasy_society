@@ -164,68 +164,56 @@ class VillageGenerator(SettlementGenerator):
             VILLAGE_WORSHIP_PLACES, min(worship_count, len(VILLAGE_WORSHIP_PLACES))
         )
 
-    def _lore_en(self) -> str:
-        """English narrative description"""
+    header_fields = ("location", "age", "specialty")
+    community_fields = (
+        "visitor_flow",
+        "leadership",
+        "law_enforcement",
+        "crime_rate",
+        ("wealth", "population_wealth"),
+        ("attitude", "community_attitude"),
+    )
+
+    def _lore(self, language: Language) -> str:
+        """The narrative in English or Spanish"""
         s = self.settlement
-        adversities = [adversity_phrase_en(a) for a in self.details.adversities]
-        adversity_text = ""
-        if adversities:
-            count = len(adversities)
-            noun = "adversity" if count == 1 else "adversities"
-            adversity_text = f"\n\nThe village has suffered {count} {noun}: {join_en(adversities)}."
-
-        return f"""Village: {s.name}
-
-LOCATION: {s.location}
-AGE: {s.age}
-SPECIALTY: {s.specialty}
-
-This {str(s.size).lower()} village {VILLAGE_PRODUCTION_EN[s.specialty.label]}.
-{VILLAGE_DEMOGRAPHICS_EN[s.demographics.label]} {VILLAGE_DENSITY_EN[s.population_density.label]}
-{VILLAGE_WEALTH_EN[s.wealth.label]} {VILLAGE_ATTITUDE_EN[s.attitude.label]}{adversity_text}
-
-{self._districts(Language.EN)}COMMUNITY:
-- Visitor Flow: {s.visitor_flow}
-- Leadership: {s.leadership}
-- Law Enforcement: {s.law_enforcement}
-- Crime Rate: {s.crime_rate}
-- Population Wealth: {s.wealth}
-- Community Attitude: {s.attitude}
-
-ESTABLISHMENTS:
-Shops: {self._names(s.shops)}
-Services: {self._names(s.services)}
-Worship: {self._names(s.worship_places)}{self._sections_end(Language.EN)}""".strip()
-
-    def _lore_es(self) -> str:
-        """Spanish narrative"""
-        s = self.settlement
-        adversities = [adversity_phrase(a) for a in self.details.adversities]
-        adversity_text = ""
-        if adversities:
-            count = len(adversities)
-            noun = "adversidad" if count == 1 else "adversidades"
-            adversity_text = f"\n\nEl pueblo ha sufrido {count} {noun}: {join_es(adversities)}."
-
-        return f"""{self._heading_es()}
-
-UBICACIÓN: {self._es(s.location, "location")}
-ANTIGÜEDAD: {self._es(s.age, "age")}
-ESPECIALIDAD: {self._es(s.specialty, "specialty")}
-
-Este pueblo, de tamaño {self._es_prose(s.size, "size")}, {VILLAGE_PRODUCTION_ES[s.specialty.label]}.
-{VILLAGE_DEMOGRAPHICS_ES[s.demographics.label]} {VILLAGE_DENSITY_ES[s.population_density.label]}
-{VILLAGE_WEALTH_ES[s.wealth.label]} {VILLAGE_ATTITUDE_ES[s.attitude.label]}{adversity_text}
-
-{self._districts(Language.ES)}COMUNIDAD:
-- Afluencia de visitantes: {self._es(s.visitor_flow, "visitor_flow")}
-- Liderazgo: {self._es(s.leadership, "leadership")}
-- Fuerzas del orden: {self._es(s.law_enforcement, "law_enforcement")}
-- Delincuencia: {self._es(s.crime_rate, "crime_rate")}
-- Riqueza de la población: {self._es(s.wealth, "wealth")}
-- Actitud de la comunidad: {self._es(s.attitude, "attitude")}
-
-ESTABLECIMIENTOS:
-Tiendas: {self._names(self._es_items(s.shops, "shop"), Language.ES)}
-Servicios: {self._names(self._es_items(s.services, "service"), Language.ES)}
-Lugares de culto: {self._names(self._es_items(s.worship_places, "worship"), Language.ES)}{self._sections_end(Language.ES)}""".strip()
+        if language is Language.EN:
+            adversities = [adversity_phrase_en(a) for a in self.details.adversities]
+            noun = "adversity" if len(adversities) == 1 else "adversities"
+            adversity_text = (
+                f"\n\nThe village has suffered {len(adversities)} {noun}: {join_en(adversities)}."
+                if adversities
+                else ""
+            )
+            intro = (
+                f"This {str(s.size).lower()} village {VILLAGE_PRODUCTION_EN[s.specialty.label]}.\n"
+                f"{VILLAGE_DEMOGRAPHICS_EN[s.demographics.label]} "
+                f"{VILLAGE_DENSITY_EN[s.population_density.label]}\n"
+                f"{VILLAGE_WEALTH_EN[s.wealth.label]} {VILLAGE_ATTITUDE_EN[s.attitude.label]}"
+            )
+        else:
+            adversities = [adversity_phrase(a) for a in self.details.adversities]
+            noun = "adversidad" if len(adversities) == 1 else "adversidades"
+            adversity_text = (
+                f"\n\nEl pueblo ha sufrido {len(adversities)} {noun}: {join_es(adversities)}."
+                if adversities
+                else ""
+            )
+            intro = (
+                f"Este pueblo, de tamaño {self._es_prose(s.size, 'size')}, "
+                f"{VILLAGE_PRODUCTION_ES[s.specialty.label]}.\n"
+                f"{VILLAGE_DEMOGRAPHICS_ES[s.demographics.label]} "
+                f"{VILLAGE_DENSITY_ES[s.population_density.label]}\n"
+                f"{VILLAGE_WEALTH_ES[s.wealth.label]} {VILLAGE_ATTITUDE_ES[s.attitude.label]}"
+            )
+        return self._compose(
+            language,
+            [
+                self._heading(language),
+                self._header(language),
+                intro + adversity_text,
+                self._districts_text(language),
+                self._community_block(language),
+                self._establishments(language),
+            ],
+        )

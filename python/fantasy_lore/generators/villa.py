@@ -100,55 +100,40 @@ class VillaGenerator(SettlementGenerator):
             VILLA_WORSHIP_PLACES, self.roller.roll(2)
         )
 
-    def _lore_en(self) -> str:
-        """English narrative"""
-        lore = f"""Villa: {self.settlement.name}
+    header_fields = ("location", "age", "specialty")
+    community_fields = (
+        "visitor_flow",
+        "demographics",
+        "population_density",
+        "leadership",
+        "law_enforcement",
+        "crime_rate",
+        "wealth",
+        "attitude",
+    )
 
-LOCATION: {self.settlement.location}
-AGE: {self.settlement.age}
-SPECIALTY: {self.settlement.specialty}
-
-This {str(self.settlement.size).lower()} villa combines commerce and community. The settlement features both merchant activity and established community structures.
-
-{self._districts(Language.EN)}COMMUNITY:
-- Visitor Flow: {self.settlement.visitor_flow}
-- Demographics: {self.settlement.demographics}
-- Population Density: {self.settlement.population_density}
-- Leadership: {self.settlement.leadership}
-- Law Enforcement: {self.settlement.law_enforcement}
-- Crime Rate: {self.settlement.crime_rate}
-- Wealth: {self.settlement.wealth}
-- Attitude: {self.settlement.attitude}
-
-ESTABLISHMENTS:
-Shops: {self._names(self.settlement.shops)}
-Services: {self._names(self.settlement.services)}
-Worship: {self._names(self.settlement.worship_places)}{self._sections_end(Language.EN)}
-        """.strip()
-        return lore
-
-    def _lore_es(self) -> str:
-        """Spanish narrative"""
-        s = self.settlement
-        return f"""{self._heading_es()}
-
-UBICACIÓN: {self._es(s.location, "location")}
-ANTIGÜEDAD: {self._es(s.age, "age")}
-ESPECIALIDAD: {self._es(s.specialty, "specialty")}
-
-Esta villa, de tamaño {self._es_prose(s.size, "size")}, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.
-
-{self._districts(Language.ES)}COMUNIDAD:
-- Afluencia de visitantes: {self._es(s.visitor_flow, "visitor_flow")}
-- Demografía: {self._es(s.demographics, "demographics")}
-- Densidad de población: {self._es(s.population_density, "population_density")}
-- Liderazgo: {self._es(s.leadership, "leadership")}
-- Fuerzas del orden: {self._es(s.law_enforcement, "law_enforcement")}
-- Delincuencia: {self._es(s.crime_rate, "crime_rate")}
-- Riqueza: {self._es(s.wealth, "wealth")}
-- Actitud: {self._es(s.attitude, "attitude")}
-
-ESTABLECIMIENTOS:
-Tiendas: {self._names(self._es_items(s.shops, "shop"), Language.ES)}
-Servicios: {self._names(self._es_items(s.services, "service"), Language.ES)}
-Lugares de culto: {self._names(self._es_items(s.worship_places, "worship"), Language.ES)}{self._sections_end(Language.ES)}""".strip()
+    def _lore(self, language: Language) -> str:
+        """The narrative in English or Spanish"""
+        size = self.settlement.size
+        if language is Language.EN:
+            intro = (
+                f"This {str(size).lower()} villa combines commerce and community. The settlement "
+                "features both merchant activity and established community structures."
+            )
+        else:
+            intro = (
+                f"Esta villa, de tamaño {self._es_prose(size, 'size')}, combina comercio y "
+                "comunidad. El asentamiento reúne actividad mercantil y estructuras "
+                "comunitarias consolidadas."
+            )
+        return self._compose(
+            language,
+            [
+                self._heading(language),
+                self._header(language),
+                intro,
+                self._districts_text(language),
+                self._community_block(language),
+                self._establishments(language),
+            ],
+        )
