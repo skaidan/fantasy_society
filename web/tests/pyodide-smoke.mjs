@@ -25,7 +25,7 @@ const python =
   process.env.PYTHON ?? (spawnSync('python3', ['--version']).status === 0 ? 'python3' : 'python');
 const profile = readFileSync(join(root, 'data', 'city_profiles', 'underhill.json'), 'utf-8');
 
-function cli(format, lang, players, coherent = false) {
+function cli(format, lang, players, coherent = false, input = profile) {
   const args = [
     '-m',
     'fantasy_lore',
@@ -41,7 +41,7 @@ function cli(format, lang, players, coherent = false) {
   if (coherent) args.push('--coherent');
   const run = spawnSync(python, args, {
     cwd: join(root, 'python'),
-    input: profile,
+    input,
     encoding: 'utf-8',
     env: { ...process.env, PYTHONIOENCODING: 'utf-8', PYTHONUTF8: '1' },
     maxBuffer: 64 * 1024 * 1024,
@@ -57,6 +57,16 @@ const zip = new Uint8Array(readFileSync(join(web, 'dist', 'fantasy_lore.zip')));
 pyodide.unpackArchive(zip, 'zip', { extractDir: DIR });
 pyodide.runPython(`import sys\nsys.path.insert(0, ${JSON.stringify(DIR)})`);
 const bridge = pyodide.pyimport('fantasy_lore.web');
+
+// the same profile with the watabou URL it came from (the optional `source`)
+const withSource = JSON.stringify({
+  ...JSON.parse(profile),
+  source: {
+    url: 'https://watabou.github.io/city-generator/?name=Underhill&population=5000&size=26&seed=7',
+    generator: 'mfcg',
+    version: '0.11.5',
+  },
+});
 
 let failures = 0;
 for (const [format, lang, players, coherent = false] of [
@@ -74,6 +84,18 @@ for (const [format, lang, players, coherent = false] of [
   console.log(
     `${same ? 'ok  ' : 'FAIL'} ${format} ${lang}${players ? ' players' : ''}${coherent ? ' coherent' : ''} (${got.length} chars)`
   );
+  if (!same) failures++;
+}
+
+for (const [format, lang] of [
+  ['html', 'en'],
+  ['markdown', 'es'],
+  ['json', 'en'],
+]) {
+  const got = bridge.render(withSource, format, lang, false, false);
+  const want = cli(format, lang, false, false, withSource);
+  const same = got === want && got.includes('watabou.github.io/city-generator/');
+  console.log(`${same ? 'ok  ' : 'FAIL'} ${format} ${lang} with source (${got.length} chars)`);
   if (!same) failures++;
 }
 

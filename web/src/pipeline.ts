@@ -8,14 +8,69 @@ import {
   buildCityProfile,
   City,
   CityJsonParser,
+  exportUrl,
+  parseWatabouUrl,
+  profileSeed,
   serializeCityProfile,
   type CityProfile,
+  type ParsedWatabouUrl,
+  type ProfileSource,
 } from '../../typescript/src';
 
 export interface ProfileOptions {
   name: string;
   population: number;
   seed: number;
+  /** Written to the profile as `source`; only for a map that came from a watabou URL. */
+  source?: ProfileSource;
+}
+
+/** What the URL field says: the values it fills in and the link that downloads the JSON. */
+export type UrlReading =
+  | {
+      ok: true;
+      parsed: ParsedWatabouUrl;
+      name?: string;
+      population?: number;
+      seed: number;
+      exportUrl: string;
+    }
+  | { ok: false; message: string };
+
+/** Read the text of the "watabou URL" field with the library's parser (same rules, same messages). */
+export function readWatabouUrl(text: string): UrlReading {
+  try {
+    const parsed = parseWatabouUrl(text);
+    const { name, population } = parsed.params;
+    return {
+      ok: true,
+      parsed,
+      ...(name !== undefined ? { name } : {}),
+      ...(population !== undefined ? { population } : {}),
+      seed: profileSeed(parsed),
+      exportUrl: exportUrl(parsed),
+    };
+  } catch (error) {
+    return { ok: false, message: error instanceof Error ? error.message : String(error) };
+  }
+}
+
+/** The `values.version` of a watabou export, or 'unknown' (the same rule as `fantasy-city fetch`). */
+export function exportVersion(text: string): string {
+  try {
+    const data = JSON.parse(text) as { features?: Array<Record<string, unknown>> };
+    const values = data.features?.find((f) => f?.id === 'values');
+    return typeof values?.version === 'string' && values.version !== ''
+      ? values.version
+      : 'unknown';
+  } catch {
+    return 'unknown';
+  }
+}
+
+/** The profile's `source` for a map file that was exported from this URL. */
+export function sourceOf(parsed: ParsedWatabouUrl, exportText: string): ProfileSource {
+  return { url: parsed.url, generator: 'mfcg', version: exportVersion(exportText) };
 }
 
 export interface BuiltProfile {

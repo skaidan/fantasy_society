@@ -13,6 +13,11 @@ const EN = {
   dropHint: 'or drop it on this page',
   samples: 'or try a sample',
   sampleNone: 'No sample',
+  urlLabel: 'watabou URL (optional)',
+  urlHint:
+    'Paste the address of a map from watabou.github.io/city-generator: its name, population and seed fill the form. Then open it in watabou, download the JSON and choose that file above. Nothing is sent from this page.',
+  urlOk: 'Valid URL: name, population and seed taken from it.',
+  openWatabou: 'Open in watabou and download the JSON',
   settingsLegend: 'The settlement',
   name: 'Name',
   population: 'Population',
@@ -56,6 +61,11 @@ const ES: Record<MessageKey, string> = {
   dropHint: 'o suéltalo en esta página',
   samples: 'o prueba un ejemplo',
   sampleNone: 'Ningún ejemplo',
+  urlLabel: 'URL de watabou (opcional)',
+  urlHint:
+    'Pega la dirección de un mapa de watabou.github.io/city-generator: su nombre, población y semilla rellenan el formulario. Luego ábrela en watabou, descarga el JSON y elige ese archivo arriba. Esta página no envía nada.',
+  urlOk: 'URL válida: nombre, población y semilla tomados de ella.',
+  openWatabou: 'Abrir en watabou y descargar el JSON',
   settingsLegend: 'El asentamiento',
   name: 'Nombre',
   population: 'Población',

@@ -1,6 +1,12 @@
 import { readFileSync } from 'fs';
 import { join } from 'path';
-import { buildProfile, ProfileFailure } from '../src/pipeline';
+import {
+  buildProfile,
+  exportVersion,
+  ProfileFailure,
+  readWatabouUrl,
+  sourceOf,
+} from '../src/pipeline';
 
 const DATA = join(__dirname, '..', '..', 'data');
 const read = (...parts: string[]): string => readFileSync(join(DATA, ...parts), 'utf-8');
@@ -45,5 +51,70 @@ describe('buildProfile', () => {
     expect(() => buildProfile(text, { name: 'X', population: NaN, seed: 1 })).toThrow(
       'population must be a positive integer'
     );
+  });
+});
+
+describe('watabou URL', () => {
+  const URL_TEXT =
+    'https://watabou.github.io/city-generator/?name=Underhill&population=1200&size=26&seed=7&export=json#x';
+
+  it('fills the form from a valid URL and builds the export link', () => {
+    const reading = readWatabouUrl(`  ${URL_TEXT}  `);
+    if (!reading.ok) throw new Error(reading.message);
+    expect(reading.name).toBe('Underhill');
+    expect(reading.population).toBe(1200);
+    expect(reading.seed).toBe(7);
+    expect(reading.parsed.url).toBe(
+      'https://watabou.github.io/city-generator/?name=Underhill&population=1200&size=26&seed=7'
+    );
+    expect(reading.exportUrl).toBe(`${reading.parsed.url}&export=json`);
+  });
+
+  it('maps a seed that is not an integer to a stable number', () => {
+    const a = readWatabouUrl('https://watabou.github.io/city-generator/?size=9&seed=hello');
+    const b = readWatabouUrl('https://watabou.github.io/city-generator/?size=9&seed=hello');
+    if (!a.ok || !b.ok) throw new Error('should be valid');
+    expect(a.seed).toBe(1335831723);
+    expect(b.seed).toBe(a.seed);
+  });
+
+  it.each([
+    'https://evil.example/city-generator/?seed=1',
+    'http://watabou.github.io/city-generator/?seed=1',
+    'javascript:alert(1)',
+    'https://watabou.github.io@evil.example/city-generator/',
+    'not a url',
+  ])('refuses %s with the parser message', (text) => {
+    const reading = readWatabouUrl(text);
+    expect(reading.ok).toBe(false);
+    if (!reading.ok) expect(reading.message).not.toBe('');
+  });
+
+  it('writes source into the profile only when asked, after every other key', () => {
+    const text = read('samples', 'underhill.json');
+    const reading = readWatabouUrl(URL_TEXT);
+    if (!reading.ok) throw new Error(reading.message);
+    const options = { name: 'Underhill', population: 5000, seed: 12345 };
+    const plain = buildProfile(text, options);
+    const withSource = buildProfile(text, { ...options, source: sourceOf(reading.parsed, text) });
+    expect(plain.profileJson).toBe(read('city_profiles', 'underhill.json'));
+    const parsed = JSON.parse(withSource.profileJson) as Record<string, unknown>;
+    expect(parsed.source).toEqual({
+      url: reading.parsed.url,
+      generator: 'mfcg',
+      version: exportVersion(text),
+    });
+    expect(Object.keys(parsed).pop()).toBe('source');
+    delete parsed.source;
+    expect(JSON.stringify(parsed, null, 2) + '\n').toBe(plain.profileJson);
+  });
+
+  it('reads the generator version of an export, or says unknown', () => {
+    const live = JSON.stringify({
+      features: [{ id: 'values', generator: 'mfcg', version: '0.11.5' }],
+    });
+    expect(exportVersion(live)).toBe('0.11.5');
+    expect(exportVersion('{}')).toBe('unknown');
+    expect(exportVersion('nope')).toBe('unknown');
   });
 });
