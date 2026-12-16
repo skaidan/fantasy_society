@@ -5,12 +5,14 @@ article and agreement are always right ("El Yunque Frío", "La Jarra Afortunada"
 of a pool is the same name in both languages.
 """
 
+from .i18n import NUMBERS_EN, NUMBERS_ES, article_es
+
 # noun: (English, Spanish, gender); a plural noun: (English plural, Spanish plural, gender)
 Noun = tuple[str, str, str]
 # adjective: (English, Spanish masculine, Spanish feminine)
 Adj = tuple[str, str, str]
 
-NUMBERS = [("Two", "Dos"), ("Three", "Tres"), ("Seven", "Siete"), ("Nine", "Nueve")]
+NUMBERS = [(NUMBERS_EN[n].capitalize(), NUMBERS_ES[n].capitalize()) for n in (2, 3, 7, 9)]
 
 
 def _a(en: str, es: str, es_f: str | None = None) -> Adj:
@@ -19,17 +21,10 @@ def _a(en: str, es: str, es_f: str | None = None) -> Adj:
     return (en, es, es_f)
 
 
-def _article(gender: str, plural: bool = False, capital: bool = True) -> str:
-    word = {("m", False): "el", ("f", False): "la", ("m", True): "los", ("f", True): "las"}[
-        (gender, plural)
-    ]
-    return word.capitalize() if capital else word
-
-
 def _of_article(gender: str, plural: bool = False) -> str:
     if gender == "m" and not plural:
         return "del"
-    return f"de {_article(gender, plural, capital=False)}"
+    return f"de {article_es(gender, plural=plural)}"
 
 
 def adjective_names(nouns: list[Noun], adjectives: list[Adj]) -> list[tuple[str, str]]:
@@ -38,14 +33,22 @@ def adjective_names(nouns: list[Noun], adjectives: list[Adj]) -> list[tuple[str,
     for noun_en, noun_es, gender in nouns:
         for adj_en, adj_m, adj_f in adjectives:
             adj_es = adj_m if gender == "m" else adj_f
-            names.append((f"The {adj_en} {noun_en}", f"{_article(gender)} {noun_es} {adj_es}"))
+            names.append(
+                (
+                    f"The {adj_en} {noun_en}",
+                    f"{article_es(gender, capital=True)} {noun_es} {adj_es}",
+                )
+            )
     return names
 
 
 def numbered_names(plurals: list[Noun]) -> list[tuple[str, str]]:
     """ "The Three Candles" / "Las Tres Velas"."""
     return [
-        (f"The {num_en} {noun_en}", f"{_article(gender, True)} {num_es} {noun_es}")
+        (
+            f"The {num_en} {noun_en}",
+            f"{article_es(gender, plural=True, capital=True)} {num_es} {noun_es}",
+        )
         for noun_en, noun_es, gender in plurals
         for num_en, num_es in NUMBERS
     ]
@@ -57,7 +60,12 @@ def tails(nouns: list[Noun], adjectives: list[Adj], plurals: list[Noun]) -> list
     for noun_en, noun_es, gender in nouns:
         for adj_en, adj_m, adj_f in adjectives:
             adj_es = adj_m if gender == "m" else adj_f
-            result.append((f"the {adj_en} {noun_en}", f"{_of_article(gender)} {noun_es} {adj_es}"))
+            result.append(
+                (
+                    f"the {adj_en} {noun_en}",
+                    f"{_of_article(gender)} {noun_es} {adj_es}",
+                )
+            )
     for noun_en, noun_es, gender in plurals:
         for num_en, num_es in NUMBERS:
             result.append(

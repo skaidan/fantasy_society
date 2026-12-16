@@ -9,7 +9,7 @@ without walls says so, and a capital with no noble estates has no palace in its 
 
 from dataclasses import dataclass
 
-from .i18n import Language, join_en, join_es, translate
+from .i18n import NUMBERS_EN, NUMBERS_ES, Language, join_en, join_es, join_or, translate
 from .models import Settlement, SettlementType
 from .report import Fields, Section, Source
 
@@ -49,9 +49,6 @@ NOUNS: dict[str, Noun] = {
     ),
 }  # fmt: skip
 
-NUMBERS_EN = {2: "two", 3: "three"}
-NUMBERS_ES = {2: "dos", 3: "tres"}
-
 # More than three of a kind, by level: hardly any, a few, a good many, everywhere
 PHRASES_EN: dict[str, tuple[str, str, str, str]] = {
     "market": ("markets few and far between", "a handful of markets", "markets in most quarters", "markets on every side"),
@@ -85,7 +82,7 @@ def positive(kind: str, count: int, population: int, language: Language) -> str:
         if en:
             return f"a single {n.en}"
         return ("una única " if n.feminine else "un único ") + n.es
-    if count in NUMBERS_EN:
+    if count in (2, 3):
         return f"{NUMBERS_EN[count]} {n.en_pl}" if en else f"{NUMBERS_ES[count]} {n.es_pl}"
     lvl = level(kind, count, population)
     return (PHRASES_EN if en else PHRASES_ES)[kind][lvl]
@@ -94,14 +91,6 @@ def positive(kind: str, count: int, population: int, language: Language) -> str:
 def negative(kind: str, language: Language) -> str:
     n = NOUNS[kind]
     return n.en if language is Language.EN else n.es
-
-
-def _join_or(items: list[str], language: Language) -> str:
-    """ "a, b or c" / "a, b ni c" (the English "or" and the Spanish "ni" of a negation)."""
-    if len(items) == 1:
-        return items[0]
-    word = "or" if language is Language.EN else "ni"
-    return f"{', '.join(items[:-1])} {word} {items[-1]}"
 
 
 def clause(prefix: str, verb: int, kinds: list[str], s: Settlement, language: Language) -> str:
@@ -117,9 +106,9 @@ def clause(prefix: str, verb: int, kinds: list[str], s: Settlement, language: La
     if language is Language.EN:
         has = "has"
         head = f"{prefix}it {has}" if prefix else f"It {has}"
-        text = f"{head} {join_en(have)}" if have else f"{head} no {_join_or(none, language)}"
+        text = f"{head} {join_en(have)}" if have else f"{head} no {join_or(none, language)}"
         if have and none:
-            text += f", but no {_join_or(none, language)}"
+            text += f", but no {join_or(none, language)}"
         return text + "."
     has = ("tiene", "cuenta con")[verb]
     head = f"{prefix}{has}" if prefix else has.capitalize()
@@ -127,10 +116,10 @@ def clause(prefix: str, verb: int, kinds: list[str], s: Settlement, language: La
     if have:
         text = f"{head} {join_es(have)}"
         if none:
-            text += f", pero sin {_join_or(none, language)}"
+            text += f", pero sin {join_or(none, language)}"
     else:
         text = f"{prefix}{nope}" if prefix else nope.capitalize()
-        text += f" {_join_or(none, language)}"
+        text += f" {join_or(none, language)}"
     return text + "."
 
 

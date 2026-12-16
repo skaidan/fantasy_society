@@ -11,11 +11,10 @@ by counting (the position of the faction, its influence), so neighbours do not r
 
 from collections import Counter
 
-from .i18n import Language, join_en, join_es
+from .i18n import Language, a_en, join_en, join_es
 from .models import Faction, Person, Relation, Settlement
 from .report import Item, Items, Section
 from .society import agree
-from .society_lore import _a_en
 from .world_lore import faction_kind
 
 HEADING = {Language.EN: "FACTIONS", Language.ES: "FACCIONES"}
@@ -218,7 +217,7 @@ def faction_paragraph(
         "kind": faction_kind(s, faction.kind, KIND_PHRASE[language][faction.kind], language),
         "leader": leader.name,
         "prof": prof,
-        "aprof": _a_en(prof) if en else prof,
+        "aprof": a_en(prof) if en else prof,
         "goal": faction.goal.get(language) if en else _clause_es(faction.goal.get(language)),
     }
 

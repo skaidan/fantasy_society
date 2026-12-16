@@ -105,10 +105,6 @@ def district_name(district: "District", language: Language) -> str:
     return translate(district.name, language, "district")
 
 
-def translate_all(items: list[str], language: Language, context: str | None = None) -> list[str]:
-    return [translate(item, language, context) for item in items]
-
-
 def translate_adversity(adversity: str, language: Language) -> str:
     """Translate the ``"Incursion - External attack (Severe)"`` strings of a village.
 
@@ -128,6 +124,64 @@ def translate_adversity(adversity: str, language: Language) -> str:
 def lower_first(text: str) -> str:
     """Lowercase the first letter ("Tienda de magia" -> "tienda de magia")."""
     return text[:1].lower() + text[1:]
+
+
+def upper_first(text: str) -> str:
+    """Uppercase the first letter and leave the rest alone ("the Harbor" -> "The Harbor")."""
+    return text[:1].upper() + text[1:]
+
+
+# The number words the lore writes out. 0 is "no"/"ningún" (the word before a noun that
+# is absent); the Spanish "un" is the masculine form.
+NUMBERS_EN = {
+    0: "no",
+    1: "one",
+    2: "two",
+    3: "three",
+    4: "four",
+    5: "five",
+    6: "six",
+    7: "seven",
+    9: "nine",
+}
+NUMBERS_ES = {
+    0: "ningún",
+    1: "un",
+    2: "dos",
+    3: "tres",
+    4: "cuatro",
+    5: "cinco",
+    6: "seis",
+    7: "siete",
+    9: "nueve",
+}
+
+
+def a_en(text: str) -> str:
+    """ "a"/"an" before ``text`` ("an elderly", "a young", "an 8-year-old")."""
+    vowel = text[:1].lower() in "aeiou" or text.startswith(("8", "11-", "18-"))
+    return ("an " if vowel else "a ") + text
+
+
+_ARTICLES_ES = {
+    (True, False, "m"): "el",
+    (True, False, "f"): "la",
+    (True, True, "m"): "los",
+    (True, True, "f"): "las",
+    (False, False, "m"): "un",
+    (False, False, "f"): "una",
+}
+
+
+def article_es(
+    gender: str, *, definite: bool = True, plural: bool = False, capital: bool = False
+) -> str:
+    """Spanish article of a gender ("m"/"f"): el, la, los, las, or un, una (indefinite singular).
+
+    Any gender other than "f" takes the masculine form.
+    """
+    word = _ARTICLES_ES[(definite, plural, "f" if gender == "f" else "m")]
+    return word.capitalize() if capital else word
 
 
 def _needs_e(word: str) -> bool:
@@ -156,6 +210,19 @@ def join_en(items: list[str]) -> str:
     if len(items) <= 1:
         return "".join(items)
     return f"{', '.join(items[:-1])} and {items[-1]}"
+
+
+def join_list(items: list[str], language: Language) -> str:
+    """``join_en`` or ``join_es`` by language."""
+    return join_en(items) if language is Language.EN else join_es(items)
+
+
+def join_or(items: list[str], language: Language) -> str:
+    """ "a, b or c" / "a, b ni c" (the English "or" and the Spanish "ni" of a negation)."""
+    if len(items) == 1:
+        return items[0]
+    word = "or" if language is Language.EN else "ni"
+    return f"{', '.join(items[:-1])} {word} {items[-1]}"
 
 
 HEADINGS = {Language.EN: "ENGLISH", Language.ES: "ESPAÑOL"}

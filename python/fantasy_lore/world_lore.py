@@ -6,7 +6,7 @@ given (it is never translated) and the renderers escape it. A part the world doe
 left out of the sentence. See ``docs/AZGAAR_MAPPINGS.md``.
 """
 
-from .i18n import Language, join_en, join_es
+from .i18n import Language, join_en, join_es, upper_first
 from .models import NotablePlace, Settlement
 from .report import Fields, Section
 from .world_info import ProfileWorld
@@ -100,7 +100,7 @@ def _land_sentence(w: ProfileWorld, language: Language) -> str:
     if not parts:
         return ""
     text = ", and ".join(parts) if en else ", y ".join(parts)
-    return text[0].upper() + text[1:] + "."
+    return upper_first(text) + "."
 
 
 def _people_sentence(w: ProfileWorld, language: Language) -> str:
@@ -121,7 +121,7 @@ def _people_sentence(w: ProfileWorld, language: Language) -> str:
     if not parts:
         return ""
     text = ", and ".join(parts) if en else ", y ".join(parts)
-    return text[0].upper() + text[1:] + "."
+    return upper_first(text) + "."
 
 
 def _neighbours_sentence(w: ProfileWorld, language: Language) -> str:

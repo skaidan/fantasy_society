@@ -10,7 +10,7 @@ import re
 
 from .dice import derived_rng
 from .district_lore import ROLLED, district_paragraphs
-from .i18n import Language, LocalizedText, district_name
+from .i18n import Language, LocalizedText, district_name, upper_first
 from .models import District, NotablePlace, Settlement, SettlementType
 from .places_names import NAMES
 from .places_text import STORIES, TRAITS
@@ -144,7 +144,7 @@ def _name_pair(kind: str, index: int) -> tuple[str, str]:
     if family_of(kind) in TAIL_FAMILIES:  # a bare phrase: "the X" -> "The X", "del X" -> "El X"
         es = re.sub(r"^de (?=l[ao]s? |las? )", "", es)
         es = "El " + es[4:] if es.startswith("del ") else es
-        return en[0].upper() + en[1:], es[0].upper() + es[1:]
+        return upper_first(en), upper_first(es)
     return en, es
 
 
@@ -270,7 +270,7 @@ def place_ref(
         name = f"{article} {name}"
     elif of:
         name = f"de {name}" if es else name
-    return name[:1].upper() + name[1:] if start else name
+    return upper_first(name) if start else name
 
 
 # Where a place stands, said once in its own paragraph ({d} is the district with its article)
@@ -305,7 +305,7 @@ def where_sentence(
         return ""
     where = district_phrase(districts[place.district], language)
     templates = WHERE_EN if language is Language.EN else WHERE_ES
-    return templates[index % len(templates)].format(d=where, D=where[:1].upper() + where[1:])
+    return templates[index % len(templates)].format(d=where, D=upper_first(where))
 
 
 def place_paragraph(
@@ -325,7 +325,7 @@ def place_paragraph(
     opening = templates[index % OPENINGS].format(
         name=place.name.get(language),
         a_kind=a_kind,
-        A_kind=a_kind[0].upper() + a_kind[1:],
+        A_kind=upper_first(a_kind),
         **_articles_es(place.name.es),
     )
     where = where_sentence(place, index, districts, language) if districts else ""
