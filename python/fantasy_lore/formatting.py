@@ -80,54 +80,57 @@ def settlement_summary(settlement: Settlement, language: Language = Language.EN)
     return "\n".join(lines)
 
 
-def settlement_report(
-    settlement: Settlement, language: Language = Language.EN, *, players: bool = False
-) -> Report:
-    """The content of the complete report: every field, every list and the narrative lore.
+class _View:
+    """A settlement and a language, with the helpers every section of the report uses."""
 
-    It is built once and written by ``render_text`` (``settlement_full``), ``render_markdown``
-    and ``render_html``. With ``players`` the truths for the game master are left out.
-    """
-    s = settlement
+    def __init__(self, settlement: Settlement, language: Language) -> None:
+        self.s = settlement
+        self.language = language
+        self.in_word = "in" if language is Language.EN else "en"
 
-    def t(text: str) -> str:
-        return translate(text, language)
+    def t(self, text: str) -> str:
+        return translate(text, self.language)
 
-    def e(entry: Any, context: str) -> str:
-        return entry_text(entry, language, context)
+    def e(self, entry: Any, context: str) -> str:
+        return entry_text(entry, self.language, context)
 
-    def fields(*rows: tuple[str, Any], layout: str = "padded") -> Fields:
-        return Fields(tuple((t(label), str(value)) for label, value in rows), layout)
+    def fields(self, *rows: tuple[str, Any], layout: str = "padded") -> Fields:
+        return Fields(tuple((self.t(label), str(value)) for label, value in rows), layout)
 
-    sections: list[Section] = []
 
-    sections.append(
-        Section(
-            t("BASIC INFORMATION"),
-            (
-                fields(
-                    ("Type", _type_name(s, language)),
-                    ("Seed", s.seed),
-                    ("Location", e(s.location, "location")),
-                    ("Size", e(s.size, "size")),
-                    ("Age", e(s.age, "age")),
-                ),
+def _basic_section(v: _View) -> Section:
+    s = v.s
+    return Section(
+        v.t("BASIC INFORMATION"),
+        (
+            v.fields(
+                ("Type", _type_name(s, v.language)),
+                ("Seed", s.seed),
+                ("Location", v.e(s.location, "location")),
+                ("Size", v.e(s.size, "size")),
+                ("Age", v.e(s.age, "age")),
             ),
-        )
+        ),
     )
 
-    step1: list[tuple[str, Any]] = [
-        ("Specialty", e(s.specialty, "specialty")),
-        ("Visitor Flow", e(s.visitor_flow, "visitor_flow")),
+
+def _details_section(v: _View) -> Section:
+    s = v.s
+    rows: list[tuple[str, Any]] = [
+        ("Specialty", v.e(s.specialty, "specialty")),
+        ("Visitor Flow", v.e(s.visitor_flow, "visitor_flow")),
     ]
     if s.condition:
-        step1.append(("Condition", e(s.condition, "condition")))
+        rows.append(("Condition", v.e(s.condition, "condition")))
     details = s.details
     if isinstance(details, FortificationDetails) and details.fortification_type:
-        step1.append(("Fortification Type", e(details.fortification_type, "fortification_type")))
-    sections.append(Section(t("STEP 1: BASIC DETAILS"), (fields(*step1),)))
+        rows.append(("Fortification Type", v.e(details.fortification_type, "fortification_type")))
+    return Section(v.t("STEP 1: BASIC DETAILS"), (v.fields(*rows),))
 
-    step2 = []
+
+def _community_section(v: _View) -> Section:
+    s = v.s
+    rows = []
     for label, value, context in (
         ("Demographics", s.demographics, "demographics"),
         ("Population", s.population_density, "population_density"),
@@ -135,69 +138,68 @@ def settlement_report(
         ("Law Enforcement", s.law_enforcement, "law_enforcement"),
     ):
         if value:
-            step2.append((label, e(value, context)))
-    step2 += [
-        ("Attitude", e(s.attitude, "attitude")),
-        ("Crime Rate", e(s.crime_rate, "crime_rate")),
-        ("Wealth", e(s.wealth, "wealth")),
+            rows.append((label, v.e(value, context)))
+    rows += [
+        ("Attitude", v.e(s.attitude, "attitude")),
+        ("Crime Rate", v.e(s.crime_rate, "crime_rate")),
+        ("Wealth", v.e(s.wealth, "wealth")),
     ]
-    sections.append(Section(t("STEP 2: COMMUNITY CHARACTERISTICS"), (fields(*step2),)))
+    return Section(v.t("STEP 2: COMMUNITY CHARACTERISTICS"), (v.fields(*rows),))
 
-    if isinstance(details, FortificationDetails) and details.garrison_size:
-        military: list[tuple[str, Any]] = [
-            ("Garrison Size", e(details.garrison_size, "garrison_size"))
-        ]
-        extra: tuple[tuple[str, Any, str], ...] = (
-            ("Soldiers", details.garrison_soldiers, ""),
-            ("Purpose", details.purpose, "purpose"),
-            ("Morale", details.morale, "morale"),
-        )
-        for label, item, context in extra:
-            if item:
-                military.append((label, item if label == "Soldiers" else e(item, context)))
-        sections.append(Section(t("MILITARY INFORMATION"), (fields(*military),)))
 
-    if isinstance(details, CapitalDetails) and details.regions_influenced:
-        sections.append(
-            Section(
-                t("REGIONAL INFLUENCE"),
-                (fields(("Regions Governed", details.regions_influenced)),),
-            )
-        )
+def _military_section(v: _View) -> Section | None:
+    details = v.s.details
+    if not (isinstance(details, FortificationDetails) and details.garrison_size):
+        return None
+    rows: list[tuple[str, Any]] = [("Garrison Size", v.e(details.garrison_size, "garrison_size"))]
+    extra: tuple[tuple[str, Any, str], ...] = (
+        ("Soldiers", details.garrison_soldiers, ""),
+        ("Purpose", details.purpose, "purpose"),
+        ("Morale", details.morale, "morale"),
+    )
+    for label, item, context in extra:
+        if item:
+            rows.append((label, item if label == "Soldiers" else v.e(item, context)))
+    return Section(v.t("MILITARY INFORMATION"), (v.fields(*rows),))
 
-    if isinstance(details, VillageDetails) and details.adversities:
-        sections.append(
-            Section(
-                t("ADVERSITIES"),
-                (
-                    Items(
-                        tuple(Item(translate_adversity(a, language)) for a in details.adversities)
-                    ),
-                ),
-            )
-        )
 
-    if settlement.districts:
-        entries = []
-        for district in settlement.districts:
-            name = district_name(district, language)
-            population = translate(district.population, language, "district_population")
-            character = translate(district.character, language, "district_character")
-            if language is Language.EN:
-                entries.append(Item(f"{name}: {population}, {character}"))
-            else:
-                entries.append(
-                    Item(f"{name}: población {population.lower()}, carácter {character}")
-                )
-        sections.append(Section(t("DISTRICTS"), (Items(tuple(entries)),)))
+def _regional_section(v: _View) -> Section | None:
+    details = v.s.details
+    if not (isinstance(details, CapitalDetails) and details.regions_influenced):
+        return None
+    return Section(
+        v.t("REGIONAL INFLUENCE"), (v.fields(("Regions Governed", details.regions_influenced)),)
+    )
 
-    map_section = map_report_section(s, language)
-    if map_section is not None:
-        sections.append(map_section)
-    world_section = world_report_section(s, language)
-    if world_section is not None:
-        sections.append(world_section)
 
+def _adversities_section(v: _View) -> Section | None:
+    details = v.s.details
+    if not (isinstance(details, VillageDetails) and details.adversities):
+        return None
+    return Section(
+        v.t("ADVERSITIES"),
+        (Items(tuple(Item(translate_adversity(a, v.language)) for a in details.adversities)),),
+    )
+
+
+def _districts_section(v: _View) -> Section | None:
+    if not v.s.districts:
+        return None
+    entries = []
+    for district in v.s.districts:
+        name = district_name(district, v.language)
+        population = translate(district.population, v.language, "district_population")
+        character = translate(district.character, v.language, "district_character")
+        if v.language is Language.EN:
+            entries.append(Item(f"{name}: {population}, {character}"))
+        else:
+            entries.append(Item(f"{name}: población {population.lower()}, carácter {character}"))
+    return Section(v.t("DISTRICTS"), (Items(tuple(entries)),))
+
+
+def _establishments_section(v: _View) -> Section:
+    s = v.s
+    details = s.details
     landmarks: list[str] = []
     government_buildings: list[str] = []
     military_features: list[str] = []
@@ -211,14 +213,12 @@ def settlement_report(
         military_features = details.military_features
         support_features = details.support_features
 
-    in_word = "in" if language is Language.EN else "en"
-
     def where(context: str, item: str) -> str:
         """The district in brackets when the map says where a shop, service or temple stands."""
         index = s.place_districts.get(GROUP_KEYS.get(context, ""), {}).get(item)
         if index is None:
             return ""
-        return f" ({in_word} {district_name(s.districts[index], language)})"
+        return f" ({v.in_word} {district_name(s.districts[index], v.language)})"
 
     lists: list[Block] = []
     for title, items, context in (
@@ -232,59 +232,97 @@ def settlement_report(
     ):
         if items:
             found = tuple(
-                Item(_place_name(i, language, context) + where(context, i)) for i in items
+                Item(_place_name(i, v.language, context) + where(context, i)) for i in items
             )
-            lists.append(Items(found, t(title), "count"))
+            lists.append(Items(found, v.t(title), "count"))
         elif title in ("Shops", "Services", "Worship Places"):
-            lists.append(Items((), t(title), "count", empty=t("None")))
-    sections.append(Section(t("STEP 3: ESTABLISHMENTS"), tuple(lists)))
+            lists.append(Items((), v.t(title), "count", empty=v.t("None")))
+    return Section(v.t("STEP 3: ESTABLISHMENTS"), tuple(lists))
 
-    if s.notable_places:
-        places = []
-        for place in s.notable_places:
-            kind = _place_name(place.kind, language, place.group)
-            site = ""
-            if place.district is not None:
-                site = f", {in_word} {district_name(s.districts[place.district], language)}"
-            places.append(
-                Item(
-                    f"{place.name.get(language)} ({kind}{site})",
-                    (place.trait.get(language), place.story.get(language)),
-                )
-            )
-        sections.append(Section(t("NOTABLE PLACES"), (Items(tuple(places)),)))
 
-    sections += people_report_sections(s, language)
-    sections += faction_report_sections(s, language)
-    census = census_report_section(s, language)
-    if census is not None:
-        sections.append(census)
-
-    if s.modifiers:
-        sections.append(
-            Section(
-                t("MODIFIERS"),
-                (
-                    Fields(
-                        tuple((t(key), f"{value:+d}") for key, value in s.modifiers.items()),
-                        "plain2",
-                    ),
-                ),
+def _notable_places_section(v: _View) -> Section | None:
+    s = v.s
+    if not s.notable_places:
+        return None
+    places = []
+    for place in s.notable_places:
+        kind = _place_name(place.kind, v.language, place.group)
+        site = ""
+        if place.district is not None:
+            site = f", {v.in_word} {district_name(s.districts[place.district], v.language)}"
+        places.append(
+            Item(
+                f"{place.name.get(v.language)} ({kind}{site})",
+                (place.trait.get(v.language), place.story.get(v.language)),
             )
         )
+    return Section(v.t("NOTABLE PLACES"), (Items(tuple(places)),))
 
-    if s.lore:
-        master = "" if players else master_for(s, language)
-        sections.append(Section(t("NARRATIVE (LORE)"), (Lore(s.lore.get(language), master),)))
+
+def _modifiers_section(v: _View) -> Section | None:
+    if not v.s.modifiers:
+        return None
+    return Section(
+        v.t("MODIFIERS"),
+        (
+            Fields(
+                tuple((v.t(key), f"{value:+d}") for key, value in v.s.modifiers.items()),
+                "plain2",
+            ),
+        ),
+    )
+
+
+def _lore_section(v: _View, players: bool) -> Section | None:
+    s = v.s
+    if not s.lore:
+        return None
+    master = "" if players else master_for(s, v.language)
+    return Section(v.t("NARRATIVE (LORE)"), (Lore(s.lore.get(v.language), master),))
+
+
+def settlement_report(
+    settlement: Settlement, language: Language = Language.EN, *, players: bool = False
+) -> Report:
+    """The content of the complete report: every field, every list and the narrative lore.
+
+    It is built once and written by ``render_text`` (``settlement_full``), ``render_markdown``
+    and ``render_html``. With ``players`` the truths for the game master are left out.
+    """
+    s = settlement
+    v = _View(s, language)
+    optional = (
+        _military_section(v),
+        _regional_section(v),
+        _adversities_section(v),
+        _districts_section(v),
+        map_report_section(s, language),
+        world_report_section(s, language),
+    )
+    sections: list[Section] = [_basic_section(v), _details_section(v), _community_section(v)]
+    sections += [section for section in optional if section is not None]
+    sections.append(_establishments_section(v))
+    notable = _notable_places_section(v)
+    if notable is not None:
+        sections.append(notable)
+    sections += people_report_sections(s, language)
+    sections += faction_report_sections(s, language)
+    for section in (
+        census_report_section(s, language),
+        _modifiers_section(v),
+        _lore_section(v, players),
+    ):
+        if section is not None:
+            sections.append(section)
 
     return Report(
-        heading=t("SETTLEMENT"),
+        heading=v.t("SETTLEMENT"),
         name=s.name,
         language=language,
         kind=s.settlement_type.value,
         seed=s.seed,
-        location=e(s.location, "location"),
-        size=e(s.size, "size"),
+        location=v.e(s.location, "location"),
+        size=v.e(s.size, "size"),
         sections=tuple(sections),
     )
 
