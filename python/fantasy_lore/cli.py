@@ -129,6 +129,12 @@ def build_parser() -> argparse.ArgumentParser:
         help="villages only (the default type with it): add every inhabitant, in households, with their ages and "
         "occupations (up to 1,000 people)",
     )
+    gen.add_argument(
+        "--coherent",
+        action="store_true",
+        help="fix odd combinations (a poor town with a bank, a fishing village in the desert...): "
+        "the same rolls, a few fields change; the map still wins",
+    )
     gen.add_argument("--output", "-o", metavar="FILE", help="write the output to FILE (UTF-8)")
     _add_lang_option(gen, "; json always carries both languages and ignores --lang")
     gen.set_defaults(func=cmd_generate)
@@ -255,12 +261,17 @@ def cmd_generate(args: argparse.Namespace) -> int:
         if args.count == 1:
             settlements = [
                 generator.generate_settlement(
-                    stype, name=args.name, seed=seed, profile=profile, census=args.census
+                    stype,
+                    name=args.name,
+                    seed=seed,
+                    profile=profile,
+                    census=args.census,
+                    coherent=args.coherent,
                 )
             ]
         else:
             settlements = generator.generate_multiple(
-                args.count, stype, seed=seed, census=args.census
+                args.count, stype, seed=seed, census=args.census, coherent=args.coherent
             )
     except CensusError as exc:
         raise CliError(f"--census: {exc}", 2) from exc

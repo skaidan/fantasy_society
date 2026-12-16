@@ -33,6 +33,8 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
         _hide_factions(data["society"])
     if data["map"] is None:
         del data["map"]
+    if not data["coherent"]:
+        del data["coherent"]
     if not data["society"]["census"]:
         del data["society"]["census"]
     if not data["place_districts"]:
@@ -85,12 +87,16 @@ class EnclaveGenerator:
         seed: int | None = None,
         profile: CityProfile | None = None,
         census: bool = False,
+        coherent: bool = False,
     ) -> Settlement:
         """Generate a settlement of given type.
 
         With a city ``profile`` the map wins over the dice (see ``profile_rules``). An explicit
         ``settlement_type``, ``name`` or ``seed`` beats the profile's; otherwise the name and
         seed come from the profile and the type is inferred from its population.
+
+        ``coherent`` applies the optional coherence rules (see ``coherence``): the same rolls,
+        then the fields that contradict each other are fixed. The map still wins.
 
         ``census`` adds every inhabitant of a village, in households, to its society; it raises
         ``CensusError`` (a ``ValueError``) for any other type and above 1,000 inhabitants.
@@ -117,7 +123,7 @@ class EnclaveGenerator:
         generator_class = self.generators[settlement_type]
         generator = generator_class(roller)
 
-        return generator.generate(name=name, profile=profile, census=census)
+        return generator.generate(name=name, profile=profile, census=census, coherent=coherent)
 
     def generate_multiple(
         self,
@@ -125,6 +131,7 @@ class EnclaveGenerator:
         settlement_type: SettlementType | None = None,
         seed: int | None = None,
         census: bool = False,
+        coherent: bool = False,
     ) -> list[Settlement]:
         """Generate multiple settlements.
 
@@ -137,6 +144,7 @@ class EnclaveGenerator:
                 settlement_type=settlement_type,
                 seed=None if seed is None else seed + i,
                 census=census,
+                coherent=coherent,
             )
             for i in range(count)
         ]
