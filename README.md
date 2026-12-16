@@ -70,6 +70,16 @@ A static page that takes a watabou map and shows it next to its settlement, with
 HTML and JSON downloads. Python runs in the browser (Pyodide) and the map never leaves it.
 See [web/README.md](web/README.md).
 
+## From a watabou URL to a report
+
+```bash
+fantasy-city profile --url "https://watabou.github.io/city-generator/?name=Underhill&population=5000&size=26&seed=12345" | fantasy-lore generate --profile - --format html > underhill.html
+```
+
+The map is produced by watabou's own public page and its `export=json` option, in a headless
+Edge or Chrome; the same URL gives the same map for the same generator `version`, which the
+profile keeps in `source.version`. Details: [docs/typescript-cities.md](docs/typescript-cities.md).
+
 ## Status
 
 The city-to-enclave integration is implemented on both sides: the TypeScript package writes a

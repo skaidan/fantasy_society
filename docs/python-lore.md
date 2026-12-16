@@ -645,6 +645,20 @@ node typescript/dist/cli.js profile data/samples/underhill.json --name Underhill
 - Districts are stored for every type in `Settlement.districts` and narrated in the lore of
   every type (see "Districts").
 
+### Source URL
+
+A profile made from a watabou URL (`fantasy-city profile --url ...`) carries an optional
+`source { url, generator, version }`. `parse_city_profile` validates it like the schema (an
+`https://watabou.github.io/city-generator/` URL, non-empty `generator` and `version`, nothing
+else). It is kept in `Settlement.map.source` and written to the JSON as `map.source` only when
+present. The full report, the Markdown and the HTML show one line in the MAP section, `Source:
+<url>` or `Fuente: <url>` (in HTML a link with `rel="noopener noreferrer"`, the URL escaped).
+Without `source` every output is byte for byte what it was.
+
+```bash
+fantasy-city profile --url "https://watabou.github.io/city-generator/?size=26&seed=1" | fantasy-lore generate --profile - --format html
+```
+
 ### The rest of the map (phase 6, step 1)
 
 `Settlement.map` is `None` without a profile (and then absent from the JSON, which does not
