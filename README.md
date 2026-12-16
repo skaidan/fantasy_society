@@ -12,6 +12,7 @@ data/         shared inputs and generated output
   enclave_lore/                      generated lore (JSON + Markdown)
 python/       fantasy_lore: enclave settlement generator and lore builder
 typescript/   city JSON parser, validator, building classifier, population distributor
+web/          static page: upload a map and see it next to its lore
 docs/         guides, roadmap and design notes
 ```
 
@@ -47,6 +48,12 @@ npm test
 
 Guide: [docs/typescript-cities.md](docs/typescript-cities.md). Export format:
 [docs/JSON_SCHEMA.md](docs/JSON_SCHEMA.md).
+
+## Web page
+
+A static page that takes a watabou map and shows it next to its settlement, with Markdown,
+HTML and JSON downloads. Python runs in the browser (Pyodide) and the map never leaves it.
+See [web/README.md](web/README.md).
 
 ## Status
 

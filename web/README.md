@@ -1,0 +1,68 @@
+# Web page: map to lore
+
+A static page. Choose a watabou city export (or one of the three samples), set the name,
+population, seed and language, press Generate, and read the settlement next to its map.
+The Markdown, HTML and JSON downloads are the bytes that
+`fantasy-city profile ... | fantasy-lore generate --profile - --format X --lang L` writes.
+
+## Privacy
+
+Nothing is uploaded. The map is read in the browser, the profile is built in the browser and
+the lore is generated in the browser. The only requests the page makes are for its own files
+and for Pyodide, from the jsDelivr CDN (the page has no analytics, fonts or other resources).
+
+## Build and serve
+
+```bash
+cd web
+npm install
+npm run build      # writes web/dist/ (git-ignored)
+npm run serve      # http://127.0.0.1:8000/ (any static server works: python -m http.server -d dist)
+```
+
+The page needs `http://`, not `file://`, to load its files.
+
+## Checks
+
+```bash
+npm test               # jest: map geometry, page labels, the profile pipeline
+npm run typecheck
+npm run lint
+npm run format:check
+npm run smoke          # Pyodide in Node: the bridge against the real command line (run build first)
+```
+
+The smoke test runs `python -m fantasy_lore` from `../python` (set `PYTHON` to choose the
+interpreter) and compares it with what the zipped package prints in Pyodide.
+
+## How it works
+
+- `src/main.ts` is the page. `src/pipeline.ts` parses the export and builds the city profile
+  with the TypeScript library in `../typescript/src` (it is imported, not copied).
+  The tests check the profiles are the committed ones, byte for byte.
+- `src/mapModel.ts` turns the export into plain data (paths, labels, a fitted view box) and has
+  no DOM; `src/svgView.ts` draws it with `createElementNS` and `textContent`. Text from the file
+  is never parsed as markup.
+- `build.mjs` bundles the page with esbuild and packs `python/fantasy_lore/**/*.py` (sources
+  only) into `dist/fantasy_lore.zip`.
+- The page loads Pyodide the first time you press Generate (a few seconds, then cached by the
+  browser), unpacks the zip and calls `fantasy_lore.web.render`. That function runs the
+  `generate --profile -` command itself, so its output and its error messages are the command
+  line's.
+- Changing the language or the players' copy renders again from the same profile and seed:
+  the settlement does not change.
+- The report is shown in `<iframe sandbox srcdoc>` with an empty `sandbox`: no scripts and no
+  same origin. A sandboxed frame cannot be printed from the page, so to print the report
+  download the HTML and print it from the browser.
+
+## Pyodide version
+
+One constant, `PYODIDE_VERSION` in `src/config.ts`, names the release loaded from the CDN.
+The `pyodide` dev dependency in `package.json` must be the same version (the smoke test
+checks it).
+
+## Content Security Policy
+
+`index.html` has a CSP `<meta>`: scripts only from the page and jsDelivr, with
+`'wasm-unsafe-eval'` for Pyodide's WebAssembly. `style-src` has `'unsafe-inline'` because the
+report iframe (`srcdoc`) inherits the policy and the exported HTML has its own `<style>`.

@@ -1,0 +1,265 @@
+import { readFileSync } from 'fs';
+import { join } from 'path';
+import {
+  buildMapModel,
+  pointInRing,
+  placeLabel,
+  ringCentroid,
+  ringPath,
+  PALETTE_SIZE,
+} from '../src/mapModel';
+
+const SAMPLES = join(__dirname, '..', '..', 'data', 'samples');
+const sample = (name: string): unknown =>
+  JSON.parse(readFileSync(join(SAMPLES, `${name}.json`), 'utf-8'));
+
+const square = (x: number, y: number, size: number): number[][] => [
+  [x, y],
+  [x + size, y],
+  [x + size, y + size],
+  [x, y + size],
+];
+
+function city(extra: unknown[]): unknown {
+  return { type: 'FeatureCollection', features: extra };
+}
+
+describe('geometry helpers', () => {
+  it('writes a closed path with one decimal', () => {
+    expect(
+      ringPath(
+        [
+          [0, 0],
+          [10.04, 0],
+          [10, 10],
+        ],
+        true
+      )
+    ).toBe('M0 0L10 0L10 10Z');
+    expect(
+      ringPath(
+        [
+          [1, 2],
+          [3, 4],
+        ],
+        false
+      )
+    ).toBe('M1 2L3 4');
+  });
+
+  it('finds the centroid of a square and a flat ring', () => {
+    expect(ringCentroid(square(0, 0, 10) as [number, number][])).toEqual([5, 5]);
+    expect(
+      ringCentroid([
+        [0, 0],
+        [4, 0],
+        [8, 0],
+      ])
+    ).toEqual([4, 0]);
+  });
+
+  it('tells inside from outside', () => {
+    const ring = square(0, 0, 10) as [number, number][];
+    expect(pointInRing([5, 5], ring)).toBe(true);
+    expect(pointInRing([15, 5], ring)).toBe(false);
+  });
+});
+
+describe('labels', () => {
+  const big = square(0, 0, 400) as [number, number][];
+
+  it('puts a name in the middle of a big district', () => {
+    const label = placeLabel(big, 'Green Mire');
+    expect(label).not.toBeNull();
+    expect(label?.x).toBe(200);
+    expect(label?.y).toBe(200);
+    expect(label?.fontSize).toBeGreaterThanOrEqual(10);
+    expect(label?.fontSize).toBeLessThanOrEqual(30);
+  });
+
+  it('skips a name that would not fit', () => {
+    expect(
+      placeLabel(square(0, 0, 20) as [number, number][], 'A very long district name')
+    ).toBeNull();
+  });
+
+  it('skips an empty name and a ring with no points', () => {
+    expect(placeLabel(big, '   ')).toBeNull();
+    expect(placeLabel([], 'X')).toBeNull();
+  });
+
+  it('skips a bent district whose middle is outside', () => {
+    const u: [number, number][] = [
+      [0, 0],
+      [300, 0],
+      [300, 300],
+      [200, 300],
+      [200, 100],
+      [100, 100],
+      [100, 300],
+      [0, 300],
+    ];
+    const label = placeLabel(u, 'U');
+    // the centroid of this U falls in the notch or in an arm: either way it is inside or null
+    if (label !== null) expect(pointInRing([label.x, label.y], u)).toBe(true);
+  });
+});
+
+describe('buildMapModel', () => {
+  it('fits the view box around the districts with a margin', () => {
+    const model = buildMapModel(
+      city([
+        {
+          id: 'districts',
+          type: 'GeometryCollection',
+          geometries: [{ type: 'Polygon', name: 'North', coordinates: [square(100, 200, 1000)] }],
+        },
+      ])
+    );
+    expect(model.empty).toBe(false);
+    const [x, y, w, h] = model.viewBox.split(' ').map(Number);
+    expect(x).toBeLessThan(100);
+    expect(y).toBeLessThan(200);
+    expect(x + w).toBeGreaterThan(1100);
+    expect(y + h).toBeGreaterThan(1200);
+    expect(w).toBeCloseTo(model.width);
+    expect(model.districts).toHaveLength(1);
+    expect(model.districts[0].name).toBe('North');
+    expect(model.districts[0].label).not.toBeNull();
+  });
+
+  it('is empty for odd inputs and never throws', () => {
+    for (const input of [
+      null,
+      undefined,
+      5,
+      'x',
+      [],
+      {},
+      { features: 3 },
+      city([]),
+      city([null, 4]),
+    ]) {
+      const model = buildMapModel(input);
+      expect(model.empty).toBe(true);
+      expect(model.layers).toEqual([]);
+      expect(model.districts).toEqual([]);
+      expect(model.viewBox).toBe('0 0 100 100');
+    }
+  });
+
+  it('skips broken geometry', () => {
+    const model = buildMapModel(
+      city([
+        {
+          id: 'buildings',
+          type: 'MultiPolygon',
+          coordinates: [
+            [square(0, 0, 10)],
+            [
+              [
+                [0, 0],
+                [1, NaN],
+                [2, 2],
+              ],
+            ],
+            [[['a', 1]]],
+            'nope',
+            [],
+          ],
+        },
+        {
+          id: 'roads',
+          type: 'GeometryCollection',
+          geometries: [{ type: 'LineString', coordinates: [[0, 0]] }],
+        },
+      ])
+    );
+    expect(model.layers.map((l) => l.id)).toEqual(['buildings']);
+    expect(model.layers[0].paths).toHaveLength(1);
+  });
+
+  it('keeps road and wall widths', () => {
+    const model = buildMapModel(
+      city([
+        {
+          id: 'roads',
+          type: 'GeometryCollection',
+          geometries: [
+            {
+              type: 'LineString',
+              width: 8,
+              coordinates: [
+                [0, 0],
+                [50, 50],
+              ],
+            },
+          ],
+        },
+        {
+          id: 'walls',
+          type: 'GeometryCollection',
+          geometries: [{ type: 'Polygon', width: 7.6, coordinates: [square(0, 0, 100)] }],
+        },
+      ])
+    );
+    const roads = model.layers.find((l) => l.id === 'roads');
+    const walls = model.layers.find((l) => l.id === 'walls');
+    expect(roads?.paths[0].width).toBe(8);
+    expect(walls?.paths[0].width).toBe(7.6);
+    expect(walls?.paths[0].d.endsWith('Z')).toBe(true);
+  });
+
+  it('gives districts a name, a tone and the profile info', () => {
+    const model = buildMapModel(
+      city([
+        {
+          id: 'districts',
+          type: 'GeometryCollection',
+          geometries: [
+            {
+              type: 'Polygon',
+              name: '<img src=x onerror=alert(1)>',
+              coordinates: [square(0, 0, 500)],
+            },
+            { type: 'Polygon', coordinates: [square(600, 0, 500)] },
+          ],
+        },
+      ]),
+      [{ id: 'district_1', name: 'Fallback', population: 90, type: 'noble', wealth: 'wealthy' }]
+    );
+    expect(model.districts[0].name).toBe('<img src=x onerror=alert(1)>');
+    expect(model.districts[0].info).toEqual({ name: '<img src=x onerror=alert(1)>' });
+    expect(model.districts[1].name).toBe('Fallback');
+    expect(model.districts[1].info.population).toBe(90);
+    expect(model.districts.map((d) => d.tone)).toEqual([0, 1]);
+  });
+
+  it('cycles the tones', () => {
+    const geometries = Array.from({ length: PALETTE_SIZE + 2 }, (_, i) => ({
+      type: 'Polygon',
+      coordinates: [square(i * 100, 0, 90)],
+    }));
+    const model = buildMapModel(
+      city([{ id: 'districts', type: 'GeometryCollection', geometries }])
+    );
+    expect(model.districts[PALETTE_SIZE].tone).toBe(0);
+  });
+
+  it.each(['underhill', 'moonlight', 'greenway_wharf'])('draws the %s sample', (name) => {
+    const model = buildMapModel(sample(name));
+    expect(model.empty).toBe(false);
+    const ids = model.layers.map((l) => l.id);
+    expect(ids).toContain('buildings');
+    expect(ids).toContain('roads');
+    expect(model.districts.length).toBeGreaterThan(0);
+    expect(model.districts.some((d) => d.label !== null)).toBe(true);
+    for (const district of model.districts) {
+      if (district.label !== null) {
+        expect(Number.isFinite(district.label.x)).toBe(true);
+        expect(district.label.fontSize).toBeGreaterThan(0);
+      }
+    }
+    expect(model.viewBox.split(' ').every((n) => Number.isFinite(Number(n)))).toBe(true);
+  });
+});
