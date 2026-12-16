@@ -5,6 +5,7 @@ from typing import ClassVar
 
 from ..census_lore import census_section
 from ..city_profile import CityProfile
+from ..coherence import apply_coherence
 from ..dice import DiceRoller
 from ..faction_lore import factions_section
 from ..hooks import generate_hooks, generate_society_hooks, with_rumours
@@ -38,13 +39,20 @@ class SettlementGenerator(ABC):
         self.settlement: Settlement
 
     def generate(
-        self, name: str | None = None, profile: CityProfile | None = None, census: bool = False
+        self,
+        name: str | None = None,
+        profile: CityProfile | None = None,
+        census: bool = False,
+        coherent: bool = False,
     ) -> Settlement:
         """Generate a complete settlement.
 
         With a ``profile`` the dice are rolled exactly as without one (the number that used to
         name the settlement is drawn even when the name is given) and the map then overrides the
         fields it decides. A name that is not given is invented last, from the final location.
+
+        With ``coherent`` the coherence rules then fix the fields that contradict each other
+        (no new dice; after the map, which still wins; see ``coherence``).
         """
         # The number that used to name the settlement is still drawn (and thrown away), so every
         # later roll stays where it was; the name comes from its own stream, once fields are final.
@@ -61,6 +69,9 @@ class SettlementGenerator(ABC):
         self._places()
         if profile is not None:
             apply_profile(self.settlement, profile)
+        if coherent:
+            apply_coherence(self.settlement)
+            self.settlement.coherent = True
         if not name:
             self.settlement.name = generate_name(
                 self.settlement_type, self.settlement.location.label, self.roller.seed
