@@ -31,13 +31,12 @@ fantasy-city profile city.json --name Underhill --population 5000 --seed 12345 |
 `--coherent` fixes odd combinations (a poor town with a bank); `--players` leaves the secrets
 out of a copy for the players.
 
-## The lore commands need your own data
+## The lore commands
 
-`fantasy-lore lore ...` builds a place library from two files, `enclaves.md` and
-`ENCLAVE_ANALYSIS.md`. The source book is not distributed, so these commands only work when you
-point them at a folder with your own copy: `--data-dir PATH` or the `FANTASY_LORE_DATA_DIR`
-environment variable. Without it they stop with a clear "file not found" message. `generate`
-needs no data files.
+`fantasy-lore lore list|search|show|export-type|stats` read the place library (63 shops, services
+and places of worship, in English and Spanish) from `enclave_lore.json`, which ships inside the
+package: they need no other file. To use another lore file, point `--data-dir PATH` (or the
+`FANTASY_LORE_DATA_DIR` environment variable) at a folder that has `enclave_lore/enclave_lore.json`.
 
 ## Links
 

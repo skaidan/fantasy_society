@@ -70,7 +70,7 @@ Python
 ## Phase 4 — Cleanup and scope ✅
 
 - [x] Remove the unfinished society generators (`SocietyGenerator`, `FactionGenerator`, `NPCGenerator`) and the `Society` model; the TypeScript side is "cities only"
-- [x] `data/enclave_lore/` stays versioned and is always generated with a fixed seed; a test checks that `enclave_lore.json` matches a fresh build
+- [x] `data/enclave_lore/` stays versioned and is always generated with a fixed seed; a test checks that `enclave_lore.json` matches a fresh build (superseded: the JSON is now the source and is loaded by `LoreLibrary.load`)
 - [x] Delete `docs/archive/` (kept in git history)
 - [x] Update README and guides; design the new city → enclave integration ([INTEGRATION_DESIGN.md](INTEGRATION_DESIGN.md))
 
@@ -125,6 +125,15 @@ the story.
 - [x] Use the world around each burg in its lore: state and its government, culture, religion, biome and neighbours. As with the map, the world wins over the dice. Done: the optional `world` block and `mapless` of the profile, the tables of [docs/AZGAAR_MAPPINGS.md](AZGAAR_MAPPINGS.md) (group to type, form of the state to government with a world-only Cooperative for Anarchy, land to location and village production), a world paragraph and `WORLD` section, the faith in the places of worship, and rumours about the neighbouring states
 - [ ] Enrich the lore with each burg's own sheet: what Azgaar already knows about a town (its religion and culture names, its coat of arms, its notes and legends, what it is known for) fills our fields and feeds the stories, instead of being rolled again
 - [ ] A whole world (or one state) at once: one settlement per burg, people and factions that know the neighbouring towns, and an index in Markdown and HTML
+
+## Phase 10 — The web page
+
+- [ ] The city map on the page is drawn upside down: what should be at the bottom is at the top, as if south were north. Find where the flip happens (most likely watabou's coordinates grow upwards and SVG's grow downwards) and draw the map the way watabou shows it, with a test that pins the orientation
+- [ ] Redesign the web page: today it works but looks poor. A new visual design (layout, typography, colours, the map and the report side by side, mobile), with the help of a design skill or tool where one fits, keeping the page static and every current feature
+
+## Phase 11 — Much more lore
+
+- [ ] Many more options everywhere the lore draws from: narrative sentences, people (traits, wants, secrets, roles), families, factions and their goals, relations, rumours and their truths, notable places, districts and names, in English and Spanish. Count today's variants per pool first, find the ones players see repeated soonest, and grow them by an order of magnitude. A new option in a dice table changes what an existing seed gives, so decide first how to keep old seeds (a content version in the output, or new options only in pools that are not dice tables)
 
 ## Decisions
 

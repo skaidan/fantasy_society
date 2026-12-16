@@ -44,7 +44,7 @@ dev = ["pytest", "ruff", "mypy", "jsonschema", "build", "twine"]
 include = ["fantasy_lore*"]
 
 [tool.setuptools.package-data]
-fantasy_lore = ["py.typed"]
+fantasy_lore = ["py.typed", "data/enclave_lore.json"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

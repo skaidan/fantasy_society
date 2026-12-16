@@ -6,11 +6,11 @@ The repository holds two independent subprojects that share a `data/` folder.
 
 ```
 data/         shared inputs and generated output
-  ENCLAVE_ANALYSIS.md                source tables for the lore tools
+  ENCLAVE_ANALYSIS.md                notes on the source tables (documentation)
                                      (the source book, enclaves.md, is not distributed: see below)
   samples/                           example city exports (watabou JSON)
-  enclave_lore/                      generated lore (JSON + Markdown)
-python/       fantasy_lore: enclave settlement generator and lore builder
+  enclave_lore/                      the place library the `lore` commands read (JSON)
+python/       fantasy_lore: enclave settlement generator and place library
 typescript/   city JSON parser, validator, building classifier, population distributor
 web/          static page: upload a map and see it next to its lore
 docs/         guides, roadmap and design notes
@@ -37,7 +37,7 @@ cd python
 pip install -e ".[dev]"
 pytest
 fantasy-lore generate --type CITY --seed 1234   # full report for one settlement
-fantasy-lore lore build                         # build the place lore library
+fantasy-lore lore stats                         # the place library (shops, services, worship)
 fantasy-lore interactive                        # interactive generator menu
 ```
 
@@ -101,9 +101,10 @@ Or in one command line, piping the profile (`--profile -` reads it from standard
 node typescript/dist/cli.js profile data/samples/underhill.json --name Underhill --population 5000 --seed 12345 | fantasy-lore generate --profile - --format lore
 ```
 
-The source book of the tables is not part of the repository. The settlement generator does not need it. Only the `lore`
-commands, which rebuild `data/enclave_lore/`, read it: put your own copy at `data/enclaves.md`
-(the path is git-ignored). Without it, the tests that read the book are skipped.
+The source book of the tables is not part of the repository, and nothing needs it. The `lore` commands
+read the place library from `enclave_lore.json`, which ships with the package
+(`python/fantasy_lore/data/enclave_lore.json`; `data/enclave_lore/enclave_lore.json` is the same
+file, and a test checks it).
 
 To print or keep a settlement, write it as Markdown (with Obsidian front matter) or as one
 self-contained HTML page; the content is that of `--format full`, and `--players` leaves out

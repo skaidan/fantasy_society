@@ -1,8 +1,8 @@
 """Locations of the data files used by the lore tools.
 
-The data directory is resolved, in order, from an explicit argument, the
-``FANTASY_LORE_DATA_DIR`` environment variable, or the ``data/`` folder of the
-repository checkout (which only exists for editable installs).
+The place library (``enclave_lore.json``) ships inside the package. A data directory, given
+as an explicit argument or in the ``FANTASY_LORE_DATA_DIR`` environment variable, overrides
+it with its own ``enclave_lore/enclave_lore.json``.
 """
 
 import os
@@ -10,6 +10,7 @@ from pathlib import Path
 
 ENV_VAR = "FANTASY_LORE_DATA_DIR"
 
+PACKAGED_LORE_JSON = Path(__file__).resolve().parent / "data" / "enclave_lore.json"
 _DEFAULT_DATA_DIR = Path(__file__).resolve().parents[2] / "data"
 
 
@@ -23,14 +24,12 @@ def data_dir(override: str | Path | None = None) -> Path:
     return _DEFAULT_DATA_DIR
 
 
-def enclaves_md(data: str | Path | None = None) -> Path:
-    """Path to ``enclaves.md``."""
-    return data_dir(data) / "enclaves.md"
-
-
-def analysis_md(data: str | Path | None = None) -> Path:
-    """Path to ``ENCLAVE_ANALYSIS.md``."""
-    return data_dir(data) / "ENCLAVE_ANALYSIS.md"
+def lore_json(data: str | Path | None = None) -> Path:
+    """The lore file: ``<data dir>/enclave_lore/enclave_lore.json`` when a data directory is
+    given (argument or environment variable), else the copy packaged with the library."""
+    if data is not None or os.environ.get(ENV_VAR):
+        return lore_output_dir(data) / "enclave_lore.json"
+    return PACKAGED_LORE_JSON
 
 
 def lore_output_dir(data: str | Path | None = None) -> Path:

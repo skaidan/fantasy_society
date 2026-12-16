@@ -9,7 +9,8 @@ from an empty folder (so nothing comes from the checkout):
   byte for byte;
 - so is ``generate --profile -`` with the committed Underhill profile;
 - ``--format html`` works;
-- ``fantasy-lore lore stats`` without data gives the clean "file not found" message, no traceback;
+- ``fantasy-lore lore stats`` works from the lore file shipped in the package, and with a
+  ``--data-dir`` that holds no lore it gives the clean "file not found" message, no traceback;
 - both licence files are installed with the package.
 
 Nothing is uploaded or published.
@@ -120,10 +121,21 @@ def check_archive(archive: Path, work: Path) -> list[str]:
         problems.append("--format html does not give an HTML page")
 
     stats = run([*installed_cli, "lore", "stats"], cwd=empty, env=clean)
-    err = stats.stderr.decode(errors="replace")
-    if stats.returncode == 0 or "Traceback" in err or "file not found" not in err:
+    if stats.returncode != 0 or b"ENCLAVE LORE SUMMARY" not in stats.stdout:
         problems.append(
-            f"lore stats without data: expected a clean 'file not found', got {err!r}"
+            "lore stats does not read the packaged lore file: "
+            f"{stats.stderr.decode(errors='replace')!r}"
+        )
+
+    missing = run(
+        [*installed_cli, "lore", "stats", "--data-dir", str(empty / "no-data")],
+        cwd=empty,
+        env=clean,
+    )
+    err = missing.stderr.decode(errors="replace")
+    if missing.returncode == 0 or "Traceback" in err or "file not found" not in err:
+        problems.append(
+            f"lore stats with an empty data dir: expected a clean 'file not found', got {err!r}"
         )
 
     script = (
