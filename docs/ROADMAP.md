@@ -112,6 +112,18 @@ In this order:
 
 - [x] Optional rules between fields, to avoid odd combinations (a destitute city with every luxury shop). Off by default, because they change the data of a given seed
 
+## Phase 9 — Worlds: watabou URLs and Azgaar
+
+[Azgaar's Fantasy Map Generator](https://azgaar.github.io/Fantasy-Map-Generator/) makes whole
+worlds, and the towns inside them (burgs) open in watabou's city generator with the same URL
+format we read. The goal: from a world to the lore of each of its towns, with the world shaping
+the story.
+
+- [ ] watabou URLs as an input: `fantasy-city fetch <url>` and `fantasy-city profile --url <url>` (watabou's own `export=json` option), the URL kept in the profile as its source; on the web page, a URL field that fills the settings and opens the export (in progress)
+- [ ] Read an Azgaar world export: its burgs (name, population, position, flags such as capital, port, walls, temple) and, for each, the watabou URL Azgaar builds for it (to confirm against Azgaar's code and exports when we start), so every town of a world goes through the URL input
+- [ ] Use the world around each burg in its lore: state and its government, culture, religion, biome and neighbours. As with the map, the world wins over the dice
+- [ ] A whole world (or one state) at once: one settlement per burg, people and factions that know the neighbouring towns, and an index in Markdown and HTML
+
 ## Decisions
 
 | Decision | Status |
