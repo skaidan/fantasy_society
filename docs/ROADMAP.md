@@ -110,7 +110,7 @@ In this order:
 
 ## Phase 8 — Coherence
 
-- [ ] Optional rules between fields, to avoid odd combinations (a destitute city with every luxury shop). Off by default, because they change the data of a given seed
+- [x] Optional rules between fields, to avoid odd combinations (a destitute city with every luxury shop). Off by default, because they change the data of a given seed
 
 ## Decisions
 
