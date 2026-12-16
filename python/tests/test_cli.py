@@ -9,7 +9,7 @@ from fantasy_lore.cli import main
 from fantasy_lore.hooks import lore_text
 from fantasy_lore.i18n import Language
 from fantasy_lore.interactive import InteractiveSession
-from fantasy_lore.paths import analysis_md, enclaves_md, lore_output_dir
+from fantasy_lore.paths import PACKAGED_LORE_JSON
 
 
 def run(capsys, *argv):
@@ -106,12 +106,18 @@ def test_name_with_count_rejected(capsys):
 
 @pytest.fixture
 def lore_data(tmp_path):
-    """A private copy of the data files so builds never touch the repository."""
-    if not enclaves_md().is_file():
-        pytest.skip("data/enclaves.md (the source book) is not distributed")
-    shutil.copy(enclaves_md(), tmp_path / "enclaves.md")
-    shutil.copy(analysis_md(), tmp_path / "ENCLAVE_ANALYSIS.md")
+    """A data directory holding its own copy of the lore file."""
+    target = tmp_path / "enclave_lore"
+    target.mkdir()
+    shutil.copy(PACKAGED_LORE_JSON, target / "enclave_lore.json")
     return tmp_path
+
+
+def test_lore_commands_work_without_a_data_dir(capsys, monkeypatch):
+    monkeypatch.delenv("FANTASY_LORE_DATA_DIR", raising=False)
+    code, out, _ = run(capsys, "lore", "show", "Blacksmith", "--lang", "es")
+    assert code == 0
+    assert "PLACE DETAILS: Herrero" in out
 
 
 def test_lore_stats(capsys, lore_data):
@@ -160,24 +166,24 @@ def test_lore_export_type(capsys, lore_data, tmp_path):
     assert json.loads(target.read_text(encoding="utf-8"))["type"] == "shop"
 
 
-def test_lore_build_writes_to_data_dir_and_matches_committed(capsys, lore_data):
-    code, out, _ = run(capsys, "--data-dir", str(lore_data), "lore", "build")
-    assert code == 0
-    built = lore_data / "enclave_lore" / "enclave_lore.json"
-    assert built.is_file()
-    assert (lore_data / "enclave_lore" / "enclave_lore.md").is_file()
-    committed = lore_output_dir() / "enclave_lore.json"
-    assert json.loads(built.read_text(encoding="utf-8")) == json.loads(
-        committed.read_text(encoding="utf-8")
-    )
-
-
 def test_empty_data_dir_fails_clearly(capsys, tmp_path):
-    code, out, err = run(capsys, "--data-dir", str(tmp_path), "lore", "build")
+    code, out, err = run(capsys, "--data-dir", str(tmp_path), "lore", "stats")
     assert code != 0
     assert "file not found" in err
     assert "--data-dir" in err
     assert not (tmp_path / "enclave_lore").exists()
+
+
+def test_invalid_lore_file_is_reported(capsys, lore_data):
+    (lore_data / "enclave_lore" / "enclave_lore.json").write_text("{}", encoding="utf-8")
+    code, _, err = run(capsys, "--data-dir", str(lore_data), "lore", "stats")
+    assert code == 1
+    assert "not a valid lore file" in err
+
+
+def test_lore_build_is_gone(capsys):
+    code, _, err = run(capsys, "lore", "build")
+    assert code == 2
 
 
 def test_env_var_data_dir_is_used(capsys, monkeypatch, tmp_path):
@@ -242,10 +248,10 @@ def test_interactive_eof_mid_action_ends_cleanly(monkeypatch, capsys, tmp_path):
 
 
 def test_unexpected_exception_returns_1(monkeypatch, capsys, lore_data):
-    def boom(self):
-        raise ValueError("kaboom")
+    def boom(path):
+        raise RuntimeError("kaboom")
 
-    monkeypatch.setattr("fantasy_lore.cli.LoreLibrary.build", boom)
+    monkeypatch.setattr("fantasy_lore.cli.LoreLibrary.load", boom)
     code, out, err = run(capsys, "--data-dir", str(lore_data), "lore", "stats")
     assert code == 1
     assert "Error: kaboom" in err
@@ -430,11 +436,11 @@ def test_lore_stats_languages(capsys, lore_data):
     assert "RESUMEN DEL LORE" in both and "ENCLAVE LORE SUMMARY" in both
 
 
-def test_markdown_shows_both_languages_per_place(capsys, lore_data):
-    run(capsys, "--data-dir", str(lore_data), "lore", "build")
-    text = (lore_data / "enclave_lore" / "enclave_lore.md").read_text(encoding="utf-8")
-    assert "### Inn / Posada" in text
-    assert "**Lore (English):**" in text and "**Lore (español):**" in text
+def test_lore_show_both_languages(capsys, lore_data):
+    code, out, _ = run(capsys, "--data-dir", str(lore_data), "lore", "show", "inn")
+    assert code == 0
+    assert "PLACE DETAILS: Inn / Posada" in out
+    assert "--- English ---" in out and "--- Español ---" in out
 
 
 def test_interactive_shows_and_exports_both_languages(monkeypatch, capsys, tmp_path):

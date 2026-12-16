@@ -15,9 +15,9 @@ from .formatting import settlement_full, settlement_summary
 from .hooks import lore_text
 from .i18n import Language, both_languages
 from .interactive import InteractiveSession
-from .lore_builder import DEFAULT_LORE_SEED, LoreLibrary, Place, PlaceType, place_to_dict
+from .lore_library import LoreLibrary, Place, PlaceType, place_to_dict
 from .models import Settlement, SettlementType
-from .paths import analysis_md, enclaves_md, lore_output_dir
+from .paths import lore_json
 from .society_census import CensusError
 
 FORMATS = ("summary", "full", "json", "lore", "markdown", "html")
@@ -72,8 +72,8 @@ def _non_empty_path(value: str) -> str:
 
 
 _DATA_DIR_HELP = (
-    "directory with enclaves.md and ENCLAVE_ANALYSIS.md "
-    "(default: $FANTASY_LORE_DATA_DIR or the repository data/ folder)"
+    "directory whose enclave_lore/enclave_lore.json replaces the lore file shipped with the "
+    "package (default: $FANTASY_LORE_DATA_DIR, else the packaged file)"
 )
 
 
@@ -139,14 +139,8 @@ def build_parser() -> argparse.ArgumentParser:
     _add_lang_option(gen, "; json always carries both languages and ignores --lang")
     gen.set_defaults(func=cmd_generate)
 
-    lore = sub.add_parser("lore", parents=[shared], help="build and query the place lore library")
+    lore = sub.add_parser("lore", parents=[shared], help="query the place lore library")
     lore_sub = lore.add_subparsers(dest="lore_command", required=True, metavar="<lore-command>")
-
-    p = lore_sub.add_parser(
-        "build", parents=[shared], help="build the lore and export JSON + Markdown"
-    )
-    _add_lang_option(p)
-    p.set_defaults(func=cmd_lore_build)
 
     p = lore_sub.add_parser("list", parents=[shared], help="list all places")
     p.add_argument("--type", "-t", help="only places of this type")
@@ -309,18 +303,18 @@ def cmd_generate(args: argparse.Namespace) -> int:
 
 
 def _build_library(args: argparse.Namespace) -> LoreLibrary:
-    analysis, enclaves = analysis_md(args.data_dir), enclaves_md(args.data_dir)
-    for path in (analysis, enclaves):
-        if not path.is_file():
-            raise CliError(
-                f"file not found: {path}\n"
-                "For the lore data, point --data-dir (or FANTASY_LORE_DATA_DIR) at a folder "
-                "containing enclaves.md and ENCLAVE_ANALYSIS.md. The source book (enclaves.md) is "
-                "not distributed with fantasy-lore: use your own copy."
-            )
-    library = LoreLibrary(str(analysis), str(enclaves), seed=DEFAULT_LORE_SEED)
-    library.build()
-    return library
+    path = lore_json(args.data_dir)
+    if not path.is_file():
+        raise CliError(
+            f"file not found: {path}\n"
+            "Point --data-dir (or FANTASY_LORE_DATA_DIR) at a folder with "
+            "enclave_lore/enclave_lore.json, or leave it unset to use the lore file shipped "
+            "with fantasy-lore."
+        )
+    try:
+        return LoreLibrary.load(path)
+    except ValueError as exc:
+        raise CliError(str(exc)) from exc
 
 
 def _print_places_by_type(places: list[Place], languages: list[Language]) -> None:
@@ -336,18 +330,6 @@ def _print_places_by_type(places: list[Place], languages: list[Language]) -> Non
 
 def _summary(library: LoreLibrary, lang: str) -> str:
     return library.summary(None if lang == "both" else Language(lang))
-
-
-def cmd_lore_build(args: argparse.Namespace) -> int:
-    print("Building enclave lore library...")
-    library = _build_library(args)
-    out = lore_output_dir(args.data_dir)
-    out.mkdir(parents=True, exist_ok=True)
-    library.export_json(str(out / "enclave_lore.json"))
-    library.export_markdown(str(out / "enclave_lore.md"))
-    print(_summary(library, args.lang))
-    print(f"\nBuild complete: {out}")
-    return 0
 
 
 def cmd_lore_list(args: argparse.Namespace) -> int:

@@ -4,7 +4,6 @@ import logging
 import re
 
 import pytest
-from book import needs_book  # type: ignore[import-not-found]
 
 from fantasy_lore import tables
 from fantasy_lore.enclave import EnclaveGenerator, settlement_to_dict
@@ -398,24 +397,6 @@ def test_every_table_label_has_a_spanish_phrase() -> None:
     provisions = set(tables.FORTIFICATION_SERVICES) | set(tables.FORTIFICATION_SHOPS)
     assert provisions <= set(p.FORTIFICATION_PROVISIONS_ES)
     assert set(tables.FORTIFICATION_WORSHIP_PLACES) <= set(p.FORTIFICATION_WORSHIP_ES)
-
-
-def test_every_place_has_a_spanish_phrase_and_closing() -> None:
-    from fantasy_lore.translations_es import PLACE_EN_TO_ES, PLACE_PHRASES_ES
-
-    assert set(PLACE_EN_TO_ES) <= set(PLACE_PHRASES_ES)
-    for phrase in PLACE_PHRASES_ES.values():
-        assert phrase.startswith(("el ", "la ", "los ", "las ")), phrase
-
-
-@needs_book
-def test_place_lore_in_spanish_has_no_quoted_known_places() -> None:
-    from fantasy_lore import LoreLibrary
-    from fantasy_lore.paths import analysis_md, enclaves_md
-
-    for place in LoreLibrary(str(analysis_md()), str(enclaves_md()), seed=3).build():
-        assert "«" not in place.lore.es, place.name.es
-        assert "Su esencia está ligada" not in place.lore.es
 
 
 def test_spanish_heading_states_the_type_for_every_name(system: EnclaveGenerator) -> None:

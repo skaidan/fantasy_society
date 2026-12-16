@@ -1,44 +1,29 @@
 #!/usr/bin/env python3
 """
-Enclave Lore Builder - Usage Examples
+Enclave place library - Usage Examples
 
-This file demonstrates various ways to use the Enclave Lore Builder
-in your Python code for world building and campaign preparation.
+This file demonstrates various ways to use the place library (loaded from the
+enclave_lore.json that ships with fantasy_lore) in your Python code for world building and
+campaign preparation.
 """
 
 import json
 from pathlib import Path
 
-from fantasy_lore.lore_builder import (
-    DEFAULT_LORE_SEED,
-    LoreLibrary,
-    PlaceType,
-    normalize,
-    place_to_dict,
-)
-from fantasy_lore.paths import analysis_md, enclaves_md, lore_output_dir
+from fantasy_lore.lore_library import LoreLibrary, PlaceType, normalize, place_to_dict
+from fantasy_lore.paths import lore_json, lore_output_dir
 
 
 def example_1_basic_usage():
-    """Example 1: Basic usage - build and get all places"""
+    """Example 1: Basic usage - load the library and get all places"""
     print("=" * 60)
-    print("EXAMPLE 1: Basic Usage - Build and Export")
+    print("EXAMPLE 1: Basic Usage - Load the Library")
     print("=" * 60 + "\n")
 
-    # Create the library
-    lib = LoreLibrary(str(analysis_md()), str(enclaves_md()), seed=DEFAULT_LORE_SEED)
-
-    # Build the lore
-    places = lib.build()
-
-    # Export in all formats
-    lib.export_json(str(lore_output_dir() / "enclave_lore.json"))
-    lib.export_markdown(str(lore_output_dir() / "enclave_lore.md"))
-
-    # Print summary
+    lib = LoreLibrary.load(lore_json())
     print(lib.summary())
 
-    return places
+    return lib.all_places
 
 
 def example_2_filter_places(places):
@@ -305,8 +290,6 @@ def main():
     print("ALL EXAMPLES COMPLETED ✓")
     print("=" * 60 + "\n")
     print("Generated files:")
-    print("  • data/enclave_lore/enclave_lore.json")
-    print("  • data/enclave_lore/enclave_lore.md")
     print("  • data/enclave_lore/shops_only.json")
     print("  • data/enclave_lore/services_guide.md\n")
 

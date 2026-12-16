@@ -70,7 +70,7 @@ Python
 ## Phase 4 — Cleanup and scope ✅
 
 - [x] Remove the unfinished society generators (`SocietyGenerator`, `FactionGenerator`, `NPCGenerator`) and the `Society` model; the TypeScript side is "cities only"
-- [x] `data/enclave_lore/` stays versioned and is always generated with a fixed seed; a test checks that `enclave_lore.json` matches a fresh build
+- [x] `data/enclave_lore/` stays versioned and is always generated with a fixed seed; a test checks that `enclave_lore.json` matches a fresh build (superseded: the JSON is now the source and is loaded by `LoreLibrary.load`)
 - [x] Delete `docs/archive/` (kept in git history)
 - [x] Update README and guides; design the new city → enclave integration ([INTEGRATION_DESIGN.md](INTEGRATION_DESIGN.md))
 
