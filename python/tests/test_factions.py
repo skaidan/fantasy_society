@@ -16,6 +16,7 @@ from fantasy_lore.hooks import lore_text
 from fantasy_lore.i18n import Language, LocalizedText
 from fantasy_lore.models import Entry, Faction, Person, Settlement
 from fantasy_lore.relation_reasons import ALWAYS_SECRET, PAIRS, REASONS
+from fantasy_lore.relation_render import render_reason
 from fantasy_lore.society import agree
 from fantasy_lore.society_relations import HOSTILE_KINDS
 
@@ -311,7 +312,7 @@ def test_every_reason_renders_for_all_genders():
                             ends.append(_faction("The Grey Ledger", "El Libro Gris"))
                         else:
                             ends.append(_person(name, g))
-                    out = sf.render_reason(kind, pair, index, ends[0], ends[1])
+                    out = render_reason(kind, pair, index, ends[0], ends[1])
                     for text in (out.en, out.es):
                         for bad in "<>{}[]|":
                             assert bad not in text, (kind, pair, index, text)
