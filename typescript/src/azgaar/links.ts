@@ -1,0 +1,316 @@
+/**
+ * The watabou link of a burg, written as Azgaar's app writes it.
+ *
+ * Rebuilt from `createWatabouCityLinks`, `createWatabouVillageLinks` and
+ * `createWatabouDwellingLinks` in `src/model/political/burgs-generator.ts` (Azgaar 1.162.0,
+ * commit 65c74ff); see docs/AZGAAR_STUDY.md, section 6. The file does not hold links (except a
+ * user's own `burg.link`), so they are made again here. A link is only given when everything
+ * it needs is in the file; otherwise `url` is absent and `reason` says why.
+ */
+
+import { parseWatabouUrl, WatabouUrlError } from '../watabou/url';
+import type { BurgLink, LinkKind, WorldSettings } from './types';
+
+/** What a link needs from the cell of the burg. Absent parts are unknown, never guessed. */
+export interface LinkCells {
+  /** The cell arrays are there (river, biome, routes of the cell). */
+  hasCells: boolean;
+  /** The geometry of the cells is there (neighbouring water, point, grid temperature). */
+  hasGeometry: boolean;
+  river(cell: number): number;
+  biome(cell: number): number | undefined;
+  /** Routes at a cell: neighbour cell to route id. */
+  routes(cell: number): Record<string, number> | undefined;
+  routeGroup(routeId: number): string | undefined;
+  confluence(cell: number): number;
+  haven(cell: number): number;
+  point(cell: number): [number, number] | undefined;
+  /** Mean yearly temperature of the grid cell under a pack cell. */
+  temperature(cell: number): number | undefined;
+  /** Number of cells of a feature (an island of one cell...). */
+  featureCells(feature: number): number | undefined;
+}
+
+/** What the rules read of a burg. */
+export interface LinkBurg {
+  id: number;
+  name: string;
+  cell: number;
+  /** Azgaar's population points. */
+  population: number;
+  port: boolean;
+  citadel: boolean;
+  walls: boolean;
+  plaza: boolean;
+  temple: boolean;
+  shanty: boolean;
+  feature?: number;
+  /** The burg's own seed (`burg.MFCG`), when set. */
+  mfcg?: string;
+  /** The user's own link (`burg.link`). */
+  link?: string;
+  /** The group's `preview`: watabou-city, watabou-village, watabou-dwelling or none. */
+  preview: string | null | undefined;
+  /** The burg's group exists in the map's settings. */
+  groupKnown: boolean;
+}
+
+const CITY = 'https://watabou.github.io/city-generator/';
+const VILLAGE = 'https://watabou.github.io/village-generator/';
+const DWELLINGS = 'https://watabou.github.io/dwellings/';
+
+const rn = (value: number, digits = 0): number => {
+  const m = 10 ** digits;
+  return Math.round(value * m) / m;
+};
+const minmax = (value: number, min: number, max: number): number =>
+  Math.min(Math.max(value, min), max);
+const normalize = (value: number, min: number, max: number): number =>
+  minmax((value - min) / (max - min), 0, 1);
+const each = (n: number) => (i: number) => i % n === 0;
+
+/** The seed of a burg's watabou maps: the map seed and the burg id as four digits. */
+export function burgSeed(mapSeed: string, id: number, mfcg?: string): string {
+  return mfcg !== undefined && mfcg !== '' ? mfcg : mapSeed + String(id).padStart(4, '0');
+}
+
+function search(base: string, params: Record<string, string>): URL {
+  const url = new URL(base);
+  url.search = new URLSearchParams(params).toString();
+  return url;
+}
+
+/** More than 3 connections, or more than 2 roads (`Routes.isCrossroad`). */
+function isCrossroad(cells: LinkCells, cell: number): boolean {
+  const connections = cells.routes(cell);
+  if (connections === undefined) return false;
+  if (Object.keys(connections).length > 3) return true;
+  const roads = Object.values(connections).filter((id) => cells.routeGroup(id) === 'roads');
+  return roads.length > 2;
+}
+
+/** `Routes.getConnectivityRate`: 0.8 plus 0.2 a road or sea route, 0.1 any other. */
+function connectivityRate(cells: LinkCells, cell: number): number {
+  const connections = cells.routes(cell);
+  if (connections === undefined) return 0;
+  const rates: Record<string, number> = { roads: 0.2, trails: 0.1, searoutes: 0.2 };
+  return Object.values(connections).reduce((sum, id) => {
+    const group = cells.routeGroup(id);
+    if (group === undefined) return sum;
+    return sum + (rates[group] || 0.1);
+  }, 0.8);
+}
+
+function sizeOf(burg: LinkBurg, settings: WorldSettings): number {
+  const raw = 2.13 * ((burg.population * settings.populationRate) / settings.urbanDensity) ** 0.385;
+  return minmax(Math.ceil(raw), 6, 100);
+}
+
+function peopleOf(burg: LinkBurg, settings: WorldSettings): number {
+  return rn(burg.population * settings.populationRate * settings.urbanization);
+}
+
+function missing(kind: LinkKind, reason: string): BurgLink {
+  return { kind, origin: 'generated', exact: false, reason };
+}
+
+function cityLink(
+  burg: LinkBurg,
+  mapSeed: string,
+  settings: WorldSettings,
+  cells: LinkCells | undefined
+): BurgLink {
+  if (cells === undefined || !cells.hasCells) {
+    return missing('city', 'the file has no cell data (river, biome and routes of the cell)');
+  }
+  const biome = cells.biome(burg.cell);
+  if (biome === undefined) return missing('city', 'the burg has no cell in the file');
+  if (burg.port && !cells.hasGeometry) {
+    return missing(
+      'city',
+      'a port needs the neighbouring water of its cell (coast and sea), which this file does not store; use the Full JSON'
+    );
+  }
+
+  const river = Number(Boolean(cells.river(burg.cell)));
+  const haven = cells.haven(burg.cell);
+  const coast = Number(Boolean(burg.port && haven));
+  let sea: number | null = null;
+  if (coast) {
+    const from = cells.point(burg.cell);
+    const to = cells.point(haven);
+    if (from === undefined || to === undefined) {
+      return missing('city', 'the water next to the burg has no position in the file');
+    }
+    const deg = (Math.atan2(to[1] - from[1], to[0] - from[0]) * 180) / Math.PI;
+    sea = deg <= 0 ? rn(normalize(Math.abs(deg), 0, 180), 2) : rn(2 - normalize(deg, 0, 180), 2);
+  }
+  const arable = cells.river(burg.cell) ? [1, 2, 3, 4, 5, 6, 7, 8] : [5, 6, 7, 8];
+  const citadel = Number(burg.citadel);
+  const plaza = Number(burg.plaza);
+
+  const url = search(CITY, {
+    name: burg.name || '',
+    population: peopleOf(burg, settings).toString(),
+    size: sizeOf(burg, settings).toString(),
+    seed: burgSeed(mapSeed, burg.id, burg.mfcg),
+    river: river.toString(),
+    coast: coast.toString(),
+    farms: Number(arable.includes(biome)).toString(),
+    citadel: citadel.toString(),
+    urban_castle: Number(citadel && each(2)(burg.id)).toString(),
+    hub: Number(isCrossroad(cells, burg.cell)).toString(),
+    plaza: plaza.toString(),
+    greens: plaza ? '1' : '0',
+    temple: Number(burg.temple).toString(),
+    walls: Number(burg.walls).toString(),
+    shantytown: Number(burg.shanty).toString(),
+    style: 'natural',
+  });
+  if (sea) url.searchParams.append('sea', sea.toString());
+  return { kind: 'city', url: url.toString(), origin: 'generated', exact: true };
+}
+
+function villageLink(
+  burg: LinkBurg,
+  mapSeed: string,
+  settings: WorldSettings,
+  cells: LinkCells | undefined
+): BurgLink {
+  if (cells === undefined || !cells.hasGeometry) {
+    return missing(
+      'village',
+      'a village link needs the neighbouring water and the temperature of its cell, which this file does not have; use the Full JSON'
+    );
+  }
+  const cell = burg.cell;
+  const biome = cells.biome(cell);
+  const temp = cells.temperature(cell);
+  if (biome === undefined || temp === undefined) {
+    return missing('village', 'the burg has no cell in the file');
+  }
+  const pop = peopleOf(burg, settings);
+  const river = cells.river(cell);
+  const haven = cells.haven(cell);
+  const tags: string[] = [];
+
+  if (river && haven) tags.push('estuary');
+  else if (haven && burg.feature !== undefined && cells.featureCells(burg.feature) === 1) {
+    tags.push('island,district');
+  } else if (burg.port && haven) tags.push('coast');
+  else if (cells.confluence(cell)) tags.push('confluence');
+  else if (river) tags.push('river');
+  else if (pop < 200 && each(4)(cell)) tags.push('pond');
+
+  const rate = connectivityRate(cells, cell);
+  tags.push(rate > 1 ? 'highway' : rate === 1 ? 'dead end' : 'isolated');
+
+  const arable = river ? [1, 2, 3, 4, 5, 6, 7, 8] : [5, 6, 7, 8];
+  if (!arable.includes(biome)) tags.push('uncultivated');
+  else if (each(6)(cell)) tags.push('farmland');
+
+  if (temp <= 0 || temp > 28 || (temp > 25 && each(3)(cell))) tags.push('no orchards');
+  if (!burg.plaza) tags.push('no square');
+  if (burg.walls) tags.push('palisade');
+  if (pop < 100) tags.push('sparse');
+  else if (pop > 300) tags.push('dense');
+
+  const width =
+    pop > 1500
+      ? 1600
+      : pop > 1000
+        ? 1400
+        : pop > 500
+          ? 1000
+          : pop > 200
+            ? 800
+            : pop > 100
+              ? 600
+              : 400;
+  const style = [1, 2].includes(biome)
+    ? 'sand'
+    : temp <= 5 || [9, 10, 11].includes(biome)
+      ? 'snow'
+      : 'default';
+
+  const url = search(VILLAGE, {
+    pop: pop.toString(),
+    name: burg.name || '',
+    seed: mapSeed + String(burg.id).padStart(4, '0'),
+    width: width.toString(),
+    height: rn(width / 2.05).toString(),
+    style,
+    tags: tags.join(','),
+  });
+  return { kind: 'village', url: url.toString(), origin: 'generated', exact: true };
+}
+
+function dwellingLink(burg: LinkBurg, mapSeed: string, settings: WorldSettings): BurgLink {
+  const pop = peopleOf(burg, settings);
+  const tags =
+    pop > 200
+      ? ['large', 'tall']
+      : pop > 100
+        ? ['large']
+        : pop > 50
+          ? ['tall']
+          : pop > 20
+            ? ['low']
+            : ['small'];
+  const url = search(DWELLINGS, {
+    pop: pop.toString(),
+    name: '',
+    seed: mapSeed + String(burg.id).padStart(4, '0'),
+    tags: tags.join(','),
+  });
+  return { kind: 'dwelling', url: url.toString(), origin: 'generated', exact: true };
+}
+
+/** The kind of a link the user set: city (we can read it), village, dwellings or another. */
+function userKind(text: string): LinkKind {
+  try {
+    parseWatabouUrl(text);
+    return 'city';
+  } catch (error) {
+    if (!(error instanceof WatabouUrlError)) throw error;
+  }
+  if (text.startsWith(VILLAGE)) return 'village';
+  if (text.startsWith(DWELLINGS)) return 'dwelling';
+  return 'custom';
+}
+
+/** The link of a burg: the user's own, or the one Azgaar's app writes for its group. */
+export function buildLink(
+  burg: LinkBurg,
+  mapSeed: string,
+  settings: WorldSettings,
+  cells: LinkCells | undefined
+): BurgLink {
+  const own = burg.link?.trim();
+  if (own !== undefined && /^https?:\/\//i.test(own)) {
+    return { kind: userKind(own), url: own, origin: 'burg.link', exact: true };
+  }
+  if (!burg.groupKnown) {
+    return {
+      kind: 'none',
+      origin: 'none',
+      exact: false,
+      reason: "the burg's group is not in the map settings",
+    };
+  }
+  switch (burg.preview) {
+    case 'watabou-city':
+      return cityLink(burg, mapSeed, settings, cells);
+    case 'watabou-village':
+      return villageLink(burg, mapSeed, settings, cells);
+    case 'watabou-dwelling':
+      return dwellingLink(burg, mapSeed, settings);
+    default:
+      return {
+        kind: 'none',
+        origin: 'none',
+        exact: false,
+        reason: "the burg's group has no preview",
+      };
+  }
+}
