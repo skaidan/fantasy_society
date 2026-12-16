@@ -50,7 +50,9 @@ Reads an export of [Azgaar's Fantasy Map Generator](https://azgaar.github.io/Fan
 (tested against 1.162.0): the Full JSON, the Minimal JSON (no cell data, so no religion, biome,
 river or height; it warns) or the `.map` save (plain text, base64 or gzip). Every burg gets a
 profile; a burg with a city link goes through the watabou fetch when `--fetch` is given, and the
-others get a profile made from the burg's sheet alone (name, seed, people, walls, river, water).
+others get a profile made from the burg's sheet alone (name, seed, people, walls, river, water)
+and `mapless: true`. Every profile carries a `world` block (state and its form, province, culture,
+religion, biome, neighbouring states) that `fantasy-lore` puts in the lore.
 The file is untrusted: 64 MiB at most before and after gunzip. See `docs/typescript-cities.md`.
 
 ## Library

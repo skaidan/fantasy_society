@@ -124,6 +124,8 @@ export interface WorldBurg {
   river?: { id: number; name?: string };
   /** The burg's cell touches water. */
   coast?: boolean;
+  /** The burg is on an island (not the continent); only when the file has the map's features. */
+  island?: boolean;
   /** Height of the cell, 0-100 (land from 20). */
   height?: number;
   /** Mean yearly temperature in degrees Celsius. */

@@ -4,8 +4,9 @@
  * A burg with a city link can go through the watabou fetch, as `fantasy-city profile --url` does
  * (the profile then has the map's buildings and districts and `source` = the watabou link). Every
  * other burg (no `--fetch`, a village, no link, a link the file cannot give exactly, a failed
- * fetch) gets a map-less profile made from the burg's sheet alone. No world context (state,
- * culture, religion, biome) is put in a profile: that is a later step.
+ * fetch) gets a map-less profile made from the burg's sheet alone (`mapless: true`). Every
+ * profile, fetched or not, carries the `world` block (state, province, culture, religion, biome,
+ * neighbours: see `worldBlock`) that the Python side puts in the lore.
  */
 
 import { City } from '../models/City';
@@ -14,6 +15,7 @@ import { buildCityProfile, CITY_PROFILE_VERSION, type CityProfile } from '../ser
 import { fetchWatabouMap, type BrowserLauncher } from '../watabou/fetch';
 import { fnv1a } from '../watabou/url';
 import type { World, WorldBurg } from './types';
+import { worldBlock } from './worldBlock';
 
 export type ProfileMode = 'fetched' | 'mapless';
 
@@ -62,13 +64,14 @@ function profilePopulation(burg: WorldBurg): number {
 /**
  * The profile of a burg from its sheet alone: name, seed, people, the features its flags and its
  * cell give, and the buildings its flags name (a temple, a market centre). There are no
- * districts and no `source`: no map was read, so there is no map to point at.
+ * districts and no `source`: no map was read, so there is no map to point at. It says so with
+ * `mapless: true`, and carries the `world` block when the world is given.
  */
-export function maplessProfile(burg: WorldBurg): CityProfile {
+export function maplessProfile(burg: WorldBurg, world?: World): CityProfile {
   const buildings: CityProfile['buildings'] = {};
   if (burg.temple) buildings.temple = 1;
   if (burg.plaza) buildings.market = 1;
-  return {
+  const profile: CityProfile = {
     profileVersion: CITY_PROFILE_VERSION,
     name: profileName(burg),
     seed: burgProfileSeed(burg),
@@ -80,7 +83,10 @@ export function maplessProfile(burg: WorldBurg): CityProfile {
     },
     buildings,
     districts: [],
+    mapless: true,
   };
+  if (world !== undefined) profile.world = worldBlock(world, burg);
+  return profile;
 }
 
 /** Profiles of the burgs of a world, one at a time. Never throws for a fetch that fails. */
@@ -112,6 +118,7 @@ export async function worldProfiles(
           population: profilePopulation(burg),
           seed: burgProfileSeed(burg),
           source,
+          world: worldBlock(world, burg),
         });
         result = { burg, profile, mode: 'fetched' };
         failures = 0;
@@ -126,7 +133,7 @@ export async function worldProfiles(
         }
         result = {
           burg,
-          profile: maplessProfile(burg),
+          profile: maplessProfile(burg, world),
           mode: 'mapless',
           note: `the watabou map could not be fetched (${message})`,
         };
@@ -135,20 +142,20 @@ export async function worldProfiles(
       options.onProgress?.(`${label}: no exact city link, map-less`);
       result = {
         burg,
-        profile: maplessProfile(burg),
+        profile: maplessProfile(burg, world),
         mode: 'mapless',
         note: link.reason ?? `no city map (${link.kind})`,
       };
     } else if (options.fetch === true && giveUp) {
       result = {
         burg,
-        profile: maplessProfile(burg),
+        profile: maplessProfile(burg, world),
         mode: 'mapless',
         note: 'the watabou fetch was given up after repeated failures',
       };
     } else {
       options.onProgress?.(`${label}: map-less`);
-      result = { burg, profile: maplessProfile(burg), mode: 'mapless' };
+      result = { burg, profile: maplessProfile(burg, world), mode: 'mapless' };
     }
     results.push(result);
     await options.onProfile?.(result, index, burgs.length);

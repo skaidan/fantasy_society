@@ -64,6 +64,47 @@ export interface ProfileSource {
   version: string;
 }
 
+/** What the neighbouring state is to the burg's state in Azgaar's diplomacy. */
+export type WorldRelation =
+  | 'Ally'
+  | 'Friendly'
+  | 'Neutral'
+  | 'Suspicion'
+  | 'Enemy'
+  | 'Unknown'
+  | 'Rival'
+  | 'Vassal'
+  | 'Suzerain';
+
+/**
+ * The world around a burg, from an Azgaar export (`fantasy-city world`). A field the export does
+ * not carry is left out. Every text is the user's own: at most 120 characters, no control
+ * characters (`worldProfiles` cleans them). See `docs/AZGAAR_MAPPINGS.md`.
+ */
+export interface CityProfileWorld {
+  generator: 'azgaar';
+  /** The Azgaar version that wrote the export. */
+  version: string;
+  /** The burg group: capital, city, town, village, hamlet, fort... */
+  group?: string;
+  state?: { name: string; fullName?: string; form?: string; formName?: string };
+  province?: { name: string; fullName?: string };
+  culture?: { name: string };
+  religion?: { name: string; type?: string; form?: string; deity?: string };
+  biome?: string;
+  /** Azgaar's height of the cell, 0-100 (land from 20). */
+  height?: number;
+  port: boolean;
+  /** Only when the export has the geometry of the cells. */
+  coast?: boolean;
+  /** Only when the export has the cells. */
+  river?: boolean;
+  /** Only when the export has the features of the map. */
+  island?: boolean;
+  capitalOfState: boolean;
+  neighbours: { name: string; relation: WorldRelation }[];
+}
+
 export interface CityProfile {
   profileVersion: 1;
   name: string;
@@ -76,6 +117,10 @@ export interface CityProfile {
   districts: CityProfileDistrict[];
   /** Only when the map came from a URL; profiles built from files have none. */
   source?: ProfileSource;
+  /** True when no city map was read for the burg (the districts and counts are not facts). */
+  mapless?: true;
+  /** Only for a burg of an Azgaar world. */
+  world?: CityProfileWorld;
 }
 
 export interface CityProfileOptions {
@@ -84,6 +129,8 @@ export interface CityProfileOptions {
   seed: number;
   /** Written to the profile as `source`; leave it out for a map read from a file. */
   source?: ProfileSource;
+  /** Written to the profile as `world`; leave it out for a map that is not from a world. */
+  world?: CityProfileWorld;
 }
 
 /** The options given to `buildCityProfile` are invalid. */
@@ -211,6 +258,7 @@ export function buildCityProfile(city: City, options: CityProfileOptions): CityP
     districts,
   };
   if (options.source !== undefined) profile.source = { ...options.source };
+  if (options.world !== undefined) profile.world = options.world;
   return profile;
 }
 
