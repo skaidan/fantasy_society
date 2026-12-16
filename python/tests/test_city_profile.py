@@ -633,3 +633,173 @@ def test_a_broken_profile_on_standard_input_is_named(monkeypatch, capsys):
     monkeypatch.setattr("sys.stdin", io.TextIOWrapper(io.BytesIO(b"{not json"), encoding="utf-8"))
     assert main(["generate", "--profile", "-"]) == 1
     assert "standard input" in capsys.readouterr().err
+
+
+# -- the optional source (a watabou URL) -----------------------------------------------
+
+SOURCE_URL = (
+    "https://watabou.github.io/city-generator/?name=Underhill&population=1200&size=26&seed=7"
+)
+SOURCE = {"url": SOURCE_URL, "generator": "mfcg", "version": "0.11.5"}
+
+
+def with_source(source) -> dict:
+    data = raw()
+    data["source"] = source
+    return data
+
+
+def test_a_profile_without_source_has_none():
+    assert parse_city_profile(raw()).source is None
+
+
+def test_a_profile_keeps_its_source():
+    profile = parse_city_profile(with_source(SOURCE))
+    assert profile.source is not None
+    assert (profile.source.url, profile.source.generator, profile.source.version) == (
+        SOURCE_URL,
+        "mfcg",
+        "0.11.5",
+    )
+
+
+SOURCE_CASES = [
+    ("valid", SOURCE, True),
+    (
+        "index.html",
+        {**SOURCE, "url": "https://watabou.github.io/city-generator/index.html?seed=1"},
+        True,
+    ),
+    ("no query", {**SOURCE, "url": "https://watabou.github.io/city-generator/"}, True),
+    ("http", {**SOURCE, "url": SOURCE_URL.replace("https", "http")}, False),
+    ("other host", {**SOURCE, "url": "https://evil.example/city-generator/?seed=1"}, False),
+    (
+        "host suffix",
+        {**SOURCE, "url": "https://watabou.github.io.evil.example/city-generator/"},
+        False,
+    ),
+    (
+        "userinfo",
+        {**SOURCE, "url": "https://x@watabou.github.io/city-generator/"},
+        False,
+    ),
+    ("other path", {**SOURCE, "url": "https://watabou.github.io/other/?seed=1"}, False),
+    ("fragment", {**SOURCE, "url": SOURCE_URL + "#x"}, False),
+    ("space", {**SOURCE, "url": SOURCE_URL + " x"}, False),
+    ("angle bracket", {**SOURCE, "url": SOURCE_URL + "<b>"}, False),
+    ("quote", {**SOURCE, "url": SOURCE_URL + '"'}, False),
+    ("no url", {"generator": "mfcg", "version": "1"}, False),
+    ("no generator", {"url": SOURCE_URL, "version": "1"}, False),
+    ("no version", {"url": SOURCE_URL, "generator": "mfcg"}, False),
+    ("empty generator", {**SOURCE, "generator": ""}, False),
+    ("empty version", {**SOURCE, "version": ""}, False),
+    ("version number", {**SOURCE, "version": 1}, False),
+    ("extra key", {**SOURCE, "note": "x"}, False),
+    ("not an object", "https://watabou.github.io/city-generator/", False),
+    ("null", None, False),
+]
+
+
+@pytest.mark.parametrize(
+    ("label", "source", "valid"), SOURCE_CASES, ids=[c[0] for c in SOURCE_CASES]
+)
+def test_source_gets_the_same_verdict_as_the_schema(label, source, valid):
+    data = with_source(source)
+    assert _schema_accepts(data) is valid, f"schema: {label}"
+    assert _python_accepts(data) is valid, f"python: {label}"
+
+
+def test_source_errors_name_the_field():
+    with pytest.raises(ProfileError, match="source.url"):
+        parse_city_profile(
+            with_source({**SOURCE, "url": "http://watabou.github.io/city-generator/"})
+        )
+    with pytest.raises(ProfileError, match="source.version"):
+        parse_city_profile(with_source({**SOURCE, "version": ""}))
+
+
+def _settlement(source):
+    data = raw() if source is None else with_source(source)
+    return EnclaveGenerator().generate_settlement(profile=parse_city_profile(data))
+
+
+def test_the_settlement_json_has_the_source_only_when_there_is_one():
+    plain = json.loads(settlement_to_dict_json(_settlement(None)))
+    assert "source" not in plain["map"]
+    with_url = json.loads(settlement_to_dict_json(_settlement(SOURCE)))
+    assert with_url["map"]["source"] == SOURCE
+
+
+def settlement_to_dict_json(settlement) -> str:
+    return EnclaveGenerator().export_to_json(settlement)
+
+
+def test_the_source_changes_nothing_but_its_own_line():
+    """Same profile, with and without source: the settlement is the same except map.source."""
+    plain = json.loads(settlement_to_dict_json(_settlement(None)))
+    with_url = json.loads(settlement_to_dict_json(_settlement(SOURCE)))
+    del with_url["map"]["source"]
+    assert plain == with_url
+
+
+def test_the_full_report_shows_the_source_in_both_languages():
+    s = _settlement(SOURCE)
+    assert f"Source: {SOURCE_URL}" in settlement_full(s, Language.EN)
+    assert f"Fuente: {SOURCE_URL}" in settlement_full(s, Language.ES)
+    plain = _settlement(None)
+    assert "Source:" not in settlement_full(plain, Language.EN)
+    assert "Fuente:" not in settlement_full(plain, Language.ES)
+
+
+def test_markdown_and_html_show_the_source():
+    from fantasy_lore.export import settlement_markdown, settlements_html
+
+    s = _settlement(SOURCE)
+    markdown = settlement_markdown(s)
+    assert f"**Source:** <{SOURCE_URL}>" in markdown
+    assert f"**Fuente:** <{SOURCE_URL}>" in markdown
+    page = settlements_html([s])
+    escaped = SOURCE_URL.replace("&", "&amp;")
+    assert f'<a href="{escaped}" rel="noopener noreferrer">{escaped}</a>' in page
+    assert "<dt>Source</dt>" in page
+    assert "<dt>Fuente</dt>" in page
+    plain = _settlement(None)
+    assert "**Source:**" not in settlement_markdown(plain)
+    assert 'rel="noopener noreferrer"' not in settlements_html([plain])
+
+
+def test_the_source_url_is_escaped_in_html():
+    from fantasy_lore.export import settlements_html
+
+    url = "https://watabou.github.io/city-generator/?name=A&seed=1&size=9"
+    page = settlements_html([_settlement({**SOURCE, "url": url})])
+    assert "name=A&amp;seed=1&amp;size=9" in page
+    assert "name=A&seed=1" not in page
+
+
+SOURCE_GOLDEN_DIR = Path(__file__).parent / "snapshots" / "profile"
+
+
+def test_underhill_with_source_goldens():
+    import os
+
+    from fantasy_lore.export import settlement_markdown, settlements_html
+
+    system = EnclaveGenerator()
+    s = system.generate_settlement(profile=parse_city_profile(with_source(SOURCE)))
+    outputs = {
+        "underhill_source.json": system.export_to_json(s),
+        "underhill_source.full.txt": settlement_full(s, Language.EN),
+        "underhill_source.full.es.txt": settlement_full(s, Language.ES),
+        "underhill_source.md": settlement_markdown(s),
+        "underhill_source.html": settlements_html([s]),
+    }
+    for name, text in outputs.items():
+        text = text.replace("\r\n", "\n")
+        path = SOURCE_GOLDEN_DIR / name
+        if os.environ.get("UPDATE_SNAPSHOTS") == "1":
+            with open(path, "w", encoding="utf-8", newline="\n") as f:
+                f.write(text)
+            continue
+        assert path.exists(), f"{name} is missing; run with UPDATE_SNAPSHOTS=1"
+        assert text == path.read_text(encoding="utf-8").replace("\r\n", "\n"), name

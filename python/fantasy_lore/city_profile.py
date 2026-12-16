@@ -6,6 +6,7 @@ dependencies, and gives the same verdict as the schema; the tests check both tog
 """
 
 import json
+import re
 from collections.abc import Mapping
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -74,6 +75,21 @@ class ProfileDistrict:
         return self.buildings.get(building, 0)
 
 
+# What the schema accepts as the URL of a map: https, watabou's city generator, no fragment
+SOURCE_URL = re.compile(
+    r"https://watabou\.github\.io/city-generator/(index\.html)?(\?[^#\s<>\"]*)?"
+)
+
+
+@dataclass(frozen=True)
+class ProfileSource:
+    """Where the map came from (optional ``source`` of the profile)."""
+
+    url: str
+    generator: str
+    version: str
+
+
 @dataclass(frozen=True)
 class CityProfile:
     """What the generator needs to know about a map."""
@@ -85,6 +101,7 @@ class CityProfile:
     buildings: Mapping[str, int]
     districts: tuple[ProfileDistrict, ...]
     profile_version: int = PROFILE_VERSION
+    source: ProfileSource | None = None
 
     def count(self, building: str) -> int:
         """Number of buildings of a type (0 when the map has none)."""
@@ -144,6 +161,23 @@ def _choice(value: Any, path: str, options: tuple[str, ...]) -> str:
     return value
 
 
+def _source(value: Any) -> ProfileSource:
+    keys = ("url", "generator", "version")
+    raw = _object(value, "source", keys)
+    _no_extra(raw, "source", keys)
+    url = _text(raw["url"], "source.url")
+    if not SOURCE_URL.fullmatch(url):
+        raise ProfileError(
+            "source.url: must be a https://watabou.github.io/city-generator/ URL "
+            "(no fragment, spaces, quotes or angle brackets)"
+        )
+    return ProfileSource(
+        url=url,
+        generator=_text(raw["generator"], "source.generator"),
+        version=_text(raw["version"], "source.version"),
+    )
+
+
 def parse_city_profile(data: Any) -> CityProfile:
     """Validate a decoded JSON profile and return it; raises ``ProfileError``."""
     top = ("profileVersion", "name", "seed", "population", "features", "buildings", "districts")
@@ -155,7 +189,7 @@ def parse_city_profile(data: Any) -> CityProfile:
         raise ProfileError(
             f"profileVersion: unknown version {version!r} (this package reads {PROFILE_VERSION})"
         )
-    _no_extra(root, "", top)
+    _no_extra(root, "", (*top, "source"))
 
     name = _text(root["name"], "name")
     seed = _integer(root["seed"], "seed", None)
@@ -194,6 +228,8 @@ def parse_city_profile(data: Any) -> CityProfile:
             )
         )
 
+    source = _source(root["source"]) if "source" in root else None
+
     return CityProfile(
         name=name,
         seed=seed,
@@ -201,6 +237,7 @@ def parse_city_profile(data: Any) -> CityProfile:
         features=features,
         buildings=buildings,
         districts=tuple(districts),
+        source=source,
     )
 
 

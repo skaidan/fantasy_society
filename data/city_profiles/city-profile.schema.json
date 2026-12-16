@@ -118,7 +118,7 @@
       "properties": {
         "url": {
           "type": "string",
-          "pattern": "^https://watabou\\.github\\.io/city-generator/(index\\.html)?(\\?[^#]*)?$",
+          "pattern": "^https://watabou\\.github\\.io/city-generator/(index\\.html)?(\\?[^#\\s<>\"]*)?$",
           "description": "The city-generator URL, without export."
         },
         "generator": {

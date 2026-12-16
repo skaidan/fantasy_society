@@ -11,7 +11,7 @@ from dataclasses import dataclass
 
 from .i18n import Language, join_en, join_es, translate
 from .models import Settlement, SettlementType
-from .report import Fields, Section
+from .report import Fields, Section, Source
 
 # Count per thousand inhabitants (administrative buildings: per thousand too) at which a kind of
 # building passes from "hardly any" to "a few", from "a few" to "a good many" and from "a good
@@ -175,6 +175,7 @@ def map_paragraph(s: Settlement, language: Language) -> str:
 # -- the full report ---------------------------------------------------------------------------
 
 HEADING = {Language.EN: "MAP", Language.ES: "MAPA"}
+SOURCE_LABEL = {Language.EN: "Source", Language.ES: "Fuente"}
 BUILDING_NAMES = {
     Language.EN: {
         "noble_estate": "Noble estates", "merchant_house": "Merchant houses",
@@ -211,4 +212,7 @@ def map_report_section(s: Settlement, language: Language) -> Section | None:
         (translate(key, language), str(s.map.count(key)))
         for key in sorted(set(s.map.buildings) - set(names))
     ]
-    return Section(HEADING[language], (Fields(tuple(rows), "plain4"),))
+    blocks: tuple[Fields | Source, ...] = (Fields(tuple(rows), "plain4"),)
+    if s.map.source is not None:
+        blocks += (Source(SOURCE_LABEL[language], s.map.source.url),)
+    return Section(HEADING[language], blocks)

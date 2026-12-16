@@ -11,7 +11,7 @@ import re
 from collections.abc import Sequence
 
 from .i18n import Language
-from .report import Fields, Items, Lore, Report, lore_groups, master_parts
+from .report import Fields, Items, Lore, Report, Source, lore_groups, master_parts
 
 # Characters that mean something inside a line of Markdown
 _SPECIAL = re.compile(r"([\\`*_\[\]<>|~&])")
@@ -119,6 +119,9 @@ def _section(report: Report, index: int) -> list[str]:
             out.append("")
         elif isinstance(block, Items):
             out += _items(block)
+        elif isinstance(block, Source):
+            # an autolink: the URL is checked (no spaces, quotes or angle brackets) by the profile
+            out += [f"- **{escape(block.label)}:** <{block.url}>", ""]
         else:
             out += _lore(block)
     return out

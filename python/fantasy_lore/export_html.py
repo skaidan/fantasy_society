@@ -10,7 +10,7 @@ is its own ``<section class="master">``. Every piece of generated text goes thro
 from collections.abc import Sequence
 from html import escape as _escape
 
-from .report import Fields, Items, Lore, Report, lore_groups, master_parts
+from .report import Fields, Items, Lore, Report, Source, lore_groups, master_parts
 
 STYLE = """\
 body { font-family: Georgia, "Times New Roman", serif; line-height: 1.5; color: #222;
@@ -89,6 +89,10 @@ def _section(report: Report, index: int) -> list[str]:
             out.append(f"<dl>{rows}</dl>")
         elif isinstance(block, Items):
             out += _items(block)
+        elif isinstance(block, Source):
+            url = esc(block.url)
+            link = f'<a href="{url}" rel="noopener noreferrer">{url}</a>'
+            out.append(f"<dl><dt>{esc(block.label)}</dt><dd>{link}</dd></dl>")
         else:
             out += _lore(block)
     out.append("</section>")
