@@ -23,7 +23,7 @@ Node 20+. ESLint 9 flat config in `eslint.config.mjs`. Tests load samples from t
 
 | Path | Contents |
 |---|---|
-| `types/` | `city.types.ts` (GeoJSON export shape), `city-config.types.ts` (District, Building, Business, Profession, CityConfiguration), `population.types.ts` (Household, BuildingOccupancy, PopulationDistributionStats) |
+| `types/` | `city.types.ts` (GeoJSON export shape), `city-config.types.ts` (District, Building), `population.types.ts` (Household, BuildingOccupancy, PopulationDistributionStats) |
 | `models/` | `City` (typed accessors for features: buildings, roads, districts, water, rivers, walls, greens) |
 | `parsers/` | `CityJsonParser` (`parse(string)`, `parseObject(unknown)`; throws `ParsingError` / `ValidationError`) |
 | `validators/` | `CityValidator` (`validate(unknown)` returns `{ ok: true, value: CityExport }` or `{ ok: false, errors: string[] }`) |

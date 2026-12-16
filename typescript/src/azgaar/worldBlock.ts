@@ -10,9 +10,9 @@ import type { CityProfileWorld, WorldRelation } from '../services/CityProfile';
 import type { World, WorldBurg } from './types';
 
 /** The longest text of the block (the schema says the same). */
-export const MAX_TEXT = 120;
+const MAX_TEXT = 120;
 /** The most neighbouring states of the block (the schema says the same). */
-export const MAX_NEIGHBOURS = 12;
+const MAX_NEIGHBOURS = 12;
 
 const RELATIONS: readonly string[] = [
   'Ally',

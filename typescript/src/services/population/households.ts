@@ -175,7 +175,7 @@ export function createPublicBuildingOccupants(
 /**
  * Create household member roles
  */
-export function createHouseholdRoles(
+function createHouseholdRoles(
   householdSize: number,
   wealthClass: WealthClass,
   buildingType: BuildingType,
@@ -229,7 +229,7 @@ export function createHouseholdRoles(
 /**
  * Create roles for public building staff
  */
-export function createPublicBuildingRoles(
+function createPublicBuildingRoles(
   buildingType: BuildingType,
   totalOccupants: number
 ): HouseholdRole[] {
@@ -251,7 +251,7 @@ export function createPublicBuildingRoles(
 /**
  * Get role names for public building types
  */
-export function getPublicBuildingRoles(buildingType: BuildingType): string[] {
+function getPublicBuildingRoles(buildingType: BuildingType): string[] {
   const roleMap: Record<BuildingType, string[]> = {
     temple: ['Priest', 'Acolyte', 'Cleaner'],
     tavern: ['Bartender', 'Server', 'Cook'],
@@ -276,7 +276,7 @@ export function getPublicBuildingRoles(buildingType: BuildingType): string[] {
 /**
  * Determine wealth class based on building type
  */
-export function determineWealthClass(buildingType: BuildingType): WealthClass {
+function determineWealthClass(buildingType: BuildingType): WealthClass {
   const classMap: Record<BuildingType, WealthClass> = {
     noble_estate: 'noble',
     merchant_house: 'merchant',
@@ -301,7 +301,7 @@ export function determineWealthClass(buildingType: BuildingType): WealthClass {
 /**
  * Get profession for building type
  */
-export function getProfessionForBuildingType(buildingType: BuildingType): string | undefined {
+function getProfessionForBuildingType(buildingType: BuildingType): string | undefined {
   const professionMap: Record<BuildingType, string | undefined> = {
     noble_estate: 'Nobility',
     merchant_house: 'Merchant',
@@ -326,7 +326,7 @@ export function getProfessionForBuildingType(buildingType: BuildingType): string
 /**
  * Calculate number of households in a building
  */
-export function calculateHouseholdCount(totalOccupants: number, rng: Rng): number {
+function calculateHouseholdCount(totalOccupants: number, rng: Rng): number {
   if (totalOccupants <= 2) return 1;
   if (totalOccupants <= 5) return rng.int(2) + 1; // 1-2
   if (totalOccupants <= 12) return rng.int(2) + 2; // 2-3
