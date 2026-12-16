@@ -203,14 +203,19 @@ and the watabou preview link.
   standard error) and gets the full profile with `source`. Everything else (no `--fetch`, a
   village, no link, a link the file cannot give, a failed fetch) gets a map-less profile: name,
   seed, population, `features {walls, river, water}`, a temple or a market from the burg's
-  flags, `districts: []` and no `source`, because no map was read. After three fetches fail in
-  a row the rest are map-less. The Python generator takes `districts: []` and treats the counts
-  as facts, so a map-less town has no taverns, inns or markets in its MAP section; the world
-  context step is where that gets fixed.
+  flags, `districts: []`, `mapless: true` and no `source`, because no map was read. After three
+  fetches fail in a row the rest are map-less. A map-less profile tells Python that its counts
+  are not facts (no tavern on the map does not mean no tavern).
+- Every profile, fetched or not, has the `world` block (`worldBlock`): the burg group, its state
+  with the form and the neighbouring states and their relation, the province, culture, religion
+  and deity, the biome, the height, and whether it is a port, on the coast, on a river, on an
+  island, the capital of its state. A field the file does not carry is left out (a Minimal JSON
+  has no cells; a `.map` has no height, coast or island), and neutral lands (state 0) give no
+  state. Every text is cleaned: control characters out, white space collapsed, 120 characters.
+  The Python side puts it in the lore: see [AZGAAR_MAPPINGS.md](AZGAAR_MAPPINGS.md).
 - Files are `<id>-<slug>.json` in `--profiles DIR`.
 - Limits: 64 MiB before and after gunzip (a gzip bomb stops at the limit), 20,000 burgs, no
   `eval`, keys such as `__proto__` are dropped. A note is carried as raw text; nothing renders it.
-- No world context is put in the lore yet.
 - Tests: `tests/azgaar/` with small trimmed fixtures (`tests/azgaar/fixtures/README.md`). With
   `FANTASY_CITY_AZGAAR_DIR=<folder with world-Full.json, world-123456789.map and burg-links.json>`
   the live test compares every link byte for byte.
