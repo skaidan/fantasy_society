@@ -46,7 +46,6 @@ WORLD
     Religion: Lal'raz Faith (Organized, Syncretism)
     Deity: Kassesh, The White Transcendent
     Biome: temperate deciduous forest
-    Height: 21
     Neighbours: Blesia (suspicion)
 
 STEP 3: ESTABLISHMENTS

@@ -69,7 +69,6 @@ WORLD
     Religion: Romian Beliefs (Folk, Shamanism)
     Deity: Lepidus, The Teal Antelope
     Biome: temperate rainforest
-    Height: 23
     Neighbours: Flubuz (friendly); Shas'nek (suspicion); Rhaesh Mahrisi (enemy); Runjord (rival); Vicia (suspicion)
 
 STEP 3: ESTABLISHMENTS

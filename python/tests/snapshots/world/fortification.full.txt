@@ -49,7 +49,6 @@ WORLD
     Religion: Colonese Religion (Organized, Deism)
     Deity: Flavia, The Pure
     Biome: temperate rainforest
-    Height: 21
     Neighbours: Blesia (suspicion); Runjord (suspicion)
 
 STEP 3: ESTABLISHMENTS

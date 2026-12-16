@@ -51,7 +51,6 @@ WORLD
     Religion: Faith of the God of Time (Organized, Syncretism)
     Deity: Swein, The Wise
     Biome: temperate deciduous forest
-    Height: 21
     Neighbours: Jimarhaesh (suzerain of); Rhaesh Titi (rival); Oxshire (suzerain of)
 
 STEP 3: ESTABLISHMENTS

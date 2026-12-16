@@ -48,7 +48,6 @@ WORLD
     Religion: Redwald Deities (Organized, Polytheism)
     Deity: Offa, The Friendly
     Biome: temperate deciduous forest
-    Height: 21
     Neighbours: Jimarhaesh (suzerain of); Rhaesh Titi (rival); Oxshire (suzerain of)
 
 STEP 3: ESTABLISHMENTS

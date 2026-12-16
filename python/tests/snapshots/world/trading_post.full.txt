@@ -42,7 +42,6 @@ WORLD
     Culture: Angshire
     Religion: Angshire Spirits (Folk, Animism)
     Biome: temperate rainforest
-    Height: 21
     Neighbours: Runjord (friendly)
 
 STEP 3: ESTABLISHMENTS

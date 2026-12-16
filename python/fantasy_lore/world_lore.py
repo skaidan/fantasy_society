@@ -161,12 +161,12 @@ LABELS = {
     Language.EN: {
         "state": "State", "form": "Form of government", "province": "Province",
         "culture": "Culture", "religion": "Religion", "deity": "Deity", "biome": "Biome",
-        "height": "Height", "neighbours": "Neighbours", "group": "Burg group",
+        "neighbours": "Neighbours", "group": "Burg group",
     },
     Language.ES: {
         "state": "Estado", "form": "Forma de gobierno", "province": "Provincia",
         "culture": "Cultura", "religion": "Religión", "deity": "Deidad", "biome": "Bioma",
-        "height": "Altura", "neighbours": "Vecinos", "group": "Grupo del burgo",
+        "neighbours": "Vecinos", "group": "Grupo del burgo",
     },
 }  # fmt: skip
 
@@ -202,8 +202,6 @@ def world_report_section(s: Settlement, language: Language) -> Section | None:
     biome = biome_name(w, language)
     if biome is not None:
         rows.append((label["biome"], biome))
-    if w.height is not None:
-        rows.append((label["height"], str(w.height)))
     relations = RELATION_EN if en else RELATION_ES
     if w.neighbours:
         rows.append(
