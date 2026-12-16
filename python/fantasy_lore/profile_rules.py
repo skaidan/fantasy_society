@@ -9,7 +9,15 @@ profile, and the lore (written afterwards) tells the corrected story.
 from . import tables
 from .city_profile import CityProfile
 from .map_rules import apply_map
-from .models import District, Entry, FortificationDetails, MapInfo, Settlement, SettlementType
+from .models import (
+    District,
+    Entry,
+    FortificationDetails,
+    MapInfo,
+    MapSource,
+    Settlement,
+    SettlementType,
+)
 
 _WEALTH_TO_CHARACTER = {"wealthy": "Rich", "moderate": "Moderate", "poor": "Poor"}
 
@@ -52,6 +60,9 @@ def apply_profile(settlement: Settlement, profile: CityProfile) -> None:
         MapInfo(
             {"walls": features.walls, "river": features.river, "water": features.water},
             dict(profile.buildings),
+            MapSource(profile.source.url, profile.source.generator, profile.source.version)
+            if profile.source is not None
+            else None,
         ),
     )
 

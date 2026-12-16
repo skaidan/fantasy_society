@@ -9,6 +9,18 @@ Online at https://skaidan.github.io/fantasy_society/. The workflow
 `.github/workflows/pages.yml` builds this folder and publishes `dist/` on GitHub Pages each
 time `main` changes the page, the city library, the Python package or the samples.
 
+## A watabou URL
+
+The "watabou URL" field takes the address of a map at
+`https://watabou.github.io/city-generator/`. When it is valid (the same parser as
+`fantasy-city`, so the same messages when it is not) the name, population and seed of the form
+are taken from it, and a button opens the address with `export=json` in a new tab
+(`rel="noopener noreferrer"`): watabou's own page downloads the JSON export, and you choose that
+file in the page. The page never fetches watabou itself. When a map file is used while a valid URL
+is in the field, the profile built in the page carries `source` with that URL, so the report
+shows a "Source" line. A map from a sample has no `source`. The URL needs a `size` parameter, as
+copied from the generator, for the page to export.
+
 ## Privacy
 
 Nothing is uploaded. The map is read in the browser, the profile is built in the browser and

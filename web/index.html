@@ -37,6 +37,21 @@
           <label for="sample" data-i18n="samples"></label>
           <select id="sample"></select>
         </div>
+        <div class="field">
+          <label for="watabou-url" data-i18n="urlLabel"></label>
+          <input id="watabou-url" type="text" inputmode="url" spellcheck="false" />
+          <span id="url-status" class="hint" role="status"></span>
+          <a
+            id="open-watabou"
+            class="button"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-disabled="true"
+            hidden
+            data-i18n="openWatabou"
+          ></a>
+          <span class="hint" data-i18n="urlHint"></span>
+        </div>
       </fieldset>
 
       <fieldset class="settings">

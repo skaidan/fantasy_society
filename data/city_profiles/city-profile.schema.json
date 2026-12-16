@@ -105,6 +105,33 @@
           }
         }
       }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "url",
+        "generator",
+        "version"
+      ],
+      "description": "Optional. Where the map came from, when it was fetched from a watabou city-generator URL. The same URL gives the same map for the same generator version.",
+      "properties": {
+        "url": {
+          "type": "string",
+          "pattern": "^https://watabou\\.github\\.io/city-generator/(index\\.html)?(\\?[^#\\s<>\"]*)?$",
+          "description": "The city-generator URL, without export."
+        },
+        "generator": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The generator that wrote the map (mfcg)."
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The generator version."
+        }
+      }
     }
   },
   "$defs": {

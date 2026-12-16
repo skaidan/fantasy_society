@@ -78,6 +78,18 @@ districts can be lower than the top-level total: the same few buildings at the e
 map that lie in no district (see Population) count in the city and in no district, and
 they are never assigned to one.
 
+**Source (optional).** `source: { "url", "generator", "version" }` says which watabou URL the
+map came from: `url` is the city-generator URL without the `export` parameter, `generator` is
+`mfcg` and `version` is the generator version of the export. It is written by
+`fantasy-city profile --url` (and by the web page when a URL is given with the map file) and
+left out for a map read from a file, so those profiles do not change. `profileVersion` stays 1
+(the field is new and optional). The URL must be `https://watabou.github.io/city-generator/`
+with a query and no fragment, space, angle bracket or quote; Python and the schema give the same
+verdict. Python keeps it in `Settlement.map.source` (JSON `map.source`, only when present) and the
+full report, Markdown and HTML print one line in the MAP section ("Source: <url>" / "Fuente:
+<url>"; in HTML a link with `rel="noopener noreferrer"`). The same URL gives the same map for the
+same generator `version`.
+
 The contract is `data/city_profiles/city-profile.schema.json` (JSON Schema 2020-12,
 no extra fields). One profile per sample city is committed next to it.
 

@@ -4,6 +4,8 @@
 
 Added:
 
+- `fantasy-city fetch <url>` and `fantasy-city profile --url <url>`: a watabou city-generator URL as an input (headless Edge or Chrome through the optional `playwright-core`; `FANTASY_CITY_BROWSER`). `parseWatabouUrl`, `exportUrl`, `profileSeed` are exported.
+- Optional `source { url, generator, version }` in the city profile (schema, `CityProfile.source`, `CityProfileOptions.source`). Profiles built from a file are unchanged.
 - `buildCityProfile(city, { name, population, seed })` and the `CityProfile` type: the JSON contract with the Python package (`data/city_profiles/city-profile.schema.json`, one committed profile per sample city). Validates its options (`InvalidProfileOptionsError`).
 - `deriveDistrictCharacter` (`services/districtCharacter.ts`): district `type` and `wealth` from the district name, then the building mix. `CityAnalyzer.getDistricts()` is unchanged.
 - `fantasy-city profile` command (`bin`, `dist/cli.js`). The library entry does not export it.

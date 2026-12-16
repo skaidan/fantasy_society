@@ -67,7 +67,16 @@ class Lore:
     master: str = ""
 
 
-Block = Fields | Items | Lore
+@dataclass(frozen=True)
+class Source:
+    """Where the map came from: a label and a URL. The renderers write it as a line; HTML makes
+    it a link."""
+
+    label: str
+    url: str
+
+
+Block = Fields | Items | Lore | Source
 
 
 @dataclass(frozen=True)
@@ -160,6 +169,8 @@ def render_text(report: Report) -> str:
                         lines.append(f"{' ' * indent}{label}: {value}")
             elif isinstance(block, Items):
                 lines += _text_items(block)
+            elif isinstance(block, Source):
+                lines.append(f"    {block.label}: {block.url}")
             else:
                 lines.append(lore_body(block))
         if lines[-1] == "":

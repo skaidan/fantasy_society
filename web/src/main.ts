@@ -3,7 +3,13 @@
 import { DEFAULT_POPULATION, DEFAULT_SEED, SAMPLES } from './config';
 import { LANGS, t, type Lang, type MessageKey } from './i18n';
 import { buildMapModel } from './mapModel';
-import { buildProfile, type BuiltProfile } from './pipeline';
+import {
+  buildProfile,
+  readWatabouUrl,
+  sourceOf,
+  type BuiltProfile,
+  type UrlReading,
+} from './pipeline';
 import { loadRenderer, pythonMessage, type Renderer } from './python';
 import { drawMap } from './svgView';
 
@@ -19,6 +25,9 @@ const els = {
   name: byId<HTMLInputElement>('name'),
   population: byId<HTMLInputElement>('population'),
   seed: byId<HTMLInputElement>('seed'),
+  url: byId<HTMLInputElement>('watabou-url'),
+  urlStatus: byId<HTMLElement>('url-status'),
+  open: byId<HTMLAnchorElement>('open-watabou'),
   lang: byId<HTMLSelectElement>('lang'),
   players: byId<HTMLInputElement>('players'),
   coherent: byId<HTMLInputElement>('coherent'),
@@ -45,7 +54,7 @@ const MIME: Record<Format, string> = {
 };
 
 /** The map text the user chose, and where it came from. */
-let source: { text: string; label: string } | undefined;
+let source: { text: string; label: string; fromFile: boolean } | undefined;
 /** The last profile, kept so a change of language or players does not rebuild it. */
 let built: BuiltProfile | undefined;
 let renderer: Renderer | undefined;
@@ -103,20 +112,65 @@ function baseName(fileName: string): string {
     .trim();
 }
 
-function setSource(text: string, label: string, population: number): void {
-  source = { text, label };
+function setSource(text: string, label: string, population: number, fromFile: boolean): void {
+  source = { text, label, fromFile };
   els.name.value = label;
   els.population.value = String(population);
   els.seed.value = String(DEFAULT_SEED);
   built = undefined;
   clearError();
   say(null);
+  if (fromFile) fillFromUrl(readWatabouUrl(els.url.value));
+}
+
+/** The last valid reading of the URL field, if the field holds a valid URL. */
+let urlReading: Extract<UrlReading, { ok: true }> | undefined;
+
+/** A valid URL fills name, population and seed; the button opens its JSON export in a new tab. */
+function fillFromUrl(reading: UrlReading): void {
+  if (!reading.ok) return;
+  if (reading.name !== undefined) els.name.value = reading.name;
+  if (reading.population !== undefined) els.population.value = String(reading.population);
+  els.seed.value = String(reading.seed);
+}
+
+/** Say again, in the page language, what the field holds (no refill of the form). */
+function readUrlFieldMessage(): void {
+  const text = els.url.value.trim();
+  if (text === '') return;
+  const reading = readWatabouUrl(text);
+  els.urlStatus.textContent = reading.ok
+    ? t(lang(), 'urlOk')
+    : `${t(lang(), 'errorPrefix')}: ${reading.message}`;
+}
+
+function readUrlField(): void {
+  const text = els.url.value.trim();
+  urlReading = undefined;
+  els.open.hidden = true;
+  els.open.removeAttribute('href');
+  els.open.setAttribute('aria-disabled', 'true');
+  if (text === '') {
+    els.urlStatus.textContent = '';
+    return;
+  }
+  const reading = readWatabouUrl(text);
+  if (!reading.ok) {
+    els.urlStatus.textContent = `${t(lang(), 'errorPrefix')}: ${reading.message}`;
+    return;
+  }
+  urlReading = reading;
+  els.urlStatus.textContent = t(lang(), 'urlOk');
+  els.open.href = reading.exportUrl;
+  els.open.hidden = false;
+  els.open.setAttribute('aria-disabled', 'false');
+  fillFromUrl(reading);
 }
 
 async function readFile(file: File): Promise<void> {
   els.sample.value = '';
   try {
-    setSource(await file.text(), baseName(file.name), DEFAULT_POPULATION);
+    setSource(await file.text(), baseName(file.name), DEFAULT_POPULATION, true);
   } catch (error) {
     fail(`${t(lang(), 'readFailed')}: ${error instanceof Error ? error.message : String(error)}`);
   }
@@ -129,7 +183,7 @@ async function loadSample(id: string): Promise<void> {
   try {
     const response = await fetch(`samples/${sample.id}.json`);
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    setSource(await response.text(), sample.label, sample.population);
+    setSource(await response.text(), sample.label, sample.population, false);
   } catch (error) {
     fail(`${t(lang(), 'sampleFailed')}: ${error instanceof Error ? error.message : String(error)}`);
   }
@@ -201,6 +255,10 @@ async function generate(): Promise<void> {
       name: els.name.value,
       population: integerOf(els.population),
       seed: integerOf(els.seed),
+      // the profile names its watabou URL only for a map file that came with one
+      ...(urlReading !== undefined && source.fromFile
+        ? { source: sourceOf(urlReading.parsed, source.text) }
+        : {}),
     });
     drawCurrentMap();
     await ensureRenderer();
@@ -219,6 +277,7 @@ async function generate(): Promise<void> {
 /** The language or the players' copy changed: same profile, same seed, new text. */
 function refresh(): void {
   applyLanguage();
+  readUrlFieldMessage();
   if (built === undefined || renderer === undefined) return;
   ticket++;
   clearError();
@@ -263,6 +322,7 @@ function start(): void {
     if (file !== undefined) void readFile(file);
   });
   els.sample.addEventListener('change', () => void loadSample(els.sample.value));
+  els.url.addEventListener('input', readUrlField);
   els.lang.addEventListener('change', refresh);
   els.players.addEventListener('change', refresh);
   els.coherent.addEventListener('change', refresh);

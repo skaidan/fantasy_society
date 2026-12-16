@@ -8,6 +8,7 @@
 
 import type { City } from '../models/City';
 import type { BuildingType, DistrictType } from '../types/city-config.types';
+import { parseWatabouUrl } from '../watabou/url';
 import { BuildingClassifier } from './BuildingClassifier';
 import { CityAnalyzer } from './CityAnalyzer';
 import { PopulationDistributor } from './PopulationDistributor';
@@ -53,6 +54,16 @@ export interface CityProfileDistrict {
   buildings?: Partial<Record<BuildingType, number>>;
 }
 
+/** Where a profile's map came from, when it came from a watabou URL. */
+export interface ProfileSource {
+  /** The watabou city-generator URL, without `export`. */
+  url: string;
+  /** The generator that wrote the map (`mfcg`). */
+  generator: string;
+  /** The generator version: the same URL gives the same map for the same version. */
+  version: string;
+}
+
 export interface CityProfile {
   profileVersion: 1;
   name: string;
@@ -63,12 +74,16 @@ export interface CityProfile {
   /** Count per building type; only types present in the city. */
   buildings: Partial<Record<BuildingType, number>>;
   districts: CityProfileDistrict[];
+  /** Only when the map came from a URL; profiles built from files have none. */
+  source?: ProfileSource;
 }
 
 export interface CityProfileOptions {
   name: string;
   population: number;
   seed: number;
+  /** Written to the profile as `source`; leave it out for a map read from a file. */
+  source?: ProfileSource;
 }
 
 /** The options given to `buildCityProfile` are invalid. */
@@ -89,6 +104,22 @@ function validateOptions(options: CityProfileOptions): string {
   }
   if (!Number.isSafeInteger(seed)) {
     throw new InvalidProfileOptionsError('seed must be an integer');
+  }
+  const { source } = options;
+  if (source !== undefined) {
+    try {
+      // the clean form, as `parseWatabouUrl` writes it: no `export`, no fragment
+      if (parseWatabouUrl(source.url).url !== source.url) throw new Error('not the clean URL');
+    } catch (error) {
+      throw new InvalidProfileOptionsError(
+        `source.url: ${error instanceof Error ? error.message : String(error)}`
+      );
+    }
+    for (const key of ['generator', 'version'] as const) {
+      if (typeof source[key] !== 'string' || source[key].trim() === '') {
+        throw new InvalidProfileOptionsError(`source.${key} must be a non-empty string`);
+      }
+    }
   }
   return name.trim();
 }
@@ -166,7 +197,7 @@ export function buildCityProfile(city: City, options: CityProfileOptions): CityP
     return entry;
   });
 
-  return {
+  const profile: CityProfile = {
     profileVersion: CITY_PROFILE_VERSION,
     name,
     seed,
@@ -179,6 +210,8 @@ export function buildCityProfile(city: City, options: CityProfileOptions): CityP
     buildings: buildingsOut,
     districts,
   };
+  if (options.source !== undefined) profile.source = { ...options.source };
+  return profile;
 }
 
 /** Serialise a profile as the committed files are: 2-space JSON, trailing newline. */

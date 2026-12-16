@@ -61,6 +61,16 @@ class District:
     buildings: dict[str, int] = field(default_factory=dict)
 
 
+@dataclass(frozen=True)
+class MapSource:
+    """Where the map came from: a watabou city-generator URL (without ``export``), the generator
+    that wrote it and its version. The same URL gives the same map for the same version."""
+
+    url: str
+    generator: str
+    version: str
+
+
 @dataclass
 class MapInfo:
     """What the city profile says about the map, as it is in the profile (phase 6).
@@ -71,6 +81,8 @@ class MapInfo:
 
     features: dict[str, bool] = field(default_factory=dict)
     buildings: dict[str, int] = field(default_factory=dict)
+    # Only when the profile says where the map came from; left out of the JSON otherwise
+    source: MapSource | None = None
 
     def count(self, building: str) -> int:
         return self.buildings.get(building, 0)

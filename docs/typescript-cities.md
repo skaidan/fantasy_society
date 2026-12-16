@@ -134,6 +134,43 @@ node dist/cli.js profile ../data/samples/greenway_wharf.json --name "Greenway Wh
 `tests/services/CityProfile.test.ts` fails if a committed file differs from
 what the code builds.
 
+### From a watabou URL (`fetch`, `profile --url`)
+
+A watabou URL (`https://watabou.github.io/city-generator/?name=...&population=...&size=...&seed=...`)
+returns the generator app, not JSON. With `export=json` added, the app downloads its own JSON
+export by itself. `fantasy-city` does that in a headless browser, so the map is produced by
+watabou's public page and its `export=json` option, not by this project. The same URL gives the
+same map for the same generator `version`; the profile records it as `source.version`.
+
+```bash
+fantasy-city fetch "<url>" [--output FILE] [--timeout SECONDS]
+fantasy-city profile --url "<url>" [--name N] [--population P] [--seed S] [--output FILE] [--timeout SECONDS]
+
+# one line, URL to HTML
+fantasy-city profile --url "<url>" | fantasy-lore generate --profile - --format html > city.html
+```
+
+- Name and population default to the URL's `name` and `population`; `--name`, `--population`
+  and `--seed` override them, and one of them must come from somewhere.
+- Seed: the URL's `seed` when it is a safe integer. Otherwise (text, too large, or missing) the
+  seed is the FNV-1a 32-bit hash of the `seed` text, or of the clean URL when there is none, so
+  the same URL always gives the same seed. The CLI prints a note on standard error when it maps.
+- Only `https://watabou.github.io/city-generator/` (with or without `index.html`) is accepted: no
+  other host, no `http:`, no user info, no port, no repeated parameters. The `export` parameter
+  and the fragment are dropped.
+- Needs a browser: Edge, then Chrome, or the one named in `FANTASY_CITY_BROWSER` (`msedge`,
+  `chrome`), plus the optional dependency `playwright-core` (installed with the package where it
+  can be). With no browser the command says so and exits 1. The browser runs headless in a fresh
+  context, every request outside `watabou.github.io` is blocked, downloads go to a temporary
+  folder that is deleted afterwards, and the wait is 60 seconds (`--timeout`).
+- The URL must carry a `size` parameter, as the addresses the generator gives do. Without it the
+  page does not export and the command times out.
+- The result is checked (`values.generator` is `mfcg`) before it is used. The profile gets
+  `source { url, generator, version }` (the clean URL, `mfcg`, the export's version). Profiles
+  built from a file have no `source` and are byte for byte what they were.
+- Tests use a fake browser. A live test runs only with `FANTASY_CITY_LIVE=1`
+  (`FANTASY_CITY_LIVE=1 npx jest tests/watabou/fetch`).
+
 ### Planned
 
 Profession mapping (buildings to professions). The unfinished society/faction/NPC generators were removed; the

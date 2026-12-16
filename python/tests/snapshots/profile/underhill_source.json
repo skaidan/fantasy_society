@@ -1,0 +1,1048 @@
+{
+  "settlement_type": "villa",
+  "name": "Underhill",
+  "seed": 12345,
+  "location": {
+    "label": "Coast",
+    "description": ""
+  },
+  "age": {
+    "label": "Established",
+    "description": ""
+  },
+  "specialty": {
+    "label": "Craft",
+    "description": "Artisan production"
+  },
+  "visitor_flow": {
+    "label": "Low",
+    "description": "Occasional visitors"
+  },
+  "condition": {
+    "label": "",
+    "description": ""
+  },
+  "size": {
+    "label": "Medium",
+    "description": ""
+  },
+  "demographics": {
+    "label": "Diverse",
+    "description": ""
+  },
+  "attitude": {
+    "label": "Neutral",
+    "description": ""
+  },
+  "population_density": {
+    "label": "Dense",
+    "description": ""
+  },
+  "leadership": {
+    "label": "Council",
+    "description": ""
+  },
+  "law_enforcement": {
+    "label": "Professional guard",
+    "description": ""
+  },
+  "crime_rate": {
+    "label": "Low",
+    "description": ""
+  },
+  "wealth": {
+    "label": "Prosperous",
+    "description": ""
+  },
+  "shops": [
+    "Weaver",
+    "Carpenter",
+    "Potter",
+    "Bank",
+    "Jeweler",
+    "Tinker",
+    "Healer",
+    "Leatherworker",
+    "Tailor",
+    "Tavern"
+  ],
+  "services": [
+    "Stables"
+  ],
+  "worship_places": [
+    "Shrine"
+  ],
+  "modifiers": {},
+  "districts": [
+    {
+      "name": "Green Mire",
+      "population": "Medium",
+      "character": "Moderate",
+      "id": "district_0",
+      "type": "mixed",
+      "inhabitants": 174,
+      "buildings": {
+        "noble_estate": 2,
+        "merchant_house": 2,
+        "craftsman_workshop": 20,
+        "common_house": 135,
+        "temple": 1,
+        "tavern": 2,
+        "inn": 1,
+        "guardhouse": 3
+      }
+    },
+    {
+      "name": "Fortress",
+      "population": "Small",
+      "character": "Moderate",
+      "id": "district_1",
+      "type": "administrative",
+      "inhabitants": 5,
+      "buildings": {
+        "noble_estate": 1
+      }
+    },
+    {
+      "name": "Iron Court",
+      "population": "Large",
+      "character": "Rich",
+      "id": "district_2",
+      "type": "noble",
+      "inhabitants": 545,
+      "buildings": {
+        "noble_estate": 2,
+        "merchant_house": 20,
+        "craftsman_workshop": 60,
+        "common_house": 397,
+        "temple": 3,
+        "tavern": 2,
+        "inn": 2,
+        "market": 6,
+        "guardhouse": 4,
+        "administrative": 3
+      }
+    },
+    {
+      "name": "Downkey Water",
+      "population": "Large",
+      "character": "Moderate",
+      "id": "district_3",
+      "type": "mixed",
+      "inhabitants": 513,
+      "buildings": {
+        "noble_estate": 2,
+        "merchant_house": 20,
+        "craftsman_workshop": 65,
+        "common_house": 407,
+        "temple": 2,
+        "inn": 1,
+        "guardhouse": 1,
+        "administrative": 1
+      }
+    },
+    {
+      "name": "Wine Shade",
+      "population": "Large",
+      "character": "Moderate",
+      "id": "district_4",
+      "type": "mixed",
+      "inhabitants": 667,
+      "buildings": {
+        "noble_estate": 1,
+        "merchant_house": 6,
+        "craftsman_workshop": 84,
+        "common_house": 527,
+        "tavern": 8,
+        "inn": 5,
+        "market": 6,
+        "guardhouse": 6,
+        "administrative": 1
+      }
+    },
+    {
+      "name": "Cherry Fair",
+      "population": "Small",
+      "character": "Moderate",
+      "id": "district_5",
+      "type": "merchant",
+      "inhabitants": 20,
+      "buildings": {
+        "noble_estate": 2,
+        "craftsman_workshop": 2,
+        "common_house": 9
+      }
+    },
+    {
+      "name": "Low Pass",
+      "population": "Small",
+      "character": "Moderate",
+      "id": "district_6",
+      "type": "mixed",
+      "inhabitants": 133,
+      "buildings": {
+        "noble_estate": 1,
+        "craftsman_workshop": 15,
+        "common_house": 119,
+        "tavern": 1
+      }
+    },
+    {
+      "name": "Greyway Road",
+      "population": "Medium",
+      "character": "Moderate",
+      "id": "district_7",
+      "type": "mixed",
+      "inhabitants": 485,
+      "buildings": {
+        "noble_estate": 2,
+        "craftsman_workshop": 55,
+        "common_house": 444
+      }
+    },
+    {
+      "name": "West Underhill",
+      "population": "Large",
+      "character": "Moderate",
+      "id": "district_8",
+      "type": "mixed",
+      "inhabitants": 689,
+      "buildings": {
+        "noble_estate": 2,
+        "merchant_house": 27,
+        "craftsman_workshop": 74,
+        "common_house": 559,
+        "temple": 1,
+        "tavern": 2,
+        "market": 1,
+        "guardhouse": 3
+      }
+    },
+    {
+      "name": "North Docks",
+      "population": "Small",
+      "character": "Moderate",
+      "id": "district_9",
+      "type": "merchant",
+      "inhabitants": 83,
+      "buildings": {
+        "noble_estate": 1,
+        "merchant_house": 2,
+        "craftsman_workshop": 11,
+        "common_house": 66
+      }
+    },
+    {
+      "name": "Deep Docks",
+      "population": "Small",
+      "character": "Moderate",
+      "id": "district_10",
+      "type": "merchant",
+      "inhabitants": 47,
+      "buildings": {
+        "noble_estate": 2,
+        "merchant_house": 1,
+        "craftsman_workshop": 6,
+        "common_house": 31
+      }
+    },
+    {
+      "name": "The Forge",
+      "population": "Medium",
+      "character": "Moderate",
+      "id": "district_11",
+      "type": "craftsman",
+      "inhabitants": 184,
+      "buildings": {
+        "noble_estate": 2,
+        "merchant_house": 7,
+        "craftsman_workshop": 20,
+        "common_house": 129,
+        "temple": 1,
+        "inn": 1,
+        "market": 2,
+        "administrative": 3
+      }
+    },
+    {
+      "name": "North Docks",
+      "population": "Medium",
+      "character": "Moderate",
+      "id": "district_12",
+      "type": "merchant",
+      "inhabitants": 431,
+      "buildings": {
+        "noble_estate": 1,
+        "merchant_house": 4,
+        "craftsman_workshop": 47,
+        "common_house": 365,
+        "temple": 3,
+        "market": 3,
+        "guardhouse": 1,
+        "administrative": 2
+      }
+    },
+    {
+      "name": "Noon Docks",
+      "population": "Medium",
+      "character": "Moderate",
+      "id": "district_13",
+      "type": "merchant",
+      "inhabitants": 185,
+      "buildings": {
+        "noble_estate": 2,
+        "merchant_house": 2,
+        "craftsman_workshop": 18,
+        "common_house": 154,
+        "temple": 1,
+        "inn": 4,
+        "administrative": 2
+      }
+    },
+    {
+      "name": "Blue Bank",
+      "population": "Large",
+      "character": "Moderate",
+      "id": "district_14",
+      "type": "mixed",
+      "inhabitants": 804,
+      "buildings": {
+        "noble_estate": 1,
+        "merchant_house": 32,
+        "craftsman_workshop": 80,
+        "common_house": 688
+      }
+    }
+  ],
+  "map": {
+    "features": {
+      "walls": true,
+      "river": true,
+      "water": true
+    },
+    "buildings": {
+      "noble_estate": 24,
+      "merchant_house": 123,
+      "craftsman_workshop": 557,
+      "common_house": 4068,
+      "temple": 12,
+      "tavern": 15,
+      "inn": 14,
+      "market": 18,
+      "guardhouse": 18,
+      "administrative": 12
+    },
+    "source": {
+      "url": "https://watabou.github.io/city-generator/?name=Underhill&population=1200&size=26&seed=7",
+      "generator": "mfcg",
+      "version": "0.11.5"
+    }
+  },
+  "place_districts": {
+    "shops": {
+      "Weaver": 0,
+      "Carpenter": 12,
+      "Potter": 11,
+      "Bank": 8,
+      "Jeweler": 2,
+      "Tinker": 7,
+      "Healer": 8,
+      "Leatherworker": 9,
+      "Tailor": 4,
+      "Tavern": 8
+    },
+    "services": {
+      "Stables": 4
+    },
+    "worship": {
+      "Shrine": 0
+    }
+  },
+  "notable_places": [
+    {
+      "kind": "Jeweler",
+      "group": "shop",
+      "name": {
+        "en": "The Careful Mallet",
+        "es": "El Mazo Cuidadoso"
+      },
+      "trait": {
+        "en": "Half-finished work covers the benches, and every piece wears a tag with the name of the person who asked for it.",
+        "es": "Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó."
+      },
+      "story": {
+        "en": "A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.",
+        "es": "Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto."
+      },
+      "district": 2
+    },
+    {
+      "kind": "Stables",
+      "group": "service",
+      "name": {
+        "en": "The Faithful Bridle",
+        "es": "La Brida Fiel"
+      },
+      "trait": {
+        "en": "Every animal is groomed before being fed, and the ostler says that anyone who rushes the order will be refused service.",
+        "es": "A cada animal se le cepilla antes de darle de comer, y quien cuida las cuadras dice que a quien altere el orden se le negará el servicio."
+      },
+      "story": {
+        "en": "A rider once paid for a month's feed with a sealed box and never came back; the owners have never opened it.",
+        "es": "Un jinete pagó una vez un mes de pienso con una caja sellada y no volvió; los dueños nunca la han abierto."
+      },
+      "district": 4
+    },
+    {
+      "kind": "Shrine",
+      "group": "worship",
+      "name": {
+        "en": "Shrine of the Hidden Star",
+        "es": "Santuario de la Estrella Oculta"
+      },
+      "trait": {
+        "en": "Nobody speaks aloud within a few paces of it, and even the dogs seem to lower their voices.",
+        "es": "Nadie habla en voz alta a pocos pasos de allí, y hasta los perros parecen bajar la voz."
+      },
+      "story": {
+        "en": "It is said to mark the spot where a stranger once sat down to rest and was never seen to rise, though no one agrees on which direction he came from.",
+        "es": "Se dice que marca el lugar donde un desconocido se sentó una vez a descansar y no se le vio levantarse, aunque nadie se pone de acuerdo sobre de dónde vino."
+      },
+      "district": 0
+    }
+  ],
+  "society": {
+    "people": [
+      {
+        "id": "brisel-kolvane",
+        "name": "Brisel Kolvane",
+        "gender": "f",
+        "age": 59,
+        "family": "family-kolvane",
+        "profession": {
+          "en": "councillor",
+          "es": "concejala"
+        },
+        "role": "councillor",
+        "trait": {
+          "en": "signs with a flourish that takes longer than the decision itself",
+          "es": "firma con un garabato que lleva más tiempo que la propia decisión"
+        },
+        "motivation": {
+          "en": "learn whom to trust among those who flatter",
+          "es": "saber de quién fiarse entre quienes lo adulan"
+        },
+        "secret": {
+          "en": "keeps the key to a house that is not her own",
+          "es": "guarda la llave de una casa que no es suya"
+        },
+        "district": 9,
+        "place": null
+      },
+      {
+        "id": "asmira-gerrane",
+        "name": "Asmira Gerrane",
+        "gender": "f",
+        "age": 61,
+        "family": "family-gerrane",
+        "profession": {
+          "en": "councillor",
+          "es": "concejala"
+        },
+        "role": "councillor",
+        "trait": {
+          "en": "laughs at serious things and goes quiet at jokes",
+          "es": "se ríe de lo serio y se queda en silencio ante los chistes"
+        },
+        "motivation": {
+          "en": "hear one honest opinion about her work",
+          "es": "oír, por una vez, una opinión sincera sobre su trabajo"
+        },
+        "secret": {
+          "en": "has memorised a map of a place nobody has found",
+          "es": "se sabe de memoria el mapa de un lugar que nadie ha encontrado"
+        },
+        "district": 3,
+        "place": null
+      },
+      {
+        "id": "melchor-penrake",
+        "name": "Melchor Penrake",
+        "gender": "m",
+        "age": 52,
+        "family": "family-penrake",
+        "profession": {
+          "en": "councillor",
+          "es": "concejal"
+        },
+        "role": "councillor",
+        "trait": {
+          "en": "asks every petitioner to repeat the request in fewer words",
+          "es": "pide a todo el que llega que repita su ruego con menos palabras"
+        },
+        "motivation": {
+          "en": "keep what he has built from falling into the wrong hands",
+          "es": "evitar que lo que ha levantado caiga en malas manos"
+        },
+        "secret": {
+          "en": "keeps a list of those who would gladly see him gone",
+          "es": "guarda una lista de quienes verían con gusto su caída"
+        },
+        "district": 6,
+        "place": null
+      },
+      {
+        "id": "dalmira-rendmar",
+        "name": "Dalmira Rendmar",
+        "gender": "f",
+        "age": 61,
+        "family": "family-rendmar",
+        "profession": {
+          "en": "councillor",
+          "es": "concejala"
+        },
+        "role": "councillor",
+        "trait": {
+          "en": "receives petitioners standing, so that nobody lingers",
+          "es": "recibe de pie a quien viene a pedir, para que nadie se eternice"
+        },
+        "motivation": {
+          "en": "keep a promise made to somebody who is gone",
+          "es": "cumplir una promesa hecha a alguien que ya no está"
+        },
+        "secret": {
+          "en": "once ran away from something and lets others call it courage",
+          "es": "huyó una vez de algo y deja que los demás lo llamen valor"
+        },
+        "district": 8,
+        "place": null
+      },
+      {
+        "id": "isendra-baldmar",
+        "name": "Isendra Baldmar",
+        "gender": "f",
+        "age": 54,
+        "family": "family-baldmar",
+        "profession": {
+          "en": "captain of the guard",
+          "es": "capitana de la guardia"
+        },
+        "role": "law",
+        "trait": {
+          "en": "remembers every name after hearing it once and says it back far too often",
+          "es": "recuerda cada nombre tras oírlo una vez y lo repite demasiado"
+        },
+        "motivation": {
+          "en": "make peace with a neighbour before it is too late",
+          "es": "hacer las paces con un vecino antes de que sea tarde"
+        },
+        "secret": {
+          "en": "has a spare set of keys that is on no record",
+          "es": "tiene un juego de llaves de repuesto que no consta en ningún registro"
+        },
+        "district": 6,
+        "place": null
+      },
+      {
+        "id": "lorvin-umbrake",
+        "name": "Lorvin Umbrake",
+        "gender": "m",
+        "age": 26,
+        "family": "family-umbrake",
+        "profession": {
+          "en": "keeper of the shrine",
+          "es": "guardián del santuario"
+        },
+        "role": "worship",
+        "trait": {
+          "en": "carries a little notebook and shows it to nobody",
+          "es": "lleva una libretita encima y no se la enseña a nadie"
+        },
+        "motivation": {
+          "en": "finish a work of devotion that others abandoned",
+          "es": "terminar una obra de devoción que otros abandonaron"
+        },
+        "secret": {
+          "en": "talks to a dead friend when alone",
+          "es": "habla a solas con un amigo muerto"
+        },
+        "district": 11,
+        "place": 2
+      },
+      {
+        "id": "isaura-umbrake",
+        "name": "Isaura Umbrake",
+        "gender": "f",
+        "age": 31,
+        "family": "family-umbrake",
+        "profession": {
+          "en": "jeweler",
+          "es": "joyera"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "bows slightly to every low doorway",
+          "es": "hace una pequeña reverencia ante cada puerta baja"
+        },
+        "motivation": {
+          "en": "settle the one account that has stayed open for years",
+          "es": "cerrar la única cuenta que lleva años abierta"
+        },
+        "secret": {
+          "en": "has a partner whom nobody knows about",
+          "es": "tiene un socio del que nadie sabe nada"
+        },
+        "district": 11,
+        "place": 0
+      },
+      {
+        "id": "lorcan-tavbrake",
+        "name": "Lorcan Tavbrake",
+        "gender": "m",
+        "age": 41,
+        "family": "family-tavbrake",
+        "profession": {
+          "en": "ostler",
+          "es": "encargado de las cuadras"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "keeps the accounts in a book full of little drawn animals instead of figures",
+          "es": "lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras"
+        },
+        "motivation": {
+          "en": "prove an old rival wrong",
+          "es": "demostrar que un viejo rival estaba equivocado"
+        },
+        "secret": {
+          "en": "has money from a source he will not name",
+          "es": "tiene dinero de una fuente que no nombra"
+        },
+        "district": 4,
+        "place": 1
+      }
+    ],
+    "families": [
+      {
+        "id": "family-kolvane",
+        "surname": "Kolvane",
+        "standing": "common",
+        "head": "brisel-kolvane",
+        "members": [
+          {
+            "name": "Brisel Kolvane",
+            "gender": "f",
+            "age": 59,
+            "kinship": "head",
+            "person": "brisel-kolvane"
+          },
+          {
+            "name": "Finlo Kolvane",
+            "gender": "m",
+            "age": 19,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": 9,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-gerrane",
+        "surname": "Gerrane",
+        "standing": "craft",
+        "head": "asmira-gerrane",
+        "members": [
+          {
+            "name": "Asmira Gerrane",
+            "gender": "f",
+            "age": 61,
+            "kinship": "head",
+            "person": "asmira-gerrane"
+          }
+        ],
+        "district": 3,
+        "note": {
+          "en": "has lived alone since a spouse died",
+          "es": "vive sola desde que enviudó"
+        }
+      },
+      {
+        "id": "family-penrake",
+        "surname": "Penrake",
+        "standing": "craft",
+        "head": "melchor-penrake",
+        "members": [
+          {
+            "name": "Melchor Penrake",
+            "gender": "m",
+            "age": 52,
+            "kinship": "head",
+            "person": "melchor-penrake"
+          },
+          {
+            "name": "Anselm Penrake",
+            "gender": "m",
+            "age": 23,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": 6,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-rendmar",
+        "surname": "Rendmar",
+        "standing": "merchant",
+        "head": "dalmira-rendmar",
+        "members": [
+          {
+            "name": "Dalmira Rendmar",
+            "gender": "f",
+            "age": 61,
+            "kinship": "head",
+            "person": "dalmira-rendmar"
+          },
+          {
+            "name": "Larkin Rendmar",
+            "gender": "m",
+            "age": 55,
+            "kinship": "spouse",
+            "person": null
+          }
+        ],
+        "district": 8,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-baldmar",
+        "surname": "Baldmar",
+        "standing": "common",
+        "head": "isendra-baldmar",
+        "members": [
+          {
+            "name": "Isendra Baldmar",
+            "gender": "f",
+            "age": 54,
+            "kinship": "head",
+            "person": "isendra-baldmar"
+          },
+          {
+            "name": "Talbor Baldmar",
+            "gender": "m",
+            "age": 54,
+            "kinship": "spouse",
+            "person": null
+          }
+        ],
+        "district": 6,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-umbrake",
+        "surname": "Umbrake",
+        "standing": "common",
+        "head": "lorvin-umbrake",
+        "members": [
+          {
+            "name": "Lorvin Umbrake",
+            "gender": "m",
+            "age": 26,
+            "kinship": "head",
+            "person": "lorvin-umbrake"
+          },
+          {
+            "name": "Isaura Umbrake",
+            "gender": "f",
+            "age": 31,
+            "kinship": "spouse",
+            "person": "isaura-umbrake"
+          }
+        ],
+        "district": 11,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-tavbrake",
+        "surname": "Tavbrake",
+        "standing": "common",
+        "head": "lorcan-tavbrake",
+        "members": [
+          {
+            "name": "Lorcan Tavbrake",
+            "gender": "m",
+            "age": 41,
+            "kinship": "head",
+            "person": "lorcan-tavbrake"
+          },
+          {
+            "name": "Telvira Tavbrake",
+            "gender": "f",
+            "age": 38,
+            "kinship": "spouse",
+            "person": null
+          }
+        ],
+        "district": 4,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      }
+    ],
+    "factions": [
+      {
+        "id": "faction-black-door",
+        "kind": "temple",
+        "name": {
+          "en": "The Black Door",
+          "es": "La Puerta Negra"
+        },
+        "leader": "lorvin-umbrake",
+        "members": [],
+        "goal": {
+          "en": "recover a book that went missing in the last generation",
+          "es": "recuperar un libro que se perdió en la generación pasada"
+        },
+        "method": {
+          "en": "blessing the work of those who are friendly to it",
+          "es": "bendiciendo el trabajo de quienes le son favorables"
+        },
+        "influence": 3,
+        "public": true
+      },
+      {
+        "id": "faction-quiet-wagon",
+        "kind": "merchants",
+        "name": {
+          "en": "The Quiet Wagon",
+          "es": "La Carreta Callada"
+        },
+        "leader": "lorcan-tavbrake",
+        "members": [
+          "isaura-umbrake",
+          "dalmira-rendmar"
+        ],
+        "goal": {
+          "en": "buy the warehouses that stand empty",
+          "es": "comprar los almacenes que están vacíos"
+        },
+        "method": {
+          "en": "spreading word that a rival's goods are spoiled",
+          "es": "difundiendo que el género de un rival está estropeado"
+        },
+        "influence": 2,
+        "public": true
+      },
+      {
+        "id": "faction-old-broom",
+        "kind": "household",
+        "name": {
+          "en": "The Old Broom",
+          "es": "La Escoba Vieja"
+        },
+        "leader": "brisel-kolvane",
+        "members": [
+          "dalmira-rendmar"
+        ],
+        "goal": {
+          "en": "keep a favourite steward from being dismissed",
+          "es": "evitar que despidan a un mayordomo apreciado"
+        },
+        "method": {
+          "en": "making itself needed in a hundred small ways",
+          "es": "haciéndose imprescindible de cien pequeñas maneras"
+        },
+        "influence": 4,
+        "public": true
+      }
+    ],
+    "relations": [
+      {
+        "source": "faction-black-door",
+        "source_type": "faction",
+        "target": "faction-quiet-wagon",
+        "target_type": "faction",
+        "kind": "old_grudge",
+        "reason": {
+          "en": "The Black Door and The Quiet Wagon still dispute which of them rightly owns a banner.",
+          "es": "La Puerta Negra y La Carreta Callada aún se disputan a quién pertenece una bandera."
+        },
+        "known": false
+      },
+      {
+        "source": "faction-quiet-wagon",
+        "source_type": "faction",
+        "target": "faction-old-broom",
+        "target_type": "faction",
+        "kind": "debt",
+        "reason": {
+          "en": "The Quiet Wagon promised The Old Broom a favour in return for a loan, and the day to pay is near.",
+          "es": "La Carreta Callada prometió un favor a La Escoba Vieja a cambio de un préstamo, y se acerca la fecha de pagarlo."
+        },
+        "known": true
+      },
+      {
+        "source": "lorvin-umbrake",
+        "source_type": "person",
+        "target": "asmira-gerrane",
+        "target_type": "person",
+        "kind": "debt",
+        "reason": {
+          "en": "Lorvin Umbrake still owes Asmira Gerrane the price of a window broken years ago, and the sum has grown.",
+          "es": "Lorvin Umbrake sigue debiendo a Asmira Gerrane el precio de un cristal roto hace años, y la suma ha crecido."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-black-door",
+        "source_type": "faction",
+        "target": "melchor-penrake",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "The Black Door has set itself against Melchor Penrake at every chance this year.",
+          "es": "La Puerta Negra se ha puesto en contra de Melchor Penrake a la menor ocasión este año."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-quiet-wagon",
+        "source_type": "faction",
+        "target": "isendra-baldmar",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "Isendra Baldmar once saved a member of The Quiet Wagon from a fine and never charged for it.",
+          "es": "Isendra Baldmar libró de una multa a un miembro de La Carreta Callada y nunca cobró por ello."
+        },
+        "known": false
+      },
+      {
+        "source": "isaura-umbrake",
+        "source_type": "person",
+        "target": "lorcan-tavbrake",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "A bad year brought Isaura Umbrake and Lorcan Tavbrake together, and the arrangement has outlasted it.",
+          "es": "Un mal año unió a Isaura Umbrake y a Lorcan Tavbrake, y el acuerdo ha durado más que el año."
+        },
+        "known": false
+      },
+      {
+        "source": "brisel-kolvane",
+        "source_type": "person",
+        "target": "dalmira-rendmar",
+        "target_type": "person",
+        "kind": "shared_secret",
+        "reason": {
+          "en": "Brisel Kolvane knows what Dalmira Rendmar knows, and the other way round, and they greet each other very politely.",
+          "es": "Brisel Kolvane sabe lo que sabe Dalmira Rendmar, y al revés, y se saludan con mucha educación."
+        },
+        "known": false
+      },
+      {
+        "source": "lorvin-umbrake",
+        "source_type": "person",
+        "target": "melchor-penrake",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "Lorvin Umbrake spoke up for Melchor Penrake when nobody else would, and he has returned the favour more than once.",
+          "es": "Lorvin Umbrake salió en defensa de Melchor Penrake cuando nadie más lo hacía, y él ha devuelto el favor más de una vez."
+        },
+        "known": true
+      },
+      {
+        "source": "dalmira-rendmar",
+        "source_type": "person",
+        "target": "asmira-gerrane",
+        "target_type": "person",
+        "kind": "loyalty",
+        "reason": {
+          "en": "Dalmira Rendmar has stood at Asmira Gerrane's side through two disasters, and will through the next.",
+          "es": "Dalmira Rendmar ha estado al lado de Asmira Gerrane en dos desastres, y estará en el siguiente."
+        },
+        "known": false
+      },
+      {
+        "source": "dalmira-rendmar",
+        "source_type": "person",
+        "target": "lorvin-umbrake",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "Dalmira Rendmar and Lorvin Umbrake grew up on neighbouring streets and still settle their affairs over the same table.",
+          "es": "Dalmira Rendmar y Lorvin Umbrake se criaron en calles vecinas y todavía arreglan sus asuntos en la misma mesa."
+        },
+        "known": true
+      }
+    ]
+  },
+  "details": null,
+  "lore": {
+    "en": "Villa: Underhill\n\nLOCATION: Coast\nAGE: Established\nSPECIALTY: Craft - Artisan production\n\nThis medium villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nA wall rings Underhill. It has markets in most quarters, merchant houses along the main streets and workshops on every side. Besides, it has guardhouses at many corners, a fair number of administrative buildings and quite a few noble estates.\n\nDISTRICTS:\nGreen Mire, with 174 inhabitants, mixes homes, workshops and trade without any of them standing out. The Shrine of the Hidden Star stands here.\n\nFortress is where the paperwork gets done; it has 5 inhabitants.\n\nIron Court, with 545 inhabitants, lives in the shadow of old titles, and money shows plainly. Here stands The Careful Mallet.\n\nDownkey Water has a little of everything; 513 people live there.\n\nWine Shade, with 667 inhabitants, is neither one thing nor another, and gets by. The Faithful Bridle is found here.\n\nCherry Fair makes its living from buying and selling, without getting rich; it is home to 20 people.\n\nLow Pass, with 133 inhabitants, gives ordinary people ordinary work.\n\nGreyway Road lives off a little of everything; it has 485 inhabitants.\n\nWest Underhill, with 689 inhabitants, is a patchwork of uses where life is plain but bearable.\n\nNorth Docks buys and sells for a fair return; 83 people live there.\n\nDeep Docks, with 47 inhabitants, does steady business and keeps its head above water.\n\nThe Forge works with its hands and earns a modest, steady wage; it is home to 184 people.\n\nA second district called North Docks, with 431 inhabitants, trades steadily and lives comfortably enough on it.\n\nNoon Docks lives on commerce and ordinary profits; it has 185 inhabitants.\n\nBlue Bank, with 804 inhabitants, is plain and busy, with enough to live on.\n\nCOMMUNITY:\n- Visitor Flow: Low - Occasional visitors\n- Demographics: Diverse\n- Population Density: Dense\n- Leadership: Council\n- Law Enforcement: Professional guard\n- Crime Rate: Low\n- Wealth: Prosperous\n- Attitude: Neutral\n\nESTABLISHMENTS:\nShops: Weaver, Carpenter, Potter, Bank, Jeweler, Tinker, Healer, Leatherworker, Tailor, Tavern\nServices: Stables\nWorship: Shrine\n\nNOTABLE PLACES:\nA jeweler's workshop goes by the name of The Careful Mallet. Iron Court is where it stands. Half-finished work covers the benches, and every piece wears a tag with the name of the person who asked for it. A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.\n\nThen there is The Faithful Bridle, a stable. It is in Wine Shade. Every animal is groomed before being fed, and the ostler says that anyone who rushes the order will be refused service. A rider once paid for a month's feed with a sealed box and never came back; the owners have never opened it.\n\nThe Shrine of the Hidden Star deserves a mention. It stands in Green Mire. Nobody speaks aloud within a few paces of it, and even the dogs seem to lower their voices. It is said to mark the spot where a stranger once sat down to rest and was never seen to rise, though no one agrees on which direction he came from.\n\nPEOPLE:\nBrisel Kolvane, 59, is one of those who govern Underhill, as a councillor. Those who meet her notice that she signs with a flourish that takes longer than the decision itself. She hopes to learn whom to trust among those who flatter. She comes from the Kolvane family, common folk, and shares a home in North Docks with a 19-year-old son.\n\nAsmira Gerrane, a woman in her early sixties, sits among the rulers of Underhill as a councillor. Her people, the Gerrane family, are craftsfolk. She has lived alone since a spouse died. She laughs at serious things and goes quiet at jokes. She would give a great deal to hear one honest opinion about her work.\n\nMelchor Penrake shares in the government of Underhill as a councillor, and is 52 years old. The first thing you notice is that he asks every petitioner to repeat the request in fewer words. He was born into the Penrake family, craftsfolk, and lives in Low Pass with a 23-year-old son. He is determined to keep what he has built from falling into the wrong hands.\n\nAt 61, Dalmira Rendmar has a say in how Underhill is governed, as a councillor. She comes from the Rendmar family, merchants, and shares a home with her husband. She is someone who receives petitioners standing, so that nobody lingers. She wants to keep a promise made to somebody who is gone.\n\nIsendra Baldmar is the captain of the guard, in charge of keeping order in Underhill. She is a woman in her mid-fifties. Those who meet her notice that she remembers every name after hearing it once and says it back far too often. Her people, the Baldmar family, are common folk. At home in Low Pass she has her husband. What she wants most is to make peace with a neighbour before it is too late.\n\nLorvin Umbrake, 26, leads the worship at the Shrine of the Hidden Star. He carries a little notebook and shows it to nobody. He hopes to finish a work of devotion that others abandoned. He was born into the Umbrake family, common folk, and lives with his wife.\n\nIsaura Umbrake, a woman in her early thirties, is the jeweler of The Careful Mallet. The first thing you notice is that she bows slightly to every low doorway. She is the wife of Lorvin Umbrake, who heads the Umbrake family. She would give a great deal to settle the one account that has stayed open for years.\n\nLorcan Tavbrake runs The Faithful Bridle as an ostler, and is 41 years old. He is someone who keeps the accounts in a book full of little drawn animals instead of figures. He is determined to prove an old rival wrong. His people, the Tavbrake family, are common folk. At home he has his wife.\n\nFACTIONS:\nThe Black Door is a religious order, led by Lorvin Umbrake, a keeper of the shrine. It has enough weight to tip a close decision. Its declared aim is to recover a book that went missing in the last generation. The Black Door has set itself against Melchor Penrake at every chance this year.\n\nLorcan Tavbrake, an ostler, leads The Quiet Wagon, a company of merchants. For now it is working to buy the warehouses that stand empty. It counts Isaura Umbrake and Dalmira Rendmar among its members. Few fear it, and a few rely on it. The Quiet Wagon promised The Old Broom a favour in return for a loan, and the day to pay is near.\n\nThe Old Broom, a circle of retainers, is headed by Brisel Kolvane, a councillor. Dalmira Rendmar is one of its people. It wants to keep a favourite steward from being dismissed. It is listened to in most of the streets.\n\nSome ties between neighbours are common knowledge. Lorvin Umbrake still owes Asmira Gerrane the price of a window broken years ago, and the sum has grown. Lorvin Umbrake spoke up for Melchor Penrake when nobody else would, and he has returned the favour more than once. Dalmira Rendmar and Lorvin Umbrake grew up on neighbouring streets and still settle their affairs over the same table.\n\nRUMOURS:\n1. Among the offerings left at the Shrine of the Hidden Star, a folded note is found each dawn, and the offering beside it is gone.\n2. Two districts are both called \"North Docks\", and letters keep going to the wrong one.\n3. Members of The Quiet Wagon are seen at The Careful Mallet every evening, whatever the weather.",
+    "es": "Villa: Underhill\n\nUBICACIÓN: Costa\nANTIGÜEDAD: Consolidada\nESPECIALIDAD: Artesanía - Producción artesanal\n\nEsta villa, de tamaño mediano, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.\n\nUna muralla rodea Underhill. Tiene mercados en casi todos los barrios, casas mercantiles a lo largo de las calles principales y talleres por todas partes. Además, tiene puestos de guardia en muchas esquinas, un buen número de edificios administrativos y no pocas casas señoriales.\n\nDISTRITOS:\nGreen Mire, de 174 habitantes, mezcla viviendas, talleres y comercio sin que nada destaque. El Santuario de la Estrella Oculta se alza aquí.\n\nFortress es donde se despacha el papeleo; tiene 5 habitantes.\n\nIron Court, de 545 habitantes, vive a la sombra de sus títulos, y el dinero se nota por todas partes. Aquí se encuentra El Mazo Cuidadoso.\n\nDownkey Water tiene un poco de todo; allí viven 513 personas.\n\nWine Shade, de 667 habitantes, no es ni una cosa ni la otra, y va tirando. Aquí está La Brida Fiel.\n\nCherry Fair se gana la vida comprando y vendiendo, sin enriquecerse; cuenta con 20 habitantes.\n\nLow Pass, de 133 habitantes, da trabajo corriente a gente corriente.\n\nGreyway Road vive de un poco de todo; tiene 485 habitantes.\n\nWest Underhill, de 689 habitantes, es un mosaico de usos donde la vida es sencilla pero llevadera.\n\nNorth Docks compra y vende por un beneficio razonable; allí viven 83 personas.\n\nDeep Docks, de 47 habitantes, hace negocios sin sobresaltos y se mantiene a flote.\n\nThe Forge trabaja con las manos y cobra un jornal modesto pero seguro; cuenta con 184 habitantes.\n\nOtro distrito llamado North Docks, de 431 habitantes, comercia con regularidad y vive de ello sin apuros.\n\nNoon Docks vive del comercio y de beneficios corrientes; tiene 185 habitantes.\n\nBlue Bank, de 804 habitantes, es sencillo y trajinado, con lo suficiente para vivir.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Baja - Visitantes ocasionales\n- Demografía: Diversa\n- Densidad de población: Densa\n- Liderazgo: Consejo\n- Fuerzas del orden: Guardia profesional\n- Delincuencia: Baja\n- Riqueza: Próspera\n- Actitud: Neutral\n\nESTABLECIMIENTOS:\nTiendas: tejedor, carpintero, alfarero, banco, joyero, calderero, curandero, artesano del cuero, sastre, taberna\nServicios: establos\nLugares de culto: santuario\n\nLUGARES DESTACADOS:\nUna joyería lleva el nombre de El Mazo Cuidadoso. Se alza en Iron Court. Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.\n\nOtro nombre conocido es La Brida Fiel, un establo. Queda en Wine Shade. A cada animal se le cepilla antes de darle de comer, y quien cuida las cuadras dice que a quien altere el orden se le negará el servicio. Un jinete pagó una vez un mes de pienso con una caja sellada y no volvió; los dueños nunca la han abierto.\n\nEl Santuario de la Estrella Oculta merece una mención. Está en Green Mire. Nadie habla en voz alta a pocos pasos de allí, y hasta los perros parecen bajar la voz. Se dice que marca el lugar donde un desconocido se sentó una vez a descansar y no se le vio levantarse, aunque nadie se pone de acuerdo sobre de dónde vino.\n\nGENTE:\nBrisel Kolvane, de 59 años, forma parte de quienes gobiernan Underhill como concejala. Quien la conoce nota que firma con un garabato que lleva más tiempo que la propia decisión. Aspira a saber de quién fiarse entre quienes lo adulan. Es de la familia Kolvane, gente corriente, y comparte casa en North Docks con un hijo de 19 años.\n\nAsmira Gerrane, una mujer de sesenta y pocos, se sienta entre quienes gobiernan Underhill como concejala. Los Gerrane, su familia, son gente de oficio. Vive sola desde que enviudó. Se ríe de lo serio y se queda en silencio ante los chistes. Daría lo que fuera por oír, por una vez, una opinión sincera sobre su trabajo.\n\nMelchor Penrake tiene 52 años y comparte el gobierno de Underhill como concejal. Lo primero que se nota es que pide a todo el que llega que repita su ruego con menos palabras. Nació en la familia Penrake, gente de oficio, y vive en Low Pass con un hijo de 23 años. Se ha propuesto evitar que lo que ha levantado caiga en malas manos.\n\nA los 61 años, Dalmira Rendmar tiene voz en el gobierno de Underhill como concejala. Es de la familia Rendmar, mercaderes, y comparte casa con su esposo. Es alguien que recibe de pie a quien viene a pedir, para que nadie se eternice. Quiere cumplir una promesa hecha a alguien que ya no está.\n\nIsendra Baldmar es la capitana de la guardia, a cargo del orden en Underhill. Es una mujer de unos cincuenta y cinco. Quien la conoce nota que recuerda cada nombre tras oírlo una vez y lo repite demasiado. Los Baldmar, su familia, son gente corriente. En su casa en Low Pass tiene a su esposo. Lo que más desea es hacer las paces con un vecino antes de que sea tarde.\n\nLorvin Umbrake, de 26 años, dirige el culto del Santuario de la Estrella Oculta. Lleva una libretita encima y no se la enseña a nadie. Aspira a terminar una obra de devoción que otros abandonaron. Nació en la familia Umbrake, gente corriente, y vive con su esposa.\n\nIsaura Umbrake, una mujer de treinta y pocos, es la joyera de El Mazo Cuidadoso. Lo primero que se nota es que hace una pequeña reverencia ante cada puerta baja. Es la esposa de Lorvin Umbrake, cabeza de la familia Umbrake. Daría lo que fuera por cerrar la única cuenta que lleva años abierta.\n\nLorcan Tavbrake tiene 41 años y lleva La Brida Fiel como encargado de las cuadras. Es alguien que lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras. Se ha propuesto demostrar que un viejo rival estaba equivocado. Los Tavbrake, su familia, son gente corriente. En su casa tiene a su esposa.\n\nFACCIONES:\nLa Puerta Negra es una orden religiosa que dirige Lorvin Umbrake, guardián del santuario. Pesa lo bastante para inclinar una decisión reñida. Su objetivo declarado es recuperar un libro que se perdió en la generación pasada. La Puerta Negra se ha puesto en contra de Melchor Penrake a la menor ocasión este año.\n\nLorcan Tavbrake, encargado de las cuadras, dirige La Carreta Callada, una compañía de mercaderes. Por ahora trabaja para comprar los almacenes que están vacíos. Cuenta con Isaura Umbrake y Dalmira Rendmar entre sus miembros. Pocos la temen, y unos cuantos cuentan con ella. La Carreta Callada prometió un favor a La Escoba Vieja a cambio de un préstamo, y se acerca la fecha de pagarlo.\n\nAl frente de La Escoba Vieja, un círculo de allegados, está Brisel Kolvane, concejala. Entre los suyos está Dalmira Rendmar. Quiere evitar que despidan a un mayordomo apreciado. Se le escucha en casi todas las calles.\n\nHay lazos entre vecinos que todo el mundo conoce. Lorvin Umbrake sigue debiendo a Asmira Gerrane el precio de un cristal roto hace años, y la suma ha crecido. Lorvin Umbrake salió en defensa de Melchor Penrake cuando nadie más lo hacía, y él ha devuelto el favor más de una vez. Dalmira Rendmar y Lorvin Umbrake se criaron en calles vecinas y todavía arreglan sus asuntos en la misma mesa.\n\nRUMORES:\n1. Entre las ofrendas que se dejan en el Santuario de la Estrella Oculta aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido.\n2. Dos distritos se llaman igual, «North Docks», y las cartas siguen llegando al equivocado.\n3. Cada tarde se ve a miembros de La Carreta Callada en El Mazo Cuidadoso, haga el tiempo que haga."
+  },
+  "hooks": [
+    {
+      "key": "np_shrine_notes",
+      "rumour": {
+        "en": "Among the offerings left at the Shrine of the Hidden Star, a folded note is found each dawn, and the offering beside it is gone.",
+        "es": "Entre las ofrendas que se dejan en el Santuario de la Estrella Oculta aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido."
+      },
+      "truth": {
+        "en": "The shrine is a dead drop. A witness of a crime, in hiding, trades notes with a magistrate's honest clerk, and the offerings pay for the witness's bread. A third party has begun to read the notes. Guard the exchange, or find the witness first.",
+        "es": "El santuario es un buzón secreto. Un testigo de un crimen, escondido, intercambia notas con un escribiente honrado de un magistrado, y las ofrendas pagan el pan del testigo. Un tercero ha empezado a leer las notas. Cabe proteger el intercambio, o encontrar antes al testigo."
+      },
+      "sources": [
+        "notable_places"
+      ]
+    },
+    {
+      "key": "dist_twin",
+      "rumour": {
+        "en": "Two districts are both called \"North Docks\", and letters keep going to the wrong one.",
+        "es": "Dos distritos se llaman igual, «North Docks», y las cartas siguen llegando al equivocado."
+      },
+      "truth": {
+        "en": "A lawyer's clerk exploits the confusion: summonses delivered to the wrong district let him claim lapsed rights over houses. One family has already lost its home. Prove the mix-up and the sale is undone, but the clerk's masters will not forgive it.",
+        "es": "Un pasante de abogado se aprovecha del lío: las citaciones entregadas en el distrito equivocado le permiten reclamar derechos caducados sobre casas. Una familia ya ha perdido la suya. Si se prueba la confusión, la venta se anula, pero los patronos del pasante no lo perdonarán."
+      },
+      "sources": [
+        "districts"
+      ]
+    },
+    {
+      "key": "society_438d4061",
+      "rumour": {
+        "en": "Members of The Quiet Wagon are seen at The Careful Mallet every evening, whatever the weather.",
+        "es": "Cada tarde se ve a miembros de La Carreta Callada en El Mazo Cuidadoso, haga el tiempo que haga."
+      },
+      "truth": {
+        "en": "Isaura Umbrake belongs to The Quiet Wagon and runs The Careful Mallet, and the evening meetings serve its aim: to buy the warehouses that stand empty. The place is a convenient front. If it closes or changes hands, The Quiet Wagon must find another, and its rivals would be glad.",
+        "es": "Isaura Umbrake pertenece a La Carreta Callada y lleva El Mazo Cuidadoso, y las reuniones de la tarde sirven a su fin: comprar los almacenes que están vacíos. El local es una tapadera cómoda. Si cierra o cambia de manos, La Carreta Callada tendrá que buscar otro, y sus rivales se alegrarían."
+      },
+      "sources": [
+        "society"
+      ]
+    }
+  ]
+}

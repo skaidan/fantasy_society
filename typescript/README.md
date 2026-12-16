@@ -21,6 +21,22 @@ fantasy-city profile city.json --name Underhill --population 5000 --seed 12345 >
 fantasy-city profile city.json --name Underhill --population 5000 --seed 12345 | fantasy-lore generate --profile - --format markdown
 ```
 
+### From a watabou URL
+
+```bash
+fantasy-city fetch "https://watabou.github.io/city-generator/?size=26&seed=1" --output city.json
+fantasy-city profile --url "https://watabou.github.io/city-generator/?name=Underhill&population=5000&size=26&seed=12345" | fantasy-lore generate --profile - --format html > underhill.html
+```
+
+The map is produced by watabou's own public page: `fetch` opens the URL with `export=json` added in
+a headless browser, which makes the page download its JSON export. The same URL gives the same map
+for the same generator `version` (the profile keeps it in `source.version`). It needs Edge or
+Chrome on the machine and the optional `playwright-core` package (`FANTASY_CITY_BROWSER` names
+the browser, `msedge` or `chrome`). Only `https://watabou.github.io/city-generator/` URLs are
+accepted, and the browser is blocked from every other address. A URL needs a `size` parameter
+(the generator writes one when you copy the address); without it the page does not export.
+See `docs/typescript-cities.md` in the repository.
+
 ## Library
 
 ```ts

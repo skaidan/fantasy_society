@@ -33,6 +33,8 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
         _hide_factions(data["society"])
     if data["map"] is None:
         del data["map"]
+    elif data["map"]["source"] is None:
+        del data["map"]["source"]
     if not data["coherent"]:
         del data["coherent"]
     if not data["society"]["census"]:
