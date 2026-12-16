@@ -452,16 +452,145 @@ function groupPreviews(optionsMap: unknown): Map<string, string | null> {
   return out;
 }
 
-function readBurgs(raw: Raw, warnings: string[]) {
-  const stateById = lookup(states(raw.states));
-  const provinceById = lookup(provinces(raw.provinces));
-  const cultureById = lookup(cultures(raw.cultures));
-  const religionById = lookup(religions(raw.religions));
-  const biomeById = lookup(biomes(raw.biomes));
-  const riverById = byId(raw.rivers);
-  const previews = groupPreviews(raw.optionsMap);
-  const { cells, settings } = raw;
+/** The tables a burg looks its state, culture, religion... up in. */
+function burgLookups(raw: Raw) {
+  return {
+    stateById: lookup(states(raw.states)),
+    provinceById: lookup(provinces(raw.provinces)),
+    cultureById: lookup(cultures(raw.cultures)),
+    religionById: lookup(religions(raw.religions)),
+    biomeById: lookup(biomes(raw.biomes)),
+    riverById: byId(raw.rivers),
+    previews: groupPreviews(raw.optionsMap),
+  };
+}
+type BurgLookups = ReturnType<typeof burgLookups>;
 
+/** The text of a burg's MFCG field (the watabou seed), when it has one. */
+function mfcgTextOf(item: unknown): string | undefined {
+  const mfcg = own(item, 'MFCG');
+  return typeof mfcg === 'string' && mfcg !== ''
+    ? mfcg
+    : typeof mfcg === 'number' && mfcg !== 0
+      ? String(mfcg)
+      : undefined;
+}
+
+/** What the cell of a burg says: its province, religion, biome, river, coast, island, height. */
+function addCellFacts(
+  burg: WorldBurg,
+  cell: number,
+  cells: NonNullable<Raw['cells']>,
+  lookups: BurgLookups
+): void {
+  const { provinceById, religionById, biomeById, riverById } = lookups;
+  const provinceId = cells.province(cell);
+  if (provinceId !== undefined && provinceId > 0 && provinceById.has(provinceId)) {
+    burg.province = provinceById.get(provinceId);
+  }
+  const religionId = cells.religion(cell);
+  if (religionId !== undefined && religionById.has(religionId))
+    burg.religion = religionById.get(religionId);
+  const biomeId = cells.biome(cell);
+  if (biomeId !== undefined && biomeById.has(biomeId)) burg.biome = biomeById.get(biomeId)?.name;
+  const riverId = cells.river(cell);
+  if (riverId > 0) {
+    const river = riverById.get(riverId);
+    burg.river = {
+      id: riverId,
+      ...(str(river, 'name') !== undefined && { name: str(river, 'name') }),
+    };
+  }
+  const coast = cells.isCoast(cell);
+  if (coast !== undefined) burg.coast = coast;
+  const island = cells.isIsland(cell);
+  if (island !== undefined) burg.island = island;
+  const height = cells.height(cell);
+  if (height !== undefined) burg.height = height;
+  const temperature = cells.temperature(cell);
+  if (temperature !== undefined) burg.temperature = temperature;
+}
+
+/** The link of a burg to its watabou city map. */
+function linkOfBurg(
+  item: unknown,
+  burg: WorldBurg,
+  mfcgText: string | undefined,
+  raw: Raw,
+  previews: BurgLookups['previews']
+): WorldBurg['link'] {
+  const { group } = burg;
+  const linkBurg: LinkBurg = {
+    id: burg.id,
+    name: burg.name,
+    cell: burg.cell,
+    population: burg.population,
+    port: burg.port,
+    citadel: burg.citadel,
+    walls: burg.walls,
+    plaza: burg.plaza,
+    temple: burg.temple,
+    shanty: burg.shanty,
+    ...(num(item, 'feature') !== undefined && { feature: num(item, 'feature') }),
+    ...(mfcgText !== undefined && { mfcg: mfcgText }),
+    ...(str(item, 'link') !== undefined && { link: str(item, 'link') }),
+    preview: group !== undefined ? previews.get(group) : undefined,
+    groupKnown: group !== undefined && previews.has(group),
+  };
+  return buildLink(linkBurg, raw.seed, raw.settings, raw.cells);
+}
+
+/** One burg of the export, with the world around it. */
+function readBurg(item: Record<string, unknown>, id: number, raw: Raw, lookups: BurgLookups) {
+  const { stateById, cultureById } = lookups;
+  const { cells, settings } = raw;
+  const cell = num(item, 'cell') ?? -1;
+  const population = Math.max(num(item, 'population') ?? 0, 0);
+  const group = str(item, 'group');
+  const mfcgText = mfcgTextOf(item);
+
+  const burg: WorldBurg = {
+    id,
+    name: str(item, 'name') ?? '',
+    cell,
+    x: num(item, 'x') ?? 0,
+    y: num(item, 'y') ?? 0,
+    ...(group !== undefined && { group }),
+    ...(str(item, 'type') !== undefined && { type: str(item, 'type') }),
+    people: Math.round(population * settings.populationRate * settings.urbanization),
+    population,
+    capital: flag(item, 'capital'),
+    port: flag(item, 'port'),
+    citadel: flag(item, 'citadel'),
+    walls: flag(item, 'walls'),
+    plaza: flag(item, 'plaza'),
+    shanty: flag(item, 'shanty'),
+    temple: flag(item, 'temple'),
+    seed: burgSeed(raw.seed, id, mfcgText),
+    tags: strings(item, 'tags'),
+    link: { kind: 'none', origin: 'none', exact: false },
+  };
+
+  const stateId = num(item, 'state');
+  if (stateId !== undefined && stateById.has(stateId)) burg.state = stateById.get(stateId);
+  const cultureId = num(item, 'culture');
+  if (cultureId !== undefined && cultureById.has(cultureId))
+    burg.culture = cultureById.get(cultureId);
+  if (cells !== undefined && cell >= 0) addCellFacts(burg, cell, cells, lookups);
+
+  const coa = own(item, 'coa');
+  if (coa !== undefined) burg.coa = clean(coa);
+  const note = str(item, 'note');
+  if (note !== undefined) burg.note = note;
+  const meaning = own(item, 'meaning');
+  if (meaning !== undefined) burg.meaning = clean(meaning);
+
+  burg.link = linkOfBurg(item, burg, mfcgText, raw, lookups.previews);
+  return burg;
+}
+
+function readBurgs(raw: Raw, warnings: string[]) {
+  const lookups = burgLookups(raw);
   const out: WorldBurg[] = [];
   let skipped = 0;
   raw.burgs.forEach((item, index) => {
@@ -472,101 +601,7 @@ function readBurgs(raw: Raw, warnings: string[]) {
       skipped++;
       return;
     }
-    const cell = num(item, 'cell') ?? -1;
-    const population = Math.max(num(item, 'population') ?? 0, 0);
-    const group = str(item, 'group');
-    const name = str(item, 'name') ?? '';
-    const mfcg = own(item, 'MFCG');
-    const mfcgText =
-      typeof mfcg === 'string' && mfcg !== ''
-        ? mfcg
-        : typeof mfcg === 'number' && mfcg !== 0
-          ? String(mfcg)
-          : undefined;
-
-    const burg: WorldBurg = {
-      id,
-      name,
-      cell,
-      x: num(item, 'x') ?? 0,
-      y: num(item, 'y') ?? 0,
-      ...(group !== undefined && { group }),
-      ...(str(item, 'type') !== undefined && { type: str(item, 'type') }),
-      people: Math.round(population * settings.populationRate * settings.urbanization),
-      population,
-      capital: flag(item, 'capital'),
-      port: flag(item, 'port'),
-      citadel: flag(item, 'citadel'),
-      walls: flag(item, 'walls'),
-      plaza: flag(item, 'plaza'),
-      shanty: flag(item, 'shanty'),
-      temple: flag(item, 'temple'),
-      seed: burgSeed(raw.seed, id, mfcgText),
-      tags: strings(item, 'tags'),
-      link: { kind: 'none', origin: 'none', exact: false },
-    };
-
-    const stateId = num(item, 'state');
-    if (stateId !== undefined && stateById.has(stateId)) burg.state = stateById.get(stateId);
-    const cultureId = num(item, 'culture');
-    if (cultureId !== undefined && cultureById.has(cultureId))
-      burg.culture = cultureById.get(cultureId);
-
-    if (cells !== undefined && cell >= 0) {
-      const provinceId = cells.province(cell);
-      if (provinceId !== undefined && provinceId > 0 && provinceById.has(provinceId)) {
-        burg.province = provinceById.get(provinceId);
-      }
-      const religionId = cells.religion(cell);
-      if (religionId !== undefined && religionById.has(religionId))
-        burg.religion = religionById.get(religionId);
-      const biomeId = cells.biome(cell);
-      if (biomeId !== undefined && biomeById.has(biomeId))
-        burg.biome = biomeById.get(biomeId)?.name;
-      const riverId = cells.river(cell);
-      if (riverId > 0) {
-        const river = riverById.get(riverId);
-        burg.river = {
-          id: riverId,
-          ...(str(river, 'name') !== undefined && { name: str(river, 'name') }),
-        };
-      }
-      const coast = cells.isCoast(cell);
-      if (coast !== undefined) burg.coast = coast;
-      const island = cells.isIsland(cell);
-      if (island !== undefined) burg.island = island;
-      const height = cells.height(cell);
-      if (height !== undefined) burg.height = height;
-      const temperature = cells.temperature(cell);
-      if (temperature !== undefined) burg.temperature = temperature;
-    }
-
-    const coa = own(item, 'coa');
-    if (coa !== undefined) burg.coa = clean(coa);
-    const note = str(item, 'note');
-    if (note !== undefined) burg.note = note;
-    const meaning = own(item, 'meaning');
-    if (meaning !== undefined) burg.meaning = clean(meaning);
-
-    const linkBurg: LinkBurg = {
-      id,
-      name,
-      cell,
-      population,
-      port: burg.port,
-      citadel: burg.citadel,
-      walls: burg.walls,
-      plaza: burg.plaza,
-      temple: burg.temple,
-      shanty: burg.shanty,
-      ...(num(item, 'feature') !== undefined && { feature: num(item, 'feature') }),
-      ...(mfcgText !== undefined && { mfcg: mfcgText }),
-      ...(str(item, 'link') !== undefined && { link: str(item, 'link') }),
-      preview: group !== undefined ? previews.get(group) : undefined,
-      groupKnown: group !== undefined && previews.has(group),
-    };
-    burg.link = buildLink(linkBurg, raw.seed, settings, cells);
-    out.push(burg);
+    out.push(readBurg(item, id, raw, lookups));
   });
   if (skipped > 0)
     warnings.push(`only the first ${MAX_BURGS} burgs were read; ${skipped} were left out`);
