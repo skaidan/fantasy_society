@@ -103,6 +103,66 @@ describe('labels', () => {
     // the centroid of this U falls in the notch or in an arm: either way it is inside or null
     if (label !== null) expect(pointInRing([label.x, label.y], u)).toBe(true);
   });
+
+  it('writes the name of a town around a castle outside the castle', () => {
+    const castle = square(150, 150, 100) as [number, number][];
+    const label = placeLabel(big, 'Old City', 1000, [castle]);
+    expect(label).not.toBeNull();
+    const point: [number, number] = [label?.x ?? 0, label?.y ?? 0];
+    expect(pointInRing(point, big)).toBe(true);
+    expect(pointInRing(point, castle)).toBe(false);
+  });
+});
+
+describe('labels on a whole map', () => {
+  const districts = (polygons: Array<[string, number[][]]>): unknown =>
+    city([
+      {
+        id: 'districts',
+        type: 'GeometryCollection',
+        geometries: polygons.map(([name, ring]) => ({
+          type: 'Polygon',
+          name,
+          coordinates: [ring],
+        })),
+      },
+    ]);
+
+  it('keeps the names of a district and the one drawn inside it apart', () => {
+    const model = buildMapModel(
+      districts([
+        ['Old City', square(0, 0, 1000)],
+        ['Castle', square(400, 400, 200)],
+      ])
+    );
+    const [town, castle] = model.districts;
+    expect(town.label).not.toBeNull();
+    expect(castle.label).not.toBeNull();
+    const inner = square(400, 400, 200) as [number, number][];
+    expect(pointInRing([town.label?.x ?? 0, town.label?.y ?? 0], inner)).toBe(false);
+    expect(pointInRing([castle.label?.x ?? 0, castle.label?.y ?? 0], inner)).toBe(true);
+  });
+
+  it('never leaves two labels on top of each other in the samples', () => {
+    for (const name of ['underhill', 'moonlight', 'greenway_wharf']) {
+      const labels = buildMapModel(sample(name)).districts.filter((d) => d.label !== null);
+      for (const a of labels) {
+        for (const b of labels) {
+          if (a === b || a.label === null || b.label === null) continue;
+          const far =
+            Math.abs(a.label.x - b.label.x) * 2 >
+              (a.label.fontSize * a.name.length + b.label.fontSize * b.name.length) * 0.58 ||
+            Math.abs(a.label.y - b.label.y) * 2 > a.label.fontSize + b.label.fontSize;
+          expect(far).toBe(true);
+        }
+      }
+    }
+  });
+
+  it('still names every district of the Greenway Wharf sample', () => {
+    const model = buildMapModel(sample('greenway_wharf'));
+    expect(model.districts.filter((d) => d.label === null).map((d) => d.name)).toEqual([]);
+  });
 });
 
 describe('buildMapModel', () => {
