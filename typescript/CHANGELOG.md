@@ -4,6 +4,7 @@
 
 Added:
 
+- `fantasy-city world <file>`: reads an Azgaar Fantasy Map Generator export (Full JSON, Minimal JSON, or the `.map` save in plain text, base64 or gzip; tested against 1.162.0) and prints a JSON summary of its burgs. `--profiles DIR` writes one profile per burg (`--fetch` goes through the watabou fetch for burgs with a city link; the others get a map-less profile with `districts: []` and no `source`), `--burg` picks one. `readWorld`, `buildLink`, `burgSeed` and the `World` types are exported. Limits: 64 MiB before and after gunzip, 20,000 burgs.
 - `fantasy-city fetch <url>` and `fantasy-city profile --url <url>`: a watabou city-generator URL as an input (headless Edge or Chrome through the optional `playwright-core`; `FANTASY_CITY_BROWSER`). `parseWatabouUrl`, `exportUrl`, `profileSeed` are exported.
 - Optional `source { url, generator, version }` in the city profile (schema, `CityProfile.source`, `CityProfileOptions.source`). Profiles built from a file are unchanged.
 - `buildCityProfile(city, { name, population, seed })` and the `CityProfile` type: the JSON contract with the Python package (`data/city_profiles/city-profile.schema.json`, one committed profile per sample city). Validates its options (`InvalidProfileOptionsError`).

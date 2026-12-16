@@ -5,6 +5,7 @@
  *   fantasy-city profile <export.json> --name N --population N --seed N [--output FILE]
  *   fantasy-city profile --url <watabou URL> [--name N] [--population N] [--seed N] [--output FILE]
  *   fantasy-city fetch <watabou URL> [--output FILE]
+ *   fantasy-city world <azgaar export> [--profiles DIR [--fetch] [--burg ID|NAME]]
  *
  * Exit codes: 0 ok, 1 runtime error (file, JSON, city, write), 2 usage error.
  * `main` does the work and returns the exit code; only the bottom of this file
@@ -27,6 +28,15 @@ import {
   type BrowserLauncher,
 } from './watabou/fetch';
 import { profileSeed, WatabouUrlError } from './watabou/url';
+import {
+  AzgaarFormatError,
+  MAX_WORLD_BYTES,
+  readWorld,
+  type World,
+  type WorldBurg,
+} from './azgaar';
+import { worldProfiles } from './azgaar/profiles';
+import path from 'path';
 
 export interface CliIo {
   stdout: (text: string) => void;
@@ -36,6 +46,7 @@ export interface CliIo {
 export const USAGE = `Usage: fantasy-city profile <export.json> --name NAME --population N --seed N [--output FILE]
        fantasy-city profile --url URL [--name NAME] [--population N] [--seed N] [--output FILE]
        fantasy-city fetch URL [--output FILE]
+       fantasy-city world FILE [--burg ID|NAME] [--profiles DIR [--fetch]]
 
 Build a city profile (JSON) from a city exported by watabou's generator, or from its URL.
 
@@ -52,6 +63,14 @@ fetch writes the watabou JSON export of a URL. A URL needs Microsoft Edge or Goo
 the optional package playwright-core: the page is opened in a headless browser, which downloads
 the export itself. Set FANTASY_CITY_BROWSER to the path of another Chromium-based browser.
   --timeout SECONDS  How long to wait for the download (default 60)
+
+world reads an export of Azgaar's Fantasy Map Generator (the Full or Minimal JSON export, or the
+.map save, plain, base64 or gzip) and prints the burgs with the world around them as JSON.
+  --burg ID|NAME     Only this burg (its id, or its name)
+  --profiles DIR     Write one profile per burg to DIR/<id>-<name>.json instead of printing
+  --fetch            With --profiles: fetch the watabou map of each burg that has a city link
+                     (one at a time; needs a browser as for fetch). The others, and the ones that
+                     fail, get a profile made from the burg's sheet alone, with no map.
 
 Exit codes: 0 ok, 1 error, 2 usage error.
 `;
@@ -237,6 +256,107 @@ async function runProfileUrl(args: string[], io: CliIo, deps: CliDeps): Promise<
   return emit(output, values.output, io);
 }
 
+function slug(name: string): string {
+  const text = name
+    .normalize('NFKD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, 40);
+  return text === '' ? 'burg' : text;
+}
+
+function selectBurg(world: World, wanted: string): (burg: WorldBurg) => boolean {
+  const isId = /^\d+$/.test(wanted);
+  const matches = (burg: WorldBurg): boolean =>
+    isId ? burg.id === Number(wanted) : burg.name.toLowerCase() === wanted.toLowerCase();
+  if (!world.burgs.some(matches)) throw new UsageError(`no burg "${wanted}" in the world`);
+  return matches;
+}
+
+async function runWorld(args: string[], io: CliIo, deps: CliDeps): Promise<number> {
+  const { values, positionals } = parseOptions(args, {
+    burg: { type: 'string' },
+    profiles: { type: 'string' },
+    fetch: { type: 'boolean' },
+    timeout: { type: 'string' },
+    help: { type: 'boolean', short: 'h' },
+  });
+  if (values.help) {
+    io.stdout(USAGE);
+    return 0;
+  }
+  if (positionals.length !== 1) throw new UsageError('expected exactly one Azgaar export file');
+  if (values.fetch && values.profiles === undefined)
+    throw new UsageError('--fetch needs --profiles');
+  const timeout = timeoutMs(values.timeout);
+
+  let world: World;
+  try {
+    if (fs.statSync(positionals[0]).size > MAX_WORLD_BYTES) {
+      throw new AzgaarFormatError(`the file is larger than ${MAX_WORLD_BYTES / 1024 / 1024} MiB`);
+    }
+    world = readWorld(fs.readFileSync(positionals[0]));
+  } catch (error) {
+    if (error instanceof AzgaarFormatError) {
+      io.stderr(`Error: ${error.message}\n`);
+    } else {
+      io.stderr(`Error: cannot read ${positionals[0]}: ${errorMessage(error)}\n`);
+    }
+    return 1;
+  }
+  for (const warning of world.warnings) io.stderr(`Warning: ${warning}\n`);
+  const select = values.burg === undefined ? undefined : selectBurg(world, values.burg);
+
+  if (values.profiles === undefined) {
+    const burgs = select === undefined ? world.burgs : world.burgs.filter(select);
+    const kinds: Record<string, number> = {};
+    for (const burg of burgs) kinds[burg.link.kind] = (kinds[burg.link.kind] ?? 0) + 1;
+    const summary = { ...world, burgs, counts: { burgs: burgs.length, links: kinds } };
+    return emit(`${JSON.stringify(summary, null, 2)}\n`, undefined, io);
+  }
+
+  const dir = values.profiles;
+  try {
+    fs.mkdirSync(dir, { recursive: true });
+  } catch (error) {
+    io.stderr(`Error: cannot create ${dir}: ${errorMessage(error)}\n`);
+    return 1;
+  }
+  let written = 0;
+  let mapless = 0;
+  let writeError: string | undefined;
+  await worldProfiles(world, {
+    fetch: values.fetch === true,
+    launcher: deps.launcher,
+    timeoutMs: timeout,
+    select,
+    onProgress: (line) => io.stderr(`${line}\n`),
+    onProfile: (result) => {
+      if (writeError !== undefined) return;
+      const file = path.join(dir, `${result.burg.id}-${slug(result.profile.name)}.json`);
+      try {
+        fs.writeFileSync(file, serializeCityProfile(result.profile), 'utf-8');
+      } catch (error) {
+        writeError = `cannot write ${file}: ${errorMessage(error)}`;
+        return;
+      }
+      written++;
+      if (result.mode === 'mapless') mapless++;
+      if (result.note !== undefined) io.stderr(`Note: ${result.burg.id}: ${result.note}\n`);
+    },
+  });
+  if (writeError !== undefined) {
+    io.stderr(`Error: ${writeError}\n`);
+    return 1;
+  }
+  io.stderr(
+    `${written} profiles written to ${dir} (${written - mapless} with a map, ${mapless} map-less)\n`
+  );
+  return 0;
+}
+
 /** Run the CLI. Returns the exit code. */
 export function main(argv: string[], io: CliIo): number {
   try {
@@ -271,8 +391,9 @@ export async function runCli(argv: string[], io: CliIo, deps: CliDeps = {}): Pro
   const [command, ...rest] = argv;
   const isUrlProfile =
     command === 'profile' && rest.some((arg) => arg === '--url' || arg.startsWith('--url='));
-  if (command !== 'fetch' && !isUrlProfile) return main(argv, io);
+  if (command !== 'fetch' && command !== 'world' && !isUrlProfile) return main(argv, io);
   try {
+    if (command === 'world') return await runWorld(rest, io, deps);
     return command === 'fetch'
       ? await runFetch(rest, io, deps)
       : await runProfileUrl(rest, io, deps);

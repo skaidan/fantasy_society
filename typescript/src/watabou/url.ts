@@ -125,7 +125,7 @@ export function exportUrl(parsed: ParsedWatabouUrl): string {
 }
 
 /** FNV-1a (32 bits) of a text: a stable number from 0 to 4294967295. */
-function fnv1a(text: string): number {
+export function fnv1a(text: string): number {
   let hash = 0x811c9dc5;
   for (const byte of new TextEncoder().encode(text)) {
     hash ^= byte;

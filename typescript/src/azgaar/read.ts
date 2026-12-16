@@ -1,0 +1,616 @@
+/**
+ * Read an Azgaar's Fantasy Map Generator export into a `World`.
+ *
+ * Three file formats are read, as Azgaar's own loader detects them: the JSON exports (Full has
+ * the cells; Minimal does not) and the `.map` save (plain text, base64 text or gzip).
+ * Layouts and field meanings: docs/AZGAAR_STUDY.md, sections 1, 2 and 5.
+ *
+ * The file is untrusted data: the size is capped before and after gunzip, no code is run, keys
+ * are read by name, and the number of burgs is capped. Reading is defensive: a missing key is
+ * normal and an unknown key is ignored. A version other than the tested one is a warning, not an
+ * error. A file that is not an Azgaar export is refused with a clear message.
+ */
+
+import { buildLink, type LinkBurg, type LinkCells } from './links';
+import { burgSeed } from './links';
+import { clean, flag, isObject, list, num, numbers, own, parseJson, str, strings } from './safe';
+import {
+  AzgaarFormatError,
+  TESTED_AZGAAR_VERSION,
+  type World,
+  type WorldBiome,
+  type WorldBurg,
+  type WorldCulture,
+  type WorldFormat,
+  type WorldProvince,
+  type WorldReligion,
+  type WorldSettings,
+  type WorldState,
+} from './types';
+
+/** The most bytes read, before and after gunzip. */
+export const MAX_WORLD_BYTES = 64 * 1024 * 1024;
+/** The most burgs read; the rest are left out with a warning. */
+export const MAX_BURGS = 20_000;
+
+/** The cells of a map as the readers see them, whatever the file. */
+interface RawCells extends LinkCells {
+  religion(cell: number): number | undefined;
+  province(cell: number): number | undefined;
+  /** The cell touches water. */
+  isCoast(cell: number): boolean | undefined;
+  height(cell: number): number | undefined;
+}
+
+interface Raw {
+  format: WorldFormat;
+  version: string;
+  seed: string;
+  mapName: string;
+  width?: number;
+  height?: number;
+  settings: WorldSettings;
+  /** `options.map` of the file. */
+  optionsMap: unknown;
+  burgs: unknown[];
+  states: unknown[];
+  cultures: unknown[];
+  religions: unknown[];
+  provinces: unknown[];
+  biomes: unknown[];
+  rivers: unknown[];
+  cells?: RawCells;
+}
+
+// ---------------------------------------------------------------------------------------------
+// bytes to text
+
+function nodeZlib(): {
+  gunzipSync: (data: Uint8Array, options: { maxOutputLength: number }) => Uint8Array;
+} {
+  // the module name is built, so a bundler for a browser does not look for it
+  const name = ['zl', 'ib'].join('');
+  const load = typeof require === 'function' ? require : undefined;
+  if (load === undefined) throw new AzgaarFormatError('a gzip file can only be read with Node');
+  return load(name) as ReturnType<typeof nodeZlib>;
+}
+
+function decodeUtf8(bytes: Uint8Array): string {
+  return new TextDecoder('utf-8').decode(bytes);
+}
+
+function toBytes(input: string | Uint8Array): Uint8Array {
+  return typeof input === 'string' ? new TextEncoder().encode(input) : input;
+}
+
+/** The text of a file: gunzip if it is gzip. Azgaar's loader tries gzip last; the magic bytes say it first. */
+function fileText(input: string | Uint8Array): string {
+  let bytes = toBytes(input);
+  if (bytes.length > MAX_WORLD_BYTES) {
+    throw new AzgaarFormatError(`the file is larger than ${MAX_WORLD_BYTES / 1024 / 1024} MiB`);
+  }
+  if (bytes.length > 2 && bytes[0] === 0x1f && bytes[1] === 0x8b) {
+    try {
+      bytes = nodeZlib().gunzipSync(bytes, { maxOutputLength: MAX_WORLD_BYTES });
+    } catch (error) {
+      if (error instanceof AzgaarFormatError) throw error;
+      throw new AzgaarFormatError(
+        `the gzip file cannot be read or is larger than ${MAX_WORLD_BYTES / 1024 / 1024} MiB unpacked`
+      );
+    }
+  }
+  return decodeUtf8(bytes);
+}
+
+/** `.map` text: plain (the first 10 characters hold a `|`), or base64 of URI-encoded text. */
+function mapRecords(text: string): string[] {
+  let content = text.replace(/^\uFEFF/, '');
+  if (!content.slice(0, 10).includes('|')) {
+    try {
+      content = decodeURIComponent(atob(content.trim()));
+    } catch {
+      throw new AzgaarFormatError('the file is not an Azgaar map (.map) or JSON export');
+    }
+  }
+  // CRLF inside the svg record would split it (Azgaar's loader does the same repair)
+  const svg = /<svg[^>]*id="map"[\s\S]*?<\/svg>/.exec(content)?.[0];
+  if (svg?.includes('\r\n')) content = content.replace(svg, svg.replace(/\r\n/g, '\n'));
+  return content.split('\r\n');
+}
+
+// ---------------------------------------------------------------------------------------------
+// versions
+
+/** `1.162.0`; the old compact `1.732` becomes `1.73.2` and `0.7b` becomes `0.7.0`. */
+function parseMapVersion(version: string): string {
+  const parts = version.split('.');
+  const major = parts[0];
+  let [, minor, patch] = [parts[0], parts[1], parts[2]];
+  if (patch === undefined) {
+    const compact = minor ?? '';
+    minor = compact.slice(0, 2);
+    patch = compact.slice(2);
+  }
+  const n = (text: string | undefined): number => parseInt(text ?? '', 10) || 0;
+  return `${n(major)}.${n(minor)}.${n(patch)}`;
+}
+
+function isValidVersion(version: string): boolean {
+  const parts = version.split('.');
+  return parts.length === 3 && parts.every((part) => /^\d+$/.test(part));
+}
+
+// ---------------------------------------------------------------------------------------------
+// settings
+
+const DEFAULT_SETTINGS: WorldSettings = { populationRate: 1000, urbanization: 1, urbanDensity: 10 };
+
+function positive(value: unknown, fallback: number): number {
+  return typeof value === 'number' && Number.isFinite(value) && value > 0 ? value : fallback;
+}
+
+/** From the top-level settings of a JSON export, or `options.map.units.population`. */
+function readSettings(top: unknown, optionsMap: unknown): WorldSettings {
+  const population = own(own(optionsMap, 'units'), 'population');
+  const urbanization = own(population, 'urbanization');
+  return {
+    populationRate: positive(
+      num(top, 'populationRate') ?? num(population, 'scale'),
+      DEFAULT_SETTINGS.populationRate
+    ),
+    urbanization: positive(
+      num(top, 'urbanization') ?? num(urbanization, 'rate'),
+      DEFAULT_SETTINGS.urbanization
+    ),
+    urbanDensity: positive(
+      num(top, 'urbanDensity') ?? num(urbanization, 'density'),
+      DEFAULT_SETTINGS.urbanDensity
+    ),
+  };
+}
+
+// ---------------------------------------------------------------------------------------------
+// cells
+
+/** Records by their `i`, or their position when they have none. */
+function byId(items: unknown[]): Map<number, unknown> {
+  const map = new Map<number, unknown>();
+  items.forEach((item, index) => {
+    if (!isObject(item)) return;
+    map.set(num(item, 'i') ?? index, item);
+  });
+  return map;
+}
+
+function routeGroups(routes: unknown[]): (id: number) => string | undefined {
+  const map = byId(routes);
+  return (id) => str(map.get(id), 'group');
+}
+
+function featureSizes(features: unknown[]): (id: number) => number | undefined {
+  const map = byId(features);
+  return (id) => num(map.get(id), 'cells');
+}
+
+/** Cells of a Full JSON export: `pack.cells` and `grid.cells` (each with its own `i`). */
+function jsonCells(pack: unknown, grid: unknown): RawCells | undefined {
+  const packCells = list(pack, 'cells');
+  if (packCells.length === 0) return undefined;
+  const cells = byId(packCells);
+  const gridCells = byId(list(grid, 'cells'));
+  const groupOf = routeGroups(list(pack, 'routes'));
+  const sizeOf = featureSizes(list(pack, 'features'));
+  const read = (cell: number, key: string): number | undefined => num(cells.get(cell), key);
+  return {
+    hasCells: true,
+    hasGeometry: true,
+    river: (cell) => read(cell, 'r') ?? 0,
+    biome: (cell) => read(cell, 'biome'),
+    routes: (cell) => {
+      const found = own(cells.get(cell), 'routes');
+      return isObject(found) ? (found as Record<string, number>) : undefined;
+    },
+    routeGroup: groupOf,
+    confluence: (cell) => read(cell, 'conf') ?? 0,
+    haven: (cell) => read(cell, 'haven') ?? 0,
+    point: (cell) => {
+      const p = own(cells.get(cell), 'p');
+      return Array.isArray(p) && typeof p[0] === 'number' && typeof p[1] === 'number'
+        ? [p[0], p[1]]
+        : undefined;
+    },
+    temperature: (cell) => {
+      const g = read(cell, 'g');
+      return g === undefined ? undefined : num(gridCells.get(g), 'temp');
+    },
+    featureCells: sizeOf,
+    religion: (cell) => read(cell, 'religion'),
+    province: (cell) => read(cell, 'province'),
+    isCoast: (cell) => {
+      const t = read(cell, 't');
+      return t === undefined ? undefined : t === 1;
+    },
+    height: (cell) => read(cell, 'h'),
+  };
+}
+
+function numberList(text: string | undefined): number[] | undefined {
+  if (text === undefined || text === '') return undefined;
+  return text.split(',').map(Number);
+}
+
+/** Cells of a `.map`: the pack arrays it stores. Not the geometry: Azgaar rebuilds that on load. */
+function mapCells(records: string[], routes: unknown[]): RawCells | undefined {
+  const biome = numberList(records[16]);
+  if (biome === undefined) return undefined;
+  const conf = numberList(records[18]);
+  const river = numberList(records[22]);
+  const religion = numberList(records[26]);
+  const province = numberList(records[27]);
+  const cellRoutes = parseJson(records[36] ?? '');
+  const groupOf = routeGroups(routes);
+  return {
+    hasCells: true,
+    hasGeometry: false,
+    river: (cell) => river?.[cell] ?? 0,
+    biome: (cell) => biome[cell],
+    routes: (cell) => {
+      const found = own(cellRoutes, String(cell));
+      return isObject(found) ? (found as Record<string, number>) : undefined;
+    },
+    routeGroup: groupOf,
+    confluence: (cell) => conf?.[cell] ?? 0,
+    haven: () => 0,
+    point: () => undefined,
+    temperature: () => undefined,
+    featureCells: () => undefined,
+    religion: (cell) => religion?.[cell],
+    province: (cell) => province?.[cell],
+    isCoast: () => undefined,
+    height: () => undefined,
+  };
+}
+
+// ---------------------------------------------------------------------------------------------
+// the two layouts
+
+function rawFromJson(data: unknown): Raw {
+  const info = own(data, 'info');
+  const pack = own(data, 'pack');
+  const version = str(info, 'version');
+  if (
+    !isObject(info) ||
+    !isObject(pack) ||
+    version === undefined ||
+    !Array.isArray(own(pack, 'burgs'))
+  ) {
+    throw new AzgaarFormatError(
+      isObject(info) && Array.isArray(own(data, 'cells'))
+        ? 'this JSON export has the cells only: export the Minimal or Full JSON, which hold the burgs'
+        : 'the file is not an Azgaar JSON export (no info and pack.burgs)'
+    );
+  }
+  const settingsTop = own(data, 'settings');
+  const optionsMap = own(own(settingsTop, 'options'), 'map');
+  const grid = own(data, 'grid');
+  const cells = jsonCells(pack, grid);
+  return {
+    format: cells ? 'json-full' : 'json-minimal',
+    version,
+    seed: String(own(info, 'seed') ?? str(optionsMap, 'seed') ?? ''),
+    mapName: str(info, 'mapName') ?? str(own(optionsMap, 'lore'), 'name') ?? '',
+    width: num(info, 'width'),
+    height: num(info, 'height'),
+    settings: readSettings(settingsTop, optionsMap),
+    optionsMap,
+    burgs: list(pack, 'burgs'),
+    states: list(pack, 'states'),
+    cultures: list(pack, 'cultures'),
+    religions: list(pack, 'religions'),
+    provinces: list(pack, 'provinces'),
+    biomes: list(pack, 'biomes'),
+    rivers: list(pack, 'rivers'),
+    cells,
+  };
+}
+
+function rawFromMap(records: string[]): Raw {
+  const header = (records[0] ?? '').split('|');
+  const version = parseMapVersion(header[0] ?? '');
+  if (header.length < 7 || !isValidVersion(version) || records.length < 38) {
+    throw new AzgaarFormatError('the file is not an Azgaar map (.map) or JSON export');
+  }
+  const optionsMap = parseJson(records[1] ?? '');
+  if (!isObject(optionsMap))
+    throw new AzgaarFormatError('the map settings of the .map file are missing or broken');
+  const json = (index: number): unknown[] => {
+    const parsed = parseJson(records[index] ?? '');
+    return Array.isArray(parsed) ? parsed : [];
+  };
+  const routes = json(37);
+  return {
+    format: 'map',
+    version,
+    seed: header[3] ?? str(optionsMap, 'seed') ?? '',
+    mapName: str(own(optionsMap, 'lore'), 'name') ?? '',
+    width: Number(header[4]) || undefined,
+    height: Number(header[5]) || undefined,
+    settings: readSettings(undefined, optionsMap),
+    optionsMap,
+    burgs: json(15),
+    states: json(14),
+    cultures: json(13),
+    religions: json(29),
+    provinces: json(30),
+    biomes: json(3),
+    rivers: json(32),
+    cells: mapCells(records, routes),
+  };
+}
+
+// ---------------------------------------------------------------------------------------------
+// the world
+
+function states(items: unknown[]): WorldState[] {
+  return items
+    .filter(isObject)
+    .filter((s) => !flag(s, 'removed'))
+    .map((s, index) => ({
+      id: num(s, 'i') ?? index,
+      name: str(s, 'name') ?? '',
+      ...(str(s, 'fullName') !== undefined && { fullName: str(s, 'fullName') }),
+      ...(str(s, 'form') !== undefined && { form: str(s, 'form') }),
+      ...(str(s, 'formName') !== undefined && { formName: str(s, 'formName') }),
+      ...(str(s, 'type') !== undefined && { type: str(s, 'type') }),
+      ...(num(s, 'capital') !== undefined && { capital: num(s, 'capital') }),
+      ...(num(s, 'culture') !== undefined && { culture: num(s, 'culture') }),
+      neighbors: numbers(s, 'neighbors'),
+      diplomacy: strings(s, 'diplomacy'),
+      provinces: numbers(s, 'provinces'),
+    }));
+}
+
+function provinces(items: unknown[]): WorldProvince[] {
+  return items
+    .filter(isObject)
+    .filter((p) => !flag(p, 'removed'))
+    .map((p, index) => ({
+      id: num(p, 'i') ?? index,
+      name: str(p, 'name') ?? '',
+      ...(str(p, 'fullName') !== undefined && { fullName: str(p, 'fullName') }),
+      ...(num(p, 'state') !== undefined && { state: num(p, 'state') }),
+      ...(num(p, 'burg') !== undefined && { burg: num(p, 'burg') }),
+    }));
+}
+
+function cultures(items: unknown[]): WorldCulture[] {
+  return items
+    .filter(isObject)
+    .filter((c) => !flag(c, 'removed'))
+    .map((c, index) => ({
+      id: num(c, 'i') ?? index,
+      name: str(c, 'name') ?? '',
+      ...(str(c, 'base') !== undefined && { base: str(c, 'base') }),
+      ...(str(c, 'type') !== undefined && { type: str(c, 'type') }),
+      ...(str(c, 'ancestry') !== undefined && { ancestry: str(c, 'ancestry') }),
+    }));
+}
+
+function religions(items: unknown[]): WorldReligion[] {
+  return items
+    .filter(isObject)
+    .filter((r) => !flag(r, 'removed'))
+    .map((r, index) => ({
+      id: num(r, 'i') ?? index,
+      name: str(r, 'name') ?? '',
+      ...(str(r, 'type') !== undefined && { type: str(r, 'type') }),
+      ...(str(r, 'form') !== undefined && { form: str(r, 'form') }),
+      ...(str(r, 'deity') !== undefined && { deity: str(r, 'deity') }),
+      ...(num(r, 'culture') !== undefined && { culture: num(r, 'culture') }),
+    }));
+}
+
+function biomes(items: unknown[]): WorldBiome[] {
+  return items
+    .filter(isObject)
+    .filter((b) => !flag(b, 'removed'))
+    .map((b, index) => ({
+      id: num(b, 'i') ?? index,
+      name: str(b, 'name') ?? '',
+    }));
+}
+
+function lookup<T extends { id: number }>(items: T[]): Map<number, T> {
+  return new Map(items.map((item) => [item.id, item]));
+}
+
+/** What a burg group says about its preview, by group name. */
+function groupPreviews(optionsMap: unknown): Map<string, string | null> {
+  const groups = list(own(optionsMap, 'burgs'), 'groups');
+  const out = new Map<string, string | null>();
+  for (const group of groups) {
+    const name = str(group, 'name');
+    if (name === undefined) continue;
+    const preview = own(group, 'preview');
+    out.set(name, typeof preview === 'string' ? preview : null);
+  }
+  return out;
+}
+
+function readBurgs(raw: Raw, warnings: string[]) {
+  const stateById = lookup(states(raw.states));
+  const provinceById = lookup(provinces(raw.provinces));
+  const cultureById = lookup(cultures(raw.cultures));
+  const religionById = lookup(religions(raw.religions));
+  const biomeById = lookup(biomes(raw.biomes));
+  const riverById = byId(raw.rivers);
+  const previews = groupPreviews(raw.optionsMap);
+  const { cells, settings } = raw;
+
+  const out: WorldBurg[] = [];
+  let skipped = 0;
+  raw.burgs.forEach((item, index) => {
+    if (!isObject(item) || flag(item, 'removed')) return;
+    const id = num(item, 'i') ?? index;
+    if (id === 0) return; // index 0 is a placeholder
+    if (out.length >= MAX_BURGS) {
+      skipped++;
+      return;
+    }
+    const cell = num(item, 'cell') ?? -1;
+    const population = Math.max(num(item, 'population') ?? 0, 0);
+    const group = str(item, 'group');
+    const name = str(item, 'name') ?? '';
+    const mfcg = own(item, 'MFCG');
+    const mfcgText =
+      typeof mfcg === 'string' && mfcg !== ''
+        ? mfcg
+        : typeof mfcg === 'number' && mfcg !== 0
+          ? String(mfcg)
+          : undefined;
+
+    const burg: WorldBurg = {
+      id,
+      name,
+      cell,
+      x: num(item, 'x') ?? 0,
+      y: num(item, 'y') ?? 0,
+      ...(group !== undefined && { group }),
+      ...(str(item, 'type') !== undefined && { type: str(item, 'type') }),
+      people: Math.round(population * settings.populationRate * settings.urbanization),
+      population,
+      capital: flag(item, 'capital'),
+      port: flag(item, 'port'),
+      citadel: flag(item, 'citadel'),
+      walls: flag(item, 'walls'),
+      plaza: flag(item, 'plaza'),
+      shanty: flag(item, 'shanty'),
+      temple: flag(item, 'temple'),
+      seed: burgSeed(raw.seed, id, mfcgText),
+      tags: strings(item, 'tags'),
+      link: { kind: 'none', origin: 'none', exact: false },
+    };
+
+    const stateId = num(item, 'state');
+    if (stateId !== undefined && stateById.has(stateId)) burg.state = stateById.get(stateId);
+    const cultureId = num(item, 'culture');
+    if (cultureId !== undefined && cultureById.has(cultureId))
+      burg.culture = cultureById.get(cultureId);
+
+    if (cells !== undefined && cell >= 0) {
+      const provinceId = cells.province(cell);
+      if (provinceId !== undefined && provinceId > 0 && provinceById.has(provinceId)) {
+        burg.province = provinceById.get(provinceId);
+      }
+      const religionId = cells.religion(cell);
+      if (religionId !== undefined && religionById.has(religionId))
+        burg.religion = religionById.get(religionId);
+      const biomeId = cells.biome(cell);
+      if (biomeId !== undefined && biomeById.has(biomeId))
+        burg.biome = biomeById.get(biomeId)?.name;
+      const riverId = cells.river(cell);
+      if (riverId > 0) {
+        const river = riverById.get(riverId);
+        burg.river = {
+          id: riverId,
+          ...(str(river, 'name') !== undefined && { name: str(river, 'name') }),
+        };
+      }
+      const coast = cells.isCoast(cell);
+      if (coast !== undefined) burg.coast = coast;
+      const height = cells.height(cell);
+      if (height !== undefined) burg.height = height;
+      const temperature = cells.temperature(cell);
+      if (temperature !== undefined) burg.temperature = temperature;
+    }
+
+    const coa = own(item, 'coa');
+    if (coa !== undefined) burg.coa = clean(coa);
+    const note = str(item, 'note');
+    if (note !== undefined) burg.note = note;
+    const meaning = own(item, 'meaning');
+    if (meaning !== undefined) burg.meaning = clean(meaning);
+
+    const linkBurg: LinkBurg = {
+      id,
+      name,
+      cell,
+      population,
+      port: burg.port,
+      citadel: burg.citadel,
+      walls: burg.walls,
+      plaza: burg.plaza,
+      temple: burg.temple,
+      shanty: burg.shanty,
+      ...(num(item, 'feature') !== undefined && { feature: num(item, 'feature') }),
+      ...(mfcgText !== undefined && { mfcg: mfcgText }),
+      ...(str(item, 'link') !== undefined && { link: str(item, 'link') }),
+      preview: group !== undefined ? previews.get(group) : undefined,
+      groupKnown: group !== undefined && previews.has(group),
+    };
+    burg.link = buildLink(linkBurg, raw.seed, settings, cells);
+    out.push(burg);
+  });
+  if (skipped > 0)
+    warnings.push(`only the first ${MAX_BURGS} burgs were read; ${skipped} were left out`);
+  return out;
+}
+
+/** Build the `World` from the two layouts. */
+function buildWorld(raw: Raw): World {
+  const warnings: string[] = [];
+  if (raw.version !== TESTED_AZGAAR_VERSION) {
+    warnings.push(
+      `the file is from Azgaar ${raw.version}; these readers were checked against ${TESTED_AZGAAR_VERSION}, so some fields may differ`
+    );
+  }
+  if (raw.cells === undefined) {
+    warnings.push(
+      raw.format === 'map'
+        ? 'the .map file has no cell data: no religion, biome, river or province of the burgs'
+        : 'the Minimal JSON has no cell data: no religion, biome, province, river, height or temperature of the burgs, and no exact watabou links for them; export the Full JSON'
+    );
+  } else if (!raw.cells.hasGeometry) {
+    warnings.push(
+      'a .map does not store the geometry of the cells: no height, temperature or coast of the burgs, and no exact watabou link for a port or a village; the Full JSON has them'
+    );
+  }
+  const burgs = readBurgs(raw, warnings);
+  return {
+    format: raw.format,
+    version: raw.version,
+    seed: raw.seed,
+    mapName: raw.mapName,
+    ...(raw.width !== undefined && { width: raw.width }),
+    ...(raw.height !== undefined && { height: raw.height }),
+    settings: raw.settings,
+    burgs,
+    states: states(raw.states),
+    cultures: cultures(raw.cultures),
+    religions: religions(raw.religions),
+    provinces: provinces(raw.provinces),
+    biomes: biomes(raw.biomes),
+    hasCells: raw.cells !== undefined,
+    hasGeometry: raw.cells?.hasGeometry === true,
+    warnings,
+  };
+}
+
+/**
+ * Read a world from the bytes or the text of an Azgaar export: a Full or Minimal JSON export, or
+ * a `.map` save (plain, base64 or gzip).
+ *
+ * @throws AzgaarFormatError when the file is too large or is not an Azgaar export.
+ */
+export function readWorld(input: string | Uint8Array): World {
+  const text = fileText(input);
+  const first = text.trimStart()[0];
+  if (first === '{') {
+    const data = parseJson(text);
+    if (data === undefined)
+      throw new AzgaarFormatError('the file looks like JSON but cannot be parsed');
+    return buildWorld(rawFromJson(data));
+  }
+  if (text.trim() === '') throw new AzgaarFormatError('the file is empty');
+  return buildWorld(rawFromMap(mapRecords(text)));
+}

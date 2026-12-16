@@ -1,0 +1,170 @@
+/**
+ * The world of an Azgaar's Fantasy Map Generator export, as plain data.
+ *
+ * Read from the JSON exports (Full, Minimal) or the `.map` save by `readWorld`. Everything that
+ * comes from a cell of the map is optional: the Minimal JSON has no cells, and a `.map` stores
+ * only some of them. Nothing is invented: a value that the file does not give is absent.
+ * See docs/AZGAAR_STUDY.md.
+ */
+
+/** The only version of Azgaar's app these readers were checked against. */
+export const TESTED_AZGAAR_VERSION = '1.162.0';
+
+/** Where the data was read from. */
+export type WorldFormat = 'json-full' | 'json-minimal' | 'map';
+
+export interface WorldSettings {
+  /** People per population point (`populationRate`, 1000 by default). */
+  populationRate: number;
+  /** People factor (`urbanization`, 1 by default). */
+  urbanization: number;
+  /** Used for the `size` of a watabou link (`urbanDensity`, 10 by default). */
+  urbanDensity: number;
+}
+
+export interface WorldState {
+  id: number;
+  name: string;
+  fullName?: string;
+  /** The type of government: Monarchy, Republic, Union, Theocracy, Anarchy. */
+  form?: string;
+  /** The title: Kingdom, Duchy, Empire... */
+  formName?: string;
+  type?: string;
+  capital?: number;
+  culture?: number;
+  neighbors: number[];
+  /** Relation of this state to each other state, by state id ("x" for itself). */
+  diplomacy: string[];
+  provinces: number[];
+}
+
+export interface WorldProvince {
+  id: number;
+  name: string;
+  fullName?: string;
+  state?: number;
+  /** The burg that is the seat of the province. */
+  burg?: number;
+}
+
+export interface WorldCulture {
+  id: number;
+  name: string;
+  /** The id of its name base, such as `serpents` or `english`. */
+  base?: string;
+  type?: string;
+  ancestry?: string;
+}
+
+export interface WorldReligion {
+  id: number;
+  name: string;
+  type?: string;
+  form?: string;
+  deity?: string;
+  culture?: number;
+}
+
+export interface WorldBiome {
+  id: number;
+  name: string;
+}
+
+/** What kind of watabou map the burg's link opens. */
+export type LinkKind = 'city' | 'village' | 'dwelling' | 'custom' | 'none';
+
+export interface BurgLink {
+  kind: LinkKind;
+  /**
+   * The link, when it can be given. Only `city` links are accepted by `parseWatabouUrl`; the
+   * others are text. Absent when the file lacks what the link needs (see `reason`).
+   */
+  url?: string;
+  /** `generated` by the rules of Azgaar's app, or the user's own `burg.link`. */
+  origin: 'generated' | 'burg.link' | 'none';
+  /** True when `url` is what Azgaar's app would write for this burg. */
+  exact: boolean;
+  /** Why there is no kind, no `url` or the link is not exact. */
+  reason?: string;
+}
+
+export interface WorldBurg {
+  id: number;
+  name: string;
+  cell: number;
+  x: number;
+  y: number;
+  /** The burg group: capital, city, town, village, fort... (the user can add more). */
+  group?: string;
+  /** The culture type of the burg: Generic, Naval, Nomadic... */
+  type?: string;
+  /** `population * populationRate * urbanization`, rounded. */
+  people: number;
+  /** The population in Azgaar's own points. */
+  population: number;
+  capital: boolean;
+  /** The burg is a port. */
+  port: boolean;
+  citadel: boolean;
+  walls: boolean;
+  /** The burg is a market centre. */
+  plaza: boolean;
+  shanty: boolean;
+  temple: boolean;
+  /** The seed of its watabou maps: the map seed and the burg id as 4 digits. */
+  seed: string;
+  state?: WorldState;
+  province?: WorldProvince;
+  culture?: WorldCulture;
+  /** The religion of the burg's cell. */
+  religion?: WorldReligion;
+  biome?: string;
+  /** The river of the burg's cell. */
+  river?: { id: number; name?: string };
+  /** The burg's cell touches water. */
+  coast?: boolean;
+  /** Height of the cell, 0-100 (land from 20). */
+  height?: number;
+  /** Mean yearly temperature in degrees Celsius. */
+  temperature?: number;
+  /** The coat of arms, as it is in the file. */
+  coa?: unknown;
+  /** The user's note: HTML, raw and untouched. Nothing here renders it. */
+  note?: string;
+  /** What the name says. */
+  meaning?: unknown;
+  tags: string[];
+  link: BurgLink;
+}
+
+export interface World {
+  format: WorldFormat;
+  /** The version of Azgaar's app that wrote the file. */
+  version: string;
+  seed: string;
+  mapName: string;
+  width?: number;
+  height?: number;
+  settings: WorldSettings;
+  burgs: WorldBurg[];
+  states: WorldState[];
+  cultures: WorldCulture[];
+  religions: WorldReligion[];
+  provinces: WorldProvince[];
+  biomes: WorldBiome[];
+  /** The file has the cell data (religion, biome, river of each burg's cell). */
+  hasCells: boolean;
+  /** The file has the geometry of the cells (height, temperature, coast, exact links). */
+  hasGeometry: boolean;
+  /** Things to know about the file: another version, no cell data, burgs left out. */
+  warnings: string[];
+}
+
+/** An error for a file that cannot be read as an Azgaar export. */
+export class AzgaarFormatError extends Error {
+  constructor(message: string) {
+    super(message);
+    this.name = 'AzgaarFormatError';
+  }
+}

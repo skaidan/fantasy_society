@@ -4,3 +4,4 @@
 *.png binary
 *.jpg binary
 python/tests/snapshots/** text eol=lf
+*.map -text
