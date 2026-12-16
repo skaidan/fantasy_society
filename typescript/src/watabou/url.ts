@@ -11,7 +11,7 @@
  */
 
 export const WATABOU_ORIGIN = 'https://watabou.github.io';
-export const WATABOU_PATH = '/city-generator/';
+const WATABOU_PATH = '/city-generator/';
 
 /** The text is not a watabou city-generator URL; the message says why. */
 export class WatabouUrlError extends Error {

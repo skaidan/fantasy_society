@@ -5,17 +5,16 @@
  */
 
 import {
-  buildCityProfile,
-  City,
-  CityJsonParser,
+  errorMessage,
   exportUrl,
   parseWatabouUrl,
+  profileFromJson,
   profileSeed,
   serializeCityProfile,
   type CityProfile,
   type ParsedWatabouUrl,
   type ProfileSource,
-} from '../../typescript/src';
+} from './lib';
 
 export interface ProfileOptions {
   name: string;
@@ -51,7 +50,7 @@ export function readWatabouUrl(text: string): UrlReading {
       exportUrl: exportUrl(parsed),
     };
   } catch (error) {
-    return { ok: false, message: error instanceof Error ? error.message : String(error) };
+    return { ok: false, message: errorMessage(error) };
   }
 }
 
@@ -87,10 +86,9 @@ export class ProfileFailure extends Error {}
 /** Parse the text of a watabou export and build its profile. Throws `ProfileFailure`. */
 export function buildProfile(text: string, options: ProfileOptions): BuiltProfile {
   try {
-    const raw = new CityJsonParser().parse(text);
-    const profile = buildCityProfile(new City(raw), options);
+    const { raw, profile } = profileFromJson(text, options);
     return { raw, profile, profileJson: serializeCityProfile(profile) };
   } catch (error) {
-    throw new ProfileFailure(error instanceof Error ? error.message : String(error));
+    throw new ProfileFailure(errorMessage(error));
   }
 }

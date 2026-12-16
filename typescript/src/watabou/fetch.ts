@@ -26,7 +26,7 @@ export class WatabouFetchError extends Error {
 }
 
 /** An open browser that can download one file from a URL. */
-export interface BrowserSession {
+interface BrowserSession {
   /** Open `url` and return the text of the file the page downloads. */
   download(url: string, timeoutMs: number): Promise<string>;
   /** Close everything; always called. */
@@ -38,7 +38,7 @@ export interface BrowserLauncher {
   launch(): Promise<BrowserSession>;
 }
 
-export interface FetchedMap {
+interface FetchedMap {
   /** The text of watabou's JSON export. */
   json: string;
   parsed: ParsedWatabouUrl;

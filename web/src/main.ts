@@ -1,6 +1,7 @@
 /** The page: choose a map, generate, read the settlement next to its map. */
 
 import { DEFAULT_POPULATION, DEFAULT_SEED, SAMPLES } from './config';
+import { errorMessage } from './lib';
 import { LANGS, t, type Lang, type MessageKey } from './i18n';
 import { buildMapModel } from './mapModel';
 import {
@@ -172,7 +173,7 @@ async function readFile(file: File): Promise<void> {
   try {
     setSource(await file.text(), baseName(file.name), DEFAULT_POPULATION, true);
   } catch (error) {
-    fail(`${t(lang(), 'readFailed')}: ${error instanceof Error ? error.message : String(error)}`);
+    fail(`${t(lang(), 'readFailed')}: ${errorMessage(error)}`);
   }
 }
 
@@ -185,7 +186,7 @@ async function loadSample(id: string): Promise<void> {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     setSource(await response.text(), sample.label, sample.population, false);
   } catch (error) {
-    fail(`${t(lang(), 'sampleFailed')}: ${error instanceof Error ? error.message : String(error)}`);
+    fail(`${t(lang(), 'sampleFailed')}: ${errorMessage(error)}`);
   }
 }
 
@@ -215,9 +216,7 @@ async function ensureRenderer(): Promise<Renderer> {
   try {
     renderer = await loadRenderer();
   } catch (error) {
-    throw new Error(
-      `${t(lang(), 'pythonFailed')}: ${error instanceof Error ? error.message : String(error)}`
-    );
+    throw new Error(`${t(lang(), 'pythonFailed')}: ${errorMessage(error)}`);
   }
   return renderer;
 }

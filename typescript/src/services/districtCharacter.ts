@@ -21,7 +21,7 @@ export interface DistrictCharacter {
 export type BuildingCounts = Partial<Record<BuildingType, number>>;
 
 /** Used when neither the name nor the building mix says anything. */
-export const DEFAULT_CHARACTER: DistrictCharacter = { type: 'mixed', wealth: 'moderate' };
+const DEFAULT_CHARACTER: DistrictCharacter = { type: 'mixed', wealth: 'moderate' };
 
 /**
  * Name keywords, checked in this order; the first row with a word in the name
@@ -54,14 +54,14 @@ export const NAME_KEYWORDS: ReadonlyArray<{
 ];
 
 /** A district needs at least this many buildings for its mix to count. */
-export const MIN_BUILDINGS_FOR_MIX = 20;
+const MIN_BUILDINGS_FOR_MIX = 20;
 /** A building type stands out when its share is at least this multiple of the city share... */
-export const MIX_RATIO_THRESHOLD = 1.5;
+const MIX_RATIO_THRESHOLD = 1.5;
 /** ...and exceeds the city share by at least this much (0.03 = 3 percentage points). */
-export const MIX_MARGIN_THRESHOLD = 0.03;
+const MIX_MARGIN_THRESHOLD = 0.03;
 
 /** Building types that can characterise a district, with the character each gives. */
-export const MIX_CHARACTERS: ReadonlyArray<{
+const MIX_CHARACTERS: ReadonlyArray<{
   building: BuildingType;
   character: DistrictCharacter;
 }> = [
@@ -81,7 +81,7 @@ function total(counts: BuildingCounts): number {
 const IRREGULAR_PLURALS: Readonly<Record<string, string>> = { wharf: 'wharves' };
 
 /** The word and its simple plural: castle/castles, abbey/abbeys, foundry/foundries, fortress/fortresses. */
-export function wordForms(word: string): string[] {
+function wordForms(word: string): string[] {
   const irregular = IRREGULAR_PLURALS[word];
   if (irregular) return [word, irregular];
   if (/[^aeiou]y$/.test(word)) return [word, `${word.slice(0, -1)}ies`];
@@ -90,7 +90,7 @@ export function wordForms(word: string): string[] {
 }
 
 /** A name ending in one of these words is a street, not a district of that kind. */
-export const ROAD_WORDS: readonly string[] = ['road', 'street', 'lane', 'way', 'row'];
+const ROAD_WORDS: readonly string[] = ['road', 'street', 'lane', 'way', 'row'];
 
 /**
  * Character given by the district name, or null when no keyword matches, or

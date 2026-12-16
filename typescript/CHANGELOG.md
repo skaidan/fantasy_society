@@ -4,6 +4,20 @@
 
 Added:
 
+- `profileFromJson(text, options)`: the whole pipeline (parse, city, profile) in one call; it also returns the parsed export. The CLI, `worldProfiles` and the web page use it. `errorMessage(error)` is exported too, and `worldProfiles` and its types are now exported from the library entry.
+
+Changed:
+
+- `worldProfiles` does no IO: the `fetch` and `launcher` and `timeoutMs` options are replaced by `fetchMap(url) => Promise<{ json, source }>` (given, it fetches; the CLI gives the browser fetch). `main` is removed from `cli.ts`: `runCli` is the one dispatcher (exit codes and messages unchanged).
+
+Removed:
+
+- The unused types of `city-config.types.ts`: `BuildingOccupancyConfig`, `NpcOccupant`, `BusinessReference`, `ProfessionCategory`, `ProfessionTemplate`, `Profession`, `BusinessType`, `Business`, `PopulationDistribution`, `CityConfiguration`, `GuardStation`, `CityConfigurationOptions`, `CityConfigurationReport`.
+- The unused `ValidationResult`, `ParseOptions` and `CitySummary` types and the `isMetadataFeature` and `isBuildingsFeature` guards of `city.types.ts`.
+- The exports (now module-private) `WATABOU_PATH`, `MAX_TEXT`, `MAX_NEIGHBOURS` and `ProfileMode`; the district character constants (`DEFAULT_CHARACTER`, `MIN_BUILDINGS_FOR_MIX`, `MIX_RATIO_THRESHOLD`, `MIX_MARGIN_THRESHOLD`, `MIX_CHARACTERS`, `ROAD_WORDS`, `wordForms`) and the household helpers (`createHouseholdRoles`, `createPublicBuildingRoles`, `getPublicBuildingRoles`, `determineWealthClass`, `getProfessionForBuildingType`, `calculateHouseholdCount`) are no longer exported from their modules; `BrowserSession` and `FetchedMap` of `watabou/fetch.ts` likewise.
+
+Added:
+
 - The optional `world` block of the city profile (generator `azgaar`, its version, the burg group, state with form and form name, province, culture, religion with deity, biome, height, port, coast, river, island, capital of its state, neighbouring states and their relation) and the optional `mapless: true`. `worldProfiles` writes `world` on every profile and `mapless` on every burg that got no watabou map; `CityProfileOptions.world`, `CityProfileWorld`, `WorldRelation`, `worldBlock` and `cleanText` are exported, and `WorldBurg.island` is read from the map's features of a Full JSON. Texts are cleaned to 120 characters with no control characters. Profiles built from a file or a URL are unchanged. See `docs/AZGAAR_MAPPINGS.md`.
 - `fantasy-city world <file>`: reads an Azgaar Fantasy Map Generator export (Full JSON, Minimal JSON, or the `.map` save in plain text, base64 or gzip; tested against 1.162.0) and prints a JSON summary of its burgs. `--profiles DIR` writes one profile per burg (`--fetch` goes through the watabou fetch for burgs with a city link; the others get a map-less profile with `districts: []` and no `source`), `--burg` picks one. `readWorld`, `buildLink`, `burgSeed` and the `World` types are exported. Limits: 64 MiB before and after gunzip, 20,000 burgs.
 - `fantasy-city fetch <url>` and `fantasy-city profile --url <url>`: a watabou city-generator URL as an input (headless Edge or Chrome through the optional `playwright-core`; `FANTASY_CITY_BROWSER`). `parseWatabouUrl`, `exportUrl`, `profileSeed` are exported.

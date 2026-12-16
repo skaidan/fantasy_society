@@ -12,6 +12,7 @@ export type {
 } from '../types/population.types';
 export {
   buildCityProfile,
+  profileFromJson,
   serializeCityProfile,
   InvalidProfileOptionsError,
   CITY_PROFILE_VERSION,

@@ -6,7 +6,10 @@ import { cleanText, readWorld, worldBlock, type World } from '../../src/azgaar';
 import { burgProfileSeed, maplessProfile, worldProfiles } from '../../src/azgaar/profiles';
 import { runCli } from '../../src/cli';
 import { serializeCityProfile } from '../../src/services/CityProfile';
-import type { BrowserLauncher } from '../../src/watabou/fetch';
+import { fetchWatabouMap, type BrowserLauncher } from '../../src/watabou/fetch';
+
+/** The CLI's fetcher, with a fake browser. */
+const fetcher = (launcher: BrowserLauncher) => (url: string) => fetchWatabouMap(url, { launcher });
 
 const ROOT = path.join(__dirname, '..', '..', '..');
 const FIXTURES = path.join(__dirname, 'fixtures');
@@ -93,8 +96,7 @@ describe('worldProfiles', () => {
     const { launcher, urls } = fake(RAW);
     const lines: string[] = [];
     const results = await worldProfiles(world, {
-      fetch: true,
-      launcher,
+      fetchMap: fetcher(launcher),
       onProgress: (l) => lines.push(l),
     });
     const fetched = results.filter((r) => r.mode === 'fetched').map((r) => r.burg.id);
@@ -115,7 +117,7 @@ describe('worldProfiles', () => {
 
   it('falls back to map-less when a fetch fails, and gives up after three in a row', async () => {
     const { launcher, urls } = fake(new Error('boom'));
-    const results = await worldProfiles(world, { fetch: true, launcher });
+    const results = await worldProfiles(world, { fetchMap: fetcher(launcher) });
     expect(results.every((r) => r.mode === 'mapless')).toBe(true);
     expect(urls).toHaveLength(3);
     expect(results[0].note).toMatch(/could not be fetched \(boom\)/);
@@ -344,8 +346,7 @@ describe('the world block', () => {
   it('is on the profile of a fetched burg too, after the source', async () => {
     const { launcher } = fake(RAW);
     const results = await worldProfiles(world, {
-      fetch: true,
-      launcher,
+      fetchMap: fetcher(launcher),
       select: (b) => b.id === 1,
     });
     const { profile } = results[0];

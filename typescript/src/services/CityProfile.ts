@@ -6,8 +6,11 @@
  * values the caller supplies (name, population, seed).
  */
 
-import type { City } from '../models/City';
+import { City } from '../models/City';
+import { CityJsonParser } from '../parsers/CityJsonParser';
+import type { CityExport } from '../types/city.types';
 import type { BuildingType, DistrictType } from '../types/city-config.types';
+import { errorMessage } from '../utils/errors';
 import { parseWatabouUrl } from '../watabou/url';
 import { BuildingClassifier } from './BuildingClassifier';
 import { CityAnalyzer } from './CityAnalyzer';
@@ -154,14 +157,14 @@ function validateOptions(options: CityProfileOptions): string {
   }
   const { source } = options;
   if (source !== undefined) {
+    let clean: string;
     try {
-      // the clean form, as `parseWatabouUrl` writes it: no `export`, no fragment
-      if (parseWatabouUrl(source.url).url !== source.url) throw new Error('not the clean URL');
+      clean = parseWatabouUrl(source.url).url;
     } catch (error) {
-      throw new InvalidProfileOptionsError(
-        `source.url: ${error instanceof Error ? error.message : String(error)}`
-      );
+      throw new InvalidProfileOptionsError(`source.url: ${errorMessage(error)}`);
     }
+    // the clean form, as `parseWatabouUrl` writes it: no `export`, no fragment
+    if (clean !== source.url) throw new InvalidProfileOptionsError('source.url: not the clean URL');
     for (const key of ['generator', 'version'] as const) {
       if (typeof source[key] !== 'string' || source[key].trim() === '') {
         throw new InvalidProfileOptionsError(`source.${key} must be a non-empty string`);
@@ -265,4 +268,19 @@ export function buildCityProfile(city: City, options: CityProfileOptions): CityP
 /** Serialise a profile as the committed files are: 2-space JSON, trailing newline. */
 export function serializeCityProfile(profile: CityProfile): string {
   return `${JSON.stringify(profile, null, 2)}\n`;
+}
+
+/**
+ * The whole pipeline: the text of a watabou export to a profile (parse, build the city, build the
+ * profile). Returns the parsed export too, for a caller that draws the map.
+ *
+ * @throws ParsingError when the text is not a valid export, InvalidProfileOptionsError when
+ *   `options` are invalid.
+ */
+export function profileFromJson(
+  text: string,
+  options: CityProfileOptions
+): { raw: CityExport; profile: CityProfile } {
+  const raw = new CityJsonParser().parse(text);
+  return { raw, profile: buildCityProfile(new City(raw), options) };
 }

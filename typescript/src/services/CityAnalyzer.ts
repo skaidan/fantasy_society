@@ -8,9 +8,14 @@
  * - Geographic characteristics
  */
 
-import { isPolygonRing } from '../utils/geometry';
+import { calculatePolygonCenter, isPointInPolygon, isPolygonRing } from '../utils/geometry';
 import type { City } from '../models/City';
 import type { District, Building, BuildingType } from '../types/city-config.types';
+
+/** Center of a polygon; [0, 0] for an empty one. */
+function centerOf(coordinates: Array<[number, number]>): [number, number] {
+  return calculatePolygonCenter(coordinates) ?? [0, 0];
+}
 
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === 'object' && value !== null && !Array.isArray(value);
@@ -55,7 +60,7 @@ export class CityAnalyzer {
       const coordinates = geom.ring; // First ring (outer boundary)
 
       // Calculate center
-      const center = this.calculatePolygonCenter(coordinates);
+      const center = centerOf(coordinates);
 
       return {
         id: `district_${index}`,
@@ -197,25 +202,6 @@ export class CityAnalyzer {
   }
 
   /**
-   * Calculate geographic center of a polygon
-   */
-  private calculatePolygonCenter(coordinates: Array<[number, number]>): [number, number] {
-    if (coordinates.length === 0) {
-      return [0, 0];
-    }
-
-    let sumLon = 0;
-    let sumLat = 0;
-
-    for (const [lon, lat] of coordinates) {
-      sumLon += lon;
-      sumLat += lat;
-    }
-
-    return [sumLon / coordinates.length, sumLat / coordinates.length];
-  }
-
-  /**
    * Calculate area of polygon (simplified)
    */
   private calculatePolygonArea(coordinates: Array<[number, number]>): number {
@@ -234,26 +220,6 @@ export class CityAnalyzer {
   }
 
   /**
-   * Check if a point is inside a polygon (simplified check)
-   */
-  private pointInPolygon(point: [number, number], polygon: Array<[number, number]>): boolean {
-    const [x, y] = point;
-    let inside = false;
-
-    for (let i = 0, j = polygon.length - 1; i < polygon.length; j = i++) {
-      const [xi, yi] = polygon[i];
-      const [xj, yj] = polygon[j];
-
-      const intersect = yi > y !== yj > y && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi;
-      if (intersect) {
-        inside = !inside;
-      }
-    }
-
-    return inside;
-  }
-
-  /**
    * Find which district contains a building
    */
   private findBuildingDistrict(
@@ -261,10 +227,10 @@ export class CityAnalyzer {
     districts: District[]
   ): District | null {
     // Use the center of the building polygon
-    const buildingCenter = this.calculatePolygonCenter(buildingCoords);
+    const buildingCenter = centerOf(buildingCoords);
 
     for (const district of districts) {
-      if (this.pointInPolygon(buildingCenter, district.boundaries)) {
+      if (isPointInPolygon(buildingCenter, district.boundaries)) {
         return district;
       }
     }

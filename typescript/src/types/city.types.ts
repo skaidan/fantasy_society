@@ -261,74 +261,8 @@ export interface CityExport {
 }
 
 // ============================================================================
-// UTILITY TYPES
-// ============================================================================
-
-/**
- * Validation result for parsed city JSON
- */
-export interface ValidationResult {
-  valid: boolean;
-  errors: string[];
-  warnings: string[];
-  metadata?: CityMetadata;
-}
-
-/**
- * Parser options
- */
-export interface ParseOptions {
-  strict?: boolean; // If true, reject unknown fields
-  validateGeometry?: boolean; // If true, validate GeoJSON geometry
-  version?: string; // Expected format version
-}
-
-/**
- * City summary statistics
- */
-export interface CitySummary {
-  buildingCount: number;
-  roadSegmentCount: number;
-  treeCount: number;
-  districtCount: number;
-  waterBodies: number;
-  riverSegments: number;
-  wallSegments: number;
-  greenAreas: number;
-  squares: number;
-  fields: number;
-  metadata: CityMetadata;
-}
-
-// ============================================================================
 // HELPER TYPE GUARDS
 // ============================================================================
-
-/**
- * Type guard to check if feature is metadata
- */
-export function isMetadataFeature(feature: unknown): feature is CityMetadata {
-  return (
-    typeof feature === 'object' &&
-    feature !== null &&
-    'id' in feature &&
-    (feature as Record<string, unknown>).id === 'values'
-  );
-}
-
-/**
- * Type guard to check if feature is buildings
- */
-export function isBuildingsFeature(feature: unknown): feature is BuildingsFeature {
-  return (
-    typeof feature === 'object' &&
-    feature !== null &&
-    'id' in feature &&
-    'type' in feature &&
-    (feature as Record<string, unknown>).id === 'buildings' &&
-    (feature as Record<string, unknown>).type === 'MultiPolygon'
-  );
-}
 
 /**
  * Type guard to check if city export is valid

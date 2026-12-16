@@ -1,13 +1,7 @@
 import { readFileSync } from 'fs';
 import { join } from 'path';
-import {
-  buildMapModel,
-  pointInRing,
-  placeLabel,
-  ringCentroid,
-  ringPath,
-  PALETTE_SIZE,
-} from '../src/mapModel';
+import { isPointInPolygon } from '../src/lib';
+import { buildMapModel, placeLabel, ringCentroid, ringPath, PALETTE_SIZE } from '../src/mapModel';
 
 const SAMPLES = join(__dirname, '..', '..', 'data', 'samples');
 const sample = (name: string): unknown =>
@@ -60,8 +54,8 @@ describe('geometry helpers', () => {
 
   it('tells inside from outside', () => {
     const ring = square(0, 0, 10) as [number, number][];
-    expect(pointInRing([5, 5], ring)).toBe(true);
-    expect(pointInRing([15, 5], ring)).toBe(false);
+    expect(isPointInPolygon([5, 5], ring)).toBe(true);
+    expect(isPointInPolygon([15, 5], ring)).toBe(false);
   });
 });
 
@@ -101,7 +95,7 @@ describe('labels', () => {
     ];
     const label = placeLabel(u, 'U');
     // the centroid of this U falls in the notch or in an arm: either way it is inside or null
-    if (label !== null) expect(pointInRing([label.x, label.y], u)).toBe(true);
+    if (label !== null) expect(isPointInPolygon([label.x, label.y], u)).toBe(true);
   });
 
   it('writes the name of a town around a castle outside the castle', () => {
@@ -109,8 +103,8 @@ describe('labels', () => {
     const label = placeLabel(big, 'Old City', 1000, [castle]);
     expect(label).not.toBeNull();
     const point: [number, number] = [label?.x ?? 0, label?.y ?? 0];
-    expect(pointInRing(point, big)).toBe(true);
-    expect(pointInRing(point, castle)).toBe(false);
+    expect(isPointInPolygon(point, big)).toBe(true);
+    expect(isPointInPolygon(point, castle)).toBe(false);
   });
 });
 
@@ -139,8 +133,8 @@ describe('labels on a whole map', () => {
     expect(town.label).not.toBeNull();
     expect(castle.label).not.toBeNull();
     const inner = square(400, 400, 200) as [number, number][];
-    expect(pointInRing([town.label?.x ?? 0, town.label?.y ?? 0], inner)).toBe(false);
-    expect(pointInRing([castle.label?.x ?? 0, castle.label?.y ?? 0], inner)).toBe(true);
+    expect(isPointInPolygon([town.label?.x ?? 0, town.label?.y ?? 0], inner)).toBe(false);
+    expect(isPointInPolygon([castle.label?.x ?? 0, castle.label?.y ?? 0], inner)).toBe(true);
   });
 
   it('never leaves two labels on top of each other in the samples', () => {

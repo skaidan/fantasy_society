@@ -7,13 +7,7 @@ import {
   PopulationDistributor,
   createRng,
 } from '../src/index';
-import type {
-  Building,
-  BuildingOccupancy,
-  BuildingOccupancyConfig,
-  BuildingType,
-  District,
-} from '../src/index';
+import type { Building, BuildingOccupancy, BuildingType, District } from '../src/index';
 
 describe('package entry', () => {
   it('exports the public API', () => {
@@ -34,8 +28,7 @@ describe('package entry', () => {
     ).classifyAllBuildings();
     const districts: District[] = [];
     const occupancy: BuildingOccupancy[] = [];
-    const config: BuildingOccupancyConfig[] = [];
-    expect([type, buildings, districts, occupancy, config]).toHaveLength(5);
+    expect([type, buildings, districts, occupancy]).toHaveLength(4);
   });
 });
 
@@ -43,7 +36,9 @@ describe('package entry and the CLI', () => {
   it('exports the profile API but not the CLI', async () => {
     const api = await import('../src/index');
     expect(typeof api.buildCityProfile).toBe('function');
-    expect(api).not.toHaveProperty('main');
+    expect(typeof api.profileFromJson).toBe('function');
+    expect(typeof api.worldProfiles).toBe('function');
+    expect(api).not.toHaveProperty('runCli');
     expect(api).not.toHaveProperty('USAGE');
   });
 });

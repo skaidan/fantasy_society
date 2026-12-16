@@ -1,7 +1,7 @@
 /**
  * City profiles for the burgs of a world.
  *
- * A burg with a city link can go through the watabou fetch, as `fantasy-city profile --url` does
+ * A burg with a city link can go through a watabou fetch (the `fetchMap` option; this file does no IO), as `fantasy-city profile --url` does
  * (the profile then has the map's buildings and districts and `source` = the watabou link). Every
  * other burg (no `--fetch`, a village, no link, a link the file cannot give exactly, a failed
  * fetch) gets a map-less profile made from the burg's sheet alone (`mapless: true`). Every
@@ -9,15 +9,18 @@
  * neighbours: see `worldBlock`) that the Python side puts in the lore.
  */
 
-import { City } from '../models/City';
-import { CityJsonParser } from '../parsers/CityJsonParser';
-import { buildCityProfile, CITY_PROFILE_VERSION, type CityProfile } from '../services/CityProfile';
-import { fetchWatabouMap, type BrowserLauncher } from '../watabou/fetch';
+import {
+  CITY_PROFILE_VERSION,
+  profileFromJson,
+  type CityProfile,
+  type ProfileSource,
+} from '../services/CityProfile';
+import { errorMessage } from '../utils/errors';
 import { fnv1a } from '../watabou/url';
 import type { World, WorldBurg } from './types';
 import { worldBlock } from './worldBlock';
 
-export type ProfileMode = 'fetched' | 'mapless';
+type ProfileMode = 'fetched' | 'mapless';
 
 export interface BurgProfile {
   burg: WorldBurg;
@@ -27,11 +30,15 @@ export interface BurgProfile {
   note?: string;
 }
 
+/** Gets the watabou export of a city link: its text, and the `source` of the profile. */
+export type MapFetcher = (url: string) => Promise<{ json: string; source: ProfileSource }>;
+
 export interface WorldProfileOptions {
-  /** Fetch the watabou map of every burg that has an exact city link. */
-  fetch?: boolean;
-  launcher?: BrowserLauncher;
-  timeoutMs?: number;
+  /**
+   * Fetch the watabou map of every burg that has an exact city link with this (the CLI gives the
+   * browser fetch). Without it no map is fetched and every profile is map-less.
+   */
+  fetchMap?: MapFetcher;
   /** Only the burgs this accepts. */
   select?: (burg: WorldBurg) => boolean;
   /** Called with each profile as soon as it is made. */
@@ -96,6 +103,7 @@ export async function worldProfiles(
 ): Promise<BurgProfile[]> {
   const burgs = world.burgs.filter((burg) => options.select?.(burg) ?? true);
   const results: BurgProfile[] = [];
+  const { fetchMap } = options;
   let failures = 0;
   let giveUp = false;
 
@@ -105,15 +113,11 @@ export async function worldProfiles(
     const { link } = burg;
     const fetchable = link.kind === 'city' && link.url !== undefined && link.exact;
 
-    if (options.fetch === true && fetchable && !giveUp) {
+    if (fetchMap !== undefined && fetchable && !giveUp) {
       options.onProgress?.(`${label}: fetching ${link.url}`);
       try {
-        const { json, source } = await fetchWatabouMap(link.url as string, {
-          launcher: options.launcher,
-          timeoutMs: options.timeoutMs,
-        });
-        const city = new City(new CityJsonParser().parse(json));
-        const profile = buildCityProfile(city, {
+        const { json, source } = await fetchMap(link.url as string);
+        const { profile } = profileFromJson(json, {
           name: profileName(burg),
           population: profilePopulation(burg),
           seed: burgProfileSeed(burg),
@@ -123,7 +127,7 @@ export async function worldProfiles(
         result = { burg, profile, mode: 'fetched' };
         failures = 0;
       } catch (error) {
-        const message = error instanceof Error ? error.message : String(error);
+        const message = errorMessage(error);
         failures++;
         if (failures >= MAX_FAILURES_IN_A_ROW) {
           giveUp = true;
@@ -138,7 +142,7 @@ export async function worldProfiles(
           note: `the watabou map could not be fetched (${message})`,
         };
       }
-    } else if (options.fetch === true && !fetchable) {
+    } else if (fetchMap !== undefined && !fetchable) {
       options.onProgress?.(`${label}: no exact city link, map-less`);
       result = {
         burg,
@@ -146,7 +150,7 @@ export async function worldProfiles(
         mode: 'mapless',
         note: link.reason ?? `no city map (${link.kind})`,
       };
-    } else if (options.fetch === true && giveUp) {
+    } else if (fetchMap !== undefined && giveUp) {
       result = {
         burg,
         profile: maplessProfile(burg, world),

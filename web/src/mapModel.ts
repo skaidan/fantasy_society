@@ -6,7 +6,7 @@
  * a feature that is missing or odd is skipped, never a crash.
  */
 
-import { isPosition, type Position } from '../../typescript/src/utils/geometry';
+import { isPointInPolygon, isPosition, type Position } from './lib';
 
 /** What the page knows about a district besides its outline (from the city profile). */
 export interface DistrictInfo {
@@ -184,17 +184,6 @@ export function ringCentroid(ring: Position[]): Position {
   return [cx / (3 * area), cy / (3 * area)];
 }
 
-export function pointInRing(point: Position, ring: Position[]): boolean {
-  const [px, py] = point;
-  let inside = false;
-  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
-    const [xi, yi] = ring[i];
-    const [xj, yj] = ring[j];
-    if (yi > py !== yj > py && px < ((xj - xi) * (py - yi)) / (yj - yi) + xi) inside = !inside;
-  }
-  return inside;
-}
-
 /** Area of a ring (always positive). */
 export function ringArea(ring: Position[]): number {
   let area = 0;
@@ -250,7 +239,7 @@ export function placeLabel(
   const height = bounds.maxY - bounds.minY;
   const letters = Math.max(name.length, 1);
   const free = (p: Position): boolean =>
-    pointInRing(p, ring) && !others.some((other) => pointInRing(p, other));
+    isPointInPolygon(p, ring) && !others.some((other) => isPointInPolygon(p, other));
   // as large as the box allows, within a range that reads at the size of the whole map
   let fontSize = Math.min(width / (letters * LETTER_EM), height / 3, span * MAX_FONT);
 
@@ -412,7 +401,7 @@ export function buildMapModel(
         j !== index &&
         other !== undefined &&
         ringArea(other) < area &&
-        pointInRing(ringCentroid(other), ring)
+        isPointInPolygon(ringCentroid(other), ring)
     );
   };
 
