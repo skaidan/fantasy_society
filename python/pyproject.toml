@@ -1,22 +1,50 @@
 [build-system]
-requires = ["setuptools>=61"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "fantasy_lore"
+name = "fantasy-lore"
 version = "0.1.0"
-description = "Procedural enclave settlement generator and city background lore builder"
+description = "Procedural fantasy settlements and background lore, in English and Spanish"
+readme = "README.md"
 requires-python = ">=3.10"
 dependencies = []
+license = "MIT AND LicenseRef-OGL-1.0a"
+license-files = ["LICENSE", "LICENSE-OGL.txt"]
+authors = [{ name = "Manuel Calzado Vidal" }]
+keywords = ["rpg", "fantasy", "worldbuilding", "settlement", "city", "procedural-generation", "lore", "spanish"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: End Users/Desktop",
+    "Natural Language :: English",
+    "Natural Language :: Spanish",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Games/Entertainment :: Role-Playing",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://skaidan.github.io/fantasy_society/"
+Repository = "https://github.com/skaidan/fantasy_society"
+Documentation = "https://github.com/skaidan/fantasy_society/blob/main/docs/python-lore.md"
+Issues = "https://github.com/skaidan/fantasy_society/issues"
 
 [project.scripts]
 fantasy-lore = "fantasy_lore.cli:run"
 
 [project.optional-dependencies]
-dev = ["pytest", "ruff", "mypy", "jsonschema"]
+dev = ["pytest", "ruff", "mypy", "jsonschema", "build", "twine"]
 
-[tool.setuptools]
-packages = ["fantasy_lore", "fantasy_lore.generators"]
+[tool.setuptools.packages.find]
+include = ["fantasy_lore*"]
+
+[tool.setuptools.package-data]
+fantasy_lore = ["py.typed"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

@@ -1,0 +1,97 @@
+name: Release
+
+# Runs only when a GitHub release is published by hand (never on push). It publishes the Python
+# package to PyPI (Trusted Publishing) and the npm package (NPM_TOKEN). See docs/RELEASING.md.
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  build-python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: The release tag is the package version
+        run: |
+          version=$(python -c "import tomllib; print(tomllib.load(open('python/pyproject.toml','rb'))['project']['version'])")
+          if [ "$GITHUB_REF_NAME" != "v$version" ]; then
+            echo "::error::The release tag is $GITHUB_REF_NAME but python/pyproject.toml has version $version (expected v$version). Nothing was published."
+            exit 1
+          fi
+      - name: Build and check
+        run: |
+          pip install build twine
+          python -m build python
+          twine check python/dist/*
+          python scripts/check_python_package.py python/dist/*.whl python/dist/*.tar.gz
+      - uses: actions/upload-artifact@v4
+        with:
+          name: python-dist
+          path: python/dist/
+          if-no-files-found: error
+
+  publish-pypi:
+    needs: build-python
+    runs-on: ubuntu-latest
+    environment:
+      name: pypi
+      url: https://pypi.org/project/fantasy-lore/
+    permissions:
+      id-token: write # Trusted Publishing: no token is stored
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: python-dist
+          path: dist/
+      - name: Publish to PyPI
+        uses: pypa/gh-action-pypi-publish@release/v1
+      - name: Explain a refused upload
+        if: ${{ failure() }}
+        run: echo "::error::PyPI did not accept the upload. Check that the trusted publisher is set up for this repository, the workflow release.yml and the environment pypi (docs/RELEASING.md). Nothing was published."
+
+  publish-npm:
+    # After the Python checks, so a release with a wrong tag publishes neither package
+    needs: build-python
+    runs-on: ubuntu-latest
+    environment: npm
+    permissions:
+      contents: read
+      id-token: write # provenance
+    defaults:
+      run:
+        working-directory: typescript
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          registry-url: https://registry.npmjs.org
+          cache: npm
+          cache-dependency-path: typescript/package-lock.json
+      - name: The secret and the release tag are right
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: |
+          if [ -z "$NODE_AUTH_TOKEN" ]; then
+            echo "::error::The NPM_TOKEN secret is not set in the npm environment (docs/RELEASING.md). Nothing was published."
+            exit 1
+          fi
+          version=$(node -p "require('./package.json').version")
+          if [ "$GITHUB_REF_NAME" != "v$version" ]; then
+            echo "::error::The release tag is $GITHUB_REF_NAME but typescript/package.json has version $version (expected v$version). Nothing was published."
+            exit 1
+          fi
+      - run: npm ci
+      - name: Check the tarball
+        working-directory: .
+        run: node scripts/check_npm_package.mjs
+      - name: Publish to npm (prepublishOnly builds and tests first)
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: npm publish --provenance --access public
