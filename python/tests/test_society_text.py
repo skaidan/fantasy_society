@@ -4,14 +4,14 @@ import json
 import re
 
 import pytest
+from support import generate as gen
 
-from fantasy_lore import EnclaveGenerator, SettlementType, society_names
+from fantasy_lore import SettlementType, society_names
 from fantasy_lore.cli import main
 from fantasy_lore.enclave import _hide_factions, settlement_to_dict
 from fantasy_lore.formatting import settlement_full, settlement_summary
 from fantasy_lore.hooks import lore_text
 from fantasy_lore.i18n import Language
-from fantasy_lore.models import Settlement
 from fantasy_lore.places_text import STORIES, TRAITS
 from fantasy_lore.society import agree
 from fantasy_lore.society_constraints import CONSTRAINTS, constrained_texts
@@ -22,12 +22,7 @@ from fantasy_lore.society_traits import TRAITS as PERSON_TRAITS
 from fantasy_lore.society_wants import MOTIVATIONS, ROLE_MOTIVATIONS, ROLE_SECRETS, SECRETS
 
 T = SettlementType
-SYSTEM = EnclaveGenerator()
 TAGS = ("ruler", "guard", "priest", "trader", "healer", "soldier")
-
-
-def gen(stype, seed) -> Settlement:
-    return SYSTEM.generate_settlement(stype, seed=seed)
 
 
 # -- names -----------------------------------------------------------------------------------

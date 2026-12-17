@@ -5,10 +5,9 @@ import itertools
 import json
 import re
 from collections import Counter
-from functools import cache
 
 import pytest
-from test_society import PROFILES, gen, profile_of  # type: ignore[import-not-found]
+from support import PROFILES, generate, generate_uncached, profile_of
 
 from fantasy_lore import EnclaveGenerator, SettlementType
 from fantasy_lore.faction_goals import KINDS as FACTION_KINDS
@@ -26,11 +25,6 @@ SEEDS = range(1, 201)
 ROLES = ("ruler", "councillor", "informal_leader", "law", "officer", "worship", "keeper")
 BY_NEUTRAL = {neutral_key(t.key): t for t in TEMPLATES}
 SYSTEM = EnclaveGenerator()
-
-
-@cache
-def cached(stype: T, seed: int) -> Settlement:
-    return gen(stype, seed)
 
 
 def cases():
@@ -70,7 +64,7 @@ def test_the_texts_are_complete_and_distinct():
 def test_every_template_is_reachable_and_renders_in_both_languages():
     found: dict[str, int] = Counter()
     for t_, sd in cases():
-        s = cached(t_, sd)
+        s = generate(t_, sd)
         ctx = Ctx(s)
         for template in TEMPLATES:
             subjects = template.find(ctx)
@@ -98,7 +92,7 @@ def test_every_template_is_reachable_and_renders_in_both_languages():
 
 def test_every_settlement_gets_its_count():
     for t, sd in cases():
-        s = cached(t, sd)
+        s = generate(t, sd)
         assert len(society_hooks(s)) == SOCIETY_HOOK_COUNT[t], (t, sd)
         assert SOCIETY_HOOK_COUNT[t] == (2 if t in (T.CITY, T.CAPITAL) else 1)
         # after the others
@@ -108,18 +102,18 @@ def test_every_settlement_gets_its_count():
 
 def test_determinism_and_a_stream_of_their_own():
     for t in T:
-        a, b = gen(t, 11), gen(t, 11)
+        a, b = generate_uncached(t, 11), generate_uncached(t, 11)
         assert a.hooks == b.hooks
         existing = [h for h in a.hooks if h.sources != ["society"]]
         assert generate_society_hooks(a, existing) == society_hooks(a)
 
 
 def test_existing_hooks_and_every_other_field_stay_identical(monkeypatch):
-    with_ = {(t, sd): cached(t, sd) for t, sd in cases()}
-    profiled = {(n, t): gen(t, 3, profile_of(n)) for n in PROFILES for t in T}
+    with_ = {(t, sd): generate(t, sd) for t, sd in cases()}
+    profiled = {(n, t): generate(t, 3, profile_of(n)) for n in PROFILES for t in T}
     monkeypatch.setattr("fantasy_lore.generators.base.generate_society_hooks", lambda s, e: [])
     for (t, sd), s in with_.items():
-        plain = gen(t, sd)
+        plain = generate_uncached(t, sd)
         old = [h for h in s.hooks if h.sources != ["society"]]
         assert old == plain.hooks, (t, sd)
         for f in dataclasses.fields(Settlement):
@@ -130,7 +124,7 @@ def test_existing_hooks_and_every_other_field_stay_identical(monkeypatch):
                 plain.lore.get(language).split(heading)[0] == s.lore.get(language).split(heading)[0]
             )
     for (n, t), s in profiled.items():
-        plain = gen(t, 3, profile_of(n))
+        plain = generate_uncached(t, 3, profile_of(n))
         assert [h for h in s.hooks if h.sources != ["society"]] == plain.hooks
         for f in dataclasses.fields(Settlement):
             if f.name not in ("hooks", "lore"):
@@ -140,7 +134,7 @@ def test_existing_hooks_and_every_other_field_stay_identical(monkeypatch):
 def test_two_rumours_share_nothing_and_clear_the_existing_ones():
     by_key = {t.key: t for t in CATALOG}
     for t, sd in cases():
-        s = cached(t, sd)
+        s = generate(t, sd)
         ctx = Ctx(s)
         mine = society_hooks(s)
         old = [h for h in s.hooks if h.sources != ["society"]]
@@ -174,7 +168,7 @@ def test_what_a_rumour_implies_about_everybody_it_touches():
     """Friendly bonds are not told between people whose groups are at odds, nor hostile ones
     between members of one group (the ruler's two groups, say)."""
     for t, sd in cases():
-        s = cached(t, sd)
+        s = generate(t, sd)
         ctx = Ctx(s)
         for template in TEMPLATES:
             if template.predicate[0] != "relation":
@@ -219,7 +213,7 @@ def _secrets(s: Settlement, language: Language):
 
 def test_a_rumour_never_gives_away_a_secret():
     for t, sd in cases():
-        s = cached(t, sd)
+        s = generate(t, sd)
         for language in LANGUAGES:
             names, goals, methods, secrets, pairs = _secrets(s, language)
             for h in society_hooks(s):
@@ -238,7 +232,7 @@ def test_a_rumour_never_gives_away_a_secret():
 
 def test_the_players_copies_say_nothing_of_the_hidden():
     for t, sd in list(cases())[::6]:
-        s = cached(t, sd)
+        s = generate(t, sd)
         data = json.loads(SYSTEM.export_to_json(s, players=True))
         hidden_ids = {f.id for f in s.society.factions if not f.public}
         for hook in data["hooks"]:
@@ -263,7 +257,7 @@ def test_the_players_copies_say_nothing_of_the_hidden():
 def test_the_numbers_of_rumours_and_truths_match():
     for t in T:
         for sd in (3, 7, 42):
-            s = cached(t, sd)
+            s = generate(t, sd)
             for language in LANGUAGES:
                 full = lore_text(s, language)
                 narrative = s.lore.get(language)
@@ -275,7 +269,7 @@ def test_the_numbers_of_rumours_and_truths_match():
 def test_frequency_of_templates_is_even_enough():
     counts = Counter()
     for t, sd in cases():
-        for h in society_hooks(cached(t, sd)):
+        for h in society_hooks(generate(t, sd)):
             counts[BY_NEUTRAL[h.key].key] += 1
     assert len(counts) >= len(TEMPLATES) - 8
     assert max(counts.values()) < 0.2 * sum(counts.values())
@@ -284,7 +278,7 @@ def test_frequency_of_templates_is_even_enough():
 @pytest.mark.parametrize("stype", list(T))
 def test_no_rumour_without_people(stype):
     s = dataclasses.replace(
-        cached(stype, 5), society=dataclasses.replace(cached(stype, 5).society, people=[])
+        generate(stype, 5), society=dataclasses.replace(generate(stype, 5).society, people=[])
     )
     assert generate_society_hooks(s, []) == []
 
@@ -295,7 +289,7 @@ def test_spanish_and_before_a_name_in_i():
         == "Davor e Ingrel, e Ilmara y Hierro y Ana"
     )
     for t_, sd in cases():
-        s = cached(t_, sd)
+        s = generate(t_, sd)
         texts = [x for h in s.hooks for x in (h.rumour.es, h.truth.es)]
         texts += [r.reason.es for r in s.society.relations]
         for text in texts:

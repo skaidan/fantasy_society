@@ -2,12 +2,13 @@
 
 import json
 from functools import cache
-from pathlib import Path
 
 import pytest
+from support import generate, generate_uncached, raw_profile
+from support import profile_of as real_profile
 
-from fantasy_lore import EnclaveGenerator, SettlementType, tables
-from fantasy_lore.city_profile import load_city_profile, parse_city_profile
+from fantasy_lore import SettlementType, tables
+from fantasy_lore.city_profile import parse_city_profile
 from fantasy_lore.enclave import settlement_to_dict
 from fantasy_lore.formatting import settlement_full
 from fantasy_lore.i18n import Language
@@ -32,8 +33,6 @@ from fantasy_lore.map_rules import (
 from fantasy_lore.models import CapitalDetails, Entry, FortificationDetails
 
 T = SettlementType
-SYSTEM = EnclaveGenerator()
-PROFILE_DIR = Path(__file__).resolve().parents[2] / "data" / "city_profiles"
 REAL = ["underhill", "moonlight", "greenway_wharf"]
 SEEDS = range(1, 41)
 
@@ -58,7 +57,7 @@ SCENARIOS = {
 
 
 def small_profile(walls, buildings, districts=True):
-    data = json.loads((PROFILE_DIR / "underhill.json").read_text(encoding="utf-8"))
+    data = raw_profile("underhill")
     data["name"] = "Small"
     data["population"] = 600
     data["features"]["walls"] = walls
@@ -73,13 +72,12 @@ def small_profile(walls, buildings, districts=True):
 @cache
 def profile_of(name):
     if name in REAL:
-        return load_city_profile(PROFILE_DIR / f"{name}.json")
+        return real_profile(name)
     return small_profile(*SCENARIOS[name])
 
 
-@cache
 def gen(stype, name, seed):
-    return SYSTEM.generate_settlement(stype, seed=seed, profile=profile_of(name))
+    return generate(stype, seed, profile_of(name))
 
 
 def sweep(names):
@@ -157,7 +155,7 @@ def test_the_map_is_kept_as_it_is_in_the_profile():
 
 def test_without_a_profile_there_is_no_map():
     for stype in T:
-        s = SYSTEM.generate_settlement(stype, seed=3)
+        s = generate(stype, 3)
         assert s.map is None
         assert "map" not in settlement_to_dict(s)
         assert "MAP" not in settlement_full(s, Language.EN).split("\n")
@@ -186,7 +184,7 @@ def test_markets():
 def test_a_rolled_market_square_becomes_another_district_without_a_market():
     found = 0
     for seed in range(1, 200):
-        free = SYSTEM.generate_settlement(T.CITY, seed=seed)
+        free = generate(T.CITY, seed)
         if "Market Square" not in {d.name for d in free.districts}:
             continue
         found += 1
@@ -253,7 +251,7 @@ def test_a_capital_has_no_more_government_buildings_than_the_map():
     for name in ALL:
         for seed in SEEDS:
             s = gen(T.CAPITAL, name, seed)
-            free = SYSTEM.generate_settlement(T.CAPITAL, seed=seed)
+            free = generate(T.CAPITAL, seed)
             have = s.details.government_buildings
             assert len(have) <= s.map.count("administrative")
             assert have == [b for b in free.details.government_buildings if b in have], (
@@ -264,7 +262,7 @@ def test_a_capital_has_no_more_government_buildings_than_the_map():
 def test_a_city_with_the_things_it_has_keeps_its_landmarks():
     for seed in SEEDS:
         s = gen(T.CITY, "full", seed)
-        free = SYSTEM.generate_settlement(T.CITY, seed=seed)
+        free = generate(T.CITY, seed)
         assert s.details.landmarks == free.details.landmarks, seed
 
 
@@ -371,8 +369,8 @@ CONSTRAINED = {
 @pytest.mark.parametrize("name", ["underhill", "no_walls", "nothing"])
 def test_the_same_profile_and_seed_give_the_same_settlement(name):
     for stype in T:
-        a = SYSTEM.generate_settlement(stype, seed=11, profile=profile_of(name))
-        b = SYSTEM.generate_settlement(stype, seed=11, profile=profile_of(name))
+        a = generate_uncached(stype, 11, profile_of(name))
+        b = generate_uncached(stype, 11, profile_of(name))
         assert settlement_to_dict(a) == settlement_to_dict(b)
 
 
@@ -383,9 +381,7 @@ def test_only_the_constrained_fields_differ_from_a_run_without_the_map_rules(sty
         with_rules = [settlement_to_dict(gen(stype, name, seed)) for seed in range(1, 21)]
         monkeypatch.setattr("fantasy_lore.profile_rules.apply_map", lambda s, m: None)
         without = [
-            settlement_to_dict(
-                SYSTEM.generate_settlement(stype, seed=seed, profile=profile_of(name))
-            )
+            settlement_to_dict(generate_uncached(stype, seed, profile_of(name)))
             for seed in range(1, 21)
         ]
         monkeypatch.undo()

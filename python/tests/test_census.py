@@ -5,9 +5,17 @@ import json
 import time
 
 import pytest
-from test_society import PROFILE_DIR, PROFILES, profile_of, tiny_profile  # type: ignore[import-not-found]
+from support import (
+    PROFILE_DIR,
+    PROFILES,
+    SYSTEM,
+    generate,
+    generate_uncached,
+    profile_of,
+    tiny_profile,
+)
 
-from fantasy_lore import EnclaveGenerator, SettlementType
+from fantasy_lore import SettlementType
 from fantasy_lore.cli import main
 from fantasy_lore.enclave import settlement_to_dict
 from fantasy_lore.formatting import settlement_full
@@ -23,12 +31,11 @@ from fantasy_lore.society_family import MAX_MOTHER_AGE, MIN_PARENT_GAP
 from fantasy_lore.society_roles import KEEPERS
 
 T = SettlementType
-SYSTEM = EnclaveGenerator()
 SEEDS = range(1, 61)
 
 
 def village(seed, profile=None, census=True) -> Settlement:
-    return SYSTEM.generate_settlement(T.VILLAGE, seed=seed, profile=profile, census=census)
+    return generate(T.VILLAGE, seed, profile, census=census)
 
 
 def people_of(s):
@@ -43,7 +50,7 @@ def people_of(s):
 def test_without_the_option_there_is_no_census(stype, name):
     profile = profile_of(name) if name else None
     for seed in range(1, 41):
-        s = SYSTEM.generate_settlement(stype, seed=seed, profile=profile)
+        s = generate(stype, seed, profile)
         assert s.society.census == []
         assert "census" not in settlement_to_dict(s)["society"]
         assert "CENSUS" not in settlement_full(s, Language.EN)
@@ -73,9 +80,15 @@ def test_a_map_above_a_thousand_has_no_census():
 
 def test_the_census_is_deterministic():
     for seed in (1, 7, 42):
-        assert village(seed).society.census == village(seed).society.census
+        first = generate_uncached(T.VILLAGE, seed, census=True)
+        assert (
+            first.society.census == generate_uncached(T.VILLAGE, seed, census=True).society.census
+        )
     profile = tiny_profile(30, 0, 80, 120)
-    assert village(5, profile).society.census == village(5, profile).society.census
+    first = generate_uncached(T.VILLAGE, 5, profile, census=True)
+    assert (
+        first.society.census == generate_uncached(T.VILLAGE, 5, profile, census=True).society.census
+    )
 
 
 def test_the_census_only_adds():

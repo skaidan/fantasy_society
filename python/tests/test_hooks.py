@@ -1,17 +1,15 @@
 """Rumours and adventure hooks: availability, selection, text safety and the players' copy."""
 
 import dataclasses
-import functools
 import json
 import re
 from collections import Counter
-from pathlib import Path
 
 import pytest
+from support import generate, generate_uncached, profile_of
 
 from fantasy_lore import EnclaveGenerator, SettlementType, tables
 from fantasy_lore import hooks as hooks_module
-from fantasy_lore.city_profile import load_city_profile
 from fantasy_lore.cli import main
 from fantasy_lore.dice import derived_rng
 from fantasy_lore.enclave import _hide_factions, settlement_to_dict
@@ -23,24 +21,17 @@ from fantasy_lore.profile_rules import INN_LIKE, RIVER_LOCATIONS, WATER_LOCATION
 from fantasy_lore.world_info import RELATIONS, ProfileWorld, WorldNeighbour
 
 T = SettlementType
-PROFILE_DIR = Path(__file__).resolve().parents[2] / "data" / "city_profiles"
 PROFILES = ("underhill", "moonlight", "greenway_wharf")
 SEEDS = range(1, 301)
 
 
 def _profile(name):
-    return load_city_profile(PROFILE_DIR / f"{name}.json")
-
-
-@functools.cache
-def _generated(stype: SettlementType, first: int, last: int) -> tuple[Settlement, ...]:
-    system = EnclaveGenerator()
-    return tuple(system.generate_settlement(stype, seed=seed) for seed in range(first, last))
+    return profile_of(name)
 
 
 def _sweep(stype, seeds=SEEDS):
-    """Settlements of ``stype`` for a range of seeds (cached: never modify them)."""
-    return _generated(stype, seeds.start, seeds.stop)
+    """Settlements of ``stype`` for a range of seeds (shared: never modify them)."""
+    return [generate(stype, seed) for seed in seeds]
 
 
 # -- the catalogue ----------------------------------------------------------------------------
@@ -396,12 +387,11 @@ def test_the_district_hooks_name_rolled_districts_with_their_article():
 
 
 def test_with_a_profile_the_hooks_follow_the_final_lists():
-    system = EnclaveGenerator()
     for name in PROFILES:
         profile = _profile(name)
         for stype in SettlementType:
             for seed in range(1, 41):
-                s = system.generate_settlement(stype, seed=seed, profile=profile)
+                s = generate(stype, seed, profile)
                 keys = {h.key for h in s.hooks}
                 if "place_inn" in keys:
                     assert INN_LIKE & set(s.services + s.shops)
@@ -417,9 +407,9 @@ def test_with_a_profile_the_hooks_follow_the_final_lists():
 
 def test_the_hooks_move_no_other_field(monkeypatch):
     """The same type and seed give the same data and the same lore with and without hooks."""
-    system = EnclaveGenerator()
 
     def build(on: bool):
+        make = generate if on else generate_uncached  # switched off: never the shared ones
         if not on:
             monkeypatch.setattr("fantasy_lore.generators.base.generate_hooks", lambda s: [])
             monkeypatch.setattr(
@@ -430,9 +420,9 @@ def test_the_hooks_move_no_other_field(monkeypatch):
         out = []
         for stype in SettlementType:
             for seed in range(1, 40):
-                out.append(system.generate_settlement(stype, seed=seed))
+                out.append(make(stype, seed))
             for name in PROFILES:
-                out.append(system.generate_settlement(stype, seed=5, profile=_profile(name)))
+                out.append(make(stype, 5, _profile(name)))
         return out
 
     with_hooks = build(True)

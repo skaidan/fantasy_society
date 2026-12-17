@@ -2,13 +2,13 @@
 
 import re
 import time
-from pathlib import Path
 
 import pytest
+from support import generate, generate_uncached, profile_of
 
-from fantasy_lore import EnclaveGenerator, SettlementType, seed_from_text, tables
+from fantasy_lore import SettlementType, seed_from_text, tables
 from fantasy_lore import names as names_module
-from fantasy_lore.city_profile import CityProfile, load_city_profile
+from fantasy_lore.city_profile import CityProfile
 from fantasy_lore.dice import derived_rng
 from fantasy_lore.enclave import settlement_to_dict
 from fantasy_lore.formatting import settlement_full
@@ -34,13 +34,7 @@ LOCATION_TABLES = {
     SettlementType.FORTIFICATION: tables.FORTIFICATION_LOCATION,
 }
 PAIRS = [(stype, entry.label) for stype, table in LOCATION_TABLES.items() for _, entry in table]
-PROFILE_DIR = Path(__file__).resolve().parents[2] / "data" / "city_profiles"
 SEEDS = range(1, 201)
-
-
-@pytest.fixture(scope="module")
-def system() -> EnclaveGenerator:
-    return EnclaveGenerator()
 
 
 @pytest.fixture(scope="module")
@@ -53,23 +47,23 @@ def _names(every: dict[tuple[SettlementType, str], set[str]], stype: SettlementT
     return set().union(*(names for (t, _), names in every.items() if t is stype))
 
 
-def _generated(system: EnclaveGenerator, stype: SettlementType, seeds: range = SEEDS) -> list:
-    return [system.generate_settlement(stype, seed=seed) for seed in seeds]
+def _generated(stype: SettlementType, seeds: range = SEEDS) -> list:
+    return [generate(stype, seed) for seed in seeds]
 
 
 # -- determinism and independence ------------------------------------------------------------
 
 
 @pytest.mark.parametrize("stype", list(SettlementType))
-def test_name_is_a_function_of_type_and_seed(system, stype):
-    first = [s.name for s in _generated(system, stype)]
-    assert first == [s.name for s in _generated(EnclaveGenerator(), stype)]
+def test_name_is_a_function_of_type_and_seed(stype):
+    first = [s.name for s in _generated(stype)]
+    assert first == [generate_uncached(stype, seed).name for seed in SEEDS]
     assert len(set(first)) > 150  # and it varies with the seed
 
 
 def test_name_matches_the_final_location(system):
     for stype in SettlementType:
-        for s in _generated(system, stype, range(1, 60)):
+        for s in _generated(stype, range(1, 60)):
             assert s.name == generate_name(stype, s.location.label, s.seed)
 
 
@@ -89,9 +83,9 @@ def test_the_name_moves_no_other_field(system, monkeypatch, stype):
         data.pop("lore")
         return data
 
-    real = [fields(s) for s in _generated(system, stype, range(1, 40))]
+    real = [fields(s) for s in _generated(stype, range(1, 40))]
     monkeypatch.setattr("fantasy_lore.generators.base.generate_name", lambda *_: "Fixedname")
-    assert [fields(s) for s in _generated(system, stype, range(1, 40))] == real
+    assert [fields(generate_uncached(stype, seed)) for seed in range(1, 40)] == real
 
 
 def test_the_number_of_the_old_names_is_still_drawn(system):
@@ -99,8 +93,8 @@ def test_the_number_of_the_old_names_is_still_drawn(system):
     # has the fields of the unnamed one of the same seed
     for stype in SettlementType:
         for seed in range(1, 30):
-            free = system.generate_settlement(stype, seed=seed)
-            mapped = system.generate_settlement(stype, seed=seed, profile=_profile())
+            free = generate(stype, seed)
+            mapped = generate(stype, seed, _profile())
             for field in ("age", "specialty", "visitor_flow", "size", "leadership", "wealth"):
                 assert getattr(free, field) == getattr(mapped, field), (stype, seed, field)
 
@@ -109,7 +103,7 @@ def test_the_number_of_the_old_names_is_still_drawn(system):
 
 
 def _profile(name: str = "underhill") -> CityProfile:
-    return load_city_profile(PROFILE_DIR / f"{name}.json")
+    return profile_of(name)
 
 
 def test_a_given_name_is_kept_and_never_replaced(system):
@@ -136,7 +130,7 @@ def test_a_profile_name_is_kept(system, monkeypatch):
 
 @pytest.mark.parametrize("stype", list(SettlementType))
 def test_the_name_is_the_same_in_both_languages(system, stype):
-    for s in _generated(system, stype, range(1, 25)):
+    for s in _generated(stype, range(1, 25)):
         assert s.name in s.lore.en and s.name in s.lore.es
         assert s.name in settlement_full(s, Language.EN) and s.name in settlement_full(
             s, Language.ES
@@ -250,7 +244,7 @@ def test_fortifications_sound_like_fortresses(every_name):
 
 def test_trading_posts_sound_like_posts(system, every_name):
     endings = TYPE_SUFFIXES[SettlementType.TRADING_POST]
-    posts = _generated(system, SettlementType.TRADING_POST, range(1, 401))
+    posts = _generated(SettlementType.TRADING_POST, range(1, 401))
     share = sum(s.name.lower().endswith(endings) for s in posts) / len(posts)
     assert share >= 0.7
     # and the ones that end in the place still end in a word that suits a post
@@ -326,7 +320,7 @@ def test_the_parts_are_not_cognates_that_need_translation():
 
 @pytest.mark.parametrize("stype", list(SettlementType))
 def test_names_rarely_collide(system, stype):
-    names = [s.name for s in _generated(system, stype, range(1, 1001))]
+    names = [s.name for s in _generated(stype, range(1, 1001))]
     collisions = 1 - len(set(names)) / len(names)
     # the roots are few on purpose: a name that sounds well matters more than a unique one
     assert collisions < 0.25, collisions

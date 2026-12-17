@@ -2,12 +2,7 @@ import json
 
 import pytest
 
-from fantasy_lore import CityDetails, EnclaveGenerator, FortificationDetails, SettlementType
-
-
-@pytest.fixture(scope="module")
-def system():
-    return EnclaveGenerator()
+from fantasy_lore import CityDetails, FortificationDetails, SettlementType
 
 
 def test_all_types_registered(system):

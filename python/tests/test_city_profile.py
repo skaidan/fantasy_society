@@ -4,9 +4,12 @@ import copy
 import json
 import logging
 import re
+from functools import cache
 from pathlib import Path
 
 import pytest
+from support import PROFILE_DIR, check_goldens, fresh, generate, profile_of
+from support import raw_profile as raw
 
 from fantasy_lore import EnclaveGenerator, SettlementType
 from fantasy_lore.city_profile import (
@@ -20,18 +23,19 @@ from fantasy_lore.formatting import settlement_full, settlement_summary
 from fantasy_lore.i18n import Language
 from fantasy_lore.profile_rules import RIVER_LOCATIONS, WATER_LOCATIONS, districts_from_profile
 
-PROFILE_DIR = Path(__file__).resolve().parents[2] / "data" / "city_profiles"
 SCHEMA = json.loads((PROFILE_DIR / "city-profile.schema.json").read_text(encoding="utf-8"))
 NAMES = ["underhill", "greenway_wharf", "moonlight"]
 
 
-def raw(name: str = "underhill") -> dict:
-    return json.loads((PROFILE_DIR / f"{name}.json").read_text(encoding="utf-8"))
-
-
 def make(**changes) -> CityProfile:
-    """A small profile built from Underhill's with some fields replaced."""
+    """A small profile built from Underhill's with some fields replaced (shared: it is frozen)."""
+    return _make(json.dumps(changes, sort_keys=True))
+
+
+@cache
+def _make(changes_json: str) -> CityProfile:
     data = raw()
+    changes = json.loads(changes_json)
     for key, value in changes.items():
         if key in ("walls", "river", "water"):
             data["features"][key] = value
@@ -213,7 +217,7 @@ def test_committed_profiles_infer_their_type():
         ("greenway_wharf", SettlementType.VILLA),
         ("moonlight", SettlementType.VILLA),
     ):
-        s = system.generate_settlement(profile=load_city_profile(PROFILE_DIR / f"{name}.json"))
+        s = system.generate_settlement(profile=profile_of(name))
         assert s.settlement_type is stype
 
 
@@ -233,7 +237,7 @@ def test_explicit_arguments_beat_the_profile():
 
 
 def test_one_district_per_map_district_in_order():
-    profile = load_city_profile(PROFILE_DIR / "underhill.json")
+    profile = profile_of("underhill")
     s = EnclaveGenerator().generate_settlement(SettlementType.CITY, profile=profile)
     assert [d.name for d in s.districts] == [d.name for d in profile.districts]
     assert [d.id for d in s.districts] == [d.id for d in profile.districts]
@@ -280,27 +284,23 @@ def test_district_size_and_character_come_from_the_map():
 
 
 def test_worship_is_limited_by_the_temples():
-    system = EnclaveGenerator()
     for stype in SettlementType:
         for seed in range(1, 15):
-            free = system.generate_settlement(stype, seed=seed)
-            none = system.generate_settlement(stype, seed=seed, profile=make(temple=0))
-            one = system.generate_settlement(stype, seed=seed, profile=make(temple=1))
+            free = generate(stype, seed)
+            none = generate(stype, seed, make(temple=0))
+            one = generate(stype, seed, make(temple=1))
             assert none.worship_places == []
             assert one.worship_places == free.worship_places[:1]
 
 
 def test_inns_and_taverns_need_buildings_on_the_map():
-    system = EnclaveGenerator()
     inn_like, tavern_like = {"Inn", "Grand Inns", "Lodging"}, {"Tavern"}
     seen_inn = seen_tavern = False
     for stype in SettlementType:
         for seed in range(1, 40):
-            free = system.generate_settlement(stype, seed=seed)
+            free = generate(stype, seed)
             for inn, tavern in ((0, 0), (3, 0), (0, 3), (3, 3)):
-                s = system.generate_settlement(
-                    stype, seed=seed, profile=make(inn=inn, tavern=tavern)
-                )
+                s = generate(stype, seed, make(inn=inn, tavern=tavern))
                 names = set(s.services) | set(s.shops)
                 assert inn or not names & inn_like
                 assert tavern or not names & tavern_like
@@ -314,13 +314,10 @@ def test_inns_and_taverns_need_buildings_on_the_map():
 
 
 def test_location_follows_the_water_of_the_map():
-    system = EnclaveGenerator()
     for stype in SettlementType:
         for seed in range(1, 40):
             for river, water in ((True, True), (True, False), (False, True), (False, False)):
-                s = system.generate_settlement(
-                    stype, seed=seed, profile=make(river=river, water=water)
-                )
+                s = generate(stype, seed, make(river=river, water=water))
                 label = s.location.label
                 if river or water:
                     wanted = (RIVER_LOCATIONS if river else set()) | (
@@ -332,12 +329,11 @@ def test_location_follows_the_water_of_the_map():
 
 
 def test_a_location_that_already_fits_is_kept():
-    system = EnclaveGenerator()
     kept = 0
     for stype in SettlementType:
         for seed in range(1, 60):
-            free = system.generate_settlement(stype, seed=seed)
-            s = system.generate_settlement(stype, seed=seed, profile=make())
+            free = generate(stype, seed)
+            s = generate(stype, seed, make())
             if free.location.label in RIVER_LOCATIONS | WATER_LOCATIONS:
                 assert s.location == free.location
                 kept += 1
@@ -369,18 +365,15 @@ MAP_DETAILS = ("support_features", "landmarks", "government_buildings", "militar
 
 @pytest.mark.parametrize("stype", list(SettlementType))
 def test_unconstrained_fields_equal_those_without_a_profile(stype):
-    system = EnclaveGenerator()
     profiles = [
-        load_city_profile(PROFILE_DIR / "underhill.json"),
-        load_city_profile(PROFILE_DIR / "moonlight.json"),
+        profile_of("underhill"),
+        profile_of("moonlight"),
         make(temple=0, inn=0, tavern=0, river=False, water=False),
     ]
     for profile in profiles:
         for seed in (1, 2, 3, 42, 6578):
-            free = settlement_to_dict(system.generate_settlement(stype, seed=seed))
-            mapped = settlement_to_dict(
-                system.generate_settlement(stype, seed=seed, profile=profile)
-            )
+            free = settlement_to_dict(generate(stype, seed))
+            mapped = settlement_to_dict(generate(stype, seed, profile))
             for key in free:
                 if key == "details" and free[key]:
                     # a fortification loses its chapel when the map has no temple, and the
@@ -392,7 +385,7 @@ def test_unconstrained_fields_equal_those_without_a_profile(stype):
 
 
 def test_same_profile_and_seed_give_the_same_settlement():
-    profile = load_city_profile(PROFILE_DIR / "underhill.json")
+    profile = profile_of("underhill")
     a = EnclaveGenerator().generate_settlement(profile=profile)
     b = EnclaveGenerator().generate_settlement(profile=profile)
     assert settlement_to_dict(a) == settlement_to_dict(b)
@@ -409,9 +402,9 @@ def test_without_a_profile_the_output_is_unchanged():
 
 def test_districts_are_stored_for_every_type():
     system = EnclaveGenerator()
-    profile = load_city_profile(PROFILE_DIR / "greenway_wharf.json")
+    profile = profile_of("greenway_wharf")
     for stype in SettlementType:
-        s = system.generate_settlement(stype, seed=1, profile=profile)
+        s = generate(stype, 1, profile)
         assert len(s.districts) == len(profile.districts)
         data = settlement_to_dict(s)
         assert data["districts"][0].keys() == {
@@ -437,10 +430,9 @@ def test_districts_are_stored_for_every_type():
 @pytest.mark.parametrize("stype", list(SettlementType))
 def test_lore_reads_well_with_empty_lists_and_map_names(stype, caplog):
     profile = make(temple=0, inn=0, tavern=0, river=False, water=False)
-    system = EnclaveGenerator()
     with caplog.at_level(logging.WARNING):
         for seed in range(1, 40):
-            s = system.generate_settlement(stype, seed=seed, profile=profile)
+            s = generate(stype, seed, profile)
             for language in Language:
                 lore = s.lore.get(language)
                 for line in lore.splitlines():
@@ -451,7 +443,7 @@ def test_lore_reads_well_with_empty_lists_and_map_names(stype, caplog):
 
 
 def test_map_district_names_are_never_translated(caplog):
-    profile = load_city_profile(PROFILE_DIR / "underhill.json")
+    profile = profile_of("underhill")
     system = EnclaveGenerator()
     with caplog.at_level(logging.WARNING):
         s = system.generate_settlement(SettlementType.CITY, profile=profile)
@@ -467,9 +459,8 @@ def test_map_district_names_are_never_translated(caplog):
 
 def test_lore_of_fortification_without_worship_or_provisions():
     profile = make(temple=0, inn=0, tavern=0)
-    system = EnclaveGenerator()
     for seed in range(1, 30):
-        s = system.generate_settlement(SettlementType.FORTIFICATION, seed=seed, profile=profile)
+        s = generate(SettlementType.FORTIFICATION, seed, profile)
         assert "spiritual" not in s.lore.en and "espiritual" not in s.lore.es
         if not s.services and not s.shops:
             assert "no services or shops" in s.lore.en
@@ -480,26 +471,20 @@ def test_lore_of_fortification_without_worship_or_provisions():
 
 
 def test_a_map_without_districts_keeps_the_rolled_ones():
-    system = EnclaveGenerator()
-    free = system.generate_settlement(SettlementType.CITY, seed=3)
-    mapped = system.generate_settlement(SettlementType.CITY, seed=3, profile=make(districts=[]))
+    free = generate(SettlementType.CITY, 3)
+    mapped = generate(SettlementType.CITY, 3, make(districts=[]))
     assert mapped.districts == free.districts and free.districts
     assert f"divided into {len(free.districts)} distinct districts" in mapped.lore.en
-    villa = system.generate_settlement(SettlementType.VILLA, seed=3, profile=make(districts=[]))
+    villa = generate(SettlementType.VILLA, 3, make(districts=[]))
     assert villa.districts == []
 
 
 def test_a_fortification_without_temples_has_no_chapel():
-    system = EnclaveGenerator()
     seen_chapel = False
     for seed in range(1, 80):
-        free = system.generate_settlement(SettlementType.FORTIFICATION, seed=seed)
-        s = system.generate_settlement(
-            SettlementType.FORTIFICATION, seed=seed, profile=make(temple=0)
-        )
-        kept = system.generate_settlement(
-            SettlementType.FORTIFICATION, seed=seed, profile=make(temple=2)
-        )
+        free = generate(SettlementType.FORTIFICATION, seed)
+        s = generate(SettlementType.FORTIFICATION, seed, make(temple=0))
+        kept = generate(SettlementType.FORTIFICATION, seed, make(temple=2))
         assert "Chapel" not in s.details.support_features
         assert s.details.support_features == [
             f for f in free.details.support_features if f != "Chapel"
@@ -511,8 +496,7 @@ def test_a_fortification_without_temples_has_no_chapel():
 
 
 def test_fortification_lore_with_no_support_features():
-    system = EnclaveGenerator()
-    s = system.generate_settlement(SettlementType.FORTIFICATION, seed=1, profile=make(temple=0))
+    s = fresh(SettlementType.FORTIFICATION, 1, make(temple=0))
     s.details.support_features = []
     from fantasy_lore.dice import DiceRoller
     from fantasy_lore.generators import GENERATORS
@@ -572,25 +556,14 @@ GOLDEN_DIR = Path(__file__).parent / "snapshots" / "profile"
 
 
 def test_underhill_profile_goldens():
-    import os
-
     system = EnclaveGenerator()
-    s = system.generate_settlement(profile=load_city_profile(PROFILE_DIR / "underhill.json"))
+    s = system.generate_settlement(profile=profile_of("underhill"))
     outputs = {
         "underhill.json": system.export_to_json(s),
         "underhill.full.txt": settlement_full(s, Language.EN),
         "underhill.full.es.txt": settlement_full(s, Language.ES),
     }
-    for name, text in outputs.items():
-        text = text.replace("\r\n", "\n")
-        path = GOLDEN_DIR / name
-        if os.environ.get("UPDATE_SNAPSHOTS") == "1":
-            GOLDEN_DIR.mkdir(parents=True, exist_ok=True)
-            with open(path, "w", encoding="utf-8", newline="\n") as f:
-                f.write(text)
-            continue
-        assert path.exists(), f"{name} is missing; run with UPDATE_SNAPSHOTS=1"
-        assert text == path.read_text(encoding="utf-8").replace("\r\n", "\n"), name
+    check_goldens(GOLDEN_DIR, outputs)
 
 
 @pytest.mark.parametrize("name", NAMES)
@@ -781,8 +754,6 @@ SOURCE_GOLDEN_DIR = Path(__file__).parent / "snapshots" / "profile"
 
 
 def test_underhill_with_source_goldens():
-    import os
-
     from fantasy_lore.export import settlement_markdown, settlements_html
 
     system = EnclaveGenerator()
@@ -794,15 +765,7 @@ def test_underhill_with_source_goldens():
         "underhill_source.md": settlement_markdown(s),
         "underhill_source.html": settlements_html([s]),
     }
-    for name, text in outputs.items():
-        text = text.replace("\r\n", "\n")
-        path = SOURCE_GOLDEN_DIR / name
-        if os.environ.get("UPDATE_SNAPSHOTS") == "1":
-            with open(path, "w", encoding="utf-8", newline="\n") as f:
-                f.write(text)
-            continue
-        assert path.exists(), f"{name} is missing; run with UPDATE_SNAPSHOTS=1"
-        assert text == path.read_text(encoding="utf-8").replace("\r\n", "\n"), name
+    check_goldens(SOURCE_GOLDEN_DIR, outputs)
 
 
 # -- map-less profiles: a burg of an Azgaar world that has no city map --------------------------
@@ -846,8 +809,6 @@ def test_mapless_profiles_without_buildings_are_valid_too():
 
 
 def test_ad_traiectum_mapless_goldens():
-    import os
-
     from fantasy_lore.export import settlement_markdown, settlements_html
 
     system = EnclaveGenerator()
@@ -859,12 +820,4 @@ def test_ad_traiectum_mapless_goldens():
         "mapless.md": settlement_markdown(s),
         "mapless.html": settlements_html([s]),
     }
-    for name, text in outputs.items():
-        text = text.replace("\r\n", "\n")
-        path = SOURCE_GOLDEN_DIR / name
-        if os.environ.get("UPDATE_SNAPSHOTS") == "1":
-            with open(path, "w", encoding="utf-8", newline="\n") as f:
-                f.write(text)
-            continue
-        assert path.exists(), f"{name} is missing; run with UPDATE_SNAPSHOTS=1"
-        assert text == path.read_text(encoding="utf-8").replace("\r\n", "\n"), name
+    check_goldens(SOURCE_GOLDEN_DIR, outputs)

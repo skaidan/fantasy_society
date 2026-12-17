@@ -2,12 +2,12 @@
 
 import copy
 import json
-from pathlib import Path
 
 import pytest
+from support import SYSTEM, fresh, generate, generate_uncached
 from test_map_rules import REAL, SCENARIOS, profile_of
 
-from fantasy_lore import EnclaveGenerator, SettlementType, tables
+from fantasy_lore import SettlementType, tables
 from fantasy_lore.cli import FORMATS, main
 from fantasy_lore.coherence import (
     FISHING_LOCATIONS,
@@ -40,8 +40,6 @@ from fantasy_lore.map_rules import (
 from fantasy_lore.models import CapitalDetails, Entry, MapInfo
 
 T = SettlementType
-SYSTEM = EnclaveGenerator()
-PROFILE_DIR = Path(__file__).resolve().parents[2] / "data" / "city_profiles"
 
 # Fields a rule can change; the rest of the settlement is built from them or does not depend on them
 RULE_FIELDS = {"shops", "services", "specialty", "leadership", "law_enforcement", "details"}
@@ -58,7 +56,7 @@ def _flat(items):
 
 def rolled(stype, seed, **fields):
     """A settlement that follows every rule, with some fields replaced to break one of them."""
-    s = SYSTEM.generate_settlement(stype, seed=seed, coherent=True)
+    s = fresh(stype, seed, coherent=True)
     for key, value in fields.items():
         setattr(s, key, value)
     return s
@@ -111,10 +109,16 @@ def test_the_rules_have_distinct_ids_fields_and_a_reason():
 # -- every rule holds --------------------------------------------------------------------------
 
 
+def _swept(stype, seed, profile=None):
+    """The first seeds are shared with other tests; the rest of the long sweeps are not kept."""
+    make = generate if seed <= 100 else generate_uncached
+    return make(stype, seed, profile, coherent=True)
+
+
 @pytest.mark.parametrize("stype", list(T))
 def test_every_rule_holds_without_a_profile(stype):
     for seed in range(1, 1001):
-        s = SYSTEM.generate_settlement(stype, seed=seed, coherent=True)
+        s = _swept(stype, seed)
         assert violations(s) == [], (stype, seed)
 
 
@@ -122,7 +126,7 @@ def test_every_rule_holds_without_a_profile(stype):
 @pytest.mark.parametrize("stype", list(T))
 def test_every_rule_holds_with_a_profile(stype, name):
     for seed in range(1, 1001):
-        s = SYSTEM.generate_settlement(stype, seed=seed, profile=profile_of(name), coherent=True)
+        s = _swept(stype, seed, profile_of(name))
         assert violations(s) == [], (stype, name, seed)
 
 
@@ -130,9 +134,7 @@ def test_every_rule_holds_with_a_profile(stype, name):
 def test_every_rule_holds_with_the_map_scenarios(name):
     for stype in T:
         for seed in range(1, 61):
-            s = SYSTEM.generate_settlement(
-                stype, seed=seed, profile=profile_of(name), coherent=True
-            )
+            s = generate(stype, seed, profile_of(name), coherent=True)
             assert violations(s) == [], (stype, name, seed)
 
 
@@ -140,7 +142,7 @@ def test_the_rules_that_need_worship_fire_when_the_map_has_no_temple():
     fired = set()
     for stype in (T.VILLA, T.CITY, T.CAPITAL):
         for seed in range(1, 301):
-            base = SYSTEM.generate_settlement(stype, seed=seed, profile=profile_of("nothing"))
+            base = generate(stype, seed, profile_of("nothing"))
             assert base.worship_places == []
             fired |= set(apply_coherence(copy.deepcopy(base)))
     assert {"theocracy_needs_worship", "religious_needs_worship"} <= fired
@@ -149,7 +151,7 @@ def test_the_rules_that_need_worship_fire_when_the_map_has_no_temple():
 def test_a_second_pass_changes_nothing():
     for stype in T:
         for seed in range(1, 101):
-            s = SYSTEM.generate_settlement(stype, seed=seed, coherent=True)
+            s = generate(stype, seed, coherent=True)
             before = copy.deepcopy(s)
             assert apply_coherence(s) == []
             assert s == before
@@ -308,10 +310,8 @@ def test_harbor_needs_water():
 def test_untouched_fields_are_identical_to_the_default(stype, name):
     profile = profile_of(name) if name else None
     for seed in range(1, 61):
-        a = settlement_to_dict(SYSTEM.generate_settlement(stype, seed=seed, profile=profile))
-        b = settlement_to_dict(
-            SYSTEM.generate_settlement(stype, seed=seed, profile=profile, coherent=True)
-        )
+        a = settlement_to_dict(generate(stype, seed, profile))
+        b = settlement_to_dict(generate(stype, seed, profile, coherent=True))
         assert b["coherent"] is True and "coherent" not in a
         for key in b:
             if key in DERIVED or key in RULE_FIELDS:
@@ -324,10 +324,8 @@ def test_the_map_wins(name):
     """Coherence never moves what the map fixed, and every map rule still holds."""
     for stype in T:
         for seed in range(1, 81):
-            plain = SYSTEM.generate_settlement(stype, seed=seed, profile=profile_of(name))
-            s = SYSTEM.generate_settlement(
-                stype, seed=seed, profile=profile_of(name), coherent=True
-            )
+            plain = generate(stype, seed, profile_of(name))
+            s = generate(stype, seed, profile_of(name), coherent=True)
             assert (s.location, s.worship_places, s.districts, s.map, s.name) == (
                 plain.location,
                 plain.worship_places,
@@ -411,8 +409,8 @@ def test_the_cli_option_without_a_profile_matches_the_library(capsys):
 def test_no_lore_names_what_a_rule_removed():
     for stype in (T.TRADING_POST, T.VILLA, T.CITY):
         for seed in range(1, 41):
-            plain = SYSTEM.generate_settlement(stype, seed=seed)
-            s = SYSTEM.generate_settlement(stype, seed=seed, coherent=True)
+            plain = generate(stype, seed)
+            s = generate(stype, seed, coherent=True)
             for item in set(plain.shops) - set(s.shops):
                 assert item not in s.shops
                 assert all(p.kind != item for p in s.notable_places)
