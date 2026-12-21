@@ -117,7 +117,7 @@ ORDINARIES: dict[str, tuple[str, str, str]] = {
     "mount": ("mount", "monte", "m"),
     "point": ("point", "punta", "f"),
     "flaunches": ("pair of flaunches", "par de flancos", "m"),
-    "gyron": ("gyron", "giron", "m"),
+    "gyron": ("gyron", "jirón", "m"),
     "quarter": ("quarter", "cuartel", "m"),
     "canton": ("canton", "cantón", "m"),
     "pall": ("pall", "horquilla", "f"),
