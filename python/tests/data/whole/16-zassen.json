@@ -1,0 +1,140 @@
+{
+  "profileVersion": 1,
+  "name": "Zassen",
+  "seed": 1234567890016,
+  "population": 5579,
+  "features": {
+    "walls": false,
+    "river": false,
+    "water": true
+  },
+  "buildings": {},
+  "districts": [],
+  "mapless": true,
+  "world": {
+    "generator": "azgaar",
+    "version": "1.162.0",
+    "id": 16,
+    "group": "town",
+    "state": {
+      "name": "Blesia",
+      "fullName": "Blesian Empire",
+      "form": "Monarchy",
+      "formName": "Empire"
+    },
+    "province": {
+      "name": "Osshishass",
+      "fullName": "Osshishass County"
+    },
+    "culture": {
+      "name": "Aj'Snaga"
+    },
+    "religion": {
+      "name": "Serpents Spirits",
+      "type": "Folk",
+      "form": "Animism"
+    },
+    "biome": "Temperate deciduous forest",
+    "height": 21,
+    "port": true,
+    "coast": true,
+    "river": false,
+    "island": false,
+    "capitalOfState": false,
+    "neighbours": [
+      {
+        "name": "Flubuz",
+        "relation": "Friendly"
+      },
+      {
+        "name": "Shas'nek",
+        "relation": "Suspicion"
+      },
+      {
+        "name": "Rhaesh Mahrisi",
+        "relation": "Enemy"
+      },
+      {
+        "name": "Runjord",
+        "relation": "Rival"
+      },
+      {
+        "name": "Vicia",
+        "relation": "Suspicion"
+      }
+    ],
+    "nearby": [
+      {
+        "id": 1,
+        "name": "Lal'raz",
+        "group": "capital",
+        "state": "Shas'nek",
+        "direction": "SE",
+        "distance": 110.2,
+        "unit": "km",
+        "by": "road"
+      },
+      {
+        "id": 2,
+        "name": "Ad Ostia",
+        "group": "capital",
+        "state": "Blesia",
+        "direction": "SE",
+        "distance": 311.5,
+        "unit": "km"
+      },
+      {
+        "id": 94,
+        "name": "Castrum Decimum",
+        "group": "fort",
+        "state": "Vicia",
+        "direction": "SE",
+        "distance": 405.5,
+        "unit": "km"
+      },
+      {
+        "id": 69,
+        "name": "Vigdiszar",
+        "group": "town",
+        "state": "Vicia",
+        "direction": "SE",
+        "distance": 558.4,
+        "unit": "km"
+      },
+      {
+        "id": 20,
+        "name": "Hamon's Tor",
+        "group": "village",
+        "state": "Launland",
+        "direction": "SW",
+        "distance": 715.7,
+        "unit": "km"
+      }
+    ],
+    "sheet": {
+      "arms": {
+        "field": "or",
+        "ordinaries": [
+          {
+            "kind": "orle",
+            "tincture": "vert"
+          }
+        ],
+        "charges": [
+          {
+            "charge": "flamberge",
+            "tincture": "gules",
+            "count": 1
+          }
+        ]
+      },
+      "meaning": {
+        "pattern": "modifier-generic",
+        "tokens": [
+          "new",
+          "bay"
+        ]
+      }
+    }
+  }
+}

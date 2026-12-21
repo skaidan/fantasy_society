@@ -5,7 +5,7 @@
  *   fantasy-city profile <export.json> --name N --population N --seed N [--output FILE]
  *   fantasy-city profile --url <watabou URL> [--name N] [--population N] [--seed N] [--output FILE]
  *   fantasy-city fetch <watabou URL> [--output FILE]
- *   fantasy-city world <azgaar export> [--profiles DIR [--fetch] [--burg ID|NAME]]
+ *   fantasy-city world <azgaar export> [--profiles DIR [--fetch]] [--burg ID|NAME] [--state ID|NAME]
  *
  * Exit codes: 0 ok, 1 runtime error (file, JSON, city, write), 2 usage error.
  * `runCli` does the work and returns the exit code; only the bottom of this file
@@ -41,7 +41,7 @@ export interface CliIo {
 export const USAGE = `Usage: fantasy-city profile <export.json> --name NAME --population N --seed N [--output FILE]
        fantasy-city profile --url URL [--name NAME] [--population N] [--seed N] [--output FILE]
        fantasy-city fetch URL [--output FILE]
-       fantasy-city world FILE [--burg ID|NAME] [--profiles DIR [--fetch]]
+       fantasy-city world FILE [--burg ID|NAME] [--state ID|NAME] [--profiles DIR [--fetch]]
 
 Build a city profile (JSON) from a city exported by watabou's generator, or from its URL.
 
@@ -62,6 +62,9 @@ the export itself. Set FANTASY_CITY_BROWSER to the path of another Chromium-base
 world reads an export of Azgaar's Fantasy Map Generator (the Full or Minimal JSON export, or the
 .map save, plain, base64 or gzip) and prints the burgs with the world around them as JSON.
   --burg ID|NAME     Only this burg (its id, or its name)
+  --state ID|NAME    Only the burgs of this state (its id, or its name or full name); with --burg,
+                     only that burg if it belongs to the state. Each profile still lists the
+                     nearest burgs of the whole world.
   --profiles DIR     Write one profile per burg to DIR/<id>-<name>.json instead of printing
   --fetch            With --profiles: fetch the watabou map of each burg that has a city link
                      (one at a time; needs a browser as for fetch). The others, and the ones that
@@ -265,6 +268,30 @@ function selectBurg(world: World, wanted: string): (burg: WorldBurg) => boolean 
   return matches;
 }
 
+/** The burgs of a state, by its id or its name (or full name; case does not matter). */
+function selectState(world: World, wanted: string): (burg: WorldBurg) => boolean {
+  const isId = /^\d+$/.test(wanted);
+  const lower = wanted.toLowerCase();
+  const states = world.states.filter((state) =>
+    isId
+      ? state.id === Number(wanted)
+      : state.name.toLowerCase() === lower || state.fullName?.toLowerCase() === lower
+  );
+  if (states.length === 0) throw new UsageError(`no state "${wanted}" in the world`);
+  const ids = new Set(states.map((state) => state.id));
+  return (burg) => ids.has(burg.state?.id ?? 0);
+}
+
+/** Both filters of `world` in one: a burg must pass each of those that were given. */
+function both(
+  first: ((burg: WorldBurg) => boolean) | undefined,
+  second: ((burg: WorldBurg) => boolean) | undefined
+): ((burg: WorldBurg) => boolean) | undefined {
+  if (first === undefined) return second;
+  if (second === undefined) return first;
+  return (burg) => first(burg) && second(burg);
+}
+
 /** Read the Azgaar export at `file`; undefined (the error printed) when it cannot be read. */
 function readWorldFile(file: string, io: CliIo): World | undefined {
   try {
@@ -287,7 +314,9 @@ function printWorld(world: World, select: ((burg: WorldBurg) => boolean) | undef
   const burgs = select === undefined ? world.burgs : world.burgs.filter(select);
   const kinds: Record<string, number> = {};
   for (const burg of burgs) kinds[burg.link.kind] = (kinds[burg.link.kind] ?? 0) + 1;
-  const summary = { ...world, burgs, counts: { burgs: burgs.length, links: kinds } };
+  // the routes are for the nearby lists of the profiles: they would only make this listing huge
+  const rest = Object.fromEntries(Object.entries(world).filter(([key]) => key !== 'routes'));
+  const summary = { ...rest, burgs, counts: { burgs: burgs.length, links: kinds } };
   return emit(`${JSON.stringify(summary, null, 2)}\n`, undefined, io);
 }
 
@@ -341,6 +370,7 @@ async function runWorld(args: string[], io: CliIo, deps: CliDeps): Promise<numbe
     args,
     {
       burg: { type: 'string' },
+      state: { type: 'string' },
       profiles: { type: 'string' },
       fetch: { type: 'boolean' },
       timeout: { type: 'string' },
@@ -357,7 +387,10 @@ async function runWorld(args: string[], io: CliIo, deps: CliDeps): Promise<numbe
   const world = readWorldFile(positionals[0], io);
   if (world === undefined) return 1;
   for (const warning of world.warnings) io.stderr(`Warning: ${warning}\n`);
-  const select = values.burg === undefined ? undefined : selectBurg(world, values.burg);
+  const select = both(
+    values.burg === undefined ? undefined : selectBurg(world, values.burg),
+    values.state === undefined ? undefined : selectState(world, values.state)
+  );
 
   if (values.profiles === undefined) return printWorld(world, select, io);
   const mapFetcher: MapFetcher | undefined = values.fetch

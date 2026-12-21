@@ -1,0 +1,116 @@
+{
+  "profileVersion": 1,
+  "name": "Vigdiszar",
+  "seed": 1234567890069,
+  "population": 4279,
+  "features": {
+    "walls": false,
+    "river": false,
+    "water": false
+  },
+  "buildings": {},
+  "districts": [],
+  "mapless": true,
+  "world": {
+    "generator": "azgaar",
+    "version": "1.162.0",
+    "id": 69,
+    "group": "town",
+    "state": {
+      "name": "Vicia",
+      "fullName": "Vician Theocracy",
+      "form": "Theocracy",
+      "formName": "Theocracy"
+    },
+    "province": {
+      "name": "Vigdiszar",
+      "fullName": "Vigdiszar Parish"
+    },
+    "culture": {
+      "name": "Durinn"
+    },
+    "religion": {
+      "name": "Colonese Religion",
+      "type": "Organized",
+      "form": "Deism",
+      "deity": "Flavia, The Pure"
+    },
+    "biome": "Temperate deciduous forest",
+    "height": 25,
+    "port": false,
+    "coast": false,
+    "river": false,
+    "island": false,
+    "capitalOfState": false,
+    "neighbours": [
+      {
+        "name": "Blesia",
+        "relation": "Suspicion"
+      },
+      {
+        "name": "Runjord",
+        "relation": "Suspicion"
+      }
+    ],
+    "nearby": [
+      {
+        "id": 94,
+        "name": "Castrum Decimum",
+        "group": "fort",
+        "state": "Vicia",
+        "direction": "NW",
+        "distance": 154,
+        "unit": "km",
+        "by": "trail"
+      },
+      {
+        "id": 2,
+        "name": "Ad Ostia",
+        "group": "capital",
+        "state": "Blesia",
+        "direction": "NW",
+        "distance": 251.7,
+        "unit": "km"
+      },
+      {
+        "id": 30,
+        "name": "Deepdean",
+        "group": "village",
+        "state": "Thornland",
+        "direction": "E",
+        "distance": 415.9,
+        "unit": "km"
+      },
+      {
+        "id": 1,
+        "name": "Lal'raz",
+        "group": "capital",
+        "state": "Shas'nek",
+        "direction": "NW",
+        "distance": 454.5,
+        "unit": "km"
+      },
+      {
+        "id": 16,
+        "name": "Zassen",
+        "group": "town",
+        "state": "Blesia",
+        "direction": "NW",
+        "distance": 558.4,
+        "unit": "km"
+      }
+    ],
+    "sheet": {
+      "arms": {
+        "field": "argent",
+        "charges": [
+          {
+            "charge": "goutte",
+            "tincture": "sable",
+            "count": 5
+          }
+        ]
+      }
+    }
+  }
+}

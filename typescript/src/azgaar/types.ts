@@ -20,6 +20,20 @@ export interface WorldSettings {
   urbanization: number;
   /** Used for the `size` of a watabou link (`urbanDensity`, 10 by default). */
   urbanDensity: number;
+  /**
+   * The unit of distance of the map (`distanceUnit`, `distanceScale`): one map pixel is `scale`
+   * `unit`s. Absent when the file does not say; no distance is then given.
+   */
+  distance?: { unit: string; scale: number };
+}
+
+/** A road, a trail or a sea route, as the cells it passes through (`pack.routes`). */
+export interface WorldRoute {
+  id: number;
+  /** `roads`, `trails`, `searoutes`, or a group the user made. */
+  group: string;
+  /** The cell of each point of the route, in order. */
+  cells: number[];
 }
 
 export interface WorldState {
@@ -155,6 +169,8 @@ export interface WorldBurg {
   river?: { id: number; name?: string };
   /** The burg's cell touches water. */
   coast?: boolean;
+  /** The water cell a port was shifted towards (only the Full JSON has it): a sea route starts there. */
+  haven?: number;
   /** The burg is on an island (not the continent); only when the file has the map's features. */
   island?: boolean;
   /** Height of the cell, 0-100 (land from 20). */
@@ -190,6 +206,8 @@ export interface World {
   markers: WorldMarker[];
   /** The Chronicle events that name a cell (battles). */
   events: WorldEvent[];
+  /** The roads, trails and sea routes (every format has them; only the cells of the points are kept). */
+  routes: WorldRoute[];
   /** The file has the cell data (religion, biome, river of each burg's cell). */
   hasCells: boolean;
   /** The file has the geometry of the cells (height, temperature, coast, exact links). */

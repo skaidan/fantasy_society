@@ -102,6 +102,28 @@ export interface CityProfileArms {
   charges?: { charge: string; tincture: string; count: number }[];
 }
 
+/** A compass point, as the profile tells where a nearby burg lies. */
+export type CompassPoint = 'N' | 'NE' | 'E' | 'SE' | 'S' | 'SW' | 'W' | 'NW';
+
+/** A burg near this one: where it lies and, when a route really joins them, which kind. */
+export interface CityProfileNearby {
+  /** The burg's id in its world (ids are only unique inside one world). */
+  id: number;
+  name: string;
+  /** The burg group: capital, city, town, village... */
+  group?: string;
+  /** The name of its state (left out in neutral lands). */
+  state?: string;
+  /** Where it lies seen from this burg; the map's y grows down, which is south. */
+  direction: CompassPoint;
+  /** The straight-line distance in `unit`; only when the export gives the unit of the map. */
+  distance?: number;
+  /** The distance unit of the map (`km`, `mi`, `leagues`...); present exactly when `distance` is. */
+  unit?: string;
+  /** A road, a trail or a sea route joins the two burgs directly; absent when none does. */
+  by?: 'road' | 'trail' | 'sea';
+}
+
 /** Which part of the world a note of the sheet is about. */
 export type SheetNoteAbout = 'burg' | 'province' | 'state' | 'culture' | 'religion';
 
@@ -131,6 +153,8 @@ export interface CityProfileWorld {
   generator: 'azgaar';
   /** The Azgaar version that wrote the export. */
   version: string;
+  /** The burg's id in its world: what the `nearby` entries of other burgs point at. */
+  id?: number;
   /** The burg group: capital, city, town, village, hamlet, fort... */
   group?: string;
   state?: { name: string; fullName?: string; form?: string; formName?: string };
@@ -149,6 +173,8 @@ export interface CityProfileWorld {
   island?: boolean;
   capitalOfState: boolean;
   neighbours: { name: string; relation: WorldRelation }[];
+  /** At most 5: the nearest burgs, nearest first. */
+  nearby?: CityProfileNearby[];
   /** The burg's own sheet: coat of arms, meaning of the name, notes, markers, events. */
   sheet?: CityProfileSheet;
 }

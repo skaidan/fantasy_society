@@ -7,6 +7,7 @@
  */
 
 import type { CityProfileWorld, WorldRelation } from '../services/CityProfile';
+import { nearbyBurgs } from './nearby';
 import { sheetOf } from './sheet';
 import { cleanText } from './text';
 import type { World, WorldBurg } from './types';
@@ -49,6 +50,7 @@ export function worldBlock(world: World, burg: WorldBurg): CityProfileWorld {
   const block: Partial<CityProfileWorld> = {
     generator: 'azgaar',
     version: cleanText(world.version) ?? 'unknown',
+    id: burg.id,
   };
   const group = cleanText(burg.group);
   if (group !== undefined) block.group = group;
@@ -99,6 +101,8 @@ export function worldBlock(world: World, burg: WorldBurg): CityProfileWorld {
   if (burg.island !== undefined) block.island = burg.island;
   block.capitalOfState = burg.capital;
   block.neighbours = neighbours;
+  const nearby = nearbyBurgs(world, burg);
+  if (nearby.length > 0) block.nearby = nearby;
   const sheet = sheetOf(world, burg);
   if (sheet !== undefined) block.sheet = sheet;
   return block as CityProfileWorld;

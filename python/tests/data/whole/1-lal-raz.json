@@ -1,0 +1,120 @@
+{
+  "profileVersion": 1,
+  "name": "Lal'raz",
+  "seed": 1234567890001,
+  "population": 3903,
+  "features": {
+    "walls": true,
+    "river": false,
+    "water": true
+  },
+  "buildings": {},
+  "districts": [],
+  "mapless": true,
+  "world": {
+    "generator": "azgaar",
+    "version": "1.162.0",
+    "id": 1,
+    "group": "capital",
+    "state": {
+      "name": "Shas'nek",
+      "fullName": "Shas'nek Theocracy",
+      "form": "Theocracy",
+      "formName": "Theocracy"
+    },
+    "province": {
+      "name": "Lal'raz",
+      "fullName": "Lal'raz Parish"
+    },
+    "culture": {
+      "name": "Aj'Snaga"
+    },
+    "religion": {
+      "name": "Lal'raz Faith",
+      "type": "Organized",
+      "form": "Syncretism",
+      "deity": "Kassesh, The White Transcendent"
+    },
+    "biome": "Temperate deciduous forest",
+    "height": 21,
+    "port": true,
+    "coast": true,
+    "river": false,
+    "island": false,
+    "capitalOfState": true,
+    "neighbours": [
+      {
+        "name": "Blesia",
+        "relation": "Suspicion"
+      }
+    ],
+    "nearby": [
+      {
+        "id": 16,
+        "name": "Zassen",
+        "group": "town",
+        "state": "Blesia",
+        "direction": "NW",
+        "distance": 110.2,
+        "unit": "km",
+        "by": "road"
+      },
+      {
+        "id": 2,
+        "name": "Ad Ostia",
+        "group": "capital",
+        "state": "Blesia",
+        "direction": "SE",
+        "distance": 204.3,
+        "unit": "km",
+        "by": "road"
+      },
+      {
+        "id": 94,
+        "name": "Castrum Decimum",
+        "group": "fort",
+        "state": "Vicia",
+        "direction": "SE",
+        "distance": 300.6,
+        "unit": "km"
+      },
+      {
+        "id": 69,
+        "name": "Vigdiszar",
+        "group": "town",
+        "state": "Vicia",
+        "direction": "SE",
+        "distance": 454.5,
+        "unit": "km"
+      },
+      {
+        "id": 20,
+        "name": "Hamon's Tor",
+        "group": "village",
+        "state": "Launland",
+        "direction": "W",
+        "distance": 785.7,
+        "unit": "km"
+      }
+    ],
+    "sheet": {
+      "arms": {
+        "field": "azure",
+        "charges": [
+          {
+            "charge": "drakkar",
+            "tincture": "or",
+            "count": 1
+          }
+        ]
+      },
+      "meaning": {
+        "pattern": "modifier-generic",
+        "tokens": [
+          "red",
+          "meadow"
+        ]
+      }
+    }
+  }
+}

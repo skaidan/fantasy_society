@@ -1,0 +1,129 @@
+{
+  "profileVersion": 1,
+  "name": "Millminster",
+  "seed": 1234567890003,
+  "population": 13751,
+  "features": {
+    "walls": true,
+    "river": true,
+    "water": false
+  },
+  "buildings": {
+    "market": 1
+  },
+  "districts": [],
+  "mapless": true,
+  "world": {
+    "generator": "azgaar",
+    "version": "1.162.0",
+    "id": 3,
+    "group": "capital",
+    "state": {
+      "name": "Launland",
+      "fullName": "Kingdom of Launland",
+      "form": "Monarchy",
+      "formName": "Kingdom"
+    },
+    "province": {
+      "name": "Millminster",
+      "fullName": "Millminster County"
+    },
+    "culture": {
+      "name": "Kentian"
+    },
+    "religion": {
+      "name": "Faith of the God of Time",
+      "type": "Organized",
+      "form": "Syncretism",
+      "deity": "Swein, The Wise"
+    },
+    "biome": "Temperate deciduous forest",
+    "height": 21,
+    "port": false,
+    "coast": false,
+    "river": true,
+    "island": true,
+    "capitalOfState": true,
+    "neighbours": [
+      {
+        "name": "Jimarhaesh",
+        "relation": "Suzerain"
+      },
+      {
+        "name": "Rhaesh Titi",
+        "relation": "Rival"
+      },
+      {
+        "name": "Oxshire",
+        "relation": "Suzerain"
+      }
+    ],
+    "nearby": [
+      {
+        "id": 20,
+        "name": "Hamon's Tor",
+        "group": "village",
+        "state": "Launland",
+        "direction": "E",
+        "distance": 336.1,
+        "unit": "km",
+        "by": "trail"
+      },
+      {
+        "id": 16,
+        "name": "Zassen",
+        "group": "town",
+        "state": "Blesia",
+        "direction": "E",
+        "distance": 1049.8,
+        "unit": "km"
+      },
+      {
+        "id": 1,
+        "name": "Lal'raz",
+        "group": "capital",
+        "state": "Shas'nek",
+        "direction": "E",
+        "distance": 1121.7,
+        "unit": "km"
+      },
+      {
+        "id": 2,
+        "name": "Ad Ostia",
+        "group": "capital",
+        "state": "Blesia",
+        "direction": "E",
+        "distance": 1226.6,
+        "unit": "km"
+      },
+      {
+        "id": 94,
+        "name": "Castrum Decimum",
+        "group": "fort",
+        "state": "Vicia",
+        "direction": "E",
+        "distance": 1266.3,
+        "unit": "km"
+      }
+    ],
+    "sheet": {
+      "arms": {
+        "field": "purpure",
+        "charges": [
+          {
+            "charge": "billet",
+            "tincture": "argent",
+            "count": 1
+          }
+        ]
+      },
+      "meaning": {
+        "pattern": "modifier-generic",
+        "tokens": [
+          "mill",
+          "city"
+        ]
+      }
+    }
+  }
+}

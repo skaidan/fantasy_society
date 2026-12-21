@@ -1,0 +1,144 @@
+{
+  "profileVersion": 1,
+  "name": "Ad Ostia",
+  "seed": 1234567890002,
+  "population": 17564,
+  "features": {
+    "walls": true,
+    "river": true,
+    "water": true
+  },
+  "buildings": {
+    "market": 1
+  },
+  "districts": [],
+  "mapless": true,
+  "world": {
+    "generator": "azgaar",
+    "version": "1.162.0",
+    "id": 2,
+    "group": "capital",
+    "state": {
+      "name": "Blesia",
+      "fullName": "Blesian Empire",
+      "form": "Monarchy",
+      "formName": "Empire"
+    },
+    "province": {
+      "name": "Condica",
+      "fullName": "Condica County"
+    },
+    "culture": {
+      "name": "Romian"
+    },
+    "religion": {
+      "name": "Romian Beliefs",
+      "type": "Folk",
+      "form": "Shamanism",
+      "deity": "Lepidus, The Teal Antelope"
+    },
+    "biome": "Temperate rainforest",
+    "height": 23,
+    "port": true,
+    "coast": true,
+    "river": true,
+    "island": false,
+    "capitalOfState": true,
+    "neighbours": [
+      {
+        "name": "Flubuz",
+        "relation": "Friendly"
+      },
+      {
+        "name": "Shas'nek",
+        "relation": "Suspicion"
+      },
+      {
+        "name": "Rhaesh Mahrisi",
+        "relation": "Enemy"
+      },
+      {
+        "name": "Runjord",
+        "relation": "Rival"
+      },
+      {
+        "name": "Vicia",
+        "relation": "Suspicion"
+      }
+    ],
+    "nearby": [
+      {
+        "id": 94,
+        "name": "Castrum Decimum",
+        "group": "fort",
+        "state": "Vicia",
+        "direction": "SE",
+        "distance": 98,
+        "unit": "km",
+        "by": "trail"
+      },
+      {
+        "id": 1,
+        "name": "Lal'raz",
+        "group": "capital",
+        "state": "Shas'nek",
+        "direction": "NW",
+        "distance": 204.3,
+        "unit": "km",
+        "by": "road"
+      },
+      {
+        "id": 69,
+        "name": "Vigdiszar",
+        "group": "town",
+        "state": "Vicia",
+        "direction": "SE",
+        "distance": 251.7,
+        "unit": "km"
+      },
+      {
+        "id": 16,
+        "name": "Zassen",
+        "group": "town",
+        "state": "Blesia",
+        "direction": "NW",
+        "distance": 311.5,
+        "unit": "km"
+      },
+      {
+        "id": 30,
+        "name": "Deepdean",
+        "group": "village",
+        "state": "Thornland",
+        "direction": "SE",
+        "distance": 638,
+        "unit": "km",
+        "by": "sea"
+      }
+    ],
+    "sheet": {
+      "arms": {
+        "field": "argent",
+        "ordinaries": [
+          {
+            "kind": "gyron",
+            "tincture": "azure"
+          }
+        ],
+        "charges": [
+          {
+            "charge": "castle",
+            "tincture": "azure",
+            "count": 2
+          }
+        ]
+      },
+      "meaning": {
+        "pattern": "feature",
+        "tokens": [
+          "mouth"
+        ]
+      }
+    }
+  }
+}
