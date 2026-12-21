@@ -32,6 +32,8 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
         for person in data["society"]["people"]:
             del person["secret"]
         _hide_factions(data["society"])
+        for tie in data["ties"]:
+            tie.pop("secret")
     if data["map"] is None:
         del data["map"]
     else:
@@ -44,7 +46,15 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
         del data["world"]
     else:
         data["world"] = _without_none(data["world"])
+        if not data["world"]["nearby"]:
+            del data["world"]["nearby"]
         _tidy_sheet(data["world"], players)
+    if not data["ties"]:
+        del data["ties"]
+    else:
+        for tie in data["ties"]:
+            if "secret" in tie and not tie["secret"]["en"]:
+                del tie["secret"]
     if not data["coherent"]:
         del data["coherent"]
     if not data["society"]["census"]:

@@ -160,6 +160,38 @@ def _broken_worlds() -> list[tuple[str, dict]]:
     broken("mapless false", lambda d: d.update(mapless=False))
     broken("mapless one", lambda d: d.update(mapless=1))
     broken("mapless string", lambda d: d.update(mapless="true"))
+
+    def near(**changes):
+        entry = {"id": 16, "name": "Zassen", "direction": "NW", "distance": 110.2, "unit": "km"}
+        entry.update(changes)
+        entry = {k: v for k, v in entry.items() if v is not None}
+        return lambda d: d["world"].update(nearby=[entry])
+
+    broken("id zero", lambda d: d["world"].update(id=0))
+    broken("id float", lambda d: d["world"].update(id=1.5))
+    broken("id bool", lambda d: d["world"].update(id=True))
+    broken("nearby not a list", lambda d: d["world"].update(nearby={}))
+    broken(
+        "six nearby",
+        lambda d: d["world"].update(
+            nearby=[{"id": i, "name": f"T{i}", "direction": "N"} for i in range(2, 8)]
+        ),
+    )
+    broken("nearby direction", near(direction="NNW"))
+    broken("nearby direction lower", near(direction="nw"))
+    broken("nearby by", near(by="air"))
+    broken("nearby distance without unit", near(unit=None))
+    broken("nearby unit without distance", near(distance=None))
+    broken("nearby distance zero", near(distance=0))
+    broken("nearby distance negative", near(distance=-3))
+    broken("nearby distance string", near(distance="far"))
+    broken("nearby distance bool", near(distance=True))
+    broken("nearby id zero", near(id=0))
+    broken("nearby without name", near(name=None))
+    broken("nearby control character", near(name="Za\x07ssen"))
+    broken("nearby name long", near(name="x" * 200))
+    broken("nearby extra", near(travelDays=3))
+    broken("nearby entry not an object", lambda d: d["world"].update(nearby=["Zassen"]))
     return cases
 
 

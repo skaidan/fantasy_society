@@ -82,6 +82,22 @@ the game master's: they are in the master block of the full report and never in 
 players. See [AZGAAR_MAPPINGS.md](AZGAAR_MAPPINGS.md#the-burgs-own-sheet-worldsheet). To add a
 charge, add one line to `heraldry_charges.py` (`key = english ; spanish ; gender`).
 
+### A whole world (`world`)
+
+```bash
+fantasy-lore world DIR --output OUT [--format html|markdown|json] [--lang en|es]
+                   [--state NAME] [--players] [--coherent] [--force]
+```
+
+`DIR` holds the profiles `fantasy-city world --profiles` wrote. One file per burg and an index
+(`index.html`, `index.md` or `index.json`) go to `OUT`, which must be empty (or `--force`, which
+never deletes). The pages tell the nearest burgs (`world.nearby`) with links, and each pair of
+neighbouring towns gets ties between their people and factions. Modules: `world_run` (the run),
+`world_pages` (pages and index), `world_ties` (the plan and the ties), `world_ties_text` (the
+wordings) and `world_ties_report` (the section). See
+[AZGAAR_MAPPINGS.md](AZGAAR_MAPPINGS.md#ties-with-other-towns). The live world of 637 burgs takes
+about 10 seconds and 51 MiB at most.
+
 ### Adding or fixing a translation
 
 1. `fantasy_lore/translations_es.py` holds `CATALOG`, a dictionary from the English string to

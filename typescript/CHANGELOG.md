@@ -4,6 +4,15 @@
 
 Added:
 
+- `world.nearby` and `world.id` in the profile: the 5 nearest burgs with compass direction,
+  distance in the map's own unit and scale, and the route (`road`, `trail`, `sea`) that joins them.
+  `readWorld` reads the routes, the distance setting and each burg's haven (`World.routes`,
+  `WorldSettings.distance`, `WorldBurg.haven`); `nearby.ts` exports `nearbyBurgs`,
+  `compassDirection` and `routeBetween`. The JSON schema describes both fields.
+- `fantasy-city world --state ID|NAME` keeps the burgs of one state (also with `--burg`).
+
+Added:
+
 - The burg's own sheet in the `world` block (`world.sheet`): the coat of arms, the meaning of the name when it is plain words, the notes, the markers on the burg's cell and the battles of the Chronicle on it. `sheetOf`, `armsOf`, `meaningOf` and `htmlToText` are exported; `World` has `markers` and `events`. Notes are turned from HTML to plain text and never evaluated; the old flat notes of a `.map` are read too. The JSON schema describes the new part.
 - `profileFromJson(text, options)`: the whole pipeline (parse, city, profile) in one call; it also returns the parsed export. The CLI, `worldProfiles` and the web page use it. `errorMessage(error)` is exported too, and `worldProfiles` and its types are now exported from the library entry.
 

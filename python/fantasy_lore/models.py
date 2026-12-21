@@ -303,6 +303,25 @@ class Hook:
     sources: list[str] = field(default_factory=list)
 
 
+@dataclass
+class Tie:
+    """A tie of this settlement with a neighbouring one, told from this side (whole-world runs).
+
+    ``kind`` is the key of the kind of tie; ``town`` and ``town_id`` name the other settlement
+    (the name is the user's own text); ``text`` is public. ``secret`` is for the game master
+    only and may be empty. ``people`` and ``factions`` are the ids of the local people and
+    factions the tie is about.
+    """
+
+    kind: str
+    town: str
+    town_id: int
+    text: LocalizedText
+    secret: LocalizedText = field(default_factory=LocalizedText)
+    people: list[str] = field(default_factory=list)
+    factions: list[str] = field(default_factory=list)
+
+
 Details = VillageDetails | CityDetails | CapitalDetails | FortificationDetails
 
 
@@ -361,6 +380,9 @@ class Settlement:
     # The fields the world fixed (``location``, ``leadership``, ``specialty``): the coherence rules
     # never move them. Not part of the exported data.
     world_set: list[str] = field(default_factory=list)
+
+    # Ties with neighbouring settlements: only a whole-world run adds them (see ``world_ties``)
+    ties: list[Tie] = field(default_factory=list)
 
     # Type-specific section (None for trading posts and villas)
     details: Details | None = None

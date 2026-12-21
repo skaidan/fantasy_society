@@ -1,0 +1,807 @@
+{
+  "settlement_type": "villa",
+  "name": "Vigdiszar",
+  "seed": 1234567890069,
+  "location": {
+    "label": "Forest",
+    "description": ""
+  },
+  "age": {
+    "label": "Established",
+    "description": ""
+  },
+  "specialty": {
+    "label": "Commerce",
+    "description": "Trading focus"
+  },
+  "visitor_flow": {
+    "label": "Moderate",
+    "description": "Regular flow"
+  },
+  "condition": {
+    "label": "",
+    "description": ""
+  },
+  "size": {
+    "label": "Large",
+    "description": ""
+  },
+  "demographics": {
+    "label": "Mostly Homogeneous",
+    "description": ""
+  },
+  "attitude": {
+    "label": "Friendly",
+    "description": ""
+  },
+  "population_density": {
+    "label": "Sparse",
+    "description": ""
+  },
+  "leadership": {
+    "label": "Elected leader",
+    "description": ""
+  },
+  "law_enforcement": {
+    "label": "Well-equipped guard",
+    "description": ""
+  },
+  "crime_rate": {
+    "label": "High",
+    "description": ""
+  },
+  "wealth": {
+    "label": "Wealthy",
+    "description": ""
+  },
+  "shops": [
+    "Bank",
+    "Weaver",
+    "Baker",
+    "Tailor",
+    "Carpenter",
+    "Tinker",
+    "Tavern",
+    "Stables",
+    "Mason",
+    "Leatherworker",
+    "Inn",
+    "Butcher",
+    "Armor Smith",
+    "Jeweler",
+    "Potter",
+    "Scribe"
+  ],
+  "services": [
+    "Guides"
+  ],
+  "worship_places": [
+    "Shrine",
+    "Temple"
+  ],
+  "modifiers": {},
+  "districts": [],
+  "map": {
+    "features": {
+      "walls": false,
+      "river": false,
+      "water": false
+    },
+    "buildings": {},
+    "mapless": true
+  },
+  "notable_places": [
+    {
+      "kind": "Bank",
+      "group": "shop",
+      "name": {
+        "en": "The Patient Lock",
+        "es": "La Cerradura Paciente"
+      },
+      "trait": {
+        "en": "A single stool is placed before the counter, and it is the owner's quiet way of telling borrowers to sit down.",
+        "es": "Un único taburete se coloca ante el mostrador, y es la manera discreta de quien lleva el banco de decir a los deudores que se sienten."
+      },
+      "story": {
+        "en": "It is said that the vault holds a pledge so old that nobody remembers who gave it or what it was meant to secure.",
+        "es": "Se dice que la cámara guarda una prenda tan antigua que nadie recuerda quién la dio ni qué debía garantizar."
+      }
+    },
+    {
+      "kind": "Guides",
+      "group": "service",
+      "name": {
+        "en": "The Dusty Wheel",
+        "es": "La Rueda Polvorienta"
+      },
+      "trait": {
+        "en": "A small shrine to lost travellers sits on the counter: a lamp, a cup and a folded scrap of cloth.",
+        "es": "En el mostrador hay un pequeño altar a los viajeros perdidos: una lámpara, una copa y un trozo de tela doblado."
+      },
+      "story": {
+        "en": "A party once set off with the most careful plans and returned a month early, carrying a goat and no explanation.",
+        "es": "Un grupo partió una vez con los planes más cuidadosos y regresó un mes antes, con una cabra y sin explicación."
+      }
+    },
+    {
+      "kind": "Temple",
+      "group": "worship",
+      "name": {
+        "en": "Temple of the Faithful Dawn",
+        "es": "Templo de la Aurora Fiel"
+      },
+      "trait": {
+        "en": "Visitors are asked to say one true thing aloud before entering, and the priest never comments on it.",
+        "es": "Se pide a los visitantes que digan en voz alta una cosa verdadera antes de entrar, y quien oficia nunca la comenta."
+      },
+      "story": {
+        "en": "A stranger once gave the temple a heavy book in a language nobody reads, and each priest takes a turn guessing what it says. Its keepers follow Colonese Religion, which honours Flavia, The Pure.",
+        "es": "Un desconocido regaló una vez al templo un libro pesado en una lengua que nadie lee, y cada oficiante prueba por turnos a adivinar qué dice. Sus guardianes siguen Colonese Religion, que venera a Flavia, The Pure."
+      }
+    }
+  ],
+  "society": {
+    "people": [
+      {
+        "id": "brenna-kasmoor",
+        "name": "Brenna Kasmoor",
+        "gender": "f",
+        "age": 59,
+        "family": "family-kasmoor",
+        "profession": {
+          "en": "mayor",
+          "es": "alcaldesa"
+        },
+        "role": "ruler",
+        "trait": {
+          "en": "laughs a moment late, as if the joke had to travel first",
+          "es": "se ríe un instante tarde, como si el chiste tuviera que viajar primero"
+        },
+        "motivation": {
+          "en": "put an unfair rule right without admitting it was unfair",
+          "es": "corregir una norma injusta sin admitir que lo era"
+        },
+        "secret": {
+          "en": "has never read the old laws in full",
+          "es": "nunca ha leído las leyes antiguas enteras"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "nessa-valmoor",
+        "name": "Nessa Valmoor",
+        "gender": "f",
+        "age": 30,
+        "family": "family-valmoor",
+        "profession": {
+          "en": "captain of the guard",
+          "es": "capitana de la guardia"
+        },
+        "role": "law",
+        "trait": {
+          "en": "speaks of herself in the third person when annoyed",
+          "es": "habla de sí en tercera persona cuando se enfada"
+        },
+        "motivation": {
+          "en": "see a younger recruit do the job better",
+          "es": "ver a un recluta más joven hacer el trabajo mejor"
+        },
+        "secret": {
+          "en": "knows who was behind an old case and has told nobody",
+          "es": "sabe quién estaba detrás de un caso antiguo y no se lo ha dicho a nadie"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "merrin-roslane",
+        "name": "Merrin Roslane",
+        "gender": "f",
+        "age": 34,
+        "family": "family-roslane",
+        "profession": {
+          "en": "keeper of the shrine",
+          "es": "guardiana del santuario"
+        },
+        "role": "worship",
+        "trait": {
+          "en": "speaks softly and expects to be heard at the back",
+          "es": "habla bajo y espera que se le oiga desde el fondo"
+        },
+        "motivation": {
+          "en": "be heard by somebody who does not believe",
+          "es": "ser escuchado por alguien que no cree"
+        },
+        "secret": {
+          "en": "once forged a signature and was never found out",
+          "es": "falsificó una firma una vez y nunca lo han descubierto"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "ottilie-brekmor",
+        "name": "Ottilie Brekmor",
+        "gender": "f",
+        "age": 42,
+        "family": "family-brekmor",
+        "profession": {
+          "en": "banker",
+          "es": "banquera"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "sharpens a small knife while listening and never uses it",
+          "es": "afila una navajita mientras escucha y jamás la usa"
+        },
+        "motivation": {
+          "en": "see the business grow beyond a single house",
+          "es": "ver crecer el negocio más allá de una sola casa"
+        },
+        "secret": {
+          "en": "quietly overcharges whoever never checks",
+          "es": "cobra de más, sin hacer ruido, a quien nunca comprueba"
+        },
+        "district": null,
+        "place": 0
+      },
+      {
+        "id": "derrin-bramvik",
+        "name": "Derrin Bramvik",
+        "gender": "f",
+        "age": 44,
+        "family": "family-bramvik",
+        "profession": {
+          "en": "guide",
+          "es": "guía"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "goes about with a dog at her heel that nobody has ever heard bark",
+          "es": "va con un perro pegado a los talones al que nadie ha oído ladrar"
+        },
+        "motivation": {
+          "en": "leave behind the memory of one good deed",
+          "es": "dejar el recuerdo de una buena obra"
+        },
+        "secret": {
+          "en": "is terrified of deep water",
+          "es": "siente verdadero pánico al agua profunda"
+        },
+        "district": null,
+        "place": 1
+      },
+      {
+        "id": "yorric-casvane",
+        "name": "Yorric Casvane",
+        "gender": "m",
+        "age": 61,
+        "family": "family-casvane",
+        "profession": {
+          "en": "priest",
+          "es": "sacerdote"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "kneels easily, to the young and to the old as readily as in prayer",
+          "es": "se arrodilla con facilidad, ante jóvenes y ancianos igual que en la oración"
+        },
+        "motivation": {
+          "en": "take one long rest somewhere warm",
+          "es": "descansar una larga temporada en un lugar cálido"
+        },
+        "secret": {
+          "en": "gave a blessing he did not mean",
+          "es": "dio una bendición que no sentía"
+        },
+        "district": null,
+        "place": 2
+      }
+    ],
+    "families": [
+      {
+        "id": "family-kasmoor",
+        "surname": "Kasmoor",
+        "standing": "merchant",
+        "head": "brenna-kasmoor",
+        "members": [
+          {
+            "name": "Brenna Kasmoor",
+            "gender": "f",
+            "age": 59,
+            "kinship": "head",
+            "person": "brenna-kasmoor"
+          },
+          {
+            "name": "Orrin Kasmoor",
+            "gender": "m",
+            "age": 56,
+            "kinship": "sibling",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-valmoor",
+        "surname": "Valmoor",
+        "standing": "common",
+        "head": "nessa-valmoor",
+        "members": [
+          {
+            "name": "Nessa Valmoor",
+            "gender": "f",
+            "age": 30,
+            "kinship": "head",
+            "person": "nessa-valmoor"
+          },
+          {
+            "name": "Elvane Valmoor",
+            "gender": "f",
+            "age": 50,
+            "kinship": "parent",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-roslane",
+        "surname": "Roslane",
+        "standing": "craft",
+        "head": "merrin-roslane",
+        "members": [
+          {
+            "name": "Merrin Roslane",
+            "gender": "f",
+            "age": 34,
+            "kinship": "head",
+            "person": "merrin-roslane"
+          },
+          {
+            "name": "Barrel Roslane",
+            "gender": "m",
+            "age": 35,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Lorcan Roslane",
+            "gender": "m",
+            "age": 59,
+            "kinship": "parent",
+            "person": null
+          },
+          {
+            "name": "Evanne Roslane",
+            "gender": "f",
+            "age": 17,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-brekmor",
+        "surname": "Brekmor",
+        "standing": "merchant",
+        "head": "ottilie-brekmor",
+        "members": [
+          {
+            "name": "Ottilie Brekmor",
+            "gender": "f",
+            "age": 42,
+            "kinship": "head",
+            "person": "ottilie-brekmor"
+          },
+          {
+            "name": "Gerrin Brekmor",
+            "gender": "m",
+            "age": 26,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-bramvik",
+        "surname": "Bramvik",
+        "standing": "craft",
+        "head": "derrin-bramvik",
+        "members": [
+          {
+            "name": "Derrin Bramvik",
+            "gender": "f",
+            "age": 44,
+            "kinship": "head",
+            "person": "derrin-bramvik"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "came here alone and has no family in the settlement",
+          "es": "llegó sola y no tiene aquí a nadie de su sangre"
+        }
+      },
+      {
+        "id": "family-casvane",
+        "surname": "Casvane",
+        "standing": "poor",
+        "head": "yorric-casvane",
+        "members": [
+          {
+            "name": "Yorric Casvane",
+            "gender": "m",
+            "age": 61,
+            "kinship": "head",
+            "person": "yorric-casvane"
+          },
+          {
+            "name": "Berit Casvane",
+            "gender": "f",
+            "age": 59,
+            "kinship": "spouse",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      }
+    ],
+    "factions": [
+      {
+        "id": "faction-old-key",
+        "kind": "merchants",
+        "name": {
+          "en": "The Old Key",
+          "es": "La Llave Vieja"
+        },
+        "leader": "ottilie-brekmor",
+        "members": [
+          "brenna-kasmoor"
+        ],
+        "goal": {
+          "en": "have the tolls lowered for its own caravans",
+          "es": "lograr que bajen los peajes para sus caravanas"
+        },
+        "method": {
+          "en": "trading only through its own trusted agents",
+          "es": "comerciando solo a través de sus propios agentes de confianza"
+        },
+        "influence": 4,
+        "public": true
+      },
+      {
+        "id": "faction-steady-raven",
+        "kind": "criminal",
+        "name": {
+          "en": "The Steady Raven",
+          "es": "El Cuervo Firme"
+        },
+        "leader": "derrin-bramvik",
+        "members": [
+          "yorric-casvane"
+        ],
+        "goal": {
+          "en": "find out who has been informing on its shipments",
+          "es": "descubrir quién ha estado delatando sus cargamentos"
+        },
+        "method": {
+          "en": "paying small debts for the desperate and collecting later",
+          "es": "pagando pequeñas deudas a los desesperados y cobrando después"
+        },
+        "influence": 4,
+        "public": false
+      }
+    ],
+    "relations": [
+      {
+        "source": "faction-old-key",
+        "source_type": "faction",
+        "target": "faction-steady-raven",
+        "target_type": "faction",
+        "kind": "old_grudge",
+        "reason": {
+          "en": "The Old Key and The Steady Raven parted ways long ago, and each side tells it differently.",
+          "es": "La Llave Vieja y El Cuervo Firme se separaron hace mucho, y cada parte lo cuenta de otra manera."
+        },
+        "known": false
+      },
+      {
+        "source": "brenna-kasmoor",
+        "source_type": "person",
+        "target": "merrin-roslane",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "Brenna Kasmoor and Merrin Roslane were both passed over for the same post and agreed that it would not happen again.",
+          "es": "Cuando pasaron por alto a Brenna Kasmoor y a Merrin Roslane para el mismo puesto, se juraron que no volvería a ocurrir."
+        },
+        "known": true
+      },
+      {
+        "source": "derrin-bramvik",
+        "source_type": "person",
+        "target": "nessa-valmoor",
+        "target_type": "person",
+        "kind": "old_grudge",
+        "reason": {
+          "en": "Derrin Bramvik has not forgiven Nessa Valmoor for a harsh word said at a funeral.",
+          "es": "Derrin Bramvik no ha perdonado a Nessa Valmoor una palabra dura dicha en un entierro."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-steady-raven",
+        "source_type": "faction",
+        "target": "ottilie-brekmor",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "Ottilie Brekmor once refused The Steady Raven a favour in public, and it has not forgotten.",
+          "es": "Ottilie Brekmor negó en público un favor a El Cuervo Firme, y no lo ha olvidado."
+        },
+        "known": false
+      },
+      {
+        "source": "ottilie-brekmor",
+        "source_type": "person",
+        "target": "yorric-casvane",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "Ottilie Brekmor spoke up for Yorric Casvane when nobody else would, and he has returned the favour more than once.",
+          "es": "Ottilie Brekmor salió en defensa de Yorric Casvane cuando nadie más lo hacía, y él ha devuelto el favor más de una vez."
+        },
+        "known": true
+      }
+    ]
+  },
+  "world": {
+    "generator": "azgaar",
+    "version": "1.162.0",
+    "port": false,
+    "capital_of_state": false,
+    "group": "town",
+    "state": {
+      "name": "Vicia",
+      "full_name": "Vician Theocracy",
+      "form": "Theocracy",
+      "form_name": "Theocracy"
+    },
+    "province": {
+      "name": "Vigdiszar",
+      "full_name": "Vigdiszar Parish"
+    },
+    "culture": "Durinn",
+    "religion": {
+      "name": "Colonese Religion",
+      "type": "Organized",
+      "form": "Deism",
+      "deity": "Flavia, The Pure"
+    },
+    "biome": "Temperate deciduous forest",
+    "height": 25,
+    "coast": false,
+    "river": false,
+    "island": false,
+    "neighbours": [
+      {
+        "name": "Blesia",
+        "relation": "Suspicion"
+      },
+      {
+        "name": "Runjord",
+        "relation": "Suspicion"
+      }
+    ],
+    "id": 69,
+    "nearby": [
+      {
+        "id": 94,
+        "name": "Castrum Decimum",
+        "direction": "NW",
+        "group": "fort",
+        "state": "Vicia",
+        "distance": 154,
+        "unit": "km",
+        "by": "trail"
+      },
+      {
+        "id": 2,
+        "name": "Ad Ostia",
+        "direction": "NW",
+        "group": "capital",
+        "state": "Blesia",
+        "distance": 251.7,
+        "unit": "km"
+      },
+      {
+        "id": 30,
+        "name": "Deepdean",
+        "direction": "E",
+        "group": "village",
+        "state": "Thornland",
+        "distance": 415.9,
+        "unit": "km"
+      },
+      {
+        "id": 1,
+        "name": "Lal'raz",
+        "direction": "NW",
+        "group": "capital",
+        "state": "Shas'nek",
+        "distance": 454.5,
+        "unit": "km"
+      },
+      {
+        "id": 16,
+        "name": "Zassen",
+        "direction": "NW",
+        "group": "town",
+        "state": "Blesia",
+        "distance": 558.4,
+        "unit": "km"
+      }
+    ],
+    "sheet": {
+      "arms": {
+        "field": "argent",
+        "charges": [
+          {
+            "charge": "goutte",
+            "tincture": "sable",
+            "count": 5
+          }
+        ]
+      }
+    }
+  },
+  "ties": [
+    {
+      "kind": "split_family",
+      "town": "Ad Ostia",
+      "town_id": 2,
+      "text": {
+        "en": "Ottilie Brekmor has family in Ad Ostia: Teodor Yelmar, whom the quarrel between Vicia and Blesia has made a stranger. Letters still pass, but quietly.",
+        "es": "Ottilie Brekmor tiene familia en Ad Ostia: Teodor Yelmar, a quien la disputa entre Vicia y Blesia ha vuelto un extraño. Las cartas siguen pasando, pero en silencio."
+      },
+      "people": [
+        "ottilie-brekmor"
+      ],
+      "factions": []
+    },
+    {
+      "kind": "trade",
+      "town": "Deepdean",
+      "town_id": 30,
+      "text": {
+        "en": "The Old Key buys from and sells to The Silver Chisel of Deepdean; most of what each sells the other cannot be found nearer.",
+        "es": "La Llave Vieja compra y vende con El Cincel Plateado, de Deepdean; casi nada de lo que se venden se encuentra más cerca."
+      },
+      "people": [],
+      "factions": [
+        "faction-old-key"
+      ]
+    },
+    {
+      "kind": "letters",
+      "town": "Castrum Decimum",
+      "town_id": 94,
+      "text": {
+        "en": "Derrin Bramvik writes to Quillan Lenbrake in Castrum Decimum at the turn of every season, and the answers are never late.",
+        "es": "Derrin Bramvik escribe a Quillan Lenbrake, en Castrum Decimum, al cambiar cada estación, y las respuestas nunca se retrasan."
+      },
+      "people": [
+        "derrin-bramvik"
+      ],
+      "factions": []
+    }
+  ],
+  "details": null,
+  "lore": {
+    "en": "Villa: Vigdiszar\n\nLOCATION: Forest\nAGE: Established\nSPECIALTY: Commerce - Trading focus\n\nThis large villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nVigdiszar belongs to the Vician Theocracy. It lies in Vigdiszar Parish, and the country around it is temperate deciduous forest. Its people are of the Durinn culture, and the faith here is Colonese Religion, which honours Flavia, The Pure. Vicia is wary of Blesia and Runjord. The nearest places are Castrum Decimum (154 km to the north-west, by a trail), Ad Ostia (252 km to the north-west) and Deepdean (416 km to the east). Its coat of arms is blazoned argent, five gouttes sable.\n\nIt has no walls. No map of its streets and buildings exists, so they are left to the storyteller.\n\nCOMMUNITY:\n- Visitor Flow: Moderate - Regular flow\n- Demographics: Mostly Homogeneous\n- Population Density: Sparse\n- Leadership: Elected leader\n- Law Enforcement: Well-equipped guard\n- Crime Rate: High\n- Wealth: Wealthy\n- Attitude: Friendly\n\nESTABLISHMENTS:\nShops: Bank, Weaver, Baker, Tailor, Carpenter, Tinker, Tavern, Stables, Mason, Leatherworker, Inn, Butcher, Armor Smith, Jeweler, Potter, Scribe\nServices: Guides\nWorship: Shrine, Temple\n\nNOTABLE PLACES:\nThe Patient Lock, a bank, deserves a mention. A single stool is placed before the counter, and it is the owner's quiet way of telling borrowers to sit down. It is said that the vault holds a pledge so old that nobody remembers who gave it or what it was meant to secure.\n\nThe Dusty Wheel is a guides' lodge. A small shrine to lost travellers sits on the counter: a lamp, a cup and a folded scrap of cloth. A party once set off with the most careful plans and returned a month early, carrying a goat and no explanation.\n\nVisitors will hear of the Temple of the Faithful Dawn. Visitors are asked to say one true thing aloud before entering, and the priest never comments on it. A stranger once gave the temple a heavy book in a language nobody reads, and each priest takes a turn guessing what it says. Its keepers follow Colonese Religion, which honours Flavia, The Pure.\n\nPEOPLE:\nBrenna Kasmoor, 59, is the mayor of Vigdiszar. Those who meet her notice that she laughs a moment late, as if the joke had to travel first. She hopes to put an unfair rule right without admitting it was unfair. She comes from the Kasmoor family, merchants, and shares a home with her brother.\n\nNessa Valmoor, a woman in her early thirties, is the captain of the guard, in charge of keeping order in Vigdiszar. Her people, the Valmoor family, are common folk. At home she has her mother. She speaks of herself in the third person when annoyed. She would give a great deal to see a younger recruit do the job better.\n\nMerrin Roslane leads the worship of Vigdiszar as a keeper of the shrine, and is 34 years old. The first thing you notice is that she speaks softly and expects to be heard at the back. She was born into the Roslane family, craftsfolk, and lives with her husband, her father and a 17-year-old daughter. She is determined to be heard by somebody who does not believe.\n\nAt 42, Ottilie Brekmor is the banker of The Patient Lock. She comes from the Brekmor family, merchants, and shares a home with a 26-year-old son. She is someone who sharpens a small knife while listening and never uses it. She wants to see the business grow beyond a single house.\n\nDerrin Bramvik runs The Dusty Wheel as a guide. She is a woman in her mid-forties. Those who meet her notice that she goes about with a dog at her heel that nobody has ever heard bark. Her people, the Bramvik family, are craftsfolk. She came here alone and has no family in the settlement. What she wants most is to leave behind the memory of one good deed.\n\nYorric Casvane, 61, is in charge of the Temple of the Faithful Dawn as a priest. He kneels easily, to the young and to the old as readily as in prayer. He hopes to take one long rest somewhere warm. He was born into the Casvane family, people of little means, and lives with his wife.\n\nFACTIONS:\nThe Old Key is a company of merchants, led by Ottilie Brekmor, a banker. Little is decided here without hearing it. Its declared aim is to have the tolls lowered for its own caravans. Brenna Kasmoor is one of its people.\n\nSome ties between neighbours are common knowledge. Brenna Kasmoor and Merrin Roslane were both passed over for the same post and agreed that it would not happen again. Derrin Bramvik has not forgiven Nessa Valmoor for a harsh word said at a funeral. Ottilie Brekmor spoke up for Yorric Casvane when nobody else would, and he has returned the favour more than once.\n\nRUMOURS:\n1. A pickpocket with a missing finger has lightened half the visitors this month, and nobody can say where she goes afterwards.\n2. Someone paid at The Patient Lock a debt written down generations ago, in the name of a family that no longer exists.\n3. The faithful say Merrin Roslane has changed the order of the service, and nobody dares ask why.",
+    "es": "Villa: Vigdiszar\n\nUBICACIÓN: Bosque\nANTIGÜEDAD: Consolidada\nESPECIALIDAD: Comercio - Enfoque comercial\n\nEsta villa, de tamaño grande, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.\n\nVigdiszar pertenece al estado de Vician Theocracy. Se halla en Vigdiszar Parish, y el paisaje de alrededor es de bosque caducifolio templado. Su gente pertenece a la cultura Durinn, y la fe de aquí es Colonese Religion, que venera a Flavia, The Pure. Vicia desconfía de Blesia y Runjord. Los lugares más cercanos son Castrum Decimum (a 154 km al noroeste, por un sendero), Ad Ostia (a 252 km al noroeste) y Deepdean (a 416 km al este). Su escudo se blasona de plata, cinco gotas de sable.\n\nNo tiene murallas. No existe un mapa de sus calles y edificios, así que quedan en manos del narrador.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Moderada - Flujo regular\n- Demografía: Mayormente homogénea\n- Densidad de población: Dispersa\n- Liderazgo: Líder electo\n- Fuerzas del orden: Guardia bien equipada\n- Delincuencia: Alta\n- Riqueza: Pudiente\n- Actitud: Amistosa\n\nESTABLECIMIENTOS:\nTiendas: banco, tejedor, panadero, sastre, carpintero, calderero, taberna, establos, cantero, artesano del cuero, posada, carnicero, fabricante de armaduras, joyero, alfarero, escriba\nServicios: guías\nLugares de culto: santuario, templo\n\nLUGARES DESTACADOS:\nLa Cerradura Paciente, un banco, merece una mención. Un único taburete se coloca ante el mostrador, y es la manera discreta de quien lleva el banco de decir a los deudores que se sienten. Se dice que la cámara guarda una prenda tan antigua que nadie recuerda quién la dio ni qué debía garantizar.\n\nLa Rueda Polvorienta es una casa de guías. En el mostrador hay un pequeño altar a los viajeros perdidos: una lámpara, una copa y un trozo de tela doblado. Un grupo partió una vez con los planes más cuidadosos y regresó un mes antes, con una cabra y sin explicación.\n\nCualquier visitante oirá hablar del Templo de la Aurora Fiel. Se pide a los visitantes que digan en voz alta una cosa verdadera antes de entrar, y quien oficia nunca la comenta. Un desconocido regaló una vez al templo un libro pesado en una lengua que nadie lee, y cada oficiante prueba por turnos a adivinar qué dice. Sus guardianes siguen Colonese Religion, que venera a Flavia, The Pure.\n\nGENTE:\nBrenna Kasmoor, de 59 años, es la alcaldesa de Vigdiszar. Quien la conoce nota que se ríe un instante tarde, como si el chiste tuviera que viajar primero. Aspira a corregir una norma injusta sin admitir que lo era. Es de la familia Kasmoor, mercaderes, y comparte casa con su hermano.\n\nNessa Valmoor, una mujer de treinta y pocos, es la capitana de la guardia, a cargo del orden en Vigdiszar. Los Valmoor, su familia, son gente corriente. En su casa tiene a su madre. Habla de sí en tercera persona cuando se enfada. Daría lo que fuera por ver a un recluta más joven hacer el trabajo mejor.\n\nMerrin Roslane tiene 34 años y dirige el culto de Vigdiszar como guardiana del santuario. Lo primero que se nota es que habla bajo y espera que se le oiga desde el fondo. Nació en la familia Roslane, gente de oficio, y vive con su esposo, su padre y una hija de 17 años. Se ha propuesto ser escuchado por alguien que no cree.\n\nA los 42 años, Ottilie Brekmor es la banquera de La Cerradura Paciente. Es de la familia Brekmor, mercaderes, y comparte casa con un hijo de 26 años. Es alguien que afila una navajita mientras escucha y jamás la usa. Quiere ver crecer el negocio más allá de una sola casa.\n\nDerrin Bramvik lleva La Rueda Polvorienta como guía. Es una mujer de unos cuarenta y cinco. Quien la conoce nota que va con un perro pegado a los talones al que nadie ha oído ladrar. Los Bramvik, su familia, son gente de oficio. Llegó sola y no tiene aquí a nadie de su sangre. Lo que más desea es dejar el recuerdo de una buena obra.\n\nYorric Casvane, de 61 años, está al frente del Templo de la Aurora Fiel como sacerdote. Se arrodilla con facilidad, ante jóvenes y ancianos igual que en la oración. Aspira a descansar una larga temporada en un lugar cálido. Nació en la familia Casvane, gente de pocos recursos, y vive con su esposa.\n\nFACCIONES:\nLa Llave Vieja es una compañía de mercaderes que dirige Ottilie Brekmor, banquera. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es que bajen los peajes para sus caravanas. Entre los suyos está Brenna Kasmoor.\n\nHay lazos entre vecinos que todo el mundo conoce. Cuando pasaron por alto a Brenna Kasmoor y a Merrin Roslane para el mismo puesto, se juraron que no volvería a ocurrir. Derrin Bramvik no ha perdonado a Nessa Valmoor una palabra dura dicha en un entierro. Ottilie Brekmor salió en defensa de Yorric Casvane cuando nadie más lo hacía, y él ha devuelto el favor más de una vez.\n\nRUMORES:\n1. Una ladrona de bolsillos con un dedo menos ha aligerado a media docena de visitantes este mes, y nadie sabe adónde va después.\n2. Alguien saldó en La Cerradura Paciente una deuda anotada hace generaciones, a nombre de una familia que ya no existe.\n3. Los fieles dicen que Merrin Roslane ha cambiado el orden del oficio, y nadie se atreve a preguntar por qué."
+  },
+  "hooks": [
+    {
+      "key": "crime_high",
+      "rumour": {
+        "en": "A pickpocket with a missing finger has lightened half the visitors this month, and nobody can say where she goes afterwards.",
+        "es": "Una ladrona de bolsillos con un dedo menos ha aligerado a media docena de visitantes este mes, y nadie sabe adónde va después."
+      },
+      "truth": {
+        "en": "She is a runaway apprentice who steals only to buy back her younger brother's indenture from a cruel master. She will return everything if that debt is cancelled. The master has heard of her and is paying someone to catch her, and he will not ask first.",
+        "es": "Es una aprendiza fugada que roba solo para rescatar el contrato de su hermano pequeño, en manos de un maestro cruel. Lo devolvería todo a cambio de que se cancele esa deuda. El maestro ha oído hablar de ella y paga a alguien para atraparla, sin hacer preguntas."
+      },
+      "sources": [
+        "crime_rate"
+      ]
+    },
+    {
+      "key": "np_bank_debt",
+      "rumour": {
+        "en": "Someone paid at The Patient Lock a debt written down generations ago, in the name of a family that no longer exists.",
+        "es": "Alguien saldó en La Cerradura Paciente una deuda anotada hace generaciones, a nombre de una familia que ya no existe."
+      },
+      "truth": {
+        "en": "The payer is the last survivor of the family, under a false name. The receipt cancels a lien on ruined land that a noble now holds, and the noble's agents will pay well for it or for the payer's silence. Escort the survivor to court, or sell the receipt.",
+        "es": "Quien pagó es la última superviviente de la familia, con un nombre falso. El recibo cancela un gravamen sobre unas tierras arruinadas que ahora tiene un noble, y los agentes del noble pagarán bien por él o por el silencio de la superviviente. Cabe acompañarla ante el tribunal, o vender el recibo."
+      },
+      "sources": [
+        "notable_places"
+      ]
+    },
+    {
+      "key": "society_d249305c",
+      "rumour": {
+        "en": "The faithful say Merrin Roslane has changed the order of the service, and nobody dares ask why.",
+        "es": "Los fieles dicen que Merrin Roslane ha cambiado el orden del oficio, y nadie se atreve a preguntar por qué."
+      },
+      "truth": {
+        "en": "Merrin Roslane wants to be heard by somebody who does not believe, and the new order serves that aim. Some elders see heresy, others relief. If the change stands, a rival of the faith will use it; if it is undone, Merrin Roslane will lose the faithful's trust.",
+        "es": "Merrin Roslane quiere ser escuchado por alguien que no cree, y el nuevo orden sirve a ese fin. Algunos mayores ven herejía y otros alivio. Si el cambio se mantiene, un rival de la fe lo aprovechará; si se deshace, Merrin Roslane perderá la confianza de los fieles."
+      },
+      "sources": [
+        "society"
+      ]
+    }
+  ],
+  "links": {
+    "index": "index.json",
+    "nearby": [
+      {
+        "id": 94,
+        "name": "Castrum Decimum",
+        "file": "94-castrum-decimum.json",
+        "where": "154 km to the north-west, by a trail"
+      },
+      {
+        "id": 2,
+        "name": "Ad Ostia",
+        "file": "2-ad-ostia.json",
+        "where": "252 km to the north-west"
+      },
+      {
+        "id": 30,
+        "name": "Deepdean",
+        "file": "30-deepdean.json",
+        "where": "416 km to the east"
+      },
+      {
+        "id": 1,
+        "name": "Lal'raz",
+        "file": "1-lal-raz.json",
+        "where": "454 km to the north-west"
+      },
+      {
+        "id": 16,
+        "name": "Zassen",
+        "file": "16-zassen.json",
+        "where": "558 km to the north-west"
+      }
+    ]
+  }
+}

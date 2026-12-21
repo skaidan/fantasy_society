@@ -1,0 +1,960 @@
+{
+  "settlement_type": "villa",
+  "name": "Zassen",
+  "seed": 1234567890016,
+  "location": {
+    "label": "Coast",
+    "description": ""
+  },
+  "age": {
+    "label": "Established",
+    "description": ""
+  },
+  "specialty": {
+    "label": "Religious",
+    "description": "Spiritual center"
+  },
+  "visitor_flow": {
+    "label": "Moderate",
+    "description": "Regular flow"
+  },
+  "condition": {
+    "label": "",
+    "description": ""
+  },
+  "size": {
+    "label": "Medium",
+    "description": ""
+  },
+  "demographics": {
+    "label": "Homogeneous",
+    "description": ""
+  },
+  "attitude": {
+    "label": "Neutral",
+    "description": ""
+  },
+  "population_density": {
+    "label": "Moderate",
+    "description": ""
+  },
+  "leadership": {
+    "label": "Oligarchy",
+    "description": ""
+  },
+  "law_enforcement": {
+    "label": "Well-equipped guard",
+    "description": ""
+  },
+  "crime_rate": {
+    "label": "Low",
+    "description": ""
+  },
+  "wealth": {
+    "label": "Poor",
+    "description": ""
+  },
+  "shops": [
+    "Baker",
+    "Armor Smith",
+    "Butcher",
+    "Carpenter",
+    "Tailor",
+    "Alchemist",
+    "Leatherworker",
+    "Stables",
+    "Potter",
+    "Bank",
+    "Inn",
+    "Mason",
+    "Weaver",
+    "Tinker"
+  ],
+  "services": [
+    "Banking"
+  ],
+  "worship_places": [
+    "Altar",
+    "Sacred Site"
+  ],
+  "modifiers": {},
+  "districts": [],
+  "map": {
+    "features": {
+      "walls": false,
+      "river": false,
+      "water": true
+    },
+    "buildings": {},
+    "mapless": true
+  },
+  "notable_places": [
+    {
+      "kind": "Bank",
+      "group": "shop",
+      "name": {
+        "en": "The Careful Seal",
+        "es": "El Sello Cuidadoso"
+      },
+      "trait": {
+        "en": "A single stool is placed before the counter, and it is the owner's quiet way of telling borrowers to sit down.",
+        "es": "Un único taburete se coloca ante el mostrador, y es la manera discreta de quien lleva el banco de decir a los deudores que se sienten."
+      },
+      "story": {
+        "en": "The founder started with a single purse and a reputation for returning more than was lent, and the first ledger still lies open on the counter.",
+        "es": "El fundador empezó con una sola bolsa y fama de devolver más de lo prestado, y el primer libro de cuentas sigue abierto sobre el mostrador."
+      }
+    },
+    {
+      "kind": "Tinker",
+      "group": "shop",
+      "name": {
+        "en": "The Patient Spindle",
+        "es": "El Huso Paciente"
+      },
+      "trait": {
+        "en": "A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most.",
+        "es": "Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió."
+      },
+      "story": {
+        "en": "It is said that a piece made here and lost long ago turns up in different places, and each time its owner swears they bought it new.",
+        "es": "Se dice que una pieza hecha aquí y perdida hace mucho aparece en distintos lugares, y cada vez su dueño jura que la compró nueva."
+      }
+    },
+    {
+      "kind": "Sacred Site",
+      "group": "worship",
+      "name": {
+        "en": "The Nine Stars",
+        "es": "Las Nueve Estrellas"
+      },
+      "trait": {
+        "en": "Small figures of clay, no bigger than a thumb, are left in rows on a ledge, each one a little different.",
+        "es": "Figuritas de barro, no mayores que un pulgar, se dejan en hilera en una repisa, cada una un poco distinta."
+      },
+      "story": {
+        "en": "A line of old marks scratched into its base is read by the keepers as a calendar, though no one has found a year that matches. Its keepers follow Serpents Spirits.",
+        "es": "Una línea de marcas antiguas rascadas en su base la leen los guardianes como un calendario, aunque nadie ha encontrado un año que coincida. Sus guardianes siguen Serpents Spirits."
+      }
+    }
+  ],
+  "society": {
+    "people": [
+      {
+        "id": "elvane-dervane",
+        "name": "Elvane Dervane",
+        "gender": "f",
+        "age": 51,
+        "family": "family-dervane",
+        "profession": {
+          "en": "oligarch",
+          "es": "oligarca"
+        },
+        "role": "councillor",
+        "trait": {
+          "en": "is never seen without ink on a finger",
+          "es": "nunca se le ve sin tinta en algún dedo"
+        },
+        "motivation": {
+          "en": "see her name carved on something that will last",
+          "es": "ver su nombre grabado en algo que dure"
+        },
+        "secret": {
+          "en": "has never read the old laws in full",
+          "es": "nunca ha leído las leyes antiguas enteras"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "tirsa-brenmoor",
+        "name": "Tirsa Brenmoor",
+        "gender": "f",
+        "age": 38,
+        "family": "family-brenmoor",
+        "profession": {
+          "en": "oligarch",
+          "es": "oligarca"
+        },
+        "role": "councillor",
+        "trait": {
+          "en": "counts the coins twice and writes nothing down",
+          "es": "cuenta las monedas dos veces y no apunta nada"
+        },
+        "motivation": {
+          "en": "find somebody who left without saying why",
+          "es": "dar con alguien que se marchó sin decir por qué"
+        },
+        "secret": {
+          "en": "found a sum of money years ago and kept it",
+          "es": "encontró una suma de dinero hace años y se la quedó"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "ronan-dervane",
+        "name": "Ronan Dervane",
+        "gender": "m",
+        "age": 46,
+        "family": "family-dervane",
+        "profession": {
+          "en": "oligarch",
+          "es": "oligarca"
+        },
+        "role": "councillor",
+        "trait": {
+          "en": "goes out alone at dawn and pretends it is a secret",
+          "es": "sale a pasear al amanecer sin compañía y finge que es un secreto"
+        },
+        "motivation": {
+          "en": "see the accounts balance, just once, for everybody",
+          "es": "ver cuadrar las cuentas, aunque solo sea una vez, para todos"
+        },
+        "secret": {
+          "en": "broke a vow once and still keeps the pieces",
+          "es": "rompió un juramento una vez y aún conserva los pedazos"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "fressa-venbrek",
+        "name": "Fressa Venbrek",
+        "gender": "f",
+        "age": 39,
+        "family": "family-venbrek",
+        "profession": {
+          "en": "captain of the guard",
+          "es": "capitana de la guardia"
+        },
+        "role": "law",
+        "trait": {
+          "en": "ties and unties a bit of string while others talk",
+          "es": "anuda y desanuda un trozo de cordel mientras los demás hablan"
+        },
+        "motivation": {
+          "en": "see an apprentice become a master",
+          "es": "ver cómo un aprendiz llega a maestro"
+        },
+        "secret": {
+          "en": "sells small favours to anyone who asks",
+          "es": "vende pequeños favores a quien se los pide"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "renelle-vorlane",
+        "name": "Renelle Vorlane",
+        "gender": "f",
+        "age": 63,
+        "family": "family-vorlane",
+        "profession": {
+          "en": "keeper of the sacred site",
+          "es": "guardiana del lugar sagrado"
+        },
+        "role": "worship",
+        "trait": {
+          "en": "blesses things nobody asked to have blessed, such as boots and bread",
+          "es": "bendice cosas que nadie ha pedido, como las botas o el pan"
+        },
+        "motivation": {
+          "en": "teach what she knows to somebody willing to listen",
+          "es": "enseñar lo que sabe a alguien que quiera escuchar"
+        },
+        "secret": {
+          "en": "carries a letter that nobody has been able to deliver",
+          "es": "lleva encima una carta que nadie ha podido entregar"
+        },
+        "district": null,
+        "place": 2
+      },
+      {
+        "id": "garmina-ostmar",
+        "name": "Garmina Ostmar",
+        "gender": "f",
+        "age": 67,
+        "family": "family-ostmar",
+        "profession": {
+          "en": "banker",
+          "es": "banquera"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "weighs every coin in the palm before putting it away",
+          "es": "sopesa cada moneda en la palma antes de guardarla"
+        },
+        "motivation": {
+          "en": "settle the one account that has stayed open for years",
+          "es": "cerrar la única cuenta que lleva años abierta"
+        },
+        "secret": {
+          "en": "has read other people's letters and says nothing about it",
+          "es": "ha leído cartas ajenas y no dice nada al respecto"
+        },
+        "district": null,
+        "place": 0
+      },
+      {
+        "id": "nessa-sernmar",
+        "name": "Nessa Sernmar",
+        "gender": "f",
+        "age": 66,
+        "family": "family-sernmar",
+        "profession": {
+          "en": "tinker",
+          "es": "calderera"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "keeps the accounts in a book full of little drawn animals instead of figures",
+          "es": "lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras"
+        },
+        "motivation": {
+          "en": "clear the last of a very old credit",
+          "es": "saldar el último resto de un crédito muy antiguo"
+        },
+        "secret": {
+          "en": "keeps the key to a house that is not her own",
+          "es": "guarda la llave de una casa que no es suya"
+        },
+        "district": null,
+        "place": 1
+      }
+    ],
+    "families": [
+      {
+        "id": "family-dervane",
+        "surname": "Dervane",
+        "standing": "craft",
+        "head": "elvane-dervane",
+        "members": [
+          {
+            "name": "Elvane Dervane",
+            "gender": "f",
+            "age": 51,
+            "kinship": "head",
+            "person": "elvane-dervane"
+          },
+          {
+            "name": "Ronan Dervane",
+            "gender": "m",
+            "age": 46,
+            "kinship": "spouse",
+            "person": "ronan-dervane"
+          },
+          {
+            "name": "Lesbet Dervane",
+            "gender": "f",
+            "age": 14,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Hedra Dervane",
+            "gender": "f",
+            "age": 13,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-brenmoor",
+        "surname": "Brenmoor",
+        "standing": "craft",
+        "head": "tirsa-brenmoor",
+        "members": [
+          {
+            "name": "Tirsa Brenmoor",
+            "gender": "f",
+            "age": 38,
+            "kinship": "head",
+            "person": "tirsa-brenmoor"
+          },
+          {
+            "name": "Kaelin Brenmoor",
+            "gender": "f",
+            "age": 7,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-venbrek",
+        "surname": "Venbrek",
+        "standing": "common",
+        "head": "fressa-venbrek",
+        "members": [
+          {
+            "name": "Fressa Venbrek",
+            "gender": "f",
+            "age": 39,
+            "kinship": "head",
+            "person": "fressa-venbrek"
+          },
+          {
+            "name": "Ingvar Venbrek",
+            "gender": "m",
+            "age": 58,
+            "kinship": "parent",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-vorlane",
+        "surname": "Vorlane",
+        "standing": "poor",
+        "head": "renelle-vorlane",
+        "members": [
+          {
+            "name": "Renelle Vorlane",
+            "gender": "f",
+            "age": 63,
+            "kinship": "head",
+            "person": "renelle-vorlane"
+          },
+          {
+            "name": "Rahel Vorlane",
+            "gender": "f",
+            "age": 59,
+            "kinship": "sibling",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-ostmar",
+        "surname": "Ostmar",
+        "standing": "craft",
+        "head": "garmina-ostmar",
+        "members": [
+          {
+            "name": "Garmina Ostmar",
+            "gender": "f",
+            "age": 67,
+            "kinship": "head",
+            "person": "garmina-ostmar"
+          },
+          {
+            "name": "Amris Ostmar",
+            "gender": "f",
+            "age": 46,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-sernmar",
+        "surname": "Sernmar",
+        "standing": "merchant",
+        "head": "nessa-sernmar",
+        "members": [
+          {
+            "name": "Nessa Sernmar",
+            "gender": "f",
+            "age": 66,
+            "kinship": "head",
+            "person": "nessa-sernmar"
+          },
+          {
+            "name": "Isendra Sernmar",
+            "gender": "f",
+            "age": 31,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Salvine Sernmar",
+            "gender": "f",
+            "age": 26,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      }
+    ],
+    "factions": [
+      {
+        "id": "faction-grey-flame",
+        "kind": "temple",
+        "name": {
+          "en": "The Grey Flame",
+          "es": "La Llama Gris"
+        },
+        "leader": "renelle-vorlane",
+        "members": [],
+        "goal": {
+          "en": "collect the tithes that are three years overdue",
+          "es": "cobrar los diezmos atrasados desde hace tres años"
+        },
+        "method": {
+          "en": "preaching on the day the market is fullest",
+          "es": "predicando el día en que el mercado está más lleno"
+        },
+        "influence": 3,
+        "public": true
+      },
+      {
+        "id": "faction-golden-torch",
+        "kind": "popular",
+        "name": {
+          "en": "The Golden Torch",
+          "es": "La Antorcha Dorada"
+        },
+        "leader": "garmina-ostmar",
+        "members": [
+          "nessa-sernmar"
+        ],
+        "goal": {
+          "en": "force the price of bread down before winter",
+          "es": "bajar el precio del pan antes del invierno"
+        },
+        "method": {
+          "en": "gathering in the square whenever a rule is announced",
+          "es": "reuniéndose en la plaza cada vez que se anuncia una norma"
+        },
+        "influence": 1,
+        "public": true
+      },
+      {
+        "id": "faction-steady-table",
+        "kind": "household",
+        "name": {
+          "en": "The Steady Table",
+          "es": "La Mesa Firme"
+        },
+        "leader": "elvane-dervane",
+        "members": [
+          "tirsa-brenmoor",
+          "ronan-dervane",
+          "nessa-sernmar"
+        ],
+        "goal": {
+          "en": "see the household's wages paid on time again",
+          "es": "conseguir que vuelvan a pagarse a tiempo los salarios de la casa"
+        },
+        "method": {
+          "en": "whispering in the right ear at the right hour",
+          "es": "susurrando al oído oportuno a la hora oportuna"
+        },
+        "influence": 3,
+        "public": true
+      }
+    ],
+    "relations": [
+      {
+        "source": "faction-grey-flame",
+        "source_type": "faction",
+        "target": "faction-steady-table",
+        "target_type": "faction",
+        "kind": "debt",
+        "reason": {
+          "en": "The Steady Table covered the funeral costs of those The Grey Flame lost in a bad year and has not yet asked for repayment.",
+          "es": "La Mesa Firme pagó los entierros de los miembros de La Llama Gris muertos en un mal año y aún no ha pedido que se lo devuelvan."
+        },
+        "known": false
+      },
+      {
+        "source": "faction-golden-torch",
+        "source_type": "faction",
+        "target": "faction-grey-flame",
+        "target_type": "faction",
+        "kind": "rivalry",
+        "reason": {
+          "en": "The Golden Torch accuses The Grey Flame of cheating and The Grey Flame accuses The Golden Torch of lying; both are partly right.",
+          "es": "La Antorcha Dorada acusa a La Llama Gris de hacer trampas y La Llama Gris acusa a La Antorcha Dorada de mentir; las dos partes tienen algo de razón."
+        },
+        "known": false
+      },
+      {
+        "source": "faction-grey-flame",
+        "source_type": "faction",
+        "target": "elvane-dervane",
+        "target_type": "person",
+        "kind": "old_grudge",
+        "reason": {
+          "en": "The Grey Flame blames Elvane Dervane for the collapse of its early plans.",
+          "es": "La Llama Gris culpa a Elvane Dervane de que sus primeros planes se vinieran abajo."
+        },
+        "known": true
+      },
+      {
+        "source": "tirsa-brenmoor",
+        "source_type": "person",
+        "target": "fressa-venbrek",
+        "target_type": "person",
+        "kind": "debt",
+        "reason": {
+          "en": "Tirsa Brenmoor lost a wager to Fressa Venbrek and pays a little every month.",
+          "es": "Tirsa Brenmoor perdió una apuesta con Fressa Venbrek y va pagando un poco cada mes."
+        },
+        "known": true
+      },
+      {
+        "source": "renelle-vorlane",
+        "source_type": "person",
+        "target": "ronan-dervane",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "Ronan Dervane spoke against Renelle Vorlane at an important meeting, and she has the date written down.",
+          "es": "Ronan Dervane habló contra Renelle Vorlane en una reunión importante, y ella tiene anotada la fecha."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-grey-flame",
+        "source_type": "faction",
+        "target": "nessa-sernmar",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "The Grey Flame would like to see Nessa Sernmar out of her post.",
+          "es": "La Llama Gris querría ver a Nessa Sernmar fuera de su puesto."
+        },
+        "known": false
+      },
+      {
+        "source": "garmina-ostmar",
+        "source_type": "person",
+        "target": "nessa-sernmar",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "Garmina Ostmar thinks Nessa Sernmar should have left the settlement long ago, and the feeling is mutual.",
+          "es": "Garmina Ostmar cree que Nessa Sernmar debería haberse ido del lugar hace tiempo, y el sentimiento es mutuo."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-golden-torch",
+        "source_type": "faction",
+        "target": "faction-steady-table",
+        "target_type": "faction",
+        "kind": "debt",
+        "reason": {
+          "en": "The Golden Torch signed a paper for The Steady Table that it now wishes it had read.",
+          "es": "La Antorcha Dorada firmó con La Mesa Firme un papel que ahora desearía haber leído."
+        },
+        "known": true
+      },
+      {
+        "source": "elvane-dervane",
+        "source_type": "person",
+        "target": "fressa-venbrek",
+        "target_type": "person",
+        "kind": "debt",
+        "reason": {
+          "en": "Elvane Dervane still owes Fressa Venbrek the price of a window broken years ago, and the sum has grown.",
+          "es": "Elvane Dervane sigue debiendo a Fressa Venbrek el precio de un cristal roto hace años, y la suma ha crecido."
+        },
+        "known": true
+      }
+    ]
+  },
+  "world": {
+    "generator": "azgaar",
+    "version": "1.162.0",
+    "port": true,
+    "capital_of_state": false,
+    "group": "town",
+    "state": {
+      "name": "Blesia",
+      "full_name": "Blesian Empire",
+      "form": "Monarchy",
+      "form_name": "Empire"
+    },
+    "province": {
+      "name": "Osshishass",
+      "full_name": "Osshishass County"
+    },
+    "culture": "Aj'Snaga",
+    "religion": {
+      "name": "Serpents Spirits",
+      "type": "Folk",
+      "form": "Animism"
+    },
+    "biome": "Temperate deciduous forest",
+    "height": 21,
+    "coast": true,
+    "river": false,
+    "island": false,
+    "neighbours": [
+      {
+        "name": "Flubuz",
+        "relation": "Friendly"
+      },
+      {
+        "name": "Shas'nek",
+        "relation": "Suspicion"
+      },
+      {
+        "name": "Rhaesh Mahrisi",
+        "relation": "Enemy"
+      },
+      {
+        "name": "Runjord",
+        "relation": "Rival"
+      },
+      {
+        "name": "Vicia",
+        "relation": "Suspicion"
+      }
+    ],
+    "id": 16,
+    "nearby": [
+      {
+        "id": 1,
+        "name": "Lal'raz",
+        "direction": "SE",
+        "group": "capital",
+        "state": "Shas'nek",
+        "distance": 110.2,
+        "unit": "km",
+        "by": "road"
+      },
+      {
+        "id": 2,
+        "name": "Ad Ostia",
+        "direction": "SE",
+        "group": "capital",
+        "state": "Blesia",
+        "distance": 311.5,
+        "unit": "km"
+      },
+      {
+        "id": 94,
+        "name": "Castrum Decimum",
+        "direction": "SE",
+        "group": "fort",
+        "state": "Vicia",
+        "distance": 405.5,
+        "unit": "km"
+      },
+      {
+        "id": 69,
+        "name": "Vigdiszar",
+        "direction": "SE",
+        "group": "town",
+        "state": "Vicia",
+        "distance": 558.4,
+        "unit": "km"
+      },
+      {
+        "id": 20,
+        "name": "Hamon's Tor",
+        "direction": "SW",
+        "group": "village",
+        "state": "Launland",
+        "distance": 715.7,
+        "unit": "km"
+      }
+    ],
+    "sheet": {
+      "arms": {
+        "field": "or",
+        "ordinaries": [
+          {
+            "kind": "orle",
+            "tincture": "vert"
+          }
+        ],
+        "charges": [
+          {
+            "charge": "flamberge",
+            "tincture": "gules",
+            "count": 1
+          }
+        ]
+      },
+      "meaning": {
+        "pattern": "modifier-generic",
+        "tokens": [
+          "new",
+          "bay"
+        ]
+      }
+    }
+  },
+  "ties": [
+    {
+      "kind": "childhood",
+      "town": "Lal'raz",
+      "town_id": 1,
+      "text": {
+        "en": "Renelle Vorlane grew up with Malric Nelbrake in Lal'raz before coming here, and the two have stayed close.",
+        "es": "Renelle Vorlane se crió con Malric Nelbrake en Lal'raz antes de venir aquí, y los dos han seguido unidos."
+      },
+      "people": [
+        "renelle-vorlane"
+      ],
+      "factions": []
+    },
+    {
+      "kind": "cousins",
+      "town": "Millminster",
+      "town_id": 3,
+      "text": {
+        "en": "Tirsa Brenmoor has a cousin in Millminster: Hedra Carvane. The two have not met in years, but they send word at every festival.",
+        "es": "En Millminster vive una prima de Tirsa Brenmoor: Hedra Carvane. Hace años que no se ven, pero se mandan recado en cada fiesta."
+      },
+      "people": [
+        "tirsa-brenmoor"
+      ],
+      "factions": []
+    },
+    {
+      "kind": "letters",
+      "town": "Hamon's Tor",
+      "town_id": 20,
+      "text": {
+        "en": "Renelle Vorlane writes to Nilda Fenvik in Hamon's Tor at the turn of every season, and the answers are never late.",
+        "es": "Renelle Vorlane escribe a Nilda Fenvik, en Hamon's Tor, al cambiar cada estación, y las respuestas nunca se retrasan."
+      },
+      "secret": {
+        "en": "Somebody at the post house reads every letter between Renelle Vorlane and Nilda Fenvik and sells what is worth selling.",
+        "es": "Alguien de la casa de postas lee todas las cartas entre Renelle Vorlane y Nilda Fenvik y vende lo que vale la pena vender."
+      },
+      "people": [
+        "renelle-vorlane"
+      ],
+      "factions": []
+    },
+    {
+      "kind": "watch",
+      "town": "Hamon's Tor",
+      "town_id": 20,
+      "text": {
+        "en": "Fressa Venbrek once lent a week of patrols to Marsia Keldrake of Hamon's Tor in a bad season, and the favour has not yet been called in.",
+        "es": "Fressa Venbrek prestó una semana de patrullas a Marsia Keldrake, de Hamon's Tor, en una mala temporada, y el favor aún no se ha cobrado."
+      },
+      "secret": {
+        "en": "Both take coin from the same smuggler to let certain carts through.",
+        "es": "Los dos cobran del mismo contrabandista por dejar pasar ciertas carretas."
+      },
+      "people": [
+        "fressa-venbrek"
+      ],
+      "factions": []
+    }
+  ],
+  "details": null,
+  "lore": {
+    "en": "Villa: Zassen\n\nLOCATION: Coast\nAGE: Established\nSPECIALTY: Religious - Spiritual center\n\nThis medium villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nZassen belongs to the Blesian Empire. It lies in Osshishass County, and the country around it is temperate deciduous forest. Its people are of the Aj'Snaga culture, and the faith here is Serpents Spirits. Blesia is on friendly terms with Flubuz, wary of Shas'nek and Vicia, a rival of Runjord and at war with Rhaesh Mahrisi. The nearest places are Lal'raz (110 km to the south-east, by road), Ad Ostia (312 km to the south-east) and Castrum Decimum (406 km to the south-east). Its coat of arms is blazoned or, an orle vert, a flamberge gules. The name Zassen means \"new bay\".\n\nNo wall encloses the settlement. No map of its streets and buildings exists, so they are left to the storyteller.\n\nCOMMUNITY:\n- Visitor Flow: Moderate - Regular flow\n- Demographics: Homogeneous\n- Population Density: Moderate\n- Leadership: Oligarchy\n- Law Enforcement: Well-equipped guard\n- Crime Rate: Low\n- Wealth: Poor\n- Attitude: Neutral\n\nESTABLISHMENTS:\nShops: Baker, Armor Smith, Butcher, Carpenter, Tailor, Alchemist, Leatherworker, Stables, Potter, Bank, Inn, Mason, Weaver, Tinker\nServices: Banking\nWorship: Altar, Sacred Site\n\nNOTABLE PLACES:\nThe Careful Seal is a bank. A single stool is placed before the counter, and it is the owner's quiet way of telling borrowers to sit down. The founder started with a single purse and a reputation for returning more than was lent, and the first ledger still lies open on the counter.\n\nVisitors will hear of The Patient Spindle, a tinker's workshop. A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most. It is said that a piece made here and lost long ago turns up in different places, and each time its owner swears they bought it new.\n\nA sacred site goes by the name of The Nine Stars. Small figures of clay, no bigger than a thumb, are left in rows on a ledge, each one a little different. A line of old marks scratched into its base is read by the keepers as a calendar, though no one has found a year that matches. Its keepers follow Serpents Spirits.\n\nPEOPLE:\nElvane Dervane, 51, is one of those who govern Zassen, as an oligarch. Those who meet her notice that she is never seen without ink on a finger. She hopes to see her name carved on something that will last. She comes from the Dervane family, craftsfolk, and shares a home with her husband and two daughters.\n\nTirsa Brenmoor, a woman in her late thirties, sits among the rulers of Zassen as an oligarch. Her people, the Brenmoor family, are craftsfolk. At home she has a 7-year-old daughter. She counts the coins twice and writes nothing down. She would give a great deal to find somebody who left without saying why.\n\nRonan Dervane shares in the government of Zassen as an oligarch, and is 46 years old. The first thing you notice is that he goes out alone at dawn and pretends it is a secret. He is the husband of Elvane Dervane, who heads the Dervane family. He is determined to see the accounts balance, just once, for everybody.\n\nAt 39, Fressa Venbrek is the captain of the guard, in charge of keeping order in Zassen. She comes from the Venbrek family, common folk, and shares a home with her father. She is someone who ties and unties a bit of string while others talk. She wants to see an apprentice become a master.\n\nRenelle Vorlane leads the worship at The Nine Stars. She is a woman in her early sixties. Those who meet her notice that she blesses things nobody asked to have blessed, such as boots and bread. Her people, the Vorlane family, are people of little means. At home she has her sister. What she wants most is to teach what she knows to somebody willing to listen.\n\nGarmina Ostmar, 67, is the banker of The Careful Seal. She weighs every coin in the palm before putting it away. She hopes to settle the one account that has stayed open for years. She was born into the Ostmar family, craftsfolk, and lives with a 46-year-old daughter.\n\nNessa Sernmar, an elderly woman, runs The Patient Spindle as a tinker. The first thing you notice is that she keeps the accounts in a book full of little drawn animals instead of figures. She comes from the Sernmar family, merchants, and shares a home with two daughters. She would give a great deal to clear the last of a very old credit.\n\nFACTIONS:\nThe Grey Flame is a religious order of Serpents Spirits, led by Renelle Vorlane, a keeper of the sacred site. It has enough weight to tip a close decision. Its declared aim is to collect the tithes that are three years overdue. The Grey Flame blames Elvane Dervane for the collapse of its early plans.\n\nGarmina Ostmar, a banker, leads The Golden Torch, a popular movement. For now it is working to force the price of bread down before winter. It counts Nessa Sernmar among its members. Few outside its own walls give it a thought. The Golden Torch signed a paper for The Steady Table that it now wishes it had read.\n\nThe Steady Table, a circle of retainers, is headed by Elvane Dervane, an oligarch. Among its people are Tirsa Brenmoor, Ronan Dervane and Nessa Sernmar. It wants to see the household's wages paid on time again. Anyone who wants to be heard here takes its opinion into account.\n\nSome ties between neighbours are common knowledge. Tirsa Brenmoor lost a wager to Fressa Venbrek and pays a little every month. Ronan Dervane spoke against Renelle Vorlane at an important meeting, and she has the date written down. Garmina Ostmar thinks Nessa Sernmar should have left the settlement long ago, and the feeling is mutual. Elvane Dervane still owes Fressa Venbrek the price of a window broken years ago, and the sum has grown.\n\nRUMOURS:\n1. A cart came in at dusk from the border with Rhaesh Mahrisi, and the sentries would not say what it carried.\n2. Among the offerings left at The Nine Stars, a folded note is found each dawn, and the offering beside it is gone.\n3. People say The Golden Torch meets in a different cellar each week.",
+    "es": "Villa: Zassen\n\nUBICACIÓN: Costa\nANTIGÜEDAD: Consolidada\nESPECIALIDAD: Religiosa - Centro espiritual\n\nEsta villa, de tamaño mediano, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.\n\nZassen pertenece al estado de Blesian Empire. Se halla en Osshishass County, y el paisaje de alrededor es de bosque caducifolio templado. Su gente pertenece a la cultura Aj'Snaga, y la fe de aquí es Serpents Spirits. Blesia tiene buenas relaciones con Flubuz, desconfía de Shas'nek y Vicia, es rival de Runjord y está en guerra con Rhaesh Mahrisi. Los lugares más cercanos son Lal'raz (a 110 km al sureste, por camino), Ad Ostia (a 312 km al sureste) y Castrum Decimum (a 406 km al sureste). Su escudo se blasona de oro, una orla de sinople, una espada de hoja ondulada de gules. El nombre Zassen significa \"bahía nueva\".\n\nNinguna muralla cierra el recinto. No existe un mapa de sus calles y edificios, así que quedan en manos del narrador.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Moderada - Flujo regular\n- Demografía: Homogénea\n- Densidad de población: Moderada\n- Liderazgo: Oligarquía\n- Fuerzas del orden: Guardia bien equipada\n- Delincuencia: Baja\n- Riqueza: Pobre\n- Actitud: Neutral\n\nESTABLECIMIENTOS:\nTiendas: panadero, fabricante de armaduras, carnicero, carpintero, sastre, alquimista, artesano del cuero, establos, alfarero, banco, posada, cantero, tejedor, calderero\nServicios: servicios bancarios\nLugares de culto: altar, lugar sagrado\n\nLUGARES DESTACADOS:\nEl Sello Cuidadoso es un banco. Un único taburete se coloca ante el mostrador, y es la manera discreta de quien lleva el banco de decir a los deudores que se sienten. El fundador empezó con una sola bolsa y fama de devolver más de lo prestado, y el primer libro de cuentas sigue abierto sobre el mostrador.\n\nCualquier visitante oirá hablar de El Huso Paciente, un taller de calderero. Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió. Se dice que una pieza hecha aquí y perdida hace mucho aparece en distintos lugares, y cada vez su dueño jura que la compró nueva.\n\nUn lugar sagrado lleva el nombre de Las Nueve Estrellas. Figuritas de barro, no mayores que un pulgar, se dejan en hilera en una repisa, cada una un poco distinta. Una línea de marcas antiguas rascadas en su base la leen los guardianes como un calendario, aunque nadie ha encontrado un año que coincida. Sus guardianes siguen Serpents Spirits.\n\nGENTE:\nElvane Dervane, de 51 años, forma parte de quienes gobiernan Zassen como oligarca. Quien la conoce nota que nunca se le ve sin tinta en algún dedo. Aspira a ver su nombre grabado en algo que dure. Es de la familia Dervane, gente de oficio, y comparte casa con su esposo y dos hijas.\n\nTirsa Brenmoor, una mujer de treinta y tantos, se sienta entre quienes gobiernan Zassen como oligarca. Los Brenmoor, su familia, son gente de oficio. En su casa tiene a una hija de 7 años. Cuenta las monedas dos veces y no apunta nada. Daría lo que fuera por dar con alguien que se marchó sin decir por qué.\n\nRonan Dervane tiene 46 años y comparte el gobierno de Zassen como oligarca. Lo primero que se nota es que sale a pasear al amanecer sin compañía y finge que es un secreto. Es el esposo de Elvane Dervane, cabeza de la familia Dervane. Se ha propuesto ver cuadrar las cuentas, aunque solo sea una vez, para todos.\n\nA los 39 años, Fressa Venbrek es la capitana de la guardia, a cargo del orden en Zassen. Es de la familia Venbrek, gente corriente, y comparte casa con su padre. Es alguien que anuda y desanuda un trozo de cordel mientras los demás hablan. Quiere ver cómo un aprendiz llega a maestro.\n\nRenelle Vorlane dirige el culto de Las Nueve Estrellas. Es una mujer de sesenta y pocos. Quien la conoce nota que bendice cosas que nadie ha pedido, como las botas o el pan. Los Vorlane, su familia, son gente de pocos recursos. En su casa tiene a su hermana. Lo que más desea es enseñar lo que sabe a alguien que quiera escuchar.\n\nGarmina Ostmar, de 67 años, es la banquera de El Sello Cuidadoso. Sopesa cada moneda en la palma antes de guardarla. Aspira a cerrar la única cuenta que lleva años abierta. Nació en la familia Ostmar, gente de oficio, y vive con una hija de 46 años.\n\nNessa Sernmar, una mujer ya mayor, lleva El Huso Paciente como calderera. Lo primero que se nota es que lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras. Es de la familia Sernmar, mercaderes, y comparte casa con dos hijas. Daría lo que fuera por saldar el último resto de un crédito muy antiguo.\n\nFACCIONES:\nLa Llama Gris es una orden religiosa de Serpents Spirits que dirige Renelle Vorlane, guardiana del lugar sagrado. Pesa lo bastante para inclinar una decisión reñida. Su objetivo declarado es cobrar los diezmos atrasados desde hace tres años. La Llama Gris culpa a Elvane Dervane de que sus primeros planes se vinieran abajo.\n\nGarmina Ostmar, banquera, dirige La Antorcha Dorada, un movimiento popular. Por ahora trabaja para bajar el precio del pan antes del invierno. Cuenta con Nessa Sernmar entre sus miembros. Pocos fuera de sus puertas piensan en él. La Antorcha Dorada firmó con La Mesa Firme un papel que ahora desearía haber leído.\n\nAl frente de La Mesa Firme, un círculo de allegados, está Elvane Dervane, oligarca. Entre los suyos están Tirsa Brenmoor, Ronan Dervane y Nessa Sernmar. Quiere que vuelvan a pagarse a tiempo los salarios de la casa. Quien quiere hacerse oír aquí suele tener en cuenta su opinión.\n\nHay lazos entre vecinos que todo el mundo conoce. Tirsa Brenmoor perdió una apuesta con Fressa Venbrek y va pagando un poco cada mes. Ronan Dervane habló contra Renelle Vorlane en una reunión importante, y ella tiene anotada la fecha. Garmina Ostmar cree que Nessa Sernmar debería haberse ido del lugar hace tiempo, y el sentimiento es mutuo. Elvane Dervane sigue debiendo a Fressa Venbrek el precio de un cristal roto hace años, y la suma ha crecido.\n\nRUMORES:\n1. Al anochecer llegó un carro de la frontera con Rhaesh Mahrisi y los centinelas no quisieron decir qué traía.\n2. Entre las ofrendas que se dejan en Las Nueve Estrellas aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido.\n3. Dicen que La Antorcha Dorada se reúne cada semana en un sótano distinto."
+  },
+  "hooks": [
+    {
+      "key": "world_conflict",
+      "rumour": {
+        "en": "A cart came in at dusk from the border with Rhaesh Mahrisi, and the sentries would not say what it carried.",
+        "es": "Al anochecer llegó un carro de la frontera con Rhaesh Mahrisi y los centinelas no quisieron decir qué traía."
+      },
+      "truth": {
+        "en": "It carries the bodies of local volunteers who fell in the war, and the letters they wrote. The families do not know yet. Break the news with care, or find who is delaying it and why.",
+        "es": "Trae los cuerpos de voluntarios del lugar caídos en la guerra y las cartas que escribieron. Las familias aún no lo saben. Se puede dar la noticia con cuidado, o averiguar quién la retrasa y por qué."
+      },
+      "sources": [
+        "world"
+      ]
+    },
+    {
+      "key": "np_shrine_notes",
+      "rumour": {
+        "en": "Among the offerings left at The Nine Stars, a folded note is found each dawn, and the offering beside it is gone.",
+        "es": "Entre las ofrendas que se dejan en Las Nueve Estrellas aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido."
+      },
+      "truth": {
+        "en": "The shrine is a dead drop. A witness of a crime, in hiding, trades notes with a magistrate's honest clerk, and the offerings pay for the witness's bread. A third party has begun to read the notes. Guard the exchange, or find the witness first.",
+        "es": "El santuario es un buzón secreto. Un testigo de un crimen, escondido, intercambia notas con un escribiente honrado de un magistrado, y las ofrendas pagan el pan del testigo. Un tercero ha empezado a leer las notas. Cabe proteger el intercambio, o encontrar antes al testigo."
+      },
+      "sources": [
+        "notable_places"
+      ]
+    },
+    {
+      "key": "society_fc58859a",
+      "rumour": {
+        "en": "People say The Golden Torch meets in a different cellar each week.",
+        "es": "Dicen que La Antorcha Dorada se reúne cada semana en un sótano distinto."
+      },
+      "truth": {
+        "en": "Garmina Ostmar leads The Golden Torch with a single aim: to force the price of bread down before winter. It works by gathering in the square whenever a rule is announced. It moves not from fear but from habit, and the cellars belong to those it trusts. A listener at one door would hear plans that are bolder than the people think.",
+        "es": "Garmina Ostmar dirige La Antorcha Dorada con un solo objetivo: bajar el precio del pan antes del invierno. Actúa reuniéndose en la plaza cada vez que se anuncia una norma. Cambia de sitio no por miedo sino por costumbre, y los sótanos son de gente de confianza. Quien escuche tras una puerta oirá planes más audaces de lo que cree la gente."
+      },
+      "sources": [
+        "society"
+      ]
+    }
+  ],
+  "links": {
+    "index": "index.json",
+    "nearby": [
+      {
+        "id": 1,
+        "name": "Lal'raz",
+        "file": "1-lal-raz.json",
+        "where": "110 km to the south-east, by road"
+      },
+      {
+        "id": 2,
+        "name": "Ad Ostia",
+        "file": "2-ad-ostia.json",
+        "where": "312 km to the south-east"
+      },
+      {
+        "id": 94,
+        "name": "Castrum Decimum",
+        "file": "94-castrum-decimum.json",
+        "where": "406 km to the south-east"
+      },
+      {
+        "id": 69,
+        "name": "Vigdiszar",
+        "file": "69-vigdiszar.json",
+        "where": "558 km to the south-east"
+      },
+      {
+        "id": 20,
+        "name": "Hamon's Tor",
+        "file": "20-hamon-s-tor.json",
+        "where": "716 km to the south-west"
+      }
+    ]
+  }
+}

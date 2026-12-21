@@ -175,7 +175,7 @@ fantasy-city profile --url "<url>" | fantasy-lore generate --profile - --format 
 
 ```bash
 fantasy-city world <file> [--burg ID|NAME]
-fantasy-city world <file> --profiles DIR [--fetch] [--burg ID|NAME] [--timeout SECONDS]
+fantasy-city world <file> --profiles DIR [--fetch] [--burg ID|NAME] [--state ID|NAME] [--timeout SECONDS]
 ```
 
 `readWorld(bytes | text)` (exported from the package root, with `buildLink`, `burgSeed` and the
@@ -218,6 +218,13 @@ and the watabou preview link.
   and read from the old flat `.map` notes too), the markers on the burg's cell (3 at most) and the
   battles of the Chronicle on its cell (5 at most). See [AZGAAR_MAPPINGS.md](AZGAAR_MAPPINGS.md).
   `World` now has `markers` and `events`.
+- The nearest burgs (`world.nearby`, from `nearby.ts`): up to 5, with the compass direction (8
+  points; Azgaar's y grows southwards), the distance in the map's own unit and scale when the file
+  has them, and `by` (`road`, `trail`, `sea`) when a route joins two burgs. `world.id` is the burg's
+  id. `readWorld` also reads `routes`, the distance setting and each burg's `haven`. See
+  [AZGAAR_MAPPINGS.md](AZGAAR_MAPPINGS.md#the-nearest-burgs-worldnearby).
+- `--state ID|NAME` keeps one state's burgs (alone or with `--burg`); an unknown one is a usage
+  error. The profiles can then be turned into pages by `fantasy-lore world`.
 - Files are `<id>-<slug>.json` in `--profiles DIR`.
 - Limits: 64 MiB before and after gunzip (a gzip bomb stops at the limit), 20,000 burgs, no
   `eval`, keys such as `__proto__` are dropped. A note is turned into plain text (`htmlToText`) and nothing renders it.

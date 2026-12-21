@@ -17,3 +17,8 @@ The eight burgs: 1 capital (port, city link with `sea`), 2 city on a river and t
 river inland, 20 village, 30 village on water, 94 fort (no link), 69 town on a crossroads, 16 town
 that is a port. Data is unchanged except what was left out; the ids of the burgs, the states and the
 cells are the world's own (the files are not renumbered).
+
+The files carry the distance unit and scale (km, 2 per map unit). The routes are made by hand, as
+the real ones are too large to keep: 900 a road 16, 1, 2; 901 a trail 94, 69; 902 a trail 20, 3;
+903 a sea route between the havens of burgs 2 and 30 (only in the Full JSON, the others have no
+cells); 904 a trail 2, 94.
