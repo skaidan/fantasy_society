@@ -176,6 +176,34 @@ describe('fantasy-city world', () => {
     expect(unknown.out).toBe('');
   });
 
+  it('picks the burgs of a state by its id, its name or its full name', async () => {
+    const ids = async (state: string) =>
+      JSON.parse((await run(['world', FILE, '--state', state])).out).burgs.map(
+        (b: { id: number }) => b.id
+      );
+    expect(await ids('2')).toEqual([2, 16]);
+    expect(await ids('blesia')).toEqual([2, 16]);
+    expect(await ids("Shas'nek Theocracy")).toEqual([1]);
+    const unknown = await run(['world', FILE, '--state', 'Nowhere']);
+    expect(unknown.code).toBe(2);
+    expect(unknown.out).toBe('');
+  });
+
+  it('takes --state and --burg together, and keeps the nearby burgs of the whole world', async () => {
+    const both = async (burg: string) =>
+      JSON.parse((await run(['world', FILE, '--state', '2', '--burg', burg])).out).burgs.length;
+    expect(await both('16')).toBe(1);
+    expect(await both('1')).toBe(0);
+    const dir = tmp();
+    const { code } = await run(['world', FILE, '--profiles', dir, '--state', 'Blesia']);
+    expect(code).toBe(0);
+    expect(fs.readdirSync(dir).sort()).toEqual(['16-zassen.json', '2-ad-ostia.json']);
+    const profile = JSON.parse(fs.readFileSync(path.join(dir, '16-zassen.json'), 'utf-8'));
+    expect(profile.world.id).toBe(16);
+    expect(profile.world.nearby.map((n: { id: number }) => n.id)).toContain(1);
+    expect(validate(profile)).toBe(true);
+  });
+
   it('writes map-less profiles with --profiles', async () => {
     const dir = tmp();
     const { code, out, err } = await run(['world', FILE, '--profiles', dir]);
@@ -225,6 +253,7 @@ describe('the world block', () => {
     expect(worldBlock(world, burg(1))).toEqual({
       generator: 'azgaar',
       version: '1.162.0',
+      id: 1,
       group: 'capital',
       state: {
         name: "Shas'nek",
@@ -248,6 +277,55 @@ describe('the world block', () => {
       island: false,
       capitalOfState: true,
       neighbours: [{ name: 'Blesia', relation: 'Suspicion' }],
+      nearby: [
+        {
+          id: 16,
+          name: 'Zassen',
+          group: 'town',
+          state: 'Blesia',
+          direction: 'NW',
+          distance: 110.2,
+          unit: 'km',
+          by: 'road',
+        },
+        {
+          id: 2,
+          name: 'Ad Ostia',
+          group: 'capital',
+          state: 'Blesia',
+          direction: 'SE',
+          distance: 204.3,
+          unit: 'km',
+          by: 'road',
+        },
+        {
+          id: 94,
+          name: 'Castrum Decimum',
+          group: 'fort',
+          state: 'Vicia',
+          direction: 'SE',
+          distance: 300.6,
+          unit: 'km',
+        },
+        {
+          id: 69,
+          name: 'Vigdiszar',
+          group: 'town',
+          state: 'Vicia',
+          direction: 'SE',
+          distance: 454.5,
+          unit: 'km',
+        },
+        {
+          id: 20,
+          name: "Hamon's Tor",
+          group: 'village',
+          state: 'Launland',
+          direction: 'W',
+          distance: 785.7,
+          unit: 'km',
+        },
+      ],
       sheet: {
         arms: { field: 'azure', charges: [{ charge: 'drakkar', tincture: 'or', count: 1 }] },
         meaning: { pattern: 'modifier-generic', tokens: ['red', 'meadow'] },
@@ -259,6 +337,7 @@ describe('the world block', () => {
     expect(Object.keys(worldBlock(world, burg(1)))).toEqual([
       'generator',
       'version',
+      'id',
       'group',
       'state',
       'province',
@@ -272,6 +351,7 @@ describe('the world block', () => {
       'island',
       'capitalOfState',
       'neighbours',
+      'nearby',
       'sheet',
     ]);
   });
@@ -363,6 +443,18 @@ describe('the world block', () => {
   });
 });
 
+/** The file name the CLI gives a burg (`slug` of the CLI): ASCII, lower case, hyphens. */
+function slugOf(name: string): string {
+  const text = name
+    .normalize('NFKD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, 40);
+  return text === '' ? 'burg' : text;
+}
+
 function burg2(w: World, id: number) {
   return w.burgs.find((b) => b.id === id)!;
 }
@@ -380,8 +472,25 @@ describe('the profiles the Python tests read', () => {
       // these predate the burg's sheet and stay as they are: the sheet has its own profile below
       const profile = maplessProfile(b, world);
       delete profile.world?.sheet;
+      // nor the id and the nearby burgs, which came with the whole-world run (see below)
+      delete profile.world?.id;
+      delete profile.world?.nearby;
       expect(serializeCityProfile(profile)).toBe(committed);
     }
+  });
+
+  it('has the whole-world ones, exactly what the world command writes (with the nearby burgs)', () => {
+    const whole = path.join(ROOT, 'python', 'tests', 'data', 'whole');
+    for (const b of world.burgs) {
+      const file = path.join(whole, `${b.id}-${slugOf(b.name)}.json`);
+      const text = serializeCityProfile(maplessProfile(b, world));
+      if (process.env.UPDATE_SNAPSHOTS === '1') {
+        fs.mkdirSync(whole, { recursive: true });
+        fs.writeFileSync(file, text);
+      }
+      expect(fs.readFileSync(file, 'utf-8')).toBe(text);
+    }
+    expect(fs.readdirSync(whole)).toHaveLength(world.burgs.length);
   });
 
   it('has one with the sheet of a burg that has notes, a marker and a battle', () => {
@@ -390,6 +499,8 @@ describe('the profiles the Python tests read', () => {
       sheetWorld.burgs.find((b) => b.id === 1)!,
       sheetWorld
     );
+    delete profile.world?.id;
+    delete profile.world?.nearby;
     const file = path.join(ROOT, 'python', 'tests', 'data', 'sheet', 'lal-raz.json');
     if (process.env.UPDATE_SNAPSHOTS === '1') {
       fs.mkdirSync(path.dirname(file), { recursive: true });

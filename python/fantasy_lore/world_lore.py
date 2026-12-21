@@ -9,7 +9,7 @@ left out of the sentence. See ``docs/AZGAAR_MAPPINGS.md``.
 from .i18n import Language, join_en, join_es, upper_first
 from .models import NotablePlace, Settlement
 from .report import Fields, Section
-from .world_info import ProfileWorld
+from .world_info import ProfileWorld, WorldNearby
 from .world_sheet_lore import sheet_rows, sheet_sentences
 from .world_tables import HOOK_BY_RELATION
 
@@ -59,6 +59,31 @@ STATE_ES = {
     "Suspicion": "desconfía de", "Rival": "es rival de", "Enemy": "está en guerra con",
     "Vassal": "rinde vasallaje a", "Suzerain": "ejerce el señorío sobre",
 }  # fmt: skip
+# Where a nearby burg lies, as "to the ..." / "al ...", and what joins the two
+DIRECTION_EN = {
+    "N": "north", "NE": "north-east", "E": "east", "SE": "south-east", "S": "south",
+    "SW": "south-west", "W": "west", "NW": "north-west",
+}  # fmt: skip
+DIRECTION_ES = {
+    "N": "norte", "NE": "noreste", "E": "este", "SE": "sureste", "S": "sur",
+    "SW": "suroeste", "W": "oeste", "NW": "noroeste",
+}  # fmt: skip
+ROUTE_EN = {"road": "by road", "trail": "by a trail", "sea": "by sea"}
+ROUTE_ES = {"road": "por camino", "trail": "por un sendero", "sea": "por mar"}
+# The words of the burg groups of Azgaar; a group the user made stays as it is
+GROUP_EN = {
+    "capital": "capital", "city": "city", "town": "town", "village": "village", "hamlet": "hamlet",
+    "fort": "fort", "trading_post": "trading post", "caravanserai": "caravanserai",
+    "monastery": "monastery",
+}  # fmt: skip
+GROUP_ES = {
+    "capital": "capital", "city": "ciudad", "town": "villa", "village": "aldea", "hamlet": "caserío",
+    "fort": "fuerte", "trading_post": "puesto comercial", "caravanserai": "caravasar",
+    "monastery": "monasterio",
+}  # fmt: skip
+# How many nearby burgs the sentence of the lore names (the report row has them all)
+LORE_NEARBY = 3
+
 RELATION_ORDER = ("Ally", "Friendly", "Suspicion", "Rival", "Enemy", "Vassal", "Suzerain")
 
 
@@ -125,7 +150,9 @@ def _people_sentence(w: ProfileWorld, language: Language) -> str:
     return upper_first(text) + "."
 
 
-def _neighbours_sentence(w: ProfileWorld, language: Language) -> str:
+def relations_clauses(w: ProfileWorld, language: Language) -> str:
+    """What the burg's state is to its neighbours, as one clause ("allied with A and wary of B");
+    empty without a state or without a relation worth telling (neutral and unknown are left out)."""
     if w.state is None or not w.neighbours:
         return ""
     en = language is Language.EN
@@ -136,10 +163,65 @@ def _neighbours_sentence(w: ProfileWorld, language: Language) -> str:
         names = [n.name for n in w.neighbours if n.relation == relation]
         if names:
             clauses.append(f"{table[relation]} {join(names)}")
-    if not clauses:
+    return join(clauses) if clauses else ""
+
+
+def _neighbours_sentence(w: ProfileWorld, language: Language) -> str:
+    clauses = relations_clauses(w, language)
+    if not clauses or w.state is None:
         return ""
-    lead = f"{w.state.name} is" if en else w.state.name
-    return f"{lead} {join(clauses)}."
+    lead = f"{w.state.name} is" if language is Language.EN else w.state.name
+    return f"{lead} {clauses}."
+
+
+def distance_text(value: float, language: Language) -> str:
+    """A distance as people say it: whole above ten, one decimal below; "1,200" / "1.200"."""
+    number = round(value) if value >= 10 else round(value, 1)
+    text = f"{number:,}".replace(",", ".") if language is Language.ES else f"{number:,}"
+    return text[:-2] if text.endswith(".0") else text
+
+
+def nearby_where(n: WorldNearby, language: Language) -> str:
+    """ "110 km to the north-west, by road" / "a 110 km al noroeste, por camino"."""
+    en = language is Language.EN
+    point = (DIRECTION_EN if en else DIRECTION_ES)[n.direction]
+    where = f"to the {point}" if en else f"al {point}"
+    if n.distance is not None and n.unit is not None:
+        far = distance_text(n.distance, language)
+        where = f"{far} {n.unit} {where}" if en else f"a {far} {n.unit} {where}"
+    if n.by is not None:
+        where += ", " + (ROUTE_EN if en else ROUTE_ES)[n.by]
+    return where
+
+
+def _nearby_sentence(w: ProfileWorld, language: Language) -> str:
+    near = w.nearby[:LORE_NEARBY]
+    if not near:
+        return ""
+    en = language is Language.EN
+    items = [f"{n.name} ({nearby_where(n, language)})" for n in near]
+    if en:
+        lead = "The nearest place is" if len(items) == 1 else "The nearest places are"
+        return f"{lead} {join_en(items)}."
+    lead = "El lugar más cercano es" if len(items) == 1 else "Los lugares más cercanos son"
+    return f"{lead} {join_es(items)}."
+
+
+def group_word(group: str, language: Language) -> str:
+    key = group.strip().lower().replace(" ", "_").replace("-", "_")
+    table = GROUP_EN if language is Language.EN else GROUP_ES
+    return table.get(key, group)
+
+
+def _nearby_row(w: ProfileWorld, language: Language) -> str:
+    items = []
+    for n in w.nearby:
+        about = ", ".join(
+            x for x in (group_word(n.group, language) if n.group else "", n.state) if x
+        )
+        where = nearby_where(n, language)
+        items.append(f"{n.name} ({about}; {where})" if about else f"{n.name} ({where})")
+    return "; ".join(items)
 
 
 def world_paragraph(s: Settlement, language: Language) -> str:
@@ -152,6 +234,7 @@ def world_paragraph(s: Settlement, language: Language) -> str:
         _land_sentence(w, language),
         _people_sentence(w, language),
         _neighbours_sentence(w, language),
+        _nearby_sentence(w, language),
         *sheet_sentences(s, language),
     ]
     return " ".join(p for p in parts if p)
@@ -163,12 +246,12 @@ LABELS = {
     Language.EN: {
         "state": "State", "form": "Form of government", "province": "Province",
         "culture": "Culture", "religion": "Religion", "deity": "Deity", "biome": "Biome",
-        "neighbours": "Neighbours", "group": "Burg group",
+        "neighbours": "Neighbours", "group": "Burg group", "nearby": "Nearby places",
     },
     Language.ES: {
         "state": "Estado", "form": "Forma de gobierno", "province": "Provincia",
         "culture": "Cultura", "religion": "Religión", "deity": "Deidad", "biome": "Bioma",
-        "neighbours": "Vecinos", "group": "Grupo del burgo",
+        "neighbours": "Vecinos", "group": "Grupo del burgo", "nearby": "Poblaciones cercanas",
     },
 }  # fmt: skip
 
@@ -212,6 +295,8 @@ def world_report_section(s: Settlement, language: Language) -> Section | None:
                 "; ".join(f"{n.name} ({relations[n.relation]})" for n in w.neighbours),
             )
         )
+    if w.nearby:
+        rows.append((label["nearby"], _nearby_row(w, language)))
     rows += sheet_rows(w, language)
     if not rows:
         return None

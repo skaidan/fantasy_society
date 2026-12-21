@@ -15,6 +15,11 @@ from .world_sheet import SheetError, WorldSheet, parse_sheet
 # The longest text of any field of the block (the schema says the same)
 MAX_TEXT = 120
 MAX_NEIGHBOURS = 12
+MAX_NEARBY = 5
+
+# The eight compass points of a nearby burg, and the routes that can join two burgs
+DIRECTIONS = ("N", "NE", "E", "SE", "S", "SW", "W", "NW")
+ROUTES = ("road", "trail", "sea")
 
 # What Azgaar says between two states (the diplomacy table), as the profile carries it
 RELATIONS = (
@@ -65,6 +70,24 @@ class WorldNeighbour:
 
 
 @dataclass(frozen=True)
+class WorldNearby:
+    """A burg near this one: where it lies and what, if anything, joins the two.
+
+    ``id`` is the burg's id in the world (``ProfileWorld.id`` of its own profile). ``distance``
+    and ``unit`` come together, in the map's own unit; ``by`` is a route that really links them.
+    """
+
+    id: int
+    name: str
+    direction: str
+    group: str | None = None
+    state: str | None = None
+    distance: float | None = None
+    unit: str | None = None
+    by: str | None = None
+
+
+@dataclass(frozen=True)
 class ProfileWorld:
     """What the Azgaar world says about a burg; a field the export does not carry is ``None``."""
 
@@ -83,6 +106,10 @@ class ProfileWorld:
     river: bool | None = None
     island: bool | None = None
     neighbours: tuple[WorldNeighbour, ...] = ()
+    # The burg's id in its world (ids are only unique inside one world) and the burgs near it,
+    # nearest first: what a whole-world run uses to tell the neighbouring towns and tie them
+    id: int | None = None
+    nearby: tuple[WorldNearby, ...] = ()
     # The burg's own sheet (arms, meaning of the name, notes, markers, events), when it has one
     sheet: WorldSheet | None = None
 
@@ -141,11 +168,65 @@ def _height(value: Any, path: str) -> int:
     return value
 
 
+def _burg_id(value: Any, path: str) -> int:
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        raise WorldError(f"{path}: must be an integer")
+    if isinstance(value, float):
+        if not value.is_integer():
+            raise WorldError(f"{path}: must be an integer")
+        value = int(value)
+    if value < 1:
+        raise WorldError(f"{path}: must be at least 1")
+    return value
+
+
+def _nearby(value: Any) -> tuple[WorldNearby, ...]:
+    if not isinstance(value, list):
+        raise WorldError("world.nearby: must be a list")
+    if len(value) > MAX_NEARBY:
+        raise WorldError(f"world.nearby: at most {MAX_NEARBY} items")
+    keys = ("id", "name", "group", "state", "direction", "distance", "unit", "by")
+    found = []
+    for i, item in enumerate(value):
+        where = f"world.nearby[{i}]"
+        raw = _object(item, where, ("id", "name", "direction"), keys)
+        direction = raw["direction"]
+        if not isinstance(direction, str) or direction not in DIRECTIONS:
+            raise WorldError(f"{where}.direction: must be one of {', '.join(DIRECTIONS)}")
+        by = raw.get("by")
+        if "by" in raw and (not isinstance(by, str) or by not in ROUTES):
+            raise WorldError(f"{where}.by: must be one of {', '.join(ROUTES)}")
+        if ("distance" in raw) != ("unit" in raw):
+            missing = "unit" if "distance" in raw else "distance"
+            raise WorldError(f"{where}.{missing}: missing (distance and unit come together)")
+        distance = None
+        if "distance" in raw:
+            distance = raw["distance"]
+            if isinstance(distance, bool) or not isinstance(distance, (int, float)):
+                raise WorldError(f"{where}.distance: must be a number")
+            if not distance > 0 or distance == float("inf"):
+                raise WorldError(f"{where}.distance: must be greater than 0")
+        found.append(
+            WorldNearby(
+                id=_burg_id(raw["id"], f"{where}.id"),
+                name=_text(raw["name"], f"{where}.name"),
+                direction=direction,
+                group=_optional_text(raw, "group", where),
+                state=_optional_text(raw, "state", where),
+                distance=distance,
+                unit=_optional_text(raw, "unit", where),
+                by=by,
+            )
+        )
+    return tuple(found)
+
+
 def parse_world(value: Any) -> ProfileWorld:
     """Validate a decoded ``world`` block and return it; raises ``WorldError``."""
     keys = (
         "generator", "version", "group", "state", "province", "culture", "religion", "biome",
         "height", "port", "coast", "river", "island", "capitalOfState", "neighbours", "sheet",
+        "id", "nearby",
     )  # fmt: skip
     root = _object(value, "world", ("generator", "version", "port", "capitalOfState"), keys)
     if root["generator"] != "azgaar":
@@ -197,6 +278,9 @@ def parse_world(value: Any) -> ProfileWorld:
                 raise WorldError(f"{where}.relation: must be one of {', '.join(RELATIONS)}")
             neighbours.append(WorldNeighbour(_text(raw["name"], f"{where}.name"), relation))
 
+    burg_id = _burg_id(root["id"], "world.id") if "id" in root else None
+    nearby = _nearby(root["nearby"]) if "nearby" in root else ()
+
     sheet = None
     if "sheet" in root:
         try:
@@ -220,5 +304,7 @@ def parse_world(value: Any) -> ProfileWorld:
         river=_optional_flag(root, "river", "world"),
         island=_optional_flag(root, "island", "world"),
         neighbours=tuple(neighbours),
+        id=burg_id,
+        nearby=nearby,
         sheet=sheet,
     )

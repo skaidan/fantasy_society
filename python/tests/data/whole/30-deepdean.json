@@ -1,0 +1,118 @@
+{
+  "profileVersion": 1,
+  "name": "Deepdean",
+  "seed": 1234567890030,
+  "population": 1439,
+  "features": {
+    "walls": false,
+    "river": false,
+    "water": true
+  },
+  "buildings": {},
+  "districts": [],
+  "mapless": true,
+  "world": {
+    "generator": "azgaar",
+    "version": "1.162.0",
+    "id": 30,
+    "group": "village",
+    "state": {
+      "name": "Thornland",
+      "fullName": "Principality of Thornland",
+      "form": "Monarchy",
+      "formName": "Principality"
+    },
+    "province": {
+      "name": "Edredia",
+      "fullName": "Edredia County"
+    },
+    "culture": {
+      "name": "Angshire"
+    },
+    "religion": {
+      "name": "Angshire Spirits",
+      "type": "Folk",
+      "form": "Animism"
+    },
+    "biome": "Temperate rainforest",
+    "height": 21,
+    "port": true,
+    "coast": true,
+    "river": false,
+    "island": false,
+    "capitalOfState": false,
+    "neighbours": [
+      {
+        "name": "Runjord",
+        "relation": "Friendly"
+      }
+    ],
+    "nearby": [
+      {
+        "id": 69,
+        "name": "Vigdiszar",
+        "group": "town",
+        "state": "Vicia",
+        "direction": "W",
+        "distance": 415.9,
+        "unit": "km"
+      },
+      {
+        "id": 94,
+        "name": "Castrum Decimum",
+        "group": "fort",
+        "state": "Vicia",
+        "direction": "NW",
+        "distance": 551.6,
+        "unit": "km"
+      },
+      {
+        "id": 2,
+        "name": "Ad Ostia",
+        "group": "capital",
+        "state": "Blesia",
+        "direction": "NW",
+        "distance": 638,
+        "unit": "km",
+        "by": "sea"
+      },
+      {
+        "id": 1,
+        "name": "Lal'raz",
+        "group": "capital",
+        "state": "Shas'nek",
+        "direction": "NW",
+        "distance": 838.5,
+        "unit": "km"
+      },
+      {
+        "id": 16,
+        "name": "Zassen",
+        "group": "town",
+        "state": "Blesia",
+        "direction": "NW",
+        "distance": 948,
+        "unit": "km"
+      }
+    ],
+    "sheet": {
+      "arms": {
+        "field": "azure",
+        "charges": [
+          {
+            "charge": "anchor",
+            "tincture": "argent",
+            "count": 1
+          }
+        ]
+      },
+      "meaning": {
+        "pattern": "modifier-generic",
+        "tokens": [
+          "deep",
+          "hollow"
+        ]
+      }
+    }
+  }
+}

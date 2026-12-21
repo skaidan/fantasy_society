@@ -160,6 +160,11 @@
           },
           "description": "The Azgaar version that wrote the export."
         },
+        "id": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "The burg's id in its world. Ids are only unique inside one world: it is what the nearby entries of the other burgs point at."
+        },
         "group": {
           "type": "string",
           "minLength": 1,
@@ -359,6 +364,93 @@
                   "Vassal",
                   "Suzerain"
                 ]
+              }
+            }
+          }
+        },
+        "nearby": {
+          "type": "array",
+          "maxItems": 5,
+          "description": "Optional. Up to five burgs near this one, nearest first, so a whole-world run can tell neighbouring towns and tie them together. Said only when the export has the burgs' places. Never a travel time.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "name",
+              "direction"
+            ],
+            "dependentRequired": {
+              "distance": [
+                "unit"
+              ],
+              "unit": [
+                "distance"
+              ]
+            },
+            "properties": {
+              "id": {
+                "type": "integer",
+                "minimum": 1,
+                "description": "The id of the burg in the world (the world.id of its own profile)."
+              },
+              "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120,
+              "not": {
+                "pattern": "[\\u0000-\\u001f\\u007f]"
+              }
+            },
+              "group": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120,
+              "not": {
+                "pattern": "[\\u0000-\\u001f\\u007f]"
+              }
+            },
+              "state": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120,
+              "not": {
+                "pattern": "[\\u0000-\\u001f\\u007f]"
+              }
+            },
+              "direction": {
+                "enum": [
+                  "N",
+                  "NE",
+                  "E",
+                  "SE",
+                  "S",
+                  "SW",
+                  "W",
+                  "NW"
+                ],
+                "description": "Where it lies seen from this burg. The map's y grows down, which is south."
+              },
+              "distance": {
+                "type": "number",
+                "exclusiveMinimum": 0,
+                "description": "Straight-line distance in the map's own unit."
+              },
+              "unit": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120,
+              "not": {
+                "pattern": "[\\u0000-\\u001f\\u007f]"
+              }
+            },
+              "by": {
+                "enum": [
+                  "road",
+                  "trail",
+                  "sea"
+                ],
+                "description": "A route of this kind joins the two burgs directly; absent when none does."
               }
             }
           }

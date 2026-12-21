@@ -1,0 +1,130 @@
+{
+  "profileVersion": 1,
+  "name": "Hamon's Tor",
+  "seed": 1234567890020,
+  "population": 1105,
+  "features": {
+    "walls": false,
+    "river": false,
+    "water": true
+  },
+  "buildings": {},
+  "districts": [],
+  "mapless": true,
+  "world": {
+    "generator": "azgaar",
+    "version": "1.162.0",
+    "id": 20,
+    "group": "village",
+    "state": {
+      "name": "Launland",
+      "fullName": "Kingdom of Launland",
+      "form": "Monarchy",
+      "formName": "Kingdom"
+    },
+    "province": {
+      "name": "Houndshire",
+      "fullName": "Houndshire County"
+    },
+    "culture": {
+      "name": "Kentian"
+    },
+    "religion": {
+      "name": "Redwald Deities",
+      "type": "Organized",
+      "form": "Polytheism",
+      "deity": "Offa, The Friendly"
+    },
+    "biome": "Temperate deciduous forest",
+    "height": 21,
+    "port": false,
+    "coast": true,
+    "river": false,
+    "island": true,
+    "capitalOfState": false,
+    "neighbours": [
+      {
+        "name": "Jimarhaesh",
+        "relation": "Suzerain"
+      },
+      {
+        "name": "Rhaesh Titi",
+        "relation": "Rival"
+      },
+      {
+        "name": "Oxshire",
+        "relation": "Suzerain"
+      }
+    ],
+    "nearby": [
+      {
+        "id": 3,
+        "name": "Millminster",
+        "group": "capital",
+        "state": "Launland",
+        "direction": "W",
+        "distance": 336.1,
+        "unit": "km",
+        "by": "trail"
+      },
+      {
+        "id": 16,
+        "name": "Zassen",
+        "group": "town",
+        "state": "Blesia",
+        "direction": "NE",
+        "distance": 715.7,
+        "unit": "km"
+      },
+      {
+        "id": 1,
+        "name": "Lal'raz",
+        "group": "capital",
+        "state": "Shas'nek",
+        "direction": "E",
+        "distance": 785.7,
+        "unit": "km"
+      },
+      {
+        "id": 2,
+        "name": "Ad Ostia",
+        "group": "capital",
+        "state": "Blesia",
+        "direction": "E",
+        "distance": 894.7,
+        "unit": "km"
+      },
+      {
+        "id": 94,
+        "name": "Castrum Decimum",
+        "group": "fort",
+        "state": "Vicia",
+        "direction": "E",
+        "distance": 939.9,
+        "unit": "km"
+      }
+    ],
+    "sheet": {
+      "arms": {
+        "field": "or",
+        "division": {
+          "kind": "perBend",
+          "tincture": "fretty-sable-argent",
+          "line": "nowy"
+        },
+        "charges": [
+          {
+            "charge": "crossCeltic2",
+            "tincture": "gules",
+            "count": 1
+          },
+          {
+            "charge": "mullet6Pierced",
+            "tincture": "azure",
+            "count": 1
+          }
+        ]
+      }
+    }
+  }
+}

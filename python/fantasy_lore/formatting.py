@@ -28,6 +28,7 @@ from .report import (
 )
 from .society_lore import people_report_sections
 from .world_lore import world_report_section
+from .world_ties_report import ties_report_section
 
 _PAD = PAD
 
@@ -308,6 +309,7 @@ def settlement_report(
     sections += people_report_sections(s, language)
     sections += faction_report_sections(s, language)
     for section in (
+        ties_report_section(s, language, players=players),
         census_report_section(s, language),
         _modifiers_section(v),
         _lore_section(v, players),

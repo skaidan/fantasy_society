@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+- Added: `fantasy-lore world DIR --output OUT [--format html|markdown|json] [--lang en|es]
+  [--state NAME] [--players] [--coherent] [--force]`, a whole Azgaar world at once: one page per
+  burg, an index grouped by state and province with links, and ties between neighbouring towns.
+  New modules `world_run`, `world_pages`, `world_ties`, `world_ties_text` and `world_ties_report`.
+  `Settlement.ties` holds the ties (empty outside a world run, so single output is byte-identical).
+  Ties have 17 kinds with 3 wordings in English and Spanish, use their own random stream per
+  pair of towns and tell secrets only in the game master's copy.
+- Added: `world.id` and `world.nearby` (up to 5 nearest burgs with direction, distance, unit and
+  route) in the profile, validated like the schema and told in the lore and in the WORLD / MUNDO
+  section. A profile without them gives byte-identical output.
+
 - Added: the burg's own sheet. A profile's `world.sheet` (coat of arms, meaning of the name, notes,
   markers, events) is validated like the rest of the world block and told in the lore and in the
   WORLD / MUNDO section, in English and Spanish. New modules `world_sheet`, `heraldry`,

@@ -41,7 +41,12 @@ describe('readWorld: the Full JSON', () => {
     expect(full.seed).toBe('123456789');
     expect(full.mapName).toBe('Matia');
     expect(full.width).toBe(1536);
-    expect(full.settings).toEqual({ populationRate: 1000, urbanization: 1, urbanDensity: 10 });
+    expect(full.settings).toEqual({
+      populationRate: 1000,
+      urbanization: 1,
+      urbanDensity: 10,
+      distance: { unit: 'km', scale: 2 },
+    });
     expect(full.hasCells).toBe(true);
     expect(full.hasGeometry).toBe(true);
     expect(full.warnings).toEqual([]);
@@ -210,6 +215,7 @@ describe('readWorld: the .map save', () => {
           burgs: world.burgs.map((b) => ({
             ...b,
             link: undefined,
+            haven: undefined,
             coast: undefined,
             island: undefined,
             height: undefined,
@@ -476,6 +482,7 @@ const LIVE = process.env.FANTASY_CITY_AZGAAR_DIR;
           burgs: w.burgs.map((x) => ({
             ...x,
             link: undefined,
+            haven: undefined,
             coast: undefined,
             island: undefined,
             height: undefined,

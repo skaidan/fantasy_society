@@ -19,8 +19,10 @@ from .lore_library import LoreLibrary, Place, PlaceType, place_to_dict
 from .models import Settlement, SettlementType
 from .paths import lore_json
 from .society_census import CensusError
+from .world_run import RunError, run_world
 
 FORMATS = ("summary", "full", "json", "lore", "markdown", "html")
+WORLD_FORMATS = ("html", "markdown", "json")
 LANG_CHOICES = ("en", "es", "both")
 
 
@@ -181,6 +183,63 @@ def build_parser() -> argparse.ArgumentParser:
     _add_lang_option(p)
     p.set_defaults(func=cmd_lore_stats)
 
+    world = sub.add_parser(
+        "world",
+        parents=[shared],
+        help="a whole world, or one state, at once: a file per burg and an index",
+    )
+    world.add_argument(
+        "directory",
+        metavar="DIR",
+        help="the folder of profiles that `fantasy-city world --profiles` wrote",
+    )
+    world.add_argument(
+        "--output",
+        "-o",
+        metavar="DIR",
+        required=True,
+        help="the folder to write to: it must be new or empty (--force to use one that is not; "
+        "nothing in it is deleted)",
+    )
+    world.add_argument(
+        "--format",
+        "-f",
+        choices=WORLD_FORMATS,
+        default="html",
+        help="html (plain pages, no script), markdown (Obsidian front matter) or json "
+        "(default: html); the index is index.html, index.md or index.json",
+    )
+    world.add_argument(
+        "--lang",
+        "-l",
+        choices=("en", "es"),
+        default="en",
+        help="language of the pages: en or es (default: en); json carries both and ignores it",
+    )
+    world.add_argument(
+        "--state",
+        metavar="NAME",
+        help="only the burgs of this state (its name or full name); the ties are the same as in "
+        "a run of the whole world",
+    )
+    world.add_argument(
+        "--players",
+        action="store_true",
+        help="a copy for the players: no secrets of the rumours, the people, the factions or "
+        "the ties",
+    )
+    world.add_argument(
+        "--coherent",
+        action="store_true",
+        help="fix odd combinations in every settlement, as `generate --coherent` does",
+    )
+    world.add_argument(
+        "--force",
+        action="store_true",
+        help="write into an output folder that is not empty (nothing in it is deleted)",
+    )
+    world.set_defaults(func=cmd_world)
+
     inter = sub.add_parser(
         "interactive", parents=[shared], help="interactive settlement generator menu"
     )
@@ -297,6 +356,26 @@ def cmd_generate(args: argparse.Namespace) -> int:
     else:
         print(text)
     return 0
+
+
+# -- world -----------------------------------------------------------------
+
+
+def cmd_world(args: argparse.Namespace) -> int:
+    try:
+        result = run_world(
+            Path(args.directory),
+            Path(args.output),
+            fmt=args.format,
+            language=Language(args.lang),
+            state=args.state,
+            players=args.players,
+            coherent=args.coherent,
+            force=args.force,
+        )
+    except RunError as exc:
+        raise CliError(str(exc), exc.code) from exc
+    return 1 if result.errors else 0
 
 
 # -- lore ------------------------------------------------------------------

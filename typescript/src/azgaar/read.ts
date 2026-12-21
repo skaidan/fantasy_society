@@ -26,6 +26,7 @@ import {
   type WorldMarker,
   type WorldProvince,
   type WorldReligion,
+  type WorldRoute,
   type WorldSettings,
   type WorldState,
 } from './types';
@@ -68,6 +69,7 @@ interface Raw {
   rivers: unknown[];
   markers: unknown[];
   events: unknown[];
+  routes: unknown[];
   /** The flat notes of a file older than Azgaar 1.152.0: `[{id: "burg5", name, legend}]`. */
   legacyNotes: unknown[];
   cells?: RawCells;
@@ -160,11 +162,24 @@ function positive(value: unknown, fallback: number): number {
   return typeof value === 'number' && Number.isFinite(value) && value > 0 ? value : fallback;
 }
 
+/** The unit of distance: `settings.distanceUnit`/`distanceScale`, or `options.map.units.distance`. */
+function readDistance(top: unknown, optionsMap: unknown): WorldSettings['distance'] {
+  const distance = own(own(optionsMap, 'units'), 'distance');
+  const unit = str(top, 'distanceUnit') ?? str(distance, 'unit');
+  const scale = num(top, 'distanceScale') ?? num(distance, 'scale');
+  if (unit === undefined || unit.trim() === '' || scale === undefined || scale <= 0) {
+    return undefined;
+  }
+  return { unit, scale };
+}
+
 /** From the top-level settings of a JSON export, or `options.map.units.population`. */
 function readSettings(top: unknown, optionsMap: unknown): WorldSettings {
   const population = own(own(optionsMap, 'units'), 'population');
   const urbanization = own(population, 'urbanization');
+  const distance = readDistance(top, optionsMap);
   return {
+    ...(distance !== undefined && { distance }),
     populationRate: positive(
       num(top, 'populationRate') ?? num(population, 'scale'),
       DEFAULT_SETTINGS.populationRate
@@ -333,6 +348,7 @@ function rawFromJson(data: unknown): Raw {
     rivers: list(pack, 'rivers'),
     markers: list(pack, 'markers'),
     events: list(pack, 'events'),
+    routes: list(pack, 'routes'),
     legacyNotes: list(data, 'notes'),
     cells,
   };
@@ -370,6 +386,7 @@ function rawFromMap(records: string[]): Raw {
     rivers: json(32),
     markers: json(35),
     events: json(56),
+    routes,
     legacyNotes: json(4),
     cells: mapCells(records, routes),
   };
@@ -542,6 +559,25 @@ function events(items: unknown[]): WorldEvent[] {
   return out;
 }
 
+/**
+ * The roads, trails and sea routes, each as the cells of its points (`[x, y, cell]`). A route
+ * with no group or fewer than two points cannot link anything and is left out.
+ */
+function routes(items: unknown[]): WorldRoute[] {
+  const out: WorldRoute[] = [];
+  items.forEach((item, index) => {
+    if (!isObject(item)) return;
+    const group = str(item, 'group');
+    const cells = list(item, 'points').flatMap((point) => {
+      const cell = Array.isArray(point) ? point[2] : undefined;
+      return typeof cell === 'number' && Number.isInteger(cell) && cell >= 0 ? [cell] : [];
+    });
+    if (group === undefined || cells.length < 2) return;
+    out.push({ id: num(item, 'i') ?? index, group, cells });
+  });
+  return out;
+}
+
 /** What a burg group says about its preview, by group name. */
 function groupPreviews(optionsMap: unknown): Map<string, string | null> {
   const groups = list(own(optionsMap, 'burgs'), 'groups');
@@ -607,6 +643,8 @@ function addCellFacts(
   }
   const coast = cells.isCoast(cell);
   if (coast !== undefined) burg.coast = coast;
+  const haven = cells.haven(cell);
+  if (haven > 0) burg.haven = haven;
   const island = cells.isIsland(cell);
   if (island !== undefined) burg.island = island;
   const height = cells.height(cell);
@@ -749,6 +787,7 @@ function buildWorld(raw: Raw): World {
     biomes: tables.biomes,
     markers: markers(raw.markers, legacy),
     events: events(raw.events),
+    routes: routes(raw.routes),
     hasCells: raw.cells !== undefined,
     hasGeometry: raw.cells?.hasGeometry === true,
     warnings,

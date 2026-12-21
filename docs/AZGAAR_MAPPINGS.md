@@ -33,6 +33,8 @@ Optional, `profileVersion` stays 1. `fantasy-city world --profiles` writes it fo
 | `coast` | the cell touches water | the file has no geometry |
 | `river` | the cell has a river | the file has no cells |
 | `island` | the cell is on an island, an isle or a lake island (not the continent) | the file has no map features (a `.map`, a Minimal JSON) |
+| `id` | the burg's id in the map (so a profile can be found by the `nearby` of another) | never (written by `fantasy-city world`) |
+| `nearby` | up to 5 nearest burgs: see "The nearest burgs" below | the world has one burg |
 | `sheet` | the burg's own sheet: see "The burg's own sheet" below | the burg has nothing to say |
 | `neighbours` | up to 12 `{name, relation}`: the neighbouring states and what the burg's state is to each (`Ally`, `Friendly`, `Neutral`, `Suspicion`, `Enemy`, `Unknown`, `Rival`, `Vassal`, `Suzerain`) | the burg has no state |
 
@@ -218,13 +220,82 @@ burgs has no battles, so it gives no events.)
 | markers (`pack.markers`) | yes | yes | yes (record 35) |
 | events (`pack.events`) | yes | yes | yes (record 56) |
 
+## The nearest burgs (`world.nearby`)
+
+`world.nearby` lists up to 5 burgs, nearest first: `{id, name, group?, state?, direction, distance?,
+unit?, by?}`. The contract is the same in the schema, Python and TypeScript, and `profileVersion`
+stays 1.
+
+- **Direction** is one of 8 compass points (`N NE E SE S SW W NW`), in 45 degree steps from the
+  burg to the other one. Azgaar's map y grows downwards, so north is the smaller y: the angle is
+  `atan2(from.y - to.y, to.x - from.x)`. A test places burgs on each side of one.
+- **Nearest** is by the straight line on the map, ties broken by the id.
+- **Distance** is the straight line times the map's own scale (`settings.distanceScale`), rounded
+  to 0.1, with the map's own `unit` (km, mi, ...). It is given only when the file carries both the
+  unit and the scale; a distance without a unit is refused by the schema and by Python. It is not a
+  travel time and none is made up.
+- **`by`** (`road`, `trail`, `sea`) is given when the two burgs follow one another along one route
+  (`pack.routes`) with no other burg between them. A road wins over a trail and a trail over the
+  sea. A burg is on a route through its own cell; a sea route reaches a port through its haven.
+  Nothing is said when no route links them.
+
+### What each format can give
+
+| | Full JSON | Minimal JSON | `.map` |
+|---|---|---|---|
+| burg x, y (direction, nearest) | yes | yes | yes |
+| distance unit and scale | yes | yes | yes (options record) |
+| roads and trails (`by`) | yes | yes | yes (record 37) |
+| sea routes (`by: sea`) | yes (the havens are in the cells) | no (no cells, so no haven) | no (the havens are not read) |
+
+Against the live world (637 burgs, 2 km per unit): 7 roads, 396 trails and 113 sea routes; 74 of the
+sea routes link two or more burgs through the havens against 14 through the burg cells alone.
+
+### Several burgs at once
+
+`fantasy-city world <file> --profiles DIR --state ID|NAME` writes only the burgs of one state
+(by id, name or full name, not case sensitive; with `--burg` it must be that burg's state). Their
+`nearby` still names burgs of other states, so a run of one state and a run of the whole world read
+the same profiles.
+
+`fantasy-lore world DIR --output OUT [--format html|markdown|json] [--lang en|es] [--state NAME]
+[--players] [--coherent] [--force]` reads a folder of such profiles and writes one page per burg
+and an index. Every page links back to the index and to the nearest burgs that are in the run; the
+index is grouped by state, then province, capital first and then by population, with a list of
+contents by state. File names are the profile's own `<id>-<slug>`; a name from the map never
+becomes a path. HTML is plain and static (no script). Progress goes to stderr; a profile that does
+not validate is reported and skipped and the exit status is 1. A directory that is not empty is
+refused without `--force`, and with it nothing is deleted.
+
+### Ties with other towns
+
+Only in a `fantasy-lore world` run. Each settlement is made exactly as it is alone (pass 1); then
+neighbouring pairs, where either lists the other in `nearby`, get 1 or 2 ties (at most 4 per town)
+between people and factions that exist in both towns:
+
+- 17 kinds (cousins, an elder's kin, foster children, half-siblings, old comrades, a debt,
+  letters, an apprentice, a betrothal, a childhood friend, a family split between the towns,
+  shared councils, pilgrims, a shared watch, trade, a feud, smuggling), each with 3 wordings in
+  English and Spanish, told from both sides with the right names and gender.
+- Each pair has its own random stream (`derived_rng` over both seeds and ids), so one state and
+  the whole world give the same ties for the same pair; the plan reads every profile of the
+  folder, whatever the run selects. Exclusive ties (an apprentice, a betrothed) are decided by the
+  person, so two towns never claim the same one.
+- Rival, enemy, allied and bound states colour the tie ("Neither X nor Y would approve").
+- A tie never contradicts what the society says of a person (age, family, factions); only public
+  factions are named.
+- Some ties have a secret, in the master's copy only ("For the game master" / "Para el máster").
+  The players' copy has none in any format.
+- The section is titled TIES WITH OTHER TOWNS / LAZOS CON OTRAS POBLACIONES in every format.
+
 ## The world in the report
 
 - A **paragraph** at the start of the lore, before the map paragraph: the state (and whether the
   burg is its capital), the province, the surrounding country, the culture, the faith, and the
   state's relations with its neighbours. A part the world does not carry is left out.
 - A **WORLD / MUNDO** section in the full report (text, Markdown and HTML), after MAP: group,
-  state, form of government, province, culture, religion and deity, biome, height, neighbours.
+  state, form of government, province, culture, religion and deity, biome, height, neighbours,
+  and the nearby places ("The nearest places are ...", each with its direction, distance and route).
   The players' copy has it too: nothing in it is a secret.
 
 ## A burg with no city map (`mapless`)
@@ -249,6 +320,6 @@ against the world (`coherence.violations`). The rest is checked as before.
 
 - The tables were written against Azgaar 1.162.0. Another version still reads, with a warning,
   and a biome or a form this table does not know keeps the dice.
-- Burg `type` (Naval, Nomadic...), `cells.routes` and the economy fields are not used yet.
+- Burg `type` (Naval, Nomadic...) and the economy fields are not used yet. Routes are used only to say how two burgs are joined (`nearby.by`); nothing is said of travel time.
 - Name meanings built from roots (`~Name`) are not carried. Heraldic terms with no Spanish word
   (a few obscure crosses and helmets) leave the arms out of the Spanish text.

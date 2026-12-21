@@ -1,0 +1,117 @@
+{
+  "profileVersion": 1,
+  "name": "Castrum Decimum",
+  "seed": 1234567890094,
+  "population": 954,
+  "features": {
+    "walls": false,
+    "river": false,
+    "water": true
+  },
+  "buildings": {},
+  "districts": [],
+  "mapless": true,
+  "world": {
+    "generator": "azgaar",
+    "version": "1.162.0",
+    "id": 94,
+    "group": "fort",
+    "state": {
+      "name": "Vicia",
+      "fullName": "Vician Theocracy",
+      "form": "Theocracy",
+      "formName": "Theocracy"
+    },
+    "province": {
+      "name": "Humile Forum",
+      "fullName": "Humile Forum Parish"
+    },
+    "culture": {
+      "name": "Romian"
+    },
+    "religion": {
+      "name": "Colonese Religion",
+      "type": "Organized",
+      "form": "Deism",
+      "deity": "Flavia, The Pure"
+    },
+    "biome": "Temperate rainforest",
+    "height": 21,
+    "port": false,
+    "coast": true,
+    "river": false,
+    "island": false,
+    "capitalOfState": false,
+    "neighbours": [
+      {
+        "name": "Blesia",
+        "relation": "Suspicion"
+      },
+      {
+        "name": "Runjord",
+        "relation": "Suspicion"
+      }
+    ],
+    "nearby": [
+      {
+        "id": 2,
+        "name": "Ad Ostia",
+        "group": "capital",
+        "state": "Blesia",
+        "direction": "NW",
+        "distance": 98,
+        "unit": "km",
+        "by": "trail"
+      },
+      {
+        "id": 69,
+        "name": "Vigdiszar",
+        "group": "town",
+        "state": "Vicia",
+        "direction": "SE",
+        "distance": 154,
+        "unit": "km",
+        "by": "trail"
+      },
+      {
+        "id": 1,
+        "name": "Lal'raz",
+        "group": "capital",
+        "state": "Shas'nek",
+        "direction": "NW",
+        "distance": 300.6,
+        "unit": "km"
+      },
+      {
+        "id": 16,
+        "name": "Zassen",
+        "group": "town",
+        "state": "Blesia",
+        "direction": "NW",
+        "distance": 405.5,
+        "unit": "km"
+      },
+      {
+        "id": 30,
+        "name": "Deepdean",
+        "group": "village",
+        "state": "Thornland",
+        "direction": "SE",
+        "distance": 551.6,
+        "unit": "km"
+      }
+    ],
+    "sheet": {
+      "arms": {
+        "field": "vert",
+        "ordinaries": [
+          {
+            "kind": "fessDoubleCotissed",
+            "tincture": "argent",
+            "line": "straight"
+          }
+        ]
+      }
+    }
+  }
+}
