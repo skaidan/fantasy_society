@@ -1,6 +1,6 @@
 import { readFileSync } from 'fs';
 import { join } from 'path';
-import { REPORT_COLORS, REPORT_STYLE, styleReport } from '../src/reportStyle';
+import { REPORT_BASE, REPORT_COLORS, REPORT_STYLE, styleReport } from '../src/reportStyle';
 
 const css = readFileSync(join(__dirname, '..', 'style.css'), 'utf-8');
 
@@ -10,8 +10,17 @@ describe('report style', () => {
       '<!DOCTYPE html>\n<html><head><title>x</title><style>a{}</style></head><body>b</body></html>';
     const styled = styleReport(html);
     expect(styled.split('<style>').length).toBe(3);
-    expect(styled.replace(`<style>${REPORT_STYLE}</style>`, '')).toBe(html);
+    expect(styled.replace(`${REPORT_BASE}<style>${REPORT_STYLE}</style>`, '')).toBe(html);
     expect(styled.indexOf(REPORT_STYLE)).toBeGreaterThan(styled.indexOf('a{}'));
+  });
+
+  it('opens links in a new tab, from a sandbox that runs no scripts', () => {
+    const page = readFileSync(join(__dirname, '..', 'index.html'), 'utf-8');
+    const sandbox = /<iframe\s+id="report"\s+sandbox="([^"]*)"/.exec(page)?.[1]?.split(' ');
+    expect(sandbox).toEqual(['allow-popups', 'allow-popups-to-escape-sandbox']);
+    expect(styleReport('<html><head></head><body></body></html>')).toContain(
+      '<base target="_blank">'
+    );
   });
 
   it('still styles a document without a head', () => {

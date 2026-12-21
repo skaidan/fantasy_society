@@ -5,6 +5,7 @@ import re
 from types import SimpleNamespace
 
 import pytest
+from test_world_run import DATA, run
 
 from fantasy_lore import EnclaveGenerator, world_ties
 from fantasy_lore.city_profile import parse_city_profile
@@ -15,7 +16,6 @@ from fantasy_lore.world_info import WorldNearby
 from fantasy_lore.world_lore import nearby_where
 from fantasy_lore.world_ties import PlanEntry, make_plan, pair_stream
 from fantasy_lore.world_ties_text import COLOURS, SECRETS, WORDINGS, one_way
-from tests.test_world_run import DATA, run
 
 NEAR = WorldNearby(
     id=16, name="Zassen", direction="NW", group="town", state="Blesia", distance=110.2, unit="km"
