@@ -132,7 +132,7 @@ describe('labels on a whole map', () => {
     const [town, castle] = model.districts;
     expect(town.label).not.toBeNull();
     expect(castle.label).not.toBeNull();
-    const inner = square(400, 400, 200) as [number, number][];
+    const inner = square(400, -600, 200) as [number, number][]; // the drawing turns y over
     expect(isPointInPolygon([town.label?.x ?? 0, town.label?.y ?? 0], inner)).toBe(false);
     expect(isPointInPolygon([castle.label?.x ?? 0, castle.label?.y ?? 0], inner)).toBe(true);
   });
@@ -173,13 +173,51 @@ describe('buildMapModel', () => {
     expect(model.empty).toBe(false);
     const [x, y, w, h] = model.viewBox.split(' ').map(Number);
     expect(x).toBeLessThan(100);
-    expect(y).toBeLessThan(200);
+    expect(y).toBeLessThan(-1200);
     expect(x + w).toBeGreaterThan(1100);
-    expect(y + h).toBeGreaterThan(1200);
+    expect(y + h).toBeGreaterThan(-200);
     expect(w).toBeCloseTo(model.width);
     expect(model.districts).toHaveLength(1);
     expect(model.districts[0].name).toBe('North');
     expect(model.districts[0].label).not.toBeNull();
+  });
+
+  it('draws the north at the top and the east on the right, as watabou does', () => {
+    const model = buildMapModel(
+      city([
+        {
+          id: 'districts',
+          type: 'GeometryCollection',
+          geometries: [
+            { type: 'Polygon', name: 'North', coordinates: [square(0, 900, 500)] },
+            { type: 'Polygon', name: 'South', coordinates: [square(0, 0, 500)] },
+            { type: 'Polygon', name: 'East', coordinates: [square(900, 0, 500)] },
+          ],
+        },
+        { id: 'water', type: 'MultiPolygon', coordinates: [[square(0, 900, 10)]] },
+        {
+          id: 'roads',
+          type: 'GeometryCollection',
+          geometries: [
+            {
+              type: 'LineString',
+              coordinates: [
+                [0, 0],
+                [0, 900],
+              ],
+            },
+          ],
+        },
+      ])
+    );
+    const [north, south, east] = model.districts.map((d) => d.label);
+    // in SVG a smaller y is higher on the page
+    expect(north?.y).toBeLessThan(south?.y ?? NaN);
+    expect(east?.x).toBeGreaterThan(south?.x ?? NaN);
+    const path = (id: string): string | undefined =>
+      model.layers.find((l) => l.id === id)?.paths[0].d;
+    expect(path('water')).toBe('M0 -900L10 -900L10 -910L0 -910Z');
+    expect(path('roads')).toBe('M0 0L0 -900');
   });
 
   it('is empty for odd inputs and never throws', () => {
