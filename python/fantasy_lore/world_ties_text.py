@@ -331,7 +331,7 @@ WORDINGS: dict[str, tuple[Wording, ...]] = {
             "<me> disagrees with <you>, who keeps the faith in <town>, about the proper hymns, "
             "and each is quietly sure of being right.",
             "<me> discrepa de <you>, que guarda la fe en <town>, sobre los himnos adecuados, y "
-            "cada uno está en silencio seguro de tener razón.",
+            "cada uno está, en silencio, seguro de tener razón.",
         ),
     ),
     "watch": (
@@ -600,8 +600,8 @@ COLOURS: dict[str, tuple[Wording, ...]] = {
             states=True,
         ),
         same(
-            "It runs along the old line of tribute between <mystate> and <yourstate>.",
-            "Corre por la vieja línea del tributo entre <mystate> y <yourstate>.",
+            "It follows the old line of tribute between <mystate> and <yourstate>.",
+            "Sigue la vieja línea del tributo entre <mystate> y <yourstate>.",
             states=True,
         ),
     ),
