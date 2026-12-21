@@ -12,11 +12,11 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 import pytest
+from support import check_golden
 
 from fantasy_lore.cli import main
 from fantasy_lore.i18n import Language
 from fantasy_lore.world_run import RunError, run_world, safe_stem
-from tests.support import check_golden
 
 DATA = Path(__file__).parent / "data" / "whole"
 GOLDEN = Path(__file__).parent / "snapshots" / "whole"
