@@ -129,7 +129,7 @@ the story.
 ## Phase 10 — The web page
 
 - [x] The city map on the page was drawn upside down, as if south were north: watabou's coordinates grow to the north and SVG's grow downwards. The page now draws it the way watabou shows it, and a test pins the orientation
-- [ ] Redesign the web page: today it works but looks poor. A new visual design (layout, typography, colours, the map and the report side by side, mobile), with the help of a design skill or tool where one fits, keeping the page static and every current feature
+- [x] Redesign the web page: an atlas sheet where the map is the page (two panes on wide screens, one column on phones), the colours taken from the map in a light and a dark theme, Alegreya and Alegreya Sans self-hosted, a map you can zoom, pan and point at (a card with each district's name, type, wealth and population), and the report styled to match. Designed with Anthropic's `frontend-design` guidance; the page stays static and keeps every feature
 
 ## Phase 11 — Much more lore
 

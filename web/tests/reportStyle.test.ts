@@ -1,0 +1,44 @@
+import { readFileSync } from 'fs';
+import { join } from 'path';
+import { REPORT_COLORS, REPORT_STYLE, styleReport } from '../src/reportStyle';
+
+const css = readFileSync(join(__dirname, '..', 'style.css'), 'utf-8');
+
+describe('report style', () => {
+  it('adds the stylesheet once, at the end of the head, and changes nothing else', () => {
+    const html =
+      '<!DOCTYPE html>\n<html><head><title>x</title><style>a{}</style></head><body>b</body></html>';
+    const styled = styleReport(html);
+    expect(styled.split('<style>').length).toBe(3);
+    expect(styled.replace(`<style>${REPORT_STYLE}</style>`, '')).toBe(html);
+    expect(styled.indexOf(REPORT_STYLE)).toBeGreaterThan(styled.indexOf('a{}'));
+  });
+
+  it('still styles a document without a head', () => {
+    expect(styleReport('<p>x</p>').endsWith('<p>x</p>')).toBe(true);
+    expect(styleReport('<p>x</p>')).toContain(REPORT_STYLE);
+  });
+
+  it('uses the colours of the page, light and dark', () => {
+    const [light, dark] = [
+      css.indexOf(':root {'),
+      css.indexOf('@media (prefers-color-scheme: dark)'),
+    ];
+    expect(light).toBeGreaterThan(-1);
+    expect(dark).toBeGreaterThan(light);
+    const lightCss = css.slice(light, dark);
+    const darkCss = css.slice(dark, css.indexOf('}\n}', dark));
+    for (const [name, value] of Object.entries(REPORT_COLORS.light)) {
+      expect(lightCss).toContain(`${name}: ${value};`);
+    }
+    for (const [name, value] of Object.entries(REPORT_COLORS.dark)) {
+      expect(darkCss).toContain(`${name}: ${value};`);
+    }
+  });
+
+  it('only asks for font files that the page ships', () => {
+    for (const [, file] of REPORT_STYLE.matchAll(/url\((fonts\/[\w-]+\.woff2)\)/g)) {
+      expect(css).toContain(`url('${file}')`);
+    }
+  });
+});

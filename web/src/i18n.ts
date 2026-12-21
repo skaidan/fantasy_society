@@ -6,13 +6,13 @@ export const LANGS: readonly Lang[] = ['en', 'es'];
 
 const EN = {
   title: 'Map to lore',
+  privacy: 'Nothing leaves your browser.',
   intro:
-    'Choose a watabou city map and read its settlement next to it. Everything runs in this page: the map never leaves your browser.',
+    'Choose a watabou city and read its settlement beside its map. Everything runs in this page: the map never leaves your browser.',
   sourceLegend: 'The map',
   file: 'Map file (watabou JSON export)',
   dropHint: 'or drop it on this page',
   samples: 'or try a sample',
-  sampleNone: 'No sample',
   urlLabel: 'watabou URL (optional)',
   urlHint:
     'Paste the address of a map from watabou.github.io/city-generator: its name, population and seed fill the form. Then open it in watabou, download the JSON and choose that file above. Nothing is sent from this page.',
@@ -25,13 +25,23 @@ const EN = {
   language: 'Language',
   players: "Players' copy (no secrets)",
   coherent: 'Coherent settlement',
-  generate: 'Generate',
+  generate: 'Generate the lore',
+  edit: 'Edit',
   downloads: 'Download',
   markdown: 'Markdown',
   html: 'HTML',
   json: 'JSON',
   printHint: 'To print the report, download the HTML and print it from your browser.',
   mapHeading: 'Map',
+  mapHelp:
+    'Drag to move the map, use the wheel or pinch to zoom. With the keyboard: arrow keys to move, plus and minus to zoom, 0 to fit.',
+  zoomIn: 'Zoom in',
+  zoomOut: 'Zoom out',
+  zoomFit: 'Fit the whole map',
+  compass: 'North is at the top of the map',
+  closeCard: 'Close',
+  districtType: 'Type',
+  districtWealth: 'Wealth',
   reportHeading: 'Settlement',
   mapTitle: 'Map of {name} with its districts',
   reportTitle: 'Report of the settlement',
@@ -47,20 +57,19 @@ const EN = {
   sampleFailed: 'Could not load the sample',
   pythonFailed: 'Could not start Python',
   placeholderMap: 'The map will appear here.',
-  placeholderReport: 'The report will appear here.',
 } as const;
 
 export type MessageKey = keyof typeof EN;
 
 const ES: Record<MessageKey, string> = {
   title: 'Del mapa al relato',
+  privacy: 'Nada sale de tu navegador.',
   intro:
-    'Elige un mapa de ciudad de watabou y lee su asentamiento junto a él. Todo ocurre en esta página: el mapa no sale de tu navegador.',
+    'Elige una ciudad de watabou y lee su asentamiento junto al mapa. Todo ocurre en esta página: el mapa no sale de tu navegador.',
   sourceLegend: 'El mapa',
   file: 'Archivo del mapa (exportación JSON de watabou)',
   dropHint: 'o suéltalo en esta página',
   samples: 'o prueba un ejemplo',
-  sampleNone: 'Ningún ejemplo',
   urlLabel: 'URL de watabou (opcional)',
   urlHint:
     'Pega la dirección de un mapa de watabou.github.io/city-generator: su nombre, población y semilla rellenan el formulario. Luego ábrela en watabou, descarga el JSON y elige ese archivo arriba. Esta página no envía nada.',
@@ -73,13 +82,23 @@ const ES: Record<MessageKey, string> = {
   language: 'Idioma',
   players: 'Copia para los jugadores (sin secretos)',
   coherent: 'Asentamiento coherente',
-  generate: 'Generar',
+  generate: 'Generar el relato',
+  edit: 'Editar',
   downloads: 'Descargar',
   markdown: 'Markdown',
   html: 'HTML',
   json: 'JSON',
   printHint: 'Para imprimir el informe, descarga el HTML e imprímelo desde tu navegador.',
   mapHeading: 'Mapa',
+  mapHelp:
+    'Arrastra para mover el mapa; usa la rueda o pellizca para acercar. Con el teclado: flechas para mover, más y menos para acercar, 0 para ver todo.',
+  zoomIn: 'Acercar',
+  zoomOut: 'Alejar',
+  zoomFit: 'Ver todo el mapa',
+  compass: 'El norte está arriba en el mapa',
+  closeCard: 'Cerrar',
+  districtType: 'Tipo',
+  districtWealth: 'Riqueza',
   reportHeading: 'Asentamiento',
   mapTitle: 'Mapa de {name} con sus distritos',
   reportTitle: 'Informe del asentamiento',
@@ -95,7 +114,6 @@ const ES: Record<MessageKey, string> = {
   sampleFailed: 'No se pudo cargar el ejemplo',
   pythonFailed: 'No se pudo iniciar Python',
   placeholderMap: 'Aquí aparecerá el mapa.',
-  placeholderReport: 'Aquí aparecerá el informe.',
 };
 
 export const MESSAGES: Record<Lang, Record<MessageKey, string>> = { en: EN, es: ES };
