@@ -125,7 +125,7 @@ tags: [settlement, village]
 - Marsia Keldrake was raised under the same roof as Odmar Hartbrek of Millminster, and the two call each other brother or sister, though no blood joins them.
 - Nilda Fenvik writes to Renelle Vorlane in Zassen at the turn of every season, and the answers are never late.
   - For the game master: Somebody at the post house reads every letter between Nilda Fenvik and Renelle Vorlane and sells what is worth selling.
-- Marsia Keldrake once lent a week of patrols to Fressa Venbrek of Zassen in a bad season, and the favour has not yet been called in.
+- Fressa Venbrek of Zassen once lent a week of patrols to Marsia Keldrake in a bad season, and the favour has not yet been called in.
   - For the game master: Both take coin from the same smuggler to let certain carts through.
 
 ## MODIFIERS

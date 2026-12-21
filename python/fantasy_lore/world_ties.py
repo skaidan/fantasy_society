@@ -479,6 +479,7 @@ EXCLUSIVE_KINDS = ("apprentice", "betrothed", "childhood")
 
 _MARK = re.compile(r"<(\w+)>")
 _OTHER_MARK = re.compile(r"\[([^|\[\]]*)\|([^|\[\]]*)\]")
+_BOTH_MARK = re.compile(r"\(([^|()]*)\|([^|()]*)\)")
 
 
 def _name(actor: Actor, language: Language) -> str:
@@ -517,6 +518,8 @@ def _fill(
     text = agree(text, _gender(me))
     other = _gender(you)
     text = _OTHER_MARK.sub(lambda m: m.group(2) if other == "f" else m.group(1), text)
+    women = _gender(me) == "f" and other == "f"
+    text = _BOTH_MARK.sub(lambda m: m.group(2) if women else m.group(1), text)
     done = _MARK.sub(lambda m: values[m.group(1)], text)
     return done if en else euphony_es(done)
 

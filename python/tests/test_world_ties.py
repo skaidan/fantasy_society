@@ -2,10 +2,11 @@
 
 import json
 import re
+from types import SimpleNamespace
 
 import pytest
 
-from fantasy_lore import EnclaveGenerator
+from fantasy_lore import EnclaveGenerator, world_ties
 from fantasy_lore.city_profile import parse_city_profile
 from fantasy_lore.export import settlement_markdown
 from fantasy_lore.formatting import settlement_full
@@ -13,7 +14,7 @@ from fantasy_lore.i18n import Language
 from fantasy_lore.world_info import WorldNearby
 from fantasy_lore.world_lore import nearby_where
 from fantasy_lore.world_ties import PlanEntry, make_plan, pair_stream
-from fantasy_lore.world_ties_text import COLOURS, SECRETS, WORDINGS
+from fantasy_lore.world_ties_text import COLOURS, SECRETS, WORDINGS, one_way
 from tests.test_world_run import DATA, run
 
 NEAR = WorldNearby(
@@ -46,6 +47,7 @@ def test_every_wording_has_both_sides_in_both_languages_and_balanced_marks():
             assert text.strip()
             assert text.count("{") == text.count("}")
             assert text.count("[") == text.count("]")
+            assert text.count("(") == text.count(")")
             assert text.count("<") == text.count(">")
             assert "  " not in text
         # the two languages tell the same thing with the same marks
@@ -200,3 +202,26 @@ def test_a_single_settlement_never_has_ties(language):
     assert settlement.ties == []
     text = settlement_full(settlement, language=language)
     assert "TIES WITH" not in text and "LAZOS CON" not in text
+
+
+def test_a_sentence_about_one_of_the_two_names_the_same_person_on_both_sides():
+    turned = {"me": "you", "you": "me", "myleader": "yourleader", "yourleader": "myleader"}
+    for text in ("<yourleader> knows which.", "<me> has not told the family of <you>."):
+        first, second = one_way(text, text).en
+        assert second == re.sub(r"<(\w+)>", lambda m: f"<{turned[m.group(1)]}>", first)
+    # a favour is lent by one town only, so the two texts must differ
+    lent = next(w for w in WORDINGS["watch"] if "patrols" in w.en[0])
+    assert lent.en[0].startswith("<me>") and lent.en[1].startswith("<you>")
+
+
+@pytest.mark.parametrize(
+    ("mine", "theirs", "expected"), [("f", "f", "Las"), ("f", "m", "Los"), ("m", "f", "Los")]
+)
+def test_words_about_both_are_feminine_only_for_two_women(monkeypatch, mine, theirs, expected):
+    genders = {"A": mine, "B": theirs}
+    monkeypatch.setattr(world_ties, "_gender", lambda actor: genders[actor.name])
+    monkeypatch.setattr(world_ties, "_name", lambda actor, language: actor.name)
+    town = SimpleNamespace(name="T", world=None, leaders={})
+    a, b = SimpleNamespace(name="A"), SimpleNamespace(name="B")
+    text = world_ties._fill("(Los|Las) dos", Language.ES, a, b, town, town)
+    assert text == f"{expected} dos"

@@ -167,7 +167,7 @@ tags: [settlement, villa]
 - Renelle Vorlane escribe a Nilda Fenvik, en Hamon's Tor, al cambiar cada estación, y las respuestas nunca se retrasan.
   - Para el máster: Alguien de la casa de postas lee todas las cartas entre Renelle Vorlane y Nilda Fenvik y vende lo que vale la pena vender.
 - Fressa Venbrek prestó una semana de patrullas a Marsia Keldrake, de Hamon's Tor, en una mala temporada, y el favor aún no se ha cobrado.
-  - Para el máster: Los dos cobran del mismo contrabandista por dejar pasar ciertas carretas.
+  - Para el máster: Las dos cobran del mismo contrabandista por dejar pasar ciertas carretas.
 
 ## RELATO (LORE)
 

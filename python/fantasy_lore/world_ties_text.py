@@ -11,11 +11,13 @@ tie says the same twice). The marks are:
 ``<myleader>``           the leader of a faction (``<yourleader>`` for the other one)
 ``{m|f}``                a word that agrees with the person of this town
 ``[m|f]``                a word that agrees with the person of the other town
+``(m|f)``                a word that agrees with both: feminine only when both are women
 
 Every name in the text comes from the user's own world, so it is put in as given. Nothing here
 promises a travel time: the neighbours are told by where they lie, never by how long the way is.
 """
 
+import re
 from dataclasses import dataclass
 
 
@@ -34,9 +36,24 @@ def same(en: str, es: str, *, states: bool = False) -> Wording:
     return Wording((en, en), (es, es), states)
 
 
-def sides(en_first: str, en_second: str, es_first: str, es_second: str) -> Wording:
+def sides(
+    en_first: str, en_second: str, es_first: str, es_second: str, *, states: bool = False
+) -> Wording:
     """A wording whose two sides tell it differently (an uncle and a niece, a debt)."""
-    return Wording((en_first, en_second), (es_first, es_second))
+    return Wording((en_first, en_second), (es_first, es_second), states)
+
+
+_SWAP = {"me": "you", "you": "me", "myleader": "yourleader", "yourleader": "myleader"}
+
+
+def one_way(en: str, es: str) -> Wording:
+    """A sentence about one of the two (only one leader knows, only one family objects). Both
+    sides are told the same sentence, so they name the same person."""
+
+    def turned(text: str) -> str:
+        return re.sub(r"<(\w+)>", lambda m: f"<{_SWAP[m.group(1)]}>", text)
+
+    return Wording((en, turned(en)), (es, turned(es)))
 
 
 WORDINGS: dict[str, tuple[Wording, ...]] = {
@@ -56,8 +73,8 @@ WORDINGS: dict[str, tuple[Wording, ...]] = {
         same(
             "A cousin of <me> lives in <town>: <you>. Whenever one of them needs a favour, the "
             "other is the first to be asked.",
-            "[Un primo|Una prima] de <me> vive en <town>: <you>. Cuando uno de los dos necesita un "
-            "favor, el otro es a quien se acude primero.",
+            "[Un primo|Una prima] de <me> vive en <town>: <you>. Cuando (uno de los dos|una de las "
+            "dos) necesita un favor, (el otro es el primero|la otra es la primera) en saberlo.",
         ),
     ),
     "kin_elder": (
@@ -72,9 +89,9 @@ WORDINGS: dict[str, tuple[Wording, ...]] = {
             "other a visit.",
             "<me>'s [uncle|aunt], <you>, lives in <town>. Both of them still talk of paying the "
             "other a visit.",
-            "<you>, [sobrino|sobrina] de <me>, vive en <town>. Los dos hablan todavía de "
-            "visitarse.",
-            "<you>, [tío|tía] de <me>, vive en <town>. Los dos hablan todavía de visitarse.",
+            "<you>, [sobrino|sobrina] de <me>, vive en <town>. (Los|Las) dos hablan todavía "
+            "de visitarse.",
+            "<you>, [tío|tía] de <me>, vive en <town>. (Los|Las) dos hablan todavía de visitarse.",
         ),
         sides(
             "<me> is the {uncle|aunt} of <you>, who now lives in <town>. They keep in touch through "
@@ -91,18 +108,19 @@ WORDINGS: dict[str, tuple[Wording, ...]] = {
         same(
             "<me> was raised under the same roof as <you> of <town>, and the two call each other "
             "brother or sister, though no blood joins them.",
-            "<me> se crió bajo el mismo techo que <you>, de <town>, y los dos se llaman hermanos, "
-            "aunque no los une la sangre.",
+            "<me> se crió bajo el mismo techo que <you>, de <town>, y (los dos se llaman "
+            "hermanos|las dos se llaman hermanas), aunque no (los|las) une la sangre.",
         ),
         same(
-            "<me> grew up beside <you>, who now lives in <town>, as a foster [brother|sister].",
-            "<me> se crió junto a <you>, que ahora vive en <town>, como [hermano|hermana] de leche.",
+            "<me> grew up beside <you>, who now lives in <town>, as a foster {brother|sister}.",
+            "<me> se crió junto a <you>, que ahora vive en <town>, como {hermano|hermana} de "
+            "crianza.",
         ),
         same(
             "<you> of <town> is <me>'s foster [brother|sister]: the same family took in both of "
             "them as children.",
-            "<you>, de <town>, es [hermano|hermana] de crianza de <me>: de niños, la misma familia "
-            "acogió a los dos.",
+            "<you>, de <town>, es [hermano|hermana] de crianza de <me>: de (niños|niñas), la "
+            "misma familia acogió a (los|las) dos.",
         ),
     ),
     "half_siblings": (
@@ -115,8 +133,8 @@ WORDINGS: dict[str, tuple[Wording, ...]] = {
         same(
             "<you>, who lives in <town>, is a half-[brother|sister] of <me>. The family never "
             "spoke of it, but both of them know.",
-            "<you>, que vive en <town>, es [hermanastro|hermanastra] de <me>. En la familia nunca "
-            "se habló de ello, pero los dos lo saben.",
+            "<you>, que vive en <town>, es [medio hermano|media hermana] de <me>. En la "
+            "familia nunca se habló de ello, pero (los|las) dos lo saben.",
         ),
         same(
             "<me> learned as an adult that <you> of <town> is a half-[brother|sister], and they "
@@ -129,14 +147,14 @@ WORDINGS: dict[str, tuple[Wording, ...]] = {
         same(
             "<me> once marched in the same company as <you>, who now lives in <town>, and the two "
             "still drink to the ones who did not come back.",
-            "<me> marchó en la misma compañía que <you>, que ahora vive en <town>, y los dos aún "
+            "<me> marchó en la misma compañía que <you>, que ahora vive en <town>, y (los|las) dos aún "
             "brindan por los que no volvieron.",
         ),
         same(
             "<me> held the same wall as <you> of <town> in a siege long ago, and the two still "
             "trade a letter every winter.",
-            "<me> defendió la misma muralla que <you>, de <town>, en un asedio hace mucho, y los "
-            "dos aún se cruzan una carta cada invierno.",
+            "<me> defendió la misma muralla que <you>, de <town>, en un asedio hace mucho, y "
+            "(los|las) dos aún se cruzan una carta cada invierno.",
         ),
         same(
             "Years ago <me> shared a watch fire and a bad winter with <you>, who now lives in "
@@ -171,10 +189,10 @@ WORDINGS: dict[str, tuple[Wording, ...]] = {
             "unpaid.",
             "<you> of <town> owes <me> a small sum, and both of them seem content to leave it "
             "unpaid.",
-            "<me> le debe a <you>, de <town>, una suma pequeña, y los dos parecen contentos de "
-            "dejarla sin pagar.",
-            "<you>, de <town>, le debe a <me> una suma pequeña, y los dos parecen contentos de "
-            "dejarla sin pagar.",
+            "<me> le debe a <you>, de <town>, una suma pequeña, y (los dos parecen contentos|las "
+            "dos parecen contentas) de dejarla sin pagar.",
+            "<you>, de <town>, le debe a <me> una suma pequeña, y (los dos parecen contentos|las "
+            "dos parecen contentas) de dejarla sin pagar.",
         ),
     ),
     "letters": (
@@ -188,7 +206,7 @@ WORDINGS: dict[str, tuple[Wording, ...]] = {
             "<me> keeps up a long correspondence with <you> of <town> about nothing in "
             "particular, and neither would give it up.",
             "<me> mantiene una larga correspondencia con <you>, de <town>, sobre nada en "
-            "particular, y ninguno de los dos querría perderla.",
+            "particular, y (ninguno de los dos|ninguna de las dos) querría perderla.",
         ),
         same(
             "Letters come and go between <me> and <you>, who lives in <town>, carried by whoever "
@@ -247,9 +265,10 @@ WORDINGS: dict[str, tuple[Wording, ...]] = {
             "<me> grew up with <you> in <town> before coming here, and the two have stayed close.",
             "<me> grew up with <you>, who left for <town> years ago, and the two have stayed "
             "close.",
-            "<me> se crió con <you> en <town> antes de venir aquí, y los dos han seguido unidos.",
-            "<me> se crió con <you>, que se marchó a <town> hace años, y los dos han seguido "
-            "unidos.",
+            "<me> se crió con <you> en <town> antes de venir aquí, y (los dos han seguido "
+            "unidos|las dos han seguido unidas).",
+            "<me> se crió con <you>, que se marchó a <town> hace años, y (los dos han seguido "
+            "unidos|las dos han seguido unidas).",
         ),
         sides(
             "Before settling here, <me> lived next door to <you> in <town>, and has not found a "
@@ -266,9 +285,9 @@ WORDINGS: dict[str, tuple[Wording, ...]] = {
             "to write, and they have.",
             "<me> and <you> were children together here; when <you> moved to <town> they promised "
             "to write, and they have.",
-            "<me> y <you> fueron niños juntos en <town>; cuando <me> se vino aquí prometieron "
+            "<me> y <you> fueron (niños juntos|niñas juntas) en <town>; cuando <me> se vino aquí prometieron "
             "escribirse, y lo han cumplido.",
-            "<me> y <you> fueron niños juntos aquí; cuando <you> se fue a <town> prometieron "
+            "<me> y <you> fueron (niños juntos|niñas juntas) aquí; cuando <you> se fue a <town> prometieron "
             "escribirse, y lo han cumplido.",
         ),
     ),
@@ -277,7 +296,7 @@ WORDINGS: dict[str, tuple[Wording, ...]] = {
             "When the border closed, <me> was left on one side of it and <you>, in <town>, on the "
             "other. They are kin, and each pretends not to be.",
             "Cuando se cerró la frontera, <me> quedó a un lado y <you>, en <town>, al otro. Son "
-            "parientes, y cada uno finge que no.",
+            "parientes, y (cada uno|cada una) finge que no.",
         ),
         same(
             "<me> has family in <town>: <you>, whom the quarrel between <mystate> and <yourstate> "
@@ -298,8 +317,8 @@ WORDINGS: dict[str, tuple[Wording, ...]] = {
         same(
             "<me> has sat across the same table as <you> of <town> more than once, and each knows "
             "what the other will not concede.",
-            "<me> se ha sentado más de una vez a la misma mesa que <you>, de <town>, y cada uno "
-            "sabe lo que el otro no cederá.",
+            "<me> se ha sentado más de una vez a la misma mesa que <you>, de <town>, y (cada "
+            "uno sabe lo que el otro|cada una sabe lo que la otra) no cederá.",
         ),
         same(
             "Every winter <me> sends a cask to <you> in <town>, and another comes back before "
@@ -331,7 +350,7 @@ WORDINGS: dict[str, tuple[Wording, ...]] = {
             "<me> disagrees with <you>, who keeps the faith in <town>, about the proper hymns, "
             "and each is quietly sure of being right.",
             "<me> discrepa de <you>, que guarda la fe en <town>, sobre los himnos adecuados, y "
-            "cada uno está, en silencio, seguro de tener razón.",
+            "(ninguno|ninguna) duda, aunque lo calle, de tener razón.",
         ),
     ),
     "watch": (
@@ -347,10 +366,14 @@ WORDINGS: dict[str, tuple[Wording, ...]] = {
             "<me> tiene un acuerdo con <you>, en <town>: si alguien buscado aparece en el camino, "
             "se avisa al otro, digan lo que digan sus señores.",
         ),
-        same(
+        sides(
             "<me> once lent a week of patrols to <you> of <town> in a bad season, and the favour "
             "has not yet been called in.",
+            "<you> of <town> once lent a week of patrols to <me> in a bad season, and the favour "
+            "has not yet been called in.",
             "<me> prestó una semana de patrullas a <you>, de <town>, en una mala temporada, y el "
+            "favor aún no se ha cobrado.",
+            "<you>, de <town>, prestó una semana de patrullas a <me> en una mala temporada, y el "
             "favor aún no se ha cobrado.",
         ),
     ),
@@ -358,7 +381,7 @@ WORDINGS: dict[str, tuple[Wording, ...]] = {
         same(
             "<me> sends wagons to <you> in <town> every season, and the two settle their accounts "
             "at the fair.",
-            "<me> manda carretas a <you_a>, en <town>, cada temporada, y las dos ajustan cuentas "
+            "<me> manda carretas <you_a>, en <town>, cada temporada, y las dos ajustan cuentas "
             "en la feria.",
         ),
         same(
@@ -401,17 +424,25 @@ WORDINGS: dict[str, tuple[Wording, ...]] = {
             "Las mercancías pasan entre <me> y <you>, en <town>, sin pagar derechos, y los "
             "funcionarios de ambos lugares miran hacia otro lado.",
         ),
-        same(
+        sides(
             "<me> is said to move more than wool across the line to <you> of <town>; nobody on "
+            "either side has proved it.",
+            "<you> of <town> is said to move more than wool across the line to <me>; nobody on "
             "either side has proved it.",
             "Se dice que <me> pasa a <you>, de <town>, algo más que lana a través de la frontera; "
             "nadie ha podido probarlo, ni de un lado ni del otro.",
+            "Se dice que <you>, de <town>, pasa a <me> algo más que lana a través de la frontera; "
+            "nadie ha podido probarlo, ni de un lado ni del otro.",
         ),
-        same(
+        sides(
             "A trade that <mystate> and <yourstate> would both forbid runs from <me> to <you> of "
             "<town>, by night and on the back roads.",
+            "A trade that <mystate> and <yourstate> would both forbid runs from <you> of <town> to "
+            "<me>, by night and on the back roads.",
             "Un comercio que <mystate> y <yourstate> prohibirían corre de noche, por caminos "
             "apartados, de <me> a <you>, de <town>.",
+            "Un comercio que <mystate> y <yourstate> prohibirían corre de noche, por caminos "
+            "apartados, de <you>, de <town>, a <me>.",
             states=True,
         ),
     ),
@@ -423,7 +454,7 @@ SECRETS: dict[str, tuple[Wording, ...]] = {
         same(
             "The debt is only a pretext: the two want a reason to stay in touch, and a reason to "
             "owe each other a visit.",
-            "La deuda es solo un pretexto: los dos quieren una razón para seguir en contacto y "
+            "La deuda es solo un pretexto: (los|las) dos quieren una razón para seguir en contacto y "
             "otra para deberse una visita.",
         ),
         same(
@@ -454,7 +485,8 @@ SECRETS: dict[str, tuple[Wording, ...]] = {
         ),
         same(
             "One of them still keeps something that belonged to a man they both left behind.",
-            "Uno de los dos guarda aún algo que perteneció a un hombre al que ambos dejaron atrás.",
+            "(Uno de los dos|Una de las dos) guarda aún algo que perteneció a un hombre al que "
+            "(ambos|ambas) dejaron atrás.",
         ),
     ),
     "councils": (
@@ -466,14 +498,14 @@ SECRETS: dict[str, tuple[Wording, ...]] = {
         ),
         same(
             "Each keeps a private record of what the other has conceded, for the day it is needed.",
-            "Cada uno guarda un registro privado de lo que el otro ha cedido, para el día que "
-            "haga falta.",
+            "(Cada uno|Cada una) guarda un registro privado de lo que (el otro|la otra) ha cedido, "
+            "para el día que haga falta.",
         ),
     ),
     "watch": (
         same(
             "Both take coin from the same smuggler to let certain carts through.",
-            "Los dos cobran del mismo contrabandista por dejar pasar ciertas carretas.",
+            "(Los|Las) dos cobran del mismo contrabandista por dejar pasar ciertas carretas.",
         ),
     ),
     "trade": (
@@ -483,7 +515,7 @@ SECRETS: dict[str, tuple[Wording, ...]] = {
             "Los precios los fijan de antemano <myleader> y <yourleader>, y lo pagan los "
             "mercaderes menores de ambos lugares.",
         ),
-        same(
+        one_way(
             "A part of the cargo is never declared, and <yourleader> knows which.",
             "Una parte de la carga nunca se declara, y <yourleader> sabe cuál.",
         ),
@@ -509,11 +541,11 @@ SECRETS: dict[str, tuple[Wording, ...]] = {
             "Quienes de verdad lo mueven son la gente de <myleader> y la de <yourleader>, que se "
             "reparten el beneficio y mantienen untados a los funcionarios.",
         ),
-        same(
+        one_way(
             "What crosses is mostly salt and iron, and <myleader> knows the day of every crossing.",
             "Lo que pasa es sobre todo sal y hierro, y <myleader> conoce el día de cada cruce.",
         ),
-        same(
+        one_way(
             "<yourleader> sends word through the mule drivers; if the word stops, the road is "
             "being watched.",
             "<yourleader> manda aviso con los arrieros; si el aviso se corta, es que vigilan el "
@@ -521,13 +553,13 @@ SECRETS: dict[str, tuple[Wording, ...]] = {
         ),
     ),
     "betrothed": (
-        same(
+        one_way(
             "<me> has not told the family how far things have gone, and means to keep it so until "
             "the matter cannot be undone.",
             "<me> no ha contado a la familia hasta dónde han llegado las cosas, y piensa "
             "mantenerlo así hasta que ya no tenga remedio.",
         ),
-        same(
+        one_way(
             "The family of <you> has other plans, and a suitor already chosen.",
             "La familia de <you> tiene otros planes, y ya ha elegido a un pretendiente.",
         ),
@@ -536,11 +568,12 @@ SECRETS: dict[str, tuple[Wording, ...]] = {
         same(
             "One of the two has been asked by an officer to spy on the other, and has not yet "
             "said no.",
-            "A uno de los dos le ha pedido un oficial que espíe al otro, y aún no ha dicho que no.",
+            "A (uno de los dos|una de las dos) le ha pedido un oficial que espíe (al otro|a la "
+            "otra), y aún no ha dicho que no.",
         ),
         same(
             "A letter that would put both of them in danger is still kept in a drawer.",
-            "Todavía se guarda en un cajón una carta que pondría a los dos en peligro.",
+            "Todavía se guarda en un cajón una carta que pondría a (los|las) dos en peligro.",
         ),
     ),
     "pilgrims": (

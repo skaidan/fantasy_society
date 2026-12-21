@@ -125,8 +125,8 @@ tags: [settlement, village]
 - Marsia Keldrake se crió bajo el mismo techo que Odmar Hartbrek, de Millminster, y los dos se llaman hermanos, aunque no los une la sangre.
 - Nilda Fenvik escribe a Renelle Vorlane, en Zassen, al cambiar cada estación, y las respuestas nunca se retrasan.
   - Para el máster: Alguien de la casa de postas lee todas las cartas entre Nilda Fenvik y Renelle Vorlane y vende lo que vale la pena vender.
-- Marsia Keldrake prestó una semana de patrullas a Fressa Venbrek, de Zassen, en una mala temporada, y el favor aún no se ha cobrado.
-  - Para el máster: Los dos cobran del mismo contrabandista por dejar pasar ciertas carretas.
+- Fressa Venbrek, de Zassen, prestó una semana de patrullas a Marsia Keldrake en una mala temporada, y el favor aún no se ha cobrado.
+  - Para el máster: Las dos cobran del mismo contrabandista por dejar pasar ciertas carretas.
 
 ## MODIFICADORES
 

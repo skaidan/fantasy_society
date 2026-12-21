@@ -563,12 +563,12 @@
       "town": "Zassen",
       "town_id": 16,
       "text": {
-        "en": "Marsia Keldrake once lent a week of patrols to Fressa Venbrek of Zassen in a bad season, and the favour has not yet been called in.",
-        "es": "Marsia Keldrake prestó una semana de patrullas a Fressa Venbrek, de Zassen, en una mala temporada, y el favor aún no se ha cobrado."
+        "en": "Fressa Venbrek of Zassen once lent a week of patrols to Marsia Keldrake in a bad season, and the favour has not yet been called in.",
+        "es": "Fressa Venbrek, de Zassen, prestó una semana de patrullas a Marsia Keldrake en una mala temporada, y el favor aún no se ha cobrado."
       },
       "secret": {
         "en": "Both take coin from the same smuggler to let certain carts through.",
-        "es": "Los dos cobran del mismo contrabandista por dejar pasar ciertas carretas."
+        "es": "Las dos cobran del mismo contrabandista por dejar pasar ciertas carretas."
       },
       "people": [
         "marsia-keldrake"
