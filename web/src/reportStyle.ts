@@ -78,14 +78,19 @@ h3{font-size:1.1rem;margin:1.2rem 0 .2rem}
 dl{gap:.15rem 1.25rem}
 dt{font-weight:700;color:var(--muted)}
 a{color:var(--madder);text-underline-offset:.15em}
+dd{min-width:0;overflow-wrap:anywhere}
 a:focus-visible{outline:2px solid var(--madder);outline-offset:2px}
 section.master{border:0;border-left:4px solid var(--madder);background:var(--land);padding:.2rem 1.1rem;margin:1.4rem 0}
 ul{padding-left:1.3rem}
 `;
 
-/** The report's HTML with the page's stylesheet added at the end of its `<head>`. */
+/** Links of the report open in a new tab: inside the iframe the page's policy blocks them, and the
+ * report would be replaced by the browser's error page. */
+export const REPORT_BASE = '<base target="_blank">';
+
+/** The report's HTML with the page's stylesheet and link target at the end of its `<head>`. */
 export function styleReport(html: string): string {
-  const style = `<style>${REPORT_STYLE}</style>`;
+  const style = `${REPORT_BASE}<style>${REPORT_STYLE}</style>`;
   const end = html.search(/<\/head>/i);
   return end === -1 ? `${style}${html}` : `${html.slice(0, end)}${style}${html.slice(end)}`;
 }
