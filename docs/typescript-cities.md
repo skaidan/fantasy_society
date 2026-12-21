@@ -213,9 +213,14 @@ and the watabou preview link.
   has no cells; a `.map` has no height, coast or island), and neutral lands (state 0) give no
   state. Every text is cleaned: control characters out, white space collapsed, 120 characters.
   The Python side puts it in the lore: see [AZGAAR_MAPPINGS.md](AZGAAR_MAPPINGS.md).
+- The burg's own sheet (`sheetOf`, `world.sheet`): the coat of arms, the meaning of the name when it
+  is made of plain words, the notes (HTML turned into plain text by `htmlToText`, never evaluated,
+  and read from the old flat `.map` notes too), the markers on the burg's cell (3 at most) and the
+  battles of the Chronicle on its cell (5 at most). See [AZGAAR_MAPPINGS.md](AZGAAR_MAPPINGS.md).
+  `World` now has `markers` and `events`.
 - Files are `<id>-<slug>.json` in `--profiles DIR`.
 - Limits: 64 MiB before and after gunzip (a gzip bomb stops at the limit), 20,000 burgs, no
-  `eval`, keys such as `__proto__` are dropped. A note is carried as raw text; nothing renders it.
+  `eval`, keys such as `__proto__` are dropped. A note is turned into plain text (`htmlToText`) and nothing renders it.
 - Tests: `tests/azgaar/` with small trimmed fixtures (`tests/azgaar/fixtures/README.md`). With
   `FANTASY_CITY_AZGAAR_DIR=<folder with world-Full.json, world-123456789.map and burg-links.json>`
   the live test compares every link byte for byte.

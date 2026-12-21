@@ -27,6 +27,7 @@ from .i18n import LANGUAGES, Language, LocalizedText
 from .models import Hook, Settlement, SettlementType
 from .places import family_of
 from .society_lore import secrets_section
+from .world_sheet_lore import NOTES_NOTE, world_notes_block
 
 CATALOG: tuple[HookTemplate, ...] = (*GENERAL, *PEOPLE, *WORLD, *PLACES, *NOTABLE, *DIPLOMACY)
 
@@ -226,17 +227,24 @@ SECRETS_NOTE = {
 }
 
 
-def master_section(hooks: list[Hook], language: Language, secrets: str = "") -> str:
+def master_section(
+    hooks: list[Hook], language: Language, secrets: str = "", world_notes: str = ""
+) -> str:
     """The truths for the game master, numbered like the rumours, then ``secrets`` (the
-    people's, already under their own subheading); empty without either."""
-    if not hooks and not secrets:
+    people's, already under their own subheading) and ``world_notes`` (what the world's author
+    wrote, with its own heading); empty without any."""
+    if not hooks and not secrets and not world_notes:
         return ""
     notes = [MASTER_NOTE[language]] if hooks else []
     if secrets:
         notes.append(SECRETS_NOTE[language])
+    if world_notes:
+        notes.append(NOTES_NOTE[language])
     body = [_numbered([h.truth.get(language) for h in hooks])] if hooks else []
     if secrets:
         body.append(secrets)
+    if world_notes:
+        body.append(world_notes)
     return f"{MASTER_HEADING[language]} ({'; '.join(notes)}):\n" + "\n\n".join(body)
 
 
@@ -255,7 +263,8 @@ def master_for(settlement: Settlement, language: Language) -> str:
     if secrets:
         blocks = master_blocks(settlement, language)
         secrets = f"{secrets}\n\n{blocks}" if blocks else secrets
-    return master_section(settlement.hooks, language, secrets)
+    notes = world_notes_block(settlement, language)
+    return master_section(settlement.hooks, language, secrets, notes)
 
 
 def lore_text(settlement: Settlement, language: Language, *, players: bool = False) -> str:

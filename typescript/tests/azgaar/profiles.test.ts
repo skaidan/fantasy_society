@@ -5,6 +5,7 @@ import Ajv2020 from 'ajv/dist/2020';
 import { cleanText, readWorld, worldBlock, type World } from '../../src/azgaar';
 import { burgProfileSeed, maplessProfile, worldProfiles } from '../../src/azgaar/profiles';
 import { runCli } from '../../src/cli';
+import { withSheet } from './sheetWorld';
 import { serializeCityProfile } from '../../src/services/CityProfile';
 import { fetchWatabouMap, type BrowserLauncher } from '../../src/watabou/fetch';
 
@@ -247,6 +248,10 @@ describe('the world block', () => {
       island: false,
       capitalOfState: true,
       neighbours: [{ name: 'Blesia', relation: 'Suspicion' }],
+      sheet: {
+        arms: { field: 'azure', charges: [{ charge: 'drakkar', tincture: 'or', count: 1 }] },
+        meaning: { pattern: 'modifier-generic', tokens: ['red', 'meadow'] },
+      },
     });
   });
 
@@ -267,6 +272,7 @@ describe('the world block', () => {
       'island',
       'capitalOfState',
       'neighbours',
+      'sheet',
     ]);
   });
 
@@ -371,7 +377,26 @@ describe('the profiles the Python tests read', () => {
       const file = files.find((f) => f.startsWith(`${b.id}-`));
       expect(file).toBeDefined();
       const committed = fs.readFileSync(path.join(DIR, file as string), 'utf-8');
-      expect(serializeCityProfile(maplessProfile(b, world))).toBe(committed);
+      // these predate the burg's sheet and stay as they are: the sheet has its own profile below
+      const profile = maplessProfile(b, world);
+      delete profile.world?.sheet;
+      expect(serializeCityProfile(profile)).toBe(committed);
     }
+  });
+
+  it('has one with the sheet of a burg that has notes, a marker and a battle', () => {
+    const sheetWorld = readWorld(JSON.stringify(withSheet()));
+    const profile = maplessProfile(
+      sheetWorld.burgs.find((b) => b.id === 1)!,
+      sheetWorld
+    );
+    const file = path.join(ROOT, 'python', 'tests', 'data', 'sheet', 'lal-raz.json');
+    if (process.env.UPDATE_SNAPSHOTS === '1') {
+      fs.mkdirSync(path.dirname(file), { recursive: true });
+      fs.writeFileSync(file, serializeCityProfile(profile));
+    }
+    expect(serializeCityProfile(profile)).toBe(fs.readFileSync(file, 'utf-8'));
+    expect(profile.world?.sheet?.notes).toHaveLength(4);
+    expect(validate(profile)).toBe(true);
   });
 });

@@ -10,6 +10,7 @@ from .i18n import Language, join_en, join_es, upper_first
 from .models import NotablePlace, Settlement
 from .report import Fields, Section
 from .world_info import ProfileWorld
+from .world_sheet_lore import sheet_rows, sheet_sentences
 from .world_tables import HOOK_BY_RELATION
 
 HEADING = {Language.EN: "WORLD", Language.ES: "MUNDO"}
@@ -151,6 +152,7 @@ def world_paragraph(s: Settlement, language: Language) -> str:
         _land_sentence(w, language),
         _people_sentence(w, language),
         _neighbours_sentence(w, language),
+        *sheet_sentences(s, language),
     ]
     return " ".join(p for p in parts if p)
 
@@ -210,6 +212,7 @@ def world_report_section(s: Settlement, language: Language) -> Section | None:
                 "; ".join(f"{n.name} ({relations[n.relation]})" for n in w.neighbours),
             )
         )
+    rows += sheet_rows(w, language)
     if not rows:
         return None
     return Section(HEADING[language], (Fields(tuple(rows), "plain4"),))
