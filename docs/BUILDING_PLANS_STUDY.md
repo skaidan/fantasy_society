@@ -233,7 +233,7 @@ Elevation views, 3D: Procgen Mansion exports OBJ, PNG, SVG; Taverns PNG and SVG;
 
 ## 4. Terms of use
 
-Quotes are from the itch.io pages, read through a summarising fetch tool; check before relying on the wording.
+The quotes for Dwellings and One Page Dungeon were checked against the raw pages on 2026-12-21. The others were read through a summarising fetch tool; check them before relying on the wording.
 
 - Dwellings (`https://watabou.itch.io/dwellings`): "You can use plans created by the generator as you like: copy, modify, include in your commercial rpg adventures etc." and "Attribution is appreciated, but not required."
 - One Page Dungeon (`https://watabou.itch.io/one-page-dungeon`): "You can use images created by the generator as you like: copy, modify, include in your commercial rpg adventures etc."
@@ -421,4 +421,4 @@ Each step is one small branch, with tests, and none changes today's generated ou
 - Not run at all: Procgen Mansion, Taverns, Castle in The Mist, Fantasy Manor, Winter Mansion, The Haunting of..., Neighbourhood, Urban Places.
 - Determinism was checked in one Edge version on one day; the same URL on another version of the generator may differ.
 - The overlap numbers come from my own script on the three sample cities (Underhill sampled at 600 of 4,861); the cell size is an assumption.
-- The terms were read through a summarising fetch tool, not on the raw pages, and are not legal advice.
+- The terms were read on the raw pages for Dwellings and One Page Dungeon, and through a summarising fetch tool for the rest. Nothing here is legal advice.
