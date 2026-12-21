@@ -79,6 +79,49 @@ export type WorldRelation =
   | 'Vassal'
   | 'Suzerain';
 
+/** A line of a division or an ordinary of a coat of arms: `wavy`, `engrailed`... */
+export interface CityProfileArmsPart {
+  /** Azgaar's name of the division or ordinary: `perFess`, `bend`, `chief`... */
+  kind: string;
+  /** A tincture (`azure`) or a pattern of two (`chequy-or-purpure`), as Azgaar writes it. */
+  tincture: string;
+  line?: string;
+}
+
+/**
+ * The coat of arms of a burg as data that can be put into words (a blazon). Only plain terms of
+ * Azgaar's heraldry are carried; the words for them are the Python side's.
+ */
+export interface CityProfileArms {
+  /** The field: a tincture or a pattern, as Azgaar writes it (`t1`). */
+  field: string;
+  division?: CityProfileArmsPart;
+  /** At most 3. */
+  ordinaries?: CityProfileArmsPart[];
+  /** At most 6: a charge (`drakkar`), its tincture and how many there are (1 to 16). */
+  charges?: { charge: string; tincture: string; count: number }[];
+}
+
+/** Which part of the world a note of the sheet is about. */
+export type SheetNoteAbout = 'burg' | 'province' | 'state' | 'culture' | 'religion';
+
+/**
+ * The burg's own sheet in the world block: what the world's author wrote or the name says. Every
+ * field is left out when the export has nothing. Notes are text that a person wrote: plain text
+ * (the HTML is read as text, see `htmlToText`), possibly secret, never translated.
+ */
+export interface CityProfileSheet {
+  arms?: CityProfileArms;
+  /** The words of the name's meaning, only when every word is a plain word. */
+  meaning?: { pattern: 'modifier-generic' | 'compound' | 'feature'; tokens: string[] };
+  /** At most 5: the burg's, its province's, state's, culture's and religion's notes. */
+  notes?: { about: SheetNoteAbout; text: string }[];
+  /** At most 3: the named markers on the burg's own cell. */
+  markers?: { name: string; type?: string; note?: string }[];
+  /** At most 5: battles of the Chronicle fought on the burg's own cell. */
+  events?: { year: number; name: string }[];
+}
+
 /**
  * The world around a burg, from an Azgaar export (`fantasy-city world`). A field the export does
  * not carry is left out. Every text is the user's own: at most 120 characters, no control
@@ -106,6 +149,8 @@ export interface CityProfileWorld {
   island?: boolean;
   capitalOfState: boolean;
   neighbours: { name: string; relation: WorldRelation }[];
+  /** The burg's own sheet: coat of arms, meaning of the name, notes, markers, events. */
+  sheet?: CityProfileSheet;
 }
 
 export interface CityProfile {

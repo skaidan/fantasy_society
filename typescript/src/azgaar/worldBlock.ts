@@ -7,10 +7,10 @@
  */
 
 import type { CityProfileWorld, WorldRelation } from '../services/CityProfile';
+import { sheetOf } from './sheet';
+import { cleanText } from './text';
 import type { World, WorldBurg } from './types';
 
-/** The longest text of the block (the schema says the same). */
-const MAX_TEXT = 120;
 /** The most neighbouring states of the block (the schema says the same). */
 const MAX_NEIGHBOURS = 12;
 
@@ -26,17 +26,7 @@ const RELATIONS: readonly string[] = [
   'Suzerain',
 ];
 
-/** A text for the profile: no control characters, one space between words, 120 characters. */
-export function cleanText(text: string | undefined): string | undefined {
-  if (text === undefined) return undefined;
-  const clean = text
-    // eslint-disable-next-line no-control-regex
-    .replace(/[\u0000-\u001f\u007f]+/g, ' ')
-    .replace(/\s+/g, ' ')
-    .trim();
-  if (clean === '') return undefined;
-  return Array.from(clean).slice(0, MAX_TEXT).join('').trim();
-}
+export { cleanText };
 
 /** The text fields of an object, cleaned, and only those that are left. */
 function texts<K extends string>(
@@ -109,5 +99,7 @@ export function worldBlock(world: World, burg: WorldBurg): CityProfileWorld {
   if (burg.island !== undefined) block.island = burg.island;
   block.capitalOfState = burg.capital;
   block.neighbours = neighbours;
+  const sheet = sheetOf(world, burg);
+  if (sheet !== undefined) block.sheet = sheet;
   return block as CityProfileWorld;
 }

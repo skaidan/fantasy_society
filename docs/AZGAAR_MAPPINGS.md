@@ -33,6 +33,7 @@ Optional, `profileVersion` stays 1. `fantasy-city world --profiles` writes it fo
 | `coast` | the cell touches water | the file has no geometry |
 | `river` | the cell has a river | the file has no cells |
 | `island` | the cell is on an island, an isle or a lake island (not the continent) | the file has no map features (a `.map`, a Minimal JSON) |
+| `sheet` | the burg's own sheet: see "The burg's own sheet" below | the burg has nothing to say |
 | `neighbours` | up to 12 `{name, relation}`: the neighbouring states and what the burg's state is to each (`Ally`, `Friendly`, `Neutral`, `Suspicion`, `Enemy`, `Unknown`, `Rival`, `Vassal`, `Suzerain`) | the burg has no state |
 
 Every text is the user's own and untrusted: at most 120 characters, no control characters (the
@@ -157,6 +158,66 @@ Each has two variants, in both languages, and draws on the usual hook stream, so
 without a world never gets one. The WORLD section of the report and the lore paragraph also list
 the neighbours (the lore leaves out neutral and unknown ones).
 
+## The burg's own sheet (`world.sheet`)
+
+Optional, inside `world`; `profileVersion` stays 1. A profile without it produces exactly the same
+text as before. The schema, the Python validation and the TypeScript type give the same verdict
+(`tests/test_world_sheet.py` checks about 55 broken sheets and the edge cases against all of them).
+
+| Part | What it carries | Rules |
+|---|---|---|
+| `arms` | `field` (the tincture, or a pattern such as `chequy-or-purpure-small`), `division {kind, tincture, line}`, up to 3 `ordinaries {kind, tincture, line}`, up to 6 `charges {charge, tincture, count}` | terms are identifiers (letters, digits, `_`, `-`, 80 at most); a burg with no readable field has no arms; the count is the length of the charge's placement, 1 to 16 |
+| `meaning` | `pattern` and `tokens` | only the patterns made of plain words: `modifier-generic` (2 words), `compound` (3), `feature` (1). A name built from roots (`~Lozzho`) is not carried |
+| `notes` | up to 5 `{about, text}`, `about` being `burg`, `province`, `state`, `culture` or `religion` | plain text of at most 1,500 characters; line breaks allowed, no other control character |
+| `markers` | up to 3 named markers on the burg's own cell: `{name, type, note}` | the note is at most 400 characters |
+| `events` | up to 5 `{year, name}` of the Chronicle, oldest first | only events that name the burg by its id or its cell |
+
+### Notes: from HTML to text
+
+Azgaar stores a note as HTML. The TypeScript side (`htmlText.ts`) turns it into plain text and never
+evaluates it: tags are dropped, the content of `script` and `style` and comments too (an unclosed
+one drops the rest), entities are decoded once, paragraphs, list items and `br` give line breaks,
+control, bidi and zero-width characters are removed, white space is collapsed and the text is cut
+at a word end with an ellipsis. The Python side validates again and does not trust the input.
+A note on a state, culture or religion is used only when it is a real one (id above 0). The old
+flat notes of a `.map` (record 4, `burg5`, `state3`, `marker12`) are read too, and the entity's own
+`note` wins over them.
+
+### Events
+
+Azgaar's Chronicle (`pack.events`) has no common key to a burg. Only battles carry a `cell`; wars,
+alliances and vassalages name states only. A battle is linked to a burg when its cell is the
+burg's cell. An event with no reliable link is left out rather than guessed. (The live world of 637
+burgs has no battles, so it gives no events.)
+
+### In the lore
+
+- **Arms** are a sentence in the lore ("Its coat of arms is blazoned azure, a drakkar or." / "Su
+  escudo se blasona de azur, un drakkar de oro.") and a row in WORLD / MUNDO, in simple heraldic
+  English and Spanish. A charge, ordinary, division or tincture with no translation is left out,
+  never shown raw. When what remains would be only the plain field, the arms are not said, so
+  that they do not say less than they are.
+- **Meaning** is said only in the language that can say it well (a word with no Spanish gives the
+  English sentence only): `The name Lal'raz means "red meadow".` / `El nombre Lal'raz significa
+  "prado rojo".`
+- **Markers** and **events** are public: the markers' names in one sentence and a row, the events
+  one dated entry each. A marker's note is not.
+- **Notes** are for the game master only. They sit under the heading "From the notes of the world"
+  / "De las notas del mundo" in the master block of the report (text, Markdown, HTML and the lore
+  of the JSON), as the world's author wrote them, never translated and never used to build another
+  sentence. They are left out of the players' copy in every format, in the JSON too (`notes` and
+  each marker's `note` are removed). All of it is escaped like any other foreign text.
+- The sheet adds text. It does not set a field, and it draws no dice on any existing stream.
+
+### What each format can give
+
+| | Full JSON | Minimal JSON | `.map` |
+|---|---|---|---|
+| arms, meaning | yes | yes | yes |
+| notes of burg, state, province, culture, religion | yes | yes | yes (entity notes, and the flat record 4) |
+| markers (`pack.markers`) | yes | yes | yes (record 35) |
+| events (`pack.events`) | yes | yes | yes (record 56) |
+
 ## The world in the report
 
 - A **paragraph** at the start of the lore, before the map paragraph: the state (and whether the
@@ -188,5 +249,6 @@ against the world (`coherence.violations`). The rest is checked as before.
 
 - The tables were written against Azgaar 1.162.0. Another version still reads, with a warning,
   and a biome or a form this table does not know keeps the dice.
-- Burg `type` (Naval, Nomadic...), `cells.routes`, the economy fields, coat of arms, notes and the
-  meaning of the name are not used yet (the next roadmap item).
+- Burg `type` (Naval, Nomadic...), `cells.routes` and the economy fields are not used yet.
+- Name meanings built from roots (`~Name`) are not carried. Heraldic terms with no Spanish word
+  (a few obscure crosses and helmets) leave the arms out of the Spanish text.

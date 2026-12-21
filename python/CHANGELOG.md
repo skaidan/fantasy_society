@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Added: the burg's own sheet. A profile's `world.sheet` (coat of arms, meaning of the name, notes,
+  markers, events) is validated like the rest of the world block and told in the lore and in the
+  WORLD / MUNDO section, in English and Spanish. New modules `world_sheet`, `heraldry`,
+  `heraldry_tables`, `heraldry_charges`, `name_meaning` and `world_sheet_lore`. The notes are for the
+  game master only: they are in the master block and absent from the players' text, Markdown, HTML
+  and JSON. A profile without a sheet gives byte-identical output.
 - The `lore` commands (`list`, `search`, `show`, `export-type`, `stats`) read the place library
   from `enclave_lore.json`, which now ships inside the package
   (`fantasy_lore/data/enclave_lore.json`, the same bytes as `data/enclave_lore/enclave_lore.json`).

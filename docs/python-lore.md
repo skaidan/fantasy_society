@@ -72,6 +72,16 @@ del orden*, *lugar de culto*...
   (name, type, description, enclave type and characteristics only); use `lore show` or the
   `enclave_lore.json` file for the text.
 
+### The sheet of a burg from an Azgaar world
+
+`world.sheet` of a profile (coat of arms, meaning of the name, notes, markers, events) is told in
+both languages by `heraldry.py` (with its tables `heraldry_tables.py` and `heraldry_charges.py`),
+`name_meaning.py` and `world_sheet_lore.py`. The vocabulary is held here, not in the TypeScript
+package: a term with no translation is left out of that language, never shown raw. The notes are
+the game master's: they are in the master block of the full report and never in a copy for the
+players. See [AZGAAR_MAPPINGS.md](AZGAAR_MAPPINGS.md#the-burgs-own-sheet-worldsheet). To add a
+charge, add one line to `heraldry_charges.py` (`key = english ; spanish ; gender`).
+
 ### Adding or fixing a translation
 
 1. `fantasy_lore/translations_es.py` holds `CATALOG`, a dictionary from the English string to

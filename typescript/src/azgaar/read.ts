@@ -21,7 +21,9 @@ import {
   type WorldBiome,
   type WorldBurg,
   type WorldCulture,
+  type WorldEvent,
   type WorldFormat,
+  type WorldMarker,
   type WorldProvince,
   type WorldReligion,
   type WorldSettings,
@@ -64,6 +66,10 @@ interface Raw {
   provinces: unknown[];
   biomes: unknown[];
   rivers: unknown[];
+  markers: unknown[];
+  events: unknown[];
+  /** The flat notes of a file older than Azgaar 1.152.0: `[{id: "burg5", name, legend}]`. */
+  legacyNotes: unknown[];
   cells?: RawCells;
 }
 
@@ -325,6 +331,9 @@ function rawFromJson(data: unknown): Raw {
     provinces: list(pack, 'provinces'),
     biomes: list(pack, 'biomes'),
     rivers: list(pack, 'rivers'),
+    markers: list(pack, 'markers'),
+    events: list(pack, 'events'),
+    legacyNotes: list(data, 'notes'),
     cells,
   };
 }
@@ -359,6 +368,9 @@ function rawFromMap(records: string[]): Raw {
     provinces: json(30),
     biomes: json(3),
     rivers: json(32),
+    markers: json(35),
+    events: json(56),
+    legacyNotes: json(4),
     cells: mapCells(records, routes),
   };
 }
@@ -379,6 +391,7 @@ function states(items: unknown[]): WorldState[] {
       ...(str(s, 'type') !== undefined && { type: str(s, 'type') }),
       ...(num(s, 'capital') !== undefined && { capital: num(s, 'capital') }),
       ...(num(s, 'culture') !== undefined && { culture: num(s, 'culture') }),
+      ...(str(s, 'note') !== undefined && { note: str(s, 'note') }),
       neighbors: numbers(s, 'neighbors'),
       diplomacy: strings(s, 'diplomacy'),
       provinces: numbers(s, 'provinces'),
@@ -395,6 +408,7 @@ function provinces(items: unknown[]): WorldProvince[] {
       ...(str(p, 'fullName') !== undefined && { fullName: str(p, 'fullName') }),
       ...(num(p, 'state') !== undefined && { state: num(p, 'state') }),
       ...(num(p, 'burg') !== undefined && { burg: num(p, 'burg') }),
+      ...(str(p, 'note') !== undefined && { note: str(p, 'note') }),
     }));
 }
 
@@ -408,6 +422,7 @@ function cultures(items: unknown[]): WorldCulture[] {
       ...(str(c, 'base') !== undefined && { base: str(c, 'base') }),
       ...(str(c, 'type') !== undefined && { type: str(c, 'type') }),
       ...(str(c, 'ancestry') !== undefined && { ancestry: str(c, 'ancestry') }),
+      ...(str(c, 'note') !== undefined && { note: str(c, 'note') }),
     }));
 }
 
@@ -422,6 +437,7 @@ function religions(items: unknown[]): WorldReligion[] {
       ...(str(r, 'form') !== undefined && { form: str(r, 'form') }),
       ...(str(r, 'deity') !== undefined && { deity: str(r, 'deity') }),
       ...(num(r, 'culture') !== undefined && { culture: num(r, 'culture') }),
+      ...(str(r, 'note') !== undefined && { note: str(r, 'note') }),
     }));
 }
 
@@ -439,6 +455,93 @@ function lookup<T extends { id: number }>(items: T[]): Map<number, T> {
   return new Map(items.map((item) => [item.id, item]));
 }
 
+/** The text of the old flat notes by their id (`burg5`, `state2`, `marker7`...). */
+function legacyNoteTexts(items: unknown[]): Map<string, string> {
+  const out = new Map<string, string>();
+  for (const item of items) {
+    const id = str(item, 'id');
+    const legend = str(item, 'legend');
+    if (id === undefined || legend === undefined || legend === '') continue;
+    out.set(id, out.has(id) ? `${out.get(id)}${legend}` : legend);
+  }
+  return out;
+}
+
+/** The items, each with the old flat note that names it when it has no note of its own. */
+function withLegacyNotes<T extends { id: number; note?: string }>(
+  items: T[],
+  prefix: string,
+  legacy: Map<string, string>
+): T[] {
+  for (const item of items) {
+    const old = legacy.get(`${prefix}${item.id}`);
+    if (item.note === undefined && old !== undefined) item.note = old;
+  }
+  return items;
+}
+
+/** The tables of the world that a burg points at, with their notes. */
+function tablesOf(raw: Raw, legacy: Map<string, string>) {
+  return {
+    states: withLegacyNotes(states(raw.states), 'state', legacy),
+    provinces: withLegacyNotes(provinces(raw.provinces), 'province', legacy),
+    cultures: withLegacyNotes(cultures(raw.cultures), 'culture', legacy),
+    religions: withLegacyNotes(religions(raw.religions), 'religion', legacy),
+    biomes: biomes(raw.biomes),
+  };
+}
+type Tables = ReturnType<typeof tablesOf>;
+
+/** The markers of the map, with the old flat note of a marker that has none of its own. */
+function markers(items: unknown[], legacy: Map<string, string>): WorldMarker[] {
+  const out: WorldMarker[] = [];
+  items.forEach((item, index) => {
+    if (!isObject(item)) return;
+    const cell = num(item, 'cell');
+    if (cell === undefined) return;
+    const id = num(item, 'i') ?? index;
+    const note = str(item, 'note') ?? legacy.get(`marker${id}`);
+    out.push({
+      id,
+      name: str(item, 'name') ?? '',
+      ...(str(item, 'type') !== undefined && { type: str(item, 'type') }),
+      cell,
+      ...(note !== undefined && { note }),
+    });
+  });
+  return out;
+}
+
+/** The year of an Azgaar date (`120`, `-5`, `120-03-14`, `120-03-14T10:00`). */
+function yearOf(date: string | undefined): number | undefined {
+  const match = /^(-?\d{1,9})(?:-\d{1,2}(?:-\d{1,2}(?:T[\d:]+)?)?)?$/.exec(date ?? '');
+  return match === null ? undefined : Number(match[1]);
+}
+
+/**
+ * The Chronicle events that name a cell. Only a battle does (`cell`); a war, an alliance and a
+ * vassalage name states and a custom event names states or nothing, so none of those can be tied
+ * to one burg.
+ */
+function events(items: unknown[]): WorldEvent[] {
+  const out: WorldEvent[] = [];
+  items.forEach((item, index) => {
+    if (!isObject(item)) return;
+    const type = str(item, 'type');
+    const year = yearOf(str(item, 'start'));
+    const cell = num(item, 'cell');
+    if (type === undefined || year === undefined || cell === undefined) return;
+    out.push({
+      id: num(item, 'i') ?? index,
+      type,
+      name: str(item, 'name') ?? '',
+      year,
+      cell,
+    });
+  });
+  return out;
+}
+
 /** What a burg group says about its preview, by group name. */
 function groupPreviews(optionsMap: unknown): Map<string, string | null> {
   const groups = list(own(optionsMap, 'burgs'), 'groups');
@@ -453,13 +556,14 @@ function groupPreviews(optionsMap: unknown): Map<string, string | null> {
 }
 
 /** The tables a burg looks its state, culture, religion... up in. */
-function burgLookups(raw: Raw) {
+function burgLookups(raw: Raw, tables: Tables, legacy: Map<string, string>) {
   return {
-    stateById: lookup(states(raw.states)),
-    provinceById: lookup(provinces(raw.provinces)),
-    cultureById: lookup(cultures(raw.cultures)),
-    religionById: lookup(religions(raw.religions)),
-    biomeById: lookup(biomes(raw.biomes)),
+    stateById: lookup(tables.states),
+    provinceById: lookup(tables.provinces),
+    cultureById: lookup(tables.cultures),
+    religionById: lookup(tables.religions),
+    biomeById: lookup(tables.biomes),
+    legacy,
     riverById: byId(raw.rivers),
     previews: groupPreviews(raw.optionsMap),
   };
@@ -580,7 +684,7 @@ function readBurg(item: Record<string, unknown>, id: number, raw: Raw, lookups: 
 
   const coa = own(item, 'coa');
   if (coa !== undefined) burg.coa = clean(coa);
-  const note = str(item, 'note');
+  const note = str(item, 'note') ?? lookups.legacy.get(`burg${id}`);
   if (note !== undefined) burg.note = note;
   const meaning = own(item, 'meaning');
   if (meaning !== undefined) burg.meaning = clean(meaning);
@@ -589,8 +693,7 @@ function readBurg(item: Record<string, unknown>, id: number, raw: Raw, lookups: 
   return burg;
 }
 
-function readBurgs(raw: Raw, warnings: string[]) {
-  const lookups = burgLookups(raw);
+function readBurgs(raw: Raw, lookups: BurgLookups, warnings: string[]) {
   const out: WorldBurg[] = [];
   let skipped = 0;
   raw.burgs.forEach((item, index) => {
@@ -627,7 +730,9 @@ function buildWorld(raw: Raw): World {
       'a .map does not store the geometry of the cells: no height, temperature or coast of the burgs, and no exact watabou link for a port or a village; the Full JSON has them'
     );
   }
-  const burgs = readBurgs(raw, warnings);
+  const legacy = legacyNoteTexts(raw.legacyNotes);
+  const tables = tablesOf(raw, legacy);
+  const burgs = readBurgs(raw, burgLookups(raw, tables, legacy), warnings);
   return {
     format: raw.format,
     version: raw.version,
@@ -637,11 +742,13 @@ function buildWorld(raw: Raw): World {
     ...(raw.height !== undefined && { height: raw.height }),
     settings: raw.settings,
     burgs,
-    states: states(raw.states),
-    cultures: cultures(raw.cultures),
-    religions: religions(raw.religions),
-    provinces: provinces(raw.provinces),
-    biomes: biomes(raw.biomes),
+    states: tables.states,
+    cultures: tables.cultures,
+    religions: tables.religions,
+    provinces: tables.provinces,
+    biomes: tables.biomes,
+    markers: markers(raw.markers, legacy),
+    events: events(raw.events),
     hasCells: raw.cells !== undefined,
     hasGeometry: raw.cells?.hasGeometry === true,
     warnings,

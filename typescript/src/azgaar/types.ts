@@ -37,6 +37,8 @@ export interface WorldState {
   /** Relation of this state to each other state, by state id ("x" for itself). */
   diplomacy: string[];
   provinces: number[];
+  /** The user's note: HTML, raw and untouched. Nothing here renders it. */
+  note?: string;
 }
 
 export interface WorldProvince {
@@ -46,6 +48,8 @@ export interface WorldProvince {
   state?: number;
   /** The burg that is the seat of the province. */
   burg?: number;
+  /** The user's note: HTML, raw and untouched. Nothing here renders it. */
+  note?: string;
 }
 
 export interface WorldCulture {
@@ -55,6 +59,8 @@ export interface WorldCulture {
   base?: string;
   type?: string;
   ancestry?: string;
+  /** The user's note: HTML, raw and untouched. Nothing here renders it. */
+  note?: string;
 }
 
 export interface WorldReligion {
@@ -64,6 +70,31 @@ export interface WorldReligion {
   form?: string;
   deity?: string;
   culture?: number;
+  /** The user's note: HTML, raw and untouched. Nothing here renders it. */
+  note?: string;
+}
+
+/** A marker of the map (a point of interest with a name and a generated or written note). */
+export interface WorldMarker {
+  id: number;
+  name: string;
+  /** The kind: `inns`, `guild-halls`, `ruins`... */
+  type?: string;
+  /** The cell the marker stands on. */
+  cell: number;
+  /** HTML, raw and untouched. */
+  note?: string;
+}
+
+/** An event of the Chronicle that names a place by its cell (a battle); others name states only. */
+export interface WorldEvent {
+  id: number;
+  type: string;
+  name: string;
+  /** The year of its start. */
+  year: number;
+  /** The cell of a battle. */
+  cell?: number;
 }
 
 export interface WorldBiome {
@@ -134,7 +165,7 @@ export interface WorldBurg {
   coa?: unknown;
   /** The user's note: HTML, raw and untouched. Nothing here renders it. */
   note?: string;
-  /** What the name says. */
+  /** What the name says (`{pattern, tokens, origin}`), as it is in the file. */
   meaning?: unknown;
   tags: string[];
   link: BurgLink;
@@ -155,6 +186,10 @@ export interface World {
   religions: WorldReligion[];
   provinces: WorldProvince[];
   biomes: WorldBiome[];
+  /** The markers of the map (Full and Minimal JSON and `.map` all carry them). */
+  markers: WorldMarker[];
+  /** The Chronicle events that name a cell (battles). */
+  events: WorldEvent[];
   /** The file has the cell data (religion, biome, river of each burg's cell). */
   hasCells: boolean;
   /** The file has the geometry of the cells (height, temperature, coast, exact links). */

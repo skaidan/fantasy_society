@@ -1,0 +1,120 @@
+{
+  "profileVersion": 1,
+  "name": "Lal'raz",
+  "seed": 1234567890001,
+  "population": 3903,
+  "features": {
+    "walls": true,
+    "river": false,
+    "water": true
+  },
+  "buildings": {},
+  "districts": [],
+  "mapless": true,
+  "world": {
+    "generator": "azgaar",
+    "version": "1.162.0",
+    "group": "capital",
+    "state": {
+      "name": "Shas'nek",
+      "fullName": "Shas'nek Theocracy",
+      "form": "Theocracy",
+      "formName": "Theocracy"
+    },
+    "province": {
+      "name": "Lal'raz",
+      "fullName": "Lal'raz Parish"
+    },
+    "culture": {
+      "name": "Aj'Snaga"
+    },
+    "religion": {
+      "name": "Lal'raz Faith",
+      "type": "Organized",
+      "form": "Syncretism",
+      "deity": "Kassesh, The White Transcendent"
+    },
+    "biome": "Temperate deciduous forest",
+    "height": 21,
+    "port": true,
+    "coast": true,
+    "river": false,
+    "island": false,
+    "capitalOfState": true,
+    "neighbours": [
+      {
+        "name": "Blesia",
+        "relation": "Suspicion"
+      }
+    ],
+    "sheet": {
+      "arms": {
+        "field": "azure",
+        "division": {
+          "kind": "perFess",
+          "tincture": "or",
+          "line": "wavy"
+        },
+        "ordinaries": [
+          {
+            "kind": "fess",
+            "tincture": "argent",
+            "line": "straight"
+          }
+        ],
+        "charges": [
+          {
+            "charge": "drakkar",
+            "tincture": "or",
+            "count": 3
+          }
+        ]
+      },
+      "meaning": {
+        "pattern": "modifier-generic",
+        "tokens": [
+          "red",
+          "meadow"
+        ]
+      },
+      "notes": [
+        {
+          "about": "burg",
+          "text": "Founding\nBuilt by Ana & Bo.\none\ntwo"
+        },
+        {
+          "about": "province",
+          "text": "Province note"
+        },
+        {
+          "about": "state",
+          "text": "The Theocracy keeps a secret."
+        },
+        {
+          "about": "culture",
+          "text": "Culture note"
+        }
+      ],
+      "markers": [
+        {
+          "name": "The Red Boar",
+          "type": "inns",
+          "note": "Ask for Maya."
+        },
+        {
+          "name": "Odd One"
+        }
+      ],
+      "events": [
+        {
+          "year": -5,
+          "name": "Older Fight"
+        },
+        {
+          "year": 622,
+          "name": "Battle of the Ford"
+        }
+      ]
+    }
+  }
+}

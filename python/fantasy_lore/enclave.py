@@ -44,6 +44,7 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
         del data["world"]
     else:
         data["world"] = _without_none(data["world"])
+        _tidy_sheet(data["world"], players)
     if not data["coherent"]:
         del data["coherent"]
     if not data["society"]["census"]:
@@ -67,6 +68,26 @@ def _without_none(value: Any) -> Any:
     if isinstance(value, (list, tuple)):
         return [_without_none(v) for v in value]
     return value
+
+
+def _tidy_sheet(world: dict[str, Any], players: bool) -> None:
+    """Leave an empty sheet and its empty lists out; the players' copy has no note of the world's
+    author and no note of a marker (they can hold secrets)."""
+    sheet = world.get("sheet")
+    if sheet is None:
+        return
+    if players:
+        sheet.pop("notes", None)
+        for marker in sheet.get("markers", []):
+            marker.pop("note", None)
+    for key in [k for k, v in sheet.items() if v == []]:
+        del sheet[key]
+    arms = sheet.get("arms")
+    if arms is not None:
+        for key in [k for k, v in arms.items() if v == []]:
+            del arms[key]
+    if not sheet:
+        del world["sheet"]
 
 
 def _hide_factions(society: dict[str, Any]) -> None:

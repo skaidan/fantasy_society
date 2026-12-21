@@ -362,6 +362,301 @@
               }
             }
           }
+        },
+        "sheet": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Optional. The burg's own sheet in the Azgaar world: coat of arms, meaning of the name, notes, markers and events. A field the export does not give is left out. Notes are what a person wrote (HTML read as plain text) and can hold secrets: the Python side shows them only to the game master. See docs/AZGAAR_MAPPINGS.md.",
+          "properties": {
+            "arms": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "field"
+              ],
+              "description": "The coat of arms as plain terms of Azgaar's heraldry; the words for them are the lore's. No arms when the field is not a readable term.",
+              "properties": {
+                "field": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z\\u00c0-\\u00ff][A-Za-z0-9_\\u00c0-\\u00ff-]{0,79}(?![\\s\\S])",
+                  "description": "The field: a tincture or a pattern, as Azgaar writes it (t1)."
+                },
+                "division": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "kind",
+                    "tincture"
+                  ],
+                  "properties": {
+                    "kind": {
+                      "type": "string",
+                      "pattern": "^[A-Za-z\\u00c0-\\u00ff][A-Za-z0-9_\\u00c0-\\u00ff-]{0,79}(?![\\s\\S])",
+                      "description": "Azgaar's name of the division or ordinary: perFess, bend, chief..."
+                    },
+                    "tincture": {
+                      "type": "string",
+                      "pattern": "^[A-Za-z\\u00c0-\\u00ff][A-Za-z0-9_\\u00c0-\\u00ff-]{0,79}(?![\\s\\S])",
+                      "description": "A tincture (azure) or a pattern of two (chequy-or-purpure), as Azgaar writes it."
+                    },
+                    "line": {
+                      "type": "string",
+                      "pattern": "^[A-Za-z\\u00c0-\\u00ff][A-Za-z0-9_\\u00c0-\\u00ff-]{0,79}(?![\\s\\S])",
+                      "description": "The line of the division or ordinary: wavy, engrailed..."
+                    }
+                  }
+                },
+                "ordinaries": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "tincture"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "type": "string",
+                        "pattern": "^[A-Za-z\\u00c0-\\u00ff][A-Za-z0-9_\\u00c0-\\u00ff-]{0,79}(?![\\s\\S])",
+                        "description": "Azgaar's name of the division or ordinary: perFess, bend, chief..."
+                      },
+                      "tincture": {
+                        "type": "string",
+                        "pattern": "^[A-Za-z\\u00c0-\\u00ff][A-Za-z0-9_\\u00c0-\\u00ff-]{0,79}(?![\\s\\S])",
+                        "description": "A tincture (azure) or a pattern of two (chequy-or-purpure), as Azgaar writes it."
+                      },
+                      "line": {
+                        "type": "string",
+                        "pattern": "^[A-Za-z\\u00c0-\\u00ff][A-Za-z0-9_\\u00c0-\\u00ff-]{0,79}(?![\\s\\S])",
+                        "description": "The line of the division or ordinary: wavy, engrailed..."
+                      }
+                    }
+                  }
+                },
+                "charges": {
+                  "type": "array",
+                  "maxItems": 6,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "charge",
+                      "tincture",
+                      "count"
+                    ],
+                    "properties": {
+                      "charge": {
+                        "type": "string",
+                        "pattern": "^[A-Za-z\\u00c0-\\u00ff][A-Za-z0-9_\\u00c0-\\u00ff-]{0,79}(?![\\s\\S])",
+                        "description": "Azgaar's name of the charge: drakkar, anchor, wolfRampant..."
+                      },
+                      "tincture": {
+                        "type": "string",
+                        "pattern": "^[A-Za-z\\u00c0-\\u00ff][A-Za-z0-9_\\u00c0-\\u00ff-]{0,79}(?![\\s\\S])",
+                        "description": "The tincture of the charge."
+                      },
+                      "count": {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 16
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "meaning": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "pattern",
+                "tokens"
+              ],
+              "description": "The words of the name's meaning, only when every word is a plain word (a pattern with a proper name in it is left out).",
+              "properties": {
+                "pattern": {
+                  "enum": [
+                    "modifier-generic",
+                    "compound",
+                    "feature"
+                  ],
+                  "description": "The shape of the meaning: two, three or one word(s)."
+                },
+                "tokens": {
+                  "type": "array",
+                  "minItems": 1,
+                  "maxItems": 3,
+                  "items": {
+                    "type": "string",
+                    "pattern": "^[a-z][a-z' -]{0,29}(?![\\s\\S])"
+                  }
+                }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "pattern": {
+                        "const": "modifier-generic"
+                      }
+                    },
+                    "required": [
+                      "pattern"
+                    ]
+                  },
+                  "then": {
+                    "properties": {
+                      "tokens": {
+                        "type": "array",
+                        "minItems": 2,
+                        "maxItems": 2
+                      }
+                    }
+                  }
+                },
+                {
+                  "if": {
+                    "properties": {
+                      "pattern": {
+                        "const": "compound"
+                      }
+                    },
+                    "required": [
+                      "pattern"
+                    ]
+                  },
+                  "then": {
+                    "properties": {
+                      "tokens": {
+                        "type": "array",
+                        "minItems": 3,
+                        "maxItems": 3
+                      }
+                    }
+                  }
+                },
+                {
+                  "if": {
+                    "properties": {
+                      "pattern": {
+                        "const": "feature"
+                      }
+                    },
+                    "required": [
+                      "pattern"
+                    ]
+                  },
+                  "then": {
+                    "properties": {
+                      "tokens": {
+                        "type": "array",
+                        "minItems": 1,
+                        "maxItems": 1
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "notes": {
+              "type": "array",
+              "maxItems": 5,
+              "description": "What a person wrote about the burg and its province, state, culture and religion, as plain text (line breaks kept).",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "about",
+                  "text"
+                ],
+                "properties": {
+                  "about": {
+                    "enum": [
+                      "burg",
+                      "province",
+                      "state",
+                      "culture",
+                      "religion"
+                    ]
+                  },
+                  "text": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 1500,
+                    "not": {
+                      "pattern": "[\\u0000-\\u0009\\u000b-\\u001f\\u007f]"
+                    }
+                  }
+                }
+              }
+            },
+            "markers": {
+              "type": "array",
+              "maxItems": 3,
+              "description": "Named markers on the burg's own cell.",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "name"
+                ],
+                "properties": {
+                  "name": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 120,
+                    "not": {
+                      "pattern": "[\\u0000-\\u001f\\u007f]"
+                    }
+                  },
+                  "type": {
+                    "type": "string",
+                    "pattern": "^[a-z][a-z0-9-]{0,39}(?![\\s\\S])",
+                    "description": "The kind of marker: inns, guild-halls, ruins..."
+                  },
+                  "note": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 400,
+                    "not": {
+                      "pattern": "[\\u0000-\\u0009\\u000b-\\u001f\\u007f]"
+                    },
+                    "description": "The note of the marker as plain text; can hold secrets."
+                  }
+                }
+              }
+            },
+            "events": {
+              "type": "array",
+              "maxItems": 5,
+              "description": "Battles of the Chronicle fought on the burg's own cell (the only events that name a cell).",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "year",
+                  "name"
+                ],
+                "properties": {
+                  "year": {
+                    "type": "integer",
+                    "minimum": -999999999,
+                    "maximum": 999999999
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 120,
+                    "not": {
+                      "pattern": "[\\u0000-\\u001f\\u007f]"
+                    }
+                  }
+                }
+              }
+            }
+          }
         }
       }
     }

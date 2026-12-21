@@ -10,6 +10,8 @@ the schema ``data/city_profiles/city-profile.schema.json``; the tests check both
 from dataclasses import dataclass
 from typing import Any
 
+from .world_sheet import SheetError, WorldSheet, parse_sheet
+
 # The longest text of any field of the block (the schema says the same)
 MAX_TEXT = 120
 MAX_NEIGHBOURS = 12
@@ -81,6 +83,8 @@ class ProfileWorld:
     river: bool | None = None
     island: bool | None = None
     neighbours: tuple[WorldNeighbour, ...] = ()
+    # The burg's own sheet (arms, meaning of the name, notes, markers, events), when it has one
+    sheet: WorldSheet | None = None
 
 
 class WorldError(ValueError):
@@ -141,7 +145,7 @@ def parse_world(value: Any) -> ProfileWorld:
     """Validate a decoded ``world`` block and return it; raises ``WorldError``."""
     keys = (
         "generator", "version", "group", "state", "province", "culture", "religion", "biome",
-        "height", "port", "coast", "river", "island", "capitalOfState", "neighbours",
+        "height", "port", "coast", "river", "island", "capitalOfState", "neighbours", "sheet",
     )  # fmt: skip
     root = _object(value, "world", ("generator", "version", "port", "capitalOfState"), keys)
     if root["generator"] != "azgaar":
@@ -193,6 +197,13 @@ def parse_world(value: Any) -> ProfileWorld:
                 raise WorldError(f"{where}.relation: must be one of {', '.join(RELATIONS)}")
             neighbours.append(WorldNeighbour(_text(raw["name"], f"{where}.name"), relation))
 
+    sheet = None
+    if "sheet" in root:
+        try:
+            sheet = parse_sheet(root["sheet"])
+        except SheetError as error:
+            raise WorldError(str(error)) from None
+
     return ProfileWorld(
         generator="azgaar",
         version=_text(root["version"], "world.version"),
@@ -209,4 +220,5 @@ def parse_world(value: Any) -> ProfileWorld:
         river=_optional_flag(root, "river", "world"),
         island=_optional_flag(root, "island", "world"),
         neighbours=tuple(neighbours),
+        sheet=sheet,
     )
