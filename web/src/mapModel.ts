@@ -58,6 +58,8 @@ export interface MapDistrict {
 export interface MapModel {
   /** `minX minY width height`, as the SVG `viewBox` attribute. */
   viewBox: string;
+  /** The `viewBox` of the settlement itself (districts and walls), where the view starts. */
+  focus: string;
   width: number;
   height: number;
   layers: MapLayer[];
@@ -128,7 +130,15 @@ function geometriesOf(feature: Record<string, unknown> | undefined): Record<stri
   return [feature];
 }
 
-/** The outer rings of every polygon in a Polygon or MultiPolygon geometry. */
+/**
+ * A point of the export as a point of the drawing. In the export `y` grows to the north; in SVG
+ * it grows downwards, so without this the south would be at the top.
+ */
+function toScreen([x, y]: Position): Position {
+  return [x, 0 - y];
+}
+
+/** The outer rings of every polygon in a Polygon or MultiPolygon geometry, as drawn. */
 function outerRings(geometry: Record<string, unknown>): Position[][] {
   const coordinates = geometry.coordinates;
   if (!Array.isArray(coordinates)) return [];
@@ -136,17 +146,19 @@ function outerRings(geometry: Record<string, unknown>): Position[][] {
   const rings: Position[][] = [];
   for (const polygon of polygons) {
     const outer: unknown = Array.isArray(polygon) ? polygon[0] : undefined;
-    if (isRing(outer) && allFinite(outer)) rings.push(outer);
+    if (isRing(outer) && allFinite(outer)) rings.push(outer.map(toScreen));
   }
   return rings;
 }
 
-/** The lines of a LineString or MultiLineString geometry. */
+/** The lines of a LineString or MultiLineString geometry, as drawn. */
 function linesOf(geometry: Record<string, unknown>): Position[][] {
   const coordinates = geometry.coordinates;
   if (!Array.isArray(coordinates)) return [];
   const lines: unknown[] = geometry.type === 'MultiLineString' ? coordinates : [coordinates];
-  return lines.filter((line): line is Position[] => isLine(line) && allFinite(line));
+  return lines
+    .filter((line): line is Position[] => isLine(line) && allFinite(line))
+    .map((line) => line.map(toScreen));
 }
 
 function boundsOf(points: Position[]): Bounds | null {
@@ -348,6 +360,7 @@ function infoFor(index: number, infos: Array<DistrictInfo & { id?: string }>): D
 
 const EMPTY: MapModel = {
   viewBox: '0 0 100 100',
+  focus: '0 0 100 100',
   width: 100,
   height: 100,
   layers: [],
@@ -431,8 +444,15 @@ export function buildMapModel(
   const pad = span * PADDING;
   const width = fit.maxX - fit.minX + 2 * pad;
   const height = fit.maxY - fit.minY + 2 * pad;
+  // where the view starts: the settlement (districts and walls), not the farmland around it
+  const town = boundsOf([...pointsOf(feature('districts')), ...pointsOf(feature('walls'))]) ?? fit;
+  const townSpan = Math.max(town.maxX - town.minX, town.maxY - town.minY, 1);
+  const townPad = townSpan * PADDING;
   return {
     viewBox: `${num(fit.minX - pad)} ${num(fit.minY - pad)} ${num(width)} ${num(height)}`,
+    focus: `${num(town.minX - townPad)} ${num(town.minY - townPad)} ${num(
+      town.maxX - town.minX + 2 * townPad
+    )} ${num(town.maxY - town.minY + 2 * townPad)}`,
     width,
     height,
     layers: layers.filter((layer) => layer.paths.length > 0),

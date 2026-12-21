@@ -1,3 +1,5 @@
+import { readFileSync } from 'fs';
+import { join } from 'path';
 import { LANGS, MESSAGES, t, word } from '../src/i18n';
 
 describe('page labels', () => {
@@ -28,5 +30,12 @@ describe('page labels', () => {
     expect(word('es', 'wealthy')).toBe('rica');
     expect(word('en', 'wealthy')).toBe('wealthy');
     expect(word('es', 'strange')).toBe('strange');
+  });
+
+  it('has every word the page asks for in index.html', () => {
+    const html = readFileSync(join(__dirname, '..', 'index.html'), 'utf-8');
+    const keys = [...html.matchAll(/data-i18n(?:-label)?="(\w+)"/g)].map((m) => m[1]);
+    expect(keys.length).toBeGreaterThan(20);
+    for (const key of keys) expect(Object.keys(MESSAGES.en)).toContain(key);
   });
 });

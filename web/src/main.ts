@@ -4,6 +4,7 @@ import { DEFAULT_POPULATION, DEFAULT_SEED, SAMPLES } from './config';
 import { errorMessage } from './lib';
 import { LANGS, t, type Lang, type MessageKey } from './i18n';
 import { buildMapModel } from './mapModel';
+import { createMapPane } from './mapPane';
 import {
   buildProfile,
   readWatabouUrl,
@@ -12,7 +13,7 @@ import {
   type UrlReading,
 } from './pipeline';
 import { loadRenderer, pythonMessage, type Renderer } from './python';
-import { drawMap } from './svgView';
+import { styleReport } from './reportStyle';
 
 function byId<T extends HTMLElement>(id: string): T {
   const node = document.getElementById(id);
@@ -22,7 +23,7 @@ function byId<T extends HTMLElement>(id: string): T {
 
 const els = {
   file: byId<HTMLInputElement>('file'),
-  sample: byId<HTMLSelectElement>('sample'),
+  samples: byId<HTMLElement>('samples'),
   name: byId<HTMLInputElement>('name'),
   population: byId<HTMLInputElement>('population'),
   seed: byId<HTMLInputElement>('seed'),
@@ -34,17 +35,22 @@ const els = {
   coherent: byId<HTMLInputElement>('coherent'),
   form: byId<HTMLFormElement>('form'),
   generate: byId<HTMLButtonElement>('generate'),
+  summary: byId<HTMLElement>('summary'),
+  summaryText: byId<HTMLElement>('summary-text'),
+  edit: byId<HTMLButtonElement>('edit'),
   status: byId<HTMLElement>('status'),
   error: byId<HTMLElement>('error'),
   map: byId<HTMLElement>('map'),
   report: byId<HTMLIFrameElement>('report'),
-  reportPlaceholder: byId<HTMLElement>('report-placeholder'),
+  reportPane: byId<HTMLElement>('report-pane'),
   downloads: {
     markdown: byId<HTMLButtonElement>('dl-markdown'),
     html: byId<HTMLButtonElement>('dl-html'),
     json: byId<HTMLButtonElement>('dl-json'),
   },
 };
+
+const mapPane = createMapPane(els.map);
 
 const EXTENSIONS = { markdown: 'md', html: 'html', json: 'json' } as const;
 type Format = keyof typeof EXTENSIONS;
@@ -58,12 +64,33 @@ const MIME: Record<Format, string> = {
 let source: { text: string; label: string; fromFile: boolean } | undefined;
 /** The last profile, kept so a change of language or players does not rebuild it. */
 let built: BuiltProfile | undefined;
+/** What is drawn on the map (a preview of the chosen map, or the generated one). */
+let shown: { profile: BuiltProfile } | undefined;
+/** The numbers the last report was made with, for the summary line. */
+let lastRun: { name: string; population: number; seed: number } | undefined;
 let renderer: Renderer | undefined;
 /** Bumped by every action so a slow one cannot overwrite a newer one. */
 let ticket = 0;
 
 function lang(): Lang {
   return els.lang.value === 'es' ? 'es' : 'en';
+}
+
+/** `start`: nothing generated; `busy`: the first report is on its way; `done`: there is one. */
+function setState(state: 'start' | 'busy' | 'done'): void {
+  document.body.dataset.state = state;
+  els.reportPane.hidden = state === 'start';
+  els.summary.hidden = state === 'start';
+  if (state === 'start') setEditing(false);
+}
+
+function setEditing(editing: boolean): void {
+  document.body.classList.toggle('editing', editing);
+  els.edit.setAttribute('aria-expanded', String(editing));
+}
+
+function isEditing(): boolean {
+  return document.body.classList.contains('editing');
 }
 
 function say(key: MessageKey | null): void {
@@ -81,6 +108,25 @@ function clearError(): void {
   els.error.textContent = '';
 }
 
+/** The name, population, seed and language of the last report, on one line. */
+function updateSummary(): void {
+  els.summaryText.replaceChildren();
+  if (lastRun === undefined) return;
+  const current = lang();
+  const name = document.createElement('strong');
+  name.textContent = lastRun.name;
+  const facts = [
+    `${t(current, 'population')} ${lastRun.population}`,
+    `${t(current, 'seed')} ${lastRun.seed}`,
+    els.lang.selectedOptions[0]?.textContent ?? current,
+  ].map((text) => {
+    const span = document.createElement('span');
+    span.textContent = text;
+    return span;
+  });
+  els.summaryText.append(name, ...facts);
+}
+
 /** Put the page's words in the chosen language. */
 function applyLanguage(): void {
   const current = lang();
@@ -90,19 +136,35 @@ function applyLanguage(): void {
   for (const node of document.querySelectorAll<HTMLElement>('[data-i18n]')) {
     node.textContent = t(current, node.dataset.i18n as MessageKey);
   }
-  const none = els.sample.options[0];
-  if (none !== undefined) none.textContent = t(current, 'sampleNone');
+  for (const node of document.querySelectorAll<HTMLElement>('[data-i18n-label]')) {
+    const label = t(current, node.dataset.i18nLabel as MessageKey);
+    node.setAttribute('aria-label', label);
+    node.setAttribute('title', label);
+  }
+  updateSummary();
 }
 
 function fillSamples(): void {
-  const none = document.createElement('option');
-  none.value = '';
-  els.sample.append(none);
   for (const sample of SAMPLES) {
-    const option = document.createElement('option');
-    option.value = sample.id;
-    option.textContent = sample.label;
-    els.sample.append(option);
+    const label = document.createElement('label');
+    label.className = 'chip';
+    const input = document.createElement('input');
+    input.type = 'radio';
+    input.name = 'sample';
+    input.value = sample.id;
+    input.addEventListener('change', () => {
+      if (input.checked) void loadSample(sample.id);
+    });
+    const text = document.createElement('span');
+    text.textContent = sample.label;
+    label.append(input, text);
+    els.samples.append(label);
+  }
+}
+
+function checkSample(id: string): void {
+  for (const input of els.samples.querySelectorAll<HTMLInputElement>('input')) {
+    input.checked = input.value === id;
   }
 }
 
@@ -122,6 +184,7 @@ function setSource(text: string, label: string, population: number, fromFile: bo
   clearError();
   say(null);
   if (fromFile) fillFromUrl(readWatabouUrl(els.url.value));
+  previewMap();
 }
 
 /** The last valid reading of the URL field, if the field holds a valid URL. */
@@ -166,10 +229,11 @@ function readUrlField(): void {
   els.open.hidden = false;
   els.open.setAttribute('aria-disabled', 'false');
   fillFromUrl(reading);
+  if (document.body.dataset.state === 'start') previewMap();
 }
 
 async function readFile(file: File): Promise<void> {
-  els.sample.value = '';
+  checkSample('');
   try {
     setSource(await file.text(), baseName(file.name), DEFAULT_POPULATION, true);
   } catch (error) {
@@ -181,6 +245,7 @@ async function loadSample(id: string): Promise<void> {
   const sample = SAMPLES.find((s) => s.id === id);
   if (sample === undefined) return;
   els.file.value = '';
+  checkSample(id);
   try {
     const response = await fetch(`samples/${sample.id}.json`);
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
@@ -195,19 +260,38 @@ function integerOf(input: HTMLInputElement): number {
   return /^-?\d+$/.test(text) ? Number(text) : NaN;
 }
 
-function drawCurrentMap(): void {
-  if (built === undefined) return;
-  const model = buildMapModel(built.raw, built.profile.districts);
-  els.map.classList.remove('placeholder');
-  els.map.removeAttribute('data-i18n');
-  els.map.replaceChildren();
-  if (model.empty) {
-    els.map.classList.add('placeholder');
-    els.map.dataset.i18n = 'noMap';
-    els.map.textContent = t(lang(), 'noMap');
-    return;
+function profileOptions(): Parameters<typeof buildProfile>[1] {
+  return {
+    name: els.name.value,
+    population: integerOf(els.population),
+    seed: integerOf(els.seed),
+    // the profile names its watabou URL only for a map file that came with one
+    ...(urlReading !== undefined && source?.fromFile
+      ? { source: sourceOf(urlReading.parsed, source.text) }
+      : {}),
+  };
+}
+
+function drawShown(): void {
+  if (shown === undefined) return;
+  const { raw, profile } = shown.profile;
+  const model = buildMapModel(raw, profile.districts);
+  if (model.empty) mapPane.message(t(lang(), 'noMap'), 'noMap');
+  else mapPane.show(model, lang(), profile.name);
+}
+
+/** Draw the chosen map at once: drawing needs no Python, only the profile's district names. */
+function previewMap(quiet = false): void {
+  if (source === undefined) return;
+  try {
+    shown = { profile: buildProfile(source.text, profileOptions()) };
+    drawShown();
+  } catch (error) {
+    if (quiet) return;
+    shown = undefined;
+    mapPane.message(t(lang(), 'placeholderMap'), 'placeholderMap');
+    fail(pythonMessage(error));
   }
-  els.map.append(drawMap(model, lang(), built.profile.name));
 }
 
 async function ensureRenderer(): Promise<Renderer> {
@@ -234,9 +318,9 @@ function render(format: Format): string {
 
 /** Show the report of the current profile, in the current language. */
 function showReport(): void {
-  els.report.srcdoc = render('html');
+  // the page's stylesheet goes into the copy shown here; the downloads stay as the command writes them
+  els.report.srcdoc = styleReport(render('html'));
   els.report.hidden = false;
-  els.reportPlaceholder.hidden = true;
   for (const button of Object.values(els.downloads)) button.disabled = false;
 }
 
@@ -247,29 +331,37 @@ async function generate(): Promise<void> {
     fail(t(lang(), 'noFile'));
     return;
   }
+  const wasDone = document.body.dataset.state === 'done';
   els.generate.disabled = true;
+  document.body.classList.add('busy');
   try {
     say('working');
-    built = buildProfile(source.text, {
-      name: els.name.value,
+    built = buildProfile(source.text, profileOptions());
+    lastRun = {
+      name: built.profile.name,
       population: integerOf(els.population),
       seed: integerOf(els.seed),
-      // the profile names its watabou URL only for a map file that came with one
-      ...(urlReading !== undefined && source.fromFile
-        ? { source: sourceOf(urlReading.parsed, source.text) }
-        : {}),
-    });
-    drawCurrentMap();
+    };
+    shown = { profile: built };
+    drawShown();
+    setEditing(false);
+    setState(wasDone ? 'done' : 'busy');
+    updateSummary();
     await ensureRenderer();
     if (mine !== ticket) return;
     showReport();
+    setState('done');
     say('ready');
   } catch (error) {
     if (mine !== ticket) return;
     built = undefined;
+    // a first failure goes back to the form; a later one leaves the last report in place
+    setState(wasDone ? 'done' : 'start');
+    if (wasDone) setEditing(true);
     fail(pythonMessage(error));
   } finally {
     els.generate.disabled = false;
+    document.body.classList.remove('busy');
   }
 }
 
@@ -277,11 +369,11 @@ async function generate(): Promise<void> {
 function refresh(): void {
   applyLanguage();
   readUrlFieldMessage();
+  drawShown();
   if (built === undefined || renderer === undefined) return;
   ticket++;
   clearError();
   try {
-    drawCurrentMap();
     showReport();
   } catch (error) {
     fail(pythonMessage(error));
@@ -311,20 +403,30 @@ function start(): void {
   els.lang.value = (navigator.language || 'en').toLowerCase().startsWith('es') ? 'es' : 'en';
   if (!LANGS.includes(lang())) els.lang.value = 'en';
   applyLanguage();
+  setState('start');
 
   els.form.addEventListener('submit', (event) => {
     event.preventDefault();
     void generate();
   });
+  els.edit.addEventListener('click', () => {
+    setEditing(!isEditing());
+    if (isEditing()) els.name.focus();
+  });
   els.file.addEventListener('change', () => {
     const file = els.file.files?.[0];
     if (file !== undefined) void readFile(file);
   });
-  els.sample.addEventListener('change', () => void loadSample(els.sample.value));
   els.url.addEventListener('input', readUrlField);
   els.lang.addEventListener('change', refresh);
   els.players.addEventListener('change', refresh);
   els.coherent.addEventListener('change', refresh);
+  // before the first report, the map follows the numbers of the form (the cards show them)
+  for (const input of [els.name, els.population, els.seed]) {
+    input.addEventListener('change', () => {
+      if (document.body.dataset.state === 'start') previewMap(true);
+    });
+  }
   for (const format of Object.keys(EXTENSIONS) as Format[]) {
     els.downloads[format].addEventListener('click', () => download(format));
   }
@@ -336,6 +438,10 @@ function start(): void {
     const file = event.dataTransfer?.files[0];
     if (file !== undefined) void readFile(file);
   });
+
+  // a sample is already drawn: the first view is a city, not an empty box
+  const first = SAMPLES[0];
+  if (first !== undefined) void loadSample(first.id);
 }
 
 start();
