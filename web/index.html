@@ -5,6 +5,7 @@
     <!--
       Pyodide (Python in WebAssembly) comes from jsDelivr, pinned to one release (see
       src/config.ts). 'wasm-unsafe-eval' lets it compile its WebAssembly; nothing else needs eval.
+      Fonts are the page's own files (default-src 'self' covers font-src): no font service.
       style-src has 'unsafe-inline' because the report is shown in an iframe with srcdoc, and a
       srcdoc document inherits this policy while the exported HTML carries its own <style>.
       The iframe has an empty sandbox, so the report cannot run scripts anyway.
@@ -15,102 +16,166 @@
     />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="referrer" content="no-referrer" />
+    <meta name="color-scheme" content="light dark" />
     <link rel="icon" href="data:," />
     <title>Map to lore</title>
     <link rel="stylesheet" href="style.css" />
   </head>
-  <body>
-    <header class="page-header">
+  <body data-state="start">
+    <header class="bar">
       <h1 id="page-title" data-i18n="title">Map to lore</h1>
-      <p data-i18n="intro"></p>
+      <p class="bar-note" data-i18n="privacy"></p>
     </header>
 
-    <form id="form" class="controls" autocomplete="off">
-      <fieldset>
-        <legend data-i18n="sourceLegend"></legend>
-        <div class="field">
-          <label for="file" data-i18n="file"></label>
-          <input id="file" type="file" accept=".json,application/json" />
-          <span class="hint" data-i18n="dropHint"></span>
-        </div>
-        <div class="field">
-          <label for="sample" data-i18n="samples"></label>
-          <select id="sample"></select>
-        </div>
-        <div class="field">
-          <label for="watabou-url" data-i18n="urlLabel"></label>
-          <input id="watabou-url" type="text" inputmode="url" spellcheck="false" />
-          <span id="url-status" class="hint" role="status"></span>
-          <a
-            id="open-watabou"
-            class="button"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-disabled="true"
-            hidden
-            data-i18n="openWatabou"
-          ></a>
-          <span class="hint" data-i18n="urlHint"></span>
-        </div>
-      </fieldset>
+    <div class="layout">
+      <section class="map-pane" aria-labelledby="map-heading">
+        <h2 id="map-heading" class="sr-only" data-i18n="mapHeading"></h2>
+        <div
+          id="map"
+          class="map-stage placeholder"
+          tabindex="0"
+          role="group"
+          aria-describedby="map-help"
+          data-i18n="placeholderMap"
+        ></div>
+        <p id="map-help" class="sr-only" data-i18n="mapHelp"></p>
 
-      <fieldset class="settings">
-        <legend data-i18n="settingsLegend"></legend>
-        <div class="field">
-          <label for="name" data-i18n="name"></label>
-          <input id="name" type="text" required />
-        </div>
-        <div class="field">
-          <label for="population" data-i18n="population"></label>
-          <input id="population" type="number" min="1" step="1" required />
-        </div>
-        <div class="field">
-          <label for="seed" data-i18n="seed"></label>
-          <input id="seed" type="number" step="1" required />
-        </div>
-        <div class="field">
-          <label for="lang" data-i18n="language"></label>
-          <select id="lang">
-            <option value="en">English</option>
-            <option value="es">Español</option>
-          </select>
-        </div>
-        <div class="field field-check">
-          <input id="players" type="checkbox" />
-          <label for="players" data-i18n="players"></label>
-        </div>
-        <div class="field field-check">
-          <input id="coherent" type="checkbox" />
-          <label for="coherent" data-i18n="coherent"></label>
-        </div>
-      </fieldset>
+        <svg class="compass" viewBox="-20 -28 40 48" role="img" data-i18n-label="compass">
+          <circle class="compass-ring" cx="0" cy="0" r="17" />
+          <path class="compass-north" d="M0 -15 L4.5 0 L-4.5 0 Z" />
+          <path class="compass-south" d="M0 15 L4.5 0 L-4.5 0 Z" />
+          <text class="compass-letter" x="0" y="-21" text-anchor="middle">N</text>
+        </svg>
 
-      <div class="actions">
-        <button id="generate" type="submit" data-i18n="generate"></button>
-        <span class="downloads" role="group" aria-labelledby="downloads-label">
-          <span id="downloads-label" data-i18n="downloads"></span>
-          <button id="dl-markdown" type="button" disabled data-i18n="markdown"></button>
-          <button id="dl-html" type="button" disabled data-i18n="html"></button>
-          <button id="dl-json" type="button" disabled data-i18n="json"></button>
-        </span>
+        <div class="map-tools" role="group" data-i18n-label="mapHeading">
+          <button id="zoom-in" type="button" class="tool" data-i18n-label="zoomIn">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12M4 10h12" /></svg>
+          </button>
+          <button id="zoom-out" type="button" class="tool" data-i18n-label="zoomOut">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12" /></svg>
+          </button>
+          <button id="zoom-fit" type="button" class="tool" data-i18n-label="zoomFit">
+            <svg viewBox="0 0 20 20" aria-hidden="true">
+              <path d="M3 7V3h4M13 3h4v4M17 13v4h-4M7 17H3v-4" />
+            </svg>
+          </button>
+        </div>
+
+        <aside id="district-card" class="district-card" hidden>
+          <button id="card-close" type="button" class="card-close" data-i18n-label="closeCard">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" /></svg>
+          </button>
+          <h3 id="card-name"></h3>
+          <dl id="card-facts"></dl>
+        </aside>
+      </section>
+
+      <div class="side">
+        <div id="summary" class="summary" hidden>
+          <p id="summary-text" class="summary-text"></p>
+          <button
+            id="edit"
+            type="button"
+            class="quiet"
+            aria-expanded="false"
+            aria-controls="form"
+            data-i18n="edit"
+          ></button>
+        </div>
+
+        <form id="form" class="controls" autocomplete="off">
+          <p class="lede" data-i18n="intro"></p>
+
+          <fieldset class="ways">
+            <legend data-i18n="sourceLegend"></legend>
+            <div class="field">
+              <label for="file" data-i18n="file"></label>
+              <input id="file" type="file" accept=".json,application/json" />
+              <span class="hint" data-i18n="dropHint"></span>
+            </div>
+            <fieldset class="samples">
+              <legend data-i18n="samples"></legend>
+              <div id="samples" class="chips"></div>
+            </fieldset>
+            <div class="field">
+              <label for="watabou-url" data-i18n="urlLabel"></label>
+              <input id="watabou-url" type="text" inputmode="url" spellcheck="false" />
+              <span id="url-status" class="hint" role="status"></span>
+              <a
+                id="open-watabou"
+                class="button quiet"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-disabled="true"
+                hidden
+                data-i18n="openWatabou"
+              ></a>
+              <span class="hint" data-i18n="urlHint"></span>
+            </div>
+          </fieldset>
+
+          <fieldset class="settings">
+            <legend data-i18n="settingsLegend"></legend>
+            <div class="field wide">
+              <label for="name" data-i18n="name"></label>
+              <input id="name" type="text" required />
+            </div>
+            <div class="field">
+              <label for="population" data-i18n="population"></label>
+              <input id="population" type="number" min="1" step="1" required />
+            </div>
+            <div class="field">
+              <label for="seed" data-i18n="seed"></label>
+              <input id="seed" type="number" step="1" required />
+            </div>
+            <div class="field lang">
+              <label for="lang" data-i18n="language"></label>
+              <select id="lang">
+                <option value="en">English</option>
+                <option value="es">Español</option>
+              </select>
+            </div>
+            <div class="field-check wide">
+              <input id="players" type="checkbox" />
+              <label for="players" data-i18n="players"></label>
+            </div>
+            <div class="field-check wide">
+              <input id="coherent" type="checkbox" />
+              <label for="coherent" data-i18n="coherent"></label>
+            </div>
+          </fieldset>
+
+          <button id="generate" type="submit" class="primary" data-i18n="generate"></button>
+        </form>
+        <p id="error" class="error" role="alert" hidden></p>
+
+        <section id="report-pane" class="report-pane" aria-labelledby="report-heading" hidden>
+          <header class="report-head">
+            <h2 id="report-heading" data-i18n="reportHeading"></h2>
+            <div class="downloads" role="group" aria-labelledby="downloads-label">
+              <span id="downloads-label" data-i18n="downloads"></span>
+              <button
+                id="dl-markdown"
+                type="button"
+                class="quiet"
+                disabled
+                data-i18n="markdown"
+              ></button>
+              <button id="dl-html" type="button" class="quiet" disabled data-i18n="html"></button>
+              <button id="dl-json" type="button" class="quiet" disabled data-i18n="json"></button>
+            </div>
+            <p class="hint" data-i18n="printHint"></p>
+          </header>
+          <div class="report-body">
+            <div class="loading">
+              <p id="status" class="status" role="status" aria-live="polite"></p>
+              <div class="progress" aria-hidden="true"></div>
+            </div>
+            <iframe id="report" sandbox="" title="Report" hidden></iframe>
+          </div>
+        </section>
       </div>
-      <p class="hint" data-i18n="printHint"></p>
-    </form>
-
-    <p id="status" class="status" role="status" aria-live="polite"></p>
-    <p id="error" class="error" role="alert" hidden></p>
-
-    <main class="columns">
-      <section class="column" aria-labelledby="map-heading">
-        <h2 id="map-heading" data-i18n="mapHeading"></h2>
-        <div id="map" class="map placeholder" data-i18n="placeholderMap"></div>
-      </section>
-      <section class="column" aria-labelledby="report-heading">
-        <h2 id="report-heading" data-i18n="reportHeading"></h2>
-        <p id="report-placeholder" class="placeholder" data-i18n="placeholderReport"></p>
-        <iframe id="report" sandbox="" title="Report" hidden></iframe>
-      </section>
-    </main>
+    </div>
 
     <script type="module" src="main.js"></script>
   </body>

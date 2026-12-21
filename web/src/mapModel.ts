@@ -58,6 +58,8 @@ export interface MapDistrict {
 export interface MapModel {
   /** `minX minY width height`, as the SVG `viewBox` attribute. */
   viewBox: string;
+  /** The `viewBox` of the settlement itself (districts and walls), where the view starts. */
+  focus: string;
   width: number;
   height: number;
   layers: MapLayer[];
@@ -358,6 +360,7 @@ function infoFor(index: number, infos: Array<DistrictInfo & { id?: string }>): D
 
 const EMPTY: MapModel = {
   viewBox: '0 0 100 100',
+  focus: '0 0 100 100',
   width: 100,
   height: 100,
   layers: [],
@@ -441,8 +444,15 @@ export function buildMapModel(
   const pad = span * PADDING;
   const width = fit.maxX - fit.minX + 2 * pad;
   const height = fit.maxY - fit.minY + 2 * pad;
+  // where the view starts: the settlement (districts and walls), not the farmland around it
+  const town = boundsOf([...pointsOf(feature('districts')), ...pointsOf(feature('walls'))]) ?? fit;
+  const townSpan = Math.max(town.maxX - town.minX, town.maxY - town.minY, 1);
+  const townPad = townSpan * PADDING;
   return {
     viewBox: `${num(fit.minX - pad)} ${num(fit.minY - pad)} ${num(width)} ${num(height)}`,
+    focus: `${num(town.minX - townPad)} ${num(town.minY - townPad)} ${num(
+      town.maxX - town.minX + 2 * townPad
+    )} ${num(town.maxY - town.minY + 2 * townPad)}`,
     width,
     height,
     layers: layers.filter((layer) => layer.paths.length > 0),

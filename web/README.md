@@ -25,7 +25,7 @@ copied from the generator, for the page to export.
 
 Nothing is uploaded. The map is read in the browser, the profile is built in the browser and
 the lore is generated in the browser. The only requests the page makes are for its own files
-and for Pyodide, from the jsDelivr CDN (the page has no analytics, fonts or other resources).
+and for Pyodide, from the jsDelivr CDN (the page has no analytics and no font service: its two typefaces are files in `fonts/`).
 
 ## Build and serve
 
@@ -41,7 +41,7 @@ The page needs `http://`, not `file://`, to load its files.
 ## Checks
 
 ```bash
-npm test               # jest: map geometry, page labels, the profile pipeline
+npm test               # jest: map geometry, zoom maths, page labels, report style, the profile pipeline
 npm run typecheck
 npm run lint
 npm run format:check
@@ -74,6 +74,35 @@ interpreter) and compares it with what the zipped package prints in Pyodide.
   same origin. A sandboxed frame cannot be printed from the page, so to print the report
   download the HTML and print it from the browser.
 
+## The design
+
+The page is a map sheet with its gazetteer: the map is the page and the controls serve it.
+
+- **First view:** a sample city is drawn at once (drawing needs no Python) with the form beside
+  it. Choosing a file, a sample or a watabou URL redraws the map straight away.
+- **After Generate (wide screens):** the map fills the left pane; the right pane has a summary
+  line (name, population, seed, language) with an Edit button, the downloads, and the report,
+  which scrolls on its own. Edit swaps the report for the form until you press Generate. At
+  820px or less it is one column: map, controls, report; touch targets are 44px.
+- **Map:** wheel or pinch to zoom, drag to pan, and the +, - and fit buttons. With the keyboard:
+  arrows, plus, minus and 0 when the map has focus. Hovering, focusing (Tab) or tapping a
+  district opens a card with its name, type, wealth and population, so districts whose label was
+  dropped are reachable too. North is always up: the compass only says so. The maths of the view
+  is in `src/mapView.ts` (no DOM, tested); `src/mapPane.ts` listens to the pointer and keyboard.
+- **Colours:** one set of CSS variables in `style.css` (`:root`, and the same names under
+  `prefers-color-scheme: dark`) serves the page and the map: sea, land, sheet, ink and madder.
+  The report (see below) takes the same values; a test checks the two copies agree.
+- **Type:** Alegreya for the title, the names on the map and the report; Alegreya Sans for the
+  controls. Both are SIL OFL, from the pinned `@fontsource/alegreya` and
+  `@fontsource/alegreya-sans` dev dependencies. `build.mjs` copies the woff2 files that
+  `style.css` names (latin and latin-ext, only the weights used) into `dist/fonts/`, with the
+  licence texts. The CSP needs no change: `default-src 'self'` covers fonts.
+- **The report:** it is still the exported HTML in the sandboxed iframe. `src/reportStyle.ts`
+  adds a stylesheet to the copy shown in the page (page colours, Alegreya, and the title hidden
+  because the summary line already names the settlement). The downloads are the exported bytes,
+  not that copy. A sandboxed frame has an opaque origin, so its font files need CORS:
+  GitHub Pages sends `Access-Control-Allow-Origin: *`, and `serve.mjs` does the same. Without
+  it the report falls back to Georgia.
 ## Pyodide version
 
 One constant, `PYODIDE_VERSION` in `src/config.ts`, names the release loaded from the CDN.
