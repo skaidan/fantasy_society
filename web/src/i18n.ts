@@ -7,8 +7,7 @@ export const LANGS: readonly Lang[] = ['en', 'es'];
 const EN = {
   title: 'Map to lore',
   privacy: 'Nothing leaves your browser.',
-  intro:
-    'Choose a watabou city and read its settlement beside its map. Everything runs in this page: the map never leaves your browser.',
+  intro: 'Choose a watabou city and read its settlement beside its map.',
   sourceLegend: 'The map',
   file: 'Map file (watabou JSON export)',
   dropHint: 'or drop it on this page',
@@ -64,8 +63,7 @@ export type MessageKey = keyof typeof EN;
 const ES: Record<MessageKey, string> = {
   title: 'Del mapa al relato',
   privacy: 'Nada sale de tu navegador.',
-  intro:
-    'Elige una ciudad de watabou y lee su asentamiento junto al mapa. Todo ocurre en esta página: el mapa no sale de tu navegador.',
+  intro: 'Elige una ciudad de watabou y lee su asentamiento junto al mapa.',
   sourceLegend: 'El mapa',
   file: 'Archivo del mapa (exportación JSON de watabou)',
   dropHint: 'o suéltalo en esta página',
