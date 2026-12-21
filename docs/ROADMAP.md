@@ -135,6 +135,10 @@ the story.
 
 - [ ] Many more options everywhere the lore draws from: narrative sentences, people (traits, wants, secrets, roles), families, factions and their goals, relations, rumours and their truths, notable places, districts and names, in English and Spanish. Count today's variants per pool first, find the ones players see repeated soonest, and grow them by an order of magnitude. A new option in a dice table changes what an existing seed gives, so decide first how to keep old seeds (a content version in the output, or new options only in pools that are not dice tables)
 
+## Phase 12 — Building plans
+
+- [ ] A floor plan for each building, attached to the city map file, made with watabou's other tools (the dwellings generator first; others for castles, temples or cellars where one fits). Study first, as with Azgaar: which tools there are, their URL parameters, whether they export data or only images, and their terms of use. Then link each building of the map to its plan: a stable seed per building, a plan that suits its type, size and footprint, and the household or business that the lore puts in it. Plans are made on demand, not for the thousands of buildings of a city at once; decide whether the map file carries the plan itself or its URL
+
 ## Decisions
 
 | Decision | Status |
