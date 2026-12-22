@@ -216,7 +216,7 @@ OPENINGS_EN = [
     added(9, "<name> has seen <age> winters, and <pred>."),
     added(9, "Here lives <name>, <age>, who <pred>."),
     added(9, "<name> <pred>. <He> has lived <age> years."),
-    added(9, "Ask after <name>, <stage>, who <pred>."),
+    added(9, "It is worth asking after <name>, <stage>, who <pred>."),
     added(9, "<name> (<age>) <pred>."),
     added(9, "Among those who matter here is <name>, <age>, who <pred>."),
 ]
@@ -231,7 +231,7 @@ OPENINGS_ES = [
     added(9, "<name> ha visto pasar <age> inviernos y <pred>."),
     added(9, "Aquí vive <name>, de <age> años, que <pred>."),
     added(9, "<name> <pred>. Tiene <age> años."),
-    added(9, "Pregunta por <name>, <stage>, que <pred>."),
+    added(9, "Conviene preguntar por <name>, <stage>, que <pred>."),
     added(9, "<name> (<age>) <pred>."),
     added(9, "Entre quienes cuentan aquí está <name>, de <age> años, que <pred>."),
 ]
