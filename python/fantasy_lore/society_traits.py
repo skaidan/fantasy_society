@@ -10,6 +10,7 @@ The options after the lists of version 1 (``society_traits_2``) were added in co
 """
 
 from . import society_traits_2 as more
+from . import society_traits_3 as more3
 from .content import added_pairs
 
 TRAITS: list[tuple[str, str]] = [
@@ -385,3 +386,15 @@ for _tag, _block in (
     ("soldier", more.SOLDIER),
 ):
     ROLE_TRAITS[_tag] += added_pairs(2, _block)
+
+# Content version 3 (append only: nothing above this line may change)
+TRAITS += added_pairs(3, more3.GENERAL)
+for _tag, _block in (
+    ("ruler", more3.RULER),
+    ("guard", more3.GUARD),
+    ("priest", more3.PRIEST),
+    ("trader", more3.TRADER),
+    ("healer", more3.HEALER),
+    ("soldier", more3.SOLDIER),
+):
+    ROLE_TRAITS[_tag] += added_pairs(3, _block)

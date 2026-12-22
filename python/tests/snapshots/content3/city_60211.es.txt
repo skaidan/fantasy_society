@@ -1,0 +1,270 @@
+==========================================================================================
+                                    ENCLAVE: Feldwend
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Ciudad
+  Semilla:                   60211
+  Contenido:                 3
+  Ubicación:                 Cruce de caminos
+  Tamaño:                    Grande
+  Antigüedad:                Joven
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Centro militar - Guarnición estratégica
+  Afluencia de visitantes:   Muy alta - Destino de primer orden
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Mixta
+  Densidad de población:     Alta - Densidad urbana
+  Liderazgo:                 República
+  Fuerzas del orden:         Moderadas
+  Actitud:                   Acogedora
+  Delincuencia:              Moderada
+  Riqueza:                   Muy pudiente
+
+DISTRITOS
+------------------------------------------------------------------------------------------
+    - Centro administrativo: población pequeña, carácter humilde
+    - Barrio militar: población mediana, carácter acomodado
+    - Plaza del mercado: población pequeña, carácter humilde
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (20):
+    - Herrero
+    - Panadero
+    - Escriba
+    - Joyero
+    - Banco
+    - Librería
+    - Cantero
+    - Herborista
+    - Carpintero
+    - Establos
+    - Sastre
+    - Taberna
+    - Calderero
+    - Fabricante de armaduras
+    - Artesano del cuero
+    - Carnicero
+    - Alfarero
+    - Alquimista
+    - Tejedor
+    - Posada
+
+  Servicios (8):
+    - Establos
+    - Alquiler de guardias
+    - Guías
+    - Herrero
+    - Maestro de caravanas
+    - Curanderos
+    - Posada
+    - Corredor de información
+
+  Lugares de culto (5):
+    - Catedral
+    - Altares
+    - Lugares sagrados
+    - Gran templo
+    - Santuarios
+
+  Lugares emblemáticos (5):
+    - Mercado cubierto
+    - Puentes
+    - Monumentos
+    - Teatro
+    - Castillo o fortaleza
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Llama Sonora (Fabricante de armaduras)
+      Las piezas terminadas se templan en un abrevadero que huele ligeramente a manzana.
+      El abuelo de quien lleva la forja forjó una vez una campana para un salón que nunca pagó, y se la quedó; todavía suena bajo las vigas cuando el viento es propicio.
+    - La Polilla Errante (Alquimista)
+      Tarros de polvos de colores alinean el alféizar, y quien dirige la casa prohíbe que nadie los agite.
+      Quien dirigía la casa antes desapareció una tarde dejando un hechizo a medias sobre la mesa; cada relevo ha añadido algo y sigue inacabado.
+    - El Cisne Cansado (Posada)
+      Quien lleva la posada nunca alquila la habitación del fondo del pasillo, y cobra el doble a quien pregunta por qué.
+      Alguien escondió una vez una moneda en cada habitación, y los dueños han encontrado todas menos una en todos estos años.
+    - Altar de las Dos Estrellas (Altares)
+      Cada mañana aparecen flores frescas, y todos están seguros de que las deja otro.
+      Su primera guardiana fue una niña que decía que una voz le había pedido que lo cuidara; lo atendió durante sesenta años y nunca dio explicaciones.
+    - Templo de las Nueve Velas (Gran templo)
+      Las puertas están abiertas desde el alba hasta la última luz, y nadie recuerda que se hayan atrancado nunca.
+      La túnica de quien oficia está remendada con tela de todas las familias de la comunidad, para que nadie falte nunca al oficio.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Velmar Ingmoor, cónsul (hombre, 37 años): gobierna
+      Centro administrativo
+      moja toda comida en vinagre, también los dulces; quiere gobernar un año sin hacerse un solo enemigo
+    - Camrin Keldrake, capitán de la ronda (hombre, 56 años): mantiene el orden
+      Centro administrativo
+      sostiene la taza de un detenido mientras bebe, para demostrar que no tiene nada; quiere encontrar la mejor vista desde lo alto del muro y reservársela
+    - Arlo Barravin, sacerdote principal (hombre, 66 años): dirige el culto
+      El Templo de las Nueve Velas; Plaza del mercado
+      levanta la vista ante cualquier ruido de alas; quiere sentarse a comer con alguien a quien ofendió y pedirle perdón
+    - Rilda Velmoor, armera (mujer, 37 años): lleva un lugar
+      La Llama Sonora; Plaza del mercado
+      pone cada moneda cara arriba antes de gastarla; quiere ver llegar un carro justo el día prometido
+    - Marden Velmoor, alquimista (hombre, 33 años): lleva un lugar
+      La Polilla Errante; Plaza del mercado
+      despierta al menor ruido y duerme con cualquier trueno; quiere decir «me equivoqué» a alguien que esperaba una pelea
+    - Calder Tavbrake, posadero (hombre, 37 años): lleva un lugar
+      El Cisne Cansado; Plaza del mercado
+      guarda lo mejor bajo el mostrador y expone lo segundo mejor; quiere corregir la acidez de su sidra
+    - Gerda Keldrake, guardiana del altar (mujer, 27 años): lleva un lugar
+      El Altar de las Dos Estrellas; Centro administrativo
+      lleva las llaves del santuario en un cordón largo y no dice cuántas son; quiere subir un peñasco por la ladera por una apuesta y ganarla
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Ingmoor (corriente) - Centro administrativo
+        Velmar Ingmoor, 37: cabeza de familia
+        vive solo, y el trabajo le ocupa todo el tiempo
+    - Keldrake (artesana) - Centro administrativo
+        Camrin Keldrake, 56: cabeza de familia
+        Gerda Keldrake, 27: hija
+    - Barravin (corriente) - Plaza del mercado
+        Arlo Barravin, 66: cabeza de familia
+        Rilan Barravin, 92: padre
+    - Velmoor (artesana) - Plaza del mercado
+        Rilda Velmoor, 37: cabeza de familia
+        Marden Velmoor, 33: esposo
+    - Tavbrake (artesana) - Plaza del mercado
+        Calder Tavbrake, 37: cabeza de familia
+        Derrin Tavbrake, 41: esposa
+        Mirel Tavbrake, 20: hija
+        Torben Tavbrake, 20: hijo
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - El Libro Blanco (compañía de mercaderes; influencia 4 de 5): dirige Calder Tavbrake
+      Objetivo: ver a uno de los suyos en el cuerpo que manda en el mercado
+    - El Cepillo Viejo (gremio de gente de oficio; influencia 3 de 5): dirige Gerda Keldrake
+      Miembros: Rilda Velmoor
+      Objetivo: impedir que los forasteros vendan género barato en el mercado
+    - El Puente Firme (liga de burgueses; influencia 4 de 5): dirige Arlo Barravin
+      Miembros: Velmar Ingmoor
+      Objetivo: lograr que las normas de la ciudad se escriban donde todos puedan leerlas
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Deuda: El Cepillo Viejo > El Puente Firme
+    - Viejo rencor: Calder Tavbrake - Camrin Keldrake
+    - Lealtad: Rilda Velmoor > El Libro Blanco
+    - Lealtad: Marden Velmoor > Arlo Barravin
+    - Lealtad: Camrin Keldrake > Rilda Velmoor
+    - Viejo rencor: Rilda Velmoor - Velmar Ingmoor
+    - Viejo rencor: El Puente Firme - El Libro Blanco
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Ciudad: Feldwend
+
+UBICACIÓN: Cruce de caminos
+ANTIGÜEDAD: Joven
+GOBIERNO: República
+TAMAÑO: Gran centro urbano
+ESPECIALIDAD: Centro militar - Guarnición estratégica
+
+Esta gran ciudad se divide en 3 distritos diferenciados:
+
+El Centro administrativo, de población pequeña, despacha los asuntos oficiales con un presupuesto escaso.
+
+El Barrio militar guarda el orden militar, y tiene dinero para pagarlo; tiene una población mediana.
+
+La Plaza del mercado, de población pequeña, depende del comercio, que le deja poco beneficio.
+
+COMUNIDAD:
+- Afluencia de visitantes: Muy alta - Destino de primer orden
+- Demografía: Mixta
+- Densidad de población: Alta - Densidad urbana
+- Fuerzas del orden: Moderadas
+- Delincuencia: Moderada
+- Riqueza: Muy pudiente
+- Actitud: Acogedora
+
+LUGARES EMBLEMÁTICOS:
+mercado cubierto, puentes, monumentos, teatro, castillo o fortaleza
+
+ESTABLECIMIENTOS:
+Tiendas: herrero, panadero, escriba, joyero, banco, librería, cantero, herborista, carpintero, establos, sastre, taberna, calderero, fabricante de armaduras, artesano del cuero, carnicero, alfarero, alquimista, tejedor, posada
+Servicios: establos, alquiler de guardias, guías, herrero, maestro de caravanas, curanderos, posada, corredor de información
+Lugares de culto: catedral, altares, lugares sagrados, gran templo, santuarios
+
+LUGARES DESTACADOS:
+La Llama Sonora es un taller de armero. Las piezas terminadas se templan en un abrevadero que huele ligeramente a manzana. El abuelo de quien lleva la forja forjó una vez una campana para un salón que nunca pagó, y se la quedó; todavía suena bajo las vigas cuando el viento es propicio.
+
+Cualquier visitante oirá hablar de La Polilla Errante, un taller de alquimista. Tarros de polvos de colores alinean el alféizar, y quien dirige la casa prohíbe que nadie los agite. Quien dirigía la casa antes desapareció una tarde dejando un hechizo a medias sobre la mesa; cada relevo ha añadido algo y sigue inacabado.
+
+Una posada lleva el nombre de El Cisne Cansado. Quien lleva la posada nunca alquila la habitación del fondo del pasillo, y cobra el doble a quien pregunta por qué. Alguien escondió una vez una moneda en cada habitación, y los dueños han encontrado todas menos una en todos estos años.
+
+Otro lugar conocido es el Altar de las Dos Estrellas. Cada mañana aparecen flores frescas, y todos están seguros de que las deja otro. Su primera guardiana fue una niña que decía que una voz le había pedido que lo cuidara; lo atendió durante sesenta años y nunca dio explicaciones.
+
+El Templo de las Nueve Velas merece una mención. Las puertas están abiertas desde el alba hasta la última luz, y nadie recuerda que se hayan atrancado nunca. La túnica de quien oficia está remendada con tela de todas las familias de la comunidad, para que nadie falte nunca al oficio.
+
+GENTE:
+Velmar Ingmoor, de 37 años, es el cónsul de Feldwend. Quien lo conoce nota que moja toda comida en vinagre, también los dulces. Aspira a gobernar un año sin hacerse un solo enemigo. Es de la familia Ingmoor, gente corriente. Vive solo, y el trabajo le ocupa todo el tiempo. Su casa está en el Centro administrativo.
+
+Camrin Keldrake, un hombre de unos cincuenta y cinco, es el capitán de la ronda, a cargo del orden en Feldwend. Los Keldrake, su familia, son gente de oficio. En su casa tiene a una hija de 27 años. Sostiene la taza de un detenido mientras bebe, para demostrar que no tiene nada. Daría lo que fuera por encontrar la mejor vista desde lo alto del muro y reservársela.
+
+Arlo Barravin tiene 66 años y dirige el culto del Templo de las Nueve Velas como sacerdote principal. Lo primero que se nota es que levanta la vista ante cualquier ruido de alas. Nació en la familia Barravin, gente corriente, y vive en la Plaza del mercado con su padre. Se ha propuesto sentarse a comer con alguien a quien ofendió y pedirle perdón.
+
+A los 37 años, Rilda Velmoor es la armera de La Llama Sonora. Es de la familia Velmoor, gente de oficio, y comparte casa con su esposo. Es alguien que pone cada moneda cara arriba antes de gastarla. Quiere ver llegar un carro justo el día prometido.
+
+Marden Velmoor lleva La Polilla Errante como alquimista. Es un hombre de treinta y pocos. Quien lo conoce nota que despierta al menor ruido y duerme con cualquier trueno. Es el esposo de Rilda Velmoor, cabeza de la familia Velmoor. Lo que más desea es decir «me equivoqué» a alguien que esperaba una pelea.
+
+Calder Tavbrake, de 37 años, está al frente de El Cisne Cansado como posadero. Guarda lo mejor bajo el mostrador y expone lo segundo mejor. Aspira a corregir la acidez de su sidra. Nació en la familia Tavbrake, gente de oficio, y vive con su esposa y dos hijos.
+
+Gerda Keldrake, una mujer joven, se ocupa del Altar de las Dos Estrellas. Lo primero que se nota es que lleva las llaves del santuario en un cordón largo y no dice cuántas son. Es la hija de Camrin Keldrake, cabeza de la familia Keldrake. Daría lo que fuera por subir un peñasco por la ladera por una apuesta y ganarla.
+
+FACCIONES:
+El Libro Blanco es una compañía de mercaderes que dirige Calder Tavbrake, posadero. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es ver a uno de los suyos en el cuerpo que manda en el mercado. Rilda Velmoor manda lo mejor de lo que hace a El Libro Blanco, por los viejos tiempos. El Puente Firme sigue guardando rencor por una promesa que El Libro Blanco rompió hace una generación.
+
+Gerda Keldrake, guardiana del altar, dirige El Cepillo Viejo, un gremio de gente de oficio. Por ahora trabaja para impedir que los forasteros vendan género barato en el mercado. Cuenta con Rilda Velmoor entre sus miembros. Tiene su peso en el lugar. El Cepillo Viejo prometió un favor a El Puente Firme a cambio de un préstamo, y se acerca la fecha de pagarlo.
+
+Al frente de El Puente Firme, una liga de burgueses, está Arlo Barravin, sacerdote principal. Entre los suyos está Velmar Ingmoor. Quiere que las normas de la ciudad se escriban donde todos puedan leerlas. Se la escucha en casi todas las calles.
+
+Hay lazos entre vecinos que todo el mundo conoce. Calder Tavbrake y Camrin Keldrake se enemistaron por un libro prestado que nunca volvió. Marden Velmoor ha estado al lado de Arlo Barravin en dos desastres, y estará en el siguiente. Camrin Keldrake cree que Rilda Velmoor es la única persona que ve lo que necesita el lugar. Rilda Velmoor y Velmar Ingmoor tuvieron un negocio en común, y no se habla de cómo acabó.
+
+RUMORES:
+1. Alguien ha encargado tres veces la misma pieza en La Llama Sonora con tres nombres distintos, y ha rechazado todas las entregas.
+2. Han visto enterrar tarros de noche, lejos de cualquier huerto, a quien se ocupa de curar.
+3. La bienvenida se ha vuelto tan calurosa que la gente dice que es una función montada para alguien importante.
+4. Han visto a Gerda Keldrake entrar tres tardes este mes por la puerta trasera de una casa que no es la suya.
+5. Quienes frecuentan La Polilla Errante dicen que Marden Velmoor ha empezado a cerrar temprano, sin dar motivo.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. El comprador es un agente de un señor que quiere una copia de una pieza de armería famosa y prueba a cada herrero de la región para dar con uno que la iguale. Las piezas rechazadas se amontonan en un sótano, y el agente ha empezado a plantearse a quién más conviene hacer callar. Cabe avisar a los herreros, o vender al señor lo que sabe cada uno.
+2. Los tarros contienen semillas de una hierba rara que esa persona intenta cultivar en secreto, con el dinero de un paciente moribundo. La hierba escasea por la zona, y un rival quiere el sitio. Se puede vigilar lo enterrado, o revelar dónde crece la hierba.
+3. Un inspector de incógnito está de paso, y su informe decide si el lugar conserva su fuero. Una casa que ha burlado el fuero le sirve mentiras. Es terco y honrado: se le puede ayudar a ver más allá, o ayudar a la casa a esconder la verdad.
+4. Gerda Keldrake y Velmar Ingmoor tienen un pacto que jamás admitirán, porque saldrían perdiendo si se supiera. Quien siga a Gerda Keldrake encontrará a Velmar Ingmoor; quien amenace a Gerda Keldrake verá aparecer a Velmar Ingmoor en su defensa.
+5. Marden Velmoor cierra temprano para dedicar las tardes a lo que más desea, que es decir «me equivoqué» a alguien que esperaba una pelea. El negocio pierde clientela y un rival se ha dado cuenta. Quien encuentre a alguien que atienda por las tardes, o recupere la clientela, contará con su gratitud.
+
+SECRETOS:
+- Velmar Ingmoor (cónsul): Tiene un tratado privado con un poder cercano, que solo se revelará si las cosas se ponen mal.
+- Camrin Keldrake (capitán de la ronda): Juró proteger a un testigo y desde entonces ha perdido la pista de esa persona.
+- Arlo Barravin (sacerdote principal): Aceptó un regalo de una persona que lo había robado, y no ha dicho de dónde vino.
+- Rilda Velmoor (armera): Lleva un mensaje sellado para una persona que no está, y se le ha dicho que no pregunte.
+- Marden Velmoor (alquimista): Tiene una receta heredada de un rival, y nunca lo ha admitido.
+- Calder Tavbrake (posadero): Alquiló el mismo puesto a dos vendedores, y cobra un poco a los dos.
+- Gerda Keldrake (guardiana del altar): Guarda un libro prohibido escondido en una panera.
+
+FACCIONES EN ACCIÓN:
+- El Libro Blanco: actúa vendiendo por debajo del precio hasta que los demás ceden. Influencia 4 de 5.
+- El Cepillo Viejo: actúa negándose a formar o a vender a quien rebaje los precios del gremio. Influencia 3 de 5.
+- La Rata Roja (oculta: una banda criminal), dirigida por Marden Velmoor. Quiere hacerse con un libro de cuentas que nombra a sus amigos. Actúa pagando pequeñas deudas a los desesperados y cobrando después. Influencia 1 de 5.
+- El Puente Firme: actúa alabando a los cargos en voz alta y vigilándolos en voz baja. Influencia 4 de 5.
+
+RELACIONES SECRETAS:
+- Viejo rencor: La Rata Roja y El Libro Blanco no colaboran desde una discusión por un testamento.
+- Alianza: Gerda Keldrake y Velmar Ingmoor se reparten un trabajo que sería demasiado para una sola persona, y se elogian mutuamente.
+- Alianza: El Cepillo Viejo y La Rata Roja se necesitan para sacar adelante algo frente a quienes dicen que no.
+
+==========================================================================================

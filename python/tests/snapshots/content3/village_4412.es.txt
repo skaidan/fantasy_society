@@ -1,0 +1,198 @@
+==========================================================================================
+                                     ENCLAVE: Sarnby
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Pueblo
+  Semilla:                   4412
+  Contenido:                 3
+  Ubicación:                 Desierto - Tierras áridas
+  Tamaño:                    Diminuto
+  Antigüedad:                Reciente
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Pesca - Recursos acuáticos
+  Afluencia de visitantes:   Moderada - Algunos viajeros
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Diversa - Orígenes muy variados
+  Densidad de población:     Muy dispersa
+  Liderazgo:                 Consejo de ancianos
+  Fuerzas del orden:         Milicia
+  Actitud:                   Amistosa - Acogedora
+  Delincuencia:              Baja - Delincuencia infrecuente
+  Riqueza:                   Media
+
+ADVERSIDADES
+------------------------------------------------------------------------------------------
+    - Traición - Deslealtad o robo (gravedad moderada)
+    - Incursión - Ataque externo (gravedad moderada)
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (4):
+    - Escriba
+    - Alquimista
+    - Herrero
+    - Cantero
+
+  Servicios (2):
+    - Curandero
+    - Herrero
+
+  Lugares de culto (2):
+    - Altar
+    - Templo
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - Los Nueve Clavos (Herrero)
+      Cada hoja sale de la forja con una marca diminuta escondida junto a la empuñadura, y quien lleva la forja no quiere decir qué significa.
+      El marco de la puerta lleva una muesca por cada año que la forja ha estado encendida, cortada cada vez por una mano distinta.
+    - El Cincel Ingenioso (Cantero)
+      Quien lleva el taller no acepta un encargo sin que antes le digan para quién es y cómo es esa persona.
+      Quien lleva el taller rechazó una vez un encargo enorme porque el cliente insistía en que se hiciera con prisa, y la historia del rechazo es hoy el mejor anuncio del taller.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Derrin Sernmar, anciana (mujer, 67 años): forma parte del consejo
+      nunca decide nada antes de que se enfríe la segunda taza; quiere saber de quién fiarse entre quienes lo adulan
+    - Jovena Aldermir, anciana (mujer, 57 años): forma parte del consejo
+      pone a prueba a cada nuevo ayudante con una pregunta sin respuesta; quiere cerrar un trato con un apretón de manos que nunca se rompa
+    - Rovena Ildermar, anciana (mujer, 55 años): forma parte del consejo
+      le gusta que el criado más nuevo le diga el tiempo, y se lo cree; quiere mantener la cabeza fría el día que más importa
+    - Yselda Sernmar, capitana de la milicia (mujer, 38 años): mantiene el orden
+      lleva un cordón de repuesto para quien detiene; quiere atrapar al ratero de la feria sin tener que perseguirlo
+    - Stellan Talbrek, guardián del altar (hombre, 61 años): dirige el culto
+      se estira ruidosamente en mitad de una conversación; quiere regresar a un lugar donde lo trataron bien y dar las gracias
+    - Isarn Aldermir, herrero (hombre, 60 años): lleva un lugar
+      Los Nueve Clavos
+      se niega a vender a quien tiene prisa; quiere hacer un regalo que sirva durante veinte años
+    - Marvela Corvane, albañil (mujer, 26 años): lleva un lugar
+      El Cincel Ingenioso
+      cuelga una herradura, un lazo y una cebolla de la suerte sobre la puerta; quiere conocer al proveedor cuyo nombre aparece en todo lo bueno
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Sernmar (artesana)
+        Derrin Sernmar, 67: cabeza de familia
+        Yselda Sernmar, 38: hija
+    - Aldermir (corriente)
+        Jovena Aldermir, 57: cabeza de familia
+        Isarn Aldermir, 60: esposo
+        Bertan Aldermir, 30: hijo
+    - Ildermar (artesana)
+        Rovena Ildermar, 55: cabeza de familia
+        Felmar Ildermar, 53: esposo
+    - Talbrek (corriente)
+        Stellan Talbrek, 61: cabeza de familia
+        Danvel Talbrek, 21: hijo
+        Malric Talbrek, 0: nieto
+    - Corvane (artesana)
+        Marvela Corvane, 26: cabeza de familia
+        Vidal Corvane, 28: esposo
+        Talbor Corvane, 4: hijo
+        Olrina Corvane, 1: hija
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Gavilla Dorada (liga de campesinos; influencia 2 de 5): dirige Isarn Aldermir
+      Miembros: Jovena Aldermir, Rovena Ildermar, Marvela Corvane, Derrin Sernmar
+      Objetivo: pactar un precio justo para la próxima cosecha antes de que lleguen los compradores
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Lealtad: Yselda Sernmar > La Gavilla Dorada
+    - Deuda: Marvela Corvane > Stellan Talbrek
+    - Rivalidad: Derrin Sernmar - Rovena Ildermar
+    - Alianza: Derrin Sernmar - Jovena Aldermir
+
+MODIFICADORES
+------------------------------------------------------------------------------------------
+  densidad de población: -9
+  adversidades: -4
+  riqueza: -4
+  delincuencia: +0
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Pueblo: Sarnby
+
+UBICACIÓN: Desierto - Tierras áridas
+ANTIGÜEDAD: Reciente
+ESPECIALIDAD: Pesca - Recursos acuáticos
+
+Este pueblo, de tamaño diminuto, vive sobre todo de la pesca y de los recursos acuáticos.
+La comunidad es diversa y reúne orígenes muy variados. Las casas quedan muy separadas unas de otras.
+La mayoría tiene lo suficiente para vivir. Sus gentes son amistosas y acogedoras.
+
+El pueblo ha sufrido 2 adversidades: una traición por deslealtad o robo de gravedad moderada y una incursión, un ataque externo, de gravedad moderada.
+
+COMUNIDAD:
+- Afluencia de visitantes: Moderada - Algunos viajeros
+- Liderazgo: Consejo de ancianos
+- Fuerzas del orden: Milicia
+- Delincuencia: Baja - Delincuencia infrecuente
+- Riqueza de la población: Media
+- Actitud de la comunidad: Amistosa - Acogedora
+
+ESTABLECIMIENTOS:
+Tiendas: escriba, alquimista, herrero, cantero
+Servicios: curandero, herrero
+Lugares de culto: altar, templo
+
+LUGARES DESTACADOS:
+Una herrería lleva el nombre de Los Nueve Clavos. Cada hoja sale de la forja con una marca diminuta escondida junto a la empuñadura, y quien lleva la forja no quiere decir qué significa. El marco de la puerta lleva una muesca por cada año que la forja ha estado encendida, cortada cada vez por una mano distinta.
+
+Otro nombre conocido es El Cincel Ingenioso, un taller de cantería. Quien lleva el taller no acepta un encargo sin que antes le digan para quién es y cómo es esa persona. Quien lleva el taller rechazó una vez un encargo enorme porque el cliente insistía en que se hiciera con prisa, y la historia del rechazo es hoy el mejor anuncio del taller.
+
+GENTE:
+Derrin Sernmar, de 67 años, forma parte de quienes gobiernan Sarnby como anciana. Quien la conoce nota que nunca decide nada antes de que se enfríe la segunda taza. Aspira a saber de quién fiarse entre quienes lo adulan. Es de la familia Sernmar, gente de oficio, y comparte casa con una hija de 38 años.
+
+Jovena Aldermir, una mujer de cincuenta y tantos, se sienta entre quienes gobiernan Sarnby como anciana. Los Aldermir, su familia, son gente corriente. En su casa tiene a su esposo y un hijo de 30 años. Pone a prueba a cada nuevo ayudante con una pregunta sin respuesta. Daría lo que fuera por cerrar un trato con un apretón de manos que nunca se rompa.
+
+Rovena Ildermar tiene 55 años y comparte el gobierno de Sarnby como anciana. Lo primero que se nota es que le gusta que el criado más nuevo le diga el tiempo, y se lo cree. Nació en la familia Ildermar, gente de oficio, y vive con su esposo. Se ha propuesto mantener la cabeza fría el día que más importa.
+
+A los 38 años, Yselda Sernmar es la capitana de la milicia, a cargo del orden en Sarnby. Es la hija de Derrin Sernmar, cabeza de la familia Sernmar. Es alguien que lleva un cordón de repuesto para quien detiene. Quiere atrapar al ratero de la feria sin tener que perseguirlo.
+
+Stellan Talbrek dirige el culto de Sarnby como guardián del altar. Es un hombre de sesenta y pocos. Quien lo conoce nota que se estira ruidosamente en mitad de una conversación. Los Talbrek, su familia, son gente corriente. En su casa tiene a un hijo de 21 años y un nieto. Lo que más desea es regresar a un lugar donde lo trataron bien y dar las gracias.
+
+Isarn Aldermir, de 60 años, es el herrero de Los Nueve Clavos. Se niega a vender a quien tiene prisa. Aspira a hacer un regalo que sirva durante veinte años. Es el esposo de Jovena Aldermir, cabeza de la familia Aldermir.
+
+Marvela Corvane, una mujer joven, lleva El Cincel Ingenioso como albañil. Lo primero que se nota es que cuelga una herradura, un lazo y una cebolla de la suerte sobre la puerta. Es de la familia Corvane, gente de oficio, y comparte casa con su esposo y dos hijos. Daría lo que fuera por conocer al proveedor cuyo nombre aparece en todo lo bueno.
+
+FACCIONES:
+La Gavilla Dorada es una liga de campesinos que dirige Isarn Aldermir, herrero. Se la oye de vez en cuando y pocas veces se la obedece. Su objetivo declarado es pactar un precio justo para la próxima cosecha antes de que lleguen los compradores. Entre los suyos están Jovena Aldermir, Rovena Ildermar, Marvela Corvane y Derrin Sernmar. Yselda Sernmar ha rechazado todas las ofertas de los rivales de La Gavilla Dorada.
+
+Hay lazos entre vecinos que todo el mundo conoce. Stellan Talbrek pagó el entierro de alguien querido para Marvela Corvane, y ella lleva años devolviéndolo. Derrin Sernmar y Rovena Ildermar llevan años discutiendo por una pared medianera, y ninguno cede un palmo. Cuando pasaron por alto a Derrin Sernmar y a Jovena Aldermir para el mismo puesto, se juraron que no volvería a ocurrir.
+
+RUMORES:
+1. Un encargo rechazado en El Cincel Ingenioso por las prisas lo han aceptado otros tres talleres de aquí, y ninguno logra entregarlo.
+2. Aquí hace años que nadie echa el cerrojo, y los pocos ladrones que lo intentaron devolvieron lo robado a la mañana siguiente, blancos como la leche.
+3. Dicen que un puesto del consejo cambiará pronto de manos, y a Rovena Ildermar se le ve en compañía nueva.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. Las piezas son las partes de un sello real falso, encargadas una a una a manos distintas para que ninguna vea el conjunto. El comprador es el intermediario de un falsificador, y el plazo es real: el sello se usará en una firma. Cabe reunir las piezas, o vendérselas al comprador.
+2. La paz se compra: las familias mantienen en silencio a una banda de antiguos combatientes que castigan a los ladrones a escondidas y sin juicio. Esta temporada quieren algo más que comida: voz en quién puede instalarse. Si se niegan, la paz puede acabar; si aceptan, los próximos recién llegados encontrarán todas las puertas cerradas.
+3. Nada es seguro, pero Rovena Ildermar está tanteando apoyos para mantener la cabeza fría el día que más importa, y la compañía nueva forma parte de ello. Si el puesto cambia de manos, el equilibrio del consejo se moverá con él.
+
+SECRETOS:
+- Derrin Sernmar (anciana): Recibe amenazas desde hace meses y no dice nada para no parecer débil.
+- Jovena Aldermir (anciana): Obtuvo el cargo por un solo voto emitido de manera dudosa, y sabe quién lo emitió.
+- Rovena Ildermar (anciana): Guarda un rencor privado a la comunidad vecina y deja que se deterioren los caminos de la frontera.
+- Yselda Sernmar (capitana de la milicia): Tiene vértigo y siempre ha pedido el puesto de abajo en la guardia.
+- Stellan Talbrek (guardián del altar): Cuida un segundo santuario, escondido en un bosque, de un dios que el primero llamaría falso.
+- Isarn Aldermir (herrero): Ha heredado una puerta sin casa, y la ha puesto en el establo.
+- Marvela Corvane (albañil): Vende a cierto cliente a un precio que no cubre ni el coste, por razones que no dice.
+
+FACCIONES EN ACCIÓN:
+- La Gavilla Dorada: actúa guardando los registros de lindes en la memoria de sus mayores. Influencia 2 de 5.
+
+RELACIONES SECRETAS:
+- Rivalidad: La pelea entre Isarn Aldermir y Rovena Ildermar empezó como una broma en una boda y ya no tiene nombre.
+- Secreto compartido: Derrin Sernmar y Marvela Corvane se repartieron un hallazgo que debieron declarar.
+
+==========================================================================================

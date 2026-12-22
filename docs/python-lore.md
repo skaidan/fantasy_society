@@ -79,11 +79,15 @@ settlement records the **content version** it was made with, and a seed and its 
 the same settlement, byte for byte, however many options later versions add.
 
 - **Version 1** is exactly the lore of the first release. `CONTENT_VERSION` (in
-  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `2`
+  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `3`
   today. **Version 2** adds many traits, wants and secrets for the people (and for each role: ruler,
   guard, priest, trader, healer, soldier): 446 traits, 332 wants and 350 secrets in the general lists,
   and 25 to 31 more of each in every role list. They live in `society_traits_2.py`,
   `society_wants_2.py` and `society_secrets_2.py`, one `English || Spanish` pair a line.
+  **Version 3** adds the same kind of options again (847 traits, 676 wants and 650 secrets to the
+  general lists, 1293, 1008 and 1000 in all, and 30 or 31 more of each in every role list), in
+  `society_traits_3.py`, `society_wants_3.py` and `society_secrets_3.py`. Versions 1 and 2 give
+  byte for byte what they gave before.
 - **Where it shows.** `"content": 1` in the JSON, right after `"seed"`; a `Content: 1` row next to
   the seed in the full report, the Markdown and the HTML (`Contenido: 1` in Spanish), so the web
   page shows it too.
@@ -121,7 +125,7 @@ the places and the districts. The rule is **append only**:
    improve one, add the better option in a new version.
 2. **State the version.** Wrap each new option in `added(version, option)` (from
    `fantasy_lore.content`; `added_pairs(version, block)` does it for a block of `English || Spanish`
-   lines, as the data modules of version 2 do); an option with no mark is version 1. Then raise `CONTENT_VERSION` to
+   lines, as the data modules of versions 2 and 3 do); an option with no mark is version 1. Then raise `CONTENT_VERSION` to
    that number once, in the same change.
 3. **Keep the order of versions.** Options of a later version go after all options of an earlier
    one, so what a version sees is always a prefix of the pool (a test checks it for every pool).

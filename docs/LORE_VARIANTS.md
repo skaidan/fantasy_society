@@ -7,7 +7,8 @@ measurement and a proposal. The measurements below were made on the lore of the 
 **Status.** The owner chose option (a) of section 4, a content version. Step 1 of section 5, the
 mechanism with no new lore, is done: `fantasy_lore/content.py` and
 [python-lore.md](python-lore.md#the-content-version). Step 2, content version 2 with many more
-traits, wants and secrets, is done too: see "Step 2 results" at the end of section 5. The numbers in
+traits, wants and secrets, is done too, and so is content version 3 with many more again: see "Step 2
+results" and "Step 2b results" at the end of section 5. The numbers in
 sections 1 to 4 describe **version 1** (`--content 1`), which is the first release's lore and which
 the script still gives byte for byte.
 
@@ -340,7 +341,7 @@ script and updates the numbers here):
    of a table is its top roll for the version in use, and the counted frames take their modulus from
    the filtered list. `scripts/count_lore_variants.py` gives the same numbers as before.
 2. Traits, wants and secrets, with the role lists (the most prominent and the most repeated).
-   **Done** (content version 2): see "Step 2 results" below.
+   **Done** (content versions 2 and 3): see "Step 2 results" and "Step 2b results" below.
 3. Rumours: more variants for the templates that have one, then new templates; and the rumours about people.
 4. Relation reasons, faction goals and methods, why a head lives alone.
 5. Notable places: traits and stories.
@@ -386,6 +387,39 @@ a median of 10 would need about three times as many options again, or the secret
 drawn from one flat list. The run with `--content 1` reproduces every number of sections 1 and 2.
 In the inventory the "Options" column of the script counts every option of a pool, whatever the
 version (446 traits both times); the column "Left" is what the version in use sees.
+
+### Step 2b results (content version 3)
+
+Version 3 appends 847 more general traits, 676 wants and 650 secrets, and 30 or 31 more of each
+for every role (ruler, guard, priest, trader, healer, soldier). It follows the same rules as
+version 2 and nothing of versions 1 and 2 was edited, removed or reordered: `--content 1` and
+`--content 2` still give byte for byte what they gave before (the goldens of both are unchanged and
+generated under their versions; a small set of goldens of version 3 is added). The same mixed run
+(3000 settlements, seeds 1 to 3000), once with `--content 2` and once with `--content 3`:
+
+| Pool | Version 2 | Version 3 |
+|---|---:|---:|
+| Traits, general list | 446 | 1293 |
+| Traits, each role list | 31 | 61 or 62 |
+| Wants, general list | 332 | 1008 |
+| Wants, each role list | 26 to 30 | 56 to 60 |
+| Secrets, general list | 350 | 1000 |
+| Secrets, each role list | 25 to 26 | 55 to 57 |
+
+| Topic | Distinct seen | Median to a repeat | Within 5 | Within 10 | Recycled in 10 |
+|---|---:|---:|---:|---:|---:|
+| Wants of the people, version 2 | 499 | 5 | 68% | 99% | 16% |
+| Wants of the people, version 3 | 1355 | 6 | 39% | 89% | 7% |
+| Traits of the people, version 2 | 635 | 5 | 61% | 99% | 13% |
+| Traits of the people, version 3 | 1664 | 7 | 35% | 85% | 6% |
+| Secrets of the people, version 2 | 510 | 4 | 69% | 100% | 16% |
+| Secrets of the people, version 3 | 1345 | 6 | 40% | 89% | 7% |
+
+The share recycled in the last ten settlements halves again (from about one sixth to about one
+fourteenth) and the chance of a repeat within five settlements goes from about two thirds to about
+two fifths, but the median to a first repeat only moves from 4 or 5 to 6 or 7: a reader sees 6.6
+people a settlement, each with a trait, a want and a secret, so a median of 10 would need the
+pools to be several times larger again, or the texts not to be drawn from one flat list.
 
 ## What was not measured
 

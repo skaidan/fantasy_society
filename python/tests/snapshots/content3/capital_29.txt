@@ -1,0 +1,323 @@
+==========================================================================================
+                                  SETTLEMENT: Odrinonia
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CAPITAL
+  Seed:                29
+  Content:             3
+  Location:            Coastal Harbor
+  Size:                Huge
+  Age:                 Historic
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Cultural Center - Arts & learning
+  Visitor Flow:        Extreme - International pilgrimage
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Mostly Homogeneous
+  Population:          Extremely High - Dense urban core
+  Leadership:          Empire
+  Law Enforcement:     Elite guard
+  Attitude:            Welcoming
+  Crime Rate:          High
+  Wealth:              Extremely Wealthy
+
+REGIONAL INFLUENCE
+------------------------------------------------------------------------------------------
+  Regions Governed:    5
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (22):
+    - Armor Smith
+    - Baker
+    - Bank
+    - Blacksmith
+    - Butcher
+    - Carpenter
+    - Herbalist
+    - Inn
+    - Jeweler
+    - Leatherworker
+    - Library
+    - Mason
+    - Potter
+    - Scribe
+    - Stables
+    - Tailor
+    - Tavern
+    - Tinker
+    - Weaver
+    - Alchemist
+    - Mage Shop
+    - Artificer
+
+  Services (11):
+    - Grand Inns
+    - Stables
+    - Master Healers
+    - Banking Houses
+    - Blacksmiths
+    - Guard Companies
+    - Information Network
+    - Caravan Master
+    - Mages Guild
+    - Thieves Den
+    - Scholars
+
+  Worship Places (7):
+    - Grand Cathedral
+    - Temple District
+    - Sacred Temples
+    - Shrines
+    - Altars
+    - Monastic Communities
+    - Holy Orders
+
+  Landmarks (8):
+    - Grand Palace
+    - Gates
+    - Central Temple
+    - Harbor Complex
+    - University
+    - Academy
+    - Great Library
+    - Museum
+
+  Government Buildings (6):
+    - Royal Palace
+    - Parliament
+    - Treasury
+    - Courts of Law
+    - Archives
+    - Ministry Buildings
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Early Sheaf (Baker)
+      A chalkboard lists today's goods in a hand that wobbles whenever the owner is in a good mood.
+      A feast was once ordered for a hundred guests with a single day's notice, and the owners still treat it as the finest week of their working lives.
+    - The Red Nail (Blacksmith)
+      An anvil older than the building sits in the yard, and children are dared to lift its rusted chain.
+      A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.
+    - The Nine Needles (Herbalist)
+      Patients wait on a bench carved with the names of the ailments the house has cured, and a few are crossed out.
+      A child brought in barely breathing was nursed back to health here and still sends a present each year, always a sprig of something green.
+    - The Steady Purse (Banking Houses)
+      Tea is offered before any business, and refusing it is thought to be a small insult.
+      A locksmith was hired to make a vault that nobody could open, and nobody has, including the locksmith, who died before writing down how.
+    - The Watchful Wolf (Guard Companies)
+      A chart of rotations covers one wall, and the recruiter will only discuss it with clients who have read it first.
+      A duel between two members was settled here by letting each guard the other's door for a night, and the habit of swapping posts remains.
+    - Shrine of the Forgotten Rain (Shrines)
+      Ribbons of every colour are tied to a nearby branch, and the oldest have faded to the colour of ash.
+      Travellers believe a coin left here brings them home safely, and a small purse is emptied each year to pay for the upkeep of the place.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Ilvane Sernmar, empress (woman, 41 years): rules
+      gives the same reply to praise and to insult: a polite nod; wants to make a wish at a spring and tell nobody what it was
+    - Renvar Jorrimar, captain of the elite guard (man, 48 years): keeps order
+      never hurries, whatever is on fire; wants to walk the round in daylight for a change
+    - Torben Sernmar, prelate (man, 39 years): leads worship
+      keeps a pot of honeyed water for anyone who comes weeping; wants to befriend a wild fox that visits the yard at dusk
+    - Orlan Selmoor, baker (man, 55 years): runs a place
+      The Early Sheaf
+      pays every debt the same morning it falls due, before breakfast; wants to be forgiven for something without having to say what it was
+    - Lorna Velmoor, smith (woman, 54 years): runs a place
+      The Red Nail
+      cannot abide wet wool, and is cold and cross all winter; wants to learn how the mountain people judge the clouds
+    - Marsia Selmoor, herbalist (woman, 49 years): runs a place
+      The Nine Needles
+      keeps the windows open in every weather, to the despair of the patients; wants to cure a stubborn wound that three healers could not close
+    - Fenna Corrimar, banker (woman, 57 years): runs a place
+      The Steady Purse
+      speaks very slowly to those she does not trust and very fast to those she does; wants to be the person that others come to when they are sad
+    - Silvane Quarrel, company captain (woman, 54 years): runs a place
+      The Watchful Wolf
+      turns the pillow at midnight to turn the night; wants to find the right word for a friend who needs to hear it
+    - Ingrel Bramvik, keeper of the shrine (woman, 58 years): runs a place
+      The Shrine of the Forgotten Rain
+      lights the lamps by the altar in a fixed order and scolds anyone who changes it; wants to buy a field with a view of nothing at all, just to have it
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Sernmar (noble)
+        Ilvane Sernmar, 41: head of the family
+        Torben Sernmar, 39: husband
+        Quenna Sernmar, 1: daughter
+    - Jorrimar (noble)
+        Renvar Jorrimar, 48: head of the family
+        Ulvane Jorrimar, 46: wife
+        Celdra Jorrimar, 4: daughter
+    - Selmoor (craft)
+        Orlan Selmoor, 55: head of the family
+        Marsia Selmoor, 49: wife
+        Hadrel Selmoor, 29: son
+        Merrin Selmoor, 20: daughter
+        Kaspar Selmoor, 16: son
+    - Velmoor (craft)
+        Lorna Velmoor, 54: head of the family
+        Kendric Velmoor, 48: husband
+    - Corrimar (craft)
+        Fenna Corrimar, 57: head of the family
+        Naldo Corrimar, 51: husband
+    - Quarrel (craft)
+        Silvane Quarrel, 54: head of the family
+        Lander Quarrel, 59: husband
+        Talbor Quarrel, 78: father
+        Malric Quarrel, 9: son
+    - Bramvik (common)
+        Ingrel Bramvik, 58: head of the family
+        Dorvan Bramvik, 64: husband
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Old Door (religious order; influence 4 of 5): led by Torben Sernmar
+      Aim: open a house for the sick and the old before winter
+    - The Faithful Gate (circle of the guard; influence 4 of 5): led by Renvar Jorrimar
+      Members: Silvane Quarrel
+      Aim: catch whoever has been breaking the locks of the stores
+    - The Quiet Purse (company of merchants; influence 3 of 5): led by Orlan Selmoor
+      Members: Fenna Corrimar
+      Aim: win the contract to supply the settlement through the winter
+    - The Faithful Lion (noble house; influence 5 of 5): led by Ilvane Sernmar
+      Aim: bring the best apprentices into the house's service
+    - The Old Swan (party of the court; influence 2 of 5): led by Marsia Selmoor
+      Members: Lorna Velmoor
+      Aim: take over the collection of the realm's taxes in one province
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Alliance: The Faithful Gate - The Quiet Purse
+    - Debt: The Old Swan > The Faithful Lion
+    - Alliance: Orlan Selmoor - Torben Sernmar
+    - Rivalry: Ilvane Sernmar - Silvane Quarrel
+    - Old grudge: Fenna Corrimar - Torben Sernmar
+    - Old grudge: The Old Door - The Quiet Purse
+    - Debt: The Faithful Gate > The Faithful Lion
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Capital: Odrinonia
+
+LOCATION: Coastal Harbor
+AGE: Historic
+GOVERNMENT: Empire
+SIZE: Huge Imperial City
+SPECIALTY: Cultural Center - Arts & learning
+REGIONAL INFLUENCE: Governs 5 regions
+
+This enormous capital serves as the administrative and cultural center of a vast realm. The city combines governance infrastructure with grand architecture and extensive commerce.
+
+GOVERNMENT BUILDINGS:
+Royal Palace, Parliament, Treasury, Courts of Law, Archives, Ministry Buildings
+
+MAJOR LANDMARKS:
+Grand Palace, Gates, Central Temple, Harbor Complex, University, Academy, Great Library, Museum
+
+COMMUNITY:
+- Visitor Flow: Extreme - International pilgrimage
+- Demographics: Mostly Homogeneous
+- Population Density: Extremely High - Dense urban core
+- Law Enforcement: Elite guard
+- Crime Rate: High
+- Wealth: Extremely Wealthy
+- Attitude: Welcoming
+
+COMMERCE & SERVICES:
+Shops & Traders: Armor Smith, Baker, Bank, Blacksmith, Butcher, Carpenter, Herbalist, Inn, Jeweler, Leatherworker, Library, Mason, Potter, Scribe, Stables, Tailor, Tavern, Tinker, Weaver, Alchemist, Mage Shop, Artificer
+Services: Grand Inns, Stables, Master Healers, Banking Houses, Blacksmiths, Guard Companies, Information Network, Caravan Master, Mages Guild, Thieves Den, Scholars
+Worship Sites: Grand Cathedral, Temple District, Sacred Temples, Shrines, Altars, Monastic Communities, Holy Orders
+
+NOTABLE PLACES:
+Visitors will hear of The Early Sheaf, a bakery. A chalkboard lists today's goods in a hand that wobbles whenever the owner is in a good mood. A feast was once ordered for a hundred guests with a single day's notice, and the owners still treat it as the finest week of their working lives.
+
+A smithy goes by the name of The Red Nail. An anvil older than the building sits in the yard, and children are dared to lift its rusted chain. A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.
+
+Then there is The Nine Needles, an herbalist's shop. Patients wait on a bench carved with the names of the ailments the house has cured, and a few are crossed out. A child brought in barely breathing was nursed back to health here and still sends a present each year, always a sprig of something green.
+
+The Steady Purse, a banking house, deserves a mention. Tea is offered before any business, and refusing it is thought to be a small insult. A locksmith was hired to make a vault that nobody could open, and nobody has, including the locksmith, who died before writing down how.
+
+The Watchful Wolf is a guard company. A chart of rotations covers one wall, and the recruiter will only discuss it with clients who have read it first. A duel between two members was settled here by letting each guard the other's door for a night, and the habit of swapping posts remains.
+
+Visitors will hear of the Shrine of the Forgotten Rain. Ribbons of every colour are tied to a nearby branch, and the oldest have faded to the colour of ash. Travellers believe a coin left here brings them home safely, and a small purse is emptied each year to pay for the upkeep of the place.
+
+PEOPLE:
+Ilvane Sernmar, 41, is the empress of Odrinonia. Those who meet her notice that she gives the same reply to praise and to insult: a polite nod. She hopes to make a wish at a spring and tell nobody what it was. She comes from the Sernmar family, of noble stock, and shares a home with her husband and a 1-year-old daughter.
+
+Renvar Jorrimar, a man in his late forties, is the captain of the elite guard, in charge of keeping order in Odrinonia. His people, the Jorrimar family, are of noble stock. At home he has his wife and a 4-year-old daughter. He never hurries, whatever is on fire. He would give a great deal to walk the round in daylight for a change.
+
+Torben Sernmar leads the worship of Odrinonia as a prelate, and is 39 years old. The first thing you notice is that he keeps a pot of honeyed water for anyone who comes weeping. He is the husband of Ilvane Sernmar, who heads the Sernmar family. He is determined to befriend a wild fox that visits the yard at dusk.
+
+At 55, Orlan Selmoor is the baker of The Early Sheaf. He comes from the Selmoor family, craftsfolk, and shares a home with his wife and three children. He is someone who pays every debt the same morning it falls due, before breakfast. He wants to be forgiven for something without having to say what it was.
+
+Lorna Velmoor runs The Red Nail as a smith. She is a woman in her mid-fifties. Those who meet her notice that she cannot abide wet wool, and is cold and cross all winter. Her people, the Velmoor family, are craftsfolk. At home she has her husband. What she wants most is to learn how the mountain people judge the clouds.
+
+Marsia Selmoor, 49, is in charge of The Nine Needles as a herbalist. She keeps the windows open in every weather, to the despair of the patients. She hopes to cure a stubborn wound that three healers could not close. She is the wife of Orlan Selmoor, who heads the Selmoor family.
+
+Fenna Corrimar, a woman in her late fifties, is the banker of The Steady Purse. The first thing you notice is that she speaks very slowly to those she does not trust and very fast to those she does. She comes from the Corrimar family, craftsfolk, and shares a home with her husband. She would give a great deal to be the person that others come to when they are sad.
+
+Silvane Quarrel runs The Watchful Wolf as a company captain, and is 54 years old. She is someone who turns the pillow at midnight to turn the night. She is determined to find the right word for a friend who needs to hear it. Her people, the Quarrel family, are craftsfolk. At home she has her husband, her father and a 9-year-old son.
+
+At 58, Ingrel Bramvik looks after the Shrine of the Forgotten Rain. She was born into the Bramvik family, common folk, and lives with her husband. Those who meet her notice that she lights the lamps by the altar in a fixed order and scolds anyone who changes it. She wants to buy a field with a view of nothing at all, just to have it.
+
+FACTIONS:
+The Old Door is a religious order, led by Torben Sernmar, a prelate. Little is decided here without hearing it. Its declared aim is to open a house for the sick and the old before winter. The Old Door and The Quiet Purse have not worked together since an argument over a will.
+
+Renvar Jorrimar, a captain of the elite guard, leads The Faithful Gate, a circle of the guard. For now it is working to catch whoever has been breaking the locks of the stores. It counts Silvane Quarrel among its members. It is one of the strongest voices in the settlement. The Faithful Gate and The Quiet Purse sit at the same table whenever something is to be shared out. The Faithful Gate borrowed heavily from The Faithful Lion in a bad year and is still paying.
+
+The Quiet Purse, a company of merchants, is headed by Orlan Selmoor, a baker. Fenna Corrimar is one of its people. It wants to win the contract to supply the settlement through the winter. Anyone who wants to be heard here takes its opinion into account.
+
+The Faithful Lion is a noble house, led by Ilvane Sernmar, an empress. Nothing of weight is decided here against its will. Its declared aim is to bring the best apprentices into the house's service. The Old Swan owes The Faithful Lion favours from the time it was weak, and The Faithful Lion has a long memory.
+
+Marsia Selmoor, a herbalist, leads The Old Swan, a party of the court. For now it is working to take over the collection of the realm's taxes in one province. Lorna Velmoor is one of its people. It is heard now and then, and seldom obeyed.
+
+Some ties between neighbours are common knowledge. Orlan Selmoor and Torben Sernmar want the same things for the settlement and have learned to ask for them together. The quarrel of Ilvane Sernmar and Silvane Quarrel began as a joke at a wedding and no longer has a name. Years ago Torben Sernmar took a place that Fenna Corrimar had been promised.
+
+RUMOURS:
+1. Couriers from the outer regions arrive every day, and each asks the same question: who is really giving the orders now?
+2. Somebody is paying off other people's debts in the dead of night, always to the exact coin and never with a word.
+3. A bent nail from The Red Nail is driven into the door of three houses here, and nobody will say who put it there.
+4. Carters say the stores of The Quiet Purse are fuller than the harvest explains.
+5. Renvar Jorrimar stood up for somebody whom nobody expected him to defend, and would not say why when asked.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. A senior clerk has been issuing orders under the seal for months because the court's decisions stall. Some regions suspect, and one governor is raising an auditing force. Bring the clerk into the open, or help hide the gap.
+2. The payer is a former swindler who ruined several households and is racing a fatal illness to put right the list in his ledger. Only one debt is left, the largest, owed to a man who would rather see him dead and has hired people to do it. He needs someone to carry the last payment, or to make the creditor listen.
+3. The nails are marks left by a gang of burglars on houses with a good lock worth opening. Their leader chose that nail because everybody who knows the place can get one, and so the mark proves nothing. Warn the houses marked, or watch one and take the thieves in the act.
+4. The Quiet Purse, led by Orlan Selmoor, wants to win the contract to supply the settlement through the winter, and it goes about it by paying the guards of the market to look elsewhere. It is stocking up for a squeeze: when the price rises, it will sell. Cut its supply or buy first, or half the settlement pays more this winter.
+5. It was Marsia Selmoor, or somebody Marsia Selmoor cares about, and the loyalty behind it has never been made public. Marsia Selmoor gave Renvar Jorrimar a first chance when nobody else would, and he repays it with loyalty. Renvar Jorrimar would do anything for her except admit it. Press Renvar Jorrimar and the secret comes out; press Marsia Selmoor and Renvar Jorrimar will come running.
+
+SECRETS:
+- Ilvane Sernmar (empress): Has been hiding the findings of an inspection that would have shut down a favourite scheme.
+- Renvar Jorrimar (captain of the elite guard): Plays host in secret to meetings of people who should not be meeting.
+- Torben Sernmar (prelate): Has a list of names to be favoured when his faction wins, and a shorter one for the opposite case.
+- Orlan Selmoor (baker): Carries a charm taken from a ruin, and the charm seems to be guiding his steps.
+- Lorna Velmoor (smith): Changes the labels of rotten wine and sells it in another valley, a month's ride away.
+- Marsia Selmoor (herbalist): Has brewed a draught that makes people sleep for three days and has been using it to ease troubles, not cure them.
+- Fenna Corrimar (banker): Cannot bear the sight of a certain flower since a friend has died, and has had the whole garden dug up.
+- Silvane Quarrel (company captain): Borrows a weapon from the armoury every full moon and returns it clean, and will not say why.
+- Ingrel Bramvik (keeper of the shrine): Once sheltered a hunted man in the sanctuary and then gave the man up, and cannot forget the look that followed.
+
+FACTIONS AT WORK:
+- The Old Door: works by hearing confessions and remembering them. Influence 4 of 5.
+- The Faithful Gate: works by paying informers out of its own pockets. Influence 4 of 5.
+- The Quiet Purse: works by paying the guards of the market to look elsewhere. Influence 3 of 5.
+- The Faithful Lion: works by keeping a private list of who owes the house a kindness. Influence 5 of 5.
+- The Patient Rat (hidden: a band of criminals), led by Ingrel Bramvik with Fenna Corrimar, Lorna Velmoor and Silvane Quarrel. It wants to force a rival band out of the night trade. It works by leaving the stubborn a warning they cannot ignore. Influence 3 of 5.
+- The Old Swan: works by granting pensions that must be earned again each year. Influence 2 of 5.
+
+SECRET RELATIONS:
+- Debt: The Patient Rat covered the funeral costs of those The Old Door lost in a bad year and has not yet asked for repayment.
+- Loyalty: Marsia Selmoor gave Renvar Jorrimar a first chance when nobody else would, and he repays it with loyalty.
+- Rivalry: Ingrel Bramvik and Lorna Velmoor compete every year to lay the best table at the same feast.
+- Debt: Marsia Selmoor lent Torben Sernmar a horse and a cart on the worst day of the year, and the favour has not been settled.
+- Rivalry: Ilvane Sernmar thinks Renvar Jorrimar took the credit for work that was not his.
+- Loyalty: Orlan Selmoor has stood at Lorna Velmoor's side through two disasters, and will through the next.
+
+==========================================================================================
