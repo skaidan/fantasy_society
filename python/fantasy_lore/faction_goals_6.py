@@ -21,7 +21,7 @@ NewMethod = tuple[str, str]
 GOALS_TEXT = """
 [guild]
 # money
-money | stop a rival workshop from underselling the guild's best line || impedir que un taller rival venda por debajo del precio la mejor línea del gremio
+money | stop a rival workshop from underselling the guild's best line || impedir que un taller rival venda más barato que el gremio su mejor género
 money | agree a fixed wage for journeymen before the harvest pulls them away || acordar un jornal fijo para los oficiales antes de que la cosecha se los lleve
 money | buy raw materials in bulk so every member pays less || comprar materias primas al por mayor para que cada socio pague menos
 money | collect the dues that members have let slide for two years || cobrar las cuotas que los socios han dejado atrasar durante dos años
@@ -196,9 +196,9 @@ faith | return a stolen relic to the church and be thanked in public || devolver
 [temple]
 # faith
 faith | restore the old procession through the streets on the day of the saint || restablecer la antigua procesión por las calles el día del santo
-faith | ordain two new priests before the elder ones die out || ordenar a dos nuevos sacerdotes antes de que se extingan los ancianos
+faith | ordain two new priests before the elder ones die out || ordenar a dos nuevos sacerdotes antes de que mueran los más ancianos
 faith | have a relic brought from the mother house for the great feast || traer una reliquia de la casa madre para la gran fiesta
-faith | convert the family that still keeps the old gods in secret || convertir a la familia que aún guarda en secreto a los viejos dioses
+faith | convert the family that still keeps the old gods in secret || convertir a la familia que aún venera en secreto a los viejos dioses
 faith | bring pilgrims to the shrine with a promise of healing || atraer peregrinos al santuario con la promesa de una curación
 faith | see the vows of the new initiates sworn before the whole congregation || ver cómo los nuevos novicios juran sus votos ante toda la comunidad
 faith | hold a vigil that lasts the whole night of the winter feast || celebrar una vigilia que dure toda la noche de la fiesta de invierno
@@ -262,7 +262,7 @@ money | get a rich traveller to lose a fortune at cards || conseguir que un viaj
 !money | steal the payroll of the garrison before it reaches the pay table || robar la paga de la guarnición antes de que llegue a la mesa de pagos
 money | sell protection to every shop that has been robbed twice || vender protección a cada tienda a la que han robado dos veces
 money | make the pawnbrokers pay a tithe for being left alone || hacer que los prestamistas de prendas paguen un diezmo por que los dejen en paz
-!money | forge a set of coins that will pass in a distant town || falsificar un juego de monedas que pase por buenas en una ciudad lejana
+!money | forge a set of coins that will pass in a distant town || falsificar un juego de monedas que pasen por buenas en una ciudad lejana
 money | rob the wagon that carries the lord's rents || asaltar el carro que lleva las rentas del señor
 money | buy up the stolen goods that others cannot sell || comprar los objetos robados que otros no logran vender
 !money | burn down a shop whose owner refuses to pay || incendiar una tienda cuyo dueño se niega a pagar
@@ -327,7 +327,7 @@ order | check every stranger who arrives before nightfall || registrar a todo fo
 order | keep the festival crowds from spilling into the fields || evitar que las multitudes de la fiesta se desborden hacia los campos
 order | bring a violent drunk to trial after three complaints || llevar a juicio a un borracho violento tras tres denuncias
 order | quell the fights between rival families before somebody dies || sofocar las peleas entre familias rivales antes de que muera alguien
-order | clear the beggars who block the doors of the temple || despejar a los mendigos que obstruyen las puertas del templo
+order | clear the beggars who block the doors of the temple || apartar a los mendigos que obstruyen las puertas del templo
 order | have fire buckets and ladders ready in every street || tener cubos y escaleras contra incendios listos en cada calle
 order | pursue a thief who has been seen on the roof of three houses || perseguir a un ladrón al que han visto en los tejados de tres casas
 # folk
@@ -354,7 +354,7 @@ land | take over the old warehouse for use as a lock-up || adueñarse del viejo 
 faith | keep the sanctuary safe on the day of the great pilgrimage || mantener a salvo el santuario el día de la gran peregrinación
 faith | hold a service for the fallen of the watch at the shrine || oficiar un acto por los caídos de la guardia en el santuario
 faith | guard the holy relic when it is carried through the streets || custodiar la reliquia sagrada cuando recorra las calles
-faith | swear the new recruits on the holy book and see that they mean it || tomar juramento a los nuevos reclutas sobre el libro sagrado y ver que lo digan en serio
+faith | swear the new recruits on the holy book and see that they mean it || tomar juramento a los nuevos reclutas sobre el libro sagrado y asegurarse de que lo dicen en serio
 faith | make the priests agree not to shelter people the watch is seeking || lograr que los sacerdotes acepten no dar asilo a quienes busca la guardia
 # secrets
 secrets | find out who broke into the records house last month || descubrir quién entró en el archivo el mes pasado
@@ -391,7 +391,7 @@ folk | teach the apprentices of the workshops to read and count || enseñar a le
 folk | give a public lecture on the stars that the whole settlement attends || dar una conferencia pública sobre los astros a la que acuda todo el lugar
 folk | answer the questions that people write to the school || responder a las preguntas que la gente escribe a la escuela
 folk | find a home for the books that a dead scholar left behind || dar casa a los libros que dejó un sabio fallecido
-folk | win over the villagers who think the school practises witchcraft || convencer a los aldeanos que creen que la escuela practica brujería
+folk | win over the villagers who think the school practises witchcraft || convencer a los aldeanos de que la escuela no practica brujería
 folk | bring a famous teacher to give lessons for one season || traer a un maestro famoso para que dé clases una temporada
 # money
 money | sell copies of the school's best texts to travellers || vender a los viajeros copias de los mejores textos de la escuela
@@ -436,7 +436,7 @@ money | start a common fund to lend to those who cannot borrow elsewhere || crea
 money | make the moneylenders cut the interest on small loans || hacer que los prestamistas rebajen el interés de los préstamos pequeños
 money | buy grain together and share it out among the poor streets || comprar grano entre todos y repartirlo por las calles pobres
 money | end the practice of paying the poor in tokens that only one shop accepts || acabar con la costumbre de pagar a los pobres con fichas que solo admite una tienda
-money | recover the wages that a builder ran off with || recuperar los jornales de los que se fue un constructor
+money | recover the wages that a builder ran off with || recuperar los jornales que un constructor se llevó al marcharse
 # land
 land | win the right to glean the fields after the harvest || ganar el derecho a espigar los campos tras la cosecha
 land | keep the old rights of the poor to gather wood and graze a cow || mantener los viejos derechos de los pobres a recoger leña y apacentar una vaca
@@ -481,7 +481,7 @@ secrets | discover who sold the names of the protesters to the watch || descubri
 secrets | publish the names of those who bought the false weights || dar a conocer los nombres de quienes compraron las pesas falsas
 !secrets | copy the key to the storehouse of the lord's grain || copiar la llave del almacén del grano del señor
 !order | prepare a riot that will force the lord to listen || preparar un motín que obligue al señor a escuchar
-!money | slip stolen coin into the hands of the poorest streets || hacer llegar monedas robadas a las manos de las calles más pobres
+!money | slip stolen coin into the hands of the poorest streets || hacer llegar monedas robadas a las calles más pobres
 
 [farmers]
 # land
@@ -519,7 +519,7 @@ folk | welcome the families from the burned farms and give them seed || acoger a
 folk | share the labour of the harvest so that nobody falls behind || compartir el trabajo de la siega para que nadie se retrase
 folk | teach the children the old songs for the sowing and reaping || enseñar a los niños las viejas canciones de la siembra y la siega
 # order
-order | choose a new headman who will not take sides || elegir una nueva cabeza del concejo que no tome partido
+order | choose a new headman who will not take sides || elegir a un nuevo jefe del concejo que no tome partido
 order | have the old law on straying cattle obeyed again || lograr que se vuelva a cumplir la vieja ley sobre el ganado extraviado
 order | stop the lord's men from taking more than the customary share || impedir que la gente del señor se lleve más de la parte acostumbrada
 order | settle the turns for using the oven and the press || fijar los turnos para usar el horno y el lagar
@@ -618,21 +618,21 @@ order | keep a hot-headed captain from picking a fight with the neighbours || im
 order | stop the deserters from being treated as heroes || evitar que a los desertores se les trate como a héroes
 order | prevent the new officers from changing the watch's duty roster || impedir que los nuevos oficiales cambien los turnos de guardia
 order | have an unjust sentence on an old comrade overturned || lograr que se anule una sentencia injusta contra un viejo camarada
-order | recall the old veterans to the banner in time of need || llamar de nuevo a filas a los viejos veteranos en caso de necesidad
+order | recall the old veterans to the banner in time of need || llamar de nuevo a filas a los veteranos en caso de necesidad
 order | keep the militia's weapons locked up between musters || mantener bajo llave las armas de la milicia entre una leva y otra
 order | train the village youths in the use of the pike and the bow || adiestrar a los jóvenes del pueblo en el uso de la pica y el arco
 order | hold the lord to the promise that was made before the battle || exigir al señor el cumplimiento de la promesa hecha antes de la batalla
 # land
 land | be granted the farms of the families who fled the war || obtener las granjas de las familias que huyeron de la guerra
 land | build a hall for the veterans at the edge of the settlement || construir una casa para los veteranos a las afueras del lugar
-land | keep the old drill ground from being sold for building || evitar que se venda para construir el viejo campo de instrucción
+land | keep the old drill ground from being sold for building || evitar que se venda el viejo campo de instrucción para edificar
 land | win a field to grow food for the old soldiers || ganar un campo para cultivar alimentos para los viejos soldados
 land | settle the veterans on a stretch of fallow land || asentar a los veteranos en un tramo de tierra en barbecho
 land | rebuild the lookout post on the road that leads out of the district || reconstruir el puesto de vigía del camino que sale de la comarca
-land | fence off the graves of the fallen so no one ploughs them || cercar las tumbas de los caídos para que nadie las ara
+land | fence off the graves of the fallen so no one ploughs them || cercar las tumbas de los caídos para que ningún arado las toque
 land | claim the old camp as a home for the lame || reclamar el viejo campamento como hogar de los lisiados
 # folk
-folk | find a spouse for each soldier who came home without one || encontrar cónyuge a cada soldado que volvió sin pareja
+folk | find a spouse for each soldier who came home without one || buscar pareja a cada soldado que volvió solo
 folk | teach the children that a good soldier keeps a promise || enseñar a los niños que un buen soldado cumple su palabra
 folk | open a house for the soldiers who cannot go home || abrir una casa para los soldados que no pueden volver al hogar
 folk | win back the respect of the townsfolk after a night of brawling || recuperar el respeto de la gente tras una noche de peleas
@@ -723,7 +723,7 @@ money | win a charter that lets the city set its own tolls || ganar una carta qu
 money | settle the city's debt to the lender before the interest doubles it || saldar la deuda de la ciudad con el prestamista antes de que el interés la duplique
 money | pay the city's soldiers from the burghers' own purse and win a say over them || pagar a los soldados de la ciudad con la bolsa de los burgueses y ganar voz sobre ellos
 money | see the guilds' dues collected in a single payment || lograr que las cuotas de los gremios se cobren en un solo pago
-money | open the strongroom of the city treasury to an audit || abrir a una auditoría el arca de la tesorería de la ciudad
+money | open the strongroom of the city treasury to an audit || someter a una auditoría el arca de la tesorería de la ciudad
 money | buy up the city's debts from the foreign bankers || comprar las deudas de la ciudad a los banqueros extranjeros
 money | fix a fair price for the standard loaf and stand by it || fijar un precio justo para la hogaza común y mantenerlo
 money | win a right to coin the small change that the city lacks || conseguir el derecho de acuñar la calderilla que falta en la ciudad
@@ -876,9 +876,9 @@ refusing to pay for a festival it does not control || negándose a pagar una fie
 sharing the cost of a lawsuit against negligent landlords || repartiendo el coste de un pleito contra propietarios negligentes
 insisting that every contract be written down and witnessed || insistiendo en que cada contrato se escriba y se testifique
 making a show of thrift in public and of splendour at home || haciendo gala de ahorro en público y de esplendor en casa
-settling its dues to the church as loudly as it can || saldando sus diezmos a la iglesia lo más alto que puede
+settling its dues to the church as loudly as it can || pagando sus diezmos a la iglesia con todo el ruido posible
 lobbying the officials with small gifts at every turn || agasajando a los funcionarios con pequeños regalos a cada paso
-holding its meetings in the same room so that all know where to find it || reuniéndose siempre en la misma sala para que todos sepan dónde encontrarla
+holding its meetings in the same room so that all know where to find it || reuniéndose siempre en la misma sala para que todos sepan dónde encontrar a sus miembros
 recommending its own for every opening in the public service || recomendando a los suyos para cada vacante del servicio público
 selling its endorsement to the highest bidder || vendiendo su aval al mejor postor
 keeping the poor in its debt and the powerful in its dinners || manteniendo a los pobres en deuda y a los poderosos en sus cenas
@@ -908,7 +908,7 @@ paying a tithe to the road's holy places and a bribe to its thieves || pagando u
 disguising a fine caravan as a poor one || disfrazando una buena caravana de pobre
 hailing every other caravan by name at a distance || saludando a cada caravana por su nombre desde lejos
 scattering coin at the edge of each settlement for its luck || esparciendo monedas a la entrada de cada lugar para tener suerte
-breeding its own beasts and letting nobody else buy them || criando sus propias bestias y sin dejar que nadie las compre
+breeding its own beasts and letting nobody else buy them || criando sus propias bestias y sin vender ninguna a nadie
 switching the order of its wagons every night to confuse thieves || cambiando cada noche el orden de sus carros para confundir a los ladrones
 learning a phrase of every language of the road || aprendiendo una frase de cada lengua del camino
 carrying gifts for every settlement on the route and bringing small debts back || llevando regalos para cada lugar de la ruta y trayendo pequeñas deudas
@@ -945,9 +945,9 @@ leaking an official decision a day before it is announced || filtrando una decis
 wearing the sovereign's colours at every possible occasion || vistiendo los colores del soberano en cuanta ocasión se presenta
 calling the sovereign's attention to a rival's failures || llamando la atención del soberano sobre los fracasos de un rival
 buying the loyalty of the sovereign's guards with wine and promises || comprando la lealtad de la guardia del soberano con vino y promesas
-sharing the sovereign's confidence with no one who might repeat it || compartiendo la confianza del soberano con nadie que pueda repetirla
+sharing the sovereign's confidence with no one who might repeat it || confiando lo que dice el soberano solo a quien no pueda repetirlo
 hiding an embarrassing report under a pile of good news || enterrando un informe embarazoso bajo una pila de buenas noticias
-pushing its favourites forward at every public occasion || empujando a sus favoritos en cada acto público
+pushing its favourites forward at every public occasion || poniendo a sus favoritos en primera fila en cada acto público
 trading office for votes at the next council || trocando cargos por votos en el próximo consejo
 paying poets to sing its praises and scribes to ridicule its rivals || pagando a poetas para que le canten alabanzas y a escribas para que ridiculicen a sus rivales
 accusing a rival of plotting, with no proof but plenty of witnesses || acusando a un rival de conspirar sin pruebas pero con muchos testigos
@@ -979,13 +979,13 @@ taking the blame for a small mistake to avoid a large one || cargando con la cul
 claiming a hero's welcome for every minor victory || reclamando una acogida de héroes por cada victoria menor
 hiring the sovereign's favourite jesters || contratando a los bufones favoritos del soberano
 praising the sovereign's choices until they cannot be undone || elogiando las decisiones del soberano hasta que ya no se pueden deshacer
-following the sovereign's moods like the weather || siguiendo los humores del soberano como el tiempo
+following the sovereign's moods like the weather || siguiendo los humores del soberano como quien sigue el tiempo
 selling access to the sovereign's ear for a gift || vendiendo por un obsequio el acceso al oído del soberano
 lending money to the courtiers who are sure to be dismissed || prestando dinero a los cortesanos a los que seguro van a destituir
 hosting readings and plays whose villains resemble its rivals || organizando lecturas y comedias cuyos villanos se parecen a sus rivales
 forgetting, at convenient moments, to pass on a summons || olvidándose, en momentos convenientes, de transmitir una citación
 letting the sovereign win every game of chance and skill || dejando ganar al soberano todas las partidas de azar y destreza
-smoothing a quarrel between powerful houses and taking the credit || allanando una disputa entre casas poderosas y llevándose el mérito
+smoothing a quarrel between powerful houses and taking the credit || zanjando una disputa entre casas poderosas y llevándose el mérito
 [criminal]
 buying stolen goods at a fraction of their worth and reselling them far away || comprando géneros robados a una fracción de su valor y revendiéndolos lejos
 lifting purses at every crowded gathering || robando bolsas en cada multitud
@@ -1005,7 +1005,7 @@ keeping an honest-looking trade as a front || manteniendo un oficio de aspecto h
 letting a rival's goods go missing on the road || dejando que se pierda por el camino la mercancía de un rival
 buying the silence of those who have seen too much || comprando el silencio de quienes han visto demasiado
 planting evidence on those who cross it || colocando pruebas falsas a quienes se le cruzan
-drawing up debts in names that cannot be traced || redactando deudas a nombre de personas imposibles de rastrear
+drawing up debts in names that cannot be traced || extendiendo pagarés a nombre de personas imposibles de rastrear
 sharing a little loot with the poor so they will warn it of the watch || repartiendo parte del botín entre los pobres para que le avisen de la guardia
 training children in the arts of the light finger || enseñando a los niños las artes de la mano ligera
 making the honest suspicious of one another || sembrando la desconfianza entre las gentes honradas
@@ -1096,7 +1096,7 @@ keeping a ledger of every complaint, true or false || llevando un registro de ca
 sharing a drink with those who can tell it things || compartiendo bebida con quienes pueden contarle cosas
 forbidding open knives and loud quarrels after dark || prohibiendo las armas a la vista y las riñas a voces después del anochecer
 learning the habits of every house on its round || aprendiendo las costumbres de cada casa de su ronda
-turning up at a crime before it has been reported || presentándose en un delito antes de que lo denuncien
+turning up at a crime before it has been reported || presentándose en el lugar de un delito antes de que lo denuncien
 setting a curfew that it lifts for its friends || imponiendo un toque de queda que levanta para sus amigos
 whistling to one another across the dark streets || silbándose unos a otros por las calles oscuras
 knocking on doors at night and writing down who answers || llamando a las puertas de noche y anotando quién responde
@@ -1138,7 +1138,7 @@ leaving a burning lamp in the windows of the houses it guards || dejando una lá
 keeping peace by quietly arranging who owes whom || manteniendo la paz mediante acuerdos discretos sobre quién debe a quién
 reading the letters of suspects before they receive them || leyendo las cartas de los sospechosos antes de que las reciban
 treating strangers sternly and friends gently || tratando con rigor a los forasteros y con indulgencia a los amigos
-making an arrest to show it still can || practicando una detención para demostrar que aún puede
+making an arrest to show it still can || haciendo una detención de vez en cuando para demostrar que aún puede
 [guild]
 inspecting every workshop's output and condemning the shoddy || inspeccionando lo que sale de cada taller y condenando lo chapucero
 guarding the secrets of the craft among sworn members only || guardando los secretos del oficio solo entre socios juramentados
@@ -1304,7 +1304,7 @@ carrying every quarrel before the judges, where its name counts || llevando cada
 holding a hunt each season and deciding the guest list with care || organizando una cacería cada temporada y cuidando la lista de invitados
 passing off the house's debts as an honour owed to its friends || presentando las deudas de la casa como un honor que se debe a sus amigos
 paying tenants in favours instead of in coin || pagando a los arrendatarios con favores y no con moneda
-paying for masses so that the house is remembered in prayer || pagando misas para que la casa sea recordada en las oraciones
+paying for masses so that the house is remembered in prayer || pagando oraciones para que la casa sea recordada en las oraciones
 trading titles and honours with other families like cards || intercambiando títulos y honores con otras familias como si fueran naipes
 speaking of the family's ancient glory whenever its fortune is questioned || hablando de la antigua gloria familiar cada vez que se cuestiona su fortuna
 buying the loyalty of the household guard with promises of land || comprando la lealtad de la guardia doméstica con promesas de tierras
@@ -1370,7 +1370,7 @@ sending a few brave voices to speak before the council || mandando a unas pocas 
 telling the same story in every house until it becomes the truth || contando la misma historia en cada casa hasta que se vuelve verdad
 passing the hat for those who have lost a roof or a harvest || pasando la gorra por quienes han perdido su techo o su cosecha
 dragging out a festival into a protest || alargando una fiesta hasta convertirla en protesta
-teaching one another letters so that fewer are deceived || enseñándose unos a otros las letras para que engañen a menos gente
+teaching one another letters so that fewer are deceived || enseñándose unos a otros las letras para que no los engañen tanto
 sharing tools and labour with whoever is in a fix || compartiendo herramientas y trabajo con quien está en apuros
 forming a long line to block a road at a chosen hour || formando una larga fila para cortar un camino a una hora fijada
 whispering the name of a hated official wherever it goes || susurrando el nombre de un cargo odiado allí por donde pasa
@@ -1433,7 +1433,7 @@ listing the mistakes of past leaders in its lessons || enumerando en sus leccion
 exploring a ruin and publishing only the first chapter || explorando unas ruinas y publicando solo el primer capítulo
 walking visitors through its collection with every wonder behind glass || guiando a los visitantes por su colección con cada maravilla tras un cristal
 setting out a hard puzzle and rewarding the one who brings the better question || planteando un enigma difícil y premiando a quien traiga la mejor pregunta
-finding a flaw in every sacred text without saying where it lies || encontrando una falla en cada texto sagrado sin decir dónde está
+finding a flaw in every sacred text without saying where it lies || encontrando un fallo en cada texto sagrado sin decir dónde está
 writing a history in which the right people are remembered || escribiendo una historia en la que se recuerde a la gente adecuada
 measuring everything and trusting only its own measurements || midiéndolo todo y fiándose solo de sus propias medidas
 placing tutors in rich households to report on them || colocando preceptores en casas ricas para que informen sobre esas casas
