@@ -1,0 +1,181 @@
+==========================================================================================
+                                    ENCLAVE: Sigrport
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Pueblo
+  Semilla:                   7014
+  Contenido:                 7
+  Ubicación:                 Costa - Cerca del agua y del comercio marítimo
+  Tamaño:                    Diminuto
+  Antigüedad:                Asentada
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Minería - Extracción de minerales
+  Afluencia de visitantes:   Muy baja - Aislamiento remoto
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Diversa - Orígenes muy variados
+  Densidad de población:     Muy dispersa
+  Liderazgo:                 Consejo de ancianos
+  Fuerzas del orden:         Ninguna
+  Actitud:                   Amistosa - Acogedora
+  Delincuencia:              Moderada - Delincuencia media
+  Riqueza:                   Empobrecida
+
+ADVERSIDADES
+------------------------------------------------------------------------------------------
+    - Traición - Deslealtad o robo (gravedad catastrófica)
+    - Hambruna - Escasez de alimentos (gravedad leve)
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (2):
+    - Carpintero
+    - Sastre
+
+  Servicios (2):
+    - Molinero
+    - Herborista
+
+  Lugares de culto (1):
+    - Altar
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - El Dedal Firme (Sastre)
+      Se pide a los clientes que se sienten a mirar el trabajo un momento antes de hablar, y muchos se marchan sin preguntar nada.
+      Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.
+    - El Saco Lleno (Molinero)
+      La primera hornada del día se pone en el alféizar, y los vecinos dicen que saben la hora por el olor.
+      Un ladrón que entró una noche dejó una nota agradeciendo a los dueños el pastel hallado en la mesa, y una moneda para pagarlo.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Tarsa Valbrek, anciana (mujer, 74 años): forma parte del consejo
+      trincha un asado con la solemnidad de un juez; quiere encontrar un uso para la sala vacía que todos ignoran
+    - Varek Valbrek, anciano (hombre, 69 años): forma parte del consejo
+      aparta un cucharón de sopa por si viene una visita, que a veces no llega; quiere hacer un fuego perfecto, que arda toda la noche sin tocarlo
+    - Sigrun Ardane, anciana (mujer, 57 años): forma parte del consejo
+      recuerda quién no soporta a quién y los coloca en consecuencia; quiere recibir las gracias por una decisión tomada a regañadientes
+    - Mirkal Berravel, anciano (hombre, 64 años): forma parte del consejo
+      pesa cada juramento por quien lo hizo y cada promesa por quien la oyó; quiere ganar el apoyo del gremio más antiguo para una medida dura
+    - Viktor Hammerin, guardián del altar (hombre, 53 años): dirige el culto
+      convierte cada cumplido en un desafío; quiere consolar a quien no quiere consuelo y recibir las gracias más tarde
+    - Melchor Skelmar, sastre (hombre, 58 años): lleva un lugar
+      El Dedal Firme
+      dice «como siempre digo» antes de cosas que no ha dicho jamás; quiere oír cómo anida un pájaro cantor bajo el alero de la casa
+    - Nilda Tornmoor, molinera (mujer, 28 años): lleva un lugar
+      El Saco Lleno
+      tiene un cliente favorito, y cambia cada semana; quiere demostrar que un viejo rival estaba equivocado
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Valbrek (corriente)
+        Tarsa Valbrek, 74: cabeza de familia
+        Varek Valbrek, 69: esposo
+    - Ardane (corriente)
+        Sigrun Ardane, 57: cabeza de familia
+        Marek Ardane, 61: esposo
+        Olrik Ardane, 32: hijo
+    - Berravel (corriente)
+        Mirkal Berravel, 64: cabeza de familia
+        vive solo porque ronca como un fuelle y lo sabe
+    - Hammerin (corriente)
+        Viktor Hammerin, 53: cabeza de familia
+        Irena Hammerin, 52: esposa
+        Valmira Hammerin, 34: hija
+        Lander Hammerin, 16: hijo
+    - Skelmar (corriente)
+        Melchor Skelmar, 58: cabeza de familia
+        cuidó de sus padres hasta el final y desde entonces conserva su casa
+    - Tornmoor (corriente)
+        Nilda Tornmoor, 28: cabeza de familia
+        Tarvin Tornmoor, 32: esposo
+        Ilvane Tornmoor, 11: hija
+        Savrin Tornmoor, 3: hijo
+
+MODIFICADORES
+------------------------------------------------------------------------------------------
+  densidad de población: -8
+  adversidades: -2
+  riqueza: -6
+  delincuencia: -2
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Pueblo: Sigrport
+
+UBICACIÓN: Costa - Cerca del agua y del comercio marítimo
+ANTIGÜEDAD: Asentada
+ESPECIALIDAD: Minería - Extracción de minerales
+
+Este pueblo, de tamaño diminuto, vive sobre todo de la minería y de la extracción de minerales.
+La comunidad es diversa y reúne orígenes muy variados. Las casas quedan muy separadas unas de otras.
+La mayoría vive en la miseria. Sus gentes son amistosas y acogedoras.
+
+El pueblo ha sufrido 2 adversidades: una traición por deslealtad o robo de gravedad catastrófica y una hambruna por escasez de alimentos de gravedad leve.
+
+COMUNIDAD:
+- Afluencia de visitantes: Muy baja - Aislamiento remoto
+- Liderazgo: Consejo de ancianos
+- Fuerzas del orden: Ninguna
+- Delincuencia: Moderada - Delincuencia media
+- Riqueza de la población: Empobrecida
+- Actitud de la comunidad: Amistosa - Acogedora
+
+ESTABLECIMIENTOS:
+Tiendas: carpintero, sastre
+Servicios: molinero, herborista
+Lugares de culto: altar
+
+LUGARES DESTACADOS:
+El Dedal Firme es una sastrería. Se pide a los clientes que se sienten a mirar el trabajo un momento antes de hablar, y muchos se marchan sin preguntar nada. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.
+
+Cualquier visitante oirá hablar de El Saco Lleno, un molino. La primera hornada del día se pone en el alféizar, y los vecinos dicen que saben la hora por el olor. Un ladrón que entró una noche dejó una nota agradeciendo a los dueños el pastel hallado en la mesa, y una moneda para pagarlo.
+
+GENTE:
+Tarsa Valbrek, de 74 años, forma parte de quienes gobiernan Sigrport como anciana. Quien la conoce nota que trincha un asado con la solemnidad de un juez. Aspira a encontrar un uso para la sala vacía que todos ignoran. Es de la familia Valbrek, gente corriente, y comparte casa con su esposo.
+
+Varek Valbrek, un hombre ya mayor, se sienta entre quienes gobiernan Sigrport como anciano. Es el esposo de Tarsa Valbrek, cabeza de la familia Valbrek. Aparta un cucharón de sopa por si viene una visita, que a veces no llega. Daría lo que fuera por hacer un fuego perfecto, que arda toda la noche sin tocarlo.
+
+Sigrun Ardane tiene 57 años y comparte el gobierno de Sigrport como anciana. Lo primero que se nota es que recuerda quién no soporta a quién y los coloca en consecuencia. Nació en la familia Ardane, gente corriente, y vive con su esposo y un hijo de 32 años. Se ha propuesto recibir las gracias por una decisión tomada a regañadientes.
+
+A los 64 años, Mirkal Berravel tiene voz en el gobierno de Sigrport como anciano. Es de la familia Berravel, gente corriente. Vive solo porque ronca como un fuelle y lo sabe. Es alguien que pesa cada juramento por quien lo hizo y cada promesa por quien la oyó. Quiere ganar el apoyo del gremio más antiguo para una medida dura.
+
+Viktor Hammerin dirige el culto de Sigrport como guardián del altar. Es un hombre de cincuenta y pocos. Quien lo conoce nota que convierte cada cumplido en un desafío. Los Hammerin, su familia, son gente corriente. En su casa tiene a su esposa y dos hijos. Lo que más desea es consolar a quien no quiere consuelo y recibir las gracias más tarde.
+
+Melchor Skelmar, de 58 años, es el sastre de El Dedal Firme. Dice «como siempre digo» antes de cosas que no ha dicho jamás. Aspira a oír cómo anida un pájaro cantor bajo el alero de la casa. Nació en la familia Skelmar, gente corriente. Cuidó de sus padres hasta el final y desde entonces conserva su casa.
+
+Nilda Tornmoor, una mujer joven, lleva El Saco Lleno como molinera. Lo primero que se nota es que tiene un cliente favorito, y cambia cada semana. Es de la familia Tornmoor, gente corriente, y comparte casa con su esposo y dos hijos. Daría lo que fuera por demostrar que un viejo rival estaba equivocado.
+
+LAZOS:
+Hay lazos entre vecinos que todo el mundo conoce. Sigrun Ardane y Viktor Hammerin se enfrentaron al mismo cargo ante el tribunal, y cada cual esperó a la puerta el veredicto de la otra persona. Tarsa Valbrek debe a Mirkal Berravel el trabajo de reconstruir un muro de huerto que derribó el carro de Tarsa Valbrek.
+
+RUMORES:
+1. Hacía un año que no venía nadie, y de pronto llegaron tres forasteros en la misma semana, todos preguntando por el mismo hombre.
+2. Los fieles dicen que la lámpara ante el altar se ha apagado tres veces este mes, y cada vez alguien la ha vuelto a encender antes del alba.
+3. Nilda Tornmoor ha dejado de ir al sitio que visitaba cada semana, y a nadie le han dicho por qué.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. Es un antiguo escribiente de un prestamista temido que ahora vive discretamente con otro oficio. Los tres son un cobrador, una pariente y un abogado con una herencia; uno le desea el bien, dos el mal, y él no sabe que le deben nada. Hay que dar con él primero, y avisarle.
+2. Un sacristán nocturno duerme en el vestíbulo y cuida la lámpara, y es demasiado tímido para dejarse ver. Es un hombre pobre con una esposa enferma, y la caja de ofrendas le paga en monedas de cobre por acuerdo. El arreglo es discreto y extraoficial. Un aumento sería justo.
+3. Mirkal Berravel lo pidió como parte de un precio. Mirkal Berravel sabe que el árbol de antepasados del que presume Nilda Tornmoor está falsificado. Nilda Tornmoor obedece para que lo demás siga callado. Quien ofrezca a Nilda Tornmoor una salida sin exponer el secreto ganará un aliado leal.
+
+SECRETOS:
+- Tarsa Valbrek (anciana): Guarda un rencor privado a la comunidad vecina y deja que se deterioren los caminos de la frontera.
+- Varek Valbrek (anciano): Gobierna siguiendo el consejo de un desconocido al que nadie más ha visto.
+- Sigrun Ardane (anciana): Lleva un registro de cada desaire y ha renunciado a sumarlos.
+- Mirkal Berravel (anciano): Lo buscan por un delito menor en otro lugar y nunca lo han reconocido, gracias a las pesadas vestiduras del cargo.
+- Viktor Hammerin (guardián del altar): Fijó una fiesta en la fecha equivocada y disimula el error cambiando el calendario.
+- Melchor Skelmar (sastre): Tiene un reloj que no da bien la hora desde la noche en que se fue cierto amigo, y no deja que lo arreglen.
+- Nilda Tornmoor (molinera): Se atribuyó una hazaña que pertenecía a un forastero que aún no ha vuelto.
+
+RELACIONES SECRETAS:
+- Viejo rencor: Varek Valbrek nunca devolvió la visita que Melchor Skelmar le hizo cuando se quemó la casa de Varek Valbrek.
+- Chantaje: Mirkal Berravel sabe que el árbol de antepasados del que presume Nilda Tornmoor está falsificado.
+
+==========================================================================================

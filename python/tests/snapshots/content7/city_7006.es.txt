@@ -1,0 +1,287 @@
+==========================================================================================
+                                    ENCLAVE: Saltwall
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Ciudad
+  Semilla:                   7006
+  Contenido:                 7
+  Ubicación:                 Costa
+  Tamaño:                    Grande
+  Antigüedad:                Vieja
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Centro militar - Guarnición estratégica
+  Afluencia de visitantes:   Muy alta - Destino de primer orden
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Homogénea
+  Densidad de población:     Alta - Densidad urbana
+  Liderazgo:                 Monarquía
+  Fuerzas del orden:         Fuertes
+  Actitud:                   Acogedora
+  Delincuencia:              Baja
+  Riqueza:                   Media
+
+DISTRITOS
+------------------------------------------------------------------------------------------
+    - Puerto: población grande, carácter humilde
+    - Barrio militar: población pequeña, carácter humilde
+    - Barrio de los templos: población mediana, carácter acomodado
+    - Barrio popular: población mediana, carácter acomodado
+    - Barrios bajos: población mediana, carácter humilde
+    - Centro administrativo: población pequeña, carácter moderado
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (20):
+    - Posada
+    - Herborista
+    - Escriba
+    - Taberna
+    - Herrero
+    - Banco
+    - Carpintero
+    - Alfarero
+    - Joyero
+    - Artesano del cuero
+    - Cantero
+    - Tejedor
+    - Carnicero
+    - Alquimista
+    - Calderero
+    - Establos
+    - Librería
+    - Fabricante de armaduras
+    - Sastre
+    - Panadero
+
+  Servicios (8):
+    - Curanderos
+    - Herrero
+    - Establos
+    - Servicios bancarios
+    - Corredor de información
+    - Posada
+    - Alquiler de guardias
+    - Guías
+
+  Lugares de culto (5):
+    - Catedral
+    - Lugares sagrados
+    - Altares
+    - Santuarios
+    - Gran templo
+
+  Lugares emblemáticos (6):
+    - Academia
+    - Castillo o fortaleza
+    - Puertas
+    - Monumentos
+    - Gran templo
+    - Biblioteca
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Puerta Tardía (Posada)
+      Las camas se pagan según su cercanía al hogar, y la más barata está bajo la escalera.
+      Dos mercaderes rivales quedaron una vez retenidos aquí por una tormenta durante una semana y se marcharon como socios; su disputa se cuenta aún como el mejor chiste de la casa.
+    - La Aguja Paciente (Artesano del cuero)
+      Quien lleva el taller trabaja con la puerta abierta y habla a la obra como si pudiera responder.
+      Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.
+    - El Mojón Polvoriento (Guías)
+      En el vestíbulo hay un arcón de guantes, sombreros y paraguas perdidos, y cualquier viajero puede tomar uno prestado.
+      Se guarda un registro de cada viaje, y la última página de cada entrada lleva una sola palabra elegida por el viajero al volver.
+    - Catedral de la Semilla Callada (Catedral)
+      Un viejo tapiz cubre un muro, tan desvaído que los fieles cuentan tres versiones distintas de lo que representa.
+      Un ladrón se escondió una vez entre las vigas durante la noche y se fue al amanecer, dejando todo lo que había robado en otra parte; los bienes fueron devueltos a sus dueños.
+    - Altar de la Piedra Luminosa (Altares)
+      Un rostro tallado, casi liso por el roce de las manos, mira desde la piedra, y los niños aseguran que cambia de expresión.
+      Estuvo a punto de derribarse una vez, y los obreros que fueron a hacerlo se marcharon sin una palabra y rechazaron su paga.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Rilda Halmoor, reina (mujer, 40 años): gobierna
+      Barrio popular
+      tiene una escoba tras cada puerta, por si vienen visitas o ladrones; quiere ganarse el respeto de quien siempre la ha mirado por encima del hombro
+    - Gorvan Dunbrek, capitán de la guardia urbana (hombre, 45 años): mantiene el orden
+      Centro administrativo
+      saluda solo cuando nadie mira; quiere acabar un turno sin tener que dar explicaciones a nadie
+    - Barrel Sundrake, prelado (hombre, 52 años): dirige el culto
+      La Catedral de la Semilla Callada; Barrio de los templos
+      huele tanto a espliego que se nota su llegada antes que a la persona; quiere hacer una colcha con retales de la ropa gastada de toda una calle
+    - Vidal Baldmar, posadero (hombre, 46 años): lleva un lugar
+      La Puerta Tardía; Barrio de los templos
+      rebaja un cobre el precio al cliente que cuenta una mentira realmente buena; quiere ver cómo se rompe el hielo del río en primavera
+    - Erlan Varravin, talabartero (hombre, 45 años): lleva un lugar
+      La Aguja Paciente; Barrio de los templos
+      da a todos un nombre equivocado a propósito y lo corrige solo si se lo piden dos veces; quiere ver nevar en un lugar donde nunca nieva
+    - Perric Keldrake, guía (hombre, 49 años): lleva un lugar
+      El Mojón Polvoriento; Barrio popular
+      habla de la mercancía como de viejos amigos que han de encontrar buena casa; quiere conseguir un sitio en la mejor esquina de la calle
+    - Arlo Tornmoor, guardián del altar (hombre, 55 años): lleva un lugar
+      El Altar de la Piedra Luminosa; Barrios bajos
+      esparce grano en los escalones para los gorriones, como un sacramento propio; quiere pasar una noche de vigilia sin oír más que el viento
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Halmoor (noble) - Barrio popular
+        Rilda Halmoor, 40: cabeza de familia
+        Camrin Halmoor, 35: esposo
+        Radmar Halmoor, 17: hijo
+        Garrel Halmoor, 12: hijo
+        Verran Halmoor, 5: hijo
+    - Dunbrek (corriente) - Centro administrativo
+        Gorvan Dunbrek, 45: cabeza de familia
+        aprecia el silencio y se lo dice a quien le ofrece compañía
+    - Sundrake (corriente) - Barrio de los templos
+        Barrel Sundrake, 52: cabeza de familia
+        Salmar Sundrake, 24: hijo
+    - Baldmar (artesana) - Barrio de los templos
+        Vidal Baldmar, 46: cabeza de familia
+        es el único que queda de una casa que se llevaron las fiebres
+    - Varravin (artesana) - Barrio de los templos
+        Erlan Varravin, 45: cabeza de familia
+        Melchor Varravin, 72: padre
+    - Keldrake (mercantil) - Barrio popular
+        Perric Keldrake, 49: cabeza de familia
+        Berit Keldrake, 51: esposa
+    - Tornmoor (pobre) - Barrios bajos
+        Arlo Tornmoor, 55: cabeza de familia
+        Lesbet Tornmoor, 30: hija
+        Marvin Tornmoor, 27: hijo
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - El León Rojo (casa noble; influencia 5 de 5): dirige Rilda Halmoor
+      Objetivo: encontrar el testamento que un tío ocultó antes de morir
+    - El Sello Fiel (compañía de mercaderes; influencia 3 de 5): dirige Vidal Baldmar
+      Miembros: Perric Keldrake
+      Objetivo: contratar a los hijos de los artesanos que ha arruinado
+    - El Reloj Viejo (liga de burgueses; influencia 4 de 5): dirige Erlan Varravin
+      Miembros: Perric Keldrake
+      Objetivo: crear un fondo común para reconstruir tras el próximo incendio
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Alianza: El Reloj Viejo - El León Rojo
+    - Alianza: El Sello Fiel - El León Rojo
+    - Rivalidad: Gorvan Dunbrek - Vidal Baldmar
+    - Rivalidad: El Sello Fiel - Erlan Varravin
+    - Viejo rencor: El Reloj Viejo - Barrel Sundrake
+    - Alianza: El Sello Fiel - El Reloj Viejo
+    - Alianza: Barrel Sundrake - Gorvan Dunbrek
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Ciudad: Saltwall
+
+UBICACIÓN: Costa
+ANTIGÜEDAD: Vieja
+GOBIERNO: Monarquía
+TAMAÑO: Gran centro urbano
+ESPECIALIDAD: Centro militar - Guarnición estratégica
+
+Esta gran ciudad se divide en 6 distritos diferenciados:
+
+El Puerto, de población numerosa, vive del mar, y el mar paga poco.
+
+El Barrio militar es un distrito militar de bolsa flaca; tiene una población pequeña.
+
+El Barrio de los templos, de población mediana, vive para su fe, y la fe lo ha enriquecido.
+
+El Barrio popular ofrece una vida cómoda a quien puede pagarla; su población es mediana.
+
+Los Barrios bajos, de población mediana, dan techo a gente con muy poco dinero.
+
+El Centro administrativo es donde se despacha el papeleo; la población es pequeña.
+
+COMUNIDAD:
+- Afluencia de visitantes: Muy alta - Destino de primer orden
+- Demografía: Homogénea
+- Densidad de población: Alta - Densidad urbana
+- Fuerzas del orden: Fuertes
+- Delincuencia: Baja
+- Riqueza: Media
+- Actitud: Acogedora
+
+LUGARES EMBLEMÁTICOS:
+academia, castillo o fortaleza, puertas, monumentos, gran templo, biblioteca
+
+ESTABLECIMIENTOS:
+Tiendas: posada, herborista, escriba, taberna, herrero, banco, carpintero, alfarero, joyero, artesano del cuero, cantero, tejedor, carnicero, alquimista, calderero, establos, librería, fabricante de armaduras, sastre, panadero
+Servicios: curanderos, herrero, establos, servicios bancarios, corredor de información, posada, alquiler de guardias, guías
+Lugares de culto: catedral, lugares sagrados, altares, santuarios, gran templo
+
+LUGARES DESTACADOS:
+La Puerta Tardía, una posada, merece una mención. Las camas se pagan según su cercanía al hogar, y la más barata está bajo la escalera. Dos mercaderes rivales quedaron una vez retenidos aquí por una tormenta durante una semana y se marcharon como socios; su disputa se cuenta aún como el mejor chiste de la casa.
+
+La Aguja Paciente es un taller de cuero. Quien lleva el taller trabaja con la puerta abierta y habla a la obra como si pudiera responder. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.
+
+Cualquier visitante oirá hablar de El Mojón Polvoriento, una casa de guías. En el vestíbulo hay un arcón de guantes, sombreros y paraguas perdidos, y cualquier viajero puede tomar uno prestado. Se guarda un registro de cada viaje, y la última página de cada entrada lleva una sola palabra elegida por el viajero al volver.
+
+La Catedral de la Semilla Callada es un lugar que los fieles conocen bien. Un viejo tapiz cubre un muro, tan desvaído que los fieles cuentan tres versiones distintas de lo que representa. Un ladrón se escondió una vez entre las vigas durante la noche y se fue al amanecer, dejando todo lo que había robado en otra parte; los bienes fueron devueltos a sus dueños.
+
+Otro lugar conocido es el Altar de la Piedra Luminosa. Un rostro tallado, casi liso por el roce de las manos, mira desde la piedra, y los niños aseguran que cambia de expresión. Estuvo a punto de derribarse una vez, y los obreros que fueron a hacerlo se marcharon sin una palabra y rechazaron su paga.
+
+GENTE:
+Rilda Halmoor, de 40 años, es la reina de Saltwall. Quien la conoce nota que tiene una escoba tras cada puerta, por si vienen visitas o ladrones. Aspira a ganarse el respeto de quien siempre la ha mirado por encima del hombro. Es de la familia Halmoor, de sangre noble, y comparte casa en el Barrio popular con su esposo y tres hijos.
+
+Gorvan Dunbrek, un hombre de unos cuarenta y cinco, es el capitán de la guardia urbana, a cargo del orden en Saltwall. Los Dunbrek, su familia, son gente corriente. Aprecia el silencio y se lo dice a quien le ofrece compañía. Saluda solo cuando nadie mira. Daría lo que fuera por acabar un turno sin tener que dar explicaciones a nadie.
+
+Barrel Sundrake tiene 52 años y dirige el culto de la Catedral de la Semilla Callada como prelado. Lo primero que se nota es que huele tanto a espliego que se nota su llegada antes que a la persona. Nació en la familia Sundrake, gente corriente, y vive en el Barrio de los templos con un hijo de 24 años. Se ha propuesto hacer una colcha con retales de la ropa gastada de toda una calle.
+
+A los 46 años, Vidal Baldmar es el posadero de La Puerta Tardía. Es de la familia Baldmar, gente de oficio. Es el único que queda de una casa que se llevaron las fiebres. Es alguien que rebaja un cobre el precio al cliente que cuenta una mentira realmente buena. Quiere ver cómo se rompe el hielo del río en primavera.
+
+Erlan Varravin lleva La Aguja Paciente como talabartero. Es un hombre de unos cuarenta y cinco. Quien lo conoce nota que da a todos un nombre equivocado a propósito y lo corrige solo si se lo piden dos veces. Los Varravin, su familia, son gente de oficio. En su casa en el Barrio de los templos tiene a su padre. Lo que más desea es ver nevar en un lugar donde nunca nieva.
+
+Perric Keldrake, de 49 años, está al frente de El Mojón Polvoriento como guía. Habla de la mercancía como de viejos amigos que han de encontrar buena casa. Aspira a conseguir un sitio en la mejor esquina de la calle. Nació en la familia Keldrake, mercaderes, y vive con su esposa.
+
+Arlo Tornmoor, un hombre de unos cincuenta y cinco, se ocupa del Altar de la Piedra Luminosa. Lo primero que se nota es que esparce grano en los escalones para los gorriones, como un sacramento propio. Es de la familia Tornmoor, gente de pocos recursos, y comparte casa en los Barrios bajos con dos hijos. Daría lo que fuera por pasar una noche de vigilia sin oír más que el viento.
+
+FACCIONES:
+El León Rojo es una casa noble que dirige Rilda Halmoor, reina. Hoy por hoy, ninguna voz del lugar suena más fuerte que la suya. Su objetivo declarado es encontrar el testamento que un tío ocultó antes de morir. El Reloj Viejo envía a sus miembros más jóvenes a aprender con El León Rojo, y El León Rojo envía a los suyos a aprender con El Reloj Viejo. Cada año, en el día de su fundación, El Sello Fiel envía una hogaza a El León Rojo y El León Rojo envía un queso a El Sello Fiel.
+
+Vidal Baldmar, posadero, dirige El Sello Fiel, una compañía de mercaderes. Por ahora trabaja para contratar a los hijos de los artesanos que ha arruinado. Cuenta con Perric Keldrake entre sus miembros. Tiene su peso en el lugar. El Sello Fiel se ha puesto en contra de Erlan Varravin a la menor ocasión este año. El Sello Fiel y El Reloj Viejo unieron fuerzas para ganar un contrato demasiado grande para cualquiera de los dos grupos, y nunca han dicho quién aportó más.
+
+Al frente de El Reloj Viejo, una liga de burgueses, está Erlan Varravin, talabartero. Entre los suyos está Perric Keldrake. Quiere crear un fondo común para reconstruir tras el próximo incendio. Se la escucha en casi todas las calles. Barrel Sundrake abandonó a El Reloj Viejo en un año duro, y nunca se lo han perdonado.
+
+Hay lazos entre vecinos que todo el mundo conoce. Gorvan Dunbrek ha superado dos veces la oferta de Vidal Baldmar por los mismos campos, y Vidal Baldmar lleva la cuenta. Cuando pasaron por alto a Barrel Sundrake y a Gorvan Dunbrek para el mismo puesto, se juraron que no volvería a ocurrir.
+
+RUMORES:
+1. La gente dice que el mejor remedio del curandero se hace con una planta que no crece cerca, y que ella lleva un año sin salir de casa.
+2. Un muchacho volvió llorando a casa de El Mojón Polvoriento diciendo que su padre, un guía, había entrado en las colinas con un cliente y no había salido.
+3. Dicen que los reclutas son enviados cada alba a una colina solitaria, y los que vuelven no quieren decir lo que les mandaron hacer.
+4. La familia Sundrake ha empezado a llevar cintas del color de los Dunbrek.
+5. El Sello Fiel vendió el mismo lote de género a dos compradores y entregó a los dos.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. Un proveedor trae la planta en secreto de un jardín lejano que pertenece a una familia que prohibió su venta. La curandera lo sabe y se siente culpable, pero el remedio salva vidas. Si la familia se enterase, podría exigir pago o cortar el comercio.
+2. El padre está vivo. Se rompió una pierna y se refugió en una cueva, y el cliente lo dejó morir y siguió con la paga. Una partida de búsqueda hallaría al padre y avergonzaría al cliente. Se conoce el nombre del cliente.
+3. A los reclutas les mandan cavar una zanja y rellenarla de nuevo, un ritual de novatada con un fin: enseñar obediencia sin preguntas. Es cruel pero no peligroso. Un oficial nuevo quiere que cese, y los viejos instructores se resisten.
+4. Es un gesto de Barrel Sundrake hacia Gorvan Dunbrek, un agradecimiento público por algo que no se ha contado. Cuando pasaron por alto a Barrel Sundrake y a Gorvan Dunbrek para el mismo puesto, se juraron que no volvería a ocurrir. Los Dunbrek aún no lo han notado, o fingen no notarlo. Un sastre que conozca la historia podría zanjarlo.
+5. Bajo Vidal Baldmar, El Sello Fiel persigue un fin: contratar a los hijos de los artesanos que ha arruinado. Para ello actúa sellando cada trato con un regalo que obliga a devolver otro. Tenía dos lotes, no uno, y cada comprador cree tener el único. Los lotes difieren en calidad, y el secreto es quién recibió cuál. Quien los coteje tendrá una palanca sobre los dos compradores.
+
+SECRETOS:
+- Rilda Halmoor (reina): Ha vendido en silencio un derecho menor de la comunidad a un comprador extranjero, y este está por llegar.
+- Gorvan Dunbrek (capitán de la guardia urbana): Es quien deja entrar en secreto a ciertas personas en el puesto de guardia de noche.
+- Barrel Sundrake (prelado): Tiene una habitación oculta tras una estantería con una cama, una lámpara y un montón de pertenencias ajenas.
+- Vidal Baldmar (posadero): Toma un trago de cada barril antes de que llegue a su comprador, y lo rellena con agua.
+- Erlan Varravin (talabartero): Tiene un cliente habitual que paga en géneros caídos del carro de otro.
+- Perric Keldrake (guía): Una criatura de los juncos le concedió tres deseos, y ha malgastado dos.
+- Arlo Tornmoor (guardián del altar): Ocupa un cargo que debe rotarse cada año y se las ha arreglado para que lo vuelvan a elegir.
+
+FACCIONES EN ACCIÓN:
+- El León Rojo: actúa guardando un árbol genealógico que prueba lo que la casa necesite. Influencia 5 de 5.
+- El Sello Fiel: actúa sellando cada trato con un regalo que obliga a devolver otro. Influencia 3 de 5.
+- El Reloj Viejo: actúa enviando al soberano una comisión con regalos y quejas. Influencia 4 de 5.
+
+RELACIONES SECRETAS:
+- Secreto compartido: Arlo Tornmoor y Rilda Halmoor juraron no hablar nunca de la noche de la tormenta.
+- Chantaje: El León Rojo ha anotado cada vez que Perric Keldrake torció la ley en una vista.
+- Deuda: Erlan Varravin pidió prestado a Barrel Sundrake el dinero para empezar y aún no ha acabado de devolverlo.
+
+==========================================================================================

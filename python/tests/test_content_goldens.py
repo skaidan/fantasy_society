@@ -4,7 +4,7 @@ The goldens of version 1 (every other golden of the suite) were written before v
 and are generated with content 1, so that they prove version 1 does not move. Those of
 ``snapshots/content2`` are generated with content 2 and prove that version 2 does not move once
 version 3 exists; those of ``snapshots/content3`` cover what version 3 adds (the people's traits,
-wants and secrets); those of ``snapshots/content4`` cover version 4 (the general rumours); those of ``snapshots/content5`` cover version 5 (the reasons of the relations); those of ``snapshots/content6`` cover version 6 (the goals and methods of the factions). Rewrite them on purpose with UPDATE_SNAPSHOTS=1, and never the older sets.
+wants and secrets); those of ``snapshots/content4`` cover version 4 (the general rumours); those of ``snapshots/content5`` cover version 5 (the reasons of the relations); those of ``snapshots/content6`` cover version 6 (the goals and methods of the factions); those of ``snapshots/content7`` cover version 7 (why the head of a household lives alone). Rewrite them on purpose with UPDATE_SNAPSHOTS=1, and never the older sets.
 """
 
 from pathlib import Path
@@ -22,6 +22,7 @@ GOLDEN_DIR_4 = Path(__file__).parent / "snapshots" / "content4"
 GOLDEN_DIR_4_PEOPLE = Path(__file__).parent / "snapshots" / "content4_people"
 GOLDEN_DIR_5 = Path(__file__).parent / "snapshots" / "content5"
 GOLDEN_DIR_6 = Path(__file__).parent / "snapshots" / "content6"
+GOLDEN_DIR_7 = Path(__file__).parent / "snapshots" / "content7"
 CASES = [
     (SettlementType.VILLA, 19773),
     (SettlementType.CITY, 85320),
@@ -137,4 +138,22 @@ def test_content_six_faction_goldens(stype, seed, language):
     suffix = "" if language is Language.EN else ".es"
     check_golden(
         GOLDEN_DIR_6 / f"{stype.value}_{seed}{suffix}.txt", settlement_full(settlement, language)
+    )
+
+
+# Settlements with heads who live alone, so that the reasons of version 7 show in the sheet
+CASES_7 = [
+    (SettlementType.VILLAGE, 7014),
+    (SettlementType.CITY, 7006),
+]
+
+
+@pytest.mark.parametrize("language", list(Language))
+@pytest.mark.parametrize(("stype", "seed"), CASES_7)
+def test_content_seven_alone_goldens(stype, seed, language):
+    settlement = SYSTEM.generate_settlement(stype, seed=seed, content=7)
+    assert settlement.content == 7
+    suffix = "" if language is Language.EN else ".es"
+    check_golden(
+        GOLDEN_DIR_7 / f"{stype.value}_{seed}{suffix}.txt", settlement_full(settlement, language)
     )

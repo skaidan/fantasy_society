@@ -1,0 +1,287 @@
+==========================================================================================
+                                   SETTLEMENT: Saltwall
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CITY
+  Seed:                7006
+  Content:             7
+  Location:            Coast
+  Size:                Large
+  Age:                 Old
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Military Center - Strategic garrison
+  Visitor Flow:        Very High - Major destination
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Homogeneous
+  Population:          High - Urban density
+  Leadership:          Monarchy
+  Law Enforcement:     Strong
+  Attitude:            Welcoming
+  Crime Rate:          Low
+  Wealth:              Average
+
+DISTRICTS
+------------------------------------------------------------------------------------------
+    - Harbor: Large, Poor
+    - Military Quarter: Small, Poor
+    - Temple Quarter: Medium, Rich
+    - Common District: Medium, Rich
+    - Slums: Medium, Poor
+    - Administrative Center: Small, Moderate
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (20):
+    - Inn
+    - Herbalist
+    - Scribe
+    - Tavern
+    - Blacksmith
+    - Bank
+    - Carpenter
+    - Potter
+    - Jeweler
+    - Leatherworker
+    - Mason
+    - Weaver
+    - Butcher
+    - Alchemist
+    - Tinker
+    - Stables
+    - Library
+    - Armor Smith
+    - Tailor
+    - Baker
+
+  Services (8):
+    - Healers
+    - Blacksmith
+    - Stables
+    - Banking
+    - Information Broker
+    - Inn
+    - Guard Hire
+    - Guides
+
+  Worship Places (5):
+    - Cathedral
+    - Sacred Sites
+    - Altars
+    - Shrines
+    - Great Temple
+
+  Landmarks (6):
+    - Academy
+    - Castle/Fortress
+    - Gates
+    - Monuments
+    - Grand Temple
+    - Library
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Late Door (Inn)
+      Beds are priced by how close they sit to the hearth, and the cheapest is under the stairs.
+      Two rival merchants were once kept here by a storm for a week and left as partners; their quarrel is still told as the house's best joke.
+    - The Patient Needle (Leatherworker)
+      The maker works with the door open and talks to the work as if it could answer.
+      A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.
+    - The Dusty Milestone (Guides)
+      A chest of lost gloves, hats and umbrellas stands in the hall, and any traveller is welcome to borrow one.
+      A ledger of every journey is kept, and the final page of each entry carries a single word chosen by the traveller on return.
+    - Cathedral of the Quiet Seed (Cathedral)
+      An old tapestry covers one wall, so faded that the faithful tell three different versions of what it shows.
+      A thief once hid in the rafters overnight and left at dawn, leaving behind everything he had stolen elsewhere; the goods were returned to their owners.
+    - Altar of the Bright Stone (Altars)
+      A carved face, worn almost smooth by hands, looks out from the stone, and children claim it changes expression.
+      It was nearly torn down once, and the workmen who came to do it left without a word and refused their wages.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Rilda Halmoor, queen (woman, 40 years): rules
+      Common District
+      keeps a broom behind every door, in case of visitors or burglars; wants to win the respect of the one who has always looked down on her
+    - Gorvan Dunbrek, captain of the city guard (man, 45 years): keeps order
+      Administrative Center
+      salutes only when nobody is looking; wants to finish a shift without having to explain anything to anyone
+    - Barrel Sundrake, prelate (man, 52 years): leads worship
+      The Cathedral of the Quiet Seed; Temple Quarter
+      smells of lavender so strongly that one knows the arrival before the person; wants to make a quilt from the scraps of a whole street's worn clothes
+    - Vidal Baldmar, innkeeper (man, 46 years): runs a place
+      The Late Door; Temple Quarter
+      takes a copper off the price for a customer who tells a really good lie; wants to watch the ice break on the river in spring
+    - Erlan Varravin, leatherworker (man, 45 years): runs a place
+      The Patient Needle; Temple Quarter
+      gives everyone the wrong name on purpose and corrects it only when asked twice; wants to see snow fall on a place where it never does
+    - Perric Keldrake, guide (man, 49 years): runs a place
+      The Dusty Milestone; Common District
+      talks of the goods as if they were old friends who must find a good home; wants to find a place on the best corner of the street
+    - Arlo Tornmoor, keeper of the altar (man, 55 years): runs a place
+      The Altar of the Bright Stone; Slums
+      scatters grain on the steps for sparrows, as a sacrament of its own; wants to spend a night in vigil with nothing to hear but the wind
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Halmoor (noble) - Common District
+        Rilda Halmoor, 40: head of the family
+        Camrin Halmoor, 35: husband
+        Radmar Halmoor, 17: son
+        Garrel Halmoor, 12: son
+        Verran Halmoor, 5: son
+    - Dunbrek (common) - Administrative Center
+        Gorvan Dunbrek, 45: head of the family
+        likes the quiet and says so to anyone who offers company
+    - Sundrake (common) - Temple Quarter
+        Barrel Sundrake, 52: head of the family
+        Salmar Sundrake, 24: son
+    - Baldmar (craft) - Temple Quarter
+        Vidal Baldmar, 46: head of the family
+        is all that is left of a household the fever took
+    - Varravin (craft) - Temple Quarter
+        Erlan Varravin, 45: head of the family
+        Melchor Varravin, 72: father
+    - Keldrake (merchant) - Common District
+        Perric Keldrake, 49: head of the family
+        Berit Keldrake, 51: wife
+    - Tornmoor (poor) - Slums
+        Arlo Tornmoor, 55: head of the family
+        Lesbet Tornmoor, 30: daughter
+        Marvin Tornmoor, 27: son
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Red Lion (noble house; influence 5 of 5): led by Rilda Halmoor
+      Aim: find the will that an uncle hid before dying
+    - The Faithful Seal (company of merchants; influence 3 of 5): led by Vidal Baldmar
+      Members: Perric Keldrake
+      Aim: take on the sons and daughters of the tradesmen it has ruined
+    - The Old Clock (league of burghers; influence 4 of 5): led by Erlan Varravin
+      Members: Perric Keldrake
+      Aim: build a common fund to rebuild after the next fire
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Alliance: The Old Clock - The Red Lion
+    - Alliance: The Faithful Seal - The Red Lion
+    - Rivalry: Gorvan Dunbrek - Vidal Baldmar
+    - Rivalry: The Faithful Seal - Erlan Varravin
+    - Old grudge: The Old Clock - Barrel Sundrake
+    - Alliance: The Faithful Seal - The Old Clock
+    - Alliance: Barrel Sundrake - Gorvan Dunbrek
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+City: Saltwall
+
+LOCATION: Coast
+AGE: Old
+GOVERNMENT: Monarchy
+SIZE: Large Urban Center
+SPECIALTY: Military Center - Strategic garrison
+
+This large city is divided into 6 distinct districts:
+
+The Harbor, with a large population, lives from the sea, and the sea pays little.
+
+The Military Quarter is a military district with a lean purse; it has a small population.
+
+The Temple Quarter, with a middling population, lives for its faith, and faith has made it rich.
+
+The Common District offers comfortable living to those who can afford it; its population is middling.
+
+The Slums, with a middling population, give shelter to people with very little money.
+
+The Administrative Center is where the paperwork gets done; the population is small.
+
+COMMUNITY:
+- Visitor Flow: Very High - Major destination
+- Demographics: Homogeneous
+- Population Density: High - Urban density
+- Law Enforcement: Strong
+- Crime Rate: Low
+- Wealth: Average
+- Attitude: Welcoming
+
+MAJOR LANDMARKS:
+Academy, Castle/Fortress, Gates, Monuments, Grand Temple, Library
+
+ESTABLISHMENTS:
+Shops: Inn, Herbalist, Scribe, Tavern, Blacksmith, Bank, Carpenter, Potter, Jeweler, Leatherworker, Mason, Weaver, Butcher, Alchemist, Tinker, Stables, Library, Armor Smith, Tailor, Baker
+Services: Healers, Blacksmith, Stables, Banking, Information Broker, Inn, Guard Hire, Guides
+Worship: Cathedral, Sacred Sites, Altars, Shrines, Great Temple
+
+NOTABLE PLACES:
+The Late Door, an inn, deserves a mention. Beds are priced by how close they sit to the hearth, and the cheapest is under the stairs. Two rival merchants were once kept here by a storm for a week and left as partners; their quarrel is still told as the house's best joke.
+
+The Patient Needle is a leatherworker's workshop. The maker works with the door open and talks to the work as if it could answer. A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.
+
+Visitors will hear of The Dusty Milestone, a guides' lodge. A chest of lost gloves, hats and umbrellas stands in the hall, and any traveller is welcome to borrow one. A ledger of every journey is kept, and the final page of each entry carries a single word chosen by the traveller on return.
+
+The Cathedral of the Quiet Seed is a place the faithful know well. An old tapestry covers one wall, so faded that the faithful tell three different versions of what it shows. A thief once hid in the rafters overnight and left at dawn, leaving behind everything he had stolen elsewhere; the goods were returned to their owners.
+
+Then there is the Altar of the Bright Stone. A carved face, worn almost smooth by hands, looks out from the stone, and children claim it changes expression. It was nearly torn down once, and the workmen who came to do it left without a word and refused their wages.
+
+PEOPLE:
+Rilda Halmoor, 40, is the queen of Saltwall. Those who meet her notice that she keeps a broom behind every door, in case of visitors or burglars. She hopes to win the respect of the one who has always looked down on her. She comes from the Halmoor family, of noble stock, and shares a home in the Common District with her husband and three sons.
+
+Gorvan Dunbrek, a man in his mid-forties, is the captain of the city guard, in charge of keeping order in Saltwall. His people, the Dunbrek family, are common folk. He likes the quiet and says so to anyone who offers company. He salutes only when nobody is looking. He would give a great deal to finish a shift without having to explain anything to anyone.
+
+Barrel Sundrake leads the worship at the Cathedral of the Quiet Seed as a prelate, and is 52 years old. The first thing you notice is that he smells of lavender so strongly that one knows the arrival before the person. He was born into the Sundrake family, common folk, and lives in the Temple Quarter with a 24-year-old son. He is determined to make a quilt from the scraps of a whole street's worn clothes.
+
+At 46, Vidal Baldmar is the innkeeper of The Late Door. He comes from the Baldmar family, craftsfolk. He is all that is left of a household the fever took. He is someone who takes a copper off the price for a customer who tells a really good lie. He wants to watch the ice break on the river in spring.
+
+Erlan Varravin runs The Patient Needle as a leatherworker. He is a man in his mid-forties. Those who meet him notice that he gives everyone the wrong name on purpose and corrects it only when asked twice. His people, the Varravin family, are craftsfolk. At home in the Temple Quarter he has his father. What he wants most is to see snow fall on a place where it never does.
+
+Perric Keldrake, 49, is in charge of The Dusty Milestone as a guide. He talks of the goods as if they were old friends who must find a good home. He hopes to find a place on the best corner of the street. He was born into the Keldrake family, merchants, and lives with his wife.
+
+Arlo Tornmoor, a man in his mid-fifties, looks after the Altar of the Bright Stone. The first thing you notice is that he scatters grain on the steps for sparrows, as a sacrament of its own. He comes from the Tornmoor family, people of little means, and shares a home in the Slums with two children. He would give a great deal to spend a night in vigil with nothing to hear but the wind.
+
+FACTIONS:
+The Red Lion is a noble house, led by Rilda Halmoor, a queen. At present no voice in the settlement is louder than its own. Its declared aim is to find the will that an uncle hid before dying. The Old Clock sends its youngest members to learn from The Red Lion, and The Red Lion sends its own to learn from The Old Clock. Each founding day, The Faithful Seal sends a loaf to The Red Lion and The Red Lion sends a cheese to The Faithful Seal.
+
+Vidal Baldmar, an innkeeper, leads The Faithful Seal, a company of merchants. For now it is working to take on the sons and daughters of the tradesmen it has ruined. It counts Perric Keldrake among its members. It carries some weight in the settlement. The Faithful Seal has set itself against Erlan Varravin at every chance this year. The Faithful Seal and The Old Clock joined forces to win a contract too large for either group, and have never said who contributed more.
+
+The Old Clock, a league of burghers, is headed by Erlan Varravin, a leatherworker. Perric Keldrake is one of its people. It wants to build a common fund to rebuild after the next fire. It is listened to in most of the streets. Barrel Sundrake deserted The Old Clock in a hard year, and has never been forgiven.
+
+Some ties between neighbours are common knowledge. Gorvan Dunbrek has twice outbid Vidal Baldmar for the same fields, and Vidal Baldmar keeps count. Barrel Sundrake and Gorvan Dunbrek were both passed over for the same post and agreed that it would not happen again.
+
+RUMOURS:
+1. People say the healer's best remedy is made from a plant that grows nowhere nearby, and that she has not left the house in a year.
+2. A boy from The Dusty Milestone came home in tears saying that the father, a guide, had walked into the hills with a client and not come out.
+3. They say the recruits are being sent to a lonely hill each dawn, and those who come back will not say what they were asked to do.
+4. The Sundrake family has begun to wear ribbons of the Dunbrek colour.
+5. The Faithful Seal sold the same lot of goods to two buyers and delivered to both.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. A supplier brings the plant secretly from a distant garden owned by a family who forbade its sale. The healer knows and feels guilty, but the remedy saves lives. If the family learned, they could demand payment or stop the trade.
+2. The father is alive, with a broken leg, sheltered in a cave, and the client left the guide to die and walked on with the fee. A search party would find the father and shame the client. The client's name is known.
+3. The recruits are asked to dig a trench and fill it in again, a hazing ritual with a point: to teach obedience without questions. It is cruel but not dangerous. A new officer wants it stopped, and the old drill-masters are resisting.
+4. It is a gesture from Barrel Sundrake to Gorvan Dunbrek, a public thank-you for something that has not been told. Barrel Sundrake and Gorvan Dunbrek were both passed over for the same post and agreed that it would not happen again. The Dunbrek have not yet noticed, or pretend not to. A tailor who knows the story could cut it short.
+5. Under Vidal Baldmar, The Faithful Seal exists for one thing: to take on the sons and daughters of the tradesmen it has ruined. It works by sealing every deal with a gift that must be returned. It had two lots, not one, and each buyer thinks that the lot is the only one. The lots differ in quality, and the secret is who got which. Check one against the other and you hold a lever on both buyers.
+
+SECRETS:
+- Rilda Halmoor (queen): Has quietly sold a minor right of the community to a foreign buyer, and the buyer is coming.
+- Gorvan Dunbrek (captain of the city guard): Is the one who secretly lets certain people into the watch house at night.
+- Barrel Sundrake (prelate): Has a hidden room behind a shelf with a bed, a lamp and a stack of other people's belongings.
+- Vidal Baldmar (innkeeper): Takes a drop from every cask before it goes to its buyer, and tops it up with water.
+- Erlan Varravin (leatherworker): Has a regular customer who pays in goods that fell off somebody else's cart.
+- Perric Keldrake (guide): Has been given three wishes by a creature of the reeds and has spent two of them badly.
+- Arlo Tornmoor (keeper of the altar): Holds a position that is meant to be rotated each year and has arranged to be chosen again.
+
+FACTIONS AT WORK:
+- The Red Lion: works by keeping a family tree that proves whatever the house needs. Influence 5 of 5.
+- The Faithful Seal: works by sealing every deal with a gift that must be returned. Influence 3 of 5.
+- The Old Clock: works by sending a delegation to the sovereign with gifts and grievances. Influence 4 of 5.
+
+SECRET RELATIONS:
+- Shared secret: Arlo Tornmoor and Rilda Halmoor swore never to speak of the night of the storm.
+- Blackmail: The Red Lion has noted every time Perric Keldrake bent the law at a hearing.
+- Debt: Erlan Varravin borrowed from Barrel Sundrake the money to start out and has not yet finished paying it back.
+
+==========================================================================================

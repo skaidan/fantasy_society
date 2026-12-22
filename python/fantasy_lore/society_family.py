@@ -9,7 +9,7 @@ import random
 from dataclasses import dataclass
 
 from . import district_lore
-from .content import visible
+from .content import added, visible
 from .i18n import LocalizedText
 from .map_rules import noble_denied
 from .models import District, FamilyMember, Settlement
@@ -91,6 +91,38 @@ ALONE_REASONS: list[tuple[int, str, LocalizedText]] = [
     (22, "any", LocalizedText("came here alone and has no family in the settlement", "llegó {solo|sola} y no tiene aquí a nadie de su sangre")),
     (22, "any", LocalizedText("lives alone, and the work takes all {his|her} time", "vive {solo|sola}, y el trabajo le ocupa todo el tiempo")),
     (24, "worship", LocalizedText("lives alone by choice, as {his|her} vocation asks", "vive {solo|sola} por decisión propia, como pide su vocación")),
+]  # fmt: skip
+
+# Content version 7: more reasons, so that a head who lives alone is not explained the same way in
+# every settlement. A reason that speaks of a spouse or children asks for an age of 34 or more.
+ALONE_REASONS += [
+    added(7, reason)
+    for reason in [
+        (18, "any", LocalizedText("moved out of a crowded house as soon as {he|she} could", "se fue de una casa abarrotada en cuanto pudo")),
+        (20, "any", LocalizedText("lives alone because {he|she} snores like a bellows and knows it", "vive {solo|sola} porque ronca como un fuelle y lo sabe")),
+        (30, "any", LocalizedText("nursed {his|her} parents to the end and has kept their house since", "cuidó de sus padres hasta el final y desde entonces conserva su casa")),
+        (36, "any", LocalizedText("lost a spouse to a fever and has never wished to marry again", "perdió a su cónyuge por unas fiebres y no ha querido volver a casarse")),
+        (22, "any", LocalizedText("was promised to someone who left, and has looked for nobody since", "estuvo {prometido|prometida} con alguien que se marchó, y desde entonces no ha buscado a nadie")),
+        (20, "any", LocalizedText("likes the quiet and says so to anyone who offers company", "aprecia el silencio y se lo dice a quien le ofrece compañía")),
+        (25, "any", LocalizedText("keeps so many animals that nobody else could bear the house", "tiene tantos animales que nadie más soportaría vivir en esa casa")),
+        (30, "any", LocalizedText("is all that is left of a household the fever took", "es {el único|la única} que queda de una casa que se llevaron las fiebres")),
+        (50, "any", LocalizedText("sends what {he|she} earns to children who settled far away", "manda lo que gana a unos hijos que se establecieron lejos")),
+        (22, "any", LocalizedText("lost {his|her} home to a fire and lodges alone in a single room", "perdió su casa en un incendio y vive {solo|sola} en un único cuarto")),
+        (22, "any", LocalizedText("quarrelled with the whole household and left with one bundle", "se peleó con toda la casa y se marchó con un solo hatillo")),
+        (25, "any", LocalizedText("is away so often that the house stands shut half the year", "pasa tanto tiempo fuera que la casa está cerrada medio año")),
+        (60, "any", LocalizedText("has outlived everyone {he|she} ever shared a roof with", "ha sobrevivido a todas las personas con las que compartió techo")),
+        (30, "any", LocalizedText("left a marriage that nobody here talks about", "dejó atrás un matrimonio del que aquí nadie habla")),
+        (18, "any", LocalizedText("is saving to bring someone here and lives alone until then", "ahorra para traer aquí a alguien y vive {solo|sola} mientras tanto")),
+        (22, "any", LocalizedText("cannot abide another person's habits and has stopped trying", "no soporta las costumbres ajenas y ha dejado de intentarlo")),
+        (26, "any", LocalizedText("came back after years away to find nobody left at home", "volvió tras años fuera y ya no quedaba nadie en casa")),
+        (40, "any", LocalizedText("lives alone since a partner of many years walked out one spring", "vive {solo|sola} desde que una pareja de muchos años se marchó una primavera")),
+        (35, "any", LocalizedText("sent the household away when trouble came and never called it back", "despidió a los suyos cuando llegaron los problemas y nunca los hizo volver")),
+        (18, "any", LocalizedText("is the last of {his|her} line here and keeps the old house open", "es {el último|la última} de su linaje aquí y mantiene abierta la vieja casa")),
+        (45, "any", LocalizedText("never had children, and the house has grown quiet around {him|her}", "no tuvo hijos, y la casa se ha quedado en silencio a su alrededor")),
+        (24, "worship", LocalizedText("keeps a vow of solitude and opens the door only to those in need", "guarda un voto de soledad y solo abre la puerta a quien lo necesita")),
+        (30, "worship", LocalizedText("sleeps alone in a bare room near the place of prayer", "duerme {solo|sola} en un cuarto desnudo junto al lugar de oración")),
+        (22, "worship", LocalizedText("lives alone to keep a watch of prayer through the night", "vive {solo|sola} para velar en oración toda la noche")),
+    ]
 ]  # fmt: skip
 
 

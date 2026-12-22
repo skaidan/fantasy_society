@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Added: content version 7, the latest and the new default. It adds 24 reasons why the head of a
+  household lives alone (`society_family.ALONE_REASONS`, from 6 to 30), in English and Spanish,
+  each with the youngest age at which it reads naturally; three are only for a head whose
+  vocation is worship. They are appended with `added(7, ...)`, so `content=1` to `content=6` give
+  byte for byte what they gave before.
 - Added: content version 6, the latest and the new default. It adds 50 goals and 50 methods to
   each of the 14 kinds of faction (`faction_goals.GOALS` and `METHODS`, from 10 to 60 each), 700
   goals and 700 methods in all, in English and Spanish. A goal is an infinitive read after "wants

@@ -1,0 +1,181 @@
+==========================================================================================
+                                   SETTLEMENT: Sigrport
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                VILLAGE
+  Seed:                7014
+  Content:             7
+  Location:            Coast - Near water and maritime trade
+  Size:                Tiny
+  Age:                 Settled
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Mining - Extracting minerals
+  Visitor Flow:        Very Low - Remote isolation
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Diverse - Many different backgrounds
+  Population:          Very Sparse
+  Leadership:          Council of elders
+  Law Enforcement:     None
+  Attitude:            Friendly - Welcoming
+  Crime Rate:          Moderate - Average crime
+  Wealth:              Impoverished
+
+ADVERSITIES
+------------------------------------------------------------------------------------------
+    - Betrayal - Treachery or theft (Catastrophic)
+    - Famine - Food shortage (Minor)
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (2):
+    - Carpenter
+    - Tailor
+
+  Services (2):
+    - Miller
+    - Herbalist
+
+  Worship Places (1):
+    - Altar
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Steady Thimble (Tailor)
+      Customers are asked to sit and watch the work for a moment before they speak, and many leave without asking anything.
+      A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.
+    - The Full Sack (Miller)
+      The day's first batch is set on the sill, and the neighbours say they can tell the hour by the smell.
+      A thief who broke in one night left a note thanking the owners for the pie he found on the table, and a coin to pay for it.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Tarsa Valbrek, elder (woman, 74 years): sits on the council
+      carves a roast with the solemn air of a judge; wants to find a use for the empty hall that everybody ignores
+    - Varek Valbrek, elder (man, 69 years): sits on the council
+      sets a ladle of soup aside for a visitor who may call, and may not; wants to make a perfect fire, one that burns all night without being touched
+    - Sigrun Ardane, elder (woman, 57 years): sits on the council
+      remembers which people dislike each other and seats them accordingly; wants to be thanked for a decision that was made reluctantly
+    - Mirkal Berravel, elder (man, 64 years): sits on the council
+      weighs each oath by who gave it, and each promise by who heard it; wants to win the support of the oldest guild for a hard measure
+    - Viktor Hammerin, keeper of the altar (man, 53 years): leads worship
+      turns every compliment into a challenge; wants to offer comfort to a person who does not want any, and be thanked later
+    - Melchor Skelmar, tailor (man, 58 years): runs a place
+      The Steady Thimble
+      says "as I always say" before things he has never said; wants to hear a songbird nest in the eaves of the house
+    - Nilda Tornmoor, miller (woman, 28 years): runs a place
+      The Full Sack
+      has a favourite customer, and it changes every week; wants to prove an old rival wrong
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Valbrek (common)
+        Tarsa Valbrek, 74: head of the family
+        Varek Valbrek, 69: husband
+    - Ardane (common)
+        Sigrun Ardane, 57: head of the family
+        Marek Ardane, 61: husband
+        Olrik Ardane, 32: son
+    - Berravel (common)
+        Mirkal Berravel, 64: head of the family
+        lives alone because he snores like a bellows and knows it
+    - Hammerin (common)
+        Viktor Hammerin, 53: head of the family
+        Irena Hammerin, 52: wife
+        Valmira Hammerin, 34: daughter
+        Lander Hammerin, 16: son
+    - Skelmar (common)
+        Melchor Skelmar, 58: head of the family
+        nursed his parents to the end and has kept their house since
+    - Tornmoor (common)
+        Nilda Tornmoor, 28: head of the family
+        Tarvin Tornmoor, 32: husband
+        Ilvane Tornmoor, 11: daughter
+        Savrin Tornmoor, 3: son
+
+MODIFIERS
+------------------------------------------------------------------------------------------
+  density: -8
+  adversity: -2
+  wealth: -6
+  crime: -2
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Village: Sigrport
+
+LOCATION: Coast - Near water and maritime trade
+AGE: Settled
+SPECIALTY: Mining - Extracting minerals
+
+This tiny village lives mostly from mining and the extraction of ore.
+The community is diverse and brings together many different backgrounds. Houses stand far apart from one another.
+Most people live in destitution. The villagers are friendly and welcoming.
+
+The village has suffered 2 adversities: a catastrophic betrayal through treachery or theft and a minor famine caused by a food shortage.
+
+COMMUNITY:
+- Visitor Flow: Very Low - Remote isolation
+- Leadership: Council of elders
+- Law Enforcement: None
+- Crime Rate: Moderate - Average crime
+- Population Wealth: Impoverished
+- Community Attitude: Friendly - Welcoming
+
+ESTABLISHMENTS:
+Shops: Carpenter, Tailor
+Services: Miller, Herbalist
+Worship: Altar
+
+NOTABLE PLACES:
+The Steady Thimble is a tailor's shop. Customers are asked to sit and watch the work for a moment before they speak, and many leave without asking anything. A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.
+
+Visitors will hear of The Full Sack, a mill. The day's first batch is set on the sill, and the neighbours say they can tell the hour by the smell. A thief who broke in one night left a note thanking the owners for the pie he found on the table, and a coin to pay for it.
+
+PEOPLE:
+Tarsa Valbrek, 74, is one of those who govern Sigrport, as an elder. Those who meet her notice that she carves a roast with the solemn air of a judge. She hopes to find a use for the empty hall that everybody ignores. She comes from the Valbrek family, common folk, and shares a home with her husband.
+
+Varek Valbrek, an elderly man, sits among the rulers of Sigrport as an elder. He is the husband of Tarsa Valbrek, who heads the Valbrek family. He sets a ladle of soup aside for a visitor who may call, and may not. He would give a great deal to make a perfect fire, one that burns all night without being touched.
+
+Sigrun Ardane shares in the government of Sigrport as an elder, and is 57 years old. The first thing you notice is that she remembers which people dislike each other and seats them accordingly. She was born into the Ardane family, common folk, and lives with her husband and a 32-year-old son. She is determined to be thanked for a decision that was made reluctantly.
+
+At 64, Mirkal Berravel has a say in how Sigrport is governed, as an elder. He comes from the Berravel family, common folk. He lives alone because he snores like a bellows and knows it. He is someone who weighs each oath by who gave it, and each promise by who heard it. He wants to win the support of the oldest guild for a hard measure.
+
+Viktor Hammerin leads the worship of Sigrport as a keeper of the altar. He is a man in his early fifties. Those who meet him notice that he turns every compliment into a challenge. His people, the Hammerin family, are common folk. At home he has his wife and two children. What he wants most is to offer comfort to a person who does not want any, and be thanked later.
+
+Melchor Skelmar, 58, is the tailor of The Steady Thimble. He says "as I always say" before things he has never said. He hopes to hear a songbird nest in the eaves of the house. He was born into the Skelmar family, common folk. He nursed his parents to the end and has kept their house since.
+
+Nilda Tornmoor, a young woman, runs The Full Sack as a miller. The first thing you notice is that she has a favourite customer, and it changes every week. She comes from the Tornmoor family, common folk, and shares a home with her husband and two children. She would give a great deal to prove an old rival wrong.
+
+TIES:
+Some ties between neighbours are common knowledge. Sigrun Ardane and Viktor Hammerin faced the same charge before the court, and each waited at the door for the other's verdict. Tarsa Valbrek owes Mirkal Berravel for the labour of rebuilding a garden wall that the cart of Tarsa Valbrek knocked down.
+
+RUMOURS:
+1. Nobody has come here in a year, and then three strangers arrived in the same week asking for the same man.
+2. The faithful say the lamp before the altar has gone out three times this month, and each time someone has lit it again before dawn.
+3. Nilda Tornmoor has stopped going to the place she used to visit every week, and no one has been told why.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. He is a former clerk of a feared lender who now lives quietly under another trade. The three are a debt collector, a kinswoman and a lawyer with an inheritance; one means him kindness and two mean harm, and he does not know that he is owed anything. He must be found first, and warned.
+2. A night sacristan sleeps in the vestibule and tends the lamp, and is too shy to be noticed. He is a poor man with a sick wife, and the offering box has been paying him in coppers by agreement. The arrangement is quiet and unofficial. A raise would be fair.
+3. Mirkal Berravel asked for it as part of a price. Mirkal Berravel knows that the tree of ancestors Nilda Tornmoor boasts of was forged. Nilda Tornmoor obeys to keep the rest quiet. Whoever offers Nilda Tornmoor a way out without exposing the secret will gain a loyal ally.
+
+SECRETS:
+- Tarsa Valbrek (elder): Holds a private grudge against the neighbouring community and has been letting the border roads decay.
+- Varek Valbrek (elder): Rules by the advice of a stranger whom nobody else has seen.
+- Sigrun Ardane (elder): Keeps a ledger of every slight and has given up trying to add them up.
+- Mirkal Berravel (elder): Is wanted for a small crime elsewhere and has never been recognised, thanks to the heavy robes of office.
+- Viktor Hammerin (keeper of the altar): Calls a feast day on the wrong date and has been hiding the mistake by moving the calendar.
+- Melchor Skelmar (tailor): Owns a clock that has not been right since the night a certain friend left, and will not have it mended.
+- Nilda Tornmoor (miller): Took credit for a deed that belonged to a stranger who has not yet returned.
+
+SECRET RELATIONS:
+- Old grudge: Varek Valbrek never returned the visit that Melchor Skelmar made when Varek Valbrek's house burned.
+- Blackmail: Mirkal Berravel knows that the tree of ancestors Nilda Tornmoor boasts of was forged.
+
+==========================================================================================
