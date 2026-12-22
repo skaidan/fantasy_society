@@ -13,7 +13,7 @@ TEXT = """
 <a> and <b> rebuilt a burned workshop between them, and neither has ever sent the other a bill. || <a> y <b> reconstruyeron a medias un taller quemado, y ni <a> ni <b> han pasado nunca la cuenta a la otra persona.
 <a> and <b> bought a field in halves and have never once argued about the boundary. || <a> y <b> compraron un campo a medias y nunca han discutido por el lindero.
 <a> and <b> pooled their savings to buy an ox, and the ox has outlived two quarrels. || <a> y <b> juntaron sus ahorros para comprar un buey, y el buey ha sobrevivido a dos disputas.
-<a> sold <b> a tool at cost price, and <b> has sent {him|her} a steady stream of customers. || <a> vendió una herramienta a <b> al precio de coste, y <b> le ha enviado un flujo constante de clientes.
+<a> sold <b> a tool at cost price, and <b> has sent {him|her} a steady stream of customers. || <a> vendió una herramienta a <b> al precio de coste, y desde entonces <b> le manda clientes sin parar.
 <a> and <b> have stalls side by side at the fair, and each minds the other's when one is called away. || <a> y <b> tienen puestos contiguos en la feria, y cada cual vigila el puesto ajeno cuando tiene que ausentarse.
 <a> and <b> agreed long ago never to bid against each other at an auction, and both keep to it. || <a> y <b> acordaron hace tiempo no pujar entre sí en las subastas, y lo han cumplido siempre.
 <a> and <b> keep one purse for their trips to the far fairs and have never counted what is in it. || <a> y <b> llevan una sola bolsa en sus viajes a las ferias lejanas y nunca han contado lo que hay dentro.
@@ -39,7 +39,7 @@ An accusation of theft against <a> fell apart when <b> swore where <a> had spent
 A bell paid for by <a> and <b> hangs in the shrine, and each insists on paying half of every repair. || En el santuario cuelga una campana pagada por <a> y por <b>, y cada cual insiste en pagar la mitad de cada reparación.
 <a> and <b> each married into a family that hates the other's, and their friendship has survived it. || <a> y <b> se casaron con miembros de familias enemistadas entre sí, y su amistad ha sobrevivido a ello.
 # a past event, a game, a custom
-<a> taught <b> the rules of a hard game, and they have played it on every holiday. || <a> enseñó a <b> las reglas de un juego difícil, y lo juegan en cada día de fiesta.
+<a> taught <b> the rules of a hard game, and they have played it on every holiday. || <a> enseñó a <b> las reglas de un juego difícil, y lo juegan cada día de fiesta.
 <a> and <b> sing in the same choir and arrive early to sit side by side. || <a> y <b> cantan en el mismo coro y llegan pronto para sentarse lado a lado.
 <a> and <b> argue on opposite sides at every meeting and share a jug afterwards. || <a> y <b> discuten en bandos opuestos en cada reunión y comparten una jarra después.
 <a> and <b> are the only people who remember how the old festival was done, and they teach it to the young each year. || <a> y <b> son las únicas personas que recuerdan cómo se hacía la fiesta antigua, y cada año se la enseñan a los jóvenes.
@@ -66,7 +66,7 @@ A bell paid for by <a> and <b> hangs in the shrine, and each insists on paying h
 <a> and <b> sent a joint complaint about the road toll and got a hearing they would not have had apart. || <a> y <b> presentaron una queja conjunta por el peaje del camino y consiguieron una audiencia que por separado no habrían tenido.
 <a> and <b> have kept the peace of a single street for a generation, each on its own side of it. || <a> y <b> han guardado la paz de una misma calle durante una generación, cada cual en su acera.
 <a> and <b> founded a school together, and each still names one of its teachers. || <a> y <b> fundaron una escuela entre las dos partes, y cada cual sigue eligiendo a uno de sus maestros.
-<a> and <b> have never needed a written pact: a word at the door was enough. || <a> y <b> nunca han necesitado un pacto escrito: bastó con una palabra en la puerta.
+<a> and <b> have never needed a written pact: a word at the door was enough. || <a> y <b> nunca han necesitado un pacto escrito: basta con una palabra en la puerta.
 <a> shares its schedule of night guards with <b> so that every lane has a lantern lit. || <a> comparte con <b> sus turnos de vigilancia nocturna para que cada callejón tenga una linterna encendida.
 <a> and <b> are named in the same generous will, and share its bequest equally. || <a> y <b> figuran a la vez en el testamento de una persona generosa y se reparten a partes iguales lo que dejó.
 <a> and <b> pooled their grain in a bad harvest, and nobody remembers who gave more. || <a> y <b> juntaron su grano en una mala cosecha, y ya nadie recuerda quién puso más.
@@ -99,7 +99,7 @@ The members of <a> and <b> have intermarried so often that few of them could say
 <a> kept watch over <b>'s house all through the winter that <b> was away. || <a> vigiló la casa de <b> durante todo el invierno que <b> pasó fuera.
 <b> carved the sign of <a_l> that hangs over its door. || <b> talló el rótulo <a_de> que cuelga sobre su puerta.
 <a> keeps a seat of honour for <b> at its yearly feast, and nobody else is allowed to take it. || <a> reserva a <b> un asiento de honor en su fiesta anual, y nadie más puede ocuparlo.
-<b> was among the first to join <a_l> and is still first to arrive at its meetings. || <b> fue de los primeros en unirse <a_a> y sigue siendo [el primero|la primera] en llegar a sus reuniones.
+<b> was among the first to join <a_l> and is still first to arrive at its meetings. || <b> fue de las primeras personas en unirse <a_a> y sigue siendo [el primero|la primera] en llegar a sus reuniones.
 <b> pleads with the guard for the members of <a_l> whenever they are held. || <b> intercede ante la guardia por los miembros <a_de> cada vez que los detienen.
 <a> shares its stores with <b> in lean weeks, and <b> tells it what is heard on the roads. || <a> comparte sus provisiones con <b> en las semanas flacas, y <b> le cuenta lo que se oye por los caminos.
 <b> carried the records of <a_l> out of a burning hall, and its members call [him|her] a friend of the house. || <b> sacó de un salón en llamas los registros <a_de>, y sus miembros [lo|la] llaman [amigo|amiga] de la casa.
@@ -159,7 +159,7 @@ The herd of <a> trampled <b>'s crop, and <a> agreed to pay in labour. || El gana
 <b> may call on <a> for one day's work each month until a debt is paid. || <b> puede reclamar a <a> un día de trabajo cada mes hasta que se pague una deuda.
 <a> sold {his|her} flock to <b_l> and leases it back, paying a little each season. || <a> vendió su rebaño a <b> y se lo alquila de vuelta, pagando un poco cada temporada.
 <a> has run up a slate at shops kept by members of <b_l> that nobody wants to mention. || <a> ha acumulado una cuenta pendiente en tiendas de miembros <b_de> que nadie quiere mencionar.
-<b> bought <a> out of the debtors' cells, and the sum binds <a> to <b> until it is repaid. || <b> sacó a <a> del calabozo de deudores pagando la suma, y esa suma ata a <a> con <b> hasta que se devuelva.
+<b> bought <a> out of the debtors' cells, and the sum binds <a> to <b> until it is repaid. || <b> sacó a <a> del calabozo de deudores pagando la suma, y <a> queda en deuda con <b> hasta que se la devuelva.
 <a> promised <b_l> a year of service from {his|her} best apprentice to settle a debt. || <a> prometió a <b> un año de servicio de su mejor aprendiz para saldar una deuda.
 <a> borrowed from <b_l> the money to open a shop and has paid back only the interest. || <a> pidió prestado a <b> el dinero para abrir un negocio y solo ha pagado los intereses.
 <a> lost a lawsuit and <b> paid the damages, so the sum now stands in the name of <a>. || <a> perdió un pleito y <b> pagó la indemnización, así que la suma está ahora a nombre de <a>.
@@ -228,7 +228,7 @@ The family of <a> has paid interest to <b_l> for two generations, and nobody rem
 <a> and <b> compete for the favour of those who rule with gifts that grow larger every year. || <a> y <b> compiten por el favor de quienes mandan con regalos que son mayores cada año.
 <a> and <b> sing the same part in the choir, and each thinks the other flat. || <a> y <b> cantan la misma voz en el coro, y cada cual cree que la otra persona desafina.
 <a> beat <b> at the yearly games, and <b> demands a rematch every year. || <a> venció a <b> en los juegos anuales, y <b> exige una revancha cada año.
-<a> and <b> each claim to have first cleared the old path to the high pasture. || <a> y <b> afirman haber sido quienes abrieron el viejo sendero hacia el pasto de altura.
+<a> and <b> each claim to have first cleared the old path to the high pasture. || <a> y <b> afirman cada cual haber abierto el viejo sendero hacia el pasto de altura.
 <a> and <b> bake for the same feast, and nobody can say whose loaves are better, which is the whole difficulty. || <a> y <b> hornean para la misma fiesta, y nadie sabe decir qué hogazas son mejores, que es justo el problema.
 <b> opened a shop selling exactly what <a> sells, three doors down. || <b> abrió un negocio que vende justo lo que vende <a>, tres puertas más allá.
 <a> won a lawsuit against <b> over a fence, and <b> put up another. || <a> ganó un pleito contra <b> por una cerca, y <b> levantó otra.
@@ -390,7 +390,7 @@ Whenever <b> goes to a far fair, <a> waits at the bend of the road at dusk. || S
 <a> paid the fine that cleared the name of <b> and has kept the receipt as a lever. || <a> pagó la multa que limpió el nombre de <b> y conserva el recibo como palanca.
 <a> found where <b> hides [his|her] savings from the tax collector, and makes use of it. || <a> descubrió dónde oculta <b> sus ahorros al recaudador, y se vale de ello.
 <a> holds a letter showing that the first success of <b> was bought. || <a> guarda una carta que muestra que el primer éxito de <b> fue comprado.
-<a> knows that <b> slipped away from a duty on a day that mattered. || <a> sabe que <b> eludió un deber un día que importaba.
+<a> knows that <b> slipped away from a duty on a day that mattered. || <a> sabe que <b> faltó a su deber el día en que más importaba.
 <a> keeps a sworn statement from a witness who saw <b> at the scene of a theft. || <a> conserva la declaración jurada de un testigo que vio a <b> en el lugar de un robo.
 <a> has extended credit to <b> until <b> can refuse it nothing. || <a> ha ido dando crédito a <b> hasta que <b> ya no puede negarle nada.
 <a> knows that the family of <b> changed its name long ago to hide a crime. || <a> sabe que la familia de <b> cambió de apellido hace mucho para ocultar un delito.
@@ -437,7 +437,7 @@ Whenever <b> goes to a far fair, <a> waits at the bend of the road at dusk. || S
 <a> hid a wounded member of <b_l> in {his|her} cellar for a month. || <a> escondió en su sótano a un miembro herido <b_de> durante un mes.
 <a> gives <b_l> a tenth of everything {he|she} earns, though nobody asked. || <a> entrega a <b> la décima parte de lo que gana, aunque nadie se lo pidió.
 <a> defended the name of <b_l> with {his|her} fists when it was insulted. || <a> defendió a puñetazos el nombre <b_de> cuando lo insultaron.
-<a> was among the founders of <b_l> and remembers its first meeting in a barn. || <a> fue de los fundadores <b_de> y recuerda su primera reunión en un granero.
+<a> was among the founders of <b_l> and remembers its first meeting in a barn. || <a> fue de quienes fundaron <b_l> y recuerda su primera reunión en un granero.
 <a> works for <b_l> at half the pay {he|she} could get elsewhere. || <a> trabaja para <b> por la mitad de lo que podría ganar en otra parte.
 <a> keeps the oath {he|she} swore to <b_l> on a night of lamps, though it was never written down. || <a> cumple el juramento que hizo a <b> en una noche de lámparas, aunque nunca se puso por escrito.
 <a> took the blame for a mistake of <b_l> and said nothing. || <a> cargó con la culpa de un error <b_de> y no dijo nada.
@@ -450,7 +450,7 @@ Whenever <b> goes to a far fair, <a> waits at the bend of the road at dusk. || S
 <a> mends the banners of <b_l> every spring. || <a> remienda cada primavera los estandartes <b_de>.
 <a> lent {his|her} barn to <b_l> for all its meetings in a bad year. || <a> prestó su granero a <b> para todas sus reuniones de un año malo.
 <a> swore at {his|her} father's grave never to work against <b_l>. || <a> juró ante la tumba de su padre no obrar nunca contra <b>.
-<a> was the first to join <b_l> after the quarrel that founded it, when it had no friends. || <a> fue la primera persona en unirse <b_a> tras la disputa que la fundó, cuando no tenía amigos.
+<a> was the first to join <b_l> after the quarrel that founded it, when it had no friends. || <a> fue la primera persona en unirse <b_a> tras la disputa fundacional, cuando no tenía amigos.
 <a> pays for a candle every year for the founders of <b_l>. || <a> paga cada año una vela por los fundadores <b_de>.
 
 [loyalty pp]
@@ -498,7 +498,7 @@ One word from <b> was enough to have <a> dismissed, and <a> never learned why. |
 <a> and <b> fought over an inheritance that the court gave to a third cousin. || <a> y <b> se pelearon por una herencia que el tribunal dio a un tercer pariente.
 <b> broke a promise to build a cart for <a>, and <a> had to carry the harvest home on foot. || <b> incumplió la promesa de construir un carro para <a>, y <a> tuvo que acarrear la cosecha a pie.
 <a> was blamed for a mistake of <b> at a trial and spent a month in the cells. || Culparon a <a> de un error de <b> en un juicio, y <a> pasó un mes en el calabozo.
-<b> repeated in public what <a> said in grief at a funeral. || <b> repitió en público lo que <a> dijo de duelo en un funeral.
+<b> repeated in public what <a> said in grief at a funeral. || <b> repitió en público lo que <a> dijo en un funeral, aún en pleno duelo.
 <b> never returned the visit that <a> made when <b>'s house burned. || <b> nunca devolvió la visita que <a> le hizo cuando se quemó la casa de <b>.
 <a> had to sell {his|her} best field to cover a bill that <b> ran up. || <a> tuvo que vender su mejor campo para cubrir una cuenta que dejó <b>.
 <b> corrected <a> before the whole congregation on a point of law, and was right, which is the worst of it. || <b> corrigió a <a> ante toda la congregación en una cuestión de ley, y tenía razón, que es lo peor.
@@ -526,10 +526,10 @@ The temple chose a kinsman of <b> for the post that <a> had been waiting for. ||
 <a> remembers that <b> once refused its members shelter in a storm. || <a> recuerda que <b> negó cobijo a sus miembros durante una tormenta.
 <a> and <b> have not sat at the same table since a wedding between their families ended in a brawl. || <a> y <b> no se sientan a la misma mesa desde que una boda entre sus familias acabó a golpes.
 <a> blames <b> for the fire that destroyed its hall, though nothing was proved. || <a> culpa a <b> del incendio que destruyó su sede, aunque nada se probó.
-<b> undercut <a_l> at a fair when it was most in need. || <b> rebajó los precios de <a> en una feria cuando más lo necesitaba.
+<b> undercut <a_l> at a fair when it was most in need. || <b> vendió por debajo de los precios de <a> en una feria, cuando <a> más lo necesitaba.
 <a> and <b> trace themselves to one founder, and each says the other betrayed that founder's wishes. || <a> y <b> remontan su origen a una misma persona fundadora, y cada cual dice que la otra parte traicionó su voluntad.
 <a> was left out of the agreement that <b> signed with the authorities. || <a> quedó fuera del acuerdo que <b> firmó con las autoridades.
-<b> turned the patron of <a_l> against it in a single supper. || <b> volvió al mecenas de <a> en su contra en una sola cena.
+<b> turned the patron of <a_l> against it in a single supper. || <b> puso al mecenas de <a> en su contra en una sola cena.
 <a> has not forgiven <b> for a sentence on one of its members that <b> could have softened. || <a> no ha perdonado a <b> la condena de uno de sus miembros, que pudo haber suavizado.
 <b> copied the craft of <a_l> and sold it cheaper. || <b> copió el oficio <a_de> y lo vendió más barato.
 <a> and <b> disagree over who owes what for the rebuilding after a fire, and the sums keep growing. || <a> y <b> discrepan sobre quién debe qué por la reconstrucción tras un incendio, y las sumas siguen creciendo.
@@ -540,7 +540,7 @@ The temple chose a kinsman of <b> for the post that <a> had been waiting for. ||
 <a> remembers a winter in which <b> sold grain at triple the price. || <a> recuerda un invierno en que <b> vendió el grano al triple.
 At the founding of <a_l>, <b> was left out, and every anniversary reopens the wound. || En la fundación <a_de> se dejó fuera a <b>, y cada aniversario reabre la herida.
 <a> and <b> fought over a stray herd that was never found. || <a> y <b> se pelearon por un rebaño perdido que nunca apareció.
-<b> won the charter that <a_l> had paid to obtain. || <b> obtuvo la carta que <a> había pagado para conseguir.
+<b> won the charter that <a_l> had paid to obtain. || <b> obtuvo la carta por la que <a> había pagado.
 <a> remembers the day <b> turned its members out of a hall rented in good faith. || <a> recuerda el día en que <b> echó a sus miembros de una sala alquilada de buena fe.
 The founders of <a_l> and <b_l> quarrelled over a bell, and it was never hung. || Los fundadores <a_de> y <b_de> se pelearon por una campana, y nunca se colgó.
 <a> says that <b> began the quarrel with a joke at the expense of its leaders. || <a> dice que <b> empezó la disputa con una burla a costa de sus dirigentes.
@@ -559,7 +559,7 @@ The founders of <a_l> and <b_l> quarrelled over a bell, and it was never hung. |
 <b> sold the old meeting house of <a_l> for timber. || <b> vendió la vieja casa de reuniones <a_de> para sacar madera.
 <a> remembers that <b> voted against it in the vote that decided its fate. || <a> recuerda que <b> votó en contra en la votación que decidió su suerte.
 <b> was a trusted hand of <a_l> until one hard word ended it. || <b> fue de confianza <a_de> hasta que una palabra dura puso fin a todo.
-<a> will not forget that <b> struck it a poor bargain in a time of need. || <a> no olvida que <b> le hizo un mal trato en una hora de necesidad.
+<a> will not forget that <b> struck it a poor bargain in a time of need. || <a> no olvida que <b> le impuso un trato abusivo cuando más lo necesitaba.
 <a> blames <b> for a harvest feast that failed after months of preparation. || <a> culpa a <b> de que fracasara una fiesta de la cosecha tras meses de preparativos.
 <b> built a house over the graves of the founders of <a_l>. || <b> construyó una casa sobre las tumbas de los fundadores <a_de>.
 <b> mocked the old rites of <a_l> before the whole place. || <b> se burló de los viejos ritos <a_de> ante todo el lugar.
