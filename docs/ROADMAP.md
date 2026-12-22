@@ -133,7 +133,7 @@ the story.
 
 ## Phase 11 — Much more lore
 
-- [ ] Many more options everywhere the lore draws from: narrative sentences, people (traits, wants, secrets, roles), families, factions and their goals, relations, rumours and their truths, notable places, districts and names, in English and Spanish. Count today's variants per pool first, find the ones players see repeated soonest, and grow them by an order of magnitude. A new option in a dice table changes what an existing seed gives, so decide first how to keep old seeds (a content version in the output, or new options only in pools that are not dice tables)
+- [ ] Many more options everywhere the lore draws from: narrative sentences, people (traits, wants, secrets, roles), families, factions and their goals, relations, rumours and their truths, notable places, districts and names, in English and Spanish. Count today's variants per pool first, find the ones players see repeated soonest, and grow them by an order of magnitude. A new option in a dice table changes what an existing seed gives, so decide first how to keep old seeds (a content version in the output, or new options only in pools that are not dice tables). The count and the options are in [LORE_VARIANTS.md](LORE_VARIANTS.md)
 
 ## Phase 12 — Building plans
 

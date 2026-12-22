@@ -1,0 +1,357 @@
+# How varied the lore is today
+
+This is the first step of [Phase 11](ROADMAP.md#phase-11--much-more-lore): what the lore draws
+from, how soon a reader sees it repeat, and how to grow it without breaking old seeds. It is a
+measurement and a proposal. No lore was added and no output changed; the owner decides.
+
+The numbers come from `scripts/count_lore_variants.py` (a test in
+`python/tests/test_count_lore_variants.py` checks that it changes nothing it measures):
+
+```bash
+cd python
+python ../scripts/count_lore_variants.py --count 3000            # mixed types, seeds 1..3000
+python ../scripts/count_lore_variants.py --count 1000 --type village
+python ../scripts/count_lore_variants.py --profiles DIR          # a folder of Azgaar profiles
+```
+
+The same code and arguments give the same numbers. Three runs are used below: **mixed** (3000
+settlements, the six types picked at random, seeds 1 to 3000), **profiles** (the 637 burgs of one
+Azgaar world, in burg order, with their ties) and, where it matters, **villages** and **cities** alone.
+
+## 1. The pools
+
+### How a pool is chosen from, and what that means for old seeds
+
+There are three kinds of pool:
+
+* **Dice.** The tables of `tables.py` (70 tables, 367 entries) are rolled with `DiceRoller`, and
+  the lists of shops, services and worship places are sampled from the same dice stream. These
+  are the book's own tables. Everything else that depends on them (the whole settlement) comes
+  after them in the dice stream.
+* **A stream of its own.** Every narrative pool (people, families, factions, relations, rumours,
+  places, names, ties) draws from `derived_rng(seed, part)`: `society`, `society-noble`,
+  `factions`, `hooks`, `society-hooks`, `places`, `map-places`, `names:<type>`, `census`,
+  `world-government` and one `ties:<pair of towns>` stream per pair. Inside a stream the draws
+  follow one another, so a change in one pool can move everything drawn later from that stream.
+  The streams also read each other's results (places, then rumours, then people, then factions, then
+  the rumours about people), so a changed result is passed on even when the stream is not shared.
+* **Counted.** A sentence frame chosen by position (`frames[person number % 5]`) uses no random
+  number at all. Adding an option changes the text of old seeds but not their data (see 3).
+
+### The pools, with their sizes
+
+Options are English and Spanish pairs, so both counts are equal (the faction names are the only
+case where Spanish has fewer distinct strings: 1116 against 1128 in English, because some pairs
+share a translation). "Left" is the size of the list at the moment of the draw, from the traced
+runs, which is what the filters leave (median, and the range).
+
+| What | File and symbol | Options | Filter | Left | Drawn per settlement | Chosen how |
+|---|---|---:|---|---|---|---|
+| Traits | `society_traits.TRAITS`, `ROLE_TRAITS` | 61 + 6 for each of 6 roles | role; not used in this settlement | 60 (51 to 61); 6 (2 to 12) | 6.6 people, one each | `society` stream; half the draws take the role's list |
+| Wants | `society_wants.MOTIVATIONS`, `ROLE_MOTIVATIONS` | 40 + 5 for each role | the same | 39 (31 to 40); 5 | 6.6 | `society` |
+| Secrets (game master) | `society_wants.SECRETS`, `ROLE_SECRETS` | 39 + 5 for each role | what the person may not have | 37 (29 to 39); 5 | 6.6 | `society` |
+| Professions | `society_roles.LEADERSHIP`, `LAW`, `KEEPERS`, `WORSHIP`; `society_work` | 33 + 19 + 17 rules with 1 to 3 professions each, and 61 places with one; 103 seen in 3000 | the government, the law, the place the person keeps | 1 to 2 | 6.6 | `society`; mostly fixed by the place |
+| Given names | `society_family.FEMININE`, `MASCULINE` | 131 + 127 | gender; not repeated | 127 (105 to 200 with surnames) | 20 draws for names and surnames | `society` |
+| Surnames | `society_family.SURNAMES` | 200 | not repeated | 200 | 5.6 families | `society` |
+| Why a head lives alone | `society_family.ALONE_REASONS` | 6 | age | 5 | 1.2 (in 34%) | `society` |
+| Faction names | `faction_names.NAMES` (12 adjectives times 7 nouns) | 84 for each of 14 kinds | kind; not used; not the name of a place | 84 (82 to 84) | 2.7 | `factions` |
+| Faction goals | `faction_goals.GOALS` | 10 for each of 14 kinds | kind; public ones for a public faction; the map must allow it | 9 (6 to 10) | 2.7 (2.5 public) | `factions` |
+| Faction methods (game master) | `faction_goals.METHODS` | 10 for each kind | kind; the map | 10 | 2.7 | `factions` |
+| Relation reasons | `relation_reasons.REASONS` | 8 for each of 18 (bond, ends) pairs | bond and who is in it | 8 | 6.6 (4.0 known, 2.6 secret) | `factions` |
+| Rumours | `hook_general`, `hook_people`, `hook_world`, `hook_places`, `hook_notable`, `hook_diplomacy` (`hooks.CATALOG`) | 104 templates, 127 variants (1 to 3 each) | type, fields, notable places, the map | 20 to 26 templates (5 to 40); 1 variant | 2.3 (2 for small types, 3 for cities) | `hooks`: template by weight, then variant |
+| Rumours about people | `hook_society_catalog.TEMPLATES` | 56 templates, 112 variants (2 each) | the people, factions and relations that exist | 14 templates (2 to 28); 2 variants | 1.3 (1 or 2) | `society-hooks` |
+| Notable place names | `places_names.NAMES` | 63 to 136 for each of 18 families | family; not used; no word shared with another place | 70 (36 to 136) | 3.3 | `places` |
+| Notable place traits and stories | `places_text.TRAITS`, `STORIES` | 8 to 12 for each family (168 in all) | family | 8 to 12 | 3.3 each | `places` |
+| District paragraphs | `district_lore.BODIES` | 3 for most of 30 (kind, wealth), 4, 6 and 10 for four | kind and wealth | 3 | 4.5, in 17% of settlements (cities) | counted: the first unused |
+| Place openings, "it stands in", "stands here" | `places.OPENING_EN` and the NAMED, WHERE, STAND, ALSO lists | 5, 5, 4, 4, 3 | temple or not; has a district | the whole list | 3.3 places | counted (place number, shifted by a sum of the first name) |
+| People paragraph frames | `society_lore.OPENINGS_EN` 5, `TRAIT_EN` 4, `WANT_EN` 5, `HOME_EN` 3, `ALONE_EN` 3, and the sentences inside `_pred` | 3 to 5 each | none | the whole list | 6.6 people | counted (person number, hard-coded `% 5`, `% 4`) |
+| Faction paragraph frames | `faction_lore.OPENINGS_EN` 3, `GOAL_EN` 3, `ORDERS` 4, five strengths of 4 | 3 to 4 | influence | the whole list | 2.7 | counted (faction number) |
+| Ties between towns | `world_ties_text.WORDINGS`, `SECRETS`, `COLOURS` | 3 for each of 17 kinds; 1 to 3 secrets for 11; 3 for each of 3 moods | kind; some need both states | 3 | 3.7 per burg in a world | `ties:<pair>` stream |
+| Settlement names | `names` (169 stems, 14 neutral words, 18 themes with 6 to 10 prefixes and 5 to 8 suffixes, 3 to 5 patterns by type) | 1700 to 2500 names for one type and location | type and location; a seam that reads badly is refused | | 1 | `names:<type>` |
+| World, map and label prose | `prose_en`, `world_lore`, `map_lore`, `world_sheet_lore`, `name_meaning`, `heraldry*` | one phrase for each label or building count | the dice results and the map | | many | by label: no choice at all |
+| Dice tables | `tables.py` | 70 tables, 367 entries (4 to 10 each; the die is written in the generator, not in the table) | type | | about 15 rolls | dice |
+| Shops, services, worship | `tables.*_SHOPS`, `_SERVICES`, `_WORSHIP_PLACES` | 4 to 20 | type | the whole list | 3 to 20 | `rng.sample` on the dice stream |
+
+The census (`census_lore`, `society_census`) is optional and for villages only; it is not measured.
+
+Two things hide in the table.
+
+* A **person's** paragraph is told with frames that depend only on the person's position in the
+  list (`v = index`, then `OPENINGS[v % 5]`, `TRAIT[(v + 1) % 4]`, `WANT[(v + 2) % 5]`): the
+  first person of every settlement opens the same way, the second the same way, and so on.
+  The frames have no randomness, so for that part the real number of options is the number of
+  positions, not the length of the lists. The same holds for the factions (`openings[index % 3]`)
+  and the district paragraphs (rotating by how many districts of the same kind came before).
+* The **rumours** are 127 variants but one per template for most (104 templates, 127 variants), and
+  a settlement picks 2 or 3 from the 20 to 26 that its type and fields allow.
+
+## 2. How soon a reader sees a repeat
+
+The settlements of a run are read in order. For each topic, only the settlements that show it
+count. Starting from every settlement in turn, the reader goes on until a settlement shows an
+option that was already seen since the start (or shows it twice); that count is the "median to a
+repeat" and the chances within 5 and within 10 are the share of starts that got a repeat by then.
+"Recycled" is the share of what is shown that was already shown in the previous 10 settlements.
+A template with other names is the same option (the names of the settlement, its people, factions
+and places are masked; he, she, him, her are one word). All of it in English; Spanish uses the
+same choices.
+
+**Score** = prominence times how often the topic shows times the recycled share, so a topic that is
+read by everyone in every settlement and is mostly recycled comes first. Prominence is my
+judgement: 3 for what every reader reads at once (the lines of each person, rumours, places, the
+public aims of factions), 2 for a later section, the game master's pages or something only some
+settlements have, 1 for a detail or a label of the book's tables.
+
+### Ranking (mixed run, 3000 settlements)
+
+| # | Topic | Prom. | Shown in | Per settlement | Distinct seen | Median to a repeat | Within 5 | Within 10 | Recycled in 10 | Score |
+|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | Wants of the people | 3 | 100% | 6.6 | 70 | 2 | 100% | 100% | 67% | 2.01 |
+| 2 | Traits of the people | 3 | 100% | 6.6 | 97 | 3 | 99% | 100% | 56% | 1.68 |
+| 3 | Secrets of the people (game master) | 2 | 100% | 6.6 | 70 | 2 | 100% | 100% | 68% | 1.36 |
+| 4 | Professions | 2 | 100% | 6.6 | 103 | 2 | 100% | 100% | 58% | 1.16 |
+| 5 | Rumours about the place and the world | 3 | 100% | 2.3 | 145 | 4 | 75% | 99% | 38% | 1.14 |
+| 6 | Reasons of the known relations | 2 | 100% | 4.0 | 123 | 4 | 87% | 100% | 39% | 0.78 |
+| 7 | Traits of the notable places | 3 | 100% | 3.3 | 170 | 5 | 62% | 99% | 25% | 0.75 |
+| 8 | Stories of the notable places | 3 | 100% | 3.3 | 172 | 5 | 62% | 98% | 25% | 0.75 |
+| 9 | Book table: attitude, age, wealth | 1 | 100% | 1.0 | 11 to 13 | 4 | 74 to 81% | 100% | 65 to 70% | 0.65 to 0.70 |
+| 10 | Goals of the factions (public) | 3 | 86% | 2.5 | 120 | 6 | 46% | 92% | 24% | 0.62 |
+| 11 | Rumours about the people and factions | 3 | 100% | 1.3 | 109 | 8 | 26% | 75% | 20% | 0.60 |
+| 12 | Surnames; given names | 2 | 100% | 5.6; 6.6 | 200; 258 | 4 | 76%; 81% | 100% | 24%; 23% | 0.48; 0.46 |
+| 13 | Reasons of the secret relations (game master) | 2 | 100% | 2.6 | 146 | 6 | 44% | 91% | 21% | 0.42 |
+| 14 | Methods of the factions (game master) | 2 | 92% | 2.7 | 142 | 6 | 47% | 92% | 22% | 0.40 |
+| 15 | Why a head of family lives alone | 1 | 34% | 1.2 | 6 | 3 | 97% | 100% | 91% | 0.31 |
+| 16 | Names of the factions | 2 | 92% | 2.7 | 1110 | 14 | 7% | 31% | 3% | 0.17 |
+| 17 | Names of the notable places | 3 | 100% | 3.3 | 1733 | 13 | 10% | 36% | 3% | 0.09 |
+| 18 | Paragraphs of the districts (cities) | 2 | 17% | 4.5 | 359 | 5 | 59% | 99% | 17% | 0.06 |
+| 19 | Settlement name | 3 | 100% | 1.0 | 2667 | 108 | 0% | 1% | 0% | 0.00 |
+
+Reading it: a reader has seen a repeated want after two settlements and a repeated trait after
+three, and by the tenth settlement nearly every reader has met a repeat of almost everything.
+Seven in ten wants and secrets, and more than half the traits and professions, were already shown
+in the last ten settlements. The pools are used up: 3000 settlements show all 70 wants and 97
+traits there are (the "Distinct" column is the size of the whole pool). Names (settlement, place,
+faction) are fine: the problem is the sentences, not the names.
+
+The same is true of the world of 637 burgs (profiles run): wants 64% recycled, traits 54%, professions 70%, secrets 65%, place traits 27%, place
+stories 21%, rumours about the place 36%. What a world adds: the **ties** (3.7 a burg; 17 kinds with
+3 wordings each) are 51% recycled with a median of 3 settlements to a repeat, the kind of tie
+is 92% recycled (17 kinds) and the ties' secrets 66%.
+
+### Sentences, by section (what a reader actually reads)
+
+Counted over the English lore text, every sentence masked as above. A section made of many
+sentences has a repeat almost at once, so only the recycled share and the type of pool matter.
+
+| Section | Sentences each | Recycled in 10 | What it is made of |
+|---|---:|---:|---|
+| People | 29.7 | 32% | the pools above, joined by position-counted frames |
+| Factions | 13.9 | 45% | names, goals and strength sentences; counted frames (3 to 4 options) |
+| For the game master (truths, secrets, methods, bonds) | 11.0 | 31% | the same pools |
+| Notable places | 10.0 | 26% | traits and stories (8 to 12 a family), counted openings |
+| Introduction | 3.6 | 31% | prose by label (one phrase for each dice result), district paragraphs |
+| Rumours | 3.7 | 32% | 127 variants |
+| Fortification sections (structural status, order and resources, tactical position) | 2.0 | 94% | one phrase for each dice result: 8 sentences in all |
+| Ties of the people | 3.2 | 60% | relation sentences |
+
+By type, a reader who reads only one type meets more repeats, because each type uses a subset:
+among **villages** wants are 60% recycled, professions 83%, the sentences of the introduction
+69%; among **cities** wants 76%, traits 64%, professions 82%, rumours about the place 50%,
+the public aims of the factions 43%, reasons of the known relations 48%, and the median to a
+repeat is 2 settlements for the people texts and 3 for rumours (1 for the sentences of the people
+section: consecutive cities already share one).
+
+## 3. What changes in old seeds when an option is added
+
+All the experiments below add an option **in memory** (nothing is committed) to one pool, generate
+150 settlements of each of the six types (900) with the same seeds, and compare the output
+(`settlement_to_dict`) part by part with the unchanged code. The ties experiment uses the 637
+profiles.
+
+### The mechanism
+
+The generators draw with `choice`, `randint`, `randrange`, `sample` (rejection sampling: a number
+of bits is read and a value out of range is thrown away and read again) or with `choices` (one
+float per draw, scaled to the size). Measured on 20,000 seeds, adding one option to a list of
+n gives a different pick in this share of draws:
+
+| From n to n+1 | `choice` | Why |
+|---|---:|---|
+| 61 to 62 | 1.5% | same 6 bits; only the value 61 is now accepted |
+| 63 to 64 | 98.5% | the number of bits goes from 6 to 7: every draw changes |
+| 64 to 65 | 1.6% | the same 7 bits |
+| 10 to 11 | 9% | |
+| 169 to 170 | 0.5% | |
+| 61 to 610, 12 to 120 | 99.8%, 99.2% | ten times larger: the bits and the mapping change |
+| `choices`, 61 to 62 | 49% | one float each, scaled: half the picks move, but the stream is not shifted |
+
+So **one added option mostly leaves old seeds alone, ten times as many options changes every
+seed**. And when a draw of `choice` does change, it consumes a different amount of the stream, so
+every later draw of the same stream moves too.
+
+### The experiments (900 settlements unless stated)
+
+| Pool and change | Settlements changed | What changed |
+|---|---:|---|
+| `CITY_SHOPS` +1 (dice sample) | 150 of 150 cities | every dice field and everything after them |
+| `CITY_LOCATION` +1, die d10 to d11 (dice table) | 8 of 150 cities (5%) | when it changes, the rest of the settlement from there |
+| `TRAITS` +1 (society) | 63 (7%) | traits 63; also families 25, relations 24, rumours 20, names of people 20, factions 17 |
+| `ROLE_TRAITS['ruler']` +1 | 139 (15%) | the same parts |
+| `SECRETS` +1 | 81 (9%) | the same parts |
+| `SURNAMES` +1 | 30 (3%) | people, families, relations, factions |
+| `TRAITS` ten times (61 to 610) | 888 (99%) | traits 888; families 416, relations 398, names of people 380, rumours 348, factions 343 |
+| `GOALS['guild']` +1 (factions) | 39 (4%) | factions, relations, rumours only |
+| `GOALS['guild']` ten times | 270 (30%) | only settlements with a guild; factions, relations 82, rumours 109 |
+| `REASONS[alliance, people]` +1 | 178 (20%) | relations; rumours 5 |
+| a general rumour template +1 (hooks) | 133 (15%) | rumours; 4 settlements also changed people (hooks steer who is chosen) |
+| a second variant of one rumour | 6 | rumours |
+| a variant of one people rumour template (`society-hooks`) | 12 | rumours |
+| places `TRAITS['tavern']` +1 | 6 | notable places |
+| places `TRAITS['tavern']` ten times | 122 (14%) | notable places (3 rumours, 1 settlement's people) |
+| places `NAMES['tavern']` +1 | 1 | notable places |
+| `names.STEMS` +1 | 3 | settlement name only |
+| `names.STEMS` ten times | 638 (71%) | settlement name only |
+| notable-place openings, a sixth one (counted) | 431 (48%) | text only; no data changes |
+| `society_lore.TRAIT_EN` +1, nothing else changed (counted, `% 4` hard-coded) | 0 | the new option is never used |
+| `district_lore.BODIES[mixed, Moderate]` +1 (counted) | 0 of 300 | never reached: the first unused option comes first |
+| a tie wording for kind `cousins` +1 (637 burgs) | 211 burgs of 637 | tie texts; 18 ties changed kind or partner; nothing else of the settlement |
+
+What this shows:
+
+* **No pool grows without changing old seeds in the part it feeds.** The only question is how far
+  the change reaches.
+* The dice pools reach everything after them (the whole settlement), so growing them is the most
+  expensive. They are the book's tables and need no growth.
+* The `society` pools (traits, wants, secrets, names of people) reach every later draw of the
+  society stream: people, families, then factions, relations and rumours that read them. This is
+  where the growth is needed most and it is where it hurts most.
+* The `factions`, `hooks`, `places` and `names` pools reach less, because they come later or
+  feed little: a goal changes factions, relations and the rumours that quote them; a name stem
+  changes only the name.
+* A counted pool never moves data, but an appended option is **not shown**: counted frames with a
+  hard-coded modulus or a "first unused" rule do not reach an appended option, and a changed
+  modulus changes the text of almost every seed.
+
+## 4. Ways to grow without breaking old seeds
+
+**(a) A content version written in the output and accepted as an option.** Each option carries
+the version that added it (a number next to it, or a list per version that is appended and never
+reordered). A draw uses the options whose version is at most the settlement's. The output says
+`"content": N`, and a seed, a profile or the CLI can ask for an older one.
+
+* Effect, measured: with the ten times larger `TRAITS` and a gate that hides the new traits (version
+  0) 0 of 900 settlements changed; with the gate open (version 1) 888 changed, as in section 3.
+  A seed plus its version always gives the same text.
+* Cost on this code: every draw of a text pool needs the filter (`_Builder._pick`, `NamePool`,
+  `add_factions`, `build_relations`, `choose_places`, the hooks). The filter must come before any
+  sort or weight that reads the pool (`generate_hooks` sorts the catalogue by a hash of each key,
+  so a new template must not enter the sort in an old version). Counted frames need the
+  modulus to be the length at that version, not a literal (`% 5`, `% 4`). Old options may never
+  be removed, reordered or edited, and the goldens must be written for a chosen version (the
+  default would move on each bump, so tests pin it). One more field in the JSON
+  (`docs/JSON_SCHEMA.md`, the schema, the web page) and one more option in the CLI.
+  The code does not duplicate content, since versions are prefixes of one list.
+* What it keeps: byte-identical output for a (seed, version). What it does not do: show the old
+  seed's text in the new version, which is meant to differ.
+
+**(b) New options only in pools whose draw disturbs nothing else.** Section 3 shows that the
+pools that reach little are `names` (the last thing its stream does), the place names and traits,
+and a goal or a reason (the tail of the factions stream). But even these change the old seed in
+the part they feed (a stem: the name of 3 of 900 now, 71% when ten times larger), so this is not
+"old seeds stay": it is "old seeds change less". It is also no use for the pools that need growth
+most (traits, wants, secrets, rumours, relations) because they sit early in a stream or are read
+by later ones. Cost: nothing to build; the benefit is only a smaller blast radius.
+
+**(c) A separate derived stream for each pool.** Each text pool draws from `derived_rng(seed,
+"pool:traits")` and so on, so growing a pool moves only that pool. Prototype in memory for the
+traits, wants and secrets: switching them to their own streams changes **all** 900 old settlements
+once (the society stream is no longer consumed by them); after that, making the traits ten times
+larger changed the traits, wants and secrets of 886 settlements and **nothing else** (names, ages,
+families, factions, relations and rumours identical). The pool itself still gives different picks
+for every seed.
+
+* Cost on this code: one stream per pool, each name a permanent contract (a new pool adds a new
+  name; renaming moves every seed). The `used` sets ("not used before in this settlement") need to
+  live with the pool's stream. The one-time change of every old seed.
+* It limits the damage but keeps no old seed's text. It combines with (a): the version decides
+  which options exist, the stream decides that nothing else moves.
+
+**(d) Accept that seeds change in a major version.** Add the content, regenerate the goldens,
+state it in the changelog and the release notes (the package is 0.x, so semantic versioning allows
+it).
+
+* Cost: nothing to build, the cheapest by far. Every saved seed gives other people and other texts
+  afterwards; a game master who keeps a seed and not the text loses the settlement. The old
+  goldens go (`python/tests/snapshots`), and with them the proof that a refactor changed nothing.
+  Each later growth is another break unless the version is added then.
+
+**Recommendation: (a), with (c) as the later refinement for the three pools of the people.**
+The growth asked for is ten times larger, which by section 3 changes every seed, so (b) cannot keep
+old seeds, and (d) throws away the property that this code is built around (the generator's own contract says "seeded
+output must stay stable"). (a) is the only option that gives byte-identical output for a stored
+(seed, version), it duplicates nothing because versions are prefixes of one list, and it can be put
+in first with no content (version 1 equal to today) so that the mechanism is tested before any
+growth. (c) can come after, to keep a growth of the traits from moving the names and ages of the
+same version-2 settlement; it is not needed to keep old seeds. The owner decides.
+
+## 5. Growth targets and an order of work
+
+Targets are what the measurements ask for: a median of at least 10 settlements to a repeat for
+what every reader sees, and no pool with fewer than about 30 options left after the filters.
+A pool of n equally likely options shown k times a settlement is repeated within 10 settlements
+by most readers unless n is more than a few times larger than 10 k, so the people texts (6.6
+a settlement) want a few hundred. Both languages together, each option written once as a pair.
+
+| Pool | Today | Target | Why |
+|---|---:|---:|---|
+| Traits | 61 + 6 a role | 400 + 30 a role | rank 2; every person |
+| Wants | 40 + 5 a role | 300 + 25 a role | rank 1 |
+| Secrets | 39 + 5 a role | 300 + 25 a role | rank 3 |
+| Professions | 103 seen | 300, several for each place and role | rank 4; most roles have 1 |
+| Rumours about the place | 127 variants (104 templates) | 800 (more variants of each template, then new templates) | rank 5; read by everybody |
+| Rumours about people and factions | 112 variants | 500 | rank 11 |
+| Reasons of relations | 8 a (bond, ends) | 40 | rank 6 and 13 |
+| Notable place traits and stories | 8 to 12 a family | 80 a family | ranks 7 and 8 |
+| Faction goals and methods | 10 a kind | 60 a kind | ranks 10 and 14 |
+| Why a head lives alone | 6 | 30 | rank 15 |
+| Frames of the people and faction paragraphs and the place openings | 3 to 5 a slot, chosen by position | 20 a slot, picked by a draw or a hash, not by position | the hidden repeat of section 2 |
+| District paragraphs | 3 a kind and wealth | 12 | cities |
+| Fortification, village and other label prose | one phrase a label | 3 a label, picked by a draw | the sections at 94% recycled |
+| Ties of towns | 3 a kind, 1 to 3 secrets | 15 a kind, 8 secrets | a world has 3.7 a burg |
+| Given names, surnames | 258, 200 | 600, 600 | rank 12, low |
+| Faction and place names, settlement names | 1128, 1403, 1700 to 2500 | leave | ranks 16 to 19 |
+
+Small pull requests, in this order (each one adds options in English and Spanish only, re-runs the
+script and updates the numbers here):
+
+1. The content version (version 1 equal to today, the field in the output and the schema, the
+   option in the CLI, the filter in every draw, tests that an old version gives today's bytes).
+   No content. This is the step the rest depends on, and the owner may choose another way
+   in section 4 first.
+2. Traits, wants and secrets, with the role lists (the most prominent and the most repeated).
+3. Rumours: more variants for the templates that have one, then new templates; and the rumours about people.
+4. Relation reasons, faction goals and methods, why a head lives alone.
+5. Notable places: traits and stories.
+6. Frames chosen by position: a draw (or a hash of the seed) for the people paragraph, the faction
+   paragraph, the place openings; this needs the version, because it changes the text of every
+   old seed.
+7. Professions, and the label prose of the fortification, village and other generators.
+8. Districts and the world and map sentences.
+9. Ties between towns.
+10. Names, last.
+
+## What was not measured
+
+* The Spanish text. It is built from the same choices, so the repetition is the same by
+  construction; only the number of distinct options is counted in both languages.
+* The census (villages, optional), `--coherent` mode, and the heraldry, the meaning of the
+  name and the marker notes of an Azgaar sheet. The sheet is not part of the lore text that was read.
+* How much a real reader minds. The prominence is my judgement, and the score is only an order.
+* Readers who see the settlements in another order than seed order (or the burg order of the
+  profiles), or who read the web page rather than the text.
+* The truths of the rumours are not counted on their own: each is tied to its rumour variant, so
+  it repeats exactly as often.
+* The ties were measured only on the profiles, where the masking replaces every capitalised word
+  of a tie, so two wordings that differ only in a capitalised word count as one.
+* The seed experiments use 150 seeds for each type; the size of a change is an estimate, with
+  the order of magnitude sure and the exact percentage not.
