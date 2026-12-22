@@ -344,7 +344,8 @@ script and updates the numbers here):
 2. Traits, wants and secrets, with the role lists (the most prominent and the most repeated).
    **Done** (content versions 2 and 3): see "Step 2 results" and "Step 2b results" below.
 3. Rumours: more variants for the templates that have one, then new templates; and the rumours about people.
-   The rumours about the place and the world are **done** (content version 4): see "Step 3 results" below.
+   The rumours about the place and the world and the rumours about the people are **done** in
+   content version 4: see "Step 3 results" below.
 4. Relation reasons, faction goals and methods, why a head lives alone.
 5. Notable places: traits and stories.
 6. Frames chosen by position: a draw (or a hash of the seed) for the people paragraph, the faction
@@ -460,8 +461,34 @@ target of section 5, and the share recycled in the last ten settlements falls fr
 fifths to one twelfth. The template alone (what a rumour is about) repeats sooner, a median of 5,
 because a settlement picks its rumours from the hooks its data allows, and a village or a trading
 post is offered fewer than a city. The truths are tied to their variant, so they repeat as often.
-The rumours about the people and factions that come from the society catalogue are not part of
-this step.
+
+### Step 3 results (content version 4): the rumours about the people
+
+Step 3 has two parts that do not touch each other: the general catalogue `hooks.CATALOG` (rumours
+about the place and the world) and `hook_society_catalog.TEMPLATES` (rumours about the people,
+factions and relations that exist). Version 4 appends 396 variants to the second, in 78 new
+templates and as extra variants of the 56 old ones, in English and Spanish, each with its truth for
+the game master (sometimes true, half true or false). Every relation, kind of faction, role and
+join has 8 to 12 new variants; the hidden band of criminals has 12 more symptoms; three new frames
+open the truth of a faction text. Nothing of versions 1 to 3 was edited, removed or reordered: the
+new templates carry `since=4` and are filtered out by `visible` before any sort or draw, so
+`--content 1`, `--content 2` and `--content 3` still give byte for byte what they gave before. The
+same mixed run (3000 settlements, seeds 1 to 3000):
+
+| People rumours | Version 3 | Version 4 |
+|---|---:|---:|
+| Templates | 56 | 134 |
+| Variants | 112 | 508 |
+| Distinct seen in 3000 settlements | 110 | 473 |
+| Effective (what the repeat metric counts) | 77 | 343 |
+| Median to a repeat | 8 | 17 |
+| Within 5 settlements | 28% | 6% |
+| Within 10 settlements | 76% | 22% |
+| Recycled in the last 10 | 20% | 4% |
+
+A reader now meets a repeat of a rumour about the people after 17 settlements, not 8, and only a
+fifth of the readers have met one by the tenth settlement. A settlement tells only one or two of
+them (1.3 on average), so the size of the pool, more than the draw, is what sets the median.
 
 ## What was not measured
 

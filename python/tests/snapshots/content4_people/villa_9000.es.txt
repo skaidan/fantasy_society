@@ -1,0 +1,228 @@
+==========================================================================================
+                                     ENCLAVE: Peatham
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Villa
+  Semilla:                   9000
+  Contenido:                 4
+  Ubicación:                 Ciénaga
+  Tamaño:                    Muy grande
+  Antigüedad:                Antigua
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Comercio - Enfoque comercial
+  Afluencia de visitantes:   Muy baja - Visitas escasas
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Mixta
+  Densidad de población:     Densa
+  Liderazgo:                 Consejo
+  Fuerzas del orden:         Guardia profesional
+  Actitud:                   Amistosa
+  Delincuencia:              Alta
+  Riqueza:                   Pudiente
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (17):
+    - Banco
+    - Carpintero
+    - Alquimista
+    - Curandero
+    - Establos
+    - Herrero
+    - Tejedor
+    - Joyero
+    - Taberna
+    - Posada
+    - Escriba
+    - Alfarero
+    - Cantero
+    - Fabricante de armaduras
+    - Calderero
+    - Carnicero
+    - Artesano del cuero
+
+  Servicios (2):
+    - Herrero
+    - Servicios bancarios
+
+  Lugares de culto (1):
+    - Templo
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Llama Fría (Herrero)
+      Una herradura clavada sobre la puerta está lisa de desgaste, porque todo el que entra la toca.
+      Aquí se forjó de nuevo una llave perdida a partir de un dibujo hecho en una servilleta, y la cerradura que abría nunca apareció.
+    - El Cofre Pesado (Servicios bancarios)
+      Una balanza preside el mostrador, y a los visitantes se les pesa en moneda solo tras haberlos pesado con la mirada.
+      Un deudor saldó una vez un préstamo con un libro raro en lugar de moneda, y el libro permanece desde entonces en la cámara, sin leer.
+    - Templo de la Campana Suave (Templo)
+      Los fieles dejan los zapatos en pares ordenados en el umbral, y los pares nunca se mezclan.
+      La túnica de quien oficia está remendada con tela de todas las familias de la comunidad, para que nadie falte nunca al oficio.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Faren Hartbrek, concejal (hombre, 53 años): forma parte del consejo
+      firma con un garabato que lleva más tiempo que la propia decisión; quiere pasar un día en el cargo sin nada que decidir
+    - Zinna Dalbrek, concejala (mujer, 66 años): forma parte del consejo
+      nunca se la ve sin un pequeño cuchillo de plata, que solo sirve para las manzanas; quiere sostener la última nota hasta que la sala se calle
+    - Fressa Dalbrek, concejala (mujer, 34 años): forma parte del consejo
+      se sienta sobre las manos para que dejen de moverse; quiere dejar una concha en el umbral de un amigo que nunca ha visto el mar
+    - Amris Brannel, concejala (mujer, 51 años): forma parte del consejo
+      se absorbe tanto en sus pensamientos que la sopa se enfría sin remedio; quiere ver el amanecer desde el tejado
+    - Kirsel Halmoor, concejala (mujer, 60 años): forma parte del consejo
+      toma el camino largo a cada cita, para ver qué ha cambiado; quiere pasar una temporada viviendo solo de lo que da el bosque
+    - Hedra Hartbrek, capitana de la guardia (mujer, 53 años): mantiene el orden
+      duerme con el sueño ligero y presume de ello; quiere afinar la vieja arpa hasta que suene como antes
+    - Branko Dalbrek, sacerdote (hombre, 68 años): dirige el culto
+      El Templo de la Campana Suave
+      se niega a que lo traten por su título y responde a cualquier otra cosa; quiere volver a un lugar tras una larga ausencia y ser bien recibido
+    - Teodor Halmoor, herrero (hombre, 30 años): lleva un lugar
+      La Llama Fría
+      tiene un cajón de muestras que crece y que no enseña; quiere lograr que una asamblea discutidora se ponga de acuerdo en una cosa, la que sea
+    - Lander Hendrake, banquero (hombre, 47 años): lleva un lugar
+      El Cofre Pesado
+      regala algo pequeño y lo menciona durante una semana; quiere saber el precio del grano en tres sitios antes de que cambie
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Hartbrek (corriente)
+        Faren Hartbrek, 53: cabeza de familia
+        Hedra Hartbrek, 53: esposa
+    - Dalbrek (artesana)
+        Zinna Dalbrek, 66: cabeza de familia
+        Branko Dalbrek, 68: esposo
+        Jovena Dalbrek, 87: madre
+        Fressa Dalbrek, 34: hija
+    - Brannel (artesana)
+        Amris Brannel, 51: cabeza de familia
+        Falmor Brannel, 48: esposo
+    - Halmoor (artesana)
+        Kirsel Halmoor, 60: cabeza de familia
+        Teodor Halmoor, 30: hijo
+    - Hendrake (mercantil)
+        Lander Hendrake, 47: cabeza de familia
+        Gorvan Hendrake, 44: esposo
+        Orrin Hendrake, 26: hijo
+        Herrin Hendrake, 23: hija
+        Ingvar Hendrake, 16: hijo
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Vela Vieja (orden religiosa; influencia 4 de 5): dirige Branko Dalbrek
+      Objetivo: conseguir que el calendario de la orden rija los días de mercado
+    - El Cepillo Fiel (gremio de gente de oficio; influencia 3 de 5): dirige Teodor Halmoor
+      Miembros: Kirsel Halmoor
+      Objetivo: lograr una norma que reserve a los socios el tomar aprendices
+    - El Candelero Firme (círculo de allegados; influencia 5 de 5): dirige Amris Brannel
+      Miembros: Faren Hartbrek
+      Objetivo: evitar que se abandonen los viejos ritos de la casa
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Alianza: El Cepillo Fiel - La Vela Vieja
+    - Deuda: La Vela Vieja > El Candelero Firme
+    - Viejo rencor: El Candelero Firme - Lander Hendrake
+    - Deuda: Kirsel Halmoor > Branko Dalbrek
+    - Alianza: Teodor Halmoor - Zinna Dalbrek
+    - Deuda: Amris Brannel > Hedra Hartbrek
+    - Deuda: Lander Hendrake > Amris Brannel
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Villa: Peatham
+
+UBICACIÓN: Ciénaga
+ANTIGÜEDAD: Antigua
+ESPECIALIDAD: Comercio - Enfoque comercial
+
+Esta villa, de tamaño muy grande, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.
+
+COMUNIDAD:
+- Afluencia de visitantes: Muy baja - Visitas escasas
+- Demografía: Mixta
+- Densidad de población: Densa
+- Liderazgo: Consejo
+- Fuerzas del orden: Guardia profesional
+- Delincuencia: Alta
+- Riqueza: Pudiente
+- Actitud: Amistosa
+
+ESTABLECIMIENTOS:
+Tiendas: banco, carpintero, alquimista, curandero, establos, herrero, tejedor, joyero, taberna, posada, escriba, alfarero, cantero, fabricante de armaduras, calderero, carnicero, artesano del cuero
+Servicios: herrero, servicios bancarios
+Lugares de culto: templo
+
+LUGARES DESTACADOS:
+La Llama Fría es una herrería. Una herradura clavada sobre la puerta está lisa de desgaste, porque todo el que entra la toca. Aquí se forjó de nuevo una llave perdida a partir de un dibujo hecho en una servilleta, y la cerradura que abría nunca apareció.
+
+Cualquier visitante oirá hablar de El Cofre Pesado, una casa de banca. Una balanza preside el mostrador, y a los visitantes se les pesa en moneda solo tras haberlos pesado con la mirada. Un deudor saldó una vez un préstamo con un libro raro en lugar de moneda, y el libro permanece desde entonces en la cámara, sin leer.
+
+El Templo de la Campana Suave es un lugar que los fieles conocen bien. Los fieles dejan los zapatos en pares ordenados en el umbral, y los pares nunca se mezclan. La túnica de quien oficia está remendada con tela de todas las familias de la comunidad, para que nadie falte nunca al oficio.
+
+GENTE:
+Faren Hartbrek, de 53 años, forma parte de quienes gobiernan Peatham como concejal. Quien lo conoce nota que firma con un garabato que lleva más tiempo que la propia decisión. Aspira a pasar un día en el cargo sin nada que decidir. Es de la familia Hartbrek, gente corriente, y comparte casa con su esposa.
+
+Zinna Dalbrek, una mujer ya mayor, se sienta entre quienes gobiernan Peatham como concejala. Los Dalbrek, su familia, son gente de oficio. En su casa tiene a su esposo, su madre y una hija de 34 años. Nunca se la ve sin un pequeño cuchillo de plata, que solo sirve para las manzanas. Daría lo que fuera por sostener la última nota hasta que la sala se calle.
+
+Fressa Dalbrek tiene 34 años y comparte el gobierno de Peatham como concejala. Lo primero que se nota es que se sienta sobre las manos para que dejen de moverse. Es la hija de Zinna Dalbrek, cabeza de la familia Dalbrek. Se ha propuesto dejar una concha en el umbral de un amigo que nunca ha visto el mar.
+
+A los 51 años, Amris Brannel tiene voz en el gobierno de Peatham como concejala. Es de la familia Brannel, gente de oficio, y comparte casa con su esposo. Es alguien que se absorbe tanto en sus pensamientos que la sopa se enfría sin remedio. Quiere ver el amanecer desde el tejado.
+
+Kirsel Halmoor forma parte de quienes gobiernan Peatham como concejala. Es una mujer de sesenta y pocos. Quien la conoce nota que toma el camino largo a cada cita, para ver qué ha cambiado. Los Halmoor, su familia, son gente de oficio. En su casa tiene a un hijo de 30 años. Lo que más desea es pasar una temporada viviendo solo de lo que da el bosque.
+
+Hedra Hartbrek, de 53 años, es la capitana de la guardia, a cargo del orden en Peatham. Duerme con el sueño ligero y presume de ello. Aspira a afinar la vieja arpa hasta que suene como antes. Es la esposa de Faren Hartbrek, cabeza de la familia Hartbrek.
+
+Branko Dalbrek, un hombre ya mayor, dirige el culto del Templo de la Campana Suave como sacerdote. Lo primero que se nota es que se niega a que lo traten por su título y responde a cualquier otra cosa. Es el esposo de Zinna Dalbrek, cabeza de la familia Dalbrek. Daría lo que fuera por volver a un lugar tras una larga ausencia y ser bien recibido.
+
+Teodor Halmoor tiene 30 años y es el herrero de La Llama Fría. Es alguien que tiene un cajón de muestras que crece y que no enseña. Se ha propuesto lograr que una asamblea discutidora se ponga de acuerdo en una cosa, la que sea. Es el hijo de Kirsel Halmoor, cabeza de la familia Halmoor.
+
+A los 47 años, Lander Hendrake lleva El Cofre Pesado como banquero. Nació en la familia Hendrake, mercaderes, y vive con su esposo y tres hijos. Quien lo conoce nota que regala algo pequeño y lo menciona durante una semana. Quiere saber el precio del grano en tres sitios antes de que cambie.
+
+FACCIONES:
+La Vela Vieja es una orden religiosa que dirige Branko Dalbrek, sacerdote. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es que el calendario de la orden rija los días de mercado. El Cepillo Fiel y La Vela Vieja se reparten el lugar y lo llaman orden. La Vela Vieja firmó con El Candelero Firme un papel que ahora desearía haber leído.
+
+Teodor Halmoor, herrero, dirige El Cepillo Fiel, un gremio de gente de oficio. Por ahora trabaja para lograr una norma que reserve a los socios el tomar aprendices. Cuenta con Kirsel Halmoor entre sus miembros. Tiene su peso en el lugar.
+
+Al frente de El Candelero Firme, un círculo de allegados, está Amris Brannel, concejala. Entre los suyos está Faren Hartbrek. Quiere evitar que se abandonen los viejos ritos de la casa. Tiene la última palabra en casi todo lo que importa. Lander Hendrake hizo una vez una broma a costa de El Candelero Firme, y la broma todavía se cuenta.
+
+Hay lazos entre vecinos que todo el mundo conoce. Kirsel Halmoor pidió prestado a Branko Dalbrek el dinero para empezar y aún no ha acabado de devolverlo. Teodor Halmoor y Zinna Dalbrek compartieron un invierno muy duro y desde entonces se respaldan. Amris Brannel perdió una apuesta con Hedra Hartbrek y va pagando un poco cada mes. Amris Brannel prestó un caballo y un carro a Lander Hendrake el peor día del año, y el favor sigue sin saldarse.
+
+RUMORES:
+1. Un cliente devolvió una herramienta en La Llama Fría diciendo que estaba maldita, y desde entonces han vuelto tres más con la misma queja.
+2. Algunos dicen que nadie viene porque hace mucho se acordó que nadie debía hacerlo.
+3. Fressa Dalbrek rechaza todos los regalos, hasta una hogaza de pan, diciendo que ya debe bastante.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. Las herramientas se hicieron con un lote de hierro malo comprado a un tratante que vendió el mismo hierro a otros, y se parten con el frío. El tratante se ha ido, y los compradores están furiosos. Cabe rastrearlo, o exigir que la fragua lo repare.
+2. Los primeros pobladores juraron con sus vecinos ocultar algo cercano, y el secreto se resquebraja. Un visitante famélico que llegó por casualidad lo ha visto y quiere contarlo. Los ancianos quieren retenerlo; él quiere irse. Hay que decidir si el secreto vale la libertad de un hombre.
+3. La deuda es con Faren Hartbrek, y Fressa Dalbrek no aceptará nada que pueda sumarse a ella. Faren Hartbrek respondió por Fressa Dalbrek cuando llegó sin nada, y se lo recuerda de vez en cuando. Eso hace que Fressa Dalbrek parezca orgullosa, cuando solo tiene miedo. Un regalo que no pudiera contarse rompería ese miedo.
+
+SECRETOS:
+- Faren Hartbrek (concejal): Perdonó una deuda hace años y aún deja que el deudor crea que la debe, para que siga trabajando duro.
+- Zinna Dalbrek (concejala): Tiene un tratado privado con un poder cercano, que solo se revelará si las cosas se ponen mal.
+- Fressa Dalbrek (concejala): Está protegida por un amigo en las alturas que le debe un viejo favor.
+- Amris Brannel (concejala): Aparta en silencio una pequeña parte de los fondos comunes para una emergencia que quizá sea imaginaria.
+- Kirsel Halmoor (concejala): Guarda un cofre cerrado con peticiones que nunca se respondieron, y no se decide a quemarlas.
+- Hedra Hartbrek (capitana de la guardia): Ha dejado de querer a su pareja y lo oculta tan bien que la pareja es la última en saberlo.
+- Branko Dalbrek (sacerdote): Fue otra persona en otro lugar, un bodeguero de una gran casa que vendió su mejor vino y se marchó con un nombre nuevo.
+- Teodor Halmoor (herrero): Compra barato a vendedores desesperados que no saben que el comprador tiene un encargo fijo a diez veces el precio.
+- Lander Hendrake (banquero): Vende mercancía caída de un carro, y sabe exactamente de cuál.
+
+FACCIONES EN ACCIÓN:
+- La Vela Vieja: actúa prestando la plata de la orden con poco interés. Influencia 4 de 5.
+- El Cepillo Fiel: actúa dando banquetes a los que nadie del oficio puede faltar. Influencia 3 de 5.
+- El Candelero Firme: actúa haciéndose imprescindible de cien pequeñas maneras. Influencia 5 de 5.
+
+RELACIONES SECRETAS:
+- Deuda: Faren Hartbrek respondió por Fressa Dalbrek cuando llegó sin nada, y se lo recuerda de vez en cuando.
+- Viejo rencor: El Candelero Firme se quedó un contrato que El Cepillo Fiel llevaba un año intentando ganar.
+- Lealtad: Lander Hendrake guarda las confidencias de Teodor Halmoor, y nunca ha hecho falta pedírselo dos veces.
+
+==========================================================================================

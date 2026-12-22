@@ -93,6 +93,10 @@ the same settlement, byte for byte, however many options later versions add.
   game master, in `hook_more_general.py`, `hook_more_people.py`, `hook_more_world.py`,
   `hook_more_places.py`, `hook_more_notable.py` and `hook_more_diplomacy.py` (one variant a line,
   see `hook_growth.py`). Versions 1, 2 and 3 give byte for byte what they gave before.
+  Version 4 also adds rumours about the people, factions and
+  relations (396 variants and 78 templates, 508 variants in 134 templates in all), in
+  `hook_society_rel_4.py`, `hook_society_roles_4.py`, `hook_society_fac_4.py` and
+  `hook_society_hid_4.py`, one `rumour EN || rumour ES || truth EN || truth ES` line a variant.
 - **Where it shows.** `"content": 1` in the JSON, right after `"seed"`; a `Content: 1` row next to
   the seed in the full report, the Markdown and the HTML (`Contenido: 1` in Spanish), so the web
   page shows it too.
@@ -110,8 +114,8 @@ the same settlement, byte for byte, however many options later versions add.
   ```
 
   A version below 1 or above the latest is an error (`ContentVersionError`, a `ValueError`; the
-  command line stops with `argument --content: content version 3 does not exist: choose a number
-  from 1 to 2`). The same version applies to every burg and every tie of a world run.
+  command line stops with `argument --content: content version 5 does not exist: choose a number
+  from 1 to 4`). The same version applies to every burg and every tie of a world run.
 - **Not in the city profile.** The version is the choice of the reader, not a fact about the map,
   so a profile (`city-profile.schema.json`) never carries it and the same profile gives the
   settlement of whichever version is asked for.

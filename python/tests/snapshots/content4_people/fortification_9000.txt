@@ -1,0 +1,186 @@
+==========================================================================================
+                                 SETTLEMENT: Perringarth
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                FORTIFICATION
+  Seed:                9000
+  Content:             4
+  Location:            Desert Stronghold
+  Size:                Massive
+  Age:                 Recent
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Resource defense
+  Visitor Flow:        Low - Limited visitors
+  Condition:           Excellent
+  Fortification Type:  Citadel
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Population:          Military - Disciplined
+  Leadership:          Royal Officer
+  Attitude:            Hostile
+  Crime Rate:          Very Low - Strictly enforced
+  Wealth:              Fair - Adequate resources
+
+MILITARY INFORMATION
+------------------------------------------------------------------------------------------
+  Garrison Size:       Small
+  Soldiers:            37
+  Purpose:             Strategic Position
+  Morale:              Good
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (3):
+    - Leatherworker
+    - Herbalist
+    - Blacksmith
+
+  Services (5):
+    - Armorer
+    - Healer
+    - Quartermaster
+    - Tavern
+    - Blacksmith
+
+  Worship Places (2):
+    - Chapel
+    - Shrine
+
+  Military Features (7):
+    - Barracks
+    - Armory
+    - Training Grounds
+    - Watchtowers
+    - Walls
+    - Gates
+    - Stables
+
+  Support Features (1):
+    - Supply Store
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Red Flame (Blacksmith)
+      A horseshoe nailed above the door is worn smooth, because every customer touches it on the way in.
+      A stranger left an unfinished sword on the anvil and promised to return; the smith has oiled it every season since and refuses to touch the blade's edge.
+    - Chapel of the Forgotten Veil (Chapel)
+      The air smells of beeswax and cold stone, and the priest speaks softly even outside the hours of service.
+      A lamp here has been kept burning since before the oldest priest was born, and a sacristan's only duty is to trim it.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Faren Hartbrek, royal officer (man, 41 years): rules
+      goes out alone at dawn and pretends it is a secret; wants to wipe out the arrears of an old, unfair levy
+    - Zinna Dalbrek, garrison officer (woman, 42 years): officer under the command
+      cannot abide a dirty weapon or a bare head in a dining hall; wants to hold the last tone until the room goes quiet
+    - Branko Dalbrek, chaplain (man, 44 years): leads worship
+      The Chapel of the Forgotten Veil
+      keeps a bowl of salt at the door and a bowl of sugar by the bed; wants to find the source of the strange noise in the walls
+    - Bertan Bolverin, smith (man, 26 years): runs a place
+      The Red Flame
+      sighs at the end of every tale, as though it were the last; wants to put up every traveller stranded on the road by a gale
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Hartbrek (merchant)
+        Faren Hartbrek, 41: head of the family
+        Hedra Hartbrek, 41: wife
+    - Dalbrek (common)
+        Zinna Dalbrek, 42: head of the family
+        Branko Dalbrek, 44: husband
+        Jovena Dalbrek, 63: mother
+        Fressa Dalbrek, 13: daughter
+    - Bolverin (common)
+        Bertan Bolverin, 26: head of the family
+        Nikolo Bolverin, 4: son
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Red Awl (guild of craftsfolk; influence 2 of 5): led by Bertan Bolverin
+      Aim: pass a rule that only members may take on apprentices
+    - The Red Drum (brotherhood of veterans; influence 3 of 5): led by Zinna Dalbrek
+      Members: Faren Hartbrek, Branko Dalbrek
+      Aim: be paid the arrears that were promised after the last campaign
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Debt: The Red Drum > The Red Awl
+    - Debt: Bertan Bolverin > Zinna Dalbrek
+    - Alliance: Branko Dalbrek - Faren Hartbrek
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Fortification: Perringarth - Newly constructed towering bastion of power
+
+LOCATION: Desert Stronghold
+
+This newly constructed citadel commands a vital strategic location. Its small garrison of 37 soldiers maintains order and security under the command of a royal officer. Life inside is that of a disciplined military community. Its everyday work is the defense of resources.
+
+STRUCTURAL STATUS:
+The fortification is in excellent condition, with recent repairs. Currently, morale is strong among the stationed forces.
+
+TACTICAL POSITION:
+Relations with its neighbors are openly hostile. Visitors are few and strictly limited.
+
+ORDER & RESOURCES:
+Discipline is strictly enforced and crime is very rare. Its resources are adequate.
+
+MILITARY INFRASTRUCTURE:
+Key facilities include the barracks, the armory, the training grounds, the watchtowers, the walls, the gates and the stables for defensive operations, supplemented by the supply store for garrison support.
+
+SERVICES & AMENITIES:
+The garrison relies on its armorer, healer, quartermaster, tavern and blacksmith for essential needs. Trade within the walls is handled by its leatherworker and herbalist. For spiritual comfort there is a chapel and a shrine.
+
+NOTABLE PLACES:
+Visitors will hear of The Red Flame, a smithy. A horseshoe nailed above the door is worn smooth, because every customer touches it on the way in. A stranger left an unfinished sword on the anvil and promised to return; the smith has oiled it every season since and refuses to touch the blade's edge.
+
+The Chapel of the Forgotten Veil is a place the faithful know well. The air smells of beeswax and cold stone, and the priest speaks softly even outside the hours of service. A lamp here has been kept burning since before the oldest priest was born, and a sacristan's only duty is to trim it.
+
+PEOPLE:
+Faren Hartbrek, 41, is the royal officer of Perringarth. Those who meet him notice that he goes out alone at dawn and pretends it is a secret. He hopes to wipe out the arrears of an old, unfair levy. He comes from the Hartbrek family, merchants, and shares a home with his wife.
+
+Zinna Dalbrek, a woman in her early forties, serves as a garrison officer and answers to those who command Perringarth. Her people, the Dalbrek family, are common folk. At home she has her husband, her mother and a 13-year-old daughter. She cannot abide a dirty weapon or a bare head in a dining hall. She would give a great deal to hold the last tone until the room goes quiet.
+
+Branko Dalbrek leads the worship at the Chapel of the Forgotten Veil as a chaplain, and is 44 years old. The first thing you notice is that he keeps a bowl of salt at the door and a bowl of sugar by the bed. He is the husband of Zinna Dalbrek, who heads the Dalbrek family. He is determined to find the source of the strange noise in the walls.
+
+At 26, Bertan Bolverin is the smith of The Red Flame. He comes from the Bolverin family, common folk, and shares a home with a 4-year-old son. He is someone who sighs at the end of every tale, as though it were the last. He wants to put up every traveller stranded on the road by a gale.
+
+FACTIONS:
+The Red Awl is a guild of craftsfolk, led by Bertan Bolverin, a smith. It is heard now and then, and seldom obeyed. Its declared aim is to pass a rule that only members may take on apprentices. The Red Drum holds its meeting place on terms that The Red Awl set.
+
+Zinna Dalbrek, a garrison officer, leads The Red Drum, a brotherhood of veterans. For now it is working to be paid the arrears that were promised after the last campaign. It counts Faren Hartbrek and Branko Dalbrek among its members. It carries some weight in the settlement.
+
+Some ties between neighbours are common knowledge. Bertan Bolverin still owes Zinna Dalbrek the price of a window broken years ago, and the sum has grown. A bad year brought Branko Dalbrek and Faren Hartbrek together, and the arrangement has outlasted it.
+
+OVERVIEW:
+This citadel represents a critical military installation, maintaining difficult circumstances.
+
+RUMOURS:
+1. People say the healer's best remedy is made from a plant that grows nowhere nearby, and that she has not left the house in a year.
+2. A rider leaves a package at The Red Flame every month, and the work it asks for is always a lock without a key.
+3. A debt collector who knocked on Branko Dalbrek's door was turned away by Faren Hartbrek, who happened to be passing.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. A supplier brings the plant secretly from a distant garden owned by a family who forbade its sale. The healer knows and feels guilty, but the remedy saves lives. If the family learned, they could demand payment or stop the trade.
+2. The locks are for the cells of a private prison run by a lord who holds debtors, and the work is paid in advance by an agent. The forge does not know. A debtor's family has begun to ask about the locks. Find the cells, or sell the lord the next lock.
+3. Faren Hartbrek was not passing: he was waiting. They have agreed that an attack on the purse of one is met by both. The collector has gone to tell those who sent him, and they will come back with more patience or with other friends.
+
+SECRETS:
+- Faren Hartbrek (royal officer): Pardoned a debt years ago and still lets the debtor believe it is owed, to keep that person working hard.
+- Zinna Dalbrek (garrison officer): Has been secretly teaching the arts of war to those who should not learn them.
+- Branko Dalbrek (chaplain): Throws away the first loaf of every batch and tells nobody why.
+- Bertan Bolverin (smith): Has made a bargain with a bandit chief: safe passage for a share of the profits.
+
+FACTIONS AT WORK:
+- The Red Awl: works by lending tools for nothing to whoever joins. Influence 2 of 5.
+- The Red Drum: works by drinking together every payday and settling debts there. Influence 3 of 5.
+
+SECRET RELATIONS:
+- Old grudge: The Red Awl has held a grudge against Branko Dalbrek since a quarrel years ago.
+
+==========================================================================================

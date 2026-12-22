@@ -36,12 +36,13 @@ T = SettlementType
 # Fields the lore does not tell, each with its reason
 EXCLUDED = {
     "seed": "the seed is how the settlement was rolled, not something that exists in the world",
-    "content": "the content version that made the lore, not something that exists in the world",
     "modifiers": "dice modifiers: scratch state of the generation",
     "lore": "it is the lore itself",
     "place_districts": "the lore tells where each notable place stands (notable_places); the "
     "full report lists the districts of the shops and services",
     "settlement_type": "told by the heading and the first sentence of every lore",
+    "content": "the version of the lore that made the settlement: a row of the full report, "
+    "not a fact of the world",
 }
 
 # Values that the prose paraphrases: (type, field) -> {label: phrase} in each language

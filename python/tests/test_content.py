@@ -28,7 +28,6 @@ from fantasy_lore.cli import main
 from fantasy_lore.dice import DiceRoller
 from fantasy_lore.enclave import settlement_to_dict
 from fantasy_lore.formatting import settlement_full
-from fantasy_lore.hook_types import HookTemplate
 from fantasy_lore.i18n import Language
 from fantasy_lore.world_run import run_world
 
@@ -95,7 +94,9 @@ def test_asking_for_the_latest_version_is_the_default_and_version_one_is_another
     differ = 0
     for kind in SettlementType:
         plain = settlement_to_dict(system.generate_settlement(kind, seed=5))
-        asked = settlement_to_dict(system.generate_settlement(kind, seed=5, content=4))
+        asked = settlement_to_dict(
+            system.generate_settlement(kind, seed=5, content=content.CONTENT_VERSION)
+        )
         mid = settlement_to_dict(system.generate_settlement(kind, seed=5, content=2))
         old = settlement_to_dict(system.generate_settlement(kind, seed=5, content=1))
         assert plain == asked
@@ -571,10 +572,9 @@ def test_every_pool_lists_its_versions_in_order_and_starts_in_version_one(slots)
     for slot in slots:
         versions = [content.since(option) for option in slot.get()]
         assert versions == sorted(versions), slot.name
-        # a pool starts in version one, except the variants of a template that a later version
-        # added: they start in the version of their template
-        first = content.since(slot.holder) if isinstance(slot.holder, HookTemplate) else 1
-        assert versions[0] == first, slot.name
+        # the variants of a template that a later version added start in that version
+        start = content.since(slot.holder) if dataclasses.is_dataclass(slot.holder) else 1
+        assert versions[0] == start, slot.name
         assert max(versions) <= content.CONTENT_VERSION, slot.name
 
 

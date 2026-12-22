@@ -1,0 +1,213 @@
+==========================================================================================
+                                   SETTLEMENT: Holvfair
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                TRADING_POST
+  Seed:                9000
+  Content:             4
+  Location:            Swamp - Stagnant waters
+  Size:                Large
+  Age:                 Unknown
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Unusual shipping methods
+  Visitor Flow:        Masses - Constant flow
+  Condition:           Poor
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Wide distribution - 20% primary, rest mixed
+  Population:          Congested
+  Leadership:          Oligarchy - Multiple rulers
+  Law Enforcement:     Well-equipped guard
+  Attitude:            Unfriendly - Suspicious or fearful
+  Crime Rate:          Infrequent crime
+  Wealth:              No resources
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (11):
+    - Herbalist
+    - Mason
+    - Butcher
+    - Alchemist
+    - Leatherworker
+    - Weaver
+    - Tailor
+    - Healer
+    - Jeweler
+    - Artist
+    - Tavern
+
+  Services (3):
+    - Inn
+    - Guides
+    - Moneylender
+
+  Worship Places (2):
+    - Shrine
+    - Altar
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Wandering Crystal (Alchemist)
+      A faint smell of burnt sugar hangs in the air, and the candles burn a slightly different colour each hour.
+      The house was founded by a student who failed an examination elsewhere and set out to prove the examiners wrong; the examiners still send letters.
+    - The Patient Key (Moneylender)
+      A scale stands at the counter, and visitors are weighed in coin only after they have been weighed up in the eye.
+      A debtor once repaid a loan with a rare book rather than coin, and the book has remained in the vault, unread, ever since.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Faren Hartbrek, oligarch (man, 55 years): sits on the council
+      signs with a flourish that takes longer than the decision itself; wants to have a day in office with nothing to decide
+    - Zinna Dalbrek, oligarch (woman, 68 years): sits on the council
+      is never seen without a small silver knife, which is used only for apples; wants to hold the last tone until the room goes quiet
+    - Fressa Dalbrek, oligarch (woman, 36 years): sits on the council
+      sits on her hands to stop them from fidgeting; wants to leave a shell on the doorstep of a friend who has never seen the sea
+    - Amris Brannel, oligarch (woman, 53 years): sits on the council
+      gets so absorbed in thought that the soup cools beyond saving; wants to catch a glimpse of the dawn from the roof
+    - Kirsel Halmoor, oligarch (woman, 62 years): sits on the council
+      takes the long way round to every appointment, to see what has changed; wants to spend one season living only on what the wood gives
+    - Hedra Hartbrek, captain of the guard (woman, 55 years): keeps order
+      sleeps lightly and boasts of it; wants to tune the old harp until it sounds the way it used to
+    - Branko Dalbrek, keeper of the shrine (man, 70 years): leads worship
+      refuses to be addressed by a title, and answers to anything else; wants to come back to a place after a long absence and be welcomed
+    - Teodor Halmoor, alchemist (man, 32 years): runs a place
+      The Wandering Crystal
+      turns toward a distant bell and stays turned until it stops; wants to keep what he has built from falling into the wrong hands
+    - Jorel Ulmoor, moneylender (man, 58 years): runs a place
+      The Patient Key
+      cannot look down from a height without gripping something; wants to stand up in front of a hall and speak without shaking
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Hartbrek (common)
+        Faren Hartbrek, 55: head of the family
+        Hedra Hartbrek, 55: wife
+    - Dalbrek (common)
+        Zinna Dalbrek, 68: head of the family
+        Branko Dalbrek, 70: husband
+        Jovena Dalbrek, 89: mother
+        Fressa Dalbrek, 36: daughter
+    - Brannel (common)
+        Amris Brannel, 53: head of the family
+        Falmor Brannel, 50: husband
+    - Halmoor (common)
+        Kirsel Halmoor, 62: head of the family
+        Teodor Halmoor, 32: son
+    - Ulmoor (common)
+        Jorel Ulmoor, 58: head of the family
+        Liora Ulmoor, 76: mother
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Patient Ledger (company of merchants; influence 1 of 5): led by Jorel Ulmoor
+      Aim: win the contract to supply the settlement through the winter
+    - The Steady Compass (league of caravan hands; influence 3 of 5): led by Amris Brannel
+      Members: Faren Hartbrek, Teodor Halmoor
+      Aim: keep the best wells for those who drive the oldest routes
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Debt: The Steady Compass > The Patient Ledger
+    - Old grudge: Fressa Dalbrek - Kirsel Halmoor
+    - Alliance: Branko Dalbrek - Faren Hartbrek
+    - Rivalry: Jorel Ulmoor - Zinna Dalbrek
+    - Alliance: The Patient Ledger - Teodor Halmoor
+
+MODIFIERS
+------------------------------------------------------------------------------------------
+  visitor_flow: +4
+  size: +7
+  crime: +1
+  wealth: -3
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Trading Post: Holvfair
+
+LOCATION: Swamp - Stagnant waters
+AGE: Unknown
+SPECIALTY: Unusual shipping methods
+
+This large trading post serves as a meeting place for travelers, and it is always full of people coming and going.
+The settlement is dirty and run down, and its people are unfriendly, suspicious and fearful.
+
+POPULATION & GOVERNANCE:
+- Demographics: Wide distribution - 20% primary, rest mixed
+- Population Density: Congested
+- Leadership: Oligarchy - Multiple rulers
+- Law Enforcement: Well-equipped guard
+- Crime Rate: Infrequent crime
+- Population Wealth: No resources
+
+ESTABLISHMENTS:
+Shops: Herbalist, Mason, Butcher, Alchemist, Leatherworker, Weaver, Tailor, Healer, Jeweler, Artist, Tavern
+Services: Inn, Guides, Moneylender
+Worship: Shrine, Altar
+
+NOTABLE PLACES:
+An alchemist's workshop goes by the name of The Wandering Crystal. A faint smell of burnt sugar hangs in the air, and the candles burn a slightly different colour each hour. The house was founded by a student who failed an examination elsewhere and set out to prove the examiners wrong; the examiners still send letters.
+
+Then there is The Patient Key, a moneylender's counting house. A scale stands at the counter, and visitors are weighed in coin only after they have been weighed up in the eye. A debtor once repaid a loan with a rare book rather than coin, and the book has remained in the vault, unread, ever since.
+
+PEOPLE:
+Faren Hartbrek, 55, is one of those who govern Holvfair, as an oligarch. Those who meet him notice that he signs with a flourish that takes longer than the decision itself. He hopes to have a day in office with nothing to decide. He comes from the Hartbrek family, common folk, and shares a home with his wife.
+
+Zinna Dalbrek, an elderly woman, sits among the rulers of Holvfair as an oligarch. Her people, the Dalbrek family, are common folk. At home she has her husband, her mother and a 36-year-old daughter. She is never seen without a small silver knife, which is used only for apples. She would give a great deal to hold the last tone until the room goes quiet.
+
+Fressa Dalbrek shares in the government of Holvfair as an oligarch, and is 36 years old. The first thing you notice is that she sits on her hands to stop them from fidgeting. She is the daughter of Zinna Dalbrek, who heads the Dalbrek family. She is determined to leave a shell on the doorstep of a friend who has never seen the sea.
+
+At 53, Amris Brannel has a say in how Holvfair is governed, as an oligarch. She comes from the Brannel family, common folk, and shares a home with her husband. She is someone who gets so absorbed in thought that the soup cools beyond saving. She wants to catch a glimpse of the dawn from the roof.
+
+Kirsel Halmoor is one of those who govern Holvfair, as an oligarch. She is a woman in her early sixties. Those who meet her notice that she takes the long way round to every appointment, to see what has changed. Her people, the Halmoor family, are common folk. At home she has a 32-year-old son. What she wants most is to spend one season living only on what the wood gives.
+
+Hedra Hartbrek, 55, is the captain of the guard, in charge of keeping order in Holvfair. She sleeps lightly and boasts of it. She hopes to tune the old harp until it sounds the way it used to. She is the wife of Faren Hartbrek, who heads the Hartbrek family.
+
+Branko Dalbrek, an elderly man, leads the worship of Holvfair as a keeper of the shrine. The first thing you notice is that he refuses to be addressed by a title, and answers to anything else. He is the husband of Zinna Dalbrek, who heads the Dalbrek family. He would give a great deal to come back to a place after a long absence and be welcomed.
+
+Teodor Halmoor is the alchemist of The Wandering Crystal, and is 32 years old. He is someone who turns toward a distant bell and stays turned until it stops. He is determined to keep what he has built from falling into the wrong hands. He is the son of Kirsel Halmoor, who heads the Halmoor family.
+
+At 58, Jorel Ulmoor runs The Patient Key as a moneylender. He was born into the Ulmoor family, common folk, and lives with his mother. Those who meet him notice that he cannot look down from a height without gripping something. He wants to stand up in front of a hall and speak without shaking.
+
+FACTIONS:
+The Patient Ledger is a company of merchants, led by Jorel Ulmoor, a moneylender. Its weight in the settlement is slight. Its declared aim is to win the contract to supply the settlement through the winter. The Patient Ledger covered the funeral costs of those The Steady Compass lost in a bad year and has not yet asked for repayment. Teodor Halmoor and The Patient Ledger share a rival, and that is enough.
+
+Amris Brannel, an oligarch, leads The Steady Compass, a league of caravan hands. For now it is working to keep the best wells for those who drive the oldest routes. It counts Faren Hartbrek and Teodor Halmoor among its members. It carries some weight in the settlement.
+
+Some ties between neighbours are common knowledge. Kirsel Halmoor sold something that had belonged to the one who taught Fressa Dalbrek, and she has kept count of the years. Branko Dalbrek and Faren Hartbrek served together through a hard winter and have backed each other ever since. Jorel Ulmoor thinks Zinna Dalbrek should have left the settlement long ago, and the feeling is mutual.
+
+RUMOURS:
+1. A moneylender is said to have forgiven a debt without being asked, and the debtor does not know what to make of it.
+2. Notes of hand drawn on The Patient Key are being bought up by a stranger at a discount, and the holders say no questions are asked.
+3. The scales of The Patient Ledger were replaced with new ones that nobody is allowed to touch.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The moneylender is atoning for a sharp practice that he has recently regretted, and the forgiven debtor is the first of several. He will not say so, because it would show weakness. The debtors would like to thank him, and a gesture of friendship would be well received.
+2. The stranger is gathering notes to present them all on one day and bankrupt a debtor who owes the house. The stranger has the means. If the debtor learns, money can be raised; if not, a household will be ruined. Warn the debtor, or buy the notes first.
+3. Jorel Ulmoor leads The Patient Ledger with a single aim: to win the contract to supply the settlement through the winter. It works by lending small sums that nobody can repay in time. The new scales are honest, which is the secret: the old ones were rigged for years, and The Patient Ledger fears a claim. Whoever has the old scales holds evidence, and a price.
+
+SECRETS:
+- Faren Hartbrek (oligarch): Pardoned a debt years ago and still lets the debtor believe it is owed, to keep that person working hard.
+- Zinna Dalbrek (oligarch): Has a private treaty with a nearby power, to be revealed only if things get bad.
+- Fressa Dalbrek (oligarch): Is protected by a friend in high places who owes her one old favour.
+- Amris Brannel (oligarch): Quietly sets aside a small part of the common funds for an emergency that may be imaginary.
+- Kirsel Halmoor (oligarch): Keeps a locked chest of petitions that were never answered, and cannot bring herself to burn them.
+- Hedra Hartbrek (captain of the guard): Has fallen out of love with her own partner and hides it so well that the partner is the last to know.
+- Branko Dalbrek (keeper of the shrine): Was somebody else in another place, a cellarer of a great house who sold its best wine and left under a new name.
+- Teodor Halmoor (alchemist): Dreams of leading the whole community and has been quietly counting who would follow.
+- Jorel Ulmoor (moneylender): Has two shops under two names on two streets and plays one against the other in disputes.
+
+FACTIONS AT WORK:
+- The Patient Ledger: works by lending small sums that nobody can repay in time. Influence 1 of 5.
+- The Steady Compass: works by arriving all at once to strain the market. Influence 3 of 5.
+
+SECRET RELATIONS:
+- Rivalry: Amris Brannel and Hedra Hartbrek have argued for years over a party wall, and neither will give an inch.
+- Blackmail: Amris Brannel once broke an oath, and Kirsel Halmoor is the only one who can prove it.
+
+==========================================================================================

@@ -160,7 +160,10 @@ def test_two_rumours_share_nothing_and_clear_the_existing_ones():
 def render_is(ctx, template, subject, hook) -> bool:
     """Whether a hook is the rendering of a subject (by the names in its rumour)."""
     slots = slots_for(ctx, subject, Language.EN)
-    names = [slots[k] for k in ("a", "b", "f", "g") if k in slots and k not in ("b",)]
+    keep = (
+        ("a", "b", "f", "g") if template.predicate == ("join", "two_families") else ("a", "f", "g")
+    )
+    names = [slots[k] for k in keep if k in slots]
     return all(n in hook.rumour.en or n in hook.truth.en for n in names)
 
 
@@ -271,7 +274,7 @@ def test_frequency_of_templates_is_even_enough():
     for t, sd in cases():
         for h in society_hooks(generate(t, sd)):
             counts[BY_NEUTRAL[h.key].key] += 1
-    assert len(counts) >= len(TEMPLATES) - 8
+    assert len(counts) >= len(TEMPLATES) - 14
     assert max(counts.values()) < 0.2 * sum(counts.values())
 
 

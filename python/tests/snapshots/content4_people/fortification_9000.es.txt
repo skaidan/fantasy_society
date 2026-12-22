@@ -1,0 +1,186 @@
+==========================================================================================
+                                   ENCLAVE: Perringarth
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Fortificación
+  Semilla:                   9000
+  Contenido:                 4
+  Ubicación:                 Bastión del desierto
+  Tamaño:                    Descomunal
+  Antigüedad:                Reciente
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Defensa de recursos
+  Afluencia de visitantes:   Baja - Visitantes limitados
+  Estado:                    Excelente
+  Tipo de fortificación:     Ciudadela
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Densidad de población:     Militar - Disciplinada
+  Liderazgo:                 Oficial real
+  Actitud:                   Hostil
+  Delincuencia:              Muy baja - Aplicación estricta de la ley
+  Riqueza:                   Aceptable - Recursos adecuados
+
+INFORMACIÓN MILITAR
+------------------------------------------------------------------------------------------
+  Tamaño de la guarnición:   Pequeña
+  Soldados:                  37
+  Propósito:                 Posición estratégica
+  Moral:                     Buena
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (3):
+    - Artesano del cuero
+    - Herborista
+    - Herrero
+
+  Servicios (5):
+    - Armero
+    - Curandero
+    - Intendente
+    - Taberna
+    - Herrero
+
+  Lugares de culto (2):
+    - Capilla
+    - Santuario
+
+  Instalaciones militares (7):
+    - Cuarteles
+    - Armería
+    - Campos de entrenamiento
+    - Atalayas
+    - Murallas
+    - Puertas
+    - Establos
+
+  Instalaciones de apoyo (1):
+    - Almacén de suministros
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Llama Roja (Herrero)
+      Una herradura clavada sobre la puerta está lisa de desgaste, porque todo el que entra la toca.
+      Un desconocido dejó una espada sin acabar sobre el yunque y prometió volver; quien lleva la forja la ha engrasado cada temporada desde entonces y se niega a tocar el filo.
+    - Capilla del Velo Olvidado (Capilla)
+      El aire huele a cera de abeja y a piedra fría, y quien oficia habla en voz baja incluso fuera de las horas del culto.
+      Aquí se mantiene una lámpara encendida desde antes de que naciera la persona de más edad que oficia, y la única tarea del sacristán es despabilarla.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Faren Hartbrek, oficial real (hombre, 41 años): gobierna
+      sale a pasear al amanecer sin compañía y finge que es un secreto; quiere perdonar los atrasos de un viejo tributo injusto
+    - Zinna Dalbrek, oficial de la guarnición (mujer, 42 años): oficial a las órdenes del mando
+      no soporta un arma sucia ni una cabeza descubierta en un comedor; quiere sostener la última nota hasta que la sala se calle
+    - Branko Dalbrek, capellán (hombre, 44 años): dirige el culto
+      La Capilla del Velo Olvidado
+      tiene un cuenco de sal junto a la puerta y otro de azúcar junto a la cama; quiere descubrir el origen del ruido extraño en las paredes
+    - Bertan Bolverin, herrero (hombre, 26 años): lleva un lugar
+      La Llama Roja
+      suspira al final de cada relato, como si fuera el último; quiere alojar a todo viajero que un vendaval deje varado en el camino
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Hartbrek (mercantil)
+        Faren Hartbrek, 41: cabeza de familia
+        Hedra Hartbrek, 41: esposa
+    - Dalbrek (corriente)
+        Zinna Dalbrek, 42: cabeza de familia
+        Branko Dalbrek, 44: esposo
+        Jovena Dalbrek, 63: madre
+        Fressa Dalbrek, 13: hija
+    - Bolverin (corriente)
+        Bertan Bolverin, 26: cabeza de familia
+        Nikolo Bolverin, 4: hijo
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Lezna Roja (gremio de gente de oficio; influencia 2 de 5): dirige Bertan Bolverin
+      Objetivo: lograr una norma que reserve a los socios el tomar aprendices
+    - El Tambor Rojo (cofradía de veteranos; influencia 3 de 5): dirige Zinna Dalbrek
+      Miembros: Faren Hartbrek, Branko Dalbrek
+      Objetivo: cobrar los atrasos prometidos tras la última campaña
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Deuda: El Tambor Rojo > La Lezna Roja
+    - Deuda: Bertan Bolverin > Zinna Dalbrek
+    - Alianza: Branko Dalbrek - Faren Hartbrek
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Fortificación: Perringarth - Descomunal bastión de poder de construcción reciente
+
+UBICACIÓN: Bastión del desierto
+
+Esta fortificación, de tipo ciudadela y de construcción reciente, domina una posición estratégica vital. Su guarnición, reducida y compuesta por 37 soldados, vela por el orden y la seguridad bajo el mando de un oficial real. La vida en su interior es la de una comunidad militar disciplinada. Su labor diaria es la defensa de los recursos.
+
+ESTADO ESTRUCTURAL:
+La fortificación se halla en excelente estado, con reparaciones recientes. Actualmente, la moral de las tropas acuarteladas es sólida.
+
+POSICIÓN TÁCTICA:
+Las relaciones con los vecinos son abiertamente hostiles. Los visitantes son pocos y están estrictamente limitados.
+
+ORDEN Y RECURSOS:
+La disciplina se hace cumplir con rigor y el delito es muy raro. Sus recursos son adecuados.
+
+INFRAESTRUCTURA MILITAR:
+Entre sus instalaciones clave figuran los cuarteles, la armería, los campos de entrenamiento, las atalayas, las murallas, las puertas y los establos, pensadas para las operaciones defensivas, además del almacén de suministros como apoyo a la guarnición.
+
+SERVICIOS Y COMODIDADES:
+La guarnición cubre sus necesidades básicas con el armero, el curandero, el intendente, la taberna y el herrero. El comercio dentro de sus muros corre a cargo del artesano del cuero y el herborista. Para el consuelo espiritual de la tropa hay una capilla y un santuario.
+
+LUGARES DESTACADOS:
+Cualquier visitante oirá hablar de La Llama Roja, una herrería. Una herradura clavada sobre la puerta está lisa de desgaste, porque todo el que entra la toca. Un desconocido dejó una espada sin acabar sobre el yunque y prometió volver; quien lleva la forja la ha engrasado cada temporada desde entonces y se niega a tocar el filo.
+
+La Capilla del Velo Olvidado es un lugar que los fieles conocen bien. El aire huele a cera de abeja y a piedra fría, y quien oficia habla en voz baja incluso fuera de las horas del culto. Aquí se mantiene una lámpara encendida desde antes de que naciera la persona de más edad que oficia, y la única tarea del sacristán es despabilarla.
+
+GENTE:
+Faren Hartbrek, de 41 años, es el oficial real de Perringarth. Quien lo conoce nota que sale a pasear al amanecer sin compañía y finge que es un secreto. Aspira a perdonar los atrasos de un viejo tributo injusto. Es de la familia Hartbrek, mercaderes, y comparte casa con su esposa.
+
+Zinna Dalbrek, una mujer de cuarenta y pocos, sirve como oficial de la guarnición a las órdenes de quienes mandan en Perringarth. Los Dalbrek, su familia, son gente corriente. En su casa tiene a su esposo, su madre y una hija de 13 años. No soporta un arma sucia ni una cabeza descubierta en un comedor. Daría lo que fuera por sostener la última nota hasta que la sala se calle.
+
+Branko Dalbrek tiene 44 años y dirige el culto de la Capilla del Velo Olvidado como capellán. Lo primero que se nota es que tiene un cuenco de sal junto a la puerta y otro de azúcar junto a la cama. Es el esposo de Zinna Dalbrek, cabeza de la familia Dalbrek. Se ha propuesto descubrir el origen del ruido extraño en las paredes.
+
+A los 26 años, Bertan Bolverin es el herrero de La Llama Roja. Es de la familia Bolverin, gente corriente, y comparte casa con un hijo de 4 años. Es alguien que suspira al final de cada relato, como si fuera el último. Quiere alojar a todo viajero que un vendaval deje varado en el camino.
+
+FACCIONES:
+La Lezna Roja es un gremio de gente de oficio que dirige Bertan Bolverin, herrero. Se le oye de vez en cuando y pocas veces se le obedece. Su objetivo declarado es lograr una norma que reserve a los socios el tomar aprendices. El Tambor Rojo ocupa su lugar de reunión en las condiciones que fijó La Lezna Roja.
+
+Zinna Dalbrek, oficial de la guarnición, dirige El Tambor Rojo, una cofradía de veteranos. Por ahora trabaja para cobrar los atrasos prometidos tras la última campaña. Cuenta con Faren Hartbrek y Branko Dalbrek entre sus miembros. Tiene su peso en el lugar.
+
+Hay lazos entre vecinos que todo el mundo conoce. Bertan Bolverin sigue debiendo a Zinna Dalbrek el precio de un cristal roto hace años, y la suma ha crecido. Un mal año unió a Branko Dalbrek y a Faren Hartbrek, y el acuerdo ha durado más que el año.
+
+RESUMEN:
+En resumen, esta fortificación de tipo ciudadela es una instalación militar crítica que sobrelleva circunstancias difíciles.
+
+RUMORES:
+1. La gente dice que el mejor remedio del curandero se hace con una planta que no crece cerca, y que ella lleva un año sin salir de casa.
+2. Un jinete deja un paquete en La Llama Roja cada mes, y el trabajo que pide es siempre una cerradura sin llave.
+3. Un cobrador que llamó a la puerta de Branko Dalbrek fue despachado por Faren Hartbrek, que pasaba por allí.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. Un proveedor trae la planta en secreto de un jardín lejano que pertenece a una familia que prohibió su venta. La curandera lo sabe y se siente culpable, pero el remedio salva vidas. Si la familia se enterase, podría exigir pago o cortar el comercio.
+2. Las cerraduras son para las celdas de una cárcel privada que dirige un señor que retiene a deudores, y el trabajo lo paga por adelantado un agente. La fragua no lo sabe. La familia de un deudor ha empezado a preguntar por las cerraduras. Cabe hallar las celdas, o vender al señor la próxima cerradura.
+3. Faren Hartbrek no pasaba por allí: esperaba. Han acordado que un ataque a la bolsa de uno lo responden los dos. El cobrador ha ido a contárselo a quienes lo enviaron, y volverán con más paciencia o con otros amigos.
+
+SECRETOS:
+- Faren Hartbrek (oficial real): Perdonó una deuda hace años y aún deja que el deudor crea que la debe, para que siga trabajando duro.
+- Zinna Dalbrek (oficial de la guarnición): Enseña en secreto las artes de la guerra a quienes no deben aprenderlas.
+- Branko Dalbrek (capellán): Tira el primer pan de cada hornada y no dice a nadie por qué.
+- Bertan Bolverin (herrero): Ha hecho un trato con un jefe bandolero: paso seguro a cambio de una parte de los beneficios.
+
+FACCIONES EN ACCIÓN:
+- La Lezna Roja: actúa prestando herramientas sin cobrar a quien se une. Influencia 2 de 5.
+- El Tambor Rojo: actúa bebiendo juntos cada día de paga y saldando allí las deudas. Influencia 3 de 5.
+
+RELACIONES SECRETAS:
+- Viejo rencor: La Lezna Roja guarda rencor a Branko Dalbrek desde una disputa de hace años.
+
+==========================================================================================
