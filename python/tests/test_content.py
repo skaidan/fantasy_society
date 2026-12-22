@@ -28,6 +28,7 @@ from fantasy_lore.cli import main
 from fantasy_lore.dice import DiceRoller
 from fantasy_lore.enclave import settlement_to_dict
 from fantasy_lore.formatting import settlement_full
+from fantasy_lore.hook_types import HookTemplate
 from fantasy_lore.i18n import Language
 from fantasy_lore.world_run import run_world
 
@@ -55,20 +56,20 @@ def _the_version_is_restored():
 # -- the API -------------------------------------------------------------------------------------
 
 
-def test_the_latest_version_is_three_and_version_one_is_still_the_first_release():
-    assert content.CONTENT_VERSION == 3
+def test_the_latest_version_is_four_and_version_one_is_still_the_first_release():
+    assert content.CONTENT_VERSION == 4
     settlement = EnclaveGenerator().generate_settlement(SettlementType.CITY, seed=3)
-    assert settlement.content == 3
-    assert settlement_to_dict(settlement)["content"] == 3
+    assert settlement.content == 4
+    assert settlement_to_dict(settlement)["content"] == 4
     old = EnclaveGenerator().generate_settlement(SettlementType.CITY, seed=3, content=1)
     assert old.content == 1 and settlement_to_dict(old)["content"] == 1
 
 
-@pytest.mark.parametrize("bad", [0, -1, 4, 99])
+@pytest.mark.parametrize("bad", [0, -1, 5, 99])
 def test_a_version_that_does_not_exist_is_an_error_with_a_clear_message(bad):
     with pytest.raises(content.ContentVersionError, match=f"content version {bad} does not exist"):
         EnclaveGenerator().generate_settlement(SettlementType.VILLAGE, seed=1, content=bad)
-    with pytest.raises(ValueError, match="choose a number from 1 to 3"):
+    with pytest.raises(ValueError, match="choose a number from 1 to 4"):
         EnclaveGenerator().generate_multiple(2, seed=1, content=bad)
 
 
@@ -94,7 +95,7 @@ def test_asking_for_the_latest_version_is_the_default_and_version_one_is_another
     differ = 0
     for kind in SettlementType:
         plain = settlement_to_dict(system.generate_settlement(kind, seed=5))
-        asked = settlement_to_dict(system.generate_settlement(kind, seed=5, content=3))
+        asked = settlement_to_dict(system.generate_settlement(kind, seed=5, content=4))
         mid = settlement_to_dict(system.generate_settlement(kind, seed=5, content=2))
         old = settlement_to_dict(system.generate_settlement(kind, seed=5, content=1))
         assert plain == asked
@@ -179,7 +180,7 @@ def test_cli_content_option(capsys):
 
 
 @pytest.mark.parametrize("command", [["generate"], ["world", str(WHOLE), "-o", "unused"]])
-@pytest.mark.parametrize("bad", ["0", "4", "-3", "one", "1.5"])
+@pytest.mark.parametrize("bad", ["0", "5", "-3", "one", "1.5"])
 def test_cli_rejects_a_version_that_does_not_exist(capsys, command, bad):
     assert main([*command, "--content", bad]) == 2
     error = capsys.readouterr().err
@@ -196,7 +197,7 @@ def test_cli_world_accepts_content(tmp_path, capsys):
 
 def test_run_world_rejects_a_version_that_does_not_exist(tmp_path):
     with pytest.raises(content.ContentVersionError):
-        run_world(WHOLE, tmp_path / "w", content=4, say=lambda _line: None)
+        run_world(WHOLE, tmp_path / "w", content=5, say=lambda _line: None)
     assert not (tmp_path / "w").exists()
 
 
@@ -570,7 +571,10 @@ def test_every_pool_lists_its_versions_in_order_and_starts_in_version_one(slots)
     for slot in slots:
         versions = [content.since(option) for option in slot.get()]
         assert versions == sorted(versions), slot.name
-        assert versions[0] == 1, slot.name
+        # a pool starts in version one, except the variants of a template that a later version
+        # added: they start in the version of their template
+        first = content.since(slot.holder) if isinstance(slot.holder, HookTemplate) else 1
+        assert versions[0] == first, slot.name
         assert max(versions) <= content.CONTENT_VERSION, slot.name
 
 

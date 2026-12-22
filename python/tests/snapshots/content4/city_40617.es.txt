@@ -1,0 +1,280 @@
+==========================================================================================
+                                    ENCLAVE: Durnways
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Ciudad
+  Semilla:                   40617
+  Contenido:                 4
+  Ubicación:                 Cruce de caminos
+  Tamaño:                    Grande
+  Antigüedad:                Vieja
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Capital religiosa - Enfoque espiritual
+  Afluencia de visitantes:   Muy alta - Destino de primer orden
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Muy diversa
+  Densidad de población:     Alta - Densidad urbana
+  Liderazgo:                 Monarquía
+  Fuerzas del orden:         Fuertes
+  Actitud:                   Neutral
+  Delincuencia:              Muy alta
+  Riqueza:                   Pobre
+
+DISTRITOS
+------------------------------------------------------------------------------------------
+    - Barrio de artesanos: población grande, carácter moderado
+    - Barrios bajos: población grande, carácter humilde
+    - Distrito mercantil: población mediana, carácter moderado
+    - Puerto: población grande, carácter acomodado
+    - Plaza del mercado: población pequeña, carácter humilde
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (20):
+    - Joyero
+    - Tejedor
+    - Artesano del cuero
+    - Taberna
+    - Escriba
+    - Calderero
+    - Posada
+    - Herborista
+    - Fabricante de armaduras
+    - Establos
+    - Carnicero
+    - Carpintero
+    - Sastre
+    - Alfarero
+    - Librería
+    - Banco
+    - Cantero
+    - Alquimista
+    - Herrero
+    - Panadero
+
+  Servicios (8):
+    - Servicios bancarios
+    - Maestro de caravanas
+    - Alquiler de guardias
+    - Corredor de información
+    - Guías
+    - Establos
+    - Herrero
+    - Curanderos
+
+  Lugares de culto (5):
+    - Lugares sagrados
+    - Catedral
+    - Gran templo
+    - Altares
+    - Santuarios
+
+  Lugares emblemáticos (4):
+    - Castillo o fortaleza
+    - Teatro
+    - Biblioteca
+    - Puertas
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - El Hilo Firme (Joyero)
+      Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó.
+      La obra maestra de la fundadora se vendió el día en que se terminó a un comprador que pagó en efectivo y no dio nombre, y desde entonces intenta hacer otra igual.
+    - La Cabra Torcida (Taberna)
+      Quien atiende la taberna recibe a los forasteros con una pregunta en vez de una bebida y anota la respuesta en una pizarra.
+      Un bardo que bebió aquí durante una temporada dejó una canción sin acabar, y quien añade un verso bebe gratis esa noche.
+    - La Vela Cuidadosa (Escriba)
+      Las cartas se leen en voz alta a quien no sabe leer, y quien lleva el despacho nunca repite lo dicho una vez cerrada la puerta.
+      Se dice que un estante guarda copias de cartas nunca entregadas, y que quien lleva el despacho las conserva por terquedad más que por esperanza.
+    - La Herradura Segura (Establos)
+      El aire huele a heno y a cuero tibio, y quien cuida las cuadras canturrea una melodía distinta a cada animal.
+      El primer mozo ganó el lugar en una apuesta domando una mula que nadie más lograba montar.
+    - Catedral del Velo Fiel (Catedral)
+      El suelo está gastado en dos surcos poco profundos por donde generaciones han caminado hasta el mismo punto.
+      Un desconocido regaló una vez al templo un libro pesado en una lengua que nadie lee, y cada oficiante prueba por turnos a adivinar qué dice.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Sarnia Fenvik, reina (mujer, 56 años): gobierna
+      Barrio de artesanos
+      evita las callejas estrechas al anochecer, y dice que es por hacer ejercicio; quiere zanjar de una vez por todas la cuestión de los mojones de la frontera
+    - Lisenne Ronmoor, capitana de la guardia urbana (mujer, 43 años): mantiene el orden
+      Barrios bajos
+      arregla todo lo roto en casa de un amigo antes de sentarse; quiere ofrecer, una sola vez, un banquete como Dios manda
+    - Liora Lorbrek, guardiana de los lugares sagrados (mujer, 68 años): dirige el culto
+      Barrio de artesanos
+      se inclina ante el sol al salir y ante la luna al ponerse, y no se avergüenza de ninguno; quiere salir de un banquete con el corazón lleno y la bolsa ligera
+    - Sabrel Tarravin, joyera (mujer, 61 años): lleva un lugar
+      El Hilo Firme; Puerto
+      deja una moneda en cada alféizar por el que pasa; quiere ver salir la luna roja sobre las colinas
+    - Cedrin Arbrek, tabernero (hombre, 62 años): lleva un lugar
+      La Cabra Torcida; Plaza del mercado
+      coloca el género de otra manera cada mañana, «para que no se duerma»; quiere hacer revisar la balanza y que la encuentren perfecta
+    - Aldis Arbrek, escriba (mujer, 66 años): lleva un lugar
+      La Vela Cuidadosa; Plaza del mercado
+      alaba su tierra en los demás sitios y los demás sitios en la suya; quiere dar con el claro que los cazadores dicen que cambia de sitio
+    - Orlan Granmere, encargado de las cuadras (hombre, 30 años): lleva un lugar
+      La Herradura Segura; Puerto
+      ofrece el primer sorbo de cada manantial nuevo a la tierra; quiere rechazar una oferta que ofende al género y que se respete
+    - Belmar Selmoor, prelado (hombre, 47 años): lleva un lugar
+      La Catedral del Velo Fiel; Barrios bajos
+      sostiene que toda oración es oída y que algunas simplemente no son contestadas; quiere saber qué piden de verdad los fieles cuando creen que nadie escucha
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Fenvik (mercantil) - Barrio de artesanos
+        Sarnia Fenvik, 56: cabeza de familia
+        Perric Fenvik, 79: padre
+    - Ronmoor (corriente) - Barrios bajos
+        Lisenne Ronmoor, 43: cabeza de familia
+        nunca se casó y vive sola
+    - Lorbrek (artesana) - Barrio de artesanos
+        Liora Lorbrek, 68: cabeza de familia
+        Randel Lorbrek, 92: padre
+    - Tarravin (mercantil) - Puerto
+        Sabrel Tarravin, 61: cabeza de familia
+        Kerrin Tarravin, 41: hijo
+    - Arbrek (artesana) - Plaza del mercado
+        Cedrin Arbrek, 62: cabeza de familia
+        Aldis Arbrek, 66: esposa
+    - Granmere (corriente) - Puerto
+        Orlan Granmere, 30: cabeza de familia
+        Mirel Granmere, 30: hermana
+    - Selmoor (corriente) - Barrios bajos
+        Belmar Selmoor, 47: cabeza de familia
+        Karsa Selmoor, 46: esposa
+        Brevin Selmoor, 66: madre
+        Naldo Selmoor, 7: hijo
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Linterna Blanca (círculo de la guardia; influencia 4 de 5): dirige Lisenne Ronmoor
+      Objetivo: lograr que se doblen las rondas de noche antes de la feria
+    - La Veleta Callada (liga de burgueses; influencia 5 de 5): dirige Sarnia Fenvik
+      Objetivo: impedir que las grandes casas compren una calle entera
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Deuda: La Veleta Callada > La Linterna Blanca
+    - Rivalidad: La Linterna Blanca - Liora Lorbrek
+    - Rivalidad: Aldis Arbrek - Belmar Selmoor
+    - Deuda: Belmar Selmoor > Lisenne Ronmoor
+    - Lealtad: Orlan Granmere > Aldis Arbrek
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Ciudad: Durnways
+
+UBICACIÓN: Cruce de caminos
+ANTIGÜEDAD: Vieja
+GOBIERNO: Monarquía
+TAMAÑO: Gran centro urbano
+ESPECIALIDAD: Capital religiosa - Enfoque espiritual
+
+Esta gran ciudad se divide en 5 distritos diferenciados:
+
+El Barrio de artesanos, de población numerosa, vive de los oficios y se gana con ellos un sustento digno.
+
+Los Barrios bajos reúnen viviendas humildes y muchas estrecheces; tienen una población numerosa.
+
+El Distrito mercantil, de población mediana, vive pendiente del comercio y saca de él lo justo para mantenerse.
+
+El Puerto se ha enriquecido con el comercio marítimo; su población es numerosa.
+
+La Plaza del mercado, de población pequeña, depende del comercio, que le deja poco beneficio.
+
+COMUNIDAD:
+- Afluencia de visitantes: Muy alta - Destino de primer orden
+- Demografía: Muy diversa
+- Densidad de población: Alta - Densidad urbana
+- Fuerzas del orden: Fuertes
+- Delincuencia: Muy alta
+- Riqueza: Pobre
+- Actitud: Neutral
+
+LUGARES EMBLEMÁTICOS:
+castillo o fortaleza, teatro, biblioteca, puertas
+
+ESTABLECIMIENTOS:
+Tiendas: joyero, tejedor, artesano del cuero, taberna, escriba, calderero, posada, herborista, fabricante de armaduras, establos, carnicero, carpintero, sastre, alfarero, librería, banco, cantero, alquimista, herrero, panadero
+Servicios: servicios bancarios, maestro de caravanas, alquiler de guardias, corredor de información, guías, establos, herrero, curanderos
+Lugares de culto: lugares sagrados, catedral, gran templo, altares, santuarios
+
+LUGARES DESTACADOS:
+El Hilo Firme, una joyería, merece una mención. Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó. La obra maestra de la fundadora se vendió el día en que se terminó a un comprador que pagó en efectivo y no dio nombre, y desde entonces intenta hacer otra igual.
+
+La Cabra Torcida es una taberna. Quien atiende la taberna recibe a los forasteros con una pregunta en vez de una bebida y anota la respuesta en una pizarra. Un bardo que bebió aquí durante una temporada dejó una canción sin acabar, y quien añade un verso bebe gratis esa noche.
+
+Cualquier visitante oirá hablar de La Vela Cuidadosa, un despacho de escriba. Las cartas se leen en voz alta a quien no sabe leer, y quien lleva el despacho nunca repite lo dicho una vez cerrada la puerta. Se dice que un estante guarda copias de cartas nunca entregadas, y que quien lleva el despacho las conserva por terquedad más que por esperanza.
+
+Un establo lleva el nombre de La Herradura Segura. El aire huele a heno y a cuero tibio, y quien cuida las cuadras canturrea una melodía distinta a cada animal. El primer mozo ganó el lugar en una apuesta domando una mula que nadie más lograba montar.
+
+Otro lugar conocido es la Catedral del Velo Fiel. El suelo está gastado en dos surcos poco profundos por donde generaciones han caminado hasta el mismo punto. Un desconocido regaló una vez al templo un libro pesado en una lengua que nadie lee, y cada oficiante prueba por turnos a adivinar qué dice.
+
+GENTE:
+Sarnia Fenvik, de 56 años, es la reina de Durnways. Quien la conoce nota que evita las callejas estrechas al anochecer, y dice que es por hacer ejercicio. Aspira a zanjar de una vez por todas la cuestión de los mojones de la frontera. Es de la familia Fenvik, mercaderes, y comparte casa en el Barrio de artesanos con su padre.
+
+Lisenne Ronmoor, una mujer de cuarenta y pocos, es la capitana de la guardia urbana, a cargo del orden en Durnways. Los Ronmoor, su familia, son gente corriente. Nunca se casó y vive sola. Arregla todo lo roto en casa de un amigo antes de sentarse. Daría lo que fuera por ofrecer, una sola vez, un banquete como Dios manda.
+
+Liora Lorbrek tiene 68 años y dirige el culto de Durnways como guardiana de los lugares sagrados. Lo primero que se nota es que se inclina ante el sol al salir y ante la luna al ponerse, y no se avergüenza de ninguno. Nació en la familia Lorbrek, gente de oficio, y vive en el Barrio de artesanos con su padre. Se ha propuesto salir de un banquete con el corazón lleno y la bolsa ligera.
+
+A los 61 años, Sabrel Tarravin es la joyera de El Hilo Firme. Es de la familia Tarravin, mercaderes, y comparte casa con un hijo de 41 años. Es alguien que deja una moneda en cada alféizar por el que pasa. Quiere ver salir la luna roja sobre las colinas.
+
+Cedrin Arbrek lleva La Cabra Torcida como tabernero. Es un hombre de sesenta y pocos. Quien lo conoce nota que coloca el género de otra manera cada mañana, «para que no se duerma». Los Arbrek, su familia, son gente de oficio. En su casa en la Plaza del mercado tiene a su esposa. Lo que más desea es hacer revisar la balanza y que la encuentren perfecta.
+
+Aldis Arbrek, de 66 años, está al frente de La Vela Cuidadosa como escriba. Alaba su tierra en los demás sitios y los demás sitios en la suya. Aspira a dar con el claro que los cazadores dicen que cambia de sitio. Es la esposa de Cedrin Arbrek, cabeza de la familia Arbrek.
+
+Orlan Granmere, un hombre de treinta y pocos, es el encargado de las cuadras de La Herradura Segura. Lo primero que se nota es que ofrece el primer sorbo de cada manantial nuevo a la tierra. Es de la familia Granmere, gente corriente, y comparte casa en el Puerto con su hermana. Daría lo que fuera por rechazar una oferta que ofende al género y que se respete.
+
+Belmar Selmoor tiene 47 años y lleva la Catedral del Velo Fiel como prelado. Es alguien que sostiene que toda oración es oída y que algunas simplemente no son contestadas. Se ha propuesto saber qué piden de verdad los fieles cuando creen que nadie escucha. Los Selmoor, su familia, son gente corriente. En su casa tiene a su esposa, su madre y un hijo de 7 años.
+
+FACCIONES:
+La Linterna Blanca es un círculo de la guardia que dirige Lisenne Ronmoor, capitana de la guardia urbana. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es que se doblen las rondas de noche antes de la feria. La Veleta Callada firmó con La Linterna Blanca un papel que ahora desearía haber leído. La Linterna Blanca querría ver a Liora Lorbrek fuera de su puesto.
+
+Sarnia Fenvik, reina, dirige La Veleta Callada, una liga de burgueses. Por ahora trabaja para impedir que las grandes casas compren una calle entera. Todo el mundo tiene que contar con ella tarde o temprano.
+
+Hay lazos entre vecinos que todo el mundo conoce. Aldis Arbrek y Belmar Selmoor iban a la par hasta que la suerte se inclinó de un lado, y desde entonces compiten. Belmar Selmoor perdió una apuesta con Lisenne Ronmoor y va pagando un poco cada mes. Orlan Granmere cree que Aldis Arbrek es la única persona que ve lo que necesita el lugar.
+
+RUMORES:
+1. Un mendigo se sienta a la puerta de la Catedral del Velo Fiel y rechaza todas las monedas salvo las que llevan cierta marca, y los habituales han empezado a competir por hallarlas.
+2. Se dice que la tinta de La Vela Cuidadosa empieza a desvanecerse de la noche a la mañana, y los clientes que hicieron redactar allí contratos están angustiados.
+3. Dicen que un huésped duerme en las cuadras en vez de en una cama, y paga igualmente la mejor habitación.
+4. Los miembros ricos de La Veleta Callada han empezado a mandar a sus hijos a estudiar fuera.
+5. En el mercado no dejan de aparecer monedas de un tipo que nadie conoce.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. La marca es de un viejo gremio, y el mendigo es su último miembro, que reúne las monedas para pagar una deuda de honor a la viuda del gremio. Es orgulloso. La viuda vive cerca y está en la miseria. Cabe reunirlos.
+2. Un proveedor vendió una tinta mala, y los contratos se desvanecen. El proveedor ha desaparecido y otros han comprado la misma tinta. Un copista de confianza podría hacer copias exactas por una tarifa, y los originales podrían guardarse como prueba.
+3. El huésped es un noble que viaja con nombre falso, evitando a enemigos que lo buscarían en la mejor habitación. Paga para guardar las apariencias. Tiene miedo pero es orgulloso. Un guía de confianza podría ayudarlo a llegar a salvo, y lo recompensaría con largueza.
+4. Sarnia Fenvik dirige La Veleta Callada con un solo objetivo: impedir que las grandes casas compren una calle entera. Actúa presentando cada mes la misma petición con las mismas palabras. La Veleta Callada duda del porvenir del lugar, o prepara una ruptura. Quienes se queden tendrán que llenar el hueco, y alguien sacará provecho.
+5. Cedrin Arbrek dirige El Zorro Plateado con un solo objetivo: controlar todos los juegos de azar antes de la próxima feria. Actúa ganándose el favor de la gente a la que nadie más ayuda. Paga a los suyos con moneda extranjera para que nada pueda rastrearse. Quienes aceptan la moneda pasan a formar parte de su red sin saberlo.
+
+SECRETOS:
+- Sarnia Fenvik (reina): Prometió hablar en favor de una causa y pagó en secreto a otro para que hablara en contra, para parecer imparcial.
+- Lisenne Ronmoor (capitana de la guardia urbana): Juró proteger a un testigo y desde entonces ha perdido la pista de esa persona.
+- Liora Lorbrek (guardiana de los lugares sagrados): Tiene un halcón ajeno escondido en un desván y lo alimenta a diario.
+- Sabrel Tarravin (joyera): Vende un objeto «de la suerte» sacado de la misma caja al triple de su precio, y lleva años haciéndolo.
+- Cedrin Arbrek (tabernero): Guarda las herramientas de un maestro que ha muerto en una caja sellada, y no se decide a usarlas.
+- Aldis Arbrek (escriba): Fue otra persona en otro lugar, una aprendiz de mago, y se llevó un libro de conjuros como regalo de despedida.
+- Orlan Granmere (encargado de las cuadras): Conoció a un forastero en un vado, solo un momento, y aún busca esa cara en cada multitud.
+- Belmar Selmoor (prelado): Da cobijo a una persona a la que el rito condena.
+
+FACCIONES EN ACCIÓN:
+- La Linterna Blanca: actúa adiestrando gratis a los jóvenes del lugar. Influencia 4 de 5.
+- El Zorro Plateado (oculta: una banda criminal), dirigida por Cedrin Arbrek con Orlan Granmere. Quiere controlar todos los juegos de azar antes de la próxima feria. Actúa ganándose el favor de la gente a la que nadie más ayuda. Influencia 4 de 5.
+- La Veleta Callada: actúa presentando cada mes la misma petición con las mismas palabras. Influencia 5 de 5.
+
+RELACIONES SECRETAS:
+- Deuda: El Zorro Plateado prometió un favor a La Linterna Blanca a cambio de un préstamo, y se acerca la fecha de pagarlo.
+- Alianza: La Linterna Blanca apoya a Cedrin Arbrek en cada votación, y él no olvida de quién es esa voz.
+- Viejo rencor: Lisenne Ronmoor y Orlan Granmere tuvieron un negocio en común, y no se habla de cómo acabó.
+- Alianza: Sarnia Fenvik y El Zorro Plateado tienen un rival en común, y con eso basta.
+- Alianza: Sabrel Tarravin y Sarnia Fenvik compartieron un invierno muy duro y desde entonces se respaldan.
+
+==========================================================================================

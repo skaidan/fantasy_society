@@ -63,8 +63,8 @@ def everything() -> list[tuple[str, str, str]]:
 # -- size and order ------------------------------------------------------------------------------
 
 
-def test_the_content_version_is_three_and_versions_one_and_two_are_where_they_were():
-    assert content.CONTENT_VERSION == 3
+def test_the_content_version_is_four_and_versions_one_and_two_are_where_they_were():
+    assert content.CONTENT_VERSION == 4
     for kind, (general, by_role) in POOLS.items():
         assert len([o for o in general if since(o) == 1]) == V1_COUNTS[kind]
         assert len([o for o in general if since(o) == 2]) == V2_COUNTS[kind]

@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+- Added: content version 4, the latest and the new default. It grows the general rumours of the
+  catalogue `hooks.CATALOG` (the hooks about the place, the people, the world, the landmarks and
+  districts, the notable places and the neighbours) from 104 templates and 127 variants to 160
+  templates and 817 variants, each with its truth for the game master, in English and Spanish:
+  the 14 general, 22 people, 28 world, 18 place, 17 notable-place and 5 neighbour templates get
+  more variants, and there are 56 new templates (for example the places of a caravan master, a
+  quartermaster or a sacred grove, an average or prosperous settlement, an academy or a parliament).
+  Every new variant and template is appended with `added(4, ...)`; nothing of versions 1 to 3
+  changed, so `content=1`, `content=2` and `content=3` give byte for byte what they gave before,
+  and a seed with no `content` now gives a version 4 settlement. New modules `hook_growth` and
+  `hook_more_general`, `hook_more_people`, `hook_more_world`, `hook_more_places`,
+  `hook_more_notable` and `hook_more_diplomacy`.
 - Added: content version 3, the latest and the new default. It adds many more traits, wants and
   secrets for the people: 847, 676 and 650 to the general lists (1293, 1008 and 1000 in all, from
   446, 332 and 350) and 30 or 31 to each of the six role lists, in English and Spanish, with the

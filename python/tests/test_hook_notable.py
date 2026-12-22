@@ -6,6 +6,7 @@ import pytest
 from support import generate
 
 from fantasy_lore import SettlementType
+from fantasy_lore.content import since
 from fantasy_lore.hook_notable import NOTABLE, place_of, place_slots
 from fantasy_lore.hooks import CATALOG, PLACE_LIMIT, generate_hooks
 from fantasy_lore.i18n import Language, LocalizedText
@@ -22,7 +23,7 @@ def _place(kind: str, name_en: str, name_es: str) -> NotablePlace:
 
 
 def test_there_are_fifteen_to_twenty_place_hooks_covering_the_main_families():
-    assert 15 <= len(NOTABLE) <= 20
+    assert 15 <= len([t for t in NOTABLE if since(t) == 1]) <= 20  # content 4 adds more
     assert all(t.sources == ("notable_places",) and t.place_family for t in NOTABLE)
     required = {
         "tavern", "inn", "smith", "healer", "temple", "shrine", "bank", "mage", "scribe",

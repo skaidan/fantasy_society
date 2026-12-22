@@ -1,0 +1,176 @@
+==========================================================================================
+                                  SETTLEMENT: Eberplain
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                VILLAGE
+  Seed:                7310
+  Content:             4
+  Location:            Plains - Agricultural lands
+  Size:                Tiny
+  Age:                 Long-lived
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Agriculture - Grain and crops
+  Visitor Flow:        Very Low - Remote isolation
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Highly Diverse - Multicultural
+  Population:          Very Sparse
+  Leadership:          Hereditary elder
+  Law Enforcement:     Local watch
+  Attitude:            Friendly - Welcoming
+  Crime Rate:          Low - Infrequent crime
+  Wealth:              Impoverished
+
+ADVERSITIES
+------------------------------------------------------------------------------------------
+    - Loss of Resources - Depletion (Catastrophic)
+    - Plague - Disease outbreak (Severe)
+    - Incursion - External attack (Moderate)
+    - Natural Disaster - Flood, storm, etc. (Catastrophic)
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (4):
+    - Weaver
+    - Blacksmith
+    - Tinker
+    - Alchemist
+
+  Services (1):
+    - Stable
+
+  Worship Places (2):
+    - Shrine
+    - Temple
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Patient Mallet (Weaver)
+      A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most.
+      An old bench in the corner is said to have been carved by the maker's grandmother, and nobody has ever dared to lean on it.
+    - Shrine of the Gentle Door (Shrine)
+      A faded cloth, tied around it each year, forms a thick band the colour of the seasons.
+      People leave messages for the dead folded into small squares and slipped into a crack, and the crack never seems to fill.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Yarina Keldrake, hereditary elder (woman, 70 years): rules
+      has the dark circles of someone who sleeps by day, and denies it; wants to be thanked for a decision that was made reluctantly
+    - Hadrel Fenmarch, watch sergeant (man, 36 years): keeps order
+      tries every latch on the street at dusk and leaves a chalk mark on the weak ones; wants to get a good laugh every day for a week
+    - Corbin Corvane, keeper of the shrine (man, 68 years): leads worship
+      The Shrine of the Gentle Door
+      asks the gods for rain in a dry week and for dry weather in a wet one, and so is always heard; wants to see the whole flock safe down from the summer pasture
+    - Renelle Sarnmoor, weaver (woman, 61 years): runs a place
+      The Patient Mallet
+      fears the dark only when it is perfectly quiet; wants to take a long rest from the trade and not feel guilty
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Keldrake (common)
+        Yarina Keldrake, 70: head of the family
+        Ivonne Keldrake, 36: daughter
+    - Fenmarch (common)
+        Hadrel Fenmarch, 36: head of the family
+        Otmar Fenmarch, 53: father
+    - Corvane (poor)
+        Corbin Corvane, 68: head of the family
+        Hilmar Corvane, 22: son
+    - Sarnmoor (common)
+        Renelle Sarnmoor, 61: head of the family
+        Dorvan Sarnmoor, 61: husband
+        Herlan Sarnmoor, 43: son
+        Savrin Sarnmoor, 35: son
+        Ermina Sarnmoor, 28: daughter
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Silver Plough (league of farmers; influence 1 of 5): led by Yarina Keldrake
+      Aim: agree a fair price for the next harvest before the buyers arrive
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Rivalry: Renelle Sarnmoor - Yarina Keldrake
+    - Old grudge: Corbin Corvane - Renelle Sarnmoor
+
+MODIFIERS
+------------------------------------------------------------------------------------------
+  density: -15
+  adversity: +0
+  wealth: -15
+  crime: +2
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Village: Eberplain
+
+LOCATION: Plains - Agricultural lands
+AGE: Long-lived
+SPECIALTY: Agriculture - Grain and crops
+
+This tiny village lives mostly from farming, its grain and its crops.
+The community is highly diverse and multicultural. Houses stand far apart from one another.
+Most people live in destitution. The villagers are friendly and welcoming.
+
+The village has suffered 4 adversities: a catastrophic loss of resources through depletion, a severe plague after an outbreak of disease, a moderate incursion, an external attack and a catastrophic natural disaster, such as a flood or a storm.
+
+COMMUNITY:
+- Visitor Flow: Very Low - Remote isolation
+- Leadership: Hereditary elder
+- Law Enforcement: Local watch
+- Crime Rate: Low - Infrequent crime
+- Population Wealth: Impoverished
+- Community Attitude: Friendly - Welcoming
+
+ESTABLISHMENTS:
+Shops: Weaver, Blacksmith, Tinker, Alchemist
+Services: Stable
+Worship: Shrine, Temple
+
+NOTABLE PLACES:
+Visitors will hear of The Patient Mallet, a weaver's workshop. A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most. An old bench in the corner is said to have been carved by the maker's grandmother, and nobody has ever dared to lean on it.
+
+The Shrine of the Gentle Door is a place the faithful know well. A faded cloth, tied around it each year, forms a thick band the colour of the seasons. People leave messages for the dead folded into small squares and slipped into a crack, and the crack never seems to fill.
+
+PEOPLE:
+Yarina Keldrake, 70, is the hereditary elder of Eberplain. Those who meet her notice that she has the dark circles of someone who sleeps by day, and denies it. She hopes to be thanked for a decision that was made reluctantly. She comes from the Keldrake family, common folk, and shares a home with a 36-year-old daughter.
+
+Hadrel Fenmarch, a man in his mid-thirties, is the watch sergeant, in charge of keeping order in Eberplain. His people, the Fenmarch family, are common folk. At home he has his father. He tries every latch on the street at dusk and leaves a chalk mark on the weak ones. He would give a great deal to get a good laugh every day for a week.
+
+Corbin Corvane leads the worship at the Shrine of the Gentle Door, and is 68 years old. The first thing you notice is that he asks the gods for rain in a dry week and for dry weather in a wet one, and so is always heard. He was born into the Corvane family, people of little means, and lives with a 22-year-old son. He is determined to see the whole flock safe down from the summer pasture.
+
+At 61, Renelle Sarnmoor is the weaver of The Patient Mallet. She comes from the Sarnmoor family, common folk, and shares a home with her husband and three children. She is someone who fears the dark only when it is perfectly quiet. She wants to take a long rest from the trade and not feel guilty.
+
+FACTIONS:
+The Silver Plough is a league of farmers, led by Yarina Keldrake, a hereditary elder. Its weight in the settlement is slight. Its declared aim is to agree a fair price for the next harvest before the buyers arrive.
+
+Some ties between neighbours are common knowledge. The quarrel of Renelle Sarnmoor and Yarina Keldrake began as a joke at a wedding and no longer has a name. Corbin Corvane and Renelle Sarnmoor fell out over a borrowed book that never came back.
+
+RUMOURS:
+1. The old lord's will has not been read, and his sons are smiling at each other in a way that makes the servants nervous.
+2. They say an old road runs right through here that nobody uses, because the last traveller to take it was never seen again.
+3. Corbin Corvane gave away more this winter than the offerings could cover, and the alms box has not been counted.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The will leaves the lordship to a daughter nobody expected, and the sons know. They are planning to challenge it on a technicality. The daughter is shrewd and wary, and has a friend among the clerks who can prove the will's validity.
+2. The traveller was found, alive, in another region, and had simply taken up a new life under a new name. The story grew on its own. The road is perfectly good and leads to a fine place that would welcome trade. Someone who tries it would be the first in years.
+3. Corbin Corvane pays the difference from his own purse, because he wants to see the whole flock safe down from the summer pasture and sees no other way. The purse is nearly empty. Help quietly and he will remember it; leave it and he will accept help from worse hands.
+
+SECRETS:
+- Yarina Keldrake (hereditary elder): Keeps a holy relic that is actually a fake, and has known it from the start.
+- Hadrel Fenmarch (watch sergeant): Walked out of a caravan in the night and left behind a cargo that is still waiting at a roadside cellar.
+- Corbin Corvane (keeper of the shrine): Once changed the words of a blessing by mistake and nothing bad happened, and doubts the whole rite since.
+- Renelle Sarnmoor (weaver): Lost a tooth in a fight and replaced it with a carved one made of bone, and tells a different tale each time.
+
+FACTIONS AT WORK:
+- The Silver Plough: works by sending the young to the fairs to learn the prices. Influence 1 of 5.
+
+SECRET RELATIONS:
+- Old grudge: Hadrel Fenmarch testified against a member of The Silver Plough long ago.
+
+==========================================================================================

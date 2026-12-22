@@ -12,7 +12,7 @@ lore without that section (``lore_text(..., players=True)``).
 
 import hashlib
 
-from .content import visible
+from .content import since, visible
 from .dice import derived_rng
 from .faction_lore import master_blocks
 from .hook_diplomacy import DIPLOMACY
@@ -30,7 +30,11 @@ from .places import family_of
 from .society_lore import secrets_section
 from .world_sheet_lore import NOTES_NOTE, world_notes_block
 
-CATALOG: tuple[HookTemplate, ...] = (*GENERAL, *PEOPLE, *WORLD, *PLACES, *NOTABLE, *DIPLOMACY)
+# Every template of an older version comes before the ones a later version adds (a stable sort, so
+# the order inside a version is the order of the modules): what a version sees is a prefix
+CATALOG: tuple[HookTemplate, ...] = tuple(
+    sorted((*GENERAL, *PEOPLE, *WORLD, *PLACES, *NOTABLE, *DIPLOMACY), key=since)
+)
 
 # Hooks per settlement
 HOOK_COUNT = {

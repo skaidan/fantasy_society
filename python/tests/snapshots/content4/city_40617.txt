@@ -1,0 +1,280 @@
+==========================================================================================
+                                   SETTLEMENT: Durnways
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CITY
+  Seed:                40617
+  Content:             4
+  Location:            Crossroads
+  Size:                Large
+  Age:                 Old
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Religious Capital - Spiritual focus
+  Visitor Flow:        Very High - Major destination
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Very Diverse
+  Population:          High - Urban density
+  Leadership:          Monarchy
+  Law Enforcement:     Strong
+  Attitude:            Neutral
+  Crime Rate:          Very High
+  Wealth:              Poor
+
+DISTRICTS
+------------------------------------------------------------------------------------------
+    - Craftsman District: Large, Moderate
+    - Slums: Large, Poor
+    - Merchant District: Medium, Moderate
+    - Harbor: Large, Rich
+    - Market Square: Small, Poor
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (20):
+    - Jeweler
+    - Weaver
+    - Leatherworker
+    - Tavern
+    - Scribe
+    - Tinker
+    - Inn
+    - Herbalist
+    - Armor Smith
+    - Stables
+    - Butcher
+    - Carpenter
+    - Tailor
+    - Potter
+    - Library
+    - Bank
+    - Mason
+    - Alchemist
+    - Blacksmith
+    - Baker
+
+  Services (8):
+    - Banking
+    - Caravan Master
+    - Guard Hire
+    - Information Broker
+    - Guides
+    - Stables
+    - Blacksmith
+    - Healers
+
+  Worship Places (5):
+    - Sacred Sites
+    - Cathedral
+    - Great Temple
+    - Altars
+    - Shrines
+
+  Landmarks (4):
+    - Castle/Fortress
+    - Theater
+    - Library
+    - Gates
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Steady Thread (Jeweler)
+      Half-finished work covers the benches, and every piece wears a tag with the name of the person who asked for it.
+      The founder's masterpiece was sold on the day it was finished to a buyer who paid in cash and never gave a name, and the founder has been trying to make another like it ever since.
+    - The Crooked Goat (Tavern)
+      The tavern keeper greets strangers with a question instead of a drink and writes the answer on a slate.
+      A bard who drank here for a season left an unfinished song behind, and whoever adds a verse drinks free that night.
+    - The Careful Candle (Scribe)
+      Letters are read aloud to those who cannot read, and the scribe never repeats what was said once the door has closed.
+      It is said that one shelf holds copies of letters never delivered, and that the scribe keeps them out of stubbornness rather than hope.
+    - The Sure Horseshoe (Stables)
+      The air smells of hay and warm leather, and the ostler hums a different tune to every animal.
+      The first ostler won the place in a wager by taming a mule nobody else could mount.
+    - Cathedral of the Faithful Veil (Cathedral)
+      The floor is worn into two shallow grooves where generations have walked to the same spot.
+      A stranger once gave the temple a heavy book in a language nobody reads, and each priest takes a turn guessing what it says.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Sarnia Fenvik, queen (woman, 56 years): rules
+      Craftsman District
+      avoids narrow lanes after dusk, and says it is for the exercise; wants to settle the matter of the border stones once and for all
+    - Lisenne Ronmoor, captain of the city guard (woman, 43 years): keeps order
+      Slums
+      fixes whatever is broken in a friend's house before sitting down; wants to give one really good feast
+    - Liora Lorbrek, keeper of the sacred sites (woman, 68 years): leads worship
+      Craftsman District
+      bows to the sun at rising and to the moon at setting, and is ashamed of neither; wants to leave a feast with a full heart and a light purse
+    - Sabrel Tarravin, jeweler (woman, 61 years): runs a place
+      The Steady Thread; Harbor
+      leaves a coin on every windowsill she passes; wants to see the moon rise red over the hills
+    - Cedrin Arbrek, tavern keeper (man, 62 years): runs a place
+      The Crooked Goat; Market Square
+      lays out the goods anew every morning in a different order, "to keep them awake"; wants to have the scales checked and found exactly right
+    - Aldis Arbrek, scribe (woman, 66 years): runs a place
+      The Careful Candle; Market Square
+      praises her own homeland in every other place, and the others in her own; wants to find the clearing that the hunters say moves
+    - Orlan Granmere, ostler (man, 30 years): runs a place
+      The Sure Horseshoe; Harbor
+      shares the first drink from any new spring with the ground; wants to refuse an offer that insults the goods and have it respected
+    - Belmar Selmoor, prelate (man, 47 years): runs a place
+      The Cathedral of the Faithful Veil; Slums
+      holds that every prayer is heard and some are merely not answered; wants to learn what the faithful really pray for when they think nobody listens
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Fenvik (merchant) - Craftsman District
+        Sarnia Fenvik, 56: head of the family
+        Perric Fenvik, 79: father
+    - Ronmoor (common) - Slums
+        Lisenne Ronmoor, 43: head of the family
+        has never married and lives alone
+    - Lorbrek (craft) - Craftsman District
+        Liora Lorbrek, 68: head of the family
+        Randel Lorbrek, 92: father
+    - Tarravin (merchant) - Harbor
+        Sabrel Tarravin, 61: head of the family
+        Kerrin Tarravin, 41: son
+    - Arbrek (craft) - Market Square
+        Cedrin Arbrek, 62: head of the family
+        Aldis Arbrek, 66: wife
+    - Granmere (common) - Harbor
+        Orlan Granmere, 30: head of the family
+        Mirel Granmere, 30: sister
+    - Selmoor (common) - Slums
+        Belmar Selmoor, 47: head of the family
+        Karsa Selmoor, 46: wife
+        Brevin Selmoor, 66: mother
+        Naldo Selmoor, 7: son
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The White Lantern (circle of the guard; influence 4 of 5): led by Lisenne Ronmoor
+      Aim: have the night patrols doubled before the fair
+    - The Quiet Weathervane (league of burghers; influence 5 of 5): led by Sarnia Fenvik
+      Aim: stop the great houses from buying the whole of one street
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Debt: The Quiet Weathervane > The White Lantern
+    - Rivalry: The White Lantern - Liora Lorbrek
+    - Rivalry: Aldis Arbrek - Belmar Selmoor
+    - Debt: Belmar Selmoor > Lisenne Ronmoor
+    - Loyalty: Orlan Granmere > Aldis Arbrek
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+City: Durnways
+
+LOCATION: Crossroads
+AGE: Old
+GOVERNMENT: Monarchy
+SIZE: Large Urban Center
+SPECIALTY: Religious Capital - Spiritual focus
+
+This large city is divided into 5 distinct districts:
+
+The Craftsman District, with a large population, lives by skilled work and makes a fair living at it.
+
+The Slums are all homes and hard times; they have a large population.
+
+The Merchant District, with a middling population, lives by trade and earns enough to keep going.
+
+The Harbor has grown rich on seagoing trade; its population is large.
+
+The Market Square, with a small population, depends on trade, but there is little profit in it.
+
+COMMUNITY:
+- Visitor Flow: Very High - Major destination
+- Demographics: Very Diverse
+- Population Density: High - Urban density
+- Law Enforcement: Strong
+- Crime Rate: Very High
+- Wealth: Poor
+- Attitude: Neutral
+
+MAJOR LANDMARKS:
+Castle/Fortress, Theater, Library, Gates
+
+ESTABLISHMENTS:
+Shops: Jeweler, Weaver, Leatherworker, Tavern, Scribe, Tinker, Inn, Herbalist, Armor Smith, Stables, Butcher, Carpenter, Tailor, Potter, Library, Bank, Mason, Alchemist, Blacksmith, Baker
+Services: Banking, Caravan Master, Guard Hire, Information Broker, Guides, Stables, Blacksmith, Healers
+Worship: Sacred Sites, Cathedral, Great Temple, Altars, Shrines
+
+NOTABLE PLACES:
+The Steady Thread, a jeweler's workshop, deserves a mention. Half-finished work covers the benches, and every piece wears a tag with the name of the person who asked for it. The founder's masterpiece was sold on the day it was finished to a buyer who paid in cash and never gave a name, and the founder has been trying to make another like it ever since.
+
+The Crooked Goat is a tavern. The tavern keeper greets strangers with a question instead of a drink and writes the answer on a slate. A bard who drank here for a season left an unfinished song behind, and whoever adds a verse drinks free that night.
+
+Visitors will hear of The Careful Candle, a scribe's office. Letters are read aloud to those who cannot read, and the scribe never repeats what was said once the door has closed. It is said that one shelf holds copies of letters never delivered, and that the scribe keeps them out of stubbornness rather than hope.
+
+A stable goes by the name of The Sure Horseshoe. The air smells of hay and warm leather, and the ostler hums a different tune to every animal. The first ostler won the place in a wager by taming a mule nobody else could mount.
+
+Then there is the Cathedral of the Faithful Veil. The floor is worn into two shallow grooves where generations have walked to the same spot. A stranger once gave the temple a heavy book in a language nobody reads, and each priest takes a turn guessing what it says.
+
+PEOPLE:
+Sarnia Fenvik, 56, is the queen of Durnways. Those who meet her notice that she avoids narrow lanes after dusk, and says it is for the exercise. She hopes to settle the matter of the border stones once and for all. She comes from the Fenvik family, merchants, and shares a home in the Craftsman District with her father.
+
+Lisenne Ronmoor, a woman in her early forties, is the captain of the city guard, in charge of keeping order in Durnways. Her people, the Ronmoor family, are common folk. She has never married and lives alone. She fixes whatever is broken in a friend's house before sitting down. She would give a great deal to give one really good feast.
+
+Liora Lorbrek leads the worship of Durnways as a keeper of the sacred sites, and is 68 years old. The first thing you notice is that she bows to the sun at rising and to the moon at setting, and is ashamed of neither. She was born into the Lorbrek family, craftsfolk, and lives in the Craftsman District with her father. She is determined to leave a feast with a full heart and a light purse.
+
+At 61, Sabrel Tarravin is the jeweler of The Steady Thread. She comes from the Tarravin family, merchants, and shares a home with a 41-year-old son. She is someone who leaves a coin on every windowsill she passes. She wants to see the moon rise red over the hills.
+
+Cedrin Arbrek runs The Crooked Goat as a tavern keeper. He is a man in his early sixties. Those who meet him notice that he lays out the goods anew every morning in a different order, "to keep them awake". His people, the Arbrek family, are craftsfolk. At home in the Market Square he has his wife. What he wants most is to have the scales checked and found exactly right.
+
+Aldis Arbrek, 66, is in charge of The Careful Candle as a scribe. She praises her own homeland in every other place, and the others in her own. She hopes to find the clearing that the hunters say moves. She is the wife of Cedrin Arbrek, who heads the Arbrek family.
+
+Orlan Granmere, a man in his early thirties, is the ostler of The Sure Horseshoe. The first thing you notice is that he shares the first drink from any new spring with the ground. He comes from the Granmere family, common folk, and shares a home in the Harbor with his sister. He would give a great deal to refuse an offer that insults the goods and have it respected.
+
+Belmar Selmoor runs the Cathedral of the Faithful Veil as a prelate, and is 47 years old. He is someone who holds that every prayer is heard and some are merely not answered. He is determined to learn what the faithful really pray for when they think nobody listens. His people, the Selmoor family, are common folk. At home he has his wife, his mother and a 7-year-old son.
+
+FACTIONS:
+The White Lantern is a circle of the guard, led by Lisenne Ronmoor, a captain of the city guard. Little is decided here without hearing it. Its declared aim is to have the night patrols doubled before the fair. The Quiet Weathervane signed a paper for The White Lantern that it now wishes it had read. The White Lantern would like to see Liora Lorbrek out of her post.
+
+Sarnia Fenvik, a queen, leads The Quiet Weathervane, a league of burghers. For now it is working to stop the great houses from buying the whole of one street. Everyone here has to reckon with it sooner or later.
+
+Some ties between neighbours are common knowledge. Aldis Arbrek and Belmar Selmoor were equals until one of them prospered, and they have not been since. Belmar Selmoor lost a wager to Lisenne Ronmoor and pays a little every month. Orlan Granmere believes that Aldis Arbrek is the only one who sees what the settlement needs.
+
+RUMOURS:
+1. A beggar sits at the door of the Cathedral of the Faithful Veil and refuses every coin except those with a particular mark, and the regulars have begun to compete to find them.
+2. It is said that the ink at The Careful Candle has begun to fade overnight, and customers who had contracts drawn there are anxious.
+3. They say a guest has been sleeping in the stables rather than in a bed, and paying for the best room all the same.
+4. The wealthy members of The Quiet Weathervane have started sending their children to study elsewhere.
+5. A coin of a kind nobody knows keeps turning up in the market.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The mark is that of an old guild, and the beggar is its last member, who collects the coins to pay a debt of honour to the guild's widow. The beggar is proud. The widow lives nearby and is destitute. Reunite them.
+2. A supplier sold a poor ink, and the contracts are fading. The supplier has vanished and others have bought the same ink. A trusted copyist could make fair copies for a fee, and the originals could be kept as proof.
+3. The guest is a nobleman travelling under a false name, avoiding enemies who would look for him in the best room. He pays to keep appearances. He is afraid but proud. A trustworthy guide could help him reach safety, and he would reward it richly.
+4. Sarnia Fenvik leads The Quiet Weathervane with a single aim: to stop the great houses from buying the whole of one street. It works by petitioning in the same words every month. The Quiet Weathervane doubts the settlement's future, or plans a break. Those who stay will have to fill the gap, and somebody will make a profit from it.
+5. Cedrin Arbrek leads The Silver Fox with a single aim: to control every game of chance before the next fair. It works by keeping the favour of the people nobody else helps. It pays its people in foreign coin so that nothing can be traced. Those who accept the coin become part of its network without knowing it.
+
+SECRETS:
+- Sarnia Fenvik (queen): Has promised to speak for a cause and secretly paid another to speak against it, to look fair.
+- Lisenne Ronmoor (captain of the city guard): Has sworn to protect a witness and has since lost track of the person entirely.
+- Liora Lorbrek (keeper of the sacred sites): Keeps a hawk that is not her own in a hidden loft and feeds it daily.
+- Sabrel Tarravin (jeweler): Sells a "lucky" item from the same box at triple the price, and has done for years.
+- Cedrin Arbrek (tavern keeper): Keeps the tools of a mentor who has died in a sealed box, and cannot bring himself to use them.
+- Aldis Arbrek (scribe): Was somebody else in another place, an apprentice of a magician, and took one spellbook as a parting gift.
+- Orlan Granmere (ostler): Met a stranger at a ford once, only for a moment, and still looks for that face in every crowd.
+- Belmar Selmoor (prelate): Has been giving shelter to a person whom the rite condemns.
+
+FACTIONS AT WORK:
+- The White Lantern: works by training the young men of the settlement for nothing. Influence 4 of 5.
+- The Silver Fox (hidden: a band of criminals), led by Cedrin Arbrek with Orlan Granmere. It wants to control every game of chance before the next fair. It works by keeping the favour of the people nobody else helps. Influence 4 of 5.
+- The Quiet Weathervane: works by petitioning in the same words every month. Influence 5 of 5.
+
+SECRET RELATIONS:
+- Debt: The Silver Fox promised The White Lantern a favour in return for a loan, and the day to pay is near.
+- Alliance: The White Lantern backs Cedrin Arbrek in every vote, and he does not forget whose voice that is.
+- Old grudge: Lisenne Ronmoor and Orlan Granmere were partners once, and how it ended is not discussed.
+- Alliance: Sarnia Fenvik and The Silver Fox share a rival, and that is enough.
+- Alliance: Sabrel Tarravin and Sarnia Fenvik served together through a hard winter and have backed each other ever since.
+
+==========================================================================================

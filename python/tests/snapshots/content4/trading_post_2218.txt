@@ -1,0 +1,189 @@
+==========================================================================================
+                                   SETTLEMENT: Lundhalt
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                TRADING_POST
+  Seed:                2218
+  Content:             4
+  Location:            River - Near flowing water
+  Size:                Small
+  Age:                 Ancient
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Connections - Finding services
+  Visitor Flow:        Crowds - Many visitors
+  Condition:           Decent
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Changing - No fixed distribution
+  Population:          Solitary
+  Leadership:          Elected leader
+  Law Enforcement:     Sheriff
+  Attitude:            Friendly - Welcoming
+  Crime Rate:          Average crime
+  Wealth:              Average
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (6):
+    - Leatherworker
+    - Baker
+    - Cooper
+    - Alchemist
+    - Healer
+    - Potter
+
+  Services (4):
+    - Caravan Master
+    - Lodging
+    - Hired Blades
+    - Guides
+
+  Worship Places (1):
+    - Altar
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Clever Shuttle (Cooper)
+      Customers are asked to sit and watch the work for a moment before they speak, and many leave without asking anything.
+      A fire once destroyed the shop's stock, and the neighbours came the next morning each carrying one thing for the maker to begin again.
+    - The Gentle Sprig (Healer)
+      No one is turned away at night, but a bell must be rung three times, and the keeper answers only the third.
+      It is said that the keeper once set a bone so cleanly that the patient, a juggler, went back to work the same evening.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Petra Volfmar, mayor (woman, 38 years): rules
+      wears a ribbon in the hair that changes colour with the news; wants to be told the truth by somebody who has something to lose
+    - Karsa Yarbrek, sheriff (woman, 30 years): keeps order
+      holds a prisoner's cup while she drinks, to prove nothing is wrong with it; wants to settle a quarrel between two who each claim to speak for the same god
+    - Renvar Gorsten, keeper of the altar (man, 46 years): leads worship
+      gives the same blessing to a farmer and to a thief, with equal care; wants to find a peace that does not depend on being answered
+    - Amris Oakhalvane, cooper (woman, 36 years): runs a place
+      The Clever Shuttle
+      lays out the goods anew every morning in a different order, "to keep them awake"; wants to sell the very last of an old stock that nobody wanted
+    - Quillan Kendmoor, healer (man, 60 years): runs a place
+      The Gentle Sprig
+      keeps one shoulder lower than the other and never mentions why; wants to learn what became of somebody he once travelled with
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Volfmar (common)
+        Petra Volfmar, 38: head of the family
+        lives alone, and the work takes all her time
+    - Yarbrek (common)
+        Karsa Yarbrek, 30: head of the family
+        Celdra Yarbrek, 32: wife
+        Danvel Yarbrek, 47: father
+        Fiora Yarbrek, 13: daughter
+    - Gorsten (common)
+        Renvar Gorsten, 46: head of the family
+        Marden Gorsten, 29: son
+    - Oakhalvane (common)
+        Amris Oakhalvane, 36: head of the family
+        Danessa Oakhalvane, 37: sister
+    - Kendmoor (common)
+        Quillan Kendmoor, 60: head of the family
+        Dessa Kendmoor, 58: wife
+        Olrik Kendmoor, 32: son
+        Ermina Kendmoor, 28: daughter
+        Camrin Kendmoor, 26: son
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Red Book (religious order; influence 3 of 5): led by Renvar Gorsten
+      Aim: finish the new sanctuary before the feast of the dead
+    - The Golden Compass (league of caravan hands; influence 2 of 5): led by Amris Oakhalvane
+      Members: Petra Volfmar, Quillan Kendmoor
+      Aim: have the tolls on the main road lowered
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Debt: The Golden Compass > The Red Book
+    - Old grudge: Karsa Yarbrek - Petra Volfmar
+    - Alliance: Amris Oakhalvane - Renvar Gorsten
+
+MODIFIERS
+------------------------------------------------------------------------------------------
+  visitor_flow: +3
+  size: +4
+  crime: -4
+  wealth: +0
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Trading Post: Lundhalt
+
+LOCATION: River - Near flowing water
+AGE: Ancient
+SPECIALTY: Connections - Finding services
+
+This small trading post serves as a meeting place for travelers, and it welcomes many people all the time.
+The settlement is clean and soberly decorated, and its people are friendly and welcoming.
+
+POPULATION & GOVERNANCE:
+- Demographics: Changing - No fixed distribution
+- Population Density: Solitary
+- Leadership: Elected leader
+- Law Enforcement: Sheriff
+- Crime Rate: Average crime
+- Population Wealth: Average
+
+ESTABLISHMENTS:
+Shops: Leatherworker, Baker, Cooper, Alchemist, Healer, Potter
+Services: Caravan Master, Lodging, Hired Blades, Guides
+Worship: Altar
+
+NOTABLE PLACES:
+The Clever Shuttle, a cooper's workshop, deserves a mention. Customers are asked to sit and watch the work for a moment before they speak, and many leave without asking anything. A fire once destroyed the shop's stock, and the neighbours came the next morning each carrying one thing for the maker to begin again.
+
+The Gentle Sprig is a healer's house. No one is turned away at night, but a bell must be rung three times, and the keeper answers only the third. It is said that the keeper once set a bone so cleanly that the patient, a juggler, went back to work the same evening.
+
+PEOPLE:
+Petra Volfmar, 38, is the mayor of Lundhalt. Those who meet her notice that she wears a ribbon in the hair that changes colour with the news. She hopes to be told the truth by somebody who has something to lose. She comes from the Volfmar family, common folk. She lives alone, and the work takes all her time.
+
+Karsa Yarbrek, a woman in her early thirties, is the sheriff, in charge of keeping order in Lundhalt. Her people, the Yarbrek family, are common folk. At home she has her wife, her father and a 13-year-old daughter. She holds a prisoner's cup while she drinks, to prove nothing is wrong with it. She would give a great deal to settle a quarrel between two who each claim to speak for the same god.
+
+Renvar Gorsten leads the worship of Lundhalt as a keeper of the altar, and is 46 years old. The first thing you notice is that he gives the same blessing to a farmer and to a thief, with equal care. He was born into the Gorsten family, common folk, and lives with a 29-year-old son. He is determined to find a peace that does not depend on being answered.
+
+At 36, Amris Oakhalvane is the cooper of The Clever Shuttle. She comes from the Oakhalvane family, common folk, and shares a home with her sister. She is someone who lays out the goods anew every morning in a different order, "to keep them awake". She wants to sell the very last of an old stock that nobody wanted.
+
+Quillan Kendmoor runs The Gentle Sprig as a healer. He is a man in his early sixties. Those who meet him notice that he keeps one shoulder lower than the other and never mentions why. His people, the Kendmoor family, are common folk. At home he has his wife and three children. What he wants most is to learn what became of somebody he once travelled with.
+
+FACTIONS:
+The Red Book is a religious order, led by Renvar Gorsten, a keeper of the altar. It has enough weight to tip a close decision. Its declared aim is to finish the new sanctuary before the feast of the dead. The Golden Compass promised The Red Book a favour in return for a loan, and the day to pay is near.
+
+Amris Oakhalvane, a cooper, leads The Golden Compass, a league of caravan hands. For now it is working to have the tolls on the main road lowered. It counts Petra Volfmar and Quillan Kendmoor among its members. Few fear it, and a few rely on it.
+
+Some ties between neighbours are common knowledge. Karsa Yarbrek was blamed for a fire that Petra Volfmar could have prevented. Amris Oakhalvane and Renvar Gorsten served together through a hard winter and have backed each other ever since.
+
+RUMOURS:
+1. The healer has been seen burying jars at night, far from any garden.
+2. A seller of lucky stones has been taking money from everyone, and the stones have started to crack.
+3. The drivers of The Golden Compass have begun to travel in a single column, which they never did before.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The jars hold seeds of a rare herb that the healer tries to grow in secret, with money from a dying patron. The herb is running out nearby, and a rival wants the patch. Guard the buried stock, or reveal where the herb grows.
+2. The stones crack because they are cheap river pebbles, heated and dropped in cold water to give them a pretty pattern. The man is a decent soul down on his luck and he would stop if someone offered him honest work. The ones he fooled are growing angry.
+3. The Golden Compass, led by Amris Oakhalvane, wants to have the tolls on the main road lowered, and it goes about it by lending a spare wheel to anyone who will remember it. The Golden Compass fears an ambush on the road and has not told the rest. Warn the others and The Golden Compass is ashamed; stay silent and a trader pays.
+
+SECRETS:
+- Petra Volfmar (mayor): Visits the poorest quarter in the guise of a pedlar to hear what is truly said.
+- Karsa Yarbrek (sheriff): Has a standing wager with a stranger on the outcome of a feud.
+- Renvar Gorsten (keeper of the altar): Has secretly gambled away the savings of a group of workers, and is winning it back one coin at a time.
+- Amris Oakhalvane (cooper): Wears the coat of a dead friend and has altered it so that nobody will recognise it.
+- Quillan Kendmoor (healer): Has two ambitious apprentices and has told each that the other is not as talented.
+
+FACTIONS AT WORK:
+- The Red Book: works by lending the order's silver at low interest. Influence 3 of 5.
+- The Golden Compass: works by lending a spare wheel to anyone who will remember it. Influence 2 of 5.
+
+SECRET RELATIONS:
+- Rivalry: The Red Book would like to see Quillan Kendmoor out of his post.
+- Old grudge: Amris Oakhalvane has not forgiven Quillan Kendmoor for a harsh word said at a funeral.
+
+==========================================================================================
