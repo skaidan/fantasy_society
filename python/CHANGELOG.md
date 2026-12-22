@@ -2,7 +2,14 @@
 
 ## Unreleased
 
-- Added: content version 2, the latest and the new default. It adds many traits, wants and secrets
+- Added: content version 3, the latest and the new default. It adds many more traits, wants and
+  secrets for the people: 847, 676 and 650 to the general lists (1293, 1008 and 1000 in all, from
+  446, 332 and 350) and 30 or 31 to each of the six role lists, in English and Spanish, with the
+  same rules as version 2. Every new option is appended with `added(3, ...)`; nothing of versions 1
+  and 2 changed, so `content=1` and `content=2` (`--content 1`, `--content 2`) give byte for byte
+  what they gave before, and a seed with no `content` now gives a version 3 settlement. New modules
+  `society_traits_3`, `society_wants_3` and `society_secrets_3`.
+- Added: content version 2, the new default until version 3. It adds many traits, wants and secrets
   for the people: 446 traits, 332 wants and 350 secrets in the general lists (from 61, 40 and 39) and
   25 to 31 for each of the six roles (from 5 or 6), in English and Spanish, with the role-specific
   rules kept (no reading for the illiterate, markers that the relations read, a hidden past that
