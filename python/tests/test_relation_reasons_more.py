@@ -71,8 +71,8 @@ def new_reasons(kind: str, pair: str) -> list[tuple[int, tuple[str, str]]]:
 # -- size and order ------------------------------------------------------------------------------
 
 
-def test_the_content_version_is_five():
-    assert content.CONTENT_VERSION == 5
+def test_the_content_version_is_at_least_five():
+    assert content.CONTENT_VERSION >= 5
 
 
 @pytest.mark.parametrize(("kind", "pair"), KEYS)

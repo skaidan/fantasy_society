@@ -1,0 +1,307 @@
+==========================================================================================
+                                  SETTLEMENT: Fairwharf
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CAPITAL
+  Seed:                6114
+  Content:             6
+  Location:            Coastal Harbor
+  Size:                Huge
+  Age:                 Ancient
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Multi-Purpose - Balanced seat
+  Visitor Flow:        Extreme - International pilgrimage
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Extremely Diverse
+  Population:          Extremely High - Dense urban core
+  Leadership:          Constitutional Monarchy
+  Law Enforcement:     Army garrison
+  Attitude:            Celebrating
+  Crime Rate:          Moderate
+  Wealth:              Prosperous
+
+REGIONAL INFLUENCE
+------------------------------------------------------------------------------------------
+  Regions Governed:    6
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (22):
+    - Armor Smith
+    - Baker
+    - Bank
+    - Blacksmith
+    - Butcher
+    - Carpenter
+    - Herbalist
+    - Inn
+    - Jeweler
+    - Leatherworker
+    - Library
+    - Mason
+    - Potter
+    - Scribe
+    - Stables
+    - Tailor
+    - Tavern
+    - Tinker
+    - Weaver
+    - Alchemist
+    - Mage Shop
+    - Artificer
+
+  Services (11):
+    - Grand Inns
+    - Stables
+    - Master Healers
+    - Banking Houses
+    - Blacksmiths
+    - Guard Companies
+    - Information Network
+    - Caravan Master
+    - Mages Guild
+    - Thieves Den
+    - Scholars
+
+  Worship Places (7):
+    - Grand Cathedral
+    - Temple District
+    - Sacred Temples
+    - Shrines
+    - Altars
+    - Monastic Communities
+    - Holy Orders
+
+  Landmarks (8):
+    - Gates
+    - Theater
+    - Great Library
+    - Museum
+    - Central Temple
+    - Academy
+    - University
+    - Harbor Complex
+
+  Government Buildings (6):
+    - Royal Palace
+    - Parliament
+    - Treasury
+    - Courts of Law
+    - Archives
+    - Ministry Buildings
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Bent Crucible (Armor Smith)
+      The smith works with the shutters open and answers questions only between two strikes.
+      A set of iron hinges here was made for a door that no longer exists, and the owners keep them oiled in case it is ever found.
+    - The Patient Volume (Library)
+      The air is dry and smells of old leather, and a small stove is lit only for the hour before dusk.
+      The reading lamps are all different, donated by the readers themselves, and are said to be lit in a particular order that nobody wrote down.
+    - The Proud Stirrup (Stables)
+      A water trough carved from a single block of stone stands in the yard, and nobody remembers how it got there.
+      A mare left here by a traveller who never returned is said to have raised three generations of foals, each with the same white sock.
+    - The Fine Thimble (Tinker)
+      Tools hang on a board in the exact shape of their own outline, so that a missing one leaves a plain gap.
+      A rival once tried to hire away the maker's apprentice, and the apprentice declined on the grounds that the rival's tools were arranged badly.
+    - The Crooked Moth (Thieves Den)
+      A single candle burns in the window of a room otherwise kept dark, and visitors are expected to ask no questions about it.
+      A stranger once left a sealed packet to be sold to the highest bidder and never returned; the packet has not been sold, and no one admits to wanting it.
+    - Temple of the Forgotten Candle (Sacred Temples)
+      The doors stand open from dawn until the last light, and no one remembers them ever being barred.
+      On the longest night, the entire congregation brings a spoonful of oil to refill the lamps, and no one counts how much each person gives.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Odrisa Tornmoor, constitutional queen (woman, 64 years): rules
+      never decides anything before the second cup has gone cold; wants to learn whom to trust among those who flatter
+    - Kaspar Karravin, garrison general (man, 44 years): keeps order
+      sprinkles water on the threshold before a journey and after a return; wants to spend a night on the mountain with only a blanket
+    - Mirkal Ulbrek, senior priest (man, 30 years): leads worship
+      The Temple of the Forgotten Candle
+      stops at every threshold as if asking the room's leave; wants to stir a kettle for a whole day and not let it catch
+    - Garrel Kelmoor, armorer (man, 52 years): runs a place
+      The Bent Crucible
+      asks for the buyer's name on every sale, and forgets it by the next; wants to get paid on the first day instead of the fifth
+    - Vidal Orlbrek, librarian (man, 56 years): runs a place
+      The Patient Volume
+      turns up early to everything and waits in the rain rather than knock; wants to sleep one night on a high hill under the full moon
+    - Sigrun Orlbrek, ostler (woman, 53 years): runs a place
+      The Proud Stirrup
+      never says no, only "not at that price"; wants to lead the first dance of the season
+    - Sarnia Kelmoor, tinker (woman, 54 years): runs a place
+      The Fine Thimble
+      keeps a pin through the lapel of every coat she owns; wants to have the scales checked and found exactly right
+    - Olrik Hallmar, den keeper (man, 47 years): runs a place
+      The Crooked Moth
+      holds that nobody from beyond the next hill can be trusted with an honest coin; wants to make a ruling that both sides can live with
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Tornmoor (noble)
+        Odrisa Tornmoor, 64: head of the family
+        has never married and lives alone
+    - Karravin (craft)
+        Kaspar Karravin, 44: head of the family
+        Halvar Karravin, 16: son
+        Perrine Karravin, 4: daughter
+    - Ulbrek (craft)
+        Mirkal Ulbrek, 30: head of the family
+        Fiora Ulbrek, 1: daughter
+    - Kelmoor (common)
+        Garrel Kelmoor, 52: head of the family
+        Sarnia Kelmoor, 54: sister
+    - Orlbrek (craft)
+        Vidal Orlbrek, 56: head of the family
+        Sigrun Orlbrek, 53: wife
+        Brandel Orlbrek, 17: son
+        Alvar Orlbrek, 10: son
+    - Hallmar (poor)
+        Olrik Hallmar, 47: head of the family
+        Petra Hallmar, 18: daughter
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Golden Crown (noble house; influence 5 of 5): led by Odrisa Tornmoor
+      Aim: see the house's seal required on every contract made in the district
+    - The Faithful Owl (circle of scholars; influence 4 of 5): led by Vidal Orlbrek
+      Aim: record the songs of the old people before they are gone
+    - The Faithful Star (religious order; influence 3 of 5): led by Mirkal Ulbrek
+      Aim: convert the family that still keeps the old gods in secret
+    - The Patient Scale (company of merchants; influence 4 of 5): led by Sarnia Kelmoor
+      Members: Sigrun Orlbrek
+      Aim: marry one of its younger partners into an old landed family
+    - The Green Ring (party of the court; influence 3 of 5): led by Garrel Kelmoor
+      Aim: keep the rival party from seating one of its own on the council
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Alliance: The Golden Crown - The Patient Scale
+    - Alliance: The Faithful Star - The Green Ring
+    - Alliance: Mirkal Ulbrek - Sarnia Kelmoor
+    - Debt: Odrisa Tornmoor > The Patient Scale
+    - Debt: Sigrun Orlbrek > The Golden Crown
+    - Rivalry: The Golden Crown - Olrik Hallmar
+    - Alliance: Kaspar Karravin - Odrisa Tornmoor
+    - Debt: The Faithful Owl > The Patient Scale
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Capital: Fairwharf
+
+LOCATION: Coastal Harbor
+AGE: Ancient
+GOVERNMENT: Constitutional Monarchy
+SIZE: Huge Imperial City
+SPECIALTY: Multi-Purpose - Balanced seat
+REGIONAL INFLUENCE: Governs 6 regions
+
+This enormous capital serves as the administrative and cultural center of a vast realm. The city combines governance infrastructure with grand architecture and extensive commerce.
+
+GOVERNMENT BUILDINGS:
+Royal Palace, Parliament, Treasury, Courts of Law, Archives, Ministry Buildings
+
+MAJOR LANDMARKS:
+Gates, Theater, Great Library, Museum, Central Temple, Academy, University, Harbor Complex
+
+COMMUNITY:
+- Visitor Flow: Extreme - International pilgrimage
+- Demographics: Extremely Diverse
+- Population Density: Extremely High - Dense urban core
+- Law Enforcement: Army garrison
+- Crime Rate: Moderate
+- Wealth: Prosperous
+- Attitude: Celebrating
+
+COMMERCE & SERVICES:
+Shops & Traders: Armor Smith, Baker, Bank, Blacksmith, Butcher, Carpenter, Herbalist, Inn, Jeweler, Leatherworker, Library, Mason, Potter, Scribe, Stables, Tailor, Tavern, Tinker, Weaver, Alchemist, Mage Shop, Artificer
+Services: Grand Inns, Stables, Master Healers, Banking Houses, Blacksmiths, Guard Companies, Information Network, Caravan Master, Mages Guild, Thieves Den, Scholars
+Worship Sites: Grand Cathedral, Temple District, Sacred Temples, Shrines, Altars, Monastic Communities, Holy Orders
+
+NOTABLE PLACES:
+The Bent Crucible, an armorer's forge, deserves a mention. The smith works with the shutters open and answers questions only between two strikes. A set of iron hinges here was made for a door that no longer exists, and the owners keep them oiled in case it is ever found.
+
+The Patient Volume is a library. The air is dry and smells of old leather, and a small stove is lit only for the hour before dusk. The reading lamps are all different, donated by the readers themselves, and are said to be lit in a particular order that nobody wrote down.
+
+Visitors will hear of The Proud Stirrup, a stable. A water trough carved from a single block of stone stands in the yard, and nobody remembers how it got there. A mare left here by a traveller who never returned is said to have raised three generations of foals, each with the same white sock.
+
+A tinker's workshop goes by the name of The Fine Thimble. Tools hang on a board in the exact shape of their own outline, so that a missing one leaves a plain gap. A rival once tried to hire away the maker's apprentice, and the apprentice declined on the grounds that the rival's tools were arranged badly.
+
+Then there is The Crooked Moth, a thieves' den. A single candle burns in the window of a room otherwise kept dark, and visitors are expected to ask no questions about it. A stranger once left a sealed packet to be sold to the highest bidder and never returned; the packet has not been sold, and no one admits to wanting it.
+
+The Temple of the Forgotten Candle deserves a mention. The doors stand open from dawn until the last light, and no one remembers them ever being barred. On the longest night, the entire congregation brings a spoonful of oil to refill the lamps, and no one counts how much each person gives.
+
+PEOPLE:
+Odrisa Tornmoor, 64, is the constitutional queen of Fairwharf. Those who meet her notice that she never decides anything before the second cup has gone cold. She hopes to learn whom to trust among those who flatter. She comes from the Tornmoor family, of noble stock. She has never married and lives alone.
+
+Kaspar Karravin, a man in his mid-forties, is the garrison general, in charge of keeping order in Fairwharf. His people, the Karravin family, are craftsfolk. At home he has two children. He sprinkles water on the threshold before a journey and after a return. He would give a great deal to spend a night on the mountain with only a blanket.
+
+Mirkal Ulbrek leads the worship at the Temple of the Forgotten Candle as a senior priest, and is 30 years old. The first thing you notice is that he stops at every threshold as if asking the room's leave. He was born into the Ulbrek family, craftsfolk, and lives with a 1-year-old daughter. He is determined to stir a kettle for a whole day and not let it catch.
+
+At 52, Garrel Kelmoor is the armorer of The Bent Crucible. He comes from the Kelmoor family, common folk, and shares a home with his sister. He is someone who asks for the buyer's name on every sale, and forgets it by the next. He wants to get paid on the first day instead of the fifth.
+
+Vidal Orlbrek runs The Patient Volume as a librarian. He is a man in his mid-fifties. Those who meet him notice that he turns up early to everything and waits in the rain rather than knock. His people, the Orlbrek family, are craftsfolk. At home he has his wife and two sons. What he wants most is to sleep one night on a high hill under the full moon.
+
+Sigrun Orlbrek, 53, is in charge of The Proud Stirrup as an ostler. She never says no, only "not at that price". She hopes to lead the first dance of the season. She is the wife of Vidal Orlbrek, who heads the Orlbrek family.
+
+Sarnia Kelmoor, a woman in her mid-fifties, is the tinker of The Fine Thimble. The first thing you notice is that she keeps a pin through the lapel of every coat she owns. She is the sister of Garrel Kelmoor, who heads the Kelmoor family. She would give a great deal to have the scales checked and found exactly right.
+
+Olrik Hallmar runs The Crooked Moth as a den keeper, and is 47 years old. He is someone who holds that nobody from beyond the next hill can be trusted with an honest coin. He is determined to make a ruling that both sides can live with. His people, the Hallmar family, are people of little means. At home he has an 18-year-old daughter.
+
+FACTIONS:
+The Golden Crown is a noble house, led by Odrisa Tornmoor, a constitutional queen. At present no voice in the settlement is louder than its own. Its declared aim is to see the house's seal required on every contract made in the district. The members of The Golden Crown and The Patient Scale have intermarried so often that few of them could say which they belong to. Sigrun Orlbrek owes The Golden Crown the price of a horse that carried her out of danger. Olrik Hallmar built a bigger house than the one The Golden Crown keeps as its hall.
+
+Vidal Orlbrek, a librarian, leads The Faithful Owl, a circle of scholars. For now it is working to record the songs of the old people before they are gone. It is one of the strongest voices in the settlement. The Faithful Owl owes The Patient Scale the interest on a loan whose original sum was forgiven long ago.
+
+The Faithful Star, a religious order, is headed by Mirkal Ulbrek, a senior priest. It wants to convert the family that still keeps the old gods in secret. Anyone who wants to be heard here takes its opinion into account. The Faithful Star and The Green Ring fought a fire in the same row of houses side by side, and still argue over who arrived first.
+
+The Patient Scale is a company of merchants, led by Sarnia Kelmoor, a tinker. Few dare to cross it openly. Its declared aim is to marry one of its younger partners into an old landed family. It counts Sigrun Orlbrek among its members. Odrisa Tornmoor sold a harvest to The Patient Scale before it ripened, and the weather has made it hard to deliver.
+
+Garrel Kelmoor, an armorer, leads The Green Ring, a party of the court. For now it is working to keep the rival party from seating one of its own on the council. It has enough weight to tip a close decision.
+
+Some ties between neighbours are common knowledge. A bad year brought Mirkal Ulbrek and Sarnia Kelmoor together, and the arrangement has outlasted it. Kaspar Karravin and Odrisa Tornmoor have stalls side by side at the fair, and each minds the other's when one is called away.
+
+RUMOURS:
+1. A reader of The Patient Volume found a pressed flower in a volume and a note: "Meet me where this grew." Three others have found similar notes.
+2. Strangers have been bringing broken blades to The Bent Crucible for repair, always at night, and each blade has been broken in exactly the same place.
+3. The regulars say a one-eyed man has bought every round for three nights running and won't say what he is celebrating.
+4. The Green Ring has been seen drinking with the cooks.
+5. The offerings are heavier this season, and Mirkal Ulbrek spends them before they can be counted.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The notes are a scheme by a lonely scholar who hopes to meet a kindred spirit, and the scholar hides in the stacks. The scholar is shy and sincere. The place named in the notes is a meadow where the scholar sits. A reply would find the scholar.
+2. The blades are testing a trick: a band is trying a way to break swords at their weakest point, and the repair is part of the experiment. They are mercenaries training for a duel against an enemy whose swords are made at The Bent Crucible. Warn the forge, or sell the band a flawed blade.
+3. He has been paid for a task that is not yet done, and he is spending the advance in the confidence that it will be. The task is dangerous and he is nervous. The client is a person in the room. Someone could learn who by watching who watches him.
+4. Under Garrel Kelmoor, The Green Ring exists for one thing: to keep the rival party from seating one of its own on the council. It works by arranging the order of precedence so that rivals face each other. The party is courting the kitchen to learn the habits of the court. Nobody means harm: it is only information. A cook who sold it to a rival would become rich and a target.
+5. Mirkal Ulbrek is working to an end of his own and has found that faith is easier to fund than to explain. The accounts are clean for now, because nothing is written. An auditor from outside the faith would find a lot of beneficial things and no receipts.
+
+SECRETS:
+- Odrisa Tornmoor (constitutional queen): Intends to hand the office to somebody unpopular and is waiting for the right moment.
+- Kaspar Karravin (garrison general): Dreams of a battle that has not happened yet and wakes with the wounds of the dream on the skin.
+- Mirkal Ulbrek (senior priest): Once lied to the faithful for their own good.
+- Garrel Kelmoor (armorer): Has been teaching a talented apprentice the trade, and secretly planning to sell it all behind the apprentice's back.
+- Vidal Orlbrek (librarian): Has a fear of the dark that began after a long illness, and sleeps by a lamp turned low.
+- Sigrun Orlbrek (ostler): Can climb any wall and has been seen on the roof of a house where she has no business.
+- Sarnia Kelmoor (tinker): Holds a debt that could ruin somebody respected.
+- Olrik Hallmar (den keeper): Is sworn to deliver an object to a person who is not named, and carries it everywhere.
+
+FACTIONS AT WORK:
+- The Golden Crown: works by lending money to the great houses and taking their land as pledge. Influence 5 of 5.
+- The Faithful Owl: works by paying copyists to write faster than they should. Influence 4 of 5.
+- The Faithful Star: works by offering the sick a place to die in peace, for a gift. Influence 3 of 5.
+- The Patient Scale: works by bribing the weighers to read a little light. Influence 4 of 5.
+- The Green Raven (hidden: a band of criminals), led by Olrik Hallmar with Sigrun Orlbrek. It wants to leave a warning on the front door of a magistrate's own house. It works by making the honest suspicious of one another. Influence 1 of 5.
+- The Green Ring: works by arranging the order of precedence so that rivals face each other. Influence 3 of 5.
+
+SECRET RELATIONS:
+- Debt: The Green Raven borrowed heavily from The Faithful Owl in a bad year and is still paying.
+- Rivalry: Garrel Kelmoor built a second storey that blocks the light of Vidal Orlbrek's window, and Vidal Orlbrek answered with a higher fence.
+- Debt: The Patient Scale owes The Green Raven a cask of lamp oil each season for a favour from long ago.
+
+==========================================================================================

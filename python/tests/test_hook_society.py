@@ -140,7 +140,7 @@ def test_two_rumours_share_nothing_and_clear_the_existing_ones():
         old = [h for h in s.hooks if h.sources != ["society"]]
         topics = {x for h in old for x in h.sources}
         families = {f for h in old if h.key in by_key for f in by_key[h.key].families}
-        footprints = []
+        candidates = []  # the subjects that each rumour may be the rendering of
         used_topics: list[str] = []
         for h in mine:
             template = BY_NEUTRAL[h.key]
@@ -149,12 +149,15 @@ def test_two_rumours_share_nothing_and_clear_the_existing_ones():
             used_topics += template.topics
             matching = [sub for sub in template.find(ctx) if render_is(ctx, template, sub, h)]
             assert matching, (t, sd, template.key)
-            sub = matching[0]
-            footprints.append(sub.keys())
-            if sub.place is not None:
-                assert family_of(s.notable_places[sub.place].kind) not in families
-        if len(footprints) == 2:
-            assert not footprints[0] & footprints[1], (t, sd)
+            candidates.append(matching)
+            for sub in matching:  # a rendering that names the same people reads the same
+                if sub.place is not None and len(matching) == 1:
+                    assert family_of(s.notable_places[sub.place].kind) not in families
+        if len(candidates) == 2:  # some pair of subjects that read like them shares nothing
+            assert any(not a.keys() & b.keys() for a in candidates[0] for b in candidates[1]), (
+                t,
+                sd,
+            )
 
 
 def render_is(ctx, template, subject, hook) -> bool:

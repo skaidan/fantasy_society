@@ -1,0 +1,221 @@
+==========================================================================================
+                                    ENCLAVE: Snowgard
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Fortificación
+  Semilla:                   6137
+  Contenido:                 6
+  Ubicación:                 Paso de montaña
+  Tamaño:                    Descomunal
+  Antigüedad:                Reciente
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Bastión militar
+  Afluencia de visitantes:   Alta - Abierta a comerciantes y funcionarios
+  Estado:                    Pobre
+  Tipo de fortificación:     Torreón
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Densidad de población:     Militar - Disciplinada
+  Liderazgo:                 Consejo
+  Actitud:                   Neutral
+  Delincuencia:              Alta - Corrupción en las filas
+  Riqueza:                   Buena - Bien financiada
+
+INFORMACIÓN MILITAR
+------------------------------------------------------------------------------------------
+  Tamaño de la guarnición:   Enorme
+  Soldados:                  733
+  Propósito:                 Defensa fronteriza
+  Moral:                     Excelente
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (1):
+    - Herborista
+
+  Servicios (5):
+    - Armero
+    - Taberna
+    - Curandero
+    - Herrero
+    - Intendente
+
+  Lugares de culto (2):
+    - Capilla
+    - Santuario
+
+  Instalaciones militares (7):
+    - Cuarteles
+    - Armería
+    - Campos de entrenamiento
+    - Atalayas
+    - Murallas
+    - Puertas
+    - Establos
+
+  Instalaciones de apoyo (4):
+    - Enfermería
+    - Centro de mando
+    - Capilla
+    - Almacén de suministros
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Paloma Suave (Herborista)
+      Un tarro de miel descansa en el mostrador, y todo visitante debe probar una cucharada esté enfermo o no.
+      La madre de quien atiende la casa se negaba a cobrar a quien no podía entrar por su propio pie, y la costumbre se ha convertido en una regla discreta de la casa.
+    - El Saco Honrado (Intendente)
+      Quien lleva el almacén lo cuenta todo dos veces y nunca se fía de un número que haya salido igual en ambas.
+      Una escasez de aceite de lámpara obligó una vez a racionar la luz, y la costumbre de empezar cada reunión a oscuras sobrevivió a la escasez.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Elsbet Ilbrake, oficial (mujer, 41 años): forma parte del consejo
+      a los reclutas les dice solo la verdad, por eso no se quedan; quiere dejar de ser la persona a quien todos se lo cuentan todo
+    - Fiora Albrane, oficial (mujer, 44 años): forma parte del consejo
+      se va de una fiesta a medianoche en punto, como si fuera a agotarse el encanto; quiere soltar un rencor en una buena mañana
+    - Barrel Gorsten, oficial (hombre, 39 años): forma parte del consejo
+      no bebe antes de una marcha y bebe muchísimo después; quiere conseguir un destino tranquilo
+    - Gerda Roslane, oficial de la guarnición (mujer, 30 años): oficial a las órdenes del mando
+      se calienta las manos junto al fuego y ya no se mueve el resto de la tarde; quiere mantener la sangre fría en la noche anterior a una batalla
+    - Kolben Valmoor, capellán (hombre, 50 años): dirige el culto
+      sostiene que toda oración es oída y que algunas simplemente no son contestadas; quiere ayunar una temporada sin que lo alaben por ello
+    - Belmar Ulmoor, herbolario (hombre, 59 años): lleva un lugar
+      La Paloma Suave
+      tiene un sombrero para cada humor y se le ha visto con cuatro en una tarde; quiere saber qué ponen en una quemadura los pueblos de la montaña
+    - Silvane Velmoor, intendente (mujer, 28 años): lleva un lugar
+      El Saco Honrado
+      camina por el borde de todos los caminos, como si el centro fuera de otro; quiere tener un cliente que pague siempre completo, en moneda y a tiempo
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Ilbrake (corriente)
+        Elsbet Ilbrake, 41: cabeza de familia
+        Rolan Ilbrake, 23: hijo
+    - Albrane (corriente)
+        Fiora Albrane, 44: cabeza de familia
+        Mattis Albrane, 45: esposo
+        Ermina Albrane, 63: madre
+        Rovena Albrane, 18: hija
+    - Gorsten (artesana)
+        Barrel Gorsten, 39: cabeza de familia
+        Nikolo Gorsten, 22: hijo
+    - Roslane (corriente)
+        Gerda Roslane, 30: cabeza de familia
+        Zelmira Roslane, 29: esposa
+        Falmor Roslane, 8: hijo
+        Derrin Roslane, 5: hija
+        Vidal Roslane, 1: hijo
+    - Valmoor (artesana)
+        Kolben Valmoor, 50: cabeza de familia
+        Helmina Valmoor, 47: esposa
+        Stellan Valmoor, 11: hijo
+        Mirkal Valmoor, 9: hijo
+    - Ulmoor (pobre)
+        Belmar Ulmoor, 59: cabeza de familia
+        Velissa Ulmoor, 58: esposa
+        Osmund Ulmoor, 18: hijo
+        Finlo Ulmoor, 13: hijo
+    - Velmoor (corriente)
+        Silvane Velmoor, 28: cabeza de familia
+        Anessa Velmoor, 26: esposa
+        Merrin Velmoor, 56: madre
+        Vilmara Velmoor, 1: hija
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Cicatriz Blanca (cofradía de veteranos; influencia 4 de 5): dirige Fiora Albrane
+      Miembros: Gerda Roslane, Barrel Gorsten
+      Objetivo: mantener bajo llave las armas de la milicia entre una leva y otra
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Lealtad: Silvane Velmoor > Belmar Ulmoor
+    - Alianza: Elsbet Ilbrake - Gerda Roslane
+    - Viejo rencor: Barrel Gorsten - Kolben Valmoor
+    - Rivalidad: Gerda Roslane - Silvane Velmoor
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Fortificación: Snowgard - Descomunal bastión de poder de construcción reciente
+
+UBICACIÓN: Paso de montaña
+
+Esta fortificación, de tipo torreón y de construcción reciente, vigila la frontera frente a las amenazas externas. Su guarnición, enorme y compuesta por 733 soldados, vela por el orden y la seguridad bajo el mando de un consejo. La vida en su interior es la de una comunidad militar disciplinada. Es, ante todo, un bastión militar.
+
+ESTADO ESTRUCTURAL:
+La fortificación se encuentra en mal estado, con daños visibles. Actualmente, la moral de las tropas acuarteladas es excepcional.
+
+POSICIÓN TÁCTICA:
+Mantiene relaciones neutrales con los asentamientos cercanos. Está abierta a mercaderes y funcionarios, por lo que el tránsito es constante.
+
+ORDEN Y RECURSOS:
+La corrupción dentro de las filas es un problema grave. Cuenta con buena financiación.
+
+INFRAESTRUCTURA MILITAR:
+Entre sus instalaciones clave figuran los cuarteles, la armería, los campos de entrenamiento, las atalayas, las murallas, las puertas y los establos, pensadas para las operaciones defensivas, además de la enfermería, el centro de mando y el almacén de suministros como apoyo a la guarnición.
+
+SERVICIOS Y COMODIDADES:
+La guarnición cubre sus necesidades básicas con el armero, la taberna, el curandero, el herrero y el intendente. El comercio dentro de sus muros corre a cargo del herborista. Para el consuelo espiritual de la tropa hay una capilla y un santuario.
+
+LUGARES DESTACADOS:
+Una herboristería lleva el nombre de La Paloma Suave. Un tarro de miel descansa en el mostrador, y todo visitante debe probar una cucharada esté enfermo o no. La madre de quien atiende la casa se negaba a cobrar a quien no podía entrar por su propio pie, y la costumbre se ha convertido en una regla discreta de la casa.
+
+Otro nombre conocido es El Saco Honrado, un almacén de intendencia. Quien lleva el almacén lo cuenta todo dos veces y nunca se fía de un número que haya salido igual en ambas. Una escasez de aceite de lámpara obligó una vez a racionar la luz, y la costumbre de empezar cada reunión a oscuras sobrevivió a la escasez.
+
+GENTE:
+Elsbet Ilbrake, de 41 años, forma parte de quienes gobiernan Snowgard como oficial. Quien la conoce nota que a los reclutas les dice solo la verdad, por eso no se quedan. Aspira a dejar de ser la persona a quien todos se lo cuentan todo. Es de la familia Ilbrake, gente corriente, y comparte casa con un hijo de 23 años.
+
+Fiora Albrane, una mujer de unos cuarenta y cinco, se sienta entre quienes gobiernan Snowgard como oficial. Los Albrane, su familia, son gente corriente. En su casa tiene a su esposo, su madre y una hija de 18 años. Se va de una fiesta a medianoche en punto, como si fuera a agotarse el encanto. Daría lo que fuera por soltar un rencor en una buena mañana.
+
+Barrel Gorsten tiene 39 años y comparte el gobierno de Snowgard como oficial. Lo primero que se nota es que no bebe antes de una marcha y bebe muchísimo después. Nació en la familia Gorsten, gente de oficio, y vive con un hijo de 22 años. Se ha propuesto conseguir un destino tranquilo.
+
+A los 30 años, Gerda Roslane sirve como oficial de la guarnición a las órdenes de quienes mandan en Snowgard. Es de la familia Roslane, gente corriente, y comparte casa con su esposa y tres hijos. Es alguien que se calienta las manos junto al fuego y ya no se mueve el resto de la tarde. Quiere mantener la sangre fría en la noche anterior a una batalla.
+
+Kolben Valmoor dirige el culto de Snowgard como capellán. Es un hombre de cincuenta y pocos. Quien lo conoce nota que sostiene que toda oración es oída y que algunas simplemente no son contestadas. Los Valmoor, su familia, son gente de oficio. En su casa tiene a su esposa y dos hijos. Lo que más desea es ayunar una temporada sin que lo alaben por ello.
+
+Belmar Ulmoor, de 59 años, es el herbolario de La Paloma Suave. Tiene un sombrero para cada humor y se le ha visto con cuatro en una tarde. Aspira a saber qué ponen en una quemadura los pueblos de la montaña. Nació en la familia Ulmoor, gente de pocos recursos, y vive con su esposa y dos hijos.
+
+Silvane Velmoor, una mujer joven, lleva El Saco Honrado como intendente. Lo primero que se nota es que camina por el borde de todos los caminos, como si el centro fuera de otro. Es de la familia Velmoor, gente corriente, y comparte casa con su esposa, su madre y una hija de 1 año. Daría lo que fuera por tener un cliente que pague siempre completo, en moneda y a tiempo.
+
+FACCIONES:
+La Cicatriz Blanca es una cofradía de veteranos que dirige Fiora Albrane, oficial. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es mantener bajo llave las armas de la milicia entre una leva y otra. Entre los suyos están Gerda Roslane y Barrel Gorsten.
+
+Hay lazos entre vecinos que todo el mundo conoce. Silvane Velmoor ha llevado el estandarte de Belmar Ulmoor en tres procesiones. Elsbet Ilbrake y Gerda Roslane son las únicas personas que recuerdan cómo se hacía la fiesta antigua, y cada año se la enseñan a los jóvenes. Una palabra de Kolben Valmoor bastó para que despidieran a Barrel Gorsten, que nunca supo por qué. Gerda Roslane cree que Silvane Velmoor se atribuyó un trabajo que no era suyo.
+
+RESUMEN:
+En resumen, esta fortificación de tipo torreón es una instalación militar importante que sobrelleva circunstancias manejables.
+
+RUMORES:
+1. Dicen que un paciente que salió de La Paloma Suave curado de unas fiebres no se ha vuelto a ver, y que su familia no desea que le pregunten.
+2. Han visto al herrero templar una hoja en un cubo que brilla débilmente, y dice que es solo el fuego.
+3. Oyeron a Gerda Roslane discutir tras una puerta cerrada, y a la mañana siguiente estaba de servicio como si nada.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. El paciente se recuperó y se fue a un lugar lejano por insistencia de su familia, que se avergüenza de cómo enfermó: lo atacó el mal en un lugar de mala fama. La curandera guardó el secreto. La familia quizá pague por mantenerlo.
+2. El herrero usa un mineral raro que le dio un forastero a cambio de la promesa de guardar un secreto. El mineral da un acero fuerte pero su humo es algo venenoso. El herrero sufre un daño silencioso y no lo sabe.
+3. Gerda Roslane discutió por lo que más quiere, mantener la sangre fría en la noche anterior a una batalla, y perdió. Fue una derrota amarga, y los oficiales amargados venden su silencio. Quien ofrezca a Gerda Roslane un modo de ganar se hará con un soldado leal.
+
+SECRETOS:
+- Elsbet Ilbrake (oficial): Mantiene una enemistad con un antiguo oficial que ahora es una figura respetada, y solo dos personas lo saben.
+- Fiora Albrane (oficial): Ha ofrecido dimitir tres veces, sabiendo en cada ocasión que no se lo aceptarían.
+- Barrel Gorsten (oficial): Nunca usa la espada que lleva desde hace veinte años, que le prestaron y nunca devolvió.
+- Gerda Roslane (oficial de la guarnición): Se confió a un desconocido en un largo camino, y el desconocido ha aparecido aquí, sonriente.
+- Kolben Valmoor (capellán): Dio el voto decisivo en una elección y nunca ha dicho en qué sentido, pues ambos bandos creen que fue suyo.
+- Belmar Ulmoor (herbolario): Fue otra persona en otro lugar, un desertor de una compañía famosa, y aún lleva la marca.
+- Silvane Velmoor (intendente): Vende mercancías saqueadas de un naufragio y dice que son de un envío retrasado por el mal tiempo.
+
+FACCIONES EN ACCIÓN:
+- La Máscara Blanca (oculta: una banda criminal), dirigida por Silvane Velmoor. Quiere robar la paga de la guarnición antes de que llegue a la mesa de pagos. Actúa golpeando solo cuando un silbido, una canción o un grito dan la señal. Influencia 4 de 5.
+- La Cicatriz Blanca: actúa acogiendo sin preguntas a los heridos de otra campaña. Influencia 4 de 5.
+
+RELACIONES SECRETAS:
+- Viejo rencor: La Máscara Blanca y La Cicatriz Blanca se repartieron un fondo común, y cada cual cree haber recibido la parte menor.
+- Alianza: La Máscara Blanca vigiló la casa de Fiora Albrane durante todo el invierno que Fiora Albrane pasó fuera.
+
+==========================================================================================

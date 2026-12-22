@@ -1,0 +1,219 @@
+==========================================================================================
+                                    ENCLAVE: Highdeep
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Villa
+  Semilla:                   6172
+  Contenido:                 6
+  Ubicación:                 Bajo tierra
+  Tamaño:                    Grande
+  Antigüedad:                Longeva
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Religiosa - Centro espiritual
+  Afluencia de visitantes:   Baja - Visitantes ocasionales
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Homogénea
+  Densidad de población:     Moderada
+  Liderazgo:                 Oligarquía
+  Fuerzas del orden:         Guardia bien equipada
+  Actitud:                   Neutral
+  Delincuencia:              Alta
+  Riqueza:                   Pobre
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (12):
+    - Taberna
+    - Panadero
+    - Alfarero
+    - Joyero
+    - Banco
+    - Calderero
+    - Curandero
+    - Fabricante de armaduras
+    - Posada
+    - Artesano del cuero
+    - Establos
+    - Alquimista
+
+  Servicios (1):
+    - Servicios bancarios
+
+  Lugares de culto (1):
+    - Lugar sagrado
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - El Sello Dorado (Banco)
+      Los recibos se escriben con dos colores de tinta, y quien lleva el banco se enorgullece de saber qué tono corresponde a cada año.
+      Se dice que la cámara guarda una prenda tan antigua que nadie recuerda quién la dio ni qué debía garantizar.
+    - El Hilo Afilado (Artesano del cuero)
+      Las herramientas cuelgan de un tablero con el contorno dibujado de cada una, de modo que si falta alguna queda un hueco evidente.
+      Un fuego destruyó una vez las existencias del taller, y a la mañana siguiente los vecinos llegaron cada uno con una cosa para que quien lleva el taller empezara de nuevo.
+    - Las Tres Piedras (Lugar sagrado)
+      Una sola vela arde en un nicho, protegida del viento por una caperuza de barro ennegrecida de hollín.
+      Un hombre que la movió tres veces encontró la piedra de nuevo en su sitio cada primavera, y acabó levantando una cerca a su alrededor.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Aurelo Lorrik, oligarca (hombre, 61 años): forma parte del consejo
+      no quiere a las cuestas, ama los valles y desconfía de quien prefiere las alturas; quiere encontrar un uso para la sala vacía que todos ignoran
+    - Ottilie Caldrake, oligarca (mujer, 51 años): forma parte del consejo
+      hace la misma pregunta a tres consejeros y pesa las respuestas por el tono; quiere premiar al trabajador callado al que nadie nota
+    - Belmar Caldrake, oligarca (hombre, 48 años): forma parte del consejo
+      le gusta sentarse donde más corre el aire, «para mantener clara la mente»; quiere acortar las reuniones largas una hora, y luego otra
+    - Yselda Lorrik, oligarca (mujer, 55 años): forma parte del consejo
+      nunca dice «yo» al anunciar una decisión, solo «se ha acordado»; quiere ver reconciliarse a dos viejos amigos
+    - Talbor Dellrake, oligarca (hombre, 51 años): forma parte del consejo
+      rechaza todo regalo, y se sabe que acepta la segunda oferta; quiere retirarse a su manera, cuando aún lo quieren
+    - Teodor Edmoor, capitán de la guardia (hombre, 48 años): mantiene el orden
+      saluda al alba, al ocaso y al perro, por ese orden; quiere mantener un puesto el tiempo justo para ver a un recluta hacerse veterano
+    - Calder Denholt, guardián del lugar sagrado (hombre, 74 años): dirige el culto
+      Las Tres Piedras
+      esparce grano en los escalones para los gorriones, como un sacramento propio; quiere hilar un hilo tan fino que apenas se vea
+    - Falmor Lorrik, banquero (hombre, 33 años): lleva un lugar
+      El Sello Dorado
+      no deja que una vela se consuma del todo, «para dejar a la luz su dignidad»; quiere conseguir una balanza muy buena y fiarse de ella
+    - Ulvane Valmoor, talabartera (mujer, 30 años): lleva un lugar
+      El Hilo Afilado
+      pule todo el día la misma estantería, lo necesite o no; quiere cobrar el primer día en vez del quinto
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Lorrik (mercantil)
+        Aurelo Lorrik, 61: cabeza de familia
+        Yselda Lorrik, 55: esposa
+        Lorcan Lorrik, 80: padre
+        Falmor Lorrik, 33: hijo
+    - Caldrake (mercantil)
+        Ottilie Caldrake, 51: cabeza de familia
+        Belmar Caldrake, 48: esposo
+    - Dellrake (mercantil)
+        Talbor Dellrake, 51: cabeza de familia
+        Merric Dellrake, 50: esposo
+        Stellan Dellrake, 72: padre
+        Carvel Dellrake, 30: hijo
+    - Edmoor (corriente)
+        Teodor Edmoor, 48: cabeza de familia
+        Edrina Edmoor, 28: hija
+    - Denholt (corriente)
+        Calder Denholt, 74: cabeza de familia
+        Gerrin Denholt, 83: hermano
+    - Valmoor (artesana)
+        Ulvane Valmoor, 30: cabeza de familia
+        nunca se casó y vive sola
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Carreta Paciente (compañía de mercaderes; influencia 2 de 5): dirige Falmor Lorrik
+      Miembros: Ottilie Caldrake
+      Objetivo: financiar una capilla para viajeros a las afueras del lugar
+    - La Llave Paciente (círculo de allegados; influencia 4 de 5): dirige Yselda Lorrik
+      Miembros: Aurelo Lorrik, Talbor Dellrake, Ottilie Caldrake
+      Objetivo: lograr que los nuevos criados se sientan bien recibidos en la casa
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Alianza: La Llave Paciente - La Carreta Paciente
+    - Lealtad: Calder Denholt > Ulvane Valmoor
+    - Lealtad: Belmar Caldrake > La Carreta Paciente
+    - Deuda: Teodor Edmoor > Yselda Lorrik
+    - Lealtad: Talbor Dellrake > Aurelo Lorrik
+    - Alianza: Falmor Lorrik - Ottilie Caldrake
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Villa: Highdeep
+
+UBICACIÓN: Bajo tierra
+ANTIGÜEDAD: Longeva
+ESPECIALIDAD: Religiosa - Centro espiritual
+
+Esta villa, de tamaño grande, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.
+
+COMUNIDAD:
+- Afluencia de visitantes: Baja - Visitantes ocasionales
+- Demografía: Homogénea
+- Densidad de población: Moderada
+- Liderazgo: Oligarquía
+- Fuerzas del orden: Guardia bien equipada
+- Delincuencia: Alta
+- Riqueza: Pobre
+- Actitud: Neutral
+
+ESTABLECIMIENTOS:
+Tiendas: taberna, panadero, alfarero, joyero, banco, calderero, curandero, fabricante de armaduras, posada, artesano del cuero, establos, alquimista
+Servicios: servicios bancarios
+Lugares de culto: lugar sagrado
+
+LUGARES DESTACADOS:
+El Sello Dorado, un banco, merece una mención. Los recibos se escriben con dos colores de tinta, y quien lleva el banco se enorgullece de saber qué tono corresponde a cada año. Se dice que la cámara guarda una prenda tan antigua que nadie recuerda quién la dio ni qué debía garantizar.
+
+El Hilo Afilado es un taller de cuero. Las herramientas cuelgan de un tablero con el contorno dibujado de cada una, de modo que si falta alguna queda un hueco evidente. Un fuego destruyó una vez las existencias del taller, y a la mañana siguiente los vecinos llegaron cada uno con una cosa para que quien lleva el taller empezara de nuevo.
+
+Cualquier visitante oirá hablar de Las Tres Piedras, un lugar sagrado. Una sola vela arde en un nicho, protegida del viento por una caperuza de barro ennegrecida de hollín. Un hombre que la movió tres veces encontró la piedra de nuevo en su sitio cada primavera, y acabó levantando una cerca a su alrededor.
+
+GENTE:
+Aurelo Lorrik, de 61 años, forma parte de quienes gobiernan Highdeep como oligarca. Quien lo conoce nota que no quiere a las cuestas, ama los valles y desconfía de quien prefiere las alturas. Aspira a encontrar un uso para la sala vacía que todos ignoran. Es de la familia Lorrik, mercaderes, y comparte casa con su esposa, su padre y un hijo de 33 años.
+
+Ottilie Caldrake, una mujer de cincuenta y pocos, se sienta entre quienes gobiernan Highdeep como oligarca. Los Caldrake, su familia, son mercaderes. En su casa tiene a su esposo. Hace la misma pregunta a tres consejeros y pesa las respuestas por el tono. Daría lo que fuera por premiar al trabajador callado al que nadie nota.
+
+Belmar Caldrake tiene 48 años y comparte el gobierno de Highdeep como oligarca. Lo primero que se nota es que le gusta sentarse donde más corre el aire, «para mantener clara la mente». Es el esposo de Ottilie Caldrake, cabeza de la familia Caldrake. Se ha propuesto acortar las reuniones largas una hora, y luego otra.
+
+A los 55 años, Yselda Lorrik tiene voz en el gobierno de Highdeep como oligarca. Es la esposa de Aurelo Lorrik, cabeza de la familia Lorrik. Es alguien que nunca dice «yo» al anunciar una decisión, solo «se ha acordado». Quiere ver reconciliarse a dos viejos amigos.
+
+Talbor Dellrake forma parte de quienes gobiernan Highdeep como oligarca. Es un hombre de cincuenta y pocos. Quien lo conoce nota que rechaza todo regalo, y se sabe que acepta la segunda oferta. Los Dellrake, su familia, son mercaderes. En su casa tiene a su esposo, su padre y un hijo de 30 años. Lo que más desea es retirarse a su manera, cuando aún lo quieren.
+
+Teodor Edmoor, de 48 años, es el capitán de la guardia, a cargo del orden en Highdeep. Saluda al alba, al ocaso y al perro, por ese orden. Aspira a mantener un puesto el tiempo justo para ver a un recluta hacerse veterano. Nació en la familia Edmoor, gente corriente, y vive con una hija de 28 años.
+
+Calder Denholt, un hombre ya mayor, dirige el culto de Las Tres Piedras. Lo primero que se nota es que esparce grano en los escalones para los gorriones, como un sacramento propio. Es de la familia Denholt, gente corriente, y comparte casa con su hermano. Daría lo que fuera por hilar un hilo tan fino que apenas se vea.
+
+Falmor Lorrik tiene 33 años y es el banquero de El Sello Dorado. Es alguien que no deja que una vela se consuma del todo, «para dejar a la luz su dignidad». Se ha propuesto conseguir una balanza muy buena y fiarse de ella. Es el hijo de Aurelo Lorrik, cabeza de la familia Lorrik.
+
+A los 30 años, Ulvane Valmoor lleva El Hilo Afilado como talabartera. Nació en la familia Valmoor, gente de oficio. Nunca se casó y vive sola. Quien la conoce nota que pule todo el día la misma estantería, lo necesite o no. Quiere cobrar el primer día en vez del quinto.
+
+FACCIONES:
+La Carreta Paciente es una compañía de mercaderes que dirige Falmor Lorrik, banquero. Se la oye de vez en cuando y pocas veces se la obedece. Su objetivo declarado es financiar una capilla para viajeros a las afueras del lugar. Entre los suyos está Ottilie Caldrake. Los miembros de La Llave Paciente y de La Carreta Paciente se han casado tanto entre sí que pocos sabrían decir a cuál pertenecen. Belmar Caldrake entrega a La Carreta Paciente la décima parte de lo que gana, aunque nadie se lo pidió.
+
+Yselda Lorrik, oligarca, dirige La Llave Paciente, un círculo de allegados. Por ahora trabaja para que los nuevos criados se sientan bien recibidos en la casa. Cuenta con Aurelo Lorrik, Talbor Dellrake y Ottilie Caldrake entre sus miembros. Es una de las voces más fuertes del lugar.
+
+Hay lazos entre vecinos que todo el mundo conoce. Calder Denholt se casó en casa de Ulvane Valmoor y cuenta a la familia de Ulvane Valmoor como la suya. Teodor Edmoor debe a Yselda Lorrik un carro de leña de aquel invierno en que se le acabó la suya. Aurelo Lorrik dio una primera oportunidad a Talbor Dellrake cuando nadie más quiso, y él se lo agradece con lealtad. Cuando el fuego se llevó las existencias de Ottilie Caldrake, Falmor Lorrik abrió un almacén y no pidió nada.
+
+RUMORES:
+1. Aquí la gente no recibe ni rechaza a los forasteros, y a un visitante que intentó conversar le respondieron con el tiempo.
+2. Dicen que un cliente exigió que le devolvieran el dinero de un amuleto que no funcionó, y el mago se lo dio y pareció visiblemente aliviado.
+3. Vieron a Teodor Edmoor pagar una multa de su propio bolsillo.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. La gente no sabe cómo obrar tras un escándalo: un forastero al que acogieron una vez los traicionó. La herida está a medio curar. Un visitante que se comporte con paciencia y buena voluntad discreta hallará poco a poco aceptación, y luego le pedirán un favor.
+2. El amuleto era una falsificación hecha por un ayudante mientras el mago estaba fuera, y el mago no quería verse asociado a él. El ayudante vende falsificaciones en secreto con el nombre del mago, y tiene decenas de clientes. El mago necesita un testigo para enfrentarse a él.
+3. La multa era de alguien a quien Teodor Edmoor detuvo y que no podía pagar; Teodor Edmoor tiene una agenda propia y cree que un registro limpio en el barrio ayuda. Es un acto amable y también una palanca: la persona multada debe ahora un favor a la ronda.
+
+SECRETOS:
+- Aurelo Lorrik (oligarca): Guarda una lista de quienes verían con gusto su caída.
+- Ottilie Caldrake (oligarca): Toma libros prestados y nunca los devuelve, y tiene un cuarto secreto que solo guarda cosas prestadas.
+- Belmar Caldrake (oligarca): Deja a un mercader favorito eludir los peajes a cambio de una parte, y no se lo ha dicho a nadie.
+- Yselda Lorrik (oligarca): Hizo un pacto para librarse del próximo invierno cruel y no sabe qué ha ocupado su lugar.
+- Talbor Dellrake (oligarca): Tiene muchos menos recursos de los que deja ver, y la tesorería está vacía.
+- Teodor Edmoor (capitán de la guardia): Hizo la vista gorda ante una enemistad que desde entonces se ha vuelto violenta, y teme que lo culpen.
+- Calder Denholt (guardián del lugar sagrado): Recoge setas que hacen ver cosas y las vende a los viajeros como tónico.
+- Falmor Lorrik (banquero): Ha comprado las deudas de los clientes que le deben por la mercancía, para tenerlos cerca.
+- Ulvane Valmoor (talabartera): Tiene un socio del que nadie sabe nada.
+
+FACCIONES EN ACCIÓN:
+- La Máscara Blanca (oculta: una banda criminal), dirigida por Ulvane Valmoor. Quiere liberar a sus presos falsificando una orden de excarcelación. Actúa avisando a la guardia sobre sus propios rivales. Influencia 2 de 5.
+- La Carreta Paciente: actúa retrasando sus pagos hasta que los acreedores se desesperan. Influencia 2 de 5.
+- La Llave Paciente: actúa manteniendo vivas las rencillas de la familia con unas pocas palabras discretas. Influencia 4 de 5.
+
+RELACIONES SECRETAS:
+- Alianza: La Carreta Paciente y La Máscara Blanca pagan a una misma persona para que defienda sus pleitos ante el tribunal.
+- Chantaje: Talbor Dellrake sabe que Ottilie Caldrake cobró de ambas partes en un pleito.
+- Deuda: Teodor Edmoor aún debe a Aurelo Lorrik el jornal de un tejado que Aurelo Lorrik levantó en una semana.
+
+==========================================================================================

@@ -1,0 +1,221 @@
+==========================================================================================
+                                   SETTLEMENT: Snowgard
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                FORTIFICATION
+  Seed:                6137
+  Content:             6
+  Location:            Mountain Pass
+  Size:                Massive
+  Age:                 Recent
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Military stronghold
+  Visitor Flow:        High - Open to merchants/officials
+  Condition:           Poor
+  Fortification Type:  Tower
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Population:          Military - Disciplined
+  Leadership:          Council
+  Attitude:            Neutral
+  Crime Rate:          High - Corruption within ranks
+  Wealth:              Good - Well funded
+
+MILITARY INFORMATION
+------------------------------------------------------------------------------------------
+  Garrison Size:       Huge
+  Soldiers:            733
+  Purpose:             Border Defense
+  Morale:              Excellent
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (1):
+    - Herbalist
+
+  Services (5):
+    - Armorer
+    - Tavern
+    - Healer
+    - Blacksmith
+    - Quartermaster
+
+  Worship Places (2):
+    - Chapel
+    - Shrine
+
+  Military Features (7):
+    - Barracks
+    - Armory
+    - Training Grounds
+    - Watchtowers
+    - Walls
+    - Gates
+    - Stables
+
+  Support Features (4):
+    - Infirmary
+    - Command Center
+    - Chapel
+    - Supply Store
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Gentle Dove (Herbalist)
+      A jar of honey sits on the counter, and every visitor is made to taste a spoonful whether they are ill or not.
+      The keeper's mother refused to charge anyone who could not walk in, and the custom has become a quiet rule of the house.
+    - The Honest Sack (Quartermaster)
+      The quartermaster counts everything twice and never trusts a number that came out the same way both times.
+      A shortage of lamp oil once forced the keepers to ration light, and the custom of beginning each meeting in the dark outlived the shortage.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Elsbet Ilbrake, officer (woman, 41 years): sits on the council
+      tells recruits only the truth, which is why they do not stay; wants to stop being the person that everyone confides in
+    - Fiora Albrane, officer (woman, 44 years): sits on the council
+      leaves a feast at midnight sharp, as if a charm were about to wear off; wants to let a grudge go on a fine morning
+    - Barrel Gorsten, officer (man, 39 years): sits on the council
+      does not drink before a march and drinks a great deal after; wants to earn a posting somewhere quiet
+    - Gerda Roslane, garrison officer (woman, 30 years): officer under the command
+      warms her hands by the fire and then declines to move for the rest of the evening; wants to keep her nerve on the night before a battle
+    - Kolben Valmoor, chaplain (man, 50 years): leads worship
+      holds that every prayer is heard and some are merely not answered; wants to fast for a season without being praised for it
+    - Belmar Ulmoor, herbalist (man, 59 years): runs a place
+      The Gentle Dove
+      wears a different hat for each mood and has been seen with four in an afternoon; wants to learn what the mountain people put on a burn
+    - Silvane Velmoor, quartermaster (woman, 28 years): runs a place
+      The Honest Sack
+      walks on the outer edge of every path, as if the middle belonged to someone else; wants to have one customer who always pays in full, in coin, on time
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Ilbrake (common)
+        Elsbet Ilbrake, 41: head of the family
+        Rolan Ilbrake, 23: son
+    - Albrane (common)
+        Fiora Albrane, 44: head of the family
+        Mattis Albrane, 45: husband
+        Ermina Albrane, 63: mother
+        Rovena Albrane, 18: daughter
+    - Gorsten (craft)
+        Barrel Gorsten, 39: head of the family
+        Nikolo Gorsten, 22: son
+    - Roslane (common)
+        Gerda Roslane, 30: head of the family
+        Zelmira Roslane, 29: wife
+        Falmor Roslane, 8: son
+        Derrin Roslane, 5: daughter
+        Vidal Roslane, 1: son
+    - Valmoor (craft)
+        Kolben Valmoor, 50: head of the family
+        Helmina Valmoor, 47: wife
+        Stellan Valmoor, 11: son
+        Mirkal Valmoor, 9: son
+    - Ulmoor (poor)
+        Belmar Ulmoor, 59: head of the family
+        Velissa Ulmoor, 58: wife
+        Osmund Ulmoor, 18: son
+        Finlo Ulmoor, 13: son
+    - Velmoor (common)
+        Silvane Velmoor, 28: head of the family
+        Anessa Velmoor, 26: wife
+        Merrin Velmoor, 56: mother
+        Vilmara Velmoor, 1: daughter
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The White Scar (brotherhood of veterans; influence 4 of 5): led by Fiora Albrane
+      Members: Gerda Roslane, Barrel Gorsten
+      Aim: keep the militia's weapons locked up between musters
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Loyalty: Silvane Velmoor > Belmar Ulmoor
+    - Alliance: Elsbet Ilbrake - Gerda Roslane
+    - Old grudge: Barrel Gorsten - Kolben Valmoor
+    - Rivalry: Gerda Roslane - Silvane Velmoor
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Fortification: Snowgard - Newly constructed towering bastion of power
+
+LOCATION: Mountain Pass
+
+This newly constructed tower guards the border against external threats. Its huge garrison of 733 soldiers maintains order and security under the command of a council. Life inside is that of a disciplined military community. It is first and foremost a military stronghold.
+
+STRUCTURAL STATUS:
+The fortification is in poor condition, with visible damage. Currently, morale is exceptional among the stationed forces.
+
+TACTICAL POSITION:
+It maintains neutral relations with the surrounding settlements. It is open to merchants and officials, so traffic is steady.
+
+ORDER & RESOURCES:
+Corruption within the ranks is a serious problem. It is well funded.
+
+MILITARY INFRASTRUCTURE:
+Key facilities include the barracks, the armory, the training grounds, the watchtowers, the walls, the gates and the stables for defensive operations, supplemented by the infirmary, the command center and the supply store for garrison support.
+
+SERVICES & AMENITIES:
+The garrison relies on its armorer, tavern, healer, blacksmith and quartermaster for essential needs. Trade within the walls is handled by its herbalist. For spiritual comfort there is a chapel and a shrine.
+
+NOTABLE PLACES:
+An herbalist's shop goes by the name of The Gentle Dove. A jar of honey sits on the counter, and every visitor is made to taste a spoonful whether they are ill or not. The keeper's mother refused to charge anyone who could not walk in, and the custom has become a quiet rule of the house.
+
+Then there is The Honest Sack, a quartermaster's store. The quartermaster counts everything twice and never trusts a number that came out the same way both times. A shortage of lamp oil once forced the keepers to ration light, and the custom of beginning each meeting in the dark outlived the shortage.
+
+PEOPLE:
+Elsbet Ilbrake, 41, is one of those who govern Snowgard, as an officer. Those who meet her notice that she tells recruits only the truth, which is why they do not stay. She hopes to stop being the person that everyone confides in. She comes from the Ilbrake family, common folk, and shares a home with a 23-year-old son.
+
+Fiora Albrane, a woman in her mid-forties, sits among the rulers of Snowgard as an officer. Her people, the Albrane family, are common folk. At home she has her husband, her mother and an 18-year-old daughter. She leaves a feast at midnight sharp, as if a charm were about to wear off. She would give a great deal to let a grudge go on a fine morning.
+
+Barrel Gorsten shares in the government of Snowgard as an officer, and is 39 years old. The first thing you notice is that he does not drink before a march and drinks a great deal after. He was born into the Gorsten family, craftsfolk, and lives with a 22-year-old son. He is determined to earn a posting somewhere quiet.
+
+At 30, Gerda Roslane serves as a garrison officer and answers to those who command Snowgard. She comes from the Roslane family, common folk, and shares a home with her wife and three children. She is someone who warms her hands by the fire and then declines to move for the rest of the evening. She wants to keep her nerve on the night before a battle.
+
+Kolben Valmoor leads the worship of Snowgard as a chaplain. He is a man in his early fifties. Those who meet him notice that he holds that every prayer is heard and some are merely not answered. His people, the Valmoor family, are craftsfolk. At home he has his wife and two sons. What he wants most is to fast for a season without being praised for it.
+
+Belmar Ulmoor, 59, is the herbalist of The Gentle Dove. He wears a different hat for each mood and has been seen with four in an afternoon. He hopes to learn what the mountain people put on a burn. He was born into the Ulmoor family, people of little means, and lives with his wife and two sons.
+
+Silvane Velmoor, a young woman, runs The Honest Sack as a quartermaster. The first thing you notice is that she walks on the outer edge of every path, as if the middle belonged to someone else. She comes from the Velmoor family, common folk, and shares a home with her wife, her mother and a 1-year-old daughter. She would give a great deal to have one customer who always pays in full, in coin, on time.
+
+FACTIONS:
+The White Scar is a brotherhood of veterans, led by Fiora Albrane, an officer. Little is decided here without hearing it. Its declared aim is to keep the militia's weapons locked up between musters. Among its people are Gerda Roslane and Barrel Gorsten.
+
+Some ties between neighbours are common knowledge. Silvane Velmoor has carried Belmar Ulmoor's banner in three processions. Elsbet Ilbrake and Gerda Roslane are the only people who remember how the old festival was done, and they teach it to the young each year. One word from Kolben Valmoor was enough to have Barrel Gorsten dismissed, and Barrel Gorsten never learned why. Gerda Roslane thinks Silvane Velmoor took the credit for work that was not her.
+
+OVERVIEW:
+This tower represents an important military installation, maintaining manageable circumstances.
+
+RUMOURS:
+1. They say a patient who left The Gentle Dove cured of a fever has not been seen since, and that the family does not wish to be asked.
+2. The smith has been seen quenching a blade in a bucket that glows faintly, and he says it is only the fire.
+3. Gerda Roslane was heard arguing behind a closed door, and was on duty the next morning as if nothing had happened.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The patient recovered and left for a far-off place at the urging of the family, who are ashamed of how the illness began: it was caught in a place of ill repute. The healer kept the secret. The family may pay to keep it.
+2. The smith is using a rare mineral that a stranger gave him in exchange for a promise to keep a secret. The mineral makes strong steel but is slightly poisonous in the smoke. The smith is being quietly harmed and does not know.
+3. Gerda Roslane argued over what she wants most, to keep her nerve on the night before a battle, and lost. The loss was bitter, and bitter officers sell their silence. Offer Gerda Roslane a way to win and you gain a loyal soldier.
+
+SECRETS:
+- Elsbet Ilbrake (officer): Has a feud with a former officer who is now a respected figure, and the feud is unknown to all but two.
+- Fiora Albrane (officer): Has offered to resign three times, on each occasion knowing it would be refused.
+- Barrel Gorsten (officer): Never uses the sword he has carried for twenty years, which was borrowed and never returned.
+- Gerda Roslane (garrison officer): Confided in a stranger on a long road, and the stranger turned up here, smiling.
+- Kolben Valmoor (chaplain): Cast the deciding vote in an election and has never said which way, as both sides think it was theirs.
+- Belmar Ulmoor (herbalist): Was somebody else in another place, a deserter from a famous company, and still bears the brand.
+- Silvane Velmoor (quartermaster): Sells goods that were looted from a wreck and says they came from a shipment held up by bad weather.
+
+FACTIONS AT WORK:
+- The White Mask (hidden: a band of criminals), led by Silvane Velmoor. It wants to steal the payroll of the garrison before it reaches the pay table. It works by striking only when a whistle, a song or a shout gives the sign. Influence 4 of 5.
+- The White Scar: works by taking in the wounded of another campaign without questions. Influence 4 of 5.
+
+SECRET RELATIONS:
+- Old grudge: The White Mask and The White Scar split a common fund, and each thinks it got the lesser share.
+- Alliance: The White Mask kept watch over Fiora Albrane's house all through the winter that Fiora Albrane was away.
+
+==========================================================================================

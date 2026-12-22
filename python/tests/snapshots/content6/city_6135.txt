@@ -1,0 +1,293 @@
+==========================================================================================
+                                  SETTLEMENT: Trellcourt
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CITY
+  Seed:                6135
+  Content:             6
+  Location:            Forest
+  Size:                Large
+  Age:                 Young
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Academic Center - Knowledge center
+  Visitor Flow:        Very High - Major destination
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Very Diverse
+  Population:          High - Urban density
+  Leadership:          Democracy
+  Law Enforcement:     Overwhelming
+  Attitude:            Unfriendly
+  Crime Rate:          High
+  Wealth:              Average
+
+DISTRICTS
+------------------------------------------------------------------------------------------
+    - Merchant District: Large, Rich
+    - Harbor: Large, Moderate
+    - Craftsman District: Small, Rich
+    - Administrative Center: Large, Moderate
+    - Common District: Medium, Poor
+    - Military Quarter: Small, Poor
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (20):
+    - Armor Smith
+    - Library
+    - Blacksmith
+    - Bank
+    - Potter
+    - Herbalist
+    - Stables
+    - Leatherworker
+    - Butcher
+    - Carpenter
+    - Tinker
+    - Jeweler
+    - Tavern
+    - Baker
+    - Weaver
+    - Alchemist
+    - Scribe
+    - Inn
+    - Mason
+    - Tailor
+
+  Services (8):
+    - Caravan Master
+    - Mages Guild
+    - Information Broker
+    - Guides
+    - Inn
+    - Healers
+    - Banking
+    - Guard Hire
+
+  Worship Places (5):
+    - Shrines
+    - Altars
+    - Cathedral
+    - Sacred Sites
+    - Great Temple
+
+  Landmarks (4):
+    - Theater
+    - Market Hall
+    - Bridges
+    - Plazas
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Steady Ledger (Bank)
+      Coins are counted aloud in a dull voice, and everyone in the room is expected to count along silently.
+      A forged note was once passed here so skilfully that the owner framed it, and a placard beside it reads 'better than ours'.
+    - The Fair Sheaf (Butcher)
+      The floor is dusted with flour or sawdust, depending on the day of the week, and customers learn to read it.
+      The first owner is said to have begun with a borrowed oven and a single sack of flour, and the sack is hung on the wall as a trophy.
+    - The Crooked Kettle (Tavern)
+      The only soup is whatever the day's first customer brings in a pot.
+      A traveller once paid his bill with a map folded into the shape of a bird. It still hangs behind the bar, and nobody has managed to unfold it.
+    - The Hidden Key (Alchemist)
+      A faint smell of burnt sugar hangs in the air, and the candles burn a slightly different colour each hour.
+      A feud with a neighbouring house of the trade ended when both sides discovered they had been writing the same book in secret.
+    - Cathedral of the Faithful Harvest (Cathedral)
+      An old tapestry covers one wall, so faded that the faithful tell three different versions of what it shows.
+      A thief once hid in the rafters overnight and left at dawn, leaving behind everything he had stolen elsewhere; the goods were returned to their owners.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Evrin Velmoor, mayor (man, 34 years): rules
+      Common District
+      has an iron stomach and a gentle heart, and neither is ever consulted; wants to leave behind the memory of one good deed
+    - Lander Oakhalvane, marshal of the guard (man, 40 years): keeps order
+      Military Quarter
+      speaks of dreadful things in a cheerful tone; wants to pass on a trick of the trade to somebody who will use it well
+    - Osmund Rovane, keeper of the shrines (man, 56 years): leads worship
+      Craftsman District
+      knows the name of every wildflower on the hill, and invents the ones he does not; wants to answer a doubt that has outlasted every prayer
+    - Casmira Nelbrake, banker (woman, 42 years): runs a place
+      The Steady Ledger; Craftsman District
+      weighs a coin on the palm, then on the scale, then on the conscience; wants to find a better road for the carts and keep it secret
+    - Larkin Brenmoor, butcher (man, 38 years): runs a place
+      The Fair Sheaf; Harbor
+      packs every sale in straw, even when it is a single button; wants to get one honest stranger to come back a second time
+    - Arlo Velmoor, tavern keeper (man, 52 years): runs a place
+      The Crooked Kettle; Common District
+      keeps a stool for the one customer who is always on his feet; wants to give back to the commons the field that was fenced off
+    - Renvar Elmoor, alchemist (man, 34 years): runs a place
+      The Hidden Key; Craftsman District
+      rubs the nose of every horse as if greeting an old acquaintance; wants to see a toll that everybody hates abolished
+    - Danvel Volfmar, prelate (man, 50 years): runs a place
+      The Cathedral of the Faithful Harvest; Harbor
+      lends tools freely and keeps a tally in his head of when they are due back; wants to recover the sacred vessel that was lost in the flood
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Velmoor (common) - Common District
+        Evrin Velmoor, 34: head of the family
+        Arlo Velmoor, 52: father
+    - Oakhalvane (common) - Military Quarter
+        Lander Oakhalvane, 40: head of the family
+        Benna Oakhalvane, 64: mother
+    - Rovane (common) - Craftsman District
+        Osmund Rovane, 56: head of the family
+        Tristel Rovane, 20: son
+        Eldric Rovane, 2: grandson
+    - Nelbrake (merchant) - Craftsman District
+        Casmira Nelbrake, 42: head of the family
+        Mattis Nelbrake, 43: husband
+    - Brenmoor (craft) - Harbor
+        Larkin Brenmoor, 38: head of the family
+        Leona Brenmoor, 32: wife
+        Soren Brenmoor, 15: son
+        Delmira Brenmoor, 5: daughter
+        Stellan Brenmoor, 3: son
+    - Elmoor (craft) - Craftsman District
+        Renvar Elmoor, 34: head of the family
+        Gorvan Elmoor, 58: father
+    - Volfmar (common) - Harbor
+        Danvel Volfmar, 50: head of the family
+        Delric Volfmar, 34: son
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Black Quill (circle of scholars; influence 3 of 5): led by Renvar Elmoor
+      Aim: win a grant to buy ink, parchment and candles for the year
+    - The Golden Coin (company of merchants; influence 3 of 5): led by Casmira Nelbrake
+      Members: Larkin Brenmoor, Arlo Velmoor
+      Aim: pay for the feast of the traders' patron so that none can say it is cheap
+    - The Golden Keystone (league of burghers; influence 4 of 5): led by Evrin Velmoor
+      Members: Larkin Brenmoor, Osmund Rovane
+      Aim: keep strangers from setting up shops without leave
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Alliance: The Black Quill - The Golden Keystone
+    - Rivalry: Lander Oakhalvane - Larkin Brenmoor
+    - Debt: Casmira Nelbrake > Evrin Velmoor
+    - Loyalty: Osmund Rovane > Renvar Elmoor
+    - Rivalry: The Black Quill - Arlo Velmoor
+    - Rivalry: Danvel Volfmar - Evrin Velmoor
+    - Love: Arlo Velmoor - Renvar Elmoor
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+City: Trellcourt
+
+LOCATION: Forest
+AGE: Young
+GOVERNMENT: Democracy
+SIZE: Large Urban Center
+SPECIALTY: Academic Center - Knowledge center
+
+This large city is divided into 6 distinct districts:
+
+The Merchant District, with a large population, lives by trade and has grown rich on it.
+
+The Harbor makes a fair living from the sea and what it brings; it has a large population.
+
+The Craftsman District, with a small population, is a place of skilled hands, and good work has made it prosperous.
+
+The Administrative Center is where the paperwork gets done; its population is large.
+
+The Common District, with a middling population, gives shelter to people with very little money.
+
+The Military Quarter is a military district with a lean purse; the population is small.
+
+COMMUNITY:
+- Visitor Flow: Very High - Major destination
+- Demographics: Very Diverse
+- Population Density: High - Urban density
+- Law Enforcement: Overwhelming
+- Crime Rate: High
+- Wealth: Average
+- Attitude: Unfriendly
+
+MAJOR LANDMARKS:
+Theater, Market Hall, Bridges, Plazas
+
+ESTABLISHMENTS:
+Shops: Armor Smith, Library, Blacksmith, Bank, Potter, Herbalist, Stables, Leatherworker, Butcher, Carpenter, Tinker, Jeweler, Tavern, Baker, Weaver, Alchemist, Scribe, Inn, Mason, Tailor
+Services: Caravan Master, Mages Guild, Information Broker, Guides, Inn, Healers, Banking, Guard Hire
+Worship: Shrines, Altars, Cathedral, Sacred Sites, Great Temple
+
+NOTABLE PLACES:
+A bank goes by the name of The Steady Ledger. Coins are counted aloud in a dull voice, and everyone in the room is expected to count along silently. A forged note was once passed here so skilfully that the owner framed it, and a placard beside it reads 'better than ours'.
+
+Then there is The Fair Sheaf, a butcher's shop. The floor is dusted with flour or sawdust, depending on the day of the week, and customers learn to read it. The first owner is said to have begun with a borrowed oven and a single sack of flour, and the sack is hung on the wall as a trophy.
+
+The Crooked Kettle, a tavern, deserves a mention. The only soup is whatever the day's first customer brings in a pot. A traveller once paid his bill with a map folded into the shape of a bird. It still hangs behind the bar, and nobody has managed to unfold it.
+
+The Hidden Key is an alchemist's workshop. A faint smell of burnt sugar hangs in the air, and the candles burn a slightly different colour each hour. A feud with a neighbouring house of the trade ended when both sides discovered they had been writing the same book in secret.
+
+Visitors will hear of the Cathedral of the Faithful Harvest. An old tapestry covers one wall, so faded that the faithful tell three different versions of what it shows. A thief once hid in the rafters overnight and left at dawn, leaving behind everything he had stolen elsewhere; the goods were returned to their owners.
+
+PEOPLE:
+Evrin Velmoor, 34, is the mayor of Trellcourt. Those who meet him notice that he has an iron stomach and a gentle heart, and neither is ever consulted. He hopes to leave behind the memory of one good deed. He comes from the Velmoor family, common folk, and shares a home in the Common District with his father.
+
+Lander Oakhalvane, a man in his early forties, is the marshal of the guard, in charge of keeping order in Trellcourt. His people, the Oakhalvane family, are common folk. At home he has his mother. He speaks of dreadful things in a cheerful tone. He would give a great deal to pass on a trick of the trade to somebody who will use it well.
+
+Osmund Rovane leads the worship of Trellcourt as a keeper of the shrines, and is 56 years old. The first thing you notice is that he knows the name of every wildflower on the hill, and invents the ones he does not. He was born into the Rovane family, common folk, and lives in the Craftsman District with a 20-year-old son and a grandson. He is determined to answer a doubt that has outlasted every prayer.
+
+At 42, Casmira Nelbrake is the banker of The Steady Ledger. She comes from the Nelbrake family, merchants, and shares a home with her husband. She is someone who weighs a coin on the palm, then on the scale, then on the conscience. She wants to find a better road for the carts and keep it secret.
+
+Larkin Brenmoor runs The Fair Sheaf as a butcher. He is a man in his late thirties. Those who meet him notice that he packs every sale in straw, even when it is a single button. His people, the Brenmoor family, are craftsfolk. At home in the Harbor he has his wife and three children. What he wants most is to get one honest stranger to come back a second time.
+
+Arlo Velmoor, 52, is in charge of The Crooked Kettle as a tavern keeper. He keeps a stool for the one customer who is always on his feet. He hopes to give back to the commons the field that was fenced off. He is the father of Evrin Velmoor, who heads the Velmoor family.
+
+Renvar Elmoor, a man in his mid-thirties, is the alchemist of The Hidden Key. The first thing you notice is that he rubs the nose of every horse as if greeting an old acquaintance. He comes from the Elmoor family, craftsfolk, and shares a home in the Craftsman District with his father. He would give a great deal to see a toll that everybody hates abolished.
+
+Danvel Volfmar runs the Cathedral of the Faithful Harvest as a prelate, and is 50 years old. He is someone who lends tools freely and keeps a tally in his head of when they are due back. He is determined to recover the sacred vessel that was lost in the flood. His people, the Volfmar family, are common folk. At home he has a 34-year-old son.
+
+FACTIONS:
+The Black Quill is a circle of scholars, led by Renvar Elmoor, an alchemist. It has enough weight to tip a close decision. Its declared aim is to win a grant to buy ink, parchment and candles for the year. The Black Quill and The Golden Keystone sent a joint complaint about the road toll and got a hearing they would not have had apart. The Black Quill and Arlo Velmoor keep rival lists of who is owed what.
+
+Casmira Nelbrake, a banker, leads The Golden Coin, a company of merchants. For now it is working to pay for the feast of the traders' patron so that none can say it is cheap. It counts Larkin Brenmoor and Arlo Velmoor among its members. It carries some weight in the settlement.
+
+The Golden Keystone, a league of burghers, is headed by Evrin Velmoor, a mayor. Among its people are Larkin Brenmoor and Osmund Rovane. It wants to keep strangers from setting up shops without leave. It is listened to in most of the streets.
+
+Some ties between neighbours are common knowledge. Lander Oakhalvane and Larkin Brenmoor want the same customers and have said so in public. Casmira Nelbrake promised Evrin Velmoor a share of whatever the old farm fetched, and Evrin Velmoor is still waiting for it. Osmund Rovane has volunteered for every job that Renvar Elmoor disliked giving out. Danvel Volfmar and Evrin Velmoor inherited the same farm in halves, and neither Danvel Volfmar nor Evrin Velmoor will sell to the other. Arlo Velmoor and Renvar Elmoor are fond of each other, and the whole street has known it for a year.
+
+RUMOURS:
+1. They say that a tiny door at the back of The Hidden Key opens by itself in the early morning and that something small goes in and out.
+2. A man here has been quietly saving every spare coin for years, and people say he must have a fortune, though he lives like a pauper.
+3. They say a lecture on a forbidden subject is being held in secret each week, and that the audience grows.
+4. Strangers leave parcels at The Steady Ledger, and Casmira Nelbrake hands them on to others without a word.
+5. A page of the records of The Black Quill has been cut out, and the librarians swear nobody touched it.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. A tame ferret trained by an apprentice runs messages to a nearby house, and the apprentice is in love with someone there. The ferret is quick and well behaved. The messages would embarrass several people. A friendly word could save the apprentice from scandal.
+2. The savings are for a ransom: his brother was taken by a band and he has been working toward the sum for nine years. The band's price rises each year, and he is close. If someone told the band that the price is known, it might be halved.
+3. The subject is only a theory of the stars that contradicts an accepted authority, and the lecturer is a modest woman who has been warned off. The authority is not powerful, only proud. A public debate could end the matter, and she would welcome a champion.
+4. Casmira Nelbrake is a link in a chain that carries messages and small goods, and does it to reach a private aim. The parcels are harmless, so far. The day one is not, the place will have to answer for it.
+5. Renvar Elmoor leads The Black Quill with a single aim: to win a grant to buy ink, parchment and candles for the year. It works by inviting travellers to tell their stories in return for a meal. The Black Quill cut it out itself to hide that it had been wrong, and now fears a rival will find the gap. Recover the page and The Black Quill owes you; reveal the gap and it loses its reputation.
+
+SECRETS:
+- Evrin Velmoor (mayor): Cleans a room in the house every day that no one is allowed to enter.
+- Lander Oakhalvane (marshal of the guard): Carries the key to an old tunnel and has been using it to visit a prisoner.
+- Osmund Rovane (keeper of the shrines): Tore down a boundary marker in anger and has regretted it ever since.
+- Casmira Nelbrake (banker): Loves a certain dance of the south and has to hide the fact that she does not know the steps.
+- Larkin Brenmoor (butcher): Has been promised an office by two opposed groups, and has accepted both.
+- Arlo Velmoor (tavern keeper): Has bought up the debts of the customers who owe him for goods, to keep them close.
+- Renvar Elmoor (alchemist): Finds mushrooms that make people see things, and sells them to travellers as tonic.
+- Danvel Volfmar (prelate): Keeps a second set of holy robes for private feasts, which do not suit the order.
+
+FACTIONS AT WORK:
+- The Black Quill: works by inviting travellers to tell their stories in return for a meal. Influence 3 of 5.
+- The Golden Coin: works by lending its name to small traders who need a guarantor. Influence 3 of 5.
+- The Silver Raven (hidden: a band of criminals), led by Danvel Volfmar with Arlo Velmoor. It wants to free its prisoners by forging an order of release. It works by running dice and cards where the watch will not look. Influence 4 of 5.
+- The Golden Keystone: works by asking the guilds for a loan and a signature. Influence 4 of 5.
+
+SECRET RELATIONS:
+- Alliance: The Golden Coin and The Silver Raven founded a school together, and each still names one of its teachers.
+- Debt: Danvel Volfmar spoke for Larkin Brenmoor in court, and Larkin Brenmoor promised a favour in return, to be chosen by Danvel Volfmar at will.
+- Alliance: Evrin Velmoor and Renvar Elmoor share out work that neither could carry alone, and each speaks well of the other.
+- Old grudge: The founders of The Black Quill and The Silver Raven quarrelled over a bell, and it was never hung.
+
+==========================================================================================

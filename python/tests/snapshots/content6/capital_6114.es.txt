@@ -1,0 +1,307 @@
+==========================================================================================
+                                    ENCLAVE: Fairwharf
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Capital
+  Semilla:                   6114
+  Contenido:                 6
+  Ubicación:                 Puerto costero
+  Tamaño:                    Enorme
+  Antigüedad:                Antigua
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Polivalente - Sede equilibrada
+  Afluencia de visitantes:   Extrema - Peregrinación internacional
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Extremadamente diversa
+  Densidad de población:     Extremadamente alta - Núcleo urbano denso
+  Liderazgo:                 Monarquía constitucional
+  Fuerzas del orden:         Guarnición del ejército
+  Actitud:                   Festiva
+  Delincuencia:              Moderada
+  Riqueza:                   Próspera
+
+INFLUENCIA REGIONAL
+------------------------------------------------------------------------------------------
+  Regiones gobernadas:       6
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (22):
+    - Fabricante de armaduras
+    - Panadero
+    - Banco
+    - Herrero
+    - Carnicero
+    - Carpintero
+    - Herborista
+    - Posada
+    - Joyero
+    - Artesano del cuero
+    - Librería
+    - Cantero
+    - Alfarero
+    - Escriba
+    - Establos
+    - Sastre
+    - Taberna
+    - Calderero
+    - Tejedor
+    - Alquimista
+    - Tienda de magia
+    - Artífice
+
+  Servicios (11):
+    - Grandes posadas
+    - Establos
+    - Maestros curanderos
+    - Casas de banca
+    - Herreros
+    - Compañías de guardia
+    - Red de información
+    - Maestro de caravanas
+    - Gremio de magos
+    - Guarida de ladrones
+    - Eruditos
+
+  Lugares de culto (7):
+    - Gran catedral
+    - Distrito de los templos
+    - Templos sagrados
+    - Santuarios
+    - Altares
+    - Comunidades monásticas
+    - Órdenes sagradas
+
+  Lugares emblemáticos (8):
+    - Puertas
+    - Teatro
+    - Gran biblioteca
+    - Museo
+    - Templo central
+    - Academia
+    - Universidad
+    - Complejo portuario
+
+  Edificios gubernamentales (6):
+    - Palacio real
+    - Parlamento
+    - Tesorería
+    - Tribunales
+    - Archivos
+    - Edificios ministeriales
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - El Crisol Torcido (Fabricante de armaduras)
+      Quien lleva la forja trabaja con las contraventanas abiertas y solo responde entre dos golpes.
+      Aquí se hizo un juego de bisagras de hierro para una puerta que ya no existe, y los dueños las mantienen engrasadas por si algún día aparece.
+    - El Volumen Paciente (Librería)
+      El aire es seco y huele a cuero viejo, y una pequeña estufa solo se enciende la hora previa al anochecer.
+      Las lámparas de lectura son todas distintas, regaladas por los propios lectores, y se dice que se encienden en un orden concreto que nadie escribió.
+    - El Estribo Orgulloso (Establos)
+      En el patio hay un abrevadero tallado en un solo bloque de piedra, y nadie recuerda cómo llegó allí.
+      Se cuenta que una yegua dejada aquí por un viajero que no volvió crio tres generaciones de potros, todos con la misma calceta blanca.
+    - El Dedal Fino (Calderero)
+      Las herramientas cuelgan de un tablero con el contorno dibujado de cada una, de modo que si falta alguna queda un hueco evidente.
+      Un rival intentó una vez llevarse al aprendiz de quien lleva el taller, y el aprendiz declinó alegando que las herramientas del rival estaban mal ordenadas.
+    - La Polilla Torcida (Guarida de ladrones)
+      Una sola vela arde en la ventana de una sala que por lo demás se mantiene a oscuras, y no se espera que los visitantes pregunten por ella.
+      Un desconocido dejó una vez un paquete sellado para venderlo al mejor postor y no regresó; el paquete no se ha vendido, y nadie admite quererlo.
+    - Templo de la Vela Olvidada (Templos sagrados)
+      Las puertas están abiertas desde el alba hasta la última luz, y nadie recuerda que se hayan atrancado nunca.
+      En la noche más larga, toda la comunidad trae una cucharada de aceite para rellenar las lámparas, y nadie cuenta cuánto da cada cual.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Odrisa Tornmoor, reina constitucional (mujer, 64 años): gobierna
+      nunca decide nada antes de que se enfríe la segunda taza; quiere saber de quién fiarse entre quienes lo adulan
+    - Kaspar Karravin, general de la guarnición (hombre, 44 años): mantiene el orden
+      rocía agua en el umbral antes de un viaje y tras un regreso; quiere pasar una noche en la montaña con una simple manta
+    - Mirkal Ulbrek, sacerdote principal (hombre, 30 años): dirige el culto
+      El Templo de la Vela Olvidada
+      se detiene en cada umbral como pidiendo permiso a la sala; quiere remover un caldero durante un día entero sin que se pegue
+    - Garrel Kelmoor, armero (hombre, 52 años): lleva un lugar
+      El Crisol Torcido
+      pregunta el nombre del comprador en cada venta y lo olvida a la siguiente; quiere cobrar el primer día en vez del quinto
+    - Vidal Orlbrek, bibliotecario (hombre, 56 años): lleva un lugar
+      El Volumen Paciente
+      llega pronto a todo y espera bajo la lluvia antes que llamar; quiere dormir una noche en una colina alta bajo la luna llena
+    - Sigrun Orlbrek, encargada de las cuadras (mujer, 53 años): lleva un lugar
+      El Estribo Orgulloso
+      nunca dice que no, solo «a ese precio, no»; quiere abrir el primer baile de la temporada
+    - Sarnia Kelmoor, calderera (mujer, 54 años): lleva un lugar
+      El Dedal Fino
+      lleva un alfiler clavado en la solapa de cada abrigo que tiene; quiere hacer revisar la balanza y que la encuentren perfecta
+    - Olrik Hallmar, dueño de la guarida (hombre, 47 años): lleva un lugar
+      La Polilla Torcida
+      sostiene que nadie de más allá de la siguiente colina merece que se le confíe una moneda honrada; quiere dictar una decisión con la que puedan vivir las dos partes
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Tornmoor (noble)
+        Odrisa Tornmoor, 64: cabeza de familia
+        nunca se casó y vive sola
+    - Karravin (artesana)
+        Kaspar Karravin, 44: cabeza de familia
+        Halvar Karravin, 16: hijo
+        Perrine Karravin, 4: hija
+    - Ulbrek (artesana)
+        Mirkal Ulbrek, 30: cabeza de familia
+        Fiora Ulbrek, 1: hija
+    - Kelmoor (corriente)
+        Garrel Kelmoor, 52: cabeza de familia
+        Sarnia Kelmoor, 54: hermana
+    - Orlbrek (artesana)
+        Vidal Orlbrek, 56: cabeza de familia
+        Sigrun Orlbrek, 53: esposa
+        Brandel Orlbrek, 17: hijo
+        Alvar Orlbrek, 10: hijo
+    - Hallmar (pobre)
+        Olrik Hallmar, 47: cabeza de familia
+        Petra Hallmar, 18: hija
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Corona Dorada (casa noble; influencia 5 de 5): dirige Odrisa Tornmoor
+      Objetivo: conseguir que el sello de la casa se exija en todo contrato de la comarca
+    - La Lechuza Fiel (círculo de estudiosos; influencia 4 de 5): dirige Vidal Orlbrek
+      Objetivo: registrar las canciones de los ancianos antes de que desaparezcan
+    - La Estrella Fiel (orden religiosa; influencia 3 de 5): dirige Mirkal Ulbrek
+      Objetivo: convertir a la familia que aún venera en secreto a los viejos dioses
+    - La Balanza Paciente (compañía de mercaderes; influencia 4 de 5): dirige Sarnia Kelmoor
+      Miembros: Sigrun Orlbrek
+      Objetivo: casar a uno de sus socios jóvenes con una antigua familia terrateniente
+    - El Anillo Verde (partido de la corte; influencia 3 de 5): dirige Garrel Kelmoor
+      Objetivo: impedir que el bando rival coloque a uno de los suyos en el consejo
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Alianza: La Corona Dorada - La Balanza Paciente
+    - Alianza: La Estrella Fiel - El Anillo Verde
+    - Alianza: Mirkal Ulbrek - Sarnia Kelmoor
+    - Deuda: Odrisa Tornmoor > La Balanza Paciente
+    - Deuda: Sigrun Orlbrek > La Corona Dorada
+    - Rivalidad: La Corona Dorada - Olrik Hallmar
+    - Alianza: Kaspar Karravin - Odrisa Tornmoor
+    - Deuda: La Lechuza Fiel > La Balanza Paciente
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Capital: Fairwharf
+
+UBICACIÓN: Puerto costero
+ANTIGÜEDAD: Antigua
+GOBIERNO: Monarquía constitucional
+TAMAÑO: Enorme ciudad imperial
+ESPECIALIDAD: Polivalente - Sede equilibrada
+INFLUENCIA REGIONAL: Gobierna 6 regiones
+
+Esta enorme capital es el centro administrativo y cultural de un vasto reino. La ciudad combina una infraestructura de gobierno con una arquitectura grandiosa y un extenso comercio.
+
+EDIFICIOS GUBERNAMENTALES:
+palacio real, parlamento, tesorería, tribunales, archivos, edificios ministeriales
+
+LUGARES EMBLEMÁTICOS:
+puertas, teatro, gran biblioteca, museo, templo central, academia, universidad, complejo portuario
+
+COMUNIDAD:
+- Afluencia de visitantes: Extrema - Peregrinación internacional
+- Demografía: Extremadamente diversa
+- Densidad de población: Extremadamente alta - Núcleo urbano denso
+- Fuerzas del orden: Guarnición del ejército
+- Delincuencia: Moderada
+- Riqueza: Próspera
+- Actitud: Festiva
+
+COMERCIO Y SERVICIOS:
+Tiendas y comerciantes: fabricante de armaduras, panadero, banco, herrero, carnicero, carpintero, herborista, posada, joyero, artesano del cuero, librería, cantero, alfarero, escriba, establos, sastre, taberna, calderero, tejedor, alquimista, tienda de magia, artífice
+Servicios: grandes posadas, establos, maestros curanderos, casas de banca, herreros, compañías de guardia, red de información, maestro de caravanas, gremio de magos, guarida de ladrones, eruditos
+Lugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas
+
+LUGARES DESTACADOS:
+El Crisol Torcido, un taller de armero, merece una mención. Quien lleva la forja trabaja con las contraventanas abiertas y solo responde entre dos golpes. Aquí se hizo un juego de bisagras de hierro para una puerta que ya no existe, y los dueños las mantienen engrasadas por si algún día aparece.
+
+El Volumen Paciente es una biblioteca. El aire es seco y huele a cuero viejo, y una pequeña estufa solo se enciende la hora previa al anochecer. Las lámparas de lectura son todas distintas, regaladas por los propios lectores, y se dice que se encienden en un orden concreto que nadie escribió.
+
+Cualquier visitante oirá hablar de El Estribo Orgulloso, un establo. En el patio hay un abrevadero tallado en un solo bloque de piedra, y nadie recuerda cómo llegó allí. Se cuenta que una yegua dejada aquí por un viajero que no volvió crio tres generaciones de potros, todos con la misma calceta blanca.
+
+Un taller de calderero lleva el nombre de El Dedal Fino. Las herramientas cuelgan de un tablero con el contorno dibujado de cada una, de modo que si falta alguna queda un hueco evidente. Un rival intentó una vez llevarse al aprendiz de quien lleva el taller, y el aprendiz declinó alegando que las herramientas del rival estaban mal ordenadas.
+
+Otro nombre conocido es La Polilla Torcida, una guarida de ladrones. Una sola vela arde en la ventana de una sala que por lo demás se mantiene a oscuras, y no se espera que los visitantes pregunten por ella. Un desconocido dejó una vez un paquete sellado para venderlo al mejor postor y no regresó; el paquete no se ha vendido, y nadie admite quererlo.
+
+El Templo de la Vela Olvidada merece una mención. Las puertas están abiertas desde el alba hasta la última luz, y nadie recuerda que se hayan atrancado nunca. En la noche más larga, toda la comunidad trae una cucharada de aceite para rellenar las lámparas, y nadie cuenta cuánto da cada cual.
+
+GENTE:
+Odrisa Tornmoor, de 64 años, es la reina constitucional de Fairwharf. Quien la conoce nota que nunca decide nada antes de que se enfríe la segunda taza. Aspira a saber de quién fiarse entre quienes lo adulan. Es de la familia Tornmoor, de sangre noble. Nunca se casó y vive sola.
+
+Kaspar Karravin, un hombre de unos cuarenta y cinco, es el general de la guarnición, a cargo del orden en Fairwharf. Los Karravin, su familia, son gente de oficio. En su casa tiene a dos hijos. Rocía agua en el umbral antes de un viaje y tras un regreso. Daría lo que fuera por pasar una noche en la montaña con una simple manta.
+
+Mirkal Ulbrek tiene 30 años y dirige el culto del Templo de la Vela Olvidada como sacerdote principal. Lo primero que se nota es que se detiene en cada umbral como pidiendo permiso a la sala. Nació en la familia Ulbrek, gente de oficio, y vive con una hija de 1 año. Se ha propuesto remover un caldero durante un día entero sin que se pegue.
+
+A los 52 años, Garrel Kelmoor es el armero de El Crisol Torcido. Es de la familia Kelmoor, gente corriente, y comparte casa con su hermana. Es alguien que pregunta el nombre del comprador en cada venta y lo olvida a la siguiente. Quiere cobrar el primer día en vez del quinto.
+
+Vidal Orlbrek lleva El Volumen Paciente como bibliotecario. Es un hombre de unos cincuenta y cinco. Quien lo conoce nota que llega pronto a todo y espera bajo la lluvia antes que llamar. Los Orlbrek, su familia, son gente de oficio. En su casa tiene a su esposa y dos hijos. Lo que más desea es dormir una noche en una colina alta bajo la luna llena.
+
+Sigrun Orlbrek, de 53 años, está al frente de El Estribo Orgulloso como encargada de las cuadras. Nunca dice que no, solo «a ese precio, no». Aspira a abrir el primer baile de la temporada. Es la esposa de Vidal Orlbrek, cabeza de la familia Orlbrek.
+
+Sarnia Kelmoor, una mujer de unos cincuenta y cinco, es la calderera de El Dedal Fino. Lo primero que se nota es que lleva un alfiler clavado en la solapa de cada abrigo que tiene. Es la hermana de Garrel Kelmoor, cabeza de la familia Kelmoor. Daría lo que fuera por hacer revisar la balanza y que la encuentren perfecta.
+
+Olrik Hallmar tiene 47 años y lleva La Polilla Torcida como dueño de la guarida. Es alguien que sostiene que nadie de más allá de la siguiente colina merece que se le confíe una moneda honrada. Se ha propuesto dictar una decisión con la que puedan vivir las dos partes. Los Hallmar, su familia, son gente de pocos recursos. En su casa tiene a una hija de 18 años.
+
+FACCIONES:
+La Corona Dorada es una casa noble que dirige Odrisa Tornmoor, reina constitucional. Hoy por hoy, ninguna voz del lugar suena más fuerte que la suya. Su objetivo declarado es que el sello de la casa se exija en todo contrato de la comarca. Los miembros de La Corona Dorada y de La Balanza Paciente se han casado tanto entre sí que pocos sabrían decir a cuál pertenecen. Sigrun Orlbrek debe a La Corona Dorada el precio de un caballo que le sacó de un apuro. Olrik Hallmar levantó una casa más grande que la sede de La Corona Dorada.
+
+Vidal Orlbrek, bibliotecario, dirige La Lechuza Fiel, un círculo de estudiosos. Por ahora trabaja para registrar las canciones de los ancianos antes de que desaparezcan. Es una de las voces más fuertes del lugar. La Lechuza Fiel debe a La Balanza Paciente los intereses de un préstamo cuyo capital se perdonó hace mucho.
+
+Al frente de La Estrella Fiel, una orden religiosa, está Mirkal Ulbrek, sacerdote principal. Quiere convertir a la familia que aún venera en secreto a los viejos dioses. Quien quiere hacerse oír aquí suele tener en cuenta su opinión. La Estrella Fiel y El Anillo Verde apagaron a la vez un incendio en una misma hilera de casas, y todavía discuten quién llegó primero.
+
+La Balanza Paciente es una compañía de mercaderes que dirige Sarnia Kelmoor, calderera. Pocos se atreven a plantarle cara. Su objetivo declarado es casar a uno de sus socios jóvenes con una antigua familia terrateniente. Cuenta con Sigrun Orlbrek entre sus miembros. Odrisa Tornmoor vendió a La Balanza Paciente una cosecha antes de que madurara, y el tiempo no ha ayudado a entregarla.
+
+Garrel Kelmoor, armero, dirige El Anillo Verde, un partido de la corte. Por ahora trabaja para impedir que el bando rival coloque a uno de los suyos en el consejo. Pesa lo bastante para inclinar una decisión reñida.
+
+Hay lazos entre vecinos que todo el mundo conoce. Un mal año unió a Mirkal Ulbrek y a Sarnia Kelmoor, y el acuerdo ha durado más que el año. Kaspar Karravin y Odrisa Tornmoor tienen puestos contiguos en la feria, y cada cual vigila el puesto ajeno cuando tiene que ausentarse.
+
+RUMORES:
+1. Un lector encontró una flor prensada en un volumen de El Volumen Paciente y una nota: «Encuéntrame donde creció esto». Otros tres han hallado notas parecidas.
+2. Unos forasteros llevan hojas rotas en El Crisol Torcido para repararlas, siempre de noche, y cada hoja está rota exactamente por el mismo sitio.
+3. Los parroquianos dicen que un tuerto ha pagado todas las rondas tres noches seguidas y no quiere decir qué celebra.
+4. Han visto a El Anillo Verde beber con los cocineros.
+5. Las ofrendas son más cuantiosas esta temporada, y Mirkal Ulbrek las gasta antes de que puedan contarse.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. Las notas son un plan de un erudito solitario que espera conocer a un alma gemela, y que se ha escondido entre las estanterías. Es tímido y sincero. Los lugares nombrados en las notas son un prado donde se sienta. Una respuesta lo encontraría.
+2. Las hojas son parte de una prueba: una banda ensaya un modo de quebrar espadas por su punto más débil, y la reparación forma parte del experimento. Son mercenarios que se entrenan para un duelo contra un enemigo cuyas espadas se hacen en El Crisol Torcido. Cabe avisar a la fragua, o vender a la banda una hoja defectuosa.
+3. Le han pagado por una tarea que aún no está hecha, y gasta el anticipo confiando en que se hará. La tarea es peligrosa y está nervioso. El cliente es una persona de la sala. Alguien podría averiguar quién es observando a quién lo vigila.
+4. Bajo Garrel Kelmoor, El Anillo Verde persigue un fin: impedir que el bando rival coloque a uno de los suyos en el consejo. Para ello actúa ordenando las precedencias para que los rivales queden frente a frente. El partido corteja a la cocina para conocer las costumbres de la corte. Nadie piensa en hacer daño: es solo información. Un cocinero que se la vendiera a un rival se enriquecería y se convertiría en un blanco.
+5. Mirkal Ulbrek tiene planes que nadie conoce y ha descubierto que la fe es más fácil de financiar que de explicar. Las cuentas están limpias por ahora, porque no se escribe nada. Un inspector ajeno a la fe encontraría muchas cosas buenas y ningún recibo.
+
+SECRETOS:
+- Odrisa Tornmoor (reina constitucional): Piensa entregar el cargo a alguien impopular y espera el momento oportuno.
+- Kaspar Karravin (general de la guarnición): Sueña con una batalla que aún no ha ocurrido y despierta con las heridas del sueño en la piel.
+- Mirkal Ulbrek (sacerdote principal): Mintió una vez a los fieles por su propio bien.
+- Garrel Kelmoor (armero): Enseña el oficio a un aprendiz con talento y planea en secreto vender todo a espaldas del aprendiz.
+- Vidal Orlbrek (bibliotecario): Tiene miedo a la oscuridad desde una larga enfermedad, y duerme junto a una lámpara baja.
+- Sigrun Orlbrek (encargada de las cuadras): Trepa por cualquier muro y han visto a alguien en el tejado de una casa donde no tenía nada que hacer.
+- Sarnia Kelmoor (calderera): Posee una deuda capaz de arruinar a alguien respetado.
+- Olrik Hallmar (dueño de la guarida): Ha jurado entregar un objeto a una persona sin nombre, y lo lleva a todas partes.
+
+FACCIONES EN ACCIÓN:
+- La Corona Dorada: actúa prestando dinero a las grandes casas y tomando sus tierras en prenda. Influencia 5 de 5.
+- La Lechuza Fiel: actúa pagando a los copistas para que escriban más deprisa de lo debido. Influencia 4 de 5.
+- La Estrella Fiel: actúa ofreciendo a los enfermos un lugar donde morir en paz, a cambio de una dádiva. Influencia 3 de 5.
+- La Balanza Paciente: actúa sobornando a los pesadores para que marquen de menos. Influencia 4 de 5.
+- El Cuervo Verde (oculta: una banda criminal), dirigida por Olrik Hallmar con Sigrun Orlbrek. Quiere dejar un aviso en la puerta de la casa de un magistrado. Actúa sembrando la desconfianza entre las gentes honradas. Influencia 1 de 5.
+- El Anillo Verde: actúa ordenando las precedencias para que los rivales queden frente a frente. Influencia 3 de 5.
+
+RELACIONES SECRETAS:
+- Deuda: El Cuervo Verde pidió mucho dinero prestado a La Lechuza Fiel en un mal año y aún sigue pagando.
+- Rivalidad: Garrel Kelmoor levantó un piso que quita la luz a la ventana de Vidal Orlbrek, y Vidal Orlbrek ha respondido con una valla más alta.
+- Deuda: La Balanza Paciente debe a El Cuervo Verde un barril de aceite para lámparas cada temporada por un viejo favor.
+
+==========================================================================================
