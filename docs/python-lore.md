@@ -79,7 +79,7 @@ settlement records the **content version** it was made with, and a seed and its 
 the same settlement, byte for byte, however many options later versions add.
 
 - **Version 1** is exactly the lore of the first release. `CONTENT_VERSION` (in
-  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `3`
+  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `4`
   today. **Version 2** adds many traits, wants and secrets for the people (and for each role: ruler,
   guard, priest, trader, healer, soldier): 446 traits, 332 wants and 350 secrets in the general lists,
   and 25 to 31 more of each in every role list. They live in `society_traits_2.py`,
@@ -87,7 +87,11 @@ the same settlement, byte for byte, however many options later versions add.
   **Version 3** adds the same kind of options again (847 traits, 676 wants and 650 secrets to the
   general lists, 1293, 1008 and 1000 in all, and 30 or 31 more of each in every role list), in
   `society_traits_3.py`, `society_wants_3.py` and `society_secrets_3.py`. Versions 1 and 2 give
-  byte for byte what they gave before.
+  byte for byte what they gave before. **Version 4** adds rumours about the people, factions and
+  relations (396 variants and 78 templates, 508 variants in 134 templates in all), in
+  `hook_society_rel_4.py`, `hook_society_roles_4.py`, `hook_society_fac_4.py` and
+  `hook_society_hid_4.py`, one `rumour EN || rumour ES || truth EN || truth ES` line a variant.
+  Versions 1 to 3 give byte for byte what they gave before.
 - **Where it shows.** `"content": 1` in the JSON, right after `"seed"`; a `Content: 1` row next to
   the seed in the full report, the Markdown and the HTML (`Contenido: 1` in Spanish), so the web
   page shows it too.
@@ -105,8 +109,8 @@ the same settlement, byte for byte, however many options later versions add.
   ```
 
   A version below 1 or above the latest is an error (`ContentVersionError`, a `ValueError`; the
-  command line stops with `argument --content: content version 3 does not exist: choose a number
-  from 1 to 2`). The same version applies to every burg and every tie of a world run.
+  command line stops with `argument --content: content version 5 does not exist: choose a number
+  from 1 to 4`). The same version applies to every burg and every tie of a world run.
 - **Not in the city profile.** The version is the choice of the reader, not a fact about the map,
   so a profile (`city-profile.schema.json`) never carries it and the same profile gives the
   settlement of whichever version is asked for.

@@ -41,6 +41,8 @@ EXCLUDED = {
     "place_districts": "the lore tells where each notable place stands (notable_places); the "
     "full report lists the districts of the shops and services",
     "settlement_type": "told by the heading and the first sentence of every lore",
+    "content": "the version of the lore that made the settlement: a row of the full report, "
+    "not a fact of the world",
 }
 
 # Values that the prose paraphrases: (type, field) -> {label: phrase} in each language

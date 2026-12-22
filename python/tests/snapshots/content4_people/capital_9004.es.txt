@@ -1,0 +1,322 @@
+==========================================================================================
+                                    ENCLAVE: Stigonia
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Capital
+  Semilla:                   9004
+  Contenido:                 4
+  Ubicación:                 Confluencia
+  Tamaño:                    Enorme
+  Antigüedad:                Histórica
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Núcleo comercial - Dominio del comercio
+  Afluencia de visitantes:   Extrema - Peregrinación internacional
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Mayormente homogénea
+  Densidad de población:     Extremadamente alta - Núcleo urbano denso
+  Liderazgo:                 Monarquía absoluta
+  Fuerzas del orden:         Guardia extensa
+  Actitud:                   Fría
+  Delincuencia:              Baja
+  Riqueza:                   Próspera
+
+INFLUENCIA REGIONAL
+------------------------------------------------------------------------------------------
+  Regiones gobernadas:       6
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (22):
+    - Fabricante de armaduras
+    - Panadero
+    - Banco
+    - Herrero
+    - Carnicero
+    - Carpintero
+    - Herborista
+    - Posada
+    - Joyero
+    - Artesano del cuero
+    - Librería
+    - Cantero
+    - Alfarero
+    - Escriba
+    - Establos
+    - Sastre
+    - Taberna
+    - Calderero
+    - Tejedor
+    - Alquimista
+    - Tienda de magia
+    - Artífice
+
+  Servicios (11):
+    - Grandes posadas
+    - Establos
+    - Maestros curanderos
+    - Casas de banca
+    - Herreros
+    - Compañías de guardia
+    - Red de información
+    - Maestro de caravanas
+    - Gremio de magos
+    - Guarida de ladrones
+    - Eruditos
+
+  Lugares de culto (7):
+    - Gran catedral
+    - Distrito de los templos
+    - Templos sagrados
+    - Santuarios
+    - Altares
+    - Comunidades monásticas
+    - Órdenes sagradas
+
+  Lugares emblemáticos (8):
+    - Teatro
+    - Distrito de los monumentos
+    - Museo
+    - Templo central
+    - Universidad
+    - Gran palacio
+    - Puertas
+    - Complejo portuario
+
+  Edificios gubernamentales (6):
+    - Palacio real
+    - Parlamento
+    - Tesorería
+    - Tribunales
+    - Archivos
+    - Edificios ministeriales
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - Las Siete Velas (Posada)
+      Quien lleva la posada guarda un libro de huéspedes cuya última página siempre se deja en blanco a propósito.
+      Una boda se celebró en la sala común cuando un chaparrón estropeó el banquete previsto al aire libre, y los novios vuelven cada año a dormir en la misma cama.
+    - La Herradura Terca (Establos)
+      Una cabra desaliñada deambula por el patio y calma a los caballos nerviosos, y se la trata con el mayor respeto.
+      El primer mozo ganó el lugar en una apuesta domando una mula que nadie más lograba montar.
+    - El Cepillo Ingenioso (Tejedor)
+      El taller huele a virutas, cera y un ligero aroma a tostada quemada que nadie sabe explicar.
+      Se dice que una pieza hecha aquí y perdida hace mucho aparece en distintos lugares, y cada vez su dueño jura que la compró nueva.
+    - El Zurrón Largo (Maestro de caravanas)
+      Los precios se dan en días en vez de en monedas, y el empleado los ajusta con un guiño según la paciencia del viajero.
+      La casa nació cuando dos desconocidos discreparon sobre una ruta con tanta cortesía que acabaron tomando las dos, por turnos.
+    - La Estrella Callada (Gremio de magos)
+      Tarros de polvos de colores alinean el alféizar, y quien dirige la casa prohíbe que nadie los agite.
+      Se dice que un armario cerrado del fondo guarda un objeto que nunca se encargó ni se recogió, y nadie recuerda quién lo dejó.
+    - Santuario de la Semilla Humilde (Santuarios)
+      Una tela desvaída, atada cada año a su alrededor, forma una gruesa banda del color de las estaciones.
+      Se dice que marca el lugar donde un desconocido se sentó una vez a descansar y no se le vio levantarse, aunque nadie se pone de acuerdo sobre de dónde vino.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Enrel Fenmarch, rey (hombre, 35 años): gobierna
+      tiene la costumbre de detenerse a oler la tierra después de la lluvia; quiere recibir las gracias por una decisión tomada a regañadientes
+    - Orlan Orlbrek, capitán general de la guardia (hombre, 41 años): mantiene el orden
+      cambia de opinión al salir por la puerta; quiere estar en el camino con el primer deshielo de la primavera
+    - Isendra Orlbrek, prelada (mujer, 35 años): dirige el culto
+      enseña los cantos antiguos solo a quien lo pide tres veces; quiere encontrar un cristal del tamaño de un puño
+    - Galenne Lanbrek, posadera (mujer, 62 años): lleva un lugar
+      Las Siete Velas
+      sisea entre palabra y palabra cuando se enfada, muy bajito; quiere ser parada favorita en el camino de todo viajero
+    - Rurik Gorvane, encargado de las cuadras (hombre, 58 años): lleva un lugar
+      La Herradura Terca
+      empaqueta cada venta en paja, aunque sea un solo botón; quiere conservar a un cliente fiel que hable de la tienda a todos sus amigos
+    - Helmina Volfmar, tejedora (mujer, 24 años): lleva un lugar
+      El Cepillo Ingenioso
+      termina cada frase subiendo el tono, como pidiendo permiso para tener razón; quiere ver encenderse a la vez las hogueras de pleno verano en todas las colinas
+    - Vanrel Norrimar, maestra de caravanas (mujer, 61 años): lleva un lugar
+      El Zurrón Largo
+      dice un precio y mira hacia otro lado, como si le diera apuro; quiere descansar una larga temporada en un lugar cálido
+    - Anessa Yenbrek, maestra del gremio de magos (mujer, 48 años): lleva un lugar
+      La Estrella Callada
+      jura que la nieve llegará pronto, todos los años desde siempre; quiere acabar con una vieja enemistad entre dos casas sin una gota de sangre
+    - Arlen Bellrake, guardiana del santuario (mujer, 26 años): lleva un lugar
+      El Santuario de la Semilla Humilde
+      pone un pellizco de tierra en la mano de quien llora; quiere dominar el juego de las tabas
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Fenmarch (noble)
+        Enrel Fenmarch, 35: cabeza de familia
+        Casmira Fenmarch, 40: esposa
+    - Orlbrek (artesana)
+        Orlan Orlbrek, 41: cabeza de familia
+        Isendra Orlbrek, 35: esposa
+    - Lanbrek (mercantil)
+        Galenne Lanbrek, 62: cabeza de familia
+        Lesbet Lanbrek, 79: madre
+    - Gorvane (corriente)
+        Rurik Gorvane, 58: cabeza de familia
+        nunca se casó y vive solo
+    - Volfmar (artesana)
+        Helmina Volfmar, 24: cabeza de familia
+        Ferran Volfmar, 31: hermano
+    - Norrimar (artesana)
+        Vanrel Norrimar, 61: cabeza de familia
+        Ulmar Norrimar, 61: esposo
+        Merric Norrimar, 42: hijo
+        Nadrine Norrimar, 40: hija
+        Melchor Norrimar, 38: hijo
+    - Yenbrek (noble)
+        Anessa Yenbrek, 48: cabeza de familia
+        Stellan Yenbrek, 47: esposo
+        Rilda Yenbrek, 21: hija
+        Nerval Yenbrek, 18: hijo
+    - Bellrake (corriente)
+        Arlen Bellrake, 26: cabeza de familia
+        Jorel Bellrake, 27: esposo
+        Branko Bellrake, 4: hijo
+        Eldric Bellrake, 1: hijo
+        Marvin Bellrake, 1: hijo
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - El Compás Fiel (círculo de estudiosos; influencia 4 de 5): dirige Anessa Yenbrek
+      Objetivo: conseguir un mecenas que pague otro año de estudio
+    - La Campana Plateada (orden religiosa; influencia 4 de 5): dirige Isendra Orlbrek
+      Objetivo: poner fin a una enemistad entre dos familias antes de la próxima fiesta
+    - El Cincel Paciente (gremio de gente de oficio; influencia 3 de 5): dirige Vanrel Norrimar
+      Miembros: Helmina Volfmar
+      Objetivo: conseguir un puesto donde se dictan las normas del lugar
+    - El Sello Verde (compañía de mercaderes; influencia 3 de 5): dirige Rurik Gorvane
+      Miembros: Galenne Lanbrek, Helmina Volfmar
+      Objetivo: comprar los almacenes que están vacíos
+    - El Cetro Dorado (partido de la corte; influencia 5 de 5): dirige Enrel Fenmarch
+      Miembros: Galenne Lanbrek
+      Objetivo: ganar el derecho exclusivo de abastecer la mesa de la corte
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Rivalidad: El Compás Fiel - El Cetro Dorado
+    - Deuda: El Cincel Paciente > La Campana Plateada
+    - Deuda: El Sello Verde > El Cincel Paciente
+    - Viejo rencor: Anessa Yenbrek - Orlan Orlbrek
+    - Lealtad: Galenne Lanbrek > La Campana Plateada
+    - Lealtad: Helmina Volfmar > La Campana Plateada
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Capital: Stigonia
+
+UBICACIÓN: Confluencia
+ANTIGÜEDAD: Histórica
+GOBIERNO: Monarquía absoluta
+TAMAÑO: Enorme ciudad imperial
+ESPECIALIDAD: Núcleo comercial - Dominio del comercio
+INFLUENCIA REGIONAL: Gobierna 6 regiones
+
+Esta enorme capital es el centro administrativo y cultural de un vasto reino. La ciudad combina una infraestructura de gobierno con una arquitectura grandiosa y un extenso comercio.
+
+EDIFICIOS GUBERNAMENTALES:
+palacio real, parlamento, tesorería, tribunales, archivos, edificios ministeriales
+
+LUGARES EMBLEMÁTICOS:
+teatro, distrito de los monumentos, museo, templo central, universidad, gran palacio, puertas, complejo portuario
+
+COMUNIDAD:
+- Afluencia de visitantes: Extrema - Peregrinación internacional
+- Demografía: Mayormente homogénea
+- Densidad de población: Extremadamente alta - Núcleo urbano denso
+- Fuerzas del orden: Guardia extensa
+- Delincuencia: Baja
+- Riqueza: Próspera
+- Actitud: Fría
+
+COMERCIO Y SERVICIOS:
+Tiendas y comerciantes: fabricante de armaduras, panadero, banco, herrero, carnicero, carpintero, herborista, posada, joyero, artesano del cuero, librería, cantero, alfarero, escriba, establos, sastre, taberna, calderero, tejedor, alquimista, tienda de magia, artífice
+Servicios: grandes posadas, establos, maestros curanderos, casas de banca, herreros, compañías de guardia, red de información, maestro de caravanas, gremio de magos, guarida de ladrones, eruditos
+Lugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas
+
+LUGARES DESTACADOS:
+Las Siete Velas es una posada. Quien lleva la posada guarda un libro de huéspedes cuya última página siempre se deja en blanco a propósito. Una boda se celebró en la sala común cuando un chaparrón estropeó el banquete previsto al aire libre, y los novios vuelven cada año a dormir en la misma cama.
+
+Cualquier visitante oirá hablar de La Herradura Terca, un establo. Una cabra desaliñada deambula por el patio y calma a los caballos nerviosos, y se la trata con el mayor respeto. El primer mozo ganó el lugar en una apuesta domando una mula que nadie más lograba montar.
+
+Un taller de tejedor lleva el nombre de El Cepillo Ingenioso. El taller huele a virutas, cera y un ligero aroma a tostada quemada que nadie sabe explicar. Se dice que una pieza hecha aquí y perdida hace mucho aparece en distintos lugares, y cada vez su dueño jura que la compró nueva.
+
+Otro nombre conocido es El Zurrón Largo, una oficina de maestro de caravanas. Los precios se dan en días en vez de en monedas, y el empleado los ajusta con un guiño según la paciencia del viajero. La casa nació cuando dos desconocidos discreparon sobre una ruta con tanta cortesía que acabaron tomando las dos, por turnos.
+
+La Estrella Callada, un gremio de magos, merece una mención. Tarros de polvos de colores alinean el alféizar, y quien dirige la casa prohíbe que nadie los agite. Se dice que un armario cerrado del fondo guarda un objeto que nunca se encargó ni se recogió, y nadie recuerda quién lo dejó.
+
+El Santuario de la Semilla Humilde es un lugar de culto. Una tela desvaída, atada cada año a su alrededor, forma una gruesa banda del color de las estaciones. Se dice que marca el lugar donde un desconocido se sentó una vez a descansar y no se le vio levantarse, aunque nadie se pone de acuerdo sobre de dónde vino.
+
+GENTE:
+Enrel Fenmarch, de 35 años, es el rey de Stigonia. Quien lo conoce nota que tiene la costumbre de detenerse a oler la tierra después de la lluvia. Aspira a recibir las gracias por una decisión tomada a regañadientes. Es de la familia Fenmarch, de sangre noble, y comparte casa con su esposa.
+
+Orlan Orlbrek, un hombre de cuarenta y pocos, es el capitán general de la guardia, a cargo del orden en Stigonia. Los Orlbrek, su familia, son gente de oficio. En su casa tiene a su esposa. Cambia de opinión al salir por la puerta. Daría lo que fuera por estar en el camino con el primer deshielo de la primavera.
+
+Isendra Orlbrek tiene 35 años y dirige el culto de Stigonia como prelada. Lo primero que se nota es que enseña los cantos antiguos solo a quien lo pide tres veces. Es la esposa de Orlan Orlbrek, cabeza de la familia Orlbrek. Se ha propuesto encontrar un cristal del tamaño de un puño.
+
+A los 62 años, Galenne Lanbrek es la posadera de Las Siete Velas. Es de la familia Lanbrek, mercaderes, y comparte casa con su madre. Es alguien que sisea entre palabra y palabra cuando se enfada, muy bajito. Quiere ser parada favorita en el camino de todo viajero.
+
+Rurik Gorvane lleva La Herradura Terca como encargado de las cuadras. Es un hombre de cincuenta y tantos. Quien lo conoce nota que empaqueta cada venta en paja, aunque sea un solo botón. Los Gorvane, su familia, son gente corriente. Nunca se casó y vive solo. Lo que más desea es conservar a un cliente fiel que hable de la tienda a todos sus amigos.
+
+Helmina Volfmar, de 24 años, está al frente de El Cepillo Ingenioso como tejedora. Termina cada frase subiendo el tono, como pidiendo permiso para tener razón. Aspira a ver encenderse a la vez las hogueras de pleno verano en todas las colinas. Nació en la familia Volfmar, gente de oficio, y vive con su hermano.
+
+Vanrel Norrimar, una mujer de sesenta y pocos, es la maestra de caravanas de El Zurrón Largo. Lo primero que se nota es que dice un precio y mira hacia otro lado, como si le diera apuro. Es de la familia Norrimar, gente de oficio, y comparte casa con su esposo y tres hijos. Daría lo que fuera por descansar una larga temporada en un lugar cálido.
+
+Anessa Yenbrek tiene 48 años y lleva La Estrella Callada como maestra del gremio de magos. Es alguien que jura que la nieve llegará pronto, todos los años desde siempre. Se ha propuesto acabar con una vieja enemistad entre dos casas sin una gota de sangre. Los Yenbrek, su familia, son de sangre noble. En su casa tiene a su esposo y dos hijos.
+
+A los 26 años, Arlen Bellrake se ocupa del Santuario de la Semilla Humilde. Nació en la familia Bellrake, gente corriente, y vive con su esposo y tres hijos. Quien la conoce nota que pone un pellizco de tierra en la mano de quien llora. Quiere dominar el juego de las tabas.
+
+FACCIONES:
+El Compás Fiel es un círculo de estudiosos que dirige Anessa Yenbrek, maestra del gremio de magos. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es conseguir un mecenas que pague otro año de estudio. El Compás Fiel y El Cetro Dorado pugnan por ser el primer recurso del lugar cuando hay un problema.
+
+Isendra Orlbrek, prelada, dirige La Campana Plateada, una orden religiosa. Por ahora trabaja para poner fin a una enemistad entre dos familias antes de la próxima fiesta. Es una de las voces más fuertes del lugar. El Cincel Paciente paga cada año una parte a La Campana Plateada y lo llama regalo. La Campana Plateada defendió a Galenne Lanbrek una vez ante todo el lugar, y ella no lo ha olvidado. Helmina Volfmar lleva en la puerta los colores de La Campana Plateada y no explica por qué.
+
+Al frente de El Cincel Paciente, un gremio de gente de oficio, está Vanrel Norrimar, maestra de caravanas. Entre los suyos está Helmina Volfmar. Quiere conseguir un puesto donde se dictan las normas del lugar. Quien quiere hacerse oír aquí suele tener en cuenta su opinión. El Cincel Paciente pagó los entierros de los miembros de El Sello Verde muertos en un mal año y aún no ha pedido que se lo devuelvan.
+
+El Sello Verde es una compañía de mercaderes que dirige Rurik Gorvane, encargado de las cuadras. No es la voz más fuerte ni la más débil. Su objetivo declarado es comprar los almacenes que están vacíos. Cuenta con Galenne Lanbrek y Helmina Volfmar entre sus miembros.
+
+Enrel Fenmarch, rey, dirige El Cetro Dorado, un partido de la corte. Por ahora trabaja para ganar el derecho exclusivo de abastecer la mesa de la corte. Entre los suyos está Galenne Lanbrek. Hoy por hoy, ninguna voz del lugar suena más fuerte que la suya.
+
+Hay lazos entre vecinos que todo el mundo conoce. Hace años Orlan Orlbrek ocupó un puesto que habían prometido a Anessa Yenbrek.
+
+RUMORES:
+1. Pasa tanta gente que alguien vende ya los mejores sitios entre el gentío, y dicen que se está forrando.
+2. Entre las ofrendas que se dejan en el Santuario de la Semilla Humilde aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido.
+3. Los anillos que se dejan en el cuenco de La Estrella Callada han empezado a desaparecer uno a uno, y todos los que dejaron uno sueñan con la misma puerta.
+4. Arlen Bellrake ha empezado a contratar a otros para hacer lo que siempre hacía en persona, y así no dejarse ver en ciertos lugares.
+5. Anessa Yenbrek dice 'aquel' en lugar del nombre de Orlan Orlbrek, y la costumbre se ha empezado a extender.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. Lo que vende en realidad es silencio: sabe qué viajeros traen una enfermedad y los esconde para evitar una cuarentena que arruinaría el comercio. Ya hay un viajero enfermo entre la multitud. Hay que encontrar al portador antes de que contagie, o la cuarentena llegará tarde.
+2. El santuario es un buzón secreto. Un testigo de un crimen, escondido, intercambia notas con un escribiente honrado de un magistrado, y las ofrendas pagan el pan del testigo. Un tercero ha empezado a leer las notas. Cabe proteger el intercambio, o encontrar antes al testigo.
+3. Siete anillos son las llaves de una tumba sellada lejos de aquí, ligados entre sí de modo que quien lleva uno sueña con la puerta. Un coleccionista, con un cómplice entre los clientes, reúne los siete, y tiene seis. Cabe hallar el séptimo antes que el coleccionista, o averiguar qué duerme tras la puerta.
+4. Los lugares son aquellos a los que va Enrel Fenmarch. Arlen Bellrake paga más por mantenerse alejada de lo que vale el trabajo. Los contratados están bien situados para enterarse de las dos partes de la disputa, y no todos son leales.
+5. Empezó como despecho y se ha convertido en un apodo que Orlan Orlbrek lleva ahora sin conocer su origen. Hace años Orlan Orlbrek ocupó un puesto que habían prometido a Anessa Yenbrek. Quien le cuente a Orlan Orlbrek de dónde viene el apodo hará más profunda la disputa o la curará.
+
+SECRETOS:
+- Enrel Fenmarch (rey): Tiene un gato que nadie más ha visto, y lo alimenta de un cuenco que siempre se vacía.
+- Orlan Orlbrek (capitán general de la guardia): Ha retirado en silencio un cargo contra un amigo, y ha cambiado el expediente por otro limpio.
+- Isendra Orlbrek (prelada): Deja sin cerrar la caja de las ofrendas a propósito, para ver cuáles de los fieles toman de ella.
+- Galenne Lanbrek (posadera): Lleva la cuenta de los puentes que ha cruzado, y teme el que queda.
+- Rurik Gorvane (encargado de las cuadras): Arruinó una vez a un socio con una cláusula que este no entendió, y le envió un regalo por la fiesta.
+- Helmina Volfmar (tejedora): Ha dicho a todos que una espada muy vieja es una reliquia ancestral, y la compró en un puesto.
+- Vanrel Norrimar (maestra de caravanas): Tiene un conocido en el campo enemigo que manda noticias en el forro de un sombrero.
+- Anessa Yenbrek (maestra del gremio de magos): Ha dejado de querer a su pareja y lo oculta tan bien que la pareja es la última en saberlo.
+- Arlen Bellrake (guardiana del santuario): Oye las confesiones ajenas y no puede dejar de contar las mejores al gato.
+
+FACCIONES EN ACCIÓN:
+- El Compás Fiel: actúa ofreciendo su saber a ambos lados de una disputa. Influencia 4 de 5.
+- La Campana Plateada: actúa escuchando confesiones y recordándolas. Influencia 4 de 5.
+- El Cincel Paciente: actúa señalando ante todo el mercado a quien rompe las normas. Influencia 3 de 5.
+- El Sello Verde: actúa prestando sumas pequeñas que nadie puede devolver a tiempo. Influencia 3 de 5.
+- El Cetro Dorado: actúa manteniendo al soberano entretenido y bien informado. Influencia 5 de 5.
+
+RELACIONES SECRETAS:
+- Lealtad: Enrel Fenmarch acompañó a Vanrel Norrimar durante la peor semana de su vida.
+- Secreto compartido: Isendra Orlbrek y Rurik Gorvane saben dónde se enterró algo, y ninguno dice qué.
+- Rivalidad: Enrel Fenmarch habló contra Arlen Bellrake en una reunión importante, y ella tiene anotada la fecha.
+
+==========================================================================================

@@ -41,10 +41,10 @@ SHARED_WORDS = {
     "villa", "vital",
     # cognates that the hooks use
     "cargo", "cruel", "decide", "inspector", "legal", "protector", "real", "triple",
-    # cognates that the people use ("son" is a child in English and the verb "to be" in Spanish;
+    # cognates that the people use ("verse" is a noun in English and "to see oneself" in Spanish; "son" is a child in English and the verb "to be" in Spanish;
     # "use" and "den" are English words and Spanish subjunctives; "soles" is the soles of boots
     # in English and suns in Spanish; "describe" is the same verb in both)
-    "son", "oligarca", "final", "paces", "general", "come", "mayor", "idea", "perfume", "plan", "ritual", "particular", "use", "den",
+    "son", "oligarca", "final", "paces", "general", "come", "mayor", "idea", "perfume", "plan", "ritual", "particular", "use", "den", "verse",
     "soles", "describe",
 }  # fmt: skip
 ENGLISH_STOPWORDS = {

@@ -1,4 +1,4 @@
-"""Golden files of content versions 2 and 3: the full sheet of a few settlements, in both languages.
+"""Golden files of content versions 2, 3 and 4 (people rumours): the full sheet of a few settlements, in both languages.
 
 The goldens of version 1 (every other golden of the suite) were written before version 2 existed
 and are generated with content 1, so that they prove version 1 does not move. Those of
@@ -18,6 +18,7 @@ from fantasy_lore.i18n import Language
 
 GOLDEN_DIR = Path(__file__).parent / "snapshots" / "content2"
 GOLDEN_DIR_3 = Path(__file__).parent / "snapshots" / "content3"
+GOLDEN_DIR_4_PEOPLE = Path(__file__).parent / "snapshots" / "content4_people"
 CASES = [
     (SettlementType.VILLA, 19773),
     (SettlementType.CITY, 85320),
@@ -53,4 +54,25 @@ def test_content_three_goldens(stype, seed, language):
     suffix = "" if language is Language.EN else ".es"
     check_golden(
         GOLDEN_DIR_3 / f"{stype.value}_{seed}{suffix}.txt", settlement_full(settlement, language)
+    )
+
+
+# Settlements whose rumours about the people are all of version 4 (see ``hook_society_catalog``)
+CASES_4_PEOPLE = [
+    (SettlementType.TRADING_POST, 9000),
+    (SettlementType.VILLA, 9000),
+    (SettlementType.CAPITAL, 9004),
+    (SettlementType.FORTIFICATION, 9000),
+]
+
+
+@pytest.mark.parametrize("language", list(Language))
+@pytest.mark.parametrize(("stype", "seed"), CASES_4_PEOPLE)
+def test_content_four_people_rumour_goldens(stype, seed, language):
+    settlement = SYSTEM.generate_settlement(stype, seed=seed, content=4)
+    assert settlement.content == 4
+    suffix = "" if language is Language.EN else ".es"
+    check_golden(
+        GOLDEN_DIR_4_PEOPLE / f"{stype.value}_{seed}{suffix}.txt",
+        settlement_full(settlement, language),
     )

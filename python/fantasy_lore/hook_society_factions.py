@@ -5,6 +5,8 @@ Each variant is (rumour EN, rumour ES, stake EN, stake ES); the truth of the hoo
 is the faction and ``<a>`` its leader. A rumour about a hidden faction (``HIDDEN``) names neither.
 """
 
+from .content import added
+
 Texts = tuple[tuple[str, str, str, str], ...]
 
 # The first sentences of every truth about a faction, from the stored data
@@ -16,6 +18,28 @@ FRAMES = (
     (
         "<a> leads <f> with a single aim: to <goal>. It works by <method>.",
         "<a> dirige <f> con un solo objetivo: <goal>. Actúa <method>.",
+    ),
+    # content version 4: more ways to open the truth, for the texts of version 4 only
+    added(
+        4,
+        (
+            "<a> runs <f>, whose aim is to <goal>. Its way of going about it is <method>.",
+            "<a> dirige <f>, cuyo objetivo es <goal>. Lo intenta <method>.",
+        ),
+    ),
+    added(
+        4,
+        (
+            "Under <a>, <f> exists for one thing: to <goal>. It works by <method>.",
+            "Bajo <a>, <f> persigue un fin: <goal>. Para ello actúa <method>.",
+        ),
+    ),
+    added(
+        4,
+        (
+            "<a> speaks for <f>, which wants to <goal>. It tries to do so by <method>.",
+            "<a> habla en nombre de <f>, que quiere <goal>. Lo intenta <method>.",
+        ),
     ),
 )
 

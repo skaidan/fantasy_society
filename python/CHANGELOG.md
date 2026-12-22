@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Added: content version 4, the latest and the new default (rumours about the people, first part).
+  It adds 396 rumours with their truths, in English and Spanish, to the rumours about the people,
+  factions and relations (`hook_society_catalog.TEMPLATES`): 78 new templates and 396 new variants
+  (from 56 templates and 112 variants to 134 and 508): every relation, faction, role and join has
+  more ways to be told, and three new frames open the truth of a faction. Every new text is appended
+  with `added(4, ...)` and nothing of versions 1 to 3 changed, so `content=1`, `content=2` and
+  `content=3` give byte for byte what they gave before, and a seed with no `content` now gives a
+  version 4 settlement. New modules `hook_society_blocks`, `hook_society_rel_4`,
+  `hook_society_roles_4`, `hook_society_fac_4` and `hook_society_hid_4`.
 - Added: content version 3, the latest and the new default. It adds many more traits, wants and
   secrets for the people: 847, 676 and 650 to the general lists (1293, 1008 and 1000 in all, from
   446, 332 and 350) and 30 or 31 to each of the six role lists, in English and Spanish, with the

@@ -1,0 +1,228 @@
+==========================================================================================
+                                   SETTLEMENT: Peatham
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                VILLA
+  Seed:                9000
+  Content:             4
+  Location:            Swamp
+  Size:                Very Large
+  Age:                 Ancient
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Commerce - Trading focus
+  Visitor Flow:        Very Low - Rarely visits
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Mixed
+  Population:          Dense
+  Leadership:          Council
+  Law Enforcement:     Professional guard
+  Attitude:            Friendly
+  Crime Rate:          High
+  Wealth:              Wealthy
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (17):
+    - Bank
+    - Carpenter
+    - Alchemist
+    - Healer
+    - Stables
+    - Blacksmith
+    - Weaver
+    - Jeweler
+    - Tavern
+    - Inn
+    - Scribe
+    - Potter
+    - Mason
+    - Armor Smith
+    - Tinker
+    - Butcher
+    - Leatherworker
+
+  Services (2):
+    - Blacksmith
+    - Banking
+
+  Worship Places (1):
+    - Temple
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Cold Flame (Blacksmith)
+      A horseshoe nailed above the door is worn smooth, because every customer touches it on the way in.
+      A lost key was forged anew here from a drawing made on a napkin, and the lock it opened was never found.
+    - The Heavy Chest (Banking)
+      A scale stands at the counter, and visitors are weighed in coin only after they have been weighed up in the eye.
+      A debtor once repaid a loan with a rare book rather than coin, and the book has remained in the vault, unread, ever since.
+    - Temple of the Gentle Bell (Temple)
+      Worshippers leave their shoes in neat pairs at the threshold, and the pairs are never mixed up.
+      The priest's robe is patched with cloth from every family of the congregation, so that nobody is ever missing from the service.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Faren Hartbrek, councillor (man, 53 years): sits on the council
+      signs with a flourish that takes longer than the decision itself; wants to have a day in office with nothing to decide
+    - Zinna Dalbrek, councillor (woman, 66 years): sits on the council
+      is never seen without a small silver knife, which is used only for apples; wants to hold the last tone until the room goes quiet
+    - Fressa Dalbrek, councillor (woman, 34 years): sits on the council
+      sits on her hands to stop them from fidgeting; wants to leave a shell on the doorstep of a friend who has never seen the sea
+    - Amris Brannel, councillor (woman, 51 years): sits on the council
+      gets so absorbed in thought that the soup cools beyond saving; wants to catch a glimpse of the dawn from the roof
+    - Kirsel Halmoor, councillor (woman, 60 years): sits on the council
+      takes the long way round to every appointment, to see what has changed; wants to spend one season living only on what the wood gives
+    - Hedra Hartbrek, captain of the guard (woman, 53 years): keeps order
+      sleeps lightly and boasts of it; wants to tune the old harp until it sounds the way it used to
+    - Branko Dalbrek, priest (man, 68 years): leads worship
+      The Temple of the Gentle Bell
+      refuses to be addressed by a title, and answers to anything else; wants to come back to a place after a long absence and be welcomed
+    - Teodor Halmoor, smith (man, 30 years): runs a place
+      The Cold Flame
+      has a drawer of samples that grows and is never shown; wants to get a bickering assembly to agree on one thing, any thing
+    - Lander Hendrake, banker (man, 47 years): runs a place
+      The Heavy Chest
+      throws in something small for free and then mentions it for a week; wants to learn the price of grain in three places before it changes
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Hartbrek (common)
+        Faren Hartbrek, 53: head of the family
+        Hedra Hartbrek, 53: wife
+    - Dalbrek (craft)
+        Zinna Dalbrek, 66: head of the family
+        Branko Dalbrek, 68: husband
+        Jovena Dalbrek, 87: mother
+        Fressa Dalbrek, 34: daughter
+    - Brannel (craft)
+        Amris Brannel, 51: head of the family
+        Falmor Brannel, 48: husband
+    - Halmoor (craft)
+        Kirsel Halmoor, 60: head of the family
+        Teodor Halmoor, 30: son
+    - Hendrake (merchant)
+        Lander Hendrake, 47: head of the family
+        Gorvan Hendrake, 44: husband
+        Orrin Hendrake, 26: son
+        Herrin Hendrake, 23: daughter
+        Ingvar Hendrake, 16: son
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Old Candle (religious order; influence 4 of 5): led by Branko Dalbrek
+      Aim: have the order's calendar adopted for market days
+    - The Faithful Plane (guild of craftsfolk; influence 3 of 5): led by Teodor Halmoor
+      Members: Kirsel Halmoor
+      Aim: pass a rule that only members may take on apprentices
+    - The Steady Candlestick (circle of retainers; influence 5 of 5): led by Amris Brannel
+      Members: Faren Hartbrek
+      Aim: keep the household's old rites from being dropped
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Alliance: The Faithful Plane - The Old Candle
+    - Debt: The Old Candle > The Steady Candlestick
+    - Old grudge: The Steady Candlestick - Lander Hendrake
+    - Debt: Kirsel Halmoor > Branko Dalbrek
+    - Alliance: Teodor Halmoor - Zinna Dalbrek
+    - Debt: Amris Brannel > Hedra Hartbrek
+    - Debt: Lander Hendrake > Amris Brannel
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Villa: Peatham
+
+LOCATION: Swamp
+AGE: Ancient
+SPECIALTY: Commerce - Trading focus
+
+This very large villa combines commerce and community. The settlement features both merchant activity and established community structures.
+
+COMMUNITY:
+- Visitor Flow: Very Low - Rarely visits
+- Demographics: Mixed
+- Population Density: Dense
+- Leadership: Council
+- Law Enforcement: Professional guard
+- Crime Rate: High
+- Wealth: Wealthy
+- Attitude: Friendly
+
+ESTABLISHMENTS:
+Shops: Bank, Carpenter, Alchemist, Healer, Stables, Blacksmith, Weaver, Jeweler, Tavern, Inn, Scribe, Potter, Mason, Armor Smith, Tinker, Butcher, Leatherworker
+Services: Blacksmith, Banking
+Worship: Temple
+
+NOTABLE PLACES:
+The Cold Flame is a smithy. A horseshoe nailed above the door is worn smooth, because every customer touches it on the way in. A lost key was forged anew here from a drawing made on a napkin, and the lock it opened was never found.
+
+Visitors will hear of The Heavy Chest, a banking house. A scale stands at the counter, and visitors are weighed in coin only after they have been weighed up in the eye. A debtor once repaid a loan with a rare book rather than coin, and the book has remained in the vault, unread, ever since.
+
+The Temple of the Gentle Bell is a place the faithful know well. Worshippers leave their shoes in neat pairs at the threshold, and the pairs are never mixed up. The priest's robe is patched with cloth from every family of the congregation, so that nobody is ever missing from the service.
+
+PEOPLE:
+Faren Hartbrek, 53, is one of those who govern Peatham, as a councillor. Those who meet him notice that he signs with a flourish that takes longer than the decision itself. He hopes to have a day in office with nothing to decide. He comes from the Hartbrek family, common folk, and shares a home with his wife.
+
+Zinna Dalbrek, an elderly woman, sits among the rulers of Peatham as a councillor. Her people, the Dalbrek family, are craftsfolk. At home she has her husband, her mother and a 34-year-old daughter. She is never seen without a small silver knife, which is used only for apples. She would give a great deal to hold the last tone until the room goes quiet.
+
+Fressa Dalbrek shares in the government of Peatham as a councillor, and is 34 years old. The first thing you notice is that she sits on her hands to stop them from fidgeting. She is the daughter of Zinna Dalbrek, who heads the Dalbrek family. She is determined to leave a shell on the doorstep of a friend who has never seen the sea.
+
+At 51, Amris Brannel has a say in how Peatham is governed, as a councillor. She comes from the Brannel family, craftsfolk, and shares a home with her husband. She is someone who gets so absorbed in thought that the soup cools beyond saving. She wants to catch a glimpse of the dawn from the roof.
+
+Kirsel Halmoor is one of those who govern Peatham, as a councillor. She is a woman in her early sixties. Those who meet her notice that she takes the long way round to every appointment, to see what has changed. Her people, the Halmoor family, are craftsfolk. At home she has a 30-year-old son. What she wants most is to spend one season living only on what the wood gives.
+
+Hedra Hartbrek, 53, is the captain of the guard, in charge of keeping order in Peatham. She sleeps lightly and boasts of it. She hopes to tune the old harp until it sounds the way it used to. She is the wife of Faren Hartbrek, who heads the Hartbrek family.
+
+Branko Dalbrek, an elderly man, leads the worship at the Temple of the Gentle Bell as a priest. The first thing you notice is that he refuses to be addressed by a title, and answers to anything else. He is the husband of Zinna Dalbrek, who heads the Dalbrek family. He would give a great deal to come back to a place after a long absence and be welcomed.
+
+Teodor Halmoor is the smith of The Cold Flame, and is 30 years old. He is someone who has a drawer of samples that grows and is never shown. He is determined to get a bickering assembly to agree on one thing, any thing. He is the son of Kirsel Halmoor, who heads the Halmoor family.
+
+At 47, Lander Hendrake runs The Heavy Chest as a banker. He was born into the Hendrake family, merchants, and lives with his husband and three children. Those who meet him notice that he throws in something small for free and then mentions it for a week. He wants to learn the price of grain in three places before it changes.
+
+FACTIONS:
+The Old Candle is a religious order, led by Branko Dalbrek, a priest. Little is decided here without hearing it. Its declared aim is to have the order's calendar adopted for market days. The Faithful Plane and The Old Candle divide the settlement between them and call it order. The Old Candle signed a paper for The Steady Candlestick that it now wishes it had read.
+
+Teodor Halmoor, a smith, leads The Faithful Plane, a guild of craftsfolk. For now it is working to pass a rule that only members may take on apprentices. It counts Kirsel Halmoor among its members. It carries some weight in the settlement.
+
+The Steady Candlestick, a circle of retainers, is headed by Amris Brannel, a councillor. Faren Hartbrek is one of its people. It wants to keep the household's old rites from being dropped. It has the last word on most things that matter. Lander Hendrake once made a joke at the expense of The Steady Candlestick, and the joke is still told.
+
+Some ties between neighbours are common knowledge. Kirsel Halmoor borrowed from Branko Dalbrek the money to start out and has not yet finished paying it back. Teodor Halmoor and Zinna Dalbrek served together through a hard winter and have backed each other ever since. Amris Brannel lost a wager to Hedra Hartbrek and pays a little every month. Amris Brannel lent Lander Hendrake a horse and a cart on the worst day of the year, and the favour has not been settled.
+
+RUMOURS:
+1. The ruling council has not met in full since one seat fell vacant, and the others say it is only an illness.
+2. Someone has ordered the same piece of work three times at The Cold Flame under three different names, and has refused every delivery.
+3. Lander Hendrake keeps a rain cape by the door that fits nobody in the household.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The member is dead, killed in an accident the others hide because her vote held the balance on a dispute; they vote in her name. If it comes out, every decision of the past month can be challenged. One clerk knows and has doubts. Bury the truth, confess it, or use it.
+2. The buyer is an agent of a lord who wants a copy of a famous piece of arms and tests every smith of the region to find one who can match it. The rejected pieces pile up in a cellar, and the agent has begun to wonder who else should be kept quiet. Warn the smiths, or sell the lord what each one knows.
+3. The cape is for Teodor Halmoor, who comes by when it rains and is lent it without a word. Lander Hendrake keeps Teodor Halmoor's confidences, and has never had to be asked twice. Both pretend that it is chance. If somebody mentions the cape in the right company, Lander Hendrake will deny that it exists.
+
+SECRETS:
+- Faren Hartbrek (councillor): Pardoned a debt years ago and still lets the debtor believe it is owed, to keep that person working hard.
+- Zinna Dalbrek (councillor): Has a private treaty with a nearby power, to be revealed only if things get bad.
+- Fressa Dalbrek (councillor): Is protected by a friend in high places who owes her one old favour.
+- Amris Brannel (councillor): Quietly sets aside a small part of the common funds for an emergency that may be imaginary.
+- Kirsel Halmoor (councillor): Keeps a locked chest of petitions that were never answered, and cannot bring herself to burn them.
+- Hedra Hartbrek (captain of the guard): Has fallen out of love with her own partner and hides it so well that the partner is the last to know.
+- Branko Dalbrek (priest): Was somebody else in another place, a cellarer of a great house who sold its best wine and left under a new name.
+- Teodor Halmoor (smith): Buys cheap from desperate sellers who do not realise that the buyer has a standing order for ten times the price.
+- Lander Hendrake (banker): Sells goods that fell off a cart, and knows exactly which cart.
+
+FACTIONS AT WORK:
+- The Old Candle: works by lending the order's silver at low interest. Influence 4 of 5.
+- The Faithful Plane: works by holding feasts that nobody in the trade can afford to miss. Influence 3 of 5.
+- The Steady Candlestick: works by making itself needed in a hundred small ways. Influence 5 of 5.
+
+SECRET RELATIONS:
+- Debt: Faren Hartbrek vouched for Fressa Dalbrek when she arrived with nothing, and mentions it now and then.
+- Old grudge: The Steady Candlestick took a contract that The Faithful Plane had spent a year trying to win.
+- Loyalty: Lander Hendrake keeps Teodor Halmoor's confidences, and has never had to be asked twice.
+
+==========================================================================================

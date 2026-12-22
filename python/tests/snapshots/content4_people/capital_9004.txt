@@ -1,0 +1,322 @@
+==========================================================================================
+                                   SETTLEMENT: Stigonia
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CAPITAL
+  Seed:                9004
+  Content:             4
+  Location:            Confluence
+  Size:                Huge
+  Age:                 Historic
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Commercial Hub - Trade dominance
+  Visitor Flow:        Extreme - International pilgrimage
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Mostly Homogeneous
+  Population:          Extremely High - Dense urban core
+  Leadership:          Absolute Monarchy
+  Law Enforcement:     Extensive guard
+  Attitude:            Cold
+  Crime Rate:          Low
+  Wealth:              Prosperous
+
+REGIONAL INFLUENCE
+------------------------------------------------------------------------------------------
+  Regions Governed:    6
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (22):
+    - Armor Smith
+    - Baker
+    - Bank
+    - Blacksmith
+    - Butcher
+    - Carpenter
+    - Herbalist
+    - Inn
+    - Jeweler
+    - Leatherworker
+    - Library
+    - Mason
+    - Potter
+    - Scribe
+    - Stables
+    - Tailor
+    - Tavern
+    - Tinker
+    - Weaver
+    - Alchemist
+    - Mage Shop
+    - Artificer
+
+  Services (11):
+    - Grand Inns
+    - Stables
+    - Master Healers
+    - Banking Houses
+    - Blacksmiths
+    - Guard Companies
+    - Information Network
+    - Caravan Master
+    - Mages Guild
+    - Thieves Den
+    - Scholars
+
+  Worship Places (7):
+    - Grand Cathedral
+    - Temple District
+    - Sacred Temples
+    - Shrines
+    - Altars
+    - Monastic Communities
+    - Holy Orders
+
+  Landmarks (8):
+    - Theater
+    - Monument District
+    - Museum
+    - Central Temple
+    - University
+    - Grand Palace
+    - Gates
+    - Harbor Complex
+
+  Government Buildings (6):
+    - Royal Palace
+    - Parliament
+    - Treasury
+    - Courts of Law
+    - Archives
+    - Ministry Buildings
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Seven Candles (Inn)
+      The innkeeper keeps a guest book in which the last page is always left blank on purpose.
+      A wedding was held in the common room when a downpour spoiled the feast planned outdoors, and the couple return every year to sleep in the same bed.
+    - The Stubborn Horseshoe (Stables)
+      A scruffy goat roams the yard and calms the nervous horses, and is treated with the greatest respect.
+      The first ostler won the place in a wager by taming a mule nobody else could mount.
+    - The Clever Plane (Weaver)
+      The workshop smells of shavings, wax and a faint hint of burnt toast that nobody can explain.
+      It is said that a piece made here and lost long ago turns up in different places, and each time its owner swears they bought it new.
+    - The Long Satchel (Caravan Master)
+      Charges are quoted in days rather than coin, and the clerk adjusts them with a wink according to the traveller's patience.
+      The firm began when a pair of strangers disagreed over a route so politely that they ended up taking both, in turns.
+    - The Quiet Star (Mages Guild)
+      Jars of coloured powder line the windowsill, and the head of the house forbids anyone from shaking them.
+      A locked cabinet in the back is said to hold an object that was never ordered and never collected, and nobody remembers who left it.
+    - Shrine of the Humble Seed (Shrines)
+      A faded cloth, tied around it each year, forms a thick band the colour of the seasons.
+      It is said to mark the spot where a stranger once sat down to rest and was never seen to rise, though no one agrees on which direction he came from.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Enrel Fenmarch, king (man, 35 years): rules
+      has the habit of stopping to smell the earth after rain; wants to be thanked for a decision that was made reluctantly
+    - Orlan Orlbrek, high captain of the guard (man, 41 years): keeps order
+      changes his mind on the way out of the door; wants to be on the road at the very first thaw of spring
+    - Isendra Orlbrek, prelate (woman, 35 years): leads worship
+      teaches the old chants only to those who ask three times; wants to find a crystal the size of a fist
+    - Galenne Lanbrek, innkeeper (woman, 62 years): runs a place
+      The Seven Candles
+      hisses between words when angry, very softly; wants to be a favourite stop on the road of every traveller
+    - Rurik Gorvane, ostler (man, 58 years): runs a place
+      The Stubborn Horseshoe
+      packs every sale in straw, even when it is a single button; wants to keep a regular customer who tells every friend about the shop
+    - Helmina Volfmar, weaver (woman, 24 years): runs a place
+      The Clever Plane
+      ends every statement on a rising note, as if asking leave to be right; wants to see the midsummer fires lit on every hill at once
+    - Vanrel Norrimar, caravan master (woman, 61 years): runs a place
+      The Long Satchel
+      names a price and then looks away, as if it were embarrassing; wants to take one long rest somewhere warm
+    - Anessa Yenbrek, guildmaster of the mages (woman, 48 years): runs a place
+      The Quiet Star
+      swears the snow will come early, every year since forever; wants to end an old feud between two houses without a single drop of blood
+    - Arlen Bellrake, keeper of the shrine (woman, 26 years): runs a place
+      The Shrine of the Humble Seed
+      presses a pinch of earth into the hand of anyone who weeps; wants to master a game of knucklebones
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Fenmarch (noble)
+        Enrel Fenmarch, 35: head of the family
+        Casmira Fenmarch, 40: wife
+    - Orlbrek (craft)
+        Orlan Orlbrek, 41: head of the family
+        Isendra Orlbrek, 35: wife
+    - Lanbrek (merchant)
+        Galenne Lanbrek, 62: head of the family
+        Lesbet Lanbrek, 79: mother
+    - Gorvane (common)
+        Rurik Gorvane, 58: head of the family
+        has never married and lives alone
+    - Volfmar (craft)
+        Helmina Volfmar, 24: head of the family
+        Ferran Volfmar, 31: brother
+    - Norrimar (craft)
+        Vanrel Norrimar, 61: head of the family
+        Ulmar Norrimar, 61: husband
+        Merric Norrimar, 42: son
+        Nadrine Norrimar, 40: daughter
+        Melchor Norrimar, 38: son
+    - Yenbrek (noble)
+        Anessa Yenbrek, 48: head of the family
+        Stellan Yenbrek, 47: husband
+        Rilda Yenbrek, 21: daughter
+        Nerval Yenbrek, 18: son
+    - Bellrake (common)
+        Arlen Bellrake, 26: head of the family
+        Jorel Bellrake, 27: husband
+        Branko Bellrake, 4: son
+        Eldric Bellrake, 1: son
+        Marvin Bellrake, 1: son
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Faithful Compass (circle of scholars; influence 4 of 5): led by Anessa Yenbrek
+      Aim: obtain a patron who will pay for one more year of study
+    - The Silver Bell (religious order; influence 4 of 5): led by Isendra Orlbrek
+      Aim: settle a feud between two families before the next feast
+    - The Patient Chisel (guild of craftsfolk; influence 3 of 5): led by Vanrel Norrimar
+      Members: Helmina Volfmar
+      Aim: win a seat where the rules of the place are made
+    - The Green Seal (company of merchants; influence 3 of 5): led by Rurik Gorvane
+      Members: Galenne Lanbrek, Helmina Volfmar
+      Aim: buy the warehouses that stand empty
+    - The Golden Sceptre (party of the court; influence 5 of 5): led by Enrel Fenmarch
+      Members: Galenne Lanbrek
+      Aim: win the sole right to supply the court's table
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Rivalry: The Faithful Compass - The Golden Sceptre
+    - Debt: The Patient Chisel > The Silver Bell
+    - Debt: The Green Seal > The Patient Chisel
+    - Old grudge: Anessa Yenbrek - Orlan Orlbrek
+    - Loyalty: Galenne Lanbrek > The Silver Bell
+    - Loyalty: Helmina Volfmar > The Silver Bell
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Capital: Stigonia
+
+LOCATION: Confluence
+AGE: Historic
+GOVERNMENT: Absolute Monarchy
+SIZE: Huge Imperial City
+SPECIALTY: Commercial Hub - Trade dominance
+REGIONAL INFLUENCE: Governs 6 regions
+
+This enormous capital serves as the administrative and cultural center of a vast realm. The city combines governance infrastructure with grand architecture and extensive commerce.
+
+GOVERNMENT BUILDINGS:
+Royal Palace, Parliament, Treasury, Courts of Law, Archives, Ministry Buildings
+
+MAJOR LANDMARKS:
+Theater, Monument District, Museum, Central Temple, University, Grand Palace, Gates, Harbor Complex
+
+COMMUNITY:
+- Visitor Flow: Extreme - International pilgrimage
+- Demographics: Mostly Homogeneous
+- Population Density: Extremely High - Dense urban core
+- Law Enforcement: Extensive guard
+- Crime Rate: Low
+- Wealth: Prosperous
+- Attitude: Cold
+
+COMMERCE & SERVICES:
+Shops & Traders: Armor Smith, Baker, Bank, Blacksmith, Butcher, Carpenter, Herbalist, Inn, Jeweler, Leatherworker, Library, Mason, Potter, Scribe, Stables, Tailor, Tavern, Tinker, Weaver, Alchemist, Mage Shop, Artificer
+Services: Grand Inns, Stables, Master Healers, Banking Houses, Blacksmiths, Guard Companies, Information Network, Caravan Master, Mages Guild, Thieves Den, Scholars
+Worship Sites: Grand Cathedral, Temple District, Sacred Temples, Shrines, Altars, Monastic Communities, Holy Orders
+
+NOTABLE PLACES:
+The Seven Candles is an inn. The innkeeper keeps a guest book in which the last page is always left blank on purpose. A wedding was held in the common room when a downpour spoiled the feast planned outdoors, and the couple return every year to sleep in the same bed.
+
+Visitors will hear of The Stubborn Horseshoe, a stable. A scruffy goat roams the yard and calms the nervous horses, and is treated with the greatest respect. The first ostler won the place in a wager by taming a mule nobody else could mount.
+
+A weaver's workshop goes by the name of The Clever Plane. The workshop smells of shavings, wax and a faint hint of burnt toast that nobody can explain. It is said that a piece made here and lost long ago turns up in different places, and each time its owner swears they bought it new.
+
+Then there is The Long Satchel, a caravan master's office. Charges are quoted in days rather than coin, and the clerk adjusts them with a wink according to the traveller's patience. The firm began when a pair of strangers disagreed over a route so politely that they ended up taking both, in turns.
+
+The Quiet Star, a mages' guildhall, deserves a mention. Jars of coloured powder line the windowsill, and the head of the house forbids anyone from shaking them. A locked cabinet in the back is said to hold an object that was never ordered and never collected, and nobody remembers who left it.
+
+The Shrine of the Humble Seed is a place of worship. A faded cloth, tied around it each year, forms a thick band the colour of the seasons. It is said to mark the spot where a stranger once sat down to rest and was never seen to rise, though no one agrees on which direction he came from.
+
+PEOPLE:
+Enrel Fenmarch, 35, is the king of Stigonia. Those who meet him notice that he has the habit of stopping to smell the earth after rain. He hopes to be thanked for a decision that was made reluctantly. He comes from the Fenmarch family, of noble stock, and shares a home with his wife.
+
+Orlan Orlbrek, a man in his early forties, is the high captain of the guard, in charge of keeping order in Stigonia. His people, the Orlbrek family, are craftsfolk. At home he has his wife. He changes his mind on the way out of the door. He would give a great deal to be on the road at the very first thaw of spring.
+
+Isendra Orlbrek leads the worship of Stigonia as a prelate, and is 35 years old. The first thing you notice is that she teaches the old chants only to those who ask three times. She is the wife of Orlan Orlbrek, who heads the Orlbrek family. She is determined to find a crystal the size of a fist.
+
+At 62, Galenne Lanbrek is the innkeeper of The Seven Candles. She comes from the Lanbrek family, merchants, and shares a home with her mother. She is someone who hisses between words when angry, very softly. She wants to be a favourite stop on the road of every traveller.
+
+Rurik Gorvane runs The Stubborn Horseshoe as an ostler. He is a man in his late fifties. Those who meet him notice that he packs every sale in straw, even when it is a single button. His people, the Gorvane family, are common folk. He has never married and lives alone. What he wants most is to keep a regular customer who tells every friend about the shop.
+
+Helmina Volfmar, 24, is in charge of The Clever Plane as a weaver. She ends every statement on a rising note, as if asking leave to be right. She hopes to see the midsummer fires lit on every hill at once. She was born into the Volfmar family, craftsfolk, and lives with her brother.
+
+Vanrel Norrimar, a woman in her early sixties, is the caravan master of The Long Satchel. The first thing you notice is that she names a price and then looks away, as if it were embarrassing. She comes from the Norrimar family, craftsfolk, and shares a home with her husband and three children. She would give a great deal to take one long rest somewhere warm.
+
+Anessa Yenbrek runs The Quiet Star as a guildmaster of the mages, and is 48 years old. She is someone who swears the snow will come early, every year since forever. She is determined to end an old feud between two houses without a single drop of blood. Her people, the Yenbrek family, are of noble stock. At home she has her husband and two children.
+
+At 26, Arlen Bellrake looks after the Shrine of the Humble Seed. She was born into the Bellrake family, common folk, and lives with her husband and three sons. Those who meet her notice that she presses a pinch of earth into the hand of anyone who weeps. She wants to master a game of knucklebones.
+
+FACTIONS:
+The Faithful Compass is a circle of scholars, led by Anessa Yenbrek, a guildmaster of the mages. Little is decided here without hearing it. Its declared aim is to obtain a patron who will pay for one more year of study. The Faithful Compass and The Golden Sceptre both want to be the first resort of the settlement when there is trouble.
+
+Isendra Orlbrek, a prelate, leads The Silver Bell, a religious order. For now it is working to settle a feud between two families before the next feast. It is one of the strongest voices in the settlement. The Patient Chisel pays The Silver Bell a share every year and calls it a gift. The Silver Bell defended Galenne Lanbrek before the whole settlement once, and she has not forgotten it. Helmina Volfmar keeps the colours of The Silver Bell on the door and does not say why.
+
+The Patient Chisel, a guild of craftsfolk, is headed by Vanrel Norrimar, a caravan master. Helmina Volfmar is one of its people. It wants to win a seat where the rules of the place are made. Anyone who wants to be heard here takes its opinion into account. The Patient Chisel covered the funeral costs of those The Green Seal lost in a bad year and has not yet asked for repayment.
+
+The Green Seal is a company of merchants, led by Rurik Gorvane, an ostler. It is neither the loudest voice nor the quietest. Its declared aim is to buy the warehouses that stand empty. It counts Galenne Lanbrek and Helmina Volfmar among its members.
+
+Enrel Fenmarch, a king, leads The Golden Sceptre, a party of the court. For now it is working to win the sole right to supply the court's table. Galenne Lanbrek is one of its people. At present no voice in the settlement is louder than its own.
+
+Some ties between neighbours are common knowledge. Years ago Orlan Orlbrek took a place that Anessa Yenbrek had been promised.
+
+RUMOURS:
+1. So many people pass through that someone is now selling good places in the crowd, and they say he is getting rich.
+2. Among the offerings left at the Shrine of the Humble Seed, a folded note is found each dawn, and the offering beside it is gone.
+3. The rings left in the dish at The Quiet Star have begun to vanish one by one, and everyone who left one dreams of the same door.
+4. Arlen Bellrake has begun to hire others to do what she always did herself, so as not to be seen in certain places.
+5. Anessa Yenbrek says 'that one' instead of Orlan Orlbrek's name, and the habit has begun to spread.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. What he really sells is silence: he knows which travellers carry a sickness and hides them to avoid a quarantine that would ruin trade. One sick traveller is already in the crowd. Find the carrier before it spreads, or the quarantine will come too late.
+2. The shrine is a dead drop. A witness of a crime, in hiding, trades notes with a magistrate's honest clerk, and the offerings pay for the witness's bread. A third party has begun to read the notes. Guard the exchange, or find the witness first.
+3. Seven rings are the keys of a sealed tomb far away, bound to each other so that whoever holds one dreams of the door. A collector with an accomplice among the customers is gathering all seven, and has six. Find the seventh before the collector does, or learn what sleeps behind the door.
+4. The places are those where Enrel Fenmarch goes. Arlen Bellrake pays more for the privilege of staying away than the work is worth. The hirelings are well placed to learn both sides of the feud, and not all of them are loyal.
+5. It began as spite and has become a nickname that Orlan Orlbrek now carries without knowing its origin. Years ago Orlan Orlbrek took a place that Anessa Yenbrek had been promised. Whoever tells Orlan Orlbrek where the nickname comes from will either deepen the quarrel or cure it.
+
+SECRETS:
+- Enrel Fenmarch (king): Has a cat that nobody else has ever seen, and feeds it from a bowl that always empties.
+- Orlan Orlbrek (high captain of the guard): Has quietly dropped a charge against a friend, and swapped the file for a fresh one.
+- Isendra Orlbrek (prelate): Leaves the offering box unlocked on purpose, to see which of the faithful take from it.
+- Galenne Lanbrek (innkeeper): Keeps a tally of the bridges she has crossed, and fears the one that is left.
+- Rurik Gorvane (ostler): Once ruined a partner with a clause that the partner did not understand, and sent the partner a gift for the festival.
+- Helmina Volfmar (weaver): Has told everybody that a very old sword is an heirloom from her forebears and bought it in a stall.
+- Vanrel Norrimar (caravan master): Has an acquaintance in an enemy camp who sends news in the lining of a hat.
+- Anessa Yenbrek (guildmaster of the mages): Has fallen out of love with her own partner and hides it so well that the partner is the last to know.
+- Arlen Bellrake (keeper of the shrine): Hears the confessions of others and cannot stop repeating the best ones to the cat.
+
+FACTIONS AT WORK:
+- The Faithful Compass: works by offering its learning to both sides of a quarrel. Influence 4 of 5.
+- The Silver Bell: works by hearing confessions and remembering them. Influence 4 of 5.
+- The Patient Chisel: works by shaming rule-breakers in front of the whole market. Influence 3 of 5.
+- The Green Seal: works by lending small sums that nobody can repay in time. Influence 3 of 5.
+- The Golden Sceptre: works by keeping the sovereign amused and well informed. Influence 5 of 5.
+
+SECRET RELATIONS:
+- Loyalty: Enrel Fenmarch sat with Vanrel Norrimar through the worst week of her life.
+- Shared secret: Isendra Orlbrek and Rurik Gorvane both know where something was buried, and neither will say what.
+- Rivalry: Enrel Fenmarch spoke against Arlen Bellrake at an important meeting, and she has the date written down.
+
+==========================================================================================
