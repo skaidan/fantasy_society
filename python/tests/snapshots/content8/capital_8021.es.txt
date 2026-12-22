@@ -1,0 +1,364 @@
+==========================================================================================
+                                    ENCLAVE: Zorenonia
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Capital
+  Semilla:                   8021
+  Contenido:                 8
+  Ubicación:                 Delta
+  Tamaño:                    Enorme
+  Antigüedad:                Antigua
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Centro religioso - Capital espiritual
+  Afluencia de visitantes:   Extrema - Peregrinación internacional
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Mixta
+  Densidad de población:     Extremadamente alta - Núcleo urbano denso
+  Liderazgo:                 Consejo de las Casas
+  Fuerzas del orden:         Guardia de élite
+  Actitud:                   Festiva
+  Delincuencia:              Alta
+  Riqueza:                   Extremadamente pudiente
+
+INFLUENCIA REGIONAL
+------------------------------------------------------------------------------------------
+  Regiones gobernadas:       6
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (22):
+    - Fabricante de armaduras
+    - Panadero
+    - Banco
+    - Herrero
+    - Carnicero
+    - Carpintero
+    - Herborista
+    - Posada
+    - Joyero
+    - Artesano del cuero
+    - Librería
+    - Cantero
+    - Alfarero
+    - Escriba
+    - Establos
+    - Sastre
+    - Taberna
+    - Calderero
+    - Tejedor
+    - Alquimista
+    - Tienda de magia
+    - Artífice
+
+  Servicios (11):
+    - Grandes posadas
+    - Establos
+    - Maestros curanderos
+    - Casas de banca
+    - Herreros
+    - Compañías de guardia
+    - Red de información
+    - Maestro de caravanas
+    - Gremio de magos
+    - Guarida de ladrones
+    - Eruditos
+
+  Lugares de culto (7):
+    - Gran catedral
+    - Distrito de los templos
+    - Templos sagrados
+    - Santuarios
+    - Altares
+    - Comunidades monásticas
+    - Órdenes sagradas
+
+  Lugares emblemáticos (8):
+    - Museo
+    - Gran palacio
+    - Universidad
+    - Puertas
+    - Academia
+    - Complejo portuario
+    - Distrito de los monumentos
+    - Teatro
+
+  Edificios gubernamentales (6):
+    - Palacio real
+    - Parlamento
+    - Tesorería
+    - Tribunales
+    - Archivos
+    - Edificios ministeriales
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - El Clavo Silencioso (Herrero)
+      El calor ondula en la puerta incluso los días fríos, y el umbral siempre está seco.
+      Dicen que dos personas del mismo nombre trabajaron la fragua en siglos distintos, y que la posterior juraba que la anterior le dejaba trabajo esperando cada mañana.
+    - El Cepillo Cuidadoso (Sastre)
+      Muestras de grano, hilo y barro están dispuestas en una bandeja, y se pide a los visitantes que toquen cada una antes de pedir nada.
+      Una pieza hecha aquí se robó una vez y volvió en un día, pues quien la robó no soportó los defectos que solo veía esa persona.
+    - La Luna Última (Grandes posadas)
+      Las almohadas son duras como hogazas, y cada una trae una tarjetita que se disculpa por ello.
+      Dos personas que levantaban tejados y se detestaban trabajaron en mitades opuestas del suyo, y la cumbrera, donde se encontraron, queda un palmo más alta de un lado.
+    - El Potro Fiel (Establos)
+      A la hora de la comida se alza un coro suave de resoplidos y patadas que calla cuando se posa el cubo.
+      Se dice que un potro nacido en lo más oscuro del año fue bautizado por votación de toda la casa, y la discusión fue considerable.
+    - La Brújula Azul (Gremio de magos)
+      El timbre toca una melodía distinta para cada visitante, y ninguna se ha repetido.
+      Las piedras de los cimientos se trajeron de tres lugares lejanos y, dicen, no se ponen de acuerdo sobre el tiempo.
+    - Santuario de la Lluvia Luminosa (Santuarios)
+      Una argolla de hierro está empotrada en la base, y quienes acuden apoyan en ella la palma un momento antes de irse.
+      Quienes acuden cuentan de un día en que todas las ofrendas puestas en la piedra se volvieron ceniza, y del día siguiente, en que cada una apareció de nuevo en el suelo, entera.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Karsa Bolverin, cabeza de casa noble (mujer, 42 años): forma parte del consejo
+      viste con sencillez y guarda una prenda finísima bajo llave en un arcón; quiere hallar un rincón tranquilo donde se oigan los ruidos de la noche y no los del día
+    - Selmar Yelmar, cabeza de casa noble (hombre, 69 años): forma parte del consejo
+      tiene debilidad por los flecos y las borlas, y alarma a la gente; quiere terminar de pagar el coste de la última obra
+    - Lucan Vorlane, cabeza de casa noble (hombre, 46 años): forma parte del consejo
+      no puede pasar ante un puesto sin preguntar el precio de algo del fondo; quiere poner la primera piedra de algo que tardará tres generaciones en terminarse
+    - Belmira Dervane, cabeza de casa noble (mujer, 51 años): forma parte del consejo
+      tiene una puerta favorita en la casa y usa las demás para despistar a las visitas; quiere hacer malabares con cinco bolas sin que se caiga ninguna
+    - Vanrel Ardane, cabeza de casa noble (mujer, 54 años): forma parte del consejo
+      cambia el orden del día sin avisar, para ver quién presta atención; quiere cumplir un trato hecho con algo que vive en el bosque
+    - Ludvik Abrimar, capitán de la guardia de élite (hombre, 55 años): mantiene el orden
+      predice su futuro en el humo del fuego, pero solo los martes; quiere poner una vela en cada ventana por el giro del año
+    - Melchor Brannel, prelado (hombre, 33 años): dirige el culto
+      no deja apagarse nunca el fuego y duerme a ratos para mantenerlo; quiere hallar el cabo de una cuerda que no lo tiene
+    - Otmar Kendmoor, herrero (hombre, 46 años): lleva un lugar
+      El Clavo Silencioso
+      estudia las botas, las manos y el sombrero de cada cliente antes de la primera palabra; quiere tener ingenio de bufón una sola velada
+    - Armine Skelmar, sastra (mujer, 48 años): lleva un lugar
+      El Cepillo Cuidadoso
+      inclina la balanza con el pulgar y luego retira el pulgar con ostentación; quiere oír la voz que llama junto al pozo justo después del anochecer
+    - Maelis Corvane, posadera (mujer, 50 años): lleva un lugar
+      La Luna Última
+      dice que sí a todo y luego evita a esa persona una semana; quiere llevar un cargamento de especias raras por una primavera mojada sin perder nada
+    - Delmira Cellarin, encargada de las cuadras (mujer, 29 años): lleva un lugar
+      El Potro Fiel
+      prueba el baño con el codo, con un dedo del pie y con una plegaria; quiere conseguir una balanza muy buena y fiarse de ella
+    - Soraya Sarnmoor, maestra del gremio de magos (mujer, 69 años): lleva un lugar
+      La Brújula Azul
+      pierde con elegancia y gana pidiendo perdón; quiere ver cómo un ladrón devuelve lo robado por voluntad propia
+    - Mirkal Radbrake, guardián del santuario (hombre, 60 años): lleva un lugar
+      El Santuario de la Lluvia Luminosa
+      observa a cada recién llegado durante una semana antes de dirigirle la palabra; quiere ver volver doblada una ofrenda, como prometían los antiguos
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Bolverin (noble)
+        Karsa Bolverin, 42: cabeza de familia
+        Madrin Bolverin, 9: hijo
+        Renelle Bolverin, 7: hija
+    - Yelmar (noble)
+        Selmar Yelmar, 69: cabeza de familia
+        llegó solo y no tiene aquí a nadie de su sangre
+    - Vorlane (noble)
+        Lucan Vorlane, 46: cabeza de familia
+        Ottilie Vorlane, 45: esposa
+        Odmar Vorlane, 19: hijo
+    - Dervane (noble)
+        Belmira Dervane, 51: cabeza de familia
+        Halvar Dervane, 55: esposo
+    - Ardane (noble)
+        Vanrel Ardane, 54: cabeza de familia
+        Olrina Ardane, 21: hija
+        Leofric Ardane, 12: hijo
+    - Abrimar (artesana)
+        Ludvik Abrimar, 55: cabeza de familia
+        Benna Abrimar, 25: hija
+    - Brannel (corriente)
+        Melchor Brannel, 33: cabeza de familia
+        Hedra Brannel, 34: esposa
+        Silvane Brannel, 56: madre
+        Ferrisa Brannel, 8: hija
+    - Kendmoor (corriente)
+        Otmar Kendmoor, 46: cabeza de familia
+        Osmund Kendmoor, 51: esposo
+        Dorvan Kendmoor, 67: padre
+        Amrik Kendmoor, 22: hijo
+    - Skelmar (corriente)
+        Armine Skelmar, 48: cabeza de familia
+        Irena Skelmar, 19: hija
+    - Corvane (mercantil)
+        Maelis Corvane, 50: cabeza de familia
+        Salmar Corvane, 44: esposo
+    - Cellarin (corriente)
+        Delmira Cellarin, 29: cabeza de familia
+        Aldis Cellarin, 36: hermana
+    - Sarnmoor (mercantil)
+        Soraya Sarnmoor, 69: cabeza de familia
+        Rolan Sarnmoor, 64: esposo
+        Finlo Sarnmoor, 46: hijo
+    - Radbrake (corriente)
+        Mirkal Radbrake, 60: cabeza de familia
+        Soren Radbrake, 80: padre
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Lechuza Gris (círculo de estudiosos; influencia 4 de 5): dirige Soraya Sarnmoor
+      Objetivo: impedir que una escuela rival cobre menos por las mismas lecciones
+    - La Llama Fiel (orden religiosa; influencia 5 de 5): dirige Melchor Brannel
+      Objetivo: terminar el nuevo santuario antes de la fiesta de los difuntos
+    - La Bolsa Callada (compañía de mercaderes; influencia 4 de 5): dirige Armine Skelmar
+      Objetivo: lograr que unas pesas y medidas fijas se juren ante los tribunales
+    - La Corona Negra (casa noble; influencia 3 de 5): dirige Selmar Yelmar
+      Miembros: Belmira Dervane, Karsa Bolverin, Lucan Vorlane
+      Objetivo: lograr que vuelva a reconocerse la antigua exención de impuestos de la casa
+    - La Fuente Fiel (liga de burgueses; influencia 2 de 5): dirige Vanrel Ardane
+      Miembros: Karsa Bolverin, Lucan Vorlane
+      Objetivo: limitar cuántos cargos puede ocupar una misma familia
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Alianza: La Corona Negra - La Llama Fiel
+    - Rivalidad: La Fuente Fiel - La Bolsa Callada
+    - Deuda: Selmar Yelmar > Belmira Dervane
+    - Lealtad: Vanrel Ardane > Armine Skelmar
+    - Viejo rencor: La Corona Negra - Otmar Kendmoor
+    - Alianza: Delmira Cellarin - Lucan Vorlane
+    - Rivalidad: Ludvik Abrimar - Maelis Corvane
+    - Lealtad: Lucan Vorlane > Selmar Yelmar
+    - Rivalidad: Maelis Corvane - Vanrel Ardane
+    - Deuda: Soraya Sarnmoor > Armine Skelmar
+    - Deuda: Otmar Kendmoor > Melchor Brannel
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Capital: Zorenonia
+
+UBICACIÓN: Delta
+ANTIGÜEDAD: Antigua
+GOBIERNO: Consejo de las Casas
+TAMAÑO: Enorme ciudad imperial
+ESPECIALIDAD: Centro religioso - Capital espiritual
+INFLUENCIA REGIONAL: Gobierna 6 regiones
+
+Esta enorme capital es el centro administrativo y cultural de un vasto reino. La ciudad combina una infraestructura de gobierno con una arquitectura grandiosa y un extenso comercio.
+
+EDIFICIOS GUBERNAMENTALES:
+palacio real, parlamento, tesorería, tribunales, archivos, edificios ministeriales
+
+LUGARES EMBLEMÁTICOS:
+museo, gran palacio, universidad, puertas, academia, complejo portuario, distrito de los monumentos, teatro
+
+COMUNIDAD:
+- Afluencia de visitantes: Extrema - Peregrinación internacional
+- Demografía: Mixta
+- Densidad de población: Extremadamente alta - Núcleo urbano denso
+- Fuerzas del orden: Guardia de élite
+- Delincuencia: Alta
+- Riqueza: Extremadamente pudiente
+- Actitud: Festiva
+
+COMERCIO Y SERVICIOS:
+Tiendas y comerciantes: fabricante de armaduras, panadero, banco, herrero, carnicero, carpintero, herborista, posada, joyero, artesano del cuero, librería, cantero, alfarero, escriba, establos, sastre, taberna, calderero, tejedor, alquimista, tienda de magia, artífice
+Servicios: grandes posadas, establos, maestros curanderos, casas de banca, herreros, compañías de guardia, red de información, maestro de caravanas, gremio de magos, guarida de ladrones, eruditos
+Lugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas
+
+LUGARES DESTACADOS:
+El Clavo Silencioso es una herrería. El calor ondula en la puerta incluso los días fríos, y el umbral siempre está seco. Dicen que dos personas del mismo nombre trabajaron la fragua en siglos distintos, y que la posterior juraba que la anterior le dejaba trabajo esperando cada mañana.
+
+Cualquier visitante oirá hablar de El Cepillo Cuidadoso, una sastrería. Muestras de grano, hilo y barro están dispuestas en una bandeja, y se pide a los visitantes que toquen cada una antes de pedir nada. Una pieza hecha aquí se robó una vez y volvió en un día, pues quien la robó no soportó los defectos que solo veía esa persona.
+
+Una gran posada lleva el nombre de La Luna Última. Las almohadas son duras como hogazas, y cada una trae una tarjetita que se disculpa por ello. Dos personas que levantaban tejados y se detestaban trabajaron en mitades opuestas del suyo, y la cumbrera, donde se encontraron, queda un palmo más alta de un lado.
+
+Otro nombre conocido es El Potro Fiel, un establo. A la hora de la comida se alza un coro suave de resoplidos y patadas que calla cuando se posa el cubo. Se dice que un potro nacido en lo más oscuro del año fue bautizado por votación de toda la casa, y la discusión fue considerable.
+
+La Brújula Azul, un gremio de magos, merece una mención. El timbre toca una melodía distinta para cada visitante, y ninguna se ha repetido. Las piedras de los cimientos se trajeron de tres lugares lejanos y, dicen, no se ponen de acuerdo sobre el tiempo.
+
+El Santuario de la Lluvia Luminosa es un lugar de culto. Una argolla de hierro está empotrada en la base, y quienes acuden apoyan en ella la palma un momento antes de irse. Quienes acuden cuentan de un día en que todas las ofrendas puestas en la piedra se volvieron ceniza, y del día siguiente, en que cada una apareció de nuevo en el suelo, entera.
+
+GENTE:
+Karsa Bolverin, de 42 años, forma parte de quienes gobiernan Zorenonia como cabeza de casa noble. Quien la conoce nota que viste con sencillez y guarda una prenda finísima bajo llave en un arcón. Aspira a hallar un rincón tranquilo donde se oigan los ruidos de la noche y no los del día. Es de la familia Bolverin, de sangre noble, y comparte casa con dos hijos.
+
+Selmar Yelmar, un hombre ya mayor, se sienta entre quienes gobiernan Zorenonia como cabeza de casa noble. Los Yelmar, su familia, son de sangre noble. Llegó solo y no tiene aquí a nadie de su sangre. Tiene debilidad por los flecos y las borlas, y alarma a la gente. Daría lo que fuera por terminar de pagar el coste de la última obra.
+
+Lucan Vorlane tiene 46 años y comparte el gobierno de Zorenonia como cabeza de casa noble. Lo primero que se nota es que no puede pasar ante un puesto sin preguntar el precio de algo del fondo. Nació en la familia Vorlane, de sangre noble, y vive con su esposa y un hijo de 19 años. Se ha propuesto poner la primera piedra de algo que tardará tres generaciones en terminarse.
+
+A los 51 años, Belmira Dervane tiene voz en el gobierno de Zorenonia como cabeza de casa noble. Es de la familia Dervane, de sangre noble, y comparte casa con su esposo. Es alguien que tiene una puerta favorita en la casa y usa las demás para despistar a las visitas. Quiere hacer malabares con cinco bolas sin que se caiga ninguna.
+
+Vanrel Ardane forma parte de quienes gobiernan Zorenonia como cabeza de casa noble. Es una mujer de unos cincuenta y cinco. Quien la conoce nota que cambia el orden del día sin avisar, para ver quién presta atención. Los Ardane, su familia, son de sangre noble. En su casa tiene a dos hijos. Lo que más desea es cumplir un trato hecho con algo que vive en el bosque.
+
+Ludvik Abrimar, de 55 años, es el capitán de la guardia de élite, a cargo del orden en Zorenonia. Predice su futuro en el humo del fuego, pero solo los martes. Aspira a poner una vela en cada ventana por el giro del año. Nació en la familia Abrimar, gente de oficio, y vive con una hija de 25 años.
+
+Melchor Brannel, un hombre de treinta y pocos, dirige el culto de Zorenonia como prelado. Lo primero que se nota es que no deja apagarse nunca el fuego y duerme a ratos para mantenerlo. Es de la familia Brannel, gente corriente, y comparte casa con su esposa, su madre y una hija de 8 años. Daría lo que fuera por hallar el cabo de una cuerda que no lo tiene.
+
+Otmar Kendmoor tiene 46 años y es el herrero de El Clavo Silencioso. Es alguien que estudia las botas, las manos y el sombrero de cada cliente antes de la primera palabra. Se ha propuesto tener ingenio de bufón una sola velada. Los Kendmoor, su familia, son gente corriente. En su casa tiene a su esposo, su padre y un hijo de 22 años.
+
+A los 48 años, Armine Skelmar lleva El Cepillo Cuidadoso como sastra. Nació en la familia Skelmar, gente corriente, y vive con una hija de 19 años. Quien la conoce nota que inclina la balanza con el pulgar y luego retira el pulgar con ostentación. Quiere oír la voz que llama junto al pozo justo después del anochecer.
+
+Maelis Corvane está al frente de La Luna Última como posadera. Es una mujer de cincuenta y pocos. Dice que sí a todo y luego evita a esa persona una semana. Lo que más desea es llevar un cargamento de especias raras por una primavera mojada sin perder nada. Es de la familia Corvane, mercaderes, y comparte casa con su esposo.
+
+Delmira Cellarin, de 29 años, es la encargada de las cuadras de El Potro Fiel. Los Cellarin, su familia, son gente corriente. En su casa tiene a su hermana. Lo primero que se nota es que prueba el baño con el codo, con un dedo del pie y con una plegaria. Aspira a conseguir una balanza muy buena y fiarse de ella.
+
+Soraya Sarnmoor, una mujer ya mayor, lleva La Brújula Azul como maestra del gremio de magos. Es alguien que pierde con elegancia y gana pidiendo perdón. Nació en la familia Sarnmoor, mercaderes, y vive con su esposo y un hijo de 46 años. Daría lo que fuera por ver cómo un ladrón devuelve lo robado por voluntad propia.
+
+Mirkal Radbrake tiene 60 años y se ocupa del Santuario de la Lluvia Luminosa. Es de la familia Radbrake, gente corriente, y comparte casa con su padre. Quien lo conoce nota que observa a cada recién llegado durante una semana antes de dirigirle la palabra. Se ha propuesto ver volver doblada una ofrenda, como prometían los antiguos.
+
+FACCIONES:
+La Lechuza Gris es un círculo de estudiosos que dirige Soraya Sarnmoor, maestra del gremio de magos. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es impedir que una escuela rival cobre menos por las mismas lecciones.
+
+Melchor Brannel, prelado, dirige La Llama Fiel, una orden religiosa. Por ahora trabaja para terminar el nuevo santuario antes de la fiesta de los difuntos. Todo el mundo tiene que contar con ella tarde o temprano. La Corona Negra y La Llama Fiel tienen un rival en común, y un rival común hace amistades rápidas.
+
+Al frente de La Bolsa Callada, una compañía de mercaderes, está Armine Skelmar, sastra. Quiere que unas pesas y medidas fijas se juren ante los tribunales. Se la escucha en casi todas las calles. La Fuente Fiel y La Bolsa Callada fueron un solo grupo, partido por una votación que nunca se recontó.
+
+La Corona Negra es una casa noble que dirige Selmar Yelmar, cabeza de casa noble. No es la voz más fuerte ni la más débil. Su objetivo declarado es que vuelva a reconocerse la antigua exención de impuestos de la casa. Cuenta con Belmira Dervane, Karsa Bolverin y Lucan Vorlane entre sus miembros. La Corona Negra lleva la cuenta de lo que la familia de Otmar Kendmoor le quitó durante tres generaciones.
+
+Vanrel Ardane, cabeza de casa noble, dirige La Fuente Fiel, una liga de burgueses. Por ahora trabaja para limitar cuántos cargos puede ocupar una misma familia. Entre los suyos están Karsa Bolverin y Lucan Vorlane. Se la oye de vez en cuando y pocas veces se la obedece.
+
+Hay lazos entre vecinos que todo el mundo conoce. Selmar Yelmar debe a Belmira Dervane una temporada de trabajo a cambio del grano de siembra que alimentó a su familia. Vanrel Ardane siguió a Armine Skelmar hasta aquí desde un lugar lejano, dejando atrás su casa. Delmira Cellarin y Lucan Vorlane pasaron en vela una larga noche de cuentas para que los libros cuadraran, y ni Delmira Cellarin ni Lucan Vorlane culparon a la otra persona. Ludvik Abrimar avisa a la guardia cada vez que el farol de la puerta de Maelis Corvane está apagado. Lucan Vorlane sigue encendiendo una vela el día en que murió la madre de Selmar Yelmar. Maelis Corvane y Vanrel Ardane compiten por el favor de quienes mandan con regalos que son mayores cada año. Soraya Sarnmoor está en deuda de honor con Armine Skelmar por una mentira que ella dijo una vez en su favor. Otmar Kendmoor sigue debiendo a Melchor Brannel el precio de un cristal roto hace años, y la suma ha crecido.
+
+RUMORES:
+1. Los visitantes dicen que un búho disecado en La Brújula Azul parpadea ante quienes mienten, y que dos mercaderes se han ido tras cruzar su mirada.
+2. Se ha anunciado una boda entre dos familias que se odian desde hace años, y todo el mundo espera a ver dónde está la trampa.
+3. Dicen que un forastero deja una moneda bajo la almohada de cada moribundo, y que la moneda siempre es de una tierra sin nombre.
+4. Selmar Yelmar, que encabeza La Corona Negra, ha ordenado volver contra la pared los retratos de la familia.
+5. Melchor Brannel ha repartido este invierno más de lo que cubrían las ofrendas, y nadie ha contado la caja de limosnas.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. El búho tiene un hilo oculto que alguien tira para hacerlo parpadear, y quien tira se sienta tras una cortina y juzga la honradez por instinto. Es un observador astuto y cobra una tarifa a quienes buscan un socio honrado. Su oficio es útil pero a unos cuantos les molesta.
+2. Las dos familias están arruinadas en secreto y el enlace es la única manera de juntar lo que les queda, pero los novios aman a otras personas. Un invitado que conoce la verdad chantajea a ambas casas. La boda puede seguir adelante, estropearse o convertirse en una trampa para el chantajista.
+3. Hay un hombre bondadoso que acompaña a los moribundos y les da monedas para pagar el pasaje a un lejano lugar de descanso. Lleva una pena propia. No es un espía, aunque algunos lo digan, y las monedas son de su patria, ya desaparecida. No pide nada.
+4. Bajo Selmar Yelmar, La Corona Negra persigue un fin: que vuelva a reconocerse la antigua exención de impuestos de la casa. Para ello actúa exigiendo el trato que se le debe por rango. A Selmar Yelmar ha llegado un descubrimiento vergonzoso sobre un antepasado, y teme que se haga público. La verdad dañaría los derechos de la casa. Un estudioso de viejos registros sería un peligro, o un hallazgo.
+5. Melchor Brannel paga la diferencia de su bolsillo, porque quiere hallar el cabo de una cuerda que no lo tiene y no ve otra manera. El bolsillo está casi vacío. Quien ayude con discreción contará con su gratitud; si nadie lo hace, Melchor Brannel aceptará ayuda de peores manos.
+
+SECRETOS:
+- Karsa Bolverin (cabeza de casa noble): Ha prometido decir en voz alta cierto nombre en cierto lugar cada año, y el lugar queda lejos.
+- Selmar Yelmar (cabeza de casa noble): No se decide entre dos pretendientes y finge estar enfermo cuando viene cualquiera de los dos.
+- Lucan Vorlane (cabeza de casa noble): Ha escondido a una persona de alguien que la buscaba.
+- Belmira Dervane (cabeza de casa noble): Guarda un rencor privado a la comunidad vecina y deja que se deterioren los caminos de la frontera.
+- Vanrel Ardane (cabeza de casa noble): Tartamudea mucho a solas y casi nada en compañía, y no sabe explicarlo.
+- Ludvik Abrimar (capitán de la guardia de élite): Ha aceptado un soborno para mirar a otro lado una noche al año, y esa noche se acerca.
+- Melchor Brannel (prelado): Lleva regalos a los fieles y luego los recoge como ofrendas, para volver a darlos.
+- Otmar Kendmoor (herrero): No soporta estar a la sombra de nadie y por eso mina en silencio a un subordinado dotado.
+- Armine Skelmar (sastra): Tiene la escritura de un lugar que nadie cree que exista ya.
+- Maelis Corvane (posadera): Fue la casamentera de una unión que ha ido mal, y manda regalos para disculparse.
+- Delmira Cellarin (encargada de las cuadras): Exagera cada enfermedad para que lo visiten los compasivos, y vive para esas visitas.
+- Soraya Sarnmoor (maestra del gremio de magos): Le enseñaron tres oficios y solo mantuvo el que menos paga, por cariño.
+- Mirkal Radbrake (guardián del santuario): Cree que los viejos dioses escuchan y los nuevos no, y reza a los primeros al alba.
+
+FACCIONES EN ACCIÓN:
+- La Lechuza Gris: actúa trazando mapas de caminos y campos para quien pague. Influencia 4 de 5.
+- La Llama Fiel: actúa dando refugio a los cansados que luego hablarán bien de la fe. Influencia 5 de 5.
+- La Bolsa Callada: actúa repartiendo beneficios con quien se compromete por un año. Influencia 4 de 5.
+- La Corona Negra: actúa exigiendo el trato que se le debe por rango. Influencia 3 de 5.
+- La Máscara Callada (oculta: una banda criminal), dirigida por Mirkal Radbrake con Delmira Cellarin, Maelis Corvane y Otmar Kendmoor. Quiere robar la paga de la guarnición antes de que llegue a la mesa de pagos. Actúa dejando un favor pendiente en cada casa de influencia. Influencia 3 de 5.
+- La Fuente Fiel: actúa pagando sus diezmos a la iglesia con todo el ruido posible. Influencia 2 de 5.
+
+RELACIONES SECRETAS:
+- Alianza: La Lechuza Gris y La Máscara Callada se elogian ante los forasteros, y los forasteros se han dado cuenta.
+- Alianza: Karsa Bolverin y Melchor Brannel llevan años cerrando tratos con un apretón de manos.
+- Viejo rencor: Soraya Sarnmoor nunca devolvió la visita que Mirkal Radbrake le hizo cuando se quemó la casa de Soraya Sarnmoor.
+- Deuda: La Llama Fiel pidió prestado el estandarte de La Máscara Callada para una procesión, y la tela se perdió.
+- Alianza: Karsa Bolverin y Maelis Corvane tienen puestos contiguos en la feria, y cada cual vigila el puesto ajeno cuando tiene que ausentarse.
+
+==========================================================================================

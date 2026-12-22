@@ -1,0 +1,288 @@
+==========================================================================================
+                                   SETTLEMENT: Ironheim
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CITY
+  Seed:                8011
+  Content:             8
+  Location:            Mountains
+  Size:                Large
+  Age:                 Young
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Religious Capital - Spiritual focus
+  Visitor Flow:        Very High - Major destination
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Mixed
+  Population:          High - Urban density
+  Leadership:          Theocracy
+  Law Enforcement:     Moderate
+  Attitude:            Friendly
+  Crime Rate:          Moderate
+  Wealth:              Average
+
+DISTRICTS
+------------------------------------------------------------------------------------------
+    - Noble Quarter: Medium, Poor
+    - Merchant District: Medium, Rich
+    - Temple Quarter: Small, Moderate
+    - Administrative Center: Small, Rich
+    - Craftsman District: Medium, Poor
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (20):
+    - Tailor
+    - Leatherworker
+    - Herbalist
+    - Weaver
+    - Bank
+    - Alchemist
+    - Inn
+    - Mason
+    - Blacksmith
+    - Potter
+    - Carpenter
+    - Scribe
+    - Baker
+    - Library
+    - Armor Smith
+    - Stables
+    - Tinker
+    - Butcher
+    - Jeweler
+    - Tavern
+
+  Services (8):
+    - Mages Guild
+    - Guard Hire
+    - Stables
+    - Inn
+    - Guides
+    - Caravan Master
+    - Blacksmith
+    - Banking
+
+  Worship Places (5):
+    - Cathedral
+    - Altars
+    - Shrines
+    - Sacred Sites
+    - Great Temple
+
+  Landmarks (5):
+    - Library
+    - Monuments
+    - Gates
+    - Academy
+    - Bridges
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Patient Mallet (Carpenter)
+      A half-finished piece stands on the bench under a cloth, and the maker says it is shy.
+      A set of tools in the corner is said to belong to a maker whose work has never been equalled, and nobody has ever dared to use them.
+    - The Quiet Mirror (Mages Guild)
+      A cabinet full of tiny bottles is labelled by the feeling they bring, rather than by what is inside.
+      Someone once ordered a charm to keep secrets and was handed a locked box with nothing inside, which was judged to work perfectly.
+    - The Stern Wolf (Guard Hire)
+      A bell on a bracket is rung to announce each new contract, and the number of rings tells how many hands will be needed.
+      A refused job is recorded in a book of its own, and the recruiter reads from it aloud each year as a kind of warning.
+    - The Silver Pillow (Inn)
+      The stairs creak in a fixed order, so the regulars can tell who is coming up by the tune.
+      It is said that someone of royal blood once slept here in secret, and that the bed is kept exactly as it was left, creases and all.
+    - The Bright Stone (Sacred Sites)
+      Coins are pressed into the cracks of the base, and the oldest are so worn their faces cannot be told.
+      It is said that the shrine was raised on the spot where a lost wanderer found water after three days, and that a cup is always left there out of gratitude.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Atrel Iselbrek, high priestess (woman, 56 years): rules
+      Temple Quarter
+      turns every misfortune into a small speech about patience; wants to make good a harm that was done by accident
+    - Ulvane Ulmoor, captain of the watch (woman, 40 years): keeps order
+      Temple Quarter
+      raises a single eyebrow so high that it seems to be on a hinge; wants to spot a forged pass at a glance
+    - Ferran Albrane, prelate (man, 30 years): leads worship
+      Merchant District
+      talks to the stones of the sanctuary and apologises when they do not answer; wants to bring a lapsed believer back, not with argument, but with welcome
+    - Quenna Tellmar, carpenter (woman, 52 years): runs a place
+      The Patient Mallet; Merchant District
+      names the price of the next item along before that of the one asked about; wants to find a cure for the sourness of her cider
+    - Garmina Talbrek, guildmaster of the mages (woman, 36 years): runs a place
+      The Quiet Mirror; Administrative Center
+      goes quiet when it snows, as if the snow had been told a secret; wants to take one long rest somewhere warm
+    - Cedrin Ulmoor, company captain (man, 42 years): runs a place
+      The Stern Wolf; Temple Quarter
+      carries a set of small tools for opening locks and says they are for fixing them; wants to count the shooting stars on the warmest night of summer
+    - Aldis Albrane, innkeeper (woman, 54 years): runs a place
+      The Silver Pillow; Merchant District
+      throws in something small for free and then mentions it for a week; wants to sell something to a person who swore never to buy from her
+    - Kaspar Kasmoor, keeper of the sacred site (man, 30 years): runs a place
+      The Bright Stone; Temple Quarter
+      holds the keys to the shrine on a long cord and tells no one how many there are; wants to repair the old altar with the original stones
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Iselbrek (noble) - Temple Quarter
+        Atrel Iselbrek, 56: head of the family
+        Tadeo Iselbrek, 37: son
+        Ottilie Iselbrek, 11: granddaughter
+    - Ulmoor (common) - Temple Quarter
+        Ulvane Ulmoor, 40: head of the family
+        Cedrin Ulmoor, 42: husband
+        Derrin Ulmoor, 18: daughter
+        Renvar Ulmoor, 13: son
+        Sorrel Ulmoor, 3: daughter
+    - Albrane (common) - Merchant District
+        Ferran Albrane, 30: head of the family
+        Lisenne Albrane, 36: wife
+        Aldis Albrane, 54: mother
+        Anselm Albrane, 2: son
+    - Tellmar (craft) - Merchant District
+        Quenna Tellmar, 52: head of the family
+        Dorvan Tellmar, 19: son
+        Mirana Tellmar, 1: granddaughter
+    - Talbrek (noble) - Administrative Center
+        Garmina Talbrek, 36: head of the family
+        Melchor Talbrek, 30: husband
+    - Kasmoor (craft) - Temple Quarter
+        Kaspar Kasmoor, 30: head of the family
+        Amris Kasmoor, 34: wife
+        Esben Kasmoor, 12: son
+        Amrik Kasmoor, 11: son
+        Tristel Kasmoor, 7: son
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Silver Inkwell (circle of scholars; influence 2 of 5): led by Garmina Talbrek
+      Aim: pay a debt to the stationer who threatens to sell the books
+    - The White Lantern (circle of the guard; influence 3 of 5): led by Ulvane Ulmoor
+      Aim: recruit ten more sworn watchers before the winter
+    - The Red Anvil (guild of craftsfolk; influence 2 of 5): led by Quenna Tellmar
+      Members: Kaspar Kasmoor
+      Aim: win a seat where the rules of the place are made
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Alliance: The Red Anvil - The White Lantern
+    - Debt: Cedrin Ulmoor > Kaspar Kasmoor
+    - Alliance: Aldis Albrane - Atrel Iselbrek
+    - Debt: Quenna Tellmar > Garmina Talbrek
+    - Rivalry: Garmina Talbrek - Ulvane Ulmoor
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+City: Ironheim
+
+LOCATION: Mountains
+AGE: Young
+GOVERNMENT: Theocracy
+SIZE: Large Urban Center
+SPECIALTY: Religious Capital - Spiritual focus
+
+This large city is divided into 5 distinct districts:
+
+The Noble Quarter, with a middling population, still has its titles, but little money to go with them.
+
+The Merchant District has prospered on trade, and it shows; it has a middling population.
+
+The Temple Quarter, with a small population, lives by its faith, on modest means.
+
+The Administrative Center is a well-funded seat of administration; its population is small.
+
+The Craftsman District, with a middling population, has good craftsmen, but their work pays little.
+
+COMMUNITY:
+- Visitor Flow: Very High - Major destination
+- Demographics: Mixed
+- Population Density: High - Urban density
+- Law Enforcement: Moderate
+- Crime Rate: Moderate
+- Wealth: Average
+- Attitude: Friendly
+
+MAJOR LANDMARKS:
+Library, Monuments, Gates, Academy, Bridges
+
+ESTABLISHMENTS:
+Shops: Tailor, Leatherworker, Herbalist, Weaver, Bank, Alchemist, Inn, Mason, Blacksmith, Potter, Carpenter, Scribe, Baker, Library, Armor Smith, Stables, Tinker, Butcher, Jeweler, Tavern
+Services: Mages Guild, Guard Hire, Stables, Inn, Guides, Caravan Master, Blacksmith, Banking
+Worship: Cathedral, Altars, Shrines, Sacred Sites, Great Temple
+
+NOTABLE PLACES:
+Visitors will hear of The Patient Mallet, a carpenter's workshop. A half-finished piece stands on the bench under a cloth, and the maker says it is shy. A set of tools in the corner is said to belong to a maker whose work has never been equalled, and nobody has ever dared to use them.
+
+A mages' guildhall goes by the name of The Quiet Mirror. A cabinet full of tiny bottles is labelled by the feeling they bring, rather than by what is inside. Someone once ordered a charm to keep secrets and was handed a locked box with nothing inside, which was judged to work perfectly.
+
+Then there is The Stern Wolf, a guard-hire outfit. A bell on a bracket is rung to announce each new contract, and the number of rings tells how many hands will be needed. A refused job is recorded in a book of its own, and the recruiter reads from it aloud each year as a kind of warning.
+
+The Silver Pillow, an inn, deserves a mention. The stairs creak in a fixed order, so the regulars can tell who is coming up by the tune. It is said that someone of royal blood once slept here in secret, and that the bed is kept exactly as it was left, creases and all.
+
+The Bright Stone is a sacred site. Coins are pressed into the cracks of the base, and the oldest are so worn their faces cannot be told. It is said that the shrine was raised on the spot where a lost wanderer found water after three days, and that a cup is always left there out of gratitude.
+
+PEOPLE:
+Atrel Iselbrek, 56, is the high priestess of Ironheim. Those who meet her notice that she turns every misfortune into a small speech about patience. She hopes to make good a harm that was done by accident. She comes from the Iselbrek family, of noble stock, and shares a home in the Temple Quarter with a 37-year-old son and a granddaughter.
+
+Ulvane Ulmoor, a woman in her early forties, is the captain of the watch, in charge of keeping order in Ironheim. Her people, the Ulmoor family, are common folk. At home she has her husband and three children. She raises a single eyebrow so high that it seems to be on a hinge. She would give a great deal to spot a forged pass at a glance.
+
+Ferran Albrane leads the worship of Ironheim as a prelate, and is 30 years old. The first thing you notice is that he talks to the stones of the sanctuary and apologises when they do not answer. He was born into the Albrane family, common folk, and lives in the Merchant District with his wife, his mother and a 2-year-old son. He is determined to bring a lapsed believer back, not with argument, but with welcome.
+
+At 52, Quenna Tellmar is the carpenter of The Patient Mallet. She comes from the Tellmar family, craftsfolk, and shares a home with a 19-year-old son and a granddaughter. She is someone who names the price of the next item along before that of the one asked about. She wants to find a cure for the sourness of her cider.
+
+Garmina Talbrek runs The Quiet Mirror as a guildmaster of the mages. She is a woman in her mid-thirties. Those who meet her notice that she goes quiet when it snows, as if the snow had been told a secret. Her people, the Talbrek family, are of noble stock. At home in the Administrative Center she has her husband. What she wants most is to take one long rest somewhere warm.
+
+Cedrin Ulmoor, 42, is in charge of The Stern Wolf as a company captain. He carries a set of small tools for opening locks and says they are for fixing them. He hopes to count the shooting stars on the warmest night of summer. He is the husband of Ulvane Ulmoor, who heads the Ulmoor family.
+
+Aldis Albrane, a woman in her mid-fifties, is the innkeeper of The Silver Pillow. The first thing you notice is that she throws in something small for free and then mentions it for a week. She is the mother of Ferran Albrane, who heads the Albrane family. She would give a great deal to sell something to a person who swore never to buy from her.
+
+Kaspar Kasmoor tends The Bright Stone, and is 30 years old. He is someone who holds the keys to the shrine on a long cord and tells no one how many there are. He is determined to repair the old altar with the original stones. His people, the Kasmoor family, are craftsfolk. At home he has his wife and three sons.
+
+FACTIONS:
+The Silver Inkwell is a circle of scholars, led by Garmina Talbrek, a guildmaster of the mages. It is heard now and then, and seldom obeyed. Its declared aim is to pay a debt to the stationer who threatens to sell the books.
+
+Ulvane Ulmoor, a captain of the watch, leads The White Lantern, a circle of the guard. For now it is working to recruit ten more sworn watchers before the winter. It carries some weight in the settlement. The Red Anvil and The White Lantern have an understanding that neither will recruit from the other's ranks.
+
+The Red Anvil, a guild of craftsfolk, is headed by Quenna Tellmar, a carpenter. Kaspar Kasmoor is one of its people. It wants to win a seat where the rules of the place are made. It has little weight, though some listen to it.
+
+Some ties between neighbours are common knowledge. Cedrin Ulmoor owes Kaspar Kasmoor three bushels of barley, kept on a notched stick of which each holds half. Aldis Albrane and Atrel Iselbrek faced the same charge before the court, and each waited at the door for the other's verdict. Garmina Talbrek vouched for Quenna Tellmar when she arrived with nothing, and mentions it now and then. Garmina Talbrek and Ulvane Ulmoor tell different tales of who saved the harvest of the wet year.
+
+RUMOURS:
+1. They say that in the Craftsman District the lamps go out an hour earlier than in the Administrative Center, and that it is no accident.
+2. They say that a very old scholar has taken to sitting at the back of the lectures and correcting the teachers under his breath, and that they have begun to listen.
+3. Strange symbols in red chalk have appeared on a dozen doors, and the households with the marks have quietly begun to pack.
+4. A candle burns all night in Ferran Albrane's window, and it is not a holy day.
+5. The servants of the Albrane and Iselbrek families have stopped gossiping about each other, which has never happened before.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. A clerk in the pay of the rich households diverts the money meant to light the Craftsman District toward the Administrative Center. The dark has begun to cover robberies. Expose the clerk and the rich turn their influence on you; or pay for light yourselves.
+2. The old man is the true author of half the academy's textbooks, written under a vanished master's name. He is neither bitter nor proud but wishes the errors fixed before he dies. The academy would be embarrassed to learn the truth, and a quiet recognition would be fitting.
+3. The marks are the work of a rent-collector's boy, who was told to mark the houses where the occupants are behind on their dues. The households guess and are afraid of eviction. The collector means only to push for payment, and a joint petition could soften him.
+4. It is a signal to somebody who has an agenda of his own as Ferran Albrane does. The candle says that it is safe to come. If it goes out, the visitor will think the faith has been betrayed.
+5. The silence was ordered by Aldis Albrane and Atrel Iselbrek, who have begun to fear what the servants might say about their dealings. The servants resent the order and the gossip is going elsewhere. Somebody will hear it.
+
+SECRETS:
+- Atrel Iselbrek (high priestess): Goes to every wake in the area for the food, and weeps with real talent.
+- Ulvane Ulmoor (captain of the watch): Keeps a hawk that is not her own in a hidden loft and feeds it daily.
+- Ferran Albrane (prelate): Talks to a dead friend when alone.
+- Quenna Tellmar (carpenter): Carries a map of a route that exists only in a dead friend's notes, and has not dared to follow it.
+- Garmina Talbrek (guildmaster of the mages): Stood by while a wrong was done, and has been making amends in small ways since.
+- Cedrin Ulmoor (company captain): Pays a toll of salt each full moon at a certain ford, and has no idea to whom.
+- Aldis Albrane (innkeeper): Has a cellar that connects to the cellar of a neighbour's shop, and uses it to borrow stock.
+- Kaspar Kasmoor (keeper of the sacred site): Loves a certain dance of the south and has to hide the fact that he does not know the steps.
+
+FACTIONS AT WORK:
+- The Silver Inkwell: works by trading copies of rare pages with distant colleagues. Influence 2 of 5.
+- The White Lantern: works by setting a curfew that it lifts for its friends. Influence 3 of 5.
+- The Red Anvil: works by ordering members to buy only from one another. Influence 2 of 5.
+
+SECRET RELATIONS:
+- Debt: The Silver Inkwell still owes The White Lantern the cost of a feast it held and could not pay for.
+- Alliance: Ferran Albrane and Ulvane Ulmoor walked three days to recover a stolen cart and came home with the cart and a lasting respect.
+
+==========================================================================================

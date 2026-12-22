@@ -13,7 +13,8 @@ general rumours (the place and people rumours; see "Step 3 results" below), is d
 two parts: content version 5 has many more relation reasons (see "Step 4a results" below) and
 content version 6 has many more faction goals and methods (see "Step 4b results" below), and
 content version 7 has many more reasons why a head of household lives alone (see "Step 4c results"
-below). The numbers in
+below). Step 5, content version 8 with many more traits and stories of the notable places, is done
+too (see "Step 5 results"). The numbers in
 sections 1 to 4 describe **version 1** (`--content 1`), which is the first release's lore and which
 the script still gives byte for byte.
 
@@ -354,7 +355,7 @@ script and updates the numbers here):
    **done** in content version 5, the faction goals and methods in content version 6 and why a head
    lives alone in content version 7: see "Step 4a results", "Step 4b results" and "Step 4c results"
    below.
-5. Notable places: traits and stories.
+5. Notable places: traits and stories. **Done** in content version 8: see "Step 5 results".
 6. Frames chosen by position: a draw (or a hash of the seed) for the people paragraph, the faction
    paragraph, the place openings; this needs the version, because it changes the text of every
    old seed.
@@ -582,6 +583,34 @@ reader meets a repeated reason after 6 such settlements rather than 3. The count
 texts is above 30 because the English of a reason with a gender mark reads differently for a man
 and a woman. The median stays below the target of 10: a pool this small, read this rarely,
 would need about 80 reasons to reach it, and the table of section 5 asked for 30.
+
+### Step 5 results (content version 8, the traits and stories of the notable places)
+
+Version 8 appends 997 traits and 871 stories to `places_text.TRAITS` and `STORIES`, in English and
+Spanish, over the 18 families of notable places. The six common families (tavern, inn, smith,
+healer, temple, shrine) had 12 traits and 12 stories each and now have 53 to 80 traits and 49 to 84
+stories; the other twelve had 8 each and now have 45 to 79 traits and 36 to 74 stories. The target
+of the table of section 5 was 80 each; the writing stopped short of it where more would have meant
+padding, so the families that are least rich (craft, guards, intrigue, stores) stand at 36 to 53.
+A text is about the place alone: no word about the settlement, people only by role, nothing that
+says how many live in the keeper's household, and no gender mark in the Spanish. Nothing of
+versions 1 to 7 was edited, removed or reordered: the new texts carry `since=8` and `visible`
+filters them before the draw, so `--content 1` to `--content 7` give byte for byte what they gave
+before (checked against main for 4800 settlements as data and 4176 as the full text, in both
+languages, with and without the players' view, for each version). The same mixed run (3000
+settlements, seeds 1 to 3000):
+
+| Topic | Distinct seen | Effective | Median to a repeat | Within 5 | Within 10 | Recycled in 10 |
+|---|---:|---:|---:|---:|---:|---:|
+| Traits of the notable places, version 7 | 170 | 131 | 5 | 62% | 99% | 25% |
+| Traits of the notable places, version 8 | 1117 | 796 | 10 | 18% | 57% | 5% |
+| Stories of the notable places, version 7 | 171 | 131 | 5 | 62% | 98% | 25% |
+| Stories of the notable places, version 8 | 1006 | 700 | 9 | 19% | 59% | 6% |
+
+Notable places show in every settlement (two to six of them), so a reader met a repeated trait
+after 5 settlements in version 7 and meets one after about 10 in version 8: the median reaches the
+target of 10 for the traits and nearly for the stories. The families with fewer than 80 texts
+are the pools to grow next, by appending a version 9 block.
 
 ## What was not measured
 

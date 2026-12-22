@@ -453,7 +453,8 @@ def test_a_story_that_needs_company_gets_a_family_of_two_or_more(pool):
                 assert len(members) >= 2, (s.settlement_type, s.seed, p.id)
             if "children" in flags:
                 assert any(m.kinship == "child" for m in members), (s.settlement_type, s.seed)
-    assert checked > 50
+    # version 8 has many more texts, so the few that need company are drawn less often
+    assert checked > 10
 
 
 def test_a_constrained_place_on_a_map_with_room_for_one_shares_a_family_or_says_so():

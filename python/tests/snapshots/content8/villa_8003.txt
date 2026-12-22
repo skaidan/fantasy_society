@@ -1,0 +1,177 @@
+==========================================================================================
+                                   SETTLEMENT: Deepton
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                VILLA
+  Seed:                8003
+  Content:             8
+  Location:            Valley
+  Size:                Small
+  Age:                 Long-lived
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Craft - Artisan production
+  Visitor Flow:        Low - Occasional visitors
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Mixed
+  Population:          Sparse
+  Leadership:          Local lord/lady
+  Law Enforcement:     Well-equipped guard
+  Attitude:            Unfriendly
+  Crime Rate:          Very High
+  Wealth:              Average
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (7):
+    - Alchemist
+    - Tailor
+    - Blacksmith
+    - Weaver
+    - Butcher
+    - Tinker
+    - Carpenter
+
+  Services (2):
+    - Healer
+    - Guides
+
+  Worship Places (2):
+    - Shrine
+    - Altar
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Curious Comet (Alchemist)
+      A suit of armour stands in the corner and is said to turn its head a little when someone speaks of the weather.
+      An experiment in colour turned one wall a shade that no one can name, and visitors are invited to try.
+    - The Honest Oven (Butcher)
+      A tub of live crabs and eels clatters in the corner, and the cook speaks to them in a low, regretful voice.
+      A curse is said to follow anyone who puts salt on the bread before tasting it, and half the regulars carry salt just to test it.
+    - Altar of the Open Stone (Altar)
+      A shallow dish of oil burns in a niche, and passers-by top it up from small bottles they carry for the purpose.
+      People leave messages for the dead folded into small squares and slipped into a crack, and the crack never seems to fill.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Brisel Doremar, lady (woman, 38 years): rules
+      rewards the bearer of bad news with a cup of wine, and the bearer of good news with a long look; wants to have one night with no dreams at all
+    - Alvar Halmoor, captain of the guard (man, 33 years): keeps order
+      never raps on a door, only scratches it, and is always answered; wants to find who has been scratching rude words on the gatepost
+    - Falmor Zandrake, keeper of the altar (man, 54 years): leads worship
+      The Altar of the Open Stone
+      refuses to be addressed by a title, and answers to anything else; wants to build a drystone wall that stands a hundred years
+    - Elsbet Aldbrake, alchemist (woman, 50 years): runs a place
+      The Curious Comet
+      does everything left-handed in front of strangers, to be remembered; wants to polish a plain pebble until it shines like a jewel
+    - Dalmira Halmoor, butcher (woman, 30 years): runs a place
+      The Honest Oven
+      takes offence on behalf of other people, loudly; wants to clear the last of a very old credit
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Doremar (noble)
+        Brisel Doremar, 38: head of the family
+        Madrin Doremar, 36: husband
+    - Halmoor (craft)
+        Alvar Halmoor, 33: head of the family
+        Dalmira Halmoor, 30: wife
+    - Zandrake (poor)
+        Falmor Zandrake, 54: head of the family
+        Perrine Zandrake, 30: daughter
+        Armine Zandrake, 29: daughter
+    - Aldbrake (merchant)
+        Elsbet Aldbrake, 50: head of the family
+        Lorvin Aldbrake, 44: husband
+        Dorina Aldbrake, 28: daughter
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Grey Candlestick (circle of retainers; influence 1 of 5): led by Elsbet Aldbrake
+      Members: Brisel Doremar
+      Aim: draw up a fair roster for the long nights of the feast
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Debt: Brisel Doremar > Dalmira Halmoor
+    - Loyalty: Alvar Halmoor > Elsbet Aldbrake
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Villa: Deepton
+
+LOCATION: Valley
+AGE: Long-lived
+SPECIALTY: Craft - Artisan production
+
+This small villa combines commerce and community. The settlement features both merchant activity and established community structures.
+
+COMMUNITY:
+- Visitor Flow: Low - Occasional visitors
+- Demographics: Mixed
+- Population Density: Sparse
+- Leadership: Local lord/lady
+- Law Enforcement: Well-equipped guard
+- Crime Rate: Very High
+- Wealth: Average
+- Attitude: Unfriendly
+
+ESTABLISHMENTS:
+Shops: Alchemist, Tailor, Blacksmith, Weaver, Butcher, Tinker, Carpenter
+Services: Healer, Guides
+Worship: Shrine, Altar
+
+NOTABLE PLACES:
+The Curious Comet, an alchemist's workshop, deserves a mention. A suit of armour stands in the corner and is said to turn its head a little when someone speaks of the weather. An experiment in colour turned one wall a shade that no one can name, and visitors are invited to try.
+
+The Honest Oven is a butcher's shop. A tub of live crabs and eels clatters in the corner, and the cook speaks to them in a low, regretful voice. A curse is said to follow anyone who puts salt on the bread before tasting it, and half the regulars carry salt just to test it.
+
+Visitors will hear of the Altar of the Open Stone. A shallow dish of oil burns in a niche, and passers-by top it up from small bottles they carry for the purpose. People leave messages for the dead folded into small squares and slipped into a crack, and the crack never seems to fill.
+
+PEOPLE:
+Brisel Doremar, 38, is the lady of Deepton. Those who meet her notice that she rewards the bearer of bad news with a cup of wine, and the bearer of good news with a long look. She hopes to have one night with no dreams at all. She comes from the Doremar family, of noble stock, and shares a home with her husband.
+
+Alvar Halmoor, a man in his early thirties, is the captain of the guard, in charge of keeping order in Deepton. His people, the Halmoor family, are craftsfolk. At home he has his wife. He never raps on a door, only scratches it, and is always answered. He would give a great deal to find who has been scratching rude words on the gatepost.
+
+Falmor Zandrake leads the worship at the Altar of the Open Stone, and is 54 years old. The first thing you notice is that he refuses to be addressed by a title, and answers to anything else. He was born into the Zandrake family, people of little means, and lives with two daughters. He is determined to build a drystone wall that stands a hundred years.
+
+At 50, Elsbet Aldbrake is the alchemist of The Curious Comet. She comes from the Aldbrake family, merchants, and shares a home with her husband and a 28-year-old daughter. She is someone who does everything left-handed in front of strangers, to be remembered. She wants to polish a plain pebble until it shines like a jewel.
+
+Dalmira Halmoor runs The Honest Oven as a butcher. She is a woman in her early thirties. Those who meet her notice that she takes offence on behalf of other people, loudly. She is the wife of Alvar Halmoor, who heads the Halmoor family. What she wants most is to clear the last of a very old credit.
+
+FACTIONS:
+The Grey Candlestick is a circle of retainers, led by Elsbet Aldbrake, an alchemist. Its weight in the settlement is slight. Its declared aim is to draw up a fair roster for the long nights of the feast. Brisel Doremar is one of its people.
+
+Some ties between neighbours are common knowledge. Dalmira Halmoor paid for the cart that brought the family of Brisel Doremar here, and the sum is still unsettled. Alvar Halmoor has carried Elsbet Aldbrake's banner in three processions.
+
+RUMOURS:
+1. Folk say the place is exactly as well off as it was ten years ago, to the coin, and that it is deliberate.
+2. The rings left in the dish at The Curious Comet have begun to vanish one by one, and everyone who left one dreams of the same door.
+3. The lanterns of one street are being lit an hour late, and the lamplighter says he is ill.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. A group of elders cooks the accounts to hide growth from a tax collector. The real wealth is higher than anyone says. A newcomer who discovers the books would be a threat or an ally, depending on what he does with the knowledge.
+2. Seven rings are the keys of a sealed tomb far away, bound to each other so that whoever holds one dreams of the door. A collector with an accomplice among the customers is gathering all seven, and has six. Find the seventh before the collector does, or learn what sleeps behind the door.
+3. Under Dalmira Halmoor, The Old Shadow exists for one thing: to make a folk hero of a thief who escaped the gallows. It works by lending out knives, picks and ladders for a share of the take. The dark hour is when it moves its goods. The lamplighter is paid, or threatened, and is afraid of both. Light the lanterns yourself and the band will move to another street.
+
+SECRETS:
+- Brisel Doremar (lady): Has a second household in a neighbouring community and has been paying for it from the common purse.
+- Alvar Halmoor (captain of the guard): Opens a window every night at the stroke of three for something that has never quite come in.
+- Falmor Zandrake (keeper of the altar): Carries a seed pouch in the pocket and plants one in every empty plot, without leave.
+- Elsbet Aldbrake (alchemist): Once swore loyalty to two masters on the same day, in two different rooms.
+- Dalmira Halmoor (butcher): Is better with figures than the accountant and has been secretly correcting the books for years.
+
+FACTIONS AT WORK:
+- The Old Shadow (hidden: a band of criminals), led by Dalmira Halmoor. It wants to make a folk hero of a thief who escaped the gallows. It works by lending out knives, picks and ladders for a share of the take. Influence 5 of 5.
+- The Grey Candlestick: works by making itself needed in a hundred small ways. Influence 1 of 5.
+
+SECRET RELATIONS:
+- Debt: The Old Shadow paid the costs of the last trial of The Grey Candlestick, and the account is still not settled.
+- Old grudge: The Old Shadow remembers a promise that Falmor Zandrake made at harvest and broke by midwinter.
+
+==========================================================================================

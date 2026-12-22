@@ -1,0 +1,177 @@
+==========================================================================================
+                                     ENCLAVE: Deepton
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Villa
+  Semilla:                   8003
+  Contenido:                 8
+  Ubicación:                 Valle
+  Tamaño:                    Pequeño
+  Antigüedad:                Longeva
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Artesanía - Producción artesanal
+  Afluencia de visitantes:   Baja - Visitantes ocasionales
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Mixta
+  Densidad de población:     Dispersa
+  Liderazgo:                 Señor o señora local
+  Fuerzas del orden:         Guardia bien equipada
+  Actitud:                   Antipática
+  Delincuencia:              Muy alta
+  Riqueza:                   Media
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (7):
+    - Alquimista
+    - Sastre
+    - Herrero
+    - Tejedor
+    - Carnicero
+    - Calderero
+    - Carpintero
+
+  Servicios (2):
+    - Curandero
+    - Guías
+
+  Lugares de culto (2):
+    - Santuario
+    - Altar
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - El Cometa Curioso (Alquimista)
+      Una armadura se alza en un rincón y, según dicen, vuelve un poco la cabeza cuando alguien habla del tiempo.
+      Un experimento de color dejó una pared de un tono que nadie sabe nombrar, y se invita a los visitantes a intentarlo.
+    - El Horno Honrado (Carnicero)
+      En el rincón repiquetea una tina de cangrejos y anguilas vivas, y quien cocina les habla en voz baja y con pesar.
+      Se dice que una maldición persigue a quien echa sal al pan antes de probarlo, y la mitad de los habituales lleva sal solo para ponerla a prueba.
+    - Altar de la Piedra Abierta (Altar)
+      Un plato de aceite arde en un nicho, y quienes pasan lo rellenan con botellitas que llevan para eso.
+      La gente deja mensajes para los muertos doblados en cuadraditos y metidos en una grieta, y la grieta nunca parece llenarse.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Brisel Doremar, señora (mujer, 38 años): gobierna
+      premia al portador de malas noticias con una copa de vino y al de buenas con una mirada larga; quiere tener una noche sin ningún sueño
+    - Alvar Halmoor, capitán de la guardia (hombre, 33 años): mantiene el orden
+      nunca golpea una puerta, solo la rasca, y siempre le abren; quiere descubrir quién rasca palabras groseras en el poste de la puerta
+    - Falmor Zandrake, guardián del altar (hombre, 54 años): dirige el culto
+      El Altar de la Piedra Abierta
+      se niega a que lo traten por su título y responde a cualquier otra cosa; quiere levantar un muro de piedra seca que aguante cien años
+    - Elsbet Aldbrake, alquimista (mujer, 50 años): lleva un lugar
+      El Cometa Curioso
+      lo hace todo con la izquierda ante los forasteros, para que la recuerden; quiere pulir un guijarro corriente hasta que brille como una joya
+    - Dalmira Halmoor, carnicera (mujer, 30 años): lleva un lugar
+      El Horno Honrado
+      se ofende en nombre de otros, y a gritos; quiere saldar el último resto de un crédito muy antiguo
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Doremar (noble)
+        Brisel Doremar, 38: cabeza de familia
+        Madrin Doremar, 36: esposo
+    - Halmoor (artesana)
+        Alvar Halmoor, 33: cabeza de familia
+        Dalmira Halmoor, 30: esposa
+    - Zandrake (pobre)
+        Falmor Zandrake, 54: cabeza de familia
+        Perrine Zandrake, 30: hija
+        Armine Zandrake, 29: hija
+    - Aldbrake (mercantil)
+        Elsbet Aldbrake, 50: cabeza de familia
+        Lorvin Aldbrake, 44: esposo
+        Dorina Aldbrake, 28: hija
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - El Candelero Gris (círculo de allegados; influencia 1 de 5): dirige Elsbet Aldbrake
+      Miembros: Brisel Doremar
+      Objetivo: fijar un reparto justo de turnos para las largas noches de la fiesta
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Deuda: Brisel Doremar > Dalmira Halmoor
+    - Lealtad: Alvar Halmoor > Elsbet Aldbrake
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Villa: Deepton
+
+UBICACIÓN: Valle
+ANTIGÜEDAD: Longeva
+ESPECIALIDAD: Artesanía - Producción artesanal
+
+Esta villa, de tamaño pequeño, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.
+
+COMUNIDAD:
+- Afluencia de visitantes: Baja - Visitantes ocasionales
+- Demografía: Mixta
+- Densidad de población: Dispersa
+- Liderazgo: Señor o señora local
+- Fuerzas del orden: Guardia bien equipada
+- Delincuencia: Muy alta
+- Riqueza: Media
+- Actitud: Antipática
+
+ESTABLECIMIENTOS:
+Tiendas: alquimista, sastre, herrero, tejedor, carnicero, calderero, carpintero
+Servicios: curandero, guías
+Lugares de culto: santuario, altar
+
+LUGARES DESTACADOS:
+El Cometa Curioso, un taller de alquimista, merece una mención. Una armadura se alza en un rincón y, según dicen, vuelve un poco la cabeza cuando alguien habla del tiempo. Un experimento de color dejó una pared de un tono que nadie sabe nombrar, y se invita a los visitantes a intentarlo.
+
+El Horno Honrado es una carnicería. En el rincón repiquetea una tina de cangrejos y anguilas vivas, y quien cocina les habla en voz baja y con pesar. Se dice que una maldición persigue a quien echa sal al pan antes de probarlo, y la mitad de los habituales lleva sal solo para ponerla a prueba.
+
+Cualquier visitante oirá hablar del Altar de la Piedra Abierta. Un plato de aceite arde en un nicho, y quienes pasan lo rellenan con botellitas que llevan para eso. La gente deja mensajes para los muertos doblados en cuadraditos y metidos en una grieta, y la grieta nunca parece llenarse.
+
+GENTE:
+Brisel Doremar, de 38 años, es la señora de Deepton. Quien la conoce nota que premia al portador de malas noticias con una copa de vino y al de buenas con una mirada larga. Aspira a tener una noche sin ningún sueño. Es de la familia Doremar, de sangre noble, y comparte casa con su esposo.
+
+Alvar Halmoor, un hombre de treinta y pocos, es el capitán de la guardia, a cargo del orden en Deepton. Los Halmoor, su familia, son gente de oficio. En su casa tiene a su esposa. Nunca golpea una puerta, solo la rasca, y siempre le abren. Daría lo que fuera por descubrir quién rasca palabras groseras en el poste de la puerta.
+
+Falmor Zandrake tiene 54 años y dirige el culto del Altar de la Piedra Abierta. Lo primero que se nota es que se niega a que lo traten por su título y responde a cualquier otra cosa. Nació en la familia Zandrake, gente de pocos recursos, y vive con dos hijas. Se ha propuesto levantar un muro de piedra seca que aguante cien años.
+
+A los 50 años, Elsbet Aldbrake es la alquimista de El Cometa Curioso. Es de la familia Aldbrake, mercaderes, y comparte casa con su esposo y una hija de 28 años. Es alguien que lo hace todo con la izquierda ante los forasteros, para que la recuerden. Quiere pulir un guijarro corriente hasta que brille como una joya.
+
+Dalmira Halmoor lleva El Horno Honrado como carnicera. Es una mujer de treinta y pocos. Quien la conoce nota que se ofende en nombre de otros, y a gritos. Es la esposa de Alvar Halmoor, cabeza de la familia Halmoor. Lo que más desea es saldar el último resto de un crédito muy antiguo.
+
+FACCIONES:
+El Candelero Gris es un círculo de allegados que dirige Elsbet Aldbrake, alquimista. Su peso en el lugar es escaso. Su objetivo declarado es fijar un reparto justo de turnos para las largas noches de la fiesta. Entre los suyos está Brisel Doremar.
+
+Hay lazos entre vecinos que todo el mundo conoce. Dalmira Halmoor pagó el carro que trajo hasta aquí a la familia de Brisel Doremar, y la suma sigue sin saldarse. Alvar Halmoor ha llevado el estandarte de Elsbet Aldbrake en tres procesiones.
+
+RUMORES:
+1. La gente dice que el lugar está exactamente igual de acomodado que hace diez años, hasta la última moneda, y que es deliberado.
+2. Los anillos que se dejan en el cuenco de El Cometa Curioso han empezado a desaparecer uno a uno, y todos los que dejaron uno sueñan con la misma puerta.
+3. Los faroles de una calle se encienden con una hora de retraso, y el farolero dice que está enfermo.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. Un grupo de ancianos maquilla las cuentas para ocultar el crecimiento a un recaudador. La riqueza real es mayor de lo que nadie dice. Un recién llegado que descubra los libros sería una amenaza o un aliado, según lo que haga con ese saber.
+2. Siete anillos son las llaves de una tumba sellada lejos de aquí, ligados entre sí de modo que quien lleva uno sueña con la puerta. Un coleccionista, con un cómplice entre los clientes, reúne los siete, y tiene seis. Cabe hallar el séptimo antes que el coleccionista, o averiguar qué duerme tras la puerta.
+3. Bajo Dalmira Halmoor, La Sombra Vieja persigue un fin: convertir en héroe popular a un ladrón que se escapó de la horca. Para ello actúa prestando cuchillos, ganzúas y escaleras a cambio de una parte del botín. La hora oscura es cuando mueve su mercancía. Al farolero le pagan, o lo amenazan, y teme las dos cosas. Quien encienda los faroles por su cuenta hará que la banda se mude a otra calle.
+
+SECRETOS:
+- Brisel Doremar (señora): Tiene una segunda casa en una comunidad vecina y la paga con la bolsa común.
+- Alvar Halmoor (capitán de la guardia): Abre una ventana cada noche a las tres en punto para algo que nunca llega a entrar.
+- Falmor Zandrake (guardián del altar): Lleva una bolsita de semillas en el bolsillo y planta una en cada solar vacío, sin permiso.
+- Elsbet Aldbrake (alquimista): Juró lealtad a dos amos el mismo día, en dos salas distintas.
+- Dalmira Halmoor (carnicera): Se maneja con las cifras mejor que el contable y corrige en secreto los libros desde hace años.
+
+FACCIONES EN ACCIÓN:
+- La Sombra Vieja (oculta: una banda criminal), dirigida por Dalmira Halmoor. Quiere convertir en héroe popular a un ladrón que se escapó de la horca. Actúa prestando cuchillos, ganzúas y escaleras a cambio de una parte del botín. Influencia 5 de 5.
+- El Candelero Gris: actúa haciéndose imprescindible de cien pequeñas maneras. Influencia 1 de 5.
+
+RELACIONES SECRETAS:
+- Deuda: La Sombra Vieja pagó las costas del último juicio de El Candelero Gris, y la cuenta sigue sin saldarse.
+- Viejo rencor: La Sombra Vieja recuerda una promesa que Falmor Zandrake hizo en la cosecha y rompió antes del solsticio de invierno.
+
+==========================================================================================
