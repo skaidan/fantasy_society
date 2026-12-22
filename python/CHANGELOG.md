@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+- Added: content version 6, the latest and the new default. It adds 50 goals and 50 methods to
+  each of the 14 kinds of faction (`faction_goals.GOALS` and `METHODS`, from 10 to 60 each), 700
+  goals and 700 methods in all, in English and Spanish. A goal is an infinitive read after "wants
+  to" / "Quiere" and a method a gerund read after "works by" / "Actúa"; every goal has a theme
+  (money, land, faith, order, secrets or folk) so that rivalries still find a match, and the
+  goals that a faction would not say in public (spying, the ruin of a rival, a cover-up, a crime)
+  are added to `PRIVATE` and only a hidden faction has them. They are appended with `added(6, ...)`
+  after the options of version 1, so nothing of versions 1 to 5 changed: `content=1` to
+  `content=5` give byte for byte what they gave before, and a seed with no `content` now gives a
+  version 6 settlement. New module `faction_goals_6`.
 - Added: content version 5, the latest and the new default. It adds 32 reasons to each of the 18
   lists of `relation_reasons.REASONS` (every kind of bond and the ends it can join: person and
   person, faction and faction, faction and person, person and faction), from 8 to 40 each, 576 in

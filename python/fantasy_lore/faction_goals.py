@@ -9,7 +9,8 @@ Every goal has a ``theme``: money, land, faith, order, secrets or folk. Two fact
 rivals only when their goals share a theme, so that the rivalry has something to collide on.
 """
 
-from .content import visible
+from .content import added, visible
+from .faction_goals_6 import GOAL_BLOCKS, METHOD_BLOCKS
 
 # (theme, English, Spanish)
 Goal = tuple[str, str, str]
@@ -1295,6 +1296,18 @@ PRIVATE: dict[str, frozenset[int]] = {
     "household": frozenset({2, 8, 9}),
     "court": frozenset({2, 4}),
 }
+
+# Content version 6: 50 more goals and 50 more methods for every kind, after every earlier one so
+# that no index of versions 1 to 5 moves; the new goals that only a hidden faction may have join
+# ``PRIVATE`` under their own indexes.
+for _kind in KINDS:
+    _private = set(PRIVATE.get(_kind, frozenset()))
+    for _is_private, _theme, _en, _es in GOAL_BLOCKS[_kind]:
+        if _is_private:
+            _private.add(len(GOALS[_kind]))
+        GOALS[_kind].append(added(6, (_theme, _en, _es)))
+    PRIVATE[_kind] = frozenset(_private)
+    METHODS[_kind] += [added(6, method) for method in METHOD_BLOCKS[_kind]]
 
 
 def public_goals(kind: str) -> list[tuple[str, str, str]]:

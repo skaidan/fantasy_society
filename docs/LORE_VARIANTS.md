@@ -9,8 +9,9 @@ mechanism with no new lore, is done: `fantasy_lore/content.py` and
 [python-lore.md](python-lore.md#the-content-version). Step 2, content version 2 with many more
 traits, wants and secrets, is done too, and so is content version 3 with many more again: see "Step 2
 results" and "Step 2b results" at the end of section 5. Step 3, content version 4 with many more
-general rumours (the place and people rumours; see "Step 3 results" below), is done. Step 4 is under way:
-content version 5 has many more relation reasons (see "Step 4a results" below). The numbers in
+general rumours (the place and people rumours; see "Step 3 results" below), is done. Step 4 is done in
+two parts: content version 5 has many more relation reasons (see "Step 4a results" below) and
+content version 6 has many more faction goals and methods (see "Step 4b results" below). The numbers in
 sections 1 to 4 describe **version 1** (`--content 1`), which is the first release's lore and which
 the script still gives byte for byte.
 
@@ -348,7 +349,8 @@ script and updates the numbers here):
    The rumours about the place and the world and the rumours about the people are **done** in
    content version 4: see "Step 3 results" below.
 4. Relation reasons, faction goals and methods, why a head lives alone. The relation reasons are
-   **done** in content version 5: see "Step 4a results" below.
+   **done** in content version 5 and the faction goals and methods in content version 6: see "Step
+   4a results" and "Step 4b results" below. Why a head lives alone is still to do.
 5. Notable places: traits and stories.
 6. Frames chosen by position: a draw (or a hash of the seed) for the people paragraph, the faction
    paragraph, the place openings; this needs the version, because it changes the text of every
@@ -522,6 +524,39 @@ settlement with several relations of the same kind and ends shares one list amon
 recycled in the last ten settlements falls from two fifths to one eleventh for the known reasons
 and from one fifth to one twentieth for the secret ones. Reaching a median of 10 for the known
 reasons would need about twice as many again.
+
+### Step 4b results (content version 6, the faction goals and methods)
+
+Version 6 appends 50 goals and 50 methods to each of the 14 kinds of faction (`faction_goals.GOALS`
+and `METHODS`, from 10 to 60 each): 700 new goals and 700 new methods, in English and Spanish, in
+`faction_goals_6.py`. A goal is something that can be won or lost soon, an infinitive that reads
+after "wants to", "Its declared aim is to" and "For now it is working to"; a method is a gerund
+that reads after "works by" and "it goes about it by", often a little shady, for the game master.
+Every goal has a theme (money, land, faith, order, secrets or folk), each theme at least four
+times for each kind so that two factions of a kind can be rivals, and about 1 goal in 5 is private
+(one a faction would not say in public: spying, the ruin of a rival, a cover-up, a crime) for the
+merchants, the criminal, the household and the court, and fewer for the others: 73 of the 700 are
+private, and a public faction never states one. Nothing of versions 1 to 5 was edited, removed or
+reordered: the new options carry `since=6` and are filtered out by `visible` before the draw, so
+`--content 1` to `--content 5` give byte for byte what they gave before (checked for each of
+versions 1 to 5 on 4800 settlements, six types by 200 seeds with no profile and with each of three
+profiles, as the data of the whole settlement, and on 4176 full texts in both languages, with and
+without the player copy, against the same code of the base branch; a small set of goldens of
+version 6 is added). The same mixed run (3000 settlements, seeds 1 to 3000), once with
+`--content 5` and once with `--content 6`:
+
+| Topic | Distinct seen | Effective | Median to a repeat | Within 5 | Within 10 | Recycled in 10 |
+|---|---:|---:|---:|---:|---:|---:|
+| Goals of the public factions, version 5 | 121 | 100 | 6 | 46% | 91% | 24% |
+| Goals of the public factions, version 6 | 714 | 595 | 13 | 10% | 37% | 4% |
+| Methods of the factions (game master), version 5 | 142 | 123 | 6 | 46% | 93% | 22% |
+| Methods of the factions (game master), version 6 | 844 | 706 | 13 | 11% | 37% | 4% |
+
+A settlement shows 2.5 public goals and 2.7 methods, so a reader meets a repeat of a goal or a
+method after 13 settlements, not 6, and both pass the target of 10. The share recycled in the
+last ten settlements falls from about a quarter to one twenty-fifth. The draw of a goal is still
+one `choice` of the goals that its kind may state and that the map allows, so a hidden faction
+can draw any of the 60 and a public one any of the 46 to 59 that are not private.
 
 ## What was not measured
 

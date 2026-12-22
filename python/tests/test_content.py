@@ -55,20 +55,20 @@ def _the_version_is_restored():
 # -- the API -------------------------------------------------------------------------------------
 
 
-def test_the_latest_version_is_five_and_version_one_is_still_the_first_release():
-    assert content.CONTENT_VERSION == 5
+def test_the_latest_version_is_six_and_version_one_is_still_the_first_release():
+    assert content.CONTENT_VERSION == 6
     settlement = EnclaveGenerator().generate_settlement(SettlementType.CITY, seed=3)
-    assert settlement.content == 5
-    assert settlement_to_dict(settlement)["content"] == 5
+    assert settlement.content == 6
+    assert settlement_to_dict(settlement)["content"] == 6
     old = EnclaveGenerator().generate_settlement(SettlementType.CITY, seed=3, content=1)
     assert old.content == 1 and settlement_to_dict(old)["content"] == 1
 
 
-@pytest.mark.parametrize("bad", [0, -1, 6, 99])
+@pytest.mark.parametrize("bad", [0, -1, 7, 99])
 def test_a_version_that_does_not_exist_is_an_error_with_a_clear_message(bad):
     with pytest.raises(content.ContentVersionError, match=f"content version {bad} does not exist"):
         EnclaveGenerator().generate_settlement(SettlementType.VILLAGE, seed=1, content=bad)
-    with pytest.raises(ValueError, match="choose a number from 1 to 5"):
+    with pytest.raises(ValueError, match="choose a number from 1 to 6"):
         EnclaveGenerator().generate_multiple(2, seed=1, content=bad)
 
 
@@ -181,7 +181,7 @@ def test_cli_content_option(capsys):
 
 
 @pytest.mark.parametrize("command", [["generate"], ["world", str(WHOLE), "-o", "unused"]])
-@pytest.mark.parametrize("bad", ["0", "6", "-3", "one", "1.5"])
+@pytest.mark.parametrize("bad", ["0", "7", "-3", "one", "1.5"])
 def test_cli_rejects_a_version_that_does_not_exist(capsys, command, bad):
     assert main([*command, "--content", bad]) == 2
     error = capsys.readouterr().err
@@ -198,7 +198,7 @@ def test_cli_world_accepts_content(tmp_path, capsys):
 
 def test_run_world_rejects_a_version_that_does_not_exist(tmp_path):
     with pytest.raises(content.ContentVersionError):
-        run_world(WHOLE, tmp_path / "w", content=6, say=lambda _line: None)
+        run_world(WHOLE, tmp_path / "w", content=7, say=lambda _line: None)
     assert not (tmp_path / "w").exists()
 
 

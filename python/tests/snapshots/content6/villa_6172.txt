@@ -1,0 +1,219 @@
+==========================================================================================
+                                   SETTLEMENT: Highdeep
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                VILLA
+  Seed:                6172
+  Content:             6
+  Location:            Underground
+  Size:                Large
+  Age:                 Long-lived
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Religious - Spiritual center
+  Visitor Flow:        Low - Occasional visitors
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Homogeneous
+  Population:          Moderate
+  Leadership:          Oligarchy
+  Law Enforcement:     Well-equipped guard
+  Attitude:            Neutral
+  Crime Rate:          High
+  Wealth:              Poor
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (12):
+    - Tavern
+    - Baker
+    - Potter
+    - Jeweler
+    - Bank
+    - Tinker
+    - Healer
+    - Armor Smith
+    - Inn
+    - Leatherworker
+    - Stables
+    - Alchemist
+
+  Services (1):
+    - Banking
+
+  Worship Places (1):
+    - Sacred Site
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Golden Seal (Bank)
+      Receipts are written in two colours of ink, and the owner is proud of knowing which shade belongs to which year.
+      It is said that the vault holds a pledge so old that nobody remembers who gave it or what it was meant to secure.
+    - The Sharp Thread (Leatherworker)
+      Tools hang on a board in the exact shape of their own outline, so that a missing one leaves a plain gap.
+      A fire once destroyed the shop's stock, and the neighbours came the next morning each carrying one thing for the maker to begin again.
+    - The Three Stones (Sacred Site)
+      A single candle burns in a niche, sheltered from the wind by a clay hood blackened with soot.
+      A man who moved it three times found the stone back in place each spring, and eventually built a fence around it.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Aurelo Lorrik, oligarch (man, 61 years): sits on the council
+      dislikes hills, loves valleys, and distrusts anyone who prefers the heights; wants to find a use for the empty hall that everybody ignores
+    - Ottilie Caldrake, oligarch (woman, 51 years): sits on the council
+      asks three advisers the same question and weighs the answers by their tone; wants to reward the quiet worker who is never noticed
+    - Belmar Caldrake, oligarch (man, 48 years): sits on the council
+      likes to sit where the draught is worst, "to keep the mind clear"; wants to shorten the long meetings by one hour, then another
+    - Yselda Lorrik, oligarch (woman, 55 years): sits on the council
+      never says "I" when announcing a decision, only "it has been agreed"; wants to see two old friends reconciled
+    - Talbor Dellrake, oligarch (man, 51 years): sits on the council
+      refuses every gift, and has been known to accept the second offer; wants to step down on his own terms, while still wanted
+    - Teodor Edmoor, captain of the guard (man, 48 years): keeps order
+      greets the dawn, the dusk and the dog, in that order; wants to hold a post long enough to see a recruit become a veteran
+    - Calder Denholt, keeper of the sacred site (man, 74 years): leads worship
+      The Three Stones
+      scatters grain on the steps for sparrows, as a sacrament of its own; wants to spin a thread so fine that it can hardly be seen
+    - Falmor Lorrik, banker (man, 33 years): runs a place
+      The Golden Seal
+      will not let a candle burn to the very end, "to leave the light some dignity"; wants to get a really good scale and trust it
+    - Ulvane Valmoor, leatherworker (woman, 30 years): runs a place
+      The Sharp Thread
+      polishes the same shelf all day whether it needs it or not; wants to get paid on the first day instead of the fifth
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Lorrik (merchant)
+        Aurelo Lorrik, 61: head of the family
+        Yselda Lorrik, 55: wife
+        Lorcan Lorrik, 80: father
+        Falmor Lorrik, 33: son
+    - Caldrake (merchant)
+        Ottilie Caldrake, 51: head of the family
+        Belmar Caldrake, 48: husband
+    - Dellrake (merchant)
+        Talbor Dellrake, 51: head of the family
+        Merric Dellrake, 50: husband
+        Stellan Dellrake, 72: father
+        Carvel Dellrake, 30: son
+    - Edmoor (common)
+        Teodor Edmoor, 48: head of the family
+        Edrina Edmoor, 28: daughter
+    - Denholt (common)
+        Calder Denholt, 74: head of the family
+        Gerrin Denholt, 83: brother
+    - Valmoor (craft)
+        Ulvane Valmoor, 30: head of the family
+        has never married and lives alone
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Patient Wagon (company of merchants; influence 2 of 5): led by Falmor Lorrik
+      Members: Ottilie Caldrake
+      Aim: fund a chapel for travellers at the edge of the settlement
+    - The Patient Key (circle of retainers; influence 4 of 5): led by Yselda Lorrik
+      Members: Aurelo Lorrik, Talbor Dellrake, Ottilie Caldrake
+      Aim: make the new servants feel welcome in the house
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Alliance: The Patient Key - The Patient Wagon
+    - Loyalty: Calder Denholt > Ulvane Valmoor
+    - Loyalty: Belmar Caldrake > The Patient Wagon
+    - Debt: Teodor Edmoor > Yselda Lorrik
+    - Loyalty: Talbor Dellrake > Aurelo Lorrik
+    - Alliance: Falmor Lorrik - Ottilie Caldrake
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Villa: Highdeep
+
+LOCATION: Underground
+AGE: Long-lived
+SPECIALTY: Religious - Spiritual center
+
+This large villa combines commerce and community. The settlement features both merchant activity and established community structures.
+
+COMMUNITY:
+- Visitor Flow: Low - Occasional visitors
+- Demographics: Homogeneous
+- Population Density: Moderate
+- Leadership: Oligarchy
+- Law Enforcement: Well-equipped guard
+- Crime Rate: High
+- Wealth: Poor
+- Attitude: Neutral
+
+ESTABLISHMENTS:
+Shops: Tavern, Baker, Potter, Jeweler, Bank, Tinker, Healer, Armor Smith, Inn, Leatherworker, Stables, Alchemist
+Services: Banking
+Worship: Sacred Site
+
+NOTABLE PLACES:
+The Golden Seal, a bank, deserves a mention. Receipts are written in two colours of ink, and the owner is proud of knowing which shade belongs to which year. It is said that the vault holds a pledge so old that nobody remembers who gave it or what it was meant to secure.
+
+The Sharp Thread is a leatherworker's workshop. Tools hang on a board in the exact shape of their own outline, so that a missing one leaves a plain gap. A fire once destroyed the shop's stock, and the neighbours came the next morning each carrying one thing for the maker to begin again.
+
+Visitors will hear of The Three Stones, a sacred site. A single candle burns in a niche, sheltered from the wind by a clay hood blackened with soot. A man who moved it three times found the stone back in place each spring, and eventually built a fence around it.
+
+PEOPLE:
+Aurelo Lorrik, 61, is one of those who govern Highdeep, as an oligarch. Those who meet him notice that he dislikes hills, loves valleys, and distrusts anyone who prefers the heights. He hopes to find a use for the empty hall that everybody ignores. He comes from the Lorrik family, merchants, and shares a home with his wife, his father and a 33-year-old son.
+
+Ottilie Caldrake, a woman in her early fifties, sits among the rulers of Highdeep as an oligarch. Her people, the Caldrake family, are merchants. At home she has her husband. She asks three advisers the same question and weighs the answers by their tone. She would give a great deal to reward the quiet worker who is never noticed.
+
+Belmar Caldrake shares in the government of Highdeep as an oligarch, and is 48 years old. The first thing you notice is that he likes to sit where the draught is worst, "to keep the mind clear". He is the husband of Ottilie Caldrake, who heads the Caldrake family. He is determined to shorten the long meetings by one hour, then another.
+
+At 55, Yselda Lorrik has a say in how Highdeep is governed, as an oligarch. She is the wife of Aurelo Lorrik, who heads the Lorrik family. She is someone who never says "I" when announcing a decision, only "it has been agreed". She wants to see two old friends reconciled.
+
+Talbor Dellrake is one of those who govern Highdeep, as an oligarch. He is a man in his early fifties. Those who meet him notice that he refuses every gift, and has been known to accept the second offer. His people, the Dellrake family, are merchants. At home he has his husband, his father and a 30-year-old son. What he wants most is to step down on his own terms, while still wanted.
+
+Teodor Edmoor, 48, is the captain of the guard, in charge of keeping order in Highdeep. He greets the dawn, the dusk and the dog, in that order. He hopes to hold a post long enough to see a recruit become a veteran. He was born into the Edmoor family, common folk, and lives with a 28-year-old daughter.
+
+Calder Denholt, an elderly man, leads the worship at The Three Stones. The first thing you notice is that he scatters grain on the steps for sparrows, as a sacrament of its own. He comes from the Denholt family, common folk, and shares a home with his brother. He would give a great deal to spin a thread so fine that it can hardly be seen.
+
+Falmor Lorrik is the banker of The Golden Seal, and is 33 years old. He is someone who will not let a candle burn to the very end, "to leave the light some dignity". He is determined to get a really good scale and trust it. He is the son of Aurelo Lorrik, who heads the Lorrik family.
+
+At 30, Ulvane Valmoor runs The Sharp Thread as a leatherworker. She was born into the Valmoor family, craftsfolk. She has never married and lives alone. Those who meet her notice that she polishes the same shelf all day whether it needs it or not. She wants to get paid on the first day instead of the fifth.
+
+FACTIONS:
+The Patient Wagon is a company of merchants, led by Falmor Lorrik, a banker. It is heard now and then, and seldom obeyed. Its declared aim is to fund a chapel for travellers at the edge of the settlement. Ottilie Caldrake is one of its people. The members of The Patient Key and The Patient Wagon have intermarried so often that few of them could say which they belong to. Belmar Caldrake gives The Patient Wagon a tenth of everything he earns, though nobody asked.
+
+Yselda Lorrik, an oligarch, leads The Patient Key, a circle of retainers. For now it is working to make the new servants feel welcome in the house. It counts Aurelo Lorrik, Talbor Dellrake and Ottilie Caldrake among its members. It is one of the strongest voices in the settlement.
+
+Some ties between neighbours are common knowledge. Calder Denholt was married in Ulvane Valmoor's house, and counts Ulvane Valmoor's family as his own. Teodor Edmoor owes Yselda Lorrik a cartload of firewood from the winter when his own ran out. Aurelo Lorrik gave Talbor Dellrake a first chance when nobody else would, and he repays it with loyalty. When fire took Ottilie Caldrake's stock, Falmor Lorrik opened a storeroom and asked for nothing.
+
+RUMOURS:
+1. The people here neither welcome nor reject strangers, and a visitor who tried to start a conversation was answered with the weather.
+2. They say a customer demanded a refund for a charm that did not work, and the mage gave it and was visibly relieved.
+3. Teodor Edmoor was seen paying a fine out of his own pocket.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The people are unsure how to act after a scandal: a stranger who was welcomed here once betrayed them. The wound is half healed. A visitor who behaves with patience and quiet goodwill will slowly find acceptance, and then be asked for a favour.
+2. The charm was a fake made by an assistant while the mage was away, and the mage did not wish to be associated with it. The assistant is selling fakes secretly under the mage's name, and has dozens of customers. The mage needs a witness to confront him.
+3. The fine was for somebody whom Teodor Edmoor arrested and who could not pay; Teodor Edmoor is pursuing a goal of his own and thinks a clean record in the quarter helps. It is a kind act and also a lever: the person fined now owes the watch.
+
+SECRETS:
+- Aurelo Lorrik (oligarch): Keeps a list of those who would gladly see him gone.
+- Ottilie Caldrake (oligarch): Borrows books and never returns them, and has a secret room that is nothing but borrowed.
+- Belmar Caldrake (oligarch): Lets a favoured merchant ignore the tolls in return for a share, and has told nobody.
+- Yselda Lorrik (oligarch): Made a pact to be spared from the next bitter winter, and does not know what has been spared in her place.
+- Talbor Dellrake (oligarch): Is far less well off than he lets it be known, and the treasury is hollow.
+- Teodor Edmoor (captain of the guard): Turned a blind eye to a feud that has since turned violent, and fears the blame.
+- Calder Denholt (keeper of the sacred site): Finds mushrooms that make people see things, and sells them to travellers as tonic.
+- Falmor Lorrik (banker): Has bought up the debts of the customers who owe him for goods, to keep them close.
+- Ulvane Valmoor (leatherworker): Has a partner whom nobody knows about.
+
+FACTIONS AT WORK:
+- The White Mask (hidden: a band of criminals), led by Ulvane Valmoor. It wants to free its prisoners by forging an order of release. It works by tipping off the watch about its own rivals. Influence 2 of 5.
+- The Patient Wagon: works by delaying its payments until its creditors grow desperate. Influence 2 of 5.
+- The Patient Key: works by keeping the family's feuds fresh with a few quiet words. Influence 4 of 5.
+
+SECRET RELATIONS:
+- Alliance: The Patient Wagon and The White Mask pay one person between them to argue their cases before the court.
+- Blackmail: Talbor Dellrake knows that Ottilie Caldrake took money from both sides of a lawsuit.
+- Debt: Teodor Edmoor still owes Aurelo Lorrik the wages for a roof that Aurelo Lorrik raised in a single week.
+
+==========================================================================================

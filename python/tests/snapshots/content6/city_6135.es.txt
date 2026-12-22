@@ -1,0 +1,293 @@
+==========================================================================================
+                                   ENCLAVE: Trellcourt
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Ciudad
+  Semilla:                   6135
+  Contenido:                 6
+  Ubicación:                 Bosque
+  Tamaño:                    Grande
+  Antigüedad:                Joven
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Centro académico - Centro del saber
+  Afluencia de visitantes:   Muy alta - Destino de primer orden
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Muy diversa
+  Densidad de población:     Alta - Densidad urbana
+  Liderazgo:                 Democracia
+  Fuerzas del orden:         Abrumadoras
+  Actitud:                   Antipática
+  Delincuencia:              Alta
+  Riqueza:                   Media
+
+DISTRITOS
+------------------------------------------------------------------------------------------
+    - Distrito mercantil: población grande, carácter acomodado
+    - Puerto: población grande, carácter moderado
+    - Barrio de artesanos: población pequeña, carácter acomodado
+    - Centro administrativo: población grande, carácter moderado
+    - Barrio popular: población mediana, carácter humilde
+    - Barrio militar: población pequeña, carácter humilde
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (20):
+    - Fabricante de armaduras
+    - Librería
+    - Herrero
+    - Banco
+    - Alfarero
+    - Herborista
+    - Establos
+    - Artesano del cuero
+    - Carnicero
+    - Carpintero
+    - Calderero
+    - Joyero
+    - Taberna
+    - Panadero
+    - Tejedor
+    - Alquimista
+    - Escriba
+    - Posada
+    - Cantero
+    - Sastre
+
+  Servicios (8):
+    - Maestro de caravanas
+    - Gremio de magos
+    - Corredor de información
+    - Guías
+    - Posada
+    - Curanderos
+    - Servicios bancarios
+    - Alquiler de guardias
+
+  Lugares de culto (5):
+    - Santuarios
+    - Altares
+    - Catedral
+    - Lugares sagrados
+    - Gran templo
+
+  Lugares emblemáticos (4):
+    - Teatro
+    - Mercado cubierto
+    - Puentes
+    - Plazas
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - El Libro Firme (Banco)
+      Las monedas se cuentan en voz alta con voz monótona, y se espera que todos en la sala cuenten en silencio.
+      Aquí se coló una vez un pagaré falso con tanta habilidad que quien lleva el banco lo enmarcó, y un cartel a su lado dice «mejor que los nuestros».
+    - La Gavilla Justa (Carnicero)
+      El suelo se espolvorea con harina o serrín según el día de la semana, y los clientes aprenden a interpretarlo.
+      Se dice que el primer dueño empezó con un horno prestado y un único saco de harina, y el saco cuelga de la pared como trofeo.
+    - El Caldero Torcido (Taberna)
+      La única sopa es la que trae en una olla el primer cliente del día.
+      Un viajero pagó una vez su cuenta con un mapa plegado en forma de pájaro. Sigue colgado tras la barra, y nadie ha logrado desdoblarlo.
+    - La Llave Oculta (Alquimista)
+      En el aire flota un leve olor a azúcar quemado, y las velas arden con un color ligeramente distinto cada hora.
+      Una enemistad con otra casa del oficio terminó cuando ambas descubrieron que escribían en secreto el mismo libro.
+    - Catedral de la Cosecha Fiel (Catedral)
+      Un viejo tapiz cubre un muro, tan desvaído que los fieles cuentan tres versiones distintas de lo que representa.
+      Un ladrón se escondió una vez entre las vigas durante la noche y se fue al amanecer, dejando todo lo que había robado en otra parte; los bienes fueron devueltos a sus dueños.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Evrin Velmoor, alcalde (hombre, 34 años): gobierna
+      Barrio popular
+      tiene un estómago de hierro y un corazón tierno, y a ninguno se le consulta nunca; quiere dejar el recuerdo de una buena obra
+    - Lander Oakhalvane, mariscal de la guardia (hombre, 40 años): mantiene el orden
+      Barrio militar
+      habla de cosas terribles en tono alegre; quiere transmitir un truco del oficio a alguien que sepa usarlo bien
+    - Osmund Rovane, guardián de los santuarios (hombre, 56 años): dirige el culto
+      Barrio de artesanos
+      sabe el nombre de cada flor silvestre de la colina, e inventa los que ignora; quiere responder a una duda que ha sobrevivido a todas las oraciones
+    - Casmira Nelbrake, banquera (mujer, 42 años): lleva un lugar
+      El Libro Firme; Barrio de artesanos
+      pesa una moneda en la palma, luego en la balanza y luego en la conciencia; quiere encontrar un camino mejor para los carros y guardar el secreto
+    - Larkin Brenmoor, carnicero (hombre, 38 años): lleva un lugar
+      La Gavilla Justa; Puerto
+      empaqueta cada venta en paja, aunque sea un solo botón; quiere lograr que un forastero honrado vuelva una segunda vez
+    - Arlo Velmoor, tabernero (hombre, 52 años): lleva un lugar
+      El Caldero Torcido; Barrio popular
+      guarda un taburete para el único cliente que siempre va de pie; quiere devolver a la comunidad el campo que se cerró con una valla
+    - Renvar Elmoor, alquimista (hombre, 34 años): lleva un lugar
+      La Llave Oculta; Barrio de artesanos
+      acaricia el morro de cada caballo como quien saluda a un conocido; quiere ver abolido un peaje que todo el mundo odia
+    - Danvel Volfmar, prelado (hombre, 50 años): lleva un lugar
+      La Catedral de la Cosecha Fiel; Puerto
+      presta herramientas sin pedir nada y lleva en la cabeza la cuenta de cuándo han de volver; quiere recuperar el vaso sagrado que se perdió en la riada
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Velmoor (corriente) - Barrio popular
+        Evrin Velmoor, 34: cabeza de familia
+        Arlo Velmoor, 52: padre
+    - Oakhalvane (corriente) - Barrio militar
+        Lander Oakhalvane, 40: cabeza de familia
+        Benna Oakhalvane, 64: madre
+    - Rovane (corriente) - Barrio de artesanos
+        Osmund Rovane, 56: cabeza de familia
+        Tristel Rovane, 20: hijo
+        Eldric Rovane, 2: nieto
+    - Nelbrake (mercantil) - Barrio de artesanos
+        Casmira Nelbrake, 42: cabeza de familia
+        Mattis Nelbrake, 43: esposo
+    - Brenmoor (artesana) - Puerto
+        Larkin Brenmoor, 38: cabeza de familia
+        Leona Brenmoor, 32: esposa
+        Soren Brenmoor, 15: hijo
+        Delmira Brenmoor, 5: hija
+        Stellan Brenmoor, 3: hijo
+    - Elmoor (artesana) - Barrio de artesanos
+        Renvar Elmoor, 34: cabeza de familia
+        Gorvan Elmoor, 58: padre
+    - Volfmar (corriente) - Puerto
+        Danvel Volfmar, 50: cabeza de familia
+        Delric Volfmar, 34: hijo
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Pluma Negra (círculo de estudiosos; influencia 3 de 5): dirige Renvar Elmoor
+      Objetivo: ganar una ayuda para comprar tinta, pergamino y velas durante el año
+    - La Moneda Dorada (compañía de mercaderes; influencia 3 de 5): dirige Casmira Nelbrake
+      Miembros: Larkin Brenmoor, Arlo Velmoor
+      Objetivo: costear la fiesta del patrón de los comerciantes para que nadie la llame mezquina
+    - La Clave Dorada (liga de burgueses; influencia 4 de 5): dirige Evrin Velmoor
+      Miembros: Larkin Brenmoor, Osmund Rovane
+      Objetivo: impedir que los forasteros abran tiendas sin permiso
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Alianza: La Pluma Negra - La Clave Dorada
+    - Rivalidad: Lander Oakhalvane - Larkin Brenmoor
+    - Deuda: Casmira Nelbrake > Evrin Velmoor
+    - Lealtad: Osmund Rovane > Renvar Elmoor
+    - Rivalidad: La Pluma Negra - Arlo Velmoor
+    - Rivalidad: Danvel Volfmar - Evrin Velmoor
+    - Amor: Arlo Velmoor - Renvar Elmoor
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Ciudad: Trellcourt
+
+UBICACIÓN: Bosque
+ANTIGÜEDAD: Joven
+GOBIERNO: Democracia
+TAMAÑO: Gran centro urbano
+ESPECIALIDAD: Centro académico - Centro del saber
+
+Esta gran ciudad se divide en 6 distritos diferenciados:
+
+El Distrito mercantil, de población numerosa, vive del comercio y ha hecho fortuna con él.
+
+El Puerto se gana un sustento digno con el mar y lo que trae; tiene una población numerosa.
+
+El Barrio de artesanos, de población pequeña, es un lugar de manos hábiles, y el buen oficio lo ha hecho próspero.
+
+El Centro administrativo es donde se despacha el papeleo; su población es numerosa.
+
+El Barrio popular, de población mediana, da techo a gente con muy poco dinero.
+
+El Barrio militar es un distrito militar de bolsa flaca; la población es pequeña.
+
+COMUNIDAD:
+- Afluencia de visitantes: Muy alta - Destino de primer orden
+- Demografía: Muy diversa
+- Densidad de población: Alta - Densidad urbana
+- Fuerzas del orden: Abrumadoras
+- Delincuencia: Alta
+- Riqueza: Media
+- Actitud: Antipática
+
+LUGARES EMBLEMÁTICOS:
+teatro, mercado cubierto, puentes, plazas
+
+ESTABLECIMIENTOS:
+Tiendas: fabricante de armaduras, librería, herrero, banco, alfarero, herborista, establos, artesano del cuero, carnicero, carpintero, calderero, joyero, taberna, panadero, tejedor, alquimista, escriba, posada, cantero, sastre
+Servicios: maestro de caravanas, gremio de magos, corredor de información, guías, posada, curanderos, servicios bancarios, alquiler de guardias
+Lugares de culto: santuarios, altares, catedral, lugares sagrados, gran templo
+
+LUGARES DESTACADOS:
+Un banco lleva el nombre de El Libro Firme. Las monedas se cuentan en voz alta con voz monótona, y se espera que todos en la sala cuenten en silencio. Aquí se coló una vez un pagaré falso con tanta habilidad que quien lleva el banco lo enmarcó, y un cartel a su lado dice «mejor que los nuestros».
+
+Otro nombre conocido es La Gavilla Justa, una carnicería. El suelo se espolvorea con harina o serrín según el día de la semana, y los clientes aprenden a interpretarlo. Se dice que el primer dueño empezó con un horno prestado y un único saco de harina, y el saco cuelga de la pared como trofeo.
+
+El Caldero Torcido, una taberna, merece una mención. La única sopa es la que trae en una olla el primer cliente del día. Un viajero pagó una vez su cuenta con un mapa plegado en forma de pájaro. Sigue colgado tras la barra, y nadie ha logrado desdoblarlo.
+
+La Llave Oculta es un taller de alquimista. En el aire flota un leve olor a azúcar quemado, y las velas arden con un color ligeramente distinto cada hora. Una enemistad con otra casa del oficio terminó cuando ambas descubrieron que escribían en secreto el mismo libro.
+
+Cualquier visitante oirá hablar de la Catedral de la Cosecha Fiel. Un viejo tapiz cubre un muro, tan desvaído que los fieles cuentan tres versiones distintas de lo que representa. Un ladrón se escondió una vez entre las vigas durante la noche y se fue al amanecer, dejando todo lo que había robado en otra parte; los bienes fueron devueltos a sus dueños.
+
+GENTE:
+Evrin Velmoor, de 34 años, es el alcalde de Trellcourt. Quien lo conoce nota que tiene un estómago de hierro y un corazón tierno, y a ninguno se le consulta nunca. Aspira a dejar el recuerdo de una buena obra. Es de la familia Velmoor, gente corriente, y comparte casa en el Barrio popular con su padre.
+
+Lander Oakhalvane, un hombre de cuarenta y pocos, es el mariscal de la guardia, a cargo del orden en Trellcourt. Los Oakhalvane, su familia, son gente corriente. En su casa tiene a su madre. Habla de cosas terribles en tono alegre. Daría lo que fuera por transmitir un truco del oficio a alguien que sepa usarlo bien.
+
+Osmund Rovane tiene 56 años y dirige el culto de Trellcourt como guardián de los santuarios. Lo primero que se nota es que sabe el nombre de cada flor silvestre de la colina, e inventa los que ignora. Nació en la familia Rovane, gente corriente, y vive en el Barrio de artesanos con un hijo de 20 años y un nieto. Se ha propuesto responder a una duda que ha sobrevivido a todas las oraciones.
+
+A los 42 años, Casmira Nelbrake es la banquera de El Libro Firme. Es de la familia Nelbrake, mercaderes, y comparte casa con su esposo. Es alguien que pesa una moneda en la palma, luego en la balanza y luego en la conciencia. Quiere encontrar un camino mejor para los carros y guardar el secreto.
+
+Larkin Brenmoor lleva La Gavilla Justa como carnicero. Es un hombre de treinta y tantos. Quien lo conoce nota que empaqueta cada venta en paja, aunque sea un solo botón. Los Brenmoor, su familia, son gente de oficio. En su casa en el Puerto tiene a su esposa y tres hijos. Lo que más desea es lograr que un forastero honrado vuelva una segunda vez.
+
+Arlo Velmoor, de 52 años, está al frente de El Caldero Torcido como tabernero. Guarda un taburete para el único cliente que siempre va de pie. Aspira a devolver a la comunidad el campo que se cerró con una valla. Es el padre de Evrin Velmoor, cabeza de la familia Velmoor.
+
+Renvar Elmoor, un hombre de unos treinta y cinco, es el alquimista de La Llave Oculta. Lo primero que se nota es que acaricia el morro de cada caballo como quien saluda a un conocido. Es de la familia Elmoor, gente de oficio, y comparte casa en el Barrio de artesanos con su padre. Daría lo que fuera por ver abolido un peaje que todo el mundo odia.
+
+Danvel Volfmar tiene 50 años y lleva la Catedral de la Cosecha Fiel como prelado. Es alguien que presta herramientas sin pedir nada y lleva en la cabeza la cuenta de cuándo han de volver. Se ha propuesto recuperar el vaso sagrado que se perdió en la riada. Los Volfmar, su familia, son gente corriente. En su casa tiene a un hijo de 34 años.
+
+FACCIONES:
+La Pluma Negra es un círculo de estudiosos que dirige Renvar Elmoor, alquimista. Pesa lo bastante para inclinar una decisión reñida. Su objetivo declarado es ganar una ayuda para comprar tinta, pergamino y velas durante el año. La Pluma Negra y La Clave Dorada presentaron una queja conjunta por el peaje del camino y consiguieron una audiencia que por separado no habrían tenido. La Pluma Negra y Arlo Velmoor llevan listas rivales de quién debe qué a quién.
+
+Casmira Nelbrake, banquera, dirige La Moneda Dorada, una compañía de mercaderes. Por ahora trabaja para costear la fiesta del patrón de los comerciantes para que nadie la llame mezquina. Cuenta con Larkin Brenmoor y Arlo Velmoor entre sus miembros. Tiene su peso en el lugar.
+
+Al frente de La Clave Dorada, una liga de burgueses, está Evrin Velmoor, alcalde. Entre los suyos están Larkin Brenmoor y Osmund Rovane. Quiere impedir que los forasteros abran tiendas sin permiso. Se la escucha en casi todas las calles.
+
+Hay lazos entre vecinos que todo el mundo conoce. Lander Oakhalvane y Larkin Brenmoor se disputan la misma clientela y lo han dicho en público. Casmira Nelbrake prometió a Evrin Velmoor una parte de lo que diera la venta de la vieja granja, y Evrin Velmoor sigue esperándola. Osmund Rovane se ha ofrecido para cada tarea que Renvar Elmoor no quería encargar. Danvel Volfmar y Evrin Velmoor heredaron una misma granja a medias, y ni Danvel Volfmar ni Evrin Velmoor quieren venderle su mitad a la otra parte. Arlo Velmoor y Renvar Elmoor se quieren, y toda la calle lo sabe desde hace un año.
+
+RUMORES:
+1. Dicen que una puertecita al fondo de La Llave Oculta se abre sola de madrugada y que algo pequeño entra y sale.
+2. Un hombre de aquí ahorra en silencio cada moneda sobrante desde hace años, y la gente dice que debe de tener una fortuna, aunque viva como un pobre.
+3. Dicen que cada semana se celebra en secreto una conferencia sobre un tema prohibido, y que el público crece.
+4. Unos desconocidos dejan paquetes en El Libro Firme, y Casmira Nelbrake los entrega a otros sin una palabra.
+5. A los registros de La Pluma Negra les han cortado una página, y los bibliotecarios juran que nadie la tocó.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. Un hurón domesticado, adiestrado por un aprendiz, lleva mensajes a una casa cercana, y el aprendiz está enamorado de alguien de allí. El hurón es rápido y obediente. Los mensajes avergonzarían a varias personas. Una palabra amable podría librar al aprendiz del escándalo.
+2. Los ahorros son para un rescate: a su hermano lo secuestró una banda y él trabaja para reunir la suma desde hace nueve años. El precio de la banda sube cada año, y él está cerca. Si alguien dijera a la banda que se conoce el precio, quizá lo reducirían a la mitad.
+3. El tema es solo una teoría de los astros que contradice a una autoridad aceptada, y la conferenciante es una mujer modesta a la que han mandado callar. La autoridad no es poderosa, solo orgullosa. Un debate público podría zanjar la cuestión, y ella agradecería un valedor.
+4. Casmira Nelbrake es un eslabón de una cadena que lleva mensajes y géneros pequeños, y lo hace para lograr un propósito privado. Los paquetes son inofensivos, por ahora. El día que uno no lo sea, el lugar tendrá que responder.
+5. Renvar Elmoor dirige La Pluma Negra con un solo objetivo: ganar una ayuda para comprar tinta, pergamino y velas durante el año. Actúa invitando a los viajeros a contar sus historias a cambio de una comida. La Pluma Negra la cortó para ocultar que se había equivocado, y ahora teme que un rival encuentre el hueco. Quien recupere la página tendrá a La Pluma Negra en deuda; quien revele el hueco le quitará su reputación.
+
+SECRETOS:
+- Evrin Velmoor (alcalde): Limpia cada día una habitación de la casa a la que nadie puede entrar.
+- Lander Oakhalvane (mariscal de la guardia): Lleva la llave de un viejo túnel y la usa para visitar a un preso.
+- Osmund Rovane (guardián de los santuarios): Derribó un mojón por ira y se ha arrepentido desde entonces.
+- Casmira Nelbrake (banquera): Adora cierta danza del sur y tiene que ocultar que no sabe los pasos.
+- Larkin Brenmoor (carnicero): Ha recibido la promesa de un cargo de dos grupos opuestos, y ha aceptado los dos.
+- Arlo Velmoor (tabernero): Ha comprado las deudas de los clientes que le deben por la mercancía, para tenerlos cerca.
+- Renvar Elmoor (alquimista): Recoge setas que hacen ver cosas y las vende a los viajeros como tónico.
+- Danvel Volfmar (prelado): Guarda un segundo juego de vestiduras sagradas para fiestas privadas, que no corresponde a la orden.
+
+FACCIONES EN ACCIÓN:
+- La Pluma Negra: actúa invitando a los viajeros a contar sus historias a cambio de una comida. Influencia 3 de 5.
+- La Moneda Dorada: actúa prestando su nombre a pequeños comerciantes que necesitan un fiador. Influencia 3 de 5.
+- El Cuervo Plateado (oculta: una banda criminal), dirigida por Danvel Volfmar con Arlo Velmoor. Quiere liberar a sus presos falsificando una orden de excarcelación. Actúa montando juegos de dados y cartas donde la guardia no mira. Influencia 4 de 5.
+- La Clave Dorada: actúa pidiendo a los gremios un préstamo y una firma. Influencia 4 de 5.
+
+RELACIONES SECRETAS:
+- Alianza: La Moneda Dorada y El Cuervo Plateado fundaron una escuela entre las dos partes, y cada cual sigue eligiendo a uno de sus maestros.
+- Deuda: Danvel Volfmar declaró a favor de Larkin Brenmoor ante el tribunal, y Larkin Brenmoor prometió un favor a cambio, que Danvel Volfmar escogerá cuando quiera.
+- Alianza: Evrin Velmoor y Renvar Elmoor se reparten un trabajo que sería demasiado para una sola persona, y se elogian mutuamente.
+- Viejo rencor: Los fundadores de La Pluma Negra y de El Cuervo Plateado se pelearon por una campana, y nunca se colgó.
+
+==========================================================================================
