@@ -125,6 +125,8 @@ def visible(options: Sequence[T], version: int | None = None) -> Sequence[T]:
     The very same object when none is hidden, so the pool a draw reads is still the constant it
     came from. Always call it before a sort, a weight, a ``len()``, a modulus or a draw.
     """
+    if _newest <= 1:  # no option of a later version exists: nothing to hide (today's case)
+        return options
     wanted = current() if version is None else version
     if wanted >= _newest:
         return options
