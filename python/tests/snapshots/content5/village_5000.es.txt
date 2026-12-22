@@ -1,0 +1,174 @@
+==========================================================================================
+                                     ENCLAVE: Corvham
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Pueblo
+  Semilla:                   5000
+  Contenido:                 5
+  Ubicación:                 Ciénaga - Recursos de humedal
+  Tamaño:                    Diminuto
+  Antigüedad:                Longeva
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Silvicultura - Madera y leña
+  Afluencia de visitantes:   Alta - En ruta comercial
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Mixta - Varias culturas
+  Densidad de población:     Moderada
+  Liderazgo:                 Consejo de ancianos
+  Fuerzas del orden:         Milicia
+  Actitud:                   Hostil - Desconfía de los forasteros
+  Delincuencia:              Muy alta - Delincuencia constante
+  Riqueza:                   Empobrecida
+
+ADVERSIDADES
+------------------------------------------------------------------------------------------
+    - Traición - Deslealtad o robo (gravedad severa)
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (3):
+    - Tejedor
+    - Alfarero
+    - Calderero
+
+  Servicios (1):
+    - Molinero
+
+  Lugares de culto (1):
+    - Arboleda sagrada
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Aguja Paciente (Tejedor)
+      Se pide a los clientes que se sienten a mirar el trabajo un momento antes de hablar, y muchos se marchan sin preguntar nada.
+      Quien lleva el taller rechazó una vez un encargo enorme porque el cliente insistía en que se hiciera con prisa, y la historia del rechazo es hoy el mejor anuncio del taller.
+    - El Cedro Hueco (Arboleda sagrada)
+      Los pájaros callan de forma extraña junto al tronco más viejo, y arman jaleo en todas partes menos ahí.
+      Se dice que el árbol más viejo creció de un bastón que plantó el primer guardián, que solo quería descansar y no volvió a caminar.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Ilmara Fendmoor, anciana (mujer, 73 años): forma parte del consejo
+      sienta a las visitas en asientos más bajos que el propio y se disculpa por los muebles; quiere aprender a estar en paz con un dios que no responde
+    - Odmar Juldrake, anciano (hombre, 57 años): forma parte del consejo
+      tiene una puerta favorita en la casa y usa las demás para despistar a las visitas; quiere seguir a una zorra hasta su madriguera y dejarla en paz
+    - Orlan Marravin, anciano (hombre, 71 años): forma parte del consejo
+      reparte los castigos despacio y los perdones deprisa, y no disfruta de ninguno; quiere ver cómo termina una larga enemistad por buena voluntad entre las dos casas y no por la fuerza
+    - Berit Marravin, anciana (mujer, 63 años): forma parte del consejo
+      cose bolsillos en cada prenda y pierde cosas en todos; quiere convencer a la persona más obstinada de la sala de que cambie de rumbo
+    - Sarnia Fendmoor, capitana de la milicia (mujer, 49 años): mantiene el orden
+      mantiene un garrote pulido como un tesoro y casi nunca lo ha usado; quiere oír un eco que responda cantando
+    - Helmer Valbrek, guardián de la arboleda (hombre, 59 años): dirige el culto
+      El Cedro Hueco
+      presenta a la gente con un ademán grandioso y se equivoca con la mitad de los nombres; quiere cantar el oficio de la tarde a solas en una sala vacía y sentirse escuchado
+    - Lorvin Balkor, tejedor (hombre, 37 años): lleva un lugar
+      La Aguja Paciente
+      le gustan los lunes, que a nadie más, y por eso está solo en ellos; quiere ser recordado por una sola obra buena y por ninguna otra
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Fendmoor (corriente)
+        Ilmara Fendmoor, 73: cabeza de familia
+        Sarnia Fendmoor, 49: hija
+    - Juldrake (corriente)
+        Odmar Juldrake, 57: cabeza de familia
+        Edrina Juldrake, 51: esposa
+        Renvar Juldrake, 25: hijo
+        Arlen Juldrake, 17: hija
+    - Marravin (corriente)
+        Orlan Marravin, 71: cabeza de familia
+        Berit Marravin, 63: hermana
+    - Valbrek (pobre)
+        Helmer Valbrek, 59: cabeza de familia
+        Celdra Valbrek, 85: madre
+    - Balkor (corriente)
+        Lorvin Balkor, 37: cabeza de familia
+        Vilmara Balkor, 42: esposa
+
+MODIFICADORES
+------------------------------------------------------------------------------------------
+  densidad de población: -3
+  adversidades: +0
+  riqueza: -3
+  delincuencia: +0
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Pueblo: Corvham
+
+UBICACIÓN: Ciénaga - Recursos de humedal
+ANTIGÜEDAD: Longeva
+ESPECIALIDAD: Silvicultura - Madera y leña
+
+Este pueblo, de tamaño diminuto, vive sobre todo de la silvicultura y de la madera y la leña.
+En la comunidad conviven varias culturas. La población tiene una densidad moderada.
+La mayoría vive en la miseria. Sus gentes son hostiles y desconfían de los forasteros.
+
+El pueblo ha sufrido 1 adversidad: una traición por deslealtad o robo de gravedad alta.
+
+COMUNIDAD:
+- Afluencia de visitantes: Alta - En ruta comercial
+- Liderazgo: Consejo de ancianos
+- Fuerzas del orden: Milicia
+- Delincuencia: Muy alta - Delincuencia constante
+- Riqueza de la población: Empobrecida
+- Actitud de la comunidad: Hostil - Desconfía de los forasteros
+
+ESTABLECIMIENTOS:
+Tiendas: tejedor, alfarero, calderero
+Servicios: molinero
+Lugares de culto: arboleda sagrada
+
+LUGARES DESTACADOS:
+La Aguja Paciente, un taller de tejedor, merece una mención. Se pide a los clientes que se sienten a mirar el trabajo un momento antes de hablar, y muchos se marchan sin preguntar nada. Quien lleva el taller rechazó una vez un encargo enorme porque el cliente insistía en que se hiciera con prisa, y la historia del rechazo es hoy el mejor anuncio del taller.
+
+El Cedro Hueco es una arboleda sagrada. Los pájaros callan de forma extraña junto al tronco más viejo, y arman jaleo en todas partes menos ahí. Se dice que el árbol más viejo creció de un bastón que plantó el primer guardián, que solo quería descansar y no volvió a caminar.
+
+GENTE:
+Ilmara Fendmoor, de 73 años, forma parte de quienes gobiernan Corvham como anciana. Quien la conoce nota que sienta a las visitas en asientos más bajos que el propio y se disculpa por los muebles. Aspira a aprender a estar en paz con un dios que no responde. Es de la familia Fendmoor, gente corriente, y comparte casa con una hija de 49 años.
+
+Odmar Juldrake, un hombre de cincuenta y tantos, se sienta entre quienes gobiernan Corvham como anciano. Los Juldrake, su familia, son gente corriente. En su casa tiene a su esposa y dos hijos. Tiene una puerta favorita en la casa y usa las demás para despistar a las visitas. Daría lo que fuera por seguir a una zorra hasta su madriguera y dejarla en paz.
+
+Orlan Marravin tiene 71 años y comparte el gobierno de Corvham como anciano. Lo primero que se nota es que reparte los castigos despacio y los perdones deprisa, y no disfruta de ninguno. Nació en la familia Marravin, gente corriente, y vive con su hermana. Se ha propuesto ver cómo termina una larga enemistad por buena voluntad entre las dos casas y no por la fuerza.
+
+A los 63 años, Berit Marravin tiene voz en el gobierno de Corvham como anciana. Es la hermana de Orlan Marravin, cabeza de la familia Marravin. Es alguien que cose bolsillos en cada prenda y pierde cosas en todos. Quiere convencer a la persona más obstinada de la sala de que cambie de rumbo.
+
+Sarnia Fendmoor es la capitana de la milicia, a cargo del orden en Corvham. Es una mujer de cuarenta y tantos. Quien la conoce nota que mantiene un garrote pulido como un tesoro y casi nunca lo ha usado. Es la hija de Ilmara Fendmoor, cabeza de la familia Fendmoor. Lo que más desea es oír un eco que responda cantando.
+
+Helmer Valbrek, de 59 años, dirige el culto de El Cedro Hueco. Presenta a la gente con un ademán grandioso y se equivoca con la mitad de los nombres. Aspira a cantar el oficio de la tarde a solas en una sala vacía y sentirse escuchado. Nació en la familia Valbrek, gente de pocos recursos, y vive con su madre.
+
+Lorvin Balkor, un hombre de treinta y tantos, es el tejedor de La Aguja Paciente. Lo primero que se nota es que le gustan los lunes, que a nadie más, y por eso está solo en ellos. Es de la familia Balkor, gente corriente, y comparte casa con su esposa. Daría lo que fuera por ser recordado por una sola obra buena y por ninguna otra.
+
+LAZOS:
+Hay lazos entre vecinos que todo el mundo conoce. Helmer Valbrek pidió prestado a Orlan Marravin el dinero para empezar y aún no ha acabado de devolverlo. Helmer Valbrek ha superado dos veces la oferta de Ilmara Fendmoor por los mismos campos, e Ilmara Fendmoor lleva la cuenta. Lorvin Balkor enseñó a Orlan Marravin las reglas de un juego difícil, y lo juegan en cada día de fiesta.
+
+RUMORES:
+1. Dicen que un dibujo expuesto en el escaparate de La Aguja Paciente se cambia cada alba, y cada nuevo es copia de algo robado a un vecino.
+2. El consejo que gobierna no se reúne al completo desde que quedó vacío un asiento, y los demás dicen que es solo una enfermedad.
+3. Lorvin Balkor guarda la llave de un lugar cerrado que nadie ha visto abrir.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. Un rival trabaja con un espía que dibuja los diseños de los vecinos y los pasa al aprendiz del taller, que no conoce el origen. El aprendiz es honrado y se horrorizaría al saberlo. Una charla franca lo detendría sin escándalo.
+2. La consejera ha muerto en un accidente que los demás ocultan porque su voto inclinaba la balanza en una disputa; votan en su nombre. Si se sabe, se podrá impugnar cada decisión del último mes. Un escribiente lo sabe y duda. Se puede enterrar la verdad, confesarla o aprovecharla.
+3. Lorvin Balkor y Sarnia Fendmoor lo usan para verse, y lo que hay dentro es cosa de los dos. Lorvin Balkor y Sarnia Fendmoor saben quién provocó de verdad el incendio que se achacó a un mendigo. Si alguien fuerza la cerradura, dirán que siempre estuvo vacío.
+
+SECRETOS:
+- Ilmara Fendmoor (anciana): Tiene un corazón que a veces se salta un latido, y teme que una caída acabe con él.
+- Odmar Juldrake (anciano): Traicionó la confianza de un amigo por celos y el amigo nunca lo ha descubierto.
+- Orlan Marravin (anciano): Tiene muchos menos recursos de los que deja ver, y la tesorería está vacía.
+- Berit Marravin (anciana): Ha nombrado a un favorito para un puesto a cambio de un soborno, y el favorito es incompetente.
+- Sarnia Fendmoor (capitana de la milicia): Dio una prueba falsa una vez, por un bien mayor, y no se lo ha perdonado.
+- Helmer Valbrek (guardián de la arboleda): Ha perdido la sensación de cualquier presencia en el santuario, y sigue como antes.
+- Lorvin Balkor (tejedor): Fue otra persona en otro lugar, un vigía que abrió un postigo a un ejército y desde entonces cuenta el precio.
+
+RELACIONES SECRETAS:
+- Secreto compartido: Lorvin Balkor y Sarnia Fendmoor saben quién provocó de verdad el incendio que se achacó a un mendigo.
+- Chantaje: Odmar Juldrake guardó la nota que Berit Marravin escribió con rabia y la saca a relucir cuando una votación anda reñida.
+
+==========================================================================================

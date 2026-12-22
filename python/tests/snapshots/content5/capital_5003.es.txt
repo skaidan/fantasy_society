@@ -1,0 +1,354 @@
+==========================================================================================
+                                    ENCLAVE: Thranmere
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Capital
+  Semilla:                   5003
+  Contenido:                 5
+  Ubicación:                 Delta
+  Tamaño:                    Enorme
+  Antigüedad:                Consolidada
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Capital militar - Enfoque defensivo
+  Afluencia de visitantes:   Extrema - Peregrinación internacional
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Extremadamente diversa
+  Densidad de población:     Extremadamente alta - Núcleo urbano denso
+  Liderazgo:                 Consejo de las Casas
+  Fuerzas del orden:         Guardia de élite
+  Actitud:                   Profesional
+  Delincuencia:              Muy alta
+  Riqueza:                   Extremadamente pudiente
+
+INFLUENCIA REGIONAL
+------------------------------------------------------------------------------------------
+  Regiones gobernadas:       6
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (22):
+    - Fabricante de armaduras
+    - Panadero
+    - Banco
+    - Herrero
+    - Carnicero
+    - Carpintero
+    - Herborista
+    - Posada
+    - Joyero
+    - Artesano del cuero
+    - Librería
+    - Cantero
+    - Alfarero
+    - Escriba
+    - Establos
+    - Sastre
+    - Taberna
+    - Calderero
+    - Tejedor
+    - Alquimista
+    - Tienda de magia
+    - Artífice
+
+  Servicios (11):
+    - Grandes posadas
+    - Establos
+    - Maestros curanderos
+    - Casas de banca
+    - Herreros
+    - Compañías de guardia
+    - Red de información
+    - Maestro de caravanas
+    - Gremio de magos
+    - Guarida de ladrones
+    - Eruditos
+
+  Lugares de culto (7):
+    - Gran catedral
+    - Distrito de los templos
+    - Templos sagrados
+    - Santuarios
+    - Altares
+    - Comunidades monásticas
+    - Órdenes sagradas
+
+  Lugares emblemáticos (8):
+    - Universidad
+    - Teatro
+    - Academia
+    - Puertas
+    - Templo central
+    - Museo
+    - Gran palacio
+    - Gran biblioteca
+
+  Edificios gubernamentales (6):
+    - Palacio real
+    - Parlamento
+    - Tesorería
+    - Tribunales
+    - Archivos
+    - Edificios ministeriales
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Cesta Cálida (Carnicero)
+      Una pequeña campana de hierro anuncia lo recién hecho, y una campana rival, en algún lugar cercano, siempre responde un instante después.
+      La apuesta de una niña de que comería más que quien lleva el negocio dio lugar a un concurso que se cuenta cada año, y esa persona nunca ha admitido el resultado.
+    - El Mazo Ingenioso (Artesano del cuero)
+      Quien lleva el taller trabaja con la puerta abierta y habla a la obra como si pudiera responder.
+      Un rival intentó una vez llevarse al aprendiz de quien lleva el taller, y el aprendiz declinó alegando que las herramientas del rival estaban mal ordenadas.
+    - La Página Paciente (Escriba)
+      Un tarro de plumas, cada una cortada de manera distinta, está junto a la puerta, y se invita a cada cliente a elegir una.
+      El primer escriba aprendió las letras de una lápida y creyó durante años que todas las palabras acababan en una fecha.
+    - La Aguja Firme (Maestros curanderos)
+      Una balanza de latón sobre el mostrador pesa todo, hasta el té de quien atiende la casa, hasta el último grano.
+      La casa guarda un pequeño trozo de tierra donde no se planta nada, porque quien la fundó decía que todo huerto necesita un bancal que descanse.
+    - Las Nueve Herraduras (Herreros)
+      Una herradura clavada sobre la puerta está lisa de desgaste, porque todo el que entra la toca.
+      El abuelo de quien lleva la forja forjó una vez una campana para un salón que nunca pagó, y se la quedó; todavía suena bajo las vigas cuando el viento es propicio.
+    - Santuario de las Siete Velas (Santuarios)
+      Un pequeño cuenco de agua siempre está lleno, y nunca se ha visto a nadie llenarlo.
+      Una enemistad entre dos familias terminó cuando cada una encontró la ofrenda de la otra a los pies del santuario la misma mañana.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Fiora Nelbrake, cabeza de casa noble (mujer, 58 años): forma parte del consejo
+      cambia el orden del día sin avisar, para ver quién presta atención; quiere seguir el consejo más difícil de oír
+    - Adrel Morvane, cabeza de casa noble (mujer, 69 años): forma parte del consejo
+      lleva un pequeño recuerdo para dar a quien haya cruzado las montañas; quiere ganarse la confianza de los vecinos del otro lado de la frontera
+    - Hedric Yenbrek, cabeza de casa noble (hombre, 52 años): forma parte del consejo
+      señala con la barbilla y nunca con el dedo; quiere partir una roca por la línea por donde quiere romperse
+    - Faren Ildermar, cabeza de casa noble (hombre, 63 años): forma parte del consejo
+      deja una taza de infusión fría en la mesa para demostrar que la reunión fue larga; quiere cambiar semillas con un labrador del otro lado de las colinas
+    - Dorina Yenbrek, cabeza de casa noble (mujer, 46 años): forma parte del consejo
+      no puede estarse quieto y siempre anda enderezando algo; quiere hacer un banco, un cuenco o una puerta que se use durante siglos
+    - Orlan Lanvik, capitán de la guardia de élite (hombre, 35 años): mantiene el orden
+      golpea el suelo con el bastón al dar cada hora, un poco tarde; quiere seguir a un ciervo durante un día entero y dejarlo marchar
+    - Keldan Selmoor, prelado (hombre, 40 años): dirige el culto
+      dice «ya te lo dije» con voz dulce, que es peor; quiere mantener encendida la lámpara del santuario durante un invierno de tormentas
+    - Orsela Sernmar, carnicera (mujer, 40 años): lleva un lugar
+      La Cesta Cálida
+      pule cada mañana los mismos tres géneros y nunca los vende; quiere mantener la calma cuando un enjambre de avispas se posa en la mesa
+    - Aubrin Yelmar, talabartera (mujer, 61 años): lleva un lugar
+      El Mazo Ingenioso
+      lleva una capa grande de tela encerada en los días sin nubes; quiere tener fama por un único producto que sea el mejor de su clase
+    - Berrin Ravenel, escriba (hombre, 37 años): lleva un lugar
+      La Página Paciente
+      se ríe en el momento equivocado y luego explica cuál era el bueno; quiere tener un puesto en la feria ante el que haga cola la gente
+    - Delric Trebmar, maestro curandero (hombre, 33 años): lleva un lugar
+      La Aguja Firme
+      hace una reverencia algo demasiado honda ante todos, y se toma por burla; quiere ver un arcoíris tocar el suelo, aunque sea una vez
+    - Maelis Skarmoor, herrera (mujer, 29 años): lleva un lugar
+      Las Nueve Herraduras
+      salta por encima de las grietas del suelo y también de las sombras; quiere conseguir una herramienta hecha a su medida por el mejor herrero
+    - Aurelo Elmarin, guardián del santuario (hombre, 40 años): lleva un lugar
+      El Santuario de las Siete Velas
+      ayuna la víspera de cada fiesta y come prodigiosamente el día mismo; quiere comprar un campo sin vistas de ninguna clase, solo por tenerlo
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Nelbrake (noble)
+        Fiora Nelbrake, 58: cabeza de familia
+        Ilmar Nelbrake, 81: padre
+    - Morvane (noble)
+        Adrel Morvane, 69: cabeza de familia
+        Rilan Morvane, 78: hermano
+    - Yenbrek (noble)
+        Hedric Yenbrek, 52: cabeza de familia
+        Dorina Yenbrek, 46: esposa
+        Felmar Yenbrek, 78: padre
+        Sigrun Yenbrek, 19: hija
+    - Ildermar (noble)
+        Faren Ildermar, 63: cabeza de familia
+        Mirana Ildermar, 69: esposa
+        Gorvan Ildermar, 31: hijo
+        Marsia Ildermar, 30: hija
+    - Lanvik (noble)
+        Orlan Lanvik, 35: cabeza de familia
+        Ulvane Lanvik, 38: esposa
+        Talvine Lanvik, 4: hija
+        Emelin Lanvik, 1: hija
+    - Selmoor (corriente)
+        Keldan Selmoor, 40: cabeza de familia
+        Sorrel Selmoor, 45: esposa
+        Lucan Selmoor, 66: padre
+        Dorrel Selmoor, 11: hijo
+    - Sernmar (artesana)
+        Orsela Sernmar, 40: cabeza de familia
+        Viktor Sernmar, 30: hermano
+    - Yelmar (artesana)
+        Aubrin Yelmar, 61: cabeza de familia
+        Madrin Yelmar, 27: hijo
+    - Ravenel (artesana)
+        Berrin Ravenel, 37: cabeza de familia
+        Stellan Ravenel, 57: padre
+    - Trebmar (artesana)
+        Delric Trebmar, 33: cabeza de familia
+        Elvane Trebmar, 33: esposa
+    - Skarmoor (corriente)
+        Maelis Skarmoor, 29: cabeza de familia
+        llegó sola y no tiene aquí a nadie de su sangre
+    - Elmarin (corriente)
+        Aurelo Elmarin, 40: cabeza de familia
+        Ingvar Elmarin, 23: hijo
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - El Cuerno Firme (círculo de la guardia; influencia 4 de 5): dirige Orlan Lanvik
+      Objetivo: conseguir que se honre cada año a los caídos de la guardia
+    - La Llave Firme (compañía de mercaderes; influencia 4 de 5): dirige Aubrin Yelmar
+      Miembros: Orsela Sernmar
+      Objetivo: acordar un cambio único para la moneda extranjera e imponerlo
+    - La Lechuza Blanca (círculo de estudiosos; influencia 3 de 5): dirige Berrin Ravenel
+      Objetivo: copiar un libro antes de que su dueño se lo lleve
+    - El Cetro Negro (partido de la corte; influencia 3 de 5): dirige Hedric Yenbrek
+      Miembros: Faren Ildermar, Adrel Morvane, Fiora Nelbrake
+      Objetivo: lograr que su candidato sea nombrado para el cargo más alto antes de que acabe el año
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Viejo rencor: El Cuerno Firme - La Lechuza Blanca
+    - Rivalidad: Aubrin Yelmar - Berrin Ravenel
+    - Viejo rencor: Adrel Morvane - Dorina Yenbrek
+    - Lealtad: Orlan Lanvik > Faren Ildermar
+    - Viejo rencor: Hedric Yenbrek - Maelis Skarmoor
+    - Deuda: El Cetro Negro > El Cuerno Firme
+    - Viejo rencor: El Cetro Negro - La Lechuza Blanca
+    - Rivalidad: Keldan Selmoor - Maelis Skarmoor
+    - Alianza: La Llave Firme - La Lechuza Blanca
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Capital: Thranmere
+
+UBICACIÓN: Delta
+ANTIGÜEDAD: Consolidada
+GOBIERNO: Consejo de las Casas
+TAMAÑO: Enorme ciudad imperial
+ESPECIALIDAD: Capital militar - Enfoque defensivo
+INFLUENCIA REGIONAL: Gobierna 6 regiones
+
+Esta enorme capital es el centro administrativo y cultural de un vasto reino. La ciudad combina una infraestructura de gobierno con una arquitectura grandiosa y un extenso comercio.
+
+EDIFICIOS GUBERNAMENTALES:
+palacio real, parlamento, tesorería, tribunales, archivos, edificios ministeriales
+
+LUGARES EMBLEMÁTICOS:
+universidad, teatro, academia, puertas, templo central, museo, gran palacio, gran biblioteca
+
+COMUNIDAD:
+- Afluencia de visitantes: Extrema - Peregrinación internacional
+- Demografía: Extremadamente diversa
+- Densidad de población: Extremadamente alta - Núcleo urbano denso
+- Fuerzas del orden: Guardia de élite
+- Delincuencia: Muy alta
+- Riqueza: Extremadamente pudiente
+- Actitud: Profesional
+
+COMERCIO Y SERVICIOS:
+Tiendas y comerciantes: fabricante de armaduras, panadero, banco, herrero, carnicero, carpintero, herborista, posada, joyero, artesano del cuero, librería, cantero, alfarero, escriba, establos, sastre, taberna, calderero, tejedor, alquimista, tienda de magia, artífice
+Servicios: grandes posadas, establos, maestros curanderos, casas de banca, herreros, compañías de guardia, red de información, maestro de caravanas, gremio de magos, guarida de ladrones, eruditos
+Lugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas
+
+LUGARES DESTACADOS:
+Una carnicería lleva el nombre de La Cesta Cálida. Una pequeña campana de hierro anuncia lo recién hecho, y una campana rival, en algún lugar cercano, siempre responde un instante después. La apuesta de una niña de que comería más que quien lleva el negocio dio lugar a un concurso que se cuenta cada año, y esa persona nunca ha admitido el resultado.
+
+Otro nombre conocido es El Mazo Ingenioso, un taller de cuero. Quien lleva el taller trabaja con la puerta abierta y habla a la obra como si pudiera responder. Un rival intentó una vez llevarse al aprendiz de quien lleva el taller, y el aprendiz declinó alegando que las herramientas del rival estaban mal ordenadas.
+
+La Página Paciente, un despacho de escriba, merece una mención. Un tarro de plumas, cada una cortada de manera distinta, está junto a la puerta, y se invita a cada cliente a elegir una. El primer escriba aprendió las letras de una lápida y creyó durante años que todas las palabras acababan en una fecha.
+
+La Aguja Firme es una casa de maestros curanderos. Una balanza de latón sobre el mostrador pesa todo, hasta el té de quien atiende la casa, hasta el último grano. La casa guarda un pequeño trozo de tierra donde no se planta nada, porque quien la fundó decía que todo huerto necesita un bancal que descanse.
+
+Cualquier visitante oirá hablar de Las Nueve Herraduras, una herrería. Una herradura clavada sobre la puerta está lisa de desgaste, porque todo el que entra la toca. El abuelo de quien lleva la forja forjó una vez una campana para un salón que nunca pagó, y se la quedó; todavía suena bajo las vigas cuando el viento es propicio.
+
+El Santuario de las Siete Velas es un lugar que los fieles conocen bien. Un pequeño cuenco de agua siempre está lleno, y nunca se ha visto a nadie llenarlo. Una enemistad entre dos familias terminó cuando cada una encontró la ofrenda de la otra a los pies del santuario la misma mañana.
+
+GENTE:
+Fiora Nelbrake, de 58 años, forma parte de quienes gobiernan Thranmere como cabeza de casa noble. Quien la conoce nota que cambia el orden del día sin avisar, para ver quién presta atención. Aspira a seguir el consejo más difícil de oír. Es de la familia Nelbrake, de sangre noble, y comparte casa con su padre.
+
+Adrel Morvane, una mujer ya mayor, se sienta entre quienes gobiernan Thranmere como cabeza de casa noble. Los Morvane, su familia, son de sangre noble. En su casa tiene a su hermano. Lleva un pequeño recuerdo para dar a quien haya cruzado las montañas. Daría lo que fuera por ganarse la confianza de los vecinos del otro lado de la frontera.
+
+Hedric Yenbrek tiene 52 años y comparte el gobierno de Thranmere como cabeza de casa noble. Lo primero que se nota es que señala con la barbilla y nunca con el dedo. Nació en la familia Yenbrek, de sangre noble, y vive con su esposa, su padre y una hija de 19 años. Se ha propuesto partir una roca por la línea por donde quiere romperse.
+
+A los 63 años, Faren Ildermar tiene voz en el gobierno de Thranmere como cabeza de casa noble. Es de la familia Ildermar, de sangre noble, y comparte casa con su esposa y dos hijos. Es alguien que deja una taza de infusión fría en la mesa para demostrar que la reunión fue larga. Quiere cambiar semillas con un labrador del otro lado de las colinas.
+
+Dorina Yenbrek forma parte de quienes gobiernan Thranmere como cabeza de casa noble. Es una mujer de unos cuarenta y cinco. Quien la conoce nota que no puede estarse quieto y siempre anda enderezando algo. Es la esposa de Hedric Yenbrek, cabeza de la familia Yenbrek. Lo que más desea es hacer un banco, un cuenco o una puerta que se use durante siglos.
+
+Orlan Lanvik, de 35 años, es el capitán de la guardia de élite, a cargo del orden en Thranmere. Golpea el suelo con el bastón al dar cada hora, un poco tarde. Aspira a seguir a un ciervo durante un día entero y dejarlo marchar. Nació en la familia Lanvik, de sangre noble, y vive con su esposa y dos hijas.
+
+Keldan Selmoor, un hombre de cuarenta y pocos, dirige el culto de Thranmere como prelado. Lo primero que se nota es que dice «ya te lo dije» con voz dulce, que es peor. Es de la familia Selmoor, gente corriente, y comparte casa con su esposa, su padre y un hijo de 11 años. Daría lo que fuera por mantener encendida la lámpara del santuario durante un invierno de tormentas.
+
+Orsela Sernmar tiene 40 años y es la carnicera de La Cesta Cálida. Es alguien que pule cada mañana los mismos tres géneros y nunca los vende. Se ha propuesto mantener la calma cuando un enjambre de avispas se posa en la mesa. Los Sernmar, su familia, son gente de oficio. En su casa tiene a su hermano.
+
+A los 61 años, Aubrin Yelmar lleva El Mazo Ingenioso como talabartera. Nació en la familia Yelmar, gente de oficio, y vive con un hijo de 27 años. Quien la conoce nota que lleva una capa grande de tela encerada en los días sin nubes. Quiere tener fama por un único producto que sea el mejor de su clase.
+
+Berrin Ravenel está al frente de La Página Paciente como escriba. Es un hombre de treinta y tantos. Se ríe en el momento equivocado y luego explica cuál era el bueno. Lo que más desea es tener un puesto en la feria ante el que haga cola la gente. Es de la familia Ravenel, gente de oficio, y comparte casa con su padre.
+
+Delric Trebmar, de 33 años, es el maestro curandero de La Aguja Firme. Los Trebmar, su familia, son gente de oficio. En su casa tiene a su esposa. Lo primero que se nota es que hace una reverencia algo demasiado honda ante todos, y se toma por burla. Aspira a ver un arcoíris tocar el suelo, aunque sea una vez.
+
+Maelis Skarmoor, una mujer joven, lleva Las Nueve Herraduras como herrera. Es alguien que salta por encima de las grietas del suelo y también de las sombras. Nació en la familia Skarmoor, gente corriente. Llegó sola y no tiene aquí a nadie de su sangre. Daría lo que fuera por conseguir una herramienta hecha a su medida por el mejor herrero.
+
+Aurelo Elmarin tiene 40 años y se ocupa del Santuario de las Siete Velas. Es de la familia Elmarin, gente corriente, y comparte casa con un hijo de 23 años. Quien lo conoce nota que ayuna la víspera de cada fiesta y come prodigiosamente el día mismo. Se ha propuesto comprar un campo sin vistas de ninguna clase, solo por tenerlo.
+
+FACCIONES:
+El Cuerno Firme es un círculo de la guardia que dirige Orlan Lanvik, capitán de la guardia de élite. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es que se honre cada año a los caídos de la guardia. El Cuerno Firme envió el pésame a La Lechuza Blanca tras una pérdida, y La Lechuza Blanca contestó con una factura. El Cetro Negro alquila su sede a El Cuerno Firme y lleva dos trimestres de retraso.
+
+Aubrin Yelmar, talabartera, dirige La Llave Firme, una compañía de mercaderes. Por ahora trabaja para acordar un cambio único para la moneda extranjera e imponerlo. Cuenta con Orsela Sernmar entre sus miembros. Es una de las voces más fuertes del lugar. La Llave Firme y La Lechuza Blanca pagan a una misma persona para que defienda sus pleitos ante el tribunal.
+
+Al frente de La Lechuza Blanca, un círculo de estudiosos, está Berrin Ravenel, escriba. Quiere copiar un libro antes de que su dueño se lo lleve. Quien quiere hacerse oír aquí suele tener en cuenta su opinión. La Lechuza Blanca se negó a prestar su estandarte para el entierro de un fundador de El Cetro Negro.
+
+El Cetro Negro es un partido de la corte que dirige Hedric Yenbrek, cabeza de casa noble. No es la voz más fuerte ni la más débil. Su objetivo declarado es que su candidato sea nombrado para el cargo más alto antes de que acabe el año. Cuenta con Faren Ildermar, Adrel Morvane y Fiora Nelbrake entre sus miembros.
+
+Hay lazos entre vecinos que todo el mundo conoce. Aubrin Yelmar y Berrin Ravenel se disputan la misma clientela y lo han dicho en público. Adrel Morvane cree que Dorina Yenbrek debió hablar en su favor en la vista, y no lo hizo. Orlan Lanvik y Faren Ildermar prestaron un mismo juramento en una misma noche, y Orlan Lanvik todavía lo considera vinculante. Maelis Skarmoor nunca devolvió la visita que Hedric Yenbrek le hizo cuando se quemó la casa de Maelis Skarmoor. Eligieron a Keldan Selmoor antes que a Maelis Skarmoor para dirigir la fiesta, y Maelis Skarmoor ha organizado otra mejor.
+
+RUMORES:
+1. Un gran encargo para una boda se canceló en El Mazo Ingenioso con una nota que decía solo «La novia ha cambiado».
+2. Unos pescadores han sacado una red llena de monedas y llaves de hierro, oxidadas en un solo bloque, y un señor local lo ha reclamado.
+3. Se dice que un famoso general visita el lugar en secreto, y que a la tropa se le ha mandado que luzca lo mejor posible sin decirle por qué.
+4. Todo lo que dice Faren Ildermar, Orlan Lanvik lo repite al día siguiente como si fuera suyo, y la gente se ríe.
+5. Un conocido jugador pagó todas sus deudas en una noche y no se le ha vuelto a ver.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. El novio ha tomado a otra novia a toda prisa tras un escándalo, y la familia de la primera novia no pagará lo ya hecho. El taller ha perdido dinero. La primera novia, una mujer decente, pagaría una parte ella misma. Cabe ayudar a saldar la deuda, o gestionar un nuevo encargo de boda.
+2. El bloque procede de una vieja aduana inundada, y el señor no tiene derecho real: el río siempre ha sido común. Los pescadores le temen. Un abogado que conozca las viejas cartas podría defenderlos y sería recompensado.
+3. El general no viene; la orden es una trampa de un capitán para ver quién se esmera sin que lo vigilen. La prueba es mezquina, y a los hombres que fallaron los han marcado en silencio. Sería más justo decírselo.
+4. La risa oculta una utilidad: Orlan Lanvik repite lo que Faren Ildermar no se atreve a decir, y carga con la culpa. Orlan Lanvik y Faren Ildermar prestaron un mismo juramento en una misma noche, y Orlan Lanvik todavía lo considera vinculante. Si Orlan Lanvik alguna vez lo deja, Faren Ildermar tendrá que hablar por sí mismo por primera vez.
+5. Aurelo Elmarin dirige La Máscara Blanca, cuyo objetivo es ganarse a los pobres de una calle frente a la guardia. Lo intenta pasando mensajes por medio de niños y mendigos. Pagó las deudas, y ahora es dueña del silencio del jugador. A este lo enviaron a otra población para que fuera su agente allí. Una carta del jugador revelaría dónde y para quién.
+
+SECRETOS:
+- Fiora Nelbrake (cabeza de casa noble): Está detrás de un rumor que desde entonces se le ha ido de las manos.
+- Adrel Morvane (cabeza de casa noble): Destituyó a un oficial querido por razones que solo explica un rencor privado.
+- Hedric Yenbrek (cabeza de casa noble): Conserva la hoja de un árbol que no crece cerca de aquí y no sabe decir cómo llegó a sus manos.
+- Faren Ildermar (cabeza de casa noble): Oculta que el gran suceso del año pasado fue un fracaso, pagando a los testigos para que hablen de un triunfo.
+- Dorina Yenbrek (cabeza de casa noble): Cree que la comunidad estaría mejor sin ella, y ha estado formando a un sustituto.
+- Orlan Lanvik (capitán de la guardia de élite): Tendió una trampa a un amigo, por orden superior, y odia recordarlo.
+- Keldan Selmoor (prelado): Deja que un rival odiado dé por segura una herencia, para que siga trabajando.
+- Orsela Sernmar (carnicera): Guarda un par de botas robadas bajo la escalera, y nunca se las ha puesto ni se ha atrevido a devolverlas.
+- Aubrin Yelmar (talabartera): Se arranca las cejas una a una en la oscuridad, y disimula los huecos con el flequillo.
+- Berrin Ravenel (escriba): Se niega a bailar, porque la última vez que bailó nadie volvió a ver a la pareja.
+- Delric Trebmar (maestro curandero): Reserva el mejor corte para su propia mesa y vende el peor como ganga a los forasteros.
+- Maelis Skarmoor (herrera): Vende mercancía caída de un carro, y sabe exactamente de cuál.
+- Aurelo Elmarin (guardián del santuario): Guarda una reserva escondida de las ofrendas por si llega un año flaco, y nadie sabe que existe.
+
+FACCIONES EN ACCIÓN:
+- El Cuerno Firme: actúa registrando carros en las puertas sin avisar. Influencia 4 de 5.
+- La Llave Firme: actúa comerciando solo a través de sus propios agentes de confianza. Influencia 4 de 5.
+- La Lechuza Blanca: actúa reuniéndose de noche para leer lo que no es para todos. Influencia 3 de 5.
+- La Máscara Blanca (oculta: una banda criminal), dirigida por Aurelo Elmarin con Orsela Sernmar. Quiere ganarse a los pobres de una calle frente a la guardia. Actúa pasando mensajes por medio de niños y mendigos. Influencia 5 de 5.
+- El Cetro Negro: actúa recibiendo a los enviados extranjeros antes que los demás. Influencia 3 de 5.
+
+RELACIONES SECRETAS:
+- Viejo rencor: Quienes fundaron El Cetro Negro y La Llave Firme se enemistaron, y la enemistad les ha sobrevivido.
+- Alianza: La Llave Firme y La Máscara Blanca presentaron una queja conjunta por el peaje del camino y consiguieron una audiencia que por separado no habrían tenido.
+- Chantaje: La Máscara Blanca paga las deudas de Delric Trebmar, y él se las devuelve con firmas y silencio.
+- Alianza: Aurelo Elmarin y Orsela Sernmar reconstruyeron a medias un taller quemado, y ni Aurelo Elmarin ni Orsela Sernmar han pasado nunca la cuenta a la otra persona.
+- Rivalidad: Fiora Nelbrake ganó un pleito contra Keldan Selmoor por una cerca, y Keldan Selmoor levantó otra.
+
+==========================================================================================

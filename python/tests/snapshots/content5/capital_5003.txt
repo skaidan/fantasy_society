@@ -1,0 +1,354 @@
+==========================================================================================
+                                  SETTLEMENT: Thranmere
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CAPITAL
+  Seed:                5003
+  Content:             5
+  Location:            Delta
+  Size:                Huge
+  Age:                 Established
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Military Capital - Defense focus
+  Visitor Flow:        Extreme - International pilgrimage
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Extremely Diverse
+  Population:          Extremely High - Dense urban core
+  Leadership:          Council of Houses
+  Law Enforcement:     Elite guard
+  Attitude:            Professional
+  Crime Rate:          Very High
+  Wealth:              Extremely Wealthy
+
+REGIONAL INFLUENCE
+------------------------------------------------------------------------------------------
+  Regions Governed:    6
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (22):
+    - Armor Smith
+    - Baker
+    - Bank
+    - Blacksmith
+    - Butcher
+    - Carpenter
+    - Herbalist
+    - Inn
+    - Jeweler
+    - Leatherworker
+    - Library
+    - Mason
+    - Potter
+    - Scribe
+    - Stables
+    - Tailor
+    - Tavern
+    - Tinker
+    - Weaver
+    - Alchemist
+    - Mage Shop
+    - Artificer
+
+  Services (11):
+    - Grand Inns
+    - Stables
+    - Master Healers
+    - Banking Houses
+    - Blacksmiths
+    - Guard Companies
+    - Information Network
+    - Caravan Master
+    - Mages Guild
+    - Thieves Den
+    - Scholars
+
+  Worship Places (7):
+    - Grand Cathedral
+    - Temple District
+    - Sacred Temples
+    - Shrines
+    - Altars
+    - Monastic Communities
+    - Holy Orders
+
+  Landmarks (8):
+    - University
+    - Theater
+    - Academy
+    - Gates
+    - Central Temple
+    - Museum
+    - Grand Palace
+    - Great Library
+
+  Government Buildings (6):
+    - Royal Palace
+    - Parliament
+    - Treasury
+    - Courts of Law
+    - Archives
+    - Ministry Buildings
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Warm Basket (Butcher)
+      A small iron bell announces fresh goods, and a rival bell somewhere nearby always answers a moment later.
+      A child's bet that she could eat more than the owner led to a contest still told every year, and the owner has never admitted the result.
+    - The Clever Mallet (Leatherworker)
+      The maker works with the door open and talks to the work as if it could answer.
+      A rival once tried to hire away the maker's apprentice, and the apprentice declined on the grounds that the rival's tools were arranged badly.
+    - The Patient Page (Scribe)
+      A jar of quills, each trimmed differently, stands by the door, and each customer is invited to choose one.
+      The first scribe taught himself letters from a gravestone and thought for years that every word ended with a date.
+    - The Steady Needle (Master Healers)
+      A brass scale on the counter weighs everything, even the keeper's tea, down to the last grain.
+      The house keeps a small plot of earth where nothing is planted, because the keeper who founded it said every garden needs one bed to rest.
+    - The Nine Horseshoes (Blacksmiths)
+      A horseshoe nailed above the door is worn smooth, because every customer touches it on the way in.
+      The smith's grandfather once forged a bell for a hall that never paid, and kept it; it still rings under the rafters when the wind is right.
+    - Shrine of the Seven Candles (Shrines)
+      A small bowl of water is always full, and no one has ever been seen filling it.
+      A feud between two families was ended when each found the other's offering at the foot of the shrine on the same morning.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Fiora Nelbrake, head of a noble house (woman, 58 years): sits on the council
+      changes the order of the day without warning, to see who is paying attention; wants to take the advice that is hardest to hear
+    - Adrel Morvane, head of a noble house (woman, 69 years): sits on the council
+      carries a small token to give to anyone who has crossed the mountains; wants to earn the trust of the neighbours across the border
+    - Hedric Yenbrek, head of a noble house (man, 52 years): sits on the council
+      points with the chin and never with a finger; wants to split a rock along the line where it wants to break
+    - Faren Ildermar, head of a noble house (man, 63 years): sits on the council
+      keeps a cup of cold tea on the table to prove the meeting was long; wants to swap seed with a farmer from the far side of the hills
+    - Dorina Yenbrek, head of a noble house (woman, 46 years): sits on the council
+      cannot keep still and is forever straightening something; wants to make a bench, a bowl or a door that is used for centuries
+    - Orlan Lanvik, captain of the elite guard (man, 35 years): keeps order
+      bangs a staff on the paving at the stroke of every hour, a little late; wants to track a stag for a whole day and let it go
+    - Keldan Selmoor, prelate (man, 40 years): leads worship
+      says "I told you so" in a sweet voice, which is worse; wants to keep the sanctuary lamp lit through a winter of storms
+    - Orsela Sernmar, butcher (woman, 40 years): runs a place
+      The Warm Basket
+      polishes the same three goods each morning and never sells them; wants to stay calm when a swarm of wasps lands on the table
+    - Aubrin Yelmar, leatherworker (woman, 61 years): runs a place
+      The Clever Mallet
+      carries a big oilcloth cape on cloudless days; wants to be known for a single product that is the best of its kind
+    - Berrin Ravenel, scribe (man, 37 years): runs a place
+      The Patient Page
+      laughs at the wrong moment and then explains the right one; wants to have a stall at the fair that people queue up at
+    - Delric Trebmar, master healer (man, 33 years): runs a place
+      The Steady Needle
+      bows a fraction too deeply to everyone, which is taken for mockery; wants to see a rainbow touch the ground, just once
+    - Maelis Skarmoor, smith (woman, 29 years): runs a place
+      The Nine Horseshoes
+      steps over cracks in the floor and shadows alike; wants to get a tool made to her own measure by the finest smith
+    - Aurelo Elmarin, keeper of the shrine (man, 40 years): runs a place
+      The Shrine of the Seven Candles
+      fasts on the eve of every festival and eats prodigiously on the day; wants to buy a field with a view of nothing at all, just to have it
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Nelbrake (noble)
+        Fiora Nelbrake, 58: head of the family
+        Ilmar Nelbrake, 81: father
+    - Morvane (noble)
+        Adrel Morvane, 69: head of the family
+        Rilan Morvane, 78: brother
+    - Yenbrek (noble)
+        Hedric Yenbrek, 52: head of the family
+        Dorina Yenbrek, 46: wife
+        Felmar Yenbrek, 78: father
+        Sigrun Yenbrek, 19: daughter
+    - Ildermar (noble)
+        Faren Ildermar, 63: head of the family
+        Mirana Ildermar, 69: wife
+        Gorvan Ildermar, 31: son
+        Marsia Ildermar, 30: daughter
+    - Lanvik (noble)
+        Orlan Lanvik, 35: head of the family
+        Ulvane Lanvik, 38: wife
+        Talvine Lanvik, 4: daughter
+        Emelin Lanvik, 1: daughter
+    - Selmoor (common)
+        Keldan Selmoor, 40: head of the family
+        Sorrel Selmoor, 45: wife
+        Lucan Selmoor, 66: father
+        Dorrel Selmoor, 11: son
+    - Sernmar (craft)
+        Orsela Sernmar, 40: head of the family
+        Viktor Sernmar, 30: brother
+    - Yelmar (craft)
+        Aubrin Yelmar, 61: head of the family
+        Madrin Yelmar, 27: son
+    - Ravenel (craft)
+        Berrin Ravenel, 37: head of the family
+        Stellan Ravenel, 57: father
+    - Trebmar (craft)
+        Delric Trebmar, 33: head of the family
+        Elvane Trebmar, 33: wife
+    - Skarmoor (common)
+        Maelis Skarmoor, 29: head of the family
+        came here alone and has no family in the settlement
+    - Elmarin (common)
+        Aurelo Elmarin, 40: head of the family
+        Ingvar Elmarin, 23: son
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Steady Horn (circle of the guard; influence 4 of 5): led by Orlan Lanvik
+      Aim: have the watch's fallen honoured every year
+    - The Steady Key (company of merchants; influence 4 of 5): led by Aubrin Yelmar
+      Members: Orsela Sernmar
+      Aim: agree one exchange rate for foreign coin and make it stick
+    - The White Owl (circle of scholars; influence 3 of 5): led by Berrin Ravenel
+      Aim: copy a book before its owner takes it away
+    - The Black Sceptre (party of the court; influence 3 of 5): led by Hedric Yenbrek
+      Members: Faren Ildermar, Adrel Morvane, Fiora Nelbrake
+      Aim: have its candidate named to the highest office before the year turns
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Old grudge: The Steady Horn - The White Owl
+    - Rivalry: Aubrin Yelmar - Berrin Ravenel
+    - Old grudge: Adrel Morvane - Dorina Yenbrek
+    - Loyalty: Orlan Lanvik > Faren Ildermar
+    - Old grudge: Hedric Yenbrek - Maelis Skarmoor
+    - Debt: The Black Sceptre > The Steady Horn
+    - Old grudge: The Black Sceptre - The White Owl
+    - Rivalry: Keldan Selmoor - Maelis Skarmoor
+    - Alliance: The Steady Key - The White Owl
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Capital: Thranmere
+
+LOCATION: Delta
+AGE: Established
+GOVERNMENT: Council of Houses
+SIZE: Huge Imperial City
+SPECIALTY: Military Capital - Defense focus
+REGIONAL INFLUENCE: Governs 6 regions
+
+This enormous capital serves as the administrative and cultural center of a vast realm. The city combines governance infrastructure with grand architecture and extensive commerce.
+
+GOVERNMENT BUILDINGS:
+Royal Palace, Parliament, Treasury, Courts of Law, Archives, Ministry Buildings
+
+MAJOR LANDMARKS:
+University, Theater, Academy, Gates, Central Temple, Museum, Grand Palace, Great Library
+
+COMMUNITY:
+- Visitor Flow: Extreme - International pilgrimage
+- Demographics: Extremely Diverse
+- Population Density: Extremely High - Dense urban core
+- Law Enforcement: Elite guard
+- Crime Rate: Very High
+- Wealth: Extremely Wealthy
+- Attitude: Professional
+
+COMMERCE & SERVICES:
+Shops & Traders: Armor Smith, Baker, Bank, Blacksmith, Butcher, Carpenter, Herbalist, Inn, Jeweler, Leatherworker, Library, Mason, Potter, Scribe, Stables, Tailor, Tavern, Tinker, Weaver, Alchemist, Mage Shop, Artificer
+Services: Grand Inns, Stables, Master Healers, Banking Houses, Blacksmiths, Guard Companies, Information Network, Caravan Master, Mages Guild, Thieves Den, Scholars
+Worship Sites: Grand Cathedral, Temple District, Sacred Temples, Shrines, Altars, Monastic Communities, Holy Orders
+
+NOTABLE PLACES:
+A butcher's shop goes by the name of The Warm Basket. A small iron bell announces fresh goods, and a rival bell somewhere nearby always answers a moment later. A child's bet that she could eat more than the owner led to a contest still told every year, and the owner has never admitted the result.
+
+Then there is The Clever Mallet, a leatherworker's workshop. The maker works with the door open and talks to the work as if it could answer. A rival once tried to hire away the maker's apprentice, and the apprentice declined on the grounds that the rival's tools were arranged badly.
+
+The Patient Page, a scribe's office, deserves a mention. A jar of quills, each trimmed differently, stands by the door, and each customer is invited to choose one. The first scribe taught himself letters from a gravestone and thought for years that every word ended with a date.
+
+The Steady Needle is a house of master healers. A brass scale on the counter weighs everything, even the keeper's tea, down to the last grain. The house keeps a small plot of earth where nothing is planted, because the keeper who founded it said every garden needs one bed to rest.
+
+Visitors will hear of The Nine Horseshoes, a smithy. A horseshoe nailed above the door is worn smooth, because every customer touches it on the way in. The smith's grandfather once forged a bell for a hall that never paid, and kept it; it still rings under the rafters when the wind is right.
+
+The Shrine of the Seven Candles is a place the faithful know well. A small bowl of water is always full, and no one has ever been seen filling it. A feud between two families was ended when each found the other's offering at the foot of the shrine on the same morning.
+
+PEOPLE:
+Fiora Nelbrake, 58, is one of those who govern Thranmere, as a head of a noble house. Those who meet her notice that she changes the order of the day without warning, to see who is paying attention. She hopes to take the advice that is hardest to hear. She comes from the Nelbrake family, of noble stock, and shares a home with her father.
+
+Adrel Morvane, an elderly woman, sits among the rulers of Thranmere as a head of a noble house. Her people, the Morvane family, are of noble stock. At home she has her brother. She carries a small token to give to anyone who has crossed the mountains. She would give a great deal to earn the trust of the neighbours across the border.
+
+Hedric Yenbrek shares in the government of Thranmere as a head of a noble house, and is 52 years old. The first thing you notice is that he points with the chin and never with a finger. He was born into the Yenbrek family, of noble stock, and lives with his wife, his father and a 19-year-old daughter. He is determined to split a rock along the line where it wants to break.
+
+At 63, Faren Ildermar has a say in how Thranmere is governed, as a head of a noble house. He comes from the Ildermar family, of noble stock, and shares a home with his wife and two children. He is someone who keeps a cup of cold tea on the table to prove the meeting was long. He wants to swap seed with a farmer from the far side of the hills.
+
+Dorina Yenbrek is one of those who govern Thranmere, as a head of a noble house. She is a woman in her mid-forties. Those who meet her notice that she cannot keep still and is forever straightening something. She is the wife of Hedric Yenbrek, who heads the Yenbrek family. What she wants most is to make a bench, a bowl or a door that is used for centuries.
+
+Orlan Lanvik, 35, is the captain of the elite guard, in charge of keeping order in Thranmere. He bangs a staff on the paving at the stroke of every hour, a little late. He hopes to track a stag for a whole day and let it go. He was born into the Lanvik family, of noble stock, and lives with his wife and two daughters.
+
+Keldan Selmoor, a man in his early forties, leads the worship of Thranmere as a prelate. The first thing you notice is that he says "I told you so" in a sweet voice, which is worse. He comes from the Selmoor family, common folk, and shares a home with his wife, his father and an 11-year-old son. He would give a great deal to keep the sanctuary lamp lit through a winter of storms.
+
+Orsela Sernmar is the butcher of The Warm Basket, and is 40 years old. She is someone who polishes the same three goods each morning and never sells them. She is determined to stay calm when a swarm of wasps lands on the table. Her people, the Sernmar family, are craftsfolk. At home she has her brother.
+
+At 61, Aubrin Yelmar runs The Clever Mallet as a leatherworker. She was born into the Yelmar family, craftsfolk, and lives with a 27-year-old son. Those who meet her notice that she carries a big oilcloth cape on cloudless days. She wants to be known for a single product that is the best of its kind.
+
+Berrin Ravenel is in charge of The Patient Page as a scribe. He is a man in his late thirties. He laughs at the wrong moment and then explains the right one. What he wants most is to have a stall at the fair that people queue up at. He comes from the Ravenel family, craftsfolk, and shares a home with his father.
+
+Delric Trebmar, 33, is the master healer of The Steady Needle. His people, the Trebmar family, are craftsfolk. At home he has his wife. The first thing you notice is that he bows a fraction too deeply to everyone, which is taken for mockery. He hopes to see a rainbow touch the ground, just once.
+
+Maelis Skarmoor, a young woman, runs The Nine Horseshoes as a smith. She is someone who steps over cracks in the floor and shadows alike. She was born into the Skarmoor family, common folk. She came here alone and has no family in the settlement. She would give a great deal to get a tool made to her own measure by the finest smith.
+
+Aurelo Elmarin looks after the Shrine of the Seven Candles, and is 40 years old. He comes from the Elmarin family, common folk, and shares a home with a 23-year-old son. Those who meet him notice that he fasts on the eve of every festival and eats prodigiously on the day. He is determined to buy a field with a view of nothing at all, just to have it.
+
+FACTIONS:
+The Steady Horn is a circle of the guard, led by Orlan Lanvik, a captain of the elite guard. Little is decided here without hearing it. Its declared aim is to have the watch's fallen honoured every year. The Steady Horn sent The White Owl condolences after a loss, and The White Owl answered with an invoice. The Black Sceptre rents its meeting hall from The Steady Horn and is two quarters behind.
+
+Aubrin Yelmar, a leatherworker, leads The Steady Key, a company of merchants. For now it is working to agree one exchange rate for foreign coin and make it stick. It counts Orsela Sernmar among its members. It is one of the strongest voices in the settlement. The Steady Key and The White Owl pay one person between them to argue their cases before the court.
+
+The White Owl, a circle of scholars, is headed by Berrin Ravenel, a scribe. It wants to copy a book before its owner takes it away. Anyone who wants to be heard here takes its opinion into account. The White Owl refused to lend its banner for the burial of a founder of The Black Sceptre.
+
+The Black Sceptre is a party of the court, led by Hedric Yenbrek, a head of a noble house. It is neither the loudest voice nor the quietest. Its declared aim is to have its candidate named to the highest office before the year turns. It counts Faren Ildermar, Adrel Morvane and Fiora Nelbrake among its members.
+
+Some ties between neighbours are common knowledge. Aubrin Yelmar and Berrin Ravenel want the same customers and have said so in public. Adrel Morvane thinks Dorina Yenbrek should have spoken up for her at the hearing, and she did not. Orlan Lanvik and Faren Ildermar swore the same oath on the same night, and Orlan Lanvik still counts it binding. Maelis Skarmoor never returned the visit that Hedric Yenbrek made when Maelis Skarmoor's house burned. Keldan Selmoor was chosen over Maelis Skarmoor to lead the feast, and Maelis Skarmoor has organised a better one.
+
+RUMOURS:
+1. A large order for a wedding was cancelled at The Clever Mallet with a note that said only "The bride has changed".
+2. Fishermen have hauled up a net full of coins and iron keys, all rusted into one clump, and a local lord has claimed it.
+3. It is said that a famous general is visiting in secret, and that the troops have been told to look their best without being told why.
+4. Whatever Faren Ildermar says, Orlan Lanvik repeats the next day as if it were his own, and people laugh.
+5. A well-known gambler paid every debt in one night and has not been seen since.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The groom has taken a different bride in a hurry after a scandal, and the first bride's family will not pay for the work already done. The workshop is out of pocket. The first bride, a decent woman, would pay a share herself. Help to settle the debt, or arrange a new wedding order.
+2. The clump is from a flooded old customs-house, and the lord has no real claim: the river has always been common. The fishermen are afraid of him. A lawyer who knows the old charters could defend them and would be rewarded.
+3. The general is not coming; the order is a trick by a captain to see who bothers to look smart without being watched. The test is mean-spirited, and the men who failed have been quietly marked. It would be fairer to tell them.
+4. The laughter hides a use: Orlan Lanvik repeats what Faren Ildermar does not dare say, and takes the blame for it. Orlan Lanvik and Faren Ildermar swore the same oath on the same night, and Orlan Lanvik still counts it binding. If Orlan Lanvik ever stops, Faren Ildermar will have to speak for himself for the first time.
+5. Aurelo Elmarin runs The White Mask, whose aim is to win the poor of one street away from the watch. Its way of going about it is passing messages through children and beggars. It paid the debts, and now owns the gambler's silence. The gambler was sent to another town to be its agent there. A letter from the gambler would reveal where, and for whom.
+
+SECRETS:
+- Fiora Nelbrake (head of a noble house): Is behind a rumour that has since got out of hand.
+- Adrel Morvane (head of a noble house): Dismissed a popular officer for reasons that only a private grudge explains.
+- Hedric Yenbrek (head of a noble house): Holds the leaf of a tree that grows nowhere near here and cannot say how it came to him.
+- Faren Ildermar (head of a noble house): Conceals that the great event of last year was a failure, by paying the witnesses to speak of a triumph.
+- Dorina Yenbrek (head of a noble house): Believes the community would be better off without her, and has been training a replacement.
+- Orlan Lanvik (captain of the elite guard): Has set a trap for a friend, on orders, and hates the memory of it.
+- Keldan Selmoor (prelate): Lets a hated rival take an inheritance for granted, to keep the rival working.
+- Orsela Sernmar (butcher): Keeps a stolen pair of boots under the stairs, and has never worn them or dared to give them back.
+- Aubrin Yelmar (leatherworker): Plucks out her own eyebrows one by one in the dark, and hides the gaps behind a fringe.
+- Berrin Ravenel (scribe): Refuses to dance, because the last time he danced the partner was never seen again.
+- Delric Trebmar (master healer): Takes the best cut for his own table and sells the worst as a bargain to strangers.
+- Maelis Skarmoor (smith): Sells goods that fell off a cart, and knows exactly which cart.
+- Aurelo Elmarin (keeper of the shrine): Keeps a hidden store of the offerings in case a lean year comes, and nobody knows that it is there.
+
+FACTIONS AT WORK:
+- The Steady Horn: works by searching carts at the gates without notice. Influence 4 of 5.
+- The Steady Key: works by trading only through its own trusted agents. Influence 4 of 5.
+- The White Owl: works by meeting at night to read what is not meant for all. Influence 3 of 5.
+- The White Mask (hidden: a band of criminals), led by Aurelo Elmarin with Orsela Sernmar. It wants to win the poor of one street away from the watch. It works by passing messages through children and beggars. Influence 5 of 5.
+- The Black Sceptre: works by hosting the foreign envoys before the others can. Influence 3 of 5.
+
+SECRET RELATIONS:
+- Old grudge: The founders of The Black Sceptre and The Steady Key fell out, and the quarrel has outlived them.
+- Alliance: The Steady Key and The White Mask sent a joint complaint about the road toll and got a hearing they would not have had apart.
+- Blackmail: The White Mask pays Delric Trebmar's debts, and he pays back in signatures and silence.
+- Alliance: Aurelo Elmarin and Orsela Sernmar rebuilt a burned workshop between them, and neither has ever sent the other a bill.
+- Rivalry: Fiora Nelbrake won a lawsuit against Keldan Selmoor over a fence, and Keldan Selmoor put up another.
+
+==========================================================================================

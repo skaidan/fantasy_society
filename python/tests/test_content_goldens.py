@@ -4,7 +4,7 @@ The goldens of version 1 (every other golden of the suite) were written before v
 and are generated with content 1, so that they prove version 1 does not move. Those of
 ``snapshots/content2`` are generated with content 2 and prove that version 2 does not move once
 version 3 exists; those of ``snapshots/content3`` cover what version 3 adds (the people's traits,
-wants and secrets); those of ``snapshots/content4`` cover version 4 (the general rumours). Rewrite them on purpose with UPDATE_SNAPSHOTS=1, and never the older sets.
+wants and secrets); those of ``snapshots/content4`` cover version 4 (the general rumours); those of ``snapshots/content5`` cover version 5 (the reasons of the relations). Rewrite them on purpose with UPDATE_SNAPSHOTS=1, and never the older sets.
 """
 
 from pathlib import Path
@@ -20,6 +20,7 @@ GOLDEN_DIR = Path(__file__).parent / "snapshots" / "content2"
 GOLDEN_DIR_3 = Path(__file__).parent / "snapshots" / "content3"
 GOLDEN_DIR_4 = Path(__file__).parent / "snapshots" / "content4"
 GOLDEN_DIR_4_PEOPLE = Path(__file__).parent / "snapshots" / "content4_people"
+GOLDEN_DIR_5 = Path(__file__).parent / "snapshots" / "content5"
 CASES = [
     (SettlementType.VILLA, 19773),
     (SettlementType.CITY, 85320),
@@ -95,4 +96,24 @@ def test_content_four_people_rumour_goldens(stype, seed, language):
     check_golden(
         GOLDEN_DIR_4_PEOPLE / f"{stype.value}_{seed}{suffix}.txt",
         settlement_full(settlement, language),
+    )
+
+
+# Settlements with many relations, so that the new reasons of version 5 show in the sheet
+CASES_5 = [
+    (SettlementType.VILLAGE, 5000),
+    (SettlementType.VILLA, 5002),
+    (SettlementType.CITY, 5000),
+    (SettlementType.CAPITAL, 5003),
+]
+
+
+@pytest.mark.parametrize("language", list(Language))
+@pytest.mark.parametrize(("stype", "seed"), CASES_5)
+def test_content_five_reason_goldens(stype, seed, language):
+    settlement = SYSTEM.generate_settlement(stype, seed=seed, content=5)
+    assert settlement.content == 5
+    suffix = "" if language is Language.EN else ".es"
+    check_golden(
+        GOLDEN_DIR_5 / f"{stype.value}_{seed}{suffix}.txt", settlement_full(settlement, language)
     )

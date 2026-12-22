@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Added: content version 5, the latest and the new default. It adds 32 reasons to each of the 18
+  lists of `relation_reasons.REASONS` (every kind of bond and the ends it can join: person and
+  person, faction and faction, faction and person, person and faction), from 8 to 40 each, 576 in
+  all, in English and Spanish. Each is a whole sentence about both ends that is true whether the
+  relation is known or secret, with the gender marks for a person at either end; none says
+  anything about a trait, a want or a secret of its own. They are appended with `added_pairs(5, ...)`
+  after the reasons of version 1, so nothing of versions 1 to 4 changed: `content=1` to `content=4`
+  give byte for byte what they gave before, and a seed with no `content` now gives a version 5
+  settlement. New module `relation_reasons_5`.
 - Added: content version 4, the latest and the new default. It grows the general rumours of the
   catalogue `hooks.CATALOG` (the hooks about the place, the people, the world, the landmarks and
   districts, the notable places and the neighbours) from 104 templates and 127 variants to 160

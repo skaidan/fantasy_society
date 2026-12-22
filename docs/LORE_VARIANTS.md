@@ -9,7 +9,8 @@ mechanism with no new lore, is done: `fantasy_lore/content.py` and
 [python-lore.md](python-lore.md#the-content-version). Step 2, content version 2 with many more
 traits, wants and secrets, is done too, and so is content version 3 with many more again: see "Step 2
 results" and "Step 2b results" at the end of section 5. Step 3, content version 4 with many more
-general rumours (the place rumours; see "Step 3 results" below), is under way. The numbers in
+general rumours (the place and people rumours; see "Step 3 results" below), is done. Step 4 is under way:
+content version 5 has many more relation reasons (see "Step 4a results" below). The numbers in
 sections 1 to 4 describe **version 1** (`--content 1`), which is the first release's lore and which
 the script still gives byte for byte.
 
@@ -346,7 +347,8 @@ script and updates the numbers here):
 3. Rumours: more variants for the templates that have one, then new templates; and the rumours about people.
    The rumours about the place and the world and the rumours about the people are **done** in
    content version 4: see "Step 3 results" below.
-4. Relation reasons, faction goals and methods, why a head lives alone.
+4. Relation reasons, faction goals and methods, why a head lives alone. The relation reasons are
+   **done** in content version 5: see "Step 4a results" below.
 5. Notable places: traits and stories.
 6. Frames chosen by position: a draw (or a hash of the seed) for the people paragraph, the faction
    paragraph, the place openings; this needs the version, because it changes the text of every
@@ -489,6 +491,37 @@ same mixed run (3000 settlements, seeds 1 to 3000):
 A reader now meets a repeat of a rumour about the people after 17 settlements, not 8, and only a
 fifth of the readers have met one by the tenth settlement. A settlement tells only one or two of
 them (1.3 on average), so the size of the pool, more than the draw, is what sets the median.
+
+### Step 4a results (content version 5, the relation reasons)
+
+Version 5 appends 32 reasons to each of the 18 lists of `relation_reasons.REASONS` (a kind of bond
+and the two ends it can join), from 8 to 40: 576 new reasons, in English and Spanish, in
+`relation_reasons_5.py`. Each is a whole sentence about both ends, true whether the relation is
+known or secret, with the gender marks of the person at either end, and none says anything about a
+trait, a want or a secret of its own. The themes are work and trade, family and weddings, a fire or
+a hard winter, a trial, money and land, faith, a feud. Nothing of versions 1 to 4 was edited,
+removed or reordered: the new reasons carry `since=5` and are filtered out by `visible` before the
+draw, so `--content 1` to `--content 4` give byte for byte what they gave before (checked for each of
+versions 1 to 4 on 4800 settlements, six types by 200 seeds with no profile and with each of three
+profiles, as the data of the whole settlement, and on 4176 full texts in both languages, with and
+without the player copy, against the same code of main; a small set of goldens of version 5 is
+added). The same mixed run (3000 settlements, seeds 1 to 3000), once with `--content 4` and
+once with `--content 5`:
+
+| Topic | Distinct seen | Median to a repeat | Within 5 | Within 10 | Recycled in 10 |
+|---|---:|---:|---:|---:|---:|
+| Reasons of the known relations, version 4 | 122 | 4 | 84% | 100% | 39% |
+| Reasons of the known relations, version 5 | 601 | 7 | 31% | 81% | 9% |
+| Reasons of the secret relations (game master), version 4 | 146 | 6 | 44% | 91% | 21% |
+| Reasons of the secret relations (game master), version 5 | 701 | 12 | 11% | 41% | 5% |
+
+A settlement shows 4.0 known and 2.6 secret reasons, so a reader meets a repeat of a known reason
+after 7 settlements, not 4, and of a secret one after 12, not 6: the secret ones reach the target of
+10 and the known ones do not, because a reason is drawn from the 40 of its own list, and a
+settlement with several relations of the same kind and ends shares one list among them. The share
+recycled in the last ten settlements falls from two fifths to one eleventh for the known reasons
+and from one fifth to one twentieth for the secret ones. Reaching a median of 10 for the known
+reasons would need about twice as many again.
 
 ## What was not measured
 

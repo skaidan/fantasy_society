@@ -1,0 +1,278 @@
+==========================================================================================
+                                   ENCLAVE: Raskhollow
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Ciudad
+  Semilla:                   5000
+  Contenido:                 5
+  Ubicación:                 Valle
+  Tamaño:                    Grande
+  Antigüedad:                Vieja
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Nudo comercial - Gran actividad comercial
+  Afluencia de visitantes:   Muy alta - Destino de primer orden
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Mayormente homogénea
+  Densidad de población:     Alta - Densidad urbana
+  Liderazgo:                 Democracia
+  Fuerzas del orden:         Fuertes
+  Actitud:                   Acogedora
+  Delincuencia:              Alta
+  Riqueza:                   Media
+
+DISTRITOS
+------------------------------------------------------------------------------------------
+    - Barrio noble: población pequeña, carácter moderado
+    - Centro administrativo: población mediana, carácter humilde
+    - Barrio de artesanos: población pequeña, carácter humilde
+    - Puerto: población pequeña, carácter moderado
+    - Barrio de los templos: población pequeña, carácter acomodado
+    - Barrio popular: población mediana, carácter acomodado
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (20):
+    - Herborista
+    - Posada
+    - Carnicero
+    - Fabricante de armaduras
+    - Escriba
+    - Taberna
+    - Panadero
+    - Carpintero
+    - Artesano del cuero
+    - Banco
+    - Alfarero
+    - Tejedor
+    - Joyero
+    - Herrero
+    - Establos
+    - Librería
+    - Sastre
+    - Alquimista
+    - Cantero
+    - Calderero
+
+  Servicios (8):
+    - Establos
+    - Herrero
+    - Gremio de magos
+    - Corredor de información
+    - Curanderos
+    - Alquiler de guardias
+    - Posada
+    - Guías
+
+  Lugares de culto (5):
+    - Altares
+    - Lugares sagrados
+    - Santuarios
+    - Catedral
+    - Gran templo
+
+  Lugares emblemáticos (3):
+    - Gran templo
+    - Teatro
+    - Academia
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Muela Generosa (Panadero)
+      El suelo se espolvorea con harina o serrín según el día de la semana, y los clientes aprenden a interpretarlo.
+      Se dice que el primer dueño empezó con un horno prestado y un único saco de harina, y el saco cuelga de la pared como trofeo.
+    - El Telar Fino (Carpintero)
+      Quien lleva el taller no acepta un encargo sin que antes le digan para quién es y cómo es esa persona.
+      Un fuego destruyó una vez las existencias del taller, y a la mañana siguiente los vecinos llegaron cada uno con una cosa para que quien lleva el taller empezara de nuevo.
+    - La Brújula Plateada (Alquimista)
+      Se pide a los visitantes que dejen los anillos en la puerta, en un plato que nunca se vacía.
+      Quien dirigía la casa antes desapareció una tarde dejando un hechizo a medias sobre la mesa; cada relevo ha añadido algo y sigue inacabado.
+    - El Casco Orgulloso (Establos)
+      Una hilera de herraduras clavadas en la viga recuerda a cada animal que ha muerto aquí de viejo.
+      Se cuenta que una yegua dejada aquí por un viajero que no volvió crio tres generaciones de potros, todos con la misma calceta blanca.
+    - La Mano Humilde (Lugares sagrados)
+      Nadie habla en voz alta a pocos pasos de allí, y hasta los perros parecen bajar la voz.
+      Su primera guardiana fue una niña que decía que una voz le había pedido que lo cuidara; lo atendió durante sesenta años y nunca dio explicaciones.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Dessa Pelbrek, alcaldesa (mujer, 59 años): gobierna
+      Centro administrativo
+      espera su turno ante cada mostrador, aunque no haya nadie detrás; quiere ser a quien llaman primero cuando algo sale mal
+    - Brenna Belcast, capitana de la guardia urbana (mujer, 51 años): mantiene el orden
+      Barrio de los templos
+      no puede pasar junto a una mala hierba sin arrancarla, aunque sea en el huerto ajeno; quiere ser la primera en vender una clase nueva de mercancía en la región
+    - Fressa Hendrake, guardiana del lugar sagrado (mujer, 72 años): dirige el culto
+      La Mano Humilde; Puerto
+      se sopla los dedos haga frío o no; quiere hacer la fiesta del año tan alegre que nadie recuerde el frío
+    - Ferrisa Pelbrek, panadera (mujer, 37 años): lleva un lugar
+      La Muela Generosa; Centro administrativo
+      zanja una riña diciendo lo mismo a las dos partes, y lo dice en serio; quiere cobrar el primer día en vez del quinto
+    - Benric Lanbrek, carpintero (hombre, 44 años): lleva un lugar
+      El Telar Fino; Barrio de artesanos
+      da un largo paseo cuando el día ha ido mal y vuelve notablemente alegre; quiere dejar una herramienta bien cuidada para las siguientes manos
+    - Dorina Lanbrek, alquimista (mujer, 39 años): lleva un lugar
+      La Brújula Plateada; Barrio de artesanos
+      no olvida una cara y olvida todos los nombres que le corresponden; quiere juzgar un concurso de pasteles sin hacerse un enemigo
+    - Elmar Vorlane, encargado de las cuadras (hombre, 27 años): lleva un lugar
+      El Casco Orgulloso; Barrio de artesanos
+      nunca vende a un cliente que antes no haya admirado la tienda; quiere tener una noche sin ningún sueño
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Pelbrek (corriente) - Centro administrativo
+        Dessa Pelbrek, 59: cabeza de familia
+        Camrin Pelbrek, 64: esposo
+        Ferrisa Pelbrek, 37: hija
+        Rilda Pelbrek, 37: hija
+    - Belcast (corriente) - Barrio de los templos
+        Brenna Belcast, 51: cabeza de familia
+        Tilde Belcast, 54: hermana
+    - Hendrake (corriente) - Puerto
+        Fressa Hendrake, 72: cabeza de familia
+        Harlan Hendrake, 67: esposo
+        Kerrin Hendrake, 44: hijo
+        Herrin Hendrake, 41: hija
+        Faren Hendrake, 27: hijo
+    - Lanbrek (artesana) - Barrio de artesanos
+        Benric Lanbrek, 44: cabeza de familia
+        Dorina Lanbrek, 39: esposa
+        Yarina Lanbrek, 2: hija
+    - Vorlane (artesana) - Barrio de artesanos
+        Elmar Vorlane, 27: cabeza de familia
+        Lavenne Vorlane, 30: hermana
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Lechuza Callada (círculo de estudiosos; influencia 3 de 5): dirige Dorina Lanbrek
+      Objetivo: descifrar un texto que nadie de aquí ha podido leer
+    - La Llave Verde (compañía de mercaderes; influencia 3 de 5): dirige Ferrisa Pelbrek
+      Miembros: Benric Lanbrek
+      Objetivo: ver a uno de los suyos en el cuerpo que manda en el mercado
+    - El Tejado Negro (liga de burgueses; influencia 4 de 5): dirige Elmar Vorlane
+      Miembros: Dessa Pelbrek, Fressa Hendrake, Benric Lanbrek
+      Objetivo: lograr que se abran a inspección las cuentas de la ciudad
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Deuda: El Tejado Negro > La Llave Verde
+    - Alianza: Dessa Pelbrek - Fressa Hendrake
+    - Lealtad: Ferrisa Pelbrek > Elmar Vorlane
+    - Viejo rencor: Dorina Lanbrek - Fressa Hendrake
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Ciudad: Raskhollow
+
+UBICACIÓN: Valle
+ANTIGÜEDAD: Vieja
+GOBIERNO: Democracia
+TAMAÑO: Gran centro urbano
+ESPECIALIDAD: Nudo comercial - Gran actividad comercial
+
+Esta gran ciudad se divide en 6 distritos diferenciados:
+
+El Barrio noble, de población pequeña, conserva sus títulos, aunque el dinero es solo moderado.
+
+El Centro administrativo es un distrito administrativo escaso de fondos; tiene una población mediana.
+
+El Barrio de artesanos, de población pequeña, tiene buenos artesanos, pero su trabajo se paga poco.
+
+El Puerto se gana un sustento digno con el mar y lo que trae; su población es pequeña.
+
+El Barrio de los templos, de población pequeña, vive para su fe, y la fe lo ha enriquecido.
+
+El Barrio popular ofrece una vida cómoda a quien puede pagarla; la población es mediana.
+
+COMUNIDAD:
+- Afluencia de visitantes: Muy alta - Destino de primer orden
+- Demografía: Mayormente homogénea
+- Densidad de población: Alta - Densidad urbana
+- Fuerzas del orden: Fuertes
+- Delincuencia: Alta
+- Riqueza: Media
+- Actitud: Acogedora
+
+LUGARES EMBLEMÁTICOS:
+gran templo, teatro, academia
+
+ESTABLECIMIENTOS:
+Tiendas: herborista, posada, carnicero, fabricante de armaduras, escriba, taberna, panadero, carpintero, artesano del cuero, banco, alfarero, tejedor, joyero, herrero, establos, librería, sastre, alquimista, cantero, calderero
+Servicios: establos, herrero, gremio de magos, corredor de información, curanderos, alquiler de guardias, posada, guías
+Lugares de culto: altares, lugares sagrados, santuarios, catedral, gran templo
+
+LUGARES DESTACADOS:
+La Muela Generosa es una panadería. El suelo se espolvorea con harina o serrín según el día de la semana, y los clientes aprenden a interpretarlo. Se dice que el primer dueño empezó con un horno prestado y un único saco de harina, y el saco cuelga de la pared como trofeo.
+
+Cualquier visitante oirá hablar de El Telar Fino, una carpintería. Quien lleva el taller no acepta un encargo sin que antes le digan para quién es y cómo es esa persona. Un fuego destruyó una vez las existencias del taller, y a la mañana siguiente los vecinos llegaron cada uno con una cosa para que quien lleva el taller empezara de nuevo.
+
+Un taller de alquimista lleva el nombre de La Brújula Plateada. Se pide a los visitantes que dejen los anillos en la puerta, en un plato que nunca se vacía. Quien dirigía la casa antes desapareció una tarde dejando un hechizo a medias sobre la mesa; cada relevo ha añadido algo y sigue inacabado.
+
+Otro nombre conocido es El Casco Orgulloso, un establo. Una hilera de herraduras clavadas en la viga recuerda a cada animal que ha muerto aquí de viejo. Se cuenta que una yegua dejada aquí por un viajero que no volvió crio tres generaciones de potros, todos con la misma calceta blanca.
+
+La Mano Humilde, un lugar sagrado, merece una mención. Nadie habla en voz alta a pocos pasos de allí, y hasta los perros parecen bajar la voz. Su primera guardiana fue una niña que decía que una voz le había pedido que lo cuidara; lo atendió durante sesenta años y nunca dio explicaciones.
+
+GENTE:
+Dessa Pelbrek, de 59 años, es la alcaldesa de Raskhollow. Quien la conoce nota que espera su turno ante cada mostrador, aunque no haya nadie detrás. Aspira a ser a quien llaman primero cuando algo sale mal. Es de la familia Pelbrek, gente corriente, y comparte casa en el Centro administrativo con su esposo y dos hijas.
+
+Brenna Belcast, una mujer de cincuenta y pocos, es la capitana de la guardia urbana, a cargo del orden en Raskhollow. Los Belcast, su familia, son gente corriente. En su casa tiene a su hermana. No puede pasar junto a una mala hierba sin arrancarla, aunque sea en el huerto ajeno. Daría lo que fuera por ser la primera en vender una clase nueva de mercancía en la región.
+
+Fressa Hendrake tiene 72 años y dirige el culto de La Mano Humilde. Lo primero que se nota es que se sopla los dedos haga frío o no. Nació en la familia Hendrake, gente corriente, y vive en el Puerto con su esposo y tres hijos. Se ha propuesto hacer la fiesta del año tan alegre que nadie recuerde el frío.
+
+A los 37 años, Ferrisa Pelbrek es la panadera de La Muela Generosa. Es la hija de Dessa Pelbrek, cabeza de la familia Pelbrek. Es alguien que zanja una riña diciendo lo mismo a las dos partes, y lo dice en serio. Quiere cobrar el primer día en vez del quinto.
+
+Benric Lanbrek lleva El Telar Fino como carpintero. Es un hombre de unos cuarenta y cinco. Quien lo conoce nota que da un largo paseo cuando el día ha ido mal y vuelve notablemente alegre. Los Lanbrek, su familia, son gente de oficio. En su casa en el Barrio de artesanos tiene a su esposa y una hija de 2 años. Lo que más desea es dejar una herramienta bien cuidada para las siguientes manos.
+
+Dorina Lanbrek, de 39 años, está al frente de La Brújula Plateada como alquimista. No olvida una cara y olvida todos los nombres que le corresponden. Aspira a juzgar un concurso de pasteles sin hacerse un enemigo. Es la esposa de Benric Lanbrek, cabeza de la familia Lanbrek.
+
+Elmar Vorlane, un hombre joven, es el encargado de las cuadras de El Casco Orgulloso. Lo primero que se nota es que nunca vende a un cliente que antes no haya admirado la tienda. Es de la familia Vorlane, gente de oficio, y comparte casa en el Barrio de artesanos con su hermana. Daría lo que fuera por tener una noche sin ningún sueño.
+
+FACCIONES:
+La Lechuza Callada es un círculo de estudiosos que dirige Dorina Lanbrek, alquimista. Pesa lo bastante para inclinar una decisión reñida. Su objetivo declarado es descifrar un texto que nadie de aquí ha podido leer.
+
+Ferrisa Pelbrek, panadera, dirige La Llave Verde, una compañía de mercaderes. Por ahora trabaja para ver a uno de los suyos en el cuerpo que manda en el mercado. Cuenta con Benric Lanbrek entre sus miembros. Tiene su peso en el lugar. El Tejado Negro firmó con La Llave Verde un papel que ahora desearía haber leído.
+
+Al frente de El Tejado Negro, una liga de burgueses, está Elmar Vorlane, encargado de las cuadras. Entre los suyos están Dessa Pelbrek, Fressa Hendrake y Benric Lanbrek. Quiere que se abran a inspección las cuentas de la ciudad. Se la escucha en casi todas las calles.
+
+Hay lazos entre vecinos que todo el mundo conoce. Dessa Pelbrek y Fressa Hendrake pasaron en vela una larga noche de cuentas para que los libros cuadraran, y ni Dessa Pelbrek ni Fressa Hendrake culparon a la otra persona. Ferrisa Pelbrek guarda las confidencias de Elmar Vorlane, y nunca ha hecho falta pedírselo dos veces. Dorina Lanbrek cree que Fressa Hendrake debió hablar en su favor en la vista, y no lo hizo.
+
+RUMORES:
+1. Un caballo guardado en El Casco Orgulloso vuelve cada amanecer sudado y embarrado hasta la cincha, con la tierra de un lugar a un día de camino.
+2. Una casa modesta ha empezado a recibir envíos de bienes finos, y el hogar dice que es solo un regalo de un primo.
+3. La casa más antigua de aquí ha perdido una copa de plata que está en la familia desde antes de fundarse el lugar, y los de la casa han empezado a acusarse entre sí.
+4. La Lechuza Callada ha descubierto un error en el calendario del templo y decide si debe decirlo.
+5. Dessa Pelbrek y Fressa Hendrake han dejado de pedir prestado a nadie más, y los prestamistas están desconcertados.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. Un correo de contrabandistas paga el establo por adelantado y saca el caballo de noche hasta un escondite, de vuelta antes de que empiece la jornada. El escondite guarda bienes robados a una caravana, y el mercader que la perdió ya pregunta qué cuadras alojan caballos de desconocidos. Cabe seguir al caballo hasta el escondite, o esperar al correo al alba.
+2. El primo es un contrabandista que usa la casa como punto de entrega y paga a la familia en especie. Saben que es ilegal pero no ven daño. Los riesgos son mayores de lo que comprenden, y un contrabandista rival podría usarlos como punto débil.
+3. La copa la vendió hace años el abuelo para cubrir una deuda de juego y la sustituyó por una copia, y la pérdida solo se ha sabido ahora porque ha venido un tasador. El abuelo ha muerto. La verdad avergonzaría a la familia, y la copa auténtica está en casa de un coleccionista.
+4. Dorina Lanbrek dirige La Lechuza Callada con un solo objetivo: descifrar un texto que nadie de aquí ha podido leer. Actúa prestando libros a quienes quedarán en deuda por ellos. El error afecta a las fiestas y por tanto a los ingresos del templo. El círculo podría ganar un mecenas o un enemigo si lo dice. Queda poco tiempo, pues la próxima fiesta está cerca.
+5. Se prestan el uno al otro sin cobrar, y llevan tanto tiempo haciéndolo que ya no necesitan una tercera bolsa. Los prestamistas quieren saber para qué ahorran. Y no son los únicos.
+
+SECRETOS:
+- Dessa Pelbrek (alcaldesa): Piensa en privado que el gobernante vecino es mejor, y copia en silencio sus leyes.
+- Brenna Belcast (capitana de la guardia urbana): Una vez al mes hace una larga caminata a un lugar que no cuenta a nadie.
+- Fressa Hendrake (guardiana del lugar sagrado): Tiene un acuerdo con un jefe de bandoleros para que no lo roben, a cambio de un favor sin nombre.
+- Ferrisa Pelbrek (panadera): Tiene las viejas herramientas de un oficio prohibido hace mucho, y las usa cuando no hay nadie cerca.
+- Benric Lanbrek (carpintero): Fue otra persona en otro lugar, un bodeguero de una gran casa que vendió su mejor vino y se marchó con un nombre nuevo.
+- Dorina Lanbrek (alquimista): Ve discutir en secreto a dos personas de rango, y no sabe a quién contárselo.
+- Elmar Vorlane (encargado de las cuadras): Organiza una lotería por su cuenta, con un premio que no existe.
+
+FACCIONES EN ACCIÓN:
+- La Lechuza Callada: actúa prestando libros a quienes quedarán en deuda por ellos. Influencia 3 de 5.
+- La Llave Verde: actúa difundiendo que el género de un rival está estropeado. Influencia 3 de 5.
+- El Tejado Negro: actúa enviando a sus jóvenes a aprender leyes. Influencia 4 de 5.
+
+RELACIONES SECRETAS:
+- Deuda: El Tejado Negro adeuda a La Lechuza Callada el grano de una mala cosecha, que debe pagarse en especie.
+- Deuda: Brenna Belcast debe a La Llave Verde un barril de cerveza cada solsticio de verano por una fiesta que arruinó hace mucho.
+- Secreto compartido: Benric Lanbrek y Ferrisa Pelbrek saben lo que el viejo sacerdote susurró al final, y no lo han repetido.
+- Deuda: Brenna Belcast redimió una reliquia que Benric Lanbrek había empeñado, y la guarda en un estante hasta que Benric Lanbrek pague.
+
+==========================================================================================
