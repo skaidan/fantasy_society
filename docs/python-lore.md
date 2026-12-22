@@ -79,7 +79,7 @@ settlement records the **content version** it was made with, and a seed and its 
 the same settlement, byte for byte, however many options later versions add.
 
 - **Version 1** is exactly the lore of the first release. `CONTENT_VERSION` (in
-  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `7`
+  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `8`
   today. **Version 2** adds many traits, wants and secrets for the people (and for each role: ruler,
   guard, priest, trader, healer, soldier): 446 traits, 332 wants and 350 secrets in the general lists,
   and 25 to 31 more of each in every role list. They live in `society_traits_2.py`,
@@ -112,6 +112,10 @@ the same settlement, byte for byte, however many options later versions add.
   **Version 7** adds 24 reasons why a head of household lives alone (`society_family.ALONE_REASONS`,
   6 in versions 1 to 6, 30 now), each with the youngest age at which it fits, appended with
   `added(7, ...)`.
+  **Version 8** adds 997 traits and 871 stories to the notable places (`places_text.TRAITS` and
+  `STORIES`, 18 families), one line an option, `English || Spanish`, in `places_text_8`, appended
+  with `added_pairs(8, ...)` after the version-1 lists; each family now has 45 to 80 traits and 36
+  to 84 stories.
 - **Where it shows.** `"content": 1` in the JSON, right after `"seed"`; a `Content: 1` row next to
   the seed in the full report, the Markdown and the HTML (`Contenido: 1` in Spanish), so the web
   page shows it too.
@@ -129,8 +133,8 @@ the same settlement, byte for byte, however many options later versions add.
   ```
 
   A version below 1 or above the latest is an error (`ContentVersionError`, a `ValueError`; the
-  command line stops with `argument --content: content version 8 does not exist: choose a number
-  from 1 to 7`). The same version applies to every burg and every tie of a world run.
+  command line stops with `argument --content: content version 9 does not exist: choose a number
+  from 1 to 8`). The same version applies to every burg and every tie of a world run.
 - **Not in the city profile.** The version is the choice of the reader, not a fact about the map,
   so a profile (`city-profile.schema.json`) never carries it and the same profile gives the
   settlement of whichever version is asked for.

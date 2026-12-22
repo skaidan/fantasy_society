@@ -1,0 +1,364 @@
+==========================================================================================
+                                  SETTLEMENT: Zorenonia
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CAPITAL
+  Seed:                8021
+  Content:             8
+  Location:            Delta
+  Size:                Huge
+  Age:                 Ancient
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Religious Center - Spiritual capital
+  Visitor Flow:        Extreme - International pilgrimage
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Mixed
+  Population:          Extremely High - Dense urban core
+  Leadership:          Council of Houses
+  Law Enforcement:     Elite guard
+  Attitude:            Celebrating
+  Crime Rate:          High
+  Wealth:              Extremely Wealthy
+
+REGIONAL INFLUENCE
+------------------------------------------------------------------------------------------
+  Regions Governed:    6
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (22):
+    - Armor Smith
+    - Baker
+    - Bank
+    - Blacksmith
+    - Butcher
+    - Carpenter
+    - Herbalist
+    - Inn
+    - Jeweler
+    - Leatherworker
+    - Library
+    - Mason
+    - Potter
+    - Scribe
+    - Stables
+    - Tailor
+    - Tavern
+    - Tinker
+    - Weaver
+    - Alchemist
+    - Mage Shop
+    - Artificer
+
+  Services (11):
+    - Grand Inns
+    - Stables
+    - Master Healers
+    - Banking Houses
+    - Blacksmiths
+    - Guard Companies
+    - Information Network
+    - Caravan Master
+    - Mages Guild
+    - Thieves Den
+    - Scholars
+
+  Worship Places (7):
+    - Grand Cathedral
+    - Temple District
+    - Sacred Temples
+    - Shrines
+    - Altars
+    - Monastic Communities
+    - Holy Orders
+
+  Landmarks (8):
+    - Museum
+    - Grand Palace
+    - University
+    - Gates
+    - Academy
+    - Harbor Complex
+    - Monument District
+    - Theater
+
+  Government Buildings (6):
+    - Royal Palace
+    - Parliament
+    - Treasury
+    - Courts of Law
+    - Archives
+    - Ministry Buildings
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Silent Nail (Blacksmith)
+      Heat shimmers in the doorway even on cold days, and the doorstep is always dry.
+      Two people of the same name are said to have worked the forge in different centuries, and the later one swore the earlier left work waiting each morning.
+    - The Careful Plane (Tailor)
+      Samples of grain, thread and clay are laid out on a tray, and visitors are asked to feel each before asking for anything.
+      A piece made here was once stolen and returned within a day, since the thief could not bear the flaws that only they could see.
+    - The Last Moon (Grand Inns)
+      The pillows are hard as bread loaves, and each comes with a small card apologising for it.
+      Two builders who disliked each other worked on opposite halves of the roof, and the ridge, where they met, is a hand's width higher on one side.
+    - The Faithful Colt (Stables)
+      A soft chorus of snorts and stamping rises at feeding time and falls silent when the bucket is set down.
+      A foal born in the dark of the year is said to have been named by the whole house voting, and it was quite the argument.
+    - The Blue Compass (Mages Guild)
+      The doorbell plays a different tune for each visitor, and none of them has ever been the same.
+      Foundation stones were taken from three distant places and are said to disagree about the weather.
+    - Shrine of the Bright Rain (Shrines)
+      A single iron ring is set into the base, and the faithful press their palm to it for a moment before leaving.
+      The faithful tell of a day when every offering placed on the stone turned to ash, and of the day after, when each was found on the ground again, restored.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Karsa Bolverin, head of a noble house (woman, 42 years): sits on the council
+      dresses plainly and keeps one very fine garment locked in a chest; wants to find a quiet corner where the night noises are loud and the day ones are not
+    - Selmar Yelmar, head of a noble house (man, 69 years): sits on the council
+      has a fondness for fringes and tassels that people find alarming; wants to pay off the cost of the last building project
+    - Lucan Vorlane, head of a noble house (man, 46 years): sits on the council
+      cannot pass a stall without asking the price of something at the back; wants to lay the first stone of something that will take three generations to finish
+    - Belmira Dervane, head of a noble house (woman, 51 years): sits on the council
+      has a favourite door in the house, and uses all the others to confuse visitors; wants to juggle five balls without dropping any
+    - Vanrel Ardane, head of a noble house (woman, 54 years): sits on the council
+      changes the order of the day without warning, to see who is paying attention; wants to keep a bargain made with something that lives in the wood
+    - Ludvik Abrimar, captain of the elite guard (man, 55 years): keeps order
+      foretells his future in the smoke of the fire, but only on Tuesdays; wants to set a candle in every window for the turning of the year
+    - Melchor Brannel, prelate (man, 33 years): leads worship
+      never lets a fire go out, and sleeps in short turns to keep it so; wants to find the end of a rope that has no end
+    - Otmar Kendmoor, smith (man, 46 years): runs a place
+      The Silent Nail
+      studies each customer's boots, hands and hat before the first word; wants to have a jester's wit for one evening
+    - Armine Skelmar, tailor (woman, 48 years): runs a place
+      The Careful Plane
+      tips the scale with a thumb, then ostentatiously removes the thumb; wants to hear the voice that calls at the well just after dusk
+    - Maelis Corvane, innkeeper (woman, 50 years): runs a place
+      The Last Moon
+      will say yes to anything and then avoid the person for a week; wants to carry a stock of rare spices through a wet spring without loss
+    - Delmira Cellarin, ostler (woman, 29 years): runs a place
+      The Faithful Colt
+      tests the bath with an elbow, a toe and a prayer; wants to get a really good scale and trust it
+    - Soraya Sarnmoor, guildmaster of the mages (woman, 69 years): runs a place
+      The Blue Compass
+      loses gracefully and wins with an apology; wants to see a thief return what was taken, of her own will
+    - Mirkal Radbrake, keeper of the shrine (man, 60 years): runs a place
+      The Shrine of the Bright Rain
+      watches every newcomer for a week before saying a word to them; wants to see an offering come back doubled, as promised by the elders
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Bolverin (noble)
+        Karsa Bolverin, 42: head of the family
+        Madrin Bolverin, 9: son
+        Renelle Bolverin, 7: daughter
+    - Yelmar (noble)
+        Selmar Yelmar, 69: head of the family
+        came here alone and has no family in the settlement
+    - Vorlane (noble)
+        Lucan Vorlane, 46: head of the family
+        Ottilie Vorlane, 45: wife
+        Odmar Vorlane, 19: son
+    - Dervane (noble)
+        Belmira Dervane, 51: head of the family
+        Halvar Dervane, 55: husband
+    - Ardane (noble)
+        Vanrel Ardane, 54: head of the family
+        Olrina Ardane, 21: daughter
+        Leofric Ardane, 12: son
+    - Abrimar (craft)
+        Ludvik Abrimar, 55: head of the family
+        Benna Abrimar, 25: daughter
+    - Brannel (common)
+        Melchor Brannel, 33: head of the family
+        Hedra Brannel, 34: wife
+        Silvane Brannel, 56: mother
+        Ferrisa Brannel, 8: daughter
+    - Kendmoor (common)
+        Otmar Kendmoor, 46: head of the family
+        Osmund Kendmoor, 51: husband
+        Dorvan Kendmoor, 67: father
+        Amrik Kendmoor, 22: son
+    - Skelmar (common)
+        Armine Skelmar, 48: head of the family
+        Irena Skelmar, 19: daughter
+    - Corvane (merchant)
+        Maelis Corvane, 50: head of the family
+        Salmar Corvane, 44: husband
+    - Cellarin (common)
+        Delmira Cellarin, 29: head of the family
+        Aldis Cellarin, 36: sister
+    - Sarnmoor (merchant)
+        Soraya Sarnmoor, 69: head of the family
+        Rolan Sarnmoor, 64: husband
+        Finlo Sarnmoor, 46: son
+    - Radbrake (common)
+        Mirkal Radbrake, 60: head of the family
+        Soren Radbrake, 80: father
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Grey Owl (circle of scholars; influence 4 of 5): led by Soraya Sarnmoor
+      Aim: stop a rival school from charging less for the same lessons
+    - The Faithful Flame (religious order; influence 5 of 5): led by Melchor Brannel
+      Aim: finish the new sanctuary before the feast of the dead
+    - The Quiet Purse (company of merchants; influence 4 of 5): led by Armine Skelmar
+      Aim: have a fixed set of weights and measures sworn before the courts
+    - The Black Crown (noble house; influence 3 of 5): led by Selmar Yelmar
+      Members: Belmira Dervane, Karsa Bolverin, Lucan Vorlane
+      Aim: have the house's old tax exemption recognised again
+    - The Faithful Fountain (league of burghers; influence 2 of 5): led by Vanrel Ardane
+      Members: Karsa Bolverin, Lucan Vorlane
+      Aim: limit how many offices one family may hold
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Alliance: The Black Crown - The Faithful Flame
+    - Rivalry: The Faithful Fountain - The Quiet Purse
+    - Debt: Selmar Yelmar > Belmira Dervane
+    - Loyalty: Vanrel Ardane > Armine Skelmar
+    - Old grudge: The Black Crown - Otmar Kendmoor
+    - Alliance: Delmira Cellarin - Lucan Vorlane
+    - Rivalry: Ludvik Abrimar - Maelis Corvane
+    - Loyalty: Lucan Vorlane > Selmar Yelmar
+    - Rivalry: Maelis Corvane - Vanrel Ardane
+    - Debt: Soraya Sarnmoor > Armine Skelmar
+    - Debt: Otmar Kendmoor > Melchor Brannel
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Capital: Zorenonia
+
+LOCATION: Delta
+AGE: Ancient
+GOVERNMENT: Council of Houses
+SIZE: Huge Imperial City
+SPECIALTY: Religious Center - Spiritual capital
+REGIONAL INFLUENCE: Governs 6 regions
+
+This enormous capital serves as the administrative and cultural center of a vast realm. The city combines governance infrastructure with grand architecture and extensive commerce.
+
+GOVERNMENT BUILDINGS:
+Royal Palace, Parliament, Treasury, Courts of Law, Archives, Ministry Buildings
+
+MAJOR LANDMARKS:
+Museum, Grand Palace, University, Gates, Academy, Harbor Complex, Monument District, Theater
+
+COMMUNITY:
+- Visitor Flow: Extreme - International pilgrimage
+- Demographics: Mixed
+- Population Density: Extremely High - Dense urban core
+- Law Enforcement: Elite guard
+- Crime Rate: High
+- Wealth: Extremely Wealthy
+- Attitude: Celebrating
+
+COMMERCE & SERVICES:
+Shops & Traders: Armor Smith, Baker, Bank, Blacksmith, Butcher, Carpenter, Herbalist, Inn, Jeweler, Leatherworker, Library, Mason, Potter, Scribe, Stables, Tailor, Tavern, Tinker, Weaver, Alchemist, Mage Shop, Artificer
+Services: Grand Inns, Stables, Master Healers, Banking Houses, Blacksmiths, Guard Companies, Information Network, Caravan Master, Mages Guild, Thieves Den, Scholars
+Worship Sites: Grand Cathedral, Temple District, Sacred Temples, Shrines, Altars, Monastic Communities, Holy Orders
+
+NOTABLE PLACES:
+The Silent Nail is a smithy. Heat shimmers in the doorway even on cold days, and the doorstep is always dry. Two people of the same name are said to have worked the forge in different centuries, and the later one swore the earlier left work waiting each morning.
+
+Visitors will hear of The Careful Plane, a tailor's shop. Samples of grain, thread and clay are laid out on a tray, and visitors are asked to feel each before asking for anything. A piece made here was once stolen and returned within a day, since the thief could not bear the flaws that only they could see.
+
+A grand inn goes by the name of The Last Moon. The pillows are hard as bread loaves, and each comes with a small card apologising for it. Two builders who disliked each other worked on opposite halves of the roof, and the ridge, where they met, is a hand's width higher on one side.
+
+Then there is The Faithful Colt, a stable. A soft chorus of snorts and stamping rises at feeding time and falls silent when the bucket is set down. A foal born in the dark of the year is said to have been named by the whole house voting, and it was quite the argument.
+
+The Blue Compass, a mages' guildhall, deserves a mention. The doorbell plays a different tune for each visitor, and none of them has ever been the same. Foundation stones were taken from three distant places and are said to disagree about the weather.
+
+The Shrine of the Bright Rain is a place of worship. A single iron ring is set into the base, and the faithful press their palm to it for a moment before leaving. The faithful tell of a day when every offering placed on the stone turned to ash, and of the day after, when each was found on the ground again, restored.
+
+PEOPLE:
+Karsa Bolverin, 42, is one of those who govern Zorenonia, as a head of a noble house. Those who meet her notice that she dresses plainly and keeps one very fine garment locked in a chest. She hopes to find a quiet corner where the night noises are loud and the day ones are not. She comes from the Bolverin family, of noble stock, and shares a home with two children.
+
+Selmar Yelmar, an elderly man, sits among the rulers of Zorenonia as a head of a noble house. His people, the Yelmar family, are of noble stock. He came here alone and has no family in the settlement. He has a fondness for fringes and tassels that people find alarming. He would give a great deal to pay off the cost of the last building project.
+
+Lucan Vorlane shares in the government of Zorenonia as a head of a noble house, and is 46 years old. The first thing you notice is that he cannot pass a stall without asking the price of something at the back. He was born into the Vorlane family, of noble stock, and lives with his wife and a 19-year-old son. He is determined to lay the first stone of something that will take three generations to finish.
+
+At 51, Belmira Dervane has a say in how Zorenonia is governed, as a head of a noble house. She comes from the Dervane family, of noble stock, and shares a home with her husband. She is someone who has a favourite door in the house, and uses all the others to confuse visitors. She wants to juggle five balls without dropping any.
+
+Vanrel Ardane is one of those who govern Zorenonia, as a head of a noble house. She is a woman in her mid-fifties. Those who meet her notice that she changes the order of the day without warning, to see who is paying attention. Her people, the Ardane family, are of noble stock. At home she has two children. What she wants most is to keep a bargain made with something that lives in the wood.
+
+Ludvik Abrimar, 55, is the captain of the elite guard, in charge of keeping order in Zorenonia. He foretells his future in the smoke of the fire, but only on Tuesdays. He hopes to set a candle in every window for the turning of the year. He was born into the Abrimar family, craftsfolk, and lives with a 25-year-old daughter.
+
+Melchor Brannel, a man in his early thirties, leads the worship of Zorenonia as a prelate. The first thing you notice is that he never lets a fire go out, and sleeps in short turns to keep it so. He comes from the Brannel family, common folk, and shares a home with his wife, his mother and an 8-year-old daughter. He would give a great deal to find the end of a rope that has no end.
+
+Otmar Kendmoor is the smith of The Silent Nail, and is 46 years old. He is someone who studies each customer's boots, hands and hat before the first word. He is determined to have a jester's wit for one evening. His people, the Kendmoor family, are common folk. At home he has his husband, his father and a 22-year-old son.
+
+At 48, Armine Skelmar runs The Careful Plane as a tailor. She was born into the Skelmar family, common folk, and lives with a 19-year-old daughter. Those who meet her notice that she tips the scale with a thumb, then ostentatiously removes the thumb. She wants to hear the voice that calls at the well just after dusk.
+
+Maelis Corvane is in charge of The Last Moon as an innkeeper. She is a woman in her early fifties. She will say yes to anything and then avoid the person for a week. What she wants most is to carry a stock of rare spices through a wet spring without loss. She comes from the Corvane family, merchants, and shares a home with her husband.
+
+Delmira Cellarin, 29, is the ostler of The Faithful Colt. Her people, the Cellarin family, are common folk. At home she has her sister. The first thing you notice is that she tests the bath with an elbow, a toe and a prayer. She hopes to get a really good scale and trust it.
+
+Soraya Sarnmoor, an elderly woman, runs The Blue Compass as a guildmaster of the mages. She is someone who loses gracefully and wins with an apology. She was born into the Sarnmoor family, merchants, and lives with her husband and a 46-year-old son. She would give a great deal to see a thief return what was taken, of her own will.
+
+Mirkal Radbrake looks after the Shrine of the Bright Rain, and is 60 years old. He comes from the Radbrake family, common folk, and shares a home with his father. Those who meet him notice that he watches every newcomer for a week before saying a word to them. He is determined to see an offering come back doubled, as promised by the elders.
+
+FACTIONS:
+The Grey Owl is a circle of scholars, led by Soraya Sarnmoor, a guildmaster of the mages. Little is decided here without hearing it. Its declared aim is to stop a rival school from charging less for the same lessons.
+
+Melchor Brannel, a prelate, leads The Faithful Flame, a religious order. For now it is working to finish the new sanctuary before the feast of the dead. Everyone here has to reckon with it sooner or later. The Black Crown and The Faithful Flame have a rival in common, and a common rival makes quick friends.
+
+The Quiet Purse, a company of merchants, is headed by Armine Skelmar, a tailor. It wants to have a fixed set of weights and measures sworn before the courts. It is listened to in most of the streets. The Faithful Fountain and The Quiet Purse were once a single group, split by a vote that was never recounted.
+
+The Black Crown is a noble house, led by Selmar Yelmar, a head of a noble house. It is neither the loudest voice nor the quietest. Its declared aim is to have the house's old tax exemption recognised again. It counts Belmira Dervane, Karsa Bolverin and Lucan Vorlane among its members. The Black Crown keeps a tally of what the family of Otmar Kendmoor took from it over three generations.
+
+Vanrel Ardane, a head of a noble house, leads The Faithful Fountain, a league of burghers. For now it is working to limit how many offices one family may hold. Among its people are Karsa Bolverin and Lucan Vorlane. It is heard now and then, and seldom obeyed.
+
+Some ties between neighbours are common knowledge. Selmar Yelmar owes Belmira Dervane a season of labour for the seed grain that kept his family fed. Vanrel Ardane followed Armine Skelmar here from a faraway place, leaving a home behind. Delmira Cellarin and Lucan Vorlane sat up through a long night of reckoning so that the books would balance, and neither blamed the other. Ludvik Abrimar reports Maelis Corvane to the watch whenever the lantern at Maelis Corvane's door is unlit. Lucan Vorlane still lights a candle on the day Selmar Yelmar's mother died. Maelis Corvane and Vanrel Ardane compete for the favour of those who rule with gifts that grow larger every year. Soraya Sarnmoor owes Armine Skelmar a debt of honour for a lie that she once told on her behalf. Otmar Kendmoor still owes Melchor Brannel the price of a window broken years ago, and the sum has grown.
+
+RUMOURS:
+1. Visitors say a stuffed owl at The Blue Compass blinks at those who tell lies, and that two merchants have walked out after meeting its eye.
+2. A wedding has been announced between two households that have hated each other for years, and everyone is waiting for the catch.
+3. They say a stranger leaves a coin under the pillow of every dying person, and that the coin is always from a land that has no name.
+4. Selmar Yelmar, who heads The Black Crown, has ordered the family portraits turned to the wall.
+5. Melchor Brannel gave away more this winter than the offerings could cover, and the alms box has not been counted.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The owl has a hidden thread that someone pulls to make it blink, and the puller sits behind a curtain and judges honesty by instinct. The puller is a shrewd observer and takes a fee from those who want an honest partner. The trade is useful but a few people resent it.
+2. Both families are secretly ruined and the match is the only way to pool what is left, but the couple love other people. A guest who knows the truth is blackmailing both houses. The wedding can go ahead, be stopped, or be turned into a trap for the blackmailer.
+3. There is a kind man who sits with the dying and gives coins to pay the fare to a distant place of rest. He carries a sorrow of his own. He is not a spy, though some say so, and the coins are of his homeland, now vanished. He asks for nothing.
+4. Under Selmar Yelmar, The Black Crown exists for one thing: to have the house's old tax exemption recognised again. It works by insisting on the forms of address that are its due. A shameful discovery about an ancestor has reached Selmar Yelmar, who fears it will become public. The truth would harm the house's claim. A student of old records would be a danger, or a find.
+5. Melchor Brannel pays the difference from his own purse, because he wants to find the end of a rope that has no end and sees no other way. The purse is nearly empty. Help quietly and he will remember it; leave it and he will accept help from worse hands.
+
+SECRETS:
+- Karsa Bolverin (head of a noble house): Has promised to say a certain name aloud at a certain place every year, and the place is far away.
+- Selmar Yelmar (head of a noble house): Cannot decide between two suitors and has been pretending to be ill when either calls.
+- Lucan Vorlane (head of a noble house): Has hidden a person from somebody who was looking for them.
+- Belmira Dervane (head of a noble house): Holds a private grudge against the neighbouring community and has been letting the border roads decay.
+- Vanrel Ardane (head of a noble house): Stammers badly when alone and hardly at all in company, and cannot explain it.
+- Ludvik Abrimar (captain of the elite guard): Has taken a bribe to look the other way for one night a year, on a night that falls soon.
+- Melchor Brannel (prelate): Brings gifts to the faithful and then takes them back as offerings, to be given again.
+- Otmar Kendmoor (smith): Dislikes being in anyone's shadow and has been undermining a gifted junior for that reason.
+- Armine Skelmar (tailor): Holds the deed to a place that nobody thinks exists any more.
+- Maelis Corvane (innkeeper): Was the matchmaker of a union that has since gone badly, and sends gifts to apologise.
+- Delmira Cellarin (ostler): Exaggerates every illness to be visited by the sympathetic, and lives for the visits.
+- Soraya Sarnmoor (guildmaster of the mages): Was taught three trades and kept up only the one that pays least, for love of it.
+- Mirkal Radbrake (keeper of the shrine): Believes the old gods are listening and the new ones are not, and prays to the first at dawn.
+
+FACTIONS AT WORK:
+- The Grey Owl: works by mapping the roads and fields for anyone who will pay. Influence 4 of 5.
+- The Faithful Flame: works by sheltering the weary who will later speak well of the faith. Influence 5 of 5.
+- The Quiet Purse: works by sharing its profits with whoever signs on for a year. Influence 4 of 5.
+- The Black Crown: works by insisting on the forms of address that are its due. Influence 3 of 5.
+- The Quiet Mask (hidden: a band of criminals), led by Mirkal Radbrake with Delmira Cellarin, Maelis Corvane and Otmar Kendmoor. It wants to steal the payroll of the garrison before it reaches the pay table. It works by leaving a favour owed in every house of influence. Influence 3 of 5.
+- The Faithful Fountain: works by settling its dues to the church as loudly as it can. Influence 2 of 5.
+
+SECRET RELATIONS:
+- Alliance: The Grey Owl and The Quiet Mask speak well of each other to strangers, and the strangers have noticed.
+- Alliance: Karsa Bolverin and Melchor Brannel have closed deals on a handshake for years.
+- Old grudge: Soraya Sarnmoor never returned the visit that Mirkal Radbrake made when Soraya Sarnmoor's house burned.
+- Debt: The Faithful Flame borrowed the banner of The Quiet Mask for a procession, and the cloth was lost.
+- Alliance: Karsa Bolverin and Maelis Corvane have stalls side by side at the fair, and each minds the other's when one is called away.
+
+==========================================================================================

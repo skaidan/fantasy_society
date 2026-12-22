@@ -7,6 +7,9 @@ they name people only by role, so any trait goes with any story of its family an
 settlement. Pair ``k`` says the same in both languages.
 """
 
+from .content import added_pairs
+from .places_text_8 import STORIES_8, TRAITS_8
+
 TRAITS: dict[str, list[tuple[str, str]]] = {}
 STORIES: dict[str, list[tuple[str, str]]] = {}
 
@@ -1443,3 +1446,10 @@ STORIES["intrigue"] = [
         "Una investigadora pasó aquí un mes haciendo preguntas y se fue habiendo respondido muchas más, y escribió un libro sobre la experiencia que nadie cree.",
     ),
 ]
+
+# Content version 8 appends many more traits and stories to every family, after the version-1
+# lists, so that the index of each older text stays what it was
+for _family, _block in TRAITS_8.items():
+    TRAITS[_family] += added_pairs(8, _block)
+for _family, _block in STORIES_8.items():
+    STORIES[_family] += added_pairs(8, _block)

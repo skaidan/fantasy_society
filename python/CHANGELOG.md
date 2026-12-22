@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Added: content version 8, the latest and the new default. It adds 997 traits and 871 stories to
+  the notable places (`places_text.TRAITS` and `STORIES`, from 168 to 1165 traits and to 1039
+  stories over the 18 families), in English and Spanish, and each family now has between 45 and 80
+  traits and between 36 and 84 stories to draw from. A text is about the place itself: it names
+  people only by role, never says anything about the settlement, and nothing about the keeper's
+  household (how many live there, a spouse, children, or that the keeper lives alone), so any trait
+  goes with any story and any settlement. They are appended with `added_pairs(8, ...)` after the
+  texts of version 1, so `content=1` to `content=7` give byte for byte what they gave before, and
+  a seed with no `content` now gives a version 8 settlement. New module `places_text_8`.
 - Added: content version 7, the latest and the new default. It adds 24 reasons why the head of a
   household lives alone (`society_family.ALONE_REASONS`, from 6 to 30), in English and Spanish,
   each with the youngest age at which it reads naturally; three are only for a head whose

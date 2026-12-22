@@ -51,6 +51,11 @@ SHARED_WORDS = {
     # in English and suns in Spanish; "describe" is the same verb in both)
     "son", "oligarca", "final", "paces", "general", "come", "mayor", "idea", "perfume", "plan", "ritual", "particular", "use", "den", "verse",
     "soles", "describe",
+    # cognates and words that read the same in both languages that the notable places of version 8
+    # use ("pan" is bread, "sin" is "without", "taller" is a workshop, "me" is "to me", "lean"
+    # is "they read")
+    "atlas", "considerable", "gong", "lean", "mantel", "me", "mural", "nave", "pan", "panel",
+    "pedal", "simple", "sin", "taller",
 }  # fmt: skip
 ENGLISH_STOPWORDS = {
     "the", "and", "of", "with", "is", "are", "for", "from", "its", "this", "that", "under",

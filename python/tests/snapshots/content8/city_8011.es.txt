@@ -1,0 +1,288 @@
+==========================================================================================
+                                    ENCLAVE: Ironheim
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Ciudad
+  Semilla:                   8011
+  Contenido:                 8
+  Ubicación:                 Montañas
+  Tamaño:                    Grande
+  Antigüedad:                Joven
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Capital religiosa - Enfoque espiritual
+  Afluencia de visitantes:   Muy alta - Destino de primer orden
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Mixta
+  Densidad de población:     Alta - Densidad urbana
+  Liderazgo:                 Teocracia
+  Fuerzas del orden:         Moderadas
+  Actitud:                   Amistosa
+  Delincuencia:              Moderada
+  Riqueza:                   Media
+
+DISTRITOS
+------------------------------------------------------------------------------------------
+    - Barrio noble: población mediana, carácter humilde
+    - Distrito mercantil: población mediana, carácter acomodado
+    - Barrio de los templos: población pequeña, carácter moderado
+    - Centro administrativo: población pequeña, carácter acomodado
+    - Barrio de artesanos: población mediana, carácter humilde
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (20):
+    - Sastre
+    - Artesano del cuero
+    - Herborista
+    - Tejedor
+    - Banco
+    - Alquimista
+    - Posada
+    - Cantero
+    - Herrero
+    - Alfarero
+    - Carpintero
+    - Escriba
+    - Panadero
+    - Librería
+    - Fabricante de armaduras
+    - Establos
+    - Calderero
+    - Carnicero
+    - Joyero
+    - Taberna
+
+  Servicios (8):
+    - Gremio de magos
+    - Alquiler de guardias
+    - Establos
+    - Posada
+    - Guías
+    - Maestro de caravanas
+    - Herrero
+    - Servicios bancarios
+
+  Lugares de culto (5):
+    - Catedral
+    - Altares
+    - Santuarios
+    - Lugares sagrados
+    - Gran templo
+
+  Lugares emblemáticos (5):
+    - Biblioteca
+    - Monumentos
+    - Puertas
+    - Academia
+    - Puentes
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - El Mazo Paciente (Carpintero)
+      Una pieza a medio hacer descansa sobre el banco bajo un paño, y quien la hace dice que es tímida.
+      Se dice que un juego de herramientas del rincón perteneció a alguien cuya obra nunca ha sido igualada, y nadie se ha atrevido a usarlas.
+    - El Espejo Callado (Gremio de magos)
+      Un armario lleno de frasquitos está etiquetado por el sentimiento que producen, no por lo que contienen.
+      Alguien encargó una vez un amuleto para guardar secretos y recibió una caja cerrada y vacía, que se juzgó que funcionaba a la perfección.
+    - El Lobo Severo (Alquiler de guardias)
+      Una campana en una ménsula se toca para anunciar cada contrato nuevo, y el número de toques dice cuántos guardias harán falta.
+      Un trabajo rechazado se anota en un libro aparte, y quien dirige la compañía lo lee en voz alta cada año como una especie de advertencia.
+    - La Almohada Plateada (Posada)
+      Los escalones crujen siempre en el mismo orden, y los habituales saben quién sube por la melodía.
+      Se dice que alguien de sangre real durmió aquí en secreto, y que la cama se conserva exactamente como quedó, arrugas incluidas.
+    - La Piedra Luminosa (Lugares sagrados)
+      Las monedas se hunden en las grietas de la base, y las más viejas están tan gastadas que no se distingue su cara.
+      Se dice que el santuario se levantó donde quien andaba perdido encontró agua tras tres días, y que siempre se deja allí una copa en señal de gratitud.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Atrel Iselbrek, suma sacerdotisa (mujer, 56 años): gobierna
+      Barrio de los templos
+      convierte cada contratiempo en un pequeño discurso sobre la paciencia; quiere reparar un daño causado sin querer
+    - Ulvane Ulmoor, capitana de la ronda (mujer, 40 años): mantiene el orden
+      Barrio de los templos
+      levanta una sola ceja tan alto que parece tener bisagra; quiere reconocer de un vistazo un pase falsificado
+    - Ferran Albrane, prelado (hombre, 30 años): dirige el culto
+      Distrito mercantil
+      habla con las piedras del santuario y se disculpa cuando no responden; quiere traer de vuelta a un creyente alejado, no con argumentos sino con acogida
+    - Quenna Tellmar, carpintera (mujer, 52 años): lleva un lugar
+      El Mazo Paciente; Distrito mercantil
+      dice el precio del artículo siguiente antes que el del que se pregunta; quiere corregir la acidez de su sidra
+    - Garmina Talbrek, maestra del gremio de magos (mujer, 36 años): lleva un lugar
+      El Espejo Callado; Centro administrativo
+      se queda callada cuando nieva, como si a la nieve le hubieran contado un secreto; quiere descansar una larga temporada en un lugar cálido
+    - Cedrin Ulmoor, capitán de compañía (hombre, 42 años): lleva un lugar
+      El Lobo Severo; Barrio de los templos
+      lleva unas herramientas pequeñas para abrir cerraduras y dice que son para arreglarlas; quiere contar las estrellas fugaces en la noche más cálida del verano
+    - Aldis Albrane, posadera (mujer, 54 años): lleva un lugar
+      La Almohada Plateada; Distrito mercantil
+      regala algo pequeño y lo menciona durante una semana; quiere vender algo a quien juró no comprarle nunca
+    - Kaspar Kasmoor, guardián del lugar sagrado (hombre, 30 años): lleva un lugar
+      La Piedra Luminosa; Barrio de los templos
+      lleva las llaves del santuario en un cordón largo y no dice cuántas son; quiere reparar el viejo altar con las piedras originales
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Iselbrek (noble) - Barrio de los templos
+        Atrel Iselbrek, 56: cabeza de familia
+        Tadeo Iselbrek, 37: hijo
+        Ottilie Iselbrek, 11: nieta
+    - Ulmoor (corriente) - Barrio de los templos
+        Ulvane Ulmoor, 40: cabeza de familia
+        Cedrin Ulmoor, 42: esposo
+        Derrin Ulmoor, 18: hija
+        Renvar Ulmoor, 13: hijo
+        Sorrel Ulmoor, 3: hija
+    - Albrane (corriente) - Distrito mercantil
+        Ferran Albrane, 30: cabeza de familia
+        Lisenne Albrane, 36: esposa
+        Aldis Albrane, 54: madre
+        Anselm Albrane, 2: hijo
+    - Tellmar (artesana) - Distrito mercantil
+        Quenna Tellmar, 52: cabeza de familia
+        Dorvan Tellmar, 19: hijo
+        Mirana Tellmar, 1: nieta
+    - Talbrek (noble) - Centro administrativo
+        Garmina Talbrek, 36: cabeza de familia
+        Melchor Talbrek, 30: esposo
+    - Kasmoor (artesana) - Barrio de los templos
+        Kaspar Kasmoor, 30: cabeza de familia
+        Amris Kasmoor, 34: esposa
+        Esben Kasmoor, 12: hijo
+        Amrik Kasmoor, 11: hijo
+        Tristel Kasmoor, 7: hijo
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - El Tintero Plateado (círculo de estudiosos; influencia 2 de 5): dirige Garmina Talbrek
+      Objetivo: saldar una deuda con el librero que amenaza con vender los libros
+    - La Linterna Blanca (círculo de la guardia; influencia 3 de 5): dirige Ulvane Ulmoor
+      Objetivo: reclutar a diez vigilantes jurados más antes del invierno
+    - El Yunque Rojo (gremio de gente de oficio; influencia 2 de 5): dirige Quenna Tellmar
+      Miembros: Kaspar Kasmoor
+      Objetivo: conseguir un puesto donde se dictan las normas del lugar
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Alianza: El Yunque Rojo - La Linterna Blanca
+    - Deuda: Cedrin Ulmoor > Kaspar Kasmoor
+    - Alianza: Aldis Albrane - Atrel Iselbrek
+    - Deuda: Quenna Tellmar > Garmina Talbrek
+    - Rivalidad: Garmina Talbrek - Ulvane Ulmoor
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Ciudad: Ironheim
+
+UBICACIÓN: Montañas
+ANTIGÜEDAD: Joven
+GOBIERNO: Teocracia
+TAMAÑO: Gran centro urbano
+ESPECIALIDAD: Capital religiosa - Enfoque espiritual
+
+Esta gran ciudad se divide en 5 distritos diferenciados:
+
+El Barrio noble, de población mediana, conserva sus títulos, pero con poco dinero que los acompañe.
+
+El Distrito mercantil ha prosperado con el comercio, y se nota; tiene una población mediana.
+
+El Barrio de los templos, de población pequeña, vive de su fe, con medios modestos.
+
+El Centro administrativo es una sede administrativa bien dotada; su población es pequeña.
+
+El Barrio de artesanos, de población mediana, tiene buenos artesanos, pero su trabajo se paga poco.
+
+COMUNIDAD:
+- Afluencia de visitantes: Muy alta - Destino de primer orden
+- Demografía: Mixta
+- Densidad de población: Alta - Densidad urbana
+- Fuerzas del orden: Moderadas
+- Delincuencia: Moderada
+- Riqueza: Media
+- Actitud: Amistosa
+
+LUGARES EMBLEMÁTICOS:
+biblioteca, monumentos, puertas, academia, puentes
+
+ESTABLECIMIENTOS:
+Tiendas: sastre, artesano del cuero, herborista, tejedor, banco, alquimista, posada, cantero, herrero, alfarero, carpintero, escriba, panadero, librería, fabricante de armaduras, establos, calderero, carnicero, joyero, taberna
+Servicios: gremio de magos, alquiler de guardias, establos, posada, guías, maestro de caravanas, herrero, servicios bancarios
+Lugares de culto: catedral, altares, santuarios, lugares sagrados, gran templo
+
+LUGARES DESTACADOS:
+Cualquier visitante oirá hablar de El Mazo Paciente, una carpintería. Una pieza a medio hacer descansa sobre el banco bajo un paño, y quien la hace dice que es tímida. Se dice que un juego de herramientas del rincón perteneció a alguien cuya obra nunca ha sido igualada, y nadie se ha atrevido a usarlas.
+
+Un gremio de magos lleva el nombre de El Espejo Callado. Un armario lleno de frasquitos está etiquetado por el sentimiento que producen, no por lo que contienen. Alguien encargó una vez un amuleto para guardar secretos y recibió una caja cerrada y vacía, que se juzgó que funcionaba a la perfección.
+
+Otro nombre conocido es El Lobo Severo, una agencia de alquiler de guardias. Una campana en una ménsula se toca para anunciar cada contrato nuevo, y el número de toques dice cuántos guardias harán falta. Un trabajo rechazado se anota en un libro aparte, y quien dirige la compañía lo lee en voz alta cada año como una especie de advertencia.
+
+La Almohada Plateada, una posada, merece una mención. Los escalones crujen siempre en el mismo orden, y los habituales saben quién sube por la melodía. Se dice que alguien de sangre real durmió aquí en secreto, y que la cama se conserva exactamente como quedó, arrugas incluidas.
+
+La Piedra Luminosa es un lugar sagrado. Las monedas se hunden en las grietas de la base, y las más viejas están tan gastadas que no se distingue su cara. Se dice que el santuario se levantó donde quien andaba perdido encontró agua tras tres días, y que siempre se deja allí una copa en señal de gratitud.
+
+GENTE:
+Atrel Iselbrek, de 56 años, es la suma sacerdotisa de Ironheim. Quien la conoce nota que convierte cada contratiempo en un pequeño discurso sobre la paciencia. Aspira a reparar un daño causado sin querer. Es de la familia Iselbrek, de sangre noble, y comparte casa en el Barrio de los templos con un hijo de 37 años y una nieta.
+
+Ulvane Ulmoor, una mujer de cuarenta y pocos, es la capitana de la ronda, a cargo del orden en Ironheim. Los Ulmoor, su familia, son gente corriente. En su casa tiene a su esposo y tres hijos. Levanta una sola ceja tan alto que parece tener bisagra. Daría lo que fuera por reconocer de un vistazo un pase falsificado.
+
+Ferran Albrane tiene 30 años y dirige el culto de Ironheim como prelado. Lo primero que se nota es que habla con las piedras del santuario y se disculpa cuando no responden. Nació en la familia Albrane, gente corriente, y vive en el Distrito mercantil con su esposa, su madre y un hijo de 2 años. Se ha propuesto traer de vuelta a un creyente alejado, no con argumentos sino con acogida.
+
+A los 52 años, Quenna Tellmar es la carpintera de El Mazo Paciente. Es de la familia Tellmar, gente de oficio, y comparte casa con un hijo de 19 años y una nieta. Es alguien que dice el precio del artículo siguiente antes que el del que se pregunta. Quiere corregir la acidez de su sidra.
+
+Garmina Talbrek lleva El Espejo Callado como maestra del gremio de magos. Es una mujer de unos treinta y cinco. Quien la conoce nota que se queda callada cuando nieva, como si a la nieve le hubieran contado un secreto. Los Talbrek, su familia, son de sangre noble. En su casa en el Centro administrativo tiene a su esposo. Lo que más desea es descansar una larga temporada en un lugar cálido.
+
+Cedrin Ulmoor, de 42 años, está al frente de El Lobo Severo como capitán de compañía. Lleva unas herramientas pequeñas para abrir cerraduras y dice que son para arreglarlas. Aspira a contar las estrellas fugaces en la noche más cálida del verano. Es el esposo de Ulvane Ulmoor, cabeza de la familia Ulmoor.
+
+Aldis Albrane, una mujer de unos cincuenta y cinco, es la posadera de La Almohada Plateada. Lo primero que se nota es que regala algo pequeño y lo menciona durante una semana. Es la madre de Ferran Albrane, cabeza de la familia Albrane. Daría lo que fuera por vender algo a quien juró no comprarle nunca.
+
+Kaspar Kasmoor tiene 30 años y cuida La Piedra Luminosa. Es alguien que lleva las llaves del santuario en un cordón largo y no dice cuántas son. Se ha propuesto reparar el viejo altar con las piedras originales. Los Kasmoor, su familia, son gente de oficio. En su casa tiene a su esposa y tres hijos.
+
+FACCIONES:
+El Tintero Plateado es un círculo de estudiosos que dirige Garmina Talbrek, maestra del gremio de magos. Se le oye de vez en cuando y pocas veces se le obedece. Su objetivo declarado es saldar una deuda con el librero que amenaza con vender los libros.
+
+Ulvane Ulmoor, capitana de la ronda, dirige La Linterna Blanca, un círculo de la guardia. Por ahora trabaja para reclutar a diez vigilantes jurados más antes del invierno. Tiene su peso en el lugar. El Yunque Rojo y La Linterna Blanca han pactado no captar gente de las filas ajenas.
+
+Al frente de El Yunque Rojo, un gremio de gente de oficio, está Quenna Tellmar, carpintera. Entre los suyos está Kaspar Kasmoor. Quiere conseguir un puesto donde se dictan las normas del lugar. Tiene poco peso, aunque hay quien le hace caso.
+
+Hay lazos entre vecinos que todo el mundo conoce. Cedrin Ulmoor debe a Kaspar Kasmoor tres fanegas de cebada, anotadas en una vara con muescas de la que cada cual guarda una mitad. Aldis Albrane y Atrel Iselbrek se enfrentaron al mismo cargo ante el tribunal, y cada cual esperó a la puerta el veredicto de la otra persona. Garmina Talbrek respondió por Quenna Tellmar cuando llegó sin nada, y se lo recuerda de vez en cuando. Garmina Talbrek y Ulvane Ulmoor cuentan versiones distintas de quién salvó la cosecha del año lluvioso.
+
+RUMORES:
+1. Dicen que en el barrio de artesanos las lámparas se apagan una hora antes que en el centro administrativo, y que no es casualidad.
+2. Dicen que un anciano erudito ha tomado la costumbre de sentarse al fondo de las clases y corregir por lo bajo a los profesores, y que ellos han empezado a escucharlo.
+3. Han aparecido extraños símbolos en tiza roja en una docena de puertas, y los hogares marcados han empezado a hacer el equipaje en silencio.
+4. Una vela arde toda la noche en la ventana de Ferran Albrane, y no es día santo.
+5. Los criados de las familias Albrane e Iselbrek han dejado de murmurar unos de otros, algo que nunca había ocurrido.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. Un escribiente a sueldo de las casas ricas desvía el dinero que debía iluminar el barrio de artesanos hacia el centro administrativo. La oscuridad ha empezado a tapar robos. Si se denuncia al escribiente, los ricos volverán su influencia contra los denunciantes; o se puede pagar la luz por cuenta propia.
+2. El anciano es el verdadero autor de la mitad de los libros de texto de la academia, escritos bajo el nombre de un maestro desaparecido. No está amargado ni orgulloso, pero desea que se corrijan los errores antes de morir. A la academia le avergonzaría saber la verdad, y un reconocimiento discreto sería oportuno.
+3. Las marcas son obra del chico de un cobrador de alquileres, al que mandaron señalar las casas cuyos ocupantes se han retrasado. Los hogares lo adivinan y temen el desahucio. El cobrador solo pretende apretar para que paguen, y una petición conjunta podría ablandarlo.
+4. Es una señal para alguien que tiene un propósito privado como Ferran Albrane. La vela dice que es seguro acercarse. Si se apaga, el visitante creerá que la fe ha sido traicionada.
+5. El silencio lo han ordenado Aldis Albrane y Atrel Iselbrek, que han empezado a temer lo que los criados puedan decir de sus tratos. Los criados resienten la orden y los chismes van a otra parte. Alguien los oirá.
+
+SECRETOS:
+- Atrel Iselbrek (suma sacerdotisa): Va a todos los velatorios de la zona por la comida, y llora con verdadero talento.
+- Ulvane Ulmoor (capitana de la ronda): Tiene un halcón ajeno escondido en un desván y lo alimenta a diario.
+- Ferran Albrane (prelado): Habla a solas con un amigo muerto.
+- Quenna Tellmar (carpintera): Lleva el mapa de una ruta que solo existe en las notas de un amigo muerto, y no se ha atrevido a seguirla.
+- Garmina Talbrek (maestra del gremio de magos): Se quedó mirando mientras se cometía una injusticia, y desde entonces lo compensa con pequeños gestos.
+- Cedrin Ulmoor (capitán de compañía): Paga un peaje de sal cada luna llena en cierto vado, y no sabe a quién.
+- Aldis Albrane (posadera): Tiene una bodega que comunica con la del negocio de un vecino, y la usa para tomar prestadas existencias.
+- Kaspar Kasmoor (guardián del lugar sagrado): Adora cierta danza del sur y tiene que ocultar que no sabe los pasos.
+
+FACCIONES EN ACCIÓN:
+- El Tintero Plateado: actúa intercambiando copias de páginas raras con colegas lejanos. Influencia 2 de 5.
+- La Linterna Blanca: actúa imponiendo un toque de queda que levanta para sus amigos. Influencia 3 de 5.
+- El Yunque Rojo: actúa ordenando a los socios comprar solo entre sí. Influencia 2 de 5.
+
+RELACIONES SECRETAS:
+- Deuda: El Tintero Plateado aún debe a La Linterna Blanca el coste de un banquete que dio sin poder pagarlo.
+- Alianza: Ferran Albrane y Ulvane Ulmoor caminaron tres días para recuperar un carro robado y volvieron con el carro y con un respeto duradero.
+
+==========================================================================================
