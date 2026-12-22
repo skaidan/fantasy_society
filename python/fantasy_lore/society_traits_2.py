@@ -351,7 +351,7 @@ is proud of a healthy set of teeth and shows them off || está {orgulloso|orgull
 keeps a bowl of cold water to dip the face in before a hard talk || tiene un cuenco de agua fría para meter la cara antes de una charla difícil
 sleeps with a lantern lit and a bucket of water by the bed || duerme con una linterna encendida y un cubo de agua junto a la cama
 has a laugh that starts as a hiccup and ends as a song || tiene una risa que empieza como un hipo y termina como una canción
-bounces on the toes while waiting, as if the ground were hot || rebota sobre las puntas de los pies al esperar, como si el suelo quemara
+bounces on the toes while waiting, as if the ground were hot || se balancea de puntillas al esperar, como si el suelo quemara
 smiles at every stranger with the lips closed and never shows a tooth || sonríe a cada desconocido con los labios cerrados y no enseña un diente
 # possessions, collections and small vanities
 collects buttons from every garment that loses one and sorts them by colour || reúne los botones que pierde cualquier prenda y los ordena por colores

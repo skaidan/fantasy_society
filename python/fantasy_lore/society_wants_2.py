@@ -36,7 +36,7 @@ stop being asked for the same cheap thing over and over || dejar de recibir el m
 build a small boat that has never been tried on the water || construir un bote pequeño que nunca se haya probado en el agua
 have a workshop with a window that looks over the fields || tener un taller con una ventana que dé a los campos
 earn a name for one thing only, and for it to be good || ganarse fama por una sola cosa, y que sea buena
-make a single piece of cloth that outlives {him|her} || tejer una sola pieza de tela que {lo|la} sobreviva
+make a single piece of cloth that outlives {him|her} || tejer una sola pieza de tela que le sobreviva
 teach a hard skill to somebody who does not want to learn it || enseñar un oficio duro a alguien que no quiere aprenderlo
 see the fruit of a long labour in one afternoon || ver el fruto de un largo trabajo en una sola tarde
 get a final answer from a supplier who always says "next week" || obtener una respuesta definitiva de un proveedor que siempre dice «la semana que viene»
@@ -245,7 +245,7 @@ sell the lot and start over somewhere cheaper || venderlo todo y empezar de nuev
 keep a little money back for a rainy day, then spend it on a sunny one || guardar un poco de dinero para un día de lluvia y gastarlo en uno de sol
 pay the full wage to everyone who works for {him|her}, on time, every time || pagar el salario completo a todos los que trabajan para {él|ella}, a tiempo y siempre
 own a share of a ship that actually comes home || tener una parte de un barco que de verdad vuelva a puerto
-become so well known that prices do not need to be named || volverse tan conocido que no haga falta decir los precios
+become so well known that prices do not need to be named || volverse tan {conocido|conocida} que no haga falta decir los precios
 find a rare coin at the bottom of a purse || encontrar una moneda rara al fondo de una bolsa
 give something away to somebody who truly needs it, and make sure it is used || dar algo a quien de verdad lo necesita y asegurarse de que se use
 build a store of grain that would last through two bad winters || reunir una reserva de grano que dure dos inviernos malos
@@ -405,7 +405,7 @@ repaint the front of the shop and have people say it is a different place || rep
 win the order to supply the next big feast || ganar el encargo de abastecer el próximo gran banquete
 rid the shelves of everything bought in a hurry || vaciar los estantes de todo lo comprado con prisas
 find a better road for the carts and keep it secret || encontrar un camino mejor para los carros y guardar el secreto
-be known as the place where one always finds what one needs || ser conocido como el sitio donde siempre se encuentra lo que se necesita
+be known as the place where one always finds what one needs || lograr que su casa sea conocida como el sitio donde siempre se encuentra lo que se necesita
 close the shop for one whole day and see the street carry on || cerrar el negocio un día entero y ver cómo la calle sigue adelante
 forgive a customer's debt without telling anyone || perdonar la deuda de un cliente sin decírselo a nadie
 get a really good scale and trust it || conseguir una balanza muy buena y fiarse de ella

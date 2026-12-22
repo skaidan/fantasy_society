@@ -100,7 +100,7 @@ was somebody else in another place, a leader of an uprising that failed, and the
 was somebody else in another place, a respected judge who took a bribe once and fled || fue otra persona en otro lugar, {un juez|una jueza} respetado que aceptó un soborno una vez y huyó
 was somebody else in another place, a mercenary who put down the blade for good and would rather not be found || fue otra persona en otro lugar, {un mercenario|una mercenaria} que dejó la espada para siempre y prefiere que no {lo|la} encuentren
 was somebody else in another place, a minstrel with a golden voice, who lost it and the fame with it || fue otra persona en otro lugar, {un juglar|una juglaresa} de voz de oro que la perdió, y con ella la fama
-was somebody else in another place, a tax collector hated enough to be hunted in the end || fue otra persona en otro lugar, {un recaudador|una recaudadora} de impuestos tan odiado que acabaron persiguiéndo{lo|la}
+was somebody else in another place, a tax collector hated enough to be hunted in the end || fue otra persona en otro lugar, {un recaudador|una recaudadora} de impuestos tan {odiado|odiada} que acabaron persiguiéndo{lo|la}
 was somebody else in another place, a guard captain who left a gate open on purpose and has never said why || fue otra persona en otro lugar, {un capitán|una capitana} de guardia que dejó una puerta abierta a propósito y nunca ha dicho por qué
 was somebody else in another place, a pilgrim who never reached the shrine and took the name of one who did || fue otra persona en otro lugar, {un peregrino|una peregrina} que nunca llegó al santuario y tomó el nombre de quien sí lo hizo
 # things seen, done and left unsaid
@@ -215,7 +215,7 @@ swears at the sky in an empty field, once a week, to get it out || maldice al ci
 is terrified of crowds and takes the long way to avoid them || tiene pánico a las multitudes y da un rodeo para evitarlas
 spends evenings in a place nobody would expect, and wears a hood there || pasa las tardes en un sitio que nadie imaginaría, y allí lleva capucha
 buys things on credit that {he|she} does not need, and hides them || compra a crédito cosas que no necesita y las esconde
-is prone to long, bitter silences after wine and pays for them in apologies || es dado a largos silencios amargos tras el vino y los paga con disculpas
+is prone to long, bitter silences after wine and pays for them in apologies || es {dado|dada} a largos silencios amargos tras el vino y los paga con disculpas
 has stolen small things all {his|her} life, none of them valuable, none of them returned || ha robado cosas pequeñas toda la vida, ninguna de valor, ninguna devuelta
 secretly despises something that everyone assumes {he|she} loves || desprecia en secreto algo que todos suponen que ama
 takes credit for the work of a quiet assistant, who has not yet complained || se atribuye el trabajo de un ayudante callado, que aún no se ha quejado
@@ -300,7 +300,7 @@ has been shipping bad goods and blames the carriers, who are innocent || ha envi
 hides how little the business actually earns behind a generous show || oculta lo poco que gana en realidad el negocio tras una apariencia generosa
 has outbid a rival for supplies by lying about a pending order || se adelantó a un rival en la compra de suministros mintiendo sobre un pedido pendiente
 conceals the fact that the best product is made by somebody else entirely || oculta que el mejor producto lo fabrica otra persona
-has stopped caring about the work and goes through the motions, afraid to admit it || ha dejado de importarle el trabajo y cumple por inercia, sin atreverse a admitirlo
+has stopped caring about the work and goes through the motions, afraid to admit it || ya no le importa el trabajo y cumple por inercia, sin atreverse a admitirlo
 has nobody to leave the trade to, and has told a lie about a promised successor || no tiene a quién dejar el oficio, y ha contado una mentira sobre un sucesor prometido
 sold a charm as a tool and a tool as a charm, and both were fine || vendió un amuleto como herramienta y una herramienta como amuleto, y ambos fueron aceptados
 is secretly in debt to the very customer who believes the debt runs the other way || debe en secreto dinero al mismo cliente que cree que la deuda va en sentido contrario
