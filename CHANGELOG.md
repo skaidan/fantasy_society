@@ -1,0 +1,132 @@
+# Changelog
+
+Every change merged into `main`, newest first, with the pull request that made it. Nothing has
+been released yet, so all of it is under **Unreleased**. The packages keep their own, more detailed
+changelogs: [python/CHANGELOG.md](python/CHANGELOG.md) (`fantasy-lore`) and
+[typescript/CHANGELOG.md](typescript/CHANGELOG.md) (`fantasy-society`). The plan is in
+[docs/ROADMAP.md](docs/ROADMAP.md).
+
+Every pull request adds its line here.
+
+## Unreleased
+
+### Much more lore (phase 11)
+
+The lore grows in content versions: a new version only adds options, so `--content N` gives an old
+seed the same text forever, and the latest version is the default.
+
+- Content version 7: the reasons why the head of a household lives alone grow from 6 to 30, each
+  with the youngest age it suits (#64).
+- Content version 6: the goals and the methods of each of the 14 kinds of faction grow from 10 to
+  60 each, 1400 new options; 73 of the new goals are private and only a hidden faction has them
+  (#63).
+- Content version 5: the reasons of the relations grow from 8 to 40 for each of the 18 kinds of
+  bond and its two ends, 576 new reasons (#62).
+- Content version 4: the rumours about the people and the factions grow from 112 to 508 variants
+  (#61), and the general rumours about the place, the world and the landmarks from 127 to 817,
+  each with its truth for the game master (#60).
+- Content version 3: three times more traits, wants and secrets for the people, about 1000 to 1300
+  of each (#59).
+- Content version 2: many more traits, wants and secrets for the people and for each role (#58).
+- A content version in every settlement: `--content N` in the command line, `content=` in Python,
+  a `content` field in the JSON and a row in the report; version 1 is the first lore, byte for byte
+  (#57).
+- How varied the lore is and how soon a reader meets a repeat, pool by pool, with a plan to grow it
+  ([docs/LORE_VARIANTS.md](docs/LORE_VARIANTS.md), `scripts/count_lore_variants.py`) (#55).
+
+### Building plans (phase 12)
+
+- A stable Dwellings link for each building of a city map: a seed per building, the plan rules by
+  building type and the footprint as a Dwellings bit map (`typescript/src/plans/`) (#56).
+- A study of watabou's floor-plan tools, their parameters, exports and terms
+  ([docs/BUILDING_PLANS_STUDY.md](docs/BUILDING_PLANS_STUDY.md)) (#54).
+- Roadmap: phase 12, a floor plan for each building (#48).
+
+### Worlds: watabou URLs and Azgaar (phase 9)
+
+- A whole Azgaar world at once: one page per burg, an index, the nearest towns of each burg and the
+  ties between them, some of them secret, `fantasy-city world --state` and `fantasy-lore world`
+  (#52).
+- Each Azgaar burg's own sheet in its lore: coat of arms, meaning of the name, notes, markers and
+  battles (#51).
+- The world around each burg shapes its lore: state and government, culture, religion, biome and
+  neighbours; Anarchy reads as a cooperative and a monastery as a religious villa (#39).
+- Read an Azgaar world export (Full and Minimal JSON and the `.map` save) and write a profile for
+  every burg, with or without a city map (#38).
+- A study of what Azgaar's Fantasy Map Generator gives
+  ([docs/AZGAAR_STUDY.md](docs/AZGAAR_STUDY.md)) (#37).
+- watabou city-generator URLs as an input: `fantasy-city fetch <url>` and `profile --url`, and a
+  URL field on the web page (#36).
+- Roadmap: phase 9 (#35).
+
+### The web page (phases 7 and 10)
+
+- The watabou link in the report no longer wipes the report: links open in a new tab (#53).
+- A new design: the map as an atlas sheet with its report beside it, light and dark themes, a map
+  you can zoom, pan and point at (#50).
+- The map is drawn with the north at the top, as watabou shows it (#49).
+- A district's name is never written over the district inside it (#34).
+- The page is published on GitHub Pages (#31).
+- A web page that shows a watabou map next to its lore (#30).
+- Roadmap: phase 10 (#44).
+
+### Code quality
+
+- Tests: shared helpers and a settlement cache, lint once in CI, parallel pytest (#47).
+- Python: one structure for the lore of every settlement type (#46).
+- The CI package check reads the packaged lore file (#43).
+- Python: the lore commands read the committed library, not the book (#42).
+- Python: shared language helpers, no import knot, one filter for hook variants, the report by
+  sections (#41).
+- TypeScript: one CLI dispatcher, one profile pipeline, no IO in the Azgaar library (#40).
+- Roadmap: phase 11, much more lore (#45).
+
+### Output, coherence and distribution (phases 6 to 8)
+
+- PyPI and npm packages, ready to release; nothing is published (#33).
+- Optional coherence rules between fields (`--coherent`) (#32).
+- The dice tables are Open Game Content under OGL 1.0a (`LICENSE-OGL.txt`) (#29).
+- Export a settlement as Markdown and HTML (#28).
+- The source book is no longer in the repository (#27).
+- One command from the map to the lore, with the profile on standard input (#26).
+- Shops, services and temples placed in their district (#25).
+- The rest of the city profile is used: walls, markets, guardhouses, noble estates and workshops
+  (#24).
+
+### Living settlements (phase 5)
+
+- The census of a village, every inhabitant (#23).
+- Rumours about people and factions (#22).
+- Factions and the relations between people, families and factions, with their secrets (#21).
+- People, families and key characters (#20).
+- Rumours that name the settlement's own places (#19).
+- Rumours and adventure hooks, with a copy for the players and the truths for the game master
+  (#18).
+- Notable places with a name, a trait and a story (#17).
+- A proper name for every unnamed settlement (#15).
+- Design of the society in four steps (#16) and of the living settlements (#13).
+
+### Complete and bilingual lore
+
+- The districts of every settlement are narrated (#14).
+- The lore tells every generated field, in both languages (#12).
+- Settlements generated from a city map (#11).
+- All the lore in English and in Spanish (#10).
+- The city profile: the TypeScript half of the city-to-settlement integration (#9).
+
+### Foundations (phases 0 to 4)
+
+- Archived reports removed and the city-to-settlement integration designed (#8).
+- Python: a typed settlement model, clean JSON and real place extraction (#7).
+- TypeScript: one random generator, classifier and population fixes (#6).
+- Python: the package split into modules and one command line (#5).
+- Reproducible seeding, lore builder fixes and a working TypeScript build (#4).
+- CI on Python 3.10 and 3.13, lint fixes, and the roadmap (#3).
+- Safety net: snapshot tests, ruff, mypy and CI (#2).
+- A connector for watabou's Medieval Fantasy City Generator GeoJSON (#1).
+
+### Documentation
+
+- The roadmap gets every pending step of phases 11 and 12, the village maps for the small burgs of
+  a world, phases 13 (more of the web page) and 14 (export to other tools), a list of what waits on
+  the owner, and this changelog (#65).
