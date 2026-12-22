@@ -11,7 +11,9 @@ traits, wants and secrets, is done too, and so is content version 3 with many mo
 results" and "Step 2b results" at the end of section 5. Step 3, content version 4 with many more
 general rumours (the place and people rumours; see "Step 3 results" below), is done. Step 4 is done in
 two parts: content version 5 has many more relation reasons (see "Step 4a results" below) and
-content version 6 has many more faction goals and methods (see "Step 4b results" below). The numbers in
+content version 6 has many more faction goals and methods (see "Step 4b results" below), and
+content version 7 has many more reasons why a head of household lives alone (see "Step 4c results"
+below). The numbers in
 sections 1 to 4 describe **version 1** (`--content 1`), which is the first release's lore and which
 the script still gives byte for byte.
 
@@ -349,8 +351,9 @@ script and updates the numbers here):
    The rumours about the place and the world and the rumours about the people are **done** in
    content version 4: see "Step 3 results" below.
 4. Relation reasons, faction goals and methods, why a head lives alone. The relation reasons are
-   **done** in content version 5 and the faction goals and methods in content version 6: see "Step
-   4a results" and "Step 4b results" below. Why a head lives alone is still to do.
+   **done** in content version 5, the faction goals and methods in content version 6 and why a head
+   lives alone in content version 7: see "Step 4a results", "Step 4b results" and "Step 4c results"
+   below.
 5. Notable places: traits and stories.
 6. Frames chosen by position: a draw (or a hash of the seed) for the people paragraph, the faction
    paragraph, the place openings; this needs the version, because it changes the text of every
@@ -557,6 +560,28 @@ method after 13 settlements, not 6, and both pass the target of 10. The share re
 last ten settlements falls from about a quarter to one twenty-fifth. The draw of a goal is still
 one `choice` of the goals that its kind may state and that the map allows, so a hidden faction
 can draw any of the 60 and a public one any of the 46 to 59 that are not private.
+
+### Step 4c results (content version 7, why a head lives alone)
+
+Version 7 appends 24 reasons to `society_family.ALONE_REASONS` (from 6 to 30), in English and
+Spanish: 21 for anyone and 3 more for a head whose vocation is worship. Each has the youngest age
+at which it reads naturally (18 to 60); the reasons that speak of a spouse or of children ask for
+34 or more, as the old ones do, and none contradicts the household (the head lives alone in every
+case). Nothing of versions 1 to 6 was edited, removed or reordered: the new reasons carry `since=7`
+and `visible` filters them before the draw, so `--content 1` to `--content 6` give byte for byte
+what they gave before (checked the same way as for version 6, against main). The same mixed run
+(3000 settlements, seeds 1 to 3000):
+
+| Topic | Distinct seen | Effective | Median to a repeat | Within 5 | Within 10 | Recycled in 10 |
+|---|---:|---:|---:|---:|---:|---:|
+| Why a head of family lives alone, version 6 | 6 | 5 | 3 | 98% | 100% | 90% |
+| Why a head of family lives alone, version 7 | 31 | 27 | 6 | 47% | 94% | 37% |
+
+A head who lives alone shows in about a third of the settlements, 1.2 times when it does, so a
+reader meets a repeated reason after 6 such settlements rather than 3. The count of 31 distinct
+texts is above 30 because the English of a reason with a gender mark reads differently for a man
+and a woman. The median stays below the target of 10: a pool this small, read this rarely,
+would need about 80 reasons to reach it, and the table of section 5 asked for 30.
 
 ## What was not measured
 
