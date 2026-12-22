@@ -1,7 +1,8 @@
-# Roadmap: code quality and architecture
+# Roadmap
 
-Plan for bringing both subprojects to a maintainable state. Phases are done in
-order, one branch and PR each. Rule for every phase: **generator output must not
+The plan of the whole project: first bringing both subprojects to a maintainable state (phases 0
+to 4), then the features (phases 5 onwards). Phases are done in order, one branch and PR each, and
+every merged change is written down in [CHANGELOG.md](../CHANGELOG.md). Rule for every phase: **generator output must not
 change unless the phase says so** — the seed-based snapshot tests
 (`python/tests/test_snapshots.py`) are the guard. Regenerate goldens with
 `UPDATE_SNAPSHOTS=1 pytest` only when a change in output is intended.
@@ -74,7 +75,7 @@ Python
 - [x] Delete `docs/archive/` (kept in git history)
 - [x] Update README and guides; design the new city → enclave integration ([INTEGRATION_DESIGN.md](INTEGRATION_DESIGN.md))
 
-## Next
+## Phase 4.5 — Complete and bilingual lore ✅
 
 - [x] Bilingual lore (English and Spanish): every settlement and every place carries its complete lore in both languages, written from the same dice rolls; outputs show both by default (`--lang en|es|both`)
 - [x] City → enclave integration: `fantasy-lore generate --profile`, districts stored for every settlement type, end-to-end CI job
@@ -133,11 +134,50 @@ the story.
 
 ## Phase 11 — Much more lore
 
-- [ ] Many more options everywhere the lore draws from: narrative sentences, people (traits, wants, secrets, roles), families, factions and their goals, relations, rumours and their truths, notable places, districts and names, in English and Spanish. Count today's variants per pool first, find the ones players see repeated soonest, and grow them by an order of magnitude. A new option in a dice table changes what an existing seed gives, so decide first how to keep old seeds (a content version in the output, or new options only in pools that are not dice tables). The count and the options are in [LORE_VARIANTS.md](LORE_VARIANTS.md)
+- [ ] Many more options everywhere the lore draws from: narrative sentences, people (traits, wants, secrets, roles), families, factions and their goals, relations, rumours and their truths, notable places, districts and names, in English and Spanish. Count today's variants per pool first, find the ones players see repeated soonest, and grow them by an order of magnitude. A new option in a dice table changes what an existing seed gives, so decide first how to keep old seeds (a content version in the output, or new options only in pools that are not dice tables). The count and the options are in [LORE_VARIANTS.md](LORE_VARIANTS.md). The steps of its section 5:
+  - [x] Count the variants of every pool and how soon a reader meets a repeat (`scripts/count_lore_variants.py`)
+  - [x] A content version, so old seeds keep their text (`--content N`, version 1 is the first lore)
+  - [x] Traits, wants and secrets of the people (content versions 2 and 3)
+  - [x] Rumours about the place, the world and the people, and their truths (content version 4)
+  - [x] Reasons of the relations (content version 5)
+  - [x] Goals and methods of the factions (content version 6)
+  - [x] Why a head of household lives alone (content version 7)
+  - [ ] Notable places: traits and stories
+  - [ ] Frames chosen by position (people, faction and place paragraphs): a draw or a hash instead
+  - [ ] Professions, and the label prose of the fortification, village and other generators
+  - [ ] Districts, and the world and map sentences
+  - [ ] Ties between towns
+  - [ ] Names, last
+- [ ] Spanish agreement with faction names that are feminine or plural ("Las Hermanas…"): reasons, rumours, goals and methods treat every faction as masculine singular today. Give each faction name a gender and number, as people have, and mark the words that depend on it
 
 ## Phase 12 — Building plans
 
-- [ ] A floor plan for each building, attached to the city map file, made with watabou's other tools (the dwellings generator first; others for castles, temples or cellars where one fits). Study first, as with Azgaar: which tools there are, their URL parameters, whether they export data or only images, and their terms of use. Then link each building of the map to its plan: a stable seed per building, a plan that suits its type, size and footprint, and the household or business that the lore puts in it. Plans are made on demand, not for the thousands of buildings of a city at once; decide whether the map file carries the plan itself or its URL. Study done: [docs/BUILDING_PLANS_STUDY.md](BUILDING_PLANS_STUDY.md) (Dwellings first, with its footprint parameter; link or recipe, not stored data); the box stays open until the plans are built
+- [ ] A floor plan for each building, attached to the city map file, made with watabou's other tools (the dwellings generator first; others for castles, temples or cellars where one fits). Study first, as with Azgaar: which tools there are, their URL parameters, whether they export data or only images, and their terms of use. Then link each building of the map to its plan: a stable seed per building, a plan that suits its type, size and footprint, and the household or business that the lore puts in it. Plans are made on demand, not for the thousands of buildings of a city at once; decide whether the map file carries the plan itself or its URL. Study done: [docs/BUILDING_PLANS_STUDY.md](BUILDING_PLANS_STUDY.md) (Dwellings first, with its footprint parameter; link or recipe, not stored data); the box stays open until the plans are built. The steps of the study's section 6.6:
+  - [x] Library: a stable identity and seed for each building, the Dwellings and One Page Dungeon URLs and their parsers, the plan rules by type, the footprint as a Dwellings bit map (`typescript/src/plans/`)
+  - [ ] Entrance toward the street (`entrance`), once its edge encoding is tested in Dwellings
+  - [ ] Sidecar command: `fantasy-city plans <map> --output FILE`, the recipes of the public buildings
+  - [ ] Profile and lore: an optional index of public buildings per district; each notable place and household gets its building and a "see the plan" link
+  - [ ] Web page: click a building and see a card with its type, district and a "See the plan" link that opens Dwellings in a new tab
+  - [ ] A flag-gated live check that a handful of recipe URLs still give the same plan
+- [ ] A village map for each small burg of an Azgaar world, made with watabou's Village Generator: a hamlet or a village (by type or a low population) gets a link that opens a village map with a stable seed (from the world and the burg), while towns and cities keep the city generator. Study first, as with Dwellings and gently with watabou's site: its URL parameters (seed, size, river, coast, roads) and whether it exports data that could be read back the way a city map is. Link only until watabou's permission is settled
+
+## Phase 13 — More of the web page
+
+- [ ] Choose the content version on the page (the latest by default, version 1 for the first lore), as `--content N` does in the command line
+- [ ] Azgaar worlds on the page: load a world export, pick a burg (or a state) and see its lore with the world around it, as `fantasy-city world` and `fantasy-lore world` do from the command line
+
+## Phase 14 — Export to other tools
+
+- [ ] Export for virtual tabletops and note apps: a Foundry VTT journal (one entry for the settlement, one for each person, faction and notable place) and Obsidian notes with one note per person and links between them. Study the formats first; the Markdown export of phase 7 is the starting point
+
+## Waiting on the owner
+
+Things only the owner of the repository can do or decide:
+
+- [ ] The first release on PyPI and npm (prepared in phase 7; see [RELEASING.md](RELEASING.md))
+- [ ] Ask watabou about automated use of the generators (fetching, embedding); until then the project only links to them
+- [ ] Ask GitHub Support to purge the pull-request refs that still hold the removed source book
+- [ ] Keep or remove `data/enclave_lore/shops_only.json` and `data/enclave_lore/services_guide.md`
 
 ## Decisions
 
@@ -145,6 +185,8 @@ the story.
 |---|---|
 | Minimum Python version | 3.10 (taken in phase 0.5) |
 | Building plans: store plan data or link to watabou | link only, with a small recipe for the places the lore names (phase 12) |
+| How to grow the lore without changing old seeds | a content version: new options only in a new version, the old ones never edited (phase 11) |
+| Keep the content versions made before the first release, or fold them into one | keep them: they cost nothing, the goldens guard each one, and version 1 stays the lore of the first code that made it |
 | Society generators in TypeScript: finish or remove | removed (phase 3) |
 | Break CLI / class names or keep deprecated aliases | break, no aliases (phase 2) |
 | Delete `docs/archive/` | deleted (phase 4) |
