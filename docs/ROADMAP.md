@@ -138,6 +138,7 @@ the story.
 ## Phase 12 — Building plans
 
 - [ ] A floor plan for each building, attached to the city map file, made with watabou's other tools (the dwellings generator first; others for castles, temples or cellars where one fits). Study first, as with Azgaar: which tools there are, their URL parameters, whether they export data or only images, and their terms of use. Then link each building of the map to its plan: a stable seed per building, a plan that suits its type, size and footprint, and the household or business that the lore puts in it. Plans are made on demand, not for the thousands of buildings of a city at once; decide whether the map file carries the plan itself or its URL. Study done: [docs/BUILDING_PLANS_STUDY.md](BUILDING_PLANS_STUDY.md) (Dwellings first, with its footprint parameter; link or recipe, not stored data); the box stays open until the plans are built
+- [ ] A village map for each small burg of an Azgaar world, made with watabou's Village Generator: a hamlet or a village (by type or a low population) gets a link that opens a village map with a stable seed (from the world and the burg), while towns and cities keep the city generator. Study first, as with Dwellings and gently with watabou's site: its URL parameters (seed, size, river, coast, roads) and whether it exports data that could be read back the way a city map is. Link only until watabou's permission is settled
 
 ## Decisions
 
