@@ -31,6 +31,10 @@ fantasy-city profile city.json --name Underhill --population 5000 --seed 12345 |
 `--coherent` fixes odd combinations (a poor town with a bank); `--players` leaves the secrets
 out of a copy for the players.
 
+Every settlement says which version of the lore made it (`"content": 1` in the JSON, `Content: 1`
+next to the seed in the report), so a seed keeps giving the same settlement as the lore grows;
+`--content N` (and `content=N` in the library) asks for an older version.
+
 ## The lore commands
 
 `fantasy-lore lore list|search|show|export-type|stats` read the place library (63 shops, services

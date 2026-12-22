@@ -72,6 +72,76 @@ del orden*, *lugar de culto*...
   (name, type, description, enclave type and characteristics only); use `lore show` or the
   `enclave_lore.json` file for the text.
 
+### The content version
+
+The lore grows over time, and a new option in a pool changes what an old seed gives. So every
+settlement records the **content version** it was made with, and a seed and its version always give
+the same settlement, byte for byte, however many options later versions add.
+
+- **Version 1** is exactly the lore of the first release. `CONTENT_VERSION` (in
+  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `1`
+  today: no option has been added yet.
+- **Where it shows.** `"content": 1` in the JSON, right after `"seed"`; a `Content: 1` row next to
+  the seed in the full report, the Markdown and the HTML (`Contenido: 1` in Spanish), so the web
+  page shows it too.
+- **Asking for a version.** The default is the latest.
+
+  ```bash
+  fantasy-lore generate --type city --seed 42 --content 1
+  fantasy-lore world DIR --output OUT --content 1
+  ```
+
+  ```python
+  EnclaveGenerator().generate_settlement(SettlementType.CITY, seed=42, content=1)
+  EnclaveGenerator().generate_multiple(5, seed=42, content=1)
+  run_world(folder, out, content=1)
+  ```
+
+  A version below 1 or above the latest is an error (`ContentVersionError`, a `ValueError`; the
+  command line stops with `argument --content: content version 3 does not exist: choose a number
+  from 1 to 1`). The same version applies to every burg and every tie of a world run.
+- **Not in the city profile.** The version is the choice of the reader, not a fact about the map,
+  so a profile (`city-profile.schema.json`) never carries it and the same profile gives the
+  settlement of whichever version is asked for.
+
+### Growing the lore (for contributors)
+
+Every pool the lore draws from can hold options of a later version: the dice tables of
+`tables.py` (a row), the lists of shops, services, worship places, landmarks, the people (traits,
+wants, secrets, professions, names), families, factions (names, goals, methods), relation reasons,
+rumours (templates and their variants), notable places (names, traits, stories), districts, names
+of settlements, the wordings of ties, and the counted sentence frames of the people, the factions,
+the places and the districts. The rule is **append only**:
+
+1. **Append.** Never remove, reorder or edit an option of a released version: the options of version
+   1 stay where they are, word for word, because the text of an old seed depends on them. To
+   improve one, add the better option in a new version.
+2. **State the version.** Wrap each new option in `added(version, option)` (from
+   `fantasy_lore.content`); an option with no mark is version 1. Then raise `CONTENT_VERSION` to
+   that number once, in the same change.
+3. **Keep the order of versions.** Options of a later version go after all options of an earlier
+   one, so what a version sees is always a prefix of the pool (a test checks it for every pool).
+4. **Both languages together.** A counted frame has an English and a Spanish list (`OPENINGS_EN`,
+   `OPENINGS_ES`): append to both, with the same version, in the same position.
+5. **A new option of a table needs its rules.** A dice row, a shop or a worship place that the code
+   looks up by label (`WORSHIP`, `KEEPERS`, `ENTRIES`, the Spanish translations...) needs the
+   same entries that the old ones have.
+6. **Read a pool through `visible`.** Code that reads a pool must do it through
+   `visible(pool)` *before* it sorts, weights, counts (`len`), takes a modulus or draws from it;
+   `counted(frames, number)` does this for a frame chosen by position, and
+   `DiceRoller.roll_on(table)` rolls the die of a table (its top roll for the version in use) and
+   `DiceRoller.sample(pool, count)` samples a list. A literal `% 5`, a die written next to a table
+   or a `len()` taken before the filter would let a later option change the old seeds.
+
+A test appends a fake option of version 2 to every pool the lore draws from (the pools of
+`scripts/count_lore_variants.py` plus the pools its traced run names) and checks that content 1 is
+byte-identical for every type, many seeds, the profiles and a whole world, so a pool that is read
+without the filter fails it with its name. Pools that are not versioned yet: the census of a
+village (`society_census`, `society_work`), the one-profession entries `KEEPERS` and `WORSHIP`
+(they hold a single profession for each place), and the phrases written inside a function (the
+two or three wordings of a role in `society_lore._pred`, the shapes of a district's population):
+make them a pool before adding options to them.
+
 ### The sheet of a burg from an Azgaar world
 
 `world.sheet` of a profile (coat of arms, meaning of the name, notes, markers, events) is told in
@@ -86,7 +156,7 @@ charge, add one line to `heraldry_charges.py` (`key = english ; spanish ; gender
 
 ```bash
 fantasy-lore world DIR --output OUT [--format html|markdown|json] [--lang en|es]
-                   [--state NAME] [--players] [--coherent] [--force]
+                   [--state NAME] [--players] [--coherent] [--content N] [--force]
 ```
 
 `DIR` holds the profiles `fantasy-city world --profiles` wrote. One file per burg and an index

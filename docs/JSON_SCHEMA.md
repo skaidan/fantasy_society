@@ -344,6 +344,28 @@ function getAllCoordinates(city: CityExport): Array<[number, number]> {
 
 ---
 
+## The settlement export of `fantasy-lore` (JSON)
+
+This page describes watabou's map. The JSON that `fantasy-lore generate --format json` writes for
+the lore of a settlement (`settlement_to_dict`) starts with `settlement_type`, `name`, `seed` and
+
+```json
+"content": 1
+```
+
+`content` is the **content version** the settlement was made with: a whole number from 1 to the
+latest version (`fantasy_lore.CONTENT_VERSION`), always present. A seed and a content version always
+give the same settlement, byte for byte, even after later versions add options to the lore (see
+[python-lore.md](python-lore.md#the-content-version)). The command line takes `--content N`, and
+the library `generate_settlement(..., content=N)`; the default is the latest.
+
+The version is **not** part of the city profile (`data/city_profiles/city-profile.schema.json`): it
+is a choice of the reader, not a fact about the map, so the same profile gives the settlement of
+whichever version is asked for. The text, Markdown and HTML reports show it as `Content: N`
+(`Contenido: N` in Spanish) in the header, next to the seed.
+
+---
+
 ## Related Resources
 
 - **Generator**: https://watabou.itch.io/medieval-fantasy-city-generator

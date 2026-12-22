@@ -2,7 +2,12 @@
 
 This is the first step of [Phase 11](ROADMAP.md#phase-11--much-more-lore): what the lore draws
 from, how soon a reader sees it repeat, and how to grow it without breaking old seeds. It is a
-measurement and a proposal. No lore was added and no output changed; the owner decides.
+measurement and a proposal. No lore was added and no output changed.
+
+**Status.** The owner chose option (a) of section 4, a content version. Step 1 of section 5, the
+mechanism with no new lore, is done: `fantasy_lore/content.py` and
+[python-lore.md](python-lore.md#the-content-version). The numbers below describe version 1, which
+is today's lore, and the script still gives them.
 
 The numbers come from `scripts/count_lore_variants.py` (a test in
 `python/tests/test_count_lore_variants.py` checks that it changes nothing it measures):
@@ -326,8 +331,11 @@ script and updates the numbers here):
 
 1. The content version (version 1 equal to today, the field in the output and the schema, the
    option in the CLI, the filter in every draw, tests that an old version gives today's bytes).
-   No content. This is the step the rest depends on, and the owner may choose another way
-   in section 4 first.
+   No content. **Done**: the owner chose (a); see "The content version" in
+   [python-lore.md](python-lore.md#the-content-version) and the append-only rule in "Growing the
+   lore". Every pool of this document is read through `visible` (`fantasy_lore/content.py`), the die
+   of a table is its top roll for the version in use, and the counted frames take their modulus from
+   the filtered list. `scripts/count_lore_variants.py` gives the same numbers as before.
 2. Traits, wants and secrets, with the role lists (the most prominent and the most repeated).
 3. Rumours: more variants for the templates that have one, then new templates; and the rumours about people.
 4. Relation reasons, faction goals and methods, why a head lives alone.
