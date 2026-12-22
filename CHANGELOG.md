@@ -16,7 +16,7 @@ The lore grows in content versions: a new version only adds options, so `--conte
 seed the same text forever, and the latest version is the default.
 
 - Content version 8: the notable places draw their traits and stories from many more texts,
-  997 new traits and 871 new stories over the 18 kinds of place, in English and Spanish (#?).
+  997 new traits and 871 new stories over the 18 kinds of place, in English and Spanish (#66).
 - Content version 7: the reasons why the head of a household lives alone grow from 6 to 30, each
   with the youngest age it suits (#64).
 - Content version 6: the goals and the methods of each of the 14 kinds of faction grow from 10 to
