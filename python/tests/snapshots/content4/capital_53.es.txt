@@ -1,0 +1,340 @@
+==========================================================================================
+                                   ENCLAVE: Yarrowplain
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Capital
+  Semilla:                   53
+  Contenido:                 4
+  Ubicación:                 Grandes llanuras
+  Tamaño:                    Enorme
+  Antigüedad:                Histórica
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Polivalente - Sede equilibrada
+  Afluencia de visitantes:   Extrema - Peregrinación internacional
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Extremadamente diversa
+  Densidad de población:     Extremadamente alta - Núcleo urbano denso
+  Liderazgo:                 Consejo de las Casas
+  Fuerzas del orden:         Guarnición del ejército
+  Actitud:                   Fría
+  Delincuencia:              Alta
+  Riqueza:                   Próspera
+
+INFLUENCIA REGIONAL
+------------------------------------------------------------------------------------------
+  Regiones gobernadas:       6
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (22):
+    - Fabricante de armaduras
+    - Panadero
+    - Banco
+    - Herrero
+    - Carnicero
+    - Carpintero
+    - Herborista
+    - Posada
+    - Joyero
+    - Artesano del cuero
+    - Librería
+    - Cantero
+    - Alfarero
+    - Escriba
+    - Establos
+    - Sastre
+    - Taberna
+    - Calderero
+    - Tejedor
+    - Alquimista
+    - Tienda de magia
+    - Artífice
+
+  Servicios (11):
+    - Grandes posadas
+    - Establos
+    - Maestros curanderos
+    - Casas de banca
+    - Herreros
+    - Compañías de guardia
+    - Red de información
+    - Maestro de caravanas
+    - Gremio de magos
+    - Guarida de ladrones
+    - Eruditos
+
+  Lugares de culto (7):
+    - Gran catedral
+    - Distrito de los templos
+    - Templos sagrados
+    - Santuarios
+    - Altares
+    - Comunidades monásticas
+    - Órdenes sagradas
+
+  Lugares emblemáticos (8):
+    - Gran biblioteca
+    - Distrito de los monumentos
+    - Puertas
+    - Academia
+    - Museo
+    - Gran palacio
+    - Templo central
+    - Teatro
+
+  Edificios gubernamentales (6):
+    - Palacio real
+    - Parlamento
+    - Tesorería
+    - Tribunales
+    - Archivos
+    - Edificios ministeriales
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - El Sello Cuidadoso (Banco)
+      Cada empleado lleva guantes de algodón, y el libro de cuentas nunca se toca con las manos desnudas.
+      Los clientes susurran que una deuda escrita con tinta verde no ha quedado jamás sin pagar, y nadie se ha atrevido a preguntar por qué.
+    - La Lanzadera Ingeniosa (Artesano del cuero)
+      Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó.
+      Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.
+    - El Caldero Errante (Tienda de magia)
+      Una lechuza disecada en el rincón tiene cada día una expresión algo distinta, y quien dirige la casa dice que es casualidad.
+      Se dice que un armario cerrado del fondo guarda un objeto que nunca se encargó ni se recogió, y nadie recuerda quién lo dejó.
+    - Las Siete Herraduras (Herreros)
+      Quien lleva la forja cobra el hierro por peso y las reparaciones por silencio, y hace descuento a quien no se queja.
+      La familia de quien lleva la forja guarda siempre una pieza terminada sin vender en la pared, y dice que pertenece a un cliente que todavía no ha nacido.
+    - La Bota Larga (Maestro de caravanas)
+      Un gran mapa de cuero gastado cubre una pared, con alfileres de muchos colores y algunos agujeros donde se han perdido.
+      Un grupo partió una vez con los planes más cuidadosos y regresó un mes antes, con una cabra y sin explicación.
+    - Santuario de las Tres Piedras (Santuarios)
+      Un rostro tallado, casi liso por el roce de las manos, mira desde la piedra, y los niños aseguran que cambia de expresión.
+      Cada generación cambia quien cuida el santuario, y no se elige por la sangre sino por quien se encuentra sentado a su lado un amanecer.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Ottilie Dammar, cabeza de casa noble (mujer, 44 años): forma parte del consejo
+      evita las callejas estrechas al anochecer, y dice que es por hacer ejercicio; quiere conseguir que la norma más impopular se vuelva popular
+    - Orrin Oakhalvane, cabeza de casa noble (hombre, 66 años): forma parte del consejo
+      jura que los mejores peces se pescan antes del desayuno y los mejores cuentos después; quiere encontrar al viejo sabueso que se fue de casa el invierno pasado
+    - Brenna Bressin, cabeza de casa noble (mujer, 62 años): forma parte del consejo
+      ordena las tazas por tamaños y fulmina a quien las mueve; quiere ganarse un aliado que valga por tres ejércitos
+    - Dalmira Fallmoor, general de la guarnición (mujer, 44 años): mantiene el orden
+      finge ser duro de oído cuando le piden un favor; quiere deshacer una pelea callejera con una broma
+    - Lurina Merrimoor, prelada (mujer, 33 años): dirige el culto
+      habla tan bajo que los demás se inclinan sin darse cuenta; quiere ganar lo bastante en un buen negocio para descansar un año
+    - Kirsel Brannel, banquera (mujer, 60 años): lleva un lugar
+      El Sello Cuidadoso
+      se encoge ante el sonido de la tiza, la pizarra o una cuerda desafinada; quiere aprender el truco de las cuentas de cabeza que usan los comerciantes
+    - Branko Tarnmoor, talabartero (hombre, 37 años): lleva un lugar
+      La Lanzadera Ingeniosa
+      nunca vende a un cliente que antes no haya admirado la tienda; quiere llevar a casa una carga de manzanas sin una sola magulladura
+    - Aldis Brekmor, maga (mujer, 49 años): lleva un lugar
+      El Caldero Errante
+      silba cuando el trabajo va bien y calla cuando no; quiere ayudar a encontrarse a dos personas demasiado tímidas para hablar
+    - Talbor Ulbrek, herrero (hombre, 49 años): lleva un lugar
+      Las Siete Herraduras
+      se para ante cada mojón como quien saluda a un viejo amigo; quiere volverse tan útil a quienes mandan que nadie se atreva a negarle nada
+    - Ilmara Benvane, maestra de caravanas (mujer, 38 años): lleva un lugar
+      La Bota Larga
+      sopesa cada moneda en la palma antes de guardarla; quiere recibir el otoño en la única arboleda donde las hojas enrojecen primero
+    - Odelle Tarnmoor, guardiana del santuario (mujer, 40 años): lleva un lugar
+      El Santuario de las Tres Piedras
+      sostiene que toda oración es oída y que algunas simplemente no son contestadas; quiere hallar un rincón tranquilo donde se oigan los ruidos de la noche y no los del día
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Dammar (noble)
+        Ottilie Dammar, 44: cabeza de familia
+        Emric Dammar, 42: esposo
+        Yselda Dammar, 65: madre
+        Quilla Dammar, 26: hija
+    - Oakhalvane (noble)
+        Orrin Oakhalvane, 66: cabeza de familia
+        Nessa Oakhalvane, 68: esposa
+    - Bressin (noble)
+        Brenna Bressin, 62: cabeza de familia
+        Radmar Bressin, 63: esposo
+    - Fallmoor (noble)
+        Dalmira Fallmoor, 44: cabeza de familia
+        Cedrin Fallmoor, 39: esposo
+        Senna Fallmoor, 9: hija
+        Eldric Fallmoor, 6: hijo
+    - Merrimoor (noble)
+        Lurina Merrimoor, 33: cabeza de familia
+        Lorvin Merrimoor, 29: hermano
+    - Brannel (mercantil)
+        Kirsel Brannel, 60: cabeza de familia
+        Arlen Brannel, 63: esposa
+        Marelle Brannel, 84: madre
+        Anessa Brannel, 3: hija
+    - Tarnmoor (corriente)
+        Branko Tarnmoor, 37: cabeza de familia
+        Odelle Tarnmoor, 40: esposa
+        Tirsa Tarnmoor, 12: hija
+        Mattis Tarnmoor, 9: hijo
+        Sendra Tarnmoor, 2: hija
+    - Brekmor (artesana)
+        Aldis Brekmor, 49: cabeza de familia
+        nunca se casó y vive sola
+    - Ulbrek (artesana)
+        Talbor Ulbrek, 49: cabeza de familia
+        Soraya Ulbrek, 51: esposa
+        Varek Ulbrek, 28: hijo
+        Nerval Ulbrek, 23: hijo
+        Rilan Ulbrek, 10: hijo
+    - Benvane (mercantil)
+        Ilmara Benvane, 38: cabeza de familia
+        Korvan Benvane, 40: esposo
+        Alenne Benvane, 18: hija
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - El Martillo Rojo (gremio de gente de oficio; influencia 5 de 5): dirige Talbor Ulbrek
+      Miembros: Branko Tarnmoor, Aldis Brekmor
+      Objetivo: comprar los solares de los talleres antes de que suban de precio
+    - El León Callado (casa noble; influencia 4 de 5): dirige Orrin Oakhalvane
+      Objetivo: conseguir que se honre al fundador de la casa con una fiesta
+    - La Hogaza Negra (movimiento popular; influencia 2 de 5): dirige Odelle Tarnmoor
+      Miembros: Kirsel Brannel
+      Objetivo: detener el desahucio de las familias de una calle
+    - La Veleta Paciente (liga de burgueses; influencia 4 de 5): dirige Brenna Bressin
+      Miembros: Ottilie Dammar, Lurina Merrimoor
+      Objetivo: reunir una colecta para las familias arruinadas por el último incendio
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Alianza: La Veleta Paciente - El León Callado
+    - Deuda: Brenna Bressin > Ottilie Dammar
+    - Rivalidad: La Veleta Paciente - Kirsel Brannel
+    - Deuda: Orrin Oakhalvane > La Hogaza Negra
+    - Viejo rencor: El León Callado - Branko Tarnmoor
+    - Deuda: Lurina Merrimoor > Ilmara Benvane
+    - Alianza: Aldis Brekmor - Talbor Ulbrek
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Capital: Yarrowplain
+
+UBICACIÓN: Grandes llanuras
+ANTIGÜEDAD: Histórica
+GOBIERNO: Consejo de las Casas
+TAMAÑO: Enorme ciudad imperial
+ESPECIALIDAD: Polivalente - Sede equilibrada
+INFLUENCIA REGIONAL: Gobierna 6 regiones
+
+Esta enorme capital es el centro administrativo y cultural de un vasto reino. La ciudad combina una infraestructura de gobierno con una arquitectura grandiosa y un extenso comercio.
+
+EDIFICIOS GUBERNAMENTALES:
+palacio real, parlamento, tesorería, tribunales, archivos, edificios ministeriales
+
+LUGARES EMBLEMÁTICOS:
+gran biblioteca, distrito de los monumentos, puertas, academia, museo, gran palacio, templo central, teatro
+
+COMUNIDAD:
+- Afluencia de visitantes: Extrema - Peregrinación internacional
+- Demografía: Extremadamente diversa
+- Densidad de población: Extremadamente alta - Núcleo urbano denso
+- Fuerzas del orden: Guarnición del ejército
+- Delincuencia: Alta
+- Riqueza: Próspera
+- Actitud: Fría
+
+COMERCIO Y SERVICIOS:
+Tiendas y comerciantes: fabricante de armaduras, panadero, banco, herrero, carnicero, carpintero, herborista, posada, joyero, artesano del cuero, librería, cantero, alfarero, escriba, establos, sastre, taberna, calderero, tejedor, alquimista, tienda de magia, artífice
+Servicios: grandes posadas, establos, maestros curanderos, casas de banca, herreros, compañías de guardia, red de información, maestro de caravanas, gremio de magos, guarida de ladrones, eruditos
+Lugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas
+
+LUGARES DESTACADOS:
+El Sello Cuidadoso es un banco. Cada empleado lleva guantes de algodón, y el libro de cuentas nunca se toca con las manos desnudas. Los clientes susurran que una deuda escrita con tinta verde no ha quedado jamás sin pagar, y nadie se ha atrevido a preguntar por qué.
+
+Cualquier visitante oirá hablar de La Lanzadera Ingeniosa, un taller de cuero. Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.
+
+Una tienda de magia lleva el nombre de El Caldero Errante. Una lechuza disecada en el rincón tiene cada día una expresión algo distinta, y quien dirige la casa dice que es casualidad. Se dice que un armario cerrado del fondo guarda un objeto que nunca se encargó ni se recogió, y nadie recuerda quién lo dejó.
+
+Otro nombre conocido es Las Siete Herraduras, una herrería. Quien lleva la forja cobra el hierro por peso y las reparaciones por silencio, y hace descuento a quien no se queja. La familia de quien lleva la forja guarda siempre una pieza terminada sin vender en la pared, y dice que pertenece a un cliente que todavía no ha nacido.
+
+La Bota Larga, una oficina de maestro de caravanas, merece una mención. Un gran mapa de cuero gastado cubre una pared, con alfileres de muchos colores y algunos agujeros donde se han perdido. Un grupo partió una vez con los planes más cuidadosos y regresó un mes antes, con una cabra y sin explicación.
+
+El Santuario de las Tres Piedras es un lugar de culto. Un rostro tallado, casi liso por el roce de las manos, mira desde la piedra, y los niños aseguran que cambia de expresión. Cada generación cambia quien cuida el santuario, y no se elige por la sangre sino por quien se encuentra sentado a su lado un amanecer.
+
+GENTE:
+Ottilie Dammar, de 44 años, forma parte de quienes gobiernan Yarrowplain como cabeza de casa noble. Quien la conoce nota que evita las callejas estrechas al anochecer, y dice que es por hacer ejercicio. Aspira a conseguir que la norma más impopular se vuelva popular. Es de la familia Dammar, de sangre noble, y comparte casa con su esposo, su madre y una hija de 26 años.
+
+Orrin Oakhalvane, un hombre ya mayor, se sienta entre quienes gobiernan Yarrowplain como cabeza de casa noble. Los Oakhalvane, su familia, son de sangre noble. En su casa tiene a su esposa. Jura que los mejores peces se pescan antes del desayuno y los mejores cuentos después. Daría lo que fuera por encontrar al viejo sabueso que se fue de casa el invierno pasado.
+
+Brenna Bressin tiene 62 años y comparte el gobierno de Yarrowplain como cabeza de casa noble. Lo primero que se nota es que ordena las tazas por tamaños y fulmina a quien las mueve. Nació en la familia Bressin, de sangre noble, y vive con su esposo. Se ha propuesto ganarse un aliado que valga por tres ejércitos.
+
+A los 44 años, Dalmira Fallmoor es la general de la guarnición, a cargo del orden en Yarrowplain. Es de la familia Fallmoor, de sangre noble, y comparte casa con su esposo y dos hijos. Es alguien que finge ser duro de oído cuando le piden un favor. Quiere deshacer una pelea callejera con una broma.
+
+Lurina Merrimoor dirige el culto de Yarrowplain como prelada. Es una mujer de treinta y pocos. Quien la conoce nota que habla tan bajo que los demás se inclinan sin darse cuenta. Los Merrimoor, su familia, son de sangre noble. En su casa tiene a su hermano. Lo que más desea es ganar lo bastante en un buen negocio para descansar un año.
+
+Kirsel Brannel, de 60 años, es la banquera de El Sello Cuidadoso. Se encoge ante el sonido de la tiza, la pizarra o una cuerda desafinada. Aspira a aprender el truco de las cuentas de cabeza que usan los comerciantes. Nació en la familia Brannel, mercaderes, y vive con su esposa, su madre y una hija de 3 años.
+
+Branko Tarnmoor, un hombre de treinta y tantos, lleva La Lanzadera Ingeniosa como talabartero. Lo primero que se nota es que nunca vende a un cliente que antes no haya admirado la tienda. Es de la familia Tarnmoor, gente corriente, y comparte casa con su esposa y tres hijos. Daría lo que fuera por llevar a casa una carga de manzanas sin una sola magulladura.
+
+Aldis Brekmor tiene 49 años y está al frente de El Caldero Errante como maga. Es alguien que silba cuando el trabajo va bien y calla cuando no. Se ha propuesto ayudar a encontrarse a dos personas demasiado tímidas para hablar. Los Brekmor, su familia, son gente de oficio. Nunca se casó y vive sola.
+
+A los 49 años, Talbor Ulbrek es el herrero de Las Siete Herraduras. Nació en la familia Ulbrek, gente de oficio, y vive con su esposa y tres hijos. Quien lo conoce nota que se para ante cada mojón como quien saluda a un viejo amigo. Quiere volverse tan útil a quienes mandan que nadie se atreva a negarle nada.
+
+Ilmara Benvane lleva La Bota Larga como maestra de caravanas. Es una mujer de treinta y tantos. Sopesa cada moneda en la palma antes de guardarla. Lo que más desea es recibir el otoño en la única arboleda donde las hojas enrojecen primero. Es de la familia Benvane, mercaderes, y comparte casa con su esposo y una hija de 18 años.
+
+Odelle Tarnmoor, de 40 años, se ocupa del Santuario de las Tres Piedras. Es la esposa de Branko Tarnmoor, cabeza de la familia Tarnmoor. Lo primero que se nota es que sostiene que toda oración es oída y que algunas simplemente no son contestadas. Aspira a hallar un rincón tranquilo donde se oigan los ruidos de la noche y no los del día.
+
+FACCIONES:
+El Martillo Rojo es un gremio de gente de oficio que dirige Talbor Ulbrek, herrero. Hoy por hoy, ninguna voz del lugar suena más fuerte que la suya. Su objetivo declarado es comprar los solares de los talleres antes de que suban de precio. Entre los suyos están Branko Tarnmoor y Aldis Brekmor.
+
+Orrin Oakhalvane, cabeza de casa noble, dirige El León Callado, una casa noble. Por ahora trabaja para que se honre al fundador de la casa con una fiesta. Es una de las voces más fuertes del lugar. La Veleta Paciente y El León Callado hicieron frente a una misma amenaza y todavía recuerdan la fecha. Branko Tarnmoor se negó a unirse a El León Callado cuando se lo pidieron, y lo avergonzaron por ello.
+
+Al frente de La Hogaza Negra, un movimiento popular, está Odelle Tarnmoor, guardiana del santuario. Entre los suyos está Kirsel Brannel. Quiere detener el desahucio de las familias de una calle. Tiene poco peso, aunque hay quien le hace caso. Orrin Oakhalvane pidió a La Hogaza Negra un caballo, un carro y un buen nombre, y solo ha devuelto el caballo.
+
+La Veleta Paciente es una liga de burgueses que dirige Brenna Bressin, cabeza de casa noble. Pocos se atreven a plantarle cara. Su objetivo declarado es reunir una colecta para las familias arruinadas por el último incendio. Cuenta con Ottilie Dammar y Lurina Merrimoor entre sus miembros. Kirsel Brannel lleva una lista privada de los errores de La Veleta Paciente.
+
+Hay lazos entre vecinos que todo el mundo conoce. Ottilie Dammar respondió por Brenna Bressin cuando llegó sin nada, y se lo recuerda de vez en cuando. Lurina Merrimoor está en deuda de honor con Ilmara Benvane por una mentira que ella dijo una vez en su favor. Un mal año unió a Aldis Brekmor y a Talbor Ulbrek, y el acuerdo ha durado más que el año.
+
+RUMORES:
+1. Dicen que un dibujo expuesto en el escaparate de La Lanzadera Ingeniosa se cambia cada alba, y cada nuevo es copia de algo robado a un vecino.
+2. Un fardo de clavos entregado en Las Siete Herraduras resultó contener uno de oro, y el cliente que los encargó se niega a recogerlos.
+3. Dicen que al último forastero que hizo demasiadas preguntas le dieron las gracias con mucha cortesía, y que desde entonces nadie lo ha vuelto a ver.
+4. Un tendero encontró una bolsita de monedas en el barril de harina, sin nota alguna.
+5. En la última reunión del consejo Orrin Oakhalvane habló por primera vez en un año, y los demás callaron.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. Un rival trabaja con un espía que dibuja los diseños de los vecinos y los pasa al aprendiz del taller, que no conoce el origen. El aprendiz es honrado y se horrorizaría al saberlo. Una charla franca lo detendría sin escándalo.
+2. El clavo de oro es un mensaje en un fardo: un noble envía una señal a un aliado de que está dispuesto a unirse a una conjura. El cliente es el aliado y teme que lo relacionen. El clavo puede devolverse, fundirse o usarse como cebo.
+3. Está vivo, encerrado en un sótano por una familia que lo tomó por el soplón de un recaudador. Solo es un agrimensor. Si se lo libera en silencio, lo olvidará; si se lo deja, sus superiores vendrán a buscarlo con hombres armados.
+4. Bajo Ilmara Benvane, La Polilla Plateada persigue un fin: meter a uno de la guardia en su nómina. Para ello actúa prestando dinero a un interés que nadie puede pagar. Es un pago por adelantado de un favor que se pedirá más tarde. El tendero ya forma parte de su red y no lo sabe. Si gasta las monedas, el favor queda debido.
+5. Orrin Oakhalvane ya no se quedará callado: quiere encontrar al viejo sabueso que se fue de casa el invierno pasado y ha empezado a contar votos. Los demás aún no saben si temer o seguir. Quien sea cortejado primero pondrá precio.
+
+SECRETOS:
+- Ottilie Dammar (cabeza de casa noble): Guarda una reliquia sagrada que en realidad es falsa, y lo sabe desde el principio.
+- Orrin Oakhalvane (cabeza de casa noble): Es el protector anónimo de un ladrón que roba solo a quienes él detesta.
+- Brenna Bressin (cabeza de casa noble): Le falta valor para negarse a nadie en la cara, y así dice que sí a cosas imposibles.
+- Dalmira Fallmoor (general de la guarnición): Huyó de una escaramuza y se le registró como héroe, porque el registro era erróneo.
+- Lurina Merrimoor (prelada): Aceptó la hospitalidad de una casa durante un mes y desde entonces teme la visita de uno de sus miembros.
+- Kirsel Brannel (banquera): Guarda un rencor de décadas por una partida que se perdió limpiamente.
+- Branko Tarnmoor (talabartero): Ha comprado las deudas de un vecino y las dejará mientras el vecino siga siéndole leal.
+- Aldis Brekmor (maga): Ha perdido a dos amores y jura a los vecinos que el tercero será el último, y lo teme.
+- Talbor Ulbrek (herrero): Guarda el último deseo de un amigo que ha muerto, y evita el único lugar que nombra.
+- Ilmara Benvane (maestra de caravanas): Hace pasar guijarros teñidos de azul por gemas en una feria muy lejos de casa.
+- Odelle Tarnmoor (guardiana del santuario): Es la única persona que ha visto la cara de un temido forastero, y se le ha jurado silencio.
+
+FACCIONES EN ACCIÓN:
+- El Martillo Rojo: actúa retrasando todos los encargos de quienes se mantienen aparte. Influencia 5 de 5.
+- El León Callado: actúa ofreciendo cenas a las que no se puede rechazar la invitación. Influencia 4 de 5.
+- La Polilla Plateada (oculta: una banda criminal), dirigida por Ilmara Benvane con Aldis Brekmor, Branko Tarnmoor y Kirsel Brannel. Quiere meter a uno de la guardia en su nómina. Actúa prestando dinero a un interés que nadie puede pagar. Influencia 2 de 5.
+- La Hogaza Negra: actúa pasando la voz con canciones de puerta en puerta. Influencia 2 de 5.
+- La Veleta Paciente: actúa alabando a los cargos en voz alta y vigilándolos en voz baja. Influencia 4 de 5.
+
+RELACIONES SECRETAS:
+- Deuda: El Martillo Rojo pagó los entierros de los miembros de La Hogaza Negra muertos en un mal año y aún no ha pedido que se lo devuelvan.
+- Alianza: El Martillo Rojo y La Polilla Plateada se necesitan para sacar adelante algo frente a quienes dicen que no.
+- Chantaje: Dalmira Fallmoor callará el desliz de Odelle Tarnmoor mientras ella vote como se le pide.
+
+==========================================================================================

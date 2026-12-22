@@ -4,6 +4,7 @@ A hook that mentions the watch, a guard or a commander is tied to a ``law_enforc
 ``leadership`` label that guarantees one; the others speak only of what people do.
 """
 
+from .hook_more_people import extend
 from .hook_types import CIVIL, HookTemplate, hook, kinds, say, when
 from .models import SettlementType as T
 
@@ -618,3 +619,6 @@ PEOPLE: tuple[HookTemplate, ...] = (
         when=(when("leadership", labels=("Local Noble", "Elder/Leader", "Council", "Autonomous")),),
     ),
 )
+
+# Content version 4: more variants of these templates, and new templates (appended, never edited)
+PEOPLE = extend(PEOPLE)

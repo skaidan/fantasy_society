@@ -4,6 +4,7 @@ Whatever a text names (a mine, an inn, the sea, a place of worship) is guarantee
 condition of its hook, so it cannot contradict a city profile that removed it.
 """
 
+from .hook_more_world import extend
 from .hook_types import HookTemplate, hook, kinds, say, when
 from .models import SettlementType as T
 from .profile_rules import INN_LIKE, RIVER_LOCATIONS, WATER_LOCATIONS
@@ -581,3 +582,6 @@ WORLD: tuple[HookTemplate, ...] = (
         families=("temple", "shrine", "grove"),
     ),
 )
+
+# Content version 4: more variants of these templates, and new templates (appended, never edited)
+WORLD = extend(WORLD)

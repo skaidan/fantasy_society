@@ -1,0 +1,189 @@
+==========================================================================================
+                                    ENCLAVE: Lundhalt
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Puesto comercial
+  Semilla:                   2218
+  Contenido:                 4
+  Ubicación:                 Río - Junto a aguas corrientes
+  Tamaño:                    Pequeño
+  Antigüedad:                Antigua
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Contactos - Búsqueda de servicios
+  Afluencia de visitantes:   Multitudes - Muchos visitantes
+  Estado:                    Decente
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Cambiante - Sin distribución fija
+  Densidad de población:     Solitaria
+  Liderazgo:                 Líder electo
+  Fuerzas del orden:         Sheriff
+  Actitud:                   Amistosa - Acogedora
+  Delincuencia:              Media
+  Riqueza:                   Media
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (6):
+    - Artesano del cuero
+    - Panadero
+    - Tonelero
+    - Alquimista
+    - Curandero
+    - Alfarero
+
+  Servicios (4):
+    - Maestro de caravanas
+    - Alojamiento
+    - Mercenarios
+    - Guías
+
+  Lugares de culto (1):
+    - Altar
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Lanzadera Ingeniosa (Tonelero)
+      Se pide a los clientes que se sienten a mirar el trabajo un momento antes de hablar, y muchos se marchan sin preguntar nada.
+      Un fuego destruyó una vez las existencias del taller, y a la mañana siguiente los vecinos llegaron cada uno con una cosa para que quien lleva el taller empezara de nuevo.
+    - La Ramita Suave (Curandero)
+      Nadie es rechazado de noche, pero hay que tocar la campana tres veces, y quien atiende la casa solo responde a la tercera.
+      Se cuenta que quien atiende la casa recompuso una vez un hueso con tanta limpieza que el paciente, un malabarista, volvió a trabajar esa misma tarde.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Petra Volfmar, alcaldesa (mujer, 38 años): gobierna
+      lleva un lazo en el pelo que cambia de color con las noticias; quiere oír la verdad de alguien que tiene algo que perder
+    - Karsa Yarbrek, alguacil (mujer, 30 años): mantiene el orden
+      sostiene la taza de un detenido mientras bebe, para demostrar que no tiene nada; quiere zanjar la disputa entre dos que dicen hablar en nombre del mismo dios
+    - Renvar Gorsten, guardián del altar (hombre, 46 años): dirige el culto
+      da la misma bendición a un labrador y a un ladrón, con el mismo cuidado; quiere hallar una paz que no dependa de ser atendido
+    - Amris Oakhalvane, tonelera (mujer, 36 años): lleva un lugar
+      La Lanzadera Ingeniosa
+      coloca el género de otra manera cada mañana, «para que no se duerma»; quiere vender lo último de un viejo género que nadie quería
+    - Quillan Kendmoor, curandero (hombre, 60 años): lleva un lugar
+      La Ramita Suave
+      lleva un hombro más bajo que el otro y nunca explica por qué; quiere saber qué fue de alguien con quien compartió camino
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Volfmar (corriente)
+        Petra Volfmar, 38: cabeza de familia
+        vive sola, y el trabajo le ocupa todo el tiempo
+    - Yarbrek (corriente)
+        Karsa Yarbrek, 30: cabeza de familia
+        Celdra Yarbrek, 32: esposa
+        Danvel Yarbrek, 47: padre
+        Fiora Yarbrek, 13: hija
+    - Gorsten (corriente)
+        Renvar Gorsten, 46: cabeza de familia
+        Marden Gorsten, 29: hijo
+    - Oakhalvane (corriente)
+        Amris Oakhalvane, 36: cabeza de familia
+        Danessa Oakhalvane, 37: hermana
+    - Kendmoor (corriente)
+        Quillan Kendmoor, 60: cabeza de familia
+        Dessa Kendmoor, 58: esposa
+        Olrik Kendmoor, 32: hijo
+        Ermina Kendmoor, 28: hija
+        Camrin Kendmoor, 26: hijo
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - El Libro Rojo (orden religiosa; influencia 3 de 5): dirige Renvar Gorsten
+      Objetivo: terminar el nuevo santuario antes de la fiesta de los difuntos
+    - La Brújula Dorada (hermandad de caravaneros; influencia 2 de 5): dirige Amris Oakhalvane
+      Miembros: Petra Volfmar, Quillan Kendmoor
+      Objetivo: lograr que bajen los peajes del camino principal
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Deuda: La Brújula Dorada > El Libro Rojo
+    - Viejo rencor: Karsa Yarbrek - Petra Volfmar
+    - Alianza: Amris Oakhalvane - Renvar Gorsten
+
+MODIFICADORES
+------------------------------------------------------------------------------------------
+  afluencia de visitantes: +3
+  tamaño: +4
+  delincuencia: -4
+  riqueza: +0
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Puesto comercial: Lundhalt
+
+UBICACIÓN: Río - Junto a aguas corrientes
+ANTIGÜEDAD: Antigua
+ESPECIALIDAD: Contactos - Búsqueda de servicios
+
+Este puesto comercial, de tamaño pequeño, sirve de punto de encuentro a los viajeros, y recibe a mucha gente con frecuencia.
+El asentamiento está limpio y decorado con sobriedad, y sus habitantes son amistosos y acogedores.
+
+POBLACIÓN Y GOBIERNO:
+- Demografía: Cambiante - Sin distribución fija
+- Densidad de población: Solitaria
+- Liderazgo: Líder electo
+- Fuerzas del orden: Sheriff
+- Delincuencia: Media
+- Riqueza de la población: Media
+
+ESTABLECIMIENTOS:
+Tiendas: artesano del cuero, panadero, tonelero, alquimista, curandero, alfarero
+Servicios: maestro de caravanas, alojamiento, mercenarios, guías
+Lugares de culto: altar
+
+LUGARES DESTACADOS:
+La Lanzadera Ingeniosa, una tonelería, merece una mención. Se pide a los clientes que se sienten a mirar el trabajo un momento antes de hablar, y muchos se marchan sin preguntar nada. Un fuego destruyó una vez las existencias del taller, y a la mañana siguiente los vecinos llegaron cada uno con una cosa para que quien lleva el taller empezara de nuevo.
+
+La Ramita Suave es una casa de curandero. Nadie es rechazado de noche, pero hay que tocar la campana tres veces, y quien atiende la casa solo responde a la tercera. Se cuenta que quien atiende la casa recompuso una vez un hueso con tanta limpieza que el paciente, un malabarista, volvió a trabajar esa misma tarde.
+
+GENTE:
+Petra Volfmar, de 38 años, es la alcaldesa de Lundhalt. Quien la conoce nota que lleva un lazo en el pelo que cambia de color con las noticias. Aspira a oír la verdad de alguien que tiene algo que perder. Es de la familia Volfmar, gente corriente. Vive sola, y el trabajo le ocupa todo el tiempo.
+
+Karsa Yarbrek, una mujer de treinta y pocos, es la alguacil, a cargo del orden en Lundhalt. Los Yarbrek, su familia, son gente corriente. En su casa tiene a su esposa, su padre y una hija de 13 años. Sostiene la taza de un detenido mientras bebe, para demostrar que no tiene nada. Daría lo que fuera por zanjar la disputa entre dos que dicen hablar en nombre del mismo dios.
+
+Renvar Gorsten tiene 46 años y dirige el culto de Lundhalt como guardián del altar. Lo primero que se nota es que da la misma bendición a un labrador y a un ladrón, con el mismo cuidado. Nació en la familia Gorsten, gente corriente, y vive con un hijo de 29 años. Se ha propuesto hallar una paz que no dependa de ser atendido.
+
+A los 36 años, Amris Oakhalvane es la tonelera de La Lanzadera Ingeniosa. Es de la familia Oakhalvane, gente corriente, y comparte casa con su hermana. Es alguien que coloca el género de otra manera cada mañana, «para que no se duerma». Quiere vender lo último de un viejo género que nadie quería.
+
+Quillan Kendmoor lleva La Ramita Suave como curandero. Es un hombre de sesenta y pocos. Quien lo conoce nota que lleva un hombro más bajo que el otro y nunca explica por qué. Los Kendmoor, su familia, son gente corriente. En su casa tiene a su esposa y tres hijos. Lo que más desea es saber qué fue de alguien con quien compartió camino.
+
+FACCIONES:
+El Libro Rojo es una orden religiosa que dirige Renvar Gorsten, guardián del altar. Pesa lo bastante para inclinar una decisión reñida. Su objetivo declarado es terminar el nuevo santuario antes de la fiesta de los difuntos. La Brújula Dorada prometió un favor a El Libro Rojo a cambio de un préstamo, y se acerca la fecha de pagarlo.
+
+Amris Oakhalvane, tonelera, dirige La Brújula Dorada, una hermandad de caravaneros. Por ahora trabaja para que bajen los peajes del camino principal. Cuenta con Petra Volfmar y Quillan Kendmoor entre sus miembros. Pocos la temen, y unos cuantos cuentan con ella.
+
+Hay lazos entre vecinos que todo el mundo conoce. Culparon a Karsa Yarbrek de un incendio que Petra Volfmar pudo evitar. Amris Oakhalvane y Renvar Gorsten compartieron un invierno muy duro y desde entonces se respaldan.
+
+RUMORES:
+1. Han visto enterrar tarros de noche, lejos de cualquier huerto, a quien se ocupa de curar.
+2. Un vendedor de piedras de la suerte ha estado sacando dinero a todo el mundo, y las piedras han empezado a agrietarse.
+3. La trastienda de La Lanzadera Ingeniosa está reservada la primera noche de cada mes, y nadie sabe por quién.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. Los tarros contienen semillas de una hierba rara que esa persona intenta cultivar en secreto, con el dinero de un paciente moribundo. La hierba escasea por la zona, y un rival quiere el sitio. Se puede vigilar lo enterrado, o revelar dónde crece la hierba.
+2. Las piedras se agrietan porque son guijarros baratos de río, calentados y echados en agua fría para darles un dibujo bonito. El hombre es una buena persona con mala suerte y lo dejaría si alguien le ofreciera un trabajo honrado. Los engañados se están enfadando.
+3. Por La Brújula Dorada: Amris Oakhalvane presta la sala a sus reuniones, que sirven a su propósito: que bajen los peajes del camino principal. La noche mensual es la única en que La Lanzadera Ingeniosa cierra antes del anochecer. Un vigilante con paciencia vería las caras.
+
+SECRETOS:
+- Petra Volfmar (alcaldesa): Visita en la sombra el barrio más pobre con atuendo de buhonero para oír lo que de verdad se dice.
+- Karsa Yarbrek (alguacil): Tiene una apuesta fija con un desconocido sobre el resultado de una enemistad.
+- Renvar Gorsten (guardián del altar): Ha perdido en secreto el dinero ahorrado por un grupo de trabajadores, y lo recupera moneda a moneda.
+- Amris Oakhalvane (tonelera): Lleva el abrigo de un amigo muerto y lo ha arreglado para que nadie lo reconozca.
+- Quillan Kendmoor (curandero): Tiene dos aprendices ambiciosos y ha dicho a cada uno que el otro no tiene tanto talento.
+
+FACCIONES EN ACCIÓN:
+- El Libro Rojo: actúa prestando la plata de la orden con poco interés. Influencia 3 de 5.
+- La Brújula Dorada: actúa prestando una rueda de repuesto a quien lo recuerde después. Influencia 2 de 5.
+
+RELACIONES SECRETAS:
+- Rivalidad: El Libro Rojo querría ver a Quillan Kendmoor fuera de su puesto.
+- Viejo rencor: Amris Oakhalvane no ha perdonado a Quillan Kendmoor una palabra dura dicha en un entierro.
+
+==========================================================================================

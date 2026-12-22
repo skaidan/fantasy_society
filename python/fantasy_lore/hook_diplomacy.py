@@ -9,6 +9,7 @@ truth. The text claims nothing about the buildings of the settlement.
 
 from random import Random
 
+from .hook_more_diplomacy import extend
 from .hook_types import HookTemplate, Slots, hook, kinds, say
 from .i18n import Language
 from .models import Settlement, SettlementType
@@ -176,3 +177,6 @@ DIPLOMACY: tuple[HookTemplate, ...] = (
         ),
     ),
 )
+
+# Content version 4: more variants of these templates, and new templates (appended, never edited)
+DIPLOMACY = extend(DIPLOMACY)

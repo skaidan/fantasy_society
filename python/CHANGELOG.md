@@ -2,8 +2,19 @@
 
 ## Unreleased
 
-- Added: content version 4, the latest and the new default (rumours about the people, first part).
-  It adds 396 rumours with their truths, in English and Spanish, to the rumours about the people,
+- Added: content version 4, the latest and the new default. It grows the general rumours of the
+  catalogue `hooks.CATALOG` (the hooks about the place, the people, the world, the landmarks and
+  districts, the notable places and the neighbours) from 104 templates and 127 variants to 160
+  templates and 817 variants, each with its truth for the game master, in English and Spanish:
+  the 14 general, 22 people, 28 world, 18 place, 17 notable-place and 5 neighbour templates get
+  more variants, and there are 56 new templates (for example the places of a caravan master, a
+  quartermaster or a sacred grove, an average or prosperous settlement, an academy or a parliament).
+  Every new variant and template is appended with `added(4, ...)`; nothing of versions 1 to 3
+  changed, so `content=1`, `content=2` and `content=3` give byte for byte what they gave before,
+  and a seed with no `content` now gives a version 4 settlement. New modules `hook_growth` and
+  `hook_more_general`, `hook_more_people`, `hook_more_world`, `hook_more_places`,
+  `hook_more_notable` and `hook_more_diplomacy`.
+- Added: content version 4 also adds 396 rumours with their truths, in English and Spanish, to the rumours about the people,
   factions and relations (`hook_society_catalog.TEMPLATES`): 78 new templates and 396 new variants
   (from 56 templates and 112 variants to 134 and 508): every relation, faction, role and join has
   more ways to be told, and three new frames open the truth of a faction. Every new text is appended

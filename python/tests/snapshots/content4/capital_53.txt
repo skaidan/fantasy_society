@@ -1,0 +1,340 @@
+==========================================================================================
+                                 SETTLEMENT: Yarrowplain
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CAPITAL
+  Seed:                53
+  Content:             4
+  Location:            Great Plains
+  Size:                Huge
+  Age:                 Historic
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Multi-Purpose - Balanced seat
+  Visitor Flow:        Extreme - International pilgrimage
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Extremely Diverse
+  Population:          Extremely High - Dense urban core
+  Leadership:          Council of Houses
+  Law Enforcement:     Army garrison
+  Attitude:            Cold
+  Crime Rate:          High
+  Wealth:              Prosperous
+
+REGIONAL INFLUENCE
+------------------------------------------------------------------------------------------
+  Regions Governed:    6
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (22):
+    - Armor Smith
+    - Baker
+    - Bank
+    - Blacksmith
+    - Butcher
+    - Carpenter
+    - Herbalist
+    - Inn
+    - Jeweler
+    - Leatherworker
+    - Library
+    - Mason
+    - Potter
+    - Scribe
+    - Stables
+    - Tailor
+    - Tavern
+    - Tinker
+    - Weaver
+    - Alchemist
+    - Mage Shop
+    - Artificer
+
+  Services (11):
+    - Grand Inns
+    - Stables
+    - Master Healers
+    - Banking Houses
+    - Blacksmiths
+    - Guard Companies
+    - Information Network
+    - Caravan Master
+    - Mages Guild
+    - Thieves Den
+    - Scholars
+
+  Worship Places (7):
+    - Grand Cathedral
+    - Temple District
+    - Sacred Temples
+    - Shrines
+    - Altars
+    - Monastic Communities
+    - Holy Orders
+
+  Landmarks (8):
+    - Great Library
+    - Monument District
+    - Gates
+    - Academy
+    - Museum
+    - Grand Palace
+    - Central Temple
+    - Theater
+
+  Government Buildings (6):
+    - Royal Palace
+    - Parliament
+    - Treasury
+    - Courts of Law
+    - Archives
+    - Ministry Buildings
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Careful Seal (Bank)
+      Every clerk wears a pair of cotton gloves, and the ledger is never touched with bare hands.
+      Customers whisper that a debt written in green ink has never once gone unpaid, and nobody has ever dared to ask why.
+    - The Clever Shuttle (Leatherworker)
+      Half-finished work covers the benches, and every piece wears a tag with the name of the person who asked for it.
+      A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.
+    - The Wandering Cauldron (Mage Shop)
+      A stuffed owl in the corner has a slightly different expression every day, and the head of the house says it is a coincidence.
+      A locked cabinet in the back is said to hold an object that was never ordered and never collected, and nobody remembers who left it.
+    - The Seven Horseshoes (Blacksmiths)
+      The smith charges by weight for iron and by silence for repairs, giving a discount to customers who do not complain.
+      The smith's family always keeps one finished piece unsold on the wall, saying it belongs to a customer who has not been born yet.
+    - The Long Boot (Caravan Master)
+      A great map of rubbed leather covers one wall, with pins of many colours and a few holes where pins have been lost.
+      A party once set off with the most careful plans and returned a month early, carrying a goat and no explanation.
+    - Shrine of the Three Stones (Shrines)
+      A carved face, worn almost smooth by hands, looks out from the stone, and children claim it changes expression.
+      The keeper changes with every generation, chosen not by blood but by whoever is found sitting beside it one dawn.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Ottilie Dammar, head of a noble house (woman, 44 years): sits on the council
+      avoids narrow lanes after dusk, and says it is for the exercise; wants to make the most unpopular rule popular
+    - Orrin Oakhalvane, head of a noble house (man, 66 years): sits on the council
+      swears the best fish are caught before breakfast and the best stories after; wants to find the old hound that wandered off last winter
+    - Brenna Bressin, head of a noble house (woman, 62 years): sits on the council
+      arranges the cups by size and glares at anyone who disturbs them; wants to bring home an ally who is worth three armies
+    - Dalmira Fallmoor, garrison general (woman, 44 years): keeps order
+      pretends to be hard of hearing when asked for a favour; wants to break up a street brawl with a joke
+    - Lurina Merrimoor, prelate (woman, 33 years): leads worship
+      speaks so quietly that people lean in without noticing; wants to make enough from one good trade to rest for a year
+    - Kirsel Brannel, banker (woman, 60 years): runs a place
+      The Careful Seal
+      winces at the sound of chalk, slate or a badly tuned string; wants to learn the trick of mental sums that the traders use
+    - Branko Tarnmoor, leatherworker (man, 37 years): runs a place
+      The Clever Shuttle
+      never sells to a customer who has not first admired the shop; wants to bring home a load of apples without a single bruise
+    - Aldis Brekmor, mage (woman, 49 years): runs a place
+      The Wandering Cauldron
+      whistles when the work goes well and falls silent when it does not; wants to help two people who are too shy to speak find each other
+    - Talbor Ulbrek, smith (man, 49 years): runs a place
+      The Seven Horseshoes
+      stops to look at every milestone as if greeting an old friend; wants to become so useful to those in power that nobody dares refuse him
+    - Ilmara Benvane, caravan master (woman, 38 years): runs a place
+      The Long Boot
+      weighs every coin in the palm before putting it away; wants to meet the autumn in the one grove where the leaves turn red first
+    - Odelle Tarnmoor, keeper of the shrine (woman, 40 years): runs a place
+      The Shrine of the Three Stones
+      holds that every prayer is heard and some are merely not answered; wants to find a quiet corner where the night noises are loud and the day ones are not
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Dammar (noble)
+        Ottilie Dammar, 44: head of the family
+        Emric Dammar, 42: husband
+        Yselda Dammar, 65: mother
+        Quilla Dammar, 26: daughter
+    - Oakhalvane (noble)
+        Orrin Oakhalvane, 66: head of the family
+        Nessa Oakhalvane, 68: wife
+    - Bressin (noble)
+        Brenna Bressin, 62: head of the family
+        Radmar Bressin, 63: husband
+    - Fallmoor (noble)
+        Dalmira Fallmoor, 44: head of the family
+        Cedrin Fallmoor, 39: husband
+        Senna Fallmoor, 9: daughter
+        Eldric Fallmoor, 6: son
+    - Merrimoor (noble)
+        Lurina Merrimoor, 33: head of the family
+        Lorvin Merrimoor, 29: brother
+    - Brannel (merchant)
+        Kirsel Brannel, 60: head of the family
+        Arlen Brannel, 63: wife
+        Marelle Brannel, 84: mother
+        Anessa Brannel, 3: daughter
+    - Tarnmoor (common)
+        Branko Tarnmoor, 37: head of the family
+        Odelle Tarnmoor, 40: wife
+        Tirsa Tarnmoor, 12: daughter
+        Mattis Tarnmoor, 9: son
+        Sendra Tarnmoor, 2: daughter
+    - Brekmor (craft)
+        Aldis Brekmor, 49: head of the family
+        has never married and lives alone
+    - Ulbrek (craft)
+        Talbor Ulbrek, 49: head of the family
+        Soraya Ulbrek, 51: wife
+        Varek Ulbrek, 28: son
+        Nerval Ulbrek, 23: son
+        Rilan Ulbrek, 10: son
+    - Benvane (merchant)
+        Ilmara Benvane, 38: head of the family
+        Korvan Benvane, 40: husband
+        Alenne Benvane, 18: daughter
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Red Hammer (guild of craftsfolk; influence 5 of 5): led by Talbor Ulbrek
+      Members: Branko Tarnmoor, Aldis Brekmor
+      Aim: buy the sites of the workshops before their price rises
+    - The Quiet Lion (noble house; influence 4 of 5): led by Orrin Oakhalvane
+      Aim: have the house's founder honoured with a feast day
+    - The Black Loaf (popular movement; influence 2 of 5): led by Odelle Tarnmoor
+      Members: Kirsel Brannel
+      Aim: stop the eviction of the families on one street
+    - The Patient Weathervane (league of burghers; influence 4 of 5): led by Brenna Bressin
+      Members: Ottilie Dammar, Lurina Merrimoor
+      Aim: raise a fund for the families ruined by the last fire
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Alliance: The Patient Weathervane - The Quiet Lion
+    - Debt: Brenna Bressin > Ottilie Dammar
+    - Rivalry: The Patient Weathervane - Kirsel Brannel
+    - Debt: Orrin Oakhalvane > The Black Loaf
+    - Old grudge: The Quiet Lion - Branko Tarnmoor
+    - Debt: Lurina Merrimoor > Ilmara Benvane
+    - Alliance: Aldis Brekmor - Talbor Ulbrek
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Capital: Yarrowplain
+
+LOCATION: Great Plains
+AGE: Historic
+GOVERNMENT: Council of Houses
+SIZE: Huge Imperial City
+SPECIALTY: Multi-Purpose - Balanced seat
+REGIONAL INFLUENCE: Governs 6 regions
+
+This enormous capital serves as the administrative and cultural center of a vast realm. The city combines governance infrastructure with grand architecture and extensive commerce.
+
+GOVERNMENT BUILDINGS:
+Royal Palace, Parliament, Treasury, Courts of Law, Archives, Ministry Buildings
+
+MAJOR LANDMARKS:
+Great Library, Monument District, Gates, Academy, Museum, Grand Palace, Central Temple, Theater
+
+COMMUNITY:
+- Visitor Flow: Extreme - International pilgrimage
+- Demographics: Extremely Diverse
+- Population Density: Extremely High - Dense urban core
+- Law Enforcement: Army garrison
+- Crime Rate: High
+- Wealth: Prosperous
+- Attitude: Cold
+
+COMMERCE & SERVICES:
+Shops & Traders: Armor Smith, Baker, Bank, Blacksmith, Butcher, Carpenter, Herbalist, Inn, Jeweler, Leatherworker, Library, Mason, Potter, Scribe, Stables, Tailor, Tavern, Tinker, Weaver, Alchemist, Mage Shop, Artificer
+Services: Grand Inns, Stables, Master Healers, Banking Houses, Blacksmiths, Guard Companies, Information Network, Caravan Master, Mages Guild, Thieves Den, Scholars
+Worship Sites: Grand Cathedral, Temple District, Sacred Temples, Shrines, Altars, Monastic Communities, Holy Orders
+
+NOTABLE PLACES:
+The Careful Seal is a bank. Every clerk wears a pair of cotton gloves, and the ledger is never touched with bare hands. Customers whisper that a debt written in green ink has never once gone unpaid, and nobody has ever dared to ask why.
+
+Visitors will hear of The Clever Shuttle, a leatherworker's workshop. Half-finished work covers the benches, and every piece wears a tag with the name of the person who asked for it. A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.
+
+A mage's shop goes by the name of The Wandering Cauldron. A stuffed owl in the corner has a slightly different expression every day, and the head of the house says it is a coincidence. A locked cabinet in the back is said to hold an object that was never ordered and never collected, and nobody remembers who left it.
+
+Then there is The Seven Horseshoes, a smithy. The smith charges by weight for iron and by silence for repairs, giving a discount to customers who do not complain. The smith's family always keeps one finished piece unsold on the wall, saying it belongs to a customer who has not been born yet.
+
+The Long Boot, a caravan master's office, deserves a mention. A great map of rubbed leather covers one wall, with pins of many colours and a few holes where pins have been lost. A party once set off with the most careful plans and returned a month early, carrying a goat and no explanation.
+
+The Shrine of the Three Stones is a place of worship. A carved face, worn almost smooth by hands, looks out from the stone, and children claim it changes expression. The keeper changes with every generation, chosen not by blood but by whoever is found sitting beside it one dawn.
+
+PEOPLE:
+Ottilie Dammar, 44, is one of those who govern Yarrowplain, as a head of a noble house. Those who meet her notice that she avoids narrow lanes after dusk, and says it is for the exercise. She hopes to make the most unpopular rule popular. She comes from the Dammar family, of noble stock, and shares a home with her husband, her mother and a 26-year-old daughter.
+
+Orrin Oakhalvane, an elderly man, sits among the rulers of Yarrowplain as a head of a noble house. His people, the Oakhalvane family, are of noble stock. At home he has his wife. He swears the best fish are caught before breakfast and the best stories after. He would give a great deal to find the old hound that wandered off last winter.
+
+Brenna Bressin shares in the government of Yarrowplain as a head of a noble house, and is 62 years old. The first thing you notice is that she arranges the cups by size and glares at anyone who disturbs them. She was born into the Bressin family, of noble stock, and lives with her husband. She is determined to bring home an ally who is worth three armies.
+
+At 44, Dalmira Fallmoor is the garrison general, in charge of keeping order in Yarrowplain. She comes from the Fallmoor family, of noble stock, and shares a home with her husband and two children. She is someone who pretends to be hard of hearing when asked for a favour. She wants to break up a street brawl with a joke.
+
+Lurina Merrimoor leads the worship of Yarrowplain as a prelate. She is a woman in her early thirties. Those who meet her notice that she speaks so quietly that people lean in without noticing. Her people, the Merrimoor family, are of noble stock. At home she has her brother. What she wants most is to make enough from one good trade to rest for a year.
+
+Kirsel Brannel, 60, is the banker of The Careful Seal. She winces at the sound of chalk, slate or a badly tuned string. She hopes to learn the trick of mental sums that the traders use. She was born into the Brannel family, merchants, and lives with her wife, her mother and a 3-year-old daughter.
+
+Branko Tarnmoor, a man in his late thirties, runs The Clever Shuttle as a leatherworker. The first thing you notice is that he never sells to a customer who has not first admired the shop. He comes from the Tarnmoor family, common folk, and shares a home with his wife and three children. He would give a great deal to bring home a load of apples without a single bruise.
+
+Aldis Brekmor is in charge of The Wandering Cauldron as a mage, and is 49 years old. She is someone who whistles when the work goes well and falls silent when it does not. She is determined to help two people who are too shy to speak find each other. Her people, the Brekmor family, are craftsfolk. She has never married and lives alone.
+
+At 49, Talbor Ulbrek is the smith of The Seven Horseshoes. He was born into the Ulbrek family, craftsfolk, and lives with his wife and three sons. Those who meet him notice that he stops to look at every milestone as if greeting an old friend. He wants to become so useful to those in power that nobody dares refuse him.
+
+Ilmara Benvane runs The Long Boot as a caravan master. She is a woman in her late thirties. She weighs every coin in the palm before putting it away. What she wants most is to meet the autumn in the one grove where the leaves turn red first. She comes from the Benvane family, merchants, and shares a home with her husband and an 18-year-old daughter.
+
+Odelle Tarnmoor, 40, looks after the Shrine of the Three Stones. She is the wife of Branko Tarnmoor, who heads the Tarnmoor family. The first thing you notice is that she holds that every prayer is heard and some are merely not answered. She hopes to find a quiet corner where the night noises are loud and the day ones are not.
+
+FACTIONS:
+The Red Hammer is a guild of craftsfolk, led by Talbor Ulbrek, a smith. At present no voice in the settlement is louder than its own. Its declared aim is to buy the sites of the workshops before their price rises. Among its people are Branko Tarnmoor and Aldis Brekmor.
+
+Orrin Oakhalvane, a head of a noble house, leads The Quiet Lion, a noble house. For now it is working to have the house's founder honoured with a feast day. It is one of the strongest voices in the settlement. The Patient Weathervane and The Quiet Lion once faced the same threat and still keep the date. Branko Tarnmoor refused to join The Quiet Lion when asked, and was shamed for it.
+
+The Black Loaf, a popular movement, is headed by Odelle Tarnmoor, a keeper of the shrine. Kirsel Brannel is one of its people. It wants to stop the eviction of the families on one street. It has little weight, though some listen to it. Orrin Oakhalvane borrowed a horse, a cart and a good name from The Black Loaf and has returned only the horse.
+
+The Patient Weathervane is a league of burghers, led by Brenna Bressin, a head of a noble house. Few dare to cross it openly. Its declared aim is to raise a fund for the families ruined by the last fire. It counts Ottilie Dammar and Lurina Merrimoor among its members. Kirsel Brannel keeps a private list of the mistakes of The Patient Weathervane.
+
+Some ties between neighbours are common knowledge. Ottilie Dammar vouched for Brenna Bressin when she arrived with nothing, and mentions it now and then. Lurina Merrimoor owes Ilmara Benvane a debt of honour for a lie that she once told on her behalf. A bad year brought Aldis Brekmor and Talbor Ulbrek together, and the arrangement has outlasted it.
+
+RUMOURS:
+1. They say a pattern displayed in the window of The Clever Shuttle is changed every dawn, and each new one is a copy of something stolen from a neighbour.
+2. A bundle of nails delivered to The Seven Horseshoes was found to contain one made of gold, and the customer who ordered them refuses to collect.
+3. They say the last stranger who asked too many questions was thanked politely, and nobody has seen him since.
+4. A grocer found a small bag of coins in the flour barrel, with no note.
+5. At the last council meeting Orrin Oakhalvane spoke for the first time in a year, and the others fell silent.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. A rival works with a spy who sketches the neighbours' designs and passes them to the workshop's apprentice, who does not know the source. The apprentice is honest and would be dismayed to learn. A frank talk would stop it without scandal.
+2. The golden nail is a message in a bundle: a noble is sending a signal to an ally that a plot has support. The customer is the ally and fears being linked. The nail may be returned, melted down or used as bait.
+3. He is alive, locked in a cellar by a family that took him for the informer of a tax collector. He is only a surveyor. Free him quietly and he will forget it; leave him and his masters will come looking with armed men.
+4. Under Ilmara Benvane, The Silver Moth exists for one thing: to put one of the watch on its payroll. It works by lending money at an interest nobody can pay. It is payment in advance for a favour that will be asked later. The grocer is already part of its network and does not know it. If the coins are spent, the favour is owed.
+5. Orrin Oakhalvane will no longer stay quiet: he wants to find the old hound that wandered off last winter and has begun to count votes. The rest do not yet know whether to fear or to follow. Whoever is courted first will name a price.
+
+SECRETS:
+- Ottilie Dammar (head of a noble house): Keeps a holy relic that is actually a fake, and has known it from the start.
+- Orrin Oakhalvane (head of a noble house): Is the unnamed patron of a thief, who steals only from those he dislikes.
+- Brenna Bressin (head of a noble house): Lacks the courage to refuse anyone to her face, and so says yes to things that cannot be done.
+- Dalmira Fallmoor (garrison general): Once ran from a skirmish and was recorded as a hero, because the record was wrong.
+- Lurina Merrimoor (prelate): Accepted the hospitality of a house for a month and has been dreading the visit of one of its members ever since.
+- Kirsel Brannel (banker): Has carried a grudge for decades about a game that was lost fairly.
+- Branko Tarnmoor (leatherworker): Has bought up the debts of a neighbour and will let them stand while the neighbour stays loyal.
+- Aldis Brekmor (mage): Has lost two sweethearts and swears to the neighbours that the third will be the last, and dreads it.
+- Talbor Ulbrek (smith): Keeps a last wish of a friend who has died, and has been avoiding the one place it names.
+- Ilmara Benvane (caravan master): Passes off pebbles dyed blue as gems at a fair a long way from home.
+- Odelle Tarnmoor (keeper of the shrine): Is the only person to have seen a feared stranger's face, and has been sworn to silence.
+
+FACTIONS AT WORK:
+- The Red Hammer: works by slowing every order of those who stand apart. Influence 5 of 5.
+- The Quiet Lion: works by hosting dinners where no invitation can be refused. Influence 4 of 5.
+- The Silver Moth (hidden: a band of criminals), led by Ilmara Benvane with Aldis Brekmor, Branko Tarnmoor and Kirsel Brannel. It wants to put one of the watch on its payroll. It works by lending money at an interest nobody can pay. Influence 2 of 5.
+- The Black Loaf: works by passing the word by song from door to door. Influence 2 of 5.
+- The Patient Weathervane: works by praising the officials loudly and watching them quietly. Influence 4 of 5.
+
+SECRET RELATIONS:
+- Debt: The Red Hammer covered the funeral costs of those The Black Loaf lost in a bad year and has not yet asked for repayment.
+- Alliance: The Red Hammer and The Silver Moth need each other to get anything past those who say no.
+- Blackmail: Dalmira Fallmoor will keep quiet about Odelle Tarnmoor's lapse for as long as she votes as asked.
+
+==========================================================================================
