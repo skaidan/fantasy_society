@@ -79,15 +79,20 @@ settlement records the **content version** it was made with, and a seed and its 
 the same settlement, byte for byte, however many options later versions add.
 
 - **Version 1** is exactly the lore of the first release. `CONTENT_VERSION` (in
-  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `3`
+  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `4`
   today. **Version 2** adds many traits, wants and secrets for the people (and for each role: ruler,
   guard, priest, trader, healer, soldier): 446 traits, 332 wants and 350 secrets in the general lists,
   and 25 to 31 more of each in every role list. They live in `society_traits_2.py`,
   `society_wants_2.py` and `society_secrets_2.py`, one `English || Spanish` pair a line.
   **Version 3** adds the same kind of options again (847 traits, 676 wants and 650 secrets to the
   general lists, 1293, 1008 and 1000 in all, and 30 or 31 more of each in every role list), in
-  `society_traits_3.py`, `society_wants_3.py` and `society_secrets_3.py`. Versions 1 and 2 give
-  byte for byte what they gave before.
+  `society_traits_3.py`, `society_wants_3.py` and `society_secrets_3.py`.
+  **Version 4** grows the general rumours (the catalogue `hooks.CATALOG`: the hooks about the
+  place, the people, the world, the landmarks and districts, the notable places and the neighbours):
+  from 104 templates and 127 variants to 160 templates and 817, each variant with its truth for the
+  game master, in `hook_more_general.py`, `hook_more_people.py`, `hook_more_world.py`,
+  `hook_more_places.py`, `hook_more_notable.py` and `hook_more_diplomacy.py` (one variant a line,
+  see `hook_growth.py`). Versions 1, 2 and 3 give byte for byte what they gave before.
 - **Where it shows.** `"content": 1` in the JSON, right after `"seed"`; a `Content: 1` row next to
   the seed in the full report, the Markdown and the HTML (`Contenido: 1` in Spanish), so the web
   page shows it too.

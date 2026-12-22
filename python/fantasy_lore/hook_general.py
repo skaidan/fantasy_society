@@ -4,6 +4,7 @@ No building, landscape, trade or office is named here, because a general hook mu
 village, in a fort and in a cave dwelling alike. People are only ever mentioned by role.
 """
 
+from .hook_more_general import extend
 from .hook_types import ALL, HookTemplate, hook, say
 
 GENERAL: tuple[HookTemplate, ...] = (
@@ -266,3 +267,6 @@ GENERAL: tuple[HookTemplate, ...] = (
         ),
     ),
 )
+
+# Content version 4: more variants of these templates, and new templates (appended, never edited)
+GENERAL = extend(GENERAL)

@@ -8,7 +8,8 @@ measurement and a proposal. The measurements below were made on the lore of the 
 mechanism with no new lore, is done: `fantasy_lore/content.py` and
 [python-lore.md](python-lore.md#the-content-version). Step 2, content version 2 with many more
 traits, wants and secrets, is done too, and so is content version 3 with many more again: see "Step 2
-results" and "Step 2b results" at the end of section 5. The numbers in
+results" and "Step 2b results" at the end of section 5. Step 3, content version 4 with many more
+general rumours (the place rumours; see "Step 3 results" below), is under way. The numbers in
 sections 1 to 4 describe **version 1** (`--content 1`), which is the first release's lore and which
 the script still gives byte for byte.
 
@@ -343,6 +344,7 @@ script and updates the numbers here):
 2. Traits, wants and secrets, with the role lists (the most prominent and the most repeated).
    **Done** (content versions 2 and 3): see "Step 2 results" and "Step 2b results" below.
 3. Rumours: more variants for the templates that have one, then new templates; and the rumours about people.
+   The rumours about the place and the world are **done** (content version 4): see "Step 3 results" below.
 4. Relation reasons, faction goals and methods, why a head lives alone.
 5. Notable places: traits and stories.
 6. Frames chosen by position: a draw (or a hash of the seed) for the people paragraph, the faction
@@ -420,6 +422,46 @@ fourteenth) and the chance of a repeat within five settlements goes from about t
 two fifths, but the median to a first repeat only moves from 4 or 5 to 6 or 7: a reader sees 6.6
 people a settlement, each with a trait, a want and a secret, so a median of 10 would need the
 pools to be several times larger again, or the texts not to be drawn from one flat list.
+
+### Step 3 results (content version 4, the rumours about the place and the world)
+
+Version 4 grows the general rumour catalogue (`hooks.CATALOG`, the rumours about the place, the
+people, the world, the landmarks and districts, the notable places and the neighbours). Each
+variant is a rumour and the truth behind it, in English and in Spanish. It follows the same rules
+as versions 2 and 3: every new variant and template is appended with `added(4, ...)`, nothing of
+versions 1 to 3 was edited, removed or reordered, and `--content 1`, `--content 2` and
+`--content 3` give byte for byte what they gave before (the goldens of those versions are
+unchanged; a small set of goldens of version 4 is added). The count, from version 3 to version 4:
+
+| Module | Templates, v3 | Templates, v4 | Variants, v3 | Variants, v4 |
+|---|---:|---:|---:|---:|
+| General (any settlement) | 14 | 34 | 14 | 184 |
+| People (crime, wealth, leaders, forts) | 22 | 31 | 33 | 144 |
+| World (place, age, specialty, location) | 28 | 43 | 33 | 226 |
+| Places (landmarks, government, districts) | 18 | 23 | 20 | 117 |
+| Notable places | 17 | 21 | 17 | 101 |
+| Neighbours (diplomacy) | 5 | 8 | 10 | 45 |
+| **Total** | **104** | **160** | **127** | **817** |
+
+The same mixed run (3000 settlements, seeds 1 to 3000), once with `--content 3` and once with
+`--content 4`:
+
+| Topic | Distinct seen | Median to a repeat | Within 5 | Within 10 | Recycled in 10 |
+|---|---:|---:|---:|---:|---:|
+| Rumours about the place: the template alone, version 3 | 97 | 4 | 78% | 100% | 41% |
+| Rumours about the place: the template alone, version 4 | 150 | 5 | 64% | 99% | 32% |
+| Rumours about the place and the world, version 3 | 144 | 4 | 75% | 99% | 38% |
+| Rumours about the place and the world, version 4 | 736 | 10 | 16% | 57% | 8% |
+| Sentences of Rumours (rumour and truth), version 3 | 254 | 4 | 82% | 100% | 32% |
+| Sentences of Rumours (rumour and truth), version 4 | 847 | 6 | 41% | 90% | 12% |
+
+The wording of a rumour (the variant) now reaches a median of 10 settlements before a repeat, the
+target of section 5, and the share recycled in the last ten settlements falls from about two
+fifths to one twelfth. The template alone (what a rumour is about) repeats sooner, a median of 5,
+because a settlement picks its rumours from the hooks its data allows, and a village or a trading
+post is offered fewer than a city. The truths are tied to their variant, so they repeat as often.
+The rumours about the people and factions that come from the society catalogue are not part of
+this step.
 
 ## What was not measured
 

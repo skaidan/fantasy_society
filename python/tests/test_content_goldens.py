@@ -1,10 +1,10 @@
-"""Golden files of content versions 2 and 3: the full sheet of a few settlements, in both languages.
+"""Golden files of content versions 2, 3 and 4: the full sheet of a few settlements, in both languages.
 
 The goldens of version 1 (every other golden of the suite) were written before version 2 existed
 and are generated with content 1, so that they prove version 1 does not move. Those of
 ``snapshots/content2`` are generated with content 2 and prove that version 2 does not move once
 version 3 exists; those of ``snapshots/content3`` cover what version 3 adds (the people's traits,
-wants and secrets). Rewrite them on purpose with UPDATE_SNAPSHOTS=1, and never the older sets.
+wants and secrets); those of ``snapshots/content4`` cover version 4 (the general rumours). Rewrite them on purpose with UPDATE_SNAPSHOTS=1, and never the older sets.
 """
 
 from pathlib import Path
@@ -18,6 +18,7 @@ from fantasy_lore.i18n import Language
 
 GOLDEN_DIR = Path(__file__).parent / "snapshots" / "content2"
 GOLDEN_DIR_3 = Path(__file__).parent / "snapshots" / "content3"
+GOLDEN_DIR_4 = Path(__file__).parent / "snapshots" / "content4"
 CASES = [
     (SettlementType.VILLA, 19773),
     (SettlementType.CITY, 85320),
@@ -53,4 +54,23 @@ def test_content_three_goldens(stype, seed, language):
     suffix = "" if language is Language.EN else ".es"
     check_golden(
         GOLDEN_DIR_3 / f"{stype.value}_{seed}{suffix}.txt", settlement_full(settlement, language)
+    )
+
+
+CASES_4 = [
+    (SettlementType.VILLAGE, 7310),
+    (SettlementType.TRADING_POST, 2218),
+    (SettlementType.CITY, 40617),
+    (SettlementType.CAPITAL, 53),
+]
+
+
+@pytest.mark.parametrize("language", list(Language))
+@pytest.mark.parametrize(("stype", "seed"), CASES_4)
+def test_content_four_goldens(stype, seed, language):
+    settlement = SYSTEM.generate_settlement(stype, seed=seed, content=4)
+    assert settlement.content == 4
+    suffix = "" if language is Language.EN else ".es"
+    check_golden(
+        GOLDEN_DIR_4 / f"{stype.value}_{seed}{suffix}.txt", settlement_full(settlement, language)
     )

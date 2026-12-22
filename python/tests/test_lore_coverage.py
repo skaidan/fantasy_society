@@ -36,6 +36,7 @@ T = SettlementType
 # Fields the lore does not tell, each with its reason
 EXCLUDED = {
     "seed": "the seed is how the settlement was rolled, not something that exists in the world",
+    "content": "the content version that made the lore, not something that exists in the world",
     "modifiers": "dice modifiers: scratch state of the generation",
     "lore": "it is the lore itself",
     "place_districts": "the lore tells where each notable place stands (notable_places); the "

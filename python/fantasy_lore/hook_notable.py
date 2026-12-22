@@ -16,6 +16,7 @@ the subject of a verb or an adjective, so the number and gender of a title never
 
 from random import Random
 
+from .hook_more_notable import extend
 from .hook_types import ALL, HookTemplate, Slots, hook, say
 from .i18n import Language
 from .models import NotablePlace, Settlement
@@ -396,3 +397,6 @@ NOTABLE: tuple[HookTemplate, ...] = (
         ),
     ),
 )
+
+# Content version 4: more variants of these templates, and new templates (appended, never edited)
+NOTABLE = extend(NOTABLE)

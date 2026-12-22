@@ -1,0 +1,176 @@
+==========================================================================================
+                                    ENCLAVE: Eberplain
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Pueblo
+  Semilla:                   7310
+  Contenido:                 4
+  Ubicación:                 Llanuras - Tierras de cultivo
+  Tamaño:                    Diminuto
+  Antigüedad:                Longeva
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Agricultura - Cereales y cultivos
+  Afluencia de visitantes:   Muy baja - Aislamiento remoto
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Muy diversa - Multicultural
+  Densidad de población:     Muy dispersa
+  Liderazgo:                 Anciano hereditario
+  Fuerzas del orden:         Vigilancia local
+  Actitud:                   Amistosa - Acogedora
+  Delincuencia:              Baja - Delincuencia infrecuente
+  Riqueza:                   Empobrecida
+
+ADVERSIDADES
+------------------------------------------------------------------------------------------
+    - Pérdida de recursos - Agotamiento (gravedad catastrófica)
+    - Peste - Brote de enfermedad (gravedad severa)
+    - Incursión - Ataque externo (gravedad moderada)
+    - Desastre natural - Inundación, tormenta, etc. (gravedad catastrófica)
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (4):
+    - Tejedor
+    - Herrero
+    - Calderero
+    - Alquimista
+
+  Servicios (1):
+    - Establo
+
+  Lugares de culto (2):
+    - Santuario
+    - Templo
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - El Mazo Paciente (Tejedor)
+      Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió.
+      Se dice que un viejo banco del rincón lo talló la abuela de quien lleva el taller, y nadie se ha atrevido nunca a apoyarse en él.
+    - Santuario de la Puerta Suave (Santuario)
+      Una tela desvaída, atada cada año a su alrededor, forma una gruesa banda del color de las estaciones.
+      La gente deja mensajes para los muertos doblados en cuadraditos y metidos en una grieta, y la grieta nunca parece llenarse.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Yarina Keldrake, anciana de linaje (mujer, 70 años): gobierna
+      tiene las ojeras de quien duerme de día, y lo niega; quiere recibir las gracias por una decisión tomada a regañadientes
+    - Hadrel Fenmarch, sargento de la ronda (hombre, 36 años): mantiene el orden
+      prueba todos los pestillos de la calle al anochecer y deja una marca de tiza en los flojos; quiere reír a gusto cada día durante una semana
+    - Corbin Corvane, guardián del santuario (hombre, 68 años): dirige el culto
+      El Santuario de la Puerta Suave
+      pide lluvia a los dioses en una semana seca y tiempo seco en una húmeda, y así siempre lo oyen; quiere ver a todo el rebaño bajar sano y salvo del pasto de verano
+    - Renelle Sarnmoor, tejedora (mujer, 61 años): lleva un lugar
+      El Mazo Paciente
+      solo teme la oscuridad cuando hay un silencio absoluto; quiere tomarse un largo descanso del oficio sin sentirse culpable
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Keldrake (corriente)
+        Yarina Keldrake, 70: cabeza de familia
+        Ivonne Keldrake, 36: hija
+    - Fenmarch (corriente)
+        Hadrel Fenmarch, 36: cabeza de familia
+        Otmar Fenmarch, 53: padre
+    - Corvane (pobre)
+        Corbin Corvane, 68: cabeza de familia
+        Hilmar Corvane, 22: hijo
+    - Sarnmoor (corriente)
+        Renelle Sarnmoor, 61: cabeza de familia
+        Dorvan Sarnmoor, 61: esposo
+        Herlan Sarnmoor, 43: hijo
+        Savrin Sarnmoor, 35: hijo
+        Ermina Sarnmoor, 28: hija
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - El Arado Plateado (liga de campesinos; influencia 1 de 5): dirige Yarina Keldrake
+      Objetivo: pactar un precio justo para la próxima cosecha antes de que lleguen los compradores
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Rivalidad: Renelle Sarnmoor - Yarina Keldrake
+    - Viejo rencor: Corbin Corvane - Renelle Sarnmoor
+
+MODIFICADORES
+------------------------------------------------------------------------------------------
+  densidad de población: -15
+  adversidades: +0
+  riqueza: -15
+  delincuencia: +2
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Pueblo: Eberplain
+
+UBICACIÓN: Llanuras - Tierras de cultivo
+ANTIGÜEDAD: Longeva
+ESPECIALIDAD: Agricultura - Cereales y cultivos
+
+Este pueblo, de tamaño diminuto, vive sobre todo de la agricultura y de sus cereales y cultivos.
+La comunidad es muy diversa y multicultural. Las casas quedan muy separadas unas de otras.
+La mayoría vive en la miseria. Sus gentes son amistosas y acogedoras.
+
+El pueblo ha sufrido 4 adversidades: una pérdida de recursos por agotamiento de gravedad catastrófica, una peste a raíz de un brote de enfermedad de gravedad alta, una incursión, un ataque externo, de gravedad moderada y un desastre natural, como una inundación o una tormenta, de gravedad catastrófica.
+
+COMUNIDAD:
+- Afluencia de visitantes: Muy baja - Aislamiento remoto
+- Liderazgo: Anciano hereditario
+- Fuerzas del orden: Vigilancia local
+- Delincuencia: Baja - Delincuencia infrecuente
+- Riqueza de la población: Empobrecida
+- Actitud de la comunidad: Amistosa - Acogedora
+
+ESTABLECIMIENTOS:
+Tiendas: tejedor, herrero, calderero, alquimista
+Servicios: establo
+Lugares de culto: santuario, templo
+
+LUGARES DESTACADOS:
+Cualquier visitante oirá hablar de El Mazo Paciente, un taller de tejedor. Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió. Se dice que un viejo banco del rincón lo talló la abuela de quien lleva el taller, y nadie se ha atrevido nunca a apoyarse en él.
+
+El Santuario de la Puerta Suave es un lugar que los fieles conocen bien. Una tela desvaída, atada cada año a su alrededor, forma una gruesa banda del color de las estaciones. La gente deja mensajes para los muertos doblados en cuadraditos y metidos en una grieta, y la grieta nunca parece llenarse.
+
+GENTE:
+Yarina Keldrake, de 70 años, es la anciana de linaje de Eberplain. Quien la conoce nota que tiene las ojeras de quien duerme de día, y lo niega. Aspira a recibir las gracias por una decisión tomada a regañadientes. Es de la familia Keldrake, gente corriente, y comparte casa con una hija de 36 años.
+
+Hadrel Fenmarch, un hombre de unos treinta y cinco, es el sargento de la ronda, a cargo del orden en Eberplain. Los Fenmarch, su familia, son gente corriente. En su casa tiene a su padre. Prueba todos los pestillos de la calle al anochecer y deja una marca de tiza en los flojos. Daría lo que fuera por reír a gusto cada día durante una semana.
+
+Corbin Corvane tiene 68 años y dirige el culto del Santuario de la Puerta Suave. Lo primero que se nota es que pide lluvia a los dioses en una semana seca y tiempo seco en una húmeda, y así siempre lo oyen. Nació en la familia Corvane, gente de pocos recursos, y vive con un hijo de 22 años. Se ha propuesto ver a todo el rebaño bajar sano y salvo del pasto de verano.
+
+A los 61 años, Renelle Sarnmoor es la tejedora de El Mazo Paciente. Es de la familia Sarnmoor, gente corriente, y comparte casa con su esposo y tres hijos. Es alguien que solo teme la oscuridad cuando hay un silencio absoluto. Quiere tomarse un largo descanso del oficio sin sentirse culpable.
+
+FACCIONES:
+El Arado Plateado es una liga de campesinos que dirige Yarina Keldrake, anciana de linaje. Su peso en el lugar es escaso. Su objetivo declarado es pactar un precio justo para la próxima cosecha antes de que lleguen los compradores.
+
+Hay lazos entre vecinos que todo el mundo conoce. La pelea entre Renelle Sarnmoor y Yarina Keldrake empezó como una broma en una boda y ya no tiene nombre. Corbin Corvane y Renelle Sarnmoor se enemistaron por un libro prestado que nunca volvió.
+
+RUMORES:
+1. El testamento del viejo señor no se ha leído, y sus hijos se sonríen de un modo que pone nerviosos a los criados.
+2. Dicen que un viejo camino pasa por aquí y nadie lo usa, porque el último viajero que lo tomó no volvió a verse.
+3. Corbin Corvane ha repartido este invierno más de lo que cubrían las ofrendas, y nadie ha contado la caja de limosnas.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. El testamento deja el señorío a una hija que nadie esperaba, y los hijos lo saben. Piensan impugnarlo por un defecto de forma. La hija es astuta y cauta, y tiene una amiga entre los escribientes que puede probar la validez del testamento.
+2. El viajero apareció, vivo, en otra región, y sencillamente había empezado una vida nueva con un nombre nuevo. La historia fue creciendo sola. El camino es perfectamente bueno y lleva a un lugar excelente que recibiría gustoso el comercio. Quien lo pruebe será el primero en años.
+3. Corbin Corvane paga la diferencia de su bolsillo, porque quiere ver a todo el rebaño bajar sano y salvo del pasto de verano y no ve otra manera. El bolsillo está casi vacío. Quien ayude con discreción contará con su gratitud; si nadie lo hace, Corbin Corvane aceptará ayuda de peores manos.
+
+SECRETOS:
+- Yarina Keldrake (anciana de linaje): Guarda una reliquia sagrada que en realidad es falsa, y lo sabe desde el principio.
+- Hadrel Fenmarch (sargento de la ronda): Se marchó de noche de una caravana y dejó una carga que sigue esperando en un sótano del camino.
+- Corbin Corvane (guardián del santuario): Cambió una vez las palabras de una bendición por error y no pasó nada malo, y desde entonces duda de todo el rito.
+- Renelle Sarnmoor (tejedora): Perdió un diente en una pelea y lo sustituyó por uno tallado en hueso, y cuenta una historia distinta cada vez.
+
+FACCIONES EN ACCIÓN:
+- El Arado Plateado: actúa enviando a los jóvenes a las ferias a aprender los precios. Influencia 1 de 5.
+
+RELACIONES SECRETAS:
+- Viejo rencor: Hadrel Fenmarch declaró hace mucho contra un miembro de El Arado Plateado.
+
+==========================================================================================
