@@ -70,6 +70,9 @@ interpreter) and compares it with what the zipped package prints in Pyodide.
 - Changing the language or the players' copy renders again from the same profile and seed: the
   settlement does not change. The coherent option changes the settlement the way the command
   does (same seed, a few fields fixed).
+- The page has no option for the content version yet: it makes the settlement with the latest one,
+  and the report and the downloads say which (`Content: 1` next to the seed, `"content": 1` in the
+  JSON). See [The content version](../docs/python-lore.md#the-content-version).
 - The report is shown in `<iframe sandbox srcdoc>` with an empty `sandbox`: no scripts and no
   same origin. A sandboxed frame cannot be printed from the page, so to print the report
   download the HTML and print it from the browser.
