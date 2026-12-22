@@ -6,11 +6,10 @@ version 1, the content the generator was released with. A settlement is made wit
 (``Settlement.content``) and draws only from the options of that version or an earlier one, so a
 seed and its version always give the same settlement, however many options later versions add.
 
-The rule for whoever adds an option, and the way to add one, is written in
-``docs/python-lore.md`` ("Growing the lore") and ``CONTRIBUTING``-style in short here:
+The rule for whoever adds an option (``docs/python-lore.md``, "Growing the lore"):
 
 * Append; never remove, reorder or edit an option of a released version.
-* Wrap the new option in ``added(N, option)`` and bump ``CONTENT_VERSION`` to ``N`` once.
+* Wrap the new option in ``added(N, option)`` and raise ``CONTENT_VERSION`` to ``N`` once.
 * Options of a later version go after every option of an earlier one (so what a version sees is
   always a prefix of the list), and the English and Spanish lists of a counted frame are
   appended together with the same version.

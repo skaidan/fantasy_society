@@ -24,7 +24,9 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
     ``details`` is the type-specific section (``null`` for types without one). Every other
     field is canonical English data: identifiers for code, not text meant to be read.
 
-    ``hooks`` carry each rumour with its truth; ``players`` leaves the truths out.
+    ``hooks`` carry each rumour with its truth; ``players`` leaves the truths out. ``content`` is
+    the content version the settlement was made with (see ``content``); it comes right after
+    ``seed``.
     """
     data = asdict(settlement)
     if players:

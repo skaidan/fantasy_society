@@ -123,7 +123,7 @@ class FortificationGenerator(SettlementGenerator):
     def _places(self) -> None:
         """Fortification Features"""
         # Military facilities
-        self.details.military_features = list(FORTIFICATION_MILITARY_FEATURES)
+        self.details.military_features = list(visible(FORTIFICATION_MILITARY_FEATURES))
 
         # Support facilities
         self.details.support_features = self.roller.sample(
