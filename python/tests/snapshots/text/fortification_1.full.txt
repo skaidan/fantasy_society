@@ -6,6 +6,7 @@ BASIC INFORMATION
 ------------------------------------------------------------------------------------------
   Type:                FORTIFICATION
   Seed:                1
+  Content:             1
   Location:            River Crossing
   Size:                Massive
   Age:                 Recent

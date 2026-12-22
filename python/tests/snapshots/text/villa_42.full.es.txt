@@ -6,6 +6,7 @@ INFORMACIÓN BÁSICA
 ------------------------------------------------------------------------------------------
   Tipo:                      Villa
   Semilla:                   42
+  Contenido:                 1
   Ubicación:                 Bosque
   Tamaño:                    Mediano
   Antigüedad:                Reciente

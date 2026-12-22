@@ -6,6 +6,7 @@ BASIC INFORMATION
 ------------------------------------------------------------------------------------------
   Type:                CITY
   Seed:                6578
+  Content:             1
   Location:            Crossroads
   Size:                Large
   Age:                 Old

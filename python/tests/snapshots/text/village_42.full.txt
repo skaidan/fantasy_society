@@ -6,6 +6,7 @@ BASIC INFORMATION
 ------------------------------------------------------------------------------------------
   Type:                VILLAGE
   Seed:                42
+  Content:             1
   Location:            Forest - Woodland resources
   Size:                Tiny
   Age:                 Recent

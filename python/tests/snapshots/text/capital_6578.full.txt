@@ -6,6 +6,7 @@ BASIC INFORMATION
 ------------------------------------------------------------------------------------------
   Type:                CAPITAL
   Seed:                6578
+  Content:             1
   Location:            Confluence
   Size:                Huge
   Age:                 Historic

@@ -133,8 +133,14 @@ class _Tracing(random.Random):
         if _Tracing.sink is None or _Tracing._inside:
             return
         frame: Any = sys._getframe(2)
-        while frame.f_code.co_name.startswith("<") and frame.f_back is not None:
-            frame = frame.f_back  # a comprehension: take the function that holds it
+        while frame.f_back is not None and (
+            frame.f_code.co_name.startswith("<")  # a comprehension: take the function holding it
+            or (
+                frame.f_globals.get("__name__") == "fantasy_lore.dice"
+                and frame.f_code.co_name == "sample"
+            )
+        ):
+            frame = frame.f_back  # (DiceRoller.sample only filters: the draw is its caller's)
         module = frame.f_globals.get("__name__", "?").removeprefix("fantasy_lore.")
         pool = _Tracing.index.get(id(population), "")
         for item in picked:

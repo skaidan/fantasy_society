@@ -6,6 +6,7 @@ BASIC INFORMATION
 ------------------------------------------------------------------------------------------
   Type:                TRADING_POST
   Seed:                42
+  Content:             1
   Location:            Forest - Among dense trees
   Size:                Small
   Age:                 Recent

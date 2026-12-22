@@ -6,6 +6,7 @@ BASIC INFORMATION
 ------------------------------------------------------------------------------------------
   Type:                VILLA
   Seed:                1
+  Content:             1
   Location:            Desert
   Size:                Small
   Age:                 Recent
