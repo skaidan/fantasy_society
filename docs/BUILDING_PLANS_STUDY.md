@@ -388,12 +388,12 @@ recipes keyed by building index), written by a new command, with the profile unc
 
 ### 6.6 Implementation split
 
-Each step is one small branch, with tests, and none changes today's generated output.
+Steps 1 to 4 are built in `typescript/src/plans/` (see `typescript-cities.md`); the entrance edge is left as a TODO. Each step is one small branch, with tests, and none changes today's generated output.
 
-1. **Identity.** `buildingId(mapSeed, index)` and `planSeed(...)` in `typescript/src/`, built on the existing `fnv1a`. Unit tests with fixed expected numbers.
-2. **URL builders.** `dwellingsUrl(recipe)` and `onePageDungeonUrl(recipe)` (and a parser that refuses other hosts, as `parseWatabouUrl` does); golden URL tests. Includes the tag validation list of section 2.1 so a typo is caught.
-3. **Type table.** The table of 6.2 as data with tests per building type; plus floors.
-4. **Footprint to bit map.** `footprintToPlan(polygon, cellSize)`: oriented bounding rectangle, grid, half-cell rule, hexadecimal encoding, the 11 by 11 limit, entrance edge toward the nearest road. Tests with squares, an L, a rotated rectangle, and the three samples (fit rate at least 97 percent and mean overlap at least 0.85, as measured here).
+1. **Identity (done).** `buildingId(mapSeed, index)` and `planSeed(...)` in `typescript/src/`, built on the existing `fnv1a`. Unit tests with fixed expected numbers.
+2. **URL builders (done).** `dwellingsUrl(recipe)` and `onePageDungeonUrl(recipe)` (and a parser that refuses other hosts, as `parseWatabouUrl` does); golden URL tests. Includes the tag validation list of section 2.1 so a typo is caught.
+3. **Type table (done).** The table of 6.2 as data with tests per building type; plus floors.
+4. **Footprint to bit map (done).** `footprintToPlan(polygon, cellSize)`: oriented bounding rectangle, grid, half-cell rule, hexadecimal encoding, the 11 by 11 limit, entrance edge toward the nearest road. Tests with squares, an L, a rotated rectangle, and the three samples (fit rate at least 97 percent and mean overlap at least 0.85, as measured here).
 5. **Sidecar command.** `fantasy-city plans <map> [--profile P] [--only-public] --output FILE`; writes recipes for the public buildings and any index asked for. Schema and a committed small example (our own synthetic one, not a watabou export).
 6. **Profile and lore.** Optional public-building index per district in the profile; Python picks a building for each notable place and household (new key, off if the list is missing). Snapshot tests must still pass.
 7. **Web page.** Click a building: card with the link; a link in the lore for each named place. Static, no new network call.
@@ -402,7 +402,7 @@ Each step is one small branch, with tests, and none changes today's generated ou
 
 ## 7. Decisions for the repository owner
 
-1. **Link, recipe or data?** Recommendation: link for all buildings, recipe (about 100 bytes) for the named ones, no stored plan data in v1. Reason: Dwellings gives data only through a menu, and the terms for data are unstated.
+1. **Link, recipe or data?** **Taken: links only** (no plan data stored; a small recipe only for the places the lore names). Recommendation was: link for all buildings, recipe (about 100 bytes) for the named ones, no stored plan data in v1. Reason: Dwellings gives data only through a menu, and the terms for data are unstated.
 2. **Where the plans live.** Recommendation: a sidecar `<city>.plans.json`, not a change to watabou's map file, and an optional public-building index in the profile.
 3. **Which tools in v1.** Recommendation: Dwellings only (regular, tavern, gothic rooms). Add One Page Dungeon for temples after the terms question is settled. Leave out Procgen Mansion (not run), Taverns (no seed in the link), Castle in The Mist (no parameters).
 4. **Match the footprint or only the size tags?** Recommendation: match it by the bit map (cheap, offline, mean overlap about 0.89), with a switch to turn it off. Risk: the bit map is a feature of the author's own editor; if he changes its format the link breaks, so the recipe records the version.
