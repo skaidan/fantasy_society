@@ -8,6 +8,7 @@ import pytest
 from support import generate, generate_uncached
 
 from fantasy_lore import EnclaveGenerator, SettlementType, places, tables
+from fantasy_lore.content import using_content
 from fantasy_lore.dice import derived_rng, seed_from_text
 from fantasy_lore.formatting import settlement_full
 from fantasy_lore.i18n import Language, LocalizedText
@@ -323,4 +324,5 @@ def test_a_name_that_opens_with_its_kind_takes_an_article():
             trait=LocalizedText("t", "t"),
             story=LocalizedText("s", "s"),
         )
-        assert places.place_paragraph(place, index, ES).startswith(expected)
+        with using_content(8):  # the frame of a position: version 9 walks its own order
+            assert places.place_paragraph(place, index, ES).startswith(expected)

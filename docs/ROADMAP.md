@@ -143,7 +143,7 @@ the story.
   - [x] Goals and methods of the factions (content version 6)
   - [x] Why a head of household lives alone (content version 7)
   - [x] Notable places: traits and stories (content version 8)
-  - [ ] Frames chosen by position (people, faction and place paragraphs): a draw or a hash instead
+  - [x] Frames chosen by position (people, faction and place paragraphs): a hash of the settlement instead, and many more frames (content version 9)
   - [ ] Professions, and the label prose of the fortification, village and other generators
   - [ ] Districts, and the world and map sentences
   - [ ] Ties between towns

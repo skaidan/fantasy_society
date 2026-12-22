@@ -1,0 +1,222 @@
+==========================================================================================
+                                    ENCLAVE: Faldbury
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Villa
+  Semilla:                   9003
+  Contenido:                 9
+  Ubicación:                 Costa
+  Tamaño:                    Mediano
+  Antigüedad:                Reciente
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Religiosa - Centro espiritual
+  Afluencia de visitantes:   Alta - Flujo constante
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Mayormente homogénea
+  Densidad de población:     Muy densa
+  Liderazgo:                 Oligarquía
+  Fuerzas del orden:         Guardia bien equipada
+  Actitud:                   Neutral
+  Delincuencia:              Muy alta
+  Riqueza:                   Media
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (14):
+    - Alquimista
+    - Cantero
+    - Sastre
+    - Alfarero
+    - Banco
+    - Taberna
+    - Curandero
+    - Joyero
+    - Calderero
+    - Carpintero
+    - Fabricante de armaduras
+    - Tejedor
+    - Posada
+    - Artesano del cuero
+
+  Servicios (2):
+    - Guías
+    - Herrero
+
+  Lugares de culto (2):
+    - Templo
+    - Lugar sagrado
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - El Dedal Afilado (Joyero)
+      La puerta se mantiene abierta con un bloque de madera sin acabar que quien trabaja jura que será algo maravilloso.
+      La producción de toda una temporada se echó a perder una vez por la humedad, y el trabajo de la siguiente fue tan bueno que se dieron oficialmente las gracias a la humedad.
+    - El Clavo Honrado (Herrero)
+      Un viejo delantal de cuero cuelga de un gancho y nunca se usa, porque se dice que pertenece a la fragua.
+      El abuelo de quien lleva la forja forjó una vez una campana para un salón que nunca pagó, y se la quedó; todavía suena bajo las vigas cuando el viento es propicio.
+    - La Linterna Suave (Lugar sagrado)
+      Cada tarde se pone un cuenco de leche, y al alba el cuenco está seco y un gato callejero parece inocente.
+      Alguien que pescaba juró que la piedra había pronunciado su nombre desde muy lejos, y dejó una red en el suelo en señal de gratitud que sigue ahí, sin deshilacharse.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Liora Halmoor, oligarca (mujer, 45 años): forma parte del consejo
+      dice «ya veremos» a todo y lo dice de verdad cada vez; quiere aprender a estar en paz con un dios que no responde
+    - Sigrun Jarvane, oligarca (mujer, 51 años): forma parte del consejo
+      cuenta el cambio dos veces en voz alta y una más en silencio; quiere enmendar un error que nadie más recuerda
+    - Zander Sandrake, oligarca (hombre, 38 años): forma parte del consejo
+      nunca se le ha visto apresurarse ni llegar tarde; quiere ver su nombre grabado en algo que dure
+    - Elvane Venbrek, oligarca (mujer, 46 años): forma parte del consejo
+      escucha cada súplica hasta el final y luego pide oírla otra vez; quiere saber qué amigos lo son solo del cargo
+    - Alvar Gorvane, capitán de la guardia (hombre, 38 años): mantiene el orden
+      vierte la primera gota de cada jarra en el suelo, «para quien la necesite»; quiere perder el calambre que lo despierta todas las noches
+    - Benric Albrane, sacerdote (hombre, 30 años): dirige el culto
+      quita el polvo a lo alto de los estantes, donde nadie mira, pero no al frente; quiere dar cobijo a un viajero sorprendido por la lluvia
+    - Calder Dalbrek, joyero (hombre, 29 años): lleva un lugar
+      El Dedal Afilado
+      pregunta el nombre del comprador en cada venta y lo olvida a la siguiente; quiere vaciar los estantes de todo lo comprado con prisas
+    - Talbor Eldrin, herrero (hombre, 29 años): lleva un lugar
+      El Clavo Honrado
+      da una palmada cuando se cierra un trato, como quien espanta una mosca; quiere perdonar la deuda de un cliente sin decírselo a nadie
+    - Delric Dalbrek, guardián del lugar sagrado (hombre, 45 años): lleva un lugar
+      La Linterna Suave
+      oye mejor las confesiones mientras desgrana alubias; quiere remendar el viejo paño del altar con el mismo dibujo
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Halmoor (mercantil)
+        Liora Halmoor, 45: cabeza de familia
+        Herlan Halmoor, 65: padre
+    - Jarvane (mercantil)
+        Sigrun Jarvane, 51: cabeza de familia
+        Yvanne Jarvane, 18: hija
+    - Sandrake (noble)
+        Zander Sandrake, 38: cabeza de familia
+        Branko Sandrake, 35: esposo
+        Jorund Sandrake, 18: hijo
+    - Venbrek (mercantil)
+        Elvane Venbrek, 46: cabeza de familia
+        Gerda Venbrek, 67: madre
+    - Gorvane (corriente)
+        Alvar Gorvane, 38: cabeza de familia
+        Melvina Gorvane, 47: hermana
+    - Albrane (noble)
+        Benric Albrane, 30: cabeza de familia
+        Felmar Albrane, 35: esposo
+        Naldo Albrane, 8: hijo
+        Mirkal Albrane, 7: hijo
+        Bartol Albrane, 5: hijo
+    - Dalbrek (artesana)
+        Calder Dalbrek, 29: cabeza de familia
+        Delric Dalbrek, 45: padre
+    - Eldrin (corriente)
+        Talbor Eldrin, 29: cabeza de familia
+        Odrisa Eldrin, 26: esposa
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - El Cuerno Callado (círculo de la guardia; influencia 2 de 5): dirige Alvar Gorvane
+      Objetivo: conseguir botas, capas y faroles nuevos para los vigilantes de noche
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Alianza: Delric Dalbrek - Sigrun Jarvane
+    - Rivalidad: El Cuerno Callado - Talbor Eldrin
+    - Lealtad: Elvane Venbrek > Zander Sandrake
+    - Viejo rencor: El Cuerno Callado - Calder Dalbrek
+    - Amor: Alvar Gorvane - Delric Dalbrek
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Villa: Faldbury
+
+UBICACIÓN: Costa
+ANTIGÜEDAD: Reciente
+ESPECIALIDAD: Religiosa - Centro espiritual
+
+Esta villa, de tamaño mediano, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.
+
+COMUNIDAD:
+- Afluencia de visitantes: Alta - Flujo constante
+- Demografía: Mayormente homogénea
+- Densidad de población: Muy densa
+- Liderazgo: Oligarquía
+- Fuerzas del orden: Guardia bien equipada
+- Delincuencia: Muy alta
+- Riqueza: Media
+- Actitud: Neutral
+
+ESTABLECIMIENTOS:
+Tiendas: alquimista, cantero, sastre, alfarero, banco, taberna, curandero, joyero, calderero, carpintero, fabricante de armaduras, tejedor, posada, artesano del cuero
+Servicios: guías, herrero
+Lugares de culto: templo, lugar sagrado
+
+LUGARES DESTACADOS:
+No hay que dejar de ver El Dedal Afilado, una joyería. La puerta se mantiene abierta con un bloque de madera sin acabar que quien trabaja jura que será algo maravilloso. La producción de toda una temporada se echó a perder una vez por la humedad, y el trabajo de la siguiente fue tan bueno que se dieron oficialmente las gracias a la humedad.
+
+El Clavo Honrado es una herrería, y merece una visita. Un viejo delantal de cuero cuelga de un gancho y nunca se usa, porque se dice que pertenece a la fragua. El abuelo de quien lleva la forja forjó una vez una campana para un salón que nunca pagó, y se la quedó; todavía suena bajo las vigas cuando el viento es propicio.
+
+La Linterna Suave es un nombre que conviene conocer: un lugar sagrado. Cada tarde se pone un cuenco de leche, y al alba el cuenco está seco y un gato callejero parece inocente. Alguien que pescaba juró que la piedra había pronunciado su nombre desde muy lejos, y dejó una red en el suelo en señal de gratitud que sigue ahí, sin deshilacharse.
+
+GENTE:
+Liora Halmoor ha visto pasar 45 inviernos y comparte el gobierno de Faldbury como oligarca. Hay algo que conviene saber: dice «ya veremos» a todo y lo dice de verdad cada vez. Nada le gustaría más que aprender a estar en paz con un dios que no responde. Es de la familia Halmoor, mercaderes, y comparte casa con su padre.
+
+Sigrun Jarvane tiene un puesto entre quienes gobiernan Faldbury como oligarca. Es una mujer de cincuenta y pocos. Es cabeza de la familia Jarvane, mercaderes, y tiene a una hija de 18 años en casa. Cuenta el cambio dos veces en voz alta y una más en silencio. Aspira a enmendar un error que nadie más recuerda.
+
+Aquí vive Zander Sandrake, de 38 años, que forma parte de quienes gobiernan Faldbury como oligarca. Quiere ver su nombre grabado en algo que dure. Es difícil no darse cuenta de que nunca se le ha visto apresurarse ni llegar tarde. Vive con su esposo y un hijo de 18 años, dentro de la familia Sandrake, de sangre noble.
+
+Entre quienes cuentan aquí está Elvane Venbrek, de 46 años, que cuenta entre quienes gobiernan Faldbury como oligarca. Comparte techo con su madre: la familia Venbrek, mercaderes. Tarde o temprano pretende saber qué amigos lo son solo del cargo. Lo primero que se nota es que escucha cada súplica hasta el final y luego pide oírla otra vez.
+
+Alvar Gorvane, con 38 años, mantiene el orden en Faldbury como capitán de la guardia. Anhela perder el calambre que lo despierta todas las noches. Pertenece a la familia Gorvane, gente corriente, y mantiene casa con su hermana. Nadie duda de que vierte la primera gota de cada jarra en el suelo, «para quien la necesite».
+
+Pregunta por Benric Albrane, un hombre de treinta y pocos, que dirige el culto de Faldbury como sacerdote. Quien trata con él aprende pronto que quita el polvo a lo alto de los estantes, donde nadie mira, pero no al frente. Busca la manera de dar cobijo a un viajero sorprendido por la lluvia. Los Albrane, su familia, son de sangre noble. En su casa tiene a su esposo y tres hijos.
+
+Calder Dalbrek es un hombre joven, y trabaja como joyero en El Dedal Afilado. Tiene la intención de vaciar los estantes de todo lo comprado con prisas. Es alguien que pregunta el nombre del comprador en cada venta y lo olvida a la siguiente. Encabeza a la familia Dalbrek, gente de oficio, y vive con su padre.
+
+Talbor Eldrin, de 29 años, se ocupa de El Clavo Honrado como herrero. Enseguida se aprende que da una palmada cuando se cierra un trato, como quien espanta una mosca. Viene de la familia Eldrin, gente corriente, y comparte su mesa con su esposa. Se ha propuesto perdonar la deuda de un cliente sin decírselo a nadie.
+
+Delric Dalbrek, un hombre de unos cuarenta y cinco, es quien cuida La Linterna Suave. Es el padre de Calder Dalbrek, cabeza de la familia Dalbrek. Sueña con el día en que pueda remendar el viejo paño del altar con el mismo dibujo. Es esa clase de persona que oye mejor las confesiones mientras desgrana alubias.
+
+FACCIONES:
+Alvar Gorvane, capitán de la guardia, dirige El Cuerno Callado, un círculo de la guardia. Su propósito declarado es conseguir botas, capas y faroles nuevos para los vigilantes de noche. Pocos lo temen, y unos cuantos cuentan con él. Talbor Eldrin ganó un pleito que costó a El Cuerno Callado la cuarta parte de sus tierras. Calder Dalbrek se quedó con la llave de una sala que El Cuerno Callado dice que le correspondía.
+
+Hay lazos entre vecinos que todo el mundo conoce. Delric Dalbrek salió en defensa de Sigrun Jarvane cuando nadie más lo hacía, y ella ha devuelto el favor más de una vez. Elvane Venbrek siguió a Zander Sandrake hasta aquí desde un lugar lejano, dejando atrás su casa. Alvar Gorvane y Delric Dalbrek comparten un banco al fondo del templo y un silencio que nadie interrumpe.
+
+RUMORES:
+1. Los fieles dicen que el cepillo del lugar de culto está siempre vacío a la mañana siguiente de una gran asistencia.
+2. Un cliente dejó en El Dedal Afilado un encargo a medias y una señal, y no ha vuelto, y las piezas las sigue terminando otra persona de noche.
+3. En el mercado no dejan de aparecer monedas de un tipo que nadie conoce.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. Quien cuida el lugar se lleva las ofrendas para alimentar a un grupo de refugiados escondido en un sótano. Los fieles ayudarían si lo supieran, pero esa persona teme a quienes los persiguen. Cabe apoyar a quien cuida el lugar, o denunciar a los refugiados y cobrar la recompensa.
+2. Un oficial que fue despedido las termina en secreto, porque el trabajo era diseño suyo y quiere verlo concluido. No pretende robar y firmaría la obra si se lo permitiesen. El taller quizá lo contrate si se le explica el asunto.
+3. Talbor Eldrin dirige El Zorro Plateado con un solo objetivo: introducir una carga de vino sin gravar antes de que vigilen los caminos. Actúa pagando una suma fija a un escribano que pierde registros. Paga a los suyos con moneda extranjera para que nada pueda rastrearse. Quienes aceptan la moneda pasan a formar parte de su red sin saberlo.
+
+SECRETOS:
+- Liora Halmoor (oligarca): Piensa en privado que el gobernante vecino es mejor, y copia en silencio sus leyes.
+- Sigrun Jarvane (oligarca): Recibe amenazas desde hace meses y no dice nada para no parecer débil.
+- Zander Sandrake (oligarca): Es quien denuncia en anónimo los fallos de cierto funcionario, y el funcionario es un amigo.
+- Elvane Venbrek (oligarca): Nunca ha sabido toda la verdad sobre cómo se ganó el cargo, y sospecha que se compró.
+- Alvar Gorvane (capitán de la guardia): Encontró una puerta en una ladera, la abrió una vez, y desde entonces la mantiene cerrada con una roca.
+- Benric Albrane (sacerdote): Juega más de lo que confiesa y pierde más de lo que juega.
+- Calder Dalbrek (joyero): Estafó una vez a un cliente y se lo devuelve en secreto.
+- Talbor Eldrin (herrero): Es un imitador nato y de noche toma la voz de un vecino, solo para oír las respuestas.
+- Delric Dalbrek (guardián del lugar sagrado): Tiene un enemigo que además es admirador secreto, y alimenta la disputa para mantenerlo cerca.
+
+FACCIONES EN ACCIÓN:
+- El Cuerno Callado: actúa adiestrando a sus perros para que reconozcan a los infractores habituales. Influencia 2 de 5.
+- El Zorro Plateado (oculta: una banda criminal), dirigida por Talbor Eldrin con Delric Dalbrek. Quiere introducir una carga de vino sin gravar antes de que vigilen los caminos. Actúa pagando una suma fija a un escribano que pierde registros. Influencia 5 de 5.
+
+RELACIONES SECRETAS:
+- Rivalidad: Ni El Cuerno Callado ni El Zorro Plateado dudan de que el otro bando habrá desaparecido en un año.
+- Deuda: Benric Albrane debe a El Zorro Plateado tres meses de alquiler de un taller que pertenece a El Zorro Plateado.
+- Chantaje: El Zorro Plateado tiene la única copia de un contrato que Liora Halmoor firmó con otro nombre.
+- Secreto compartido: Alvar Gorvane y Liora Halmoor presenciaron un duelo que oficialmente nunca tuvo lugar.
+
+==========================================================================================

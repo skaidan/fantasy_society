@@ -1,0 +1,198 @@
+==========================================================================================
+                                  SETTLEMENT: Emberburg
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                FORTIFICATION
+  Seed:                9031
+  Content:             9
+  Location:            Desert Stronghold
+  Size:                Medium
+  Age:                 Ancient
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Border patrol
+  Visitor Flow:        Low - Limited visitors
+  Condition:           Good
+  Fortification Type:  Citadel
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Population:          Military - Disciplined
+  Leadership:          Autonomous
+  Attitude:            Hostile
+  Crime Rate:          Very Low - Strictly enforced
+  Wealth:              Poor - Basic supplies only
+
+MILITARY INFORMATION
+------------------------------------------------------------------------------------------
+  Garrison Size:       Small
+  Soldiers:            34
+  Purpose:             Resource Protection
+  Morale:              Low
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (2):
+    - Armorer
+    - Weaponsmith
+
+  Services (5):
+    - Quartermaster
+    - Tavern
+    - Armorer
+    - Blacksmith
+    - Healer
+
+  Worship Places (2):
+    - Chapel
+    - Shrine
+
+  Military Features (7):
+    - Barracks
+    - Armory
+    - Training Grounds
+    - Watchtowers
+    - Walls
+    - Gates
+    - Stables
+
+  Support Features (4):
+    - Infirmary
+    - Supply Store
+    - Chapel
+    - Kitchen
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Full Sack (Quartermaster)
+      Spare wheels, axle-pins and harness hang from the walls like a museum of every cart that has ever broken.
+      A locked cupboard holds the quartermaster's private ledger, and it is said that no two entries agree on the price of salt.
+    - The Black Chain (Armorer)
+      A row of tiny anvils, no bigger than a thumb, sits on the windowsill, each made as practice by a different hand.
+      A storm once drove the sparks of the forge so far that the sky glowed red for a night, and travellers three days away thought a fire had begun.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Atrel Venbrek, independent commander (woman, 43 years): rules
+      remembers every favour given and every favour received, to the day; wants to walk the ramparts at dawn and feel only peace
+    - Teodor Dravin, garrison officer (man, 40 years): officer under the command
+      wears a lock of unfamiliar hair braided into the cuff and will not say whose; wants to put down the shield for a season and plough a field
+    - Perric Iselbrek, chaplain (man, 43 years): leads worship
+      makes a point of being late to anything that insults him by starting early; wants to find the spring that the old shepherds spoke of
+    - Tarsa Eldrin, quartermaster (woman, 35 years): runs a place
+      The Full Sack
+      polishes the same three goods each morning and never sells them; wants to leave behind a story that is better than the truth
+    - Kalvira Keldrake, armorer (woman, 37 years): runs a place
+      The Black Chain
+      sniffs at every bargain as though it were bad fish; wants to learn to see in the dark with nothing but patience
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Venbrek (poor)
+        Atrel Venbrek, 43: head of the family
+        Esben Venbrek, 48: husband
+    - Dravin (common)
+        Teodor Dravin, 40: head of the family
+        Karsa Dravin, 45: wife
+    - Iselbrek (craft)
+        Perric Iselbrek, 43: head of the family
+        Armine Iselbrek, 41: wife
+    - Eldrin (craft)
+        Tarsa Eldrin, 35: head of the family
+        lives alone, and the work takes all her time
+    - Keldrake (craft)
+        Kalvira Keldrake, 37: head of the family
+        Branko Keldrake, 43: husband
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Quiet Door (religious order; influence 1 of 5): led by Perric Iselbrek
+      Aim: sell the indulgences that the bishop has allowed
+    - The Golden Scar (brotherhood of veterans; influence 3 of 5): led by Teodor Dravin
+      Members: Atrel Venbrek, Kalvira Keldrake, Tarsa Eldrin
+      Aim: have the garrison's rule of seniority respected again
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Alliance: The Quiet Door - Atrel Venbrek
+    - Old grudge: Kalvira Keldrake - Perric Iselbrek
+    - Debt: Atrel Venbrek > Teodor Dravin
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Fortification: Emberburg - Ancient well-established fortification
+
+LOCATION: Desert Stronghold
+
+This ancient citadel defends valuable regional resources. Its small garrison of 34 soldiers maintains order and security under autonomous command. Life inside is that of a disciplined military community. Its everyday work is patrolling the border.
+
+STRUCTURAL STATUS:
+The fortification is well maintained and defensible. Currently, morale is concerning among the stationed forces.
+
+TACTICAL POSITION:
+Relations with its neighbors are openly hostile. Visitors are few and strictly limited.
+
+ORDER & RESOURCES:
+Discipline is strictly enforced and crime is very rare. Supplies are basic, with little to spare.
+
+MILITARY INFRASTRUCTURE:
+Key facilities include the barracks, the armory, the training grounds, the watchtowers, the walls, the gates and the stables for defensive operations, supplemented by the infirmary, the supply store and the kitchen for garrison support.
+
+SERVICES & AMENITIES:
+The garrison relies on its quartermaster, tavern, armorer, blacksmith and healer for essential needs. Trade within the walls is handled by its weaponsmith. For spiritual comfort there is a chapel and a shrine.
+
+NOTABLE PLACES:
+Visitors will hear of The Full Sack, a quartermaster's store. Spare wheels, axle-pins and harness hang from the walls like a museum of every cart that has ever broken. A locked cupboard holds the quartermaster's private ledger, and it is said that no two entries agree on the price of salt.
+
+The Black Chain is an armorer's forge, and worth a visit. A row of tiny anvils, no bigger than a thumb, sits on the windowsill, each made as practice by a different hand. A storm once drove the sparks of the forge so far that the sky glowed red for a night, and travellers three days away thought a fire had begun.
+
+PEOPLE:
+Atrel Venbrek, aged 43, leads Emberburg as an independent commander. She would like nothing better than to walk the ramparts at dawn and feel only peace. There is one thing to know: she remembers every favour given and every favour received, to the day. She is one of the Venbrek family, people of little means. She lives with her husband.
+
+Teodor Dravin is a man in his early forties, and works as a garrison officer under those who command Emberburg. It is hard to miss that he wears a lock of unfamiliar hair braided into the cuff and will not say whose. He has made up his mind to put down the shield for a season and plough a field. He comes of the Dravin family, common folk, and shares his table with his wife.
+
+Among those who matter here is Perric Iselbrek, 43, who guides the worship of Emberburg as a chaplain. It is said of him that he makes a point of being late to anything that insults him by starting early. He leads the Iselbrek family, craftsfolk, and lives with his wife. He wants to find the spring that the old shepherds spoke of.
+
+Tarsa Eldrin (35) looks after The Full Sack as a quartermaster. She belongs to the Eldrin family, craftsfolk. She lives alone, and the work takes all her time. She is, above all, someone who polishes the same three goods each morning and never sells them. What she wants most is to leave behind a story that is better than the truth.
+
+Kalvira Keldrake, a woman in her late thirties, works as an armorer at The Black Chain. She belongs to the Keldrake family, craftsfolk, and keeps a household with her husband. She dreams of the day she can learn to see in the dark with nothing but patience. Nobody doubts that she sniffs at every bargain as though it were bad fish.
+
+FACTIONS:
+The Quiet Door is a religious order. Its head is Perric Iselbrek, a chaplain. Few have heard of it, and fewer take it seriously. It makes no secret of wanting to sell the indulgences that the bishop has allowed. Atrel Venbrek knows every member of The Quiet Door by name and greets each one in the street.
+
+Teodor Dravin, a garrison officer, is the head of The Golden Scar, a brotherhood of veterans. It has enough weight to tip a close decision. It counts Atrel Venbrek, Kalvira Keldrake and Tarsa Eldrin among its members. For now it is working to have the garrison's rule of seniority respected again.
+
+Some ties between neighbours are common knowledge. Kalvira Keldrake and Perric Iselbrek fought over an inheritance that the court gave to a third cousin. Teodor Dravin paid off the creditors of Atrel Venbrek, who now owes the money to Teodor Dravin alone.
+
+OVERVIEW:
+This citadel represents an important military installation, struggling with difficult circumstances.
+
+RUMOURS:
+1. A traveller says the smith's anvil is cracked and that he refuses to replace it, and that he pats it each morning.
+2. They say a travelling doctor has cured a child of a wasting sickness by a treatment he will not describe.
+3. Somebody has been leaving things at The Black Chain at night, and Kalvira Keldrake, who runs it, pretends not to see.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The anvil was his father's and the crack is a memory of a fight. The smith is sentimental and stubborn. But the crack is widening, and it will split under a heavy blow, perhaps injuring him. A gift of a new anvil, tactfully offered, would prevent an accident.
+2. The treatment was a dose of a dangerous plant, carefully measured. He cannot explain it without being suspected of poisoning, and a rival doctor is already whispering. The child's parents are grateful, but the child may relapse without a second dose, which he has not got.
+3. Kalvira Keldrake knows who it is and accepts the gifts because she wants to learn to see in the dark with nothing but patience, and they help. The giver expects something in return and has not yet said what. Whoever finds out first will have a say in it.
+
+SECRETS:
+- Atrel Venbrek (independent commander): Has promised to keep an old comrade's secret and has begun to wonder who is owed the truth.
+- Teodor Dravin (garrison officer): Has no wish to fight again and has been feigning an old injury for years.
+- Perric Iselbrek (chaplain): Sells maps of a safe road that goes by a robbers' camp, and takes a share from the robbers.
+- Tarsa Eldrin (quartermaster): Has a cellar that connects to the cellar of a neighbour's shop, and uses it to borrow stock.
+- Kalvira Keldrake (armorer): Has bribed an inspector to condemn a rival's goods, and the inspector is now asking for more.
+
+FACTIONS AT WORK:
+- The Quiet Door: works by lending the order's grain to those who will pledge their loyalty. Influence 1 of 5.
+- The Golden Scar: works by drinking the health of those who cannot drink. Influence 3 of 5.
+
+SECRET RELATIONS:
+- Old grudge: The Golden Scar has never forgiven The Quiet Door for a night when it was left to face the trouble without help.
+- Debt: The Quiet Door paid for rebuilding the barn of Tarsa Eldrin after a fire, and Tarsa Eldrin signed a note for the sum.
+
+==========================================================================================

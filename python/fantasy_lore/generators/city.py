@@ -1,5 +1,6 @@
 """Generate a City settlement with districts."""
 
+from ..content import settlement_key
 from ..i18n import Language
 from ..models import CityDetails, District, Entry, SettlementType
 from ..places import districts_with_places
@@ -121,7 +122,9 @@ class CityGenerator(SettlementGenerator):
     def _lore(self, language: Language) -> str:
         """The narrative in English or Spanish"""
         s = self.settlement
-        districts = "\n\n".join(districts_with_places(s.districts, language, s.notable_places))
+        districts = "\n\n".join(
+            districts_with_places(s.districts, language, s.notable_places, settlement_key(s))
+        )
         if language is Language.EN:
             intro = f"This large city is divided into {len(s.districts)} distinct districts:"
         else:

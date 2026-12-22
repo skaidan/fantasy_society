@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+- Added: content version 9, the latest and the new default. The frames of the people, the faction
+  and the place paragraphs are no longer chosen by position (the first person of every settlement
+  opened the same way): from version 9 on `content.framed` walks the options in an order that
+  depends on the settlement (its seed and name) and on the slot, with a stable hash and no random
+  stream, so nothing else changes. Each slot also has many more frames, in English and Spanish: the
+  openings, trait, want, home and alone sentences of the people, what each role is
+  (`society_lore._pred`), the openings, goal, members and strength sentences of the factions, the
+  openings of the places (both kinds), where a place stands and what a district says of its
+  places, and the orders of the sentences. They are appended with `added(9, ...)`, so `content=1`
+  to `content=8` give byte for byte what they gave before. The helpers `framed`, `framed_order`
+  and `settlement_key` are in `fantasy_lore.content`.
 - Added: content version 8, the latest and the new default. It adds 997 traits and 871 stories to
   the notable places (`places_text.TRAITS` and `STORIES`, from 168 to 1165 traits and to 1039
   stories over the 18 families), in English and Spanish, and each family now has between 45 and 80

@@ -15,6 +15,9 @@ Every pull request adds its line here.
 The lore grows in content versions: a new version only adds options, so `--content N` gives an old
 seed the same text forever, and the latest version is the default.
 
+- Content version 9: the sentences of the people, the factions and the notable places no longer
+  come in the same order in every settlement (each settlement has its own order), and each has
+  many more ways to open and to go on, in English and Spanish (#?).
 - Content version 8: the notable places draw their traits and stories from many more texts,
   997 new traits and 871 new stories over the 18 kinds of place, in English and Spanish (#66).
 - Content version 7: the reasons why the head of a household lives alone grow from 6 to 30, each
