@@ -3,8 +3,8 @@ sees them.
 
 The mechanism test is generic. It finds every pool the lore draws from (the pools the script
 ``count_lore_variants`` lists, the pools its traced run names, and every dice table and list of
-``tables``), appends fake options of version 2 to all of them, and checks that content 1 gives
-byte-identical settlements (every type, many seeds, the map profiles and a whole-world run) while
+``tables``), appends fake options of a version later than the newest to all of them, and checks that
+content 1 and the newest content give byte-identical settlements (every type, many seeds, the map profiles and a whole-world run) while
 content 2 can show the fake options. A pool that is read without ``visible`` changes the output
 of content 1 and fails the test, with its name.
 """
@@ -39,6 +39,8 @@ sys.modules[spec.name] = script
 spec.loader.exec_module(script)
 
 WHOLE = Path(__file__).parent / "data" / "whole"
+NEWEST = content.CONTENT_VERSION  # the newest real version; the fakes of the tests are one later
+FAKE = NEWEST + 1
 SEEDS = range(1, 13)
 MAPS = ("underhill", "moonlight", "greenway_wharf")
 
@@ -53,18 +55,20 @@ def _the_version_is_restored():
 # -- the API -------------------------------------------------------------------------------------
 
 
-def test_the_latest_version_is_one_and_the_content_of_the_first_release():
-    assert content.CONTENT_VERSION == 1
+def test_the_latest_version_is_two_and_version_one_is_still_the_first_release():
+    assert content.CONTENT_VERSION == 2
     settlement = EnclaveGenerator().generate_settlement(SettlementType.CITY, seed=3)
-    assert settlement.content == 1
-    assert settlement_to_dict(settlement)["content"] == 1
+    assert settlement.content == 2
+    assert settlement_to_dict(settlement)["content"] == 2
+    old = EnclaveGenerator().generate_settlement(SettlementType.CITY, seed=3, content=1)
+    assert old.content == 1 and settlement_to_dict(old)["content"] == 1
 
 
-@pytest.mark.parametrize("bad", [0, -1, 2, 99])
+@pytest.mark.parametrize("bad", [0, -1, 3, 99])
 def test_a_version_that_does_not_exist_is_an_error_with_a_clear_message(bad):
     with pytest.raises(content.ContentVersionError, match=f"content version {bad} does not exist"):
         EnclaveGenerator().generate_settlement(SettlementType.VILLAGE, seed=1, content=bad)
-    with pytest.raises(ValueError, match="choose a number from 1 to 1"):
+    with pytest.raises(ValueError, match="choose a number from 1 to 2"):
         EnclaveGenerator().generate_multiple(2, seed=1, content=bad)
 
 
@@ -85,12 +89,16 @@ def test_the_default_is_the_latest_and_a_block_chooses_a_version():
         pass
 
 
-def test_asking_for_version_one_is_the_default():
+def test_asking_for_the_latest_version_is_the_default_and_version_one_is_another_text():
     system = EnclaveGenerator()
+    differ = 0
     for kind in SettlementType:
         plain = settlement_to_dict(system.generate_settlement(kind, seed=5))
-        asked = settlement_to_dict(system.generate_settlement(kind, seed=5, content=1))
+        asked = settlement_to_dict(system.generate_settlement(kind, seed=5, content=2))
+        old = settlement_to_dict(system.generate_settlement(kind, seed=5, content=1))
         assert plain == asked
+        differ += plain != old
+    assert differ == len(SettlementType)
 
 
 def test_the_city_profile_does_not_carry_the_version():
@@ -170,7 +178,7 @@ def test_cli_content_option(capsys):
 
 
 @pytest.mark.parametrize("command", [["generate"], ["world", str(WHOLE), "-o", "unused"]])
-@pytest.mark.parametrize("bad", ["0", "2", "-3", "one", "1.5"])
+@pytest.mark.parametrize("bad", ["0", "3", "-3", "one", "1.5"])
 def test_cli_rejects_a_version_that_does_not_exist(capsys, command, bad):
     assert main([*command, "--content", bad]) == 2
     error = capsys.readouterr().err
@@ -339,7 +347,7 @@ def _many(options: Any) -> int:
 
 
 class Fakes:
-    """Version-2 fakes appended to pools, and the way to take them out again."""
+    """Fakes of a later version appended to pools, and the way to take them out again."""
 
     def __init__(self, slots: list[Slot]) -> None:
         self.slots = slots
@@ -361,15 +369,15 @@ class Fakes:
             if slot.name.startswith("tables.") and _is_dice_table(options):
                 old_top = max(o[0] for o in options)
                 rows = [(old_top + 1 + k, options[-1][1]) for k in range(2)]
-                new = [content.added(2, row) for row in rows]
+                new = [content.added(FAKE, row) for row in rows]
                 self.dice[slot.name] = (slot, old_top, 2)
             elif slot.name.startswith("tables.") and isinstance(options[0], str):
                 # a label of the settlement: the tables that read it know only real labels
-                new = [content.added(2, options[k % len(options)]) for k in range(extra)]
+                new = [content.added(FAKE, options[k % len(options)]) for k in range(extra)]
                 self.sized[slot.name] = (slot, len(options), extra)
             else:
                 new = [
-                    content.added(2, _fake(options[k % len(options)], tag)) for k in range(extra)
+                    content.added(FAKE, _fake(options[k % len(options)], tag)) for k in range(extra)
                 ]
             self._extend(slot, new, names)
 
@@ -408,7 +416,7 @@ def fake_options(slots: list[Slot]) -> Iterator[Fakes]:
     saved = content.CONTENT_VERSION, content._newest
     fakes = Fakes(slots)
     fakes.apply()
-    content.CONTENT_VERSION = 2
+    content.CONTENT_VERSION = FAKE
     try:
         yield fakes
     finally:
@@ -481,12 +489,15 @@ def test_the_pools_found_are_the_pools_the_lore_draws_from(slots):
 def test_content_one_is_byte_identical_with_fake_options_of_a_later_version(slots, tmp_path):
     before = panel(1)
     before_world = world(1, tmp_path / "before")
+    before_newest = panel(NEWEST)
     with fake_options(slots):
         after = panel(1)
         after_world = world(1, tmp_path / "after")
-        assert content._newest == 2
+        after_newest = panel(NEWEST)
+        assert content._newest == FAKE
     assert differing(before, after) == []
     assert differing(before_world, after_world) == []
+    assert differing(before_newest, after_newest) == []  # a later version moves no earlier one
 
 
 def _escaping_pools(slots: list[Slot], baseline: dict[str, str]) -> list[str]:
@@ -520,15 +531,15 @@ def test_a_pool_that_escapes_the_filter_is_named(slots, monkeypatch):
 
 def test_content_two_can_show_the_fake_options(slots, tmp_path):
     with fake_options(slots) as fakes:
-        text = "\n".join(panel(2).values()) + "\n".join(world(2, tmp_path / "w").values())
+        text = "\n".join(panel(FAKE).values()) + "\n".join(world(FAKE, tmp_path / "w").values())
         text = text.lower()
         # a die as large as the table says
         for name, (slot, old_top, extra) in fakes.dice.items():
             assert content.top(slot.get(), 1) == old_top, name
-            assert content.top(slot.get(), 2) == old_top + extra, name
+            assert content.top(slot.get(), FAKE) == old_top + extra, name
         for name, (slot, size, extra) in fakes.sized.items():
             assert len(content.visible(slot.get(), 1)) == size, name
-            assert len(content.visible(slot.get(), 2)) == size + extra, name
+            assert len(content.visible(slot.get(), FAKE)) == size + extra, name
         shown = {name for name, tag in fakes.tags.items() if tag.lower() in text}
         markable = set(fakes.tags) - set(fakes.dice) - set(fakes.sized)
     # one pool of each kind shows its fake option, and so do most of the others
@@ -563,5 +574,6 @@ def test_every_pool_lists_its_versions_in_order_and_starts_in_version_one(slots)
 
 
 def test_content_one_still_has_no_fake_after_the_test_took_them_out(slots):
-    assert content.CONTENT_VERSION == 1 and content._newest == 1
+    assert content.CONTENT_VERSION == NEWEST and content._newest == NEWEST
     assert MARK not in "\n".join(panel(1).values()).lower()
+    assert MARK not in "\n".join(panel(NEWEST).values()).lower()

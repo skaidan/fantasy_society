@@ -1,0 +1,218 @@
+==========================================================================================
+                                     ENCLAVE: Darkley
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Villa
+  Semilla:                   19773
+  Contenido:                 2
+  Ubicación:                 Llanuras
+  Tamaño:                    Mediano
+  Antigüedad:                Consolidada
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Artesanía - Producción artesanal
+  Afluencia de visitantes:   Muy baja - Visitas escasas
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Mayormente homogénea
+  Densidad de población:     Muy densa
+  Liderazgo:                 Consejo
+  Fuerzas del orden:         Milicia
+  Actitud:                   Antipática
+  Delincuencia:              Moderada
+  Riqueza:                   Próspera
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (15):
+    - Banco
+    - Cantero
+    - Joyero
+    - Tejedor
+    - Carpintero
+    - Curandero
+    - Alquimista
+    - Posada
+    - Taberna
+    - Calderero
+    - Establos
+    - Fabricante de armaduras
+    - Artesano del cuero
+    - Escriba
+    - Sastre
+
+  Servicios (3):
+    - Curandero
+    - Servicios bancarios
+    - Establos
+
+  Lugares de culto (2):
+    - Altar
+    - Lugar sagrado
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Brújula Curiosa (Alquimista)
+      Se pide a los visitantes que dejen los anillos en la puerta, en un plato que nunca se vacía.
+      Una enemistad con otra casa del oficio terminó cuando ambas descubrieron que escribían en secreto el mismo libro.
+    - El Rollo Callado (Escriba)
+      El silencio se impone con un dedo alzado, y un cartel torcido dice que solo se puede toser en los márgenes.
+      Un aprendiz copió una vez un mapa con tanta fidelidad que se tiró el original, y desde entonces se consulta la copia.
+    - Las Nueve Lámparas (Lugar sagrado)
+      Cada mañana aparecen flores frescas, y todos están seguros de que las deja otro.
+      Una enemistad entre dos familias terminó cuando cada una encontró la ofrenda de la otra a los pies del santuario la misma mañana.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Ilmar Tavbrake, concejal (hombre, 36 años): forma parte del consejo
+      mira al cielo antes de cada respuesta, como pidiendo permiso; quiere descubrir el secreto de un tinte que nadie más sabe hacer
+    - Danvel Carvane, concejal (hombre, 38 años): forma parte del consejo
+      saluda a cada cual con un mote que le puso hace años; quiere terminar de pagar el coste de la última obra
+    - Nilda Lanbrek, concejala (mujer, 52 años): forma parte del consejo
+      hace chasquear las cuentas de un ábaco pequeño incluso en plena conversación; quiere mantener la cabeza fría el día que más importa
+    - Garmina Tavbrake, capitana de la milicia (mujer, 32 años): mantiene el orden
+      se fija antes en quién falta en una sala que en quién hay; quiere pasar una temporada entera sin desenvainar
+    - Derric Brekmor, guardián del lugar sagrado (hombre, 56 años): dirige el culto
+      Las Nueve Lámparas
+      tiene un cuenco de sal y otro de miel y ofrece los dos a cada invitado; quiere dormir una noche entera sin despertarse
+    - Helmina Meldrake, alquimista (mujer, 35 años): lleva un lugar
+      La Brújula Curiosa
+      anuda y desanuda un trozo de cordel mientras los demás hablan; quiere ser quien primero oiga el próximo gran anuncio
+    - Karsa Varravin, escriba (mujer, 36 años): lleva un lugar
+      El Rollo Callado
+      huele cada taza antes de beber y luego se la toma entera; quiere descubrir por qué falla siempre la misma junta
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Tavbrake (artesana)
+        Ilmar Tavbrake, 36: cabeza de familia
+        Garmina Tavbrake, 32: esposa
+    - Carvane (artesana)
+        Danvel Carvane, 38: cabeza de familia
+        Yarina Carvane, 42: esposa
+        Lorcan Carvane, 0: hijo
+    - Lanbrek (mercantil)
+        Nilda Lanbrek, 52: cabeza de familia
+        Olrik Lanbrek, 52: esposo
+    - Brekmor (pobre)
+        Derric Brekmor, 56: cabeza de familia
+        Leofric Brekmor, 27: hijo
+        Kendric Brekmor, 6: nieto
+    - Meldrake (artesana)
+        Helmina Meldrake, 35: cabeza de familia
+        Ulmar Meldrake, 36: esposo
+        Ilvane Meldrake, 11: hija
+        Orlan Meldrake, 5: hijo
+    - Varravin (artesana)
+        Karsa Varravin, 36: cabeza de familia
+        Evrin Varravin, 30: esposo
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Página Fiel (círculo de estudiosos; influencia 2 de 5): dirige Karsa Varravin
+      Objetivo: que se le permita aconsejar sobre las normas que dicta el lugar
+    - El Cincel Paciente (gremio de gente de oficio; influencia 2 de 5): dirige Helmina Meldrake
+      Miembros: Danvel Carvane
+      Objetivo: fijar un precio único para todos los talleres antes de la próxima feria
+    - La Mesa Roja (círculo de allegados; influencia 3 de 5): dirige Ilmar Tavbrake
+      Miembros: Nilda Lanbrek, Danvel Carvane
+      Objetivo: evitar que se abandonen los viejos ritos de la casa
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Viejo rencor: La Página Fiel - El Cincel Paciente
+    - Deuda: El Cincel Paciente > La Mesa Roja
+    - Rivalidad: Danvel Carvane - Karsa Varravin
+    - Lealtad: Ilmar Tavbrake > Karsa Varravin
+    - Viejo rencor: Danvel Carvane - Garmina Tavbrake
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Villa: Darkley
+
+UBICACIÓN: Llanuras
+ANTIGÜEDAD: Consolidada
+ESPECIALIDAD: Artesanía - Producción artesanal
+
+Esta villa, de tamaño mediano, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.
+
+COMUNIDAD:
+- Afluencia de visitantes: Muy baja - Visitas escasas
+- Demografía: Mayormente homogénea
+- Densidad de población: Muy densa
+- Liderazgo: Consejo
+- Fuerzas del orden: Milicia
+- Delincuencia: Moderada
+- Riqueza: Próspera
+- Actitud: Antipática
+
+ESTABLECIMIENTOS:
+Tiendas: banco, cantero, joyero, tejedor, carpintero, curandero, alquimista, posada, taberna, calderero, establos, fabricante de armaduras, artesano del cuero, escriba, sastre
+Servicios: curandero, servicios bancarios, establos
+Lugares de culto: altar, lugar sagrado
+
+LUGARES DESTACADOS:
+Cualquier visitante oirá hablar de La Brújula Curiosa, un taller de alquimista. Se pide a los visitantes que dejen los anillos en la puerta, en un plato que nunca se vacía. Una enemistad con otra casa del oficio terminó cuando ambas descubrieron que escribían en secreto el mismo libro.
+
+Un despacho de escriba lleva el nombre de El Rollo Callado. El silencio se impone con un dedo alzado, y un cartel torcido dice que solo se puede toser en los márgenes. Un aprendiz copió una vez un mapa con tanta fidelidad que se tiró el original, y desde entonces se consulta la copia.
+
+Otro nombre conocido es Las Nueve Lámparas, un lugar sagrado. Cada mañana aparecen flores frescas, y todos están seguros de que las deja otro. Una enemistad entre dos familias terminó cuando cada una encontró la ofrenda de la otra a los pies del santuario la misma mañana.
+
+GENTE:
+Ilmar Tavbrake, de 36 años, forma parte de quienes gobiernan Darkley como concejal. Quien lo conoce nota que mira al cielo antes de cada respuesta, como pidiendo permiso. Aspira a descubrir el secreto de un tinte que nadie más sabe hacer. Es de la familia Tavbrake, gente de oficio, y comparte casa con su esposa.
+
+Danvel Carvane, un hombre de treinta y tantos, se sienta entre quienes gobiernan Darkley como concejal. Los Carvane, su familia, son gente de oficio. En su casa tiene a su esposa y un hijo recién nacido. Saluda a cada cual con un mote que le puso hace años. Daría lo que fuera por terminar de pagar el coste de la última obra.
+
+Nilda Lanbrek tiene 52 años y comparte el gobierno de Darkley como concejala. Lo primero que se nota es que hace chasquear las cuentas de un ábaco pequeño incluso en plena conversación. Nació en la familia Lanbrek, mercaderes, y vive con su esposo. Se ha propuesto mantener la cabeza fría el día que más importa.
+
+A los 32 años, Garmina Tavbrake es la capitana de la milicia, a cargo del orden en Darkley. Es la esposa de Ilmar Tavbrake, cabeza de la familia Tavbrake. Es alguien que se fija antes en quién falta en una sala que en quién hay. Quiere pasar una temporada entera sin desenvainar.
+
+Derric Brekmor dirige el culto de Las Nueve Lámparas. Es un hombre de unos cincuenta y cinco. Quien lo conoce nota que tiene un cuenco de sal y otro de miel y ofrece los dos a cada invitado. Los Brekmor, su familia, son gente de pocos recursos. En su casa tiene a un hijo de 27 años y un nieto. Lo que más desea es dormir una noche entera sin despertarse.
+
+Helmina Meldrake, de 35 años, es la alquimista de La Brújula Curiosa. Anuda y desanuda un trozo de cordel mientras los demás hablan. Aspira a ser quien primero oiga el próximo gran anuncio. Nació en la familia Meldrake, gente de oficio, y vive con su esposo y dos hijos.
+
+Karsa Varravin, una mujer de unos treinta y cinco, lleva El Rollo Callado como escriba. Lo primero que se nota es que huele cada taza antes de beber y luego se la toma entera. Es de la familia Varravin, gente de oficio, y comparte casa con su esposo. Daría lo que fuera por descubrir por qué falla siempre la misma junta.
+
+FACCIONES:
+La Página Fiel es un círculo de estudiosos que dirige Karsa Varravin, escriba. Se le oye de vez en cuando y pocas veces se le obedece. Su objetivo declarado es que se le permita aconsejar sobre las normas que dicta el lugar. La Página Fiel sigue guardando rencor por una promesa que El Cincel Paciente rompió hace una generación.
+
+Helmina Meldrake, alquimista, dirige El Cincel Paciente, un gremio de gente de oficio. Por ahora trabaja para fijar un precio único para todos los talleres antes de la próxima feria. Cuenta con Danvel Carvane entre sus miembros. Pocos lo temen, y unos cuantos cuentan con él. El Cincel Paciente prometió un favor a La Mesa Roja a cambio de un préstamo, y se acerca la fecha de pagarlo.
+
+Al frente de La Mesa Roja, un círculo de allegados, está Ilmar Tavbrake, concejal. Entre los suyos están Nilda Lanbrek y Danvel Carvane. Quiere evitar que se abandonen los viejos ritos de la casa. Quien quiere hacerse oír aquí suele tener en cuenta su opinión.
+
+Hay lazos entre vecinos que todo el mundo conoce. Danvel Carvane y Karsa Varravin llevan años discutiendo por una pared medianera, y ninguno cede un palmo. Ilmar Tavbrake ha estado al lado de Karsa Varravin en dos desastres, y estará en el siguiente. Danvel Carvane y Garmina Tavbrake tuvieron un negocio en común, y no se habla de cómo acabó.
+
+RUMORES:
+1. El consejo que gobierna no se reúne al completo desde que quedó vacío un asiento, y los demás dicen que es solo una enfermedad.
+2. Los anillos que se dejan en el cuenco de La Brújula Curiosa han empezado a desaparecer uno a uno, y todos los que dejaron uno sueñan con la misma puerta.
+3. Cada noche se enciende la lámpara del desván de la casa de La Mesa Roja.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. La consejera ha muerto en un accidente que los demás ocultan porque su voto inclinaba la balanza en una disputa; votan en su nombre. Si se sabe, se podrá impugnar cada decisión del último mes. Un escribiente lo sabe y duda. Se puede enterrar la verdad, confesarla o aprovecharla.
+2. Siete anillos son las llaves de una tumba sellada lejos de aquí, ligados entre sí de modo que quien lleva uno sueña con la puerta. Un coleccionista, con un cómplice entre los clientes, reúne los siete, y tiene seis. Cabe hallar el séptimo antes que el coleccionista, o averiguar qué duerme tras la puerta.
+3. Ilmar Tavbrake dirige La Mesa Roja con un solo objetivo: evitar que se abandonen los viejos ritos de la casa. Actúa repartiendo los chismes de la casa en raciones medidas. Allí vive un pariente al que La Mesa Roja no reconoce, y la lámpara es una señal. Si se saca al pariente a la luz, la sucesión queda en duda.
+
+SECRETOS:
+- Ilmar Tavbrake (concejal): Guarda una reliquia sagrada que en realidad es falsa, y lo sabe desde el principio.
+- Danvel Carvane (concejal): Ocultó un error propio bajo la excusa de la tradición.
+- Nilda Lanbrek (concejala): Tiene un tratado privado con un poder cercano, que solo se revelará si las cosas se ponen mal.
+- Garmina Tavbrake (capitana de la milicia): Ya no le importa el trabajo y cumple por inercia, sin atreverse a admitirlo.
+- Derric Brekmor (guardián del lugar sagrado): Habla a solas con un amigo muerto.
+- Helmina Meldrake (alquimista): Paga en silencio los estudios de un desconocido con talento.
+- Karsa Varravin (escriba): Miente sobre su edad con tanta destreza que nadie se ha dado cuenta.
+
+FACCIONES EN ACCIÓN:
+- La Página Fiel: actúa reuniéndose de noche para leer lo que no es para todos. Influencia 2 de 5.
+- El Cincel Paciente: actúa negándose a formar o a vender a quien rebaje los precios del gremio. Influencia 2 de 5.
+- La Mesa Roja: actúa repartiendo los chismes de la casa en raciones medidas. Influencia 3 de 5.
+
+RELACIONES SECRETAS:
+- Alianza: Garmina Tavbrake y Nilda Lanbrek se reparten un trabajo que sería demasiado para una sola persona, y se elogian mutuamente.
+- Viejo rencor: Derric Brekmor hizo una vez una broma a costa de La Mesa Roja, y la broma todavía se cuenta.
+- Deuda: Helmina Meldrake pagó el entierro de alguien querido para Ilmar Tavbrake, y él lleva años devolviéndolo.
+
+==========================================================================================

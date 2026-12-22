@@ -5,7 +5,12 @@ twice and writes nothing down"). They describe habits, never virtues, and say no
 age, family, wealth, the place or the settlement, so any trait goes with any person, motivation
 and secret. ``{a|b}`` marks a word that depends on the gender of the person (masculine first):
 the English pronouns and the few Spanish words that need to agree.
+
+The options after the lists of version 1 (``society_traits_2``) were added in content version 2.
 """
+
+from . import society_traits_2 as more
+from .content import added_pairs
 
 TRAITS: list[tuple[str, str]] = [
     (
@@ -368,3 +373,15 @@ ROLE_TRAITS: dict[str, list[tuple[str, str]]] = {
         ("eats last and eats fast", "come {el último|la última} y come deprisa"),
     ],
 }
+
+# Content version 2 (append only: nothing above this line may change)
+TRAITS += added_pairs(2, more.GENERAL)
+for _tag, _block in (
+    ("ruler", more.RULER),
+    ("guard", more.GUARD),
+    ("priest", more.PRIEST),
+    ("trader", more.TRADER),
+    ("healer", more.HEALER),
+    ("soldier", more.SOLDIER),
+):
+    ROLE_TRAITS[_tag] += added_pairs(2, _block)

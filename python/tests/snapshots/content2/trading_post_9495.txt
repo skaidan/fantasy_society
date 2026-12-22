@@ -1,0 +1,188 @@
+==========================================================================================
+                                   SETTLEMENT: Tyrhalt
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                TRADING_POST
+  Seed:                9495
+  Content:             2
+  Location:            Coast - Near water and maritime trade
+  Size:                Huge
+  Age:                 Old
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Unusual shipping methods
+  Visitor Flow:        Groups - Few visitors
+  Condition:           Ramshackle
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Two races - 60/40
+  Population:          Overwhelming
+  Leadership:          Elected leader
+  Law Enforcement:     Well-equipped guard
+  Attitude:            Neutral - Distant but can be pleasant
+  Crime Rate:          Infrequent crime
+  Wealth:              No resources
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (13):
+    - Tavern
+    - Butcher
+    - Baker
+    - Herbalist
+    - Carpenter
+    - Blacksmith
+    - Bank
+    - Potter
+    - Artist
+    - Alchemist
+    - Weaver
+    - Cooper
+    - Mage's Tower
+
+  Services (2):
+    - Lodging
+    - Hired Blades
+
+  Worship Places (1):
+    - Temple
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Fine Needle (Weaver)
+      The workshop smells of shavings, wax and a faint hint of burnt toast that nobody can explain.
+      A rival once tried to hire away the maker's apprentice, and the apprentice declined on the grounds that the rival's tools were arranged badly.
+    - The Loyal Lantern (Hired Blades)
+      A row of cloaks in one colour hangs by the door, and the hired hands change them only when the cloth wears through.
+      The first captain is said to have carried the same worn pouch for thirty years, and nobody knows what it held, because it was buried with her.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Malric Embrel, mayor (man, 40 years): rules
+      holds the door for everyone, then complains about the draught; wants to pay off the cost of the last building project
+    - Quillan Irrimar, captain of the guard (man, 32 years): keeps order
+      treats every visitor as if the visit were an honour, for two minutes; wants to get through a festival without a single fight
+    - Evrin Nelbrake, priest (man, 41 years): leads worship
+      pauses at the end of each prayer as if listening for an answer; wants to answer the question of a sinner without giving a sermon
+    - Lucan Norrimar, weaver (man, 30 years): runs a place
+      The Fine Needle
+      bites every coin offered and apologises to the coin; wants to watch an old rival fail, politely
+    - Tadeo Calmar, company captain (man, 52 years): runs a place
+      The Loyal Lantern
+      sniffs the bread before breaking it, as if it might have news; wants to learn to tell a true alibi from a good one
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Embrel (common)
+        Malric Embrel, 40: head of the family
+        Ferrisa Embrel, 14: daughter
+    - Irrimar (common)
+        Quillan Irrimar, 32: head of the family
+        Zelmira Irrimar, 36: wife
+        Herlan Irrimar, 7: son
+        Arlen Irrimar, 6: daughter
+        Caldra Irrimar, 2: daughter
+    - Nelbrake (common)
+        Evrin Nelbrake, 41: head of the family
+        Lemar Nelbrake, 25: son
+    - Norrimar (common)
+        Lucan Norrimar, 30: head of the family
+        Yselda Norrimar, 36: wife
+        Marvin Norrimar, 13: son
+        Arvel Norrimar, 7: son
+        Atrel Norrimar, 5: daughter
+    - Calmar (common)
+        Tadeo Calmar, 52: head of the family
+        Tamrel Calmar, 46: wife
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Silver Compass (league of caravan hands; influence 1 of 5): led by Tadeo Calmar
+      Members: Malric Embrel, Evrin Nelbrake
+      Aim: get a safe camping ground near the post
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Alliance: Evrin Nelbrake - Malric Embrel
+    - Rivalry: Quillan Irrimar - Tadeo Calmar
+
+MODIFIERS
+------------------------------------------------------------------------------------------
+  visitor_flow: +2
+  size: +5
+  crime: +3
+  wealth: -6
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Trading Post: Tyrhalt
+
+LOCATION: Coast - Near water and maritime trade
+AGE: Old
+SPECIALTY: Unusual shipping methods
+
+This huge trading post serves as a meeting place for travelers, and only small groups drop by now and then.
+The settlement is ramshackle and close to falling apart, and its people are distant, though they can be pleasant.
+
+POPULATION & GOVERNANCE:
+- Demographics: Two races - 60/40
+- Population Density: Overwhelming
+- Leadership: Elected leader
+- Law Enforcement: Well-equipped guard
+- Crime Rate: Infrequent crime
+- Population Wealth: No resources
+
+ESTABLISHMENTS:
+Shops: Tavern, Butcher, Baker, Herbalist, Carpenter, Blacksmith, Bank, Potter, Artist, Alchemist, Weaver, Cooper, Mage's Tower
+Services: Lodging, Hired Blades
+Worship: Temple
+
+NOTABLE PLACES:
+The Fine Needle is a weaver's workshop. The workshop smells of shavings, wax and a faint hint of burnt toast that nobody can explain. A rival once tried to hire away the maker's apprentice, and the apprentice declined on the grounds that the rival's tools were arranged badly.
+
+Visitors will hear of The Loyal Lantern, a company of hired blades. A row of cloaks in one colour hangs by the door, and the hired hands change them only when the cloth wears through. The first captain is said to have carried the same worn pouch for thirty years, and nobody knows what it held, because it was buried with her.
+
+PEOPLE:
+Malric Embrel, 40, is the mayor of Tyrhalt. Those who meet him notice that he holds the door for everyone, then complains about the draught. He hopes to pay off the cost of the last building project. He comes from the Embrel family, common folk, and shares a home with a 14-year-old daughter.
+
+Quillan Irrimar, a man in his early thirties, is the captain of the guard, in charge of keeping order in Tyrhalt. His people, the Irrimar family, are common folk. At home he has his wife and three children. He treats every visitor as if the visit were an honour, for two minutes. He would give a great deal to get through a festival without a single fight.
+
+Evrin Nelbrake leads the worship of Tyrhalt as a priest, and is 41 years old. The first thing you notice is that he pauses at the end of each prayer as if listening for an answer. He was born into the Nelbrake family, common folk, and lives with a 25-year-old son. He is determined to answer the question of a sinner without giving a sermon.
+
+At 30, Lucan Norrimar is the weaver of The Fine Needle. He comes from the Norrimar family, common folk, and shares a home with his wife and three children. He is someone who bites every coin offered and apologises to the coin. He wants to watch an old rival fail, politely.
+
+Tadeo Calmar runs The Loyal Lantern as a company captain. He is a man in his early fifties. Those who meet him notice that he sniffs the bread before breaking it, as if it might have news. His people, the Calmar family, are common folk. At home he has his wife. What he wants most is to learn to tell a true alibi from a good one.
+
+FACTIONS:
+The Silver Compass is a league of caravan hands, led by Tadeo Calmar, a company captain. Its weight in the settlement is slight. Its declared aim is to get a safe camping ground near the post. Among its people are Malric Embrel and Evrin Nelbrake.
+
+Some ties between neighbours are common knowledge. Evrin Nelbrake and Malric Embrel were both passed over for the same post and agreed that it would not happen again. Quillan Irrimar and Tadeo Calmar compete every year to lay the best table at the same feast.
+
+RUMOURS:
+1. Every contract struck at The Loyal Lantern this season has been for the same road, and nobody says why.
+2. People boast that nothing has been stolen here in living memory, and a stranger has bet a purse that he can change that.
+3. Fodder for the animals has doubled in price, and the carters blame one another.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. A consortium of merchants moves something precious along that road and hires many small escorts so that none sees the whole cargo. Bandits have guessed, and have begun to buy the escorts' routes. Hire on, or guard the cargo directly.
+2. The stranger is a professional thief hired by someone who wants one local document, the deed that decides who owns a large share of the land; the bet is his cover. He is charming and patient. Catching him will not name his patron, and letting him win hands the deed to a stranger.
+3. Tadeo Calmar leads The Silver Compass with a single aim: to get a safe camping ground near the post. It works by sharing the news of the road before anyone else hears it. The Silver Compass has bought the supply in advance to push out the small drivers. Break the hoard and they survive; leave it and they will sell their carts.
+
+SECRETS:
+- Malric Embrel (mayor): Meets by night somebody nobody has ever seen by day.
+- Quillan Irrimar (captain of the guard): Brought something dangerous across the border once, and does not know who was waiting for it.
+- Evrin Nelbrake (priest): Broke a valuable thing that belonged to a powerful person and hid the pieces.
+- Lucan Norrimar (weaver): Secretly belongs to a circle of people who pray to a god no one else here knows.
+- Tadeo Calmar (company captain): Has set a trap for a friend, on orders, and hates the memory of it.
+
+FACTIONS AT WORK:
+- The Silver Compass: works by sharing the news of the road before anyone else hears it. Influence 1 of 5.
+
+SECRET RELATIONS:
+- Debt: Lucan Norrimar signed a note to The Silver Compass that falls due at the next fair.
+
+==========================================================================================

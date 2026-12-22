@@ -27,7 +27,7 @@ from contextlib import contextmanager
 from contextvars import ContextVar
 from typing import Any, TypeVar
 
-CONTENT_VERSION = 1  # the latest version; version 1 is exactly the content of the first release
+CONTENT_VERSION = 2  # the latest version; version 1 is exactly the content of the first release
 
 T = TypeVar("T")
 
@@ -117,6 +117,25 @@ def added(version: int, option: T) -> T:
         raise TypeError(f"cannot mark an option of type {type(option).__name__} with a version")
     _newest = max(_newest, version)
     return marked
+
+
+def added_pairs(version: int, block: str) -> list[tuple[str, str]]:
+    """The English and Spanish options of a block of text, each marked as added in ``version``.
+
+    One option a line, the English text and the Spanish text apart by `` || ``; blank lines and
+    lines that start with ``#`` are skipped. The long lists of the people (``society_traits_2``,
+    ``society_wants_2``) are written this way, so that each option is one line to read and to check.
+    """
+    found = []
+    for number, line in enumerate(block.splitlines(), 1):
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        parts = line.split(" || ")
+        if len(parts) != 2 or not all(part.strip() for part in parts):
+            raise ValueError(f"line {number} is not 'English || Spanish': {line!r}")
+        found.append(added(version, (parts[0].strip(), parts[1].strip())))
+    return found
 
 
 def visible(options: Sequence[T], version: int | None = None) -> Sequence[T]:

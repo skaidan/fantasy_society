@@ -1,0 +1,218 @@
+==========================================================================================
+                                   SETTLEMENT: Darkley
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                VILLA
+  Seed:                19773
+  Content:             2
+  Location:            Plains
+  Size:                Medium
+  Age:                 Established
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Craft - Artisan production
+  Visitor Flow:        Very Low - Rarely visits
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Mostly Homogeneous
+  Population:          Very Dense
+  Leadership:          Council
+  Law Enforcement:     Militia
+  Attitude:            Unfriendly
+  Crime Rate:          Moderate
+  Wealth:              Prosperous
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (15):
+    - Bank
+    - Mason
+    - Jeweler
+    - Weaver
+    - Carpenter
+    - Healer
+    - Alchemist
+    - Inn
+    - Tavern
+    - Tinker
+    - Stables
+    - Armor Smith
+    - Leatherworker
+    - Scribe
+    - Tailor
+
+  Services (3):
+    - Healer
+    - Banking
+    - Stables
+
+  Worship Places (2):
+    - Altar
+    - Sacred Site
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Curious Compass (Alchemist)
+      Visitors are asked to leave their rings at the door, in a dish that is never emptied.
+      A feud with a neighbouring house of the trade ended when both sides discovered they had been writing the same book in secret.
+    - The Quiet Scroll (Scribe)
+      Quiet is enforced with a raised finger, and a crooked sign says that coughing is allowed only in the margins.
+      An apprentice once copied a map so faithfully that the original was thrown away, and the copy has been consulted ever since.
+    - The Nine Lamps (Sacred Site)
+      Fresh flowers appear every morning, and everyone is certain somebody else is leaving them.
+      A feud between two families was ended when each found the other's offering at the foot of the shrine on the same morning.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Ilmar Tavbrake, councillor (man, 36 years): sits on the council
+      looks at the sky before every answer, as if asking permission; wants to learn the secret of a dye that nobody else can make
+    - Danvel Carvane, councillor (man, 38 years): sits on the council
+      greets each person by a nickname he gave them years ago; wants to pay off the cost of the last building project
+    - Nilda Lanbrek, councillor (woman, 52 years): sits on the council
+      clicks the beads of a small abacus even in the middle of a conversation; wants to keep a calm head on the day that matters most
+    - Garmina Tavbrake, militia captain (woman, 32 years): keeps order
+      notices who is missing from a room before who is in it; wants to get through a whole season without drawing a blade
+    - Derric Brekmor, keeper of the sacred site (man, 56 years): leads worship
+      The Nine Lamps
+      keeps a bowl of salt and a bowl of honey and offers both to every guest; wants to sleep one whole night without waking
+    - Helmina Meldrake, alchemist (woman, 35 years): runs a place
+      The Curious Compass
+      ties and unties a bit of string while others talk; wants to be the first to hear the next big announcement
+    - Karsa Varravin, scribe (woman, 36 years): runs a place
+      The Quiet Scroll
+      sniffs every cup before drinking and then drains it; wants to discover why the same joint always fails
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Tavbrake (craft)
+        Ilmar Tavbrake, 36: head of the family
+        Garmina Tavbrake, 32: wife
+    - Carvane (craft)
+        Danvel Carvane, 38: head of the family
+        Yarina Carvane, 42: wife
+        Lorcan Carvane, 0: son
+    - Lanbrek (merchant)
+        Nilda Lanbrek, 52: head of the family
+        Olrik Lanbrek, 52: husband
+    - Brekmor (poor)
+        Derric Brekmor, 56: head of the family
+        Leofric Brekmor, 27: son
+        Kendric Brekmor, 6: grandson
+    - Meldrake (craft)
+        Helmina Meldrake, 35: head of the family
+        Ulmar Meldrake, 36: husband
+        Ilvane Meldrake, 11: daughter
+        Orlan Meldrake, 5: son
+    - Varravin (craft)
+        Karsa Varravin, 36: head of the family
+        Evrin Varravin, 30: husband
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Faithful Page (circle of scholars; influence 2 of 5): led by Karsa Varravin
+      Aim: be allowed to advise on the rules that the settlement makes
+    - The Patient Chisel (guild of craftsfolk; influence 2 of 5): led by Helmina Meldrake
+      Members: Danvel Carvane
+      Aim: set one price for every workshop before the next fair
+    - The Red Table (circle of retainers; influence 3 of 5): led by Ilmar Tavbrake
+      Members: Nilda Lanbrek, Danvel Carvane
+      Aim: keep the household's old rites from being dropped
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Old grudge: The Faithful Page - The Patient Chisel
+    - Debt: The Patient Chisel > The Red Table
+    - Rivalry: Danvel Carvane - Karsa Varravin
+    - Loyalty: Ilmar Tavbrake > Karsa Varravin
+    - Old grudge: Danvel Carvane - Garmina Tavbrake
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Villa: Darkley
+
+LOCATION: Plains
+AGE: Established
+SPECIALTY: Craft - Artisan production
+
+This medium villa combines commerce and community. The settlement features both merchant activity and established community structures.
+
+COMMUNITY:
+- Visitor Flow: Very Low - Rarely visits
+- Demographics: Mostly Homogeneous
+- Population Density: Very Dense
+- Leadership: Council
+- Law Enforcement: Militia
+- Crime Rate: Moderate
+- Wealth: Prosperous
+- Attitude: Unfriendly
+
+ESTABLISHMENTS:
+Shops: Bank, Mason, Jeweler, Weaver, Carpenter, Healer, Alchemist, Inn, Tavern, Tinker, Stables, Armor Smith, Leatherworker, Scribe, Tailor
+Services: Healer, Banking, Stables
+Worship: Altar, Sacred Site
+
+NOTABLE PLACES:
+Visitors will hear of The Curious Compass, an alchemist's workshop. Visitors are asked to leave their rings at the door, in a dish that is never emptied. A feud with a neighbouring house of the trade ended when both sides discovered they had been writing the same book in secret.
+
+A scribe's office goes by the name of The Quiet Scroll. Quiet is enforced with a raised finger, and a crooked sign says that coughing is allowed only in the margins. An apprentice once copied a map so faithfully that the original was thrown away, and the copy has been consulted ever since.
+
+Then there is The Nine Lamps, a sacred site. Fresh flowers appear every morning, and everyone is certain somebody else is leaving them. A feud between two families was ended when each found the other's offering at the foot of the shrine on the same morning.
+
+PEOPLE:
+Ilmar Tavbrake, 36, is one of those who govern Darkley, as a councillor. Those who meet him notice that he looks at the sky before every answer, as if asking permission. He hopes to learn the secret of a dye that nobody else can make. He comes from the Tavbrake family, craftsfolk, and shares a home with his wife.
+
+Danvel Carvane, a man in his late thirties, sits among the rulers of Darkley as a councillor. His people, the Carvane family, are craftsfolk. At home he has his wife and a newborn son. He greets each person by a nickname he gave them years ago. He would give a great deal to pay off the cost of the last building project.
+
+Nilda Lanbrek shares in the government of Darkley as a councillor, and is 52 years old. The first thing you notice is that she clicks the beads of a small abacus even in the middle of a conversation. She was born into the Lanbrek family, merchants, and lives with her husband. She is determined to keep a calm head on the day that matters most.
+
+At 32, Garmina Tavbrake is the militia captain, in charge of keeping order in Darkley. She is the wife of Ilmar Tavbrake, who heads the Tavbrake family. She is someone who notices who is missing from a room before who is in it. She wants to get through a whole season without drawing a blade.
+
+Derric Brekmor leads the worship at The Nine Lamps. He is a man in his mid-fifties. Those who meet him notice that he keeps a bowl of salt and a bowl of honey and offers both to every guest. His people, the Brekmor family, are people of little means. At home he has a 27-year-old son and a grandson. What he wants most is to sleep one whole night without waking.
+
+Helmina Meldrake, 35, is the alchemist of The Curious Compass. She ties and unties a bit of string while others talk. She hopes to be the first to hear the next big announcement. She was born into the Meldrake family, craftsfolk, and lives with her husband and two children.
+
+Karsa Varravin, a woman in her mid-thirties, runs The Quiet Scroll as a scribe. The first thing you notice is that she sniffs every cup before drinking and then drains it. She comes from the Varravin family, craftsfolk, and shares a home with her husband. She would give a great deal to discover why the same joint always fails.
+
+FACTIONS:
+The Faithful Page is a circle of scholars, led by Karsa Varravin, a scribe. It is heard now and then, and seldom obeyed. Its declared aim is to be allowed to advise on the rules that the settlement makes. The Faithful Page still resents a promise that The Patient Chisel broke a generation ago.
+
+Helmina Meldrake, an alchemist, leads The Patient Chisel, a guild of craftsfolk. For now it is working to set one price for every workshop before the next fair. It counts Danvel Carvane among its members. Few fear it, and a few rely on it. The Patient Chisel promised The Red Table a favour in return for a loan, and the day to pay is near.
+
+The Red Table, a circle of retainers, is headed by Ilmar Tavbrake, a councillor. Among its people are Nilda Lanbrek and Danvel Carvane. It wants to keep the household's old rites from being dropped. Anyone who wants to be heard here takes its opinion into account.
+
+Some ties between neighbours are common knowledge. Danvel Carvane and Karsa Varravin have argued for years over a party wall, and neither will give an inch. Ilmar Tavbrake has stood at Karsa Varravin's side through two disasters, and will through the next. Danvel Carvane and Garmina Tavbrake were partners once, and how it ended is not discussed.
+
+RUMOURS:
+1. The ruling council has not met in full since one seat fell vacant, and the others say it is only an illness.
+2. The rings left in the dish at The Curious Compass have begun to vanish one by one, and everyone who left one dreams of the same door.
+3. The lamp of the household of The Red Table is lit in the attic every night.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The member is dead, killed in an accident the others hide because her vote held the balance on a dispute; they vote in her name. If it comes out, every decision of the past month can be challenged. One clerk knows and has doubts. Bury the truth, confess it, or use it.
+2. Seven rings are the keys of a sealed tomb far away, bound to each other so that whoever holds one dreams of the door. A collector with an accomplice among the customers is gathering all seven, and has six. Find the seventh before the collector does, or learn what sleeps behind the door.
+3. Ilmar Tavbrake leads The Red Table with a single aim: to keep the household's old rites from being dropped. It works by sharing out the household's gossip in measured portions. A relative whom The Red Table does not acknowledge lives there, and the lamp is a sign. If the relative is brought out, the succession is in doubt.
+
+SECRETS:
+- Ilmar Tavbrake (councillor): Keeps a holy relic that is actually a fake, and has known it from the start.
+- Danvel Carvane (councillor): Hid a mistake of his own behind the cover of tradition.
+- Nilda Lanbrek (councillor): Has a private treaty with a nearby power, to be revealed only if things get bad.
+- Garmina Tavbrake (militia captain): Has stopped caring about the work and goes through the motions, afraid to admit it.
+- Derric Brekmor (keeper of the sacred site): Talks to a dead friend when alone.
+- Helmina Meldrake (alchemist): Quietly pays for the studies of a gifted stranger.
+- Karsa Varravin (scribe): Lies about her age with such skill that nobody has ever caught on.
+
+FACTIONS AT WORK:
+- The Faithful Page: works by meeting at night to read what is not meant for all. Influence 2 of 5.
+- The Patient Chisel: works by refusing to train or sell to anyone who undercuts the guild. Influence 2 of 5.
+- The Red Table: works by sharing out the household's gossip in measured portions. Influence 3 of 5.
+
+SECRET RELATIONS:
+- Alliance: Garmina Tavbrake and Nilda Lanbrek share out work that neither could carry alone, and each speaks well of the other.
+- Old grudge: Derric Brekmor once made a joke at the expense of The Red Table, and the joke is still told.
+- Debt: Helmina Meldrake paid for the burial of somebody dear to Ilmar Tavbrake, and he has been repaying it ever since.
+
+==========================================================================================

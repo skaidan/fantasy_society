@@ -375,13 +375,13 @@ def test_cli_exit_codes_and_progress_on_stderr(tmp_path, capsys):
 @pytest.mark.parametrize("fmt", ["markdown", "html"])
 def test_the_golden_world(tmp_path, fmt, language):
     out = tmp_path / "out"
-    run(out, fmt=fmt, language=language)
+    run(out, fmt=fmt, language=language, content=1)
     for page in sorted(out.iterdir()):
         check_golden(GOLDEN / f"{language.value}-{fmt}" / page.name, page.read_text("utf-8"))
 
 
 def test_the_golden_json_world(tmp_path):
     out = tmp_path / "out"
-    run(out, fmt="json")
+    run(out, fmt="json", content=1)
     for page in sorted(out.iterdir()):
         check_golden(GOLDEN / "json" / page.name, page.read_text("utf-8"))

@@ -1,0 +1,279 @@
+==========================================================================================
+                                    ENCLAVE: Fourgard
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Ciudad
+  Semilla:                   85320
+  Contenido:                 2
+  Ubicación:                 Cruce de caminos
+  Tamaño:                    Grande
+  Antigüedad:                Madura
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Centro militar - Guarnición estratégica
+  Afluencia de visitantes:   Muy alta - Destino de primer orden
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Mayormente homogénea
+  Densidad de población:     Alta - Densidad urbana
+  Liderazgo:                 Monarquía
+  Fuerzas del orden:         Débiles
+  Actitud:                   Acogedora
+  Delincuencia:              Muy alta
+  Riqueza:                   Media
+
+DISTRITOS
+------------------------------------------------------------------------------------------
+    - Barrio de los templos: población pequeña, carácter moderado
+    - Barrio noble: población mediana, carácter humilde
+    - Distrito mercantil: población mediana, carácter acomodado
+    - Puerto: población pequeña, carácter acomodado
+    - Barrio popular: población pequeña, carácter humilde
+    - Barrios bajos: población pequeña, carácter acomodado
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (20):
+    - Alquimista
+    - Herborista
+    - Posada
+    - Fabricante de armaduras
+    - Cantero
+    - Herrero
+    - Tejedor
+    - Banco
+    - Artesano del cuero
+    - Taberna
+    - Librería
+    - Alfarero
+    - Carnicero
+    - Establos
+    - Carpintero
+    - Panadero
+    - Sastre
+    - Escriba
+    - Calderero
+    - Joyero
+
+  Servicios (8):
+    - Curanderos
+    - Establos
+    - Gremio de magos
+    - Posada
+    - Herrero
+    - Alquiler de guardias
+    - Corredor de información
+    - Maestro de caravanas
+
+  Lugares de culto (5):
+    - Catedral
+    - Lugares sagrados
+    - Santuarios
+    - Altares
+    - Gran templo
+
+  Lugares emblemáticos (3):
+    - Monumentos
+    - Castillo o fortaleza
+    - Puentes
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Amapola Paciente (Herborista)
+      Los pacientes esperan en un banco grabado con los nombres de los males que la casa ha curado, y algunos están tachados.
+      Un médico itinerante que se burlaba de las hierbas se quedó una semana, se fue con la tos curada, y desde entonces escribe cartas de disculpa.
+    - El Fuelle Silencioso (Fabricante de armaduras)
+      Cada hoja sale de la forja con una marca diminuta escondida junto a la empuñadura, y quien lleva la forja no quiere decir qué significa.
+      La forja se encendió con un carbón traído del antiguo taller del fundador, y los dueños juran que desde entonces nunca se ha apagado del todo.
+    - El Cepillo Fino (Carpintero)
+      Quien lleva el taller trabaja con la puerta abierta y habla a la obra como si pudiera responder.
+      Se dice que un viejo banco del rincón lo talló la abuela de quien lleva el taller, y nadie se ha atrevido nunca a apoyarse en él.
+    - El Gato Callado (Corredor de información)
+      Se pide a los visitantes que se sienten de espaldas a la pared, y las sillas están dispuestas de modo que no hay otra manera de sentarse.
+      Se dice que un mapa clavado en la pared del fondo muestra dónde está escondido cada secreto de la casa, aunque la mitad es deliberadamente falsa.
+    - Templo de las Nueve Piedras (Gran templo)
+      Un cofre de madera junto a la puerta recibe ofrendas de cualquier clase, y quien oficia anota cada una en un librito.
+      Un coro que se enemistó tanto que se dividió en dos canta ahora el mismo himno desde los extremos opuestos del salón, y el eco entre ambos se considera sagrado.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Lucan Sundrake, rey (hombre, 35 años): gobierna
+      Distrito mercantil
+      está orgulloso de tener una dentadura sana y la enseña siempre; quiere tener un consejero honrado y aprender a escucharlo
+    - Varek Stenmoor, alguacil (hombre, 42 años): mantiene el orden
+      Barrio popular
+      cuenta las puertas de cada calle, por una costumbre que ya ha salvado una vida; quiere ganarse el respeto de quienes temen a la guardia
+    - Anselm Vorlane, sacerdote principal (hombre, 64 años): dirige el culto
+      El Templo de las Nueve Piedras; Barrio de los templos
+      rodea una piedra del camino antes que pasar por encima; quiere recorrer el santuario en silencio al amanecer sin que nadie pida nada
+    - Garmina Olmoor, herbolaria (mujer, 56 años): lleva un lugar
+      La Amapola Paciente; Barrios bajos
+      da dos palmadas en el hombro al paciente al final, y nunca una tercera; quiere dar con el manantial de donde viene una famosa agua curativa
+    - Olrik Harravin, armero (hombre, 49 años): lleva un lugar
+      El Fuelle Silencioso; Puerto
+      habla de la mercancía como de viejos amigos que han de encontrar buena casa; quiere ser parada favorita en el camino de todo viajero
+    - Adrel Keldrake, carpintera (mujer, 39 años): lleva un lugar
+      El Cepillo Fino; Barrios bajos
+      nunca regatea el primer día de la semana, por una vieja promesa; quiere vencer en tozudez a un vecino en una disputa por una valla
+    - Sarnia Ivanmar, corredora de información (mujer, 36 años): lleva un lugar
+      El Gato Callado; Barrio popular
+      deja la puerta entornada un palmo para que entre la suerte; quiere recorrer una vez entero el antiguo camino de las procesiones, descalza
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Sundrake (noble) - Distrito mercantil
+        Lucan Sundrake, 35: cabeza de familia
+        Kirsel Sundrake, 34: esposa
+    - Stenmoor (corriente) - Barrio popular
+        Varek Stenmoor, 42: cabeza de familia
+        Lorna Stenmoor, 45: esposa
+    - Vorlane (artesana) - Barrio de los templos
+        Anselm Vorlane, 64: cabeza de familia
+        vive solo, y el trabajo le ocupa todo el tiempo
+    - Olmoor (corriente) - Barrios bajos
+        Garmina Olmoor, 56: cabeza de familia
+        Aldren Olmoor, 53: esposo
+        Mattis Olmoor, 32: hijo
+        Leofric Olmoor, 32: hijo
+        Amrik Olmoor, 19: hijo
+    - Harravin (corriente) - Puerto
+        Olrik Harravin, 49: cabeza de familia
+        Nikolo Harravin, 51: esposo
+    - Keldrake (corriente) - Barrios bajos
+        Adrel Keldrake, 39: cabeza de familia
+        Arlo Keldrake, 35: esposo
+        Berrin Keldrake, 18: hijo
+        Eldric Keldrake, 18: hijo
+        Stellan Keldrake, 14: hijo
+    - Ivanmar (pobre) - Barrio popular
+        Sarnia Ivanmar, 36: cabeza de familia
+        Barrel Ivanmar, 33: esposo
+        Verran Ivanmar, 9: hijo
+        Avela Ivanmar, 2: hija
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Torre Callada (casa noble; influencia 5 de 5): dirige Lucan Sundrake
+      Objetivo: lograr que vuelva a reconocerse la antigua exención de impuestos de la casa
+    - El Adoquín Callado (liga de burgueses; influencia 4 de 5): dirige Anselm Vorlane
+      Miembros: Olrik Harravin, Adrel Keldrake
+      Objetivo: pagar el nuevo empedrado de las calles principales antes de las lluvias
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Alianza: Adrel Keldrake - Olrik Harravin
+    - Deuda: Sarnia Ivanmar > Lucan Sundrake
+    - Deuda: Anselm Vorlane > Sarnia Ivanmar
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Ciudad: Fourgard
+
+UBICACIÓN: Cruce de caminos
+ANTIGÜEDAD: Madura
+GOBIERNO: Monarquía
+TAMAÑO: Gran centro urbano
+ESPECIALIDAD: Centro militar - Guarnición estratégica
+
+Esta gran ciudad se divide en 6 distritos diferenciados:
+
+El Barrio de los templos, de población pequeña, vive de su fe, con medios modestos.
+
+El Barrio noble es un lugar de rango venido a menos; tiene una población mediana.
+
+El Distrito mercantil, de población mediana, vive del comercio y ha hecho fortuna con él.
+
+El Puerto se ha enriquecido con el comercio marítimo; su población es pequeña.
+
+El Barrio popular, de población pequeña, da techo a gente con muy poco dinero.
+
+Los Barrios bajos ofrecen una vida cómoda a quien puede pagarla; la población es pequeña.
+
+COMUNIDAD:
+- Afluencia de visitantes: Muy alta - Destino de primer orden
+- Demografía: Mayormente homogénea
+- Densidad de población: Alta - Densidad urbana
+- Fuerzas del orden: Débiles
+- Delincuencia: Muy alta
+- Riqueza: Media
+- Actitud: Acogedora
+
+LUGARES EMBLEMÁTICOS:
+monumentos, castillo o fortaleza, puentes
+
+ESTABLECIMIENTOS:
+Tiendas: alquimista, herborista, posada, fabricante de armaduras, cantero, herrero, tejedor, banco, artesano del cuero, taberna, librería, alfarero, carnicero, establos, carpintero, panadero, sastre, escriba, calderero, joyero
+Servicios: curanderos, establos, gremio de magos, posada, herrero, alquiler de guardias, corredor de información, maestro de caravanas
+Lugares de culto: catedral, lugares sagrados, santuarios, altares, gran templo
+
+LUGARES DESTACADOS:
+Una herboristería lleva el nombre de La Amapola Paciente. Los pacientes esperan en un banco grabado con los nombres de los males que la casa ha curado, y algunos están tachados. Un médico itinerante que se burlaba de las hierbas se quedó una semana, se fue con la tos curada, y desde entonces escribe cartas de disculpa.
+
+Otro nombre conocido es El Fuelle Silencioso, un taller de armero. Cada hoja sale de la forja con una marca diminuta escondida junto a la empuñadura, y quien lleva la forja no quiere decir qué significa. La forja se encendió con un carbón traído del antiguo taller del fundador, y los dueños juran que desde entonces nunca se ha apagado del todo.
+
+El Cepillo Fino, una carpintería, merece una mención. Quien lleva el taller trabaja con la puerta abierta y habla a la obra como si pudiera responder. Se dice que un viejo banco del rincón lo talló la abuela de quien lleva el taller, y nadie se ha atrevido nunca a apoyarse en él.
+
+El Gato Callado es la guarida de un corredor de información. Se pide a los visitantes que se sienten de espaldas a la pared, y las sillas están dispuestas de modo que no hay otra manera de sentarse. Se dice que un mapa clavado en la pared del fondo muestra dónde está escondido cada secreto de la casa, aunque la mitad es deliberadamente falsa.
+
+Cualquier visitante oirá hablar del Templo de las Nueve Piedras. Un cofre de madera junto a la puerta recibe ofrendas de cualquier clase, y quien oficia anota cada una en un librito. Un coro que se enemistó tanto que se dividió en dos canta ahora el mismo himno desde los extremos opuestos del salón, y el eco entre ambos se considera sagrado.
+
+GENTE:
+Lucan Sundrake, de 35 años, es el rey de Fourgard. Quien lo conoce nota que está orgulloso de tener una dentadura sana y la enseña siempre. Aspira a tener un consejero honrado y aprender a escucharlo. Es de la familia Sundrake, de sangre noble, y comparte casa en el Distrito mercantil con su esposa.
+
+Varek Stenmoor, un hombre de cuarenta y pocos, es el alguacil, a cargo del orden en Fourgard. Los Stenmoor, su familia, son gente corriente. En su casa tiene a su esposa. Cuenta las puertas de cada calle, por una costumbre que ya ha salvado una vida. Daría lo que fuera por ganarse el respeto de quienes temen a la guardia.
+
+Anselm Vorlane tiene 64 años y dirige el culto del Templo de las Nueve Piedras como sacerdote principal. Lo primero que se nota es que rodea una piedra del camino antes que pasar por encima. Nació en la familia Vorlane, gente de oficio. Vive solo, y el trabajo le ocupa todo el tiempo. Su casa está en el Barrio de los templos. Se ha propuesto recorrer el santuario en silencio al amanecer sin que nadie pida nada.
+
+A los 56 años, Garmina Olmoor es la herbolaria de La Amapola Paciente. Es de la familia Olmoor, gente corriente, y comparte casa con su esposo y tres hijos. Es alguien que da dos palmadas en el hombro al paciente al final, y nunca una tercera. Quiere dar con el manantial de donde viene una famosa agua curativa.
+
+Olrik Harravin lleva El Fuelle Silencioso como armero. Es un hombre de cuarenta y tantos. Quien lo conoce nota que habla de la mercancía como de viejos amigos que han de encontrar buena casa. Los Harravin, su familia, son gente corriente. En su casa en el Puerto tiene a su esposo. Lo que más desea es ser parada favorita en el camino de todo viajero.
+
+Adrel Keldrake, de 39 años, está al frente de El Cepillo Fino como carpintera. Nunca regatea el primer día de la semana, por una vieja promesa. Aspira a vencer en tozudez a un vecino en una disputa por una valla. Nació en la familia Keldrake, gente corriente, y vive con su esposo y tres hijos.
+
+Sarnia Ivanmar, una mujer de unos treinta y cinco, es la corredora de información de El Gato Callado. Lo primero que se nota es que deja la puerta entornada un palmo para que entre la suerte. Es de la familia Ivanmar, gente de pocos recursos, y comparte casa en el Barrio popular con su esposo y dos hijos. Daría lo que fuera por recorrer una vez entero el antiguo camino de las procesiones, descalza.
+
+FACCIONES:
+La Torre Callada es una casa noble que dirige Lucan Sundrake, rey. Hoy por hoy, ninguna voz del lugar suena más fuerte que la suya. Su objetivo declarado es que vuelva a reconocerse la antigua exención de impuestos de la casa.
+
+Anselm Vorlane, sacerdote principal, dirige El Adoquín Callado, una liga de burgueses. Por ahora trabaja para pagar el nuevo empedrado de las calles principales antes de las lluvias. Cuenta con Olrik Harravin y Adrel Keldrake entre sus miembros. Es una de las voces más fuertes del lugar.
+
+Hay lazos entre vecinos que todo el mundo conoce. Adrel Keldrake y Olrik Harravin se criaron en calles vecinas y todavía arreglan sus asuntos en la misma mesa. Lucan Sundrake pagó el entierro de alguien querido para Sarnia Ivanmar, y ella lleva años devolviéndolo. Anselm Vorlane está en deuda de honor con Sarnia Ivanmar por una mentira que ella dijo una vez en su favor.
+
+RUMORES:
+1. Han visto enterrar tarros de noche, lejos de cualquier huerto, a quien se ocupa de curar.
+2. Cada semana se enciende una vela en el Templo de las Nueve Piedras por una persona que nadie de la congregación ha oído nombrar jamás, y nunca la enciende la misma mano.
+3. Todos pagan una «cuota de puerta» a un hombre al que nadie ha visto la cara, y a quien se niega le aparecen las cerraduras rellenas de cera.
+4. A un jinete con los colores de La Torre Callada no lo dejaron pasar de la puerta en una casa vecina.
+5. La gente vigila a las familias Keldrake y Harravin: cuando una tiene un invitado, la otra lo sabe en menos de una hora.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. Los tarros contienen semillas de una hierba rara que esa persona intenta cultivar en secreto, con el dinero de un paciente moribundo. La hierba escasea por la zona, y un rival quiere el sitio. Se puede vigilar lo enterrado, o revelar dónde crece la hierba.
+2. El nombre es el de un niño que una familia declaró muerto para quedarse con una herencia. Los criados de la casa encienden la vela por remordimiento, uno cada vez, y el niño vive en un orfanato lejano con otro nombre. Hay que encontrar al niño antes de que la familia sepa de las velas, o denunciar a la familia.
+3. El «hombre» es un escribiente arruinado que debe dinero a un acreedor mucho peor y tiene tres semanas para pagar. Sus chicos, contratados a toda prisa, están nerviosos y son descuidados. Si se rompe la banda, el verdadero acreedor enviará a gente dura a cobrar; si se perdona al escribiente, entregará su libro, que nombra a todos los demás deudores.
+4. Lucan Sundrake dirige La Torre Callada con un solo objetivo: que vuelva a reconocerse la antigua exención de impuestos de la casa. Actúa ofreciendo cenas a las que no se puede rechazar la invitación. Llevaba una oferta de matrimonio o de alianza, y el rechazo no fue casual. La Torre Callada no olvidará la ofensa, y alguien podría sacar partido reparándola o alimentándola.
+5. Cada familia tiene un criado que informa a la otra, y cada una cree ser la única que escucha. El vínculo entre Adrel Keldrake y Olrik Harravin lo conoce todo el mundo, pero no lo que cada cual le pide al otro en privado. Los criados servirían para hacer llegar un mensaje, o una mentira si alguien se los gana.
+
+SECRETOS:
+- Lucan Sundrake (rey): Vigila a una persona que no sospecha nada, por una preocupación difícil de nombrar.
+- Varek Stenmoor (alguacil): Aprende a bailar en secreto, y teme que lo vean.
+- Anselm Vorlane (sacerdote principal): Se quedó mirando mientras se cometía una injusticia, y desde entonces lo compensa con pequeños gestos.
+- Garmina Olmoor (herbolaria): Usa un remedio sin probar y no se lo ha dicho a nadie.
+- Olrik Harravin (armero): Se lleva algo pequeño de cada casa que visita.
+- Adrel Keldrake (carpintera): Devolvió en silencio algo que robó un amigo, y el amigo aún cree que se perdió.
+- Sarnia Ivanmar (corredora de información): Dejó que un amigo creyera ser el culpable de una pérdida que provocó ella.
+
+FACCIONES EN ACCIÓN:
+- La Torre Callada: actúa ofreciendo cenas a las que no se puede rechazar la invitación. Influencia 5 de 5.
+- El Cuervo Verde (oculta: una banda criminal), dirigida por Garmina Olmoor con Sarnia Ivanmar, Adrel Keldrake y Olrik Harravin. Quiere quedarse con el dinero de la protección de los puestos del mercado. Actúa no sacando nunca a una casa más de lo que puede soportar. Influencia 4 de 5.
+- El Adoquín Callado: actúa reuniéndose cada semana en una casa distinta para no llamar la atención. Influencia 4 de 5.
+
+RELACIONES SECRETAS:
+- Rivalidad: El Cuervo Verde y La Torre Callada han pujado una contra otra por todo lo que ha salido este año.
+- Alianza: El Cuervo Verde y El Adoquín Callado tienen un rival en común, y un rival común hace amistades rápidas.
+- Viejo rencor: Garmina Olmoor y Varek Stenmoor se enemistaron por un libro prestado que nunca volvió.
+
+==========================================================================================

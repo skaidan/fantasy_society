@@ -79,8 +79,11 @@ settlement records the **content version** it was made with, and a seed and its 
 the same settlement, byte for byte, however many options later versions add.
 
 - **Version 1** is exactly the lore of the first release. `CONTENT_VERSION` (in
-  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `1`
-  today: no option has been added yet.
+  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `2`
+  today. **Version 2** adds many traits, wants and secrets for the people (and for each role: ruler,
+  guard, priest, trader, healer, soldier): 446 traits, 332 wants and 350 secrets in the general lists,
+  and 25 to 31 more of each in every role list. They live in `society_traits_2.py`,
+  `society_wants_2.py` and `society_secrets_2.py`, one `English || Spanish` pair a line.
 - **Where it shows.** `"content": 1` in the JSON, right after `"seed"`; a `Content: 1` row next to
   the seed in the full report, the Markdown and the HTML (`Contenido: 1` in Spanish), so the web
   page shows it too.
@@ -99,7 +102,7 @@ the same settlement, byte for byte, however many options later versions add.
 
   A version below 1 or above the latest is an error (`ContentVersionError`, a `ValueError`; the
   command line stops with `argument --content: content version 3 does not exist: choose a number
-  from 1 to 1`). The same version applies to every burg and every tie of a world run.
+  from 1 to 2`). The same version applies to every burg and every tie of a world run.
 - **Not in the city profile.** The version is the choice of the reader, not a fact about the map,
   so a profile (`city-profile.schema.json`) never carries it and the same profile gives the
   settlement of whichever version is asked for.
@@ -117,7 +120,8 @@ the places and the districts. The rule is **append only**:
    1 stay where they are, word for word, because the text of an old seed depends on them. To
    improve one, add the better option in a new version.
 2. **State the version.** Wrap each new option in `added(version, option)` (from
-   `fantasy_lore.content`); an option with no mark is version 1. Then raise `CONTENT_VERSION` to
+   `fantasy_lore.content`; `added_pairs(version, block)` does it for a block of `English || Spanish`
+   lines, as the data modules of version 2 do); an option with no mark is version 1. Then raise `CONTENT_VERSION` to
    that number once, in the same change.
 3. **Keep the order of versions.** Options of a later version go after all options of an earlier
    one, so what a version sees is always a prefix of the pool (a test checks it for every pool).
