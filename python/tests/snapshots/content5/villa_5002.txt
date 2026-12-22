@@ -1,0 +1,201 @@
+==========================================================================================
+                                   SETTLEMENT: Edrinton
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                VILLA
+  Seed:                5002
+  Content:             5
+  Location:            River
+  Size:                Very Large
+  Age:                 Recent
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Commerce - Trading focus
+  Visitor Flow:        Moderate - Regular flow
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Mixed
+  Population:          Moderate
+  Leadership:          Local lord/lady
+  Law Enforcement:     Well-equipped guard
+  Attitude:            Unfriendly
+  Crime Rate:          Moderate
+  Wealth:              Average
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (19):
+    - Inn
+    - Jeweler
+    - Blacksmith
+    - Potter
+    - Leatherworker
+    - Mason
+    - Weaver
+    - Tailor
+    - Butcher
+    - Baker
+    - Scribe
+    - Armor Smith
+    - Tinker
+    - Alchemist
+    - Carpenter
+    - Stables
+    - Healer
+    - Tavern
+    - Bank
+
+  Services (3):
+    - Stables
+    - Healer
+    - Banking
+
+  Worship Places (2):
+    - Sacred Site
+    - Altar
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Stubborn Spark (Blacksmith)
+      The hammer falls in a slow, uneven rhythm that the neighbours say is a tune.
+      The family rule says that no tool is ever sold new: each hammer is lent for a year first, so the owner can learn whether the hand fits the haft.
+    - The Sharp Loom (Potter)
+      A shelf of rejected pieces stands above the bench, kept as a reminder, and every one of them is better than most things for sale elsewhere.
+      A rival once tried to hire away the maker's apprentice, and the apprentice declined on the grounds that the rival's tools were arranged badly.
+    - Altar of the Humble Star (Altar)
+      Visitors touch the stone with two fingers and then their lips, a gesture so old nobody knows its meaning.
+      Its first keeper was a child who said a voice asked her to look after it; she tended it for sixty years and never explained.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Danvel Iselbrek, lord (man, 43 years): rules
+      strokes every dog twice, once for the dog and once for luck; wants to feel the first warm wind of spring on a bare head
+    - Velissa Corrimar, captain of the guard (woman, 35 years): keeps order
+      asks "and then?" after anything anyone says; wants to learn to tell a true alibi from a good one
+    - Garmina Corrimar, keeper of the altar (woman, 32 years): leads worship
+      The Altar of the Humble Star
+      does the washing on the same weekday for decades and resents any other; wants to see an offering come back doubled, as promised by the elders
+    - Halvar Merbrek, smith (man, 60 years): runs a place
+      The Stubborn Spark
+      keeps the accounts in a book full of little drawn animals instead of figures; wants to have a chair by the fire that nobody else is allowed to sit in
+    - Lucenne Merbrek, potter (woman, 50 years): runs a place
+      The Sharp Loom
+      goes to bed with the chickens and complains of those who do not; wants to get a day off with the shop still earning
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Iselbrek (noble)
+        Danvel Iselbrek, 43: head of the family
+        Rilda Iselbrek, 66: mother
+    - Corrimar (common)
+        Velissa Corrimar, 35: head of the family
+        Garmina Corrimar, 32: wife
+        Odmar Corrimar, 15: son
+        Fiora Corrimar, 10: daughter
+        Kendric Corrimar, 3: son
+    - Merbrek (common)
+        Halvar Merbrek, 60: head of the family
+        Lucenne Merbrek, 50: sister
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Old Bell (religious order; influence 3 of 5): led by Garmina Corrimar
+      Aim: collect the tithes that are three years overdue
+    - The White Lantern (circle of the guard; influence 2 of 5): led by Velissa Corrimar
+      Aim: keep armed strangers out of the market
+    - The Grey Table (circle of retainers; influence 3 of 5): led by Danvel Iselbrek
+      Members: Halvar Merbrek
+      Aim: keep a favourite steward from being dismissed
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Old grudge: The Grey Table - The White Lantern
+    - Alliance: Danvel Iselbrek - Halvar Merbrek
+    - Alliance: Garmina Corrimar - Lucenne Merbrek
+    - Loyalty: Danvel Iselbrek > Lucenne Merbrek
+    - Alliance: Garmina Corrimar - Halvar Merbrek
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Villa: Edrinton
+
+LOCATION: River
+AGE: Recent
+SPECIALTY: Commerce - Trading focus
+
+This very large villa combines commerce and community. The settlement features both merchant activity and established community structures.
+
+COMMUNITY:
+- Visitor Flow: Moderate - Regular flow
+- Demographics: Mixed
+- Population Density: Moderate
+- Leadership: Local lord/lady
+- Law Enforcement: Well-equipped guard
+- Crime Rate: Moderate
+- Wealth: Average
+- Attitude: Unfriendly
+
+ESTABLISHMENTS:
+Shops: Inn, Jeweler, Blacksmith, Potter, Leatherworker, Mason, Weaver, Tailor, Butcher, Baker, Scribe, Armor Smith, Tinker, Alchemist, Carpenter, Stables, Healer, Tavern, Bank
+Services: Stables, Healer, Banking
+Worship: Sacred Site, Altar
+
+NOTABLE PLACES:
+Visitors will hear of The Stubborn Spark, a smithy. The hammer falls in a slow, uneven rhythm that the neighbours say is a tune. The family rule says that no tool is ever sold new: each hammer is lent for a year first, so the owner can learn whether the hand fits the haft.
+
+A pottery goes by the name of The Sharp Loom. A shelf of rejected pieces stands above the bench, kept as a reminder, and every one of them is better than most things for sale elsewhere. A rival once tried to hire away the maker's apprentice, and the apprentice declined on the grounds that the rival's tools were arranged badly.
+
+Then there is the Altar of the Humble Star. Visitors touch the stone with two fingers and then their lips, a gesture so old nobody knows its meaning. Its first keeper was a child who said a voice asked her to look after it; she tended it for sixty years and never explained.
+
+PEOPLE:
+Danvel Iselbrek, 43, is the lord of Edrinton. Those who meet him notice that he strokes every dog twice, once for the dog and once for luck. He hopes to feel the first warm wind of spring on a bare head. He comes from the Iselbrek family, of noble stock, and shares a home with his mother.
+
+Velissa Corrimar, a woman in her mid-thirties, is the captain of the guard, in charge of keeping order in Edrinton. Her people, the Corrimar family, are common folk. At home she has her wife and three children. She asks "and then?" after anything anyone says. She would give a great deal to learn to tell a true alibi from a good one.
+
+Garmina Corrimar leads the worship at the Altar of the Humble Star, and is 32 years old. The first thing you notice is that she does the washing on the same weekday for decades and resents any other. She is the wife of Velissa Corrimar, who heads the Corrimar family. She is determined to see an offering come back doubled, as promised by the elders.
+
+At 60, Halvar Merbrek is the smith of The Stubborn Spark. He comes from the Merbrek family, common folk, and shares a home with his sister. He is someone who keeps the accounts in a book full of little drawn animals instead of figures. He wants to have a chair by the fire that nobody else is allowed to sit in.
+
+Lucenne Merbrek runs The Sharp Loom as a potter. She is a woman in her early fifties. Those who meet her notice that she goes to bed with the chickens and complains of those who do not. She is the sister of Halvar Merbrek, who heads the Merbrek family. What she wants most is to get a day off with the shop still earning.
+
+FACTIONS:
+The Old Bell is a religious order, led by Garmina Corrimar, a keeper of the altar. It has enough weight to tip a close decision. Its declared aim is to collect the tithes that are three years overdue.
+
+Velissa Corrimar, a captain of the guard, leads The White Lantern, a circle of the guard. For now it is working to keep armed strangers out of the market. Few fear it, and a few rely on it. The Grey Table and The White Lantern have not spoken since a trial in which each blamed the other.
+
+The Grey Table, a circle of retainers, is headed by Danvel Iselbrek, a lord. Halvar Merbrek is one of its people. It wants to keep a favourite steward from being dismissed. Anyone who wants to be heard here takes its opinion into account.
+
+Some ties between neighbours are common knowledge. Danvel Iselbrek and Halvar Merbrek served together through a hard winter and have backed each other ever since. Garmina Corrimar and Lucenne Merbrek are the only people who remember how the old festival was done, and they teach it to the young each year. Danvel Iselbrek believes that Lucenne Merbrek is the only one who sees what the settlement needs. Garmina Corrimar and Halvar Merbrek pooled their savings to buy an ox, and the ox has outlived two quarrels.
+
+RUMOURS:
+1. Everyone knows the law here is strong, and a stranger has been seen testing it with small offences to see what happens.
+2. Some of the first inhabitants swear that a stranger was there before them, sleeping in the lee of a boulder, and that he left before dawn without a word.
+3. A debt collector who knocked on Danvel Iselbrek's door was turned away by Halvar Merbrek, who happened to be passing.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The stranger is an inspector in disguise sent to assess the watch, and his marks are mixed: the officers are honest but slow. He will write a report that decides whether the watch is reinforced or reformed. Honest dealing with him will count.
+2. The stranger was a surveyor who selected the site for a distant lord and wanted it kept secret to buy the land cheaply. He is the true founder and has claims. He will return in a few years to demand rent. The settlers can prepare a case.
+3. Halvar Merbrek was not passing: he was waiting. They have agreed that an attack on the purse of one is met by both. The collector has gone to tell those who sent him, and they will come back with more patience or with other friends.
+
+SECRETS:
+- Danvel Iselbrek (lord): Has appointed a favourite to a position on a bribe, and the favourite is incompetent.
+- Velissa Corrimar (captain of the guard): Holds a song of a lost anchorage, which is sung nowhere else, and teaches it to nobody.
+- Garmina Corrimar (keeper of the altar): Has suppressed a petition from the poorest streets because it would have embarrassed a patron.
+- Halvar Merbrek (smith): Has made a perfect copy of a famous treasure and does not know which one is on display.
+- Lucenne Merbrek (potter): Rented out the same stall to two vendors, and takes a bit of both.
+
+FACTIONS AT WORK:
+- The Old Bell: works by refusing the rites to those who defy the order. Influence 3 of 5.
+- The White Lantern: works by training the young men of the settlement for nothing. Influence 2 of 5.
+- The Grey Table: works by keeping the keys of rooms that others forget. Influence 3 of 5.
+
+SECRET RELATIONS:
+- Debt: The Old Bell pays The White Lantern a share every year and calls it a gift.
+- Blackmail: The Grey Table can show that the fortune of Velissa Corrimar began with a stolen cart.
+- Debt: The Grey Table agreed to send its best cook to every feast of The Old Bell until a debt of honour is paid.
+
+==========================================================================================

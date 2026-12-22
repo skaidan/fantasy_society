@@ -1,0 +1,174 @@
+==========================================================================================
+                                   SETTLEMENT: Corvham
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                VILLAGE
+  Seed:                5000
+  Content:             5
+  Location:            Swamp - Marshland resources
+  Size:                Tiny
+  Age:                 Long-lived
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Forestry - Timber and wood
+  Visitor Flow:        High - On trade route
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Mixed - Multiple cultures
+  Population:          Moderate
+  Leadership:          Council of elders
+  Law Enforcement:     Militia
+  Attitude:            Hostile - Suspicious of outsiders
+  Crime Rate:          Very High - Constant crime
+  Wealth:              Impoverished
+
+ADVERSITIES
+------------------------------------------------------------------------------------------
+    - Betrayal - Treachery or theft (Severe)
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (3):
+    - Weaver
+    - Potter
+    - Tinker
+
+  Services (1):
+    - Miller
+
+  Worship Places (1):
+    - Sacred Grove
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Patient Needle (Weaver)
+      Customers are asked to sit and watch the work for a moment before they speak, and many leave without asking anything.
+      The maker once refused an enormous commission because the customer insisted on being rushed, and the story of the refusal is now the shop's best advertisement.
+    - The Hollow Cedar (Sacred Grove)
+      Birds are strangely quiet near the oldest trunk, and loud everywhere else.
+      The oldest tree is said to have grown from a staff planted by the first keeper, who wished only to rest and never walked again.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Ilmara Fendmoor, elder (woman, 73 years): sits on the council
+      seats visitors lower than herself and apologises for the furniture; wants to learn to be at peace with a god who does not answer
+    - Odmar Juldrake, elder (man, 57 years): sits on the council
+      has a favourite door in the house, and uses all the others to confuse visitors; wants to follow a fox to its den and let it be
+    - Orlan Marravin, elder (man, 71 years): sits on the council
+      deals out punishments slowly and pardons quickly, and enjoys neither; wants to see a long feud end through goodwill between the two houses, not force
+    - Berit Marravin, elder (woman, 63 years): sits on the council
+      sews pockets into every garment, and loses things in all of them; wants to persuade the most stubborn person in the room to change course
+    - Sarnia Fendmoor, militia captain (woman, 49 years): keeps order
+      keeps a cudgel polished like a treasure and has hardly ever used it; wants to hear an echo that sings back
+    - Helmer Valbrek, keeper of the grove (man, 59 years): leads worship
+      The Hollow Cedar
+      introduces people to each other with a flourish and gets half the names wrong; wants to sing the evening office alone in an empty hall and feel heard
+    - Lorvin Balkor, weaver (man, 37 years): runs a place
+      The Patient Needle
+      likes Mondays, which no one else does, and is therefore alone on them; wants to be remembered for one very good deed and no others
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Fendmoor (common)
+        Ilmara Fendmoor, 73: head of the family
+        Sarnia Fendmoor, 49: daughter
+    - Juldrake (common)
+        Odmar Juldrake, 57: head of the family
+        Edrina Juldrake, 51: wife
+        Renvar Juldrake, 25: son
+        Arlen Juldrake, 17: daughter
+    - Marravin (common)
+        Orlan Marravin, 71: head of the family
+        Berit Marravin, 63: sister
+    - Valbrek (poor)
+        Helmer Valbrek, 59: head of the family
+        Celdra Valbrek, 85: mother
+    - Balkor (common)
+        Lorvin Balkor, 37: head of the family
+        Vilmara Balkor, 42: wife
+
+MODIFIERS
+------------------------------------------------------------------------------------------
+  density: -3
+  adversity: +0
+  wealth: -3
+  crime: +0
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Village: Corvham
+
+LOCATION: Swamp - Marshland resources
+AGE: Long-lived
+SPECIALTY: Forestry - Timber and wood
+
+This tiny village lives mostly from forestry, timber and firewood.
+Several cultures live side by side in the community. The population density is moderate.
+Most people live in destitution. The villagers are hostile and suspicious of outsiders.
+
+The village has suffered 1 adversity: a severe betrayal through treachery or theft.
+
+COMMUNITY:
+- Visitor Flow: High - On trade route
+- Leadership: Council of elders
+- Law Enforcement: Militia
+- Crime Rate: Very High - Constant crime
+- Population Wealth: Impoverished
+- Community Attitude: Hostile - Suspicious of outsiders
+
+ESTABLISHMENTS:
+Shops: Weaver, Potter, Tinker
+Services: Miller
+Worship: Sacred Grove
+
+NOTABLE PLACES:
+The Patient Needle, a weaver's workshop, deserves a mention. Customers are asked to sit and watch the work for a moment before they speak, and many leave without asking anything. The maker once refused an enormous commission because the customer insisted on being rushed, and the story of the refusal is now the shop's best advertisement.
+
+The Hollow Cedar is a sacred grove. Birds are strangely quiet near the oldest trunk, and loud everywhere else. The oldest tree is said to have grown from a staff planted by the first keeper, who wished only to rest and never walked again.
+
+PEOPLE:
+Ilmara Fendmoor, 73, is one of those who govern Corvham, as an elder. Those who meet her notice that she seats visitors lower than herself and apologises for the furniture. She hopes to learn to be at peace with a god who does not answer. She comes from the Fendmoor family, common folk, and shares a home with a 49-year-old daughter.
+
+Odmar Juldrake, a man in his late fifties, sits among the rulers of Corvham as an elder. His people, the Juldrake family, are common folk. At home he has his wife and two children. He has a favourite door in the house, and uses all the others to confuse visitors. He would give a great deal to follow a fox to its den and let it be.
+
+Orlan Marravin shares in the government of Corvham as an elder, and is 71 years old. The first thing you notice is that he deals out punishments slowly and pardons quickly, and enjoys neither. He was born into the Marravin family, common folk, and lives with his sister. He is determined to see a long feud end through goodwill between the two houses, not force.
+
+At 63, Berit Marravin has a say in how Corvham is governed, as an elder. She is the sister of Orlan Marravin, who heads the Marravin family. She is someone who sews pockets into every garment, and loses things in all of them. She wants to persuade the most stubborn person in the room to change course.
+
+Sarnia Fendmoor is the militia captain, in charge of keeping order in Corvham. She is a woman in her late forties. Those who meet her notice that she keeps a cudgel polished like a treasure and has hardly ever used it. She is the daughter of Ilmara Fendmoor, who heads the Fendmoor family. What she wants most is to hear an echo that sings back.
+
+Helmer Valbrek, 59, leads the worship at The Hollow Cedar. He introduces people to each other with a flourish and gets half the names wrong. He hopes to sing the evening office alone in an empty hall and feel heard. He was born into the Valbrek family, people of little means, and lives with his mother.
+
+Lorvin Balkor, a man in his late thirties, is the weaver of The Patient Needle. The first thing you notice is that he likes Mondays, which no one else does, and is therefore alone on them. He comes from the Balkor family, common folk, and shares a home with his wife. He would give a great deal to be remembered for one very good deed and no others.
+
+TIES:
+Some ties between neighbours are common knowledge. Helmer Valbrek borrowed from Orlan Marravin the money to start out and has not yet finished paying it back. Helmer Valbrek has twice outbid Ilmara Fendmoor for the same fields, and Ilmara Fendmoor keeps count. Lorvin Balkor taught Orlan Marravin the rules of a hard game, and they have played it on every holiday.
+
+RUMOURS:
+1. They say a pattern displayed in the window of The Patient Needle is changed every dawn, and each new one is a copy of something stolen from a neighbour.
+2. The ruling council has not met in full since one seat fell vacant, and the others say it is only an illness.
+3. Lorvin Balkor keeps a key to a locked place that nobody has ever seen opened.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. A rival works with a spy who sketches the neighbours' designs and passes them to the workshop's apprentice, who does not know the source. The apprentice is honest and would be dismayed to learn. A frank talk would stop it without scandal.
+2. The member is dead, killed in an accident the others hide because her vote held the balance on a dispute; they vote in her name. If it comes out, every decision of the past month can be challenged. One clerk knows and has doubts. Bury the truth, confess it, or use it.
+3. Lorvin Balkor and Sarnia Fendmoor use it to meet, and what is inside binds them. Lorvin Balkor and Sarnia Fendmoor know who really started the fire that was blamed on a beggar. If somebody forces the lock, both will say it was always empty.
+
+SECRETS:
+- Ilmara Fendmoor (elder): Has a heart that sometimes skips, and fears a fall would be the end of it.
+- Odmar Juldrake (elder): Betrayed a friend's confidence out of jealousy and the friend has never found out.
+- Orlan Marravin (elder): Is far less well off than he lets it be known, and the treasury is hollow.
+- Berit Marravin (elder): Has appointed a favourite to a position on a bribe, and the favourite is incompetent.
+- Sarnia Fendmoor (militia captain): Gave false evidence once, for the sake of the greater good, and has not forgiven herself.
+- Helmer Valbrek (keeper of the grove): Has lost the sense of any presence in the sanctuary, and goes on as before.
+- Lorvin Balkor (weaver): Was somebody else in another place, a watchman who opened a postern to an army and has been counting the cost.
+
+SECRET RELATIONS:
+- Shared secret: Lorvin Balkor and Sarnia Fendmoor know who really started the fire that was blamed on a beggar.
+- Blackmail: Odmar Juldrake kept the note that Berit Marravin wrote in anger and brings it out when a vote is close.
+
+==========================================================================================

@@ -1,0 +1,201 @@
+==========================================================================================
+                                    ENCLAVE: Edrinton
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Villa
+  Semilla:                   5002
+  Contenido:                 5
+  Ubicación:                 Río
+  Tamaño:                    Muy grande
+  Antigüedad:                Reciente
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Comercio - Enfoque comercial
+  Afluencia de visitantes:   Moderada - Flujo regular
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Mixta
+  Densidad de población:     Moderada
+  Liderazgo:                 Señor o señora local
+  Fuerzas del orden:         Guardia bien equipada
+  Actitud:                   Antipática
+  Delincuencia:              Moderada
+  Riqueza:                   Media
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (19):
+    - Posada
+    - Joyero
+    - Herrero
+    - Alfarero
+    - Artesano del cuero
+    - Cantero
+    - Tejedor
+    - Sastre
+    - Carnicero
+    - Panadero
+    - Escriba
+    - Fabricante de armaduras
+    - Calderero
+    - Alquimista
+    - Carpintero
+    - Establos
+    - Curandero
+    - Taberna
+    - Banco
+
+  Servicios (3):
+    - Establos
+    - Curandero
+    - Servicios bancarios
+
+  Lugares de culto (2):
+    - Lugar sagrado
+    - Altar
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Chispa Terca (Herrero)
+      El martillo cae con un ritmo lento e irregular que los vecinos aseguran que es una melodía.
+      La regla de la familia dice que ninguna herramienta se vende nueva: cada martillo se presta un año antes, para saber si la mano se ajusta al mango.
+    - El Telar Afilado (Alfarero)
+      Sobre el banco hay un estante de piezas rechazadas, guardadas como recordatorio, y cada una es mejor que la mayoría de lo que se vende en otras partes.
+      Un rival intentó una vez llevarse al aprendiz de quien lleva el taller, y el aprendiz declinó alegando que las herramientas del rival estaban mal ordenadas.
+    - Altar de la Estrella Humilde (Altar)
+      Los visitantes tocan la piedra con dos dedos y luego se los llevan a los labios, un gesto tan antiguo que nadie sabe qué significa.
+      Su primera guardiana fue una niña que decía que una voz le había pedido que lo cuidara; lo atendió durante sesenta años y nunca dio explicaciones.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Danvel Iselbrek, señor (hombre, 43 años): gobierna
+      acaricia dos veces a cada perro, una por el perro y otra por la suerte; quiere sentir el primer viento tibio de primavera en la cabeza descubierta
+    - Velissa Corrimar, capitana de la guardia (mujer, 35 años): mantiene el orden
+      pregunta «¿y luego?» después de todo lo que se le dice; quiere aprender a distinguir una coartada verdadera de una buena
+    - Garmina Corrimar, guardiana del altar (mujer, 32 años): dirige el culto
+      El Altar de la Estrella Humilde
+      hace la colada el mismo día de la semana desde hace décadas y se ofende si otro la hace; quiere ver volver doblada una ofrenda, como prometían los antiguos
+    - Halvar Merbrek, herrero (hombre, 60 años): lleva un lugar
+      La Chispa Terca
+      lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras; quiere tener junto al fuego una silla en la que nadie más pueda sentarse
+    - Lucenne Merbrek, alfarera (mujer, 50 años): lleva un lugar
+      El Telar Afilado
+      se acuesta con las gallinas y se queja de quienes no; quiere tener un día libre y que la tienda siga ganando
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Iselbrek (noble)
+        Danvel Iselbrek, 43: cabeza de familia
+        Rilda Iselbrek, 66: madre
+    - Corrimar (corriente)
+        Velissa Corrimar, 35: cabeza de familia
+        Garmina Corrimar, 32: esposa
+        Odmar Corrimar, 15: hijo
+        Fiora Corrimar, 10: hija
+        Kendric Corrimar, 3: hijo
+    - Merbrek (corriente)
+        Halvar Merbrek, 60: cabeza de familia
+        Lucenne Merbrek, 50: hermana
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Campana Vieja (orden religiosa; influencia 3 de 5): dirige Garmina Corrimar
+      Objetivo: cobrar los diezmos atrasados desde hace tres años
+    - La Linterna Blanca (círculo de la guardia; influencia 2 de 5): dirige Velissa Corrimar
+      Objetivo: mantener a los forasteros armados fuera del mercado
+    - La Mesa Gris (círculo de allegados; influencia 3 de 5): dirige Danvel Iselbrek
+      Miembros: Halvar Merbrek
+      Objetivo: evitar que despidan a un mayordomo apreciado
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Viejo rencor: La Mesa Gris - La Linterna Blanca
+    - Alianza: Danvel Iselbrek - Halvar Merbrek
+    - Alianza: Garmina Corrimar - Lucenne Merbrek
+    - Lealtad: Danvel Iselbrek > Lucenne Merbrek
+    - Alianza: Garmina Corrimar - Halvar Merbrek
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Villa: Edrinton
+
+UBICACIÓN: Río
+ANTIGÜEDAD: Reciente
+ESPECIALIDAD: Comercio - Enfoque comercial
+
+Esta villa, de tamaño muy grande, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.
+
+COMUNIDAD:
+- Afluencia de visitantes: Moderada - Flujo regular
+- Demografía: Mixta
+- Densidad de población: Moderada
+- Liderazgo: Señor o señora local
+- Fuerzas del orden: Guardia bien equipada
+- Delincuencia: Moderada
+- Riqueza: Media
+- Actitud: Antipática
+
+ESTABLECIMIENTOS:
+Tiendas: posada, joyero, herrero, alfarero, artesano del cuero, cantero, tejedor, sastre, carnicero, panadero, escriba, fabricante de armaduras, calderero, alquimista, carpintero, establos, curandero, taberna, banco
+Servicios: establos, curandero, servicios bancarios
+Lugares de culto: lugar sagrado, altar
+
+LUGARES DESTACADOS:
+Cualquier visitante oirá hablar de La Chispa Terca, una herrería. El martillo cae con un ritmo lento e irregular que los vecinos aseguran que es una melodía. La regla de la familia dice que ninguna herramienta se vende nueva: cada martillo se presta un año antes, para saber si la mano se ajusta al mango.
+
+Una alfarería lleva el nombre de El Telar Afilado. Sobre el banco hay un estante de piezas rechazadas, guardadas como recordatorio, y cada una es mejor que la mayoría de lo que se vende en otras partes. Un rival intentó una vez llevarse al aprendiz de quien lleva el taller, y el aprendiz declinó alegando que las herramientas del rival estaban mal ordenadas.
+
+Otro lugar conocido es el Altar de la Estrella Humilde. Los visitantes tocan la piedra con dos dedos y luego se los llevan a los labios, un gesto tan antiguo que nadie sabe qué significa. Su primera guardiana fue una niña que decía que una voz le había pedido que lo cuidara; lo atendió durante sesenta años y nunca dio explicaciones.
+
+GENTE:
+Danvel Iselbrek, de 43 años, es el señor de Edrinton. Quien lo conoce nota que acaricia dos veces a cada perro, una por el perro y otra por la suerte. Aspira a sentir el primer viento tibio de primavera en la cabeza descubierta. Es de la familia Iselbrek, de sangre noble, y comparte casa con su madre.
+
+Velissa Corrimar, una mujer de unos treinta y cinco, es la capitana de la guardia, a cargo del orden en Edrinton. Los Corrimar, su familia, son gente corriente. En su casa tiene a su esposa y tres hijos. Pregunta «¿y luego?» después de todo lo que se le dice. Daría lo que fuera por aprender a distinguir una coartada verdadera de una buena.
+
+Garmina Corrimar tiene 32 años y dirige el culto del Altar de la Estrella Humilde. Lo primero que se nota es que hace la colada el mismo día de la semana desde hace décadas y se ofende si otro la hace. Es la esposa de Velissa Corrimar, cabeza de la familia Corrimar. Se ha propuesto ver volver doblada una ofrenda, como prometían los antiguos.
+
+A los 60 años, Halvar Merbrek es el herrero de La Chispa Terca. Es de la familia Merbrek, gente corriente, y comparte casa con su hermana. Es alguien que lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras. Quiere tener junto al fuego una silla en la que nadie más pueda sentarse.
+
+Lucenne Merbrek lleva El Telar Afilado como alfarera. Es una mujer de cincuenta y pocos. Quien la conoce nota que se acuesta con las gallinas y se queja de quienes no. Es la hermana de Halvar Merbrek, cabeza de la familia Merbrek. Lo que más desea es tener un día libre y que la tienda siga ganando.
+
+FACCIONES:
+La Campana Vieja es una orden religiosa que dirige Garmina Corrimar, guardiana del altar. Pesa lo bastante para inclinar una decisión reñida. Su objetivo declarado es cobrar los diezmos atrasados desde hace tres años.
+
+Velissa Corrimar, capitana de la guardia, dirige La Linterna Blanca, un círculo de la guardia. Por ahora trabaja para mantener a los forasteros armados fuera del mercado. Pocos lo temen, y unos cuantos cuentan con él. La Mesa Gris y La Linterna Blanca no se hablan desde un juicio en que cada cual culpó a la otra parte.
+
+Al frente de La Mesa Gris, un círculo de allegados, está Danvel Iselbrek, señor. Entre los suyos está Halvar Merbrek. Quiere evitar que despidan a un mayordomo apreciado. Quien quiere hacerse oír aquí suele tener en cuenta su opinión.
+
+Hay lazos entre vecinos que todo el mundo conoce. Danvel Iselbrek y Halvar Merbrek compartieron un invierno muy duro y desde entonces se respaldan. Garmina Corrimar y Lucenne Merbrek son las únicas personas que recuerdan cómo se hacía la fiesta antigua, y cada año se la enseñan a los jóvenes. Danvel Iselbrek cree que Lucenne Merbrek es la única persona que ve lo que necesita el lugar. Garmina Corrimar y Halvar Merbrek juntaron sus ahorros para comprar un buey, y el buey ha sobrevivido a dos disputas.
+
+RUMORES:
+1. Todos saben que la ley aquí es fuerte, y a un forastero lo han visto probarla con pequeñas infracciones para ver qué ocurre.
+2. Algunos de los primeros habitantes juran que un forastero estaba allí antes que ellos, durmiendo al abrigo de un peñasco, y que se fue antes del alba sin una palabra.
+3. Un cobrador que llamó a la puerta de Danvel Iselbrek fue despachado por Halvar Merbrek, que pasaba por allí.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. El forastero es un inspector disfrazado enviado a evaluar la guardia, y sus notas son desiguales: los oficiales son honrados pero lentos. Escribirá un informe que decidirá si la guardia se refuerza o se reforma. El trato franco con él contará.
+2. El forastero era un agrimensor que eligió el emplazamiento para un señor lejano y quería mantenerlo en secreto para comprar la tierra barata. Es el verdadero fundador y tiene derechos. Volverá dentro de unos años a exigir renta. Los pobladores pueden preparar su defensa.
+3. Halvar Merbrek no pasaba por allí: esperaba. Han acordado que un ataque a la bolsa de uno lo responden los dos. El cobrador ha ido a contárselo a quienes lo enviaron, y volverán con más paciencia o con otros amigos.
+
+SECRETOS:
+- Danvel Iselbrek (señor): Ha nombrado a un favorito para un puesto a cambio de un soborno, y el favorito es incompetente.
+- Velissa Corrimar (capitana de la guardia): Conoce la canción de un fondeadero perdido, que no se canta en ningún otro sitio, y no se la enseña a nadie.
+- Garmina Corrimar (guardiana del altar): Ha frenado una petición de las calles más pobres porque habría avergonzado a un protector.
+- Halvar Merbrek (herrero): Hizo una copia perfecta de un famoso tesoro y no sabe cuál de las dos está expuesta.
+- Lucenne Merbrek (alfarera): Alquiló el mismo puesto a dos vendedores, y cobra un poco a los dos.
+
+FACCIONES EN ACCIÓN:
+- La Campana Vieja: actúa negando los ritos a quienes desafían a la orden. Influencia 3 de 5.
+- La Linterna Blanca: actúa adiestrando gratis a los jóvenes del lugar. Influencia 2 de 5.
+- La Mesa Gris: actúa guardando las llaves de estancias que los demás olvidan. Influencia 3 de 5.
+
+RELACIONES SECRETAS:
+- Deuda: La Campana Vieja paga cada año una parte a La Linterna Blanca y lo llama regalo.
+- Chantaje: La Mesa Gris puede demostrar que la fortuna de Velissa Corrimar empezó con un carro robado.
+- Deuda: La Mesa Gris acordó enviar a su mejor cocinero a cada banquete de La Campana Vieja hasta saldar una deuda de honor.
+
+==========================================================================================
