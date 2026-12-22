@@ -144,6 +144,7 @@ the story.
 | Decision | Status |
 |---|---|
 | Minimum Python version | 3.10 (taken in phase 0.5) |
+| Building plans: store plan data or link to watabou | link only, with a small recipe for the places the lore names (phase 12) |
 | Society generators in TypeScript: finish or remove | removed (phase 3) |
 | Break CLI / class names or keep deprecated aliases | break, no aliases (phase 2) |
 | Delete `docs/archive/` | deleted (phase 4) |

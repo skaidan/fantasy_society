@@ -32,6 +32,7 @@ Node 20+. ESLint 9 flat config in `eslint.config.mjs`. Tests load samples from t
 | `services/PopulationDistributor` | seeded distribution of a total population across classified buildings into households (`distributePopulation`); `generateStatistics(occupancies, requestedPopulation?)` reports `unhoused` |
 | `services/population/` | pure helpers: `households.ts` (household and role creation, taking an `Rng`) and `statistics.ts` (`generateStatistics(occupancies)`) |
 | `services/CityProfile`, `services/districtCharacter` | `buildCityProfile(city, { name, population, seed })` builds the city profile (see below); `deriveDistrictCharacter` derives a district's type and wealth from its name and building mix |
+| `plans/` | pure, offline building-plan links: plan seed per building (`planSeed`), Dwellings and One Page Dungeon URL builders and parsers, plan rules per building type (`PLAN_RULES`, `buildingPlan`), footprint to Dwellings bit map (`footprintToPlan`); see "Building plan links" below |
 | `cli.ts` | `fantasy-city` command (`main(argv, io)`); not part of the library entry |
 | `utils/` | geometry helpers and type guards (`isPolygonRing`), seeded Mulberry32 `Rng` (`createRng`, `resolveRng`) |
 
@@ -231,6 +232,15 @@ and the watabou preview link.
 - Tests: `tests/azgaar/` with small trimmed fixtures (`tests/azgaar/fixtures/README.md`). With
   `FANTASY_CITY_AZGAAR_DIR=<folder with world-Full.json, world-123456789.map and burg-links.json>`
   the live test compares every link byte for byte.
+
+### Building plan links (`plans/`)
+
+Steps 1 to 4 of [BUILDING_PLANS_STUDY.md](BUILDING_PLANS_STUDY.md) section 6.6. Links only: the owner chose not to store plan data. No command, no file and no profile field uses this yet, and nothing here touches the network.
+
+- `buildingId(mapSeed, index)` is `building:<mapSeed>:<index>`; `planSeed(mapSeed, index)` is `1 + fnv1a(id) mod 2147483646`. The type is not part of it.
+- `dwellingsUrl({ seed, tags, floors, rooms, footprint, name })` and `onePageDungeonUrl({ seed, tags, name })` build the links; `parseDwellingsUrl` and `parseOnePageDungeonUrl` read them back and throw `PlanUrlError` for another host, scheme, path, user info, port, repeated parameter or unknown tag. `entrance` is left out (TODO: untested).
+- `PLAN_RULES[type]` gives tool, tags, room set and floors (poor houses 1, common 2, merchants and nobles 3). `buildingPlan({ type, mapSeed, index, polygon?, cellSize?, poor?, name? })` gives `{ tool, recipe, url }`, plus `footprint` (with `overlap`) when a polygon and a cell size are given, or `{ tool: null, reason }` for warehouse, mill, forge, market, castle and other.
+- `cellSizeFromAreas(areas)` is one cell size per city (side whose square is a twentieth of the median building area). `footprintToPlan(ring, cellSize)` returns `{ plan, w, h, cells, overlap, cellSize, shrunk }`, or `undefined` for a degenerate polygon. On the three samples it fits 11 by 11 for 98.3 to 99.2 percent of the buildings, with a mean overlap of 0.884 to 0.890.
 
 ### Planned
 
