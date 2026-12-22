@@ -7,9 +7,8 @@ written from the stored data and draws nothing.
 """
 
 import re
-from collections.abc import Sequence
 
-from .content import visible
+from .content import FRAMED_FROM, added, current, framed, visible
 from .dice import derived_rng
 from .district_lore import ROLLED, district_paragraphs
 from .i18n import Language, LocalizedText, district_name, upper_first
@@ -221,6 +220,14 @@ OPENING_EN = [
     "{A_kind} goes by the name of {name}.",
     "Then there is {name}, {a_kind}.",
     "{name}, {a_kind}, deserves a mention.",
+    added(9, "Here is {name}, {a_kind}."),
+    added(9, "{A_kind} is called {name}."),
+    added(9, "Another place worth knowing is {name}, {a_kind}."),
+    added(9, "Not to be missed is {name}, {a_kind}."),
+    added(9, "{name} is {a_kind}, and worth a visit."),
+    added(9, "Among the places to know is {name}, {a_kind}."),
+    added(9, "{name} is a name worth knowing: {a_kind}."),
+    added(9, "Nor should {name}, {a_kind}, be forgotten."),
 ]
 OPENING_ES = [
     "{name} es {a_kind}.",
@@ -228,6 +235,14 @@ OPENING_ES = [
     "{A_kind} lleva el nombre de {name}.",
     "Otro nombre conocido es {name}, {a_kind}.",
     "{name}, {a_kind}, merece una mención.",
+    added(9, "Aquí está {name}, {a_kind}."),
+    added(9, "{A_kind} se llama {name}."),
+    added(9, "Otro lugar que conviene conocer es {name}, {a_kind}."),
+    added(9, "No hay que dejar de ver {name}, {a_kind}."),
+    added(9, "{name} es {a_kind}, y merece una visita."),
+    added(9, "Entre los lugares que conviene conocer está {name}, {a_kind}."),
+    added(9, "{name} es un nombre que conviene conocer: {a_kind}."),
+    added(9, "Tampoco hay que olvidar {name}, {a_kind}."),
 ]
 # Entries whose name already says what they are ("Shrine of ..."): the opening does not repeat it
 NAMED_OPENING_EN = [
@@ -236,6 +251,14 @@ NAMED_OPENING_EN = [
     "The {name} is a place the faithful know well.",
     "Then there is the {name}.",
     "The {name} deserves a mention.",
+    added(9, "The {name} is where the faithful go."),
+    added(9, "Worshippers know the {name}."),
+    added(9, "Another place of worship is the {name}."),
+    added(9, "The {name} is worth a visit."),
+    added(9, "Prayers are offered at the {name}."),
+    added(9, "The {name} is a holy place."),
+    added(9, "Nor is the {name} to be forgotten."),
+    added(9, "The faithful gather at the {name}."),
 ]
 NAMED_OPENING_ES = [
     "{El} {name} es un lugar de culto.",
@@ -243,10 +266,36 @@ NAMED_OPENING_ES = [
     "{El} {name} es un lugar que los fieles conocen bien.",
     "Otro lugar conocido es {el} {name}.",
     "{El} {name} merece una mención.",
+    added(9, "{El} {name} es adonde acuden los fieles."),
+    added(9, "Los fieles conocen {el} {name}."),
+    added(9, "Otro lugar de culto es {el} {name}."),
+    added(9, "{El} {name} merece una visita."),
+    added(9, "En {el} {name} se elevan oraciones."),
+    added(9, "{El} {name} es un lugar sagrado."),
+    added(9, "Tampoco hay que olvidar {el} {name}."),
+    added(9, "Los fieles se reúnen en {el} {name}."),
 ]
 FEMININE_PREFIXES = ("Catedral", "Capilla")
 # "Then there is ..." cannot open the section
 FIRST_OPENINGS = (0, 1, 2, 4)
+# From content version 9 the order of the openings is the settlement's own, so the rule is on the
+# frame itself: these are never the first of the section
+NOT_FIRST = frozenset(
+    {
+        "Then there is {name}, {a_kind}.",
+        "Otro nombre conocido es {name}, {a_kind}.",
+        "Then there is the {name}.",
+        "Otro lugar conocido es {el} {name}.",
+        "Another place worth knowing is {name}, {a_kind}.",
+        "Otro lugar que conviene conocer es {name}, {a_kind}.",
+        "Nor should {name}, {a_kind}, be forgotten.",
+        "Tampoco hay que olvidar {name}, {a_kind}.",
+        "Another place of worship is the {name}.",
+        "Otro lugar de culto es {el} {name}.",
+        "Nor is the {name} to be forgotten.",
+        "Tampoco hay que olvidar {el} {name}.",
+    }
+)
 
 
 def _articles_es(name: str) -> dict[str, str]:
@@ -282,12 +331,24 @@ WHERE_EN = [
     "It lies in {d}.",
     "{D} is where it stands.",
     "It is in {d}.",
+    added(9, "It is found in {d}."),
+    added(9, "Its place is in {d}."),
+    added(9, "It can be found in {d}."),
+    added(9, "It is to be found in {d}."),
+    added(9, "It is set in {d}."),
+    added(9, "{D} is where it is."),
 ]
 WHERE_ES = [
     "Está en {d}.",
     "Se encuentra en {d}.",
     "Se alza en {d}.",
     "Queda en {d}.",
+    added(9, "Se halla en {d}."),
+    added(9, "Su sitio está en {d}."),
+    added(9, "Se puede encontrar en {d}."),
+    added(9, "Puede verse en {d}."),
+    added(9, "Se levanta en {d}."),
+    added(9, "{D} es donde está."),
 ]
 
 
@@ -301,14 +362,27 @@ def district_phrase(district: District, language: Language) -> str:
 
 
 def where_sentence(
-    place: NotablePlace, index: int, districts: list[District], language: Language
+    place: NotablePlace,
+    index: int,
+    districts: list[District],
+    language: Language,
+    key: str = "",
 ) -> str:
     """The sentence that tells the district of a place, or nothing when it has none."""
     if place.district is None:
         return ""
     where = district_phrase(districts[place.district], language)
-    templates: Sequence[str] = visible(WHERE_EN if language is Language.EN else WHERE_ES)
-    return templates[index % len(templates)].format(d=where, D=upper_first(where))
+    templates = WHERE_EN if language is Language.EN else WHERE_ES
+    template = framed(templates, index, f"{key}/places.where")
+    return template.format(d=where, D=upper_first(where))
+
+
+def _opening_frames(place: NotablePlace, language: Language) -> tuple[list[str], str]:
+    """The opening frames that fit a place (and the name of their slot)."""
+    en = language is Language.EN
+    if place.kind in PREFIXES:
+        return (NAMED_OPENING_EN if en else NAMED_OPENING_ES), "places.opening.named"
+    return (OPENING_EN if en else OPENING_ES), "places.opening"
 
 
 def place_paragraph(
@@ -316,36 +390,43 @@ def place_paragraph(
     index: int,
     language: Language,
     districts: list[District] | None = None,
+    key: str = "",
 ) -> str:
     """The paragraph of one place: its name and kind, where it stands (when the map says),
     its trait and its story."""
     en = language is Language.EN
     a_kind = ENTRIES[place.kind][1 if en else 2]
-    if place.kind in PREFIXES:
-        templates = NAMED_OPENING_EN if en else NAMED_OPENING_ES
-    else:
-        templates = OPENING_EN if en else OPENING_ES
-    frames = visible(templates)
-    opening = frames[index % len(frames)].format(
+    templates, slot = _opening_frames(place, language)
+    opening = framed(templates, index, f"{key}/{slot}").format(
         name=place.name.get(language),
         a_kind=a_kind,
         A_kind=upper_first(a_kind),
         **_articles_es(place.name.es),
     )
-    where = where_sentence(place, index, districts, language) if districts else ""
+    where = where_sentence(place, index, districts, language, key) if districts else ""
     parts = [opening, where, place.trait.get(language), place.story.get(language)]
     return " ".join(part for part in parts if part)
 
 
 def place_paragraphs(
-    places: list[NotablePlace], language: Language, districts: list[District] | None = None
+    places: list[NotablePlace],
+    language: Language,
+    districts: list[District] | None = None,
+    key: str = "",
 ) -> list[str]:
     """One paragraph per place. The first opening depends on the first name, without dice, so
     that settlements do not all introduce their places with the same sentences."""
     if not places:
         return []
-    start = FIRST_OPENINGS[sum(map(ord, places[0].name.en)) % len(FIRST_OPENINGS)]
-    return [place_paragraph(p, start + i, language, districts) for i, p in enumerate(places)]
+    key = key or places[0].name.en  # with no settlement given, its first place tells it apart
+    if current() < FRAMED_FROM:
+        start = FIRST_OPENINGS[sum(map(ord, places[0].name.en)) % len(FIRST_OPENINGS)]
+    else:  # the first opening is the first of the settlement's order that may begin the section
+        frames, slot = _opening_frames(places[0], language)
+        start = 0
+        while framed(frames, start, f"{key}/{slot}") in NOT_FIRST:
+            start += 1
+    return [place_paragraph(p, start + i, language, districts, key) for i, p in enumerate(places)]
 
 
 # What a district paragraph adds for the places that stand there: the first, then the others
@@ -354,42 +435,77 @@ STAND_EN = [
     "Here stands {P}.",
     "{P} is found here.",
     "You will find {P} here.",
+    added(9, "{P} is here."),
+    added(9, "{P} sits here."),
+    added(9, "In this district stands {P}."),
+    added(9, "{P} can be found here."),
+    added(9, "Here you will come upon {P}."),
+    added(9, "Here is where {P} stands."),
+    added(9, "Here one finds {P}."),
+    added(9, "The district holds {P}."),
 ]
 ALSO_EN = [
     "{P} also stands here.",
     "In the same district stands {P}.",
     "{P} is here too.",
+    added(9, "Close by stands {P}."),
+    added(9, "{P} is also found here."),
+    added(9, "Here as well is {P}."),
+    added(9, "The same district holds {P} as well."),
+    added(9, "Not far off is {P}."),
+    added(9, "Another place here is {P}."),
+    added(9, "You will also find {P} here."),
 ]
 STAND_ES = [
     "{P} se alza aquí.",
     "Aquí se encuentra {P}.",
     "Aquí está {P}.",
     "En este distrito se encuentra {P}.",
+    added(9, "{P} está aquí."),
+    added(9, "{P} queda aquí."),
+    added(9, "En este distrito se alza {P}."),
+    added(9, "{P} se halla aquí."),
+    added(9, "Aquí puede verse {P}."),
+    added(9, "Aquí es donde está {P}."),
+    added(9, "Aquí se halla {P}."),
+    added(9, "El distrito acoge {P}."),
 ]
 ALSO_ES = [
     "También se alza aquí {P}.",
     "En el mismo distrito está {P}.",
     "Aquí está también {P}.",
+    added(9, "Cerca se alza {P}."),
+    added(9, "{P} se halla también aquí."),
+    added(9, "También aquí está {P}."),
+    added(9, "El mismo distrito acoge también {P}."),
+    added(9, "No lejos de allí está {P}."),
+    added(9, "Otro sitio de este distrito es {P}."),
+    added(9, "Aquí también encontrarás {P}."),
 ]
 
 
-def district_place_sentences(places: list[NotablePlace], language: Language, variant: int) -> str:
+def district_place_sentences(
+    places: list[NotablePlace], language: Language, variant: int, key: str = ""
+) -> str:
     """What a district paragraph says of the notable places in it: one sentence for each, with
     the variant counted (never rolled) so neighbouring districts do not read alike."""
     en = language is Language.EN
     stand, also = (STAND_EN, ALSO_EN) if en else (STAND_ES, ALSO_ES)
-    first, more = visible(stand), visible(also)
     sentences = []
     for i, place in enumerate(places):
-        templates: Sequence[str] = first if i == 0 else more
-        template = templates[(variant + i) % len(templates)]
+        template = framed(
+            stand if i == 0 else also, variant + i, f"{key}/places.{'stand' if i == 0 else 'also'}"
+        )
         ref = place_ref(place, language, start=template.startswith("{P}"))
         sentences.append(template.format(P=ref))
     return " ".join(sentences)
 
 
 def districts_with_places(
-    districts: list[District], language: Language, places: list[NotablePlace]
+    districts: list[District],
+    language: Language,
+    places: list[NotablePlace],
+    key: str = "",
 ) -> list[str]:
     """One paragraph per district, with a sentence for each notable place that stands in it;
     a district with no place says nothing new."""
@@ -398,6 +514,6 @@ def districts_with_places(
     for index in range(len(districts)):
         here = [p for p in places if p.district == index]
         if here:
-            paragraphs[index] += " " + district_place_sentences(here, language, counted)
+            paragraphs[index] += " " + district_place_sentences(here, language, counted, key)
             counted += 1
     return paragraphs

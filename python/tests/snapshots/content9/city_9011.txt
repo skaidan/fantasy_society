@@ -1,0 +1,289 @@
+==========================================================================================
+                                 SETTLEMENT: Rivencaster
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CITY
+  Seed:                9011
+  Content:             9
+  Location:            Valley
+  Size:                Large
+  Age:                 Old
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Mixed - Balanced development
+  Visitor Flow:        Very High - Major destination
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Homogeneous
+  Population:          High - Urban density
+  Leadership:          Theocracy
+  Law Enforcement:     Weak
+  Attitude:            Unfriendly
+  Crime Rate:          Moderate
+  Wealth:              Poor
+
+DISTRICTS
+------------------------------------------------------------------------------------------
+    - Merchant District: Large, Poor
+    - Military Quarter: Large, Poor
+    - Temple Quarter: Medium, Rich
+    - Harbor: Medium, Rich
+    - Market Square: Large, Poor
+    - Noble Quarter: Medium, Poor
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (20):
+    - Tinker
+    - Baker
+    - Tailor
+    - Potter
+    - Inn
+    - Mason
+    - Armor Smith
+    - Jeweler
+    - Weaver
+    - Alchemist
+    - Butcher
+    - Tavern
+    - Leatherworker
+    - Scribe
+    - Stables
+    - Carpenter
+    - Library
+    - Blacksmith
+    - Herbalist
+    - Bank
+
+  Services (8):
+    - Inn
+    - Caravan Master
+    - Banking
+    - Mages Guild
+    - Information Broker
+    - Guard Hire
+    - Guides
+    - Stables
+
+  Worship Places (5):
+    - Shrines
+    - Altars
+    - Cathedral
+    - Great Temple
+    - Sacred Sites
+
+  Landmarks (3):
+    - Bridges
+    - Library
+    - Plazas
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Fine Thimble (Tailor)
+      Samples of grain, thread and clay are laid out on a tray, and visitors are asked to feel each before asking for anything.
+      A burned workbench in the corner was left as it was after a fire, and the maker says it reminds them to keep a bucket close.
+    - The Ringing Nail (Armor Smith)
+      The air smells of hot iron and burnt hair, because horse hooves are trimmed at the door.
+      It is said the second owner won the forge by lifting the anvil with one hand, and that the dent in the floor is where the anvil was set down.
+    - The Wandering Comet (Mages Guild)
+      A row of small brass bells hangs from the ceiling, and they ring whenever someone tells a lie nearby.
+      A story tells of a spell so large that it has been cast one syllable at a time over four generations, and is still in progress.
+    - The Early Satchel (Guides)
+      Spare bootlaces, string and needles hang in bundles from the rafters, free to anyone who has the sense to ask.
+      Every departure is toasted with weak tea, since a strong drink was once blamed for sending a party in the wrong direction.
+    - Temple of the Open Rain (Great Temple)
+      A great painted eye looks down from the dome, and the faithful say that it blinks when a lie is told.
+      A lamp here has been kept burning since before the oldest priest was born, and a sacristan's only duty is to trim it.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Faren Norbrek, high priest (man, 66 years): rules
+      Harbor
+      agrees at once to small requests and never to large ones, whoever asks; wants to carry on with the work of somebody who left it unfinished
+    - Caldra Estrake, constable (woman, 52 years): keeps order
+      Military Quarter
+      always asks "and where were you going?" a moment before the answer matters; wants to get an honest look at the faces behind the masks of the festival
+    - Arlo Irrimar, keeper of the shrines (man, 69 years): leads worship
+      Harbor
+      names the face on every coin out loud before passing it on; wants to recover a keepsake he was forced to part with one lean winter
+    - Ludvik Galbrake, tailor (man, 66 years): runs a place
+      The Fine Thimble; Harbor
+      gives a pinch of salt with every deal, for luck; wants to wear shoes that never get wet
+    - Carine Garrimar, armorer (woman, 33 years): runs a place
+      The Ringing Nail; Harbor
+      never complains aloud, and has a very expressive back; wants to plant a row of lavender that scents the whole lane
+    - Nikolo Zandrake, guildmaster of the mages (man, 68 years): runs a place
+      The Wandering Comet; Market Square
+      will not start work before a pot of something has been put on to cook; wants to recover something that was taken years ago
+    - Tarsa Norbrek, guide (woman, 35 years): runs a place
+      The Early Satchel; Harbor
+      sells everything with an anecdote that cannot be true; wants to open the shop on the first morning of a new season to a queue
+    - Gerrin Nalbrek, senior priest (man, 41 years): runs a place
+      The Temple of the Open Rain; Market Square
+      sleeps with boots on, even in a bed; wants to stop looking over his shoulder on the road home
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Norbrek (common) - Harbor
+        Faren Norbrek, 66: head of the family
+        Helmina Norbrek, 67: wife
+        Tarsa Norbrek, 35: daughter
+        Benna Norbrek, 30: daughter
+        Velmar Norbrek, 26: son
+    - Estrake (common) - Military Quarter
+        Caldra Estrake, 52: head of the family
+        Marvela Estrake, 8: daughter
+    - Irrimar (craft) - Harbor
+        Arlo Irrimar, 69: head of the family
+        Ferrisa Irrimar, 67: wife
+    - Galbrake (merchant) - Harbor
+        Ludvik Galbrake, 66: head of the family
+        Adrel Galbrake, 60: wife
+    - Garrimar (craft) - Harbor
+        Carine Garrimar, 33: head of the family
+        Verran Garrimar, 37: husband
+        Hadrel Garrimar, 6: son
+        Lurina Garrimar, 4: daughter
+    - Zandrake (craft) - Market Square
+        Nikolo Zandrake, 68: head of the family
+        Arlen Zandrake, 42: daughter
+        Salvine Zandrake, 26: granddaughter
+    - Nalbrek (common) - Market Square
+        Gerrin Nalbrek, 41: head of the family
+        Naldo Nalbrek, 31: brother
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The White Shield (circle of the guard; influence 3 of 5): led by Caldra Estrake
+      Aim: put an end to the duels that the young nobles fight at dawn
+    - The Black Drum (popular movement; influence 1 of 5): led by Tarsa Norbrek
+      Members: Gerrin Nalbrek, Ludvik Galbrake
+      Aim: win a chapel where the poor are not made to stand at the back
+    - The White Roof (league of burghers; influence 4 of 5): led by Carine Garrimar
+      Members: Faren Norbrek
+      Aim: uncover who has been forging the city's weights
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Debt: The Black Drum > The White Shield
+    - Old grudge: Arlo Irrimar - Carine Garrimar
+    - Old grudge: Caldra Estrake - Gerrin Nalbrek
+    - Debt: Tarsa Norbrek > The White Roof
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+City: Rivencaster
+
+LOCATION: Valley
+AGE: Old
+GOVERNMENT: Theocracy
+SIZE: Large Urban Center
+SPECIALTY: Mixed - Balanced development
+
+This large city is divided into 6 distinct districts:
+
+The Merchant District, with a large population, depends on trade, but there is little profit in it.
+
+The Military Quarter is a military district with a lean purse; it has a large population.
+
+The Temple Quarter, with a middling population, lives for its faith, and faith has made it rich.
+
+The Harbor has grown rich on seagoing trade; its population is middling.
+
+The Market Square, with a large population, gets by on small deals and thin margins.
+
+The Noble Quarter is a seat of rank fallen on hard times; the population is middling.
+
+COMMUNITY:
+- Visitor Flow: Very High - Major destination
+- Demographics: Homogeneous
+- Population Density: High - Urban density
+- Law Enforcement: Weak
+- Crime Rate: Moderate
+- Wealth: Poor
+- Attitude: Unfriendly
+
+MAJOR LANDMARKS:
+Bridges, Library, Plazas
+
+ESTABLISHMENTS:
+Shops: Tinker, Baker, Tailor, Potter, Inn, Mason, Armor Smith, Jeweler, Weaver, Alchemist, Butcher, Tavern, Leatherworker, Scribe, Stables, Carpenter, Library, Blacksmith, Herbalist, Bank
+Services: Inn, Caravan Master, Banking, Mages Guild, Information Broker, Guard Hire, Guides, Stables
+Worship: Shrines, Altars, Cathedral, Great Temple, Sacred Sites
+
+NOTABLE PLACES:
+The Fine Thimble is a tailor's shop, and worth a visit. Samples of grain, thread and clay are laid out on a tray, and visitors are asked to feel each before asking for anything. A burned workbench in the corner was left as it was after a fire, and the maker says it reminds them to keep a bucket close.
+
+Visitors will hear of The Ringing Nail, an armorer's forge. The air smells of hot iron and burnt hair, because horse hooves are trimmed at the door. It is said the second owner won the forge by lifting the anvil with one hand, and that the dent in the floor is where the anvil was set down.
+
+Then there is The Wandering Comet, a mages' guildhall. A row of small brass bells hangs from the ceiling, and they ring whenever someone tells a lie nearby. A story tells of a spell so large that it has been cast one syllable at a time over four generations, and is still in progress.
+
+Here is The Early Satchel, a guides' lodge. Spare bootlaces, string and needles hang in bundles from the rafters, free to anyone who has the sense to ask. Every departure is toasted with weak tea, since a strong drink was once blamed for sending a party in the wrong direction.
+
+Prayers are offered at the Temple of the Open Rain. A great painted eye looks down from the dome, and the faithful say that it blinks when a lie is told. A lamp here has been kept burning since before the oldest priest was born, and a sacristan's only duty is to trim it.
+
+PEOPLE:
+Faren Norbrek, aged 66, is the high priest who answers for Rivencaster. He would give a great deal to carry on with the work of somebody who left it unfinished. He is one of the Norbrek family, common folk. He lives in the Harbor with his wife and three children. It is said of him that he agrees at once to small requests and never to large ones, whoever asks.
+
+Caldra Estrake, a woman in her early fifties, keeps the peace in Rivencaster as a constable. Nobody doubts that she always asks "and where were you going?" a moment before the answer matters. She shares a roof with an 8-year-old daughter: the Estrake family, common folk. She hopes to get an honest look at the faces behind the masks of the festival.
+
+Here lives Arlo Irrimar, 69, who leads the worship of Rivencaster as a keeper of the shrines. The first thing you notice is that he names the face on every coin out loud before passing it on. He is determined to recover a keepsake he was forced to part with one lean winter. The Irrimar family, craftsfolk, is his own, and he has his wife under his roof in the Harbor.
+
+Ludvik Galbrake answers for The Fine Thimble as a tailor, and is 66 years old. He keeps his home with his wife. The Galbrake family are merchants. He is someone who gives a pinch of salt with every deal, for luck. He dreams of the day he can wear shoes that never get wet.
+
+Carine Garrimar, 33, is in charge of The Ringing Nail as an armorer. She would like nothing better than to plant a row of lavender that scents the whole lane. Those who meet her notice that she never complains aloud, and has a very expressive back. She is the head of the Garrimar family, craftsfolk, and has her husband and two children at home in the Harbor.
+
+Nikolo Zandrake looks after The Wandering Comet as a guildmaster of the mages. He has lived 68 years. What he wants most is to recover something that was taken years ago. His people, the Zandrake family, are craftsfolk. At home he has a 42-year-old daughter and a granddaughter. He is the sort who will not start work before a pot of something has been put on to cook.
+
+Tarsa Norbrek has seen 35 winters, and is a guide and runs The Early Satchel. People say that she sells everything with an anecdote that cannot be true. More than anything, she wants to open the shop on the first morning of a new season to a queue. She is the daughter of Faren Norbrek, who heads the Norbrek family.
+
+At 41, Gerrin Nalbrek has charge of the Temple of the Open Rain as a senior priest. He lives with his brother, as part of the Nalbrek family, common folk. He wants to stop looking over his shoulder on the road home. Everyone who deals with him learns that he sleeps with boots on, even in a bed.
+
+FACTIONS:
+The White Shield is a circle of the guard run by Caldra Estrake, a constable. Its people are working to put an end to the duels that the young nobles fight at dawn. It has its share of a say here. The White Shield paid the costs of the last trial of The Black Drum, and the account is still not settled.
+
+The Black Drum is a popular movement. At its head is Tarsa Norbrek, a guide. It has set itself to win a chapel where the poor are not made to stand at the back. It has Gerrin Nalbrek and Ludvik Galbrake among its own. It is easy to overlook.
+
+The White Roof is a league of burghers, and its leader is Carine Garrimar, an armorer. Its word reaches well beyond its own door. Faren Norbrek is one of its people. For now it is working to uncover who has been forging the city's weights. Tarsa Norbrek owes The White Roof the price of a horse that carried her out of danger.
+
+Some ties between neighbours are common knowledge. Carine Garrimar sold something that had belonged to the one who taught Arlo Irrimar, and he has kept count of the years. Gerrin Nalbrek left Caldra Estrake off the guest list of a wedding, and the slight is still remembered.
+
+RUMOURS:
+1. People from the Noble Quarter swear that every night a covered cart carries something from there to the Temple Quarter, and comes back empty.
+2. Customers at The Fine Thimble say that the thread of every garment finished this month has a single red stitch hidden in a seam.
+3. They say the old head-tax has come back, and that the collector counts every person and every goat.
+4. The watch has begun to knock before it enters a house, and nobody knows who gave the order.
+5. Tarsa Norbrek has put up a new sign over The Early Satchel, and nobody knows who painted it.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The cart carries pawned heirlooms: a lender in the Temple Quarter has been buying up what families in the Noble Quarter pawned and will sell the lot to a collector from abroad. The families could still redeem the key pieces, but not at that price. Recover them, or let them go.
+2. The red stitch is a sign that the garment was made by a worker under duress, and a sympathetic hand is signalling for help. A debt-bound worker is held in the back room against all will by a cruel creditor. The signal could be answered.
+3. The collector is a grandson of the last man to hold the office, hoping to revive a hereditary post. He has no authority, only a family claim, and the money goes into his own pocket. Complaints have gone nowhere. A letter to the right authority would end it.
+4. Caldra Estrake gave it, quietly, because she has an agenda of her own and a feared watch cannot. Some like the change; others think it a sign of weakness. A criminal who has noticed will use the extra moment.
+5. The painter was a person of the quarter who owes Tarsa Norbrek a favour, and the sign carries a secret mark that a few customers understand. Tarsa Norbrek is working to an end of her own and the mark brings those customers. A rival has noticed and is looking for the key.
+
+SECRETS:
+- Faren Norbrek (high priest): Is secretly promised to two people in two different valleys, and each thinks the other is a cousin.
+- Caldra Estrake (constable): Sold a stranger a horse, a bed and a lie about the road ahead, and has heard the stranger did not arrive.
+- Arlo Irrimar (keeper of the shrines): Has a stranger's address, and a letter to deliver, and has not found the courage.
+- Ludvik Galbrake (tailor): Has an exclusive contract with a supplier who is secretly the owner of a rival firm.
+- Carine Garrimar (armorer): Has been quietly buying the debts of a failing rival, with the aim of ruining the rival with a single call.
+- Nikolo Zandrake (guildmaster of the mages): Courts a person by leaving small repairs done at the door, and has never signed one.
+- Tarsa Norbrek (guide): Turned down a place in a caravan going to a famous seat of learning, and has wondered ever since.
+- Gerrin Nalbrek (senior priest): Keeps an old, forbidden version of the rite and performs it when alone.
+
+FACTIONS AT WORK:
+- The White Shield: works by lighting the torches early and putting them out late. Influence 3 of 5.
+- The Black Drum: works by winning over a weary guard with a kind word. Influence 1 of 5.
+- The White Roof: works by sponsoring a clock or a statue with its name on it. Influence 4 of 5.
+
+SECRET RELATIONS:
+- Debt: The White Roof promised The White Shield a share of any inheritance it receives, and a will has just been read.
+- Alliance: Ludvik Galbrake and Nikolo Zandrake go on the same pilgrimage every spring and carry each other's offerings.
+- Debt: Faren Norbrek sold Ludvik Galbrake a cow that turned out to be barren, and owes the price back.
+
+==========================================================================================

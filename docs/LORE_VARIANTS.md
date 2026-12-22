@@ -329,7 +329,7 @@ a settlement) want a few hundred. Both languages together, each option written o
 | Notable place traits and stories | 8 to 12 a family | 80 a family | ranks 7 and 8 |
 | Faction goals and methods | 10 a kind | 60 a kind | ranks 10 and 14 |
 | Why a head lives alone | 6 | 30 | rank 15 |
-| Frames of the people and faction paragraphs and the place openings | 3 to 5 a slot, chosen by position | 20 a slot, picked by a draw or a hash, not by position | the hidden repeat of section 2 |
+| Frames of the people and faction paragraphs and the place openings | 3 to 5 a slot, chosen by position (version 8); 8 to 14 a slot, in the order of the settlement (version 9) | 20 a slot | the hidden repeat of section 2 |
 | District paragraphs | 3 a kind and wealth | 12 | cities |
 | Fortification, village and other label prose | one phrase a label | 3 a label, picked by a draw | the sections at 94% recycled |
 | Ties of towns | 3 a kind, 1 to 3 secrets | 15 a kind, 8 secrets | a world has 3.7 a burg |
@@ -356,9 +356,9 @@ script and updates the numbers here):
    lives alone in content version 7: see "Step 4a results", "Step 4b results" and "Step 4c results"
    below.
 5. Notable places: traits and stories. **Done** in content version 8: see "Step 5 results".
-6. Frames chosen by position: a draw (or a hash of the seed) for the people paragraph, the faction
+6. Frames chosen by position: a hash of the settlement for the people paragraph, the faction
    paragraph, the place openings; this needs the version, because it changes the text of every
-   old seed.
+   old seed. **Done** in content version 9: see "Step 6 results".
 7. Professions, and the label prose of the fortification, village and other generators.
 8. Districts and the world and map sentences.
 9. Ties between towns.
@@ -611,6 +611,56 @@ Notable places show in every settlement (two to six of them), so a reader met a 
 after 5 settlements in version 7 and meets one after about 10 in version 8: the median reaches the
 target of 10 for the traits and nearly for the stories. The families with fewer than 80 texts
 are the pools to grow next, by appending a version 9 block.
+
+### Step 6 results (content version 9, the frames in the order of each settlement)
+
+Until version 8 the person, faction and place paragraphs took their sentence frames by position:
+`frames[number % len(frames)]`, with the number of the person, the faction or the place. So the
+first person of every settlement opened the same way, the second the same way, and so on, and a
+reader who read ten settlements met the same shapes in the same order ten times (the "hidden
+repeat" of section 2: the sentences of the people were 21% recycled even with a 3000-option pool of
+traits). Version 9 changes the rule and adds frames:
+
+* **The rule.** `content.framed(options, number, key)` is `counted` before version 9 (so versions 1
+  to 8 are byte for byte what they were). From version 9 it sorts the options the version may use
+  by `sha256("<key>:<position of the option>")` and returns the `number`-th of that order. The key
+  is the seed and the name of the settlement plus the name of the slot (`people.opening`,
+  `people.trait`, `people.want`, `people.home`, `people.alone`, `people.pred.<role>`,
+  `people.order`, `factions.opening`, `factions.goal`, `factions.members.many` and `.one`,
+  `factions.strength.<level>`, `factions.order`, `places.opening`, `places.opening.named`,
+  `places.where`, `places.stand`, `places.also`). It uses no random stream, so no data of any
+  version changes; inside one settlement neighbours still never repeat until the list is used up,
+  and two settlements get different orders. A place section never opens with a frame that goes on
+  from a previous one ("Then there is...", "Another place worth knowing is..."): the first opening
+  is the first of the order that may begin the section (this replaces `FIRST_OPENINGS` in
+  version 9). The district paragraphs of `district_lore` are not part of this step.
+* **The frames** (English and Spanish, appended with `added(9, ...)`; before, after, per slot):
+  openings of a person 5 to 13, trait 4 to 13, want 5 to 14, home (with relatives) 3 to 12, alone 3
+  to 10; the sentence about what a person is (`_pred`) 1 to 3 a role and place before, 6 to 11
+  after; orders of the person's sentences 3 to 6; faction openings 3 to 12, goals 3 to 13, members
+  2 to 9, strengths 4 to 8 or 9 a level, orders 4 to 6; place openings 5 to 13 (both kinds), where
+  a place stands 4 to 10, what a district says of its first place 4 to 12 and of the others 3 to
+  10. In all about 390 new frames in each language. The target of 20 a slot was not reached: the
+  writing stopped where more would have meant padding.
+
+The same mixed run (3000 settlements, seeds 1 to 3000), English text, every sentence masked as in
+section 2:
+
+| Section | Sentences each | Distinct, v8 | Distinct, v9 | Median to a repeat, v8 | v9 | Recycled in 10, v8 | v9 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| People | 29.6 / 29.2 | 14812 | 35949 | 2 | 2 | 21% | 10% |
+| Factions | 13.9 / 14.5 | 3269 | 7191 | 2 | 2 | 34% | 24% |
+| Notable places | 10.0 / 10.0 | 2358 | 2721 | 4 | 5 | 13% | 8% |
+
+(The two columns of "sentences each" are version 8 and version 9.) The section shares fall by a
+half for the people, by about a third for the factions and the places. The median to a repeat of
+the people stays at 2 because a section of 30 sentences repeats some sentence at once; what the
+number that matters shows is the share recycled, and the number of distinct sentences, which more
+than doubles. The most common first opening over 200 settlements (the first person, the first
+faction, the first place) was used by 100%, 100% and 27% of them in version 8 and by 14%, 11% and
+13% in version 9 (a test asks for under 25%, `tests/test_frames_more.py`). And `--content 1` to
+`--content 8` give byte for byte what they gave before (4800 settlements as data and 4176 as the
+full text, in both languages, with and without the players' view, for each version, against main).
 
 ## What was not measured
 

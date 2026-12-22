@@ -1,0 +1,319 @@
+==========================================================================================
+                                     ENCLAVE: Erdalis
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Capital
+  Semilla:                   9021
+  Contenido:                 9
+  Ubicación:                 Grandes llanuras
+  Tamaño:                    Enorme
+  Antigüedad:                Antigua
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Núcleo comercial - Dominio del comercio
+  Afluencia de visitantes:   Extrema - Peregrinación internacional
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Mayormente homogénea
+  Densidad de población:     Extremadamente alta - Núcleo urbano denso
+  Liderazgo:                 Teocracia
+  Fuerzas del orden:         Guarnición del ejército
+  Actitud:                   Acogedora
+  Delincuencia:              Muy alta
+  Riqueza:                   Extremadamente pudiente
+
+INFLUENCIA REGIONAL
+------------------------------------------------------------------------------------------
+  Regiones gobernadas:       3
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (22):
+    - Fabricante de armaduras
+    - Panadero
+    - Banco
+    - Herrero
+    - Carnicero
+    - Carpintero
+    - Herborista
+    - Posada
+    - Joyero
+    - Artesano del cuero
+    - Librería
+    - Cantero
+    - Alfarero
+    - Escriba
+    - Establos
+    - Sastre
+    - Taberna
+    - Calderero
+    - Tejedor
+    - Alquimista
+    - Tienda de magia
+    - Artífice
+
+  Servicios (11):
+    - Grandes posadas
+    - Establos
+    - Maestros curanderos
+    - Casas de banca
+    - Herreros
+    - Compañías de guardia
+    - Red de información
+    - Maestro de caravanas
+    - Gremio de magos
+    - Guarida de ladrones
+    - Eruditos
+
+  Lugares de culto (7):
+    - Gran catedral
+    - Distrito de los templos
+    - Templos sagrados
+    - Santuarios
+    - Altares
+    - Comunidades monásticas
+    - Órdenes sagradas
+
+  Lugares emblemáticos (8):
+    - Gran palacio
+    - Academia
+    - Museo
+    - Universidad
+    - Teatro
+    - Complejo portuario
+    - Gran biblioteca
+    - Puertas
+
+  Edificios gubernamentales (6):
+    - Palacio real
+    - Parlamento
+    - Tesorería
+    - Tribunales
+    - Archivos
+    - Edificios ministeriales
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Herradura Terca (Herrero)
+      Sobre la puerta hay una hoja de sierra doblada en forma de sonrisa, y se dice que está así a propósito.
+      Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.
+    - El Helecho Paciente (Herborista)
+      El té llega siempre exactamente a la temperatura que necesita quien lo bebe, aunque nadie lo haya visto medir.
+      Aquí se guarda un registro de todas las enfermedades tratadas, pero las páginas están escritas en una clave que solo tres personas llegaron a aprender.
+    - El Telar Cuidadoso (Artesano del cuero)
+      Las piezas siempre salen del taller envueltas en tela, y quien trabaja no dice por qué.
+      El taller estuvo a punto de cerrar por una inundación y se salvó porque los vecinos subieron todas las piezas al piso de arriba en una sola noche.
+    - El Volumen Largo (Librería)
+      Tras un panel corredizo hay una salita con solo libros ilustrados, y una silla baja para quien ha olvidado cómo se lee.
+      Se dice que alguien que tomó prestado un libro sobre la paciencia lo devolvió esa misma semana, y se le dijo que la lección estaba completa.
+    - La Linterna Gris (Compañías de guardia)
+      Un banco largo junto a la puerta aloja una fila de guardias a sueldo, todos sentados igual y todos mirándote de la misma manera.
+      Un antiguo guardia volvió tras veinte años para ver si el viejo banco seguía allí, se sentó en él y estuvo una hora sin decir palabra.
+    - Santuario de las Tres Velas (Santuarios)
+      Piedras del tamaño de una mano pintadas con ojos se amontonan en un lado, y quien visita las vuelve boca abajo si se siente observado.
+      Cada generación cambia quien cuida el santuario, y no se elige por la sangre sino por quien se encuentra sentado a su lado un amanecer.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Odmar Marlane, sumo sacerdote (hombre, 55 años): gobierna
+      remienda los muebles con parches tan gruesos que lo mejor es la reparación; quiere cavar una zanja que por fin detenga las crecidas de primavera
+    - Zelmira Yelmar, general de la guarnición (mujer, 64 años): mantiene el orden
+      tiene aprendido el aliento de la calle y se inquieta cuando cambia; quiere enterrar una disputa compartiendo una comida con la otra parte
+    - Merric Skarmoor, prelado (hombre, 69 años): dirige el culto
+      se despide tres veces antes de irse y aun así da media vuelta; quiere dejar que otro se lleve el mérito y quedarse tan contento
+    - Vidal Helmark, herrero (hombre, 52 años): lleva un lugar
+      La Herradura Terca
+      se duerme a mitad de cualquier frase, incluso la propia; quiere transmitir un truco del oficio a alguien que sepa usarlo bien
+    - Isaura Casvane, herbolaria (mujer, 39 años): lleva un lugar
+      El Helecho Paciente
+      espera a que el paciente haya terminado de hablar antes de tocar nada; quiere ver descansar a los enfermos en una sala con ventana y vistas
+    - Irena Lorbrek, talabartera (mujer, 46 años): lleva un lugar
+      El Telar Cuidadoso
+      recuerda todos los precios que se han pagado por cualquier cosa y los cita en los peores momentos; quiere cerrar la única cuenta que lleva años abierta
+    - Kirsel Quillmar, bibliotecaria (mujer, 55 años): lleva un lugar
+      El Volumen Largo
+      empieza cada tarea despejando la mesa, y a veces acaba ahí; quiere ser buscada por quienes antes ignoraban sus consejos
+    - Quenna Radbrake, capitana de compañía (mujer, 56 años): lleva un lugar
+      La Linterna Gris
+      habla con una mano siempre cerca del cinto; quiere guardar la puerta durante un vendaval sin dejar el puesto ni una vez
+    - Valdra Dunvik, guardiana del santuario (mujer, 68 años): lleva un lugar
+      El Santuario de las Tres Velas
+      sostiene que toda oración es oída y que algunas simplemente no son contestadas; quiere dormir sin pensar en una decisión que no se puede deshacer
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Marlane (noble)
+        Odmar Marlane, 55: cabeza de familia
+        Tarsa Marlane, 33: hija
+    - Yelmar (noble)
+        Zelmira Yelmar, 64: cabeza de familia
+        Maelis Yelmar, 62: esposa
+        Emelin Yelmar, 35: hija
+        Marek Yelmar, 35: hijo
+        Derric Yelmar, 21: hijo
+    - Skarmoor (corriente)
+        Merric Skarmoor, 69: cabeza de familia
+        Ulvane Skarmoor, 63: esposa
+    - Helmark (artesana)
+        Vidal Helmark, 52: cabeza de familia
+        Garmina Helmark, 57: esposa
+        Valmira Helmark, 79: madre
+        Drumil Helmark, 28: hijo
+    - Casvane (corriente)
+        Isaura Casvane, 39: cabeza de familia
+        Edmar Casvane, 34: esposo
+    - Lorbrek (artesana)
+        Irena Lorbrek, 46: cabeza de familia
+        Caldra Lorbrek, 62: madre
+    - Quillmar (corriente)
+        Kirsel Quillmar, 55: cabeza de familia
+        Melchor Quillmar, 31: hijo
+    - Radbrake (corriente)
+        Quenna Radbrake, 56: cabeza de familia
+        Alvira Radbrake, 35: hija
+    - Dunvik (corriente)
+        Valdra Dunvik, 68: cabeza de familia
+        Felmar Dunvik, 71: esposo
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - El Portón Dorado (círculo de la guardia; influencia 4 de 5): dirige Quenna Radbrake
+      Miembros: Zelmira Yelmar
+      Objetivo: acabar con los robos que empezaron esta temporada
+    - El Compás Gris (círculo de estudiosos; influencia 3 de 5): dirige Kirsel Quillmar
+      Objetivo: ganar una ayuda para comprar tinta, pergamino y velas durante el año
+    - El Cepillo Callado (gremio de gente de oficio; influencia 3 de 5): dirige Irena Lorbrek
+      Miembros: Vidal Helmark
+      Objetivo: comprar los solares de los talleres antes de que suban de precio
+    - El Cisne Viejo (partido de la corte; influencia 5 de 5): dirige Odmar Marlane
+      Miembros: Valdra Dunvik, Merric Skarmoor
+      Objetivo: conseguir que se llame del frente a un general hostil
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Alianza: El Portón Dorado - El Cisne Viejo
+    - Deuda: Merric Skarmoor > Irena Lorbrek
+    - Alianza: Kirsel Quillmar - Odmar Marlane
+    - Lealtad: Isaura Casvane > Quenna Radbrake
+    - Lealtad: Zelmira Yelmar > Vidal Helmark
+    - Rivalidad: Irena Lorbrek - Isaura Casvane
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Capital: Erdalis
+
+UBICACIÓN: Grandes llanuras
+ANTIGÜEDAD: Antigua
+GOBIERNO: Teocracia
+TAMAÑO: Enorme ciudad imperial
+ESPECIALIDAD: Núcleo comercial - Dominio del comercio
+INFLUENCIA REGIONAL: Gobierna 3 regiones
+
+Esta enorme capital es el centro administrativo y cultural de un vasto reino. La ciudad combina una infraestructura de gobierno con una arquitectura grandiosa y un extenso comercio.
+
+EDIFICIOS GUBERNAMENTALES:
+palacio real, parlamento, tesorería, tribunales, archivos, edificios ministeriales
+
+LUGARES EMBLEMÁTICOS:
+gran palacio, academia, museo, universidad, teatro, complejo portuario, gran biblioteca, puertas
+
+COMUNIDAD:
+- Afluencia de visitantes: Extrema - Peregrinación internacional
+- Demografía: Mayormente homogénea
+- Densidad de población: Extremadamente alta - Núcleo urbano denso
+- Fuerzas del orden: Guarnición del ejército
+- Delincuencia: Muy alta
+- Riqueza: Extremadamente pudiente
+- Actitud: Acogedora
+
+COMERCIO Y SERVICIOS:
+Tiendas y comerciantes: fabricante de armaduras, panadero, banco, herrero, carnicero, carpintero, herborista, posada, joyero, artesano del cuero, librería, cantero, alfarero, escriba, establos, sastre, taberna, calderero, tejedor, alquimista, tienda de magia, artífice
+Servicios: grandes posadas, establos, maestros curanderos, casas de banca, herreros, compañías de guardia, red de información, maestro de caravanas, gremio de magos, guarida de ladrones, eruditos
+Lugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas
+
+LUGARES DESTACADOS:
+No hay que dejar de ver La Herradura Terca, una herrería. Sobre la puerta hay una hoja de sierra doblada en forma de sonrisa, y se dice que está así a propósito. Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.
+
+Otro nombre conocido es El Helecho Paciente, una herboristería. El té llega siempre exactamente a la temperatura que necesita quien lo bebe, aunque nadie lo haya visto medir. Aquí se guarda un registro de todas las enfermedades tratadas, pero las páginas están escritas en una clave que solo tres personas llegaron a aprender.
+
+Tampoco hay que olvidar El Telar Cuidadoso, un taller de cuero. Las piezas siempre salen del taller envueltas en tela, y quien trabaja no dice por qué. El taller estuvo a punto de cerrar por una inundación y se salvó porque los vecinos subieron todas las piezas al piso de arriba en una sola noche.
+
+El Volumen Largo es una biblioteca, y merece una visita. Tras un panel corredizo hay una salita con solo libros ilustrados, y una silla baja para quien ha olvidado cómo se lee. Se dice que alguien que tomó prestado un libro sobre la paciencia lo devolvió esa misma semana, y se le dijo que la lección estaba completa.
+
+Entre los lugares que conviene conocer está La Linterna Gris, una compañía de guardias. Un banco largo junto a la puerta aloja una fila de guardias a sueldo, todos sentados igual y todos mirándote de la misma manera. Un antiguo guardia volvió tras veinte años para ver si el viejo banco seguía allí, se sentó en él y estuvo una hora sin decir palabra.
+
+El Santuario de las Tres Velas es un lugar que los fieles conocen bien. Piedras del tamaño de una mano pintadas con ojos se amontonan en un lado, y quien visita las vuelve boca abajo si se siente observado. Cada generación cambia quien cuida el santuario, y no se elige por la sangre sino por quien se encuentra sentado a su lado un amanecer.
+
+GENTE:
+A los 55 años, Odmar Marlane es el sumo sacerdote de Erdalis. Más que nada, quiere cavar una zanja que por fin detenga las crecidas de primavera. Nadie duda de que remienda los muebles con parches tan gruesos que lo mejor es la reparación. Nació en la familia Marlane, de sangre noble, y vive con una hija de 33 años.
+
+Zelmira Yelmar hace respetar la paz de Erdalis como general de la guarnición. Tiene 64 años. Encabeza a la familia Yelmar, de sangre noble, y vive con su esposa y tres hijos. Es alguien que tiene aprendido el aliento de la calle y se inquieta cuando cambia. Quiere enterrar una disputa compartiendo una comida con la otra parte.
+
+Merric Skarmoor, de 69 años, dirige el culto de Erdalis como prelado. Su hogar lo comparte con su esposa. Los Skarmoor son gente corriente. Daría lo que fuera por dejar que otro se lleve el mérito y quedarse tan contento. Hay algo que conviene saber: se despide tres veces antes de irse y aun así da media vuelta.
+
+Vidal Helmark (52) pasa sus días en La Herradura Terca como herrero. Se duerme a mitad de cualquier frase, incluso la propia. Nada le gustaría más que transmitir un truco del oficio a alguien que sepa usarlo bien. La familia Helmark, gente de oficio, es la suya, y bajo su techo tiene a su esposa, su madre y un hijo de 28 años.
+
+Isaura Casvane es una mujer de treinta y tantos, y es herbolaria y lleva El Helecho Paciente. Sueña con el día en que pueda ver descansar a los enfermos en una sala con ventana y vistas. Vive con su esposo, dentro de la familia Casvane, gente corriente. De ella se dice que espera a que el paciente haya terminado de hablar antes de tocar nada.
+
+Irena Lorbrek, una mujer de unos cuarenta y cinco, es la talabartera de El Telar Cuidadoso. Anhela cerrar la única cuenta que lleva años abierta. Lo primero que se nota es que recuerda todos los precios que se han pagado por cualquier cosa y los cita en los peores momentos. Viene de la familia Lorbrek, gente de oficio, y comparte su mesa con su madre.
+
+Conviene preguntar por Kirsel Quillmar, una mujer de unos cincuenta y cinco, que lleva El Volumen Largo como bibliotecaria. Pertenece a la familia Quillmar, gente corriente, y mantiene casa con un hijo de 31 años. Busca la manera de ser buscada por quienes antes ignoraban sus consejos. Quien la conoce nota que empieza cada tarea despejando la mesa, y a veces acaba ahí.
+
+Aquí vive Quenna Radbrake, de 56 años, que tiene a su cargo La Linterna Gris como capitana de compañía. Dicen que habla con una mano siempre cerca del cinto. Es de los Radbrake, gente corriente. Vive con una hija de 35 años. Se ha propuesto guardar la puerta durante un vendaval sin dejar el puesto ni una vez.
+
+Entre quienes cuentan aquí está Valdra Dunvik, de 68 años, que se encarga del Santuario de las Tres Velas. Enseguida se aprende que sostiene que toda oración es oída y que algunas simplemente no son contestadas. Tarde o temprano pretende dormir sin pensar en una decisión que no se puede deshacer. Los Dunvik, su familia, son gente corriente. En su casa tiene a su esposo.
+
+FACCIONES:
+El Portón Dorado responde ante Quenna Radbrake, capitana de compañía. Es un círculo de la guardia. También figura en sus filas Zelmira Yelmar. Su meta es acabar con los robos que empezaron esta temporada. Muchos esperan a saber qué opina antes de actuar. El Portón Dorado y El Cisne Viejo se reparten el lugar y lo llaman orden.
+
+El Compás Gris es un círculo de estudiosos, y su líder es Kirsel Quillmar, bibliotecaria. Se pide su opinión más a menudo de lo que se la ignora. No oculta que quiere ganar una ayuda para comprar tinta, pergamino y velas durante el año.
+
+Al frente de El Cepillo Callado, un gremio de gente de oficio, está Irena Lorbrek, talabartera. No es la voz más fuerte ni la más débil. Por ahora trabaja para comprar los solares de los talleres antes de que suban de precio. Entre sus miembros está Vidal Helmark.
+
+La cabeza de El Cisne Viejo, un partido de la corte, es Odmar Marlane, sumo sacerdote. Estos días se afana en que se llame del frente a un general hostil. Cuenta a Valdra Dunvik y Merric Skarmoor entre los suyos. Aquí poco se mueve sin su permiso.
+
+Hay lazos entre vecinos que todo el mundo conoce. Merric Skarmoor pidió prestado a Irena Lorbrek el dinero para empezar y aún no ha acabado de devolverlo. En el santuario cuelga una campana pagada por Kirsel Quillmar y por Odmar Marlane, y cada cual insiste en pagar la mitad de cada reparación. Isaura Casvane volvió tras años fuera solo porque Quenna Radbrake se lo pidió. Zelmira Yelmar recibió una paliza destinada a Vidal Helmark y no pidió nada a cambio. Irena Lorbrek e Isaura Casvane juran cada cual que la medida de la otra persona es corta, y se ha llamado dos veces al pesador.
+
+RUMORES:
+1. Un cliente dejó en El Telar Cuidadoso un encargo a medias y una señal, y no ha vuelto, y las piezas las sigue terminando otra persona de noche.
+2. El alojamiento escasea tanto que la gente alquila sus camas por horas, y se cuenta de un huésped que durmió en la misma cama que otros tres y los tres le robaron.
+3. Anoche la mitad de la gente soñó con su propio funeral, y todos coincidieron en que la lista de invitados era errónea.
+4. Los centinelas de El Portón Dorado saludan a cierta ventana al terminar cada guardia, y nadie ha preguntado quién vive allí.
+5. Los precios de La Herradura Terca no han cambiado en años, y Vidal Helmark no quiere decir cómo es posible.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. Un oficial que fue despedido las termina en secreto, porque el trabajo era diseño suyo y quiere verlo concluido. No pretende robar y firmaría la obra si se lo permitiesen. El taller quizá lo contrate si se le explica el asunto.
+2. Al huésped no le robaron sino que lo arruinó un mal trato: alguien le vendió el título de un alojamiento ya alquilado. El vendedor es un oficinista de labia rápida con un fajo de papeles así. Varias víctimas lo han reconocido, pero son demasiado pobres para demandarlo.
+3. Los durmientes respiraron el humo de un lote estropeado de hierbas que alguien quemó en una gran lumbre. Es inofensivo, pero dejó a unos cuantos de verdad conmovidos y uno ha decidido zanjar viejas disputas a toda prisa. Las hierbas las vendió un mercader que quizá las haya vendido en otros sitios.
+4. Quenna Radbrake dirige El Portón Dorado, cuyo objetivo es acabar con los robos que empezaron esta temporada. Lo intenta cobrando una moneda por cada trato al que hace la vista gorda. Un sargento retirado sigue dando consejos desde la ventana, y los consejos son mejores que los del capitán. El círculo necesita al sargento y el capitán lo resiente. Quien se ponga de parte de uno perderá al otro.
+5. Un proveedor callado vende a Vidal Helmark por debajo del coste, a cambio de un sitio donde esconder algo. Vidal Helmark trabaja con un fin propio y no puede permitirse preguntar. El día que el proveedor deje de venir será malo para La Herradura Terca.
+
+SECRETOS:
+- Odmar Marlane (sumo sacerdote): Pide en secreto consejo a un ermitaño que no sabe que quien lo escucha gobierna.
+- Zelmira Yelmar (general de la guarnición): Cruzó una vez las líneas con un mensaje y la dieron por perdido, y nunca ha reclamado el mérito.
+- Merric Skarmoor (prelado): Fue otra persona en otro lugar, un tesorero que desapareció con el arca.
+- Vidal Helmark (herrero): Duerme en el umbral de una casa donde vive un antiguo amor, en las noches de lluvia fuerte.
+- Isaura Casvane (herbolaria): No sabe leer las caras de los demás y deduce cada expresión por reglas.
+- Irena Lorbrek (talabartera): Plantó un bosquecillo en una colina para ocultar un túmulo, y ha fingido que los árboles eran un regalo.
+- Kirsel Quillmar (bibliotecaria): Paga los gastos de boda del aprendiz de un amigo por medio de un intermediario para que nadie se lo agradezca.
+- Quenna Radbrake (capitana de compañía): Se culpa de la muerte de un compañero de viaje, aunque la persona murió de una vieja enfermedad.
+- Valdra Dunvik (guardiana del santuario): Da falso consuelo a los enfermos para que callen, y ha empezado a dudar de que sea falso.
+
+FACCIONES EN ACCIÓN:
+- El Portón Dorado: actúa cobrando una moneda por cada trato al que hace la vista gorda. Influencia 4 de 5.
+- El Compás Gris: actúa intercambiando regalos de tinta y pergamino con sus aliados. Influencia 3 de 5.
+- El Cepillo Callado: actúa ocultando a las autoridades los errores de sus socios. Influencia 3 de 5.
+- El Zorro Negro (oculta: una banda criminal), dirigida por Isaura Casvane. Quiere sacar a uno de los suyos del calabozo antes del juicio. Actúa prestando dinero a un interés que nadie puede pagar. Influencia 4 de 5.
+- El Cisne Viejo: actúa aprendiendo cada costumbre de la corte mejor que quienes la inventaron. Influencia 5 de 5.
+
+RELACIONES SECRETAS:
+- Alianza: El Zorro Negro y El Compás Gris se prestaron sus mejores artesanos durante una temporada, y el oficio de cada cual mejoró.
+- Viejo rencor: El Cisne Viejo y El Cepillo Callado rompieron por discrepar sobre jurar lealtad al nuevo gobernante.
+- Secreto compartido: Isaura Casvane y Zelmira Yelmar saben lo que el viejo sacerdote susurró al final, y no lo han repetido.
+- Lealtad: Vidal Helmark lleva los recados de Valdra Dunvik a cualquier persona y a cualquier hora.
+
+==========================================================================================

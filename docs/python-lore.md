@@ -79,7 +79,7 @@ settlement records the **content version** it was made with, and a seed and its 
 the same settlement, byte for byte, however many options later versions add.
 
 - **Version 1** is exactly the lore of the first release. `CONTENT_VERSION` (in
-  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `8`
+  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `9`
   today. **Version 2** adds many traits, wants and secrets for the people (and for each role: ruler,
   guard, priest, trader, healer, soldier): 446 traits, 332 wants and 350 secrets in the general lists,
   and 25 to 31 more of each in every role list. They live in `society_traits_2.py`,
@@ -116,6 +116,19 @@ the same settlement, byte for byte, however many options later versions add.
   `STORIES`, 18 families), one line an option, `English || Spanish`, in `places_text_8`, appended
   with `added_pairs(8, ...)` after the version-1 lists; each family now has 45 to 80 traits and 36
   to 84 stories.
+  **Version 9** changes how the frames of the people, the faction and the place paragraphs are
+  chosen and adds many of them. Until version 8 a frame came from its position in the list
+  (`frames[number % len]`), so the first person of every settlement opened the same way, the second
+  the same way, and so on. From version 9 on `content.framed(options, number, key)` walks the
+  options in an order that depends on the settlement (its seed and its name, `settlement_key`) and
+  on the slot (`people.opening`, `factions.goal`, `places.where`...): a stable hash of the key and
+  of the position of each option, never Python's `hash()` and no random stream, so no data of any
+  version changes and versions 1 to 8 give the same text as before. Inside one settlement
+  neighbours still never repeat until the list is used up. Each slot grows to 8 to 20 frames,
+  appended with `added(9, ...)` (the openings, trait, want, home and alone sentences of the
+  people, the sentences about what a person is in `society_lore._pred`, the openings, goals,
+  members and strengths of the factions, the openings of the places, where a place stands and what
+  a district says of its places, and the orders of the sentences).
 - **Where it shows.** `"content": 1` in the JSON, right after `"seed"`; a `Content: 1` row next to
   the seed in the full report, the Markdown and the HTML (`Contenido: 1` in Spanish), so the web
   page shows it too.
@@ -133,8 +146,8 @@ the same settlement, byte for byte, however many options later versions add.
   ```
 
   A version below 1 or above the latest is an error (`ContentVersionError`, a `ValueError`; the
-  command line stops with `argument --content: content version 9 does not exist: choose a number
-  from 1 to 8`). The same version applies to every burg and every tie of a world run.
+  command line stops with `argument --content: content version 10 does not exist: choose a number
+  from 1 to 9`). The same version applies to every burg and every tie of a world run.
 - **Not in the city profile.** The version is the choice of the reader, not a fact about the map,
   so a profile (`city-profile.schema.json`) never carries it and the same profile gives the
   settlement of whichever version is asked for.
@@ -164,7 +177,9 @@ the places and the districts. The rule is **append only**:
    same entries that the old ones have.
 6. **Read a pool through `visible`.** Code that reads a pool must do it through
    `visible(pool)` *before* it sorts, weights, counts (`len`), takes a modulus or draws from it;
-   `counted(frames, number)` does this for a frame chosen by position, and
+   `counted(frames, number)` does this for a frame chosen by position (and `framed(frames,
+   number, key)`, which does it for a frame chosen by the order of the settlement from version 9),
+   and
    `DiceRoller.roll_on(table)` rolls the die of a table (its top roll for the version in use) and
    `DiceRoller.sample(pool, count)` samples a list. A literal `% 5`, a die written next to a table
    or a `len()` taken before the filter would let a later option change the old seeds.
@@ -175,7 +190,7 @@ byte-identical for every type, many seeds, the profiles and a whole world, so a 
 without the filter fails it with its name. Pools that are not versioned yet: the census of a
 village (`society_census`, `society_work`), the one-profession entries `KEEPERS` and `WORSHIP`
 (they hold a single profession for each place), and the phrases written inside a function (the
-two or three wordings of a role in `society_lore._pred`, the shapes of a district's population):
+shapes of a district's population):
 make them a pool before adding options to them.
 
 ### The sheet of a burg from an Azgaar world

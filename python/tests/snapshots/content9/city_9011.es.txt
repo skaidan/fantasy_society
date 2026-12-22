@@ -1,0 +1,289 @@
+==========================================================================================
+                                   ENCLAVE: Rivencaster
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Ciudad
+  Semilla:                   9011
+  Contenido:                 9
+  Ubicación:                 Valle
+  Tamaño:                    Grande
+  Antigüedad:                Vieja
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Mixta - Desarrollo equilibrado
+  Afluencia de visitantes:   Muy alta - Destino de primer orden
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Homogénea
+  Densidad de población:     Alta - Densidad urbana
+  Liderazgo:                 Teocracia
+  Fuerzas del orden:         Débiles
+  Actitud:                   Antipática
+  Delincuencia:              Moderada
+  Riqueza:                   Pobre
+
+DISTRITOS
+------------------------------------------------------------------------------------------
+    - Distrito mercantil: población grande, carácter humilde
+    - Barrio militar: población grande, carácter humilde
+    - Barrio de los templos: población mediana, carácter acomodado
+    - Puerto: población mediana, carácter acomodado
+    - Plaza del mercado: población grande, carácter humilde
+    - Barrio noble: población mediana, carácter humilde
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (20):
+    - Calderero
+    - Panadero
+    - Sastre
+    - Alfarero
+    - Posada
+    - Cantero
+    - Fabricante de armaduras
+    - Joyero
+    - Tejedor
+    - Alquimista
+    - Carnicero
+    - Taberna
+    - Artesano del cuero
+    - Escriba
+    - Establos
+    - Carpintero
+    - Librería
+    - Herrero
+    - Herborista
+    - Banco
+
+  Servicios (8):
+    - Posada
+    - Maestro de caravanas
+    - Servicios bancarios
+    - Gremio de magos
+    - Corredor de información
+    - Alquiler de guardias
+    - Guías
+    - Establos
+
+  Lugares de culto (5):
+    - Santuarios
+    - Altares
+    - Catedral
+    - Gran templo
+    - Lugares sagrados
+
+  Lugares emblemáticos (3):
+    - Puentes
+    - Biblioteca
+    - Plazas
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - El Dedal Fino (Sastre)
+      Muestras de grano, hilo y barro están dispuestas en una bandeja, y se pide a los visitantes que toquen cada una antes de pedir nada.
+      Un banco quemado en el rincón se dejó como estaba tras un incendio, y quien trabaja dice que le recuerda tener siempre un cubo a mano.
+    - El Clavo Sonoro (Fabricante de armaduras)
+      El aire huele a hierro candente y a pelo quemado, porque los cascos de los caballos se recortan en la puerta.
+      Se dice que quien tuvo la herrería en segundo lugar la ganó levantando el yunque con una mano, y que la hendidura del suelo es donde lo dejó.
+    - El Cometa Errante (Gremio de magos)
+      Una hilera de campanillas de latón cuelga del techo y suena cuando alguien miente cerca.
+      Cuenta una historia de un hechizo tan largo que se lanza una sílaba cada vez, a lo largo de cuatro generaciones, y sigue en marcha.
+    - El Zurrón Temprano (Guías)
+      De las vigas cuelgan atados de cordones, cuerda y agujas, gratis para quien tenga el juicio de pedirlos.
+      Cada partida se brinda con té flojo, porque una vez se culpó a una bebida fuerte de enviar a un grupo en la dirección equivocada.
+    - Templo de la Lluvia Abierta (Gran templo)
+      Un gran ojo pintado mira desde la cúpula, y quienes rezan dicen que parpadea cuando se miente.
+      Aquí se mantiene una lámpara encendida desde antes de que naciera la persona de más edad que oficia, y la única tarea del sacristán es despabilarla.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Faren Norbrek, sumo sacerdote (hombre, 66 años): gobierna
+      Puerto
+      accede enseguida a las peticiones pequeñas y nunca a las grandes, las haga quien las haga; quiere continuar la obra de alguien que la dejó inacabada
+    - Caldra Estrake, alguacil (mujer, 52 años): mantiene el orden
+      Barrio militar
+      pregunta siempre «¿y adónde ibas?» un instante antes de que importe la respuesta; quiere ver sin máscara las caras de la fiesta
+    - Arlo Irrimar, guardián de los santuarios (hombre, 69 años): dirige el culto
+      Puerto
+      nombra en voz alta el rostro de cada moneda antes de gastarla; quiere recuperar un recuerdo del que tuvo que desprenderse un invierno de escasez
+    - Ludvik Galbrake, sastre (hombre, 66 años): lleva un lugar
+      El Dedal Fino; Puerto
+      regala una pizca de sal con cada trato, para dar suerte; quiere llevar unos zapatos que nunca se mojen
+    - Carine Garrimar, armera (mujer, 33 años): lleva un lugar
+      El Clavo Sonoro; Puerto
+      nunca se queja en voz alta, y tiene una espalda muy expresiva; quiere plantar una hilera de lavanda que perfume todo el camino
+    - Nikolo Zandrake, maestro del gremio de magos (hombre, 68 años): lleva un lugar
+      El Cometa Errante; Plaza del mercado
+      no empieza a trabajar hasta que ha puesto a cocer una olla de algo; quiere recuperar algo que le quitaron hace años
+    - Tarsa Norbrek, guía (mujer, 35 años): lleva un lugar
+      El Zurrón Temprano; Puerto
+      vende todo con una anécdota que no puede ser cierta; quiere abrir la tienda la primera mañana de la nueva temporada con cola en la puerta
+    - Gerrin Nalbrek, sacerdote principal (hombre, 41 años): lleva un lugar
+      El Templo de la Lluvia Abierta; Plaza del mercado
+      duerme con las botas puestas, hasta en cama; quiere dejar de mirar por encima del hombro en el camino de vuelta
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Norbrek (corriente) - Puerto
+        Faren Norbrek, 66: cabeza de familia
+        Helmina Norbrek, 67: esposa
+        Tarsa Norbrek, 35: hija
+        Benna Norbrek, 30: hija
+        Velmar Norbrek, 26: hijo
+    - Estrake (corriente) - Barrio militar
+        Caldra Estrake, 52: cabeza de familia
+        Marvela Estrake, 8: hija
+    - Irrimar (artesana) - Puerto
+        Arlo Irrimar, 69: cabeza de familia
+        Ferrisa Irrimar, 67: esposa
+    - Galbrake (mercantil) - Puerto
+        Ludvik Galbrake, 66: cabeza de familia
+        Adrel Galbrake, 60: esposa
+    - Garrimar (artesana) - Puerto
+        Carine Garrimar, 33: cabeza de familia
+        Verran Garrimar, 37: esposo
+        Hadrel Garrimar, 6: hijo
+        Lurina Garrimar, 4: hija
+    - Zandrake (artesana) - Plaza del mercado
+        Nikolo Zandrake, 68: cabeza de familia
+        Arlen Zandrake, 42: hija
+        Salvine Zandrake, 26: nieta
+    - Nalbrek (corriente) - Plaza del mercado
+        Gerrin Nalbrek, 41: cabeza de familia
+        Naldo Nalbrek, 31: hermano
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - El Escudo Blanco (círculo de la guardia; influencia 3 de 5): dirige Caldra Estrake
+      Objetivo: acabar con los duelos que los jóvenes nobles libran al amanecer
+    - El Tambor Negro (movimiento popular; influencia 1 de 5): dirige Tarsa Norbrek
+      Miembros: Gerrin Nalbrek, Ludvik Galbrake
+      Objetivo: lograr una capilla donde no manden al fondo a los pobres
+    - El Tejado Blanco (liga de burgueses; influencia 4 de 5): dirige Carine Garrimar
+      Miembros: Faren Norbrek
+      Objetivo: descubrir quién falsifica las pesas de la ciudad
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Deuda: El Tambor Negro > El Escudo Blanco
+    - Viejo rencor: Arlo Irrimar - Carine Garrimar
+    - Viejo rencor: Caldra Estrake - Gerrin Nalbrek
+    - Deuda: Tarsa Norbrek > El Tejado Blanco
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Ciudad: Rivencaster
+
+UBICACIÓN: Valle
+ANTIGÜEDAD: Vieja
+GOBIERNO: Teocracia
+TAMAÑO: Gran centro urbano
+ESPECIALIDAD: Mixta - Desarrollo equilibrado
+
+Esta gran ciudad se divide en 6 distritos diferenciados:
+
+El Distrito mercantil, de población numerosa, depende del comercio, que le deja poco beneficio.
+
+El Barrio militar es un distrito militar de bolsa flaca; tiene una población numerosa.
+
+El Barrio de los templos, de población mediana, vive para su fe, y la fe lo ha enriquecido.
+
+El Puerto se ha enriquecido con el comercio marítimo; su población es mediana.
+
+La Plaza del mercado, de población numerosa, sobrevive a base de pequeños tratos y márgenes escasos.
+
+El Barrio noble es un lugar de rango venido a menos; la población es mediana.
+
+COMUNIDAD:
+- Afluencia de visitantes: Muy alta - Destino de primer orden
+- Demografía: Homogénea
+- Densidad de población: Alta - Densidad urbana
+- Fuerzas del orden: Débiles
+- Delincuencia: Moderada
+- Riqueza: Pobre
+- Actitud: Antipática
+
+LUGARES EMBLEMÁTICOS:
+puentes, biblioteca, plazas
+
+ESTABLECIMIENTOS:
+Tiendas: calderero, panadero, sastre, alfarero, posada, cantero, fabricante de armaduras, joyero, tejedor, alquimista, carnicero, taberna, artesano del cuero, escriba, establos, carpintero, librería, herrero, herborista, banco
+Servicios: posada, maestro de caravanas, servicios bancarios, gremio de magos, corredor de información, alquiler de guardias, guías, establos
+Lugares de culto: santuarios, altares, catedral, gran templo, lugares sagrados
+
+LUGARES DESTACADOS:
+El Dedal Fino es una sastrería, y merece una visita. Muestras de grano, hilo y barro están dispuestas en una bandeja, y se pide a los visitantes que toquen cada una antes de pedir nada. Un banco quemado en el rincón se dejó como estaba tras un incendio, y quien trabaja dice que le recuerda tener siempre un cubo a mano.
+
+Cualquier visitante oirá hablar de El Clavo Sonoro, un taller de armero. El aire huele a hierro candente y a pelo quemado, porque los cascos de los caballos se recortan en la puerta. Se dice que quien tuvo la herrería en segundo lugar la ganó levantando el yunque con una mano, y que la hendidura del suelo es donde lo dejó.
+
+Otro nombre conocido es El Cometa Errante, un gremio de magos. Una hilera de campanillas de latón cuelga del techo y suena cuando alguien miente cerca. Cuenta una historia de un hechizo tan largo que se lanza una sílaba cada vez, a lo largo de cuatro generaciones, y sigue en marcha.
+
+Aquí está El Zurrón Temprano, una casa de guías. De las vigas cuelgan atados de cordones, cuerda y agujas, gratis para quien tenga el juicio de pedirlos. Cada partida se brinda con té flojo, porque una vez se culpó a una bebida fuerte de enviar a un grupo en la dirección equivocada.
+
+En el Templo de la Lluvia Abierta se elevan oraciones. Un gran ojo pintado mira desde la cúpula, y quienes rezan dicen que parpadea cuando se miente. Aquí se mantiene una lámpara encendida desde antes de que naciera la persona de más edad que oficia, y la única tarea del sacristán es despabilarla.
+
+GENTE:
+Faren Norbrek, con 66 años, es el sumo sacerdote que responde de Rivencaster. Daría lo que fuera por continuar la obra de alguien que la dejó inacabada. Es de los Norbrek, gente corriente. Vive en el Puerto con su esposa y tres hijos. De él se dice que accede enseguida a las peticiones pequeñas y nunca a las grandes, las haga quien las haga.
+
+Caldra Estrake, una mujer de cincuenta y pocos, guarda la paz en Rivencaster como alguacil. Nadie duda de que pregunta siempre «¿y adónde ibas?» un instante antes de que importe la respuesta. Comparte techo con una hija de 8 años: la familia Estrake, gente corriente. Aspira a ver sin máscara las caras de la fiesta.
+
+Aquí vive Arlo Irrimar, de 69 años, que dirige el culto de Rivencaster como guardián de los santuarios. Lo primero que se nota es que nombra en voz alta el rostro de cada moneda antes de gastarla. Se ha propuesto recuperar un recuerdo del que tuvo que desprenderse un invierno de escasez. La familia Irrimar, gente de oficio, es la suya, y bajo su techo en el Puerto tiene a su esposa.
+
+Ludvik Galbrake tiene 66 años y responde de El Dedal Fino como sastre. Su hogar lo comparte con su esposa. Los Galbrake son mercaderes. Es alguien que regala una pizca de sal con cada trato, para dar suerte. Sueña con el día en que pueda llevar unos zapatos que nunca se mojen.
+
+Carine Garrimar, de 33 años, está al frente de El Clavo Sonoro como armera. Nada le gustaría más que plantar una hilera de lavanda que perfume todo el camino. Quien la conoce nota que nunca se queja en voz alta, y tiene una espalda muy expresiva. Es cabeza de la familia Garrimar, gente de oficio, y tiene a su esposo y dos hijos en casa en el Puerto.
+
+Nikolo Zandrake se ocupa de El Cometa Errante como maestro del gremio de magos. Tiene 68 años. Lo que más desea es recuperar algo que le quitaron hace años. Los Zandrake, su familia, son gente de oficio. En su casa tiene a una hija de 42 años y una nieta. Es esa clase de persona que no empieza a trabajar hasta que ha puesto a cocer una olla de algo.
+
+Tarsa Norbrek ha visto pasar 35 inviernos y es guía y lleva El Zurrón Temprano. Dicen que vende todo con una anécdota que no puede ser cierta. Más que nada, quiere abrir la tienda la primera mañana de la nueva temporada con cola en la puerta. Es la hija de Faren Norbrek, cabeza de la familia Norbrek.
+
+A los 41 años, Gerrin Nalbrek tiene a su cargo el Templo de la Lluvia Abierta como sacerdote principal. Vive con su hermano, dentro de la familia Nalbrek, gente corriente. Quiere dejar de mirar por encima del hombro en el camino de vuelta. Quien trata con él aprende pronto que duerme con las botas puestas, hasta en cama.
+
+FACCIONES:
+El Escudo Blanco es un círculo de la guardia que lleva Caldra Estrake, alguacil. Los suyos trabajan para acabar con los duelos que los jóvenes nobles libran al amanecer. Tiene su parte de voz en el lugar. El Escudo Blanco pagó las costas del último juicio de El Tambor Negro, y la cuenta sigue sin saldarse.
+
+El Tambor Negro es un movimiento popular. A su cabeza está Tarsa Norbrek, guía. Se ha propuesto lograr una capilla donde no manden al fondo a los pobres. Tiene entre los suyos a Gerrin Nalbrek y Ludvik Galbrake. Es fácil no reparar en él.
+
+El Tejado Blanco es una liga de burgueses, y su líder es Carine Garrimar, armera. Su palabra llega bastante más lejos que su puerta. Entre los suyos está Faren Norbrek. Por ahora trabaja para descubrir quién falsifica las pesas de la ciudad. Tarsa Norbrek debe a El Tejado Blanco el precio de un caballo que le sacó de un apuro.
+
+Hay lazos entre vecinos que todo el mundo conoce. Carine Garrimar vendió algo que había sido de quien enseñó a Arlo Irrimar, y él lleva la cuenta de los años. Gerrin Nalbrek dejó a Caldra Estrake fuera de la lista de invitados de una boda, y el desaire aún se recuerda.
+
+RUMORES:
+1. Los vecinos que viven en el barrio noble juran que cada noche un carro cubierto lleva algo desde allí hasta el barrio de los templos, y vuelve vacío.
+2. Los clientes de El Dedal Fino dicen que el hilo de cada prenda terminada este mes lleva una única puntada roja oculta en una costura.
+3. Dicen que ha vuelto el viejo tributo por cabeza, y que el cobrador cuenta a cada persona y a cada cabra.
+4. La ronda ha empezado a llamar antes de entrar en una casa, y nadie sabe quién dio la orden.
+5. Tarsa Norbrek ha colgado un rótulo nuevo sobre El Zurrón Temprano, y nadie sabe quién lo pintó.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. El carro lleva objetos empeñados: un prestamista que vive en el barrio de los templos compra lo que empeñaron las familias que viven en el barrio noble y venderá todo a un coleccionista extranjero. Las familias aún podrían rescatar las piezas clave, pero no a ese precio. Se pueden recuperar, o dejar que se vayan.
+2. La puntada roja es señal de que la prenda la hizo una obrera bajo coacción, y una mano compasiva pide auxilio. Una trabajadora endeudada está retenida en la trastienda contra su voluntad por un acreedor cruel. La señal puede ser atendida.
+3. El cobrador es nieto del último hombre que ocupó el cargo y espera revivir un puesto hereditario. No tiene autoridad, solo una reclamación familiar, y el dinero va a su bolsillo. Las quejas no han llevado a nada. Una carta a la autoridad adecuada acabaría con ello.
+4. Lo ordenó Caldra Estrake en voz baja, porque tiene un propósito privado y una ronda temida no puede. A unos les gusta el cambio; otros lo ven como una debilidad. Un delincuente que lo haya notado aprovechará ese instante.
+5. Lo pintó alguien del barrio que debe un favor a Tarsa Norbrek, y el rótulo lleva una marca secreta que algunos clientes entienden. Tarsa Norbrek tiene planes que nadie conoce y la marca atrae a esos clientes. Un rival lo ha notado y busca la clave.
+
+SECRETOS:
+- Faren Norbrek (sumo sacerdote): Está en secreto prometido a dos personas de dos valles distintos, y cada una cree que la otra es un primo.
+- Caldra Estrake (alguacil): Vendió a un forastero un caballo, una cama y una mentira sobre el camino, y ha oído que el forastero no llegó.
+- Arlo Irrimar (guardián de los santuarios): Tiene la dirección de un forastero, y una carta que entregarle, y no ha encontrado el valor.
+- Ludvik Galbrake (sastre): Tiene un contrato en exclusiva con un proveedor que es en secreto el dueño de una firma rival.
+- Carine Garrimar (armera): Compra en silencio las deudas de un rival en apuros, con el fin de arruinarlo de un solo reclamo.
+- Nikolo Zandrake (maestro del gremio de magos): Corteja a una persona dejando pequeños arreglos hechos en su puerta, y nunca ha firmado ninguno.
+- Tarsa Norbrek (guía): Rechazó un puesto en una caravana que iba a un famoso centro de estudios, y desde entonces se lo pregunta.
+- Gerrin Nalbrek (sacerdote principal): Guarda una versión antigua y prohibida del rito y la celebra a solas.
+
+FACCIONES EN ACCIÓN:
+- El Escudo Blanco: actúa encendiendo las antorchas pronto y apagándolas tarde. Influencia 3 de 5.
+- El Tambor Negro: actúa ganándose a un guardia cansado con una palabra amable. Influencia 1 de 5.
+- El Tejado Blanco: actúa costeando un reloj o una estatua con su nombre. Influencia 4 de 5.
+
+RELACIONES SECRETAS:
+- Deuda: El Tejado Blanco prometió a El Escudo Blanco una parte de cualquier herencia que reciba, y acaba de leerse un testamento.
+- Alianza: Ludvik Galbrake y Nikolo Zandrake hacen cada primavera la misma peregrinación y se llevan mutuamente las ofrendas.
+- Deuda: Faren Norbrek vendió a Ludvik Galbrake una vaca que resultó estéril, y debe devolver el precio.
+
+==========================================================================================

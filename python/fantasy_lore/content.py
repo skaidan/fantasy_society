@@ -22,12 +22,13 @@ by ``using_content`` around the whole generation.
 from __future__ import annotations
 
 import dataclasses
+import hashlib
 from collections.abc import Iterator, Sequence
 from contextlib import contextmanager
 from contextvars import ContextVar
 from typing import Any, TypeVar
 
-CONTENT_VERSION = 8  # the latest version; version 1 is exactly the content of the first release
+CONTENT_VERSION = 9  # the latest version; version 1 is exactly the content of the first release
 
 T = TypeVar("T")
 
@@ -162,6 +163,40 @@ def counted(options: Sequence[T], number: int, version: int | None = None) -> T:
     version that appends a frame does not move the frames of an earlier one.
     """
     frames = visible(options, version)
+    return frames[number % len(frames)]
+
+
+FRAMED_FROM = 9  # the first content version whose frames follow an order of their own
+
+
+def settlement_key(settlement: Any) -> str:
+    """What tells the frame order of one settlement from another: its seed and its name."""
+    return f"{settlement.seed}/{settlement.name}"
+
+
+def framed_order(options: Sequence[T], key: str, version: int | None = None) -> list[T]:
+    """The options a version may use, in the order that ``framed`` walks them.
+
+    Before content version 9 it is the list as it stands (the position decides, in every
+    settlement alike). From version 9 on the options are sorted by a hash of ``key`` and of the
+    option's place in the list, so each settlement and each slot has an order of its own. The
+    hash is a stable one (never Python's ``hash()``) and no random stream is used.
+    """
+    frames = visible(options, version)
+    if (current() if version is None else version) < FRAMED_FROM:
+        return list(frames)
+    ranked = sorted(
+        range(len(frames)),
+        key=lambda i: hashlib.sha256(f"{key}:{i}".encode()).digest(),
+    )
+    return [frames[i] for i in ranked]
+
+
+def framed(options: Sequence[T], number: int, key: str, version: int | None = None) -> T:
+    """The frame for ``number`` in the slot ``key``: ``counted`` before content version 9, and
+    from then on the ``number``-th of the settlement's own order, so the first person of every
+    settlement does not open the same way. Neighbours still never repeat until the list is used up."""
+    frames = framed_order(options, key, version)
     return frames[number % len(frames)]
 
 

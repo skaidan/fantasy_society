@@ -1,0 +1,198 @@
+==========================================================================================
+                                    ENCLAVE: Emberburg
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Fortificación
+  Semilla:                   9031
+  Contenido:                 9
+  Ubicación:                 Bastión del desierto
+  Tamaño:                    Mediano
+  Antigüedad:                Antigua
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Patrulla fronteriza
+  Afluencia de visitantes:   Baja - Visitantes limitados
+  Estado:                    Bueno
+  Tipo de fortificación:     Ciudadela
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Densidad de población:     Militar - Disciplinada
+  Liderazgo:                 Mando autónomo
+  Actitud:                   Hostil
+  Delincuencia:              Muy baja - Aplicación estricta de la ley
+  Riqueza:                   Pobre - Solo suministros básicos
+
+INFORMACIÓN MILITAR
+------------------------------------------------------------------------------------------
+  Tamaño de la guarnición:   Pequeña
+  Soldados:                  34
+  Propósito:                 Protección de recursos
+  Moral:                     Baja
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (2):
+    - Armero
+    - Forjador de armas
+
+  Servicios (5):
+    - Intendente
+    - Taberna
+    - Armero
+    - Herrero
+    - Curandero
+
+  Lugares de culto (2):
+    - Capilla
+    - Santuario
+
+  Instalaciones militares (7):
+    - Cuarteles
+    - Armería
+    - Campos de entrenamiento
+    - Atalayas
+    - Murallas
+    - Puertas
+    - Establos
+
+  Instalaciones de apoyo (4):
+    - Enfermería
+    - Almacén de suministros
+    - Capilla
+    - Cocina
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - El Saco Lleno (Intendente)
+      Ruedas de repuesto, pasadores y arneses cuelgan de las paredes como un museo de todos los carros que alguna vez se averiaron.
+      Un armario cerrado guarda el libro privado de quien lleva el almacén, y se dice que no hay dos anotaciones que coincidan en el precio de la sal.
+    - La Cadena Negra (Armero)
+      En el alféizar hay una hilera de yunques diminutos, del tamaño de un pulgar, cada uno hecho como práctica por una mano distinta.
+      Una tormenta lanzó una vez las chispas de la fragua tan lejos que el cielo brilló rojo una noche, y quienes viajaban a tres días de distancia creyeron que había empezado un incendio.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Atrel Venbrek, comandante independiente (mujer, 43 años): gobierna
+      recuerda cada favor hecho y cada favor recibido, hasta el día; quiere recorrer las almenas al amanecer y sentir solo paz
+    - Teodor Dravin, oficial de la guarnición (hombre, 40 años): oficial a las órdenes del mando
+      lleva en el puño trenzado un mechón de pelo ajeno y no dice de quién; quiere dejar el escudo una temporada y arar un campo
+    - Perric Iselbrek, capellán (hombre, 43 años): dirige el culto
+      llega tarde a propósito a todo lo que le ofende por empezar temprano; quiere encontrar el manantial del que hablaban los viejos pastores
+    - Tarsa Eldrin, intendente (mujer, 35 años): lleva un lugar
+      El Saco Lleno
+      pule cada mañana los mismos tres géneros y nunca los vende; quiere dejar una historia mejor que la verdad
+    - Kalvira Keldrake, armera (mujer, 37 años): lleva un lugar
+      La Cadena Negra
+      olfatea cada ganga como si fuese pescado pasado; quiere aprender a ver en la oscuridad con solo paciencia
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Venbrek (pobre)
+        Atrel Venbrek, 43: cabeza de familia
+        Esben Venbrek, 48: esposo
+    - Dravin (corriente)
+        Teodor Dravin, 40: cabeza de familia
+        Karsa Dravin, 45: esposa
+    - Iselbrek (artesana)
+        Perric Iselbrek, 43: cabeza de familia
+        Armine Iselbrek, 41: esposa
+    - Eldrin (artesana)
+        Tarsa Eldrin, 35: cabeza de familia
+        vive sola, y el trabajo le ocupa todo el tiempo
+    - Keldrake (artesana)
+        Kalvira Keldrake, 37: cabeza de familia
+        Branko Keldrake, 43: esposo
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Puerta Callada (orden religiosa; influencia 1 de 5): dirige Perric Iselbrek
+      Objetivo: vender las indulgencias que ha permitido el obispo
+    - La Cicatriz Dorada (cofradía de veteranos; influencia 3 de 5): dirige Teodor Dravin
+      Miembros: Atrel Venbrek, Kalvira Keldrake, Tarsa Eldrin
+      Objetivo: hacer que se respete otra vez la regla de antigüedad de la guarnición
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Alianza: La Puerta Callada - Atrel Venbrek
+    - Viejo rencor: Kalvira Keldrake - Perric Iselbrek
+    - Deuda: Atrel Venbrek > Teodor Dravin
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Fortificación: Emberburg - Fortificación consolidada de origen ancestral
+
+UBICACIÓN: Bastión del desierto
+
+Esta fortificación, de tipo ciudadela y de origen ancestral, defiende valiosos recursos de la región. Su guarnición, reducida y compuesta por 34 soldados, vela por el orden y la seguridad bajo un mando autónomo. La vida en su interior es la de una comunidad militar disciplinada. Su labor diaria es patrullar la frontera.
+
+ESTADO ESTRUCTURAL:
+La fortificación está bien conservada y es defendible. Actualmente, la moral de las tropas acuarteladas es preocupante.
+
+POSICIÓN TÁCTICA:
+Las relaciones con los vecinos son abiertamente hostiles. Los visitantes son pocos y están estrictamente limitados.
+
+ORDEN Y RECURSOS:
+La disciplina se hace cumplir con rigor y el delito es muy raro. Los suministros son básicos y sobra poco.
+
+INFRAESTRUCTURA MILITAR:
+Entre sus instalaciones clave figuran los cuarteles, la armería, los campos de entrenamiento, las atalayas, las murallas, las puertas y los establos, pensadas para las operaciones defensivas, además de la enfermería, el almacén de suministros y la cocina como apoyo a la guarnición.
+
+SERVICIOS Y COMODIDADES:
+La guarnición cubre sus necesidades básicas con el intendente, la taberna, el armero, el herrero y el curandero. El comercio dentro de sus muros corre a cargo del forjador de armas. Para el consuelo espiritual de la tropa hay una capilla y un santuario.
+
+LUGARES DESTACADOS:
+Cualquier visitante oirá hablar de El Saco Lleno, un almacén de intendencia. Ruedas de repuesto, pasadores y arneses cuelgan de las paredes como un museo de todos los carros que alguna vez se averiaron. Un armario cerrado guarda el libro privado de quien lleva el almacén, y se dice que no hay dos anotaciones que coincidan en el precio de la sal.
+
+La Cadena Negra es un taller de armero, y merece una visita. En el alféizar hay una hilera de yunques diminutos, del tamaño de un pulgar, cada uno hecho como práctica por una mano distinta. Una tormenta lanzó una vez las chispas de la fragua tan lejos que el cielo brilló rojo una noche, y quienes viajaban a tres días de distancia creyeron que había empezado un incendio.
+
+GENTE:
+Atrel Venbrek, con 43 años, dirige Emberburg como comandante independiente. Nada le gustaría más que recorrer las almenas al amanecer y sentir solo paz. Hay algo que conviene saber: recuerda cada favor hecho y cada favor recibido, hasta el día. Es de los Venbrek, gente de pocos recursos. Vive con su esposo.
+
+Teodor Dravin es un hombre de cuarenta y pocos, y trabaja como oficial de la guarnición bajo quienes mandan en Emberburg. Es difícil no darse cuenta de que lleva en el puño trenzado un mechón de pelo ajeno y no dice de quién. Ha decidido dejar el escudo una temporada y arar un campo. Viene de la familia Dravin, gente corriente, y comparte su mesa con su esposa.
+
+Entre quienes cuentan aquí está Perric Iselbrek, de 43 años, que guía el culto de Emberburg como capellán. De él se dice que llega tarde a propósito a todo lo que le ofende por empezar temprano. Encabeza a la familia Iselbrek, gente de oficio, y vive con su esposa. Quiere encontrar el manantial del que hablaban los viejos pastores.
+
+Tarsa Eldrin (35) se ocupa de El Saco Lleno como intendente. Pertenece a la familia Eldrin, gente de oficio. Vive sola, y el trabajo le ocupa todo el tiempo. Es, sobre todo, alguien que pule cada mañana los mismos tres géneros y nunca los vende. Lo que más desea es dejar una historia mejor que la verdad.
+
+Kalvira Keldrake, una mujer de treinta y tantos, trabaja como armera en La Cadena Negra. Pertenece a la familia Keldrake, gente de oficio, y mantiene casa con su esposo. Sueña con el día en que pueda aprender a ver en la oscuridad con solo paciencia. Nadie duda de que olfatea cada ganga como si fuese pescado pasado.
+
+FACCIONES:
+La Puerta Callada es una orden religiosa. Su responsable es Perric Iselbrek, capellán. Pocos han oído hablar de ella, y menos aún la toman en serio. No oculta que quiere vender las indulgencias que ha permitido el obispo. Atrel Venbrek conoce por su nombre a cada miembro de La Puerta Callada y saluda a cada cual por la calle.
+
+Teodor Dravin, oficial de la guarnición, es quien encabeza La Cicatriz Dorada, una cofradía de veteranos. Pesa lo bastante para inclinar una decisión reñida. Cuenta con Atrel Venbrek, Kalvira Keldrake y Tarsa Eldrin entre sus miembros. Por ahora trabaja para que se respete otra vez la regla de antigüedad de la guarnición.
+
+Hay lazos entre vecinos que todo el mundo conoce. Kalvira Keldrake y Perric Iselbrek se pelearon por una herencia que el tribunal dio a un tercer pariente. Teodor Dravin pagó a los acreedores de Atrel Venbrek, que ahora solo debe dinero a Teodor Dravin.
+
+RESUMEN:
+En resumen, esta fortificación de tipo ciudadela es una instalación militar importante que lidia con circunstancias difíciles.
+
+RUMORES:
+1. Un viajero dice que el yunque del herrero está rajado y que se niega a cambiarlo, y que lo acaricia cada mañana.
+2. Dicen que un médico ambulante ha curado a una niña de un mal que la consumía con un tratamiento que no quiere describir.
+3. Alguien deja cosas en La Cadena Negra por la noche, y Kalvira Keldrake, al frente del negocio, finge no verlo.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. El yunque era de su padre y la grieta es recuerdo de una pelea. El herrero es sentimental y terco. Pero la grieta se ensancha, y se partirá con un golpe fuerte, quizá hiriéndolo. Un regalo, ofrecido con tacto, de un yunque nuevo evitaría un accidente.
+2. El tratamiento fue una dosis de una planta peligrosa, medida con cuidado. No puede explicarlo sin que sospechen de envenenamiento, y un médico rival ya murmura. Los padres de la niña están agradecidos, pero la niña puede recaer sin una segunda dosis, que él no tiene.
+3. Kalvira Keldrake sabe quién es y acepta los regalos porque quiere aprender a ver en la oscuridad con solo paciencia, y le ayudan. Quien los deja espera algo a cambio y aún no ha dicho qué. Quien lo descubra primero tendrá voz en ello.
+
+SECRETOS:
+- Atrel Venbrek (comandante independiente): Prometió guardar el secreto de un viejo camarada y ha empezado a preguntarse a quién se debe la verdad.
+- Teodor Dravin (oficial de la guarnición): No desea volver a combatir y finge una vieja lesión desde hace años.
+- Perric Iselbrek (capellán): Vende planos de un camino seguro que pasa junto a un campamento de bandoleros, y cobra una parte a los bandoleros.
+- Tarsa Eldrin (intendente): Tiene una bodega que comunica con la del negocio de un vecino, y la usa para tomar prestadas existencias.
+- Kalvira Keldrake (armera): Sobornó a un inspector para que condenara las mercancías de un rival, y el inspector ya pide más.
+
+FACCIONES EN ACCIÓN:
+- La Puerta Callada: actúa prestando el grano de la orden a quienes juren lealtad. Influencia 1 de 5.
+- La Cicatriz Dorada: actúa brindando por la salud de quienes ya no pueden beber. Influencia 3 de 5.
+
+RELACIONES SECRETAS:
+- Viejo rencor: La Cicatriz Dorada no ha perdonado a La Puerta Callada una noche en que se quedó sin ayuda ante el problema.
+- Deuda: La Puerta Callada pagó la reconstrucción del granero de Tarsa Eldrin tras un incendio, y Tarsa Eldrin firmó un pagaré por la suma.
+
+==========================================================================================

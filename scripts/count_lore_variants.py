@@ -661,6 +661,9 @@ def pools() -> list[Pool]:
     soc = "society stream; not used before in this settlement"
     role = soc + "; half the draws take the role's"
     own = "own stream"
+    # the frames are counted: in versions 1 to 8 by position in the list, from version 9 on by
+    # position in an order of the settlement and the slot (``content.framed``), with no stream
+    order = " (version 9: in the settlement's own order)"
     return [
         Pool("society_traits", "TRAITS", soc, "any person"),
         Pool("society_traits", "ROLE_TRAITS", role, "role of the person", "keyed"),
@@ -752,33 +755,39 @@ def pools() -> list[Pool]:
             "kind and wealth of the district",
             "keyed",
         ),
-        Pool("places", "OPENING_EN", "counted: place number", "kind of place", "lists"),
+        Pool("places", "OPENING_EN", f"counted: place number{order}", "kind of place", "lists"),
         Pool(
             "places",
             "NAMED_OPENING_EN",
-            "counted: place number",
+            f"counted: place number{order}",
             "temples and shrines",
             "lists",
         ),
-        Pool("places", "WHERE_EN", "counted: place number", "has a district", "lists"),
-        Pool("society_lore", "OPENINGS_EN", "counted: person number % 5", "none", "lists"),
-        Pool("society_lore", "TRAIT_EN", "counted: person number % 4", "none", "lists"),
-        Pool("society_lore", "WANT_EN", "counted: person number % 5", "none", "lists"),
+        Pool("places", "WHERE_EN", f"counted: place number{order}", "has a district", "lists"),
+        Pool("society_lore", "OPENINGS_EN", f"counted: person number{order}", "none", "lists"),
+        Pool("society_lore", "TRAIT_EN", f"counted: person number{order}", "none", "lists"),
+        Pool("society_lore", "WANT_EN", f"counted: person number{order}", "none", "lists"),
         Pool(
             "society_lore",
             "HOME_EN",
-            "counted: person number % 3",
+            f"counted: person number{order}",
             "has a household",
             "lists",
         ),
         Pool(
             "faction_lore",
             "OPENINGS_EN",
-            "counted: faction number % 3",
+            f"counted: faction number{order}",
             "none",
             "lists",
         ),
-        Pool("faction_lore", "GOAL_EN", "counted: faction number % 3", "none", "lists"),
+        Pool("faction_lore", "GOAL_EN", f"counted: faction number{order}", "none", "lists"),
+        Pool(
+            "faction_lore", "MEMBERS_EN", f"counted: faction number{order}", "has members", "lists"
+        ),
+        Pool("society_lore", "ALONE_EN", f"counted: person number{order}", "lives alone", "lists"),
+        Pool("places", "STAND_EN", f"counted: district number{order}", "has a place", "lists"),
+        Pool("places", "ALSO_EN", f"counted: district number{order}", "has two places", "lists"),
         Pool(
             "world_ties_text",
             "WORDINGS",

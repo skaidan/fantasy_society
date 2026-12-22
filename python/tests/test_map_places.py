@@ -13,6 +13,7 @@ from fantasy_lore.city_profile import (
     DISTRICT_TYPES,
     parse_city_profile,
 )
+from fantasy_lore.content import settlement_key
 from fantasy_lore.enclave import settlement_to_dict
 from fantasy_lore.i18n import Language
 from fantasy_lore.map_places import (
@@ -251,7 +252,7 @@ def test_the_lore_tells_where_each_place_stands(language):
     for seed in range(1, 40):
         s = gen(T.CAPITAL, seed, profile)
         text = s.lore.get(language)
-        paragraphs = place_paragraphs(s.notable_places, language, s.districts)
+        paragraphs = place_paragraphs(s.notable_places, language, s.districts, settlement_key(s))
         for place, paragraph in zip(s.notable_places, paragraphs, strict=True):
             assert paragraph in text
             if place.district is None:
@@ -260,7 +261,9 @@ def test_the_lore_tells_where_each_place_stands(language):
             name = s.districts[place.district].name
             # said once in the place's own paragraph, and in the paragraph of the district
             assert paragraph.count(name) == 1, paragraph
-            where_it_stands = districts_with_places(s.districts, language, s.notable_places)
+            where_it_stands = districts_with_places(
+                s.districts, language, s.notable_places, settlement_key(s)
+            )
             assert place.name.get(language) in where_it_stands[place.district]
             told += 1
     assert told > 20

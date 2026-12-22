@@ -8,7 +8,7 @@ from typing import ClassVar
 from ..census_lore import census_section
 from ..city_profile import CityProfile
 from ..coherence import apply_coherence
-from ..content import current
+from ..content import current, settlement_key
 from ..dice import DiceRoller
 from ..faction_lore import factions_section
 from ..hooks import generate_hooks, generate_society_hooks, with_rumours
@@ -226,7 +226,12 @@ class SettlementGenerator(ABC):
         if not districts:
             return self._map_block(language)
         paragraphs = "\n\n".join(
-            districts_with_places(districts, language, self.settlement.notable_places)
+            districts_with_places(
+                districts,
+                language,
+                self.settlement.notable_places,
+                settlement_key(self.settlement),
+            )
         )
         return f"{self._map_block(language)}{heading}:\n{paragraphs}\n\n"
 
@@ -244,7 +249,11 @@ class SettlementGenerator(ABC):
         places = self.settlement.notable_places
         if not places:
             return ""
-        paragraphs = "\n\n".join(place_paragraphs(places, language, self.settlement.districts))
+        paragraphs = "\n\n".join(
+            place_paragraphs(
+                places, language, self.settlement.districts, settlement_key(self.settlement)
+            )
+        )
         return f"{HEADING[language]}:\n{paragraphs}"
 
     def _sections(self, language: Language) -> str:

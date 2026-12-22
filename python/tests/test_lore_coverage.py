@@ -26,6 +26,7 @@ from fantasy_lore import (
     society_lore,
 )
 from fantasy_lore import places as places_module
+from fantasy_lore.content import settlement_key
 from fantasy_lore.hooks import lore_text
 from fantasy_lore.i18n import Language, district_name, entry_text, translate
 from fantasy_lore.map_lore import map_paragraph
@@ -232,12 +233,12 @@ def _hooks_missing(hooks, text: str, lang: Language) -> list[str]:
     return missing
 
 
-def _places_missing(places, districts, text: str, lang: Language) -> list[str]:
+def _places_missing(places, districts, text: str, lang: Language, key: str) -> list[str]:
     """Name, kind, trait and story of every notable place, as one paragraph each, in order."""
     missing = []
     position = 0
     for place, paragraph in zip(
-        places, places_module.place_paragraphs(places, lang, districts), strict=True
+        places, places_module.place_paragraphs(places, lang, districts, key), strict=True
     ):
         where = text.find(paragraph, position)
         if where < 0:
@@ -299,7 +300,7 @@ def _check(s: Settlement, field: str, value: Any, text: str, lang: Language) -> 
     if field == "districts":
         return _districts_missing(value, s.notable_places, text, lang)
     if field == "notable_places":
-        return _places_missing(value, s.districts, text, lang)
+        return _places_missing(value, s.districts, text, lang, settlement_key(s))
     if field == "hooks":
         return _hooks_missing(value, text, lang)
     if field == "map":

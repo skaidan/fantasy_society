@@ -1,0 +1,222 @@
+==========================================================================================
+                                   SETTLEMENT: Faldbury
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                VILLA
+  Seed:                9003
+  Content:             9
+  Location:            Coast
+  Size:                Medium
+  Age:                 Recent
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Religious - Spiritual center
+  Visitor Flow:        High - Constant stream
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Mostly Homogeneous
+  Population:          Very Dense
+  Leadership:          Oligarchy
+  Law Enforcement:     Well-equipped guard
+  Attitude:            Neutral
+  Crime Rate:          Very High
+  Wealth:              Average
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (14):
+    - Alchemist
+    - Mason
+    - Tailor
+    - Potter
+    - Bank
+    - Tavern
+    - Healer
+    - Jeweler
+    - Tinker
+    - Carpenter
+    - Armor Smith
+    - Weaver
+    - Inn
+    - Leatherworker
+
+  Services (2):
+    - Guides
+    - Blacksmith
+
+  Worship Places (2):
+    - Temple
+    - Sacred Site
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Sharp Thimble (Jeweler)
+      The door is propped open with a block of unfinished wood that the maker swears will become something wonderful.
+      A whole season's output was once destroyed by damp, and the following season's work was so good that the damp was officially thanked.
+    - The Honest Nail (Blacksmith)
+      An old leather apron hangs on a hook and is never worn, because it is said to belong to the forge.
+      The smith's grandfather once forged a bell for a hall that never paid, and kept it; it still rings under the rafters when the wind is right.
+    - The Gentle Lantern (Sacred Site)
+      A bowl of milk is set out every evening, and by dawn the bowl is dry and a stray cat looks innocent.
+      A fisher swore that the stone had called their name across a wide distance, and left a net on the ground as a thank-you that is still there, unfrayed.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Liora Halmoor, oligarch (woman, 45 years): sits on the council
+      says "we shall see" to everything and means it every time; wants to learn to be at peace with a god who does not answer
+    - Sigrun Jarvane, oligarch (woman, 51 years): sits on the council
+      counts change twice, aloud, and then once more in silence; wants to put right a mistake nobody else remembers
+    - Zander Sandrake, oligarch (man, 38 years): sits on the council
+      has never been seen to hurry and has never been seen to be late; wants to see his name carved on something that will last
+    - Elvane Venbrek, oligarch (woman, 46 years): sits on the council
+      listens to the end of every plea and then asks to hear it again; wants to find out which friends are friends of the office alone
+    - Alvar Gorvane, captain of the guard (man, 38 years): keeps order
+      pours the first drop of every jug on the floor, "for whoever needs it"; wants to lose the cramp that wakes him every night
+    - Benric Albrane, priest (man, 30 years): leads worship
+      dusts the tops of the shelves, where nobody looks, but not the fronts; wants to give shelter to a traveller caught out in the rain
+    - Calder Dalbrek, jeweler (man, 29 years): runs a place
+      The Sharp Thimble
+      asks for the buyer's name on every sale, and forgets it by the next; wants to rid the shelves of everything bought in a hurry
+    - Talbor Eldrin, smith (man, 29 years): runs a place
+      The Honest Nail
+      claps once when a bargain is struck, as if swatting a fly; wants to forgive a customer's debt without telling anyone
+    - Delric Dalbrek, keeper of the sacred site (man, 45 years): runs a place
+      The Gentle Lantern
+      hears confessions best while shelling beans; wants to mend the old altar cloth with the same pattern
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Halmoor (merchant)
+        Liora Halmoor, 45: head of the family
+        Herlan Halmoor, 65: father
+    - Jarvane (merchant)
+        Sigrun Jarvane, 51: head of the family
+        Yvanne Jarvane, 18: daughter
+    - Sandrake (noble)
+        Zander Sandrake, 38: head of the family
+        Branko Sandrake, 35: husband
+        Jorund Sandrake, 18: son
+    - Venbrek (merchant)
+        Elvane Venbrek, 46: head of the family
+        Gerda Venbrek, 67: mother
+    - Gorvane (common)
+        Alvar Gorvane, 38: head of the family
+        Melvina Gorvane, 47: sister
+    - Albrane (noble)
+        Benric Albrane, 30: head of the family
+        Felmar Albrane, 35: husband
+        Naldo Albrane, 8: son
+        Mirkal Albrane, 7: son
+        Bartol Albrane, 5: son
+    - Dalbrek (craft)
+        Calder Dalbrek, 29: head of the family
+        Delric Dalbrek, 45: father
+    - Eldrin (common)
+        Talbor Eldrin, 29: head of the family
+        Odrisa Eldrin, 26: wife
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Quiet Horn (circle of the guard; influence 2 of 5): led by Alvar Gorvane
+      Aim: get new boots, cloaks and lanterns for the night watchers
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Alliance: Delric Dalbrek - Sigrun Jarvane
+    - Rivalry: The Quiet Horn - Talbor Eldrin
+    - Loyalty: Elvane Venbrek > Zander Sandrake
+    - Old grudge: The Quiet Horn - Calder Dalbrek
+    - Love: Alvar Gorvane - Delric Dalbrek
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Villa: Faldbury
+
+LOCATION: Coast
+AGE: Recent
+SPECIALTY: Religious - Spiritual center
+
+This medium villa combines commerce and community. The settlement features both merchant activity and established community structures.
+
+COMMUNITY:
+- Visitor Flow: High - Constant stream
+- Demographics: Mostly Homogeneous
+- Population Density: Very Dense
+- Leadership: Oligarchy
+- Law Enforcement: Well-equipped guard
+- Crime Rate: Very High
+- Wealth: Average
+- Attitude: Neutral
+
+ESTABLISHMENTS:
+Shops: Alchemist, Mason, Tailor, Potter, Bank, Tavern, Healer, Jeweler, Tinker, Carpenter, Armor Smith, Weaver, Inn, Leatherworker
+Services: Guides, Blacksmith
+Worship: Temple, Sacred Site
+
+NOTABLE PLACES:
+Not to be missed is The Sharp Thimble, a jeweler's workshop. The door is propped open with a block of unfinished wood that the maker swears will become something wonderful. A whole season's output was once destroyed by damp, and the following season's work was so good that the damp was officially thanked.
+
+The Honest Nail is a smithy, and worth a visit. An old leather apron hangs on a hook and is never worn, because it is said to belong to the forge. The smith's grandfather once forged a bell for a hall that never paid, and kept it; it still rings under the rafters when the wind is right.
+
+The Gentle Lantern is a name worth knowing: a sacred site. A bowl of milk is set out every evening, and by dawn the bowl is dry and a stray cat looks innocent. A fisher swore that the stone had called their name across a wide distance, and left a net on the ground as a thank-you that is still there, unfrayed.
+
+PEOPLE:
+Liora Halmoor has seen 45 winters, and shares in the government of Faldbury as an oligarch. There is one thing to know: she says "we shall see" to everything and means it every time. She would like nothing better than to learn to be at peace with a god who does not answer. She comes from the Halmoor family, merchants, and shares a home with her father.
+
+Sigrun Jarvane has a seat among those who govern Faldbury, as an oligarch. She is a woman in her early fifties. She is the head of the Jarvane family, merchants, and has an 18-year-old daughter at home. She counts change twice, aloud, and then once more in silence. She hopes to put right a mistake nobody else remembers.
+
+Here lives Zander Sandrake, 38, who is one of those who govern Faldbury, as an oligarch. He wants to see his name carved on something that will last. It is hard to miss that he has never been seen to hurry and has never been seen to be late. He lives with his husband and an 18-year-old son, as part of the Sandrake family, of noble stock.
+
+Among those who matter here is Elvane Venbrek, 46, who counts among the rulers of Faldbury as an oligarch. She shares a roof with her mother: the Venbrek family, merchants. Sooner or later, she intends to find out which friends are friends of the office alone. The first thing you notice is that she listens to the end of every plea and then asks to hear it again.
+
+Alvar Gorvane, aged 38, keeps order in Faldbury as a captain of the guard. He longs to lose the cramp that wakes him every night. He belongs to the Gorvane family, common folk, and keeps a household with his sister. Nobody doubts that he pours the first drop of every jug on the floor, "for whoever needs it".
+
+It is worth asking after Benric Albrane, a man in his early thirties, who leads the worship of Faldbury as a priest. Everyone who deals with him learns that he dusts the tops of the shelves, where nobody looks, but not the fronts. He is looking for a way to give shelter to a traveller caught out in the rain. His people, the Albrane family, are of noble stock. At home he has his husband and three sons.
+
+Calder Dalbrek is a young man, and works as a jeweler at The Sharp Thimble. He means to rid the shelves of everything bought in a hurry. He is someone who asks for the buyer's name on every sale, and forgets it by the next. He leads the Dalbrek family, craftsfolk, and lives with his father.
+
+Talbor Eldrin, 29, looks after The Honest Nail as a smith. One learns quickly that he claps once when a bargain is struck, as if swatting a fly. He comes of the Eldrin family, common folk, and shares his table with his wife. He is determined to forgive a customer's debt without telling anyone.
+
+Delric Dalbrek, a man in his mid-forties, is the one who tends The Gentle Lantern. He is the father of Calder Dalbrek, who heads the Dalbrek family. He dreams of the day he can mend the old altar cloth with the same pattern. He is the sort who hears confessions best while shelling beans.
+
+FACTIONS:
+Alvar Gorvane, a captain of the guard, leads The Quiet Horn, a circle of the guard. Its stated purpose is to get new boots, cloaks and lanterns for the night watchers. Few fear it, and a few rely on it. Talbor Eldrin won a lawsuit that cost The Quiet Horn a quarter of its land. Calder Dalbrek kept the key to a hall that The Quiet Horn says it was owed.
+
+Some ties between neighbours are common knowledge. Delric Dalbrek spoke up for Sigrun Jarvane when nobody else would, and she has returned the favour more than once. Elvane Venbrek followed Zander Sandrake here from a faraway place, leaving a home behind. Alvar Gorvane and Delric Dalbrek share a bench at the back of the temple and a silence that nobody interrupts.
+
+RUMOURS:
+1. The faithful say the offering box at the place of worship is always empty on the morning after a full house.
+2. A customer at The Sharp Thimble left a half-finished order and a deposit, and has not returned, and the pieces keep being finished by someone else in the night.
+3. A coin of a kind nobody knows keeps turning up in the market.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The keeper takes the offerings to feed a hidden group of refugees in a cellar. The faithful would help if they knew, but the keeper fears whoever is hunting them. Back the keeper, or report the refugees and take the reward.
+2. A journeyman who was dismissed finishes them in secret, because the work was an own design and the wish is to see it complete. No theft is meant and the work would be signed if allowed. The workshop might take the journeyman back if the matter is explained.
+3. Talbor Eldrin leads The Silver Fox with a single aim: to smuggle in a load of untaxed wine before the roads are watched. It works by paying a regular sum to a clerk who loses records. It pays its people in foreign coin so that nothing can be traced. Those who accept the coin become part of its network without knowing it.
+
+SECRETS:
+- Liora Halmoor (oligarch): Quietly thinks the neighbouring leader is the better ruler, and has been quietly copying the neighbour's laws.
+- Sigrun Jarvane (oligarch): Has been receiving threats for months and says nothing, so as not to look weak.
+- Zander Sandrake (oligarch): Is the one who anonymously reports the faults of a certain official, and the official is a friend.
+- Elvane Venbrek (oligarch): Has never been told the full truth about how the office was won, and suspects it was bought.
+- Alvar Gorvane (captain of the guard): Found a door in a hillside, opened it once, and has kept it closed with a boulder since.
+- Benric Albrane (priest): Gambles more than he admits and loses more than he gambles.
+- Calder Dalbrek (jeweler): Once cheated a client and has been repaying it in secret.
+- Talbor Eldrin (smith): Is a natural mimic and has been taking the voice of a neighbour at night, only to hear the replies.
+- Delric Dalbrek (keeper of the sacred site): Has an enemy who is also a secret admirer, and keeps feeding the quarrel to keep the admirer near.
+
+FACTIONS AT WORK:
+- The Quiet Horn: works by training its dogs to know the usual offenders. Influence 2 of 5.
+- The Silver Fox (hidden: a band of criminals), led by Talbor Eldrin with Delric Dalbrek. It wants to smuggle in a load of untaxed wine before the roads are watched. It works by paying a regular sum to a clerk who loses records. Influence 5 of 5.
+
+SECRET RELATIONS:
+- Rivalry: Neither The Quiet Horn nor The Silver Fox doubts that the other will be gone within a year.
+- Debt: Benric Albrane owes The Silver Fox three months' rent on a workshop that The Silver Fox owns.
+- Blackmail: The Silver Fox has the only copy of a contract that Liora Halmoor signed under another name.
+- Shared secret: Alvar Gorvane and Liora Halmoor watched a duel that officially never took place.
+
+==========================================================================================
