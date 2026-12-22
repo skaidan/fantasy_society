@@ -2,6 +2,7 @@
   "settlement_type": "capital",
   "name": "Svarora",
   "seed": 1,
+  "content": 1,
   "location": {
     "label": "Coastal Harbor",
     "description": ""

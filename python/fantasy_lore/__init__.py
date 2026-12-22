@@ -1,5 +1,6 @@
 """fantasy_lore: procedural enclave settlements and city background lore."""
 
+from .content import CONTENT_VERSION, ContentVersionError
 from .dice import DiceRoller, seed_from_text
 from .enclave import EnclaveGenerator
 from .generators import GENERATORS, SettlementGenerator
@@ -21,9 +22,11 @@ from .models import (
 )
 
 __all__ = [
+    "CONTENT_VERSION",
     "GENERATORS",
     "CapitalDetails",
     "CityDetails",
+    "ContentVersionError",
     "DiceRoller",
     "District",
     "EnclaveGenerator",

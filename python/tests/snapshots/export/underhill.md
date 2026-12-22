@@ -14,6 +14,7 @@ tags: [settlement, villa]
 
 - **Type:** VILLA
 - **Seed:** 12345
+- **Content:** 1
 - **Location:** Coast
 - **Size:** Medium
 - **Age:** Established

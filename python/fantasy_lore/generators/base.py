@@ -8,6 +8,7 @@ from typing import ClassVar
 from ..census_lore import census_section
 from ..city_profile import CityProfile
 from ..coherence import apply_coherence
+from ..content import current
 from ..dice import DiceRoller
 from ..faction_lore import factions_section
 from ..hooks import generate_hooks, generate_society_hooks, with_rumours
@@ -81,6 +82,7 @@ class SettlementGenerator(ABC):
             settlement_type=self.settlement_type,
             name=name or "",
             seed=self.roller.seed,
+            content=current(),
         )
 
         self._basic_info()

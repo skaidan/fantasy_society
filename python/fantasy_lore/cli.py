@@ -8,6 +8,7 @@ from collections.abc import Callable
 from pathlib import Path
 
 from .city_profile import ProfileError, load_city_profile, read_city_profile
+from .content import ContentVersionError, check_content, latest
 from .dice import seed_from_text
 from .enclave import EnclaveGenerator
 from .export import settlement_markdown, settlements_html
@@ -65,6 +66,26 @@ def _add_lang_option(parser: argparse.ArgumentParser, extra: str = "") -> None:
 def _languages(choice: str) -> list[Language]:
     """The languages to print for a ``--lang`` value, English first."""
     return list(Language) if choice == "both" else [Language(choice)]
+
+
+def _content_version(text: str) -> int:
+    """``--content``: a whole number from 1 to the latest content version."""
+    try:
+        number = int(text)
+    except ValueError:
+        raise argparse.ArgumentTypeError(
+            f"content version must be a whole number, not '{text}'"
+        ) from None
+    try:
+        return check_content(number)
+    except ContentVersionError as exc:
+        raise argparse.ArgumentTypeError(str(exc)) from exc
+
+
+_CONTENT_HELP = (
+    "content version of the lore (default: the latest, {latest}); an older one gives the "
+    "settlement that the same seed gave then, byte for byte"
+)
 
 
 def _non_empty_path(value: str) -> str:
@@ -136,6 +157,12 @@ def build_parser() -> argparse.ArgumentParser:
         action="store_true",
         help="fix odd combinations (a poor town with a bank, a fishing village in the desert...): "
         "the same rolls, a few fields change; the map still wins",
+    )
+    gen.add_argument(
+        "--content",
+        metavar="N",
+        type=_content_version,
+        help=_CONTENT_HELP.format(latest=latest()),
     )
     gen.add_argument("--output", "-o", metavar="FILE", help="write the output to FILE (UTF-8)")
     _add_lang_option(gen, "; json always carries both languages and ignores --lang")
@@ -234,6 +261,12 @@ def build_parser() -> argparse.ArgumentParser:
         help="fix odd combinations in every settlement, as `generate --coherent` does",
     )
     world.add_argument(
+        "--content",
+        metavar="N",
+        type=_content_version,
+        help=_CONTENT_HELP.format(latest=latest()),
+    )
+    world.add_argument(
         "--force",
         action="store_true",
         help="write into an output folder that is not empty (nothing in it is deleted)",
@@ -320,11 +353,17 @@ def cmd_generate(args: argparse.Namespace) -> int:
                     profile=profile,
                     census=args.census,
                     coherent=args.coherent,
+                    content=args.content,
                 )
             ]
         else:
             settlements = generator.generate_multiple(
-                args.count, stype, seed=seed, census=args.census, coherent=args.coherent
+                args.count,
+                stype,
+                seed=seed,
+                census=args.census,
+                coherent=args.coherent,
+                content=args.content,
             )
     except CensusError as exc:
         raise CliError(f"--census: {exc}", 2) from exc
@@ -372,6 +411,7 @@ def cmd_world(args: argparse.Namespace) -> int:
             players=args.players,
             coherent=args.coherent,
             force=args.force,
+            content=args.content,
         )
     except RunError as exc:
         raise CliError(str(exc), exc.code) from exc

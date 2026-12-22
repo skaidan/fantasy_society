@@ -6,6 +6,7 @@ BASIC INFORMATION
 ------------------------------------------------------------------------------------------
   Type:                CITY
   Seed:                1234567890003
+  Content:             1
   Location:            River
   Size:                Large
   Age:                 Mature

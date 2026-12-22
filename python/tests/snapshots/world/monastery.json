@@ -2,6 +2,7 @@
   "settlement_type": "villa",
   "name": "Vigdiszar",
   "seed": 1234567890069,
+  "content": 1,
   "location": {
     "label": "Forest",
     "description": ""

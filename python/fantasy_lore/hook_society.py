@@ -98,6 +98,7 @@ class SocietyTemplate:
     find: Finder
     topics: tuple[str, ...] = ()
     types: frozenset = field(default=ALL)
+    since: int = 1  # the content version that added it (see ``content``)
 
 
 # -- the finders ---------------------------------------------------------------------------------

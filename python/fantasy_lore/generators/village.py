@@ -53,40 +53,28 @@ class VillageGenerator(SettlementGenerator):
         """Basic Information"""
         self.details = self.settlement.details = VillageDetails()
         # Location (d10)
-        self.settlement.location = self.roller.select_from_table(
-            VILLAGE_LOCATION, self.roller.roll(10)
-        )
+        self.settlement.location = self.roller.roll_on(VILLAGE_LOCATION)
 
         # Age (d20) - Villages have different age mechanics
-        age_result = self.roller.select_from_table(VILLAGE_AGE, self.roller.roll(20))
+        age_result = self.roller.roll_on(VILLAGE_AGE)
         self.settlement.age = age_result[0]
         self.settlement.modifiers["density"] = age_result[1]
         self.settlement.modifiers["adversity"] = age_result[2]
 
         # Resource Production (d6) - Main specialization for villages
-        self.settlement.specialty = self.roller.select_from_table(
-            VILLAGE_PRODUCTION, self.roller.roll(6)
-        )
+        self.settlement.specialty = self.roller.roll_on(VILLAGE_PRODUCTION)
 
         # Adversities (d20) - Villages have vulnerability to adversities
-        adversity_roll = self.roller.roll(20, self.settlement.modifiers.get("adversity", 0))
-        adversity_name, adversity_count = self.roller.select_from_table(
-            VILLAGE_ADVERSITY_COUNT, adversity_roll
+        adversity_name, adversity_count = self.roller.roll_on(
+            VILLAGE_ADVERSITY_COUNT, self.settlement.modifiers.get("adversity", 0)
         )
         self.details.adversities_count = adversity_count
 
         # Generate adversities if any
         self.details.adversities = []
         for _ in range(adversity_count):
-            adversity_type_roll = self.roller.roll(20)
-            adversity_type = self.roller.select_from_table(
-                VILLAGE_ADVERSITY_KINDS, adversity_type_roll
-            )
-
-            adversity_result_roll = self.roller.roll(20)
-            result_severity, result_mod = self.roller.select_from_table(
-                VILLAGE_ADVERSITY_SEVERITY, adversity_result_roll
-            )
+            adversity_type = self.roller.roll_on(VILLAGE_ADVERSITY_KINDS)
+            result_severity, result_mod = self.roller.roll_on(VILLAGE_ADVERSITY_SEVERITY)
 
             self.details.adversities.append(f"{adversity_type} ({result_severity})")
             self.settlement.modifiers["density"] = (
@@ -97,50 +85,42 @@ class VillageGenerator(SettlementGenerator):
             )
 
         # Size (d20) - Based on population density modifications
-        size_roll = self.roller.roll(20, self.settlement.modifiers.get("density", 0))
-        self.settlement.size = self.roller.select_from_table(VILLAGE_SIZE, size_roll)
+        self.settlement.size = self.roller.roll_on(
+            VILLAGE_SIZE, self.settlement.modifiers.get("density", 0)
+        )
 
         # Visitor Flow (d20) - Villages can be isolated or along trade routes
-        self.settlement.visitor_flow = self.roller.select_from_table(
-            VILLAGE_VISITOR_FLOW, self.roller.roll(20)
-        )
+        self.settlement.visitor_flow = self.roller.roll_on(VILLAGE_VISITOR_FLOW)
 
     def _community(self) -> None:
         """Community Characteristics"""
         # Demographics (d20)
-        self.settlement.demographics = self.roller.select_from_table(
-            VILLAGE_DEMOGRAPHICS, self.roller.roll(20)
-        )
+        self.settlement.demographics = self.roller.roll_on(VILLAGE_DEMOGRAPHICS)
 
         # Population Density (modified by Age and Adversities)
-        density_roll = self.roller.roll(20, self.settlement.modifiers.get("density", 0))
-        self.settlement.population_density = self.roller.select_from_table(
-            VILLAGE_POPULATION_DENSITY, density_roll
+        self.settlement.population_density = self.roller.roll_on(
+            VILLAGE_POPULATION_DENSITY, self.settlement.modifiers.get("density", 0)
         )
 
         # Leadership (d20)
-        self.settlement.leadership = self.roller.select_from_table(
-            VILLAGE_LEADERSHIP, self.roller.roll(20)
-        )
+        self.settlement.leadership = self.roller.roll_on(VILLAGE_LEADERSHIP)
 
         # Law Enforcement (d20)
-        self.settlement.law_enforcement, crime_mod = self.roller.select_from_table(
-            VILLAGE_LAW_ENFORCEMENT, self.roller.roll(20)
-        )
+        self.settlement.law_enforcement, crime_mod = self.roller.roll_on(VILLAGE_LAW_ENFORCEMENT)
         self.settlement.modifiers["crime"] = self.settlement.modifiers.get("crime", 0) + crime_mod
 
         # Crime Rate (d20)
-        crime_roll = self.roller.roll(20, self.settlement.modifiers.get("crime", 0))
-        self.settlement.crime_rate = self.roller.select_from_table(VILLAGE_CRIME_RATE, crime_roll)
+        self.settlement.crime_rate = self.roller.roll_on(
+            VILLAGE_CRIME_RATE, self.settlement.modifiers.get("crime", 0)
+        )
 
         # Wealth (d20) - Modified by Condition/Adversities
-        wealth_roll = self.roller.roll(20, self.settlement.modifiers.get("wealth", 0))
-        self.settlement.wealth = self.roller.select_from_table(VILLAGE_WEALTH, wealth_roll)
+        self.settlement.wealth = self.roller.roll_on(
+            VILLAGE_WEALTH, self.settlement.modifiers.get("wealth", 0)
+        )
 
         # Attitude (d20)
-        self.settlement.attitude = self.roller.select_from_table(
-            VILLAGE_ATTITUDE, self.roller.roll(20)
-        )
+        self.settlement.attitude = self.roller.roll_on(VILLAGE_ATTITUDE)
 
     def _places(self) -> None:
         """Places of Interest"""
@@ -148,21 +128,15 @@ class VillageGenerator(SettlementGenerator):
 
         min_shops, max_shops = VILLAGE_SIZE_TO_SHOPS.get(self.settlement.size.label, (2, 4))
         shop_count = self.roller.rng.randint(min_shops, max_shops)
-        self.settlement.shops = self.roller.rng.sample(
-            VILLAGE_SHOPS, min(shop_count, len(VILLAGE_SHOPS))
-        )
+        self.settlement.shops = self.roller.sample(VILLAGE_SHOPS, shop_count)
 
         # Services (1-2 for villages)
         service_count = self.roller.roll(2)
-        self.settlement.services = self.roller.rng.sample(
-            VILLAGE_SERVICES, min(service_count, len(VILLAGE_SERVICES))
-        )
+        self.settlement.services = self.roller.sample(VILLAGE_SERVICES, service_count)
 
         # Worship (1-2)
         worship_count = self.roller.roll(2)
-        self.settlement.worship_places = self.roller.rng.sample(
-            VILLAGE_WORSHIP_PLACES, min(worship_count, len(VILLAGE_WORSHIP_PLACES))
-        )
+        self.settlement.worship_places = self.roller.sample(VILLAGE_WORSHIP_PLACES, worship_count)
 
     header_fields = ("location", "age", "specialty")
     community_fields = (

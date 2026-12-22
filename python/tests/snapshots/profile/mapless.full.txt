@@ -6,6 +6,7 @@ BASIC INFORMATION
 ------------------------------------------------------------------------------------------
   Type:                VILLA
   Seed:                1234567890013
+  Content:             1
   Location:            Coast
   Size:                Medium
   Age:                 Recent

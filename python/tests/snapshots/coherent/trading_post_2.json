@@ -2,6 +2,7 @@
   "settlement_type": "trading_post",
   "name": "Packmart",
   "seed": 2,
+  "content": 1,
   "location": {
     "label": "Coast",
     "description": "Near water and maritime trade"

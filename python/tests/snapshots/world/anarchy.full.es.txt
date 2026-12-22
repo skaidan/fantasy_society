@@ -6,6 +6,7 @@ INFORMACIÓN BÁSICA
 ------------------------------------------------------------------------------------------
   Tipo:                      Capital
   Semilla:                   1234567890002
+  Contenido:                 1
   Ubicación:                 Puerto costero
   Tamaño:                    Enorme
   Antigüedad:                Antigua

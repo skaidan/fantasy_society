@@ -2,6 +2,7 @@
   "settlement_type": "villa",
   "name": "Zassen",
   "seed": 1234567890016,
+  "content": 1,
   "location": {
     "label": "Coast",
     "description": ""

@@ -1,5 +1,6 @@
 """Generate a Capital settlement."""
 
+from ..content import visible
 from ..i18n import Language
 from ..models import CapitalDetails, Entry, SettlementType
 from ..tables import (
@@ -33,25 +34,19 @@ class CapitalGenerator(SettlementGenerator):
         """Basic Information"""
         self.details = self.settlement.details = CapitalDetails()
         # Capital is always at a major location
-        self.settlement.location = self.roller.select_from_table(
-            CAPITAL_LOCATION, self.roller.roll(8)
-        )
+        self.settlement.location = self.roller.roll_on(CAPITAL_LOCATION)
 
         # Age
-        self.settlement.age = self.roller.select_from_table(CAPITAL_AGE, self.roller.roll(20))
+        self.settlement.age = self.roller.roll_on(CAPITAL_AGE)
 
         # Government - Capitals have strong governance
-        self.settlement.leadership = self.roller.select_from_table(
-            CAPITAL_GOVERNMENT, self.roller.roll(20)
-        )
+        self.settlement.leadership = self.roller.roll_on(CAPITAL_GOVERNMENT)
 
         # Size - Always huge
         self.settlement.size = Entry("Huge")
 
         # Specialty (capital role)
-        self.settlement.specialty = self.roller.select_from_table(
-            CAPITAL_SPECIALTY, self.roller.roll(6)
-        )
+        self.settlement.specialty = self.roller.roll_on(CAPITAL_SPECIALTY)
 
         # Visitor Flow (capitals always have massive flow)
         self.settlement.visitor_flow = Entry("Extreme", "International pilgrimage")
@@ -62,49 +57,39 @@ class CapitalGenerator(SettlementGenerator):
     def _community(self) -> None:
         """Community Characteristics"""
         # Demographics - Very cosmopolitan
-        self.settlement.demographics = self.roller.select_from_table(
-            CAPITAL_DEMOGRAPHICS, self.roller.roll(20)
-        )
+        self.settlement.demographics = self.roller.roll_on(CAPITAL_DEMOGRAPHICS)
 
         # Population Density - Very high
         self.settlement.population_density = Entry("Extremely High", "Dense urban core")
 
         # Law Enforcement - Strong
-        self.settlement.law_enforcement = self.roller.select_from_table(
-            CAPITAL_LAW_ENFORCEMENT, self.roller.roll(20)
-        )
+        self.settlement.law_enforcement = self.roller.roll_on(CAPITAL_LAW_ENFORCEMENT)
 
         # Crime Rate
-        self.settlement.crime_rate = self.roller.select_from_table(
-            COMMON_CRIME_RATE, self.roller.roll(20)
-        )
+        self.settlement.crime_rate = self.roller.roll_on(COMMON_CRIME_RATE)
 
         # Wealth - Capitals are wealthy
-        self.settlement.wealth = self.roller.select_from_table(CAPITAL_WEALTH, self.roller.roll(20))
+        self.settlement.wealth = self.roller.roll_on(CAPITAL_WEALTH)
 
         # Attitude
-        self.settlement.attitude = self.roller.select_from_table(
-            CAPITAL_ATTITUDE, self.roller.roll(20)
-        )
+        self.settlement.attitude = self.roller.roll_on(CAPITAL_ATTITUDE)
 
     def _places(self) -> None:
         """Capital Structures"""
         # Government buildings
-        self.details.government_buildings = list(CAPITAL_GOVERNMENT_BUILDINGS)
+        self.details.government_buildings = list(visible(CAPITAL_GOVERNMENT_BUILDINGS))
 
         # Major landmarks
-        self.details.landmarks = self.roller.rng.sample(
-            CAPITAL_LANDMARKS, min(8, len(CAPITAL_LANDMARKS))
-        )
+        self.details.landmarks = self.roller.sample(CAPITAL_LANDMARKS, 8)
 
         # Extensive shops
-        self.settlement.shops = list(CAPITAL_SHOPS)
+        self.settlement.shops = list(visible(CAPITAL_SHOPS))
 
         # Major services
-        self.settlement.services = list(CAPITAL_SERVICES)
+        self.settlement.services = list(visible(CAPITAL_SERVICES))
 
         # Major worship
-        self.settlement.worship_places = list(CAPITAL_WORSHIP_PLACES)
+        self.settlement.worship_places = list(visible(CAPITAL_WORSHIP_PLACES))
 
     header_fields = (
         "location",

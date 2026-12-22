@@ -14,8 +14,10 @@ parts of a theme only suggest that kind of place (no harbour in a desert).
 
 import random
 import re
+from collections.abc import Sequence
 from dataclasses import dataclass
 
+from .content import current, since, visible
 from .dice import derived_rng
 from .models import SettlementType
 
@@ -252,36 +254,37 @@ _OFFENSIVE = (
 _EVOCATIVE = ("brine", "sea", "ocean", "river", "lake", "stream", "mount", "hill", "sand", "snow")
 
 
-def _real_words() -> set[str]:
-    """Every plain word and ending used by the tables (three letters or more)."""
+def _real_words(version: int) -> set[str]:
+    """Every plain word and ending that content ``version`` uses (three letters or more)."""
     words = {*NEUTRAL_PREFIXES, *_EVOCATIVE}
     for theme in THEMES.values():
         words |= {*theme.prefixes, *theme.suffixes}
     for group in (*TYPE_SUFFIXES.values(), *TYPE_PREFIXES.values()):
         words |= {*group}
-    return {w for w in words if len(w) >= 3}
+    return {w for w in words if len(w) >= 3 and since(w) <= version}
 
 
 # A root that starts or ends like one of those words would suggest a place by chance
-# ("rimel" and a coast) and is left out
-_WORDS = _real_words()
+# ("rimel" and a coast) and is left out. It is judged with the words of the version that added
+# the root, never with later ones, so a word added later never removes a root of an older version.
+_WORDS = {v: _real_words(v) for v in range(1, max((since(s) for s in _ALL_STEMS), default=1) + 1)}
 STEMS = tuple(
     stem
     for stem in _ALL_STEMS
-    if not any(stem.startswith(w) or stem.endswith(w) for w in _WORDS)
+    if not any(stem.startswith(w) or stem.endswith(w) for w in _WORDS[since(stem)])
     and not any(bad in stem for bad in _OFFENSIVE)
 )
-_STEM_SET = frozenset(STEMS)
+_STEM_SINCE = {stem: since(stem) for stem in reversed(STEMS)}  # the first to add a root wins
 
 
-def _parts(settlement_type: SettlementType, theme: Theme) -> dict[str, tuple[str, ...]]:
+def _parts(settlement_type: SettlementType, theme: Theme) -> dict[str, Sequence[str]]:
     """The lists a pattern can draw from, for a type and a place theme."""
     return {
-        "stem": STEMS,
-        "neutral": TYPE_PREFIXES.get(settlement_type, NEUTRAL_PREFIXES),
-        "place_pre": theme.prefixes,
-        "place_suf": theme.suffixes,
-        "type_suf": TYPE_SUFFIXES[settlement_type],
+        "stem": visible(STEMS),
+        "neutral": visible(TYPE_PREFIXES.get(settlement_type, NEUTRAL_PREFIXES)),
+        "place_pre": visible(theme.prefixes),
+        "place_suf": visible(theme.suffixes),
+        "type_suf": visible(TYPE_SUFFIXES[settlement_type]),
     }
 
 
@@ -292,7 +295,7 @@ def join_parts(left: str, right: str) -> str | None:
     seam with two vowels between words, a doubled letter or four consonants in a row is refused.
     """
     if left[-1] in _VOWEL_LETTERS and right[0] in _VOWEL_LETTERS:
-        if left not in _STEM_SET:
+        if _STEM_SINCE.get(left, 0) == 0 or _STEM_SINCE[left] > current():
             return None
         left = left[:-1]
     word = left + right
@@ -311,12 +314,12 @@ def theme_for(location_label: str) -> Theme:
 
 def _usable_patterns(
     settlement_type: SettlementType, location_label: str
-) -> list[tuple[int, tuple[str, ...], tuple[str, ...]]]:
+) -> list[tuple[int, Sequence[str], Sequence[str]]]:
     """Patterns with both of their parts available, as (weight, left list, right list)."""
     parts = _parts(settlement_type, theme_for(location_label))
     return [
         (weight, parts[left], parts[right])
-        for weight, left, right in PATTERNS[settlement_type]
+        for weight, left, right in visible(PATTERNS[settlement_type])
         if parts[left] and parts[right]
     ]
 

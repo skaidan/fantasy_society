@@ -107,6 +107,7 @@ def _basic_section(v: _View) -> Section:
             v.fields(
                 ("Type", _type_name(s, v.language)),
                 ("Seed", s.seed),
+                ("Content", s.content),
                 ("Location", v.e(s.location, "location")),
                 ("Size", v.e(s.size, "size")),
                 ("Age", v.e(s.age, "age")),

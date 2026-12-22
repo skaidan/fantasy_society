@@ -6,6 +6,7 @@ INFORMACIÓN BÁSICA
 ------------------------------------------------------------------------------------------
   Tipo:                      Ciudad
   Semilla:                   1234567890003
+  Contenido:                 1
   Ubicación:                 Río
   Tamaño:                    Grande
   Antigüedad:                Madura

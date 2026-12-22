@@ -61,7 +61,7 @@ def test_every_flavour_and_wealth_has_sentences_in_both_languages():
     # the pair every map is mostly made of has short sentences
     for en, _ in district_lore.BODIES[("mixed", "Moderate")]:
         assert len(en) < 90, en
-    assert len(district_lore.EMPTY_EN) == len(district_lore.EMPTY_ES) == district_lore.OPENINGS
+    assert len(district_lore.EMPTY_EN) == len(district_lore.EMPTY_ES)
     for size in CITY_DISTRICT_POPULATIONS:
         assert size in district_lore.SIZE_WORD_EN and size in district_lore.SIZE_WORD_ES
 

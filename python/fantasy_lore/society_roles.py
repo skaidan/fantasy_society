@@ -19,6 +19,7 @@ class Prof:
     en_f: str
     es_m: str
     es_f: str
+    since: int = 1  # the content version that added it (see ``content``)
 
     def text(self, gender: str) -> LocalizedText:
         """The profession of a person of ``gender`` (``"f"`` or ``"m"``)."""

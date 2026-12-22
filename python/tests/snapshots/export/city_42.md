@@ -14,6 +14,7 @@ tags: [settlement, city]
 
 - **Type:** CITY
 - **Seed:** 42
+- **Content:** 1
 - **Location:** Forest
 - **Size:** Large
 - **Age:** Young

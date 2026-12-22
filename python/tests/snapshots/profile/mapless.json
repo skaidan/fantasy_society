@@ -2,6 +2,7 @@
   "settlement_type": "villa",
   "name": "Ad Traiectum",
   "seed": 1234567890013,
+  "content": 1,
   "location": {
     "label": "Coast",
     "description": ""

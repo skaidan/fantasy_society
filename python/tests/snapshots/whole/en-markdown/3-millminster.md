@@ -16,6 +16,7 @@ tags: [settlement, capital]
 
 - **Type:** CAPITAL
 - **Seed:** 1234567890003
+- **Content:** 1
 - **Location:** River Crossing
 - **Size:** Huge
 - **Age:** Established

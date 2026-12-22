@@ -2,6 +2,7 @@
   "settlement_type": "trading_post",
   "name": "Deepdean",
   "seed": 1234567890030,
+  "content": 1,
   "location": {
     "label": "Coast",
     "description": "Near water and maritime trade"

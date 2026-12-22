@@ -16,6 +16,7 @@ tags: [settlement, village]
 
 - **Type:** VILLAGE
 - **Seed:** 1234567890020
+- **Content:** 1
 - **Location:** Coast - Near water and maritime trade
 - **Size:** Tiny
 - **Age:** Old

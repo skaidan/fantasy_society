@@ -16,6 +16,7 @@ tags: [settlement, capital]
 
 - **Tipo:** Capital
 - **Semilla:** 1234567890001
+- **Contenido:** 1
 - **Ubicación:** Puerto costero
 - **Tamaño:** Enorme
 - **Antigüedad:** Histórica

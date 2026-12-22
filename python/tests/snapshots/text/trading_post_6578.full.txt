@@ -6,6 +6,7 @@ BASIC INFORMATION
 ------------------------------------------------------------------------------------------
   Type:                TRADING_POST
   Seed:                6578
+  Content:             1
   Location:            Tundra - Very cold environment
   Size:                Medium
   Age:                 Old

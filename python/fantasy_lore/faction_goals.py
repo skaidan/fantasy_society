@@ -9,6 +9,8 @@ Every goal has a ``theme``: money, land, faith, order, secrets or folk. Two fact
 rivals only when their goals share a theme, so that the rivalry has something to collide on.
 """
 
+from .content import visible
+
 # (theme, English, Spanish)
 Goal = tuple[str, str, str]
 # (English, Spanish)
@@ -1297,4 +1299,6 @@ PRIVATE: dict[str, frozenset[int]] = {
 
 def public_goals(kind: str) -> list[tuple[str, str, str]]:
     """The goals that a faction of this kind can state openly."""
-    return [g for i, g in enumerate(GOALS[kind]) if i not in PRIVATE.get(kind, frozenset())]
+    return [
+        g for i, g in enumerate(visible(GOALS[kind])) if i not in PRIVATE.get(kind, frozenset())
+    ]

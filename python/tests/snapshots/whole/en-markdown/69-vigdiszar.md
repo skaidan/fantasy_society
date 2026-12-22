@@ -16,6 +16,7 @@ tags: [settlement, villa]
 
 - **Type:** VILLA
 - **Seed:** 1234567890069
+- **Content:** 1
 - **Location:** Forest
 - **Size:** Large
 - **Age:** Established

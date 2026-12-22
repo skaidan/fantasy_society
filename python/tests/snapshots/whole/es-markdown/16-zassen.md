@@ -16,6 +16,7 @@ tags: [settlement, villa]
 
 - **Tipo:** Villa
 - **Semilla:** 1234567890016
+- **Contenido:** 1
 - **Ubicación:** Costa
 - **Tamaño:** Mediano
 - **Antigüedad:** Consolidada

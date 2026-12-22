@@ -12,6 +12,7 @@ lore without that section (``lore_text(..., players=True)``).
 
 import hashlib
 
+from .content import visible
 from .dice import derived_rng
 from .faction_lore import master_blocks
 from .hook_diplomacy import DIPLOMACY
@@ -84,7 +85,9 @@ def generate_hooks(settlement: Settlement) -> list[Hook]:
     """
     rng = derived_rng(settlement.seed or 0, "hooks")
     available: list[tuple[HookTemplate, list[str]]] = []
-    for template in sorted(CATALOG, key=lambda t: _order(settlement.settlement_type, t.key)):
+    for template in sorted(
+        visible(CATALOG), key=lambda t: _order(settlement.settlement_type, t.key)
+    ):
         sources = template.matched_sources(settlement)
         if sources is not None:
             available.append((template, sources))
@@ -142,7 +145,7 @@ def generate_society_hooks(settlement: Settlement, existing: list[Hook]) -> list
 
     found = []
     for template in sorted(
-        SOCIETY_CATALOG, key=lambda t: _order(settlement.settlement_type, t.key)
+        visible(SOCIETY_CATALOG), key=lambda t: _order(settlement.settlement_type, t.key)
     ):
         if settlement.settlement_type not in template.types or set(template.topics) & topics:
             continue

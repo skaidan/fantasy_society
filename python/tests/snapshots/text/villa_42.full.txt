@@ -6,6 +6,7 @@ BASIC INFORMATION
 ------------------------------------------------------------------------------------------
   Type:                VILLA
   Seed:                42
+  Content:             1
   Location:            Forest
   Size:                Medium
   Age:                 Recent

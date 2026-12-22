@@ -14,6 +14,7 @@ tags: [settlement, city]
 
 - **Tipo:** Ciudad
 - **Semilla:** 42
+- **Contenido:** 1
 - **Ubicación:** Bosque
 - **Tamaño:** Grande
 - **Antigüedad:** Joven

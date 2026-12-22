@@ -6,6 +6,7 @@ BASIC INFORMATION
 ------------------------------------------------------------------------------------------
   Type:                VILLA
   Seed:                6578
+  Content:             1
   Location:            Valley
   Size:                Small
   Age:                 Long-lived

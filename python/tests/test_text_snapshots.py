@@ -87,6 +87,7 @@ def _vars_dump(settlement: Settlement) -> str:
     data.pop("world_set", None)  # and the fields it fixed
     data.pop("ties", None)  # the ties with other towns (phase 9): empty outside a world run
     data.pop("coherent", None)  # the coherence option (phase 8) is off here: no change in the data
+    data.pop("content", None)  # the content version (phase 11): its line is in the full text
     details = data.pop("details", None)
     if details is not None:
         data.update(_fields(details))

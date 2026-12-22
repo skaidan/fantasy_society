@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+- Added: the content version. `Settlement.content` and `"content": 1` in the JSON (right after
+  `seed`) say which version of the lore made a settlement, and a `Content: 1` row (`Contenido: 1`)
+  sits next to the seed in the full report, the Markdown and the HTML. `generate_settlement(...,
+  content=N)`, `generate_multiple`, `run_world(..., content=N)`, `fantasy-lore generate --content N`
+  and `fantasy-lore world --content N` ask for an older version (default: the latest, `CONTENT_VERSION`;
+  a version that does not exist is an error, `ContentVersionError`). Every pool the lore draws from
+  (the dice tables, the people, families, factions, relations, rumours, places, districts, names and
+  ties, and the counted sentence frames) can now hold options of a later version, appended with
+  `added(version, option)` and never reordered, and is read through `visible` before any sort, weight,
+  `len()`, modulus or draw. Version 1 is today's lore: no option was added, and every seed gives the
+  same settlement as before except for the new `content` field and the new report row. The city profile
+  does not carry the version. New module `content`; `DiceRoller.roll_on` and `DiceRoller.sample`.
 - Added: `fantasy-lore world DIR --output OUT [--format html|markdown|json] [--lang en|es]
   [--state NAME] [--players] [--coherent] [--force]`, a whole Azgaar world at once: one page per
   burg, an index grouped by state and province with links, and ties between neighbouring towns.

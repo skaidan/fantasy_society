@@ -27,6 +27,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from .city_profile import CityProfile, ProfileError, load_city_profile
+from .content import check_content, using_content
 from .enclave import EnclaveGenerator, settlement_to_dict
 from .formatting import settlement_report
 from .i18n import Language, translate
@@ -192,8 +193,8 @@ def write_file(out: Path, name: str, text: str) -> None:
         handle.write(text)
 
 
-def generate(generator: EnclaveGenerator, entry: Entry, coherent: bool) -> Settlement:
-    return generator.generate_settlement(profile=entry.profile, coherent=coherent)
+def generate(generator: EnclaveGenerator, entry: Entry, coherent: bool, content: int) -> Settlement:
+    return generator.generate_settlement(profile=entry.profile, coherent=coherent, content=content)
 
 
 def _progress(say: Callable[[str], None], label: str, number: int, total: int) -> None:
@@ -211,9 +212,16 @@ def run_world(
     players: bool = False,
     coherent: bool = False,
     force: bool = False,
+    content: int | None = None,
     say: Callable[[str], None] | None = None,
 ) -> Result:
-    """Write the settlements of a folder of profiles and their index to ``out``."""
+    """Write the settlements of a folder of profiles and their index to ``out``.
+
+    ``content`` is the content version of every settlement and tie (``None``: the latest; see
+    ``content``); a version that does not exist raises ``ContentVersionError`` before anything
+    is written.
+    """
+    content = check_content(content)
 
     def tell(line: str) -> None:
         print(line, file=sys.stderr)
@@ -246,7 +254,7 @@ def run_world(
     for number, entry in enumerate(chosen, 1):
         _progress(say, "generating", number, len(chosen))
         try:
-            settlement = generate(generator, entry, coherent)
+            settlement = generate(generator, entry, coherent, content)
         except Exception as exc:  # one burg must not stop the world
             say(f"Error: {entry.source.name}: {exc}")
             result.errors += 1
@@ -269,8 +277,9 @@ def run_world(
     for number, entry in enumerate(todo, 1):
         _progress(say, "writing", number, len(todo))
         try:
-            settlement = generate(generator, entry, coherent)
-            settlement.ties = ties_of(towns[entry.id], towns, plan)
+            settlement = generate(generator, entry, coherent, content)
+            with using_content(content):
+                settlement.ties = ties_of(towns[entry.id], towns, plan)
             links = nearby_links(records, settlement.world, language)
             write_file(
                 out,

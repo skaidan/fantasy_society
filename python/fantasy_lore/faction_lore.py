@@ -10,7 +10,9 @@ by counting (the position of the faction, its influence), so neighbours do not r
 """
 
 from collections import Counter
+from collections.abc import Sequence
 
+from .content import counted, visible
 from .i18n import Language, a_en, join_en, join_es
 from .models import Faction, Person, Relation, Settlement
 from .report import Item, Items, Section
@@ -183,8 +185,9 @@ def _clause_es(goal: str) -> str:
     return goal
 
 
-def _least_used(phrases: list[str], start: int, used: Counter[str] | None) -> str:
+def _least_used(phrases: Sequence[str], start: int, used: Counter[str] | None) -> str:
     """The phrase told least so far (the first from ``start`` on among equals), noted as used."""
+    phrases = visible(phrases)
     n = len(phrases)
     order = [phrases[(start + k) % n] for k in range(n)]
     best = min(order, key=lambda p: used[p] if used is not None else 0)
@@ -233,7 +236,7 @@ def faction_paragraph(
     members = [people[m].name for m in faction.members]
     told = {
         "strength": agree(_least_used(strengths, index + level, used), _gender(faction)),
-        "goal": fill(goals[(index + 1) % len(goals)]),
+        "goal": fill(counted(goals, index + 1)),
         "members": "",
     }
     if members:
@@ -244,9 +247,9 @@ def faction_paragraph(
             if en
             else (MEMBERS_ONE_ES if one else MEMBERS_ES)
         )
-        template = templates[index % 2]
+        template = counted(templates, index)
         told["members"] = template.replace("<list>", joined)
-    parts = [fill(openings[index % 3])]
+    parts = [fill(counted(openings, index))]
     parts += [told[k] for k in ORDERS[(index + index // 3) % len(ORDERS)] if told[k]]
     parts += _relation_sentences(s, faction, language)
     return " ".join(parts)

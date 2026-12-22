@@ -2,6 +2,7 @@
   "settlement_type": "fortification",
   "name": "Castrum Decimum",
   "seed": 1234567890094,
+  "content": 1,
   "location": {
     "label": "Coastal Defense",
     "description": ""

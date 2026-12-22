@@ -332,6 +332,9 @@ class Settlement:
     settlement_type: SettlementType
     name: str = "Unnamed Settlement"
     seed: int | None = None
+    # The content version it was made with (see ``content``): a seed and this number always give
+    # the same settlement, however many options later versions add to the pools
+    content: int = 1
 
     # Basic information
     location: Entry = EMPTY

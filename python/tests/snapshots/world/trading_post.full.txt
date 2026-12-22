@@ -6,6 +6,7 @@ BASIC INFORMATION
 ------------------------------------------------------------------------------------------
   Type:                TRADING_POST
   Seed:                1234567890030
+  Content:             1
   Location:            Coast - Near water and maritime trade
   Size:                Huge
   Age:                 Established

@@ -6,6 +6,7 @@ BASIC INFORMATION
 ------------------------------------------------------------------------------------------
   Type:                FORTIFICATION
   Seed:                6578
+  Content:             1
   Location:            Plains Fort
   Size:                Small
   Age:                 Recent

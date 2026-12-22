@@ -32,71 +32,53 @@ class VillaGenerator(SettlementGenerator):
     def _basic_info(self) -> None:
         """Basic Information"""
         # Location (d10)
-        self.settlement.location = self.roller.select_from_table(
-            VILLA_LOCATION, self.roller.roll(10)
-        )
+        self.settlement.location = self.roller.roll_on(VILLA_LOCATION)
 
         # Age (d20)
-        self.settlement.age = self.roller.select_from_table(VILLA_AGE, self.roller.roll(20))
+        self.settlement.age = self.roller.roll_on(VILLA_AGE)
 
         # Primary Focus (d6)
-        self.settlement.specialty = self.roller.select_from_table(VILLA_FOCUS, self.roller.roll(6))
+        self.settlement.specialty = self.roller.roll_on(VILLA_FOCUS)
 
         # Size (d20)
-        self.settlement.size = self.roller.select_from_table(VILLA_SIZE, self.roller.roll(20))
+        self.settlement.size = self.roller.roll_on(VILLA_SIZE)
 
         # Visitor Flow (d20)
-        self.settlement.visitor_flow = self.roller.select_from_table(
-            VILLA_VISITOR_FLOW, self.roller.roll(20)
-        )
+        self.settlement.visitor_flow = self.roller.roll_on(VILLA_VISITOR_FLOW)
 
     def _community(self) -> None:
         """Community Characteristics"""
         # Demographics
-        self.settlement.demographics = self.roller.select_from_table(
-            VILLA_DEMOGRAPHICS, self.roller.roll(20)
-        )
+        self.settlement.demographics = self.roller.roll_on(VILLA_DEMOGRAPHICS)
 
         # Population Density
-        self.settlement.population_density = self.roller.select_from_table(
-            VILLA_POPULATION_DENSITY, self.roller.roll(20)
-        )
+        self.settlement.population_density = self.roller.roll_on(VILLA_POPULATION_DENSITY)
 
         # Leadership
-        self.settlement.leadership = self.roller.select_from_table(
-            VILLA_LEADERSHIP, self.roller.roll(20)
-        )
+        self.settlement.leadership = self.roller.roll_on(VILLA_LEADERSHIP)
 
         # Law Enforcement
-        self.settlement.law_enforcement = self.roller.select_from_table(
-            VILLA_LAW_ENFORCEMENT, self.roller.roll(20)
-        )
+        self.settlement.law_enforcement = self.roller.roll_on(VILLA_LAW_ENFORCEMENT)
 
         # Crime Rate
-        self.settlement.crime_rate = self.roller.select_from_table(
-            COMMON_CRIME_RATE, self.roller.roll(20)
-        )
+        self.settlement.crime_rate = self.roller.roll_on(COMMON_CRIME_RATE)
 
         # Wealth
-        self.settlement.wealth = self.roller.select_from_table(VILLA_WEALTH, self.roller.roll(20))
+        self.settlement.wealth = self.roller.roll_on(VILLA_WEALTH)
 
         # Attitude
-        self.settlement.attitude = self.roller.select_from_table(
-            VILLA_ATTITUDE, self.roller.roll(20)
-        )
+        self.settlement.attitude = self.roller.roll_on(VILLA_ATTITUDE)
 
     def _places(self) -> None:
         """Places of Interest"""
 
         min_c, max_c = VILLA_SIZE_TO_COUNT.get(self.settlement.size.label, (5, 10))
         shop_count = self.roller.rng.randint(min_c, max_c)
-        self.settlement.shops = self.roller.rng.sample(
-            VILLA_SHOPS, min(shop_count, len(VILLA_SHOPS))
-        )
+        self.settlement.shops = self.roller.sample(VILLA_SHOPS, shop_count)
 
-        self.settlement.services = self.roller.rng.sample(VILLA_SERVICES, self.roller.roll(3))
+        self.settlement.services = self.roller.sample(VILLA_SERVICES, self.roller.roll(3))
 
-        self.settlement.worship_places = self.roller.rng.sample(
+        self.settlement.worship_places = self.roller.sample(
             VILLA_WORSHIP_PLACES, self.roller.roll(2)
         )
 

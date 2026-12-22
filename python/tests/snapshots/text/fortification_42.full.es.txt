@@ -6,6 +6,7 @@ INFORMACIÓN BÁSICA
 ------------------------------------------------------------------------------------------
   Tipo:                      Fortificación
   Semilla:                   42
+  Contenido:                 1
   Ubicación:                 Paso del río
   Tamaño:                    Mediano
   Antigüedad:                Consolidada

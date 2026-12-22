@@ -149,3 +149,4 @@ the story.
 | Break CLI / class names or keep deprecated aliases | break, no aliases (phase 2) |
 | Delete `docs/archive/` | deleted (phase 4) |
 | Society | full society in Python, new implementation (phase 5); TypeScript stays "cities only" |
+| Growing the lore without breaking old seeds | a content version in the output; old versions stay reproducible (phase 11) |

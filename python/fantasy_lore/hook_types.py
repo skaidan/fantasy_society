@@ -11,6 +11,7 @@ from collections.abc import Callable
 from dataclasses import dataclass
 from random import Random
 
+from .content import visible
 from .i18n import Language
 from .map_rules import allowed
 from .models import Entry, Settlement, SettlementType
@@ -64,11 +65,13 @@ class Variant:
 
     rumour: tuple[str, str]
     truth: tuple[str, str]
+    since: int = 1  # the content version that added it (see ``content``)
 
 
 def usable_variants(variants: tuple[Variant, ...], settlement: Settlement) -> tuple[Variant, ...]:
-    """The variants that say nothing the map of the settlement denies (a market, gates)."""
-    return tuple(v for v in variants if allowed(settlement, v.rumour[0], v.truth[0]))
+    """The variants of the content version in use that say nothing the map of the settlement
+    denies (a market, gates)."""
+    return tuple(v for v in visible(variants) if allowed(settlement, v.rumour[0], v.truth[0]))
 
 
 @dataclass(frozen=True)
@@ -87,6 +90,7 @@ class HookTemplate:
     # hooks that share one are never chosen together
     place_family: str = ""
     families: tuple[str, ...] = ()
+    since: int = 1  # the content version that added it (see ``content``)
 
     def usable_variants(self, settlement: Settlement) -> tuple[Variant, ...]:
         """The variants that say nothing the map of the settlement denies (a market, gates)."""

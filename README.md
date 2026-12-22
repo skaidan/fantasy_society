@@ -43,6 +43,10 @@ fantasy-lore interactive                        # interactive generator menu
 
 `--coherent` fixes odd combinations (a poor town with a bank, a fishing village in the desert); it is off by default.
 
+Every settlement says which version of the lore made it (`"content": 1` in the JSON, `Content: 1`
+next to the seed in the report), so a seed keeps giving the same settlement as the lore grows;
+`--content N` asks for an older version.
+
 All lore is produced in English and Spanish at the same time (`--lang en|es|both`, default `both`).
 
 Guide: [docs/python-lore.md](docs/python-lore.md)

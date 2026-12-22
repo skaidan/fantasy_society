@@ -2,6 +2,7 @@
   "settlement_type": "capital",
   "name": "Ad Ostia",
   "seed": 1234567890002,
+  "content": 1,
   "location": {
     "label": "Coastal Harbor",
     "description": ""

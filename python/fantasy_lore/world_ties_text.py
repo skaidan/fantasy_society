@@ -29,6 +29,7 @@ class Wording:
     es: tuple[str, str]
     # The text names the states of the two towns, so it needs both of them
     states: bool = False
+    since: int = 1  # the content version that added it (see ``content``)
 
 
 def same(en: str, es: str, *, states: bool = False) -> Wording:
