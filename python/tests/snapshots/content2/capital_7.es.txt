@@ -1,0 +1,331 @@
+==========================================================================================
+                                   ENCLAVE: Vandrelenor
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Capital
+  Semilla:                   7
+  Contenido:                 2
+  Ubicación:                 Paso de montaña
+  Tamaño:                    Enorme
+  Antigüedad:                Histórica
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Centro político - Sede del poder
+  Afluencia de visitantes:   Extrema - Peregrinación internacional
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Muy mixta
+  Densidad de población:     Extremadamente alta - Núcleo urbano denso
+  Liderazgo:                 Monarquía absoluta
+  Fuerzas del orden:         Presencia militar abrumadora
+  Actitud:                   Profesional
+  Delincuencia:              Baja
+  Riqueza:                   Fabulosamente rica
+
+INFLUENCIA REGIONAL
+------------------------------------------------------------------------------------------
+  Regiones gobernadas:       3
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (22):
+    - Fabricante de armaduras
+    - Panadero
+    - Banco
+    - Herrero
+    - Carnicero
+    - Carpintero
+    - Herborista
+    - Posada
+    - Joyero
+    - Artesano del cuero
+    - Librería
+    - Cantero
+    - Alfarero
+    - Escriba
+    - Establos
+    - Sastre
+    - Taberna
+    - Calderero
+    - Tejedor
+    - Alquimista
+    - Tienda de magia
+    - Artífice
+
+  Servicios (11):
+    - Grandes posadas
+    - Establos
+    - Maestros curanderos
+    - Casas de banca
+    - Herreros
+    - Compañías de guardia
+    - Red de información
+    - Maestro de caravanas
+    - Gremio de magos
+    - Guarida de ladrones
+    - Eruditos
+
+  Lugares de culto (7):
+    - Gran catedral
+    - Distrito de los templos
+    - Templos sagrados
+    - Santuarios
+    - Altares
+    - Comunidades monásticas
+    - Órdenes sagradas
+
+  Lugares emblemáticos (8):
+    - Gran palacio
+    - Templo central
+    - Complejo portuario
+    - Universidad
+    - Puertas
+    - Museo
+    - Distrito de los monumentos
+    - Gran biblioteca
+
+  Edificios gubernamentales (6):
+    - Palacio real
+    - Parlamento
+    - Tesorería
+    - Tribunales
+    - Archivos
+    - Edificios ministeriales
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - El Cucharón Justo (Panadero)
+      A cada cliente se le da a probar algo antes de preguntarle qué quiere.
+      Se cuenta que una enemistad entre dos familias se resolvió con un único cesto de pan caliente llevado de una puerta a otra.
+    - El Estante Largo (Librería)
+      Un mapa dibujado a mano de los estantes cuelga junto a la puerta, y la mitad está tachada y vuelta a dibujar.
+      El libro más antiguo se lee en voz alta una noche del año, y asistir se considera un deber más que un placer.
+    - La Aguja Ingeniosa (Cantero)
+      Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó.
+      Un rival intentó una vez llevarse al aprendiz de quien lleva el taller, y el aprendiz declinó alegando que las herramientas del rival estaban mal ordenadas.
+    - La Llama Paciente (Herreros)
+      Cada herramienta del taller cuelga de su propia clavija tallada, y quien lleva la forja nota si falta una antes que al cliente.
+      Un desconocido dejó una espada sin acabar sobre el yunque y prometió volver; quien lleva la forja la ha engrasado cada temporada desde entonces y se niega a tocar el filo.
+    - La Brújula Temprana (Maestro de caravanas)
+      En el mostrador hay un pequeño altar a los viajeros perdidos: una lámpara, una copa y un trozo de tela doblado.
+      Un rival intentó una vez comprar la casa y le enseñaron el registro; compró un pasaje en su lugar y es cliente desde entonces.
+    - Santuario de la Piedra Suave (Santuarios)
+      Un pequeño cuenco de agua siempre está lleno, y nunca se ha visto a nadie llenarlo.
+      Los viajeros creen que una moneda dejada aquí los trae de vuelta sanos, y cada año se vacía una bolsita para pagar el mantenimiento del lugar.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Lander Larrimer, rey (hombre, 33 años): gobierna
+      enseña una moneda que dice que fue la primera que ganó; quiere domesticar a un animal que otros llaman salvaje
+    - Soren Belcast, mariscal del ejército (hombre, 38 años): mantiene el orden
+      hace una reverencia a las manos de quien sirve la bebida, no a la cara; quiere librarse de un apodo viejo que se pega como la brea
+    - Silvane Brindel, prelada (mujer, 55 años): dirige el culto
+      se arrodilla con facilidad, ante jóvenes y ancianos igual que en la oración; quiere recuperar la confianza de alguien a quien falló
+    - Enora Hildrake, panadera (mujer, 59 años): lleva un lugar
+      El Cucharón Justo
+      ofrece asiento y una taza a todo el mundo, para que nadie se vaya sin comprar; quiere dar algo a quien de verdad lo necesita y asegurarse de que se use
+    - Otmar Rusmoor, bibliotecario (hombre, 45 años): lleva un lugar
+      El Estante Largo
+      reconsidera una decisión en voz alta y con todo detalle cuando ya se ha cumplido; quiere estar en una boda en la que no salga nada mal
+    - Garmina Fenmarch, albañil (mujer, 54 años): lleva un lugar
+      La Aguja Ingeniosa
+      se niega a que la cuenten y se escabulle cuando la gente se pone en fila; quiere encontrar un lugar tranquilo para rezar que nadie más conozca
+    - Ilmara Kellard, herrera (mujer, 59 años): lleva un lugar
+      La Llama Paciente
+      conoce la debilidad de cada cliente y es amable con ella, casi siempre; quiere zanjar la disputa entre dos que dicen hablar en nombre del mismo dios
+    - Halvar Hellbrek, maestro de caravanas (hombre, 31 años): lleva un lugar
+      La Brújula Temprana
+      nunca regatea el primer día de la semana, por una vieja promesa; quiere ser reconocido por alguien de los viejos tiempos sin sentir vergüenza
+    - Herlan Ostmar, guardián del santuario (hombre, 45 años): lleva un lugar
+      El Santuario de la Piedra Suave
+      bendice las manos de cada visitante antes de estrecharlas; quiere aprender a reírse de sus propios sermones
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Larrimer (noble)
+        Lander Larrimer, 33: cabeza de familia
+        Ilvane Larrimer, 63: madre
+    - Belcast (noble)
+        Soren Belcast, 38: cabeza de familia
+        Sabrel Belcast, 42: esposa
+        Delric Belcast, 65: padre
+        Carine Belcast, 16: hija
+    - Brindel (artesana)
+        Silvane Brindel, 55: cabeza de familia
+        Halbren Brindel, 55: esposo
+        Orlan Brindel, 28: hijo
+        Marvela Brindel, 15: hija
+    - Hildrake (artesana)
+        Enora Hildrake, 59: cabeza de familia
+        vive sola desde que los hijos se hicieron mayores y se marcharon
+    - Rusmoor (artesana)
+        Otmar Rusmoor, 45: cabeza de familia
+        Tristel Rusmoor, 39: esposo
+        Brandel Rusmoor, 16: hijo
+        Ivonne Rusmoor, 12: hija
+        Dorrel Rusmoor, 7: hijo
+    - Fenmarch (artesana)
+        Garmina Fenmarch, 54: cabeza de familia
+        Ingrel Fenmarch, 49: hermana
+    - Kellard (artesana)
+        Ilmara Kellard, 59: cabeza de familia
+        Rilan Kellard, 19: hijo
+    - Hellbrek (mercantil)
+        Halvar Hellbrek, 31: cabeza de familia
+        Senna Hellbrek, 29: esposa
+    - Ostmar (pobre)
+        Herlan Ostmar, 45: cabeza de familia
+        Danessa Ostmar, 42: esposa
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - El Pergamino Paciente (círculo de estudiosos; influencia 4 de 5): dirige Otmar Rusmoor
+      Objetivo: recuperar los apuntes de un maestro que murió sin herederos
+    - La Campana Plateada (orden religiosa; influencia 3 de 5): dirige Silvane Brindel
+      Objetivo: abrir una casa para enfermos y ancianos antes del invierno
+    - El Roble Callado (casa noble; influencia 4 de 5): dirige Soren Belcast
+      Objetivo: cerrar los caminos comunes que cruzan las tierras de la casa
+    - El Libro Firme (compañía de mercaderes; influencia 3 de 5): dirige Enora Hildrake
+      Miembros: Halvar Hellbrek
+      Objetivo: conseguir el contrato de abastecer el lugar durante el invierno
+    - El Yunque Viejo (gremio de gente de oficio; influencia 2 de 5): dirige Garmina Fenmarch
+      Miembros: Ilmara Kellard
+      Objetivo: lograr una norma que reserve a los socios el tomar aprendices
+    - El Cisne Fiel (partido de la corte; influencia 5 de 5): dirige Lander Larrimer
+      Miembros: Herlan Ostmar, Halvar Hellbrek
+      Objetivo: hacerse con el cobro de los impuestos de una provincia
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Viejo rencor: El Cisne Fiel - El Pergamino Paciente
+    - Deuda: El Roble Callado > La Campana Plateada
+    - Viejo rencor: El Yunque Viejo - El Libro Firme
+    - Lealtad: Otmar Rusmoor > Garmina Fenmarch
+    - Rivalidad: Halvar Hellbrek - Herlan Ostmar
+    - Deuda: El Roble Callado > El Libro Firme
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Capital: Vandrelenor
+
+UBICACIÓN: Paso de montaña
+ANTIGÜEDAD: Histórica
+GOBIERNO: Monarquía absoluta
+TAMAÑO: Enorme ciudad imperial
+ESPECIALIDAD: Centro político - Sede del poder
+INFLUENCIA REGIONAL: Gobierna 3 regiones
+
+Esta enorme capital es el centro administrativo y cultural de un vasto reino. La ciudad combina una infraestructura de gobierno con una arquitectura grandiosa y un extenso comercio.
+
+EDIFICIOS GUBERNAMENTALES:
+palacio real, parlamento, tesorería, tribunales, archivos, edificios ministeriales
+
+LUGARES EMBLEMÁTICOS:
+gran palacio, templo central, complejo portuario, universidad, puertas, museo, distrito de los monumentos, gran biblioteca
+
+COMUNIDAD:
+- Afluencia de visitantes: Extrema - Peregrinación internacional
+- Demografía: Muy mixta
+- Densidad de población: Extremadamente alta - Núcleo urbano denso
+- Fuerzas del orden: Presencia militar abrumadora
+- Delincuencia: Baja
+- Riqueza: Fabulosamente rica
+- Actitud: Profesional
+
+COMERCIO Y SERVICIOS:
+Tiendas y comerciantes: fabricante de armaduras, panadero, banco, herrero, carnicero, carpintero, herborista, posada, joyero, artesano del cuero, librería, cantero, alfarero, escriba, establos, sastre, taberna, calderero, tejedor, alquimista, tienda de magia, artífice
+Servicios: grandes posadas, establos, maestros curanderos, casas de banca, herreros, compañías de guardia, red de información, maestro de caravanas, gremio de magos, guarida de ladrones, eruditos
+Lugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas
+
+LUGARES DESTACADOS:
+Cualquier visitante oirá hablar de El Cucharón Justo, una panadería. A cada cliente se le da a probar algo antes de preguntarle qué quiere. Se cuenta que una enemistad entre dos familias se resolvió con un único cesto de pan caliente llevado de una puerta a otra.
+
+Una biblioteca lleva el nombre de El Estante Largo. Un mapa dibujado a mano de los estantes cuelga junto a la puerta, y la mitad está tachada y vuelta a dibujar. El libro más antiguo se lee en voz alta una noche del año, y asistir se considera un deber más que un placer.
+
+Otro nombre conocido es La Aguja Ingeniosa, un taller de cantería. Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó. Un rival intentó una vez llevarse al aprendiz de quien lleva el taller, y el aprendiz declinó alegando que las herramientas del rival estaban mal ordenadas.
+
+La Llama Paciente, una herrería, merece una mención. Cada herramienta del taller cuelga de su propia clavija tallada, y quien lleva la forja nota si falta una antes que al cliente. Un desconocido dejó una espada sin acabar sobre el yunque y prometió volver; quien lleva la forja la ha engrasado cada temporada desde entonces y se niega a tocar el filo.
+
+La Brújula Temprana es una oficina de maestro de caravanas. En el mostrador hay un pequeño altar a los viajeros perdidos: una lámpara, una copa y un trozo de tela doblado. Un rival intentó una vez comprar la casa y le enseñaron el registro; compró un pasaje en su lugar y es cliente desde entonces.
+
+Cualquier visitante oirá hablar del Santuario de la Piedra Suave. Un pequeño cuenco de agua siempre está lleno, y nunca se ha visto a nadie llenarlo. Los viajeros creen que una moneda dejada aquí los trae de vuelta sanos, y cada año se vacía una bolsita para pagar el mantenimiento del lugar.
+
+GENTE:
+Lander Larrimer, de 33 años, es el rey de Vandrelenor. Quien lo conoce nota que enseña una moneda que dice que fue la primera que ganó. Aspira a domesticar a un animal que otros llaman salvaje. Es de la familia Larrimer, de sangre noble, y comparte casa con su madre.
+
+Soren Belcast, un hombre de treinta y tantos, es el mariscal del ejército, a cargo del orden en Vandrelenor. Los Belcast, su familia, son de sangre noble. En su casa tiene a su esposa, su padre y una hija de 16 años. Hace una reverencia a las manos de quien sirve la bebida, no a la cara. Daría lo que fuera por librarse de un apodo viejo que se pega como la brea.
+
+Silvane Brindel tiene 55 años y dirige el culto de Vandrelenor como prelada. Lo primero que se nota es que se arrodilla con facilidad, ante jóvenes y ancianos igual que en la oración. Nació en la familia Brindel, gente de oficio, y vive con su esposo y dos hijos. Se ha propuesto recuperar la confianza de alguien a quien falló.
+
+A los 59 años, Enora Hildrake es la panadera de El Cucharón Justo. Es de la familia Hildrake, gente de oficio. Vive sola desde que los hijos se hicieron mayores y se marcharon. Es alguien que ofrece asiento y una taza a todo el mundo, para que nadie se vaya sin comprar. Quiere dar algo a quien de verdad lo necesita y asegurarse de que se use.
+
+Otmar Rusmoor lleva El Estante Largo como bibliotecario. Es un hombre de unos cuarenta y cinco. Quien lo conoce nota que reconsidera una decisión en voz alta y con todo detalle cuando ya se ha cumplido. Los Rusmoor, su familia, son gente de oficio. En su casa tiene a su esposo y tres hijos. Lo que más desea es estar en una boda en la que no salga nada mal.
+
+Garmina Fenmarch, de 54 años, está al frente de La Aguja Ingeniosa como albañil. Se niega a que la cuenten y se escabulle cuando la gente se pone en fila. Aspira a encontrar un lugar tranquilo para rezar que nadie más conozca. Nació en la familia Fenmarch, gente de oficio, y vive con su hermana.
+
+Ilmara Kellard, una mujer de cincuenta y tantos, es la herrera de La Llama Paciente. Lo primero que se nota es que conoce la debilidad de cada cliente y es amable con ella, casi siempre. Es de la familia Kellard, gente de oficio, y comparte casa con un hijo de 19 años. Daría lo que fuera por zanjar la disputa entre dos que dicen hablar en nombre del mismo dios.
+
+Halvar Hellbrek tiene 31 años y lleva La Brújula Temprana como maestro de caravanas. Es alguien que nunca regatea el primer día de la semana, por una vieja promesa. Se ha propuesto ser reconocido por alguien de los viejos tiempos sin sentir vergüenza. Los Hellbrek, su familia, son mercaderes. En su casa tiene a su esposa.
+
+A los 45 años, Herlan Ostmar se ocupa del Santuario de la Piedra Suave. Nació en la familia Ostmar, gente de pocos recursos, y vive con su esposa. Quien lo conoce nota que bendice las manos de cada visitante antes de estrecharlas. Quiere aprender a reírse de sus propios sermones.
+
+FACCIONES:
+El Pergamino Paciente es un círculo de estudiosos que dirige Otmar Rusmoor, bibliotecario. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es recuperar los apuntes de un maestro que murió sin herederos. Una vez hubo un fuego donde se reúne El Cisne Fiel, y vieron salir de allí a alguien de El Pergamino Paciente.
+
+Silvane Brindel, prelada, dirige La Campana Plateada, una orden religiosa. Por ahora trabaja para abrir una casa para enfermos y ancianos antes del invierno. Tiene su peso en el lugar. El Roble Callado ocupa su lugar de reunión en las condiciones que fijó La Campana Plateada.
+
+Al frente de El Roble Callado, una casa noble, está Soren Belcast, mariscal del ejército. Quiere cerrar los caminos comunes que cruzan las tierras de la casa. Se la escucha en casi todas las calles. El Roble Callado prometió un favor a El Libro Firme a cambio de un préstamo, y se acerca la fecha de pagarlo.
+
+El Libro Firme es una compañía de mercaderes que dirige Enora Hildrake, panadera. No es la voz más fuerte ni la más débil. Su objetivo declarado es conseguir el contrato de abastecer el lugar durante el invierno. Cuenta con Halvar Hellbrek entre sus miembros. El Yunque Viejo sigue guardando rencor por una promesa que El Libro Firme rompió hace una generación.
+
+Garmina Fenmarch, albañil, dirige El Yunque Viejo, un gremio de gente de oficio. Por ahora trabaja para lograr una norma que reserve a los socios el tomar aprendices. Entre los suyos está Ilmara Kellard. Se le oye de vez en cuando y pocas veces se le obedece.
+
+Al frente de El Cisne Fiel, un partido de la corte, está Lander Larrimer, rey. Cuenta con Herlan Ostmar y Halvar Hellbrek entre sus miembros. Quiere hacerse con el cobro de los impuestos de una provincia. Todo el mundo tiene que contar con él tarde o temprano.
+
+Hay lazos entre vecinos que todo el mundo conoce. Garmina Fenmarch dio una primera oportunidad a Otmar Rusmoor cuando nadie más quiso, y él se lo agradece con lealtad. Halvar Hellbrek y Herlan Ostmar iban a la par hasta que la suerte se inclinó de un lado, y desde entonces compiten.
+
+RUMORES:
+1. Un encargo rechazado en La Aguja Ingeniosa por las prisas lo han aceptado otros tres talleres de aquí, y ninguno logra entregarlo.
+2. El mismo libro se anota como prestado en El Estante Largo cada semana, a la misma hora, y cada vez con una letra distinta.
+3. Los escribientes dicen que las cuentas de la tesorería cuadran hasta la última moneda, y eso es justo lo que les inquieta.
+4. La gente vigila a las familias Rusmoor y Fenmarch: cuando una tiene un invitado, la otra lo sabe en menos de una hora.
+5. Dicen que El Cisne Fiel tiene un nuevo favorito y un viejo enemigo, y que son la misma persona.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. Las piezas son las partes de un sello real falso, encargadas una a una a manos distintas para que ninguna vea el conjunto. El comprador es el intermediario de un falsificador, y el plazo es real: el sello se usará en una firma. Cabe reunir las piezas, o vendérselas al comprador.
+2. El libro es la clave de un código que usa una conspiración: cada lector añade una nota al margen para el siguiente. Las notas hablan de un complot contra un personaje local, y los conspiradores no saben que su libro lo leen extraños. Cabe copiar las notas, o cambiar el libro por uno falso.
+3. Un falsificador cuadra los libros cada noche con dinero prestado por una casa de banca, que ahora lo tiene en sus manos. Cualquier auditoría lo revelaría. El falsificador quiere salirse y nombrará a los banqueros si lo protegen.
+4. Cada familia tiene un criado que informa a la otra, y cada una cree ser la única que escucha. El vínculo entre Otmar Rusmoor y Garmina Fenmarch lo conoce todo el mundo, pero no lo que cada cual le pide al otro en privado. Los criados servirían para hacer llegar un mensaje, o una mentira si alguien se los gana.
+5. El Cisne Fiel, que dirige Lander Larrimer, quiere hacerse con el cobro de los impuestos de una provincia. Actúa reescribiendo los viejos precedentes cuando le conviene. El Cisne Fiel corteja a su enemigo para atraerlo, y el favorito lo sabe y le sigue el juego. Cuando un bando ceda, alguien se quedará con la prueba.
+
+SECRETOS:
+- Lander Larrimer (rey): Tiene dos pretendientes a la vez y no ha dicho a ninguno nada del otro.
+- Soren Belcast (mariscal del ejército): Guarda el nombre de un compañero caído para quien va ahorrando.
+- Silvane Brindel (prelada): Tiene una congregación dividida en dos y dice a cada mitad que la otra se equivoca.
+- Enora Hildrake (panadera): Enseña el oficio a un aprendiz con talento y planea en secreto vender todo a espaldas del aprendiz.
+- Otmar Rusmoor (bibliotecario): Lleva un mes escondiendo a un fugitivo en un carro de grano.
+- Garmina Fenmarch (albañil): Monta una venta clandestina en la trastienda las noches de luna llena.
+- Ilmara Kellard (herrera): Envía dinero a alguien lejano con otro nombre.
+- Halvar Hellbrek (maestro de caravanas): Fue otra persona en otro lugar, un capitán que perdió el barco por un solo error pequeño.
+- Herlan Ostmar (guardián del santuario): Da cobijo a una persona a la que el rito condena.
+
+FACCIONES EN ACCIÓN:
+- El Pergamino Paciente: actúa intercambiando copias de páginas raras con colegas lejanos. Influencia 4 de 5.
+- La Campana Plateada: actúa enviando a sus novicios a enseñar a leer a los niños. Influencia 3 de 5.
+- El Roble Callado: actúa enviando regalos a cada boda y a cada entierro. Influencia 4 de 5.
+- El Libro Firme: actúa vendiendo por debajo del precio hasta que los demás ceden. Influencia 3 de 5.
+- El Yunque Viejo: actúa untando a quien controla pesos y medidas. Influencia 2 de 5.
+- El Cisne Fiel: actúa reescribiendo los viejos precedentes cuando le conviene. Influencia 5 de 5.
+
+RELACIONES SECRETAS:
+- Viejo rencor: Culparon a Halvar Hellbrek de un incendio que Silvane Brindel pudo evitar.
+- Lealtad: Enora Hildrake mentiría a cualquiera por Ilmara Kellard, y ya lo ha hecho.
+- Viejo rencor: Herlan Ostmar hizo una vez una broma a costa de El Pergamino Paciente, y la broma todavía se cuenta.
+- Chantaje: Soren Belcast tiene la prueba de que las cuentas de Lander Larrimer no cuadran, y solo le pide un poco cada vez.
+- Deuda: El Cisne Fiel pidió mucho dinero prestado a El Yunque Viejo en un mal año y aún sigue pagando.
+
+==========================================================================================

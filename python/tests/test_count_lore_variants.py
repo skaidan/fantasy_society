@@ -58,3 +58,15 @@ def test_sections_leave_out_labels():
         "Village: X\n\nLOCATION: Coast\n\nCOMMUNITY:\n- Wealth: Poor\n\nPEOPLE:\nA is here. B too."
     )
     assert script.sections_of(text) == {"PEOPLE": ["A is here.", "B too."]}
+
+
+def test_the_content_option_picks_the_version(capsys):
+    reports = {}
+    for version in (1, 2):
+        assert script.main(["--count", "12", "--content", str(version)]) == 0
+        reports[version] = capsys.readouterr().out
+    assert reports[1] != reports[2]
+    assert "society_traits.TRAITS | 446 | 446" in reports[2]
+    assert "society_traits.TRAITS | 446" in reports[1]  # the inventory lists every option
+    assert script.main(["--count", "12", "--content", "1"]) == 0
+    assert capsys.readouterr().out == reports[1]

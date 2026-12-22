@@ -1,0 +1,331 @@
+==========================================================================================
+                                 SETTLEMENT: Vandrelenor
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CAPITAL
+  Seed:                7
+  Content:             2
+  Location:            Mountain Pass
+  Size:                Huge
+  Age:                 Historic
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Political Center - Seat of power
+  Visitor Flow:        Extreme - International pilgrimage
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Very Mixed
+  Population:          Extremely High - Dense urban core
+  Leadership:          Absolute Monarchy
+  Law Enforcement:     Overwhelming military presence
+  Attitude:            Professional
+  Crime Rate:          Low
+  Wealth:              Fabulously Rich
+
+REGIONAL INFLUENCE
+------------------------------------------------------------------------------------------
+  Regions Governed:    3
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (22):
+    - Armor Smith
+    - Baker
+    - Bank
+    - Blacksmith
+    - Butcher
+    - Carpenter
+    - Herbalist
+    - Inn
+    - Jeweler
+    - Leatherworker
+    - Library
+    - Mason
+    - Potter
+    - Scribe
+    - Stables
+    - Tailor
+    - Tavern
+    - Tinker
+    - Weaver
+    - Alchemist
+    - Mage Shop
+    - Artificer
+
+  Services (11):
+    - Grand Inns
+    - Stables
+    - Master Healers
+    - Banking Houses
+    - Blacksmiths
+    - Guard Companies
+    - Information Network
+    - Caravan Master
+    - Mages Guild
+    - Thieves Den
+    - Scholars
+
+  Worship Places (7):
+    - Grand Cathedral
+    - Temple District
+    - Sacred Temples
+    - Shrines
+    - Altars
+    - Monastic Communities
+    - Holy Orders
+
+  Landmarks (8):
+    - Grand Palace
+    - Central Temple
+    - Harbor Complex
+    - University
+    - Gates
+    - Museum
+    - Monument District
+    - Great Library
+
+  Government Buildings (6):
+    - Royal Palace
+    - Parliament
+    - Treasury
+    - Courts of Law
+    - Archives
+    - Ministry Buildings
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Fair Ladle (Baker)
+      Every customer is given a taste of something before being asked what they want.
+      A feud between two families was reportedly settled over a single basket of warm bread carried between their doors.
+    - The Long Shelf (Library)
+      A hand-drawn map of the shelves hangs by the door, and half of it is crossed out and redrawn.
+      The oldest book is read aloud on one night of the year, and attendance is considered a duty rather than a pleasure.
+    - The Clever Needle (Mason)
+      Half-finished work covers the benches, and every piece wears a tag with the name of the person who asked for it.
+      A rival once tried to hire away the maker's apprentice, and the apprentice declined on the grounds that the rival's tools were arranged badly.
+    - The Patient Flame (Blacksmiths)
+      Every tool in the shop hangs from its own carved peg, and a missing one is noticed before the customer is.
+      A stranger left an unfinished sword on the anvil and promised to return; the smith has oiled it every season since and refuses to touch the blade's edge.
+    - The Early Compass (Caravan Master)
+      A small shrine to lost travellers sits on the counter: a lamp, a cup and a folded scrap of cloth.
+      A rival once tried to buy the firm and was shown the ledger; he bought a ticket instead and has been a customer ever since.
+    - Shrine of the Gentle Stone (Shrines)
+      A small bowl of water is always full, and no one has ever been seen filling it.
+      Travellers believe a coin left here brings them home safely, and a small purse is emptied each year to pay for the upkeep of the place.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Lander Larrimer, king (man, 33 years): rules
+      shows off a coin said to be the first he ever earned; wants to tame an animal that others call wild
+    - Soren Belcast, marshal of the army (man, 38 years): keeps order
+      bows to the hands of whoever pours the drink, not to the face; wants to rid himself of an old nickname that has stuck like tar
+    - Silvane Brindel, prelate (woman, 55 years): leads worship
+      kneels easily, to the young and to the old as readily as in prayer; wants to win back the trust of somebody she let down
+    - Enora Hildrake, baker (woman, 59 years): runs a place
+      The Fair Ladle
+      offers a seat and a cup to everyone, so that nobody leaves unsold; wants to give something away to somebody who truly needs it, and make sure it is used
+    - Otmar Rusmoor, librarian (man, 45 years): runs a place
+      The Long Shelf
+      reconsiders a decision aloud, in detail, after it has been carried out; wants to be at a wedding where nothing goes wrong
+    - Garmina Fenmarch, mason (woman, 54 years): runs a place
+      The Clever Needle
+      refuses to be counted, and slips away when people line up; wants to find a quiet place for prayer that nobody else knows
+    - Ilmara Kellard, smith (woman, 59 years): runs a place
+      The Patient Flame
+      knows the weakness of every customer and is kind about it, mostly; wants to settle a quarrel between two who each claim to speak for the same god
+    - Halvar Hellbrek, caravan master (man, 31 years): runs a place
+      The Early Compass
+      never haggles on the first day of the week, because of an old promise; wants to be recognised by somebody from the old days and not be ashamed
+    - Herlan Ostmar, keeper of the shrine (man, 45 years): runs a place
+      The Shrine of the Gentle Stone
+      blesses each visitor's hands before shaking them; wants to learn to laugh at his own sermons
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Larrimer (noble)
+        Lander Larrimer, 33: head of the family
+        Ilvane Larrimer, 63: mother
+    - Belcast (noble)
+        Soren Belcast, 38: head of the family
+        Sabrel Belcast, 42: wife
+        Delric Belcast, 65: father
+        Carine Belcast, 16: daughter
+    - Brindel (craft)
+        Silvane Brindel, 55: head of the family
+        Halbren Brindel, 55: husband
+        Orlan Brindel, 28: son
+        Marvela Brindel, 15: daughter
+    - Hildrake (craft)
+        Enora Hildrake, 59: head of the family
+        lives alone since the children grew up and left
+    - Rusmoor (craft)
+        Otmar Rusmoor, 45: head of the family
+        Tristel Rusmoor, 39: husband
+        Brandel Rusmoor, 16: son
+        Ivonne Rusmoor, 12: daughter
+        Dorrel Rusmoor, 7: son
+    - Fenmarch (craft)
+        Garmina Fenmarch, 54: head of the family
+        Ingrel Fenmarch, 49: sister
+    - Kellard (craft)
+        Ilmara Kellard, 59: head of the family
+        Rilan Kellard, 19: son
+    - Hellbrek (merchant)
+        Halvar Hellbrek, 31: head of the family
+        Senna Hellbrek, 29: wife
+    - Ostmar (poor)
+        Herlan Ostmar, 45: head of the family
+        Danessa Ostmar, 42: wife
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Patient Scroll (circle of scholars; influence 4 of 5): led by Otmar Rusmoor
+      Aim: recover the notes of a master who died without heirs
+    - The Silver Bell (religious order; influence 3 of 5): led by Silvane Brindel
+      Aim: open a house for the sick and the old before winter
+    - The Quiet Oak (noble house; influence 4 of 5): led by Soren Belcast
+      Aim: close the common paths that cross the house's fields
+    - The Steady Ledger (company of merchants; influence 3 of 5): led by Enora Hildrake
+      Members: Halvar Hellbrek
+      Aim: win the contract to supply the settlement through the winter
+    - The Old Anvil (guild of craftsfolk; influence 2 of 5): led by Garmina Fenmarch
+      Members: Ilmara Kellard
+      Aim: pass a rule that only members may take on apprentices
+    - The Faithful Swan (party of the court; influence 5 of 5): led by Lander Larrimer
+      Members: Herlan Ostmar, Halvar Hellbrek
+      Aim: take over the collection of the realm's taxes in one province
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Old grudge: The Faithful Swan - The Patient Scroll
+    - Debt: The Quiet Oak > The Silver Bell
+    - Old grudge: The Old Anvil - The Steady Ledger
+    - Loyalty: Otmar Rusmoor > Garmina Fenmarch
+    - Rivalry: Halvar Hellbrek - Herlan Ostmar
+    - Debt: The Quiet Oak > The Steady Ledger
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Capital: Vandrelenor
+
+LOCATION: Mountain Pass
+AGE: Historic
+GOVERNMENT: Absolute Monarchy
+SIZE: Huge Imperial City
+SPECIALTY: Political Center - Seat of power
+REGIONAL INFLUENCE: Governs 3 regions
+
+This enormous capital serves as the administrative and cultural center of a vast realm. The city combines governance infrastructure with grand architecture and extensive commerce.
+
+GOVERNMENT BUILDINGS:
+Royal Palace, Parliament, Treasury, Courts of Law, Archives, Ministry Buildings
+
+MAJOR LANDMARKS:
+Grand Palace, Central Temple, Harbor Complex, University, Gates, Museum, Monument District, Great Library
+
+COMMUNITY:
+- Visitor Flow: Extreme - International pilgrimage
+- Demographics: Very Mixed
+- Population Density: Extremely High - Dense urban core
+- Law Enforcement: Overwhelming military presence
+- Crime Rate: Low
+- Wealth: Fabulously Rich
+- Attitude: Professional
+
+COMMERCE & SERVICES:
+Shops & Traders: Armor Smith, Baker, Bank, Blacksmith, Butcher, Carpenter, Herbalist, Inn, Jeweler, Leatherworker, Library, Mason, Potter, Scribe, Stables, Tailor, Tavern, Tinker, Weaver, Alchemist, Mage Shop, Artificer
+Services: Grand Inns, Stables, Master Healers, Banking Houses, Blacksmiths, Guard Companies, Information Network, Caravan Master, Mages Guild, Thieves Den, Scholars
+Worship Sites: Grand Cathedral, Temple District, Sacred Temples, Shrines, Altars, Monastic Communities, Holy Orders
+
+NOTABLE PLACES:
+Visitors will hear of The Fair Ladle, a bakery. Every customer is given a taste of something before being asked what they want. A feud between two families was reportedly settled over a single basket of warm bread carried between their doors.
+
+A library goes by the name of The Long Shelf. A hand-drawn map of the shelves hangs by the door, and half of it is crossed out and redrawn. The oldest book is read aloud on one night of the year, and attendance is considered a duty rather than a pleasure.
+
+Then there is The Clever Needle, a mason's yard. Half-finished work covers the benches, and every piece wears a tag with the name of the person who asked for it. A rival once tried to hire away the maker's apprentice, and the apprentice declined on the grounds that the rival's tools were arranged badly.
+
+The Patient Flame, a smithy, deserves a mention. Every tool in the shop hangs from its own carved peg, and a missing one is noticed before the customer is. A stranger left an unfinished sword on the anvil and promised to return; the smith has oiled it every season since and refuses to touch the blade's edge.
+
+The Early Compass is a caravan master's office. A small shrine to lost travellers sits on the counter: a lamp, a cup and a folded scrap of cloth. A rival once tried to buy the firm and was shown the ledger; he bought a ticket instead and has been a customer ever since.
+
+Visitors will hear of the Shrine of the Gentle Stone. A small bowl of water is always full, and no one has ever been seen filling it. Travellers believe a coin left here brings them home safely, and a small purse is emptied each year to pay for the upkeep of the place.
+
+PEOPLE:
+Lander Larrimer, 33, is the king of Vandrelenor. Those who meet him notice that he shows off a coin said to be the first he ever earned. He hopes to tame an animal that others call wild. He comes from the Larrimer family, of noble stock, and shares a home with his mother.
+
+Soren Belcast, a man in his late thirties, is the marshal of the army, in charge of keeping order in Vandrelenor. His people, the Belcast family, are of noble stock. At home he has his wife, his father and a 16-year-old daughter. He bows to the hands of whoever pours the drink, not to the face. He would give a great deal to rid himself of an old nickname that has stuck like tar.
+
+Silvane Brindel leads the worship of Vandrelenor as a prelate, and is 55 years old. The first thing you notice is that she kneels easily, to the young and to the old as readily as in prayer. She was born into the Brindel family, craftsfolk, and lives with her husband and two children. She is determined to win back the trust of somebody she let down.
+
+At 59, Enora Hildrake is the baker of The Fair Ladle. She comes from the Hildrake family, craftsfolk. She lives alone since the children grew up and left. She is someone who offers a seat and a cup to everyone, so that nobody leaves unsold. She wants to give something away to somebody who truly needs it, and make sure it is used.
+
+Otmar Rusmoor runs The Long Shelf as a librarian. He is a man in his mid-forties. Those who meet him notice that he reconsiders a decision aloud, in detail, after it has been carried out. His people, the Rusmoor family, are craftsfolk. At home he has his husband and three children. What he wants most is to be at a wedding where nothing goes wrong.
+
+Garmina Fenmarch, 54, is in charge of The Clever Needle as a mason. She refuses to be counted, and slips away when people line up. She hopes to find a quiet place for prayer that nobody else knows. She was born into the Fenmarch family, craftsfolk, and lives with her sister.
+
+Ilmara Kellard, a woman in her late fifties, is the smith of The Patient Flame. The first thing you notice is that she knows the weakness of every customer and is kind about it, mostly. She comes from the Kellard family, craftsfolk, and shares a home with a 19-year-old son. She would give a great deal to settle a quarrel between two who each claim to speak for the same god.
+
+Halvar Hellbrek runs The Early Compass as a caravan master, and is 31 years old. He is someone who never haggles on the first day of the week, because of an old promise. He is determined to be recognised by somebody from the old days and not be ashamed. His people, the Hellbrek family, are merchants. At home he has his wife.
+
+At 45, Herlan Ostmar looks after the Shrine of the Gentle Stone. He was born into the Ostmar family, people of little means, and lives with his wife. Those who meet him notice that he blesses each visitor's hands before shaking them. He wants to learn to laugh at his own sermons.
+
+FACTIONS:
+The Patient Scroll is a circle of scholars, led by Otmar Rusmoor, a librarian. Little is decided here without hearing it. Its declared aim is to recover the notes of a master who died without heirs. A fire once broke out where The Faithful Swan meets, and somebody from The Patient Scroll was seen leaving.
+
+Silvane Brindel, a prelate, leads The Silver Bell, a religious order. For now it is working to open a house for the sick and the old before winter. It carries some weight in the settlement. The Quiet Oak holds its meeting place on terms that The Silver Bell set.
+
+The Quiet Oak, a noble house, is headed by Soren Belcast, a marshal of the army. It wants to close the common paths that cross the house's fields. It is listened to in most of the streets. The Quiet Oak promised The Steady Ledger a favour in return for a loan, and the day to pay is near.
+
+The Steady Ledger is a company of merchants, led by Enora Hildrake, a baker. It is neither the loudest voice nor the quietest. Its declared aim is to win the contract to supply the settlement through the winter. It counts Halvar Hellbrek among its members. The Old Anvil still resents a promise that The Steady Ledger broke a generation ago.
+
+Garmina Fenmarch, a mason, leads The Old Anvil, a guild of craftsfolk. For now it is working to pass a rule that only members may take on apprentices. Ilmara Kellard is one of its people. It is heard now and then, and seldom obeyed.
+
+The Faithful Swan, a party of the court, is headed by Lander Larrimer, a king. It counts Herlan Ostmar and Halvar Hellbrek among its members. It wants to take over the collection of the realm's taxes in one province. Everyone here has to reckon with it sooner or later.
+
+Some ties between neighbours are common knowledge. Garmina Fenmarch gave Otmar Rusmoor a first chance when nobody else would, and he repays it with loyalty. Halvar Hellbrek and Herlan Ostmar were equals until one of them prospered, and they have not been since.
+
+RUMOURS:
+1. A commission refused at The Clever Needle for being rushed has been taken up by three other workshops here, and none can deliver it.
+2. The same book is signed out at The Long Shelf every week, at the same hour, and each time in a different hand.
+3. Clerks say the treasury's count is right to the last coin, and that is exactly what worries them.
+4. People watch the Rusmoor and Fenmarch households: when one has a guest, the other knows within the hour.
+5. People say The Faithful Swan has a new favourite and an old enemy, and the two are the same person.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The pieces are the parts of a forged royal seal, ordered one by one from different hands so that none sees the whole. The buyer is a fence for a forger, and the deadline is real: the seal is to be used at a signing. Gather the parts, or sell them to the buyer.
+2. The book is the key to a code used by a conspiracy: each reader adds a note in the margin for the next. The notes tell of a plot against a local figure, and the plotters do not know their book is read by outsiders. Copy the notes, or replace the book with a false one.
+3. A forger balances the books every night with coin borrowed from a banking house that now owns the debt. Any audit would reveal it. The forger wants out and will name the bankers if protected.
+4. Each family keeps a servant who reports to the other, and each believes it is the only one that listens. The tie between Otmar Rusmoor and Garmina Fenmarch is known to all, but not what each asks of the other in private. Use the servants to carry a message, or turn them to carry a lie.
+5. The Faithful Swan, led by Lander Larrimer, wants to take over the collection of the realm's taxes in one province, and it goes about it by rewriting old precedents when it suits it. The Faithful Swan is courting its enemy to draw them in, and the favourite knows it and plays along. When one side breaks, someone will be left holding the proof.
+
+SECRETS:
+- Lander Larrimer (king): Is being courted by two people at once and has not told either about the other.
+- Soren Belcast (marshal of the army): Keeps the name of a fallen comrade for whom he is saving.
+- Silvane Brindel (prelate): Has a flock that is divided in two and tells each half the other is wrong.
+- Enora Hildrake (baker): Has been teaching a talented apprentice the trade, and secretly planning to sell it all behind the apprentice's back.
+- Otmar Rusmoor (librarian): Has been hiding a runaway in a cart of grain for a month.
+- Garmina Fenmarch (mason): Runs a hidden sale from the back room on the nights of the full moon.
+- Ilmara Kellard (smith): Sends money to somebody far away under another name.
+- Halvar Hellbrek (caravan master): Was somebody else in another place, a ship's captain who lost the vessel through one small mistake.
+- Herlan Ostmar (keeper of the shrine): Has been giving shelter to a person whom the rite condemns.
+
+FACTIONS AT WORK:
+- The Patient Scroll: works by trading copies of rare pages with distant colleagues. Influence 4 of 5.
+- The Silver Bell: works by sending its novices to teach the children to read. Influence 3 of 5.
+- The Quiet Oak: works by sending gifts at every wedding and every funeral. Influence 4 of 5.
+- The Steady Ledger: works by underselling the others until they give in. Influence 3 of 5.
+- The Old Anvil: works by slipping a coin to whoever checks the weights and measures. Influence 2 of 5.
+- The Faithful Swan: works by rewriting old precedents when it suits it. Influence 5 of 5.
+
+SECRET RELATIONS:
+- Old grudge: Halvar Hellbrek was blamed for a fire that Silvane Brindel could have prevented.
+- Loyalty: Enora Hildrake would lie to anyone for Ilmara Kellard, and has.
+- Old grudge: Herlan Ostmar once made a joke at the expense of The Patient Scroll, and the joke is still told.
+- Blackmail: Soren Belcast has the proof that Lander Larrimer's accounts do not add up and asks for only a little at a time.
+- Debt: The Faithful Swan borrowed heavily from The Old Anvil in a bad year and is still paying.
+
+==========================================================================================

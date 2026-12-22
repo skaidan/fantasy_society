@@ -10,7 +10,7 @@ from functools import cache
 from pathlib import Path
 from typing import Any
 
-from fantasy_lore import EnclaveGenerator, SettlementType
+from fantasy_lore import EnclaveGenerator, SettlementType, content
 from fantasy_lore.city_profile import CityProfile, load_city_profile, parse_city_profile
 from fantasy_lore.models import Settlement
 
@@ -78,7 +78,7 @@ def _key(
 ) -> tuple[Any, ...]:
     # a profile given as an object is keyed by identity: use the same object to share
     ident = profile if profile is None or isinstance(profile, str) else id(profile)
-    return (stype, seed, ident, census, coherent)
+    return (stype, seed, ident, census, coherent, content.current())
 
 
 def generate(

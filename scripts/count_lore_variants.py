@@ -44,6 +44,7 @@ from typing import Any, ClassVar
 import fantasy_lore
 from fantasy_lore import dice, tables
 from fantasy_lore.city_profile import load_city_profile
+from fantasy_lore.content import check_content, using_content
 from fantasy_lore.district_lore import district_paragraphs
 from fantasy_lore.enclave import EnclaveGenerator
 from fantasy_lore.hooks import lore_text
@@ -950,12 +951,19 @@ def main(argv: Sequence[str] | None = None) -> int:
     )
     parser.add_argument("--profiles", type=Path, help="a folder of profiles, instead of --count")
     parser.add_argument("--json", type=Path, help="also write the numbers to this file")
+    parser.add_argument(
+        "--content",
+        type=int,
+        default=None,
+        help="content version of every settlement (default: the latest)",
+    )
     args = parser.parse_args(argv)
-    if args.profiles is not None:
-        run = run_profiles(args.profiles)
-    else:
-        types = [SettlementType(t) for t in args.type] if args.type else list(SettlementType)
-        run = run_mixed(args.count, args.seed, types)
+    with using_content(check_content(args.content)):
+        if args.profiles is not None:
+            run = run_profiles(args.profiles)
+        else:
+            types = [SettlementType(t) for t in args.type] if args.type else list(SettlementType)
+            run = run_mixed(args.count, args.seed, types)
     sys.stdout.reconfigure(encoding="utf-8")  # type: ignore[union-attr]
     print(report(run))
     if args.json is not None:

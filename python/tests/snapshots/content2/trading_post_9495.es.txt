@@ -1,0 +1,188 @@
+==========================================================================================
+                                     ENCLAVE: Tyrhalt
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Puesto comercial
+  Semilla:                   9495
+  Contenido:                 2
+  Ubicación:                 Costa - Cerca del agua y del comercio marítimo
+  Tamaño:                    Enorme
+  Antigüedad:                Vieja
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Métodos de envío atípicos
+  Afluencia de visitantes:   Grupos - Pocos visitantes
+  Estado:                    Destartalado
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Dos razas - 60/40
+  Densidad de población:     Agobiante
+  Liderazgo:                 Líder electo
+  Fuerzas del orden:         Guardia bien equipada
+  Actitud:                   Neutral - Distante, aunque puede ser agradable
+  Delincuencia:              Infrecuente
+  Riqueza:                   Sin recursos
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (13):
+    - Taberna
+    - Carnicero
+    - Panadero
+    - Herborista
+    - Carpintero
+    - Herrero
+    - Banco
+    - Alfarero
+    - Artista
+    - Alquimista
+    - Tejedor
+    - Tonelero
+    - Torre del mago
+
+  Servicios (2):
+    - Alojamiento
+    - Mercenarios
+
+  Lugares de culto (1):
+    - Templo
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Aguja Fina (Tejedor)
+      El taller huele a virutas, cera y un ligero aroma a tostada quemada que nadie sabe explicar.
+      Un rival intentó una vez llevarse al aprendiz de quien lleva el taller, y el aprendiz declinó alegando que las herramientas del rival estaban mal ordenadas.
+    - La Linterna Leal (Mercenarios)
+      Una hilera de capas de un mismo color cuelga junto a la puerta, y los contratados solo las cambian cuando la tela se gasta.
+      Se dice que la primera capitana llevó la misma bolsita gastada durante treinta años, y nadie sabe qué contenía, porque se enterró con ella.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Malric Embrel, alcalde (hombre, 40 años): gobierna
+      sujeta la puerta a todo el mundo y luego se queja de la corriente; quiere terminar de pagar el coste de la última obra
+    - Quillan Irrimar, capitán de la guardia (hombre, 32 años): mantiene el orden
+      trata a cada visitante como si la visita fuera un honor, durante dos minutos; quiere pasar una fiesta sin una sola pelea
+    - Evrin Nelbrake, sacerdote (hombre, 41 años): dirige el culto
+      se detiene al final de cada oración como si esperara una respuesta; quiere responder a la pregunta de un pecador sin dar un sermón
+    - Lucan Norrimar, tejedor (hombre, 30 años): lleva un lugar
+      La Aguja Fina
+      muerde cada moneda que le ofrecen y se disculpa con la moneda; quiere ver fracasar a un viejo rival, con toda cortesía
+    - Tadeo Calmar, capitán de compañía (hombre, 52 años): lleva un lugar
+      La Linterna Leal
+      huele el pan antes de partirlo, como si pudiera traer noticias; quiere aprender a distinguir una coartada verdadera de una buena
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Embrel (corriente)
+        Malric Embrel, 40: cabeza de familia
+        Ferrisa Embrel, 14: hija
+    - Irrimar (corriente)
+        Quillan Irrimar, 32: cabeza de familia
+        Zelmira Irrimar, 36: esposa
+        Herlan Irrimar, 7: hijo
+        Arlen Irrimar, 6: hija
+        Caldra Irrimar, 2: hija
+    - Nelbrake (corriente)
+        Evrin Nelbrake, 41: cabeza de familia
+        Lemar Nelbrake, 25: hijo
+    - Norrimar (corriente)
+        Lucan Norrimar, 30: cabeza de familia
+        Yselda Norrimar, 36: esposa
+        Marvin Norrimar, 13: hijo
+        Arvel Norrimar, 7: hijo
+        Atrel Norrimar, 5: hija
+    - Calmar (corriente)
+        Tadeo Calmar, 52: cabeza de familia
+        Tamrel Calmar, 46: esposa
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Brújula Plateada (hermandad de caravaneros; influencia 1 de 5): dirige Tadeo Calmar
+      Miembros: Malric Embrel, Evrin Nelbrake
+      Objetivo: conseguir un lugar seguro para acampar junto al puesto
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Alianza: Evrin Nelbrake - Malric Embrel
+    - Rivalidad: Quillan Irrimar - Tadeo Calmar
+
+MODIFICADORES
+------------------------------------------------------------------------------------------
+  afluencia de visitantes: +2
+  tamaño: +5
+  delincuencia: +3
+  riqueza: -6
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Puesto comercial: Tyrhalt
+
+UBICACIÓN: Costa - Cerca del agua y del comercio marítimo
+ANTIGÜEDAD: Vieja
+ESPECIALIDAD: Métodos de envío atípicos
+
+Este puesto comercial, de tamaño enorme, sirve de punto de encuentro a los viajeros, y solo lo frecuentan pequeños grupos de vez en cuando.
+El asentamiento está destartalado y a punto de venirse abajo, y sus habitantes son distantes, aunque pueden resultar agradables.
+
+POBLACIÓN Y GOBIERNO:
+- Demografía: Dos razas - 60/40
+- Densidad de población: Agobiante
+- Liderazgo: Líder electo
+- Fuerzas del orden: Guardia bien equipada
+- Delincuencia: Infrecuente
+- Riqueza de la población: Sin recursos
+
+ESTABLECIMIENTOS:
+Tiendas: taberna, carnicero, panadero, herborista, carpintero, herrero, banco, alfarero, artista, alquimista, tejedor, tonelero, torre del mago
+Servicios: alojamiento, mercenarios
+Lugares de culto: templo
+
+LUGARES DESTACADOS:
+La Aguja Fina es un taller de tejedor. El taller huele a virutas, cera y un ligero aroma a tostada quemada que nadie sabe explicar. Un rival intentó una vez llevarse al aprendiz de quien lleva el taller, y el aprendiz declinó alegando que las herramientas del rival estaban mal ordenadas.
+
+Cualquier visitante oirá hablar de La Linterna Leal, una compañía de espadas de alquiler. Una hilera de capas de un mismo color cuelga junto a la puerta, y los contratados solo las cambian cuando la tela se gasta. Se dice que la primera capitana llevó la misma bolsita gastada durante treinta años, y nadie sabe qué contenía, porque se enterró con ella.
+
+GENTE:
+Malric Embrel, de 40 años, es el alcalde de Tyrhalt. Quien lo conoce nota que sujeta la puerta a todo el mundo y luego se queja de la corriente. Aspira a terminar de pagar el coste de la última obra. Es de la familia Embrel, gente corriente, y comparte casa con una hija de 14 años.
+
+Quillan Irrimar, un hombre de treinta y pocos, es el capitán de la guardia, a cargo del orden en Tyrhalt. Los Irrimar, su familia, son gente corriente. En su casa tiene a su esposa y tres hijos. Trata a cada visitante como si la visita fuera un honor, durante dos minutos. Daría lo que fuera por pasar una fiesta sin una sola pelea.
+
+Evrin Nelbrake tiene 41 años y dirige el culto de Tyrhalt como sacerdote. Lo primero que se nota es que se detiene al final de cada oración como si esperara una respuesta. Nació en la familia Nelbrake, gente corriente, y vive con un hijo de 25 años. Se ha propuesto responder a la pregunta de un pecador sin dar un sermón.
+
+A los 30 años, Lucan Norrimar es el tejedor de La Aguja Fina. Es de la familia Norrimar, gente corriente, y comparte casa con su esposa y tres hijos. Es alguien que muerde cada moneda que le ofrecen y se disculpa con la moneda. Quiere ver fracasar a un viejo rival, con toda cortesía.
+
+Tadeo Calmar lleva La Linterna Leal como capitán de compañía. Es un hombre de cincuenta y pocos. Quien lo conoce nota que huele el pan antes de partirlo, como si pudiera traer noticias. Los Calmar, su familia, son gente corriente. En su casa tiene a su esposa. Lo que más desea es aprender a distinguir una coartada verdadera de una buena.
+
+FACCIONES:
+La Brújula Plateada es una hermandad de caravaneros que dirige Tadeo Calmar, capitán de compañía. Su peso en el lugar es escaso. Su objetivo declarado es conseguir un lugar seguro para acampar junto al puesto. Entre los suyos están Malric Embrel y Evrin Nelbrake.
+
+Hay lazos entre vecinos que todo el mundo conoce. Cuando pasaron por alto a Evrin Nelbrake y a Malric Embrel para el mismo puesto, se juraron que no volvería a ocurrir. Cada año Quillan Irrimar y Tadeo Calmar compiten por poner la mejor mesa en la misma fiesta.
+
+RUMORES:
+1. Todos los contratos cerrados en La Linterna Leal esta temporada han sido para el mismo camino, y nadie dice por qué.
+2. La gente presume de que aquí no se roba nada desde tiempos de los abuelos, y un forastero ha apostado una bolsa a que puede cambiarlo.
+3. El forraje ha doblado su precio, y los carreteros se culpan entre sí.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. Un consorcio de mercaderes lleva algo valioso por ese camino y contrata muchas escoltas pequeñas para que ninguna vea toda la carga. Unos bandidos lo han adivinado y han empezado a comprar las rutas de las escoltas. Cabe contratarse, o custodiar la carga directamente.
+2. El forastero es un ladrón profesional contratado por quien quiere un documento local, la escritura que decide a quién pertenece buena parte de las tierras; la apuesta es su tapadera. Es encantador y paciente. Atraparlo no revelará quién lo paga, y dejar que gane pondrá la escritura en manos extrañas.
+3. Tadeo Calmar dirige La Brújula Plateada con un solo objetivo: conseguir un lugar seguro para acampar junto al puesto. Actúa compartiendo las noticias del camino antes de que nadie más las sepa. La Brújula Plateada ha comprado el suministro por adelantado para echar a los transportistas pequeños. Si alguien rompe el acaparamiento, sobrevivirán; si no, tendrán que vender los carros.
+
+SECRETOS:
+- Malric Embrel (alcalde): Se reúne de noche con alguien al que nadie ha visto de día.
+- Quillan Irrimar (capitán de la guardia): Trajo cruzando la frontera algo peligroso, y no sabe quién lo esperaba.
+- Evrin Nelbrake (sacerdote): Rompió un objeto valioso de una persona poderosa y escondió los pedazos.
+- Lucan Norrimar (tejedor): Pertenece en secreto a un círculo de gente que reza a un dios que nadie más aquí conoce.
+- Tadeo Calmar (capitán de compañía): Tendió una trampa a un amigo, por orden superior, y odia recordarlo.
+
+FACCIONES EN ACCIÓN:
+- La Brújula Plateada: actúa compartiendo las noticias del camino antes de que nadie más las sepa. Influencia 1 de 5.
+
+RELACIONES SECRETAS:
+- Deuda: Lucan Norrimar firmó un pagaré a La Brújula Plateada que vence en la próxima feria.
+
+==========================================================================================
