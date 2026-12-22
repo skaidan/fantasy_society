@@ -6,12 +6,13 @@ Neither says anything about the place or the settlement, nor about the family, s
 and any secret go with any trait. ``{a|b}`` marks a word that depends on the gender of the
 person (masculine first).
 
-The options after the lists of version 1 (``society_wants_2``, ``society_secrets_2``) were added in
-content version 2.
+The options after the lists of version 1 were added in content version 2 (``society_wants_2``,
+``society_secrets_2``) and content version 3 (``society_wants_3``, ``society_secrets_3``).
 """
 
-from . import society_secrets_2
+from . import society_secrets_2, society_secrets_3
 from . import society_wants_2 as more
+from . import society_wants_3 as more3
 from .content import added_pairs
 
 MOTIVATIONS: list[tuple[str, str]] = [
@@ -501,3 +502,25 @@ for _tag, _block in (
     ("soldier", society_secrets_2.SOLDIER),
 ):
     ROLE_SECRETS[_tag] += added_pairs(2, _block)
+
+# Content version 3 (append only: nothing above this line may change)
+MOTIVATIONS += added_pairs(3, more3.WANTS)
+for _tag, _block in (
+    ("ruler", more3.RULER),
+    ("guard", more3.GUARD),
+    ("priest", more3.PRIEST),
+    ("trader", more3.TRADER),
+    ("healer", more3.HEALER),
+    ("soldier", more3.SOLDIER),
+):
+    ROLE_MOTIVATIONS[_tag] += added_pairs(3, _block)
+SECRETS += added_pairs(3, society_secrets_3.GENERAL)
+for _tag, _block in (
+    ("ruler", society_secrets_3.RULER),
+    ("guard", society_secrets_3.GUARD),
+    ("priest", society_secrets_3.PRIEST),
+    ("trader", society_secrets_3.TRADER),
+    ("healer", society_secrets_3.HEALER),
+    ("soldier", society_secrets_3.SOLDIER),
+):
+    ROLE_SECRETS[_tag] += added_pairs(3, _block)

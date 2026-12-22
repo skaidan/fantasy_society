@@ -1,0 +1,270 @@
+==========================================================================================
+                                   SETTLEMENT: Feldwend
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CITY
+  Seed:                60211
+  Content:             3
+  Location:            Crossroads
+  Size:                Large
+  Age:                 Young
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Military Center - Strategic garrison
+  Visitor Flow:        Very High - Major destination
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Mixed
+  Population:          High - Urban density
+  Leadership:          Republic
+  Law Enforcement:     Moderate
+  Attitude:            Welcoming
+  Crime Rate:          Moderate
+  Wealth:              Very Wealthy
+
+DISTRICTS
+------------------------------------------------------------------------------------------
+    - Administrative Center: Small, Poor
+    - Military Quarter: Medium, Rich
+    - Market Square: Small, Poor
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (20):
+    - Blacksmith
+    - Baker
+    - Scribe
+    - Jeweler
+    - Bank
+    - Library
+    - Mason
+    - Herbalist
+    - Carpenter
+    - Stables
+    - Tailor
+    - Tavern
+    - Tinker
+    - Armor Smith
+    - Leatherworker
+    - Butcher
+    - Potter
+    - Alchemist
+    - Weaver
+    - Inn
+
+  Services (8):
+    - Stables
+    - Guard Hire
+    - Guides
+    - Blacksmith
+    - Caravan Master
+    - Healers
+    - Inn
+    - Information Broker
+
+  Worship Places (5):
+    - Cathedral
+    - Altars
+    - Sacred Sites
+    - Great Temple
+    - Shrines
+
+  Landmarks (5):
+    - Market Hall
+    - Bridges
+    - Monuments
+    - Theater
+    - Castle/Fortress
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Ringing Flame (Armor Smith)
+      Finished pieces are quenched in a trough that smells faintly of apples.
+      The smith's grandfather once forged a bell for a hall that never paid, and kept it; it still rings under the rafters when the wind is right.
+    - The Wandering Moth (Alchemist)
+      Jars of coloured powder line the windowsill, and the head of the house forbids anyone from shaking them.
+      The previous head of the house vanished one afternoon, leaving a half-finished spell on the table; it has been added to by each successor and is still unfinished.
+    - The Weary Swan (Inn)
+      The innkeeper never rents the room at the end of the corridor, and charges double to anyone who asks why.
+      Somebody once hid a coin in every room, and the owners have found all but one in all these years.
+    - Altar of the Two Stars (Altars)
+      Fresh flowers appear every morning, and everyone is certain somebody else is leaving them.
+      Its first keeper was a child who said a voice asked her to look after it; she tended it for sixty years and never explained.
+    - Temple of the Nine Candles (Great Temple)
+      The doors stand open from dawn until the last light, and no one remembers them ever being barred.
+      The priest's robe is patched with cloth from every family of the congregation, so that nobody is ever missing from the service.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Velmar Ingmoor, consul (man, 37 years): rules
+      Administrative Center
+      dips every food into vinegar, sweets included; wants to rule for a year without making a single enemy
+    - Camrin Keldrake, captain of the watch (man, 56 years): keeps order
+      Administrative Center
+      holds a prisoner's cup while he drinks, to prove nothing is wrong with it; wants to find the best view from the top of the wall and keep it
+    - Arlo Barravin, senior priest (man, 66 years): leads worship
+      The Temple of the Nine Candles; Market Square
+      looks up at every sound of wings; wants to sit down to a meal with somebody he has wronged and say sorry
+    - Rilda Velmoor, armorer (woman, 37 years): runs a place
+      The Ringing Flame; Market Square
+      turns every coin face up before spending it; wants to see a cart arrive on the very day it was promised
+    - Marden Velmoor, alchemist (man, 33 years): runs a place
+      The Wandering Moth; Market Square
+      wakes at the slightest noise and sleeps through any thunder; wants to say "I was wrong" to somebody who expected a fight
+    - Calder Tavbrake, innkeeper (man, 37 years): runs a place
+      The Weary Swan; Market Square
+      keeps the best goods under the counter, and the second best on show; wants to find a cure for the sourness of his cider
+    - Gerda Keldrake, keeper of the altar (woman, 27 years): runs a place
+      The Altar of the Two Stars; Administrative Center
+      holds the keys to the shrine on a long cord and tells no one how many there are; wants to carry a boulder up the hill for a bet and win
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Ingmoor (common) - Administrative Center
+        Velmar Ingmoor, 37: head of the family
+        lives alone, and the work takes all his time
+    - Keldrake (craft) - Administrative Center
+        Camrin Keldrake, 56: head of the family
+        Gerda Keldrake, 27: daughter
+    - Barravin (common) - Market Square
+        Arlo Barravin, 66: head of the family
+        Rilan Barravin, 92: father
+    - Velmoor (craft) - Market Square
+        Rilda Velmoor, 37: head of the family
+        Marden Velmoor, 33: husband
+    - Tavbrake (craft) - Market Square
+        Calder Tavbrake, 37: head of the family
+        Derrin Tavbrake, 41: wife
+        Mirel Tavbrake, 20: daughter
+        Torben Tavbrake, 20: son
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The White Ledger (company of merchants; influence 4 of 5): led by Calder Tavbrake
+      Aim: see one of its own named to the body that rules the market
+    - The Old Plane (guild of craftsfolk; influence 3 of 5): led by Gerda Keldrake
+      Members: Rilda Velmoor
+      Aim: keep outsiders from selling cheap goods in the market
+    - The Steady Bridge (league of burghers; influence 4 of 5): led by Arlo Barravin
+      Members: Velmar Ingmoor
+      Aim: have the city's rules written down where everyone can read them
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Debt: The Old Plane > The Steady Bridge
+    - Old grudge: Calder Tavbrake - Camrin Keldrake
+    - Loyalty: Rilda Velmoor > The White Ledger
+    - Loyalty: Marden Velmoor > Arlo Barravin
+    - Loyalty: Camrin Keldrake > Rilda Velmoor
+    - Old grudge: Rilda Velmoor - Velmar Ingmoor
+    - Old grudge: The Steady Bridge - The White Ledger
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+City: Feldwend
+
+LOCATION: Crossroads
+AGE: Young
+GOVERNMENT: Republic
+SIZE: Large Urban Center
+SPECIALTY: Military Center - Strategic garrison
+
+This large city is divided into 3 distinct districts:
+
+The Administrative Center, with a small population, handles official business on a poor budget.
+
+The Military Quarter keeps military order, and has the money to pay for it; it has a middling population.
+
+The Market Square, with a small population, depends on trade, but there is little profit in it.
+
+COMMUNITY:
+- Visitor Flow: Very High - Major destination
+- Demographics: Mixed
+- Population Density: High - Urban density
+- Law Enforcement: Moderate
+- Crime Rate: Moderate
+- Wealth: Very Wealthy
+- Attitude: Welcoming
+
+MAJOR LANDMARKS:
+Market Hall, Bridges, Monuments, Theater, Castle/Fortress
+
+ESTABLISHMENTS:
+Shops: Blacksmith, Baker, Scribe, Jeweler, Bank, Library, Mason, Herbalist, Carpenter, Stables, Tailor, Tavern, Tinker, Armor Smith, Leatherworker, Butcher, Potter, Alchemist, Weaver, Inn
+Services: Stables, Guard Hire, Guides, Blacksmith, Caravan Master, Healers, Inn, Information Broker
+Worship: Cathedral, Altars, Sacred Sites, Great Temple, Shrines
+
+NOTABLE PLACES:
+The Ringing Flame is an armorer's forge. Finished pieces are quenched in a trough that smells faintly of apples. The smith's grandfather once forged a bell for a hall that never paid, and kept it; it still rings under the rafters when the wind is right.
+
+Visitors will hear of The Wandering Moth, an alchemist's workshop. Jars of coloured powder line the windowsill, and the head of the house forbids anyone from shaking them. The previous head of the house vanished one afternoon, leaving a half-finished spell on the table; it has been added to by each successor and is still unfinished.
+
+An inn goes by the name of The Weary Swan. The innkeeper never rents the room at the end of the corridor, and charges double to anyone who asks why. Somebody once hid a coin in every room, and the owners have found all but one in all these years.
+
+Then there is the Altar of the Two Stars. Fresh flowers appear every morning, and everyone is certain somebody else is leaving them. Its first keeper was a child who said a voice asked her to look after it; she tended it for sixty years and never explained.
+
+The Temple of the Nine Candles deserves a mention. The doors stand open from dawn until the last light, and no one remembers them ever being barred. The priest's robe is patched with cloth from every family of the congregation, so that nobody is ever missing from the service.
+
+PEOPLE:
+Velmar Ingmoor, 37, is the consul of Feldwend. Those who meet him notice that he dips every food into vinegar, sweets included. He hopes to rule for a year without making a single enemy. He comes from the Ingmoor family, common folk. He lives alone, and the work takes all his time. His home is in the Administrative Center.
+
+Camrin Keldrake, a man in his mid-fifties, is the captain of the watch, in charge of keeping order in Feldwend. His people, the Keldrake family, are craftsfolk. At home he has a 27-year-old daughter. He holds a prisoner's cup while he drinks, to prove nothing is wrong with it. He would give a great deal to find the best view from the top of the wall and keep it.
+
+Arlo Barravin leads the worship at the Temple of the Nine Candles as a senior priest, and is 66 years old. The first thing you notice is that he looks up at every sound of wings. He was born into the Barravin family, common folk, and lives in the Market Square with his father. He is determined to sit down to a meal with somebody he has wronged and say sorry.
+
+At 37, Rilda Velmoor is the armorer of The Ringing Flame. She comes from the Velmoor family, craftsfolk, and shares a home with her husband. She is someone who turns every coin face up before spending it. She wants to see a cart arrive on the very day it was promised.
+
+Marden Velmoor runs The Wandering Moth as an alchemist. He is a man in his early thirties. Those who meet him notice that he wakes at the slightest noise and sleeps through any thunder. He is the husband of Rilda Velmoor, who heads the Velmoor family. What he wants most is to say "I was wrong" to somebody who expected a fight.
+
+Calder Tavbrake, 37, is in charge of The Weary Swan as an innkeeper. He keeps the best goods under the counter, and the second best on show. He hopes to find a cure for the sourness of his cider. He was born into the Tavbrake family, craftsfolk, and lives with his wife and two children.
+
+Gerda Keldrake, a young woman, looks after the Altar of the Two Stars. The first thing you notice is that she holds the keys to the shrine on a long cord and tells no one how many there are. She is the daughter of Camrin Keldrake, who heads the Keldrake family. She would give a great deal to carry a boulder up the hill for a bet and win.
+
+FACTIONS:
+The White Ledger is a company of merchants, led by Calder Tavbrake, an innkeeper. Little is decided here without hearing it. Its declared aim is to see one of its own named to the body that rules the market. Rilda Velmoor sends the best of everything she makes to The White Ledger, for old times' sake. The Steady Bridge still resents a promise that The White Ledger broke a generation ago.
+
+Gerda Keldrake, a keeper of the altar, leads The Old Plane, a guild of craftsfolk. For now it is working to keep outsiders from selling cheap goods in the market. It counts Rilda Velmoor among its members. It carries some weight in the settlement. The Old Plane promised The Steady Bridge a favour in return for a loan, and the day to pay is near.
+
+The Steady Bridge, a league of burghers, is headed by Arlo Barravin, a senior priest. Velmar Ingmoor is one of its people. It wants to have the city's rules written down where everyone can read them. It is listened to in most of the streets.
+
+Some ties between neighbours are common knowledge. Calder Tavbrake and Camrin Keldrake fell out over a borrowed book that never came back. Marden Velmoor has stood at Arlo Barravin's side through two disasters, and will through the next. Camrin Keldrake believes that Rilda Velmoor is the only one who sees what the settlement needs. Rilda Velmoor and Velmar Ingmoor were partners once, and how it ended is not discussed.
+
+RUMOURS:
+1. Someone has ordered the same piece of work three times at The Ringing Flame under three different names, and has refused every delivery.
+2. The healer has been seen burying jars at night, far from any garden.
+3. The welcome has grown so warm that people say it is a show put on for someone important.
+4. Gerda Keldrake was seen three evenings this month at the back door of a house that is not her own.
+5. Those who go to The Wandering Moth say Marden Velmoor has started closing early, and gives no reason.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The buyer is an agent of a lord who wants a copy of a famous piece of arms and tests every smith of the region to find one who can match it. The rejected pieces pile up in a cellar, and the agent has begun to wonder who else should be kept quiet. Warn the smiths, or sell the lord what each one knows.
+2. The jars hold seeds of a rare herb that the healer tries to grow in secret, with money from a dying patron. The herb is running out nearby, and a rival wants the patch. Guard the buried stock, or reveal where the herb grows.
+3. An inspector in disguise is passing through, and his report decides whether the place keeps its charter. One household that has cheated the charter is feeding him lies. He is stubborn and honest; help him see through them, or help the household hide the truth.
+4. Gerda Keldrake and Velmar Ingmoor have a pact that neither admits, because each would lose by being seen with the other. Follow Gerda Keldrake and you find Velmar Ingmoor; threaten one and the other will appear to defend her.
+5. Marden Velmoor closes early to spend the evenings on what he most wants, which is to say "I was wrong" to somebody who expected a fight. The place loses custom and a rival has noticed. Whoever finds help for the counter, or brings the custom back, will be remembered.
+
+SECRETS:
+- Velmar Ingmoor (consul): Has a private treaty with a nearby power, to be revealed only if things get bad.
+- Camrin Keldrake (captain of the watch): Has sworn to protect a witness and has since lost track of the person entirely.
+- Arlo Barravin (senior priest): Has accepted a gift from a person who stole it, and has not said where it came from.
+- Rilda Velmoor (armorer): Carries a sealed message for a person who is not here, and has been told not to ask.
+- Marden Velmoor (alchemist): Has a recipe handed down by a rival, and has never admitted it.
+- Calder Tavbrake (innkeeper): Rented out the same stall to two vendors, and takes a bit of both.
+- Gerda Keldrake (keeper of the altar): Keeps a forbidden book hidden in a bread box.
+
+FACTIONS AT WORK:
+- The White Ledger: works by underselling the others until they give in. Influence 4 of 5.
+- The Old Plane: works by refusing to train or sell to anyone who undercuts the guild. Influence 3 of 5.
+- The Red Rat (hidden: a band of criminals), led by Marden Velmoor. It wants to get hold of a ledger that names its friends. It works by paying small debts for the desperate and collecting later. Influence 1 of 5.
+- The Steady Bridge: works by praising the officials loudly and watching them quietly. Influence 4 of 5.
+
+SECRET RELATIONS:
+- Old grudge: The Red Rat and The White Ledger have not worked together since an argument over a will.
+- Alliance: Gerda Keldrake and Velmar Ingmoor share out work that neither could carry alone, and each speaks well of the other.
+- Alliance: The Old Plane and The Red Rat need each other to get anything past those who say no.
+
+==========================================================================================

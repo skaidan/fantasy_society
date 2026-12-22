@@ -1,0 +1,323 @@
+==========================================================================================
+                                    ENCLAVE: Odrinonia
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Capital
+  Semilla:                   29
+  Contenido:                 3
+  Ubicación:                 Puerto costero
+  Tamaño:                    Enorme
+  Antigüedad:                Histórica
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Centro cultural - Artes y saber
+  Afluencia de visitantes:   Extrema - Peregrinación internacional
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Mayormente homogénea
+  Densidad de población:     Extremadamente alta - Núcleo urbano denso
+  Liderazgo:                 Imperio
+  Fuerzas del orden:         Guardia de élite
+  Actitud:                   Acogedora
+  Delincuencia:              Alta
+  Riqueza:                   Extremadamente pudiente
+
+INFLUENCIA REGIONAL
+------------------------------------------------------------------------------------------
+  Regiones gobernadas:       5
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (22):
+    - Fabricante de armaduras
+    - Panadero
+    - Banco
+    - Herrero
+    - Carnicero
+    - Carpintero
+    - Herborista
+    - Posada
+    - Joyero
+    - Artesano del cuero
+    - Librería
+    - Cantero
+    - Alfarero
+    - Escriba
+    - Establos
+    - Sastre
+    - Taberna
+    - Calderero
+    - Tejedor
+    - Alquimista
+    - Tienda de magia
+    - Artífice
+
+  Servicios (11):
+    - Grandes posadas
+    - Establos
+    - Maestros curanderos
+    - Casas de banca
+    - Herreros
+    - Compañías de guardia
+    - Red de información
+    - Maestro de caravanas
+    - Gremio de magos
+    - Guarida de ladrones
+    - Eruditos
+
+  Lugares de culto (7):
+    - Gran catedral
+    - Distrito de los templos
+    - Templos sagrados
+    - Santuarios
+    - Altares
+    - Comunidades monásticas
+    - Órdenes sagradas
+
+  Lugares emblemáticos (8):
+    - Gran palacio
+    - Puertas
+    - Templo central
+    - Complejo portuario
+    - Universidad
+    - Academia
+    - Gran biblioteca
+    - Museo
+
+  Edificios gubernamentales (6):
+    - Palacio real
+    - Parlamento
+    - Tesorería
+    - Tribunales
+    - Archivos
+    - Edificios ministeriales
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Gavilla Temprana (Panadero)
+      Una pizarra enumera los productos del día con una letra que tiembla cada vez que quien lleva el negocio está de buen humor.
+      Una vez se encargó un banquete para cien invitados con un solo día de aviso, y los dueños aún lo tratan como la mejor semana de su vida laboral.
+    - El Clavo Rojo (Herrero)
+      En el patio hay un yunque más viejo que el edificio, y a los niños los retan a levantar su cadena oxidada.
+      Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.
+    - Las Nueve Agujas (Herborista)
+      Los pacientes esperan en un banco grabado con los nombres de los males que la casa ha curado, y algunos están tachados.
+      Una niña llegó casi sin aliento y se recuperó aquí; todavía envía un regalo cada año, siempre una ramita de algo verde.
+    - La Bolsa Firme (Casas de banca)
+      Se ofrece té antes de cualquier asunto, y rechazarlo se considera una pequeña ofensa.
+      Se contrató a un cerrajero para hacer una cámara que nadie pudiera abrir, y nadie ha podido, ni siquiera el cerrajero, que murió sin anotar cómo.
+    - El Lobo Vigilante (Compañías de guardia)
+      Un cuadro de turnos cubre una pared, y quien dirige la compañía solo lo comenta con los clientes que lo han leído antes.
+      Un duelo entre dos miembros se resolvió aquí dejando que cada uno custodiara la puerta del otro una noche, y la costumbre de intercambiar puestos permanece.
+    - Santuario de la Lluvia Olvidada (Santuarios)
+      En una rama cercana hay atadas cintas de todos los colores, y las más viejas han palidecido hasta el color de la ceniza.
+      Los viajeros creen que una moneda dejada aquí los trae de vuelta sanos, y cada año se vacía una bolsita para pagar el mantenimiento del lugar.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Ilvane Sernmar, emperatriz (mujer, 41 años): gobierna
+      responde igual al elogio y al insulto: con un cabeceo cortés; quiere pedir un deseo en un manantial y no contárselo a nadie
+    - Renvar Jorrimar, capitán de la guardia de élite (hombre, 48 años): mantiene el orden
+      no se apresura nunca, arda lo que arda; quiere hacer la ronda a plena luz del día por una vez
+    - Torben Sernmar, prelado (hombre, 39 años): dirige el culto
+      guarda una olla de agua con miel para quien llega llorando; quiere hacerse amigo de una zorra salvaje que visita el corral al anochecer
+    - Orlan Selmoor, panadero (hombre, 55 años): lleva un lugar
+      La Gavilla Temprana
+      salda cada deuda la misma mañana en que vence, antes de desayunar; quiere obtener perdón por algo sin tener que decir qué fue
+    - Lorna Velmoor, herrera (mujer, 54 años): lleva un lugar
+      El Clavo Rojo
+      no soporta la lana mojada, y se pasa el invierno helado y de mal humor; quiere aprender cómo interpretan las nubes los pueblos de la montaña
+    - Marsia Selmoor, herbolaria (mujer, 49 años): lleva un lugar
+      Las Nueve Agujas
+      mantiene abiertas las ventanas en cualquier clima, para desesperación de los pacientes; quiere curar una herida terca que tres curanderos no lograron cerrar
+    - Fenna Corrimar, banquera (mujer, 57 años): lleva un lugar
+      La Bolsa Firme
+      habla muy despacio a quien no le inspira confianza y muy deprisa a quien sí; quiere ser la persona a la que acuden los demás cuando están tristes
+    - Silvane Quarrel, capitana de compañía (mujer, 54 años): lleva un lugar
+      El Lobo Vigilante
+      da la vuelta a la almohada a medianoche para dar la vuelta a la noche; quiere dar con la palabra justa para un amigo que necesita oírla
+    - Ingrel Bramvik, guardiana del santuario (mujer, 58 años): lleva un lugar
+      El Santuario de la Lluvia Olvidada
+      enciende las lámparas del altar en un orden fijo y regaña a quien lo cambia; quiere comprar un campo sin vistas de ninguna clase, solo por tenerlo
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Sernmar (noble)
+        Ilvane Sernmar, 41: cabeza de familia
+        Torben Sernmar, 39: esposo
+        Quenna Sernmar, 1: hija
+    - Jorrimar (noble)
+        Renvar Jorrimar, 48: cabeza de familia
+        Ulvane Jorrimar, 46: esposa
+        Celdra Jorrimar, 4: hija
+    - Selmoor (artesana)
+        Orlan Selmoor, 55: cabeza de familia
+        Marsia Selmoor, 49: esposa
+        Hadrel Selmoor, 29: hijo
+        Merrin Selmoor, 20: hija
+        Kaspar Selmoor, 16: hijo
+    - Velmoor (artesana)
+        Lorna Velmoor, 54: cabeza de familia
+        Kendric Velmoor, 48: esposo
+    - Corrimar (artesana)
+        Fenna Corrimar, 57: cabeza de familia
+        Naldo Corrimar, 51: esposo
+    - Quarrel (artesana)
+        Silvane Quarrel, 54: cabeza de familia
+        Lander Quarrel, 59: esposo
+        Talbor Quarrel, 78: padre
+        Malric Quarrel, 9: hijo
+    - Bramvik (corriente)
+        Ingrel Bramvik, 58: cabeza de familia
+        Dorvan Bramvik, 64: esposo
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Puerta Vieja (orden religiosa; influencia 4 de 5): dirige Torben Sernmar
+      Objetivo: abrir una casa para enfermos y ancianos antes del invierno
+    - El Portón Fiel (círculo de la guardia; influencia 4 de 5): dirige Renvar Jorrimar
+      Miembros: Silvane Quarrel
+      Objetivo: dar con quien ha estado forzando las cerraduras de los almacenes
+    - La Bolsa Callada (compañía de mercaderes; influencia 3 de 5): dirige Orlan Selmoor
+      Miembros: Fenna Corrimar
+      Objetivo: conseguir el contrato de abastecer el lugar durante el invierno
+    - El León Fiel (casa noble; influencia 5 de 5): dirige Ilvane Sernmar
+      Objetivo: llevar a los mejores aprendices al servicio de la casa
+    - El Cisne Viejo (partido de la corte; influencia 2 de 5): dirige Marsia Selmoor
+      Miembros: Lorna Velmoor
+      Objetivo: hacerse con el cobro de los impuestos de una provincia
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Alianza: El Portón Fiel - La Bolsa Callada
+    - Deuda: El Cisne Viejo > El León Fiel
+    - Alianza: Orlan Selmoor - Torben Sernmar
+    - Rivalidad: Ilvane Sernmar - Silvane Quarrel
+    - Viejo rencor: Fenna Corrimar - Torben Sernmar
+    - Viejo rencor: La Puerta Vieja - La Bolsa Callada
+    - Deuda: El Portón Fiel > El León Fiel
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Capital: Odrinonia
+
+UBICACIÓN: Puerto costero
+ANTIGÜEDAD: Histórica
+GOBIERNO: Imperio
+TAMAÑO: Enorme ciudad imperial
+ESPECIALIDAD: Centro cultural - Artes y saber
+INFLUENCIA REGIONAL: Gobierna 5 regiones
+
+Esta enorme capital es el centro administrativo y cultural de un vasto reino. La ciudad combina una infraestructura de gobierno con una arquitectura grandiosa y un extenso comercio.
+
+EDIFICIOS GUBERNAMENTALES:
+palacio real, parlamento, tesorería, tribunales, archivos, edificios ministeriales
+
+LUGARES EMBLEMÁTICOS:
+gran palacio, puertas, templo central, complejo portuario, universidad, academia, gran biblioteca, museo
+
+COMUNIDAD:
+- Afluencia de visitantes: Extrema - Peregrinación internacional
+- Demografía: Mayormente homogénea
+- Densidad de población: Extremadamente alta - Núcleo urbano denso
+- Fuerzas del orden: Guardia de élite
+- Delincuencia: Alta
+- Riqueza: Extremadamente pudiente
+- Actitud: Acogedora
+
+COMERCIO Y SERVICIOS:
+Tiendas y comerciantes: fabricante de armaduras, panadero, banco, herrero, carnicero, carpintero, herborista, posada, joyero, artesano del cuero, librería, cantero, alfarero, escriba, establos, sastre, taberna, calderero, tejedor, alquimista, tienda de magia, artífice
+Servicios: grandes posadas, establos, maestros curanderos, casas de banca, herreros, compañías de guardia, red de información, maestro de caravanas, gremio de magos, guarida de ladrones, eruditos
+Lugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas
+
+LUGARES DESTACADOS:
+Cualquier visitante oirá hablar de La Gavilla Temprana, una panadería. Una pizarra enumera los productos del día con una letra que tiembla cada vez que quien lleva el negocio está de buen humor. Una vez se encargó un banquete para cien invitados con un solo día de aviso, y los dueños aún lo tratan como la mejor semana de su vida laboral.
+
+Una herrería lleva el nombre de El Clavo Rojo. En el patio hay un yunque más viejo que el edificio, y a los niños los retan a levantar su cadena oxidada. Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.
+
+Otro nombre conocido es Las Nueve Agujas, una herboristería. Los pacientes esperan en un banco grabado con los nombres de los males que la casa ha curado, y algunos están tachados. Una niña llegó casi sin aliento y se recuperó aquí; todavía envía un regalo cada año, siempre una ramita de algo verde.
+
+La Bolsa Firme, una casa de banca, merece una mención. Se ofrece té antes de cualquier asunto, y rechazarlo se considera una pequeña ofensa. Se contrató a un cerrajero para hacer una cámara que nadie pudiera abrir, y nadie ha podido, ni siquiera el cerrajero, que murió sin anotar cómo.
+
+El Lobo Vigilante es una compañía de guardias. Un cuadro de turnos cubre una pared, y quien dirige la compañía solo lo comenta con los clientes que lo han leído antes. Un duelo entre dos miembros se resolvió aquí dejando que cada uno custodiara la puerta del otro una noche, y la costumbre de intercambiar puestos permanece.
+
+Cualquier visitante oirá hablar del Santuario de la Lluvia Olvidada. En una rama cercana hay atadas cintas de todos los colores, y las más viejas han palidecido hasta el color de la ceniza. Los viajeros creen que una moneda dejada aquí los trae de vuelta sanos, y cada año se vacía una bolsita para pagar el mantenimiento del lugar.
+
+GENTE:
+Ilvane Sernmar, de 41 años, es la emperatriz de Odrinonia. Quien la conoce nota que responde igual al elogio y al insulto: con un cabeceo cortés. Aspira a pedir un deseo en un manantial y no contárselo a nadie. Es de la familia Sernmar, de sangre noble, y comparte casa con su esposo y una hija de 1 año.
+
+Renvar Jorrimar, un hombre de cuarenta y tantos, es el capitán de la guardia de élite, a cargo del orden en Odrinonia. Los Jorrimar, su familia, son de sangre noble. En su casa tiene a su esposa y una hija de 4 años. No se apresura nunca, arda lo que arda. Daría lo que fuera por hacer la ronda a plena luz del día por una vez.
+
+Torben Sernmar tiene 39 años y dirige el culto de Odrinonia como prelado. Lo primero que se nota es que guarda una olla de agua con miel para quien llega llorando. Es el esposo de Ilvane Sernmar, cabeza de la familia Sernmar. Se ha propuesto hacerse amigo de una zorra salvaje que visita el corral al anochecer.
+
+A los 55 años, Orlan Selmoor es el panadero de La Gavilla Temprana. Es de la familia Selmoor, gente de oficio, y comparte casa con su esposa y tres hijos. Es alguien que salda cada deuda la misma mañana en que vence, antes de desayunar. Quiere obtener perdón por algo sin tener que decir qué fue.
+
+Lorna Velmoor lleva El Clavo Rojo como herrera. Es una mujer de unos cincuenta y cinco. Quien la conoce nota que no soporta la lana mojada, y se pasa el invierno helado y de mal humor. Los Velmoor, su familia, son gente de oficio. En su casa tiene a su esposo. Lo que más desea es aprender cómo interpretan las nubes los pueblos de la montaña.
+
+Marsia Selmoor, de 49 años, está al frente de Las Nueve Agujas como herbolaria. Mantiene abiertas las ventanas en cualquier clima, para desesperación de los pacientes. Aspira a curar una herida terca que tres curanderos no lograron cerrar. Es la esposa de Orlan Selmoor, cabeza de la familia Selmoor.
+
+Fenna Corrimar, una mujer de cincuenta y tantos, es la banquera de La Bolsa Firme. Lo primero que se nota es que habla muy despacio a quien no le inspira confianza y muy deprisa a quien sí. Es de la familia Corrimar, gente de oficio, y comparte casa con su esposo. Daría lo que fuera por ser la persona a la que acuden los demás cuando están tristes.
+
+Silvane Quarrel tiene 54 años y lleva El Lobo Vigilante como capitana de compañía. Es alguien que da la vuelta a la almohada a medianoche para dar la vuelta a la noche. Se ha propuesto dar con la palabra justa para un amigo que necesita oírla. Los Quarrel, su familia, son gente de oficio. En su casa tiene a su esposo, su padre y un hijo de 9 años.
+
+A los 58 años, Ingrel Bramvik se ocupa del Santuario de la Lluvia Olvidada. Nació en la familia Bramvik, gente corriente, y vive con su esposo. Quien la conoce nota que enciende las lámparas del altar en un orden fijo y regaña a quien lo cambia. Quiere comprar un campo sin vistas de ninguna clase, solo por tenerlo.
+
+FACCIONES:
+La Puerta Vieja es una orden religiosa que dirige Torben Sernmar, prelado. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es abrir una casa para enfermos y ancianos antes del invierno. La Puerta Vieja y La Bolsa Callada no colaboran desde una discusión por un testamento.
+
+Renvar Jorrimar, capitán de la guardia de élite, dirige El Portón Fiel, un círculo de la guardia. Por ahora trabaja para dar con quien ha estado forzando las cerraduras de los almacenes. Cuenta con Silvane Quarrel entre sus miembros. Es una de las voces más fuertes del lugar. El Portón Fiel y La Bolsa Callada se sientan a la misma mesa cuando hay algo que repartir. El Portón Fiel pidió mucho dinero prestado a El León Fiel en un mal año y aún sigue pagando.
+
+Al frente de La Bolsa Callada, una compañía de mercaderes, está Orlan Selmoor, panadero. Entre los suyos está Fenna Corrimar. Quiere conseguir el contrato de abastecer el lugar durante el invierno. Quien quiere hacerse oír aquí suele tener en cuenta su opinión.
+
+El León Fiel es una casa noble que dirige Ilvane Sernmar, emperatriz. Nada importante se decide aquí contra su voluntad. Su objetivo declarado es llevar a los mejores aprendices al servicio de la casa. El Cisne Viejo debe favores a El León Fiel de cuando era débil, y El León Fiel tiene buena memoria.
+
+Marsia Selmoor, herbolaria, dirige El Cisne Viejo, un partido de la corte. Por ahora trabaja para hacerse con el cobro de los impuestos de una provincia. Entre los suyos está Lorna Velmoor. Se le oye de vez en cuando y pocas veces se le obedece.
+
+Hay lazos entre vecinos que todo el mundo conoce. Orlan Selmoor y Torben Sernmar quieren lo mismo para el lugar y han aprendido a pedirlo a la vez. La pelea entre Ilvane Sernmar y Silvane Quarrel empezó como una broma en una boda y ya no tiene nombre. Hace años Torben Sernmar ocupó un puesto que habían prometido a Fenna Corrimar.
+
+RUMORES:
+1. Cada día llegan mensajeros de las regiones lejanas, y todos hacen la misma pregunta: ¿quién da realmente las órdenes ahora?
+2. Alguien salda las deudas ajenas en plena noche, siempre hasta el último céntimo y sin decir una palabra.
+3. Un clavo torcido de El Clavo Rojo está clavado en la puerta de tres casas de aquí, y nadie dice quién lo puso.
+4. Los carreteros dicen que los almacenes de La Bolsa Callada están más llenos de lo que explica la cosecha.
+5. Renvar Jorrimar salió en defensa de alguien a quien nadie esperaba que defendiera, y no quiso explicar por qué.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. Un escribiente mayor lleva meses dando órdenes bajo el sello porque las decisiones de la corte se atascan. Algunas regiones sospechan, y un gobernador reúne una fuerza auditora. Se puede sacar al escribiente a la luz, o ayudar a tapar el vacío.
+2. Quien paga es un antiguo estafador que arruinó a varias familias y corre contra una enfermedad mortal para enmendar la lista de su libro de cuentas. Solo le queda una deuda, la mayor, con un hombre que preferiría verlo muerto y ha contratado a quien lo haga. Necesita a alguien que lleve el último pago, o que obligue al acreedor a escucharlo.
+3. Los clavos son marcas que deja una cuadrilla de ladrones en casas con una buena cerradura que merece la pena abrir. Su jefe eligió ese clavo porque cualquiera que conozca el sitio puede conseguir uno, y así la marca no prueba nada. Cabe avisar a las casas marcadas, o vigilar una y atrapar a los ladrones con las manos en la masa.
+4. La Bolsa Callada, que dirige Orlan Selmoor, quiere conseguir el contrato de abastecer el lugar durante el invierno. Actúa pagando a los vigilantes del mercado para que miren a otro lado. Está acumulando género para estrangular el mercado: cuando suba el precio, venderá. Si se corta su suministro o se compra antes, se evita que medio lugar pague más este invierno.
+5. Era Marsia Selmoor, o alguien a quien Marsia Selmoor aprecia, y la lealtad que hay detrás nunca se ha hecho pública. Marsia Selmoor dio una primera oportunidad a Renvar Jorrimar cuando nadie más quiso, y él se lo agradece con lealtad. Renvar Jorrimar haría cualquier cosa por ella, salvo admitirlo. Si se presiona a Renvar Jorrimar, el secreto saldrá a la luz; si se presiona a Marsia Selmoor, Renvar Jorrimar acudirá corriendo.
+
+SECRETOS:
+- Ilvane Sernmar (emperatriz): Oculta las conclusiones de una inspección que habría paralizado un proyecto favorito.
+- Renvar Jorrimar (capitán de la guardia de élite): Ofrece su casa en secreto para reuniones de gente que no debería reunirse.
+- Torben Sernmar (prelado): Tiene una lista de nombres a favorecer cuando gane su facción, y otra más corta para el caso contrario.
+- Orlan Selmoor (panadero): Lleva un amuleto sacado de una ruina, y el amuleto parece guiar sus pasos.
+- Lorna Velmoor (herrera): Cambia las etiquetas de un vino picado y lo vende en otro valle, a un mes a caballo.
+- Marsia Selmoor (herbolaria): Ha preparado una pócima que hace dormir tres días y la usa para aliviar penas, no para curar.
+- Fenna Corrimar (banquera): No soporta la vista de cierta flor desde que murió un amigo, y ha mandado arrancar el jardín entero.
+- Silvane Quarrel (capitana de compañía): Toma prestada un arma de la armería cada luna llena y la devuelve limpia, y no dice por qué.
+- Ingrel Bramvik (guardiana del santuario): Dio asilo una vez a un perseguido en el santuario y luego lo entregó, y no olvida la mirada que lo siguió.
+
+FACCIONES EN ACCIÓN:
+- La Puerta Vieja: actúa escuchando confesiones y recordándolas. Influencia 4 de 5.
+- El Portón Fiel: actúa pagando a los confidentes de su propio bolsillo. Influencia 4 de 5.
+- La Bolsa Callada: actúa pagando a los vigilantes del mercado para que miren a otro lado. Influencia 3 de 5.
+- El León Fiel: actúa llevando una lista privada de quién debe un favor a la casa. Influencia 5 de 5.
+- La Rata Paciente (oculta: una banda criminal), dirigida por Ingrel Bramvik con Fenna Corrimar, Lorna Velmoor y Silvane Quarrel. Quiere echar a una banda rival del negocio de la noche. Actúa dejando a los tercos un aviso que no pueden ignorar. Influencia 3 de 5.
+- El Cisne Viejo: actúa concediendo pensiones que hay que volver a ganar cada año. Influencia 2 de 5.
+
+RELACIONES SECRETAS:
+- Deuda: La Rata Paciente pagó los entierros de los miembros de La Puerta Vieja muertos en un mal año y aún no ha pedido que se lo devuelvan.
+- Lealtad: Marsia Selmoor dio una primera oportunidad a Renvar Jorrimar cuando nadie más quiso, y él se lo agradece con lealtad.
+- Rivalidad: Cada año Ingrel Bramvik y Lorna Velmoor compiten por poner la mejor mesa en la misma fiesta.
+- Deuda: Marsia Selmoor prestó un caballo y un carro a Torben Sernmar el peor día del año, y el favor sigue sin saldarse.
+- Rivalidad: Ilvane Sernmar cree que Renvar Jorrimar se atribuyó un trabajo que no era suyo.
+- Lealtad: Orlan Selmoor ha estado al lado de Lorna Velmoor en dos desastres, y estará en el siguiente.
+
+==========================================================================================

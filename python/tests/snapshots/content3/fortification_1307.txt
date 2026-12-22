@@ -1,0 +1,184 @@
+==========================================================================================
+                                   SETTLEMENT: Grimhold
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                FORTIFICATION
+  Seed:                1307
+  Content:             3
+  Location:            Coastal Defense
+  Size:                Large
+  Age:                 Ancient
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Resource defense
+  Visitor Flow:        Moderate - Regulated flow
+  Condition:           Good
+  Fortification Type:  Stronghold
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Population:          Military - Disciplined
+  Leadership:          Military Commander
+  Attitude:            Tense
+  Crime Rate:          High - Corruption within ranks
+  Wealth:              Excellent - Abundant resources
+
+MILITARY INFORMATION
+------------------------------------------------------------------------------------------
+  Garrison Size:       Large
+  Soldiers:            230
+  Purpose:             Outpost
+  Morale:              Good
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (2):
+    - Blacksmith
+    - Leatherworker
+
+  Services (5):
+    - Blacksmith
+    - Healer
+    - Quartermaster
+    - Armorer
+    - Tavern
+
+  Worship Places (2):
+    - Chapel
+    - Shrine
+
+  Military Features (7):
+    - Barracks
+    - Armory
+    - Training Grounds
+    - Watchtowers
+    - Walls
+    - Gates
+    - Stables
+
+  Support Features (3):
+    - Supply Store
+    - Infirmary
+    - Kitchen
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Seven Crows (Tavern)
+      Dice are forbidden, but there is always a game of knucklebones going in the corner.
+      Under one floorboard lies a purse that belonged to nobody. The owners leave it where it is and say it keeps the luck of the house.
+    - Chapel of the Faithful Veil (Chapel)
+      A single bell hangs in the hall, and it is rung only by whoever arrives first each morning.
+      Beneath the altar lies a box that the congregation has agreed never to open, and the agreement is renewed with a new signature every generation.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Ulric Varrik, commander (man, 44 years): rules
+      curses his tools politely; wants to find a place to sit where the whole camp fire can be seen
+    - Orsela Aldermir, garrison officer (woman, 28 years): officer under the command
+      tosses the first drink of any victory onto the ground; wants to bring a little colour to a grey house with flowers
+    - Teodor Garravin, chaplain (man, 51 years): leads worship
+      The Chapel of the Faithful Veil
+      keeps a lame crow and feeds it better than himself; wants to have a long walk to the hermit's cell, and a good talk at the end
+    - Evanne Varrik, tavern keeper (woman, 45 years): runs a place
+      The Seven Crows
+      leaves the shutters half open at night, "for the ones who come late"; wants to see a customer leave smiling with something that is just right
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Varrik (craft)
+        Ulric Varrik, 44: head of the family
+        Evanne Varrik, 45: wife
+        Kerrin Varrik, 17: son
+    - Aldermir (common)
+        Orsela Aldermir, 28: head of the family
+        Verran Aldermir, 34: husband
+        Herrin Aldermir, 8: daughter
+        Rolan Aldermir, 8: son
+        Ingrel Aldermir, 3: daughter
+    - Garravin (common)
+        Teodor Garravin, 51: head of the family
+        Mirana Garravin, 22: daughter
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The White Scar (brotherhood of veterans; influence 3 of 5): led by Orsela Aldermir
+      Members: Ulric Varrik, Teodor Garravin
+      Aim: keep a young officer from changing the old drills
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Old grudge: Evanne Varrik - Orsela Aldermir
+    - Alliance: Teodor Garravin - Ulric Varrik
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Fortification: Grimhold - Ancient impressive military fortress
+
+LOCATION: Coastal Defense
+
+This ancient stronghold serves as a remote outpost. Its large garrison of 230 soldiers maintains order and security under the command of a military commander. Life inside is that of a disciplined military community. Its everyday work is the defense of resources.
+
+STRUCTURAL STATUS:
+The fortification is well maintained and defensible. Currently, morale is strong among the stationed forces.
+
+TACTICAL POSITION:
+Relations with its neighbors are strained and difficult. The flow of visitors is regulated.
+
+ORDER & RESOURCES:
+Corruption within the ranks is a serious problem. Its resources are abundant.
+
+MILITARY INFRASTRUCTURE:
+Key facilities include the barracks, the armory, the training grounds, the watchtowers, the walls, the gates and the stables for defensive operations, supplemented by the supply store, the infirmary and the kitchen for garrison support.
+
+SERVICES & AMENITIES:
+The garrison relies on its blacksmith, healer, quartermaster, armorer and tavern for essential needs. Trade within the walls is handled by its leatherworker. For spiritual comfort there is a chapel and a shrine.
+
+NOTABLE PLACES:
+The Seven Crows is a tavern. Dice are forbidden, but there is always a game of knucklebones going in the corner. Under one floorboard lies a purse that belonged to nobody. The owners leave it where it is and say it keeps the luck of the house.
+
+Visitors will hear of the Chapel of the Faithful Veil. A single bell hangs in the hall, and it is rung only by whoever arrives first each morning. Beneath the altar lies a box that the congregation has agreed never to open, and the agreement is renewed with a new signature every generation.
+
+PEOPLE:
+Ulric Varrik, 44, is the commander of Grimhold. Those who meet him notice that he curses his tools politely. He hopes to find a place to sit where the whole camp fire can be seen. He comes from the Varrik family, craftsfolk, and shares a home with his wife and a 17-year-old son.
+
+Orsela Aldermir, a young woman, serves as a garrison officer and answers to those who command Grimhold. Her people, the Aldermir family, are common folk. At home she has her husband and three children. She tosses the first drink of any victory onto the ground. She would give a great deal to bring a little colour to a grey house with flowers.
+
+Teodor Garravin leads the worship at the Chapel of the Faithful Veil as a chaplain, and is 51 years old. The first thing you notice is that he keeps a lame crow and feeds it better than himself. He was born into the Garravin family, common folk, and lives with a 22-year-old daughter. He is determined to have a long walk to the hermit's cell, and a good talk at the end.
+
+At 45, Evanne Varrik is the tavern keeper of The Seven Crows. She is the wife of Ulric Varrik, who heads the Varrik family. She is someone who leaves the shutters half open at night, "for the ones who come late". She wants to see a customer leave smiling with something that is just right.
+
+FACTIONS:
+The White Scar is a brotherhood of veterans, led by Orsela Aldermir, a garrison officer. It has enough weight to tip a close decision. Its declared aim is to keep a young officer from changing the old drills. Among its people are Ulric Varrik and Teodor Garravin.
+
+Some ties between neighbours are common knowledge. Years ago Orsela Aldermir took a place that Evanne Varrik had been promised. Teodor Garravin and Ulric Varrik were both passed over for the same post and agreed that it would not happen again.
+
+OVERVIEW:
+This stronghold represents an important military installation, maintaining manageable circumstances.
+
+RUMOURS:
+1. The regulars at the tavern say the stranger who plays dice there never loses, and never wins more than a drink.
+2. Every week a candle is lit at the Chapel of the Faithful Veil for a person nobody in the congregation has ever heard of, and never by the same hand.
+3. Every year at the same feast Evanne Varrik and Orsela Aldermir sit at opposite ends and leave before the toast.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. He is a courier for a ransom: the dice are code, and the drinks he wins are receipts for the keep of a kidnapped child held nearby. Some of the regulars he plays with are the captors. Find the child before the courier is missed.
+2. The name is that of a child declared dead by a family to keep an inheritance. The servants of the house light the candle out of guilt, one at a time, and the child lives in a distant orphanage under another name. Find the child before the family hears of the candles, or expose the family.
+3. The old injury has never healed, and this year somebody has decided to use it: that person wants them both at the same table for reasons of their own. Go along and you serve that plan; refuse and the feud stays frozen.
+
+SECRETS:
+- Ulric Varrik (commander): Has perfect pitch and cannot bear the sound of the local choir, and hides it with a smile.
+- Orsela Aldermir (garrison officer): Hears a voice from the empty chair and answers it, and wonders if that is wise.
+- Teodor Garravin (chaplain): Has a sacred oath that prevents him from speaking about a crime that was confessed.
+- Evanne Varrik (tavern keeper): Owes her first stock to a theft that nobody has ever linked to her.
+
+FACTIONS AT WORK:
+- The Grey Raven (hidden: a band of criminals), led by Evanne Varrik. It wants to find out who has been informing on its shipments. It works by lending money at an interest nobody can pay. Influence 5 of 5.
+- The White Scar: works by drinking together every payday and settling debts there. Influence 3 of 5.
+
+SECRET RELATIONS:
+- Debt: The Grey Raven covered the funeral costs of those The White Scar lost in a bad year and has not yet asked for repayment.
+
+==========================================================================================

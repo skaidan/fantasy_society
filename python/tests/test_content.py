@@ -55,20 +55,20 @@ def _the_version_is_restored():
 # -- the API -------------------------------------------------------------------------------------
 
 
-def test_the_latest_version_is_two_and_version_one_is_still_the_first_release():
-    assert content.CONTENT_VERSION == 2
+def test_the_latest_version_is_three_and_version_one_is_still_the_first_release():
+    assert content.CONTENT_VERSION == 3
     settlement = EnclaveGenerator().generate_settlement(SettlementType.CITY, seed=3)
-    assert settlement.content == 2
-    assert settlement_to_dict(settlement)["content"] == 2
+    assert settlement.content == 3
+    assert settlement_to_dict(settlement)["content"] == 3
     old = EnclaveGenerator().generate_settlement(SettlementType.CITY, seed=3, content=1)
     assert old.content == 1 and settlement_to_dict(old)["content"] == 1
 
 
-@pytest.mark.parametrize("bad", [0, -1, 3, 99])
+@pytest.mark.parametrize("bad", [0, -1, 4, 99])
 def test_a_version_that_does_not_exist_is_an_error_with_a_clear_message(bad):
     with pytest.raises(content.ContentVersionError, match=f"content version {bad} does not exist"):
         EnclaveGenerator().generate_settlement(SettlementType.VILLAGE, seed=1, content=bad)
-    with pytest.raises(ValueError, match="choose a number from 1 to 2"):
+    with pytest.raises(ValueError, match="choose a number from 1 to 3"):
         EnclaveGenerator().generate_multiple(2, seed=1, content=bad)
 
 
@@ -94,10 +94,11 @@ def test_asking_for_the_latest_version_is_the_default_and_version_one_is_another
     differ = 0
     for kind in SettlementType:
         plain = settlement_to_dict(system.generate_settlement(kind, seed=5))
-        asked = settlement_to_dict(system.generate_settlement(kind, seed=5, content=2))
+        asked = settlement_to_dict(system.generate_settlement(kind, seed=5, content=3))
+        mid = settlement_to_dict(system.generate_settlement(kind, seed=5, content=2))
         old = settlement_to_dict(system.generate_settlement(kind, seed=5, content=1))
         assert plain == asked
-        differ += plain != old
+        differ += plain != old and plain != mid and mid != old
     assert differ == len(SettlementType)
 
 
@@ -178,7 +179,7 @@ def test_cli_content_option(capsys):
 
 
 @pytest.mark.parametrize("command", [["generate"], ["world", str(WHOLE), "-o", "unused"]])
-@pytest.mark.parametrize("bad", ["0", "3", "-3", "one", "1.5"])
+@pytest.mark.parametrize("bad", ["0", "4", "-3", "one", "1.5"])
 def test_cli_rejects_a_version_that_does_not_exist(capsys, command, bad):
     assert main([*command, "--content", bad]) == 2
     error = capsys.readouterr().err

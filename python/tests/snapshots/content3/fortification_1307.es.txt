@@ -1,0 +1,184 @@
+==========================================================================================
+                                    ENCLAVE: Grimhold
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Fortificación
+  Semilla:                   1307
+  Contenido:                 3
+  Ubicación:                 Defensa costera
+  Tamaño:                    Grande
+  Antigüedad:                Antigua
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Defensa de recursos
+  Afluencia de visitantes:   Moderada - Flujo regulado
+  Estado:                    Bueno
+  Tipo de fortificación:     Bastión
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Densidad de población:     Militar - Disciplinada
+  Liderazgo:                 Comandante militar
+  Actitud:                   Tensa
+  Delincuencia:              Alta - Corrupción en las filas
+  Riqueza:                   Excelente - Recursos abundantes
+
+INFORMACIÓN MILITAR
+------------------------------------------------------------------------------------------
+  Tamaño de la guarnición:   Grande
+  Soldados:                  230
+  Propósito:                 Puesto avanzado
+  Moral:                     Buena
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (2):
+    - Herrero
+    - Artesano del cuero
+
+  Servicios (5):
+    - Herrero
+    - Curandero
+    - Intendente
+    - Armero
+    - Taberna
+
+  Lugares de culto (2):
+    - Capilla
+    - Santuario
+
+  Instalaciones militares (7):
+    - Cuarteles
+    - Armería
+    - Campos de entrenamiento
+    - Atalayas
+    - Murallas
+    - Puertas
+    - Establos
+
+  Instalaciones de apoyo (3):
+    - Almacén de suministros
+    - Enfermería
+    - Cocina
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - Los Siete Cuervos (Taberna)
+      Los dados están prohibidos, pero en el rincón siempre hay una partida de tabas.
+      Bajo una tabla del suelo hay una bolsa que no era de nadie. Los dueños la dejan donde está y dicen que guarda la suerte de la casa.
+    - Capilla del Velo Fiel (Capilla)
+      En el salón cuelga una única campana, que solo toca quien llega primero cada mañana.
+      Bajo el altar hay una caja que la comunidad ha acordado no abrir nunca, y el acuerdo se renueva con una firma nueva cada generación.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Ulric Varrik, comandante (hombre, 44 años): gobierna
+      maldice sus herramientas con mucha educación; quiere encontrar un sitio donde sentarse desde el que se vea toda la hoguera
+    - Orsela Aldermir, oficial de la guarnición (mujer, 28 años): oficial a las órdenes del mando
+      tira al suelo el primer trago de cualquier victoria; quiere llevar un poco de color a una casa gris con flores
+    - Teodor Garravin, capellán (hombre, 51 años): dirige el culto
+      La Capilla del Velo Fiel
+      cuida a un cuervo cojo y lo alimenta mejor que a sí mismo; quiere hacer el largo camino hasta la celda del ermitaño y tener buena charla al final
+    - Evanne Varrik, tabernera (mujer, 45 años): lleva un lugar
+      Los Siete Cuervos
+      deja los postigos entornados por la noche, «para los que llegan tarde»; quiere ver salir sonriendo a un cliente con algo que le va exacto
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Varrik (artesana)
+        Ulric Varrik, 44: cabeza de familia
+        Evanne Varrik, 45: esposa
+        Kerrin Varrik, 17: hijo
+    - Aldermir (corriente)
+        Orsela Aldermir, 28: cabeza de familia
+        Verran Aldermir, 34: esposo
+        Herrin Aldermir, 8: hija
+        Rolan Aldermir, 8: hijo
+        Ingrel Aldermir, 3: hija
+    - Garravin (corriente)
+        Teodor Garravin, 51: cabeza de familia
+        Mirana Garravin, 22: hija
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Cicatriz Blanca (cofradía de veteranos; influencia 3 de 5): dirige Orsela Aldermir
+      Miembros: Ulric Varrik, Teodor Garravin
+      Objetivo: evitar que un joven oficial cambie los viejos ejercicios
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Viejo rencor: Evanne Varrik - Orsela Aldermir
+    - Alianza: Teodor Garravin - Ulric Varrik
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Fortificación: Grimhold - Imponente fortaleza militar de origen ancestral
+
+UBICACIÓN: Defensa costera
+
+Esta fortificación, de tipo bastión y de origen ancestral, funciona como un puesto avanzado remoto. Su guarnición, numerosa y compuesta por 230 soldados, vela por el orden y la seguridad bajo el mando de un comandante militar. La vida en su interior es la de una comunidad militar disciplinada. Su labor diaria es la defensa de los recursos.
+
+ESTADO ESTRUCTURAL:
+La fortificación está bien conservada y es defendible. Actualmente, la moral de las tropas acuarteladas es sólida.
+
+POSICIÓN TÁCTICA:
+Las relaciones con los vecinos son tensas y difíciles. La afluencia de visitantes está regulada.
+
+ORDEN Y RECURSOS:
+La corrupción dentro de las filas es un problema grave. Sus recursos son abundantes.
+
+INFRAESTRUCTURA MILITAR:
+Entre sus instalaciones clave figuran los cuarteles, la armería, los campos de entrenamiento, las atalayas, las murallas, las puertas y los establos, pensadas para las operaciones defensivas, además del almacén de suministros, la enfermería y la cocina como apoyo a la guarnición.
+
+SERVICIOS Y COMODIDADES:
+La guarnición cubre sus necesidades básicas con el herrero, el curandero, el intendente, el armero y la taberna. El comercio dentro de sus muros corre a cargo del artesano del cuero. Para el consuelo espiritual de la tropa hay una capilla y un santuario.
+
+LUGARES DESTACADOS:
+Los Siete Cuervos es una taberna. Los dados están prohibidos, pero en el rincón siempre hay una partida de tabas. Bajo una tabla del suelo hay una bolsa que no era de nadie. Los dueños la dejan donde está y dicen que guarda la suerte de la casa.
+
+Cualquier visitante oirá hablar de la Capilla del Velo Fiel. En el salón cuelga una única campana, que solo toca quien llega primero cada mañana. Bajo el altar hay una caja que la comunidad ha acordado no abrir nunca, y el acuerdo se renueva con una firma nueva cada generación.
+
+GENTE:
+Ulric Varrik, de 44 años, es el comandante de Grimhold. Quien lo conoce nota que maldice sus herramientas con mucha educación. Aspira a encontrar un sitio donde sentarse desde el que se vea toda la hoguera. Es de la familia Varrik, gente de oficio, y comparte casa con su esposa y un hijo de 17 años.
+
+Orsela Aldermir, una mujer joven, sirve como oficial de la guarnición a las órdenes de quienes mandan en Grimhold. Los Aldermir, su familia, son gente corriente. En su casa tiene a su esposo y tres hijos. Tira al suelo el primer trago de cualquier victoria. Daría lo que fuera por llevar un poco de color a una casa gris con flores.
+
+Teodor Garravin tiene 51 años y dirige el culto de la Capilla del Velo Fiel como capellán. Lo primero que se nota es que cuida a un cuervo cojo y lo alimenta mejor que a sí mismo. Nació en la familia Garravin, gente corriente, y vive con una hija de 22 años. Se ha propuesto hacer el largo camino hasta la celda del ermitaño y tener buena charla al final.
+
+A los 45 años, Evanne Varrik es la tabernera de Los Siete Cuervos. Es la esposa de Ulric Varrik, cabeza de la familia Varrik. Es alguien que deja los postigos entornados por la noche, «para los que llegan tarde». Quiere ver salir sonriendo a un cliente con algo que le va exacto.
+
+FACCIONES:
+La Cicatriz Blanca es una cofradía de veteranos que dirige Orsela Aldermir, oficial de la guarnición. Pesa lo bastante para inclinar una decisión reñida. Su objetivo declarado es evitar que un joven oficial cambie los viejos ejercicios. Entre los suyos están Ulric Varrik y Teodor Garravin.
+
+Hay lazos entre vecinos que todo el mundo conoce. Hace años Orsela Aldermir ocupó un puesto que habían prometido a Evanne Varrik. Cuando pasaron por alto a Teodor Garravin y a Ulric Varrik para el mismo puesto, se juraron que no volvería a ocurrir.
+
+RESUMEN:
+En resumen, esta fortificación de tipo bastión es una instalación militar importante que sobrelleva circunstancias manejables.
+
+RUMORES:
+1. Los parroquianos de la taberna dicen que el forastero que juega a los dados nunca pierde, y que nunca gana más que una copa.
+2. Cada semana se enciende una vela en la Capilla del Velo Fiel por una persona que nadie de la congregación ha oído nombrar jamás, y nunca la enciende la misma mano.
+3. Cada año, en la misma fiesta, Evanne Varrik y Orsela Aldermir se sientan en extremos opuestos y se van antes del brindis.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. Es el mensajero de un rescate: los dados son un código, y las copas que gana son recibos de la manutención de un niño secuestrado que está cerca. Algunos de los parroquianos con quienes juega son los captores. Hay que hallar al niño antes de que echen en falta al mensajero.
+2. El nombre es el de un niño que una familia declaró muerto para quedarse con una herencia. Los criados de la casa encienden la vela por remordimiento, uno cada vez, y el niño vive en un orfanato lejano con otro nombre. Hay que encontrar al niño antes de que la familia sepa de las velas, o denunciar a la familia.
+3. La vieja herida nunca se ha cerrado, y este año alguien ha decidido aprovecharla: quiere que Evanne Varrik y Orsela Aldermir compartan mesa, por motivos propios. Quien le siga el juego servirá a su plan; si nadie lo hace, la enemistad sigue congelada.
+
+SECRETOS:
+- Ulric Varrik (comandante): Tiene oído perfecto y no soporta el sonido del coro local, y lo disimula con una sonrisa.
+- Orsela Aldermir (oficial de la guarnición): Oye una voz en la silla vacía y le contesta, y se pregunta si es prudente.
+- Teodor Garravin (capellán): Tiene un juramento sagrado que le impide hablar de un crimen que se confesó.
+- Evanne Varrik (tabernera): Debe su primer género a un robo que nadie ha relacionado con ella.
+
+FACCIONES EN ACCIÓN:
+- El Cuervo Gris (oculta: una banda criminal), dirigida por Evanne Varrik. Quiere descubrir quién ha estado delatando sus cargamentos. Actúa prestando dinero a un interés que nadie puede pagar. Influencia 5 de 5.
+- La Cicatriz Blanca: actúa bebiendo juntos cada día de paga y saldando allí las deudas. Influencia 3 de 5.
+
+RELACIONES SECRETAS:
+- Deuda: El Cuervo Gris pagó los entierros de los miembros de La Cicatriz Blanca muertos en un mal año y aún no ha pedido que se lo devuelvan.
+
+==========================================================================================

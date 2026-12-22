@@ -1,7 +1,8 @@
-"""The traits, wants and secrets of content version 2: size, order and the rules of each text.
+"""The traits, wants and secrets of content versions 2 and 3: size, order and the rules of each text.
 
-The options are written in ``society_traits_2``, ``society_wants_2`` and ``society_secrets_2``.
-Version 1 is untouched (its counts and its order are pinned here); every option of version 2 is
+The options are written in ``society_traits_2``, ``society_wants_2`` and ``society_secrets_2``
+(version 2) and in the same modules ending in ``_3`` (version 3). Versions 1 and 2 are untouched
+(their counts and their order are pinned here); every option of versions 2 and 3 is
 held to the rules that the code and the design put on a text of a person:
 
 * a trait is a verb phrase in the third person, a want an infinitive phrase and a secret a verb
@@ -33,6 +34,13 @@ from fantasy_lore.society_wants import MOTIVATIONS, ROLE_MOTIVATIONS, ROLE_SECRE
 TAGS = ("ruler", "guard", "priest", "trader", "healer", "soldier")
 V1_COUNTS = {"traits": 61, "wants": 40, "secrets": 39}
 V1_ROLE = {"traits": 6, "wants": 5, "secrets": 5}
+# what content 2 added (pinned: version 2 is released and does not move)
+V2_COUNTS = {"traits": 385, "wants": 292, "secrets": 311}
+V2_ROLE = {
+    "traits": dict.fromkeys(TAGS, 25),
+    "wants": {"ruler": 23, "guard": 25, "priest": 21, "trader": 21, "healer": 21, "soldier": 21},
+    "secrets": {"ruler": 21, "guard": 21, "priest": 21, "trader": 21, "healer": 20, "soldier": 21},
+}
 
 POOLS: dict[str, tuple[list, dict]] = {
     "traits": (TRAITS, ROLE_TRAITS),
@@ -42,7 +50,7 @@ POOLS: dict[str, tuple[list, dict]] = {
 
 
 def new_options(kind: str, general: bool = True, roles: bool = True) -> list[tuple[str, str]]:
-    """The options of version 2 of a kind, as (English, Spanish)."""
+    """The options of versions 2 and 3 of a kind, as (English, Spanish)."""
     general_pool, by_role = POOLS[kind]
     pools = ([general_pool] if general else []) + (list(by_role.values()) if roles else [])
     return [(o[0], o[1]) for pool in pools for o in pool if since(o) > 1]
@@ -55,21 +63,26 @@ def everything() -> list[tuple[str, str, str]]:
 # -- size and order ------------------------------------------------------------------------------
 
 
-def test_the_content_version_is_two_and_version_one_is_where_it_was():
-    assert content.CONTENT_VERSION == 2
+def test_the_content_version_is_three_and_versions_one_and_two_are_where_they_were():
+    assert content.CONTENT_VERSION == 3
     for kind, (general, by_role) in POOLS.items():
         assert len([o for o in general if since(o) == 1]) == V1_COUNTS[kind]
+        assert len([o for o in general if since(o) == 2]) == V2_COUNTS[kind]
         for tag in TAGS:
             assert len([o for o in by_role[tag] if since(o) == 1]) == V1_ROLE[kind], (kind, tag)
+            assert len([o for o in by_role[tag] if since(o) == 2]) == V2_ROLE[kind][tag], (
+                kind,
+                tag,
+            )
         for pool in (general, *by_role.values()):  # append only: what a version sees is a prefix
             versions = [since(o) for o in pool]
             assert versions == sorted(versions)
-            assert set(versions) <= {1, 2}
+            assert set(versions) <= {1, 2, 3}
 
 
 def test_the_pools_reach_the_targets_of_the_design():
     """docs/LORE_VARIANTS.md section 5: general options, and for each role that has a list."""
-    targets = {"traits": (400, 30), "wants": (300, 25), "secrets": (300, 25)}
+    targets = {"traits": (1250, 60), "wants": (950, 55), "secrets": (950, 54)}
     for kind, (general_target, role_target) in targets.items():
         general, by_role = POOLS[kind]
         assert len(general) >= general_target, kind
@@ -82,6 +95,13 @@ def test_content_one_sees_exactly_the_old_pools():
         assert len(content.visible(general, 1)) == V1_COUNTS[kind]
         for tag in TAGS:
             assert len(content.visible(by_role[tag], 1)) == V1_ROLE[kind]
+
+
+def test_content_two_sees_exactly_the_pools_of_version_two():
+    for kind, (general, by_role) in POOLS.items():
+        assert len(content.visible(general, 2)) == V1_COUNTS[kind] + V2_COUNTS[kind]
+        for tag in TAGS:
+            assert len(content.visible(by_role[tag], 2)) == V1_ROLE[kind] + V2_ROLE[kind][tag]
 
 
 def test_a_line_of_the_blocks_is_one_pair_and_both_languages_differ():
@@ -447,21 +467,31 @@ def rendered(kind: str, version: int) -> set[str]:
     }
 
 
-def test_content_one_draws_only_old_texts_and_content_two_draws_the_new_ones():
+def test_each_content_version_draws_only_the_texts_it_has_and_content_three_the_new_ones():
     shown = Counter()
-    old, new = {k: rendered(k, 1) for k in POOLS}, {k: rendered(k, 2) for k in POOLS}
+    one, two, three = ({k: rendered(k, v) for k in POOLS} for v in (1, 2, 3))
+    old, mid = one, {k: one[k] | two[k] for k in POOLS}
     for stype in SettlementType:
         for seed in range(1, 120):
-            for person in SYSTEM.generate_settlement(stype, seed=seed, content=1).society.people:
-                for kind, field in FIELDS.items():
-                    assert getattr(person, field).en in old[kind], (stype, seed, kind)
+            for version, allowed in ((1, old), (2, mid)):
+                people = SYSTEM.generate_settlement(
+                    stype, seed=seed, content=version
+                ).society.people
+                for person in people:
+                    for kind, field in FIELDS.items():
+                        assert getattr(person, field).en in allowed[kind], (
+                            version,
+                            stype,
+                            seed,
+                            kind,
+                        )
             for person in gen(stype, seed).society.people:
                 for kind, field in FIELDS.items():
-                    shown[kind] += getattr(person, field).en in new[kind]
+                    shown[kind] += getattr(person, field).en in three[kind]
     assert all(count > 400 for count in shown.values()), shown
 
 
-def test_a_reading_role_with_content_two_never_has_the_illiterate_secret():
+def test_a_reading_role_never_has_the_illiterate_secret():
     seen = 0
     for stype in SettlementType:
         for seed in range(1, 80):

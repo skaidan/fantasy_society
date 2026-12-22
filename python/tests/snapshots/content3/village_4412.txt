@@ -1,0 +1,198 @@
+==========================================================================================
+                                    SETTLEMENT: Sarnby
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                VILLAGE
+  Seed:                4412
+  Content:             3
+  Location:            Desert - Arid lands
+  Size:                Tiny
+  Age:                 Recent
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Fishing - Aquatic resources
+  Visitor Flow:        Moderate - Some travelers
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Diverse - Many different backgrounds
+  Population:          Very Sparse
+  Leadership:          Council of elders
+  Law Enforcement:     Militia
+  Attitude:            Friendly - Welcoming
+  Crime Rate:          Low - Infrequent crime
+  Wealth:              Average
+
+ADVERSITIES
+------------------------------------------------------------------------------------------
+    - Betrayal - Treachery or theft (Moderate)
+    - Incursion - External attack (Moderate)
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (4):
+    - Scribe
+    - Alchemist
+    - Blacksmith
+    - Mason
+
+  Services (2):
+    - Healer
+    - Blacksmith
+
+  Worship Places (2):
+    - Altar
+    - Temple
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Nine Nails (Blacksmith)
+      Every blade leaves the forge with a tiny mark hidden near the hilt, and the smith will not say what it means.
+      The doorframe carries a notch for every year the forge has been lit, cut by a different hand each time.
+    - The Clever Chisel (Mason)
+      The maker will not take a commission without first being told who it is for and what they are like.
+      The maker once refused an enormous commission because the customer insisted on being rushed, and the story of the refusal is now the shop's best advertisement.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Derrin Sernmar, elder (woman, 67 years): sits on the council
+      never decides anything before the second cup has gone cold; wants to learn whom to trust among those who flatter
+    - Jovena Aldermir, elder (woman, 57 years): sits on the council
+      tests every new aide by asking something to which there is no answer; wants to shake hands on a bargain that is never broken
+    - Rovena Ildermar, elder (woman, 55 years): sits on the council
+      likes to be told the weather by the newest servant and believes it; wants to keep a calm head on the day that matters most
+    - Yselda Sernmar, militia captain (woman, 38 years): keeps order
+      carries a spare bootlace for anyone arrested; wants to catch the pickpocket who works the fair, without a chase
+    - Stellan Talbrek, keeper of the altar (man, 61 years): leads worship
+      stretches loudly in the middle of a conversation; wants to go back to a place where he was well treated and say thank you
+    - Isarn Aldermir, smith (man, 60 years): runs a place
+      The Nine Nails
+      refuses to sell to anyone who is in a hurry; wants to make a gift that is useful for twenty years
+    - Marvela Corvane, mason (woman, 26 years): runs a place
+      The Clever Chisel
+      hangs a lucky horseshoe, a lucky ribbon and a lucky onion over the door; wants to meet the supplier whose name appears on every good thing
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Sernmar (craft)
+        Derrin Sernmar, 67: head of the family
+        Yselda Sernmar, 38: daughter
+    - Aldermir (common)
+        Jovena Aldermir, 57: head of the family
+        Isarn Aldermir, 60: husband
+        Bertan Aldermir, 30: son
+    - Ildermar (craft)
+        Rovena Ildermar, 55: head of the family
+        Felmar Ildermar, 53: husband
+    - Talbrek (common)
+        Stellan Talbrek, 61: head of the family
+        Danvel Talbrek, 21: son
+        Malric Talbrek, 0: grandson
+    - Corvane (craft)
+        Marvela Corvane, 26: head of the family
+        Vidal Corvane, 28: husband
+        Talbor Corvane, 4: son
+        Olrina Corvane, 1: daughter
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Golden Sheaf (league of farmers; influence 2 of 5): led by Isarn Aldermir
+      Members: Jovena Aldermir, Rovena Ildermar, Marvela Corvane, Derrin Sernmar
+      Aim: agree a fair price for the next harvest before the buyers arrive
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Loyalty: Yselda Sernmar > The Golden Sheaf
+    - Debt: Marvela Corvane > Stellan Talbrek
+    - Rivalry: Derrin Sernmar - Rovena Ildermar
+    - Alliance: Derrin Sernmar - Jovena Aldermir
+
+MODIFIERS
+------------------------------------------------------------------------------------------
+  density: -9
+  adversity: -4
+  wealth: -4
+  crime: +0
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Village: Sarnby
+
+LOCATION: Desert - Arid lands
+AGE: Recent
+SPECIALTY: Fishing - Aquatic resources
+
+This tiny village lives mostly from fishing and the resources of the water.
+The community is diverse and brings together many different backgrounds. Houses stand far apart from one another.
+Most people have enough to get by. The villagers are friendly and welcoming.
+
+The village has suffered 2 adversities: a moderate betrayal through treachery or theft and a moderate incursion, an external attack.
+
+COMMUNITY:
+- Visitor Flow: Moderate - Some travelers
+- Leadership: Council of elders
+- Law Enforcement: Militia
+- Crime Rate: Low - Infrequent crime
+- Population Wealth: Average
+- Community Attitude: Friendly - Welcoming
+
+ESTABLISHMENTS:
+Shops: Scribe, Alchemist, Blacksmith, Mason
+Services: Healer, Blacksmith
+Worship: Altar, Temple
+
+NOTABLE PLACES:
+A smithy goes by the name of The Nine Nails. Every blade leaves the forge with a tiny mark hidden near the hilt, and the smith will not say what it means. The doorframe carries a notch for every year the forge has been lit, cut by a different hand each time.
+
+Then there is The Clever Chisel, a mason's yard. The maker will not take a commission without first being told who it is for and what they are like. The maker once refused an enormous commission because the customer insisted on being rushed, and the story of the refusal is now the shop's best advertisement.
+
+PEOPLE:
+Derrin Sernmar, 67, is one of those who govern Sarnby, as an elder. Those who meet her notice that she never decides anything before the second cup has gone cold. She hopes to learn whom to trust among those who flatter. She comes from the Sernmar family, craftsfolk, and shares a home with a 38-year-old daughter.
+
+Jovena Aldermir, a woman in her late fifties, sits among the rulers of Sarnby as an elder. Her people, the Aldermir family, are common folk. At home she has her husband and a 30-year-old son. She tests every new aide by asking something to which there is no answer. She would give a great deal to shake hands on a bargain that is never broken.
+
+Rovena Ildermar shares in the government of Sarnby as an elder, and is 55 years old. The first thing you notice is that she likes to be told the weather by the newest servant and believes it. She was born into the Ildermar family, craftsfolk, and lives with her husband. She is determined to keep a calm head on the day that matters most.
+
+At 38, Yselda Sernmar is the militia captain, in charge of keeping order in Sarnby. She is the daughter of Derrin Sernmar, who heads the Sernmar family. She is someone who carries a spare bootlace for anyone arrested. She wants to catch the pickpocket who works the fair, without a chase.
+
+Stellan Talbrek leads the worship of Sarnby as a keeper of the altar. He is a man in his early sixties. Those who meet him notice that he stretches loudly in the middle of a conversation. His people, the Talbrek family, are common folk. At home he has a 21-year-old son and a grandson. What he wants most is to go back to a place where he was well treated and say thank you.
+
+Isarn Aldermir, 60, is the smith of The Nine Nails. He refuses to sell to anyone who is in a hurry. He hopes to make a gift that is useful for twenty years. He is the husband of Jovena Aldermir, who heads the Aldermir family.
+
+Marvela Corvane, a young woman, runs The Clever Chisel as a mason. The first thing you notice is that she hangs a lucky horseshoe, a lucky ribbon and a lucky onion over the door. She comes from the Corvane family, craftsfolk, and shares a home with her husband and two children. She would give a great deal to meet the supplier whose name appears on every good thing.
+
+FACTIONS:
+The Golden Sheaf is a league of farmers, led by Isarn Aldermir, a smith. It is heard now and then, and seldom obeyed. Its declared aim is to agree a fair price for the next harvest before the buyers arrive. Among its people are Jovena Aldermir, Rovena Ildermar, Marvela Corvane and Derrin Sernmar. Yselda Sernmar has turned down every offer from the rivals of The Golden Sheaf.
+
+Some ties between neighbours are common knowledge. Stellan Talbrek paid for the burial of somebody dear to Marvela Corvane, and she has been repaying it ever since. Derrin Sernmar and Rovena Ildermar have argued for years over a party wall, and neither will give an inch. Derrin Sernmar and Jovena Aldermir were both passed over for the same post and agreed that it would not happen again.
+
+RUMOURS:
+1. A commission refused at The Clever Chisel for being rushed has been taken up by three other workshops here, and none can deliver it.
+2. Nobody here has bolted a door in years, and the few thieves who tried returned what they took the next morning, pale as milk.
+3. They say a seat on the council will change hands soon, and Rovena Ildermar is seen in new company.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The pieces are the parts of a forged royal seal, ordered one by one from different hands so that none sees the whole. The buyer is a fence for a forger, and the deadline is real: the seal is to be used at a signing. Gather the parts, or sell them to the buyer.
+2. The peace is bought: households quietly feed a band of retired fighters who punish thieves out of sight and without a trial. This season the band wants more than food, a say in who may settle here. Refuse and the peace may end; accept and the next newcomers find every door shut.
+3. Nothing is certain, but Rovena Ildermar is sounding out support to keep a calm head on the day that matters most, and the new company is part of it. If the seat does change hands, the balance of the council moves with it.
+
+SECRETS:
+- Derrin Sernmar (elder): Has been receiving threats for months and says nothing, so as not to look weak.
+- Jovena Aldermir (elder): Took the office through a single vote that was cast dubiously, and knows who cast it.
+- Rovena Ildermar (elder): Holds a private grudge against the neighbouring community and has been letting the border roads decay.
+- Yselda Sernmar (militia captain): Is afraid of heights and has always asked for the lower post on the watch.
+- Stellan Talbrek (keeper of the altar): Tends a second shrine, hidden in a wood, to a god that the first would call false.
+- Isarn Aldermir (smith): Has inherited a door with no house attached to it, and has put it up in the barn.
+- Marvela Corvane (mason): Sells to a particular customer at a price that does not even cover the cost, for reasons she will not say.
+
+FACTIONS AT WORK:
+- The Golden Sheaf: works by keeping the old boundary records in the memory of its eldest. Influence 2 of 5.
+
+SECRET RELATIONS:
+- Rivalry: The quarrel of Isarn Aldermir and Rovena Ildermar began as a joke at a wedding and no longer has a name.
+- Shared secret: Derrin Sernmar and Marvela Corvane shared out a find that should have been reported.
+
+==========================================================================================
