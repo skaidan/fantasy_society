@@ -513,7 +513,7 @@ find a coin in an old coat and spend it on something foolish || encontrar una mo
 save enough over the year for one grand purchase || ahorrar a lo largo del año para una gran compra
 find a bargain so good it makes {him|her} suspicious || encontrar una ganga tan buena que le dé desconfianza
 see a coin from a land {he|she} has never heard of || ver una moneda de una tierra de la que nunca ha oído hablar
-sell everything and keep nothing, for a change || venderlo todo y quedarse con nada, para variar
+sell everything and keep nothing, for a change || venderlo todo y no quedarse con nada, para variar
 barter a whole sack of onions for a decent hat || trocar un saco entero de cebollas por un sombrero decente
 get back a loan that was given with a handshake || recuperar un préstamo hecho con un apretón de manos
 recover a keepsake {he|she} was forced to part with one lean winter || recuperar un recuerdo del que tuvo que desprenderse un invierno de escasez
@@ -870,7 +870,7 @@ see an old patient enjoy a full meal again || ver a un viejo paciente disfrutar 
 open a clean room where the sick can rest quietly || abrir una sala limpia donde los enfermos descansen en silencio
 cut the pain of a hard day by a single kind word || aliviar el dolor de un día duro con una sola palabra amable
 find a plant that soothes a sorrow where other cures fail || encontrar una planta que alivie una pena donde otros remedios fallan
-breathe easy through a whole winter without a bad chest || respirar {tranquilo|tranquila} todo un invierno sin el pecho mal
+breathe easy through a whole winter without a bad chest || respirar {tranquilo|tranquila} todo un invierno sin que se le cargue el pecho
 be thanked by a patient who is too proud to thank anyone || recibir las gracias de un paciente demasiado orgulloso para darlas a nadie
 see the flood-time chills pass without a single loss || ver pasar los resfriados de la riada sin una sola pérdida
 """

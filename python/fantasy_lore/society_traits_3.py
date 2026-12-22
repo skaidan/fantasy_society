@@ -207,7 +207,7 @@ sings under {his|her} breath to oxen, hens and difficult customers || canta baji
 plays a pipe so badly that people pay to make {him|her} stop || toca una flauta tan mal que le pagan para que pare
 sings the weather: low notes for rain, high for sun || canta el tiempo: notas graves para la lluvia, agudas para el sol
 claps along to a rhythm nobody else can hear || da palmas al compás de un ritmo que nadie más oye
-invents verses about whoever is in the room, and few of them flatter || inventa coplas sobre quien está en la sala, y pocas favorecen
+invents verses about whoever is in the room, and few of them flatter || inventa coplas sobre quien está en la sala, y pocas son halagadoras
 sings only when alone and denies it when asked || solo canta cuando está a solas y lo niega si se lo preguntan
 cannot hear a lullaby without yawning, nor a march without stepping out || no puede oír una nana sin bostezar ni una marcha sin ponerse a andar
 strums an instrument with two strings and swears it needs no more || rasga un instrumento de dos cuerdas y jura que no necesita más
