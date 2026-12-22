@@ -16,6 +16,7 @@ tags: [settlement, village]
 
 - **Tipo:** Pueblo
 - **Semilla:** 1234567890020
+- **Contenido:** 1
 - **Ubicación:** Costa - Cerca del agua y del comercio marítimo
 - **Tamaño:** Diminuto
 - **Antigüedad:** Vieja

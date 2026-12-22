@@ -14,6 +14,7 @@ tags: [settlement, villa]
 
 - **Type:** VILLA
 - **Seed:** 12345
+- **Content:** 1
 - **Location:** Coast
 - **Size:** Medium
 - **Age:** Established
@@ -308,6 +309,7 @@ SECRET RELATIONS:
 
 - **Tipo:** Villa
 - **Semilla:** 12345
+- **Contenido:** 1
 - **Ubicación:** Costa
 - **Tamaño:** Mediano
 - **Antigüedad:** Consolidada

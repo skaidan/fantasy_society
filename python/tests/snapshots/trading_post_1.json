@@ -2,6 +2,7 @@
   "settlement_type": "trading_post",
   "name": "Amberstand",
   "seed": 1,
+  "content": 1,
   "location": {
     "label": "Desert",
     "description": "Arid, dry environment"

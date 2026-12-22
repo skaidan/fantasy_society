@@ -2,6 +2,7 @@
   "settlement_type": "fortification",
   "name": "Skarnward",
   "seed": 42,
+  "content": 1,
   "location": {
     "label": "River Crossing",
     "description": ""

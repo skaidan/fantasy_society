@@ -16,6 +16,7 @@ tags: [settlement, fortification]
 
 - **Tipo:** Fortificación
 - **Semilla:** 1234567890094
+- **Contenido:** 1
 - **Ubicación:** Defensa costera
 - **Tamaño:** Mediano
 - **Antigüedad:** Reciente

@@ -2,6 +2,7 @@
   "settlement_type": "capital",
   "name": "Elsinalis",
   "seed": 42,
+  "content": 1,
   "location": {
     "label": "Coastal Harbor",
     "description": ""

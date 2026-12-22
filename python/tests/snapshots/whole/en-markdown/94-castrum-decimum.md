@@ -16,6 +16,7 @@ tags: [settlement, fortification]
 
 - **Type:** FORTIFICATION
 - **Seed:** 1234567890094
+- **Content:** 1
 - **Location:** Coastal Defense
 - **Size:** Medium
 - **Age:** Recent

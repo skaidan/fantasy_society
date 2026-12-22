@@ -16,6 +16,7 @@ tags: [settlement, capital]
 
 - **Type:** CAPITAL
 - **Seed:** 1234567890001
+- **Content:** 1
 - **Location:** Coastal Harbor
 - **Size:** Huge
 - **Age:** Historic

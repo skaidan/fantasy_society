@@ -2,6 +2,7 @@
   "settlement_type": "city",
   "name": "Midcourt",
   "seed": 1,
+  "content": 1,
   "location": {
     "label": "Crossroads",
     "description": ""

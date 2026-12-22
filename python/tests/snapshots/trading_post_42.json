@@ -2,6 +2,7 @@
   "settlement_type": "trading_post",
   "name": "Quellweald",
   "seed": 42,
+  "content": 1,
   "location": {
     "label": "Forest",
     "description": "Among dense trees"

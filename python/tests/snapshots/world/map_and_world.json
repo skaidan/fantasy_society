@@ -2,6 +2,7 @@
   "settlement_type": "city",
   "name": "Underhill",
   "seed": 12345,
+  "content": 1,
   "location": {
     "label": "Coast",
     "description": ""

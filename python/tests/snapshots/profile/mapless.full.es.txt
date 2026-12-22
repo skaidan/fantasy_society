@@ -6,6 +6,7 @@ INFORMACIÓN BÁSICA
 ------------------------------------------------------------------------------------------
   Tipo:                      Villa
   Semilla:                   1234567890013
+  Contenido:                 1
   Ubicación:                 Costa
   Tamaño:                    Mediano
   Antigüedad:                Reciente

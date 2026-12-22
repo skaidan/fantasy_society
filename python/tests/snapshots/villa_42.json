@@ -2,6 +2,7 @@
   "settlement_type": "villa",
   "name": "Heddinholt",
   "seed": 42,
+  "content": 1,
   "location": {
     "label": "Forest",
     "description": ""

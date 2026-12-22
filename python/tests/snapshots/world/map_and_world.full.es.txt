@@ -6,6 +6,7 @@ INFORMACIÓN BÁSICA
 ------------------------------------------------------------------------------------------
   Tipo:                      Ciudad
   Semilla:                   12345
+  Contenido:                 1
   Ubicación:                 Costa
   Tamaño:                    Grande
   Antigüedad:                Madura

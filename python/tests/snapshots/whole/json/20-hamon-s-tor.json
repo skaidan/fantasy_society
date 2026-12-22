@@ -2,6 +2,7 @@
   "settlement_type": "village",
   "name": "Hamon's Tor",
   "seed": 1234567890020,
+  "content": 1,
   "location": {
     "label": "Coast",
     "description": "Near water and maritime trade"

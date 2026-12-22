@@ -2,6 +2,7 @@
   "settlement_type": "capital",
   "name": "Millminster",
   "seed": 1234567890003,
+  "content": 1,
   "location": {
     "label": "River Crossing",
     "description": ""

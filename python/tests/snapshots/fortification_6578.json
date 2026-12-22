@@ -2,6 +2,7 @@
   "settlement_type": "fortification",
   "name": "Hayburg",
   "seed": 6578,
+  "content": 1,
   "location": {
     "label": "Plains Fort",
     "description": ""

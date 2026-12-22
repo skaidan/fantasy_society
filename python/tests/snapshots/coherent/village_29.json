@@ -2,6 +2,7 @@
   "settlement_type": "village",
   "name": "Elmley",
   "seed": 29,
+  "content": 1,
   "location": {
     "label": "Forest",
     "description": "Woodland resources"

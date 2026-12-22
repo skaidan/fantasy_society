@@ -16,6 +16,7 @@ tags: [settlement, capital]
 
 - **Tipo:** Capital
 - **Semilla:** 1234567890003
+- **Contenido:** 1
 - **Ubicación:** Paso del río
 - **Tamaño:** Enorme
 - **Antigüedad:** Consolidada

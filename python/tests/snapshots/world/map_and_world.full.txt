@@ -6,6 +6,7 @@ BASIC INFORMATION
 ------------------------------------------------------------------------------------------
   Type:                CITY
   Seed:                12345
+  Content:             1
   Location:            Coast
   Size:                Large
   Age:                 Mature

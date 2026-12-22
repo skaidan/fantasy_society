@@ -2,6 +2,7 @@
   "settlement_type": "capital",
   "name": "Lal'raz",
   "seed": 1234567890001,
+  "content": 1,
   "location": {
     "label": "Coastal Harbor",
     "description": ""

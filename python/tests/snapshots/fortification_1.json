@@ -2,6 +2,7 @@
   "settlement_type": "fortification",
   "name": "Durnwatch",
   "seed": 1,
+  "content": 1,
   "location": {
     "label": "River Crossing",
     "description": ""

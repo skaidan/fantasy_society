@@ -16,6 +16,7 @@ tags: [settlement, villa]
 
 - **Tipo:** Villa
 - **Semilla:** 1234567890069
+- **Contenido:** 1
 - **Ubicación:** Bosque
 - **Tamaño:** Grande
 - **Antigüedad:** Consolidada
