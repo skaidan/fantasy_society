@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Added: content version 2, the latest and the new default. It adds many traits, wants and secrets
+  for the people: 446 traits, 332 wants and 350 secrets in the general lists (from 61, 40 and 39) and
+  25 to 31 for each of the six roles (from 5 or 6), in English and Spanish, with the role-specific
+  rules kept (no reading for the illiterate, markers that the relations read, a hidden past that
+  ties can use). Every new option is appended with `added(2, ...)` and nothing of version 1 changed:
+  `content=1` (`--content 1`) gives byte for byte the settlements of before, and a seed with no
+  `content` now gives a version 2 settlement. New modules `society_traits_2`, `society_wants_2` and
+  `society_secrets_2`; new `content.added_pairs`; `scripts/count_lore_variants.py` has `--content`.
 - Added: the content version. `Settlement.content` and `"content": 1` in the JSON (right after
   `seed`) say which version of the lore made a settlement, and a `Content: 1` row (`Contenido: 1`)
   sits next to the seed in the full report, the Markdown and the HTML. `generate_settlement(...,

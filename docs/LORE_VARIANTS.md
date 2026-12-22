@@ -2,12 +2,14 @@
 
 This is the first step of [Phase 11](ROADMAP.md#phase-11--much-more-lore): what the lore draws
 from, how soon a reader sees it repeat, and how to grow it without breaking old seeds. It is a
-measurement and a proposal. No lore was added and no output changed.
+measurement and a proposal. The measurements below were made on the lore of the first release.
 
 **Status.** The owner chose option (a) of section 4, a content version. Step 1 of section 5, the
 mechanism with no new lore, is done: `fantasy_lore/content.py` and
-[python-lore.md](python-lore.md#the-content-version). The numbers below describe version 1, which
-is today's lore, and the script still gives them.
+[python-lore.md](python-lore.md#the-content-version). Step 2, content version 2 with many more
+traits, wants and secrets, is done too: see "Step 2 results" at the end of section 5. The numbers in
+sections 1 to 4 describe **version 1** (`--content 1`), which is the first release's lore and which
+the script still gives byte for byte.
 
 The numbers come from `scripts/count_lore_variants.py` (a test in
 `python/tests/test_count_lore_variants.py` checks that it changes nothing it measures):
@@ -17,6 +19,7 @@ cd python
 python ../scripts/count_lore_variants.py --count 3000            # mixed types, seeds 1..3000
 python ../scripts/count_lore_variants.py --count 1000 --type village
 python ../scripts/count_lore_variants.py --profiles DIR          # a folder of Azgaar profiles
+python ../scripts/count_lore_variants.py --content 1             # the lore of version 1 (default: latest)
 ```
 
 The same code and arguments give the same numbers. Three runs are used below: **mixed** (3000
@@ -337,6 +340,7 @@ script and updates the numbers here):
    of a table is its top roll for the version in use, and the counted frames take their modulus from
    the filtered list. `scripts/count_lore_variants.py` gives the same numbers as before.
 2. Traits, wants and secrets, with the role lists (the most prominent and the most repeated).
+   **Done** (content version 2): see "Step 2 results" below.
 3. Rumours: more variants for the templates that have one, then new templates; and the rumours about people.
 4. Relation reasons, faction goals and methods, why a head lives alone.
 5. Notable places: traits and stories.
@@ -347,6 +351,41 @@ script and updates the numbers here):
 8. Districts and the world and map sentences.
 9. Ties between towns.
 10. Names, last.
+
+### Step 2 results (content version 2)
+
+Version 2 appends 385 general traits, 292 general wants and 311 general secrets, and 20 to 25
+more of each for every role (ruler, guard, priest, trader, healer, soldier). Nothing of version 1
+was edited, removed or reordered, and version 1 still gives the bytes of the first release (every
+older golden is unchanged and is generated with `content=1`). The same mixed run (3000 settlements,
+seeds 1 to 3000), once with `--content 1` and once with `--content 2`:
+
+| Pool | Version 1 | Version 2 | Target |
+|---|---:|---:|---:|
+| Traits, general list | 61 | 446 | 400 |
+| Traits, each role list | 6 | 31 | 30 |
+| Wants, general list | 40 | 332 | 300 |
+| Wants, each role list | 5 | 26 to 30 | 25 |
+| Secrets, general list | 39 | 350 | 300 |
+| Secrets, each role list | 5 | 25 to 26 | 25 |
+
+| Topic | Distinct seen | Median to a repeat | Within 5 | Within 10 | Recycled in 10 |
+|---|---:|---:|---:|---:|---:|
+| Wants of the people, version 1 | 70 | 2 | 100% | 100% | 67% |
+| Wants of the people, version 2 | 499 | 5 | 68% | 99% | 16% |
+| Traits of the people, version 1 | 97 | 3 | 99% | 100% | 56% |
+| Traits of the people, version 2 | 635 | 5 | 61% | 99% | 13% |
+| Secrets of the people, version 1 | 70 | 2 | 100% | 100% | 68% |
+| Secrets of the people, version 2 | 510 | 4 | 69% | 100% | 16% |
+
+"Distinct seen" counts the role lists as well as the general one. The share recycled in the last
+ten settlements falls from about two thirds to about one sixth, but the median to a first repeat
+(a reader has seen 6.6 people a settlement, each with a trait, a want and a secret) only moves from
+2 or 3 to 4 or 5: the target of section 5 for this part was the size of the pools, which is met, and
+a median of 10 would need about three times as many options again, or the secrets and wants not
+drawn from one flat list. The run with `--content 1` reproduces every number of sections 1 and 2.
+In the inventory the "Options" column of the script counts every option of a pool, whatever the
+version (446 traits both times); the column "Left" is what the version in use sees.
 
 ## What was not measured
 
