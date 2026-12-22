@@ -1,5 +1,6 @@
 """Generate a Fortification settlement."""
 
+from ..content import visible
 from ..i18n import Language, join_en, join_es, lower_first, translate
 from ..models import Entry, FortificationDetails, SettlementType
 from ..prose_en import (
@@ -71,79 +72,53 @@ class FortificationGenerator(SettlementGenerator):
         """Basic Information"""
         self.details = self.settlement.details = FortificationDetails()
         # Location - Fortifications are strategic
-        self.settlement.location = self.roller.select_from_table(
-            FORTIFICATION_LOCATION, self.roller.roll(8)
-        )
+        self.settlement.location = self.roller.roll_on(FORTIFICATION_LOCATION)
 
         # Type of Fortification
-        self.details.fortification_type = self.roller.select_from_table(
-            FORTIFICATION_TYPES, self.roller.roll(6)
-        )
+        self.details.fortification_type = self.roller.roll_on(FORTIFICATION_TYPES)
 
         # Age
-        self.settlement.age = self.roller.select_from_table(FORTIFICATION_AGE, self.roller.roll(20))
+        self.settlement.age = self.roller.roll_on(FORTIFICATION_AGE)
 
         # Size (fortifications vary)
-        self.settlement.size = self.roller.select_from_table(
-            FORTIFICATION_SIZE, self.roller.roll(20)
-        )
+        self.settlement.size = self.roller.roll_on(FORTIFICATION_SIZE)
 
         # Garrison Size
-        garrison_name, min_sol, max_sol = self.roller.select_from_table(
-            FORTIFICATION_GARRISON, self.roller.roll(20)
-        )
+        garrison_name, min_sol, max_sol = self.roller.roll_on(FORTIFICATION_GARRISON)
         self.details.garrison_size = garrison_name
         self.details.garrison_soldiers = self.roller.rng.randint(min_sol, max_sol)
 
         # Specialty (fortification purpose in settlement context)
-        self.settlement.specialty = self.roller.select_from_table(
-            FORTIFICATION_SPECIALTY, self.roller.roll(6)
-        )
+        self.settlement.specialty = self.roller.roll_on(FORTIFICATION_SPECIALTY)
 
         # Visitor Flow (fortifications have controlled access)
-        self.settlement.visitor_flow = self.roller.select_from_table(
-            FORTIFICATION_VISITOR_FLOW, self.roller.roll(20)
-        )
+        self.settlement.visitor_flow = self.roller.roll_on(FORTIFICATION_VISITOR_FLOW)
 
     def _community(self) -> None:
         """Community Characteristics"""
         # Purpose
-        self.details.purpose = self.roller.select_from_table(
-            FORTIFICATION_PURPOSE, self.roller.roll(6)
-        )
+        self.details.purpose = self.roller.roll_on(FORTIFICATION_PURPOSE)
 
         # Commander Type
-        self.settlement.leadership = self.roller.select_from_table(
-            FORTIFICATION_COMMANDER_TYPE, self.roller.roll(20)
-        )
+        self.settlement.leadership = self.roller.roll_on(FORTIFICATION_COMMANDER_TYPE)
 
         # Condition
-        self.settlement.condition = self.roller.select_from_table(
-            FORTIFICATION_CONDITION, self.roller.roll(20)
-        )
+        self.settlement.condition = self.roller.roll_on(FORTIFICATION_CONDITION)
 
         # Population (soldiers + support)
         self.settlement.population_density = Entry("Military", "Disciplined")
 
         # Morale
-        self.details.morale = self.roller.select_from_table(
-            FORTIFICATION_MORALE, self.roller.roll(20)
-        )
+        self.details.morale = self.roller.roll_on(FORTIFICATION_MORALE)
 
         # Relations with neighbors
-        self.settlement.attitude = self.roller.select_from_table(
-            FORTIFICATION_RELATIONS, self.roller.roll(20)
-        )
+        self.settlement.attitude = self.roller.roll_on(FORTIFICATION_RELATIONS)
 
         # Crime Rate (fortifications have controlled crime)
-        self.settlement.crime_rate = self.roller.select_from_table(
-            FORTIFICATION_CRIME_RATE, self.roller.roll(20)
-        )
+        self.settlement.crime_rate = self.roller.roll_on(FORTIFICATION_CRIME_RATE)
 
         # Wealth (based on condition and garrison size)
-        self.settlement.wealth = self.roller.select_from_table(
-            FORTIFICATION_WEALTH, self.roller.roll(20)
-        )
+        self.settlement.wealth = self.roller.roll_on(FORTIFICATION_WEALTH)
 
     def _places(self) -> None:
         """Fortification Features"""
@@ -151,20 +126,18 @@ class FortificationGenerator(SettlementGenerator):
         self.details.military_features = list(FORTIFICATION_MILITARY_FEATURES)
 
         # Support facilities
-        self.details.support_features = self.roller.rng.sample(
+        self.details.support_features = self.roller.sample(
             FORTIFICATION_SUPPORT_FEATURES, self.roller.roll(4)
         )
 
         # Services for garrison
-        self.settlement.services = self.roller.rng.sample(
-            FORTIFICATION_SERVICES, min(5, len(FORTIFICATION_SERVICES))
-        )
+        self.settlement.services = self.roller.sample(FORTIFICATION_SERVICES, 5)
 
         # Limited shops (mostly military-focused)
-        self.settlement.shops = self.roller.rng.sample(FORTIFICATION_SHOPS, self.roller.roll(3))
+        self.settlement.shops = self.roller.sample(FORTIFICATION_SHOPS, self.roller.roll(3))
 
         # Worship
-        self.settlement.worship_places = list(FORTIFICATION_WORSHIP_PLACES)
+        self.settlement.worship_places = list(visible(FORTIFICATION_WORSHIP_PLACES))
 
     def _lore(self, language: Language) -> str:
         """The narrative in English or Spanish; its sections are told in prose, not as lists"""

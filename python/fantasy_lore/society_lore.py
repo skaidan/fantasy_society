@@ -7,6 +7,7 @@ Templates use ``<name>``-style slots and ``{masculine|feminine}`` marks for what
 gender of the person (English pronouns, Spanish articles and clitics).
 """
 
+from .content import counted
 from .district_lore import ROLLED
 from .i18n import (
     NUMBERS_EN,
@@ -334,8 +335,8 @@ def _home(s: Settlement, person: Person, family: Family, language: Language, v: 
         "list": join_list(relatives, language),
     }
     if relatives:
-        return _fill((HOME_EN if en else HOME_ES)[v % 3], slots, g)
-    parts = [_fill((ALONE_EN if en else ALONE_ES)[v % 3], slots, g)]
+        return _fill(counted(HOME_EN if en else HOME_ES, v), slots, g)
+    parts = [_fill(counted(ALONE_EN if en else ALONE_ES, v), slots, g)]
     if family.note:
         note = agree(family.note.get(language), g)
         subject = "She " if g == "f" else "He "
@@ -363,13 +364,13 @@ def person_paragraph(s: Settlement, index: int, language: Language) -> str:
         "want": agree(person.motivation.get(language), g),
     }
     # the variant of each sentence rotates with the position, shifted per sentence
-    opening = (OPENINGS_EN if en else OPENINGS_ES)[v % 5]
+    opening = counted(OPENINGS_EN if en else OPENINGS_ES, v)
     # the role is phrased by counting those who share it, so councillors in a row differ
     same_role = sum(p.role == person.role for p in s.society.people[:index])
     pred = _pred(person, s, language, same_role)
     told = {
-        "trait": _fill((TRAIT_EN if en else TRAIT_ES)[(v + 1) % 4], slots, g),
-        "want": _fill((WANT_EN if en else WANT_ES)[(v + 2) % 5], slots, g),
+        "trait": _fill(counted(TRAIT_EN if en else TRAIT_ES, v + 1), slots, g),
+        "want": _fill(counted(WANT_EN if en else WANT_ES, v + 2), slots, g),
         "home": _home(s, person, family, language, v),
     }
     first = _fill(opening.replace("<pred>", pred), slots, g)

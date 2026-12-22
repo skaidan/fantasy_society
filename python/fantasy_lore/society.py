@@ -15,6 +15,7 @@ import random
 import re
 from dataclasses import dataclass, field
 
+from .content import visible
 from .dice import derived_rng
 from .i18n import LocalizedText
 from .map_rules import NOBLE_ROLES, noble_chance
@@ -273,8 +274,8 @@ class _Builder:
         def allowed(pair) -> bool:
             return not any(pair[0].startswith(f) for f in forbid)
 
-        pool = [x for x in general if allowed(x)]
-        special = [x for t in tags for x in by_role.get(t, []) if allowed(x)]
+        pool = [x for x in visible(general) if allowed(x)]
+        special = [x for t in tags for x in visible(by_role.get(t, [])) if allowed(x)]
         taken = self.used[kind]
         if special and self.rng.random() < ROLE_TEXT_CHANCE:
             fresh = [x for x in special if x not in taken] or special
@@ -363,7 +364,7 @@ class _Builder:
         self, spec: Spec, member: FamilyMember, family: Family, district: int | None
     ) -> Person:
         gender = member.gender
-        prof = self.rng.choice(spec.professions)
+        prof = self.rng.choice(visible(spec.professions))
         person = Person(
             id=slug(member.name),
             name=member.name,

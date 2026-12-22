@@ -35,25 +35,19 @@ class CityGenerator(SettlementGenerator):
         """Basic Information"""
         self.details = self.settlement.details = CityDetails()
         # Location
-        self.settlement.location = self.roller.select_from_table(
-            CITY_LOCATION, self.roller.roll(10)
-        )
+        self.settlement.location = self.roller.roll_on(CITY_LOCATION)
 
         # Age
-        self.settlement.age = self.roller.select_from_table(CITY_AGE, self.roller.roll(20))
+        self.settlement.age = self.roller.roll_on(CITY_AGE)
 
         # Government Type
-        self.settlement.leadership = self.roller.select_from_table(
-            CITY_GOVERNMENT, self.roller.roll(20)
-        )
+        self.settlement.leadership = self.roller.roll_on(CITY_GOVERNMENT)
 
         # Size (always large for cities)
         self.settlement.size = Entry("Large")
 
         # Specialty (city focus)
-        self.settlement.specialty = self.roller.select_from_table(
-            CITY_SPECIALTY, self.roller.roll(6)
-        )
+        self.settlement.specialty = self.roller.roll_on(CITY_SPECIALTY)
 
         # Visitor Flow (cities always have high flow)
         self.settlement.visitor_flow = Entry("Very High", "Major destination")
@@ -61,9 +55,7 @@ class CityGenerator(SettlementGenerator):
         # Number of Districts (d4+2 = 3-6 districts)
         district_count = self.roller.roll(4) + 2
 
-        selected_types = self.roller.rng.sample(
-            CITY_DISTRICT_TYPES, min(district_count, len(CITY_DISTRICT_TYPES))
-        )
+        selected_types = self.roller.sample(CITY_DISTRICT_TYPES, district_count)
         for _i, dtype in enumerate(selected_types):
             self.settlement.districts.append(
                 District(
@@ -76,50 +68,38 @@ class CityGenerator(SettlementGenerator):
     def _community(self) -> None:
         """Community Characteristics"""
         # Demographics
-        self.settlement.demographics = self.roller.select_from_table(
-            CITY_DEMOGRAPHICS, self.roller.roll(20)
-        )
+        self.settlement.demographics = self.roller.roll_on(CITY_DEMOGRAPHICS)
 
         # Population Density - Always high for cities
         self.settlement.population_density = Entry("High", "Urban density")
 
         # Law Enforcement
-        self.settlement.law_enforcement = self.roller.select_from_table(
-            CITY_LAW_ENFORCEMENT, self.roller.roll(20)
-        )
+        self.settlement.law_enforcement = self.roller.roll_on(CITY_LAW_ENFORCEMENT)
 
         # Crime Rate
-        self.settlement.crime_rate = self.roller.select_from_table(
-            COMMON_CRIME_RATE, self.roller.roll(20)
-        )
+        self.settlement.crime_rate = self.roller.roll_on(COMMON_CRIME_RATE)
 
         # Wealth
-        self.settlement.wealth = self.roller.select_from_table(CITY_WEALTH, self.roller.roll(20))
+        self.settlement.wealth = self.roller.roll_on(CITY_WEALTH)
 
         # Attitude
-        self.settlement.attitude = self.roller.select_from_table(
-            CITY_ATTITUDE, self.roller.roll(20)
-        )
+        self.settlement.attitude = self.roller.roll_on(CITY_ATTITUDE)
 
     def _places(self) -> None:
         """Landmarks and Features"""
         # Major landmarks
 
         landmark_count = self.roller.roll(4) + 2
-        self.details.landmarks = self.roller.rng.sample(
-            CITY_LANDMARKS, min(landmark_count, len(CITY_LANDMARKS))
-        )
+        self.details.landmarks = self.roller.sample(CITY_LANDMARKS, landmark_count)
 
         # Create shop distribution across districts
-        self.settlement.shops = self.roller.rng.sample(CITY_SHOPS, min(20, len(CITY_SHOPS)))
+        self.settlement.shops = self.roller.sample(CITY_SHOPS, 20)
 
         # Major services
-        self.settlement.services = self.roller.rng.sample(CITY_SERVICES, min(8, len(CITY_SERVICES)))
+        self.settlement.services = self.roller.sample(CITY_SERVICES, 8)
 
         # Worship
-        self.settlement.worship_places = self.roller.rng.sample(
-            CITY_WORSHIP_PLACES, min(5, len(CITY_WORSHIP_PLACES))
-        )
+        self.settlement.worship_places = self.roller.sample(CITY_WORSHIP_PLACES, 5)
 
     header_fields = (
         "location",

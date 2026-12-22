@@ -7,7 +7,9 @@ written from the stored data and draws nothing.
 """
 
 import re
+from collections.abc import Sequence
 
+from .content import visible
 from .dice import derived_rng
 from .district_lore import ROLLED, district_paragraphs
 from .i18n import Language, LocalizedText, district_name, upper_first
@@ -190,15 +192,17 @@ def choose_places(settlement: Settlement) -> list[NotablePlace]:
     used_words: set[str] = set()
     for group, kind in picked:
         family = family_of(kind)
-        pool = [(i, _name_pair(kind, i)[0]) for i in range(len(NAMES[family]))]
+        pool = [(i, _name_pair(kind, i)[0]) for i in range(len(visible(NAMES[family])))]
         # no repeated name, and if possible no word shared with a name already chosen
         fresh = [(i, n) for i, n in pool if n not in taken]
         free = [i for i, n in fresh if not _words(n) & used_words] or [i for i, _ in fresh]
         name_en, name_es = _name_pair(kind, rng.choice(free))
         taken.add(name_en)
         used_words |= _words(name_en)
-        trait_en, trait_es = TRAITS[family][rng.randrange(len(TRAITS[family]))]
-        story_en, story_es = STORIES[family][rng.randrange(len(STORIES[family]))]
+        traits = visible(TRAITS[family])
+        trait_en, trait_es = traits[rng.randrange(len(traits))]
+        stories = visible(STORIES[family])
+        story_en, story_es = stories[rng.randrange(len(stories))]
         places.append(
             NotablePlace(
                 kind=kind,
@@ -241,7 +245,6 @@ NAMED_OPENING_ES = [
     "{El} {name} merece una mención.",
 ]
 FEMININE_PREFIXES = ("Catedral", "Capilla")
-OPENINGS = len(OPENING_EN)
 # "Then there is ..." cannot open the section
 FIRST_OPENINGS = (0, 1, 2, 4)
 
@@ -304,7 +307,7 @@ def where_sentence(
     if place.district is None:
         return ""
     where = district_phrase(districts[place.district], language)
-    templates = WHERE_EN if language is Language.EN else WHERE_ES
+    templates: Sequence[str] = visible(WHERE_EN if language is Language.EN else WHERE_ES)
     return templates[index % len(templates)].format(d=where, D=upper_first(where))
 
 
@@ -322,7 +325,8 @@ def place_paragraph(
         templates = NAMED_OPENING_EN if en else NAMED_OPENING_ES
     else:
         templates = OPENING_EN if en else OPENING_ES
-    opening = templates[index % OPENINGS].format(
+    frames = visible(templates)
+    opening = frames[index % len(frames)].format(
         name=place.name.get(language),
         a_kind=a_kind,
         A_kind=upper_first(a_kind),
@@ -373,10 +377,11 @@ def district_place_sentences(places: list[NotablePlace], language: Language, var
     """What a district paragraph says of the notable places in it: one sentence for each, with
     the variant counted (never rolled) so neighbouring districts do not read alike."""
     en = language is Language.EN
-    first, more = (STAND_EN, ALSO_EN) if en else (STAND_ES, ALSO_ES)
+    stand, also = (STAND_EN, ALSO_EN) if en else (STAND_ES, ALSO_ES)
+    first, more = visible(stand), visible(also)
     sentences = []
     for i, place in enumerate(places):
-        templates = first if i == 0 else more
+        templates: Sequence[str] = first if i == 0 else more
         template = templates[(variant + i) % len(templates)]
         ref = place_ref(place, language, start=template.startswith("{P}"))
         sentences.append(template.format(P=ref))

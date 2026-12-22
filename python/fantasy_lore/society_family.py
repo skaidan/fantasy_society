@@ -9,6 +9,7 @@ import random
 from dataclasses import dataclass
 
 from . import district_lore
+from .content import visible
 from .i18n import LocalizedText
 from .map_rules import noble_denied
 from .models import District, FamilyMember, Settlement
@@ -60,7 +61,8 @@ class NamePool:
         self.used: dict[str, set[str]] = {"f": set(), "m": set(), "s": set()}
         self.full: set[str] = set()
 
-    def _pick(self, kind: str, source: tuple[str, ...]) -> str:
+    def _pick(self, kind: str, pool: tuple[str, ...]) -> str:
+        source = visible(pool)
         fresh = [n for n in source if n not in self.used[kind]]
         if not fresh:
             self.used[kind].clear()
@@ -96,7 +98,7 @@ def alone_reason(age: int, worship: bool, rng: random.Random) -> LocalizedText:
     """A reason for living alone that reads naturally at this age (gender marks unresolved)."""
     options = [
         r
-        for min_age, kind, r in ALONE_REASONS
+        for min_age, kind, r in visible(ALONE_REASONS)
         if age >= min_age and kind in ("any", "worship" if worship else "any")
     ]
     return rng.choice(options)

@@ -19,6 +19,7 @@ import re
 from dataclasses import dataclass
 
 from .city_profile import DISTRICT_TYPES
+from .content import visible
 from .i18n import Language, district_name
 from .models import District
 
@@ -539,7 +540,6 @@ EMPTY_ES = [
     "{name}, {desc}, no tiene habitantes.",
     "{name} está vacío: {desc} sin un solo habitante.",
 ]
-OPENINGS = len(EMPTY_EN)
 EMPTY_WORDS_EN = {"Rich": "wealthy", "Moderate": "modest means", "Poor": "poor"}
 EMPTY_WORDS_ES = {"Rich": "acomodado", "Moderate": "medios modestos", "Poor": "pobre"}
 
@@ -610,7 +610,7 @@ def plan_districts(districts: list[District]) -> list[Plan]:
         empty = district.inhabitants == 0
         key = (flavour_of(district), _wealth(district))
         taken = used.setdefault(key, set())
-        variants = BODIES[key]
+        variants = visible(BODIES[key])
         body = 0
         if not empty:
             order = [(len(taken) + k) % len(variants) for k in range(len(variants))]
@@ -623,7 +623,7 @@ def plan_districts(districts: list[District]) -> list[Plan]:
                 body=body,
                 app=i % 2,
                 tail=i % 3,
-                opening=i % OPENINGS,
+                opening=i % len(visible(EMPTY_EN)),
                 repeat=seen.get(district.name, 0),
                 empty=empty,
             )
@@ -729,11 +729,11 @@ def district_paragraph(district: District, plan: Plan, language: Language) -> st
     en = language is Language.EN
     start, mid, plural = _names(district, plan, language)
     if plan.empty:
-        template = (EMPTY_EN if en else EMPTY_ES)[plan.opening]
+        template = visible(EMPTY_EN if en else EMPTY_ES)[plan.opening]
         return template.format(name=start, mid=mid, desc=_empty_description(district, language))
     app, tail = _size_phrases(district, language, plan)
     tail = _agree(tail, plural)
-    pair = BODIES[(flavour_of(district), _wealth(district))][plan.body]
+    pair = visible(BODIES[(flavour_of(district), _wealth(district))])[plan.body]
     template = _agree(pair[0 if en else 1], plural)
     return template.format(name=start, app=app, tail=tail)
 

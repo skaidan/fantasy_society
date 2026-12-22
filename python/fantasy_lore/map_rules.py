@@ -24,6 +24,7 @@ import re
 from collections.abc import Callable
 
 from . import tables
+from .content import visible
 from .models import (
     CapitalDetails,
     CityDetails,
@@ -40,7 +41,7 @@ T = SettlementType
 def _entries(table) -> list[Entry]:
     """The entries of a table in order (the law tables of some types pair them with a modifier)."""
     out = []
-    for _, row in sorted(table, key=lambda r: r[0]):
+    for _, row in sorted(visible(table), key=lambda r: r[0]):
         while isinstance(row, tuple):
             row = row[0]
         out.append(row)
@@ -175,7 +176,7 @@ def _fit_rolled_districts(s: Settlement, m: MapInfo) -> None:
     """A rolled district called "Market Square" needs a market: it becomes another kind."""
     if m.mapless or m.count("market"):
         return
-    names = tables.CITY_DISTRICT_TYPES
+    names = visible(tables.CITY_DISTRICT_TYPES)
     for d in s.districts:
         if d.id is not None or d.name not in MARKET_DISTRICTS:
             continue
@@ -214,7 +215,7 @@ def _fit_features(s: Settlement, m: MapInfo) -> None:
         if not walls:
             details.military_features = _without(details.military_features, WALL_FEATURES)
         elif "Walls" not in details.military_features:
-            wanted = tables.FORTIFICATION_MILITARY_FEATURES
+            wanted = visible(tables.FORTIFICATION_MILITARY_FEATURES)
             have = {*details.military_features, "Walls"}
             details.military_features = [f for f in wanted if f in have]
 

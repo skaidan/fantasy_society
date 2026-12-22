@@ -492,6 +492,7 @@ CATALOG: dict[str, str] = {
     "NARRATIVE (LORE)": "RELATO (LORE)",
     "Type": "Tipo",
     "Seed": "Semilla",
+    "Content": "Contenido",
     "Location": "Ubicación",
     "Size": "Tamaño",
     "Age": "Antigüedad",

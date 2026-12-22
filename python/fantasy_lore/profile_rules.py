@@ -8,6 +8,7 @@ profile, and the lore (written afterwards) tells the corrected story.
 
 from . import tables
 from .city_profile import CityProfile
+from .content import visible
 from .map_rules import apply_map
 from .models import (
     District,
@@ -117,7 +118,7 @@ def constrained_location(settlement: Settlement, profile: CityProfile) -> Entry:
     entries are excluded. A location that already fits is kept; otherwise the replacement is
     picked from the position of the rolled entry, so it needs no new dice roll.
     """
-    entries = [entry for _, entry in sorted(_LOCATION_TABLES[settlement.settlement_type])]
+    entries = [entry for _, entry in sorted(visible(_LOCATION_TABLES[settlement.settlement_type]))]
     labels = [e.label for e in entries]
     wanted: set[str] = set()
     if profile.features.river:

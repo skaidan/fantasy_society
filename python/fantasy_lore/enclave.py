@@ -6,6 +6,7 @@ from dataclasses import asdict
 from typing import Any
 
 from .city_profile import CityProfile
+from .content import using_content
 from .dice import DiceRoller
 from .generators import GENERATORS
 from .hooks import lore_text
@@ -139,6 +140,7 @@ class EnclaveGenerator:
         profile: CityProfile | None = None,
         census: bool = False,
         coherent: bool = False,
+        content: int | None = None,
     ) -> Settlement:
         """Generate a settlement of given type.
 
@@ -149,9 +151,26 @@ class EnclaveGenerator:
         ``coherent`` applies the optional coherence rules (see ``coherence``): the same rolls,
         then the fields that contradict each other are fixed. The map still wins.
 
+        ``content`` is the content version (see ``content``): the options of the pools that the
+        settlement may draw from. ``None`` is the latest; an older one gives the settlement that
+        the same seed gave then, byte for byte. A version that does not exist raises
+        ``ContentVersionError`` (a ``ValueError``). The settlement records it in ``content``.
+
         ``census`` adds every inhabitant of a village, in households, to its society; it raises
         ``CensusError`` (a ``ValueError``) for any other type and above 1,000 inhabitants.
         """
+        with using_content(content):
+            return self._generate(settlement_type, name, seed, profile, census, coherent)
+
+    def _generate(
+        self,
+        settlement_type: SettlementType | None,
+        name: str | None,
+        seed: int | None,
+        profile: CityProfile | None,
+        census: bool,
+        coherent: bool,
+    ) -> Settlement:
         if profile is not None:
             name = name or profile.name
             seed = profile.seed if seed is None else seed
@@ -185,6 +204,7 @@ class EnclaveGenerator:
         seed: int | None = None,
         census: bool = False,
         coherent: bool = False,
+        content: int | None = None,
     ) -> list[Settlement]:
         """Generate multiple settlements.
 
@@ -198,6 +218,7 @@ class EnclaveGenerator:
                 seed=None if seed is None else seed + i,
                 census=census,
                 coherent=coherent,
+                content=content,
             )
             for i in range(count)
         ]

@@ -19,6 +19,7 @@ import re
 from dataclasses import dataclass
 
 from . import tables
+from .content import visible
 from .dice import derived_rng
 from .faction_goals import GOALS, KINDS, METHODS, public_goals
 from .faction_names import NAMES
@@ -415,7 +416,7 @@ def _influence(d: _Draft, s: Settlement, info: _Info, rng: random.Random) -> int
 def _name_of(kind: str, used: set[str], place_names: set[str], rng: random.Random):
     pool = [
         (en, es)
-        for en, es in NAMES[kind]
+        for en, es in visible(NAMES[kind])
         if en not in used and en.lower() not in place_names and es.lower() not in place_names
     ]
     return rng.choice(pool)
@@ -439,10 +440,10 @@ def add_factions(s: Settlement) -> None:
     for d in drafts:
         en, es = _name_of(d.kind, used, place_names, rng)
         used.add(en)
-        goals = public_goals(d.kind) if d.public else GOALS[d.kind]
+        goals = public_goals(d.kind) if d.public else visible(GOALS[d.kind])
         goals = [g for g in goals if allowed(s, g[1])]
         goal = rng.choice(goals)
-        method = rng.choice([m for m in METHODS[d.kind] if allowed(s, m[0])])
+        method = rng.choice([m for m in visible(METHODS[d.kind]) if allowed(s, m[0])])
         factions.append(
             Faction(
                 id=_slug(en),

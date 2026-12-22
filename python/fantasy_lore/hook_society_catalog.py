@@ -1,5 +1,8 @@
 """The catalogue of the rumours about the society, built from the texts (see ``hook_society``)."""
 
+import dataclasses
+
+from .content import counted, since
 from .hook_society import (
     SECRET_ONLY,
     SocietyTemplate,
@@ -33,12 +36,17 @@ NAMED_SECRET = {"blackmail": "target"}
 
 
 def _variants(texts, framed: bool = False) -> tuple[Variant, ...]:
+    """The variants of a list of texts; each keeps the content version of its text. A framed
+    text takes the frame that counting gives it among the frames of the version that added it."""
     out = []
-    for i, (r_en, r_es, t_en, t_es) in enumerate(texts):
+    for i, text in enumerate(texts):
+        r_en, r_es, t_en, t_es = text
+        version = since(text)
         if framed:
-            frame_en, frame_es = FRAMES[i % len(FRAMES)]
+            frame_en, frame_es = counted(FRAMES, i, version)
             t_en, t_es = f"{frame_en} {t_en}", f"{frame_es} {t_es}"
-        out.append(say(r_en, r_es, t_en, t_es))
+        variant = say(r_en, r_es, t_en, t_es)
+        out.append(dataclasses.replace(variant, since=version) if version > 1 else variant)
     return tuple(out)
 
 
