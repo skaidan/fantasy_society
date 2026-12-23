@@ -4,7 +4,7 @@ The goldens of version 1 (every other golden of the suite) were written before v
 and are generated with content 1, so that they prove version 1 does not move. Those of
 ``snapshots/content2`` are generated with content 2 and prove that version 2 does not move once
 version 3 exists; those of ``snapshots/content3`` cover what version 3 adds (the people's traits,
-wants and secrets); those of ``snapshots/content4`` cover version 4 (the general rumours); those of ``snapshots/content5`` cover version 5 (the reasons of the relations); those of ``snapshots/content6`` cover version 6 (the goals and methods of the factions); those of ``snapshots/content7`` cover version 7 (why the head of a household lives alone); those of ``snapshots/content8`` cover version 8 (the notable places); those of ``snapshots/content9`` cover version 9 (the frames in the order of each settlement); those of ``snapshots/content10`` cover version 10 (many more factions and kinds, no moderate wealth in the text); those of ``snapshots/content11`` cover version 11 (the professions and the label prose); those of ``snapshots/content12`` cover version 12 (the districts, and the world and map sentences). Rewrite them on purpose with UPDATE_SNAPSHOTS=1, and never the older sets.
+wants and secrets); those of ``snapshots/content4`` cover version 4 (the general rumours); those of ``snapshots/content5`` cover version 5 (the reasons of the relations); those of ``snapshots/content6`` cover version 6 (the goals and methods of the factions); those of ``snapshots/content7`` cover version 7 (why the head of a household lives alone); those of ``snapshots/content8`` cover version 8 (the notable places); those of ``snapshots/content9`` cover version 9 (the frames in the order of each settlement); those of ``snapshots/content10`` cover version 10 (many more factions and kinds, no moderate wealth in the text); those of ``snapshots/content11`` cover version 11 (the professions and the label prose); those of ``snapshots/content12`` cover version 12 (the districts, and the world and map sentences); those of ``snapshots/content13`` cover version 13 (the ties between towns, in a whole world). Rewrite them on purpose with UPDATE_SNAPSHOTS=1, and never the older sets.
 """
 
 from pathlib import Path
@@ -28,6 +28,7 @@ GOLDEN_DIR_9 = Path(__file__).parent / "snapshots" / "content9"
 GOLDEN_DIR_10 = Path(__file__).parent / "snapshots" / "content10"
 GOLDEN_DIR_11 = Path(__file__).parent / "snapshots" / "content11"
 GOLDEN_DIR_12 = Path(__file__).parent / "snapshots" / "content12"
+GOLDEN_DIR_13 = Path(__file__).parent / "snapshots" / "content13"
 CASES = [
     (SettlementType.VILLA, 19773),
     (SettlementType.CITY, 85320),
@@ -270,3 +271,17 @@ def test_content_twelve_district_and_world_goldens(name, stype, seed, profile, l
     assert settlement.content == 12
     suffix = "" if language is Language.EN else ".es"
     check_golden(GOLDEN_DIR_12 / f"{name}{suffix}.txt", settlement_full(settlement, language))
+
+
+# A whole world (the sample profiles of tests/data/whole): ties exist only in a world run, so the
+# pages of version 13 are the golden of its wordings, secrets and colours
+@pytest.mark.parametrize("language", list(Language))
+@pytest.mark.parametrize("fmt", ["markdown", "json"])
+def test_content_thirteen_world_goldens(tmp_path, fmt, language):
+    from test_world_run import run
+
+    out = tmp_path / "out"
+    run(out, fmt=fmt, language=language, content=13)
+    folder = GOLDEN_DIR_13 / f"{language.value}-{fmt}"
+    for page in sorted(out.iterdir()):
+        check_golden(folder / page.name, page.read_text("utf-8"))

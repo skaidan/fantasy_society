@@ -1,0 +1,1055 @@
+{
+  "settlement_type": "villa",
+  "name": "Vigdiszar",
+  "seed": 1234567890069,
+  "content": 13,
+  "location": {
+    "label": "Forest",
+    "description": ""
+  },
+  "age": {
+    "label": "Established",
+    "description": ""
+  },
+  "specialty": {
+    "label": "Commerce",
+    "description": "Trading focus"
+  },
+  "visitor_flow": {
+    "label": "Moderate",
+    "description": "Regular flow"
+  },
+  "condition": {
+    "label": "",
+    "description": ""
+  },
+  "size": {
+    "label": "Large",
+    "description": ""
+  },
+  "demographics": {
+    "label": "Mostly Homogeneous",
+    "description": ""
+  },
+  "attitude": {
+    "label": "Friendly",
+    "description": ""
+  },
+  "population_density": {
+    "label": "Sparse",
+    "description": ""
+  },
+  "leadership": {
+    "label": "Elected leader",
+    "description": ""
+  },
+  "law_enforcement": {
+    "label": "Well-equipped guard",
+    "description": ""
+  },
+  "crime_rate": {
+    "label": "High",
+    "description": ""
+  },
+  "wealth": {
+    "label": "Wealthy",
+    "description": ""
+  },
+  "shops": [
+    "Bank",
+    "Weaver",
+    "Baker",
+    "Tailor",
+    "Carpenter",
+    "Tinker",
+    "Tavern",
+    "Stables",
+    "Mason",
+    "Leatherworker",
+    "Inn",
+    "Butcher",
+    "Armor Smith",
+    "Jeweler",
+    "Potter",
+    "Scribe"
+  ],
+  "services": [
+    "Guides"
+  ],
+  "worship_places": [
+    "Shrine",
+    "Temple"
+  ],
+  "modifiers": {},
+  "districts": [],
+  "map": {
+    "features": {
+      "walls": false,
+      "river": false,
+      "water": false
+    },
+    "buildings": {},
+    "mapless": true
+  },
+  "notable_places": [
+    {
+      "kind": "Bank",
+      "group": "shop",
+      "name": {
+        "en": "The Patient Lock",
+        "es": "La Cerradura Paciente"
+      },
+      "trait": {
+        "en": "Papers are never thrown away but folded into boats and stacked in the cellar.",
+        "es": "Los papeles nunca se tiran, sino que se doblan en forma de barquito y se apilan en el sótano."
+      },
+      "story": {
+        "en": "A wizard once asked for a loan in exchange for a promise of wind, and received a polite refusal and an umbrella.",
+        "es": "Quien practicaba la magia pidió una vez un préstamo a cambio de una promesa de viento, y recibió una negativa cortés y un paraguas."
+      }
+    },
+    {
+      "kind": "Guides",
+      "group": "service",
+      "name": {
+        "en": "The Dusty Wheel",
+        "es": "La Rueda Polvorienta"
+      },
+      "trait": {
+        "en": "A journey is not sold until the traveller has walked once round the building, to test their boots.",
+        "es": "No se vende un viaje hasta que el viajero ha dado una vuelta al edificio para probar el calzado."
+      },
+      "story": {
+        "en": "An old guide's last journal was found to hold only blank pages, and the firm still opens it to read aloud on the anniversary.",
+        "es": "El último diario de un viejo guía resultó contener solo páginas en blanco, y la casa todavía lo abre para leerlo en voz alta cada aniversario."
+      }
+    },
+    {
+      "kind": "Temple",
+      "group": "worship",
+      "name": {
+        "en": "Temple of the Gentle Lamp",
+        "es": "Templo de la Lámpara Suave"
+      },
+      "trait": {
+        "en": "Candles are lit in rows, one for each person the congregation has promised to remember, and the rows grow longer each year.",
+        "es": "Las velas se encienden en filas, una por cada persona a la que la comunidad ha prometido recordar, y las filas se alargan cada año."
+      },
+      "story": {
+        "en": "Someone who baked bread used to leave a loaf on the step each morning, and after they died the loaf kept appearing, still warm, for another year. Its keepers follow Colonese Religion, in which Flavia, The Pure is honoured.",
+        "es": "Alguien que hacía pan dejaba una hogaza en el escalón cada mañana, y tras morir esa persona la hogaza siguió apareciendo, aún caliente, otro año más. Sus guardianes siguen Colonese Religion, en la que se honra a Flavia, The Pure."
+      }
+    }
+  ],
+  "society": {
+    "people": [
+      {
+        "id": "sarnia-lundmar",
+        "name": "Sarnia Lundmar",
+        "gender": "f",
+        "age": 52,
+        "family": "family-lundmar",
+        "profession": {
+          "en": "burgomaster",
+          "es": "burgomaestre"
+        },
+        "role": "ruler",
+        "trait": {
+          "en": "plays chess with a servant on the first day of each season and always loses on purpose",
+          "es": "juega al ajedrez con un criado el primer día de cada estación y pierde siempre a propósito"
+        },
+        "motivation": {
+          "en": "be given a hint about a decision that cannot be made by reason",
+          "es": "recibir una pista sobre una decisión que la razón no puede tomar"
+        },
+        "secret": {
+          "en": "shares a secret with a rival, and neither dares to be the first to reveal it",
+          "es": "comparte un secreto con un rival, y ninguno de los dos se atreve a revelarlo primero"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "elsbet-zandrake",
+        "name": "Elsbet Zandrake",
+        "gender": "f",
+        "age": 36,
+        "family": "family-zandrake",
+        "profession": {
+          "en": "gate captain",
+          "es": "capitana de la puerta"
+        },
+        "role": "law",
+        "trait": {
+          "en": "is hard of hearing only when it suits",
+          "es": "solo está sorda cuando le conviene"
+        },
+        "motivation": {
+          "en": "keep the gate through a gale without once leaving the post",
+          "es": "guardar la puerta durante un vendaval sin dejar el puesto ni una vez"
+        },
+        "secret": {
+          "en": "beat a prisoner in anger once and made it right by paying the healer",
+          "es": "golpeó a un preso con ira una vez y lo compensó pagando al curandero"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "aldis-stenmoor",
+        "name": "Aldis Stenmoor",
+        "gender": "f",
+        "age": 46,
+        "family": "family-stenmoor",
+        "profession": {
+          "en": "warden",
+          "es": "custodia"
+        },
+        "role": "worship",
+        "trait": {
+          "en": "insists the old tools are better, and has the scars to prove it",
+          "es": "insiste en que las herramientas antiguas son mejores, y tiene las cicatrices que lo prueban"
+        },
+        "motivation": {
+          "en": "give a sermon so short that nobody has time to fall asleep",
+          "es": "dar un sermón tan breve que nadie tenga tiempo de dormirse"
+        },
+        "secret": {
+          "en": "helped write a law whose purpose was to ruin a single person, and the person has not noticed",
+          "es": "ayudó a redactar una ley cuyo único fin era arruinar a una persona, y esa persona no se ha dado cuenta"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "ilmar-tarravin",
+        "name": "Ilmar Tarravin",
+        "gender": "m",
+        "age": 67,
+        "family": "family-tarravin",
+        "profession": {
+          "en": "ledger keeper",
+          "es": "llevador de cuentas"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "will not touch a mirror that has been broken, even to carry it away",
+          "es": "no toca un espejo roto, ni siquiera para llevárselo"
+        },
+        "motivation": {
+          "en": "see the business grow beyond a single house",
+          "es": "ver crecer el negocio más allá de una sola casa"
+        },
+        "secret": {
+          "en": "has a rule of never speaking before the third cup, and breaks it when nobody is looking",
+          "es": "tiene la norma de no hablar antes de la tercera copa, y la rompe cuando nadie mira"
+        },
+        "district": null,
+        "place": 0
+      },
+      {
+        "id": "derrin-caldrake",
+        "name": "Derrin Caldrake",
+        "gender": "f",
+        "age": 44,
+        "family": "family-caldrake",
+        "profession": {
+          "en": "tracker",
+          "es": "rastreadora"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "hoards candle ends and melts them into new candles that smell of everything",
+          "es": "acapara cabos de vela y los funde en velas nuevas que huelen a todo"
+        },
+        "motivation": {
+          "en": "finish a piece of work so well that nobody dares to alter it",
+          "es": "terminar una obra tan bien que nadie se atreva a retocarla"
+        },
+        "secret": {
+          "en": "has been rehearsing for a role in the midsummer play, and is dreadful, and the cast dare not tell her",
+          "es": "ensaya un papel para la función de verano, y actúa fatal, y el reparto no se atreve a decírselo"
+        },
+        "district": null,
+        "place": 1
+      },
+      {
+        "id": "orlan-zandrake",
+        "name": "Orlan Zandrake",
+        "gender": "m",
+        "age": 37,
+        "family": "family-zandrake",
+        "profession": {
+          "en": "steward",
+          "es": "mayordomo"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "turns the sacred vessels a quarter turn each evening, \"to rest them\"",
+          "es": "gira un cuarto de vuelta los vasos sagrados cada tarde, «para que descansen»"
+        },
+        "motivation": {
+          "en": "fast for a season without being praised for it",
+          "es": "ayunar una temporada sin que lo alaben por ello"
+        },
+        "secret": {
+          "en": "pays a stranger to appear at the rites and weep, so that the faithful will follow",
+          "es": "paga a un desconocido para que aparezca en los ritos y llore, para que los fieles lo imiten"
+        },
+        "district": null,
+        "place": 2
+      },
+      {
+        "id": "marelle-tessimar",
+        "name": "Marelle Tessimar",
+        "gender": "f",
+        "age": 43,
+        "family": "family-tessimar",
+        "profession": {
+          "en": "minstrel",
+          "es": "juglaresa"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "is certain that bees know everyone's secrets and keeps them informed",
+          "es": "está segura de que las abejas conocen los secretos de todos y las mantiene informadas"
+        },
+        "motivation": {
+          "en": "work for once without being watched",
+          "es": "trabajar por una vez sin que nadie la vigile"
+        },
+        "secret": {
+          "en": "carries a slow illness and plans to hide it until the harvest is in",
+          "es": "arrastra una enfermedad lenta y piensa ocultarla hasta que esté recogida la cosecha"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "quenna-kasmoor",
+        "name": "Quenna Kasmoor",
+        "gender": "f",
+        "age": 52,
+        "family": "family-kasmoor",
+        "profession": {
+          "en": "sellsword captain",
+          "es": "capitana de mercenarios"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "sings alone on night watches, very quietly, to the stars",
+          "es": "canta a solas durante las guardias nocturnas, muy bajito, a las estrellas"
+        },
+        "motivation": {
+          "en": "find a comrade of an old campaign who was believed lost",
+          "es": "dar con un compañero de una vieja campaña al que se creía perdido"
+        },
+        "secret": {
+          "en": "keeps a shelf of broken things, each of which is somebody's treasure, to be repaired in secret",
+          "es": "guarda un estante de cosas rotas, cada una el tesoro de alguien, para arreglarlas en secreto"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "lorvin-quarrel",
+        "name": "Lorvin Quarrel",
+        "gender": "m",
+        "age": 38,
+        "family": "family-quarrel",
+        "profession": {
+          "en": "carter",
+          "es": "carretero"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "weighs every coin on a tiny scale carried for that purpose",
+          "es": "pesa cada moneda en una balanza minúscula que lleva para ello"
+        },
+        "motivation": {
+          "en": "keep a hedge so thick that no goat can get through it",
+          "es": "mantener un seto tan espeso que no lo cruce ni una cabra"
+        },
+        "secret": {
+          "en": "has agreed to a duel for a friend's honour, and is hoping that the other party will fail to arrive",
+          "es": "ha aceptado un duelo por el honor de un amigo, y espera que la otra parte no se presente"
+        },
+        "district": null,
+        "place": null
+      }
+    ],
+    "families": [
+      {
+        "id": "family-lundmar",
+        "surname": "Lundmar",
+        "standing": "craft",
+        "head": "sarnia-lundmar",
+        "members": [
+          {
+            "name": "Sarnia Lundmar",
+            "gender": "f",
+            "age": 52,
+            "kinship": "head",
+            "person": "sarnia-lundmar"
+          },
+          {
+            "name": "Esben Lundmar",
+            "gender": "m",
+            "age": 47,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Kelmira Lundmar",
+            "gender": "f",
+            "age": 16,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-zandrake",
+        "surname": "Zandrake",
+        "standing": "craft",
+        "head": "elsbet-zandrake",
+        "members": [
+          {
+            "name": "Elsbet Zandrake",
+            "gender": "f",
+            "age": 36,
+            "kinship": "head",
+            "person": "elsbet-zandrake"
+          },
+          {
+            "name": "Orlan Zandrake",
+            "gender": "m",
+            "age": 37,
+            "kinship": "spouse",
+            "person": "orlan-zandrake"
+          },
+          {
+            "name": "Herlan Zandrake",
+            "gender": "m",
+            "age": 16,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-stenmoor",
+        "surname": "Stenmoor",
+        "standing": "craft",
+        "head": "aldis-stenmoor",
+        "members": [
+          {
+            "name": "Aldis Stenmoor",
+            "gender": "f",
+            "age": 46,
+            "kinship": "head",
+            "person": "aldis-stenmoor"
+          },
+          {
+            "name": "Marek Stenmoor",
+            "gender": "m",
+            "age": 41,
+            "kinship": "spouse",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-tarravin",
+        "surname": "Tarravin",
+        "standing": "merchant",
+        "head": "ilmar-tarravin",
+        "members": [
+          {
+            "name": "Ilmar Tarravin",
+            "gender": "m",
+            "age": 67,
+            "kinship": "head",
+            "person": "ilmar-tarravin"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "lives alone because he snores like a bellows and knows it",
+          "es": "vive solo porque ronca como un fuelle y lo sabe"
+        }
+      },
+      {
+        "id": "family-caldrake",
+        "surname": "Caldrake",
+        "standing": "craft",
+        "head": "derrin-caldrake",
+        "members": [
+          {
+            "name": "Derrin Caldrake",
+            "gender": "f",
+            "age": 44,
+            "kinship": "head",
+            "person": "derrin-caldrake"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "likes the quiet and says so to anyone who offers company",
+          "es": "aprecia el silencio y se lo dice a quien le ofrece compañía"
+        }
+      },
+      {
+        "id": "family-tessimar",
+        "surname": "Tessimar",
+        "standing": "poor",
+        "head": "marelle-tessimar",
+        "members": [
+          {
+            "name": "Marelle Tessimar",
+            "gender": "f",
+            "age": 43,
+            "kinship": "head",
+            "person": "marelle-tessimar"
+          },
+          {
+            "name": "Odelle Tessimar",
+            "gender": "f",
+            "age": 20,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Sigrun Tessimar",
+            "gender": "f",
+            "age": 4,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-kasmoor",
+        "surname": "Kasmoor",
+        "standing": "common",
+        "head": "quenna-kasmoor",
+        "members": [
+          {
+            "name": "Quenna Kasmoor",
+            "gender": "f",
+            "age": 52,
+            "kinship": "head",
+            "person": "quenna-kasmoor"
+          },
+          {
+            "name": "Dorina Kasmoor",
+            "gender": "f",
+            "age": 51,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Kaelin Kasmoor",
+            "gender": "f",
+            "age": 33,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Brenna Kasmoor",
+            "gender": "f",
+            "age": 33,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Fressa Kasmoor",
+            "gender": "f",
+            "age": 0,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-quarrel",
+        "surname": "Quarrel",
+        "standing": "common",
+        "head": "lorvin-quarrel",
+        "members": [
+          {
+            "name": "Lorvin Quarrel",
+            "gender": "m",
+            "age": 38,
+            "kinship": "head",
+            "person": "lorvin-quarrel"
+          },
+          {
+            "name": "Lisenne Quarrel",
+            "gender": "f",
+            "age": 35,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Yselda Quarrel",
+            "gender": "f",
+            "age": 63,
+            "kinship": "parent",
+            "person": null
+          },
+          {
+            "name": "Darrek Quarrel",
+            "gender": "m",
+            "age": 16,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      }
+    ],
+    "factions": [
+      {
+        "id": "faction-hands-that-catch",
+        "kind": "midwives",
+        "name": {
+          "en": "The Hands That Catch",
+          "es": "Las Manos que Reciben"
+        },
+        "leader": "aldis-stenmoor",
+        "members": [],
+        "goal": {
+          "en": "keep the secrets of every family whose children the circle has delivered",
+          "es": "guardar los secretos de cada familia cuyos hijos ha asistido el círculo"
+        },
+        "method": {
+          "en": "meeting every new moon at the oldest member's kitchen table",
+          "es": "reuniéndose cada luna nueva en la mesa de cocina de la miembro más anciana"
+        },
+        "influence": 2,
+        "public": true
+      },
+      {
+        "id": "faction-white-chisel",
+        "kind": "guild",
+        "name": {
+          "en": "The White Chisel",
+          "es": "El Cincel Blanco"
+        },
+        "leader": "derrin-caldrake",
+        "members": [],
+        "goal": {
+          "en": "win the goodwill of the townsfolk after a scandal of bad work",
+          "es": "recuperar la simpatía de la gente tras un escándalo de mala obra"
+        },
+        "method": {
+          "en": "raising its favourites to the top rank before they have earned it",
+          "es": "subiendo de categoría a sus favoritos antes de que lo merezcan"
+        },
+        "influence": 4,
+        "public": true
+      },
+      {
+        "id": "faction-golden-mask",
+        "kind": "criminal",
+        "name": {
+          "en": "The Golden Mask",
+          "es": "La Máscara Dorada"
+        },
+        "leader": "orlan-zandrake",
+        "members": [
+          "ilmar-tarravin"
+        ],
+        "goal": {
+          "en": "collect the debts that moneylenders will not chase themselves",
+          "es": "cobrar las deudas que los prestamistas no se atreven a reclamar"
+        },
+        "method": {
+          "en": "drawing up debts in names that cannot be traced",
+          "es": "extendiendo pagarés a nombre de personas imposibles de rastrear"
+        },
+        "influence": 4,
+        "public": false
+      },
+      {
+        "id": "faction-false-bottom",
+        "kind": "smugglers",
+        "name": {
+          "en": "The False Bottom",
+          "es": "El Doble Fondo"
+        },
+        "leader": "lorvin-quarrel",
+        "members": [
+          "elsbet-zandrake"
+        ],
+        "goal": {
+          "en": "bribe a customs officer who has begun to count too carefully",
+          "es": "sobornar a un funcionario de aduanas que ha empezado a contar con demasiado cuidado"
+        },
+        "method": {
+          "en": "splitting a large cargo among many small carts",
+          "es": "repartiendo un cargamento grande entre muchas carretas pequeñas"
+        },
+        "influence": 3,
+        "public": false
+      }
+    ],
+    "relations": [
+      {
+        "source": "faction-false-bottom",
+        "source_type": "faction",
+        "target": "faction-hands-that-catch",
+        "target_type": "faction",
+        "kind": "old_grudge",
+        "reason": {
+          "en": "The Hands That Catch refused to lend its banner for the burial of a founder of The False Bottom.",
+          "es": "Las Manos que Reciben se negó a prestar su estandarte para el entierro de un fundador de El Doble Fondo."
+        },
+        "known": false
+      },
+      {
+        "source": "faction-golden-mask",
+        "source_type": "faction",
+        "target": "faction-white-chisel",
+        "target_type": "faction",
+        "kind": "alliance",
+        "reason": {
+          "en": "The Golden Mask and The White Chisel drill their recruits on the same field, and on feast days the recruits form a single team.",
+          "es": "La Máscara Dorada y El Cincel Blanco entrenan a sus reclutas en el mismo campo, y en los días de fiesta sus reclutas forman un solo equipo."
+        },
+        "known": false
+      },
+      {
+        "source": "quenna-kasmoor",
+        "source_type": "person",
+        "target": "sarnia-lundmar",
+        "target_type": "person",
+        "kind": "blackmail",
+        "reason": {
+          "en": "Quenna Kasmoor knows that Sarnia Lundmar swore falsely before the court about a boundary.",
+          "es": "Quenna Kasmoor sabe que Sarnia Lundmar juró en falso ante el tribunal sobre un lindero."
+        },
+        "known": false
+      },
+      {
+        "source": "elsbet-zandrake",
+        "source_type": "person",
+        "target": "derrin-caldrake",
+        "target_type": "person",
+        "kind": "loyalty",
+        "reason": {
+          "en": "Elsbet Zandrake has worked beside Derrin Caldrake for twenty years and never taken a day off without asking leave.",
+          "es": "Elsbet Zandrake trabaja con Derrin Caldrake desde hace veinte años y nunca ha tomado un día libre sin pedirle permiso."
+        },
+        "known": true
+      },
+      {
+        "source": "lorvin-quarrel",
+        "source_type": "person",
+        "target": "marelle-tessimar",
+        "target_type": "person",
+        "kind": "loyalty",
+        "reason": {
+          "en": "Lorvin Quarrel has carried Marelle Tessimar's banner in three processions.",
+          "es": "Lorvin Quarrel ha llevado el estandarte de Marelle Tessimar en tres procesiones."
+        },
+        "known": true
+      },
+      {
+        "source": "aldis-stenmoor",
+        "source_type": "person",
+        "target": "orlan-zandrake",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "Aldis Stenmoor and Orlan Zandrake both claim the same turn on the festival stage, and the programme cannot begin until one gives way.",
+          "es": "Aldis Stenmoor y Orlan Zandrake reclaman el mismo turno en el escenario de la fiesta, y el programa no puede empezar hasta que una de las dos personas ceda."
+        },
+        "known": true
+      },
+      {
+        "source": "elsbet-zandrake",
+        "source_type": "person",
+        "target": "ilmar-tarravin",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "Elsbet Zandrake and Ilmar Tarravin have closed deals on a handshake for years.",
+          "es": "Elsbet Zandrake e Ilmar Tarravin llevan años cerrando tratos con un apretón de manos."
+        },
+        "known": true
+      },
+      {
+        "source": "marelle-tessimar",
+        "source_type": "person",
+        "target": "ilmar-tarravin",
+        "target_type": "person",
+        "kind": "loyalty",
+        "reason": {
+          "en": "Ilmar Tarravin taught Marelle Tessimar her craft, and Marelle Tessimar still calls Ilmar Tarravin teacher.",
+          "es": "Ilmar Tarravin enseñó su oficio a Marelle Tessimar, y Marelle Tessimar todavía llama maestro a Ilmar Tarravin."
+        },
+        "known": true
+      }
+    ]
+  },
+  "world": {
+    "generator": "azgaar",
+    "version": "1.162.0",
+    "port": false,
+    "capital_of_state": false,
+    "group": "town",
+    "state": {
+      "name": "Vicia",
+      "full_name": "Vician Theocracy",
+      "form": "Theocracy",
+      "form_name": "Theocracy"
+    },
+    "province": {
+      "name": "Vigdiszar",
+      "full_name": "Vigdiszar Parish"
+    },
+    "culture": "Durinn",
+    "religion": {
+      "name": "Colonese Religion",
+      "type": "Organized",
+      "form": "Deism",
+      "deity": "Flavia, The Pure"
+    },
+    "biome": "Temperate deciduous forest",
+    "height": 25,
+    "coast": false,
+    "river": false,
+    "island": false,
+    "neighbours": [
+      {
+        "name": "Blesia",
+        "relation": "Suspicion"
+      },
+      {
+        "name": "Runjord",
+        "relation": "Suspicion"
+      }
+    ],
+    "id": 69,
+    "nearby": [
+      {
+        "id": 94,
+        "name": "Castrum Decimum",
+        "direction": "NW",
+        "group": "fort",
+        "state": "Vicia",
+        "distance": 154,
+        "unit": "km",
+        "by": "trail"
+      },
+      {
+        "id": 2,
+        "name": "Ad Ostia",
+        "direction": "NW",
+        "group": "capital",
+        "state": "Blesia",
+        "distance": 251.7,
+        "unit": "km"
+      },
+      {
+        "id": 30,
+        "name": "Deepdean",
+        "direction": "E",
+        "group": "village",
+        "state": "Thornland",
+        "distance": 415.9,
+        "unit": "km"
+      },
+      {
+        "id": 1,
+        "name": "Lal'raz",
+        "direction": "NW",
+        "group": "capital",
+        "state": "Shas'nek",
+        "distance": 454.5,
+        "unit": "km"
+      },
+      {
+        "id": 16,
+        "name": "Zassen",
+        "direction": "NW",
+        "group": "town",
+        "state": "Blesia",
+        "distance": 558.4,
+        "unit": "km"
+      }
+    ],
+    "sheet": {
+      "arms": {
+        "field": "argent",
+        "charges": [
+          {
+            "charge": "goutte",
+            "tincture": "sable",
+            "count": 5
+          }
+        ]
+      }
+    }
+  },
+  "ties": [
+    {
+      "kind": "split_family",
+      "town": "Ad Ostia",
+      "town_id": 2,
+      "text": {
+        "en": "On feast days Elsbet Zandrake and Larkin Dornik light a candle at the same hour, one in Vigdiszar and one in Ad Ostia, and tell nobody.",
+        "es": "En los días de fiesta Elsbet Zandrake y Larkin Dornik encienden una vela a la misma hora, una en Vigdiszar y otra en Ad Ostia, y no se lo cuentan a nadie."
+      },
+      "secret": {
+        "en": "An officer has offered Larkin Dornik a pardon, a post or a pension if Elsbet Zandrake can be persuaded to cross over.",
+        "es": "Un oficial ha ofrecido a Larkin Dornik un perdón, un puesto o una pensión si logra convencer a Elsbet Zandrake de que pase al otro lado."
+      },
+      "people": [
+        "elsbet-zandrake"
+      ],
+      "factions": []
+    },
+    {
+      "kind": "trade",
+      "town": "Deepdean",
+      "town_id": 30,
+      "text": {
+        "en": "The White Chisel sells its best cloth to The Patient Plane of Deepdean at a fair price, and The Patient Plane sells the dyes to match.",
+        "es": "El Cincel Blanco vende su mejor paño a El Cepillo Paciente, de Deepdean, a buen precio, y El Cepillo Paciente vende los tintes para igualarlo."
+      },
+      "people": [],
+      "factions": [
+        "faction-white-chisel"
+      ]
+    },
+    {
+      "kind": "letters",
+      "town": "Castrum Decimum",
+      "town_id": 94,
+      "text": {
+        "en": "Lorvin Quarrel and Brenna Ardane of Castrum Decimum have never met. They began by letter over a misdirected order, and are firm friends.",
+        "es": "Lorvin Quarrel y Brenna Ardane, de Castrum Decimum, no se conocen en persona. Empezaron escribiéndose por un encargo mal enviado y son amigos de verdad."
+      },
+      "people": [
+        "lorvin-quarrel"
+      ],
+      "factions": []
+    }
+  ],
+  "details": null,
+  "lore": {
+    "en": "Villa: Vigdiszar\n\nLOCATION: Forest\nAGE: Established\nSPECIALTY: Commerce - Trading focus\n\nThis large villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nVigdiszar is part of the Vician Theocracy. It is found in Vigdiszar Parish, and the country around it is temperate deciduous forest. The folk here are of the Durinn culture, and the faith here is Colonese Religion, which honours Flavia, The Pure. In its dealings with its neighbours, Vicia is suspicious of Blesia and Runjord. The closest places are Castrum Decimum (154 km to the north-west, by a trail), Ad Ostia (252 km to the north-west) and Deepdean (416 km to the east). The blazon of its coat of arms is argent, five gouttes sable.\n\nIt has no walls. Its streets and buildings have no map, so they are left to the storyteller.\n\nCOMMUNITY:\n- Visitor Flow: Moderate - Regular flow\n- Demographics: Mostly Homogeneous\n- Population Density: Sparse\n- Leadership: Elected leader\n- Law Enforcement: Well-equipped guard\n- Crime Rate: High\n- Wealth: Wealthy\n- Attitude: Friendly\n\nESTABLISHMENTS:\nShops: Bank, Weaver, Baker, Tailor, Carpenter, Tinker, Tavern, Stables, Mason, Leatherworker, Inn, Butcher, Armor Smith, Jeweler, Potter, Scribe\nServices: Guides\nWorship: Shrine, Temple\n\nNOTABLE PLACES:\nNot to be missed is The Patient Lock, a bank. Papers are never thrown away but folded into boats and stacked in the cellar. A wizard once asked for a loan in exchange for a promise of wind, and received a polite refusal and an umbrella.\n\nThe Dusty Wheel is a guides' lodge. A journey is not sold until the traveller has walked once round the building, to test their boots. An old guide's last journal was found to hold only blank pages, and the firm still opens it to read aloud on the anniversary.\n\nThe Temple of the Gentle Lamp deserves a mention. Candles are lit in rows, one for each person the congregation has promised to remember, and the rows grow longer each year. Someone who baked bread used to leave a loaf on the step each morning, and after they died the loaf kept appearing, still warm, for another year. Its keepers follow Colonese Religion, in which Flavia, The Pure is honoured.\n\nPEOPLE:\nSarnia Lundmar is the burgomaster who answers for Vigdiszar. She has lived 52 years. One learns quickly that she plays chess with a servant on the first day of each season and always loses on purpose. She would like nothing better than to be given a hint about a decision that cannot be made by reason. The Lundmar family, craftsfolk, is her own, and she has her husband and a 16-year-old daughter under her roof.\n\nAt 36, Elsbet Zandrake watches over the order of Vigdiszar as a gate captain. She comes of the Zandrake family, craftsfolk, and shares her table with her husband and a 16-year-old son. She is determined to keep the gate through a gale without once leaving the post. Nobody doubts that she is hard of hearing only when it suits.\n\nAldis Stenmoor, a woman in her mid-forties, leads the worship of Vigdiszar as a warden. She lives in hope of being able to give a sermon so short that nobody has time to fall asleep. It is hard to miss that she insists the old tools are better, and has the scars to prove it. She is the head of the Stenmoor family, craftsfolk, and has her husband at home.\n\nAmong those who matter here is Ilmar Tarravin, 67, who runs The Patient Lock as a ledger keeper. He comes of the Tarravin family, merchants. He lives alone because he snores like a bellows and knows it. People say that he will not touch a mirror that has been broken, even to carry it away. He hopes to see the business grow beyond a single house.\n\nDerrin Caldrake has seen 44 winters, and looks after The Dusty Wheel as a tracker. She wants to finish a piece of work so well that nobody dares to alter it. Her family name is Caldrake, and they are craftsfolk. She likes the quiet and says so to anyone who offers company. The first thing you notice is that she hoards candle ends and melts them into new candles that smell of everything.\n\nOrlan Zandrake (37) is in charge of the Temple of the Gentle Lamp as a steward. There is one thing to know: he turns the sacred vessels a quarter turn each evening, \"to rest them\". He dreams of the day he can fast for a season without being praised for it. He is the husband of Elsbet Zandrake, who heads the Zandrake family.\n\nMarelle Tessimar is a woman in her early forties, and holds no title in Vigdiszar, but as a minstrel is the one people listen to. She would give a great deal to work for once without being watched. She is the sort who is certain that bees know everyone's secrets and keeps them informed. She belongs to the Tessimar family, people of little means, and keeps a household with two daughters.\n\nQuenna Kasmoor wears no title in Vigdiszar, yet as a sellsword captain speaks for many. She is a woman in her early fifties. It is said of her that she sings alone on night watches, very quietly, to the stars. She keeps her home with her wife and three daughters. The Kasmoor family are common folk. She longs to find a comrade of an old campaign who was believed lost.\n\nLorvin Quarrel, 38, holds no office in Vigdiszar, though as a carter he is often asked for advice. His people, the Quarrel family, are common folk. At home he has his wife, his mother and a 16-year-old son. He weighs every coin on a tiny scale carried for that purpose. He means to keep a hedge so thick that no goat can get through it.\n\nFACTIONS:\nThe Hands That Catch, a circle of midwives and wise women, takes its lead from Aldis Stenmoor, a warden. It makes itself heard in a small way. For now it is working to keep the secrets of every family whose children the circle has delivered.\n\nThe White Chisel answers to Derrin Caldrake, a tracker. It is a guild of craftsfolk. Its stated purpose is to win the goodwill of the townsfolk after a scandal of bad work. It is a force to be reckoned with in the settlement.\n\nSome ties between neighbours are common knowledge. Elsbet Zandrake has worked beside Derrin Caldrake for twenty years and never taken a day off without asking leave. Lorvin Quarrel has carried Marelle Tessimar's banner in three processions. Aldis Stenmoor and Orlan Zandrake both claim the same turn on the festival stage, and the programme cannot begin until one gives way. Elsbet Zandrake and Ilmar Tarravin have closed deals on a handshake for years. Ilmar Tarravin taught Marelle Tessimar her craft, and Marelle Tessimar still calls Ilmar Tarravin teacher.\n\nRUMOURS:\n1. The guides of The Dusty Wheel have begun to ask every traveller the same question: \"Which way did you come?\" and write down the answer.\n2. They say there is a bell in the tower that has never been rung, and that on the last night of the year it is heard anyway.\n3. A letter addressed jointly to the Zandrake and Tarravin families was delivered to the wrong house.",
+    "es": "Villa: Vigdiszar\n\nUBICACIÓN: Bosque\nANTIGÜEDAD: Consolidada\nESPECIALIDAD: Comercio - Enfoque comercial\n\nEsta villa, de tamaño grande, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.\n\nVigdiszar forma parte del estado de Vician Theocracy. Se encuentra en Vigdiszar Parish, y el paisaje de alrededor es de bosque caducifolio templado. La gente de aquí pertenece a la cultura Durinn, y la fe de aquí es Colonese Religion, que venera a Flavia, The Pure. En sus tratos con los vecinos, Vicia no se fía de Blesia y Runjord. Los lugares más próximos son Castrum Decimum (a 154 km al noroeste, por un sendero), Ad Ostia (a 252 km al noroeste) y Deepdean (a 416 km al este). El blasón de su escudo es de plata, cinco gotas de sable.\n\nNo tiene murallas. Sus calles y edificios no tienen mapa, así que quedan en manos del narrador.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Moderada - Flujo regular\n- Demografía: Mayormente homogénea\n- Densidad de población: Dispersa\n- Liderazgo: Líder electo\n- Fuerzas del orden: Guardia bien equipada\n- Delincuencia: Alta\n- Riqueza: Pudiente\n- Actitud: Amistosa\n\nESTABLECIMIENTOS:\nTiendas: banco, tejedor, panadero, sastre, carpintero, calderero, taberna, establos, cantero, artesano del cuero, posada, carnicero, fabricante de armaduras, joyero, alfarero, escriba\nServicios: guías\nLugares de culto: santuario, templo\n\nLUGARES DESTACADOS:\nNo hay que dejar de ver La Cerradura Paciente, un banco. Los papeles nunca se tiran, sino que se doblan en forma de barquito y se apilan en el sótano. Quien practicaba la magia pidió una vez un préstamo a cambio de una promesa de viento, y recibió una negativa cortés y un paraguas.\n\nLa Rueda Polvorienta es una casa de guías. No se vende un viaje hasta que el viajero ha dado una vuelta al edificio para probar el calzado. El último diario de un viejo guía resultó contener solo páginas en blanco, y la casa todavía lo abre para leerlo en voz alta cada aniversario.\n\nEl Templo de la Lámpara Suave merece una mención. Las velas se encienden en filas, una por cada persona a la que la comunidad ha prometido recordar, y las filas se alargan cada año. Alguien que hacía pan dejaba una hogaza en el escalón cada mañana, y tras morir esa persona la hogaza siguió apareciendo, aún caliente, otro año más. Sus guardianes siguen Colonese Religion, en la que se honra a Flavia, The Pure.\n\nGENTE:\nSarnia Lundmar es la burgomaestre que responde de Vigdiszar. Tiene 52 años. Enseguida se aprende que juega al ajedrez con un criado el primer día de cada estación y pierde siempre a propósito. Nada le gustaría más que recibir una pista sobre una decisión que la razón no puede tomar. La familia Lundmar, gente de oficio, es la suya, y bajo su techo tiene a su esposo y una hija de 16 años.\n\nA los 36 años, Elsbet Zandrake vela por el orden de Vigdiszar como capitana de la puerta. Viene de la familia Zandrake, gente de oficio, y comparte su mesa con su esposo y un hijo de 16 años. Se ha propuesto guardar la puerta durante un vendaval sin dejar el puesto ni una vez. Nadie duda de que solo está sorda cuando le conviene.\n\nAldis Stenmoor, una mujer de unos cuarenta y cinco, dirige el culto de Vigdiszar como custodia. Vive con la esperanza de poder dar un sermón tan breve que nadie tenga tiempo de dormirse. Es difícil no darse cuenta de que insiste en que las herramientas antiguas son mejores, y tiene las cicatrices que lo prueban. Es cabeza de la familia Stenmoor, gente de oficio, y tiene a su esposo en casa.\n\nEntre quienes cuentan aquí está Ilmar Tarravin, de 67 años, que lleva La Cerradura Paciente como llevador de cuentas. Viene de la familia Tarravin, mercaderes. Vive solo porque ronca como un fuelle y lo sabe. Dicen que no toca un espejo roto, ni siquiera para llevárselo. Aspira a ver crecer el negocio más allá de una sola casa.\n\nDerrin Caldrake ha visto pasar 44 inviernos y se ocupa de La Rueda Polvorienta como rastreadora. Quiere terminar una obra tan bien que nadie se atreva a retocarla. Su apellido es Caldrake, y los suyos son gente de oficio. Aprecia el silencio y se lo dice a quien le ofrece compañía. Lo primero que se nota es que acapara cabos de vela y los funde en velas nuevas que huelen a todo.\n\nOrlan Zandrake (37) está al frente del Templo de la Lámpara Suave como mayordomo. Hay algo que conviene saber: gira un cuarto de vuelta los vasos sagrados cada tarde, «para que descansen». Sueña con el día en que pueda ayunar una temporada sin que lo alaben por ello. Es el esposo de Elsbet Zandrake, cabeza de la familia Zandrake.\n\nMarelle Tessimar es una mujer de cuarenta y pocos, y no tiene cargo en Vigdiszar, pero, como juglaresa, es a quien todos escuchan. Daría lo que fuera por trabajar por una vez sin que nadie la vigile. Es esa clase de persona que está segura de que las abejas conocen los secretos de todos y las mantiene informadas. Pertenece a la familia Tessimar, gente de pocos recursos, y mantiene casa con dos hijas.\n\nQuenna Kasmoor no lleva título en Vigdiszar, pero, como capitana de mercenarios, habla en nombre de muchos. Es una mujer de cincuenta y pocos. De ella se dice que canta a solas durante las guardias nocturnas, muy bajito, a las estrellas. Su hogar lo comparte con su esposa y tres hijas. Los Kasmoor son gente corriente. Anhela dar con un compañero de una vieja campaña al que se creía perdido.\n\nLorvin Quarrel, de 38 años, no ejerce cargo oficial en Vigdiszar, aunque, como carretero, a menudo le piden consejo. Los Quarrel, su familia, son gente corriente. En su casa tiene a su esposa, su madre y un hijo de 16 años. Pesa cada moneda en una balanza minúscula que lleva para ello. Tiene la intención de mantener un seto tan espeso que no lo cruce ni una cabra.\n\nFACCIONES:\nLas Manos que Reciben, un círculo de parteras y sabias, sigue la guía de Aldis Stenmoor, custodia. Se hace oír, aunque sin alzar mucho la voz. Por ahora trabaja para guardar los secretos de cada familia cuyos hijos ha asistido el círculo.\n\nEl Cincel Blanco responde ante Derrin Caldrake, rastreadora. Es un gremio de gente de oficio. Su propósito declarado es recuperar la simpatía de la gente tras un escándalo de mala obra. Es una fuerza con la que hay que contar en el lugar.\n\nHay lazos entre vecinos que todo el mundo conoce. Elsbet Zandrake trabaja con Derrin Caldrake desde hace veinte años y nunca ha tomado un día libre sin pedirle permiso. Lorvin Quarrel ha llevado el estandarte de Marelle Tessimar en tres procesiones. Aldis Stenmoor y Orlan Zandrake reclaman el mismo turno en el escenario de la fiesta, y el programa no puede empezar hasta que una de las dos personas ceda. Elsbet Zandrake e Ilmar Tarravin llevan años cerrando tratos con un apretón de manos. Ilmar Tarravin enseñó su oficio a Marelle Tessimar, y Marelle Tessimar todavía llama maestro a Ilmar Tarravin.\n\nRUMORES:\n1. Los guías de La Rueda Polvorienta han empezado a preguntar a cada viajero lo mismo: «¿Por dónde viniste?» y a anotar la respuesta.\n2. Dicen que hay en la torre una campana que nunca se ha tañido, y que en la última noche del año se oye de todos modos.\n3. Una carta dirigida a la vez a las familias Zandrake y Tarravin fue entregada en la casa equivocada."
+  },
+  "hooks": [
+    {
+      "key": "np_travel_guide",
+      "rumour": {
+        "en": "The guides of The Dusty Wheel have begun to ask every traveller the same question: \"Which way did you come?\" and write down the answer.",
+        "es": "Los guías de La Rueda Polvorienta han empezado a preguntar a cada viajero lo mismo: «¿Por dónde viniste?» y a anotar la respuesta."
+      },
+      "truth": {
+        "en": "They are mapping which roads are watched, because a rival company is planning to take their trade by ambushing travellers on the busiest ones. A guide who is friendly with the rival is selling the notes. Find that guide, or warn the roads' users.",
+        "es": "Están anotando qué caminos están vigilados, porque una compañía rival planea quitarles el negocio emboscando a los viajeros en los más transitados. Un guía amigo del rival vende las notas. Cabe encontrarlo, o avisar a quienes usan los caminos."
+      },
+      "sources": [
+        "notable_places"
+      ]
+    },
+    {
+      "key": "place_worship",
+      "rumour": {
+        "en": "They say there is a bell in the tower that has never been rung, and that on the last night of the year it is heard anyway.",
+        "es": "Dicen que hay en la torre una campana que nunca se ha tañido, y que en la última noche del año se oye de todos modos."
+      },
+      "truth": {
+        "en": "The bell is cracked, and when the north wind blows through the louvres it hums a low note, only once a year because of the angle of the wind. The old people attach a meaning to it, and a young person has started to charge for explanations.",
+        "es": "La campana está rajada, y cuando el viento del norte atraviesa las celosías zumba una nota grave, solo una vez al año por el ángulo del viento. Los ancianos le atribuyen un significado, y un joven ha empezado a cobrar por las explicaciones."
+      },
+      "sources": [
+        "worship_places"
+      ]
+    },
+    {
+      "key": "society_425328cc",
+      "rumour": {
+        "en": "A letter addressed jointly to the Zandrake and Tarravin families was delivered to the wrong house.",
+        "es": "Una carta dirigida a la vez a las familias Zandrake y Tarravin fue entregada en la casa equivocada."
+      },
+      "truth": {
+        "en": "The letter is about what Elsbet Zandrake and Ilmar Tarravin share, and it holds a proposal that neither family has heard. Elsbet Zandrake and Ilmar Tarravin have closed deals on a handshake for years. The wrong house has read it and has begun to make plans. A quick visit could still save the proposal.",
+        "es": "La carta trata de lo que comparten Elsbet Zandrake e Ilmar Tarravin, y contiene una propuesta que ninguna familia ha oído. Elsbet Zandrake e Ilmar Tarravin llevan años cerrando tratos con un apretón de manos. La casa equivocada la ha leído y ha empezado a hacer planes. Una visita rápida aún podría salvar la propuesta."
+      },
+      "sources": [
+        "society"
+      ]
+    }
+  ],
+  "links": {
+    "index": "index.json",
+    "nearby": [
+      {
+        "id": 94,
+        "name": "Castrum Decimum",
+        "file": "94-castrum-decimum.json",
+        "where": "a 154 km al noroeste, por un sendero"
+      },
+      {
+        "id": 2,
+        "name": "Ad Ostia",
+        "file": "2-ad-ostia.json",
+        "where": "a 252 km al noroeste"
+      },
+      {
+        "id": 30,
+        "name": "Deepdean",
+        "file": "30-deepdean.json",
+        "where": "a 416 km al este"
+      },
+      {
+        "id": 1,
+        "name": "Lal'raz",
+        "file": "1-lal-raz.json",
+        "where": "a 454 km al noroeste"
+      },
+      {
+        "id": 16,
+        "name": "Zassen",
+        "file": "16-zassen.json",
+        "where": "a 558 km al noroeste"
+      }
+    ]
+  }
+}

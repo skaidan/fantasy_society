@@ -1,0 +1,213 @@
+{
+  "title": "Poblaciones",
+  "language": "es",
+  "states": [
+    {
+      "name": "Blesia",
+      "count": 2,
+      "fullName": "Blesian Empire",
+      "form": "Monarchy",
+      "formName": "Empire",
+      "relations": [
+        {
+          "name": "Flubuz",
+          "relation": "Friendly"
+        },
+        {
+          "name": "Shas'nek",
+          "relation": "Suspicion"
+        },
+        {
+          "name": "Rhaesh Mahrisi",
+          "relation": "Enemy"
+        },
+        {
+          "name": "Runjord",
+          "relation": "Rival"
+        },
+        {
+          "name": "Vicia",
+          "relation": "Suspicion"
+        }
+      ],
+      "provinces": [
+        {
+          "name": "Condica",
+          "settlements": [
+            {
+              "id": 2,
+              "name": "Ad Ostia",
+              "file": "2-ad-ostia.json",
+              "type": "capital",
+              "people": 17564,
+              "capital": true
+            }
+          ]
+        },
+        {
+          "name": "Osshishass",
+          "settlements": [
+            {
+              "id": 16,
+              "name": "Zassen",
+              "file": "16-zassen.json",
+              "type": "villa",
+              "people": 5579,
+              "capital": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Launland",
+      "count": 2,
+      "fullName": "Kingdom of Launland",
+      "form": "Monarchy",
+      "formName": "Kingdom",
+      "relations": [
+        {
+          "name": "Jimarhaesh",
+          "relation": "Suzerain"
+        },
+        {
+          "name": "Rhaesh Titi",
+          "relation": "Rival"
+        },
+        {
+          "name": "Oxshire",
+          "relation": "Suzerain"
+        }
+      ],
+      "provinces": [
+        {
+          "name": "Houndshire",
+          "settlements": [
+            {
+              "id": 20,
+              "name": "Hamon's Tor",
+              "file": "20-hamon-s-tor.json",
+              "type": "village",
+              "people": 1105,
+              "capital": false
+            }
+          ]
+        },
+        {
+          "name": "Millminster",
+          "settlements": [
+            {
+              "id": 3,
+              "name": "Millminster",
+              "file": "3-millminster.json",
+              "type": "capital",
+              "people": 13751,
+              "capital": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Shas'nek",
+      "count": 1,
+      "fullName": "Shas'nek Theocracy",
+      "form": "Theocracy",
+      "formName": "Theocracy",
+      "relations": [
+        {
+          "name": "Blesia",
+          "relation": "Suspicion"
+        }
+      ],
+      "provinces": [
+        {
+          "name": "Lal'raz",
+          "settlements": [
+            {
+              "id": 1,
+              "name": "Lal'raz",
+              "file": "1-lal-raz.json",
+              "type": "capital",
+              "people": 3903,
+              "capital": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Thornland",
+      "count": 1,
+      "fullName": "Principality of Thornland",
+      "form": "Monarchy",
+      "formName": "Principality",
+      "relations": [
+        {
+          "name": "Runjord",
+          "relation": "Friendly"
+        }
+      ],
+      "provinces": [
+        {
+          "name": "Edredia",
+          "settlements": [
+            {
+              "id": 30,
+              "name": "Deepdean",
+              "file": "30-deepdean.json",
+              "type": "village",
+              "people": 1439,
+              "capital": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vicia",
+      "count": 2,
+      "fullName": "Vician Theocracy",
+      "form": "Theocracy",
+      "formName": "Theocracy",
+      "relations": [
+        {
+          "name": "Blesia",
+          "relation": "Suspicion"
+        },
+        {
+          "name": "Runjord",
+          "relation": "Suspicion"
+        }
+      ],
+      "provinces": [
+        {
+          "name": "Humile Forum",
+          "settlements": [
+            {
+              "id": 94,
+              "name": "Castrum Decimum",
+              "file": "94-castrum-decimum.json",
+              "type": "fortification",
+              "people": 954,
+              "capital": false
+            }
+          ]
+        },
+        {
+          "name": "Vigdiszar",
+          "settlements": [
+            {
+              "id": 69,
+              "name": "Vigdiszar",
+              "file": "69-vigdiszar.json",
+              "type": "villa",
+              "people": 4279,
+              "capital": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

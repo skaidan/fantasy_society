@@ -1,0 +1,880 @@
+{
+  "settlement_type": "village",
+  "name": "Deepdean",
+  "seed": 1234567890030,
+  "content": 13,
+  "location": {
+    "label": "Coast",
+    "description": "Near water and maritime trade"
+  },
+  "age": {
+    "label": "Recent",
+    "description": ""
+  },
+  "specialty": {
+    "label": "Fishing",
+    "description": "Aquatic resources"
+  },
+  "visitor_flow": {
+    "label": "Moderate",
+    "description": "Some travelers"
+  },
+  "condition": {
+    "label": "",
+    "description": ""
+  },
+  "size": {
+    "label": "Tiny",
+    "description": ""
+  },
+  "demographics": {
+    "label": "Mostly Homogeneous",
+    "description": "80/20 split"
+  },
+  "attitude": {
+    "label": "Unfriendly",
+    "description": "Wary"
+  },
+  "population_density": {
+    "label": "Very Sparse",
+    "description": ""
+  },
+  "leadership": {
+    "label": "Hereditary elder",
+    "description": ""
+  },
+  "law_enforcement": {
+    "label": "Local watch",
+    "description": ""
+  },
+  "crime_rate": {
+    "label": "Moderate",
+    "description": "Average crime"
+  },
+  "wealth": {
+    "label": "Impoverished",
+    "description": ""
+  },
+  "shops": [
+    "Blacksmith",
+    "Leatherworker",
+    "Weaver",
+    "Potter"
+  ],
+  "services": [
+    "Blacksmith",
+    "Inn"
+  ],
+  "worship_places": [
+    "Temple",
+    "Altar"
+  ],
+  "modifiers": {
+    "density": -20,
+    "adversity": -4,
+    "wealth": -15,
+    "crime": 2
+  },
+  "districts": [],
+  "map": {
+    "features": {
+      "walls": false,
+      "river": false,
+      "water": true
+    },
+    "buildings": {},
+    "mapless": true
+  },
+  "notable_places": [
+    {
+      "kind": "Blacksmith",
+      "group": "shop",
+      "name": {
+        "en": "The Ringing Chain",
+        "es": "La Cadena Sonora"
+      },
+      "trait": {
+        "en": "Prices are scratched in chalk on the anvil's face, and the numbers rise whenever the smith is in a bad mood.",
+        "es": "Los precios se escriben con tiza en la cara del yunque, y las cifras suben cuando quien forja está de mal humor."
+      },
+      "story": {
+        "en": "A knife made here is said to cut cleanly through anything except a promise, and many have tried.",
+        "es": "Se dice que un cuchillo hecho aquí corta limpiamente cualquier cosa salvo una promesa, y muchos lo han intentado."
+      }
+    },
+    {
+      "kind": "Potter",
+      "group": "shop",
+      "name": {
+        "en": "The Sharp Loom",
+        "es": "El Telar Afilado"
+      },
+      "trait": {
+        "en": "A bench is polished to a mirror shine by years of elbows, and the maker works only on one end of it.",
+        "es": "Un banco está pulido como un espejo por años de codos, y quien trabaja solo usa uno de sus extremos."
+      },
+      "story": {
+        "en": "The maker was once offered a fortune for the secret of a particular finish and gave it away free, on the grounds that no one would manage it.",
+        "es": "A quien trabaja le ofrecieron una vez una fortuna por el secreto de cierto acabado, y lo regaló con el argumento de que nadie lo lograría."
+      }
+    }
+  ],
+  "society": {
+    "people": [
+      {
+        "id": "danvel-hendrake",
+        "name": "Danvel Hendrake",
+        "gender": "m",
+        "age": 71,
+        "family": "family-hendrake",
+        "profession": {
+          "en": "clan elder",
+          "es": "anciano del clan"
+        },
+        "role": "ruler",
+        "trait": {
+          "en": "adjusts a cap that is already straight",
+          "es": "se recoloca una gorra que ya estaba derecha"
+        },
+        "motivation": {
+          "en": "leave a rule behind that people will still follow without knowing why",
+          "es": "dejar una norma que la gente siga sin saber por qué"
+        },
+        "secret": {
+          "en": "once forged a signature and was never found out",
+          "es": "falsificó una firma una vez y nunca lo han descubierto"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "amrik-valmoor",
+        "name": "Amrik Valmoor",
+        "gender": "m",
+        "age": 44,
+        "family": "family-valmoor",
+        "profession": {
+          "en": "watch master",
+          "es": "maestro de la ronda"
+        },
+        "role": "law",
+        "trait": {
+          "en": "raises two fingers to every passer-by, whether known or not",
+          "es": "levanta dos dedos ante todo el que pasa, lo conozca o no"
+        },
+        "motivation": {
+          "en": "get through a whole season without drawing a blade",
+          "es": "pasar una temporada entera sin desenvainar"
+        },
+        "secret": {
+          "en": "once lost a bet to a neighbour and promised to do whatever was asked, and the neighbour has not yet asked",
+          "es": "perdió una vez una apuesta con un vecino y prometió hacer lo que le pidiera, y el vecino aún no ha pedido nada"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "edmar-rendmar",
+        "name": "Edmar Rendmar",
+        "gender": "m",
+        "age": 54,
+        "family": "family-rendmar",
+        "profession": {
+          "en": "deacon",
+          "es": "diácono"
+        },
+        "role": "worship",
+        "trait": {
+          "en": "talks in his sleep, and answers when spoken to",
+          "es": "habla en sueños y contesta cuando le hablan"
+        },
+        "motivation": {
+          "en": "walk through the sanctuary in silence at dawn, with nobody asking for anything",
+          "es": "recorrer el santuario en silencio al amanecer sin que nadie pida nada"
+        },
+        "secret": {
+          "en": "works in the dark because the eyes are failing, and nobody has noticed",
+          "es": "trabaja a oscuras porque la vista le falla, y nadie lo ha notado"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "zinna-eldrin",
+        "name": "Zinna Eldrin",
+        "gender": "f",
+        "age": 41,
+        "family": "family-eldrin",
+        "profession": {
+          "en": "smith",
+          "es": "herrera"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "insists on carrying other people's loads and drops them",
+          "es": "se empeña en cargar con lo ajeno y lo deja caer"
+        },
+        "motivation": {
+          "en": "have a friend who laughs at her worst jokes",
+          "es": "tener un amigo que se ría de sus peores chistes"
+        },
+        "secret": {
+          "en": "quietly overcharges whoever never checks",
+          "es": "cobra de más, sin hacer ruido, a quien nunca comprueba"
+        },
+        "district": null,
+        "place": 0
+      },
+      {
+        "id": "derric-eldrin",
+        "name": "Derric Eldrin",
+        "gender": "m",
+        "age": 42,
+        "family": "family-eldrin",
+        "profession": {
+          "en": "glazer",
+          "es": "vidriador"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "throws a pinch of salt into every new fire",
+          "es": "echa una pizca de sal en cada fuego nuevo"
+        },
+        "motivation": {
+          "en": "win a footrace after being the slowest for years",
+          "es": "ganar una carrera a pie después de ser el más lento durante años"
+        },
+        "secret": {
+          "en": "runs a hidden sale from the back room on the nights of the full moon",
+          "es": "monta una venta clandestina en la trastienda las noches de luna llena"
+        },
+        "district": null,
+        "place": 1
+      },
+      {
+        "id": "savrin-helmark",
+        "name": "Savrin Helmark",
+        "gender": "m",
+        "age": 46,
+        "family": "family-helmark",
+        "profession": {
+          "en": "wealthy merchant",
+          "es": "rico mercader"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "always gets the day of the month wrong, and nobody has dared to correct it",
+          "es": "se equivoca siempre con el día del mes, y nadie se ha atrevido a corregirlo"
+        },
+        "motivation": {
+          "en": "clear the last of a very old credit",
+          "es": "saldar el último resto de un crédito muy antiguo"
+        },
+        "secret": {
+          "en": "buys cheap from desperate sellers who do not realise that the buyer has a standing order for ten times the price",
+          "es": "compra barato a vendedores desesperados que no saben que el comprador tiene un encargo fijo a diez veces el precio"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "arlo-edmoor",
+        "name": "Arlo Edmoor",
+        "gender": "m",
+        "age": 52,
+        "family": "family-edmoor",
+        "profession": {
+          "en": "trapper",
+          "es": "trampero"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "is the first to leave a quarrel and the last to stop thinking about it",
+          "es": "es el primero en abandonar una riña y el último en dejar de pensar en ella"
+        },
+        "motivation": {
+          "en": "ask a rival to teach him something",
+          "es": "pedir a un rival que le enseñe algo"
+        },
+        "secret": {
+          "en": "has been passing counterfeit coins in small purchases, always the same three shops",
+          "es": "pasa moneda falsa en compras pequeñas, siempre en las mismas tres tiendas"
+        },
+        "district": null,
+        "place": null
+      }
+    ],
+    "families": [
+      {
+        "id": "family-hendrake",
+        "surname": "Hendrake",
+        "standing": "common",
+        "head": "danvel-hendrake",
+        "members": [
+          {
+            "name": "Danvel Hendrake",
+            "gender": "m",
+            "age": 71,
+            "kinship": "head",
+            "person": "danvel-hendrake"
+          },
+          {
+            "name": "Marvela Hendrake",
+            "gender": "f",
+            "age": 77,
+            "kinship": "sibling",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-valmoor",
+        "surname": "Valmoor",
+        "standing": "common",
+        "head": "amrik-valmoor",
+        "members": [
+          {
+            "name": "Amrik Valmoor",
+            "gender": "m",
+            "age": 44,
+            "kinship": "head",
+            "person": "amrik-valmoor"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "is saving to bring someone here and lives alone until then",
+          "es": "ahorra para traer aquí a alguien y vive solo mientras tanto"
+        }
+      },
+      {
+        "id": "family-rendmar",
+        "surname": "Rendmar",
+        "standing": "common",
+        "head": "edmar-rendmar",
+        "members": [
+          {
+            "name": "Edmar Rendmar",
+            "gender": "m",
+            "age": 54,
+            "kinship": "head",
+            "person": "edmar-rendmar"
+          },
+          {
+            "name": "Enora Rendmar",
+            "gender": "f",
+            "age": 56,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Yarina Rendmar",
+            "gender": "f",
+            "age": 32,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Leona Rendmar",
+            "gender": "f",
+            "age": 23,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-eldrin",
+        "surname": "Eldrin",
+        "standing": "common",
+        "head": "zinna-eldrin",
+        "members": [
+          {
+            "name": "Zinna Eldrin",
+            "gender": "f",
+            "age": 41,
+            "kinship": "head",
+            "person": "zinna-eldrin"
+          },
+          {
+            "name": "Derric Eldrin",
+            "gender": "m",
+            "age": 42,
+            "kinship": "spouse",
+            "person": "derric-eldrin"
+          },
+          {
+            "name": "Hedric Eldrin",
+            "gender": "m",
+            "age": 18,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-helmark",
+        "surname": "Helmark",
+        "standing": "common",
+        "head": "savrin-helmark",
+        "members": [
+          {
+            "name": "Savrin Helmark",
+            "gender": "m",
+            "age": 46,
+            "kinship": "head",
+            "person": "savrin-helmark"
+          },
+          {
+            "name": "Amelin Helmark",
+            "gender": "f",
+            "age": 30,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-edmoor",
+        "surname": "Edmoor",
+        "standing": "poor",
+        "head": "arlo-edmoor",
+        "members": [
+          {
+            "name": "Arlo Edmoor",
+            "gender": "m",
+            "age": 52,
+            "kinship": "head",
+            "person": "arlo-edmoor"
+          },
+          {
+            "name": "Tirsa Edmoor",
+            "gender": "f",
+            "age": 56,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Odelle Edmoor",
+            "gender": "f",
+            "age": 68,
+            "kinship": "parent",
+            "person": null
+          },
+          {
+            "name": "Ludvik Edmoor",
+            "gender": "m",
+            "age": 31,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      }
+    ],
+    "factions": [
+      {
+        "id": "faction-silver-tower",
+        "kind": "noble",
+        "name": {
+          "en": "The Silver Tower",
+          "es": "La Torre Plateada"
+        },
+        "leader": "danvel-hendrake",
+        "members": [],
+        "goal": {
+          "en": "pay the dowry that the house promised and cannot afford",
+          "es": "pagar la dote que la casa prometió y no puede costear"
+        },
+        "method": {
+          "en": "making sure a vacant office goes to a cousin's friend",
+          "es": "procurando que un cargo vacante recaiga en el amigo de un primo"
+        },
+        "influence": 3,
+        "public": true
+      },
+      {
+        "id": "faction-patient-plane",
+        "kind": "guild",
+        "name": {
+          "en": "The Patient Plane",
+          "es": "El Cepillo Paciente"
+        },
+        "leader": "derric-eldrin",
+        "members": [
+          "zinna-eldrin"
+        ],
+        "goal": {
+          "en": "pay for a candle to burn all winter for every member who died",
+          "es": "costear una vela que arda todo el invierno por cada socio fallecido"
+        },
+        "method": {
+          "en": "ordering members to buy only from one another",
+          "es": "ordenando a los socios comprar solo entre sí"
+        },
+        "influence": 1,
+        "public": true
+      }
+    ],
+    "relations": [
+      {
+        "source": "faction-patient-plane",
+        "source_type": "faction",
+        "target": "faction-silver-tower",
+        "target_type": "faction",
+        "kind": "alliance",
+        "reason": {
+          "en": "The Patient Plane and The Silver Tower have an understanding that neither will recruit from the other's ranks.",
+          "es": "El Cepillo Paciente y La Torre Plateada han pactado no captar gente de las filas ajenas."
+        },
+        "known": false
+      },
+      {
+        "source": "derric-eldrin",
+        "source_type": "person",
+        "target": "savrin-helmark",
+        "target_type": "person",
+        "kind": "loyalty",
+        "reason": {
+          "en": "Derric Eldrin came back after years away only because Savrin Helmark asked.",
+          "es": "Derric Eldrin volvió tras años fuera solo porque Savrin Helmark se lo pidió."
+        },
+        "known": false
+      },
+      {
+        "source": "faction-patient-plane",
+        "source_type": "faction",
+        "target": "amrik-valmoor",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "The Patient Plane pays a teacher for the children of Amrik Valmoor's street, and Amrik Valmoor sends it volunteers whenever it asks.",
+          "es": "El Cepillo Paciente paga a un maestro para los niños de la calle de Amrik Valmoor, y Amrik Valmoor le manda voluntarios cuando los pide."
+        },
+        "known": true
+      },
+      {
+        "source": "zinna-eldrin",
+        "source_type": "person",
+        "target": "arlo-edmoor",
+        "target_type": "person",
+        "kind": "loyalty",
+        "reason": {
+          "en": "Zinna Eldrin has carried Arlo Edmoor's banner in three processions.",
+          "es": "Zinna Eldrin ha llevado el estandarte de Arlo Edmoor en tres procesiones."
+        },
+        "known": true
+      },
+      {
+        "source": "danvel-hendrake",
+        "source_type": "person",
+        "target": "faction-patient-plane",
+        "target_type": "faction",
+        "kind": "loyalty",
+        "reason": {
+          "en": "Danvel Hendrake learned a trade from a member of The Patient Plane and speaks well of all the rest.",
+          "es": "Danvel Hendrake aprendió un oficio de un miembro de El Cepillo Paciente y habla bien de todos los demás."
+        },
+        "known": true
+      },
+      {
+        "source": "edmar-rendmar",
+        "source_type": "person",
+        "target": "faction-patient-plane",
+        "target_type": "faction",
+        "kind": "loyalty",
+        "reason": {
+          "en": "The Patient Plane defended Edmar Rendmar before the whole settlement once, and he has not forgotten it.",
+          "es": "El Cepillo Paciente defendió a Edmar Rendmar una vez ante todo el lugar, y él no lo ha olvidado."
+        },
+        "known": true
+      },
+      {
+        "source": "derric-eldrin",
+        "source_type": "person",
+        "target": "arlo-edmoor",
+        "target_type": "person",
+        "kind": "debt",
+        "reason": {
+          "en": "Arlo Edmoor hired a pleader to defend Derric Eldrin, and Derric Eldrin has not yet paid the fee.",
+          "es": "Arlo Edmoor contrató a un abogado para defender a Derric Eldrin, y Derric Eldrin aún no ha pagado los honorarios."
+        },
+        "known": true
+      },
+      {
+        "source": "danvel-hendrake",
+        "source_type": "person",
+        "target": "arlo-edmoor",
+        "target_type": "person",
+        "kind": "blackmail",
+        "reason": {
+          "en": "Danvel Hendrake will keep quiet about Arlo Edmoor's lapse for as long as he votes as asked.",
+          "es": "Danvel Hendrake callará el desliz de Arlo Edmoor mientras él vote como se le pide."
+        },
+        "known": false
+      }
+    ]
+  },
+  "world": {
+    "generator": "azgaar",
+    "version": "1.162.0",
+    "port": true,
+    "capital_of_state": false,
+    "group": "village",
+    "state": {
+      "name": "Thornland",
+      "full_name": "Principality of Thornland",
+      "form": "Monarchy",
+      "form_name": "Principality"
+    },
+    "province": {
+      "name": "Edredia",
+      "full_name": "Edredia County"
+    },
+    "culture": "Angshire",
+    "religion": {
+      "name": "Angshire Spirits",
+      "type": "Folk",
+      "form": "Animism"
+    },
+    "biome": "Temperate rainforest",
+    "height": 21,
+    "coast": true,
+    "river": false,
+    "island": false,
+    "neighbours": [
+      {
+        "name": "Runjord",
+        "relation": "Friendly"
+      }
+    ],
+    "id": 30,
+    "nearby": [
+      {
+        "id": 69,
+        "name": "Vigdiszar",
+        "direction": "W",
+        "group": "town",
+        "state": "Vicia",
+        "distance": 415.9,
+        "unit": "km"
+      },
+      {
+        "id": 94,
+        "name": "Castrum Decimum",
+        "direction": "NW",
+        "group": "fort",
+        "state": "Vicia",
+        "distance": 551.6,
+        "unit": "km"
+      },
+      {
+        "id": 2,
+        "name": "Ad Ostia",
+        "direction": "NW",
+        "group": "capital",
+        "state": "Blesia",
+        "distance": 638,
+        "unit": "km",
+        "by": "sea"
+      },
+      {
+        "id": 1,
+        "name": "Lal'raz",
+        "direction": "NW",
+        "group": "capital",
+        "state": "Shas'nek",
+        "distance": 838.5,
+        "unit": "km"
+      },
+      {
+        "id": 16,
+        "name": "Zassen",
+        "direction": "NW",
+        "group": "town",
+        "state": "Blesia",
+        "distance": 948,
+        "unit": "km"
+      }
+    ],
+    "sheet": {
+      "arms": {
+        "field": "azure",
+        "charges": [
+          {
+            "charge": "anchor",
+            "tincture": "argent",
+            "count": 1
+          }
+        ]
+      },
+      "meaning": {
+        "pattern": "modifier-generic",
+        "tokens": [
+          "deep",
+          "hollow"
+        ]
+      }
+    }
+  },
+  "ties": [
+    {
+      "kind": "kin_elder",
+      "town": "Lal'raz",
+      "town_id": 1,
+      "text": {
+        "en": "Danvel Hendrake says that Ferran Dunmar, a nephew who lives in Lal'raz, has the family chin and the family temper; Ferran Dunmar says the same of Danvel Hendrake.",
+        "es": "Danvel Hendrake dice que Ferran Dunmar, un sobrino que vive en Lal'raz, tiene la barbilla y el genio de la familia; Ferran Dunmar dice lo mismo de Danvel Hendrake."
+      },
+      "people": [
+        "danvel-hendrake"
+      ],
+      "factions": []
+    },
+    {
+      "kind": "trade",
+      "town": "Vigdiszar",
+      "town_id": 69,
+      "text": {
+        "en": "The Patient Plane sells its best cloth to The White Chisel of Vigdiszar at a fair price, and The White Chisel sells the dyes to match.",
+        "es": "El Cepillo Paciente vende su mejor paño a El Cincel Blanco, de Vigdiszar, a buen precio, y El Cincel Blanco vende los tintes para igualarlo."
+      },
+      "people": [],
+      "factions": [
+        "faction-patient-plane"
+      ]
+    },
+    {
+      "kind": "councils",
+      "town": "Castrum Decimum",
+      "town_id": 94,
+      "text": {
+        "en": "Savrin Helmark has sat across the same table as Halvar Belcast of Castrum Decimum more than once, and each knows what the other will not concede.",
+        "es": "Savrin Helmark se ha sentado más de una vez a la misma mesa que Halvar Belcast, de Castrum Decimum, y cada uno sabe lo que el otro no cederá."
+      },
+      "secret": {
+        "en": "A joint decision of the two places is a forgery: the seal of one of them was used without its holder knowing.",
+        "es": "Una decisión conjunta de los dos lugares es falsa: se usó el sello de uno de ellos sin que su portador lo supiera."
+      },
+      "people": [
+        "savrin-helmark"
+      ],
+      "factions": []
+    }
+  ],
+  "details": {
+    "adversities": [
+      "Incursion - External attack (Catastrophic)",
+      "Famine - Food shortage (Catastrophic)",
+      "Incursion - External attack (Catastrophic)"
+    ],
+    "adversities_count": 3
+  },
+  "lore": {
+    "en": "Village: Deepdean\n\nLOCATION: Coast - Near water and maritime trade\nAGE: Recent\nSPECIALTY: Fishing - Aquatic resources\n\nThis tiny village depends chiefly on the catch from its waters.\nThe community is mostly homogeneous, split roughly 80/20. Houses stand far apart from one another.\nMost people are destitute. The villagers are standoffish and wary.\n\nThe village has suffered 3 adversities: a devastating incursion, a raid by outsiders, a devastating famine after food ran short and a devastating incursion, a raid by outsiders.\n\nDeepdean answers to the Principality of Thornland. It lies in Edredia County, and the country around it is temperate rainforest. The folk here are of the Angshire culture, and the faith here is Angshire Spirits. Thornland is on good terms with Runjord. The nearest places are Vigdiszar (416 km to the west), Castrum Decimum (552 km to the north-west) and Ad Ostia (638 km to the north-west, by sea). Its coat of arms is blazoned azure, an anchor argent. The name Deepdean translates as \"deep hollow\".\n\nIt has no walls. No map of its streets and buildings exists, so they are left to the storyteller.\n\nCOMMUNITY:\n- Visitor Flow: Moderate - Some travelers\n- Leadership: Hereditary elder\n- Law Enforcement: Local watch\n- Crime Rate: Moderate - Average crime\n- Population Wealth: Impoverished\n- Community Attitude: Unfriendly - Wary\n\nESTABLISHMENTS:\nShops: Blacksmith, Leatherworker, Weaver, Potter\nServices: Blacksmith, Inn\nWorship: Temple, Altar\n\nNOTABLE PLACES:\nA smithy is called The Ringing Chain. Prices are scratched in chalk on the anvil's face, and the numbers rise whenever the smith is in a bad mood. A knife made here is said to cut cleanly through anything except a promise, and many have tried.\n\nA pottery goes by the name of The Sharp Loom. A bench is polished to a mirror shine by years of elbows, and the maker works only on one end of it. The maker was once offered a fortune for the secret of a particular finish and gave it away free, on the grounds that no one would manage it.\n\nPEOPLE:\nDanvel Hendrake, an elderly man, is the clan elder who rules Deepdean. He has made up his mind to leave a rule behind that people will still follow without knowing why. Those who meet him notice that he adjusts a cap that is already straight. He belongs to the Hendrake family, common folk, and keeps a household with his sister.\n\nAmrik Valmoor watches over the order of Deepdean as a watch master, and is 44 years old. He is counted among the Valmoor family, common folk. He is saving to bring someone here and lives alone until then. He would give a great deal to get through a whole season without drawing a blade. The first thing you notice is that he raises two fingers to every passer-by, whether known or not.\n\nAmong those who matter here is Edmar Rendmar, 54, who looks after the worship of Deepdean as a deacon. He is someone who talks in his sleep, and answers when spoken to. He is one of the Rendmar family, common folk. He lives with his wife and two daughters. He hopes to walk through the sanctuary in silence at dawn, with nobody asking for anything.\n\nZinna Eldrin has charge of The Ringing Chain as a smith. She has lived 41 years. She dreams of the day she can have a friend who laughs at her worst jokes. She was born into the Eldrin family, common folk, and lives with her husband and an 18-year-old son. People say that she insists on carrying other people's loads and drops them.\n\nDerric Eldrin has seen 42 winters, and answers for The Sharp Loom as a glazer. He is the husband of Zinna Eldrin, who heads the Eldrin family. Nobody doubts that he throws a pinch of salt into every new fire. He wants to win a footrace after being the slowest for years.\n\nAt 46, Savrin Helmark holds no office in Deepdean, though as a wealthy merchant he is often asked for advice. He longs to clear the last of a very old credit. There is one thing to know: he always gets the day of the month wrong, and nobody has dared to correct it. He comes from the Helmark family, common folk, and shares a home with a 30-year-old daughter.\n\nArlo Edmoor, 52, has no office in Deepdean, yet as a trapper is the one people turn to. It is hard to miss that he is the first to leave a quarrel and the last to stop thinking about it. He shares a roof with his wife, his mother and a 31-year-old son: the Edmoor family, people of little means. More than anything, he wants to ask a rival to teach him something.\n\nFACTIONS:\nThe Silver Tower is a noble house, and its leader is Danvel Hendrake, a clan elder. It makes no secret of wanting to pay the dowry that the house promised and cannot afford. It matters here without ruling here.\n\nThe Patient Plane is a guild of craftsfolk. At its head is Derric Eldrin, a glazer. It hopes to pay for a candle to burn all winter for every member who died. Also in its ranks is Zinna Eldrin. It is easy to overlook. The Patient Plane pays a teacher for the children of Amrik Valmoor's street, and Amrik Valmoor sends it volunteers whenever it asks. Danvel Hendrake learned a trade from a member of The Patient Plane and speaks well of all the rest. The Patient Plane defended Edmar Rendmar before the whole settlement once, and he has not forgotten it.\n\nSome ties between neighbours are common knowledge. Zinna Eldrin has carried Arlo Edmoor's banner in three processions. Arlo Edmoor hired a pleader to defend Derric Eldrin, and Derric Eldrin has not yet paid the fee.\n\nRUMOURS:\n1. A bundle of nails delivered to The Ringing Chain was found to contain one made of gold, and the customer who ordered them refuses to collect.\n2. They say strangers who give a false name are welcomed back after three days, and those who give a true one never are.\n3. Arlo Edmoor has stopped going to the place he used to visit every week, and no one has been told why.",
+    "es": "Pueblo: Deepdean\n\nUBICACIÓN: Costa - Cerca del agua y del comercio marítimo\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Pesca - Recursos acuáticos\n\nEste pueblo, de tamaño diminuto, depende sobre todo de lo que dan las aguas y de la pesca.\nLa comunidad es mayormente homogénea, con un reparto de 80/20. Las casas quedan muy separadas unas de otras.\nLa mayoría pasa verdaderas penurias. Sus gentes son esquivas y cautelosas.\n\nEl pueblo ha sufrido 3 adversidades: una incursión, un ataque venido de fuera, de gravedad devastadora, una hambruna debida a la escasez de víveres de gravedad devastadora y una incursión, un ataque venido de fuera, de gravedad devastadora.\n\nDeepdean depende del estado de Principality of Thornland. Se halla en Edredia County, y el paisaje de alrededor es de selva templada. La gente de aquí pertenece a la cultura Angshire, y la fe de aquí es Angshire Spirits. Thornland se lleva bien con Runjord. Los lugares más cercanos son Vigdiszar (a 416 km al oeste), Castrum Decimum (a 552 km al noroeste) y Ad Ostia (a 638 km al noroeste, por mar). Su escudo se blasona de azur, un ancla de plata. El nombre Deepdean se traduce como \"hondonada profunda\".\n\nNo tiene murallas. No existe un mapa de sus calles y edificios, así que quedan en manos del narrador.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Moderada - Algunos viajeros\n- Liderazgo: Anciano hereditario\n- Fuerzas del orden: Vigilancia local\n- Delincuencia: Moderada - Delincuencia media\n- Riqueza de la población: Empobrecida\n- Actitud de la comunidad: Antipática - Cautelosa\n\nESTABLECIMIENTOS:\nTiendas: herrero, artesano del cuero, tejedor, alfarero\nServicios: herrero, posada\nLugares de culto: templo, altar\n\nLUGARES DESTACADOS:\nUna herrería se llama La Cadena Sonora. Los precios se escriben con tiza en la cara del yunque, y las cifras suben cuando quien forja está de mal humor. Se dice que un cuchillo hecho aquí corta limpiamente cualquier cosa salvo una promesa, y muchos lo han intentado.\n\nUna alfarería lleva el nombre de El Telar Afilado. Un banco está pulido como un espejo por años de codos, y quien trabaja solo usa uno de sus extremos. A quien trabaja le ofrecieron una vez una fortuna por el secreto de cierto acabado, y lo regaló con el argumento de que nadie lo lograría.\n\nGENTE:\nDanvel Hendrake, un hombre ya mayor, es el anciano del clan que gobierna Deepdean. Ha decidido dejar una norma que la gente siga sin saber por qué. Quien lo conoce nota que se recoloca una gorra que ya estaba derecha. Pertenece a la familia Hendrake, gente corriente, y mantiene casa con su hermana.\n\nAmrik Valmoor tiene 44 años y vela por el orden de Deepdean como maestro de la ronda. Se cuenta entre los Valmoor, gente corriente. Ahorra para traer aquí a alguien y vive solo mientras tanto. Daría lo que fuera por pasar una temporada entera sin desenvainar. Lo primero que se nota es que levanta dos dedos ante todo el que pasa, lo conozca o no.\n\nEntre quienes cuentan aquí está Edmar Rendmar, de 54 años, que se ocupa del culto de Deepdean como diácono. Es alguien que habla en sueños y contesta cuando le hablan. Es de los Rendmar, gente corriente. Vive con su esposa y dos hijas. Aspira a recorrer el santuario en silencio al amanecer sin que nadie pida nada.\n\nZinna Eldrin tiene a su cargo La Cadena Sonora como herrera. Tiene 41 años. Sueña con el día en que pueda tener un amigo que se ría de sus peores chistes. Nació en la familia Eldrin, gente corriente, y vive con su esposo y un hijo de 18 años. Dicen que se empeña en cargar con lo ajeno y lo deja caer.\n\nDerric Eldrin ha visto pasar 42 inviernos y responde de El Telar Afilado como vidriador. Es el esposo de Zinna Eldrin, cabeza de la familia Eldrin. Nadie duda de que echa una pizca de sal en cada fuego nuevo. Quiere ganar una carrera a pie después de ser el más lento durante años.\n\nA los 46 años, Savrin Helmark no ejerce cargo oficial en Deepdean, aunque, como rico mercader, a menudo le piden consejo. Anhela saldar el último resto de un crédito muy antiguo. Hay algo que conviene saber: se equivoca siempre con el día del mes, y nadie se ha atrevido a corregirlo. Es de la familia Helmark, gente corriente, y comparte casa con una hija de 30 años.\n\nArlo Edmoor, de 52 años, no ocupa ningún cargo en Deepdean, pero, como trampero, es a quien todos acuden. Es difícil no darse cuenta de que es el primero en abandonar una riña y el último en dejar de pensar en ella. Comparte techo con su esposa, su madre y un hijo de 31 años: la familia Edmoor, gente de pocos recursos. Más que nada, quiere pedir a un rival que le enseñe algo.\n\nFACCIONES:\nLa Torre Plateada es una casa noble, y su líder es Danvel Hendrake, anciano del clan. No oculta que quiere pagar la dote que la casa prometió y no puede costear. Importa en el lugar sin llegar a mandar.\n\nEl Cepillo Paciente es un gremio de gente de oficio. A su cabeza está Derric Eldrin, vidriador. Espera costear una vela que arda todo el invierno por cada socio fallecido. También figura en sus filas Zinna Eldrin. Es fácil no reparar en él. El Cepillo Paciente paga a un maestro para los niños de la calle de Amrik Valmoor, y Amrik Valmoor le manda voluntarios cuando los pide. Danvel Hendrake aprendió un oficio de un miembro de El Cepillo Paciente y habla bien de todos los demás. El Cepillo Paciente defendió a Edmar Rendmar una vez ante todo el lugar, y él no lo ha olvidado.\n\nHay lazos entre vecinos que todo el mundo conoce. Zinna Eldrin ha llevado el estandarte de Arlo Edmoor en tres procesiones. Arlo Edmoor contrató a un abogado para defender a Derric Eldrin, y Derric Eldrin aún no ha pagado los honorarios.\n\nRUMORES:\n1. Un fardo de clavos entregado en La Cadena Sonora resultó contener uno de oro, y el cliente que los encargó se niega a recogerlos.\n2. Dicen que a los forasteros que dan un nombre falso se les recibe de nuevo a los tres días, y a quienes dan el verdadero nunca.\n3. Arlo Edmoor ha dejado de ir al sitio que visitaba cada semana, y a nadie le han dicho por qué."
+  },
+  "hooks": [
+    {
+      "key": "np_smith_nails",
+      "rumour": {
+        "en": "A bundle of nails delivered to The Ringing Chain was found to contain one made of gold, and the customer who ordered them refuses to collect.",
+        "es": "Un fardo de clavos entregado en La Cadena Sonora resultó contener uno de oro, y el cliente que los encargó se niega a recogerlos."
+      },
+      "truth": {
+        "en": "The golden nail is a message in a bundle: a noble is sending a signal to an ally that a plot has support. The customer is the ally and fears being linked. The nail may be returned, melted down or used as bait.",
+        "es": "El clavo de oro es un mensaje en un fardo: un noble envía una señal a un aliado de que está dispuesto a unirse a una conjura. El cliente es el aliado y teme que lo relacionen. El clavo puede devolverse, fundirse o usarse como cebo."
+      },
+      "sources": [
+        "notable_places"
+      ]
+    },
+    {
+      "key": "attitude_hostile",
+      "rumour": {
+        "en": "They say strangers who give a false name are welcomed back after three days, and those who give a true one never are.",
+        "es": "Dicen que a los forasteros que dan un nombre falso se les recibe de nuevo a los tres días, y a quienes dan el verdadero nunca."
+      },
+      "truth": {
+        "en": "The locals once hosted a man who used his real name and cheated them blind, and they have decided that honest names are a trap. It is a poor logic but a deep one. A newcomer who gives a false name is likely to be taken in by the wrong people.",
+        "es": "Los vecinos acogieron una vez a un hombre que usaba su nombre real y los estafó sin piedad, y han decidido que los nombres honrados son una trampa. Es una lógica pobre pero profunda. Un recién llegado que da un nombre falso probablemente acabe acogido por la gente equivocada."
+      },
+      "sources": [
+        "attitude"
+      ]
+    },
+    {
+      "key": "society_e222f466",
+      "rumour": {
+        "en": "Arlo Edmoor has stopped going to the place he used to visit every week, and no one has been told why.",
+        "es": "Arlo Edmoor ha dejado de ir al sitio que visitaba cada semana, y a nadie le han dicho por qué."
+      },
+      "truth": {
+        "en": "Danvel Hendrake asked for it as part of a price. Danvel Hendrake will keep quiet about Arlo Edmoor's lapse for as long as he votes as asked. Arlo Edmoor obeys to keep the rest quiet. Whoever offers Arlo Edmoor a way out without exposing the secret will gain a loyal ally.",
+        "es": "Danvel Hendrake lo pidió como parte de un precio. Danvel Hendrake callará el desliz de Arlo Edmoor mientras él vote como se le pide. Arlo Edmoor obedece para que lo demás siga callado. Quien ofrezca a Arlo Edmoor una salida sin exponer el secreto ganará un aliado leal."
+      },
+      "sources": [
+        "society"
+      ]
+    }
+  ],
+  "links": {
+    "index": "index.json",
+    "nearby": [
+      {
+        "id": 69,
+        "name": "Vigdiszar",
+        "file": "69-vigdiszar.json",
+        "where": "a 416 km al oeste"
+      },
+      {
+        "id": 94,
+        "name": "Castrum Decimum",
+        "file": "94-castrum-decimum.json",
+        "where": "a 552 km al noroeste"
+      },
+      {
+        "id": 2,
+        "name": "Ad Ostia",
+        "file": "2-ad-ostia.json",
+        "where": "a 638 km al noroeste, por mar"
+      },
+      {
+        "id": 1,
+        "name": "Lal'raz",
+        "file": "1-lal-raz.json",
+        "where": "a 838 km al noroeste"
+      },
+      {
+        "id": 16,
+        "name": "Zassen",
+        "file": "16-zassen.json",
+        "where": "a 948 km al noroeste"
+      }
+    ]
+  }
+}

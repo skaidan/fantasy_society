@@ -79,7 +79,7 @@ settlement records the **content version** it was made with, and a seed and its 
 the same settlement, byte for byte, however many options later versions add.
 
 - **Version 1** is exactly the lore of the first release. `CONTENT_VERSION` (in
-  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `12`
+  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `13`
   today. **Version 2** adds many traits, wants and secrets for the people (and for each role: ruler,
   guard, priest, trader, healer, soldier): 446 traits, 332 wants and 350 secrets in the general lists,
   and 25 to 31 more of each in every role list. They live in `society_traits_2.py`,
@@ -181,6 +181,13 @@ the same settlement, byte for byte, however many options later versions add.
   12. Skipped because they are data and not a sentence: names, numbers and lists, the heraldry
   tables, headings and labels, `BUILDING_NAMES`, the words of `name_meaning` and
   `world_lore.faction_kind`.
+  **Version 13** adds wordings to the ties between neighbouring towns of a world run
+  (`world_ties_text`): every one of the 17 kinds goes from 3 to 15 wordings, the 11 kinds that can
+  have a secret have 8 to 11 and each of the three moods has 13 colours. The new options are in
+  `world_ties_text_13.py` (the helpers `same`, `sides` and `one_way` and the same marks as the old
+  ones), appended with `added(13, ...)` at the end of `world_ties_text`, and `world_ties._usable`
+  reads every list through `visible`, so a world of an older version draws from the same lists, in
+  the same stream of the pair of towns, and gives the same ties.
 - **Where it shows.** `"content": 1` in the JSON, right after `"seed"`; a `Content: 1` row next to
   the seed in the full report, the Markdown and the HTML (`Contenido: 1` in Spanish), so the web
   page shows it too.
@@ -198,8 +205,8 @@ the same settlement, byte for byte, however many options later versions add.
   ```
 
   A version below 1 or above the latest is an error (`ContentVersionError`, a `ValueError`; the
-  command line stops with `argument --content: content version 13 does not exist: choose a number
-  from 1 to 12`). The same version applies to every burg and every tie of a world run.
+  command line stops with `argument --content: content version 14 does not exist: choose a number
+  from 1 to 13`). The same version applies to every burg and every tie of a world run.
 - **Not in the city profile.** The version is the choice of the reader, not a fact about the map,
   so a profile (`city-profile.schema.json`) never carries it and the same profile gives the
   settlement of whichever version is asked for.

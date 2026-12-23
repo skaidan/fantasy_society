@@ -84,7 +84,7 @@ runs, which is what the filters leave (median, and the range).
 | Place openings, "it stands in", "stands here" | `places.OPENING_EN` and the NAMED, WHERE, STAND, ALSO lists | 5, 5, 4, 4, 3 | temple or not; has a district | the whole list | 3.3 places | counted (place number, shifted by a sum of the first name) |
 | People paragraph frames | `society_lore.OPENINGS_EN` 5, `TRAIT_EN` 4, `WANT_EN` 5, `HOME_EN` 3, `ALONE_EN` 3, and the sentences inside `_pred` | 3 to 5 each | none | the whole list | 6.6 people | counted (person number, hard-coded `% 5`, `% 4`) |
 | Faction paragraph frames | `faction_lore.OPENINGS_EN` 3, `GOAL_EN` 3, `ORDERS` 4, five strengths of 4 | 3 to 4 | influence | the whole list | 2.7 | counted (faction number) |
-| Ties between towns | `world_ties_text.WORDINGS`, `SECRETS`, `COLOURS` | 3 for each of 17 kinds; 1 to 3 secrets for 11; 3 for each of 3 moods | kind; some need both states | 3 | 3.7 per burg in a world | `ties:<pair>` stream |
+| Ties between towns | `world_ties_text.WORDINGS`, `SECRETS`, `COLOURS` | 3 for each of 17 kinds; 1 to 3 secrets for 11; 3 for each of 3 moods (15, 8 to 11 and 13 from version 13) | kind; some need both states | 3 | 3.7 per burg in a world | `ties:<pair>` stream |
 | Settlement names | `names` (169 stems, 14 neutral words, 18 themes with 6 to 10 prefixes and 5 to 8 suffixes, 3 to 5 patterns by type) | 1700 to 2500 names for one type and location | type and location; a seam that reads badly is refused | | 1 | `names:<type>` |
 | World, map and label prose | `prose_en`, `world_lore`, `map_lore`, `world_sheet_lore`, `name_meaning`, `heraldry*` | one phrase for each label or building count | the dice results and the map | | many | by label: no choice at all |
 | Dice tables | `tables.py` | 70 tables, 367 entries (4 to 10 each; the die is written in the generator, not in the table) | type | | about 15 rolls | dice |
@@ -365,7 +365,7 @@ script and updates the numbers here):
 7. Professions, and the label prose of the fortification, village and other generators.
    **Done** in content version 11: see "Step 7 results".
 8. Districts and the world and map sentences. **Done** in content version 12: see "Step 8 results".
-9. Ties between towns.
+9. Ties between towns. **Done** in content version 13: see "Step 9 results".
 10. Names, last.
 
 ### Step 2 results (content version 2)
@@ -793,6 +793,47 @@ Versions 1 to 11 give byte for byte what they gave before: 4800 settlements as d
 full text, in both languages, with and without the players' view, for each version, and 864
 settlements with a world (9 world profiles, 4 types, 24 seeds, as the full text in both languages,
 for each version), against the branch of version 11.
+
+### Step 9 results (content version 13, the ties between towns)
+
+Until version 12 each of the 17 kinds of tie of `world_ties_text.WORDINGS` had 3 wordings, the 11
+kinds that can have a secret had 1 to 3 secrets (21 in all) and each of the three moods that colour
+a tie had 3 colours. Version 13 appends, in `world_ties_text_13.py`, with `added(13, ...)`:
+
+* 12 wordings to every kind (15 each, 255 in all), told from both sides with the same marks and
+  helpers (`same`, `sides`, `one_way`) as the old ones, with the agreement marks `{m|f}`, `[m|f]`
+  and `(m|f)` wherever a word depends on the gender of a person. The ties of factions (trade,
+  feud, smuggling) say nothing that agrees with a faction.
+* 5 to 8 secrets to each of the 11 kinds with a secret chance (8 to 11 each, 102 in all). The
+  secrets are for the game master: a twist, not a cruelty.
+* 10 colours to each mood (13 each).
+
+Nothing promises a travel time and nothing is said that a map could deny (no river, sea, road
+kind or mountain unless the old wordings of the kind already do). The draws are the same ones as
+before, from the stream of the pair of towns: `world_ties._usable` reads each list through
+`visible`, so a world of version 12 or below draws from lists of the same length as before and
+gives the same ties, byte for byte.
+
+The 637 burgs of the sample world (`count_lore_variants.py --profiles`, 3.7 ties a burg):
+
+| Ties | Version 12 | Version 13 |
+|---|---:|---:|
+| Distinct tie texts (names masked) | 84 | 334 |
+| Median burgs to a repeat | 3 | 5 |
+| Repeats within 5 burgs | 96% | 52% |
+| Repeats within 10 burgs | 100% | 92% |
+| Recycled from the previous 10 burgs | 49% | 14% |
+| Distinct secrets of the ties | 20 | 83 |
+| Secrets: median to a repeat | 4 | 7 |
+| Secrets: recycled from the previous 10 burgs | 63% | 23% |
+
+The kind of a tie (17 kinds) repeats as before: the number of kinds did not change.
+
+Versions 12 and 1 give byte for byte what they gave before: the 637 burgs of the sample world as a
+whole-world run (JSON in English and Markdown in Spanish, every page and the index), 4800
+settlements as data and 4176 as the full text in both languages with and without the players'
+view, against the branch of version 12. The versions in between were not run again: the change
+is one list read through `visible`.
 
 ## What was not measured
 
