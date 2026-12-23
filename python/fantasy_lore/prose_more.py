@@ -152,7 +152,7 @@ Medium | firmly established stronghold || sólida plaza fuerte
 Large | formidable military fortress || formidable fortaleza militar
 Large | grand fortress of arms || poderosa fortaleza de guerra
 Massive | colossal bastion of might || colosal bastión de poder
-Massive | looming citadel of power || inmenso baluarte de poder
+Massive | towering citadel of war || imponente ciudadela de guerra
 
 [FORTIFICATION_AGE]
 Recent | newly built || de factura reciente
@@ -180,7 +180,7 @@ Outpost | stands as a remote forward post || se alza como un puesto de avanzada 
 
 [FORTIFICATION_GARRISON]
 Small | modest || escasa
-Small | slender || pequeña
+Small | thin || reducida
 Medium | average-sized || de dimensiones medias
 Medium | mid-sized || de tamaño moderado
 Large | sizable || considerable

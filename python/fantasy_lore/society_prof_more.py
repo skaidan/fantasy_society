@@ -349,7 +349,7 @@ _MARSHAL = _new(
 
 LAW_ALTS: dict[str, tuple[Prof, ...]] = {
     "Sheriff": _new(
-        p("reeve", "merino", "merina"),
+        p("reeve", "corregidor", "corregidora"),
         p("justiciar", "justicia"),
         p("bailiff", "bailío", "bailía"),
     ),
@@ -434,7 +434,7 @@ _ALDERMAN = _new(
 )
 _MAYOR = _new(
     p("burgomaster", "burgomaestre"),
-    p("reeve", "merino", "merina"),
+    p("reeve", "corregidor", "corregidora"),
     p("chief magistrate", "magistrado principal", "magistrada principal"),
 )
 _KING = _new(
