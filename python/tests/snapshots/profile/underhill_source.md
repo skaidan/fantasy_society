@@ -36,20 +36,20 @@ tags: [settlement, villa]
 
 ## DISTRICTS
 
-- Green Mire: Medium, Moderate
-- Fortress: Small, Moderate
+- Green Mire: Medium, Rich
+- Fortress: Small, Rich
 - Iron Court: Large, Rich
-- Downkey Water: Large, Moderate
+- Downkey Water: Large, Rich
 - Wine Shade: Large, Moderate
 - Cherry Fair: Small, Moderate
-- Low Pass: Small, Moderate
+- Low Pass: Small, Poor
 - Greyway Road: Medium, Moderate
-- West Underhill: Large, Moderate
+- West Underhill: Large, Poor
 - North Docks: Small, Moderate
 - Deep Docks: Small, Moderate
 - The Forge: Medium, Moderate
-- North Docks: Medium, Moderate
-- Noon Docks: Medium, Moderate
+- North Docks: Medium, Poor
+- Noon Docks: Medium, Poor
 - Blue Bank: Large, Moderate
 
 ## MAP
@@ -117,7 +117,7 @@ tags: [settlement, villa]
   - Low Pass
   - asks every petitioner to repeat the request in fewer words; wants to keep what he has built from falling into the wrong hands
 - Dalmira Rendmar, councillor (woman, 61 years): sits on the council
-  - West Underhill
+  - Cherry Fair
   - receives petitioners standing, so that nobody lingers; wants to keep a promise made to somebody who is gone
 - Isendra Baldmar, captain of the guard (woman, 54 years): keeps order
   - Low Pass
@@ -143,7 +143,7 @@ tags: [settlement, villa]
 - Penrake (craft) - Low Pass
   - Melchor Penrake, 52: head of the family
   - Anselm Penrake, 23: son
-- Rendmar (merchant) - West Underhill
+- Rendmar (merchant) - Cherry Fair
   - Dalmira Rendmar, 61: head of the family
   - Larkin Rendmar, 55: husband
 - Baldmar (common) - Low Pass
@@ -188,23 +188,23 @@ This medium villa combines commerce and community. The settlement features both 
 A wall rings Underhill. It has markets in most quarters, merchant houses along the main streets and workshops on every side. Besides, it has guardhouses at many corners, a fair number of administrative buildings and quite a few noble estates.
 
 DISTRICTS:\
-Green Mire, with 174 inhabitants, mixes homes, workshops and trade without any of them standing out. The Shrine of the Hidden Star stands here.
+Green Mire, with 174 inhabitants, mixes homes, trade and craft, and all of it pays well. The Shrine of the Hidden Star stands here.
 
-Fortress is where the paperwork gets done; it has 5 inhabitants.
+Fortress is a well-funded seat of administration; it has 5 inhabitants.
 
 Iron Court, with 545 inhabitants, lives in the shadow of old titles, and money shows plainly. Here stands The Careful Mallet.
 
-Downkey Water has a little of everything; 513 people live there.
+Downkey Water has a bit of everything and money to spare; 513 people live there.
 
-Wine Shade, with 667 inhabitants, is neither one thing nor another, and gets by. The Faithful Bridle is found here.
+Wine Shade, with 667 inhabitants, mixes homes, workshops and trade without any of them standing out. The Faithful Bridle is found here.
 
 Cherry Fair makes its living from buying and selling, without getting rich; it is home to 20 people.
 
-Low Pass, with 133 inhabitants, gives ordinary people ordinary work.
+Low Pass, with 133 inhabitants, mixes homes and work, and neither pays much.
 
-Greyway Road lives off a little of everything; it has 485 inhabitants.
+Greyway Road has a little of everything; it has 485 inhabitants.
 
-West Underhill, with 689 inhabitants, is a patchwork of uses where life is plain but bearable.
+West Underhill, with 689 inhabitants, is varied and hard up.
 
 North Docks buys and sells for a fair return; 83 people live there.
 
@@ -212,11 +212,11 @@ Deep Docks, with 47 inhabitants, does steady business and keeps its head above w
 
 The Forge works with its hands and earns a modest, steady wage; it is home to 184 people.
 
-A second district called North Docks, with 431 inhabitants, trades steadily and lives comfortably enough on it.
+A second district called North Docks, with 431 inhabitants, depends on trade, but there is little profit in it.
 
-Noon Docks lives on commerce and ordinary profits; it has 185 inhabitants.
+Noon Docks trades hard for small returns; it has 185 inhabitants.
 
-Blue Bank, with 804 inhabitants, is plain and busy, with enough to live on.
+Blue Bank, with 804 inhabitants, is neither one thing nor another, and gets by.
 
 COMMUNITY:
 
@@ -331,20 +331,20 @@ SECRET RELATIONS:
 
 ## DISTRITOS
 
-- Green Mire: población mediana, carácter moderado
-- Fortress: población pequeña, carácter moderado
+- Green Mire: población mediana, carácter acomodado
+- Fortress: población pequeña, carácter acomodado
 - Iron Court: población grande, carácter acomodado
-- Downkey Water: población grande, carácter moderado
+- Downkey Water: población grande, carácter acomodado
 - Wine Shade: población grande, carácter moderado
 - Cherry Fair: población pequeña, carácter moderado
-- Low Pass: población pequeña, carácter moderado
+- Low Pass: población pequeña, carácter humilde
 - Greyway Road: población mediana, carácter moderado
-- West Underhill: población grande, carácter moderado
+- West Underhill: población grande, carácter humilde
 - North Docks: población pequeña, carácter moderado
 - Deep Docks: población pequeña, carácter moderado
 - The Forge: población mediana, carácter moderado
-- North Docks: población mediana, carácter moderado
-- Noon Docks: población mediana, carácter moderado
+- North Docks: población mediana, carácter humilde
+- Noon Docks: población mediana, carácter humilde
 - Blue Bank: población grande, carácter moderado
 
 ## MAPA
@@ -412,7 +412,7 @@ SECRET RELATIONS:
   - Low Pass
   - pide a todo el que llega que repita su ruego con menos palabras; quiere evitar que lo que ha levantado caiga en malas manos
 - Dalmira Rendmar, concejala (mujer, 61 años): forma parte del consejo
-  - West Underhill
+  - Cherry Fair
   - recibe de pie a quien viene a pedir, para que nadie se eternice; quiere cumplir una promesa hecha a alguien que ya no está
 - Isendra Baldmar, capitana de la guardia (mujer, 54 años): mantiene el orden
   - Low Pass
@@ -438,7 +438,7 @@ SECRET RELATIONS:
 - Penrake (artesana) - Low Pass
   - Melchor Penrake, 52: cabeza de familia
   - Anselm Penrake, 23: hijo
-- Rendmar (mercantil) - West Underhill
+- Rendmar (mercantil) - Cherry Fair
   - Dalmira Rendmar, 61: cabeza de familia
   - Larkin Rendmar, 55: esposo
 - Baldmar (corriente) - Low Pass
@@ -483,23 +483,23 @@ Esta villa, de tamaño mediano, combina comercio y comunidad. El asentamiento re
 Una muralla rodea Underhill. Tiene mercados en casi todos los barrios, casas mercantiles a lo largo de las calles principales y talleres por todas partes. Además, tiene puestos de guardia en muchas esquinas, un buen número de edificios administrativos y no pocas casas señoriales.
 
 DISTRITOS:\
-Green Mire, de 174 habitantes, mezcla viviendas, talleres y comercio sin que nada destaque. El Santuario de la Estrella Oculta se alza aquí.
+Green Mire, de 174 habitantes, mezcla viviendas, comercio y oficios, y todo ello rinde bien. El Santuario de la Estrella Oculta se alza aquí.
 
-Fortress es donde se despacha el papeleo; tiene 5 habitantes.
+Fortress es una sede administrativa bien dotada; tiene 5 habitantes.
 
 Iron Court, de 545 habitantes, vive a la sombra de sus títulos, y el dinero se nota por todas partes. Aquí se encuentra El Mazo Cuidadoso.
 
-Downkey Water tiene un poco de todo; allí viven 513 personas.
+Downkey Water tiene de todo un poco y dinero de sobra; allí viven 513 personas.
 
-Wine Shade, de 667 habitantes, no es ni una cosa ni la otra, y va tirando. Aquí está La Brida Fiel.
+Wine Shade, de 667 habitantes, mezcla viviendas, talleres y comercio sin que nada destaque. Aquí está La Brida Fiel.
 
 Cherry Fair se gana la vida comprando y vendiendo, sin enriquecerse; cuenta con 20 habitantes.
 
-Low Pass, de 133 habitantes, da trabajo corriente a gente corriente.
+Low Pass, de 133 habitantes, mezcla viviendas y trabajo, y nada de ello da mucho dinero.
 
-Greyway Road vive de un poco de todo; tiene 485 habitantes.
+Greyway Road tiene un poco de todo; tiene 485 habitantes.
 
-West Underhill, de 689 habitantes, es un mosaico de usos donde la vida es sencilla pero llevadera.
+West Underhill, de 689 habitantes, es variado y anda escaso de dinero.
 
 North Docks compra y vende por un beneficio razonable; allí viven 83 personas.
 
@@ -507,11 +507,11 @@ Deep Docks, de 47 habitantes, hace negocios sin sobresaltos y se mantiene a flot
 
 The Forge trabaja con las manos y cobra un jornal modesto pero seguro; cuenta con 184 habitantes.
 
-Otro distrito llamado North Docks, de 431 habitantes, comercia con regularidad y vive de ello sin apuros.
+Otro distrito llamado North Docks, de 431 habitantes, depende del comercio, que le deja poco beneficio.
 
-Noon Docks vive del comercio y de beneficios corrientes; tiene 185 habitantes.
+Noon Docks comercia con esfuerzo para ganar poco; tiene 185 habitantes.
 
-Blue Bank, de 804 habitantes, es sencillo y trajinado, con lo suficiente para vivir.
+Blue Bank, de 804 habitantes, no es ni una cosa ni la otra, y va tirando.
 
 COMUNIDAD:
 

@@ -58,9 +58,9 @@ In order:
 
 1. Name keywords, whole word, any case: slums → residential/poor; castle, palace, court → noble/wealthy; fortress, military, citadel, barracks → administrative/moderate; dock, harbour, harbor, wharf → merchant/moderate; fair, market, bazaar → merchant/moderate; forge, smithy, foundry → craftsman/moderate; temple, abbey, cathedral → temple/moderate. Simple plurals match too (castles, wharves, foundries). A name ending in road, street, lane, way or row ("Castle Road") is a street, so the name rule is skipped. First row that matches wins.
 2. Building mix: for districts with at least 20 buildings, a noble, merchant, craftsman or temple share at least 1.5 times the city share and at least 3 points above it (noble → wealthy, the others moderate). Largest excess wins.
-3. Otherwise `mixed` / `moderate`.
+3. Otherwise `mixed`.
 
-Nothing is inferred as `poor` from the mix, and `wealth` is never `mixed` in a profile. In the three samples only the name rule fires.
+Wealth: a name or a mix that says `wealthy` or `poor` (castle, palace, court, slums; noble estates) decides. Every other district gets its wealth from the map, always relative to the same city (`services/districtWealth.ts`): a score from the median footprint of its houses against the city's (bigger, richer), its building density (crowded, poorer), its distance to the city centre (the plazas, else the middle of the buildings; closer, richer), being inside or outside the walls, and its share of noble estates, merchant houses and temples against the city's. The score is split at fixed thresholds: wealthy from 1.1, poor up to -0.75, else moderate. `wealth` is never `mixed` in a profile. In the three samples this gives about a quarter wealthy, a third to a half moderate and a fifth to a third poor.
 
 **Population.** `population` is the requested total, not a measured one. Some of
 it is unhoused (buildings have limited capacity) and a few dozen buildings at the

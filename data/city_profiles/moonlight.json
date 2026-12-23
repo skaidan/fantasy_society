@@ -42,7 +42,7 @@
       "id": "district_1",
       "name": "Military Ward",
       "type": "administrative",
-      "wealth": "moderate",
+      "wealth": "wealthy",
       "population": 67,
       "buildings": {
         "noble_estate": 2,
@@ -85,7 +85,7 @@
       "id": "district_4",
       "name": "Forest Mile",
       "type": "mixed",
-      "wealth": "moderate",
+      "wealth": "poor",
       "population": 143,
       "buildings": {
         "noble_estate": 1,
@@ -114,7 +114,7 @@
       "id": "district_6",
       "name": "Frosthill Quarter",
       "type": "mixed",
-      "wealth": "moderate",
+      "wealth": "poor",
       "population": 60,
       "buildings": {
         "noble_estate": 1,

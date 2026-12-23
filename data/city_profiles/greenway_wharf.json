@@ -79,7 +79,7 @@
       "id": "district_4",
       "name": "White Docks",
       "type": "merchant",
-      "wealth": "moderate",
+      "wealth": "poor",
       "population": 213,
       "buildings": {
         "noble_estate": 1,

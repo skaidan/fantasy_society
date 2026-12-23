@@ -28,20 +28,20 @@ STEP 2: COMMUNITY CHARACTERISTICS
 
 DISTRICTS
 ------------------------------------------------------------------------------------------
-    - Green Mire: Medium, Moderate
-    - Fortress: Small, Moderate
+    - Green Mire: Medium, Rich
+    - Fortress: Small, Rich
     - Iron Court: Large, Rich
-    - Downkey Water: Large, Moderate
+    - Downkey Water: Large, Rich
     - Wine Shade: Large, Moderate
     - Cherry Fair: Small, Moderate
-    - Low Pass: Small, Moderate
+    - Low Pass: Small, Poor
     - Greyway Road: Medium, Moderate
-    - West Underhill: Large, Moderate
+    - West Underhill: Large, Poor
     - North Docks: Small, Moderate
     - Deep Docks: Small, Moderate
     - The Forge: Medium, Moderate
-    - North Docks: Medium, Moderate
-    - Noon Docks: Medium, Moderate
+    - North Docks: Medium, Poor
+    - Noon Docks: Medium, Poor
     - Blue Bank: Large, Moderate
 
 MAP
@@ -76,7 +76,7 @@ STEP 3: ESTABLISHMENTS
 ------------------------------------------------------------------------------------------
   Shops (20):
     - Library (in North Docks)
-    - Alchemist (in Wine Shade)
+    - Alchemist (in Downkey Water)
     - Armor Smith (in Greyway Road)
     - Stables (in Noon Docks)
     - Weaver (in North Docks)
@@ -84,7 +84,7 @@ STEP 3: ESTABLISHMENTS
     - Jeweler (in Blue Bank)
     - Mason (in North Docks)
     - Potter (in Blue Bank)
-    - Herbalist (in Green Mire)
+    - Herbalist (in Downkey Water)
     - Tavern (in Green Mire)
     - Leatherworker (in Low Pass)
     - Bank (in West Underhill)
@@ -97,7 +97,7 @@ STEP 3: ESTABLISHMENTS
     - Blacksmith (in Downkey Water)
 
   Services (8):
-    - Mages Guild (in Fortress)
+    - Mages Guild (in Green Mire)
     - Healers (in West Underhill)
     - Guides (in West Underhill)
     - Stables (in Green Mire)
@@ -121,13 +121,13 @@ STEP 3: ESTABLISHMENTS
 
 NOTABLE PLACES
 ------------------------------------------------------------------------------------------
-    - The Steady Bandage (Herbalist, in Green Mire)
+    - The Steady Bandage (Herbalist, in Downkey Water)
       A jar of honey sits on the counter, and every visitor is made to taste a spoonful whether they are ill or not.
       The recipe for the house tonic has been copied many times, and every copy fails: the keeper says it needs the hands as well as the herbs.
     - The Fine Mallet (Leatherworker, in Low Pass)
       Half-finished work covers the benches, and every piece wears a tag with the name of the person who asked for it.
       It is said that a piece made here and lost long ago turns up in different places, and each time its owner swears they bought it new.
-    - The Silver Crystal (Mages Guild, in Fortress)
+    - The Silver Crystal (Mages Guild, in Green Mire)
       A brass instrument with too many dials ticks on a shelf, and its readings are written daily on a slate.
       A customer once paid in full for a charm that, he insisted, never worked, and has come back every year since to complain.
     - The Patient Colt (Stables, in Green Mire)
@@ -140,7 +140,7 @@ NOTABLE PLACES
 PEOPLE
 ------------------------------------------------------------------------------------------
     - Brisel Kolvane, queen (woman, 55 years): rules
-      Noon Docks
+      Deep Docks
       signs with a flourish that takes longer than the decision itself; wants to learn whom to trust among those who flatter
     - Asmira Gerrane, marshal of the guard (woman, 47 years): keeps order
       Downkey Water
@@ -155,7 +155,7 @@ PEOPLE
       The Fine Mallet; North Docks
       squints at everyone as if they were small print; wants to clear the last of a very old credit
     - Ulvane Bressin, guildmaster of the mages (woman, 72 years): runs a place
-      The Silver Crystal; Low Pass
+      The Silver Crystal; Downkey Water
       carries a little notebook and shows it to nobody; wants to go a whole year without owing a favour to anyone
     - Naldo Albrane, ostler (man, 57 years): runs a place
       The Patient Colt; Green Mire
@@ -166,7 +166,7 @@ PEOPLE
 
 FAMILIES
 ------------------------------------------------------------------------------------------
-    - Kolvane (noble) - Noon Docks
+    - Kolvane (noble) - Deep Docks
         Brisel Kolvane, 55: head of the family
         Finlo Kolvane, 19: son
     - Gerrane (common) - Downkey Water
@@ -182,7 +182,7 @@ FAMILIES
     - Jarvane (craft) - North Docks
         Alvira Jarvane, 50: head of the family
         Carvel Jarvane, 44: husband
-    - Bressin (merchant) - Low Pass
+    - Bressin (merchant) - Downkey Water
         Ulvane Bressin, 72: head of the family
         lives alone since the children grew up and left
     - Albrane (common) - Green Mire
@@ -228,23 +228,23 @@ A wall rings Underhill. It has markets in most quarters, merchant houses along t
 
 This large city is divided into 15 distinct districts:
 
-Green Mire, with 174 inhabitants, mixes homes, workshops and trade without any of them standing out. The Steady Bandage stands here. In the same district stands The Patient Colt.
+Green Mire, with 174 inhabitants, mixes homes, trade and craft, and all of it pays well. The Silver Crystal stands here. In the same district stands The Patient Colt.
 
-Fortress is where the paperwork gets done; it has 5 inhabitants. Here stands The Silver Crystal.
+Fortress is a well-funded seat of administration; it has 5 inhabitants.
 
 Iron Court, with 545 inhabitants, lives in the shadow of old titles, and money shows plainly.
 
-Downkey Water has a little of everything; 513 people live there.
+Downkey Water has a bit of everything and money to spare; 513 people live there. Here stands The Steady Bandage.
 
-Wine Shade, with 667 inhabitants, is neither one thing nor another, and gets by.
+Wine Shade, with 667 inhabitants, mixes homes, workshops and trade without any of them standing out.
 
 Cherry Fair makes its living from buying and selling, without getting rich; it is home to 20 people.
 
-Low Pass, with 133 inhabitants, gives ordinary people ordinary work. The Fine Mallet is found here.
+Low Pass, with 133 inhabitants, mixes homes and work, and neither pays much. The Fine Mallet is found here.
 
-Greyway Road lives off a little of everything; it has 485 inhabitants.
+Greyway Road has a little of everything; it has 485 inhabitants.
 
-West Underhill, with 689 inhabitants, is a patchwork of uses where life is plain but bearable.
+West Underhill, with 689 inhabitants, is varied and hard up.
 
 North Docks buys and sells for a fair return; 83 people live there.
 
@@ -252,11 +252,11 @@ Deep Docks, with 47 inhabitants, does steady business and keeps its head above w
 
 The Forge works with its hands and earns a modest, steady wage; it is home to 184 people.
 
-A second district called North Docks, with 431 inhabitants, trades steadily and lives comfortably enough on it. You will find the Altar of the Bright Rain here.
+A second district called North Docks, with 431 inhabitants, depends on trade, but there is little profit in it. You will find the Altar of the Bright Rain here.
 
-Noon Docks lives on commerce and ordinary profits; it has 185 inhabitants.
+Noon Docks trades hard for small returns; it has 185 inhabitants.
 
-Blue Bank, with 804 inhabitants, is plain and busy, with enough to live on.
+Blue Bank, with 804 inhabitants, is neither one thing nor another, and gets by.
 
 COMMUNITY:
 - Visitor Flow: Very High - Major destination
@@ -276,18 +276,18 @@ Services: Mages Guild, Healers, Guides, Stables, Blacksmith, Guard Hire, Informa
 Worship: Cathedral, Great Temple, Sacred Sites, Altars, Shrines
 
 NOTABLE PLACES:
-Visitors will hear of The Steady Bandage, an herbalist's shop. It lies in Green Mire. A jar of honey sits on the counter, and every visitor is made to taste a spoonful whether they are ill or not. The recipe for the house tonic has been copied many times, and every copy fails: the keeper says it needs the hands as well as the herbs.
+Visitors will hear of The Steady Bandage, an herbalist's shop. It lies in Downkey Water. A jar of honey sits on the counter, and every visitor is made to taste a spoonful whether they are ill or not. The recipe for the house tonic has been copied many times, and every copy fails: the keeper says it needs the hands as well as the herbs.
 
 A leatherworker's workshop goes by the name of The Fine Mallet. Low Pass is where it stands. Half-finished work covers the benches, and every piece wears a tag with the name of the person who asked for it. It is said that a piece made here and lost long ago turns up in different places, and each time its owner swears they bought it new.
 
-Then there is The Silver Crystal, a mages' guildhall. It is in Fortress. A brass instrument with too many dials ticks on a shelf, and its readings are written daily on a slate. A customer once paid in full for a charm that, he insisted, never worked, and has come back every year since to complain.
+Then there is The Silver Crystal, a mages' guildhall. It is in Green Mire. A brass instrument with too many dials ticks on a shelf, and its readings are written daily on a slate. A customer once paid in full for a charm that, he insisted, never worked, and has come back every year since to complain.
 
 The Patient Colt, a stable, deserves a mention. It stands in Green Mire. A water trough carved from a single block of stone stands in the yard, and nobody remembers how it got there. A rider once paid for a month's feed with a sealed box and never came back; the owners have never opened it.
 
 The Altar of the Bright Rain is a place of worship. It lies in North Docks. Small figures of clay, no bigger than a thumb, are left in rows on a ledge, each one a little different. Once a year, the people nearby gather here to share a meal, and the first mouthful is always set aside for whoever is absent. Its keepers follow Romian Beliefs, which honours Lepidus, The Teal Antelope.
 
 PEOPLE:
-Brisel Kolvane, 55, is the queen of Underhill. Those who meet her notice that she signs with a flourish that takes longer than the decision itself. She hopes to learn whom to trust among those who flatter. She comes from the Kolvane family, of noble stock, and shares a home in Noon Docks with a 19-year-old son.
+Brisel Kolvane, 55, is the queen of Underhill. Those who meet her notice that she signs with a flourish that takes longer than the decision itself. She hopes to learn whom to trust among those who flatter. She comes from the Kolvane family, of noble stock, and shares a home in Deep Docks with a 19-year-old son.
 
 Asmira Gerrane, a woman in her late forties, is the marshal of the guard, in charge of keeping order in Underhill. Her people, the Gerrane family, are common folk. She has lived alone since a spouse died. She laughs at serious things and goes quiet at jokes. She would give a great deal to hear one honest opinion about her work.
 

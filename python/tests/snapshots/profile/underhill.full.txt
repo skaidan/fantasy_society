@@ -28,20 +28,20 @@ STEP 2: COMMUNITY CHARACTERISTICS
 
 DISTRICTS
 ------------------------------------------------------------------------------------------
-    - Green Mire: Medium, Moderate
-    - Fortress: Small, Moderate
+    - Green Mire: Medium, Rich
+    - Fortress: Small, Rich
     - Iron Court: Large, Rich
-    - Downkey Water: Large, Moderate
+    - Downkey Water: Large, Rich
     - Wine Shade: Large, Moderate
     - Cherry Fair: Small, Moderate
-    - Low Pass: Small, Moderate
+    - Low Pass: Small, Poor
     - Greyway Road: Medium, Moderate
-    - West Underhill: Large, Moderate
+    - West Underhill: Large, Poor
     - North Docks: Small, Moderate
     - Deep Docks: Small, Moderate
     - The Forge: Medium, Moderate
-    - North Docks: Medium, Moderate
-    - Noon Docks: Medium, Moderate
+    - North Docks: Medium, Poor
+    - Noon Docks: Medium, Poor
     - Blue Bank: Large, Moderate
 
 MAP
@@ -104,7 +104,7 @@ PEOPLE
       Low Pass
       asks every petitioner to repeat the request in fewer words; wants to keep what he has built from falling into the wrong hands
     - Dalmira Rendmar, councillor (woman, 61 years): sits on the council
-      West Underhill
+      Cherry Fair
       receives petitioners standing, so that nobody lingers; wants to keep a promise made to somebody who is gone
     - Isendra Baldmar, captain of the guard (woman, 54 years): keeps order
       Low Pass
@@ -130,7 +130,7 @@ FAMILIES
     - Penrake (craft) - Low Pass
         Melchor Penrake, 52: head of the family
         Anselm Penrake, 23: son
-    - Rendmar (merchant) - West Underhill
+    - Rendmar (merchant) - Cherry Fair
         Dalmira Rendmar, 61: head of the family
         Larkin Rendmar, 55: husband
     - Baldmar (common) - Low Pass
@@ -175,23 +175,23 @@ This medium villa combines commerce and community. The settlement features both 
 A wall rings Underhill. It has markets in most quarters, merchant houses along the main streets and workshops on every side. Besides, it has guardhouses at many corners, a fair number of administrative buildings and quite a few noble estates.
 
 DISTRICTS:
-Green Mire, with 174 inhabitants, mixes homes, workshops and trade without any of them standing out. The Shrine of the Hidden Star stands here.
+Green Mire, with 174 inhabitants, mixes homes, trade and craft, and all of it pays well. The Shrine of the Hidden Star stands here.
 
-Fortress is where the paperwork gets done; it has 5 inhabitants.
+Fortress is a well-funded seat of administration; it has 5 inhabitants.
 
 Iron Court, with 545 inhabitants, lives in the shadow of old titles, and money shows plainly. Here stands The Careful Mallet.
 
-Downkey Water has a little of everything; 513 people live there.
+Downkey Water has a bit of everything and money to spare; 513 people live there.
 
-Wine Shade, with 667 inhabitants, is neither one thing nor another, and gets by. The Faithful Bridle is found here.
+Wine Shade, with 667 inhabitants, mixes homes, workshops and trade without any of them standing out. The Faithful Bridle is found here.
 
 Cherry Fair makes its living from buying and selling, without getting rich; it is home to 20 people.
 
-Low Pass, with 133 inhabitants, gives ordinary people ordinary work.
+Low Pass, with 133 inhabitants, mixes homes and work, and neither pays much.
 
-Greyway Road lives off a little of everything; it has 485 inhabitants.
+Greyway Road has a little of everything; it has 485 inhabitants.
 
-West Underhill, with 689 inhabitants, is a patchwork of uses where life is plain but bearable.
+West Underhill, with 689 inhabitants, is varied and hard up.
 
 North Docks buys and sells for a fair return; 83 people live there.
 
@@ -199,11 +199,11 @@ Deep Docks, with 47 inhabitants, does steady business and keeps its head above w
 
 The Forge works with its hands and earns a modest, steady wage; it is home to 184 people.
 
-A second district called North Docks, with 431 inhabitants, trades steadily and lives comfortably enough on it.
+A second district called North Docks, with 431 inhabitants, depends on trade, but there is little profit in it.
 
-Noon Docks lives on commerce and ordinary profits; it has 185 inhabitants.
+Noon Docks trades hard for small returns; it has 185 inhabitants.
 
-Blue Bank, with 804 inhabitants, is plain and busy, with enough to live on.
+Blue Bank, with 804 inhabitants, is neither one thing nor another, and gets by.
 
 COMMUNITY:
 - Visitor Flow: Low - Occasional visitors

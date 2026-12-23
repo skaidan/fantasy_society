@@ -112,6 +112,14 @@ rules are in [INTEGRATION_DESIGN.md](INTEGRATION_DESIGN.md); the contract is
 `data/city_profiles/city-profile.schema.json`. `population` is the requested
 total, so the districts can add up to less.
 
+How `wealth` is guessed: a district name that says castle, palace, court (wealthy) or slum (poor) decides.
+For every other district `districtWealth.ts` makes a score from the map, relative to the same city:
+the median footprint of its houses against the districts' median (weight 1), its buildings per area
+against the city's (0.5, crowded is poorer), its distance to the city centre (1; the plazas, else the
+middle of the buildings), inside or outside the walls (0.75, when the map has walls), and its share of
+noble estates, merchant houses and temples (0.75). A score of 1.1 or more is wealthy, -0.75 or less
+is poor, the rest moderate. A part the map cannot give counts as 0. No randomness.
+
 ```bash
 cd typescript
 npm run build

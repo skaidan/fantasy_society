@@ -25,7 +25,7 @@
       "id": "district_0",
       "name": "Green Mire",
       "type": "mixed",
-      "wealth": "moderate",
+      "wealth": "wealthy",
       "population": 174,
       "buildings": {
         "noble_estate": 2,
@@ -42,7 +42,7 @@
       "id": "district_1",
       "name": "Fortress",
       "type": "administrative",
-      "wealth": "moderate",
+      "wealth": "wealthy",
       "population": 5,
       "buildings": {
         "noble_estate": 1
@@ -71,7 +71,7 @@
       "id": "district_3",
       "name": "Downkey Water",
       "type": "mixed",
-      "wealth": "moderate",
+      "wealth": "wealthy",
       "population": 513,
       "buildings": {
         "noble_estate": 2,
@@ -118,7 +118,7 @@
       "id": "district_6",
       "name": "Low Pass",
       "type": "mixed",
-      "wealth": "moderate",
+      "wealth": "poor",
       "population": 133,
       "buildings": {
         "noble_estate": 1,
@@ -143,7 +143,7 @@
       "id": "district_8",
       "name": "West Underhill",
       "type": "mixed",
-      "wealth": "moderate",
+      "wealth": "poor",
       "population": 689,
       "buildings": {
         "noble_estate": 2,
@@ -203,7 +203,7 @@
       "id": "district_12",
       "name": "North Docks",
       "type": "merchant",
-      "wealth": "moderate",
+      "wealth": "poor",
       "population": 431,
       "buildings": {
         "noble_estate": 1,
@@ -220,7 +220,7 @@
       "id": "district_13",
       "name": "Noon Docks",
       "type": "merchant",
-      "wealth": "moderate",
+      "wealth": "poor",
       "population": 185,
       "buildings": {
         "noble_estate": 2,

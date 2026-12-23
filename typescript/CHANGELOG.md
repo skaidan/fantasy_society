@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+Changed:
+
+- A district's `wealth` in the profile is guessed from the map, relative to the same city (`districtWealth.ts`, `districtEvidence.ts`): footprint of its houses, building density, distance to the plazas, inside or outside the walls, and its share of noble, merchant and temple buildings. Names such as castle or slum still decide; the three committed profiles are regenerated (Underhill 4 wealthy, 7 moderate, 4 poor; Moonlight 1, 4, 3; Greenway Wharf 1, 6, 2; before, almost every district was moderate). `deriveDistrictCharacter` takes an optional score as fourth argument.
+
 Added:
 
 - `plans/` (pure, offline; first steps of the building-plan links, `docs/BUILDING_PLANS_STUDY.md` 6.6): `buildingId`, `planSeed` and `planSeedOf` (`1 + fnv1a("building:<mapSeed>:<index>") mod 2147483646`, independent of the building type); `dwellingsUrl`, `onePageDungeonUrl` and their parsers `parseDwellingsUrl`, `parseOnePageDungeonUrl`, which refuse other hosts, `http:`, user info, ports, other paths and unknown tags (`DWELLINGS_TAGS`, `ONE_PAGE_DUNGEON_TAGS`, `PlanUrlError`); `PLAN_RULES` and `buildingPlan` (tags, room set and floors per building type; warehouse, mill, forge, market, castle and other return no plan with a reason); `footprintToPlan`, `encodePlan`, `decodePlan`, `cellSizeFromAreas` and `polygonArea` (oriented bounding rectangle, one cell size per city, half-cell rule, best of four offsets, 11 by 11 limit, overlap measure). Nothing fetches, nothing is stored and the generated output does not change. `entrance` is not built (untested in Dwellings).
