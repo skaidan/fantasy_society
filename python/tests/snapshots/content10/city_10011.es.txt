@@ -1,0 +1,373 @@
+==========================================================================================
+                                   ENCLAVE: Darkborough
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Ciudad
+  Semilla:                   10011
+  Contenido:                 10
+  Ubicación:                 Cruce de caminos
+  Tamaño:                    Grande
+  Antigüedad:                Antigua
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Mixta - Desarrollo equilibrado
+  Afluencia de visitantes:   Muy alta - Destino de primer orden
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Homogénea
+  Densidad de población:     Alta - Densidad urbana
+  Liderazgo:                 Teocracia
+  Fuerzas del orden:         Abrumadoras
+  Actitud:                   Acogedora
+  Delincuencia:              Moderada
+  Riqueza:                   Pobre
+
+DISTRITOS
+------------------------------------------------------------------------------------------
+    - Barrio de artesanos: población grande, carácter humilde
+    - Barrio popular: población grande, carácter humilde
+    - Plaza del mercado: población pequeña, carácter humilde
+    - Centro administrativo: población grande, carácter acomodado
+    - Barrio noble: población grande, carácter humilde
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (20):
+    - Librería
+    - Cantero
+    - Panadero
+    - Carnicero
+    - Joyero
+    - Herrero
+    - Calderero
+    - Establos
+    - Herborista
+    - Taberna
+    - Escriba
+    - Artesano del cuero
+    - Tejedor
+    - Alfarero
+    - Posada
+    - Fabricante de armaduras
+    - Carpintero
+    - Sastre
+    - Alquimista
+    - Banco
+
+  Servicios (8):
+    - Curanderos
+    - Corredor de información
+    - Herrero
+    - Posada
+    - Servicios bancarios
+    - Guías
+    - Establos
+    - Maestro de caravanas
+
+  Lugares de culto (5):
+    - Santuarios
+    - Catedral
+    - Altares
+    - Lugares sagrados
+    - Gran templo
+
+  Lugares emblemáticos (3):
+    - Puentes
+    - Teatro
+    - Mercado cubierto
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - Los Dos Martillos (Herrero)
+      Un halcón se posa en la cumbrera y echa a volar al primer martillazo de cada mañana.
+      Un truco de la corriente hace que las llamas de la fragua se inclinen hacia quien miente, y se dice que quien forja cobra menos cuando lo hacen.
+    - La Jarra Oxidada (Taberna)
+      Bajo la barra hay un tambor que suena una vez al cerrar, y los habituales lo obedecen como si fuera ley.
+      Alguien que comerciaba con telas perdió aquí a las cartas la carga de una caravana y la recuperó a la noche siguiente en la misma mesa.
+    - La Llave Errante (Posada)
+      El olor a pan recién horneado recorre la casa a la misma hora cada noche, aunque ningún horno esté encendido.
+      Dos personas que levantaban tejados y se detestaban trabajaron en mitades opuestas del suyo, y la cumbrera, donde se encontraron, queda un palmo más alta de un lado.
+    - El Ábaco Pesado (Banco)
+      La cámara tiene una segunda puerta, más pequeña, junto a la grande, y nadie la ha visto abrir nunca.
+      Quien fundó el banco escribió las normas en el interior de un sombrero y las olvidó allí un año.
+    - Templo de la Mano Callada (Gran templo)
+      Los cabos de vela se recogen en una cesta y cada estación se funden en un gran cirio.
+      Un voto hecho aquí por dos familias enemistadas se lee todavía en voz alta el mismo día cada año, y ninguna familia recuerda la causa de la disputa.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Savrin Vendrake, sumo sacerdote (hombre, 69 años): gobierna
+      Barrio de artesanos
+      lleva una piedrecita que le regaló un rival y la mantiene a la vista; quiere comprender por qué una oración fue atendida y otra no
+    - Delric Ulmoor, mariscal de la guardia (hombre, 49 años): mantiene el orden
+      Barrio popular
+      lleva un farol pesado a plena luz del día, «para encontrar los rincones oscuros»; quiere dejar el banco de trabajo a alguien que lo quiera tanto
+    - Adrel Durvale, guardiana de los santuarios (mujer, 43 años): dirige el culto
+      Barrio popular
+      nunca duerme más allá de la primera luz y lo cuenta como falta cuando ocurre; quiere guiar una procesión en la que todos caminen al mismo paso, por una vez
+    - Kalvira Sandrake, herrera (mujer, 47 años): lleva un lugar
+      Los Dos Martillos; Barrio de artesanos
+      inventa pequeñas herramientas que nadie necesita y las regala; quiere descubrir quién dejó la guirnalda en su puerta
+    - Delmira Salvane, tabernera (mujer, 64 años): lleva un lugar
+      La Jarra Oxidada; Barrio de artesanos
+      pule todo el día la misma estantería, lo necesite o no; quiere volver a andar y a mantenerse derecha
+    - Korvan Calvern, posadero (hombre, 32 años): lleva un lugar
+      La Llave Errante; Barrio de artesanos
+      guarda un tarro de clavos para reparaciones que todavía no se han roto; quiere compartir una buena cosecha con quienes tuvieron una mala
+    - Belmar Stenmoor, banquero (hombre, 44 años): lleva un lugar
+      El Ábaco Pesado; Centro administrativo
+      se mete en cada arroyo solo para notar lo fría que está el agua; quiere lograr que un forastero honrado vuelva una segunda vez
+    - Enora Casvane, sacerdotisa principal (mujer, 36 años): lleva un lugar
+      El Templo de la Mano Callada; Barrio popular
+      guarda la primera moneda ganada en una bolsita al cuello; quiere hacer la fiesta del año tan alegre que nadie recuerde el frío
+    - Ulrica Doremar, escribana pública (mujer, 47 años): líder informal
+      Barrio de artesanos
+      no empieza nada en un día cuyo número no le gusta; quiere mantenerse caliente en la noche más fría del año con una simple manta
+    - Talvine Garravin, cambista (mujer, 56 años): líder informal
+      Centro administrativo
+      coloca el género de otra manera cada mañana, «para que no se duerma»; quiere bordar una escena de las colinas que parezca de verdad
+    - Yvanne Jarvane, pintora (mujer, 63 años): líder informal
+      Plaza del mercado
+      pone cara solemne en los banquetes y alegre en los entierros; quiere ofrecer a un forastero el mejor asiento junto al fuego
+    - Gorvan Ronmoor, estudioso sin cátedra (hombre, 30 años): líder informal
+      Barrio de artesanos
+      murmura un número cada vez que alguien miente, y nadie sabe qué cuenta; quiere enseñar lo que sabe a alguien que quiera escuchar
+    - Kessa Orlbrek, vástaga de una casa antigua (mujer, 47 años): líder informal
+      Centro administrativo
+      visita a los enfermos con sopa y se va antes de los agradecimientos; quiere llevar al banquete un plato sorpresa que deje callada a la mesa
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Vendrake (corriente) - Barrio de artesanos
+        Savrin Vendrake, 69: cabeza de familia
+        Orsela Vendrake, 70: esposa
+        Sendra Vendrake, 37: hija
+    - Ulmoor (artesana) - Barrio popular
+        Delric Ulmoor, 49: cabeza de familia
+        Garmina Ulmoor, 43: esposa
+        Odmar Ulmoor, 12: hijo
+        Ottilie Ulmoor, 10: hija
+    - Durvale (artesana) - Barrio popular
+        Adrel Durvale, 43: cabeza de familia
+        Fabrel Durvale, 34: hermana
+    - Sandrake (artesana) - Barrio de artesanos
+        Kalvira Sandrake, 47: cabeza de familia
+        Brisen Sandrake, 18: hijo
+        Halvira Sandrake, 12: hija
+    - Salvane (corriente) - Barrio de artesanos
+        Delmira Salvane, 64: cabeza de familia
+        ahorra para traer aquí a alguien y vive sola mientras tanto
+    - Calvern (artesana) - Barrio de artesanos
+        Korvan Calvern, 32: cabeza de familia
+        Quenna Calvern, 8: hija
+    - Stenmoor (mercantil) - Centro administrativo
+        Belmar Stenmoor, 44: cabeza de familia
+        Kaelin Stenmoor, 47: esposa
+    - Casvane (corriente) - Barrio popular
+        Enora Casvane, 36: cabeza de familia
+        Esben Casvane, 56: padre
+    - Doremar (artesana) - Barrio de artesanos
+        Ulrica Doremar, 47: cabeza de familia
+        Talbor Doremar, 44: esposo
+        Sigrun Doremar, 67: madre
+        Yselda Doremar, 14: hija
+    - Garravin (artesana) - Centro administrativo
+        Talvine Garravin, 56: cabeza de familia
+        Stellan Garravin, 24: hijo
+    - Jarvane (artesana) - Plaza del mercado
+        Yvanne Jarvane, 63: cabeza de familia
+        Helmer Jarvane, 65: esposo
+        Ermina Jarvane, 89: madre
+        Camrin Jarvane, 45: hijo
+    - Ronmoor (corriente) - Barrio de artesanos
+        Gorvan Ronmoor, 30: cabeza de familia
+        Berit Ronmoor, 31: hermana
+    - Orlbrek (mercantil) - Centro administrativo
+        Kessa Orlbrek, 47: cabeza de familia
+        Drumil Orlbrek, 47: esposo
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - Las Manos que Reciben (círculo de parteras y sabias; influencia 4 de 5): dirige Adrel Durvale
+      Objetivo: ganarse la confianza de cada madre del lugar, rica o pobre
+    - El Tintero Plateado (círculo de estudiosos; influencia 3 de 5): dirige Enora Casvane
+      Objetivo: convencer a los aldeanos de que la escuela no practica brujería
+    - El Círculo del Dedal y el Hilo (círculo de viudas; influencia 2 de 5): dirige Delmira Salvane
+      Miembros: Belmar Stenmoor, Gorvan Ronmoor
+      Objetivo: sacar adelante el pequeño negocio que dejó su marido sin perderlo
+    - Los Dadores de Descanso (hermandad de sepultureros; influencia 1 de 5): dirige Ulrica Doremar
+      Miembros: Belmar Stenmoor, Gorvan Ronmoor
+      Objetivo: mantener el camposanto libre de malas hierbas y ganado errante
+    - La Voz Vieja (movimiento popular; influencia 1 de 5): dirige Talvine Garravin
+      Objetivo: hacer que los prestamistas rebajen el interés de los préstamos pequeños
+    - La Veleta Fiel (liga de burgueses; influencia 1 de 5): dirige Kalvira Sandrake
+      Miembros: Savrin Vendrake
+      Objetivo: recibir con todos los honores a los enviados de una ciudad amiga
+    - Los Pintores de la Luz Cálida (círculo de artistas y músicos; influencia 1 de 5): dirige Yvanne Jarvane
+      Objetivo: descubrir la técnica del famoso color de un rival
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Alianza: Las Manos que Reciben - El Círculo del Dedal y el Hilo
+    - Deuda: La Voz Vieja > Los Dadores de Descanso
+    - Lealtad: Gorvan Ronmoor > Kessa Orlbrek
+    - Deuda: Kalvira Sandrake > Talvine Garravin
+    - Alianza: Belmar Stenmoor - Delric Ulmoor
+    - Viejo rencor: Adrel Durvale - Korvan Calvern
+    - Deuda: Delric Ulmoor > Savrin Vendrake
+    - Rivalidad: Delmira Salvane - Savrin Vendrake
+    - Deuda: El Círculo del Dedal y el Hilo > Los Dadores de Descanso
+    - Alianza: Kessa Orlbrek - Yvanne Jarvane
+    - Alianza: Adrel Durvale - Savrin Vendrake
+    - Rivalidad: Delmira Salvane - Korvan Calvern
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Ciudad: Darkborough
+
+UBICACIÓN: Cruce de caminos
+ANTIGÜEDAD: Antigua
+GOBIERNO: Teocracia
+TAMAÑO: Gran centro urbano
+ESPECIALIDAD: Mixta - Desarrollo equilibrado
+
+Esta gran ciudad se divide en 5 distritos diferenciados:
+
+El Barrio de artesanos, de población numerosa, tiene buenos artesanos, pero su trabajo se paga poco.
+
+El Barrio popular reúne viviendas humildes y muchas estrecheces; tiene una población numerosa.
+
+La Plaza del mercado, de población pequeña, depende del comercio, que le deja poco beneficio.
+
+El Centro administrativo es una sede administrativa bien dotada; su población es numerosa.
+
+El Barrio noble, de población numerosa, conserva sus títulos, pero con poco dinero que los acompañe.
+
+COMUNIDAD:
+- Afluencia de visitantes: Muy alta - Destino de primer orden
+- Demografía: Homogénea
+- Densidad de población: Alta - Densidad urbana
+- Fuerzas del orden: Abrumadoras
+- Delincuencia: Moderada
+- Riqueza: Pobre
+- Actitud: Acogedora
+
+LUGARES EMBLEMÁTICOS:
+puentes, teatro, mercado cubierto
+
+ESTABLECIMIENTOS:
+Tiendas: librería, cantero, panadero, carnicero, joyero, herrero, calderero, establos, herborista, taberna, escriba, artesano del cuero, tejedor, alfarero, posada, fabricante de armaduras, carpintero, sastre, alquimista, banco
+Servicios: curanderos, corredor de información, herrero, posada, servicios bancarios, guías, establos, maestro de caravanas
+Lugares de culto: santuarios, catedral, altares, lugares sagrados, gran templo
+
+LUGARES DESTACADOS:
+Los Dos Martillos es una herrería, y merece una visita. Un halcón se posa en la cumbrera y echa a volar al primer martillazo de cada mañana. Un truco de la corriente hace que las llamas de la fragua se inclinen hacia quien miente, y se dice que quien forja cobra menos cuando lo hacen.
+
+Una taberna lleva el nombre de La Jarra Oxidada. Bajo la barra hay un tambor que suena una vez al cerrar, y los habituales lo obedecen como si fuera ley. Alguien que comerciaba con telas perdió aquí a las cartas la carga de una caravana y la recuperó a la noche siguiente en la misma mesa.
+
+Entre los lugares que conviene conocer está La Llave Errante, una posada. El olor a pan recién horneado recorre la casa a la misma hora cada noche, aunque ningún horno esté encendido. Dos personas que levantaban tejados y se detestaban trabajaron en mitades opuestas del suyo, y la cumbrera, donde se encontraron, queda un palmo más alta de un lado.
+
+El Ábaco Pesado es un nombre que conviene conocer: un banco. La cámara tiene una segunda puerta, más pequeña, junto a la grande, y nadie la ha visto abrir nunca. Quien fundó el banco escribió las normas en el interior de un sombrero y las olvidó allí un año.
+
+Otro lugar conocido es el Templo de la Mano Callada. Los cabos de vela se recogen en una cesta y cada estación se funden en un gran cirio. Un voto hecho aquí por dos familias enemistadas se lee todavía en voz alta el mismo día cada año, y ninguna familia recuerda la causa de la disputa.
+
+GENTE:
+Savrin Vendrake, con 69 años, es el sumo sacerdote que gobierna Darkborough. Sueña con el día en que pueda comprender por qué una oración fue atendida y otra no. Lleva una piedrecita que le regaló un rival y la mantiene a la vista. Vive en el Barrio de artesanos con su esposa y una hija de 37 años, dentro de la familia Vendrake, gente corriente.
+
+Delric Ulmoor responde del orden de Darkborough como mariscal de la guardia. Tiene 49 años. Hay algo que conviene saber: lleva un farol pesado a plena luz del día, «para encontrar los rincones oscuros». Lo que más desea es dejar el banco de trabajo a alguien que lo quiera tanto. Pertenece a la familia Ulmoor, gente de oficio, y mantiene casa con su esposa y dos hijos.
+
+Conviene preguntar por Adrel Durvale, una mujer de cuarenta y pocos, que guía el culto de Darkborough como guardiana de los santuarios. Quien trata con ella aprende pronto que nunca duerme más allá de la primera luz y lo cuenta como falta cuando ocurre. Es de los Durvale, gente de oficio. Vive en el Barrio popular con su hermana. Busca la manera de guiar una procesión en la que todos caminen al mismo paso, por una vez.
+
+Kalvira Sandrake, de 47 años, se ocupa de Los Dos Martillos como herrera. Nada le gustaría más que descubrir quién dejó la guirnalda en su puerta. Viene de la familia Sandrake, gente de oficio, y comparte su mesa con dos hijos. Quien la conoce nota que inventa pequeñas herramientas que nadie necesita y las regala.
+
+Delmira Salvane, una mujer de unos sesenta y cinco, está al frente de La Jarra Oxidada como tabernera. Se cuenta entre los Salvane, gente corriente. Ahorra para traer aquí a alguien y vive sola mientras tanto. Su casa está en el Barrio de artesanos. Daría lo que fuera por volver a andar y a mantenerse derecha. Lo primero que se nota es que pule todo el día la misma estantería, lo necesite o no.
+
+Korvan Calvern tiene 32 años y tiene a su cargo La Llave Errante como posadero. Quiere compartir una buena cosecha con quienes tuvieron una mala. Es, sobre todo, alguien que guarda un tarro de clavos para reparaciones que todavía no se han roto. Nació en la familia Calvern, gente de oficio, y vive con una hija de 8 años.
+
+Belmar Stenmoor (44) responde de El Ábaco Pesado como banquero. Nadie duda de que se mete en cada arroyo solo para notar lo fría que está el agua. Es cabeza de la familia Stenmoor, mercaderes, y tiene a su esposa en casa en el Centro administrativo. Tiene la intención de lograr que un forastero honrado vuelva una segunda vez.
+
+A los 36 años, Enora Casvane pasa sus días en el Templo de la Mano Callada como sacerdotisa principal. La familia Casvane, gente corriente, es la suya, y bajo su techo tiene a su padre. Enseguida se aprende que guarda la primera moneda ganada en una bolsita al cuello. Más que nada, quiere hacer la fiesta del año tan alegre que nadie recuerde el frío.
+
+Ulrica Doremar no tiene rango en Darkborough, pero, como escribana pública, se le hace caso igualmente. Es una mujer de cuarenta y tantos. Aspira a mantenerse caliente en la noche más fría del año con una simple manta. Es de la familia Doremar, gente de oficio, y comparte casa en el Barrio de artesanos con su esposo, su madre y una hija de 14 años. Es alguien que no empieza nada en un día cuyo número no le gusta.
+
+Entre quienes cuentan aquí está Talvine Garravin, de 56 años, que no ejerce cargo oficial en Darkborough, aunque, como cambista, a menudo le piden consejo. Ha decidido bordar una escena de las colinas que parezca de verdad. Es esa clase de persona que coloca el género de otra manera cada mañana, «para que no se duerma». Su hogar lo comparte con un hijo de 24 años. Los Garravin son gente de oficio.
+
+Yvanne Jarvane es una mujer de sesenta y pocos, y no lleva título en Darkborough, pero, como pintora, habla en nombre de muchos. Dicen que pone cara solemne en los banquetes y alegre en los entierros. Anhela ofrecer a un forastero el mejor asiento junto al fuego. Comparte techo en la Plaza del mercado con su esposo, su madre y un hijo de 45 años: la familia Jarvane, gente de oficio.
+
+Aquí vive Gorvan Ronmoor, de 30 años, que no ocupa ningún cargo en Darkborough, pero, como estudioso sin cátedra, es a quien todos acuden. Es difícil no darse cuenta de que murmura un número cada vez que alguien miente, y nadie sabe qué cuenta. Los Ronmoor, su familia, son gente corriente. En su casa tiene a su hermana. Tarde o temprano pretende enseñar lo que sabe a alguien que quiera escuchar.
+
+Kessa Orlbrek ha visto pasar 47 inviernos y no tiene cargo en Darkborough, pero, como vástaga de una casa antigua, es a quien todos escuchan. Vive con la esperanza de poder llevar al banquete un plato sorpresa que deje callada a la mesa. Vive en el Centro administrativo con su esposo, dentro de la familia Orlbrek, mercaderes. De ella se dice que visita a los enfermos con sopa y se va antes de los agradecimientos.
+
+FACCIONES:
+Las Manos que Reciben, un círculo de parteras y sabias, sigue la guía de Adrel Durvale, guardiana de los santuarios. Muchos esperan a saber qué opina antes de actuar. Estos días se afana en ganarse la confianza de cada madre del lugar, rica o pobre. Las Manos que Reciben y El Círculo del Dedal y el Hilo nunca han necesitado un pacto escrito: basta con una palabra en la puerta.
+
+Enora Casvane, sacerdotisa principal, es quien encabeza El Tintero Plateado, un círculo de estudiosos. Importa en el lugar sin llegar a mandar. Se ha propuesto convencer a los aldeanos de que la escuela no practica brujería.
+
+La cabeza de El Círculo del Dedal y el Hilo, un círculo de viudas, es Delmira Salvane, tabernera. Espera sacar adelante el pequeño negocio que dejó su marido sin perderlo. Algunos escuchan cuando habla, aunque la mayoría no. Belmar Stenmoor y Gorvan Ronmoor están entre sus miembros. Los Dadores de Descanso pagó los entierros de los miembros de El Círculo del Dedal y el Hilo muertos en un mal año y aún no ha pedido que se lo devuelvan.
+
+Los Dadores de Descanso es una hermandad de sepultureros que dirige Ulrica Doremar, escribana pública. Pretende mantener el camposanto libre de malas hierbas y ganado errante. Cuenta con Belmar Stenmoor y Gorvan Ronmoor entre sus miembros. Su peso en el lugar es escaso. La Voz Vieja vendió a Los Dadores de Descanso toda su producción de un año y solo ha entregado la mitad.
+
+La Voz Vieja es un movimiento popular, y su líder es Talvine Garravin, cambista. Los suyos trabajan para que los prestamistas rebajen el interés de los préstamos pequeños. Pocos fuera de sus puertas piensan en él.
+
+La Veleta Fiel es una liga de burgueses que lleva Kalvira Sandrake, herrera. Pocos han oído hablar de ella, y menos aún la toman en serio. Lo que busca es recibir con todos los honores a los enviados de una ciudad amiga. Cuenta a Savrin Vendrake entre los suyos.
+
+Yvanne Jarvane, pintora, habla en nombre de Los Pintores de la Luz Cálida, un círculo de artistas y músicos. Su objetivo declarado es descubrir la técnica del famoso color de un rival. Cuenta poco en las calles.
+
+Hay lazos entre vecinos que todo el mundo conoce. Gorvan Ronmoor ha estado al lado de Kessa Orlbrek en dos desastres, y estará en el siguiente. Talvine Garravin cuidó a la madre de Kalvira Sandrake durante su último invierno, y Kalvira Sandrake dice que ningún pago bastaría. Belmar Stenmoor dio cobijo a Delric Ulmoor durante una tormenta en un mal camino, y cada año se sientan a cenar a la misma mesa ese día. Adrel Durvale y Korvan Calvern discutieron dónde enterrar a un abuelo común, y la tumba no recibe visitas de ninguna de las dos ramas. Delric Ulmoor debe a Savrin Vendrake el precio de una vaca que murió cuando Delric Ulmoor la tenía a su cargo. Savrin Vendrake se llevó al mejor aprendiz de Delmira Salvane con un jornal más alto. Kessa Orlbrek y Yvanne Jarvane tienen puestos contiguos en la feria, y cada cual vigila el puesto ajeno cuando tiene que ausentarse. Adrel Durvale y Savrin Vendrake intercambian esquejes cada primavera y juran que sus huertos saben igual. Delmira Salvane y Korvan Calvern crían líneas rivales de perros, y los cachorros nunca se encuentran.
+
+RUMORES:
+1. Alguien saldó en El Ábaco Pesado una deuda anotada hace generaciones, a nombre de una familia que ya no existe.
+2. Un hombre callado con capucha se sienta cada día en el mismo sitio y observa las idas y venidas, y ha dado una moneda a un mendigo por cada nombre.
+3. Un fardo de clavos entregado en Los Dos Martillos resultó contener uno de oro, y el cliente que los encargó se niega a recogerlos.
+4. Savrin Vendrake ha empezado a elogiar a Los Pintores de la Luz Cálida en sus discursos, y Los Pintores de la Luz Cálida no lo ha pedido.
+5. Oyeron a Delric Ulmoor decir 'mientras yo viva, no' a una habitación vacía.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. Quien pagó es la última superviviente de la familia, con un nombre falso. El recibo cancela un gravamen sobre unas tierras arruinadas que ahora tiene un noble, y los agentes del noble pagarán bien por él o por el silencio de la superviviente. Cabe acompañarla ante el tribunal, o vender el recibo.
+2. Es un empadronador de una autoridad lejana que desea gravar o reclutar a este lugar, y compila en silencio una lista. Su método es pobre y la lista está llena de errores, pero el impuesto o la leva llegarán igual. Todavía se puede entrar o salir de la lista.
+3. El clavo de oro es un mensaje en un fardo: un noble envía una señal a un aliado de que está dispuesto a unirse a una conjura. El cliente es el aliado y teme que lo relacionen. El clavo puede devolverse, fundirse o usarse como cebo.
+4. Los elogios son una trampa o un cortejo: Savrin Vendrake alaba lo que Los Pintores de la Luz Cálida ya hace para reclamar parte del mérito cuando Los Pintores de la Luz Cálida logre su propósito: descubrir la técnica del famoso color de un rival. Yvanne Jarvane desconfía y preferiría que los elogios cesaran.
+5. Es la habitación donde Adrel Durvale recibió una vez una mala oferta, y Delric Ulmoor hizo allí una promesa. Delric Ulmoor escondió a Adrel Durvale de unos acreedores en un pajar durante dos noches. Si la oferta vuelve a presentarse, Delric Ulmoor hará algo imprudente para impedirlo. Si se avisa a Adrel Durvale, Delric Ulmoor será el primero en saberlo.
+
+SECRETOS:
+- Savrin Vendrake (sumo sacerdote): Se opone en silencio a un plan popular que apoya en público.
+- Delric Ulmoor (mariscal de la guardia): Represó un arroyo en un año seco, y río abajo el molino se ha parado sin que nadie sepa por qué.
+- Adrel Durvale (guardiana de los santuarios): Traza un círculo de sal alrededor de la cama desde que un forastero le hizo una advertencia.
+- Kalvira Sandrake (herrera): Un curandero le ha dicho que descanse o caerá en una larga enfermedad, y sigue trabajando.
+- Delmira Salvane (tabernera): Organiza una subasta falsa en la que el mejor postor es siempre un amigo.
+- Korvan Calvern (posadero): Soborna al encargado de la báscula del muelle y a su vez lo soborna el rival de este.
+- Belmar Stenmoor (banquero): Hizo una copia perfecta de un famoso tesoro y no sabe cuál de las dos está expuesta.
+- Enora Casvane (sacerdotisa principal): Fijó una fiesta en la fecha equivocada y disimula el error cambiando el calendario.
+- Ulrica Doremar (escribana pública): Cose hilo de oro en el dobladillo de un abrigo, una puntada al mes, para un día en que tenga que huir.
+- Talvine Garravin (cambista): Se llevó un cachorro de una camada que debía ahogarse y ha mantenido todo el asunto en silencio.
+- Yvanne Jarvane (pintora): Tapió una ventana una noche y nunca ha explicado por qué, ni a los de la casa.
+- Gorvan Ronmoor (estudioso sin cátedra): Sacó a un rival que se ahogaba de la presa del molino y nunca lo ha mencionado, por miedo a que se lo agradezcan.
+- Kessa Orlbrek (vástaga de una casa antigua): Usa material malo y lo disimula con un acabado excelente.
+
+FACCIONES EN ACCIÓN:
+- La Hermandad del Hilo de Oro (oculta: un partido de leales a la antigua dinastía), dirigida por Kessa Orlbrek. Quiere asegurarse de que ningún forastero compre en subasta las viejas propiedades familiares. Actúa puliendo la vieja armadura en el sótano la noche del gran aniversario. Influencia 2 de 5.
+- Las Manos que Reciben: actúa alzando la voz a una cuando los médicos insultan el oficio. Influencia 4 de 5.
+- El Tintero Plateado: actúa enviando cartas de presentación a cada casa sabia a su alcance. Influencia 3 de 5.
+- El Círculo del Dedal y el Hilo: actúa tejiendo una historia de virtud en torno al nombre de una viuda joven. Influencia 2 de 5.
+- Los Dadores de Descanso: actúa cavando en la helada más hondo de lo que los dolientes ven jamás. Influencia 1 de 5.
+- La Voz Vieja: actúa burlándose de los poderosos con canciones que todos conocen. Influencia 1 de 5.
+- Los Corresponsales Callados (oculta: una red de espías extranjeros), dirigida por Korvan Calvern con Delric Ulmoor. Quiere mantener abiertos los caminos para los mensajeros de la corte lejana. Actúa vistiéndose de peregrinos para cruzar la frontera sin preguntas. Influencia 3 de 5.
+- La Veleta Fiel: actúa ganando fama de sensatez por tardar siempre en hablar. Influencia 1 de 5.
+- Los Pintores de la Luz Cálida: actúa guardando un barril de sidra para cada ensayo largo. Influencia 1 de 5.
+
+RELACIONES SECRETAS:
+- Deuda: La Hermandad del Hilo de Oro entrega a El Tintero Plateado una parte de cada cuota que cobra, para devolver el préstamo con que nació.
+- Alianza: La Veleta Fiel y Los Corresponsales Callados discuten cada año sobre quién organizará la fiesta que comparten, y a la fiesta acuden las dos partes.
+- Alianza: Los Pintores de la Luz Cálida y El Círculo del Dedal y el Hilo se necesitan para sacar adelante algo frente a quienes dicen que no.
+- Secreto compartido: Ulrica Doremar y Yvanne Jarvane falsificaron una vez la misma firma, por una buena razón.
+- Rivalidad: Delmira Salvane y Enora Casvane pujaron por el mismo solar, y la subasta acabó a gritos.
+- Deuda: Las Manos que Reciben prometió a Los Pintores de la Luz Cálida una parte de cualquier herencia que reciba, y acaba de leerse un testamento.
+- Alianza: La Voz Vieja salió como garante de Los Corresponsales Callados ante quienes mandan, y Los Corresponsales Callados nunca le ha dado motivos para lamentarlo.
+- Rivalidad: Delmira Salvane avisa a la guardia cada vez que el farol de la puerta de Ulrica Doremar está apagado.
+- Lealtad: Delric Ulmoor escondió a Adrel Durvale de unos acreedores en un pajar durante dos noches.
+
+==========================================================================================

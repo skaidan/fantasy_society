@@ -1,0 +1,174 @@
+==========================================================================================
+                                     ENCLAVE: Eldton
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Pueblo
+  Semilla:                   10001
+  Contenido:                 10
+  Ubicación:                 Bosque - Recursos forestales
+  Tamaño:                    Diminuto
+  Antigüedad:                Reciente
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Silvicultura - Madera y leña
+  Afluencia de visitantes:   Muy baja - Aislamiento remoto
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Diversa - Orígenes muy variados
+  Densidad de población:     Muy dispersa
+  Liderazgo:                 Anciano hereditario
+  Fuerzas del orden:         Milicia
+  Actitud:                   Neutral - Tolerante
+  Delincuencia:              Moderada - Delincuencia media
+  Riqueza:                   Próspera
+
+ADVERSIDADES
+------------------------------------------------------------------------------------------
+    - Desastre natural - Inundación, tormenta, etc. (gravedad leve)
+    - Traición - Deslealtad o robo (gravedad moderada)
+    - Hambruna - Escasez de alimentos (gravedad leve)
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (3):
+    - Escriba
+    - Tejedor
+    - Cantero
+
+  Servicios (2):
+    - Herrero
+    - Establo
+
+  Lugares de culto (1):
+    - Altar
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Aguja Afilada (Tejedor)
+      Quien lleva el taller trabaja con la puerta abierta y habla a la obra como si pudiera responder.
+      Una persona aprendiz muy hábil superó una tarde a quien trabaja, y desde entonces comparten el banco sin mencionarlo jamás.
+    - La Brasa Negra (Herrero)
+      Un estante de cuchillos acabados reluce a lo largo de una pared, cada uno envuelto en una tela de distinto color.
+      Una vez un fuego en el edificio vecino se detuvo cuando quien lleva la forja abrió el abrevadero y dejó correr el agua por la calle.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Varek Quarrel, anciano de linaje (hombre, 72 años): gobierna
+      no deja que una vela se consuma del todo, «para dejar a la luz su dignidad»; quiere oír la verdad de alguien que tiene algo que perder
+    - Elsbet Tavbrake, capitana de la milicia (mujer, 55 años): mantiene el orden
+      lleva un cordón de repuesto para quien detiene; quiere jugar a las argollas con un forastero y hacer un amigo
+    - Gerda Redbrake, guardiana del altar (mujer, 31 años): dirige el culto
+      toca la campana a mano y cuenta los toques entre dientes; quiere ayunar una temporada sin que la alaben por ello
+    - Quilla Sernmar, tejedora (mujer, 63 años): lleva un lugar
+      La Aguja Afilada
+      asegura no haber perdido nunca a un cliente, solo haberlo extraviado; quiere vaciar los estantes de todo lo comprado con prisas
+    - Pelira Tavbrake, herrera (mujer, 28 años): lleva un lugar
+      La Brasa Negra
+      se niega a aplastar una araña en casa y la saca fuera pidiéndole perdón; quiere tener un artículo tan raro que la gente viaje para verlo
+    - Caldra Ovenmoor, pintora (mujer, 59 años): líder informal
+      pone los ojos en blanco ante cosas que a los demás ni les llaman la atención; quiere criar una vid que dé uvas en un sitio frío
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Quarrel (corriente)
+        Varek Quarrel, 72: cabeza de familia
+        Vilmara Quarrel, 21: hija
+        Virena Quarrel, 1: nieta
+    - Tavbrake (artesana)
+        Elsbet Tavbrake, 55: cabeza de familia
+        Pelira Tavbrake, 28: hija
+    - Redbrake (artesana)
+        Gerda Redbrake, 31: cabeza de familia
+        Faren Redbrake, 50: padre
+    - Sernmar (artesana)
+        Quilla Sernmar, 63: cabeza de familia
+        Keldan Sernmar, 59: esposo
+    - Ovenmoor (corriente)
+        Caldra Ovenmoor, 59: cabeza de familia
+        Arvel Ovenmoor, 57: esposo
+
+MODIFICADORES
+------------------------------------------------------------------------------------------
+  densidad de población: -9
+  adversidades: -4
+  riqueza: -4
+  delincuencia: +0
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Pueblo: Eldton
+
+UBICACIÓN: Bosque - Recursos forestales
+ANTIGÜEDAD: Reciente
+ESPECIALIDAD: Silvicultura - Madera y leña
+
+Este pueblo, de tamaño diminuto, vive sobre todo de la silvicultura y de la madera y la leña.
+La comunidad es diversa y reúne orígenes muy variados. Las casas quedan muy separadas unas de otras.
+La mayoría vive con holgura. Sus gentes son neutrales y toleran a los forasteros.
+
+El pueblo ha sufrido 3 adversidades: un desastre natural, como una inundación o una tormenta, de gravedad leve, una traición por deslealtad o robo de gravedad moderada y una hambruna por escasez de alimentos de gravedad leve.
+
+COMUNIDAD:
+- Afluencia de visitantes: Muy baja - Aislamiento remoto
+- Liderazgo: Anciano hereditario
+- Fuerzas del orden: Milicia
+- Delincuencia: Moderada - Delincuencia media
+- Riqueza de la población: Próspera
+- Actitud de la comunidad: Neutral - Tolerante
+
+ESTABLECIMIENTOS:
+Tiendas: escriba, tejedor, cantero
+Servicios: herrero, establo
+Lugares de culto: altar
+
+LUGARES DESTACADOS:
+Un taller de tejedor se llama La Aguja Afilada. Quien lleva el taller trabaja con la puerta abierta y habla a la obra como si pudiera responder. Una persona aprendiz muy hábil superó una tarde a quien trabaja, y desde entonces comparten el banco sin mencionarlo jamás.
+
+No hay que dejar de ver La Brasa Negra, una herrería. Un estante de cuchillos acabados reluce a lo largo de una pared, cada uno envuelto en una tela de distinto color. Una vez un fuego en el edificio vecino se detuvo cuando quien lleva la forja abrió el abrevadero y dejó correr el agua por la calle.
+
+GENTE:
+Varek Quarrel, un hombre ya mayor, es el anciano de linaje de Eldton. Enseguida se aprende que no deja que una vela se consuma del todo, «para dejar a la luz su dignidad». Encabeza a la familia Quarrel, gente corriente, y vive con una hija de 21 años y una nieta. Vive con la esperanza de poder oír la verdad de alguien que tiene algo que perder.
+
+Conviene preguntar por Elsbet Tavbrake, una mujer de unos cincuenta y cinco, que es la capitana de la milicia, a cargo del orden en Eldton. Aspira a jugar a las argollas con un forastero y hacer un amigo. Nació en la familia Tavbrake, gente de oficio, y vive con una hija de 28 años. Es difícil no darse cuenta de que lleva un cordón de repuesto para quien detiene.
+
+Gerda Redbrake guía el culto de Eldton como guardiana del altar. Tiene 31 años. Es de los Redbrake, gente de oficio. Vive con su padre. Lo primero que se nota es que toca la campana a mano y cuenta los toques entre dientes. Anhela ayunar una temporada sin que la alaben por ello.
+
+Quilla Sernmar tiene 63 años y trabaja como tejedora en La Aguja Afilada. Es esa clase de persona que asegura no haber perdido nunca a un cliente, solo haberlo extraviado. Nada le gustaría más que vaciar los estantes de todo lo comprado con prisas. Es de la familia Sernmar, gente de oficio, y comparte casa con su esposo.
+
+Pelira Tavbrake es una mujer joven, y está al frente de La Brasa Negra como herrera. Tiene la intención de tener un artículo tan raro que la gente viaje para verlo. De ella se dice que se niega a aplastar una araña en casa y la saca fuera pidiéndole perdón. Es la hija de Elsbet Tavbrake, cabeza de la familia Tavbrake.
+
+Caldra Ovenmoor, con 59 años, no ejerce cargo oficial en Eldton, aunque, como pintora, a menudo le piden consejo. Es alguien que pone los ojos en blanco ante cosas que a los demás ni les llaman la atención. La familia Ovenmoor, gente corriente, es la suya, y bajo su techo tiene a su esposo. Tarde o temprano pretende criar una vid que dé uvas en un sitio frío.
+
+LAZOS:
+Hay lazos entre vecinos que todo el mundo conoce. Elsbet Tavbrake avisa a la guardia cada vez que el farol de la puerta de Gerda Redbrake está apagado. Caldra Ovenmoor y Quilla Sernmar acordaron hace tiempo no pujar entre sí en las subastas, y lo han cumplido siempre. Lo de Pelira Tavbrake y Varek Quarrel empezó como una amistad, y nadie sabría decir cuándo cambió la cosa.
+
+RUMORES:
+1. Dicen que todos los clavos hechos en La Brasa Negra este mes tienen un diminuto hueco en la cabeza, y que los huecos están rellenos de cera.
+2. Aquí casi nadie cobra por mantener la paz, así que las disputas las gana quien tiene los amigos más grandes.
+3. Oyeron a una anciana que vende velas decir 'la lámpara está encendida' en la calle, y luego cerró su puesto.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. La cera sella un grano de una medicina que un constructor ha pedido meter en las vigas de una casa para protegerla de la podredumbre. Funciona. Pero el constructor usa también los clavos para meter algo más en una casa que piensa robar. Cabe hallar la casa, o comprar el secreto.
+2. Un viejo pendenciero se ha erigido en juez y brazo ejecutor, y cobra veredictos que siempre favorecen a quien paga. El último dejó a una forastera sin sus bienes, y su familia llega en una semana. Se puede anular por las buenas, o dejar que los suyos lo arreglen a su manera.
+3. El Cuervo Gris, que dirige Pelira Tavbrake, quiere averiguar qué juez se puede comprar antes del próximo juicio. Actúa procurando que un testigo no recuerde nada. Es una frase en clave: cuando la lámpara está encendida, esta noche hay un trabajo. La anciana es mensajera, no miembro, y no tiene idea de qué trabajo es. Quien siga el cierre del puesto llegará al siguiente eslabón.
+
+SECRETOS:
+- Varek Quarrel (anciano de linaje): Prometió dejar el cargo en cierta fiesta y espera que todos lo hayan olvidado.
+- Elsbet Tavbrake (capitana de la milicia): Tomó una vez la palabra de un mentiroso notorio contra un testigo honrado, y el honrado sigue en desgracia.
+- Gerda Redbrake (guardiana del altar): Guarda un libro prohibido escondido en una panera.
+- Quilla Sernmar (tejedora): Organiza una subasta falsa en la que el mejor postor es siempre un amigo.
+- Pelira Tavbrake (herrera): Conserva la hoja de un árbol que no crece cerca de aquí y no sabe decir cómo llegó a sus manos.
+- Caldra Ovenmoor (pintora): Lleva una bolsita de semillas en el bolsillo y planta una en cada solar vacío, sin permiso.
+
+FACCIONES EN ACCIÓN:
+- El Cuervo Gris (oculta: una banda criminal), dirigida por Pelira Tavbrake con Quilla Sernmar. Quiere averiguar qué juez se puede comprar antes del próximo juicio. Actúa procurando que un testigo no recuerde nada. Influencia 3 de 5.
+
+RELACIONES SECRETAS:
+- Viejo rencor: El Cuervo Gris culpa a Varek Quarrel de que fracasara una fiesta de la cosecha tras meses de preparativos.
+- Rivalidad: Elsbet Tavbrake y Varek Quarrel pujaron por el mismo solar, y la subasta acabó a gritos.
+
+==========================================================================================

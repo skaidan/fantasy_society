@@ -88,7 +88,7 @@ MARKET_DISTRICTS = frozenset({"Market Square"})
 NOBLE_LANDMARKS = frozenset({"Castle/Fortress", "Grand Palace"})
 NOBLE_GOVERNMENT_BUILDINGS = frozenset({"Royal Palace"})
 # Kinds of faction that need a noble house (and the court and the household of one)
-NOBLE_FACTIONS = frozenset({"noble", "court", "household"})
+NOBLE_FACTIONS = frozenset({"noble", "court", "household", "rival_house"})
 
 # Chance that a councillor, officer or informal leader founds a noble family when the map has
 # noble estates and the role would not give one: 5% plus 1% for each estate, at most 30%

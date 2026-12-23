@@ -13,6 +13,7 @@ from collections import Counter
 from collections.abc import Sequence
 
 from .content import added, framed, framed_order, settlement_key
+from .faction_goals_10 import PHRASES_10
 from .i18n import Language, a_en, join_en, join_es
 from .models import Faction, Person, Relation, Settlement
 from .report import Item, Items, Section
@@ -44,6 +45,10 @@ KIND_PHRASE = {
         "court": "un partido de la corte",
     },
 }  # fmt: skip
+# Content version 10: the phrase of each new kind
+for _kind, (_en, _es) in PHRASES_10.items():
+    KIND_PHRASE[Language.EN][_kind] = _en
+    KIND_PHRASE[Language.ES][_kind] = _es
 
 KIND_LABEL = {
     Language.EN: {

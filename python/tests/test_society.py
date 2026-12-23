@@ -257,11 +257,14 @@ def test_the_leadership_is_covered_in_every_settlement(pool):
             else LEADERSHIP[label]
         )
         roles = roles_of(s)
+        # from content version 10 well-known residents with no office are informal leaders too
+        extras = s.content >= 10
         if rule.kind == "council":
             assert 3 <= roles["councillor"] <= 5, (s.settlement_type, s.seed)
-            assert roles["ruler"] == roles["informal_leader"] == 0
+            assert roles["ruler"] == 0 and (extras or roles["informal_leader"] == 0)
         elif rule.kind == "informal":
-            assert roles["informal_leader"] == 1 and roles["ruler"] == 0
+            assert roles["informal_leader"] >= 1 if extras else roles["informal_leader"] == 1
+            assert roles["ruler"] == 0
         else:
             assert roles["ruler"] == 1 and roles["councillor"] == 0
 

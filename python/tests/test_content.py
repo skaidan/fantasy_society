@@ -13,6 +13,7 @@ import dataclasses
 import importlib
 import importlib.util
 import json
+import re
 import sys
 from collections.abc import Callable, Iterator
 from contextlib import contextmanager
@@ -27,6 +28,7 @@ from fantasy_lore import EnclaveGenerator, SettlementType, content, tables
 from fantasy_lore.cli import main
 from fantasy_lore.dice import DiceRoller
 from fantasy_lore.enclave import settlement_to_dict
+from fantasy_lore.faction_goals import NEW_KINDS
 from fantasy_lore.formatting import settlement_full
 from fantasy_lore.i18n import Language
 from fantasy_lore.world_run import run_world
@@ -55,20 +57,20 @@ def _the_version_is_restored():
 # -- the API -------------------------------------------------------------------------------------
 
 
-def test_the_latest_version_is_nine_and_version_one_is_still_the_first_release():
-    assert content.CONTENT_VERSION == 9
+def test_the_latest_version_is_ten_and_version_one_is_still_the_first_release():
+    assert content.CONTENT_VERSION == 10
     settlement = EnclaveGenerator().generate_settlement(SettlementType.CITY, seed=3)
-    assert settlement.content == 9
-    assert settlement_to_dict(settlement)["content"] == 9
+    assert settlement.content == 10
+    assert settlement_to_dict(settlement)["content"] == 10
     old = EnclaveGenerator().generate_settlement(SettlementType.CITY, seed=3, content=1)
     assert old.content == 1 and settlement_to_dict(old)["content"] == 1
 
 
-@pytest.mark.parametrize("bad", [0, -1, 10, 99])
+@pytest.mark.parametrize("bad", [0, -1, 11, 99])
 def test_a_version_that_does_not_exist_is_an_error_with_a_clear_message(bad):
     with pytest.raises(content.ContentVersionError, match=f"content version {bad} does not exist"):
         EnclaveGenerator().generate_settlement(SettlementType.VILLAGE, seed=1, content=bad)
-    with pytest.raises(ValueError, match="choose a number from 1 to 9"):
+    with pytest.raises(ValueError, match="choose a number from 1 to 10"):
         EnclaveGenerator().generate_multiple(2, seed=1, content=bad)
 
 
@@ -85,7 +87,7 @@ def test_the_default_is_the_latest_and_a_block_chooses_a_version():
         with content.using_content(None):  # no change
             assert content.current() == 1
     assert content.current() == content.latest()
-    with pytest.raises(content.ContentVersionError), content.using_content(10):
+    with pytest.raises(content.ContentVersionError), content.using_content(11):
         pass
 
 
@@ -181,7 +183,7 @@ def test_cli_content_option(capsys):
 
 
 @pytest.mark.parametrize("command", [["generate"], ["world", str(WHOLE), "-o", "unused"]])
-@pytest.mark.parametrize("bad", ["0", "10", "-3", "one", "1.5"])
+@pytest.mark.parametrize("bad", ["0", "11", "-3", "one", "1.5"])
 def test_cli_rejects_a_version_that_does_not_exist(capsys, command, bad):
     assert main([*command, "--content", bad]) == 2
     error = capsys.readouterr().err
@@ -198,7 +200,7 @@ def test_cli_world_accepts_content(tmp_path, capsys):
 
 def test_run_world_rejects_a_version_that_does_not_exist(tmp_path):
     with pytest.raises(content.ContentVersionError):
-        run_world(WHOLE, tmp_path / "w", content=10, say=lambda _line: None)
+        run_world(WHOLE, tmp_path / "w", content=11, say=lambda _line: None)
     assert not (tmp_path / "w").exists()
 
 
@@ -574,6 +576,9 @@ def test_every_pool_lists_its_versions_in_order_and_starts_in_version_one(slots)
         assert versions == sorted(versions), slot.name
         # the variants of a template that a later version added start in that version
         start = content.since(slot.holder) if dataclasses.is_dataclass(slot.holder) else 1
+        if re.match(r"faction_goals\.(GOALS|METHODS)\[(\w+)\]", slot.name):
+            kind = slot.name.split("[")[1].rstrip("]")
+            start = 10 if kind in NEW_KINDS else 1  # a kind of version 10 has no older option
         assert versions[0] == start, slot.name
         assert max(versions) <= content.CONTENT_VERSION, slot.name
 

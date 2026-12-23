@@ -1,0 +1,210 @@
+==========================================================================================
+                                    ENCLAVE: Hrothacre
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Villa
+  Semilla:                   10003
+  Contenido:                 10
+  Ubicación:                 Llanuras
+  Tamaño:                    Mediano
+  Antigüedad:                Reciente
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Estratégica - Control del territorio
+  Afluencia de visitantes:   Moderada - Flujo regular
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Mixta
+  Densidad de población:     Moderada
+  Liderazgo:                 Líder electo
+  Fuerzas del orden:         Guardia local
+  Actitud:                   Amistosa
+  Delincuencia:              Muy alta
+  Riqueza:                   Pobre
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (9):
+    - Fabricante de armaduras
+    - Alquimista
+    - Artesano del cuero
+    - Calderero
+    - Panadero
+    - Carnicero
+    - Alfarero
+    - Taberna
+    - Posada
+
+  Servicios (2):
+    - Herrero
+    - Curandero
+
+  Lugares de culto (1):
+    - Santuario
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - Las Nueve Cabras (Taberna)
+      Fuera cuelga un farol de cristal verde cuya luz enfermiza es, juran los habituales, totalmente a propósito.
+      Una disputa por un guiso acabó una vez con los dos bandos compartiendo la olla, y la receta no ha cambiado desde entonces.
+    - Las Siete Herraduras (Herrero)
+      Cada hoja sale de la forja con una marca diminuta escondida junto a la empuñadura, y quien lleva la forja no quiere decir qué significa.
+      Alguien que cantaba pidió una espada que sonara al blandirla; quien forja ahuecó la empuñadura, y todavía zumba con un aire propio.
+    - Santuario de la Piedra Oculta (Santuario)
+      Un plato de aceite arde en un nicho, y quienes pasan lo rellenan con botellitas que llevan para eso.
+      Una vez al año la gente de los alrededores se reúne aquí para compartir una comida, y el primer bocado se aparta siempre para quien falta.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Kirsel Ulmoor, alcaldesa (mujer, 43 años): gobierna
+      no come nada que tenga más de dos patas; quiere ganarse la confianza de los vecinos del otro lado de la frontera
+    - Amelin Morvane, sargento de la guardia (mujer, 41 años): mantiene el orden
+      saluda con una inclinación al ladrón sorprendido y le da las gracias por el ejercicio; quiere entrar en la bodega oscura que toda la casa evita
+    - Korvan Ulmoor, guardián del santuario (hombre, 38 años): dirige el culto
+      El Santuario de la Piedra Oculta
+      deja que la vela se consuma hasta el cabo antes de abrir las puertas; quiere hacer las paces con algo que se dijo junto a un lecho de muerte
+    - Marsia Belcast, tabernera (mujer, 29 años): lleva un lugar
+      Las Nueve Cabras
+      inclina la balanza con el pulgar y luego retira el pulgar con ostentación; quiere plantar un árbol para la sombra de otro
+    - Delric Jorrimar, herrero (hombre, 50 años): lleva un lugar
+      Las Siete Herraduras
+      pule todo el día la misma estantería, lo necesite o no; quiere probar un plato de cada clase de comida que ofrecen los caminos de los mercaderes
+    - Bartol Carvane, capitán de mercenarios (hombre, 44 años): líder informal
+      es más feliz con niebla, y está hosco bajo un sol brillante; quiere ganar el concurso de tiro al mejor arquero de otra compañía
+    - Edmar Yenbrek, maestro artesano (hombre, 36 años): líder informal
+      huele a leña quemada y a lana mojada haga el tiempo que haga; quiere tener una parte de un barco que de verdad vuelva a puerto
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Ulmoor (corriente)
+        Kirsel Ulmoor, 43: cabeza de familia
+        Korvan Ulmoor, 38: esposo
+    - Morvane (corriente)
+        Amelin Morvane, 41: cabeza de familia
+        es la última de su linaje aquí y mantiene abierta la vieja casa
+    - Belcast (artesana)
+        Marsia Belcast, 29: cabeza de familia
+        Drumil Belcast, 32: esposo
+        Roderic Belcast, 10: hijo
+        Orrin Belcast, 0: hijo
+    - Jorrimar (artesana)
+        Delric Jorrimar, 50: cabeza de familia
+        Yorric Jorrimar, 34: hijo
+    - Carvane (pobre)
+        Bartol Carvane, 44: cabeza de familia
+        Benna Carvane, 66: madre
+    - Yenbrek (artesana)
+        Edmar Yenbrek, 36: cabeza de familia
+        Irena Yenbrek, 62: madre
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Mesa de los Vigilantes (hermandad de vigilantes; influencia 2 de 5): dirige Amelin Morvane
+      Objetivo: asegurar que cada arresto se anote y que cada preso sea visto por un escribiente
+    - La Orden del Mortero y la Mano (orden de sanadores y herbolarios; influencia 2 de 5): dirige Korvan Ulmoor
+      Objetivo: conseguir un donativo anual de una familia rica agradecida por una cura
+    - El Pozo Verde (liga de campesinos; influencia 1 de 5): dirige Bartol Carvane
+      Miembros: Edmar Yenbrek
+      Objetivo: evitar que los jóvenes se marchen a la ciudad
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Alianza: Edmar Yenbrek - Kirsel Ulmoor
+    - Rivalidad: Bartol Carvane - Delric Jorrimar
+    - Alianza: Korvan Ulmoor - Marsia Belcast
+    - Viejo rencor: El Pozo Verde - La Orden del Mortero y la Mano
+    - Alianza: Amelin Morvane - Edmar Yenbrek
+    - Rivalidad: Bartol Carvane - Korvan Ulmoor
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Villa: Hrothacre
+
+UBICACIÓN: Llanuras
+ANTIGÜEDAD: Reciente
+ESPECIALIDAD: Estratégica - Control del territorio
+
+Esta villa, de tamaño mediano, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.
+
+COMUNIDAD:
+- Afluencia de visitantes: Moderada - Flujo regular
+- Demografía: Mixta
+- Densidad de población: Moderada
+- Liderazgo: Líder electo
+- Fuerzas del orden: Guardia local
+- Delincuencia: Muy alta
+- Riqueza: Pobre
+- Actitud: Amistosa
+
+ESTABLECIMIENTOS:
+Tiendas: fabricante de armaduras, alquimista, artesano del cuero, calderero, panadero, carnicero, alfarero, taberna, posada
+Servicios: herrero, curandero
+Lugares de culto: santuario
+
+LUGARES DESTACADOS:
+Cualquier visitante oirá hablar de Las Nueve Cabras, una taberna. Fuera cuelga un farol de cristal verde cuya luz enfermiza es, juran los habituales, totalmente a propósito. Una disputa por un guiso acabó una vez con los dos bandos compartiendo la olla, y la receta no ha cambiado desde entonces.
+
+No hay que dejar de ver Las Siete Herraduras, una herrería. Cada hoja sale de la forja con una marca diminuta escondida junto a la empuñadura, y quien lleva la forja no quiere decir qué significa. Alguien que cantaba pidió una espada que sonara al blandirla; quien forja ahuecó la empuñadura, y todavía zumba con un aire propio.
+
+Tampoco hay que olvidar el Santuario de la Piedra Oculta. Un plato de aceite arde en un nicho, y quienes pasan lo rellenan con botellitas que llevan para eso. Una vez al año la gente de los alrededores se reúne aquí para compartir una comida, y el primer bocado se aparta siempre para quien falta.
+
+GENTE:
+Kirsel Ulmoor ha visto pasar 43 inviernos y gobierna Hrothacre como alcaldesa. Es cabeza de la familia Ulmoor, gente corriente, y tiene a su esposo en casa. Quien la conoce nota que no come nada que tenga más de dos patas. Tiene la intención de ganarse la confianza de los vecinos del otro lado de la frontera.
+
+Amelin Morvane tiene 41 años y vela por el orden de Hrothacre como sargento de la guardia. Es de los Morvane, gente corriente. Es la última de su linaje aquí y mantiene abierta la vieja casa. Sueña con el día en que pueda entrar en la bodega oscura que toda la casa evita. Hay algo que conviene saber: saluda con una inclinación al ladrón sorprendido y le da las gracias por el ejercicio.
+
+Entre quienes cuentan aquí está Korvan Ulmoor, de 38 años, que tiene el Santuario de la Piedra Oculta a su cuidado y dirige allí el culto. Se ha propuesto hacer las paces con algo que se dijo junto a un lecho de muerte. Es el esposo de Kirsel Ulmoor, cabeza de la familia Ulmoor. Dicen que deja que la vela se consuma hasta el cabo antes de abrir las puertas.
+
+Marsia Belcast (29) es la tabernera de Las Nueve Cabras. Lo que más desea es plantar un árbol para la sombra de otro. Enseguida se aprende que inclina la balanza con el pulgar y luego retira el pulgar con ostentación. Los Belcast, su familia, son gente de oficio. En su casa tiene a su esposo y dos hijos.
+
+Conviene preguntar por Delric Jorrimar, un hombre de cincuenta y pocos, que responde de Las Siete Herraduras como herrero. Es esa clase de persona que pule todo el día la misma estantería, lo necesite o no. Viene de la familia Jorrimar, gente de oficio, y comparte su mesa con un hijo de 34 años. Anhela probar un plato de cada clase de comida que ofrecen los caminos de los mercaderes.
+
+Bartol Carvane, de 44 años, no ocupa ningún cargo en Hrothacre, pero, como capitán de mercenarios, es a quien todos acuden. Vive con su madre, dentro de la familia Carvane, gente de pocos recursos. Lo primero que se nota es que es más feliz con niebla, y está hosco bajo un sol brillante. Nada le gustaría más que ganar el concurso de tiro al mejor arquero de otra compañía.
+
+Edmar Yenbrek, con 36 años, no lleva título en Hrothacre, pero, como maestro artesano, habla en nombre de muchos. Busca la manera de tener una parte de un barco que de verdad vuelva a puerto. Es de la familia Yenbrek, gente de oficio, y comparte casa con su madre. Es alguien que huele a leña quemada y a lana mojada haga el tiempo que haga.
+
+FACCIONES:
+La Mesa de los Vigilantes es una hermandad de vigilantes, y su líder es Amelin Morvane, sargento de la guardia. Su meta es asegurar que cada arresto se anote y que cada preso sea visto por un escribiente. Se la oye de vez en cuando y pocas veces se la obedece.
+
+Korvan Ulmoor, guardián del santuario, es quien encabeza La Orden del Mortero y la Mano, una orden de sanadores y herbolarios. Tiene poco peso, aunque hay quien le hace caso. Su propósito declarado es conseguir un donativo anual de una familia rica agradecida por una cura. El Pozo Verde enseña a sus jóvenes que La Orden del Mortero y la Mano le hizo trampa, y La Orden del Mortero y la Mano enseña lo mismo sobre El Pozo Verde.
+
+Bartol Carvane, capitán de mercenarios, dirige El Pozo Verde, una liga de campesinos. Edmar Yenbrek está entre sus miembros. Apenas cuenta en el lugar. Quiere evitar que los jóvenes se marchen a la ciudad.
+
+Hay lazos entre vecinos que todo el mundo conoce. Una acusación de robo contra Edmar Yenbrek se vino abajo cuando Kirsel Ulmoor juró dónde había pasado Edmar Yenbrek aquella noche. Delric Jorrimar abrió un negocio que vende justo lo que vende Bartol Carvane, tres puertas más allá. Cuando pasaron por alto a Korvan Ulmoor y a Marsia Belcast para el mismo puesto, se juraron que no volvería a ocurrir. Amelin Morvane vendió una herramienta a Edmar Yenbrek al precio de coste, y desde entonces Edmar Yenbrek le manda clientes sin parar. Bartol Carvane y Korvan Ulmoor compiten por el favor de quienes mandan con regalos que son mayores cada año.
+
+RUMORES:
+1. Los viajeros dicen que hay en la llanura un solo árbol que nadie plantó, y que quienes descansan bajo él sueñan con agua.
+2. Los viajeros dicen que la posada sirve un guiso que sabe distinto cada noche, y que el cocinero no quiere decir qué lleva.
+3. Edmar Yenbrek y Kirsel Ulmoor son siempre los primeros en llegar cuando hay visita en la otra casa, y los últimos en irse.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. El árbol crece sobre un arroyo subterráneo, y sus raíces beben del agua. Los sueños son obra de la sed y la sombra. Una persona lista que cavara a su lado hallaría un manantial capaz de servir a toda la región, y unos cuantos ya tienen la misma idea.
+2. El cocinero se las arregla con lo que los acreedores aún no han embargado, y su ingenio es lo único que mantiene abierta la posada. El posadero está casi en quiebra. Un mecenas generoso podría salvarla, o un comerciante podría comprar las deudas a bajo precio.
+3. Sea cual sea el motivo antiguo, hoy se sostienen porque se necesitan para conservar lo que tienen. Si cae Edmar Yenbrek, caerá Kirsel Ulmoor; quien pida un favor a cualquiera contraerá una deuda con los dos.
+
+SECRETOS:
+- Kirsel Ulmoor (alcaldesa): Guarda un libro de lo que otros deben a la comunidad y ha anulado en silencio muchas de esas deudas.
+- Amelin Morvane (sargento de la guardia): Sabe que el sello de cierto funcionario se ha falsificado, y espera que se lo pregunten.
+- Korvan Ulmoor (guardián del santuario): Teme profundamente la oscuridad del santuario por la noche y una criada, obligada a callar, le deja una lámpara encendida.
+- Marsia Belcast (tabernera): Dio su palabra a un rival de que cierta cosa nunca se diría, y la cumple, aunque limpiaría su nombre.
+- Delric Jorrimar (herrero): Tiene un trato con la guardia: una comida gratis a cambio de hacer la vista gorda.
+- Bartol Carvane (capitán de mercenarios): Prometió guardar el secreto de un viejo camarada y ha empezado a preguntarse a quién se debe la verdad.
+- Edmar Yenbrek (maestro artesano): Aprendió un truco para tragar una espada que es solo una hoja ingeniosa, y nunca ha tenido valor para explicarlo.
+
+FACCIONES EN ACCIÓN:
+- La Mesa de los Vigilantes: actúa remendándose unos a otros las botas y capas cuando la paga se retrasa. Influencia 2 de 5.
+- La Orden del Mortero y la Mano: actúa marcando cada remedio con un hilo de color para distinguirlos. Influencia 2 de 5.
+- El Cuervo Dorado (oculta: una banda criminal), dirigida por Marsia Belcast con Delric Jorrimar. Quiere conocer las costumbres de la casa más rica del lugar. Actúa eligiendo a sus víctimas entre quienes no se atreven a quejarse. Influencia 5 de 5.
+- El Pozo Verde: actúa compartiendo la noticia de cada venta, buena o mala, en menos de una hora. Influencia 1 de 5.
+
+RELACIONES SECRETAS:
+- Deuda: La Mesa de los Vigilantes sostiene que la plata entregada a El Pozo Verde fue un préstamo, y tiene testigos.
+- Viejo rencor: El Cuervo Dorado y La Orden del Mortero y la Mano no se sientan a la misma mesa desde que una boda entre sus familias acabó a golpes.
+- Deuda: Amelin Morvane debe a El Cuervo Dorado cuarenta monedas de plata y la promesa de asistir a su próxima reunión.
+- Viejo rencor: El Cuervo Dorado y La Mesa de los Vigilantes se separaron hace mucho, y cada parte lo cuenta de otra manera.
+
+==========================================================================================

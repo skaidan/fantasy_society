@@ -16,10 +16,12 @@ remain and neighbours do not take the same shape.
 """
 
 import re
+from collections.abc import Sequence
 from dataclasses import dataclass
 
 from .city_profile import DISTRICT_TYPES
-from .content import visible
+from .content import added, current, since, visible
+from .district_lore_10 import MODERATE_10
 from .i18n import Language, district_name
 from .models import District
 
@@ -540,6 +542,11 @@ EMPTY_ES = [
     "{name}, {desc}, no tiene habitantes.",
     "{name} está vacío: {desc} sin un solo habitante.",
 ]
+
+# Content version 10 tells no wealth for a district of moderate wealth (see ``district_lore_10``)
+for _flavour, _pairs in MODERATE_10.items():
+    BODIES[_flavour, "Moderate"] += [added(10, pair) for pair in _pairs]
+
 EMPTY_WORDS_EN = {"Rich": "wealthy", "Moderate": "modest means", "Poor": "poor"}
 EMPTY_WORDS_ES = {"Rich": "acomodado", "Moderate": "medios modestos", "Poor": "pobre"}
 
@@ -572,6 +579,21 @@ def flavour_of(district: District) -> str:
     if district.id is None and district.name in ROLLED:
         return ROLLED[district.name][0]
     return "mixed"
+
+
+def variants_of(key: tuple[str, str]) -> Sequence[tuple[str, str]]:
+    """The sentences of a flavour and wealth that the content version may draw; from version 10
+    a district of moderate wealth uses only the sentences that say nothing of its means."""
+    variants = visible(BODIES[key])
+    if key[1] == "Moderate" and current() >= 10:
+        return [v for v in variants if since(v) >= 10]
+    return variants
+
+
+def tells_wealth(wealth: str) -> bool:
+    """Whether the text names a wealth: always before content version 10, then only when it is
+    rich or poor."""
+    return wealth != "Moderate" or current() < 10
 
 
 def _wealth(district: District) -> str:
@@ -610,7 +632,7 @@ def plan_districts(districts: list[District]) -> list[Plan]:
         empty = district.inhabitants == 0
         key = (flavour_of(district), _wealth(district))
         taken = used.setdefault(key, set())
-        variants = visible(BODIES[key])
+        variants = variants_of(key)
         body = 0
         if not empty:
             order = [(len(taken) + k) % len(variants) for k in range(len(variants))]
@@ -711,6 +733,8 @@ def _empty_description(district: District, language: Language) -> str:
     kinds = KIND_EN if language is Language.EN else KIND_ES
     a_kind, kind = kinds[flavour_of(district)]
     wealth = _wealth(district)
+    if not tells_wealth(wealth):
+        return a_kind
     if language is Language.EN:
         return {
             "Rich": f"a wealthy {kind}",
@@ -733,7 +757,7 @@ def district_paragraph(district: District, plan: Plan, language: Language) -> st
         return template.format(name=start, mid=mid, desc=_empty_description(district, language))
     app, tail = _size_phrases(district, language, plan)
     tail = _agree(tail, plural)
-    pair = visible(BODIES[(flavour_of(district), _wealth(district))])[plan.body]
+    pair = variants_of((flavour_of(district), _wealth(district)))[plan.body]
     template = _agree(pair[0 if en else 1], plural)
     return template.format(name=start, app=app, tail=tail)
 

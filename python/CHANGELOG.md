@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+- Added: content version 10, the latest and the new default. A settlement has about twice as many
+  factions (village 1 to 3, trading post and fortification 2 to 4, villa 4 to 6, city 6 to 9,
+  capital 10 to 14) and 36 new kinds of faction join the 14 old ones (`faction_goals.NEW_KINDS`),
+  each with its names, goals, methods and phrase in English and Spanish and its own rules for where
+  it can appear, who can lead it and whether it is hidden (`society_factions_10`). The larger
+  settlements have more named people to lead them (`society_notables_10`: well-known residents with
+  no office). The text no longer names a moderate wealth: a district of moderate wealth is told by
+  what it does (`district_lore_10`) and the list of districts leaves the wealth out; rich and poor
+  are still told, and the data keeps the field. `content=1` to `content=9` give byte for byte what
+  they gave before.
 - Added: content version 9, the latest and the new default. The frames of the people, the faction
   and the place paragraphs are no longer chosen by position (the first person of every settlement
   opened the same way): from version 9 on `content.framed` walks the options in an order that

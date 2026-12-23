@@ -1,0 +1,373 @@
+==========================================================================================
+                                 SETTLEMENT: Darkborough
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CITY
+  Seed:                10011
+  Content:             10
+  Location:            Crossroads
+  Size:                Large
+  Age:                 Ancient
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Mixed - Balanced development
+  Visitor Flow:        Very High - Major destination
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Homogeneous
+  Population:          High - Urban density
+  Leadership:          Theocracy
+  Law Enforcement:     Overwhelming
+  Attitude:            Welcoming
+  Crime Rate:          Moderate
+  Wealth:              Poor
+
+DISTRICTS
+------------------------------------------------------------------------------------------
+    - Craftsman District: Large, Poor
+    - Common District: Large, Poor
+    - Market Square: Small, Poor
+    - Administrative Center: Large, Rich
+    - Noble Quarter: Large, Poor
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (20):
+    - Library
+    - Mason
+    - Baker
+    - Butcher
+    - Jeweler
+    - Blacksmith
+    - Tinker
+    - Stables
+    - Herbalist
+    - Tavern
+    - Scribe
+    - Leatherworker
+    - Weaver
+    - Potter
+    - Inn
+    - Armor Smith
+    - Carpenter
+    - Tailor
+    - Alchemist
+    - Bank
+
+  Services (8):
+    - Healers
+    - Information Broker
+    - Blacksmith
+    - Inn
+    - Banking
+    - Guides
+    - Stables
+    - Caravan Master
+
+  Worship Places (5):
+    - Shrines
+    - Cathedral
+    - Altars
+    - Sacred Sites
+    - Great Temple
+
+  Landmarks (3):
+    - Bridges
+    - Theater
+    - Market Hall
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Two Hammers (Blacksmith)
+      A hawk sits on the roof ridge and flies off at the first blow of the hammer each morning.
+      A trick of the draught makes the flames in the forge lean toward whoever is lying, and the smith is said to charge less when they do.
+    - The Rusty Mug (Tavern)
+      A drum under the bar is struck once at closing time, and the regulars obey it as if it were law.
+      Someone in the cloth trade lost a caravan's whole cargo at cards here and won it back the next evening at the same table.
+    - The Wandering Key (Inn)
+      The scent of fresh-baked bread drifts through the house at the same hour every night, though no oven is lit.
+      Two builders who disliked each other worked on opposite halves of the roof, and the ridge, where they met, is a hand's width higher on one side.
+    - The Heavy Abacus (Bank)
+      The vault has a second, smaller door beside the large one, and nobody has ever seen it opened.
+      The founder wrote the house rules on the inside of a hat and forgot them there for a year.
+    - Temple of the Quiet Hand (Great Temple)
+      Candle stubs are collected in a basket and melted down each season into one great taper.
+      A vow made here by two quarrelling families is still read aloud on the same day each year, and neither family remembers the cause of the quarrel.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Savrin Vendrake, high priest (man, 69 years): rules
+      Craftsman District
+      carries a small stone that was a gift from a rival and keeps it in plain view; wants to understand why one prayer was answered and another was not
+    - Delric Ulmoor, marshal of the guard (man, 49 years): keeps order
+      Common District
+      carries a heavy lantern in daylight, "to find the dark corners"; wants to leave the workbench to somebody who loves it as much
+    - Adrel Durvale, keeper of the shrines (woman, 43 years): leads worship
+      Common District
+      never sleeps past the first light and counts it a lapse when she does; wants to lead a procession in which everybody walks in step, for once
+    - Kalvira Sandrake, smith (woman, 47 years): runs a place
+      The Two Hammers; Craftsman District
+      invents small tools nobody needs and gives them away; wants to find the one who left the garland on her door
+    - Delmira Salvane, tavern keeper (woman, 64 years): runs a place
+      The Rusty Mug; Craftsman District
+      polishes the same shelf all day whether it needs it or not; wants to learn how to stand and walk straight again
+    - Korvan Calvern, innkeeper (man, 32 years): runs a place
+      The Wandering Key; Craftsman District
+      keeps a jar of nails for repairs that have not yet broken; wants to share a good harvest with those who had a bad one
+    - Belmar Stenmoor, banker (man, 44 years): runs a place
+      The Heavy Abacus; Administrative Center
+      wades into every stream just to feel how cold it is; wants to get one honest stranger to come back a second time
+    - Enora Casvane, senior priestess (woman, 36 years): runs a place
+      The Temple of the Quiet Hand; Common District
+      keeps the first coin earned in a pouch round the neck; wants to make the festival of the year so joyful that nobody remembers the cold
+    - Ulrica Doremar, public scribe (woman, 47 years): informal leader
+      Craftsman District
+      never begins anything on a day with a number she dislikes; wants to stay warm on the coldest night of the year with nothing but a blanket
+    - Talvine Garravin, moneychanger (woman, 56 years): informal leader
+      Administrative Center
+      lays out the goods anew every morning in a different order, "to keep them awake"; wants to embroider a scene of the hills that looks like the real thing
+    - Yvanne Jarvane, painter (woman, 63 years): informal leader
+      Market Square
+      wears a solemn face at feasts and a merry one at burials; wants to give a stranger the best seat by the fire
+    - Gorvan Ronmoor, scholar without a chair (man, 30 years): informal leader
+      Craftsman District
+      mutters a number whenever somebody lies, and nobody knows what it counts; wants to teach what he knows to somebody willing to listen
+    - Kessa Orlbrek, scion of an old house (woman, 47 years): informal leader
+      Administrative Center
+      visits the sick with soup and leaves before the thanks; wants to bring a surprise dish to the feast that silences the table
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Vendrake (common) - Craftsman District
+        Savrin Vendrake, 69: head of the family
+        Orsela Vendrake, 70: wife
+        Sendra Vendrake, 37: daughter
+    - Ulmoor (craft) - Common District
+        Delric Ulmoor, 49: head of the family
+        Garmina Ulmoor, 43: wife
+        Odmar Ulmoor, 12: son
+        Ottilie Ulmoor, 10: daughter
+    - Durvale (craft) - Common District
+        Adrel Durvale, 43: head of the family
+        Fabrel Durvale, 34: sister
+    - Sandrake (craft) - Craftsman District
+        Kalvira Sandrake, 47: head of the family
+        Brisen Sandrake, 18: son
+        Halvira Sandrake, 12: daughter
+    - Salvane (common) - Craftsman District
+        Delmira Salvane, 64: head of the family
+        is saving to bring someone here and lives alone until then
+    - Calvern (craft) - Craftsman District
+        Korvan Calvern, 32: head of the family
+        Quenna Calvern, 8: daughter
+    - Stenmoor (merchant) - Administrative Center
+        Belmar Stenmoor, 44: head of the family
+        Kaelin Stenmoor, 47: wife
+    - Casvane (common) - Common District
+        Enora Casvane, 36: head of the family
+        Esben Casvane, 56: father
+    - Doremar (craft) - Craftsman District
+        Ulrica Doremar, 47: head of the family
+        Talbor Doremar, 44: husband
+        Sigrun Doremar, 67: mother
+        Yselda Doremar, 14: daughter
+    - Garravin (craft) - Administrative Center
+        Talvine Garravin, 56: head of the family
+        Stellan Garravin, 24: son
+    - Jarvane (craft) - Market Square
+        Yvanne Jarvane, 63: head of the family
+        Helmer Jarvane, 65: husband
+        Ermina Jarvane, 89: mother
+        Camrin Jarvane, 45: son
+    - Ronmoor (common) - Craftsman District
+        Gorvan Ronmoor, 30: head of the family
+        Berit Ronmoor, 31: sister
+    - Orlbrek (merchant) - Administrative Center
+        Kessa Orlbrek, 47: head of the family
+        Drumil Orlbrek, 47: husband
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Hands That Catch (circle of midwives and wise women; influence 4 of 5): led by Adrel Durvale
+      Aim: gain the trust of every mother in the settlement, rich or poor
+    - The Silver Inkwell (circle of scholars; influence 3 of 5): led by Enora Casvane
+      Aim: win over the villagers who think the school practises witchcraft
+    - The Thimble and Thread Circle (circle of widows; influence 2 of 5): led by Delmira Salvane
+      Members: Belmar Stenmoor, Gorvan Ronmoor
+      Aim: run the small trade that the late husband left without losing it
+    - The Rest Givers (brotherhood of gravediggers; influence 1 of 5): led by Ulrica Doremar
+      Members: Belmar Stenmoor, Gorvan Ronmoor
+      Aim: keep the burial ground free of weeds and wandering cattle
+    - The Old Voice (popular movement; influence 1 of 5): led by Talvine Garravin
+      Aim: make the moneylenders cut the interest on small loans
+    - The Faithful Weathervane (league of burghers; influence 1 of 5): led by Kalvira Sandrake
+      Members: Savrin Vendrake
+      Aim: host the envoys of a friendly city with all due honour
+    - The Painters of the Warm Light (circle of artists and musicians; influence 1 of 5): led by Yvanne Jarvane
+      Aim: discover the technique of a rival's famous colour
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Alliance: The Hands That Catch - The Thimble and Thread Circle
+    - Debt: The Old Voice > The Rest Givers
+    - Loyalty: Gorvan Ronmoor > Kessa Orlbrek
+    - Debt: Kalvira Sandrake > Talvine Garravin
+    - Alliance: Belmar Stenmoor - Delric Ulmoor
+    - Old grudge: Adrel Durvale - Korvan Calvern
+    - Debt: Delric Ulmoor > Savrin Vendrake
+    - Rivalry: Delmira Salvane - Savrin Vendrake
+    - Debt: The Thimble and Thread Circle > The Rest Givers
+    - Alliance: Kessa Orlbrek - Yvanne Jarvane
+    - Alliance: Adrel Durvale - Savrin Vendrake
+    - Rivalry: Delmira Salvane - Korvan Calvern
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+City: Darkborough
+
+LOCATION: Crossroads
+AGE: Ancient
+GOVERNMENT: Theocracy
+SIZE: Large Urban Center
+SPECIALTY: Mixed - Balanced development
+
+This large city is divided into 5 distinct districts:
+
+The Craftsman District, with a large population, has good craftsmen, but their work pays little.
+
+The Common District is all homes and hard times; it has a large population.
+
+The Market Square, with a small population, depends on trade, but there is little profit in it.
+
+The Administrative Center is a well-funded seat of administration; its population is large.
+
+The Noble Quarter, with a large population, still has its titles, but little money to go with them.
+
+COMMUNITY:
+- Visitor Flow: Very High - Major destination
+- Demographics: Homogeneous
+- Population Density: High - Urban density
+- Law Enforcement: Overwhelming
+- Crime Rate: Moderate
+- Wealth: Poor
+- Attitude: Welcoming
+
+MAJOR LANDMARKS:
+Bridges, Theater, Market Hall
+
+ESTABLISHMENTS:
+Shops: Library, Mason, Baker, Butcher, Jeweler, Blacksmith, Tinker, Stables, Herbalist, Tavern, Scribe, Leatherworker, Weaver, Potter, Inn, Armor Smith, Carpenter, Tailor, Alchemist, Bank
+Services: Healers, Information Broker, Blacksmith, Inn, Banking, Guides, Stables, Caravan Master
+Worship: Shrines, Cathedral, Altars, Sacred Sites, Great Temple
+
+NOTABLE PLACES:
+The Two Hammers is a smithy, and worth a visit. A hawk sits on the roof ridge and flies off at the first blow of the hammer each morning. A trick of the draught makes the flames in the forge lean toward whoever is lying, and the smith is said to charge less when they do.
+
+A tavern goes by the name of The Rusty Mug. A drum under the bar is struck once at closing time, and the regulars obey it as if it were law. Someone in the cloth trade lost a caravan's whole cargo at cards here and won it back the next evening at the same table.
+
+Among the places to know is The Wandering Key, an inn. The scent of fresh-baked bread drifts through the house at the same hour every night, though no oven is lit. Two builders who disliked each other worked on opposite halves of the roof, and the ridge, where they met, is a hand's width higher on one side.
+
+The Heavy Abacus is a name worth knowing: a bank. The vault has a second, smaller door beside the large one, and nobody has ever seen it opened. The founder wrote the house rules on the inside of a hat and forgot them there for a year.
+
+Then there is the Temple of the Quiet Hand. Candle stubs are collected in a basket and melted down each season into one great taper. A vow made here by two quarrelling families is still read aloud on the same day each year, and neither family remembers the cause of the quarrel.
+
+PEOPLE:
+Savrin Vendrake, aged 69, is the high priest who rules Darkborough. He dreams of the day he can understand why one prayer was answered and another was not. He carries a small stone that was a gift from a rival and keeps it in plain view. He lives in the Craftsman District with his wife and a 37-year-old daughter, as part of the Vendrake family, common folk.
+
+Delric Ulmoor answers for the order of Darkborough as a marshal of the guard. He has lived 49 years. There is one thing to know: he carries a heavy lantern in daylight, "to find the dark corners". What he wants most is to leave the workbench to somebody who loves it as much. He belongs to the Ulmoor family, craftsfolk, and keeps a household with his wife and two children.
+
+It is worth asking after Adrel Durvale, a woman in her early forties, who guides the worship of Darkborough as a keeper of the shrines. Everyone who deals with her learns that she never sleeps past the first light and counts it a lapse when she does. She is one of the Durvale family, craftsfolk. She lives in the Common District with her sister. She is looking for a way to lead a procession in which everybody walks in step, for once.
+
+Kalvira Sandrake, 47, looks after The Two Hammers as a smith. She would like nothing better than to find the one who left the garland on her door. She comes of the Sandrake family, craftsfolk, and shares her table with two children. Those who meet her notice that she invents small tools nobody needs and gives them away.
+
+Delmira Salvane, a woman in her mid-sixties, is in charge of The Rusty Mug as a tavern keeper. She is counted among the Salvane family, common folk. She is saving to bring someone here and lives alone until then. Her home is in the Craftsman District. She would give a great deal to learn how to stand and walk straight again. The first thing you notice is that she polishes the same shelf all day whether it needs it or not.
+
+Korvan Calvern has charge of The Wandering Key as an innkeeper, and is 32 years old. He wants to share a good harvest with those who had a bad one. He is, above all, someone who keeps a jar of nails for repairs that have not yet broken. He was born into the Calvern family, craftsfolk, and lives with an 8-year-old daughter.
+
+Belmar Stenmoor (44) answers for The Heavy Abacus as a banker. Nobody doubts that he wades into every stream just to feel how cold it is. He is the head of the Stenmoor family, merchants, and has his wife at home in the Administrative Center. He means to get one honest stranger to come back a second time.
+
+At 36, Enora Casvane spends her days at the Temple of the Quiet Hand as a senior priestess. The Casvane family, common folk, is her own, and she has her father under her roof. One learns quickly that she keeps the first coin earned in a pouch round the neck. More than anything, she wants to make the festival of the year so joyful that nobody remembers the cold.
+
+Ulrica Doremar holds no rank in Darkborough, but as a public scribe is heeded all the same. She is a woman in her late forties. She hopes to stay warm on the coldest night of the year with nothing but a blanket. She comes from the Doremar family, craftsfolk, and shares a home in the Craftsman District with her husband, her mother and a 14-year-old daughter. She is someone who never begins anything on a day with a number she dislikes.
+
+Among those who matter here is Talvine Garravin, 56, who holds no office in Darkborough, though as a moneychanger she is often asked for advice. She has made up her mind to embroider a scene of the hills that looks like the real thing. She is the sort who lays out the goods anew every morning in a different order, "to keep them awake". She keeps her home with a 24-year-old son. The Garravin family are craftsfolk.
+
+Yvanne Jarvane is a woman in her early sixties, and wears no title in Darkborough, yet as a painter speaks for many. People say that she wears a solemn face at feasts and a merry one at burials. She longs to give a stranger the best seat by the fire. She shares a roof in the Market Square with her husband, her mother and a 45-year-old son: the Jarvane family, craftsfolk.
+
+Here lives Gorvan Ronmoor, 30, who has no office in Darkborough, yet as a scholar without a chair is the one people turn to. It is hard to miss that he mutters a number whenever somebody lies, and nobody knows what it counts. His people, the Ronmoor family, are common folk. At home he has his sister. Sooner or later, he intends to teach what he knows to somebody willing to listen.
+
+Kessa Orlbrek has seen 47 winters, and holds no title in Darkborough, but as a scion of an old house is the one people listen to. She lives in hope of being able to bring a surprise dish to the feast that silences the table. She lives in the Administrative Center with her husband, as part of the Orlbrek family, merchants. It is said of her that she visits the sick with soup and leaves before the thanks.
+
+FACTIONS:
+The Hands That Catch, a circle of midwives and wise women, takes its lead from Adrel Durvale, a keeper of the shrines. Many wait to learn what it thinks before they act. These days it is busy trying to gain the trust of every mother in the settlement, rich or poor. The Hands That Catch and The Thimble and Thread Circle have never needed a written pact: a word at the door was enough.
+
+Enora Casvane, a senior priestess, is the head of The Silver Inkwell, a circle of scholars. It matters here without ruling here. It has set itself to win over the villagers who think the school practises witchcraft.
+
+The head of The Thimble and Thread Circle, a circle of widows, is Delmira Salvane, a tavern keeper. It hopes to run the small trade that the late husband left without losing it. Some listen when it speaks, though most do not. Belmar Stenmoor and Gorvan Ronmoor are among its members. The Rest Givers covered the funeral costs of those The Thimble and Thread Circle lost in a bad year and has not yet asked for repayment.
+
+The Rest Givers is a brotherhood of gravediggers, led by Ulrica Doremar, a public scribe. It intends to keep the burial ground free of weeds and wandering cattle. It counts Belmar Stenmoor and Gorvan Ronmoor among its members. Its weight in the settlement is slight. The Old Voice sold The Rest Givers the whole of its year's output and has delivered only half.
+
+The Old Voice is a popular movement, and its leader is Talvine Garravin, a moneychanger. Its people are working to make the moneylenders cut the interest on small loans. Few outside its own walls give it a thought.
+
+The Faithful Weathervane is a league of burghers run by Kalvira Sandrake, a smith. Few have heard of it, and fewer take it seriously. What it wants is to host the envoys of a friendly city with all due honour. It numbers Savrin Vendrake among its people.
+
+Yvanne Jarvane, a painter, speaks for The Painters of the Warm Light, a circle of artists and musicians. Its declared aim is to discover the technique of a rival's famous colour. It counts for little in the streets.
+
+Some ties between neighbours are common knowledge. Gorvan Ronmoor has stood at Kessa Orlbrek's side through two disasters, and will through the next. Talvine Garravin cared for the mother of Kalvira Sandrake through the final winter of that life, and Kalvira Sandrake says no payment could be enough. Belmar Stenmoor sheltered Delric Ulmoor from a storm on a bad road, and they dine at the same table on that date each year. Adrel Durvale and Korvan Calvern quarrelled over where to bury a shared grandparent, and the grave gets no visit from either branch. Delric Ulmoor owes Savrin Vendrake the price of a cow that died while Delric Ulmoor had it in keeping. Savrin Vendrake hired away the best apprentice of Delmira Salvane with a higher wage. Kessa Orlbrek and Yvanne Jarvane have stalls side by side at the fair, and each minds the other's when one is called away. Adrel Durvale and Savrin Vendrake trade seedlings every spring and swear that their orchards taste alike. Delmira Salvane and Korvan Calvern breed rival lines of hounds, and the pups are never allowed to meet.
+
+RUMOURS:
+1. Someone paid at The Heavy Abacus a debt written down generations ago, in the name of a family that no longer exists.
+2. A silent man in a hood sits each day at the same spot and watches the comings and goings, and he has given a coin to a beggar for every name.
+3. A bundle of nails delivered to The Two Hammers was found to contain one made of gold, and the customer who ordered them refuses to collect.
+4. Savrin Vendrake has begun to praise The Painters of the Warm Light in speeches, and The Painters of the Warm Light has not asked for it.
+5. Delric Ulmoor was heard saying 'not while I live' to an empty room.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The payer is the last survivor of the family, under a false name. The receipt cancels a lien on ruined land that a noble now holds, and the noble's agents will pay well for it or for the payer's silence. Escort the survivor to court, or sell the receipt.
+2. He is a census-taker for a distant authority that wishes to tax or conscript the place, and he is quietly compiling a list. His method is a poor one and the list is full of errors, but the tax or the levy will come all the same. People can still get on or off the list.
+3. The golden nail is a message in a bundle: a noble is sending a signal to an ally that a plot has support. The customer is the ally and fears being linked. The nail may be returned, melted down or used as bait.
+4. The praise is a trap or a courtship: Savrin Vendrake praises what The Painters of the Warm Light already does so as to claim a share of the credit when The Painters of the Warm Light succeeds in its aim to discover the technique of a rival's famous colour. Yvanne Jarvane is wary and would like the praise to stop.
+5. The room is where Adrel Durvale once received a bad offer, and Delric Ulmoor has made a promise there. Delric Ulmoor hid Adrel Durvale from creditors in a haystack for two nights. If the offer comes again, Delric Ulmoor will do something rash to stop it. Warn Adrel Durvale and Delric Ulmoor will be the first to know.
+
+SECRETS:
+- Savrin Vendrake (high priest): Quietly opposes a popular plan that he publicly supports.
+- Delric Ulmoor (marshal of the guard): Dammed a brook in a dry year, and downstream the mill has stopped without a word of why.
+- Adrel Durvale (keeper of the shrines): Has been tracing a circle of salt around the bed since a stranger gave warning.
+- Kalvira Sandrake (smith): Has been told by a healer to rest or face a long illness, and keeps working.
+- Delmira Salvane (tavern keeper): Runs a false auction in which the highest bidder is always a friend.
+- Korvan Calvern (innkeeper): Bribes the weighmaster at the quay and is bribed in turn by the weighmaster's rival.
+- Belmar Stenmoor (banker): Has made a perfect copy of a famous treasure and does not know which one is on display.
+- Enora Casvane (senior priestess): Calls a feast day on the wrong date and has been hiding the mistake by moving the calendar.
+- Ulrica Doremar (public scribe): Is sewing gold thread into the hem of a coat, one stitch a month, for a day she will have to run.
+- Talvine Garravin (moneychanger): Took a puppy from a litter that was meant to be drowned and has kept the whole business quiet.
+- Yvanne Jarvane (painter): Bricked up a window one night and has never explained why, even to those of the house.
+- Gorvan Ronmoor (scholar without a chair): Pulled a drowning rival out of the mill-race and has never mentioned it, for fear of being thanked.
+- Kessa Orlbrek (scion of an old house): Uses poor stuff and hides it under a very good finish.
+
+FACTIONS AT WORK:
+- The Gold Thread Fellowship (hidden: a party of the old dynasty's loyalists), led by Kessa Orlbrek. It wants to make sure that no stranger buys the old family holdings at auction. It works by polishing the old armour in the cellar on the night of the great anniversary. Influence 2 of 5.
+- The Hands That Catch: works by raising their voices as one when the physicians insult the craft. Influence 4 of 5.
+- The Silver Inkwell: works by sending letters of introduction to every learned house in reach. Influence 3 of 5.
+- The Thimble and Thread Circle: works by weaving a story of virtue around a young widow's name. Influence 2 of 5.
+- The Rest Givers: works by digging deeper in the frost than the mourners ever see. Influence 1 of 5.
+- The Old Voice: works by mocking the powerful in songs that everyone knows. Influence 1 of 5.
+- The Quiet Correspondents (hidden: a ring of foreign spies), led by Korvan Calvern with Delric Ulmoor. It wants to keep the roads open for the messengers of the distant court. It works by dressing as pilgrims to cross the border unquestioned. Influence 3 of 5.
+- The Faithful Weathervane: works by building a name for good sense by always taking its time to speak. Influence 1 of 5.
+- The Painters of the Warm Light: works by keeping a barrel of cider for every long rehearsal. Influence 1 of 5.
+
+SECRET RELATIONS:
+- Debt: The Gold Thread Fellowship hands The Silver Inkwell a part of every fee it charges, to repay the loan it was born with.
+- Alliance: The Faithful Weathervane and The Quiet Correspondents argue every year over who will host their shared feast, and both attend.
+- Alliance: The Painters of the Warm Light and The Thimble and Thread Circle need each other to get anything past those who say no.
+- Shared secret: Ulrica Doremar and Yvanne Jarvane forged the same signature once, for a good reason.
+- Rivalry: Delmira Salvane and Enora Casvane bid for the same plot of land, and the auction ended in a shouting match.
+- Debt: The Hands That Catch promised The Painters of the Warm Light a share of any inheritance it receives, and a will has just been read.
+- Alliance: The Old Voice stood surety for The Quiet Correspondents before those who rule, and The Quiet Correspondents has never given it cause to regret it.
+- Rivalry: Delmira Salvane reports Ulrica Doremar to the watch whenever the lantern at Ulrica Doremar's door is unlit.
+- Loyalty: Delric Ulmoor hid Adrel Durvale from creditors in a haystack for two nights.
+
+==========================================================================================

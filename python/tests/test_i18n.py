@@ -46,6 +46,8 @@ SHARED_WORDS = {
     "impostor", "incorruptible", "irregular", "mentor", "mental", "metal", "mineral", "nobles",
     "notable", "personal", "sentimental", "solar", "superior", "terrible", "trivial",
     "visible", "vulnerable", "material", "grave",
+    # cognates that the names of the factions of content version 10 use
+    "club", "graves", "tender", "lee", "robe", "tales", "pillar", "tutor", "temple", "lance", "ante", "figure", "elixir", "harrow", "stern", "varro", "corvin", "orrin", "nell", "tam",
     # cognates that the people use ("verse" is a noun in English and "to see oneself" in Spanish; "son" is a child in English and the verb "to be" in Spanish;
     # "use" and "den" are English words and Spanish subjunctives; "soles" is the soles of boots
     # in English and suns in Spanish; "describe" is the same verb in both)

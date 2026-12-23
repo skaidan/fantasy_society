@@ -19,6 +19,9 @@ Every pull request adds its line here.
 The lore grows in content versions: a new version only adds options, so `--content N` gives an old
 seed the same text forever, and the latest version is the default.
 
+- Content version 10: about twice as many factions in every settlement, 36 new kinds of faction
+  (smugglers, a secret cult, a rival house, a company of players, gravediggers...), more named
+  people to lead them, and the text no longer says that a district has moderate wealth (#69).
 - Content version 9: the sentences of the people, the factions and the notable places no longer
   come in the same order in every settlement (each settlement has its own order), and each has
   many more ways to open and to go on, in English and Spanish (#67).

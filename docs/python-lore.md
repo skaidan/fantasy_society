@@ -79,7 +79,7 @@ settlement records the **content version** it was made with, and a seed and its 
 the same settlement, byte for byte, however many options later versions add.
 
 - **Version 1** is exactly the lore of the first release. `CONTENT_VERSION` (in
-  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `9`
+  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `10`
   today. **Version 2** adds many traits, wants and secrets for the people (and for each role: ruler,
   guard, priest, trader, healer, soldier): 446 traits, 332 wants and 350 secrets in the general lists,
   and 25 to 31 more of each in every role list. They live in `society_traits_2.py`,
@@ -129,6 +129,28 @@ the same settlement, byte for byte, however many options later versions add.
   people, the sentences about what a person is in `society_lore._pred`, the openings, goals,
   members and strengths of the factions, the openings of the places, where a place stands and what
   a district says of its places, and the orders of the sentences).
+  **Version 10** gives a settlement many more factions and many more kinds of them. The number
+  of factions per type roughly doubles (`society_factions.COUNTS_10`: village 1 to 3, trading post
+  and fortification 2 to 4, villa 4 to 6, city 6 to 9, capital 10 to 14), and 36 kinds join the
+  fourteen of the first versions (`faction_goals.NEW_KINDS`: smugglers, mercenaries, a secret
+  cult, a rival noble house, artists, beggars, heretics, healers, gamblers, moneylenders, a
+  charity, reformers, a council of foreign residents, hunters, foreign spies, forbidden lore,
+  monster hunters, road wardens, carters, bakers and brewers, widows, duellists, a company of
+  players, hosts of pilgrims, ratcatchers, gravediggers, alchemists, a street gang, debtors, loyalists
+  of an old dynasty, a prophet's followers, relic dealers, wandering knights, midwives, watchmen and
+  public scribes). Each kind has 40 or more goals and methods and 40 or more names in both
+  languages (`faction_texts_10.py`, read by `faction_goals_10.py`), a phrase, and its rules in
+  `society_factions_10.py`: where it can appear (`eligible`, from labels and the type, never a
+  description, and nothing the map could deny), who can lead it (`fit`, from the role, the family of
+  the place a person keeps and their calling), a weight, and whether it is public or hidden (four
+  kinds are always hidden). A faction needs a leader who leads no other, so the larger settlements
+  have more named people from version 10: well-known residents with no office
+  (`society_notables_10.py`, drawn after every other key character: village 0 to 2, trading
+  post and fortification 1 to 3, villa 2 to 4, city 5 to 8, capital 9 to 13). A rival house is drawn only
+  once a noble house is. The text also stops naming a moderate wealth: a district paragraph says
+  nothing of its means unless it is rich or poor (sentences of `district_lore_10`, drawn only for
+  moderate districts), and the list of districts of the report leaves it out; the data keeps the
+  field. The draws of versions 1 to 9 are exactly as before.
 - **Where it shows.** `"content": 1` in the JSON, right after `"seed"`; a `Content: 1` row next to
   the seed in the full report, the Markdown and the HTML (`Contenido: 1` in Spanish), so the web
   page shows it too.
@@ -146,8 +168,8 @@ the same settlement, byte for byte, however many options later versions add.
   ```
 
   A version below 1 or above the latest is an error (`ContentVersionError`, a `ValueError`; the
-  command line stops with `argument --content: content version 10 does not exist: choose a number
-  from 1 to 9`). The same version applies to every burg and every tie of a world run.
+  command line stops with `argument --content: content version 11 does not exist: choose a number
+  from 1 to 10`). The same version applies to every burg and every tie of a world run.
 - **Not in the city profile.** The version is the choice of the reader, not a fact about the map,
   so a profile (`city-profile.schema.json`) never carries it and the same profile gives the
   settlement of whichever version is asked for.

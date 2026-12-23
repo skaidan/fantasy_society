@@ -1,0 +1,174 @@
+==========================================================================================
+                                    SETTLEMENT: Eldton
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                VILLAGE
+  Seed:                10001
+  Content:             10
+  Location:            Forest - Woodland resources
+  Size:                Tiny
+  Age:                 Recent
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Forestry - Timber and wood
+  Visitor Flow:        Very Low - Remote isolation
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Diverse - Many different backgrounds
+  Population:          Very Sparse
+  Leadership:          Hereditary elder
+  Law Enforcement:     Militia
+  Attitude:            Neutral - Tolerant
+  Crime Rate:          Moderate - Average crime
+  Wealth:              Prosperous
+
+ADVERSITIES
+------------------------------------------------------------------------------------------
+    - Natural Disaster - Flood, storm, etc. (Minor)
+    - Betrayal - Treachery or theft (Moderate)
+    - Famine - Food shortage (Minor)
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (3):
+    - Scribe
+    - Weaver
+    - Mason
+
+  Services (2):
+    - Blacksmith
+    - Stable
+
+  Worship Places (1):
+    - Altar
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Sharp Needle (Weaver)
+      The maker works with the door open and talks to the work as if it could answer.
+      A skilled pupil once surpassed the maker in a single afternoon, and the two have shared the bench ever since without ever mentioning it.
+    - The Black Ember (Blacksmith)
+      A rack of finished knives gleams along one wall, each wrapped in cloth of a different colour.
+      Once, a fire in the next building was stopped when the smith opened the quench trough and let it run through the street.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Varek Quarrel, hereditary elder (man, 72 years): rules
+      will not let a candle burn to the very end, "to leave the light some dignity"; wants to be told the truth by somebody who has something to lose
+    - Elsbet Tavbrake, militia captain (woman, 55 years): keeps order
+      carries a spare bootlace for anyone arrested; wants to play a game of quoits with a stranger and make a friend
+    - Gerda Redbrake, keeper of the altar (woman, 31 years): leads worship
+      rings the bell by hand, and counts the strokes under her breath; wants to fast for a season without being praised for it
+    - Quilla Sernmar, weaver (woman, 63 years): runs a place
+      The Sharp Needle
+      claims never to have lost a customer, only misplaced them; wants to rid the shelves of everything bought in a hurry
+    - Pelira Tavbrake, smith (woman, 28 years): runs a place
+      The Black Ember
+      refuses to squash a spider in the house and carries it outside with an apology; wants to stock something so rare that people travel to see it
+    - Caldra Ovenmoor, painter (woman, 59 years): informal leader
+      rolls her eyes at things nobody else finds worth a glance; wants to raise a vine that gives grapes in a cold place
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Quarrel (common)
+        Varek Quarrel, 72: head of the family
+        Vilmara Quarrel, 21: daughter
+        Virena Quarrel, 1: granddaughter
+    - Tavbrake (craft)
+        Elsbet Tavbrake, 55: head of the family
+        Pelira Tavbrake, 28: daughter
+    - Redbrake (craft)
+        Gerda Redbrake, 31: head of the family
+        Faren Redbrake, 50: father
+    - Sernmar (craft)
+        Quilla Sernmar, 63: head of the family
+        Keldan Sernmar, 59: husband
+    - Ovenmoor (common)
+        Caldra Ovenmoor, 59: head of the family
+        Arvel Ovenmoor, 57: husband
+
+MODIFIERS
+------------------------------------------------------------------------------------------
+  density: -9
+  adversity: -4
+  wealth: -4
+  crime: +0
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Village: Eldton
+
+LOCATION: Forest - Woodland resources
+AGE: Recent
+SPECIALTY: Forestry - Timber and wood
+
+This tiny village lives mostly from forestry, timber and firewood.
+The community is diverse and brings together many different backgrounds. Houses stand far apart from one another.
+Most people live comfortably. The villagers are neutral and tolerate outsiders.
+
+The village has suffered 3 adversities: a minor natural disaster, such as a flood or a storm, a moderate betrayal through treachery or theft and a minor famine caused by a food shortage.
+
+COMMUNITY:
+- Visitor Flow: Very Low - Remote isolation
+- Leadership: Hereditary elder
+- Law Enforcement: Militia
+- Crime Rate: Moderate - Average crime
+- Population Wealth: Prosperous
+- Community Attitude: Neutral - Tolerant
+
+ESTABLISHMENTS:
+Shops: Scribe, Weaver, Mason
+Services: Blacksmith, Stable
+Worship: Altar
+
+NOTABLE PLACES:
+A weaver's workshop is called The Sharp Needle. The maker works with the door open and talks to the work as if it could answer. A skilled pupil once surpassed the maker in a single afternoon, and the two have shared the bench ever since without ever mentioning it.
+
+Not to be missed is The Black Ember, a smithy. A rack of finished knives gleams along one wall, each wrapped in cloth of a different colour. Once, a fire in the next building was stopped when the smith opened the quench trough and let it run through the street.
+
+PEOPLE:
+Varek Quarrel, an elderly man, is the hereditary elder of Eldton. One learns quickly that he will not let a candle burn to the very end, "to leave the light some dignity". He leads the Quarrel family, common folk, and lives with a 21-year-old daughter and a granddaughter. He lives in hope of being able to be told the truth by somebody who has something to lose.
+
+It is worth asking after Elsbet Tavbrake, a woman in her mid-fifties, who is the militia captain, in charge of keeping order in Eldton. She hopes to play a game of quoits with a stranger and make a friend. She was born into the Tavbrake family, craftsfolk, and lives with a 28-year-old daughter. It is hard to miss that she carries a spare bootlace for anyone arrested.
+
+Gerda Redbrake guides the worship of Eldton as a keeper of the altar. She has lived 31 years. She is one of the Redbrake family, craftsfolk. She lives with her father. The first thing you notice is that she rings the bell by hand, and counts the strokes under her breath. She longs to fast for a season without being praised for it.
+
+Quilla Sernmar works as a weaver at The Sharp Needle, and is 63 years old. She is the sort who claims never to have lost a customer, only misplaced them. She would like nothing better than to rid the shelves of everything bought in a hurry. She comes from the Sernmar family, craftsfolk, and shares a home with her husband.
+
+Pelira Tavbrake is a young woman, and is in charge of The Black Ember as a smith. She means to stock something so rare that people travel to see it. It is said of her that she refuses to squash a spider in the house and carries it outside with an apology. She is the daughter of Elsbet Tavbrake, who heads the Tavbrake family.
+
+Caldra Ovenmoor, aged 59, holds no office in Eldton, though as a painter she is often asked for advice. She is someone who rolls her eyes at things nobody else finds worth a glance. The Ovenmoor family, common folk, is her own, and she has her husband under her roof. Sooner or later, she intends to raise a vine that gives grapes in a cold place.
+
+TIES:
+Some ties between neighbours are common knowledge. Elsbet Tavbrake reports Gerda Redbrake to the watch whenever the lantern at Gerda Redbrake's door is unlit. Caldra Ovenmoor and Quilla Sernmar agreed long ago never to bid against each other at an auction, and both keep to it. Pelira Tavbrake and Varek Quarrel were friends first, and nobody can say when that changed.
+
+RUMOURS:
+1. They say every nail made at The Black Ember this month has a tiny hollow in the head, and the hollows are filled with wax.
+2. Hardly anyone here is paid to keep the peace, so quarrels are settled by whoever has the biggest friends.
+3. An old woman who sells candles was heard saying 'the lamp is lit' in the street, and then shut up her stall.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The wax seals a grain of a medicine that a builder has asked to be put into the beams of a house, to guard against rot. It works. But the builder is also using the nails as a way to carry something else into a house that is meant to be robbed. Find the house, or buy the secret.
+2. A retired brawler has set himself up as judge and enforcer, charging for verdicts that always favour the payer. His latest verdict stripped a stranger of her goods, and her kin arrive within the week. Overturn it by fair means, or let the kin settle it their own way.
+3. The Grey Raven, led by Pelira Tavbrake, wants to find out which judge can be bought before the next trial, and it goes about it by making sure a witness remembers nothing. It is a code phrase: when the lamp is lit, a job is on tonight. The old woman is a messenger, not a member, and has no idea of what the job is. Follow the stall closing to the next link.
+
+SECRETS:
+- Varek Quarrel (hereditary elder): Has promised to step down at a certain festival and is hoping that everybody has forgotten.
+- Elsbet Tavbrake (militia captain): Once took the word of a notorious liar against an honest witness, and the honest one is still in disgrace.
+- Gerda Redbrake (keeper of the altar): Keeps a forbidden book hidden in a bread box.
+- Quilla Sernmar (weaver): Runs a false auction in which the highest bidder is always a friend.
+- Pelira Tavbrake (smith): Holds the leaf of a tree that grows nowhere near here and cannot say how it came to her.
+- Caldra Ovenmoor (painter): Carries a seed pouch in the pocket and plants one in every empty plot, without leave.
+
+FACTIONS AT WORK:
+- The Grey Raven (hidden: a band of criminals), led by Pelira Tavbrake with Quilla Sernmar. It wants to find out which judge can be bought before the next trial. It works by making sure a witness remembers nothing. Influence 3 of 5.
+
+SECRET RELATIONS:
+- Old grudge: The Grey Raven blames Varek Quarrel for a harvest feast that failed after months of preparation.
+- Rivalry: Elsbet Tavbrake and Varek Quarrel bid for the same plot of land, and the auction ended in a shouting match.
+
+==========================================================================================

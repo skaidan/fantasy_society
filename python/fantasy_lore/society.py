@@ -15,7 +15,7 @@ import random
 import re
 from dataclasses import dataclass, field
 
-from .content import visible
+from .content import current, visible
 from .dice import derived_rng
 from .i18n import LocalizedText
 from .map_rules import NOBLE_ROLES, noble_chance
@@ -42,6 +42,7 @@ from .society_family import (
     slug,
     sort_members,
 )
+from .society_notables_10 import pick_notables
 from .society_roles import (
     FAMILY_RULES,
     FORTIFICATION_COUNCIL,
@@ -208,6 +209,10 @@ def key_specs(
     for i, place in enumerate(s.notable_places):
         if i != merged:
             specs.append(_keeper_spec(place, i))
+    if current() >= 10:
+        # well-known residents with no office: more people who can lead a faction
+        for n in pick_notables(s.settlement_type, rng):
+            specs.append(Spec("informal_leader", (n.prof,), n.standings, n.ages, n.tags))
     _adapt_to_hooks(specs, s, hook_keys)
     return specs
 

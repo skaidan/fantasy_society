@@ -1,0 +1,210 @@
+==========================================================================================
+                                  SETTLEMENT: Hrothacre
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                VILLA
+  Seed:                10003
+  Content:             10
+  Location:            Plains
+  Size:                Medium
+  Age:                 Recent
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Strategic - Location control
+  Visitor Flow:        Moderate - Regular flow
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Mixed
+  Population:          Moderate
+  Leadership:          Elected leader
+  Law Enforcement:     Local guard
+  Attitude:            Friendly
+  Crime Rate:          Very High
+  Wealth:              Poor
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (9):
+    - Armor Smith
+    - Alchemist
+    - Leatherworker
+    - Tinker
+    - Baker
+    - Butcher
+    - Potter
+    - Tavern
+    - Inn
+
+  Services (2):
+    - Blacksmith
+    - Healer
+
+  Worship Places (1):
+    - Shrine
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Nine Goats (Tavern)
+      A lantern of green glass hangs outside, and its sickly light is, the regulars swear, entirely on purpose.
+      A quarrel over a stew once ended with both sides sharing the pot, and the recipe has not changed since.
+    - The Seven Horseshoes (Blacksmith)
+      Every blade leaves the forge with a tiny mark hidden near the hilt, and the smith will not say what it means.
+      A bard asked for a sword that played a tune when swung; the smith made the hilt hollow, and it hums to this day with a wind of its own.
+    - Shrine of the Hidden Stone (Shrine)
+      A shallow dish of oil burns in a niche, and passers-by top it up from small bottles they carry for the purpose.
+      Once a year, the people nearby gather here to share a meal, and the first mouthful is always set aside for whoever is absent.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Kirsel Ulmoor, mayor (woman, 43 years): rules
+      does not eat anything with more than two legs; wants to earn the trust of the neighbours across the border
+    - Amelin Morvane, guard sergeant (woman, 41 years): keeps order
+      bows to a thief caught in the act and thanks her for the exercise; wants to walk into the dark cellar that the whole house avoids
+    - Korvan Ulmoor, keeper of the shrine (man, 38 years): leads worship
+      The Shrine of the Hidden Stone
+      lets the candle burn to the stub before opening the doors; wants to make peace with something said at a deathbed
+    - Marsia Belcast, tavern keeper (woman, 29 years): runs a place
+      The Nine Goats
+      tips the scale with a thumb, then ostentatiously removes the thumb; wants to plant a tree for somebody else's shade
+    - Delric Jorrimar, smith (man, 50 years): runs a place
+      The Seven Horseshoes
+      polishes the same shelf all day whether it needs it or not; wants to eat a meal of every kind of food the trade roads can offer
+    - Bartol Carvane, sellsword captain (man, 44 years): informal leader
+      is happiest in a fog, and sullen in any brilliant sun; wants to win the shooting match against the best archer of another company
+    - Edmar Yenbrek, master craftsman (man, 36 years): informal leader
+      smells of woodsmoke and wet wool whatever the weather; wants to own a share of a ship that actually comes home
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Ulmoor (common)
+        Kirsel Ulmoor, 43: head of the family
+        Korvan Ulmoor, 38: husband
+    - Morvane (common)
+        Amelin Morvane, 41: head of the family
+        is the last of her line here and keeps the old house open
+    - Belcast (craft)
+        Marsia Belcast, 29: head of the family
+        Drumil Belcast, 32: husband
+        Roderic Belcast, 10: son
+        Orrin Belcast, 0: son
+    - Jorrimar (craft)
+        Delric Jorrimar, 50: head of the family
+        Yorric Jorrimar, 34: son
+    - Carvane (poor)
+        Bartol Carvane, 44: head of the family
+        Benna Carvane, 66: mother
+    - Yenbrek (craft)
+        Edmar Yenbrek, 36: head of the family
+        Irena Yenbrek, 62: mother
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Watchers' Table (brotherhood of watchmen; influence 2 of 5): led by Amelin Morvane
+      Aim: make sure that every arrest is written down and every prisoner seen by a clerk
+    - The Order of the Mortar and Pestle (order of healers and herbalists; influence 2 of 5): led by Korvan Ulmoor
+      Aim: win a yearly gift from a rich family grateful for a cure
+    - The Green Well (league of farmers; influence 1 of 5): led by Bartol Carvane
+      Members: Edmar Yenbrek
+      Aim: keep the young from leaving for the city
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Alliance: Edmar Yenbrek - Kirsel Ulmoor
+    - Rivalry: Bartol Carvane - Delric Jorrimar
+    - Alliance: Korvan Ulmoor - Marsia Belcast
+    - Old grudge: The Green Well - The Order of the Mortar and Pestle
+    - Alliance: Amelin Morvane - Edmar Yenbrek
+    - Rivalry: Bartol Carvane - Korvan Ulmoor
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Villa: Hrothacre
+
+LOCATION: Plains
+AGE: Recent
+SPECIALTY: Strategic - Location control
+
+This medium villa combines commerce and community. The settlement features both merchant activity and established community structures.
+
+COMMUNITY:
+- Visitor Flow: Moderate - Regular flow
+- Demographics: Mixed
+- Population Density: Moderate
+- Leadership: Elected leader
+- Law Enforcement: Local guard
+- Crime Rate: Very High
+- Wealth: Poor
+- Attitude: Friendly
+
+ESTABLISHMENTS:
+Shops: Armor Smith, Alchemist, Leatherworker, Tinker, Baker, Butcher, Potter, Tavern, Inn
+Services: Blacksmith, Healer
+Worship: Shrine
+
+NOTABLE PLACES:
+Visitors will hear of The Nine Goats, a tavern. A lantern of green glass hangs outside, and its sickly light is, the regulars swear, entirely on purpose. A quarrel over a stew once ended with both sides sharing the pot, and the recipe has not changed since.
+
+Not to be missed is The Seven Horseshoes, a smithy. Every blade leaves the forge with a tiny mark hidden near the hilt, and the smith will not say what it means. A bard asked for a sword that played a tune when swung; the smith made the hilt hollow, and it hums to this day with a wind of its own.
+
+Nor is the Shrine of the Hidden Stone to be forgotten. A shallow dish of oil burns in a niche, and passers-by top it up from small bottles they carry for the purpose. Once a year, the people nearby gather here to share a meal, and the first mouthful is always set aside for whoever is absent.
+
+PEOPLE:
+Kirsel Ulmoor has seen 43 winters, and governs Hrothacre as a mayor. She is the head of the Ulmoor family, common folk, and has her husband at home. Those who meet her notice that she does not eat anything with more than two legs. She means to earn the trust of the neighbours across the border.
+
+Amelin Morvane watches over the order of Hrothacre as a guard sergeant, and is 41 years old. She is one of the Morvane family, common folk. She is the last of her line here and keeps the old house open. She dreams of the day she can walk into the dark cellar that the whole house avoids. There is one thing to know: she bows to a thief caught in the act and thanks her for the exercise.
+
+Among those who matter here is Korvan Ulmoor, 38, who has the Shrine of the Hidden Stone in his care, and leads the worship there. He is determined to make peace with something said at a deathbed. He is the husband of Kirsel Ulmoor, who heads the Ulmoor family. People say that he lets the candle burn to the stub before opening the doors.
+
+Marsia Belcast (29) is the tavern keeper of The Nine Goats. What she wants most is to plant a tree for somebody else's shade. One learns quickly that she tips the scale with a thumb, then ostentatiously removes the thumb. Her people, the Belcast family, are craftsfolk. At home she has her husband and two sons.
+
+It is worth asking after Delric Jorrimar, a man in his early fifties, who answers for The Seven Horseshoes as a smith. He is the sort who polishes the same shelf all day whether it needs it or not. He comes of the Jorrimar family, craftsfolk, and shares his table with a 34-year-old son. He longs to eat a meal of every kind of food the trade roads can offer.
+
+Bartol Carvane, 44, has no office in Hrothacre, yet as a sellsword captain is the one people turn to. He lives with his mother, as part of the Carvane family, people of little means. The first thing you notice is that he is happiest in a fog, and sullen in any brilliant sun. He would like nothing better than to win the shooting match against the best archer of another company.
+
+Edmar Yenbrek, aged 36, wears no title in Hrothacre, yet as a master craftsman speaks for many. He is looking for a way to own a share of a ship that actually comes home. He comes from the Yenbrek family, craftsfolk, and shares a home with his mother. He is someone who smells of woodsmoke and wet wool whatever the weather.
+
+FACTIONS:
+The Watchers' Table is a brotherhood of watchmen, and its leader is Amelin Morvane, a guard sergeant. Its aim is to make sure that every arrest is written down and every prisoner seen by a clerk. It is heard now and then, and seldom obeyed.
+
+Korvan Ulmoor, a keeper of the shrine, is the head of The Order of the Mortar and Pestle, an order of healers and herbalists. It has little weight, though some listen to it. Its stated purpose is to win a yearly gift from a rich family grateful for a cure. The Green Well teaches its young that The Order of the Mortar and Pestle played it false, and The Order of the Mortar and Pestle teaches the same about The Green Well.
+
+Bartol Carvane, a sellsword captain, leads The Green Well, a league of farmers. Edmar Yenbrek is among its members. It hardly counts in the settlement. It wants to keep the young from leaving for the city.
+
+Some ties between neighbours are common knowledge. An accusation of theft against Edmar Yenbrek fell apart when Kirsel Ulmoor swore where Edmar Yenbrek had spent that night. Delric Jorrimar opened a shop selling exactly what Bartol Carvane sells, three doors down. Korvan Ulmoor and Marsia Belcast were both passed over for the same post and agreed that it would not happen again. Amelin Morvane sold Edmar Yenbrek a tool at cost price, and Edmar Yenbrek has sent her a steady stream of customers. Bartol Carvane and Korvan Ulmoor compete for the favour of those who rule with gifts that grow larger every year.
+
+RUMOURS:
+1. Travellers say there is a single tree out on the plain that nobody planted, and that those who rest under it dream of water.
+2. Travellers say the inn serves a stew that tastes different each night, and that the cook will not say what goes in it.
+3. Edmar Yenbrek and Kirsel Ulmoor are always the first to arrive at each other's door and the last to leave.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The tree grows over an underground stream, and its roots tap the water. The dreams are the work of thirst and shade. A clever person who dug beside it would find a spring that could serve the whole region, and a few already have the same idea.
+2. The cook is making do with whatever the creditors have not yet repossessed, and his invention is the only thing keeping the inn open. The innkeeper is nearly bankrupt. A generous patron could save it, or a trader might buy the debts cheaply.
+3. Whatever the old reason, today they hold each other up because each needs the other to keep what each has. If one falls, so does the other; ask a favour of either and you will owe both.
+
+SECRETS:
+- Kirsel Ulmoor (mayor): Keeps a book of the debts that others owe the community and has quietly written many of them off.
+- Amelin Morvane (guard sergeant): Knows that a certain official's seal has been forged, and has been waiting to be asked.
+- Korvan Ulmoor (keeper of the shrine): Is deeply afraid of the dark in the sanctuary at night and has a lamp lit by a servant who is bound to silence.
+- Marsia Belcast (tavern keeper): Gave her word to a rival that a certain thing would never be said, and keeps it, though it would clear her name.
+- Delric Jorrimar (smith): Has an agreement with the local guards: a free meal for a blind eye.
+- Bartol Carvane (sellsword captain): Has promised to keep an old comrade's secret and has begun to wonder who is owed the truth.
+- Edmar Yenbrek (master craftsman): Learned a trick to swallow a sword that is only a clever blade, and has never had the heart to explain.
+
+FACTIONS AT WORK:
+- The Watchers' Table: works by mending each other's boots and cloaks when the pay is late. Influence 2 of 5.
+- The Order of the Mortar and Pestle: works by marking each remedy with a coloured thread to tell them apart. Influence 2 of 5.
+- The Golden Raven (hidden: a band of criminals), led by Marsia Belcast with Delric Jorrimar. It wants to learn the habits of the richest house in the settlement. It works by choosing its victims among those who dare not complain. Influence 5 of 5.
+- The Green Well: works by sharing the news of every sale, good or bad, within the hour. Influence 1 of 5.
+
+SECRET RELATIONS:
+- Debt: The Watchers' Table says that the silver given to The Green Well was a loan, and has witnesses to prove it.
+- Old grudge: The Golden Raven and The Order of the Mortar and Pestle have not sat at the same table since a wedding between their families ended in a brawl.
+- Debt: Amelin Morvane owes The Golden Raven forty silver pieces and a promise to attend its next meeting.
+- Old grudge: The Golden Raven and The Watchers' Table parted ways long ago, and each side tells it differently.
+
+==========================================================================================

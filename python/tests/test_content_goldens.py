@@ -4,7 +4,7 @@ The goldens of version 1 (every other golden of the suite) were written before v
 and are generated with content 1, so that they prove version 1 does not move. Those of
 ``snapshots/content2`` are generated with content 2 and prove that version 2 does not move once
 version 3 exists; those of ``snapshots/content3`` cover what version 3 adds (the people's traits,
-wants and secrets); those of ``snapshots/content4`` cover version 4 (the general rumours); those of ``snapshots/content5`` cover version 5 (the reasons of the relations); those of ``snapshots/content6`` cover version 6 (the goals and methods of the factions); those of ``snapshots/content7`` cover version 7 (why the head of a household lives alone); those of ``snapshots/content8`` cover version 8 (the notable places); those of ``snapshots/content9`` cover version 9 (the frames in the order of each settlement). Rewrite them on purpose with UPDATE_SNAPSHOTS=1, and never the older sets.
+wants and secrets); those of ``snapshots/content4`` cover version 4 (the general rumours); those of ``snapshots/content5`` cover version 5 (the reasons of the relations); those of ``snapshots/content6`` cover version 6 (the goals and methods of the factions); those of ``snapshots/content7`` cover version 7 (why the head of a household lives alone); those of ``snapshots/content8`` cover version 8 (the notable places); those of ``snapshots/content9`` cover version 9 (the frames in the order of each settlement); those of ``snapshots/content10`` cover version 10 (many more factions and kinds, no moderate wealth in the text). Rewrite them on purpose with UPDATE_SNAPSHOTS=1, and never the older sets.
 """
 
 from pathlib import Path
@@ -25,6 +25,7 @@ GOLDEN_DIR_6 = Path(__file__).parent / "snapshots" / "content6"
 GOLDEN_DIR_7 = Path(__file__).parent / "snapshots" / "content7"
 GOLDEN_DIR_8 = Path(__file__).parent / "snapshots" / "content8"
 GOLDEN_DIR_9 = Path(__file__).parent / "snapshots" / "content9"
+GOLDEN_DIR_10 = Path(__file__).parent / "snapshots" / "content10"
 CASES = [
     (SettlementType.VILLA, 19773),
     (SettlementType.CITY, 85320),
@@ -197,4 +198,24 @@ def test_content_nine_frame_goldens(stype, seed, language):
     suffix = "" if language is Language.EN else ".es"
     check_golden(
         GOLDEN_DIR_9 / f"{stype.value}_{seed}{suffix}.txt", settlement_full(settlement, language)
+    )
+
+
+# A village, a villa, a city and a capital with factions of the new kinds (version 10)
+CASES_10 = [
+    (SettlementType.VILLAGE, 10001),
+    (SettlementType.VILLA, 10003),
+    (SettlementType.CITY, 10011),
+    (SettlementType.CAPITAL, 10021),
+]
+
+
+@pytest.mark.parametrize("language", list(Language))
+@pytest.mark.parametrize(("stype", "seed"), CASES_10)
+def test_content_ten_faction_goldens(stype, seed, language):
+    settlement = SYSTEM.generate_settlement(stype, seed=seed, content=10)
+    assert settlement.content == 10
+    suffix = "" if language is Language.EN else ".es"
+    check_golden(
+        GOLDEN_DIR_10 / f"{stype.value}_{seed}{suffix}.txt", settlement_full(settlement, language)
     )
