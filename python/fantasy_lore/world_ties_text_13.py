@@ -328,8 +328,8 @@ _WORDINGS_13_A: dict[str, tuple[Wording, ...]] = {
         same(
             "The will of the parent that <me> and <you> of <town> share named them both, to the "
             "surprise of both families. The matter is not yet settled.",
-            "El testamento del padre o de la madre que comparten <me> y <you>, de <town>, los "
-            "nombraba a los dos, para sorpresa de ambas familias. El asunto sigue sin "
+            "El testamento del padre o de la madre que comparten <me> y <you>, de <town>, (los|las) "
+            "nombraba a (los|las) dos, para sorpresa de ambas familias. El asunto sigue sin "
             "resolverse.",
         ),
         sides(
