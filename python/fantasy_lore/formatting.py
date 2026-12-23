@@ -192,7 +192,16 @@ def _districts_section(v: _View) -> Section | None:
         name = district_name(district, v.language)
         population = translate(district.population, v.language, "district_population")
         character = translate(district.character, v.language, "district_character")
-        if v.language is Language.EN:
+        if v.s.content >= 10 and district.character == "Moderate":
+            # from content version 10 a wealth is told only when it is rich or poor
+            entries.append(
+                Item(
+                    f"{name}: {population}"
+                    if v.language is Language.EN
+                    else f"{name}: población {population.lower()}"
+                )
+            )
+        elif v.language is Language.EN:
             entries.append(Item(f"{name}: {population}, {character}"))
         else:
             entries.append(Item(f"{name}: población {population.lower()}, carácter {character}"))

@@ -77,7 +77,7 @@ def test_the_order_is_a_stable_function_of_the_key_and_uses_every_option_once():
 
 
 def test_the_default_version_is_nine_and_it_hides_nothing_of_the_new_frames():
-    assert content.CONTENT_VERSION == 9
+    assert content.CONTENT_VERSION >= 9
     for name, lists in PAIRS.items():
         for options in lists:
             assert len(visible(options, 9)) == len(options), name

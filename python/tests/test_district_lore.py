@@ -216,10 +216,12 @@ def test_neighbours_do_not_take_the_same_shape(name):
         if da.inhabitants == 0 or db.inhabitants == 0:
             continue
         shape_a = (
-            "{tail}" in district_lore.BODIES[district_lore.flavour_of(da), da.character][a.body][0]
+            "{tail}"
+            in district_lore.variants_of((district_lore.flavour_of(da), da.character))[a.body][0]
         )
         shape_b = (
-            "{tail}" in district_lore.BODIES[district_lore.flavour_of(db), db.character][b.body][0]
+            "{tail}"
+            in district_lore.variants_of((district_lore.flavour_of(db), db.character))[b.body][0]
         )
         assert shape_a != shape_b
 

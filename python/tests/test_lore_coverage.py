@@ -203,13 +203,13 @@ def _districts_missing(districts, places, text: str, lang: Language) -> list[str
         if d.inhabitants == 0:
             if not any(district_lore.matches(t, paragraph) for t in empty_templates):
                 missing.append(f"{d.name}: that nobody lives there")
-            if not _has(paragraph, empty_words[wealth]):
+            if district_lore.tells_wealth(wealth) and not _has(paragraph, empty_words[wealth]):
                 missing.append(f"{d.name}: wealth")
             if not _has(paragraph, kinds[flavour][1]):
                 missing.append(f"{d.name}: type")
             continue
         # the paragraph is one of the sentences written for its type and wealth
-        pairs = district_lore.BODIES[flavour, wealth]
+        pairs = district_lore.variants_of((flavour, wealth))
         if not any(district_lore.matches(p[0 if en else 1], paragraph) for p in pairs):
             missing.append(f"{d.name}: type and wealth")
         if d.inhabitants is not None:

@@ -1,0 +1,488 @@
+==========================================================================================
+                                    SETTLEMENT: Erdora
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CAPITAL
+  Seed:                10021
+  Content:             10
+  Location:            Confluence
+  Size:                Huge
+  Age:                 Founded
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Cultural Center - Arts & learning
+  Visitor Flow:        Extreme - International pilgrimage
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Every race represented
+  Population:          Extremely High - Dense urban core
+  Leadership:          Absolute Monarchy
+  Law Enforcement:     Extensive guard
+  Attitude:            Professional
+  Crime Rate:          Low
+  Wealth:              Extremely Wealthy
+
+REGIONAL INFLUENCE
+------------------------------------------------------------------------------------------
+  Regions Governed:    6
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (22):
+    - Armor Smith
+    - Baker
+    - Bank
+    - Blacksmith
+    - Butcher
+    - Carpenter
+    - Herbalist
+    - Inn
+    - Jeweler
+    - Leatherworker
+    - Library
+    - Mason
+    - Potter
+    - Scribe
+    - Stables
+    - Tailor
+    - Tavern
+    - Tinker
+    - Weaver
+    - Alchemist
+    - Mage Shop
+    - Artificer
+
+  Services (11):
+    - Grand Inns
+    - Stables
+    - Master Healers
+    - Banking Houses
+    - Blacksmiths
+    - Guard Companies
+    - Information Network
+    - Caravan Master
+    - Mages Guild
+    - Thieves Den
+    - Scholars
+
+  Worship Places (7):
+    - Grand Cathedral
+    - Temple District
+    - Sacred Temples
+    - Shrines
+    - Altars
+    - Monastic Communities
+    - Holy Orders
+
+  Landmarks (8):
+    - Academy
+    - Grand Palace
+    - Gates
+    - Monument District
+    - University
+    - Harbor Complex
+    - Museum
+    - Great Library
+
+  Government Buildings (6):
+    - Royal Palace
+    - Parliament
+    - Treasury
+    - Courts of Law
+    - Archives
+    - Ministry Buildings
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Nine Horseshoes (Armor Smith)
+      Each piece is stamped with a tiny crow, and customers swear the crow turns to watch them leave.
+      Once a blade was quenched in a basin of dew gathered over a month, and for years afterwards nobody could keep it dry.
+    - The Honest Millstone (Baker)
+      A grey cat guards the sacks of flour with great seriousness and has never once been seen to nap.
+      The sourdough starter is said to be older than the oldest oven, and has been fed through every kind of hardship.
+    - The Sharp Awl (Leatherworker)
+      The workshop smells of shavings, wax and a faint hint of burnt toast that nobody can explain.
+      A rival once copied a piece from the shop's window in a single night, and was undone by a flaw that the maker had put there on purpose.
+    - The Dusty Page (Library)
+      A bowl of dried flowers sits at the desk, each one pressed from a day when a book was returned late.
+      A long duel of marginal notes between two readers ran for years in the same copy of a book, and the book is now a treasure.
+    - The Careful Lock (Banking Houses)
+      The door is locked behind each visitor and unlocked again only when they are ready to leave.
+      A clerk once vanished with the day's takings, and the money returned a year later with interest and an apology.
+    - Shrine of the Three Candles (Shrines)
+      A tiny roof of thatch shelters it, patched each year with straw tied in a different knot.
+      A craftsman carved the first figure after a dream and spent the rest of his life unable to remember its face, which he said was the point.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Kaspar Sundrake, king (man, 40 years): rules
+      breaks a long silence with the one question nobody expected; wants to learn what is really said about him behind his back
+    - Ralvik Marlane, high captain of the guard (man, 58 years): keeps order
+      bows a fraction too deeply to everyone, which is taken for mockery; wants to have a night when the whole watch is on time and sober
+    - Gorvan Quarrel, prelate (man, 63 years): leads worship
+      refuses to be addressed by a title, and answers to anything else; wants to find a quiet hour each day that belongs to nobody else
+    - Savrin Pellmoor, armorer (man, 27 years): runs a place
+      The Nine Horseshoes
+      remembers every price ever paid for anything, and quotes them at the worst times; wants to have a fair price known and respected across the valley
+    - Tarvin Elmoor, baker (man, 64 years): runs a place
+      The Honest Millstone
+      turns the painted board over the door every dawn to face the sun; wants to get one honest stranger to come back a second time
+    - Senna Granmere, leatherworker (woman, 25 years): runs a place
+      The Sharp Awl
+      cooks the same three dishes with different names; wants to keep a pot of mint that never takes over the garden
+    - Benna Dalbrek, librarian (woman, 51 years): runs a place
+      The Dusty Page
+      carries a flute that has never made a sound in company; wants to win the contest for the best pie, the loudest laugh or the longest tale
+    - Calder Brannel, banker (man, 33 years): runs a place
+      The Careful Lock
+      owns one very fine cloak and wears it only when somebody important is expected; wants to sell the slow stock to somebody who really needs it
+    - Tadeo Dornik, keeper of the shrine (man, 32 years): runs a place
+      The Shrine of the Three Candles
+      dreads the first frost, and talks of nothing else for a week before it; wants to learn what the faithful really pray for when they think nobody listens
+    - Asmira Ronmoor, scholar without a chair (woman, 30 years): informal leader
+      spends the hour after a feast washing the cups of other people; wants to make a perfect fire, one that burns all night without being touched
+    - Arlen Garrimar, foreign trader (woman, 32 years): informal leader
+      claims never to have lost a customer, only misplaced them; wants to forgive a customer's debt without telling anyone
+    - Evrin Mirrimar, old huntsman (man, 57 years): informal leader
+      drums his fingers in a pattern that changes when something is wrong; wants to plant a tree for somebody else's shade
+    - Dessa Kolvane, disgraced priest (woman, 53 years): informal leader
+      gives the same blessing to a farmer and to a thief, with equal care; wants to sweep out the corners that have not seen light in years
+    - Eldric Balkor, scion of an old house (man, 62 years): informal leader
+      is never ill, and says so, and is ill the next morning; wants to be the first to hear the next big announcement
+    - Rolan Hartbrek, head of an old family (man, 69 years): informal leader
+      claps along to a rhythm nobody else can hear; wants to keep warm in a thin cloak through a night of frost
+    - Esben Dammar, carter (man, 55 years): informal leader
+      collects buttons from every garment that loses one and sorts them by colour; wants to find a bargain so good it makes him suspicious
+    - Ulric Valmoor, sellsword captain (man, 47 years): informal leader
+      touches his forehead to greet people, and expects the same; wants to make a flute from a reed that has never sung
+    - Kelmira Carrabel, trapper (woman, 59 years): informal leader
+      does everything left-handed in front of strangers, to be remembered; wants to have the whole street join in a song without being asked
+    - Rurik Aspendrake, old beggar (man, 73 years): informal leader
+      keeps a sack of dried peas for no reason he will admit; wants to have a seat at the table where the real decisions are taken
+    - Soren Yorrimar, fixer (man, 52 years): informal leader
+      keeps a bit of bread in a pocket against bad luck, and replaces it weekly; wants to tune the old harp until it sounds the way it used to
+    - Amelin Caldrake, minstrel (woman, 44 years): informal leader
+      offers half of the asked price with such charm that it is often accepted; wants to learn how to stand and walk straight again
+    - Elmar Norbrek, herbalist (man, 69 years): informal leader
+      prescribes a walk before any medicine; wants to find the right dose for a remedy that has always been guessed
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Sundrake (noble)
+        Kaspar Sundrake, 40: head of the family
+        Brevin Sundrake, 41: wife
+    - Marlane (noble)
+        Ralvik Marlane, 58: head of the family
+        never had children, and the house has grown quiet around him
+    - Quarrel (noble)
+        Gorvan Quarrel, 63: head of the family
+        Yarina Quarrel, 63: wife
+        Delric Quarrel, 37: son
+    - Pellmoor (craft)
+        Savrin Pellmoor, 27: head of the family
+        Casmira Pellmoor, 31: wife
+        Ilvane Pellmoor, 10: daughter
+        Mirana Pellmoor, 4: daughter
+    - Elmoor (craft)
+        Tarvin Elmoor, 64: head of the family
+        Tristel Elmoor, 20: son
+    - Granmere (common)
+        Senna Granmere, 25: head of the family
+        Ilmar Granmere, 31: husband
+    - Dalbrek (craft)
+        Benna Dalbrek, 51: head of the family
+        Hedra Dalbrek, 47: wife
+    - Brannel (merchant)
+        Calder Brannel, 33: head of the family
+        Tarsa Brannel, 37: wife
+        Brenna Brannel, 11: daughter
+        Isarn Brannel, 1: son
+        Hedric Brannel, 0: son
+    - Dornik (common)
+        Tadeo Dornik, 32: head of the family
+        moved out of a crowded house as soon as he could
+    - Ronmoor (common)
+        Asmira Ronmoor, 30: head of the family
+        Danvel Ronmoor, 26: husband
+        Tamrel Ronmoor, 10: daughter
+        Roderic Ronmoor, 7: son
+        Varek Ronmoor, 4: son
+    - Garrimar (craft)
+        Arlen Garrimar, 32: head of the family
+        Derric Garrimar, 37: husband
+    - Mirrimar (poor)
+        Evrin Mirrimar, 57: head of the family
+        Berit Mirrimar, 22: daughter
+    - Kolvane (common)
+        Dessa Kolvane, 53: head of the family
+        Derrin Kolvane, 21: daughter
+    - Balkor (noble)
+        Eldric Balkor, 62: head of the family
+        Dorina Balkor, 79: mother
+    - Hartbrek (merchant)
+        Rolan Hartbrek, 69: head of the family
+        Odelle Hartbrek, 64: wife
+    - Dammar (common)
+        Esben Dammar, 55: head of the family
+        Viktor Dammar, 55: husband
+        Avela Dammar, 25: daughter
+        Ingvar Dammar, 22: son
+        Olrik Dammar, 21: son
+    - Valmoor (common)
+        Ulric Valmoor, 47: head of the family
+        Ottilie Valmoor, 18: daughter
+    - Carrabel (common)
+        Kelmira Carrabel, 59: head of the family
+        Celdra Carrabel, 32: daughter
+        Odmar Carrabel, 17: son
+    - Aspendrake (poor)
+        Rurik Aspendrake, 73: head of the family
+        Amris Aspendrake, 28: daughter
+        Lorna Aspendrake, 5: granddaughter
+    - Yorrimar (poor)
+        Soren Yorrimar, 52: head of the family
+        Merrin Yorrimar, 57: wife
+    - Caldrake (common)
+        Amelin Caldrake, 44: head of the family
+        Orrin Caldrake, 61: father
+    - Norbrek (common)
+        Elmar Norbrek, 69: head of the family
+        Halvira Norbrek, 75: wife
+        Alvira Norbrek, 46: daughter
+        Caldra Norbrek, 33: daughter
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Faithful Beat (brotherhood of watchmen; influence 3 of 5): led by Ralvik Marlane
+      Aim: keep the outskirts safe from the dark hours of the weekly fair
+    - The Fellowship of the Last Barrel (fellowship of carters; influence 4 of 5): led by Esben Dammar
+      Aim: map the shortcuts through the farmland that only the carters know
+    - The Patched Cloaks (brotherhood of beggars; influence 4 of 5): led by Rurik Aspendrake
+      Aim: shame the rich into giving more at the festivals of the poor
+    - The Gilded Frame (circle of artists and musicians; influence 4 of 5): led by Senna Granmere
+      Members: Amelin Caldrake
+      Aim: bring music to the streets on every feast day
+    - The Steel Ravens (mercenary company; influence 3 of 5): led by Ulric Valmoor
+      Members: Savrin Pellmoor
+      Aim: win a place for the company at the harvest feast
+    - The Red Ledger (company of merchants; influence 2 of 5): led by Calder Brannel
+      Members: Tarvin Elmoor
+      Aim: settle in full the debts owed by its three worst customers
+    - The Faithful Rose (noble house; influence 2 of 5): led by Eldric Balkor
+      Members: Gorvan Quarrel
+      Aim: return a stolen relic to the church and be thanked in public
+    - The Order of the Mended Cloak (religious charity; influence 1 of 5): led by Tadeo Dornik
+      Members: Tarvin Elmoor, Gorvan Quarrel
+      Aim: keep a field at the edge of the town for the burial of the poor
+    - The Voice from Beyond (council of foreign residents; influence 1 of 5): led by Arlen Garrimar
+      Members: Elmar Norbrek, Evrin Mirrimar, Asmira Ronmoor
+      Aim: collect the debts owed to the community by local traders
+    - The Open Window (party of reformers; influence 1 of 5): led by Soren Yorrimar
+      Members: Kelmira Carrabel, Elmar Norbrek
+      Aim: make every official answer in public for what has been spent
+    - The Patient Mirror (party of the court; influence 5 of 5): led by Kaspar Sundrake
+      Members: Savrin Pellmoor
+      Aim: win the blessing of the church for a controversial marriage
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Alliance: The Fellowship of the Last Barrel - The Open Window
+    - Debt: The Order of the Mended Cloak > The Patched Cloaks
+    - Debt: The Faithful Rose > The Steel Ravens
+    - Alliance: The Patched Cloaks - The Voice from Beyond
+    - Rivalry: Eldric Balkor - Ulric Valmoor
+    - Loyalty: Gorvan Quarrel > Asmira Ronmoor
+    - Rivalry: Dessa Kolvane - Tadeo Dornik
+    - Debt: Benna Dalbrek > Esben Dammar
+    - Rivalry: Kaspar Sundrake - Senna Granmere
+    - Alliance: The Steel Ravens - Kelmira Carrabel
+    - Alliance: The Faithful Beat - The Patched Cloaks
+    - Debt: Esben Dammar > Rolan Hartbrek
+    - Alliance: Amelin Caldrake - Gorvan Quarrel
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Capital: Erdora
+
+LOCATION: Confluence
+AGE: Founded
+GOVERNMENT: Absolute Monarchy
+SIZE: Huge Imperial City
+SPECIALTY: Cultural Center - Arts & learning
+REGIONAL INFLUENCE: Governs 6 regions
+
+This enormous capital serves as the administrative and cultural center of a vast realm. The city combines governance infrastructure with grand architecture and extensive commerce.
+
+GOVERNMENT BUILDINGS:
+Royal Palace, Parliament, Treasury, Courts of Law, Archives, Ministry Buildings
+
+MAJOR LANDMARKS:
+Academy, Grand Palace, Gates, Monument District, University, Harbor Complex, Museum, Great Library
+
+COMMUNITY:
+- Visitor Flow: Extreme - International pilgrimage
+- Demographics: Every race represented
+- Population Density: Extremely High - Dense urban core
+- Law Enforcement: Extensive guard
+- Crime Rate: Low
+- Wealth: Extremely Wealthy
+- Attitude: Professional
+
+COMMERCE & SERVICES:
+Shops & Traders: Armor Smith, Baker, Bank, Blacksmith, Butcher, Carpenter, Herbalist, Inn, Jeweler, Leatherworker, Library, Mason, Potter, Scribe, Stables, Tailor, Tavern, Tinker, Weaver, Alchemist, Mage Shop, Artificer
+Services: Grand Inns, Stables, Master Healers, Banking Houses, Blacksmiths, Guard Companies, Information Network, Caravan Master, Mages Guild, Thieves Den, Scholars
+Worship Sites: Grand Cathedral, Temple District, Sacred Temples, Shrines, Altars, Monastic Communities, Holy Orders
+
+NOTABLE PLACES:
+The Nine Horseshoes, an armorer's forge, deserves a mention. Each piece is stamped with a tiny crow, and customers swear the crow turns to watch them leave. Once a blade was quenched in a basin of dew gathered over a month, and for years afterwards nobody could keep it dry.
+
+A bakery is called The Honest Millstone. A grey cat guards the sacks of flour with great seriousness and has never once been seen to nap. The sourdough starter is said to be older than the oldest oven, and has been fed through every kind of hardship.
+
+The Sharp Awl is a name worth knowing: a leatherworker's workshop. The workshop smells of shavings, wax and a faint hint of burnt toast that nobody can explain. A rival once copied a piece from the shop's window in a single night, and was undone by a flaw that the maker had put there on purpose.
+
+Not to be missed is The Dusty Page, a library. A bowl of dried flowers sits at the desk, each one pressed from a day when a book was returned late. A long duel of marginal notes between two readers ran for years in the same copy of a book, and the book is now a treasure.
+
+Nor should The Careful Lock, a banking house, be forgotten. The door is locked behind each visitor and unlocked again only when they are ready to leave. A clerk once vanished with the day's takings, and the money returned a year later with interest and an apology.
+
+Worshippers know the Shrine of the Three Candles. A tiny roof of thatch shelters it, patched each year with straw tied in a different knot. A craftsman carved the first figure after a dream and spent the rest of his life unable to remember its face, which he said was the point.
+
+PEOPLE:
+Kaspar Sundrake has seen 40 winters, and governs Erdora as a king. He breaks a long silence with the one question nobody expected. He lives with his wife, as part of the Sundrake family, of noble stock. He has made up his mind to learn what is really said about him behind his back.
+
+Ralvik Marlane (58) keeps order in Erdora as a high captain of the guard. He comes of the Marlane family, of noble stock. He never had children, and the house has grown quiet around him. He wants to have a night when the whole watch is on time and sober. It is hard to miss that he bows a fraction too deeply to everyone, which is taken for mockery.
+
+Among those who matter here is Gorvan Quarrel, 63, who guides the worship of Erdora as a prelate. He was born into the Quarrel family, of noble stock, and lives with his wife and a 37-year-old son. There is one thing to know: he refuses to be addressed by a title, and answers to anything else. He longs to find a quiet hour each day that belongs to nobody else.
+
+Savrin Pellmoor, 27, spends his days at The Nine Horseshoes as an armorer. He is, above all, someone who remembers every price ever paid for anything, and quotes them at the worst times. Sooner or later, he intends to have a fair price known and respected across the valley. He leads the Pellmoor family, craftsfolk, and lives with his wife and two daughters.
+
+Tarvin Elmoor, aged 64, works as a baker at The Honest Millstone. More than anything, he wants to get one honest stranger to come back a second time. One learns quickly that he turns the painted board over the door every dawn to face the sun. He belongs to the Elmoor family, craftsfolk, and keeps a household with a 20-year-old son.
+
+Senna Granmere, a young woman, manages The Sharp Awl as a leatherworker. She is someone who cooks the same three dishes with different names. Her people, the Granmere family, are common folk. At home she has her husband. She would give a great deal to keep a pot of mint that never takes over the garden.
+
+Benna Dalbrek runs The Dusty Page as a librarian, and is 51 years old. She is one of the Dalbrek family, craftsfolk. She lives with her wife. People say that she carries a flute that has never made a sound in company. She hopes to win the contest for the best pie, the loudest laugh or the longest tale.
+
+Calder Brannel keeps The Careful Lock as a banker. He is a man in his early thirties. He is looking for a way to sell the slow stock to somebody who really needs it. The Brannel family, merchants, is his own, and he has his wife and three children under his roof. It is said of him that he owns one very fine cloak and wears it only when somebody important is expected.
+
+At 32, Tadeo Dornik tends the Shrine of the Three Candles. He is the sort who dreads the first frost, and talks of nothing else for a week before it. He lives in hope of being able to learn what the faithful really pray for when they think nobody listens. He carries the name of the Dornik family, common folk. He moved out of a crowded house as soon as he could.
+
+It is worth asking after Asmira Ronmoor, a woman in her early thirties, who wears no title in Erdora, yet as a scholar without a chair speaks for many. The first thing you notice is that she spends the hour after a feast washing the cups of other people. She is the head of the Ronmoor family, common folk, and has her husband and three children at home. She would like nothing better than to make a perfect fire, one that burns all night without being touched.
+
+Here lives Arlen Garrimar, 32, who holds no rank in Erdora, but as a foreign trader is heeded all the same. She comes from the Garrimar family, craftsfolk, and shares a home with her husband. She dreams of the day she can forgive a customer's debt without telling anyone. Those who meet her notice that she claims never to have lost a customer, only misplaced them.
+
+Evrin Mirrimar holds no office in Erdora, though as an old huntsman he is often asked for advice. He has lived 57 years. He keeps his home with a 22-year-old daughter. The Mirrimar family are people of little means. Everyone who deals with him learns that he drums his fingers in a pattern that changes when something is wrong. He means to plant a tree for somebody else's shade.
+
+Dessa Kolvane is a woman in her early fifties, and has no official say in Erdora, but as a disgraced priest her word carries. Nobody doubts that she gives the same blessing to a farmer and to a thief, with equal care. She is determined to sweep out the corners that have not seen light in years. She lives with a 21-year-old daughter, as part of the Kolvane family, common folk.
+
+Eldric Balkor has seen 62 winters, and has no office in Erdora, yet as a scion of an old house is the one people turn to. What he wants most is to be the first to hear the next big announcement. He is never ill, and says so, and is ill the next morning. He comes of the Balkor family, of noble stock, and shares his table with his mother.
+
+Rolan Hartbrek (69) holds no title in Erdora, but as a head of an old family is the one people listen to. It is hard to miss that he claps along to a rhythm nobody else can hear. He was born into the Hartbrek family, merchants, and lives with his wife. He has made up his mind to keep warm in a thin cloak through a night of frost.
+
+Among those who matter here is Esben Dammar, 55, who wears no title in Erdora, yet as a carter speaks for many. He leads the Dammar family, common folk, and lives with his husband and three children. There is one thing to know: he collects buttons from every garment that loses one and sorts them by colour. He wants to find a bargain so good it makes him suspicious.
+
+Ulric Valmoor, 47, holds no rank in Erdora, but as a sellsword captain is heeded all the same. He longs to make a flute from a reed that has never sung. He belongs to the Valmoor family, common folk, and keeps a household with an 18-year-old daughter. He is, above all, someone who touches his forehead to greet people, and expects the same.
+
+Kelmira Carrabel, aged 59, holds no office in Erdora, though as a trapper she is often asked for advice. One learns quickly that she does everything left-handed in front of strangers, to be remembered. Sooner or later, she intends to have the whole street join in a song without being asked. Her people, the Carrabel family, are common folk. At home she has two children.
+
+Rurik Aspendrake, an elderly man, has no official say in Erdora, but as an old beggar his word carries. He is someone who keeps a sack of dried peas for no reason he will admit. He is one of the Aspendrake family, people of little means. He lives with a 28-year-old daughter and a granddaughter. More than anything, he wants to have a seat at the table where the real decisions are taken.
+
+Soren Yorrimar has no office in Erdora, yet as a fixer is the one people turn to, and is 52 years old. The Yorrimar family, people of little means, is his own, and he has his wife under his roof. He would give a great deal to tune the old harp until it sounds the way it used to. People say that he keeps a bit of bread in a pocket against bad luck, and replaces it weekly.
+
+Amelin Caldrake holds no title in Erdora, but as a minstrel is the one people listen to. She is a woman in her mid-forties. She shares a roof with her father: the Caldrake family, common folk. It is said of her that she offers half of the asked price with such charm that it is often accepted. She hopes to learn how to stand and walk straight again.
+
+At 69, Elmar Norbrek wears no title in Erdora, yet as a herbalist speaks for many. He is the sort who prescribes a walk before any medicine. He is looking for a way to find the right dose for a remedy that has always been guessed. He is the head of the Norbrek family, common folk, and has his wife and two daughters at home.
+
+FACTIONS:
+Ralvik Marlane, a high captain of the guard, speaks for The Faithful Beat, a brotherhood of watchmen. It hopes to keep the outskirts safe from the dark hours of the weekly fair. It matters here without ruling here. Each founding day, The Faithful Beat sends a loaf to The Patched Cloaks and The Patched Cloaks sends a cheese to The Faithful Beat.
+
+The Fellowship of the Last Barrel, a fellowship of carters, is headed by Esben Dammar, a carter. Its aim is to map the shortcuts through the farmland that only the carters know. Its word reaches well beyond its own door. The Fellowship of the Last Barrel and The Open Window have agreed not to meddle in each other's business, and the agreement has held.
+
+The Patched Cloaks is a brotherhood of beggars. At its head is Rurik Aspendrake, an old beggar. It is hard to carry a point against it. Its declared aim is to shame the rich into giving more at the festivals of the poor. The Patched Cloaks supplied The Order of the Mended Cloak on credit through a hard winter. The Patched Cloaks and The Voice from Beyond sent a joint complaint about the road toll and got a hearing they would not have had apart.
+
+The Gilded Frame answers to Senna Granmere, a leatherworker. It is a circle of artists and musicians. It is a force to be reckoned with in the settlement. It can count on Amelin Caldrake. It makes no secret of wanting to bring music to the streets on every feast day.
+
+The Steel Ravens is a mercenary company, led by Ulric Valmoor, a sellsword captain. In the open, it is trying to win a place for the company at the harvest feast. Savrin Pellmoor is one of its people. It has enough weight to tip a close decision. The Faithful Rose sold The Steel Ravens the whole of its year's output and has delivered only half. Kelmira Carrabel tends the sick among the members of The Steel Ravens, and The Steel Ravens keeps her larder full in return.
+
+The Red Ledger, a company of merchants, takes its lead from Calder Brannel, a banker. It has set itself to settle in full the debts owed by its three worst customers. It has a little influence, enough to be noticed. It has Tarvin Elmoor among its own.
+
+Eldric Balkor, a scion of an old house, leads The Faithful Rose, a noble house. Some listen when it speaks, though most do not. It intends to return a stolen relic to the church and be thanked in public. Also in its ranks is Gorvan Quarrel.
+
+The head of The Order of the Mended Cloak, a religious charity, is Tadeo Dornik, a keeper of the shrine. Its members include Tarvin Elmoor and Gorvan Quarrel. Its voice is faint, and few turn to hear it. For now it is working to keep a field at the edge of the town for the burial of the poor.
+
+Arlen Garrimar, a foreign trader, is the head of The Voice from Beyond, a council of foreign residents. It barely makes itself felt here. Elmar Norbrek, Evrin Mirrimar and Asmira Ronmoor are among its members. These days it is busy trying to collect the debts owed to the community by local traders.
+
+The Open Window is a party of reformers, and its leader is Soren Yorrimar, a fixer. What it wants is to make every official answer in public for what has been spent. It is easy to overlook. It counts Kelmira Carrabel and Elmar Norbrek among its members.
+
+The Patient Mirror is a party of the court run by Kaspar Sundrake, a king. Its ranks include Savrin Pellmoor. Its people are working to win the blessing of the church for a controversial marriage. It holds more sway here than anyone else.
+
+Some ties between neighbours are common knowledge. Eldric Balkor and Ulric Valmoor each swear that the other's measure is short, and the weigh-master has been called twice. Gorvan Quarrel carries out Asmira Ronmoor's orders before they are fully given. Dessa Kolvane and Tadeo Dornik bake for the same feast, and nobody can say whose loaves are better, which is the whole difficulty. Benna Dalbrek owes Esben Dammar for the labour of rebuilding a garden wall that the cart of Benna Dalbrek knocked down. Kaspar Sundrake and Senna Granmere were equals until one of them prospered, and they have not been since. Esben Dammar borrowed the cost of a wedding feast from Rolan Hartbrek and pays it back a coin at a time. Amelin Caldrake and Gorvan Quarrel go on the same pilgrimage every spring and carry each other's offerings.
+
+RUMOURS:
+1. A moneylender is said to have forgiven a debt without being asked, and the debtor does not know what to make of it.
+2. The librarians say a reader has been requesting a book that is not in the catalogue, and that the request comes in a different hand each time.
+3. Notes of hand drawn on The Careful Lock are being bought up by a stranger at a discount, and the holders say no questions are asked.
+4. The Red Ledger offered every household in the quarter a small loan, and then a smaller one.
+5. Esben Dammar still carries the receipt for a debt that Rolan Hartbrek forgave years ago, and shows it to anyone who asks.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The moneylender is atoning for a sharp practice that he has recently regretted, and the forgiven debtor is the first of several. He will not say so, because it would show weakness. The debtors would like to thank him, and a gesture of friendship would be well received.
+2. A secret society of scholars uses the request as a signal, to arrange meetings in the stacks. The book itself is a code word. The librarians are not part of it, and one of them has begun to eavesdrop. The society wants only to be left alone.
+3. The stranger is gathering notes to present them all on one day and bankrupt a debtor who owes the house. The stranger has the means. If the debtor learns, money can be raised; if not, a household will be ruined. Warn the debtor, or buy the notes first.
+4. The Red Ledger, led by Calder Brannel, wants to settle in full the debts owed by its three worst customers, and it goes about it by buying a rival's debts and holding them. It is buying goodwill now and will collect later. The second offer, the smaller, is the true measure of what it can afford. A rival who can match the second offer would break the spell.
+5. The receipt is a false comfort: Rolan Hartbrek forgave the debt only before witnesses who have since left. Esben Dammar borrowed the cost of a wedding feast from Rolan Hartbrek and pays it back a coin at a time. If Rolan Hartbrek ever wants it back, the receipt will be worth exactly as much as those witnesses.
+
+SECRETS:
+- Kaspar Sundrake (king): Owns a sword of great price that has never left its wrappings.
+- Ralvik Marlane (high captain of the guard): Carries the key to an old tunnel and has been using it to visit a prisoner.
+- Gorvan Quarrel (prelate): Keeps a private shrine to a person who has not been declared holy by anyone else.
+- Savrin Pellmoor (armorer): Claims to have a monopoly that was never granted, and the offended parties have not yet sued.
+- Tarvin Elmoor (baker): Once cheated a client and has been repaying it in secret.
+- Senna Granmere (leatherworker): Was offered a bribe and took it, then gave the money to the very person who had been wronged.
+- Benna Dalbrek (librarian): Was present when an old well was filled in, with something other than stones, and has told nobody.
+- Calder Brannel (banker): Runs a hidden sale from the back room on the nights of the full moon.
+- Tadeo Dornik (keeper of the shrine): Lent a weapon to somebody who used it badly and has told nobody.
+- Asmira Ronmoor (scholar without a chair): Once fouled a rival's well out of spite and has never owned up, though someone saw.
+- Arlen Garrimar (foreign trader): Keeps a tally of favours given on the inside of a cupboard door, and a longer one of favours owed to her.
+- Evrin Mirrimar (old huntsman): Has a private garden where nothing grows but weeds, and tends it every day.
+- Dessa Kolvane (disgraced priest): Has been summoning a small spirit for company, and it has begun to ask for things.
+- Eldric Balkor (scion of an old house): Keeps a notebook of other people's opinions of him, and answers each one in the dark.
+- Rolan Hartbrek (head of an old family): Lost his heart to a portrait and has been looking for its subject ever since.
+- Esben Dammar (carter): Left a post unguarded for a night and something was lost, but nobody noticed.
+- Ulric Valmoor (sellsword captain): Sells the broken weapons of the company as scrap and keeps the money in a boot.
+- Kelmira Carrabel (trapper): Wins at every game of chance that is held in the open, and loses at all that are held indoors.
+- Rurik Aspendrake (old beggar): Took on a partner who does not exist, so as to have somebody to blame for every loss.
+- Soren Yorrimar (fixer): Was somebody else in another place, a pilgrim who never reached the shrine and took the name of one who did.
+- Amelin Caldrake (minstrel): Throws away the first loaf of every batch and tells nobody why.
+- Elmar Norbrek (herbalist): Has quietly stopped treating a certain house, whose people owe more than they can ever pay.
+
+FACTIONS AT WORK:
+- The Faithful Beat: works by passing on the warning about a thief from man to man down the street. Influence 3 of 5.
+- The Fellowship of the Last Barrel: works by travelling in a column so that no cart is alone. Influence 4 of 5.
+- The Patched Cloaks: works by mending the shoes of the poor for the price of a smile. Influence 4 of 5.
+- The Humble Flame (hidden: a following of a wandering prophet), led by Dessa Kolvane. It wants to write down the sayings of the prophet before they are all forgotten. It works by sharing the little bread they have with every beggar they meet. Influence 3 of 5.
+- The Gilded Frame: works by hanging paintings on the doors of the houses that pay. Influence 4 of 5.
+- The Steel Ravens: works by taking the oath of every recruit before a witness. Influence 3 of 5.
+- The Society of the Faded Portrait (hidden: a party of the old dynasty's loyalists), led by Rolan Hartbrek. It wants to persuade the guard to look away when the old banner is shown. It works by hiding messages inside hollow candlesticks and cracked bottles. Influence 2 of 5.
+- The Red Ledger: works by buying a rival's debts and holding them. Influence 2 of 5.
+- The Faithful Rose: works by insisting on the forms of address that are its due. Influence 2 of 5.
+- The Order of the Mended Cloak: works by preaching mercy to the rich with a hungry child at hand. Influence 1 of 5.
+- The Voice from Beyond: works by translating the contracts of members for a small fee. Influence 1 of 5.
+- The Open Window: works by reminding the powerful that old privileges are not eternal. Influence 1 of 5.
+- The Patient Mirror: works by lending money to the courtiers who are sure to be dismissed. Influence 5 of 5.
+
+SECRET RELATIONS:
+- Debt: The Faithful Beat owes The Red Ledger the grain of a bad harvest, to be repaid in kind.
+- Old grudge: At the founding of The Humble Flame, The Patient Mirror was left out, and every anniversary reopens the wound.
+- Alliance: The Gilded Frame stood surety for The Society of the Faded Portrait before those who rule, and The Society of the Faded Portrait has never given it cause to regret it.
+- Rivalry: Amelin Caldrake and Ralvik Marlane keep rival stalls, and each swears that the other waters the wine.
+- Loyalty: Calder Brannel has been on Rolan Hartbrek's side for many years and cannot imagine taking another.
+- Debt: Tarvin Elmoor owes Soren Yorrimar a debt of honour for a lie that he once told on his behalf.
+- Rivalry: Elmar Norbrek and Savrin Pellmoor compete every year to lay the best table at the same feast.
+- Debt: The Gilded Frame may call on Arlen Garrimar for one day's work each month until a debt is paid.
+- Love: Evrin Mirrimar carries Rurik Aspendrake's heavy baskets home from the stalls and says it is nothing.
+- Debt: Elmar Norbrek bought Ulric Valmoor's share of a bakery on credit, and the instalments fall due with every full moon.
+
+==========================================================================================

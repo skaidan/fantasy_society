@@ -358,7 +358,7 @@ script and updates the numbers here):
 5. Notable places: traits and stories. **Done** in content version 8: see "Step 5 results".
 6. Frames chosen by position: a hash of the settlement for the people paragraph, the faction
    paragraph, the place openings; this needs the version, because it changes the text of every
-   old seed. **Done** in content version 9: see "Step 6 results".
+   old seed. **Done** in content version 9: see "Step 6 results". Many more factions and kinds of faction: content version 10, see "Step 7 results".
 7. Professions, and the label prose of the fortification, village and other generators.
 8. Districts and the world and map sentences.
 9. Ties between towns.
@@ -661,6 +661,60 @@ faction, the first place) was used by 100%, 100% and 27% of them in version 8 an
 13% in version 9 (a test asks for under 25%, `tests/test_frames_more.py`). And `--content 1` to
 `--content 8` give byte for byte what they gave before (4800 settlements as data and 4176 as the
 full text, in both languages, with and without the players' view, for each version, against main).
+
+### Step 7 results (content version 10, many more factions)
+
+Until version 9 a settlement had 0 to 1 factions (village) up to 5 to 6 (capital), drawn from 14
+kinds, so a reader who read a few cities met the same guilds, merchants and temples again and again,
+and almost every district of a map read "moderate". Version 10 changes four things:
+
+* **How many factions.** `society_factions.COUNTS_10`: village 1 to 3, trading post and
+  fortification 2 to 4, villa 4 to 6, city 6 to 9, capital 10 to 14. The mean number over 150
+  seeds of each type, version 9 against version 10: village 0.5 and 2.0, trading post 1.5 and 3.0,
+  fortification 1.5 and 3.1, villa 2.5 and 5.0, city 3.5 and 7.5, capital 5.5 and 12.0. The old
+  draws are still made when the version is below 10.
+* **Who leads them.** A faction needs a leader who leads no other, and a person may belong to two
+  at most. A capital of version 9 had 8 to 13 named people; with 14 factions that is too few, so
+  version 10 adds well-known residents with no office, drawn after every other key character
+  (`society_notables_10`, 23 callings: a master craftsman, a moneychanger, an old campaigner, a
+  street preacher, a physician, an advocate, a carter, a fixer, a minstrel, a trapper, an old beggar,
+  a foreign trader, the head of an old family...): village 0 to 2, trading post and fortification 1
+  to 3, villa 2 to 4, city 5 to 8, capital 9 to 13. The means: village 5.2 to 6.1 people, trading
+  post 6.0 to 7.7, villa 6.5 to 9.3, city 8.2 to 14.5, capital 9.0 to 20.
+* **The kinds.** 36 kinds join the 14: 16 first (smugglers, mercenaries, a secret cult, a rival noble
+  house, artists, beggars, heretics, healers, gamblers, moneylenders, a charity, reformers, foreign
+  residents, hunters, foreign spies, forbidden lore) and 20 more (monster hunters, road wardens,
+  carters, bakers and brewers, widows, duellists, a company of players, hosts of pilgrims,
+  ratcatchers, gravediggers, alchemists, a street gang, debtors, loyalists of an old dynasty, a
+  prophet's followers, relic dealers, wandering knights, midwives, watchmen, public scribes). Each has
+  40 to 52 goals (six to fourteen of them private), 40 to 42 methods, 40 to 42 names, and a phrase,
+  in English and Spanish: 1634 goals, 1453 methods and 1460 names in all. Five kinds are always
+  hidden (smugglers, a cult, heretics, spies, relic dealers) and seven more can be (gamblers, forbidden
+  lore, beggars, gravediggers, a street gang, loyalists, a prophet's followers). A rival house is
+  drawn only once a noble house is. With 50 kinds, 63% to 66% of the factions of a city or a capital
+  are of a new kind, and each of the 36 is drawn somewhere.
+* **Wealth.** The text of a district names its wealth only when it is rich or poor. A moderate
+  district reads 4 to 12 sentences of its own that say what it does (`district_lore_10`), the
+  empty-district description drops the "of modest means", and the list of districts of the report
+  prints "name: population" without the character. On maps with dice-rolled districts 34% of the
+  districts are moderate (148 of 437 in 200 cities and capitals) and on the three sample profiles
+  28 of 32 are; the data keeps the field, so only the words change.
+
+On the same mixed run (600 settlements, seeds 1 to 600, English text, as in section 2):
+
+| Topic | Distinct seen, v9 | v10 | Median to a repeat, v9 | v10 | Within 5, v9 | v10 | Recycled in 10, v9 | v10 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Sentences of the factions | 2669 | 5007 | 14.6 | 24.7 | 86% | 99% | 24% | 27% |
+| Goals of the factions (public ones) | 552 | 1319 | 2.5 | 4.4 | 86% | 99% | 4% | 3% |
+| Methods of the factions (game master) | 638 | 1626 | 2.7 | 5.4 | 92% | 100% | 3% | 3% |
+
+(The first two columns of each pair are the distinct sentences seen, then the median settlements read
+until a repeat; the columns are as in section 2.) The goals and the methods that a reader meets
+are two to three times as many, and the median to a repeat doubles; the share recycled in the last ten
+settlements stays small because there are twice as many factions per settlement. And `--content 1` to
+`--content 9` give byte for byte what they gave before (1200 settlements as data and 1728 texts as the
+full text, in both languages, with and without the players' view, for each version, against the
+branch of version 9).
 
 ## What was not measured
 

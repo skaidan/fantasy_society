@@ -1,0 +1,488 @@
+==========================================================================================
+                                     ENCLAVE: Erdora
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Capital
+  Semilla:                   10021
+  Contenido:                 10
+  Ubicación:                 Confluencia
+  Tamaño:                    Enorme
+  Antigüedad:                Recién fundada
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Centro cultural - Artes y saber
+  Afluencia de visitantes:   Extrema - Peregrinación internacional
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Todas las razas representadas
+  Densidad de población:     Extremadamente alta - Núcleo urbano denso
+  Liderazgo:                 Monarquía absoluta
+  Fuerzas del orden:         Guardia extensa
+  Actitud:                   Profesional
+  Delincuencia:              Baja
+  Riqueza:                   Extremadamente pudiente
+
+INFLUENCIA REGIONAL
+------------------------------------------------------------------------------------------
+  Regiones gobernadas:       6
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (22):
+    - Fabricante de armaduras
+    - Panadero
+    - Banco
+    - Herrero
+    - Carnicero
+    - Carpintero
+    - Herborista
+    - Posada
+    - Joyero
+    - Artesano del cuero
+    - Librería
+    - Cantero
+    - Alfarero
+    - Escriba
+    - Establos
+    - Sastre
+    - Taberna
+    - Calderero
+    - Tejedor
+    - Alquimista
+    - Tienda de magia
+    - Artífice
+
+  Servicios (11):
+    - Grandes posadas
+    - Establos
+    - Maestros curanderos
+    - Casas de banca
+    - Herreros
+    - Compañías de guardia
+    - Red de información
+    - Maestro de caravanas
+    - Gremio de magos
+    - Guarida de ladrones
+    - Eruditos
+
+  Lugares de culto (7):
+    - Gran catedral
+    - Distrito de los templos
+    - Templos sagrados
+    - Santuarios
+    - Altares
+    - Comunidades monásticas
+    - Órdenes sagradas
+
+  Lugares emblemáticos (8):
+    - Academia
+    - Gran palacio
+    - Puertas
+    - Distrito de los monumentos
+    - Universidad
+    - Complejo portuario
+    - Museo
+    - Gran biblioteca
+
+  Edificios gubernamentales (6):
+    - Palacio real
+    - Parlamento
+    - Tesorería
+    - Tribunales
+    - Archivos
+    - Edificios ministeriales
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - Las Nueve Herraduras (Fabricante de armaduras)
+      Cada pieza lleva sellado un cuervo diminuto, y los clientes juran que el cuervo gira la cabeza para verlos marchar.
+      Una vez una hoja se templó en un cuenco de rocío reunido durante un mes, y durante años nadie logró mantenerla seca.
+    - La Muela Honrada (Panadero)
+      Un gato gris vigila los sacos de harina con gran seriedad y nunca se le ha visto dormir.
+      Se dice que la masa fermentada es más vieja que el horno más antiguo, y la han alimentado en toda clase de apuros.
+    - La Lezna Afilada (Artesano del cuero)
+      El taller huele a virutas, cera y un ligero aroma a tostada quemada que nadie sabe explicar.
+      Un rival copió una pieza del escaparate en una sola noche, y lo delató un defecto que quien trabaja había puesto a propósito.
+    - La Página Polvorienta (Librería)
+      Un cuenco de flores secas descansa en el mostrador, cada una prensada de un día en que se devolvió un libro con retraso.
+      Un largo duelo de notas al margen entre dos lectores duró años en un mismo ejemplar, y hoy el libro es un tesoro.
+    - La Cerradura Cuidadosa (Casas de banca)
+      La puerta se cierra con llave tras cada visitante y solo se abre cuando está listo para marcharse.
+      Una persona empleada desapareció con la recaudación del día, y el dinero volvió un año después con intereses y una disculpa.
+    - Santuario de las Tres Velas (Santuarios)
+      Un pequeño tejado de paja lo resguarda, remendado cada año con paja atada con un nudo distinto.
+      Un artesano talló la primera figura tras un sueño y pasó el resto de su vida sin poder recordar su rostro, lo cual, decía, era la gracia.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Kaspar Sundrake, rey (hombre, 40 años): gobierna
+      rompe un largo silencio con la única pregunta que nadie esperaba; quiere saber qué se dice de verdad de él a sus espaldas
+    - Ralvik Marlane, capitán general de la guardia (hombre, 58 años): mantiene el orden
+      hace una reverencia algo demasiado honda ante todos, y se toma por burla; quiere tener una noche en que toda la guardia llegue a su hora y sobria
+    - Gorvan Quarrel, prelado (hombre, 63 años): dirige el culto
+      se niega a que lo traten por su título y responde a cualquier otra cosa; quiere encontrar cada día una hora tranquila que no sea de nadie más
+    - Savrin Pellmoor, armero (hombre, 27 años): lleva un lugar
+      Las Nueve Herraduras
+      recuerda todos los precios que se han pagado por cualquier cosa y los cita en los peores momentos; quiere lograr que su precio justo sea conocido y respetado en todo el valle
+    - Tarvin Elmoor, panadero (hombre, 64 años): lleva un lugar
+      La Muela Honrada
+      gira el cartel de la tienda cada amanecer hacia el sol; quiere lograr que un forastero honrado vuelva una segunda vez
+    - Senna Granmere, talabartera (mujer, 25 años): lleva un lugar
+      La Lezna Afilada
+      cocina los mismos tres platos con nombres distintos; quiere tener una maceta de menta que nunca invada el huerto
+    - Benna Dalbrek, bibliotecaria (mujer, 51 años): lleva un lugar
+      La Página Polvorienta
+      lleva una flauta que nunca ha sonado delante de nadie; quiere ganar el concurso del mejor pastel, la risa más fuerte o el cuento más largo
+    - Calder Brannel, banquero (hombre, 33 años): lleva un lugar
+      La Cerradura Cuidadosa
+      tiene una capa finísima y solo se la pone cuando se espera a alguien importante; quiere vender el género que no se mueve a alguien que de verdad lo necesite
+    - Tadeo Dornik, guardián del santuario (hombre, 32 años): lleva un lugar
+      El Santuario de las Tres Velas
+      teme la primera helada y no habla de otra cosa durante la semana anterior; quiere saber qué piden de verdad los fieles cuando creen que nadie escucha
+    - Asmira Ronmoor, estudiosa sin cátedra (mujer, 30 años): líder informal
+      pasa la hora siguiente a un banquete lavando las tazas ajenas; quiere hacer un fuego perfecto, que arda toda la noche sin tocarlo
+    - Arlen Garrimar, comerciante extranjera (mujer, 32 años): líder informal
+      asegura no haber perdido nunca a un cliente, solo haberlo extraviado; quiere perdonar la deuda de un cliente sin decírselo a nadie
+    - Evrin Mirrimar, viejo cazador (hombre, 57 años): líder informal
+      tamborilea con los dedos un ritmo que cambia cuando algo va mal; quiere plantar un árbol para la sombra de otro
+    - Dessa Kolvane, sacerdotisa caída en desgracia (mujer, 53 años): líder informal
+      da la misma bendición a un labrador y a un ladrón, con el mismo cuidado; quiere barrer los rincones que llevan años sin ver la luz
+    - Eldric Balkor, vástago de una casa antigua (hombre, 62 años): líder informal
+      no enferma nunca, y lo dice, y a la mañana siguiente cae enfermo; quiere ser quien primero oiga el próximo gran anuncio
+    - Rolan Hartbrek, cabeza de una familia antigua (hombre, 69 años): líder informal
+      da palmas al compás de un ritmo que nadie más oye; quiere mantener el calor con una capa fina durante una noche de helada
+    - Esben Dammar, carretero (hombre, 55 años): líder informal
+      reúne los botones que pierde cualquier prenda y los ordena por colores; quiere encontrar una ganga tan buena que le dé desconfianza
+    - Ulric Valmoor, capitán de mercenarios (hombre, 47 años): líder informal
+      se toca la frente para saludar y espera lo mismo; quiere hacer una flauta con una caña que nunca haya cantado
+    - Kelmira Carrabel, trampera (mujer, 59 años): líder informal
+      lo hace todo con la izquierda ante los forasteros, para que la recuerden; quiere conseguir que toda la calle se una a una canción sin pedírselo
+    - Rurik Aspendrake, viejo mendigo (hombre, 73 años): líder informal
+      guarda un saco de guisantes secos por una razón que no confiesa; quiere tener un asiento en la mesa donde se toman las verdaderas decisiones
+    - Soren Yorrimar, intermediario (hombre, 52 años): líder informal
+      lleva un trozo de pan en el bolsillo contra el mal fario y lo cambia cada semana; quiere afinar la vieja arpa hasta que suene como antes
+    - Amelin Caldrake, juglaresa (mujer, 44 años): líder informal
+      ofrece la mitad de lo pedido con tanto encanto que muchas veces se acepta; quiere volver a andar y a mantenerse derecha
+    - Elmar Norbrek, herbolario (hombre, 69 años): líder informal
+      receta un paseo antes que cualquier medicina; quiere dar con la dosis justa de un remedio que siempre se ha calculado a ojo
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Sundrake (noble)
+        Kaspar Sundrake, 40: cabeza de familia
+        Brevin Sundrake, 41: esposa
+    - Marlane (noble)
+        Ralvik Marlane, 58: cabeza de familia
+        no tuvo hijos, y la casa se ha quedado en silencio a su alrededor
+    - Quarrel (noble)
+        Gorvan Quarrel, 63: cabeza de familia
+        Yarina Quarrel, 63: esposa
+        Delric Quarrel, 37: hijo
+    - Pellmoor (artesana)
+        Savrin Pellmoor, 27: cabeza de familia
+        Casmira Pellmoor, 31: esposa
+        Ilvane Pellmoor, 10: hija
+        Mirana Pellmoor, 4: hija
+    - Elmoor (artesana)
+        Tarvin Elmoor, 64: cabeza de familia
+        Tristel Elmoor, 20: hijo
+    - Granmere (corriente)
+        Senna Granmere, 25: cabeza de familia
+        Ilmar Granmere, 31: esposo
+    - Dalbrek (artesana)
+        Benna Dalbrek, 51: cabeza de familia
+        Hedra Dalbrek, 47: esposa
+    - Brannel (mercantil)
+        Calder Brannel, 33: cabeza de familia
+        Tarsa Brannel, 37: esposa
+        Brenna Brannel, 11: hija
+        Isarn Brannel, 1: hijo
+        Hedric Brannel, 0: hijo
+    - Dornik (corriente)
+        Tadeo Dornik, 32: cabeza de familia
+        se fue de una casa abarrotada en cuanto pudo
+    - Ronmoor (corriente)
+        Asmira Ronmoor, 30: cabeza de familia
+        Danvel Ronmoor, 26: esposo
+        Tamrel Ronmoor, 10: hija
+        Roderic Ronmoor, 7: hijo
+        Varek Ronmoor, 4: hijo
+    - Garrimar (artesana)
+        Arlen Garrimar, 32: cabeza de familia
+        Derric Garrimar, 37: esposo
+    - Mirrimar (pobre)
+        Evrin Mirrimar, 57: cabeza de familia
+        Berit Mirrimar, 22: hija
+    - Kolvane (corriente)
+        Dessa Kolvane, 53: cabeza de familia
+        Derrin Kolvane, 21: hija
+    - Balkor (noble)
+        Eldric Balkor, 62: cabeza de familia
+        Dorina Balkor, 79: madre
+    - Hartbrek (mercantil)
+        Rolan Hartbrek, 69: cabeza de familia
+        Odelle Hartbrek, 64: esposa
+    - Dammar (corriente)
+        Esben Dammar, 55: cabeza de familia
+        Viktor Dammar, 55: esposo
+        Avela Dammar, 25: hija
+        Ingvar Dammar, 22: hijo
+        Olrik Dammar, 21: hijo
+    - Valmoor (corriente)
+        Ulric Valmoor, 47: cabeza de familia
+        Ottilie Valmoor, 18: hija
+    - Carrabel (corriente)
+        Kelmira Carrabel, 59: cabeza de familia
+        Celdra Carrabel, 32: hija
+        Odmar Carrabel, 17: hijo
+    - Aspendrake (pobre)
+        Rurik Aspendrake, 73: cabeza de familia
+        Amris Aspendrake, 28: hija
+        Lorna Aspendrake, 5: nieta
+    - Yorrimar (pobre)
+        Soren Yorrimar, 52: cabeza de familia
+        Merrin Yorrimar, 57: esposa
+    - Caldrake (corriente)
+        Amelin Caldrake, 44: cabeza de familia
+        Orrin Caldrake, 61: padre
+    - Norbrek (corriente)
+        Elmar Norbrek, 69: cabeza de familia
+        Halvira Norbrek, 75: esposa
+        Alvira Norbrek, 46: hija
+        Caldra Norbrek, 33: hija
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Ronda Fiel (hermandad de vigilantes; influencia 3 de 5): dirige Ralvik Marlane
+      Objetivo: mantener las afueras a salvo en las horas oscuras de la feria semanal
+    - La Cofradía del Último Barril (cofradía de carreteros; influencia 4 de 5): dirige Esben Dammar
+      Objetivo: trazar un mapa de los atajos por las tierras que solo conocen los carreteros
+    - Las Capas Remendadas (hermandad de mendigos; influencia 4 de 5): dirige Rurik Aspendrake
+      Objetivo: avergonzar a los ricos para que den más en las fiestas de los pobres
+    - El Marco Dorado (círculo de artistas y músicos; influencia 4 de 5): dirige Senna Granmere
+      Miembros: Amelin Caldrake
+      Objetivo: llevar música a las calles cada día de fiesta
+    - Los Cuervos de Acero (compañía de mercenarios; influencia 3 de 5): dirige Ulric Valmoor
+      Miembros: Savrin Pellmoor
+      Objetivo: ganar un lugar para la compañía en la fiesta de la cosecha
+    - El Libro Rojo (compañía de mercaderes; influencia 2 de 5): dirige Calder Brannel
+      Miembros: Tarvin Elmoor
+      Objetivo: cobrar de una vez las deudas de sus tres peores clientes
+    - La Rosa Fiel (casa noble; influencia 2 de 5): dirige Eldric Balkor
+      Miembros: Gorvan Quarrel
+      Objetivo: devolver una reliquia robada a la iglesia y recibir las gracias en público
+    - La Orden del Manto Remendado (hermandad de caridad; influencia 1 de 5): dirige Tadeo Dornik
+      Miembros: Tarvin Elmoor, Gorvan Quarrel
+      Objetivo: conservar un campo en las afueras para enterrar a los pobres
+    - La Voz de Más Allá (consejo de residentes extranjeros; influencia 1 de 5): dirige Arlen Garrimar
+      Miembros: Elmar Norbrek, Evrin Mirrimar, Asmira Ronmoor
+      Objetivo: cobrar las deudas que los comerciantes locales tienen con la comunidad
+    - La Ventana Abierta (partido de reformistas; influencia 1 de 5): dirige Soren Yorrimar
+      Miembros: Kelmira Carrabel, Elmar Norbrek
+      Objetivo: obligar a cada funcionario a rendir cuentas en público de lo gastado
+    - El Espejo Paciente (partido de la corte; influencia 5 de 5): dirige Kaspar Sundrake
+      Miembros: Savrin Pellmoor
+      Objetivo: ganar la bendición de la iglesia para un matrimonio polémico
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Alianza: La Cofradía del Último Barril - La Ventana Abierta
+    - Deuda: La Orden del Manto Remendado > Las Capas Remendadas
+    - Deuda: La Rosa Fiel > Los Cuervos de Acero
+    - Alianza: Las Capas Remendadas - La Voz de Más Allá
+    - Rivalidad: Eldric Balkor - Ulric Valmoor
+    - Lealtad: Gorvan Quarrel > Asmira Ronmoor
+    - Rivalidad: Dessa Kolvane - Tadeo Dornik
+    - Deuda: Benna Dalbrek > Esben Dammar
+    - Rivalidad: Kaspar Sundrake - Senna Granmere
+    - Alianza: Los Cuervos de Acero - Kelmira Carrabel
+    - Alianza: La Ronda Fiel - Las Capas Remendadas
+    - Deuda: Esben Dammar > Rolan Hartbrek
+    - Alianza: Amelin Caldrake - Gorvan Quarrel
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Capital: Erdora
+
+UBICACIÓN: Confluencia
+ANTIGÜEDAD: Recién fundada
+GOBIERNO: Monarquía absoluta
+TAMAÑO: Enorme ciudad imperial
+ESPECIALIDAD: Centro cultural - Artes y saber
+INFLUENCIA REGIONAL: Gobierna 6 regiones
+
+Esta enorme capital es el centro administrativo y cultural de un vasto reino. La ciudad combina una infraestructura de gobierno con una arquitectura grandiosa y un extenso comercio.
+
+EDIFICIOS GUBERNAMENTALES:
+palacio real, parlamento, tesorería, tribunales, archivos, edificios ministeriales
+
+LUGARES EMBLEMÁTICOS:
+academia, gran palacio, puertas, distrito de los monumentos, universidad, complejo portuario, museo, gran biblioteca
+
+COMUNIDAD:
+- Afluencia de visitantes: Extrema - Peregrinación internacional
+- Demografía: Todas las razas representadas
+- Densidad de población: Extremadamente alta - Núcleo urbano denso
+- Fuerzas del orden: Guardia extensa
+- Delincuencia: Baja
+- Riqueza: Extremadamente pudiente
+- Actitud: Profesional
+
+COMERCIO Y SERVICIOS:
+Tiendas y comerciantes: fabricante de armaduras, panadero, banco, herrero, carnicero, carpintero, herborista, posada, joyero, artesano del cuero, librería, cantero, alfarero, escriba, establos, sastre, taberna, calderero, tejedor, alquimista, tienda de magia, artífice
+Servicios: grandes posadas, establos, maestros curanderos, casas de banca, herreros, compañías de guardia, red de información, maestro de caravanas, gremio de magos, guarida de ladrones, eruditos
+Lugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas
+
+LUGARES DESTACADOS:
+Las Nueve Herraduras, un taller de armero, merece una mención. Cada pieza lleva sellado un cuervo diminuto, y los clientes juran que el cuervo gira la cabeza para verlos marchar. Una vez una hoja se templó en un cuenco de rocío reunido durante un mes, y durante años nadie logró mantenerla seca.
+
+Una panadería se llama La Muela Honrada. Un gato gris vigila los sacos de harina con gran seriedad y nunca se le ha visto dormir. Se dice que la masa fermentada es más vieja que el horno más antiguo, y la han alimentado en toda clase de apuros.
+
+La Lezna Afilada es un nombre que conviene conocer: un taller de cuero. El taller huele a virutas, cera y un ligero aroma a tostada quemada que nadie sabe explicar. Un rival copió una pieza del escaparate en una sola noche, y lo delató un defecto que quien trabaja había puesto a propósito.
+
+No hay que dejar de ver La Página Polvorienta, una biblioteca. Un cuenco de flores secas descansa en el mostrador, cada una prensada de un día en que se devolvió un libro con retraso. Un largo duelo de notas al margen entre dos lectores duró años en un mismo ejemplar, y hoy el libro es un tesoro.
+
+Tampoco hay que olvidar La Cerradura Cuidadosa, una casa de banca. La puerta se cierra con llave tras cada visitante y solo se abre cuando está listo para marcharse. Una persona empleada desapareció con la recaudación del día, y el dinero volvió un año después con intereses y una disculpa.
+
+Los fieles conocen el Santuario de las Tres Velas. Un pequeño tejado de paja lo resguarda, remendado cada año con paja atada con un nudo distinto. Un artesano talló la primera figura tras un sueño y pasó el resto de su vida sin poder recordar su rostro, lo cual, decía, era la gracia.
+
+GENTE:
+Kaspar Sundrake ha visto pasar 40 inviernos y gobierna Erdora como rey. Rompe un largo silencio con la única pregunta que nadie esperaba. Vive con su esposa, dentro de la familia Sundrake, de sangre noble. Ha decidido saber qué se dice de verdad de él a sus espaldas.
+
+Ralvik Marlane (58) mantiene el orden en Erdora como capitán general de la guardia. Viene de la familia Marlane, de sangre noble. No tuvo hijos, y la casa se ha quedado en silencio a su alrededor. Quiere tener una noche en que toda la guardia llegue a su hora y sobria. Es difícil no darse cuenta de que hace una reverencia algo demasiado honda ante todos, y se toma por burla.
+
+Entre quienes cuentan aquí está Gorvan Quarrel, de 63 años, que guía el culto de Erdora como prelado. Nació en la familia Quarrel, de sangre noble, y vive con su esposa y un hijo de 37 años. Hay algo que conviene saber: se niega a que lo traten por su título y responde a cualquier otra cosa. Anhela encontrar cada día una hora tranquila que no sea de nadie más.
+
+Savrin Pellmoor, de 27 años, pasa sus días en Las Nueve Herraduras como armero. Es, sobre todo, alguien que recuerda todos los precios que se han pagado por cualquier cosa y los cita en los peores momentos. Tarde o temprano pretende lograr que su precio justo sea conocido y respetado en todo el valle. Encabeza a la familia Pellmoor, gente de oficio, y vive con su esposa y dos hijas.
+
+Tarvin Elmoor, con 64 años, trabaja como panadero en La Muela Honrada. Más que nada, quiere lograr que un forastero honrado vuelva una segunda vez. Enseguida se aprende que gira el cartel de la tienda cada amanecer hacia el sol. Pertenece a la familia Elmoor, gente de oficio, y mantiene casa con un hijo de 20 años.
+
+Senna Granmere, una mujer joven, administra La Lezna Afilada como talabartera. Es alguien que cocina los mismos tres platos con nombres distintos. Los Granmere, su familia, son gente corriente. En su casa tiene a su esposo. Daría lo que fuera por tener una maceta de menta que nunca invada el huerto.
+
+Benna Dalbrek tiene 51 años y lleva La Página Polvorienta como bibliotecaria. Es de los Dalbrek, gente de oficio. Vive con su esposa. Dicen que lleva una flauta que nunca ha sonado delante de nadie. Aspira a ganar el concurso del mejor pastel, la risa más fuerte o el cuento más largo.
+
+Calder Brannel mantiene La Cerradura Cuidadosa como banquero. Es un hombre de treinta y pocos. Busca la manera de vender el género que no se mueve a alguien que de verdad lo necesite. La familia Brannel, mercaderes, es la suya, y bajo su techo tiene a su esposa y tres hijos. De él se dice que tiene una capa finísima y solo se la pone cuando se espera a alguien importante.
+
+A los 32 años, Tadeo Dornik cuida el Santuario de las Tres Velas. Es esa clase de persona que teme la primera helada y no habla de otra cosa durante la semana anterior. Vive con la esperanza de poder saber qué piden de verdad los fieles cuando creen que nadie escucha. Lleva el nombre de la familia Dornik, gente corriente. Se fue de una casa abarrotada en cuanto pudo.
+
+Conviene preguntar por Asmira Ronmoor, una mujer de treinta y pocos, que no lleva título en Erdora, pero, como estudiosa sin cátedra, habla en nombre de muchos. Lo primero que se nota es que pasa la hora siguiente a un banquete lavando las tazas ajenas. Es cabeza de la familia Ronmoor, gente corriente, y tiene a su esposo y tres hijos en casa. Nada le gustaría más que hacer un fuego perfecto, que arda toda la noche sin tocarlo.
+
+Aquí vive Arlen Garrimar, de 32 años, que no tiene rango en Erdora, pero, como comerciante extranjera, se le hace caso igualmente. Es de la familia Garrimar, gente de oficio, y comparte casa con su esposo. Sueña con el día en que pueda perdonar la deuda de un cliente sin decírselo a nadie. Quien la conoce nota que asegura no haber perdido nunca a un cliente, solo haberlo extraviado.
+
+Evrin Mirrimar no ejerce cargo oficial en Erdora, aunque, como viejo cazador, a menudo le piden consejo. Tiene 57 años. Su hogar lo comparte con una hija de 22 años. Los Mirrimar son gente de pocos recursos. Quien trata con él aprende pronto que tamborilea con los dedos un ritmo que cambia cuando algo va mal. Tiene la intención de plantar un árbol para la sombra de otro.
+
+Dessa Kolvane es una mujer de cincuenta y pocos, y no tiene mando oficial en Erdora, pero, como sacerdotisa caída en desgracia, su palabra pesa. Nadie duda de que da la misma bendición a un labrador y a un ladrón, con el mismo cuidado. Se ha propuesto barrer los rincones que llevan años sin ver la luz. Vive con una hija de 21 años, dentro de la familia Kolvane, gente corriente.
+
+Eldric Balkor ha visto pasar 62 inviernos y no ocupa ningún cargo en Erdora, pero, como vástago de una casa antigua, es a quien todos acuden. Lo que más desea es ser quien primero oiga el próximo gran anuncio. No enferma nunca, y lo dice, y a la mañana siguiente cae enfermo. Viene de la familia Balkor, de sangre noble, y comparte su mesa con su madre.
+
+Rolan Hartbrek (69) no tiene cargo en Erdora, pero, como cabeza de una familia antigua, es a quien todos escuchan. Es difícil no darse cuenta de que da palmas al compás de un ritmo que nadie más oye. Nació en la familia Hartbrek, mercaderes, y vive con su esposa. Ha decidido mantener el calor con una capa fina durante una noche de helada.
+
+Entre quienes cuentan aquí está Esben Dammar, de 55 años, que no lleva título en Erdora, pero, como carretero, habla en nombre de muchos. Encabeza a la familia Dammar, gente corriente, y vive con su esposo y tres hijos. Hay algo que conviene saber: reúne los botones que pierde cualquier prenda y los ordena por colores. Quiere encontrar una ganga tan buena que le dé desconfianza.
+
+Ulric Valmoor, de 47 años, no tiene rango en Erdora, pero, como capitán de mercenarios, se le hace caso igualmente. Anhela hacer una flauta con una caña que nunca haya cantado. Pertenece a la familia Valmoor, gente corriente, y mantiene casa con una hija de 18 años. Es, sobre todo, alguien que se toca la frente para saludar y espera lo mismo.
+
+Kelmira Carrabel, con 59 años, no ejerce cargo oficial en Erdora, aunque, como trampera, a menudo le piden consejo. Enseguida se aprende que lo hace todo con la izquierda ante los forasteros, para que la recuerden. Tarde o temprano pretende conseguir que toda la calle se una a una canción sin pedírselo. Los Carrabel, su familia, son gente corriente. En su casa tiene a dos hijos.
+
+Rurik Aspendrake, un hombre ya mayor, no tiene mando oficial en Erdora, pero, como viejo mendigo, su palabra pesa. Es alguien que guarda un saco de guisantes secos por una razón que no confiesa. Es de los Aspendrake, gente de pocos recursos. Vive con una hija de 28 años y una nieta. Más que nada, quiere tener un asiento en la mesa donde se toman las verdaderas decisiones.
+
+Soren Yorrimar tiene 52 años y no ocupa ningún cargo en Erdora, pero, como intermediario, es a quien todos acuden. La familia Yorrimar, gente de pocos recursos, es la suya, y bajo su techo tiene a su esposa. Daría lo que fuera por afinar la vieja arpa hasta que suene como antes. Dicen que lleva un trozo de pan en el bolsillo contra el mal fario y lo cambia cada semana.
+
+Amelin Caldrake no tiene cargo en Erdora, pero, como juglaresa, es a quien todos escuchan. Es una mujer de unos cuarenta y cinco. Comparte techo con su padre: la familia Caldrake, gente corriente. De ella se dice que ofrece la mitad de lo pedido con tanto encanto que muchas veces se acepta. Aspira a volver a andar y a mantenerse derecha.
+
+A los 69 años, Elmar Norbrek no lleva título en Erdora, pero, como herbolario, habla en nombre de muchos. Es esa clase de persona que receta un paseo antes que cualquier medicina. Busca la manera de dar con la dosis justa de un remedio que siempre se ha calculado a ojo. Es cabeza de la familia Norbrek, gente corriente, y tiene a su esposa y dos hijas en casa.
+
+FACCIONES:
+Ralvik Marlane, capitán general de la guardia, habla en nombre de La Ronda Fiel, una hermandad de vigilantes. Espera mantener las afueras a salvo en las horas oscuras de la feria semanal. Importa en el lugar sin llegar a mandar. Cada año, en el día de su fundación, La Ronda Fiel envía una hogaza a Las Capas Remendadas y Las Capas Remendadas envía un queso a La Ronda Fiel.
+
+Al frente de La Cofradía del Último Barril, una cofradía de carreteros, está Esben Dammar, carretero. Su meta es trazar un mapa de los atajos por las tierras que solo conocen los carreteros. Su palabra llega bastante más lejos que su puerta. La Cofradía del Último Barril y La Ventana Abierta han acordado no meterse en los asuntos del otro, y el acuerdo se mantiene.
+
+Las Capas Remendadas es una hermandad de mendigos. A su cabeza está Rurik Aspendrake, viejo mendigo. Es difícil sacar adelante algo en su contra. Su objetivo declarado es avergonzar a los ricos para que den más en las fiestas de los pobres. Las Capas Remendadas abasteció a crédito a La Orden del Manto Remendado durante un invierno duro. Las Capas Remendadas y La Voz de Más Allá presentaron una queja conjunta por el peaje del camino y consiguieron una audiencia que por separado no habrían tenido.
+
+El Marco Dorado responde ante Senna Granmere, talabartera. Es un círculo de artistas y músicos. Es una fuerza con la que hay que contar en el lugar. Puede contar con Amelin Caldrake. No oculta que quiere llevar música a las calles cada día de fiesta.
+
+Los Cuervos de Acero es una compañía de mercenarios que dirige Ulric Valmoor, capitán de mercenarios. A las claras, intenta ganar un lugar para la compañía en la fiesta de la cosecha. Entre los suyos está Savrin Pellmoor. Pesa lo bastante para inclinar una decisión reñida. La Rosa Fiel vendió a Los Cuervos de Acero toda su producción de un año y solo ha entregado la mitad. Kelmira Carrabel cuida de los miembros enfermos de Los Cuervos de Acero, y Los Cuervos de Acero le mantiene llena la despensa a cambio.
+
+El Libro Rojo, una compañía de mercaderes, sigue la guía de Calder Brannel, banquero. Se ha propuesto cobrar de una vez las deudas de sus tres peores clientes. Tiene algo de influencia, lo bastante para hacerse notar. Tiene entre los suyos a Tarvin Elmoor.
+
+Eldric Balkor, vástago de una casa antigua, dirige La Rosa Fiel, una casa noble. Algunos escuchan cuando habla, aunque la mayoría no. Pretende devolver una reliquia robada a la iglesia y recibir las gracias en público. También figura en sus filas Gorvan Quarrel.
+
+La cabeza de La Orden del Manto Remendado, una hermandad de caridad, es Tadeo Dornik, guardián del santuario. Entre sus miembros están Tarvin Elmoor y Gorvan Quarrel. Su voz es débil, y pocos se vuelven a oírla. Por ahora trabaja para conservar un campo en las afueras para enterrar a los pobres.
+
+Arlen Garrimar, comerciante extranjera, es quien encabeza La Voz de Más Allá, un consejo de residentes extranjeros. Apenas se hace notar en el lugar. Elmar Norbrek, Evrin Mirrimar y Asmira Ronmoor están entre sus miembros. Estos días se afana en cobrar las deudas que los comerciantes locales tienen con la comunidad.
+
+La Ventana Abierta es un partido de reformistas, y su líder es Soren Yorrimar, intermediario. Lo que busca es obligar a cada funcionario a rendir cuentas en público de lo gastado. Es fácil no reparar en él. Cuenta con Kelmira Carrabel y Elmar Norbrek entre sus miembros.
+
+El Espejo Paciente es un partido de la corte que lleva Kaspar Sundrake, rey. Entre sus filas se cuenta Savrin Pellmoor. Los suyos trabajan para ganar la bendición de la iglesia para un matrimonio polémico. Tiene más peso aquí que nadie.
+
+Hay lazos entre vecinos que todo el mundo conoce. Eldric Balkor y Ulric Valmoor juran cada cual que la medida de la otra persona es corta, y se ha llamado dos veces al pesador. Gorvan Quarrel cumple las órdenes de Asmira Ronmoor antes de que acaben de darse. Dessa Kolvane y Tadeo Dornik hornean para la misma fiesta, y nadie sabe decir qué hogazas son mejores, que es justo el problema. Benna Dalbrek debe a Esben Dammar el trabajo de reconstruir un muro de huerto que derribó el carro de Benna Dalbrek. Kaspar Sundrake y Senna Granmere iban a la par hasta que la suerte se inclinó de un lado, y desde entonces compiten. Esben Dammar pidió prestado a Rolan Hartbrek el coste de un banquete de bodas y lo devuelve moneda a moneda. Amelin Caldrake y Gorvan Quarrel hacen cada primavera la misma peregrinación y se llevan mutuamente las ofrendas.
+
+RUMORES:
+1. Se dice que un prestamista perdonó una deuda sin que se lo pidieran, y el deudor no sabe qué pensar.
+2. Los bibliotecarios dicen que un lector pide un libro que no figura en el catálogo, y que cada vez la petición viene con distinta letra.
+3. Los pagarés librados en La Cerradura Cuidadosa los compra un forastero con descuento, y los tenedores dicen que no hace preguntas.
+4. El Libro Rojo ofreció a todas las casas del barrio un pequeño préstamo, y luego otro menor.
+5. Esben Dammar aún lleva encima el recibo de una deuda que Rolan Hartbrek perdonó hace años, y se lo enseña a quien se lo pida.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. El prestamista expía una práctica abusiva de la que se ha arrepentido hace poco, y el deudor perdonado es el primero de varios. No lo dirá, porque mostraría debilidad. A los deudores les gustaría darle las gracias, y un gesto de amistad sería bien recibido.
+2. Una sociedad secreta de eruditos usa la petición como señal, para concertar reuniones entre las estanterías. El libro es una palabra clave. Los bibliotecarios no forman parte de ella, y uno ha empezado a escuchar a escondidas. La sociedad solo quiere que la dejen en paz.
+3. El forastero reúne pagarés para presentarlos todos un mismo día y arruinar a un deudor que debe a la casa. Tiene medios. Si el deudor se entera, puede reunir dinero; si no, una familia se arruinará. Cabe avisar al deudor, o comprar antes los pagarés.
+4. El Libro Rojo, que dirige Calder Brannel, quiere cobrar de una vez las deudas de sus tres peores clientes. Actúa comprando las deudas de un rival y guardándolas. Está comprando buena voluntad ahora y cobrará después. La segunda oferta, la menor, es la medida real de lo que puede permitirse. Un rival que igualara la segunda oferta rompería el hechizo.
+5. El recibo es un falso consuelo: Rolan Hartbrek perdonó la deuda solo ante testigos que ya se han marchado. Esben Dammar pidió prestado a Rolan Hartbrek el coste de un banquete de bodas y lo devuelve moneda a moneda. Si Rolan Hartbrek alguna vez la reclama, el recibo valdrá lo mismo que esos testigos.
+
+SECRETOS:
+- Kaspar Sundrake (rey): Posee una espada de gran precio que nunca ha salido de su envoltorio.
+- Ralvik Marlane (capitán general de la guardia): Lleva la llave de un viejo túnel y la usa para visitar a un preso.
+- Gorvan Quarrel (prelado): Tiene un altar privado a una persona a la que nadie más ha declarado santa.
+- Savrin Pellmoor (armero): Afirma tener un monopolio que nunca se concedió, y los perjudicados aún no han presentado demanda.
+- Tarvin Elmoor (panadero): Estafó una vez a un cliente y se lo devuelve en secreto.
+- Senna Granmere (talabartera): Le ofrecieron un soborno y lo aceptó, y luego dio el dinero a la persona misma que había sido perjudicada.
+- Benna Dalbrek (bibliotecaria): Estaba presente cuando se rellenó un viejo pozo con algo distinto de piedras, y no se lo ha dicho a nadie.
+- Calder Brannel (banquero): Monta una venta clandestina en la trastienda las noches de luna llena.
+- Tadeo Dornik (guardián del santuario): Prestó un arma a alguien que la usó mal y no se lo ha dicho a nadie.
+- Asmira Ronmoor (estudiosa sin cátedra): Ensució una vez el pozo de un rival por rencor y nunca lo ha confesado, aunque alguien lo vio.
+- Arlen Garrimar (comerciante extranjera): Lleva en el interior de una puerta de alacena la cuenta de favores hechos, y otra más larga de los que le deben.
+- Evrin Mirrimar (viejo cazador): Tiene un jardín privado donde solo crecen malas hierbas, y lo cuida cada día.
+- Dessa Kolvane (sacerdotisa caída en desgracia): Invoca a un pequeño espíritu para hacerse compañía, y este ha empezado a pedir cosas.
+- Eldric Balkor (vástago de una casa antigua): Guarda una libreta con las opiniones ajenas sobre él, y contesta a cada una en la oscuridad.
+- Rolan Hartbrek (cabeza de una familia antigua): Perdió el corazón por un retrato y desde entonces busca a la persona retratada.
+- Esben Dammar (carretero): Dejó un puesto sin vigilar una noche y se perdió algo, pero nadie lo notó.
+- Ulric Valmoor (capitán de mercenarios): Vende como chatarra las armas rotas de la compañía y guarda el dinero en una bota.
+- Kelmira Carrabel (trampera): Gana en todo juego de azar al aire libre, y pierde en todos los que se hacen bajo techo.
+- Rurik Aspendrake (viejo mendigo): Se inventó un socio que no existe para tener a quién culpar de cada pérdida.
+- Soren Yorrimar (intermediario): Fue otra persona en otro lugar, un peregrino que nunca llegó al santuario y tomó el nombre de quien sí lo hizo.
+- Amelin Caldrake (juglaresa): Tira el primer pan de cada hornada y no dice a nadie por qué.
+- Elmar Norbrek (herbolario): Ha dejado de atender en silencio a cierta casa, cuya gente debe más de lo que podrá pagar.
+
+FACCIONES EN ACCIÓN:
+- La Ronda Fiel: actúa transmitiendo el aviso sobre un ladrón de hombre en hombre calle abajo. Influencia 3 de 5.
+- La Cofradía del Último Barril: actúa viajando en columna para que ninguna carreta vaya aislada. Influencia 4 de 5.
+- Las Capas Remendadas: actúa remendando los zapatos de los pobres por el precio de una sonrisa. Influencia 4 de 5.
+- La Llama Humilde (oculta: un séquito de un profeta errante), dirigida por Dessa Kolvane. Quiere poner por escrito los dichos del profeta antes de que se olviden todos. Actúa compartiendo el poco pan que tienen con cada mendigo que encuentran. Influencia 3 de 5.
+- El Marco Dorado: actúa colgando cuadros en las puertas de las casas que pagan. Influencia 4 de 5.
+- Los Cuervos de Acero: actúa tomando el juramento de cada recluta ante un testigo. Influencia 3 de 5.
+- La Sociedad del Retrato Descolorido (oculta: un partido de leales a la antigua dinastía), dirigida por Rolan Hartbrek. Quiere persuadir a la guardia de que mire hacia otro lado cuando se muestre el viejo estandarte. Actúa escondiendo mensajes dentro de candeleros huecos y botellas rotas. Influencia 2 de 5.
+- El Libro Rojo: actúa comprando las deudas de un rival y guardándolas. Influencia 2 de 5.
+- La Rosa Fiel: actúa exigiendo el trato que se le debe por rango. Influencia 2 de 5.
+- La Orden del Manto Remendado: actúa predicando misericordia a los ricos con un niño hambriento a su lado. Influencia 1 de 5.
+- La Voz de Más Allá: actúa traduciendo los contratos de los socios por una pequeña cantidad. Influencia 1 de 5.
+- La Ventana Abierta: actúa recordando a los poderosos que los viejos privilegios no son eternos. Influencia 1 de 5.
+- El Espejo Paciente: actúa prestando dinero a los cortesanos a los que seguro van a destituir. Influencia 5 de 5.
+
+RELACIONES SECRETAS:
+- Deuda: La Ronda Fiel adeuda a El Libro Rojo el grano de una mala cosecha, que debe pagarse en especie.
+- Viejo rencor: En la fundación de La Llama Humilde se dejó fuera a El Espejo Paciente, y cada aniversario reabre la herida.
+- Alianza: El Marco Dorado salió como garante de La Sociedad del Retrato Descolorido ante quienes mandan, y La Sociedad del Retrato Descolorido nunca le ha dado motivos para lamentarlo.
+- Rivalidad: Amelin Caldrake y Ralvik Marlane tienen puestos rivales, y cada cual jura que la otra persona aguó el vino.
+- Lealtad: Calder Brannel lleva muchos años del lado de Rolan Hartbrek y no concibe estar en otro.
+- Deuda: Tarvin Elmoor está en deuda de honor con Soren Yorrimar por una mentira que él dijo una vez en su favor.
+- Rivalidad: Cada año Elmar Norbrek y Savrin Pellmoor compiten por poner la mejor mesa en la misma fiesta.
+- Deuda: El Marco Dorado puede reclamar a Arlen Garrimar un día de trabajo cada mes hasta que se pague una deuda.
+- Amor: Evrin Mirrimar lleva a casa las pesadas cestas de Rurik Aspendrake desde los puestos y dice que no es nada.
+- Deuda: Elmar Norbrek compró a crédito la parte de Ulric Valmoor en una panadería, y los plazos vencen con cada luna llena.
+
+==========================================================================================

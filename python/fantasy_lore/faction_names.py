@@ -6,6 +6,7 @@ Grey Ledger" / "El Libro Gris", "The Red Door" / "La Puerta Roja"). Pair ``k`` o
 the same name in both languages.
 """
 
+from .faction_goals_10 import NAMES_10
 from .places_names import Adj, Noun, _a, adjective_names
 
 ADJECTIVES: list[Adj] = [
@@ -99,3 +100,6 @@ NOUNS: dict[str, list[Noun]] = {
 NAMES: dict[str, list[tuple[str, str]]] = {
     kind: adjective_names(nouns, ADJECTIVES) for kind, nouns in NOUNS.items()
 }
+
+# Content version 10: the names of the new kinds are written out whole, in both languages
+NAMES.update(NAMES_10)
