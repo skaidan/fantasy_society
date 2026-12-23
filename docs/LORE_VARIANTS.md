@@ -358,7 +358,7 @@ script and updates the numbers here):
 5. Notable places: traits and stories. **Done** in content version 8: see "Step 5 results".
 6. Frames chosen by position: a hash of the settlement for the people paragraph, the faction
    paragraph, the place openings; this needs the version, because it changes the text of every
-   old seed. **Done** in content version 9: see "Step 6 results". Many more factions and kinds of faction: content version 10, see "Step 7 results".
+   old seed. **Done** in content version 9: see "Step 6 results". Many more factions and kinds of faction: content version 10, see "Factions results".
 7. Professions, and the label prose of the fortification, village and other generators.
 8. Districts and the world and map sentences.
 9. Ties between towns.
@@ -662,7 +662,7 @@ faction, the first place) was used by 100%, 100% and 27% of them in version 8 an
 `--content 8` give byte for byte what they gave before (4800 settlements as data and 4176 as the
 full text, in both languages, with and without the players' view, for each version, against main).
 
-### Step 7 results (content version 10, many more factions)
+### Factions results (content version 10, many more factions)
 
 Until version 9 a settlement had 0 to 1 factions (village) up to 5 to 6 (capital), drawn from 14
 kinds, so a reader who read a few cities met the same guilds, merchants and temples again and again,
