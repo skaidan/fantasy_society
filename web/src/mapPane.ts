@@ -6,7 +6,7 @@
  * The card is filled with `textContent`: the names come from the file.
  */
 
-import { type Lang } from './i18n';
+import { buildingWord, t, type Lang } from './i18n';
 import type { MapDistrict, MapModel } from './mapModel';
 import {
   focusState,
@@ -18,6 +18,13 @@ import {
   type Box,
   type ViewState,
 } from './mapView';
+import {
+  buildPlanCard,
+  escapeAction,
+  type PlacesByBuilding,
+  type PlanCard,
+  type PlanIndex,
+} from './planCard';
 import { districtFacts, drawMap } from './svgView';
 
 /** A tap or click that moves less than this many pixels is not a drag. */
@@ -33,7 +40,9 @@ function byId<T extends HTMLElement>(id: string): T {
 
 export interface MapPane {
   /** Draw a model; the view starts fitted. `lang` and `cityName` are for the texts. */
-  show(model: MapModel, lang: Lang, cityName: string): void;
+  show(model: MapModel, lang: Lang, cityName: string, plans?: PlanIndex): void;
+  /** The places of the lore by building: they get a card line and can be reached with the keyboard. */
+  setPlaces(places: PlacesByBuilding): void;
   /** Show a message instead of a map. */
   message(text: string, key: string | null): void;
 }
@@ -42,6 +51,12 @@ export function createMapPane(stage: HTMLElement): MapPane {
   const card = byId<HTMLElement>('district-card');
   const cardName = byId<HTMLElement>('card-name');
   const cardFacts = byId<HTMLElement>('card-facts');
+  const bCard = byId<HTMLElement>('building-card');
+  const bName = byId<HTMLElement>('building-name');
+  const bFacts = byId<HTMLElement>('building-facts');
+  const bPlan = byId<HTMLElement>('building-plan');
+  const bCredit = byId<HTMLElement>('building-credit');
+  const bClose = byId<HTMLButtonElement>('building-close');
 
   let svg: SVGSVGElement | undefined;
   let bounds: Box = { x: 0, y: 0, w: 1, h: 1 };
@@ -54,6 +69,10 @@ export function createMapPane(stage: HTMLElement): MapPane {
   let currentLang: Lang = 'en';
   let selected: number | null = null;
   let hovered: number | null = null;
+  let plans: PlanIndex | undefined;
+  let places: PlacesByBuilding = new Map();
+  /** The building whose card is open. */
+  let selectedBuilding: number | null = null;
 
   const aspect = (): number => {
     const { clientWidth, clientHeight } = stage;
@@ -81,7 +100,8 @@ export function createMapPane(stage: HTMLElement): MapPane {
   function refreshCard(): void {
     const index = hovered ?? selected;
     const district = districts.find((d) => d.index === index);
-    if (district === undefined) {
+    refreshBuildingCard();
+    if (district === undefined || selectedBuilding !== null) {
       card.hidden = true;
     } else {
       cardName.textContent = district.name;
@@ -103,7 +123,119 @@ export function createMapPane(stage: HTMLElement): MapPane {
     }
   }
 
+  function districtNameOf(buildingIndex: number): string | undefined {
+    const id = plans?.buildings[buildingIndex]?.districtId;
+    return districts.find((d) => `district_${d.index}` === id)?.name;
+  }
+
+  function hitPaths(): SVGPathElement[] {
+    return svg === undefined
+      ? []
+      : Array.from(svg.querySelectorAll<SVGPathElement>('path.building-hit'));
+  }
+
+  function buildingIndexOf(node: EventTarget | null): number | null {
+    if (!(node instanceof Element)) return null;
+    const path = node.closest('path.building-hit');
+    const text = path?.getAttribute('data-building');
+    const index = text === null || text === undefined ? NaN : Number(text);
+    return Number.isInteger(index) ? index : null;
+  }
+
+  function fillBuildingCard(card: PlanCard): void {
+    bName.textContent = card.title;
+    bFacts.replaceChildren();
+    for (const [label, value] of card.facts) {
+      const dt = document.createElement('dt');
+      dt.textContent = label;
+      const dd = document.createElement('dd');
+      dd.textContent = value;
+      bFacts.append(dt, dd);
+    }
+    bPlan.replaceChildren();
+    if (card.plan.kind === 'link') {
+      const link = document.createElement('a');
+      link.href = card.plan.url;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.textContent = card.plan.text;
+      bPlan.append(link);
+      bCredit.textContent = card.plan.credit;
+      bCredit.hidden = false;
+    } else {
+      bPlan.textContent = `${t(currentLang, 'noPlan')}: ${card.plan.reason}`;
+      bCredit.hidden = true;
+    }
+  }
+
+  function refreshBuildingCard(): void {
+    const card =
+      plans !== undefined && selectedBuilding !== null
+        ? buildPlanCard(
+            currentLang,
+            plans,
+            selectedBuilding,
+            districtNameOf(selectedBuilding),
+            places
+          )
+        : undefined;
+    if (card === undefined) {
+      selectedBuilding = null;
+      bCard.hidden = true;
+    } else {
+      fillBuildingCard(card);
+      bCard.hidden = false;
+    }
+    for (const hit of hitPaths()) {
+      hit.classList.toggle(
+        'selected',
+        Number(hit.getAttribute('data-building')) === selectedBuilding
+      );
+    }
+  }
+
+  /** The buildings the lore names can be reached with the keyboard; the others by pointer. */
+  function markPlaces(): void {
+    for (const hit of hitPaths()) {
+      const index = Number(hit.getAttribute('data-building'));
+      const place = places.get(index);
+      if (place === undefined || plans?.buildings[index] === undefined) {
+        hit.removeAttribute('tabindex');
+        hit.removeAttribute('role');
+        hit.removeAttribute('aria-label');
+        continue;
+      }
+      hit.setAttribute('tabindex', '0');
+      hit.setAttribute('role', 'button');
+      hit.setAttribute(
+        'aria-label',
+        `${place[currentLang]}. ${buildingWord(currentLang, plans.buildings[index].type)}`
+      );
+    }
+  }
+
+  function selectBuilding(index: number | null, focusCard = false): void {
+    selectedBuilding = index;
+    if (index !== null) selected = null;
+    refreshCard();
+    if (index !== null && focusCard) (bPlan.querySelector('a') ?? bClose).focus();
+  }
+
+  function closeBuilding(): void {
+    const was = selectedBuilding;
+    selectBuilding(null);
+    // back to the building, when it can take focus (a keyboard user opened it there)
+    if (was !== null && bCard.contains(document.activeElement)) {
+      hitPaths()
+        .find(
+          (hit) => Number(hit.getAttribute('data-building')) === was && hit.hasAttribute('tabindex')
+        )
+        ?.focus();
+    }
+  }
+
   function select(index: number | null): void {
+    selectedBuilding = null;
     selected = index === selected ? null : index;
     refreshCard();
   }
@@ -129,6 +261,13 @@ export function createMapPane(stage: HTMLElement): MapPane {
   byId('zoom-in').addEventListener('click', () => zoomBy(ZOOM_STEP));
   byId('zoom-out').addEventListener('click', () => zoomBy(1 / ZOOM_STEP));
   byId('zoom-fit').addEventListener('click', fit);
+  bClose.addEventListener('click', closeBuilding);
+  // the card sits beside the stage, so Escape on its link or button is heard here
+  bCard.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape') return;
+    event.preventDefault();
+    closeBuilding();
+  });
   byId('card-close').addEventListener('click', () => {
     selected = null;
     hovered = null;
@@ -209,9 +348,15 @@ export function createMapPane(stage: HTMLElement): MapPane {
       travelled = 0;
       return;
     }
+    const building = buildingIndexOf(event.target);
+    if (building !== null) {
+      selectBuilding(building);
+      return;
+    }
     const index = indexOf(event.target);
     if (index === null) {
       selected = null;
+      selectedBuilding = null;
       refreshCard();
     } else {
       select(index);
@@ -221,7 +366,11 @@ export function createMapPane(stage: HTMLElement): MapPane {
   // pointing at a district shows its card (a mouse; a touch uses the tap above)
   stage.addEventListener('pointerover', (event) => {
     if (event.pointerType !== 'mouse') return;
-    hovered = indexOf(event.target);
+    const building = buildingIndexOf(event.target);
+    const id = building === null ? undefined : plans?.buildings[building]?.districtId;
+    const over = districts.find((d) => `district_${d.index}` === id);
+    // pointing at a roof lights the district under it, as before the roofs could be clicked
+    hovered = over?.index ?? indexOf(event.target);
     refreshCard();
   });
   stage.addEventListener('pointerleave', (event) => {
@@ -244,15 +393,31 @@ export function createMapPane(stage: HTMLElement): MapPane {
   stage.addEventListener('keydown', (event) => {
     if (svg === undefined || event.altKey || event.ctrlKey || event.metaKey) return;
     const index = indexOf(event.target);
+    const building = buildingIndexOf(event.target);
     switch (event.key) {
       case 'Enter':
       case ' ':
+        if (
+          building !== null &&
+          event.target instanceof Element &&
+          event.target.hasAttribute('tabindex')
+        ) {
+          selectBuilding(building, true);
+          break;
+        }
         if (index === null) return;
         select(index);
         break;
       case 'Escape':
-        selected = null;
-        refreshCard();
+        if (
+          escapeAction({ building: selectedBuilding !== null, district: selected !== null }) ===
+          'close-building'
+        ) {
+          closeBuilding();
+        } else {
+          selected = null;
+          refreshCard();
+        }
         break;
       case '+':
       case '=':
@@ -289,8 +454,11 @@ export function createMapPane(stage: HTMLElement): MapPane {
   }).observe(stage);
 
   return {
-    show(model, lang, cityName) {
+    show(model, lang, cityName, planIndex) {
       currentLang = lang;
+      const sameMap = planIndex !== undefined && planIndex.buildings === plans?.buildings;
+      plans = planIndex;
+      if (!sameMap) selectedBuilding = null;
       districts = model.districts;
       selected = null;
       hovered = null;
@@ -309,10 +477,18 @@ export function createMapPane(stage: HTMLElement): MapPane {
         state = focusState(bounds, focus, aspect());
       }
       apply();
+      markPlaces();
       refreshCard();
+    },
+    setPlaces(next) {
+      places = next;
+      markPlaces();
+      refreshBuildingCard();
     },
     message(text, key) {
       svg = undefined;
+      plans = undefined;
+      selectedBuilding = null;
       districts = [];
       selected = null;
       hovered = null;

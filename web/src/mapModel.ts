@@ -55,6 +55,12 @@ export interface MapDistrict {
   info: DistrictInfo;
 }
 
+/** The outline of one building to click: `index` is its place in the sidecar's building list. */
+export interface MapBuildingHit {
+  index: number;
+  d: string;
+}
+
 export interface MapModel {
   /** `minX minY width height`, as the SVG `viewBox` attribute. */
   viewBox: string;
@@ -64,6 +70,8 @@ export interface MapModel {
   height: number;
   layers: MapLayer[];
   districts: MapDistrict[];
+  /** One outline per classified building, to click; empty when no buildings were given. */
+  buildingHits: MapBuildingHit[];
   /** True when the export had nothing to draw. */
   empty: boolean;
 }
@@ -365,6 +373,7 @@ const EMPTY: MapModel = {
   height: 100,
   layers: [],
   districts: [],
+  buildingHits: [],
   empty: true,
 };
 
@@ -377,7 +386,8 @@ const EMPTY: MapModel = {
  */
 export function buildMapModel(
   raw: unknown,
-  infos: Array<DistrictInfo & { id?: string }> = []
+  infos: Array<DistrictInfo & { id?: string }> = [],
+  buildings: ReadonlyArray<{ coordinates: ReadonlyArray<readonly [number, number]> }> = []
 ): MapModel {
   const feature = (id: string): Record<string, unknown> | undefined => findFeature(raw, id);
 
@@ -438,8 +448,14 @@ export function buildMapModel(
   });
   const districts = withoutCollisions(placed);
 
+  const buildingHits: MapBuildingHit[] = [];
+  buildings.forEach((building, index) => {
+    const ring = building.coordinates.map(([x, y]) => toScreen([x, y]));
+    if (isRing(ring) && allFinite(ring)) buildingHits.push({ index, d: ringPath(ring, true) });
+  });
+
   const drawn = layers.some((layer) => layer.paths.length > 0) || districts.length > 0;
-  if (fit === null || !drawn) return { ...EMPTY, layers: [], districts: [] };
+  if (fit === null || !drawn) return { ...EMPTY, layers: [], districts: [], buildingHits: [] };
 
   const pad = span * PADDING;
   const width = fit.maxX - fit.minX + 2 * pad;
@@ -457,6 +473,7 @@ export function buildMapModel(
     height,
     layers: layers.filter((layer) => layer.paths.length > 0),
     districts,
+    buildingHits,
     empty: false,
   };
 }
