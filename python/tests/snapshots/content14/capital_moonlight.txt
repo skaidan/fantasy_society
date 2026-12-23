@@ -168,7 +168,7 @@ PEOPLE
     - Elbrik Tordar, old beggar (man, 60 years): informal leader
       Southern Slums
       carries a lark's feather as a charm against the morning; wants to be chosen to light the great bonfire on the longest night
-    - Galena Vendrake, painter (woman, 50 years): informal leader
+    - Gaudrena Vendrake, painter (woman, 50 years): informal leader
       Frosthill Quarter
       believes that hail is a message, and has deciphered it differently every time; wants to discover what the old locked chest holds
     - Ennelle Dungard, scion of an old house (woman, 54 years): informal leader
@@ -239,7 +239,7 @@ FAMILIES
         Elbrik Tordar, 60: head of the family
         Sendra Tordar, 36: daughter
     - Vendrake (craft) - Frosthill Quarter
-        Galena Vendrake, 50: head of the family
+        Gaudrena Vendrake, 50: head of the family
         Caldra Vendrake, 52: wife
     - Dungard (noble) - Western Moonlight
         Ennelle Dungard, 54: head of the family
@@ -300,7 +300,7 @@ FACTIONS
       Members: Zolena Mirrimar
       Aim: keep the graves of the circle's dead tidy and in flower
     - The Black Mirror (party of the court; influence 1 of 5): led by Ralvenne Tellmar
-      Members: Galena Vendrake, Palvin Valdoren
+      Members: Gaudrena Vendrake, Palvin Valdoren
       Aim: stop an unwelcome treaty before the envoys sign it
 
 KNOWN BONDS
@@ -313,7 +313,7 @@ KNOWN BONDS
     - Alliance: Jaspen Tellmar - Prisenne Fracoll
     - Alliance: Pralda Farnovel - Zyrena Fradren
     - Alliance: Brelise Calderin - Hevrella Beskell
-    - Rivalry: Galena Vendrake - Ralvenne Tellmar
+    - Rivalry: Gaudrena Vendrake - Ralvenne Tellmar
     - Rivalry: Ennelle Dungard - Lisenne Tarlag
     - Debt: The Iron Strongbox > The Kind Roofs
     - Rivalry: Palvin Valdoren - Pralda Farnovel
@@ -408,7 +408,7 @@ Gorvan Merrimoor, a man in his mid-thirties, holds no rank in Moonlight, but as 
 
 It is worth asking after Elbrik Tordar, a man in his early sixties, who has no office in Moonlight, yet as an old beggar is the one people turn to. He is, above all, someone who carries a lark's feather as a charm against the morning. He dreams of the day he can be chosen to light the great bonfire on the longest night. He is one of the Tordar family, people of little means. He lives in Southern Slums with a 36-year-old daughter.
 
-Among those who matter here is Galena Vendrake, 50, who has no official say in Moonlight, but as a painter her word carries. She means to discover what the old locked chest holds. She is the sort who believes that hail is a message, and has deciphered it differently every time. She comes from the Vendrake family, craftsfolk, and shares a home with her wife.
+Among those who matter here is Gaudrena Vendrake, 50, who has no official say in Moonlight, but as a painter her word carries. She means to discover what the old locked chest holds. She is the sort who believes that hail is a message, and has deciphered it differently every time. She comes from the Vendrake family, craftsfolk, and shares a home with her wife.
 
 Ennelle Dungard holds no title in Moonlight, but as a scion of an old house is the one people listen to, and is 54 years old. It is said of her that she decides where to sit by the draught, the sun and the neighbour, in that order. She lives in Western Moonlight with her sister, as part of the Dungard family, of noble stock. She is determined to make up with a friend after a bitter argument over nothing.
 
@@ -449,9 +449,9 @@ The Brothers of the Bowl and Blanket, a religious charity, is headed by Zyrena F
 
 The head of The Sisters of the Open Door, a circle of widows, is Jaspen Tellmar, a cataloguer. It is small, but it is not ignored. For now it is working to keep the graves of the circle's dead tidy and in flower. Its members include Zolena Mirrimar.
 
-The Black Mirror is a party of the court run by Ralvenne Tellmar, a public scribe. In the open, it is trying to stop an unwelcome treaty before the envoys sign it. Also in its ranks are Galena Vendrake and Palvin Valdoren. It hardly counts in the settlement.
+The Black Mirror is a party of the court run by Ralvenne Tellmar, a public scribe. In the open, it is trying to stop an unwelcome treaty before the envoys sign it. Also in its ranks are Gaudrena Vendrake and Palvin Valdoren. It hardly counts in the settlement.
 
-Some ties between neighbours are common knowledge. Palvin Valdoren and Vivrenne Drumlin inherited the same farm in halves, and neither Palvin Valdoren nor Vivrenne Drumlin will sell to the other. Jaspen Tellmar and Prisenne Fracoll share out work that neither could carry alone, and each speaks well of the other. Pralda Farnovel and Zyrena Fradren go on the same pilgrimage every spring and carry each other's offerings. Brelise Calderin and Hevrella Beskell have vouched for each other before the merchants of the next valley. Galena Vendrake was chosen over Ralvenne Tellmar to lead the feast, and Ralvenne Tellmar has organised a better one. Ennelle Dungard and Lisenne Tarlag sit on opposite sides of the hall at every gathering, and nobody dares seat them together. Palvin Valdoren and Pralda Farnovel bid for the same plot of land, and the auction ended in a shouting match. Ralvenne Tellmar and Vanrel Urgard were equals until one of them prospered, and they have not been since.
+Some ties between neighbours are common knowledge. Palvin Valdoren and Vivrenne Drumlin inherited the same farm in halves, and neither Palvin Valdoren nor Vivrenne Drumlin will sell to the other. Jaspen Tellmar and Prisenne Fracoll share out work that neither could carry alone, and each speaks well of the other. Pralda Farnovel and Zyrena Fradren go on the same pilgrimage every spring and carry each other's offerings. Brelise Calderin and Hevrella Beskell have vouched for each other before the merchants of the next valley. Gaudrena Vendrake was chosen over Ralvenne Tellmar to lead the feast, and Ralvenne Tellmar has organised a better one. Ennelle Dungard and Lisenne Tarlag sit on opposite sides of the hall at every gathering, and nobody dares seat them together. Palvin Valdoren and Pralda Farnovel bid for the same plot of land, and the auction ended in a shouting match. Ralvenne Tellmar and Vanrel Urgard were equals until one of them prospered, and they have not been since.
 
 RUMOURS:
 1. A moneylender is said to have forgiven a debt without being asked, and the debtor does not know what to make of it.
@@ -479,7 +479,7 @@ SECRETS:
 - Pralda Farnovel (herbalist): Has a patient whom she has kept sick for years, because the patient's sponsor pays well to keep the patient comfortable.
 - Gorvan Merrimoor (advocate): Trained a falcon to steal from the lord's larder, and the falcon now steals on its own account.
 - Elbrik Tordar (old beggar): Has promised to speak for a cause and secretly paid another to speak against it, to look fair.
-- Galena Vendrake (painter): Has bought up the debts of half the street and charges a rate that would be illegal anywhere else.
+- Gaudrena Vendrake (painter): Has bought up the debts of half the street and charges a rate that would be illegal anywhere else.
 - Ennelle Dungard (scion of an old house): Quietly takes the blame for a spoiled batch so an anxious beginner will not be dismissed.
 - Prisenne Fracoll (moneychanger): Has been quietly dropping prices to ruin a competitor, financed by an unknown backer.
 - Yestra Kasmont (physician): Refuses to treat a certain person for an old wrong and has said to the house that nobody is available.

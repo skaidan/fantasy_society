@@ -82,14 +82,14 @@ NAMES_FROM = 14
 FEMININE_14: tuple[str, ...] = (
     "Abrelle", "Abrisse", "Aldrine", "Ambrina", "Ardessa", "Ardeva", "Arlisa", "Atrenne", "Banella",
     "Bastelle", "Belorra", "Berkina", "Bonira", "Borvana", "Brelise", "Brivane", "Burnisa",
-    "Calvise", "Carvelle", "Cenara", "Cornelle", "Corvenna", "Costela", "Cuvenna", "Delora",
+    "Calvise", "Carvelle", "Cenara", "Cornelle", "Corvenna", "Corvela", "Cuvenna", "Delora",
     "Derana", "Dervisa", "Dessira", "Doranna", "Doresse", "Dorvenne", "Dukira", "Dunvira",
     "Elsarine", "Elvika", "Ennelle", "Esmerel", "Fandrisa", "Felisenne", "Ferrisse", "Feruza",
-    "Fevelle", "Fidrella", "Folina", "Fosara", "Furvina", "Gadrissa", "Galena", "Garsenne",
+    "Fevelle", "Fidrella", "Folina", "Fosara", "Furvina", "Gadrissa", "Gaudrena", "Garsenne",
     "Gavrina", "Gorella", "Gundela", "Gunnara", "Haldrisa", "Hanela", "Hedvira", "Heldrine",
     "Hevrella", "Hunilde", "Ibrella", "Idelsa", "Ilsavane", "Ilvarra", "Iravenne", "Irsenne",
     "Iskara", "Isorra", "Ivrisa", "Jadira", "Jusenne", "Kaldora", "Kalsarine", "Kamrisa", "Kesara",
-    "Kimera", "Kobrisa", "Kordelle", "Korvella", "Kovela", "Lasara", "Lavrissa", "Lebrelle",
+    "Kimrel", "Kobrisa", "Kordelle", "Korvella", "Kovela", "Lasara", "Lavrissa", "Lebrelle",
     "Lemarra", "Lenvira", "Lindrava", "Lodrine", "Lonvela", "Lyndra", "Madrenne", "Mansela",
     "Milvana", "Mirelda", "Moldrina", "Mordela", "Morvina", "Mudira", "Muravelle", "Nadelle",
     "Neresse", "Nirra", "Nisarel", "Nolsia", "Nolvana", "Norla", "Norvisa", "Nystra", "Odilma",
@@ -99,7 +99,7 @@ FEMININE_14: tuple[str, ...] = (
     "Rusela", "Sarnela", "Sevanna", "Sirika", "Stavira", "Stelva", "Suvira", "Tandrelle", "Tonella",
     "Torilda", "Tuvela", "Ubrina", "Ulanna", "Ulmira", "Ulrena", "Uvera", "Valtrina", "Vandela",
     "Varisa", "Vaskia", "Vedrine", "Visella", "Vivrenne", "Vorkia", "Vumarra", "Yarmila", "Yarsala",
-    "Yedrisa", "Yestra", "Yurena", "Yuvella", "Zandrine", "Zavira", "Zebrina", "Zelvenne",
+    "Yedrisa", "Yestra", "Yurena", "Yuvella", "Zandrine", "Zavira", "Zelvana", "Zelvenne",
     "Zerella", "Zivara", "Zolena", "Zyrena",
 )  # fmt: skip
 
@@ -109,7 +109,7 @@ MASCULINE_14: tuple[str, ...] = (
     "Cadrik", "Calrek", "Calvor", "Casmero", "Celdor", "Cordald", "Cuvel", "Dalmin", "Delvald",
     "Delvan", "Dervon", "Dorvus", "Dracen", "Drusko", "Dunric", "Durbal", "Ebrar", "Elbrik",
     "Eravel", "Fadron", "Faldec", "Fandrik", "Fendor", "Fenlus", "Fenolf", "Fenvard", "Ferdel",
-    "Fredel", "Gadmir", "Garmon", "Garric", "Garvard", "Gonvar", "Gorlen", "Gresel", "Grevan",
+    "Fredel", "Gadmir", "Garvon", "Garric", "Garvard", "Gonvar", "Gorlen", "Gresel", "Grevan",
     "Gundar", "Hadmin", "Halmund", "Halolf", "Halvek", "Harnald", "Hasdrik", "Helmon", "Hobrin",
     "Hundel", "Ibarr", "Ilmus", "Imbar", "Isdor", "Ismin", "Isolf", "Isvard", "Jadrek", "Jarmel",
     "Jesmer", "Jevran", "Jorlin", "Joro", "Jorvik", "Jorvino", "Kalmero", "Karlek", "Kasdor",
@@ -127,7 +127,7 @@ MASCULINE_14: tuple[str, ...] = (
 
 SURNAMES_14: tuple[str, ...] = (
     "Abrenik", "Alverand", "Arkenal", "Askovan", "Barsovan", "Barvale", "Beldorn", "Belmier",
-    "Berenik", "Beskamp", "Beskell", "Beslan", "Beslund", "Besmarch", "Besmond", "Borgard",
+    "Berenik", "Beskamp", "Beskell", "Baudrin", "Beslund", "Besmarch", "Besmond", "Borgard",
     "Borlund", "Brandun", "Branmarch", "Branmond", "Branness", "Brisovan", "Calderin", "Calgate",
     "Calvald", "Carsolin", "Cerdar", "Cergate", "Cermier", "Cerness", "Cernor", "Coldun", "Colgarn",
     "Colkamp", "Collivar", "Cordavel", "Corrund", "Cressand", "Daldun", "Dalmerin", "Dalmont",

@@ -168,7 +168,7 @@ GENTE
     - Elbrik Tordar, viejo mendigo (hombre, 60 años): líder informal
       Southern Slums
       lleva una pluma de alondra como amuleto contra la mañana; quiere ser elegido para encender la gran hoguera de la noche más larga
-    - Galena Vendrake, pintora (mujer, 50 años): líder informal
+    - Gaudrena Vendrake, pintora (mujer, 50 años): líder informal
       Frosthill Quarter
       cree que el granizo es un mensaje, y lo ha descifrado distinto cada vez; quiere descubrir qué guarda el viejo arcón cerrado con llave
     - Ennelle Dungard, vástaga de una casa antigua (mujer, 54 años): líder informal
@@ -239,7 +239,7 @@ FAMILIAS
         Elbrik Tordar, 60: cabeza de familia
         Sendra Tordar, 36: hija
     - Vendrake (artesana) - Frosthill Quarter
-        Galena Vendrake, 50: cabeza de familia
+        Gaudrena Vendrake, 50: cabeza de familia
         Caldra Vendrake, 52: esposa
     - Dungard (noble) - Western Moonlight
         Ennelle Dungard, 54: cabeza de familia
@@ -300,7 +300,7 @@ FACCIONES
       Miembros: Zolena Mirrimar
       Objetivo: mantener cuidadas y con flores las tumbas de los muertos del círculo
     - El Espejo Negro (partido de la corte; influencia 1 de 5): dirige Ralvenne Tellmar
-      Miembros: Galena Vendrake, Palvin Valdoren
+      Miembros: Gaudrena Vendrake, Palvin Valdoren
       Objetivo: frenar un tratado inconveniente antes de que lo firmen los enviados
 
 VÍNCULOS CONOCIDOS
@@ -313,7 +313,7 @@ VÍNCULOS CONOCIDOS
     - Alianza: Jaspen Tellmar - Prisenne Fracoll
     - Alianza: Pralda Farnovel - Zyrena Fradren
     - Alianza: Brelise Calderin - Hevrella Beskell
-    - Rivalidad: Galena Vendrake - Ralvenne Tellmar
+    - Rivalidad: Gaudrena Vendrake - Ralvenne Tellmar
     - Rivalidad: Ennelle Dungard - Lisenne Tarlag
     - Deuda: El Arca de Hierro > Los Techos Amables
     - Rivalidad: Palvin Valdoren - Pralda Farnovel
@@ -408,7 +408,7 @@ Gorvan Merrimoor, un hombre de unos treinta y cinco, no tiene rango en Moonlight
 
 Conviene preguntar por Elbrik Tordar, un hombre de sesenta y pocos, que no ocupa ningún cargo en Moonlight, pero, como viejo mendigo, es a quien todos acuden. Es, sobre todo, alguien que lleva una pluma de alondra como amuleto contra la mañana. Sueña con el día en que pueda ser elegido para encender la gran hoguera de la noche más larga. Es de los Tordar, gente de pocos recursos. Vive en Southern Slums con una hija de 36 años.
 
-Entre quienes cuentan aquí está Galena Vendrake, de 50 años, que no tiene mando oficial en Moonlight, pero, como pintora, su palabra pesa. Tiene la intención de descubrir qué guarda el viejo arcón cerrado con llave. Es esa clase de persona que cree que el granizo es un mensaje, y lo ha descifrado distinto cada vez. Es de la familia Vendrake, gente de oficio, y comparte casa con su esposa.
+Entre quienes cuentan aquí está Gaudrena Vendrake, de 50 años, que no tiene mando oficial en Moonlight, pero, como pintora, su palabra pesa. Tiene la intención de descubrir qué guarda el viejo arcón cerrado con llave. Es esa clase de persona que cree que el granizo es un mensaje, y lo ha descifrado distinto cada vez. Es de la familia Vendrake, gente de oficio, y comparte casa con su esposa.
 
 Ennelle Dungard tiene 54 años y no tiene cargo en Moonlight, pero, como vástaga de una casa antigua, es a quien todos escuchan. De ella se dice que decide dónde sentarse según la corriente, el sol y el vecino, por ese orden. Vive en Western Moonlight con su hermana, dentro de la familia Dungard, de sangre noble. Se ha propuesto reconciliarse con un amigo tras una amarga discusión por nada.
 
@@ -449,9 +449,9 @@ Al frente de Los Hermanos del Plato y la Manta, una hermandad de caridad, está 
 
 La cabeza de Las Hermanas de la Puerta Abierta, un círculo de viudas, es Jaspen Tellmar, catalogador. Es pequeño, pero no pasa inadvertido. Por ahora trabaja para mantener cuidadas y con flores las tumbas de los muertos del círculo. Entre sus miembros está Zolena Mirrimar.
 
-El Espejo Negro es un partido de la corte que lleva Ralvenne Tellmar, escribana pública. A las claras, intenta frenar un tratado inconveniente antes de que lo firmen los enviados. También figuran en sus filas Galena Vendrake y Palvin Valdoren. Apenas cuenta en el lugar.
+El Espejo Negro es un partido de la corte que lleva Ralvenne Tellmar, escribana pública. A las claras, intenta frenar un tratado inconveniente antes de que lo firmen los enviados. También figuran en sus filas Gaudrena Vendrake y Palvin Valdoren. Apenas cuenta en el lugar.
 
-Hay lazos entre vecinos que todo el mundo conoce. Palvin Valdoren y Vivrenne Drumlin heredaron una misma granja a medias, y ni Palvin Valdoren ni Vivrenne Drumlin quieren venderle su mitad a la otra parte. Jaspen Tellmar y Prisenne Fracoll se reparten un trabajo que sería demasiado para una sola persona, y se elogian mutuamente. Pralda Farnovel y Zyrena Fradren hacen cada primavera la misma peregrinación y se llevan mutuamente las ofrendas. Brelise Calderin y Hevrella Beskell se han avalado mutuamente ante los mercaderes del valle vecino. Eligieron a Galena Vendrake antes que a Ralvenne Tellmar para dirigir la fiesta, y Ralvenne Tellmar ha organizado otra mejor. Ennelle Dungard y Lisenne Tarlag se sientan en lados opuestos del salón en cada reunión, y nadie intenta acercar sus sillas. Palvin Valdoren y Pralda Farnovel pujaron por el mismo solar, y la subasta acabó a gritos. Ralvenne Tellmar y Vanrel Urgard iban a la par hasta que la suerte se inclinó de un lado, y desde entonces compiten.
+Hay lazos entre vecinos que todo el mundo conoce. Palvin Valdoren y Vivrenne Drumlin heredaron una misma granja a medias, y ni Palvin Valdoren ni Vivrenne Drumlin quieren venderle su mitad a la otra parte. Jaspen Tellmar y Prisenne Fracoll se reparten un trabajo que sería demasiado para una sola persona, y se elogian mutuamente. Pralda Farnovel y Zyrena Fradren hacen cada primavera la misma peregrinación y se llevan mutuamente las ofrendas. Brelise Calderin y Hevrella Beskell se han avalado mutuamente ante los mercaderes del valle vecino. Eligieron a Gaudrena Vendrake antes que a Ralvenne Tellmar para dirigir la fiesta, y Ralvenne Tellmar ha organizado otra mejor. Ennelle Dungard y Lisenne Tarlag se sientan en lados opuestos del salón en cada reunión, y nadie intenta acercar sus sillas. Palvin Valdoren y Pralda Farnovel pujaron por el mismo solar, y la subasta acabó a gritos. Ralvenne Tellmar y Vanrel Urgard iban a la par hasta que la suerte se inclinó de un lado, y desde entonces compiten.
 
 RUMORES:
 1. Se dice que un prestamista perdonó una deuda sin que se lo pidieran, y el deudor no sabe qué pensar.
@@ -479,7 +479,7 @@ SECRETOS:
 - Pralda Farnovel (herbolaria): Tiene un paciente al que mantiene enfermo desde hace años, porque el patrocinador del paciente paga bien para que esté cómodo.
 - Gorvan Merrimoor (abogado): Adiestró a un halcón para robar en la despensa del señor, y el halcón ahora roba por su cuenta.
 - Elbrik Tordar (viejo mendigo): Prometió hablar en favor de una causa y pagó en secreto a otro para que hablara en contra, para parecer imparcial.
-- Galena Vendrake (pintora): Ha comprado las deudas de media calle y cobra un interés que sería ilegal en cualquier otra parte.
+- Gaudrena Vendrake (pintora): Ha comprado las deudas de media calle y cobra un interés que sería ilegal en cualquier otra parte.
 - Ennelle Dungard (vástaga de una casa antigua): Asume en silencio la culpa de una hornada echada a perder para que no despidan a un principiante nervioso.
 - Prisenne Fracoll (cambista): Baja los precios en silencio para arruinar a un competidor, financiado por un socio desconocido.
 - Yestra Kasmont (médica): Se niega a tratar a cierta persona por un viejo agravio y ha dicho en su casa que no hay nadie disponible.
