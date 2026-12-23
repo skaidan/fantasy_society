@@ -150,7 +150,7 @@ the story.
   - [x] Districts, and the world and map sentences (content version 12)
   - [x] Ties between towns (content version 13)
   - [x] Names, last (content version 14)
-- [ ] Spanish agreement with faction names that are feminine or plural ("Las Hermanas…"): reasons, rumours, goals and methods treat every faction as masculine singular today. Give each faction name a gender and number, as people have, and mark the words that depend on it
+- [x] Spanish agreement with faction names that are feminine or plural ("Las Hermanas…"): the gender and number are read from the name, and 449 Spanish texts that said a faction as masculine singular (reasons, rumours, ties, goals, methods and the openings of the faction paragraph) carry agreement marks (content version 15)
 
 ## Phase 12 — Building plans
 

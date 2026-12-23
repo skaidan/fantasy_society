@@ -21,6 +21,7 @@ import re
 from collections.abc import Callable
 from dataclasses import dataclass, field
 
+from .faction_agreement import grammar, said
 from .faction_lore import _clause_es, _gender
 from .hook_notable import place_slots
 from .hook_types import ALL, Variant
@@ -278,13 +279,21 @@ def neutral_key(key: str) -> str:
 
 def render(c: Ctx, template: SocietyTemplate, variant: Variant, subject: Subject) -> Hook:
     ga, gb, gf = genders(c, subject)
+    # From content version 15 the Spanish words that depend on a faction agree with its name
+    grammars = {
+        tag: grammar(c.factions[fid].name.es)
+        for tag, fid in zip("fg", subject.factions, strict=False)
+    }
     texts = {}
     for language in LANGUAGES:
         slots = slots_for(c, subject, language)
         i = 0 if language is Language.EN else 1
+        rumour, truth = variant.rumour[i], variant.truth[i]
+        if language is Language.ES:
+            rumour, truth = said(rumour, grammars), said(truth, grammars)
         texts[language] = (
-            fill(variant.rumour[i], slots, ga, gb, gf, language),
-            fill(variant.truth[i], slots, ga, gb, gf, language),
+            fill(rumour, slots, ga, gb, gf, language),
+            fill(truth, slots, ga, gb, gf, language),
         )
     return Hook(
         key=neutral_key(template.key),

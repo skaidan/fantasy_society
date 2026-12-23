@@ -367,6 +367,7 @@ script and updates the numbers here):
 8. Districts and the world and map sentences. **Done** in content version 12: see "Step 8 results".
 9. Ties between towns. **Done** in content version 13: see "Step 9 results".
 10. Names, last. **Done** in content version 14: see "Step 10 results".
+11. Faction agreement. **Done** in content version 15: see "Faction agreement (content version 15)".
 
 ### Step 2 results (content version 2)
 
@@ -895,3 +896,18 @@ not run again: the change is one list read through `pool_for`.
   of a tie, so two wordings that differ only in a capitalised word count as one.
 * The seed experiments use 150 seeds for each type; the size of a change is an estimate, with
   the order of magnitude sure and the exact percentage not.
+
+### Faction agreement (content version 15)
+
+Until version 14 every Spanish text said a faction as masculine singular, so "Las Lanzas Libres
+aún debe a La Puerta Roja" and "La Cofradía del Norte quiere ... sin ser vistos" could appear.
+Version 15 reads the gender and number of the faction from its Spanish name and corrects the
+texts that depend on them, without changing a single draw: the English text, the structure and
+the version 14 text are the same, and only the Spanish words move. The audit read every Spanish
+option that names a faction or is said about one and corrected 449: 202 reasons of the relations
+(of 400 that involve a faction), 184 rumours, truths and stakes of hooks and 5 frames, 22 ties
+between towns, 12 goals, 17 methods and 7 openings of the faction paragraph. The strength and goal
+sentences of the paragraph, which follow the kind ("un gremio ... ella"), and the English text are
+left as they are. A text that is correct for every faction has no mark. The marks are explained in
+`docs/python-lore.md`; the table is `agreement_texts_15.py`, and a test checks that each key is an
+existing option that differs from its marked text only by the marks.

@@ -79,7 +79,7 @@ settlement records the **content version** it was made with, and a seed and its 
 the same settlement, byte for byte, however many options later versions add.
 
 - **Version 1** is exactly the lore of the first release. `CONTENT_VERSION` (in
-  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `14`
+  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `15`
   today. **Version 2** adds many traits, wants and secrets for the people (and for each role: ruler,
   guard, priest, trader, healer, soldier): 446 traits, 332 wants and 350 secrets in the general lists,
   and 25 to 31 more of each in every role list. They live in `society_traits_2.py`,
@@ -197,6 +197,19 @@ the same settlement, byte for byte, however many options later versions add.
   `society_family` draws from that pool, with the same stream and the same rule that a name is
   not repeated while some remain. A new name follows the rules of the old ones and is at least two
   letters away from every other given name and surname, old or new (`tests/test_names_14.py`).
+  **Version 15** makes the Spanish agree with the faction names that are feminine or plural
+  (`faction_agreement`). The gender and number of a faction are read from its Spanish name
+  (`grammar(name)`: `ms`, `fs`, `mp` or `fp`, from El, La, Los or Las, with the exceptions of
+  `Doble o Nada`, `Cascos y ...`, `Tam y los Suyos` and the feminine nouns that take `El`), so no
+  model or JSON field changes. A corrected text is an old option with marks: `<slot:a|b>` gives
+  the singular or the plural, `<slot:m|f|mp|fp>` the four forms, `<a+b:m|f>` two factions
+  together and `<slot=k:...>` an old text that used form k. `agreement_texts_15` holds the 449
+  texts (202 reasons, 184 rumours and truths and 5 frames of hooks, 22 ties, 12 goals, 17 methods
+  and 7 openings); `AGREEMENT_15` maps the old text to the marked one, and `said(text, grammars)`
+  looks it up only when the content is 15 or more and then fills the marks. The renderers of
+  `relation_render`, `hook_society`, `society_factions`, `world_ties` and `faction_lore` call it;
+  the lines of the game master read the version of the settlement, not the one in use. English and
+  versions 1 to 14 are untouched, and no draw moves.
 - **Where it shows.** `"content": 1` in the JSON, right after `"seed"`; a `Content: 1` row next to
   the seed in the full report, the Markdown and the HTML (`Contenido: 1` in Spanish), so the web
   page shows it too.
@@ -215,7 +228,7 @@ the same settlement, byte for byte, however many options later versions add.
 
   A version below 1 or above the latest is an error (`ContentVersionError`, a `ValueError`; the
   command line stops with `argument --content: content version 15 does not exist: choose a number
-  from 1 to 14`). The same version applies to every burg and every tie of a world run.
+  from 1 to 15`). The same version applies to every burg and every tie of a world run.
 - **Not in the city profile.** The version is the choice of the reader, not a fact about the map,
   so a profile (`city-profile.schema.json`) never carries it and the same profile gives the
   settlement of whichever version is asked for.

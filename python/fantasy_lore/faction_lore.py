@@ -12,7 +12,8 @@ by counting (the position of the faction, its influence), so neighbours do not r
 from collections import Counter
 from collections.abc import Sequence
 
-from .content import added, framed, framed_order, settlement_key
+from .content import added, framed, framed_order, settlement_key, using_content
+from .faction_agreement import grammar, plural, said
 from .faction_goals_10 import PHRASES_10
 from .i18n import Language, a_en, join_en, join_es
 from .models import Faction, Person, Relation, Settlement
@@ -361,6 +362,10 @@ def faction_paragraph(
     }
 
     def fill(template: str) -> str:
+        if not en:
+            # From content version 15 the verbs of the opening agree with the name
+            with using_content(s.content):
+                template = said(template, {"f": grammar(faction.name.es)})
         for key, value in slots.items():
             template = template.replace(f"<{key}>", value)
         return template
@@ -452,6 +457,20 @@ def factions_section(s: Settlement, language: Language) -> str:
 # -- the game master -----------------------------------------------------------------------------
 
 
+def _agrees(s: Settlement, faction: Faction, one: str, many: str) -> str:
+    """A Spanish verb of the lines of the game master: plural for a plural name, from version 15.
+    The lines are written long after the settlement was made, so the version is its own."""
+    return many if s.content >= 15 and plural(faction.name.es) else one
+
+
+def _acts(s: Settlement, faction: Faction) -> str:
+    return _agrees(s, faction, "actúa", "actúan")
+
+
+def _wants(s: Settlement, faction: Faction) -> str:
+    return _agrees(s, faction, "Quiere", "Quieren")
+
+
 def factions_master(s: Settlement, language: Language) -> str:
     """Every faction as the game master needs it: the hidden ones whole, the public ones with
     the method that the section of the lore does not tell."""
@@ -465,7 +484,7 @@ def factions_master(s: Settlement, language: Language) -> str:
         if f.public:
             line = (
                 f"- {f.name.get(language)}: "
-                + (f"works by {method}" if en else f"actúa {method}")
+                + (f"works by {method}" if en else f"{_acts(s, f)} {method}")
                 + "."
                 + (f" Influence {f.influence} of 5." if en else f" Influencia {f.influence} de 5.")
             )
@@ -484,7 +503,7 @@ def factions_master(s: Settlement, language: Language) -> str:
                 )
             else:
                 line = (
-                    f"- {f.name.es} (oculta: {kind}), dirigida por {leader}{with_}. Quiere {goal}. Actúa {method}."
+                    f"- {f.name.es} (oculta: {kind}), dirigida por {leader}{with_}. {_wants(s, f)} {goal}. {_acts(s, f).capitalize()} {method}."
                     f" Influencia {f.influence} de 5."
                 )
         lines.append(line)

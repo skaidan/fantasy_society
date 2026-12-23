@@ -1,0 +1,493 @@
+==========================================================================================
+                                    ENCLAVE: Moonlight
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Capital
+  Semilla:                   15007
+  Contenido:                 15
+  Ubicación:                 Delta
+  Tamaño:                    Enorme
+  Antigüedad:                Consolidada
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Centro político - Sede del poder
+  Afluencia de visitantes:   Extrema - Peregrinación internacional
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Mixta
+  Densidad de población:     Extremadamente alta - Núcleo urbano denso
+  Liderazgo:                 República real
+  Fuerzas del orden:         Presencia militar abrumadora
+  Actitud:                   Fría
+  Delincuencia:              Moderada
+  Riqueza:                   Fabulosamente rica
+
+INFLUENCIA REGIONAL
+------------------------------------------------------------------------------------------
+  Regiones gobernadas:       6
+
+DISTRITOS
+------------------------------------------------------------------------------------------
+    - Dragonsoul Shade: población grande
+    - Military Ward: población pequeña, carácter acomodado
+    - Fargate: población mediana
+    - Cherry Road: población mediana
+    - Forest Mile: población mediana, carácter humilde
+    - Western Moonlight: población mediana
+    - Frosthill Quarter: población pequeña, carácter humilde
+    - Southern Slums: población mediana, carácter humilde
+
+MAPA
+------------------------------------------------------------------------------------------
+    Murallas: sí
+    Río: sí
+    Agua abierta: no
+    Casas señoriales: 14
+    Casas mercantiles: 13
+    Talleres de oficio: 77
+    Casas del común: 502
+    Templos: 1
+    Tabernas: 2
+    Posadas: 4
+    Mercados: 5
+    Puestos de guardia: 3
+    Edificios administrativos: 1
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (22):
+    - Fabricante de armaduras (en Southern Slums)
+    - Panadero (en Fargate)
+    - Banco (en Dragonsoul Shade)
+    - Herrero (en Dragonsoul Shade)
+    - Carnicero (en Dragonsoul Shade)
+    - Carpintero (en Southern Slums)
+    - Herborista (en Forest Mile)
+    - Posada (en Forest Mile)
+    - Joyero (en Military Ward)
+    - Artesano del cuero (en Southern Slums)
+    - Librería (en Fargate)
+    - Cantero (en Frosthill Quarter)
+    - Alfarero (en Fargate)
+    - Escriba (en Fargate)
+    - Establos (en Western Moonlight)
+    - Sastre (en Forest Mile)
+    - Taberna (en Cherry Road)
+    - Calderero (en Southern Slums)
+    - Tejedor (en Military Ward)
+    - Alquimista (en Dragonsoul Shade)
+    - Tienda de magia (en Military Ward)
+    - Artífice (en Fargate)
+
+  Servicios (11):
+    - Grandes posadas (en Forest Mile)
+    - Establos (en Forest Mile)
+    - Maestros curanderos (en Southern Slums)
+    - Casas de banca (en Western Moonlight)
+    - Herreros (en Cherry Road)
+    - Compañías de guardia (en Dragonsoul Shade)
+    - Red de información
+    - Maestro de caravanas (en Cherry Road)
+    - Gremio de magos (en Cherry Road)
+    - Guarida de ladrones (en Southern Slums)
+    - Eruditos
+
+  Lugares de culto (1):
+    - Gran catedral (en Dragonsoul Shade)
+
+  Lugares emblemáticos (8):
+    - Puertas
+    - Templo central
+    - Teatro
+    - Museo
+    - Distrito de los monumentos
+    - Gran palacio
+    - Academia
+    - Complejo portuario
+
+  Edificios gubernamentales (1):
+    - Palacio real
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - Las Dos Herraduras (Herrero, en Dragonsoul Shade)
+      Junto a la entrada hay un cubo de clavos oxidados, y cualquiera puede llevarse uno de suerte.
+      Una fila de desconocidos se alargó un día entero porque quien forja había arreglado una cazuela famosa; la cazuela se exhibe con un lazo.
+    - El Cardo Blanco (Herborista, en Forest Mile)
+      Una hilera de tazas con el borde saltado espera junto a la puerta, y nadie puede beber dos veces de la misma.
+      Se dice que quien atiende compone un hueso con una mirada, y que el paciente lo siente soldarse antes de que le pongan una mano encima.
+    - El Hilo Paciente (Joyero, en Military Ward)
+      Virutas, serrín y recortes se arremolinan por el suelo, y quien trabaja pasa entre ellos como entre hojas secas.
+      Una pieza hecha aquí se robó una vez y volvió en un día, pues quien la robó no soportó los defectos que solo veía esa persona.
+    - La Mula Terca (Establos, en Western Moonlight)
+      Un olor fresco a hierba cortada baja del pajar, donde el heno se apila en bloques ordenados.
+      Se dice que una persona famosa por robar caballos entró una vez, los halló tan bien cuidados que se quedó una semana trabajando, y dejó una disculpa.
+    - El Prisma Plateado (Tienda de magia, en Military Ward)
+      Por la noche pequeños destellos de colores parpadean tras los postigos, siempre en el mismo orden.
+      Alguien con poderes compró una vez el edificio para estar cerca del clima que necesitaba, y lo dejó, como prometió, en mejor estado.
+    - Catedral de la Cosecha Suave (Gran catedral, en Dragonsoul Shade)
+      Un viejo grabado de la vida de la figura protectora está clavado en la pared, con las esquinas ennegrecidas por los pulgares de incontables lectores.
+      Corre el rumor de que un jarrón sellado bajo el suelo guarda las confesiones de todos los que han venido aquí, y que zumba en la noche de luna nueva.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Stellan Bolverin, primer magistrado (hombre, 52 años): gobierna
+      Fargate
+      nunca tiñe nada y viste los tonos de la lana sin teñir; quiere ver terminar la disputa por los derechos de agua
+    - Dalmar Cergate, comandante del ejército (hombre, 56 años): mantiene el orden
+      Military Ward
+      sabe lo que cuestan una bota buena, una mala y una perdida, hasta el último cobre; quiere cavar una bodega que se mantenga fresca en la semana más calurosa
+    - Nadrine Farravel, arzobispa (mujer, 50 años): dirige el culto
+      La Catedral de la Cosecha Suave; Cherry Road
+      reparte su comida con la primera persona hambrienta de cada día, y ayuna si no la hay; quiere traer de vuelta a un creyente alejado, no con argumentos sino con acogida
+    - Randel Farravel, herrero (hombre, 48 años): lleva un lugar
+      Las Dos Herraduras; Cherry Road
+      no resiste repetir y tiene un discurso preparado para ello; quiere lograr que su casa sea conocida como el sitio donde siempre se encuentra lo que se necesita
+    - Banella Pruholt, recolectora de hierbas (mujer, 31 años): lleva un lugar
+      El Cardo Blanco; Dragonsoul Shade
+      susurra a la primera nieve, a la primera fruta y al primer invitado de cada año; quiere curar una herida terca que tres curanderos no lograron cerrar
+    - Vorkia Berravel, orfebre (mujer, 27 años): lleva un lugar
+      El Hilo Paciente; Dragonsoul Shade
+      abre la puerta antes de que nadie llame; quiere plantar cara a un matón sin salir malparado
+    - Camrin Dravin, encargado de las cuadras (hombre, 54 años): lleva un lugar
+      La Mula Terca; Military Ward
+      se niega a vender a quien tiene prisa; quiere abrir la tienda la primera mañana de la nueva temporada con cola en la puerta
+    - Velmar Kilgard, tratante de ingredientes arcanos (hombre, 65 años): lleva un lugar
+      El Prisma Plateado; Military Ward
+      rodea una piedra del camino antes que pasar por encima; quiere hacer un viaje largo en buena compañía por una vez
+    - Aldren Velmoor, cabeza de una familia antigua (hombre, 67 años): líder informal
+      Fargate
+      se encuentra siempre donde más alta está la hierba, como si se escondiera de una batalla; quiere tener fama de que su palabra vale más que un contrato
+    - Varisa Kasmont, maestra artesana (mujer, 51 años): líder informal
+      Forest Mile
+      se pregunta en voz alta qué piensan los animales y tiene respuestas listas; quiere mantener un seto tan espeso que no lo cruce ni una cabra
+    - Jadrek Siltor, médico (hombre, 40 años): líder informal
+      Western Moonlight
+      lleva un nudo de hierba en un dedo, atado por la sabia del valle vecino; quiere ayudar a andar a alguien a quien dijeron que no lo haría nunca
+    - Yuvella Drerin, comerciante extranjera (mujer, 58 años): líder informal
+      Dragonsoul Shade
+      apila monedas, tazas o guijarros en torres ordenadas mientras habla; quiere cerrar un trato con una taza caliente y de palabra
+    - Dervisa Danovik, trampera (mujer, 46 años): líder informal
+      Fargate
+      guarda monedas en siete bolsillos distintos y encuentra la correcta al tacto; quiere tallar un juego de ajedrez en hueso
+    - Calder Gardorn, viejo mendigo (hombre, 70 años): líder informal
+      Western Moonlight
+      nunca termina una frase si la segunda mitad iba a ser cruel; quiere inclinarse, por primera vez, ante alguien que lo merece
+    - Faren Valbrek, vástago de una casa antigua (hombre, 58 años): líder informal
+      Cherry Road
+      pasa la hora siguiente a un banquete lavando las tazas ajenas; quiere estar en una boda en la que no salga nada mal
+    - Tolmar Kilgate, sacerdote caído en desgracia (hombre, 64 años): líder informal
+      Southern Slums
+      planta un árbol por cada nombre nuevo que se da en el santuario; quiere llevar una bendición a la granja más lejana y volver antes de que anochezca
+    - Stavira Hendrake, vieja cazadora (mujer, 67 años): líder informal
+      Western Moonlight
+      lleva una pluma de alondra como amuleto contra la mañana; quiere convertirse en alguien que no tema a la oscuridad
+    - Belaro Norkamp, intermediario (hombre, 39 años): líder informal
+      Fargate
+      echa agua a las plantas antes de beber él; quiere declarar a favor de alguien a quien nadie cree
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Bolverin (mercantil) - Fargate
+        Stellan Bolverin, 52: cabeza de familia
+        se peleó con toda la casa y se marchó con un solo hatillo
+    - Cergate (noble) - Military Ward
+        Dalmar Cergate, 56: cabeza de familia
+        Kovela Cergate, 57: hermana
+    - Farravel (artesana) - Cherry Road
+        Nadrine Farravel, 50: cabeza de familia
+        Randel Farravel, 48: esposo
+    - Pruholt (corriente) - Dragonsoul Shade
+        Banella Pruholt, 31: cabeza de familia
+        Odilma Pruholt, 40: hermana
+    - Berravel (artesana) - Dragonsoul Shade
+        Vorkia Berravel, 27: cabeza de familia
+        Derric Berravel, 51: padre
+    - Dravin (corriente) - Military Ward
+        Camrin Dravin, 54: cabeza de familia
+        Hevrella Dravin, 59: esposa
+    - Kilgard (artesana) - Military Ward
+        Velmar Kilgard, 65: cabeza de familia
+        Valdra Kilgard, 56: hermana
+    - Velmoor (mercantil) - Fargate
+        Aldren Velmoor, 67: cabeza de familia
+        Gerrin Velmoor, 18: hijo
+        Quenara Velmoor, 0: nieta
+    - Kasmont (artesana) - Forest Mile
+        Varisa Kasmont, 51: cabeza de familia
+        Karlek Kasmont, 57: esposo
+        Lucan Kasmont, 23: hijo
+    - Siltor (artesana) - Western Moonlight
+        Jadrek Siltor, 40: cabeza de familia
+        Lorna Siltor, 39: esposa
+        Casmero Siltor, 59: padre
+        Selvard Siltor, 0: hijo
+    - Drerin (mercantil) - Dragonsoul Shade
+        Yuvella Drerin, 58: cabeza de familia
+        Nolsia Drerin, 18: hija
+    - Danovik (corriente) - Fargate
+        Dervisa Danovik, 46: cabeza de familia
+        Asmira Danovik, 74: madre
+    - Gardorn (pobre) - Western Moonlight
+        Calder Gardorn, 70: cabeza de familia
+        Oldrek Gardorn, 73: esposo
+        Delvald Gardorn, 49: hijo
+        Lerrin Gardorn, 43: hija
+    - Valbrek (noble) - Cherry Road
+        Faren Valbrek, 58: cabeza de familia
+        Velissa Valbrek, 54: esposa
+    - Kilgate (pobre) - Southern Slums
+        Tolmar Kilgate, 64: cabeza de familia
+        Jovena Kilgate, 64: esposa
+        Bartol Kilgate, 42: hijo
+    - Hendrake (corriente) - Western Moonlight
+        Stavira Hendrake, 67: cabeza de familia
+        Ibarr Hendrake, 67: esposo
+        Gavrina Hendrake, 50: hija
+        Quentar Hendrake, 38: hijo
+        Dunric Hendrake, 24: hijo
+    - Norkamp (pobre) - Fargate
+        Belaro Norkamp, 39: cabeza de familia
+        Fendor Norkamp, 67: padre
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Caña y el Sonajero (círculo de artistas y músicos; influencia 4 de 5): dirige Vorkia Berravel
+      Objetivo: componer el himno para la fiesta del patrón del lugar
+    - Los Arrieros de la Mula Gris (cofradía de carreteros; influencia 4 de 5): dirige Camrin Dravin
+      Objetivo: zanjar cada disputa dentro de la cofradía antes de que llegue a la guardia
+    - La Memoria de la Corona (partido de leales a la antigua dinastía; influencia 3 de 5): dirige Faren Valbrek
+      Objetivo: pagar las pensiones de los viejos soldados a quienes el nuevo régimen ha olvidado
+    - Las Manos que Reciben (círculo de parteras y sabias; influencia 3 de 5): dirige Banella Pruholt
+      Miembros: Jadrek Siltor
+      Objetivo: reunir pequeños regalos de las casas ricas para que los partos de los pobres salgan gratis
+    - La Llave Vieja (compañía de mercaderes; influencia 5 de 5): dirige Stellan Bolverin
+      Objetivo: prestar a los feriantes y quedarse con sus mercancías en prenda
+    - El Cincel Firme (gremio de gente de oficio; influencia 3 de 5): dirige Velmar Kilgard
+      Miembros: Varisa Kasmont, Randel Farravel, Jadrek Siltor
+      Objetivo: impedir que la fiesta del gremio se cambie al calendario del señor
+    - Los Huéspedes del Pueblo (consejo de residentes extranjeros; influencia 2 de 5): dirige Yuvella Drerin
+      Miembros: Dervisa Danovik, Varisa Kasmont
+      Objetivo: mantener a los jóvenes de la comunidad lejos de las peleas con los vecinos
+    - Los Hombres del Ataúd y la Cuerda (hermandad de sepultureros; influencia 2 de 5): dirige Belaro Norkamp
+      Miembros: Tolmar Kilgate, Randel Farravel, Dervisa Danovik
+      Objetivo: mantener las tumbas de los pobres tan sagradas como las de los grandes
+    - El Puño Blanco (movimiento popular; influencia 2 de 5): dirige Aldren Velmoor
+      Objetivo: acoger a las familias que perdieron la casa en la última tormenta
+    - La Lámpara sobre la Mesa (partido de reformistas; influencia 1 de 5): dirige Stavira Hendrake
+      Miembros: Tolmar Kilgate
+      Objetivo: conseguir un puesto en el consejo para las familias de oficio y de campo
+    - El Espejo Fiel (partido de la corte; influencia 1 de 5): dirige Nadrine Farravel
+      Objetivo: hacerse con el cobro de los impuestos de una provincia
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Alianza: Los Hombres del Ataúd y la Cuerda - La Memoria de la Corona
+    - Alianza: Las Manos que Reciben - El Cincel Firme
+    - Deuda: La Lámpara sobre la Mesa > El Puño Blanco
+    - Alianza: Aldren Velmoor - Faren Valbrek
+    - Deuda: Tolmar Kilgate > El Cincel Firme
+    - Deuda: Nadrine Farravel > Dervisa Danovik
+    - Rivalidad: Dalmar Cergate - Yuvella Drerin
+    - Deuda: Velmar Kilgard > Randel Farravel
+    - Deuda: Los Huéspedes del Pueblo > La Memoria de la Corona
+    - Viejo rencor: La Memoria de la Corona - El Cincel Firme
+    - Lealtad: Jadrek Siltor > Camrin Dravin
+    - Deuda: Los Hombres del Ataúd y la Cuerda > La Lámpara sobre la Mesa
+    - Alianza: Las Manos que Reciben - Los Arrieros de la Mula Gris
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Capital: Moonlight
+
+UBICACIÓN: Delta
+ANTIGÜEDAD: Consolidada
+GOBIERNO: República real
+TAMAÑO: Enorme ciudad imperial
+ESPECIALIDAD: Centro político - Sede del poder
+INFLUENCIA REGIONAL: Gobierna 6 regiones
+
+Esta enorme capital es el centro administrativo y cultural de un vasto reino. La ciudad combina una infraestructura de gobierno con una arquitectura grandiosa y un extenso comercio.
+
+EDIFICIOS GUBERNAMENTALES:
+palacio real
+
+LUGARES EMBLEMÁTICOS:
+puertas, templo central, teatro, museo, distrito de los monumentos, gran palacio, academia, complejo portuario
+
+El lugar se levanta entre murallas. Hay mercados en casi todos los barrios, unas pocas casas mercantiles y talleres en buena parte de las calles. Por lo demás, hay tres puestos de guardia, un único edificio administrativo y no pocas casas señoriales.
+
+DISTRITOS:
+Dragonsoul Shade tiene un poco de todo, y nadie se pone de acuerdo en para qué sirve; allí viven 515 personas. Las Dos Herraduras está aquí. También aquí está la Catedral de la Cosecha Suave.
+
+Military Ward, donde viven 67 personas, nunca carece de tinta, papel ni lacre. El distrito acoge El Hilo Paciente. El mismo distrito acoge también El Prisma Plateado.
+
+Fargate es difícil de describir en una palabra; cuenta con 290 habitantes.
+
+Cherry Road, donde viven 349 personas, es donde oficios, casas y tabernas comparten pared.
+
+Forest Mile tiene de todo un poco y poco dinero; tiene 143 habitantes. Aquí está El Cardo Blanco.
+
+Western Moonlight, donde viven 308 personas, tiene gente en cada esquina y una historia tras cada puerta. La Mula Terca se alza aquí.
+
+Frosthill Quarter tiene un oficio en cada esquina y una moneda en ningún bolsillo; allí viven 60 personas.
+
+Southern Slums, donde viven 267 personas, cuenta sus alegrías con los dedos de una mano.
+
+COMUNIDAD:
+- Afluencia de visitantes: Extrema - Peregrinación internacional
+- Demografía: Mixta
+- Densidad de población: Extremadamente alta - Núcleo urbano denso
+- Fuerzas del orden: Presencia militar abrumadora
+- Delincuencia: Moderada
+- Riqueza: Fabulosamente rica
+- Actitud: Fría
+
+COMERCIO Y SERVICIOS:
+Tiendas y comerciantes: fabricante de armaduras, panadero, banco, herrero, carnicero, carpintero, herborista, posada, joyero, artesano del cuero, librería, cantero, alfarero, escriba, establos, sastre, taberna, calderero, tejedor, alquimista, tienda de magia, artífice
+Servicios: grandes posadas, establos, maestros curanderos, casas de banca, herreros, compañías de guardia, red de información, maestro de caravanas, gremio de magos, guarida de ladrones, eruditos
+Lugares de culto: gran catedral
+
+LUGARES DESTACADOS:
+No hay que dejar de ver Las Dos Herraduras, una herrería. Queda en Dragonsoul Shade. Junto a la entrada hay un cubo de clavos oxidados, y cualquiera puede llevarse uno de suerte. Una fila de desconocidos se alargó un día entero porque quien forja había arreglado una cazuela famosa; la cazuela se exhibe con un lazo.
+
+El Cardo Blanco, una herboristería, merece una mención. Se alza en Forest Mile. Una hilera de tazas con el borde saltado espera junto a la puerta, y nadie puede beber dos veces de la misma. Se dice que quien atiende compone un hueso con una mirada, y que el paciente lo siente soldarse antes de que le pongan una mano encima.
+
+Cualquier visitante oirá hablar de El Hilo Paciente, una joyería. Military Ward es donde está. Virutas, serrín y recortes se arremolinan por el suelo, y quien trabaja pasa entre ellos como entre hojas secas. Una pieza hecha aquí se robó una vez y volvió en un día, pues quien la robó no soportó los defectos que solo veía esa persona.
+
+Un establo se llama La Mula Terca. Puede verse en Western Moonlight. Un olor fresco a hierba cortada baja del pajar, donde el heno se apila en bloques ordenados. Se dice que una persona famosa por robar caballos entró una vez, los halló tan bien cuidados que se quedó una semana trabajando, y dejó una disculpa.
+
+Entre los lugares que conviene conocer está El Prisma Plateado, una tienda de magia. Se halla en Military Ward. Por la noche pequeños destellos de colores parpadean tras los postigos, siempre en el mismo orden. Alguien con poderes compró una vez el edificio para estar cerca del clima que necesitaba, y lo dejó, como prometió, en mejor estado.
+
+Los fieles conocen la Catedral de la Cosecha Suave. Está en Dragonsoul Shade. Un viejo grabado de la vida de la figura protectora está clavado en la pared, con las esquinas ennegrecidas por los pulgares de incontables lectores. Corre el rumor de que un jarrón sellado bajo el suelo guarda las confesiones de todos los que han venido aquí, y que zumba en la noche de luna nueva.
+
+GENTE:
+Entre quienes cuentan aquí está Stellan Bolverin, de 52 años, que es el primer magistrado de Moonlight. Es difícil no darse cuenta de que nunca tiñe nada y viste los tonos de la lana sin teñir. Vive con la esperanza de poder ver terminar la disputa por los derechos de agua. Pertenece a la familia Bolverin, mercaderes. Se peleó con toda la casa y se marchó con un solo hatillo. Su casa está en Fargate.
+
+A los 56 años, Dalmar Cergate guarda la paz en Moonlight como comandante del ejército. Quiere cavar una bodega que se mantenga fresca en la semana más calurosa. Comparte techo con su hermana: la familia Cergate, de sangre noble. Es esa clase de persona que sabe lo que cuestan una bota buena, una mala y una perdida, hasta el último cobre.
+
+Nadrine Farravel es arzobispa de la Catedral de la Cosecha Suave y dirige allí el culto. Es una mujer de cincuenta y pocos. Los Farravel, su familia, son gente de oficio. En su casa en Cherry Road tiene a su esposo. Ha decidido traer de vuelta a un creyente alejado, no con argumentos sino con acogida. Hay algo que conviene saber: reparte su comida con la primera persona hambrienta de cada día, y ayuna si no la hay.
+
+Aquí vive Randel Farravel, de 48 años, que es el herrero de Las Dos Herraduras. Quien lo conoce nota que no resiste repetir y tiene un discurso preparado para ello. Es el esposo de Nadrine Farravel, cabeza de la familia Farravel. Daría lo que fuera por lograr que su casa sea conocida como el sitio donde siempre se encuentra lo que se necesita.
+
+Banella Pruholt se ocupa de El Cardo Blanco como recolectora de hierbas. Tiene 31 años. Se ha propuesto curar una herida terca que tres curanderos no lograron cerrar. Enseguida se aprende que susurra a la primera nieve, a la primera fruta y al primer invitado de cada año. La familia Pruholt, gente corriente, es la suya, y bajo su techo en Dragonsoul Shade tiene a su hermana.
+
+Vorkia Berravel es una mujer joven, y está al frente de El Hilo Paciente como orfebre. Quien trata con ella aprende pronto que abre la puerta antes de que nadie llame. Busca la manera de plantar cara a un matón sin salir malparado. Es cabeza de la familia Berravel, gente de oficio, y tiene a su padre en casa.
+
+Conviene preguntar por Camrin Dravin, un hombre de unos cincuenta y cinco, que pasa sus días en La Mula Terca como encargado de las cuadras. Nació en la familia Dravin, gente corriente, y vive en Military Ward con su esposa. Tarde o temprano pretende abrir la tienda la primera mañana de la nueva temporada con cola en la puerta. Se niega a vender a quien tiene prisa.
+
+Velmar Kilgard, de 65 años, trabaja como tratante de ingredientes arcanos en El Prisma Plateado. Viene de la familia Kilgard, gente de oficio, y comparte su mesa con su hermana. Lo primero que se nota es que rodea una piedra del camino antes que pasar por encima. Sueña con el día en que pueda hacer un viaje largo en buena compañía por una vez.
+
+Aldren Velmoor, un hombre ya mayor, no ejerce cargo oficial en Moonlight, aunque, como cabeza de una familia antigua, a menudo le piden consejo. Dicen que se encuentra siempre donde más alta está la hierba, como si se escondiera de una batalla. Es de los Velmoor, mercaderes. Vive en Fargate con un hijo de 18 años y una nieta. Aspira a tener fama de que su palabra vale más que un contrato.
+
+Varisa Kasmont ha visto pasar 51 inviernos y no tiene mando oficial en Moonlight, pero, como maestra artesana, su palabra pesa. Es, sobre todo, alguien que se pregunta en voz alta qué piensan los animales y tiene respuestas listas. Nada le gustaría más que mantener un seto tan espeso que no lo cruce ni una cabra. Encabeza a la familia Kasmont, gente de oficio, y vive con su esposo y un hijo de 23 años.
+
+Jadrek Siltor, con 40 años, no tiene cargo en Moonlight, pero, como médico, es a quien todos escuchan. Tiene la intención de ayudar a andar a alguien a quien dijeron que no lo haría nunca. Su hogar en Western Moonlight lo comparte con su esposa, su padre y un hijo recién nacido. Los Siltor son gente de oficio. Es alguien que lleva un nudo de hierba en un dedo, atado por la sabia del valle vecino.
+
+Yuvella Drerin (58) no ocupa ningún cargo en Moonlight, pero, como comerciante extranjera, es a quien todos acuden. Es de la familia Drerin, mercaderes, y comparte casa con una hija de 18 años. Más que nada, quiere cerrar un trato con una taza caliente y de palabra. De ella se dice que apila monedas, tazas o guijarros en torres ordenadas mientras habla.
+
+Dervisa Danovik tiene 46 años y no lleva título en Moonlight, pero, como trampera, habla en nombre de muchos. Nadie duda de que guarda monedas en siete bolsillos distintos y encuentra la correcta al tacto. Vive en Fargate con su madre, dentro de la familia Danovik, gente corriente. Lo que más desea es tallar un juego de ajedrez en hueso.
+
+Entre quienes cuentan aquí está Calder Gardorn, de 70 años, que no tiene rango en Moonlight, pero, como viejo mendigo, se le hace caso igualmente. Anhela inclinarse, por primera vez, ante alguien que lo merece. Es difícil no darse cuenta de que nunca termina una frase si la segunda mitad iba a ser cruel. Comparte techo con su esposo y dos hijos: la familia Gardorn, gente de pocos recursos.
+
+A los 58 años, Faren Valbrek no ejerce cargo oficial en Moonlight, aunque, como vástago de una casa antigua, a menudo le piden consejo. Es esa clase de persona que pasa la hora siguiente a un banquete lavando las tazas ajenas. Vive con la esperanza de poder estar en una boda en la que no salga nada mal. Los Valbrek, su familia, son de sangre noble. En su casa en Cherry Road tiene a su esposa.
+
+Tolmar Kilgate no tiene mando oficial en Moonlight, pero, como sacerdote caído en desgracia, su palabra pesa. Es un hombre de unos sesenta y cinco. Pertenece a la familia Kilgate, gente de pocos recursos, y mantiene casa con su esposa y un hijo de 42 años. Quiere llevar una bendición a la granja más lejana y volver antes de que anochezca. Hay algo que conviene saber: planta un árbol por cada nombre nuevo que se da en el santuario.
+
+Aquí vive Stavira Hendrake, de 67 años, que no tiene cargo en Moonlight, pero, como vieja cazadora, es a quien todos escuchan. La familia Hendrake, gente corriente, es la suya, y bajo su techo en Western Moonlight tiene a su esposo y tres hijos. Quien la conoce nota que lleva una pluma de alondra como amuleto contra la mañana. Ha decidido convertirse en alguien que no tema a la oscuridad.
+
+Belaro Norkamp no ocupa ningún cargo en Moonlight, pero, como intermediario, es a quien todos acuden. Tiene 39 años. Enseguida se aprende que echa agua a las plantas antes de beber él. Es cabeza de la familia Norkamp, gente de pocos recursos, y tiene a su padre en casa. Daría lo que fuera por declarar a favor de alguien a quien nadie cree.
+
+FACCIONES:
+Vorkia Berravel, orfebre, es quien encabeza La Caña y el Sonajero, un círculo de artistas y músicos. Aquí se decide poco sin escuchar su opinión. No oculta que quiere componer el himno para la fiesta del patrón del lugar.
+
+Los Arrieros de la Mula Gris son una cofradía de carreteros. A su cabeza está Camrin Dravin, encargado de las cuadras. A las claras, intenta zanjar cada disputa dentro de la cofradía antes de que llegue a la guardia. Es una de las voces más fuertes del lugar. Las Manos que Reciben y Los Arrieros de la Mula Gris sostienen un arca común para costear una fiesta que reclaman como propia.
+
+Faren Valbrek, vástago de una casa antigua, dirige La Memoria de la Corona, un partido de leales a la antigua dinastía. Tiene su parte de voz en el lugar. Su propósito declarado es pagar las pensiones de los viejos soldados a quienes el nuevo régimen ha olvidado. Los Hombres del Ataúd y la Cuerda y La Memoria de la Corona se reparten el lugar y lo llaman orden. Los Huéspedes del Pueblo pidieron prestado el estandarte de La Memoria de la Corona para una procesión, y la tela se perdió. La Memoria de la Corona y El Cincel Firme remontan su origen a una misma persona fundadora, y cada cual dice que la otra parte traicionó su voluntad.
+
+Las Manos que Reciben, un círculo de parteras y sabias, siguen la guía de Banella Pruholt, recolectora de hierbas. Los suyos trabajan para reunir pequeños regalos de las casas ricas para que los partos de los pobres salgan gratis. Quien quiere hacerse oír aquí suele tener en cuenta su opinión. Jadrek Siltor está entre sus miembros. Las Manos que Reciben y El Cincel Firme han pactado no captar gente de las filas ajenas.
+
+La Llave Vieja es una compañía de mercaderes que lleva Stellan Bolverin, primer magistrado. Los demás se pliegan a su voluntad o buscan cómo rodear su poder. Por ahora trabaja para prestar a los feriantes y quedarse con sus mercancías en prenda.
+
+El Cincel Firme es un gremio de gente de oficio, y su líder es Velmar Kilgard, tratante de ingredientes arcanos. Se pide su opinión más a menudo de lo que se la ignora. Quiere impedir que la fiesta del gremio se cambie al calendario del señor. Entre sus miembros están Varisa Kasmont, Randel Farravel y Jadrek Siltor. Tolmar Kilgate debe un favor a El Cincel Firme de un mal invierno.
+
+Los Huéspedes del Pueblo son un consejo de residentes extranjeros que dirige Yuvella Drerin, comerciante extranjera. Tiene poco peso, aunque hay quien le hace caso. Cuenta con Dervisa Danovik y Varisa Kasmont entre sus miembros. Lo que busca es mantener a los jóvenes de la comunidad lejos de las peleas con los vecinos.
+
+Los Hombres del Ataúd y la Cuerda son una hermandad de sepultureros. Su responsable es Belaro Norkamp, intermediario. Estos días se afana en mantener las tumbas de los pobres tan sagradas como las de los grandes. Entre los suyos están Tolmar Kilgate, Randel Farravel y Dervisa Danovik. Algunos escuchan cuando habla, aunque la mayoría no. La Lámpara sobre la Mesa pagó las costas del último juicio de Los Hombres del Ataúd y la Cuerda, y la cuenta sigue sin saldarse.
+
+Al frente de El Puño Blanco, un movimiento popular, está Aldren Velmoor, cabeza de una familia antigua. Su meta es acoger a las familias que perdieron la casa en la última tormenta. Se le oye de vez en cuando y pocas veces se le obedece. El Puño Blanco pagó los entierros de los miembros de La Lámpara sobre la Mesa muertos en un mal año y aún no ha pedido que se lo devuelvan.
+
+La Lámpara sobre la Mesa responde ante Stavira Hendrake, vieja cazadora. Es un partido de reformistas. Pocos fuera de sus puertas piensan en él. Su objetivo declarado es conseguir un puesto en el consejo para las familias de oficio y de campo. Entre los suyos está Tolmar Kilgate.
+
+Nadrine Farravel, arzobispa, habla en nombre de El Espejo Fiel, un partido de la corte. Pretende hacerse con el cobro de los impuestos de una provincia. Apenas se hace notar en el lugar.
+
+Hay lazos entre vecinos que todo el mundo conoce. Aldren Velmoor y Faren Valbrek tienen puestos contiguos en la feria, y cada cual vigila el puesto ajeno cuando tiene que ausentarse. Nadrine Farravel debe a Dervisa Danovik una suma considerable de un negocio que salió mal, y hacen como si fuera poca cosa. Dalmar Cergate y Yuvella Drerin no se dirigen la palabra desde una disputa sobre a quién le tocaba cuidar la lámpara de la fiesta. Randel Farravel cuidó a la madre de Velmar Kilgard durante su último invierno, y Velmar Kilgard dice que ningún pago bastaría. Jadrek Siltor cumple las órdenes de Camrin Dravin antes de que acaben de darse.
+
+RUMORES:
+1. Una silla dejada en La Mula Terca para arreglar ha sido reclamada por tres personas el mismo día, cada una con una historia distinta.
+2. Se dice que un monumento a una batalla nombra a un general que nunca combatió en ella, y que la familia del verdadero héroe ha empezado a pedir que se cambie el nombre.
+3. Los visitantes en la Catedral de la Cosecha Suave han empezado a dejar los zapatos en la puerta, y alguien ha empezado a llevarse los mejores pares.
+4. Faren Valbrek es siempre el primero en llegar a un entierro y el último en irse, y las familias lo esperan.
+5. Banella Pruholt cuenta monedas de noche tras una ventana cerrada, y siempre le falta una.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. La silla esconde un bolsillo cosido en el forro, con una carta que los tres quieren. El primero es el remitente, el segundo un rival, el tercero un ladrón. El destinatario verdadero es un mensajero que cayó enfermo y no ha venido. Cabe entregar la silla a la persona correcta.
+2. La familia del general pagó el monumento y la mentira, y el verdadero héroe murió sin constancia. La verdad está documentada en una carta que guarda un oficial retirado. Si se publica, la familia del general quedará deshonrada y el verdadero héroe será honrado, pero se desatará una enemistad.
+3. El ladrón es un chico que los vende para comprar pan, y su madre está enferma. No está endurecido. Una persona amable que lo cogiese podría hallarle trabajo, pero la congregación quiere dar un escarmiento.
+4. Es una costumbre de respeto que se ha convertido en una forma de poder: cada familia debe a Faren Valbrek un agradecimiento callado. Faren Valbrek persigue un fin propio y recoge esos agradecimientos como otros recogen monedas. El día que los reclame será una sorpresa.
+5. La moneda que falta es el interés debido a Stellan Bolverin, una por semana, que Banella Pruholt nunca ha dejado de pagar. Stellan Bolverin respondió por Banella Pruholt cuando llegó sin nada, y se lo recuerda de vez en cuando. Quien deje una moneda en el alféizar una noche la verá desaparecer, y Stellan Bolverin sabrá que alguien sabe.
+
+SECRETOS:
+- Stellan Bolverin (primer magistrado): Sabe con exactitud cuál de dos amigos ama al otro y calla, para conservar a los dos.
+- Dalmar Cergate (comandante del ejército): Dio el voto decisivo en una elección y nunca ha dicho en qué sentido, pues ambos bandos creen que fue suyo.
+- Nadrine Farravel (arzobispa): Cree en un dios distinto del que está en el altar, y no es la única persona.
+- Randel Farravel (herrero): Vende un objeto «de la suerte» sacado de la misma caja al triple de su precio, y lleva años haciéndolo.
+- Banella Pruholt (recolectora de hierbas): Padece una rara condición que le impide sentir el dolor ajeno, y lo finge.
+- Vorkia Berravel (orfebre): Forma parte de un comité que solo existe en el papel, y cobra una asignación por ello.
+- Camrin Dravin (encargado de las cuadras): Tiene un trato con la guardia: una comida gratis a cambio de hacer la vista gorda.
+- Velmar Kilgard (tratante de ingredientes arcanos): Tiene a un ayudante oculto en el oficio que hace el trabajo de verdad y cobra en géneros, no en monedas.
+- Aldren Velmoor (cabeza de una familia antigua): Se inventa un amante distinto para cada boda a la que asiste, para que no intenten emparejarlo.
+- Varisa Kasmont (maestra artesana): Se pone un bigote postizo cada vez que va a cierta calle.
+- Jadrek Siltor (médico): Se lleva algo pequeño de cada casa que visita.
+- Yuvella Drerin (comerciante extranjera): Vende mercancías saqueadas de un naufragio y dice que son de un envío retrasado por el mal tiempo.
+- Dervisa Danovik (trampera): Es adicta en secreto a una hierba amarga que acelera el corazón.
+- Calder Gardorn (viejo mendigo): Deja que un rival odiado dé por segura una herencia, para que siga trabajando.
+- Faren Valbrek (vástago de una casa antigua): No deja que el pintor muestre cierta cicatriz, y ha acabado odiando todos los retratos.
+- Tolmar Kilgate (sacerdote caído en desgracia): Tiene un juramento sagrado que le impide hablar de un crimen que se confesó.
+- Stavira Hendrake (vieja cazadora): Se ríe de las mismas viejas historias que contaba un amigo muerto, y las cuenta mal a propósito.
+- Belaro Norkamp (intermediario): Juega con un par de dados que le regaló un ladrón, y nunca se ha atrevido a revisarlos.
+
+FACCIONES EN ACCIÓN:
+- La Caña y el Sonajero: actúa escribiendo canciones sobre los señores y sobre los pobres por igual. Influencia 4 de 5.
+- Los Hermanos de la Mano Vacía (oculta: una hermandad de mendigos), dirigida por Calder Gardorn. Quieren abrir un pequeño puesto donde los cojos vendan bagatelas. Actúan repartiendo un guiso hecho con las sobras pedidas en las cocinas. Influencia 4 de 5.
+- Los Arrieros de la Mula Gris: actúan votando a mano alzada cada asunto difícil. Influencia 4 de 5.
+- La Memoria de la Corona: actúa enseñando los brindis de la causa en forma de inocentes canciones de taberna. Influencia 3 de 5.
+- Las Manos que Reciben: actúan reuniéndose cada luna nueva en la mesa de cocina de la miembro más anciana. Influencia 3 de 5.
+- La Llave Vieja: actúa reteniendo el género para crear una escasez de la nada. Influencia 5 de 5.
+- El Cincel Firme: actúa comprando las deudas de los talleres que no quieren unirse. Influencia 3 de 5.
+- Los Huéspedes del Pueblo: actúan escribiendo a la patria con cada caravana que sale. Influencia 2 de 5.
+- Los Hombres del Ataúd y la Cuerda: actúan guardando una lista de tumbas que no se visitan desde hace años. Influencia 2 de 5.
+- El Puño Blanco: actúa saliendo de los talleres todos la misma mañana. Influencia 2 de 5.
+- La Lámpara sobre la Mesa: actúa ofreciéndose a ayudar al consejo a redactar las leyes que rechaza. Influencia 1 de 5.
+- El Espejo Fiel: actúa manteniendo al soberano entretenido y bien informado. Influencia 1 de 5.
+
+RELACIONES SECRETAS:
+- Deuda: Los Huéspedes del Pueblo deben pedir permiso a La Caña y el Sonajero antes de gastar más de diez monedas de plata, hasta devolver un préstamo.
+- Rivalidad: Los Hermanos de la Mano Vacía y El Espejo Fiel cuentan al lugar historias opuestas sobre un mismo suceso.
+- Alianza: La Llave Vieja y Los Arrieros de la Mula Gris se reúnen bajo un mismo techo desde que un único incendio se llevó sus dos sedes, y no han buscado otra.
+- Lealtad: Stavira Hendrake aprendió un oficio de un miembro de El Cincel Firme y habla bien de todos los demás.
+- Chantaje: Los Hombres del Ataúd y la Cuerda saben que Jadrek Siltor dio a la guardia los nombres de unos vecinos.
+- Alianza: La Lámpara sobre la Mesa paga a un maestro para los niños de la calle de Varisa Kasmont, y Varisa Kasmont le manda voluntarios cuando los pide.
+- Deuda: Stellan Bolverin respondió por Banella Pruholt cuando llegó sin nada, y se lo recuerda de vez en cuando.
+- Deuda: Belaro Norkamp prestó un telar a Calder Gardorn por una temporada y quiere recuperar el telar o la tela.
+- Viejo rencor: Vorkia Berravel dejó que Camrin Dravin compareciera ante el magistrado sin compañía.
+- Deuda: La Lámpara sobre la Mesa debe una compensación a La Memoria de la Corona por un puesto que sus miembros destrozaron en una feria.
+- Deuda: Randel Farravel debe a Yuvella Drerin un carro de leña de aquel invierno en que se le acabó la suya.
+- Alianza: Dalmar Cergate y Faren Valbrek llevaron al hombro el féretro de un amigo común, y aquel día casi se hicieron parientes.
+- Rivalidad: Los Hermanos de la Mano Vacía y La Memoria de la Corona escribieron al mismo mecenas, y cada cual pidió la parte del rival.
+
+==========================================================================================

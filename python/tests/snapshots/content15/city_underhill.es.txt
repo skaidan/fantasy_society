@@ -1,0 +1,423 @@
+==========================================================================================
+                                    ENCLAVE: Underhill
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Ciudad
+  Semilla:                   15022
+  Contenido:                 15
+  Ubicación:                 Río
+  Tamaño:                    Grande
+  Antigüedad:                Joven
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Centro militar - Guarnición estratégica
+  Afluencia de visitantes:   Muy alta - Destino de primer orden
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Muy diversa
+  Densidad de población:     Alta - Densidad urbana
+  Liderazgo:                 Mixto
+  Fuerzas del orden:         Abrumadoras
+  Actitud:                   Neutral
+  Delincuencia:              Baja
+  Riqueza:                   Pobre
+
+DISTRITOS
+------------------------------------------------------------------------------------------
+    - Green Mire: población mediana, carácter acomodado
+    - Fortress: población pequeña, carácter acomodado
+    - Iron Court: población grande, carácter acomodado
+    - Downkey Water: población grande, carácter acomodado
+    - Wine Shade: población grande
+    - Cherry Fair: población pequeña
+    - Low Pass: población pequeña, carácter humilde
+    - Greyway Road: población mediana
+    - West Underhill: población grande, carácter humilde
+    - North Docks: población pequeña
+    - Deep Docks: población pequeña
+    - The Forge: población mediana
+    - North Docks: población mediana, carácter humilde
+    - Noon Docks: población mediana, carácter humilde
+    - Blue Bank: población grande
+
+MAPA
+------------------------------------------------------------------------------------------
+    Murallas: sí
+    Río: sí
+    Agua abierta: sí
+    Casas señoriales: 24
+    Casas mercantiles: 123
+    Talleres de oficio: 557
+    Casas del común: 4068
+    Templos: 12
+    Tabernas: 15
+    Posadas: 14
+    Mercados: 18
+    Puestos de guardia: 18
+    Edificios administrativos: 12
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (20):
+    - Joyero (en Wine Shade)
+    - Herrero (en Downkey Water)
+    - Alquimista (en West Underhill)
+    - Alfarero (en West Underhill)
+    - Carpintero (en West Underhill)
+    - Artesano del cuero (en Wine Shade)
+    - Librería (en North Docks)
+    - Establos (en Iron Court)
+    - Cantero (en Wine Shade)
+    - Sastre (en Green Mire)
+    - Carnicero (en Wine Shade)
+    - Calderero (en Blue Bank)
+    - Escriba (en Wine Shade)
+    - Herborista (en Greyway Road)
+    - Fabricante de armaduras (en Downkey Water)
+    - Taberna (en Green Mire)
+    - Posada (en The Forge)
+    - Banco (en West Underhill)
+    - Panadero (en Iron Court)
+    - Tejedor (en Blue Bank)
+
+  Servicios (8):
+    - Servicios bancarios (en Blue Bank)
+    - Maestro de caravanas (en The Forge)
+    - Establos (en The Forge)
+    - Posada (en Downkey Water)
+    - Herrero (en Wine Shade)
+    - Curanderos (en Low Pass)
+    - Alquiler de guardias (en West Underhill)
+    - Gremio de magos (en Iron Court)
+
+  Lugares de culto (5):
+    - Catedral (en Iron Court)
+    - Lugares sagrados (en North Docks)
+    - Altares (en The Forge)
+    - Gran templo (en Iron Court)
+    - Santuarios (en West Underhill)
+
+  Lugares emblemáticos (5):
+    - Biblioteca
+    - Teatro
+    - Gran templo
+    - Puertas
+    - Plazas
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Estrella Errante (Alquimista, en West Underhill)
+      Todo está rotulado en dos lenguas, una de las cuales no es de nadie.
+      Un experimento de color dejó una pared de un tono que nadie sabe nombrar, y se invita a los visitantes a intentarlo.
+    - La Hierba Firme (Herborista, en Greyway Road)
+      Del techo cuelga el esqueleto de un ave, y quien atiende lo usa para explicar dónde está el dolor.
+      La aprendiz de quien atiende la casa mezcló una vez dos remedios por error y curó una tos que duraba una década, y se le prohibió repetirlo.
+    - El Mojón Fiel (Maestro de caravanas, en The Forge)
+      Quien guía siempre pregunta qué piensas comer antes de aceptar llevarte a ninguna parte.
+      Un guía contratado para un viaje corto nunca cobró, se quedó igualmente y hoy es el de más rango, y a nadie le da el corazón para sacar el tema.
+    - La Herradura Terca (Herrero, en Wine Shade)
+      El banco de trabajo está lleno de quemaduras, cada una con una fecha rayada al lado.
+      Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.
+    - Catedral de la Semilla Abierta (Catedral, en Iron Court)
+      Un gran cuenco de bronce zumba suavemente cada vez que se abren las puertas, como si saludara al día.
+      Una gran tormenta apagó todas las lámparas menos una, y quienes rezaban se sentaron a su luz hasta el alba; esa lámpara solo la ha despabilado la misma pareja de manos.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Danessa Dellrake, jueza (mujer, 68 años): forma parte del consejo
+      Blue Bank
+      manda encender el hogar del gran salón en pleno verano, «para recordar el invierno»; quiere saber de quién fiarse entre quienes lo adulan
+    - Calder Collivar, prefecto (hombre, 60 años): forma parte del consejo
+      Green Mire
+      lleva una capa remendada con orgullo y una nueva con recelo; quiere sostener una costumbre que nadie más recuerda
+    - Rodvik Dellrake, juez (hombre, 51 años): forma parte del consejo
+      Blue Bank
+      está seguro de que una campana quebrada en la noche ha dicho algo, y se desvela pensando qué; quiere distinguir el canto de cada pájaro solo por el sonido
+    - Rikena Rillbrek, mariscal de la guardia (mujer, 43 años): mantiene el orden
+      Low Pass
+      se niega a entrar con un arma en una casa que no ha pedido ayuda; quiere dejar el banco de trabajo a alguien que lo quiera tanto
+    - Osmara Ordevik, deana (mujer, 30 años): dirige el culto
+      La Catedral de la Semilla Abierta; North Docks
+      tiene un cuenco de sal y otro de miel y ofrece los dos a cada invitado; quiere encontrar una ganga tan buena que le dé desconfianza
+    - Brelise Rusmoor, alquimista (mujer, 66 años): lleva un lugar
+      La Estrella Errante; Iron Court
+      lleva un alfiler clavado en la solapa de cada abrigo que tiene; quiere compartir el último vino con quienes pasan frío
+    - Olrik Ordevik, herbolario (hombre, 30 años): lleva un lugar
+      La Hierba Firme; North Docks
+      toma el pulso con la mirada perdida, como si escuchara un tambor lejano; quiere saber qué vive en el estanque que siempre está quieto
+    - Halolf Rusmoor, maestro de carretas (hombre, 61 años): lleva un lugar
+      El Mojón Fiel; Iron Court
+      explica lo obvio con todo detalle y se salta la parte difícil; quiere ser parada favorita en el camino de todo viajero
+    - Ulmira Marlane, herrera (mujer, 46 años): lleva un lugar
+      La Herradura Terca; Blue Bank
+      tira de la manga de quien pasa para que le hagan caso, aunque todos ya se lo hacen; quiere llevar una cinta en el sombrero como señal de buena suerte
+    - Marden Derivant, carretero (hombre, 32 años): líder informal
+      Blue Bank
+      lleva un relojito de sol y lo consulta dentro de casa, de noche; quiere encontrar compañía para las tardes largas que no hable demasiado
+    - Randel Harnor, herbolario (hombre, 61 años): líder informal
+      West Underhill
+      muele hierbas en un mortero de piedra y habla con la mano del mortero; quiere conseguir que el paciente más quisquilloso tome la medicina sin discursos
+    - Arnolf Hulkamp, abogado (hombre, 61 años): líder informal
+      Downkey Water
+      no toma dos veces el mismo camino, ni siquiera para el mismo sitio; quiere duplicar las existencias del almacén en un solo año
+    - Dunric Rendorn, predicador callejero (hombre, 63 años): líder informal
+      Noon Docks
+      ayuna un día cada vez que se ha enorgullecido de algo; quiere hacer una peregrinación a un lugar sagrado muy lejano y volver cambiado
+    - Cornelle Hulkamp, comerciante extranjera (mujer, 39 años): líder informal
+      Downkey Water
+      llega con un regalito y una larga disculpa por su tamaño; quiere comprender por qué una oración fue atendida y otra no
+    - Torben Holberg, estudioso sin cátedra (hombre, 42 años): líder informal
+      Low Pass
+      alinea los zapatos junto a la puerta, con las puntas hacia fuera, y avergüenza a quien no lo hace; quiere oír repicar a la vez todas las campanas de la comarca
+    - Tavo Drester, intermediario (hombre, 45 años): líder informal
+      Greyway Road
+      maldice sus herramientas con mucha educación; quiere recorrer toda la playa con la marea baja
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Dellrake (mercantil) - Blue Bank
+        Danessa Dellrake, 68: cabeza de familia
+        Rodvik Dellrake, 51: hijo
+    - Collivar (mercantil) - Green Mire
+        Calder Collivar, 60: cabeza de familia
+        ha sobrevivido a todas las personas con las que compartió techo
+    - Rillbrek (artesana) - Low Pass
+        Rikena Rillbrek, 43: cabeza de familia
+        Alenne Rillbrek, 22: hija
+    - Ordevik (pobre) - North Docks
+        Osmara Ordevik, 30: cabeza de familia
+        Olrik Ordevik, 30: esposo
+    - Rusmoor (mercantil) - Iron Court
+        Brelise Rusmoor, 66: cabeza de familia
+        Halolf Rusmoor, 61: esposo
+        Yarmila Rusmoor, 24: hija
+    - Marlane (corriente) - Blue Bank
+        Ulmira Marlane, 46: cabeza de familia
+        Rasarra Marlane, 18: hija
+    - Derivant (pobre) - Blue Bank
+        Marden Derivant, 32: cabeza de familia
+        Lemar Derivant, 2: hijo
+    - Harnor (corriente) - West Underhill
+        Randel Harnor, 61: cabeza de familia
+        Fressa Harnor, 65: esposa
+    - Hulkamp (artesana) - Downkey Water
+        Arnolf Hulkamp, 61: cabeza de familia
+        Armine Hulkamp, 62: esposa
+        Ferdel Hulkamp, 45: hijo
+        Cornelle Hulkamp, 39: hija
+        Lalvan Hulkamp, 33: hijo
+    - Rendorn (pobre) - Noon Docks
+        Dunric Rendorn, 63: cabeza de familia
+        Nikolo Rendorn, 18: hijo
+        Idelsa Rendorn, 1: nieta
+    - Holberg (pobre) - Low Pass
+        Torben Holberg, 42: cabeza de familia
+        Isaura Holberg, 21: hija
+    - Drester (corriente) - Greyway Road
+        Tavo Drester, 45: cabeza de familia
+        Mirel Drester, 41: esposa
+        Gorvan Drester, 4: hijo
+        Derric Drester, 0: hijo
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - Los Alumnos del Último Maestro (escuela de duelistas; influencia 3 de 5): dirige Ulmira Marlane
+      Objetivo: procurar que un duelo tenga siempre dos padrinos y un testigo
+    - Los Guardas de Stern (compañía de guardacaminos; influencia 2 de 5): dirige Halolf Rusmoor
+      Objetivo: mantener oculto a todo forastero el horario de las patrullas
+    - Los Arrieros de la Mula Gris (cofradía de carreteros; influencia 3 de 5): dirige Marden Derivant
+      Objetivo: hacer bendecir a los caballos y bueyes al empezar cada estación
+    - Los Enemigos de los Bigotes (liga de cazarratas; influencia 2 de 5): dirige Torben Holberg
+      Objetivo: dar a los aprendices una cama limpia y una comida caliente tras una noche dura
+    - Las Tutoras de los Herederos (círculo de viudas; influencia 1 de 5): dirige Brelise Rusmoor
+      Miembros: Randel Harnor
+      Objetivo: conservar la casa y el huerto donde nació la viuda
+    - La Fuente Paciente (liga de burgueses; influencia 1 de 5): dirige Calder Collivar
+      Miembros: Danessa Dellrake, Cornelle Hulkamp
+      Objetivo: lograr que las normas de la ciudad se escriban donde todos puedan leerlas
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Alianza: Los Alumnos del Último Maestro - Los Enemigos de los Bigotes
+    - Viejo rencor: Las Tutoras de los Herederos - La Fuente Paciente
+    - Alianza: Danessa Dellrake - Rikena Rillbrek
+    - Lealtad: Dunric Rendorn > Ulmira Marlane
+    - Rivalidad: Halolf Rusmoor - Osmara Ordevik
+    - Lealtad: Olrik Ordevik > Brelise Rusmoor
+    - Alianza: Marden Derivant - Torben Holberg
+    - Lealtad: Calder Collivar > Arnolf Hulkamp
+    - Rivalidad: Rodvik Dellrake - Tavo Drester
+    - Viejo rencor: Brelise Rusmoor - Marden Derivant
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Ciudad: Underhill
+
+UBICACIÓN: Río
+ANTIGÜEDAD: Joven
+GOBIERNO: Mixto
+TAMAÑO: Gran centro urbano
+ESPECIALIDAD: Centro militar - Guarnición estratégica
+
+Unas murallas cierran el recinto. Hay mercados en la mayor parte de los barrios, casas mercantiles bordeando las calles principales y talleres a cada paso. En cuanto al resto, hay puestos de guardia en muchas esquinas, un buen número de edificios administrativos y no pocas casas señoriales.
+
+Esta gran ciudad se divide en 15 distritos diferenciados:
+
+Green Mire, de 174 habitantes, bulle de todo tipo de trabajo, y todos viven bien.
+
+Fortress tiene a los escribas mejor pagados de la comarca; tiene 5 habitantes.
+
+Iron Court, de 545 habitantes, luce su riqueza en sedas, dorados y buenos caballos. En este distrito se encuentra la Catedral de la Semilla Abierta.
+
+Downkey Water ofrece de todo un poco, y por sus calles pasa mucha moneda; allí viven 513 personas.
+
+Wine Shade, de 667 habitantes, bulle a cualquier hora, con gente de toda clase de paso. La Herradura Terca se halla aquí.
+
+Cherry Fair gira en torno al precio de las cosas y a la palabra de quienes lo fijan; cuenta con 20 habitantes.
+
+Low Pass, de 133 habitantes, tiene chamizos junto a tiendas, y en ninguno sobra nada.
+
+Greyway Road es difícil de describir en una palabra; tiene 485 habitantes. La Hierba Firme se alza aquí.
+
+West Underhill, de 689 habitantes, intercambia géneros y favores porque la moneda escasea. El distrito acoge La Estrella Errante.
+
+North Docks guarda sus libros de cuentas y sus secretos en los mismos cajones; allí viven 83 personas.
+
+Deep Docks, de 47 habitantes, resuena de regateos de la mañana al anochecer.
+
+The Forge intercambia herramientas y trucos del oficio por encima de las vallas; cuenta con 184 habitantes. En este distrito se alza El Mojón Fiel.
+
+Otro distrito llamado North Docks, de 431 habitantes, pone los precios bajos y las deudas altas.
+
+Noon Docks saca su género al alba y casi todo vuelve a guardarse al anochecer; tiene 185 habitantes.
+
+Blue Bank, de 804 habitantes, es donde oficios, casas y tabernas comparten pared.
+
+COMUNIDAD:
+- Afluencia de visitantes: Muy alta - Destino de primer orden
+- Demografía: Muy diversa
+- Densidad de población: Alta - Densidad urbana
+- Fuerzas del orden: Abrumadoras
+- Delincuencia: Baja
+- Riqueza: Pobre
+- Actitud: Neutral
+
+LUGARES EMBLEMÁTICOS:
+biblioteca, teatro, gran templo, puertas, plazas
+
+ESTABLECIMIENTOS:
+Tiendas: joyero, herrero, alquimista, alfarero, carpintero, artesano del cuero, librería, establos, cantero, sastre, carnicero, calderero, escriba, herborista, fabricante de armaduras, taberna, posada, banco, panadero, tejedor
+Servicios: servicios bancarios, maestro de caravanas, establos, posada, herrero, curanderos, alquiler de guardias, gremio de magos
+Lugares de culto: catedral, lugares sagrados, altares, gran templo, santuarios
+
+LUGARES DESTACADOS:
+Aquí está La Estrella Errante, un taller de alquimista. Se puede encontrar en West Underhill. Todo está rotulado en dos lenguas, una de las cuales no es de nadie. Un experimento de color dejó una pared de un tono que nadie sabe nombrar, y se invita a los visitantes a intentarlo.
+
+Otro nombre conocido es La Hierba Firme, una herboristería. Se encuentra en Greyway Road. Del techo cuelga el esqueleto de un ave, y quien atiende lo usa para explicar dónde está el dolor. La aprendiz de quien atiende la casa mezcló una vez dos remedios por error y curó una tos que duraba una década, y se le prohibió repetirlo.
+
+El Mojón Fiel, una oficina de maestro de caravanas, merece una mención. Se alza en The Forge. Quien guía siempre pregunta qué piensas comer antes de aceptar llevarte a ninguna parte. Un guía contratado para un viaje corto nunca cobró, se quedó igualmente y hoy es el de más rango, y a nadie le da el corazón para sacar el tema.
+
+Cualquier visitante oirá hablar de La Herradura Terca, una herrería. Está en Wine Shade. El banco de trabajo está lleno de quemaduras, cada una con una fecha rayada al lado. Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.
+
+Otro lugar conocido es la Catedral de la Semilla Abierta. Se levanta en Iron Court. Un gran cuenco de bronce zumba suavemente cada vez que se abren las puertas, como si saludara al día. Una gran tormenta apagó todas las lámparas menos una, y quienes rezaban se sentaron a su luz hasta el alba; esa lámpara solo la ha despabilado la misma pareja de manos.
+
+GENTE:
+Danessa Dellrake tiene 68 años y se sienta entre quienes gobiernan Underhill como jueza. Quiere saber de quién fiarse entre quienes lo adulan. De ella se dice que manda encender el hogar del gran salón en pleno verano, «para recordar el invierno». Encabeza a la familia Dellrake, mercaderes, y vive en Blue Bank con un hijo de 51 años.
+
+Calder Collivar tiene voz en el gobierno de Underhill como prefecto. Es un hombre de sesenta y pocos. Quien trata con él aprende pronto que lleva una capa remendada con orgullo y una nueva con recelo. Se ha propuesto sostener una costumbre que nadie más recuerda. Se cuenta entre los Collivar, mercaderes. Ha sobrevivido a todas las personas con las que compartió techo.
+
+Rodvik Dellrake, de 51 años, tiene un puesto entre quienes gobiernan Underhill como juez. Es el hijo de Danessa Dellrake, cabeza de la familia Dellrake. Está seguro de que una campana quebrada en la noche ha dicho algo, y se desvela pensando qué. Tiene la intención de distinguir el canto de cada pájaro solo por el sonido.
+
+Rikena Rillbrek es una mujer de cuarenta y pocos, y responde del orden de Underhill como mariscal de la guardia. Quien la conoce nota que se niega a entrar con un arma en una casa que no ha pedido ayuda. Comparte techo con una hija de 22 años: la familia Rillbrek, gente de oficio. Ha decidido dejar el banco de trabajo a alguien que lo quiera tanto.
+
+Osmara Ordevik ha visto pasar 30 inviernos y es la deana de la Catedral de la Semilla Abierta, donde dirige el culto. Los Ordevik, su familia, son gente de pocos recursos. En su casa en North Docks tiene a su esposo. Más que nada, quiere encontrar una ganga tan buena que le dé desconfianza. Enseguida se aprende que tiene un cuenco de sal y otro de miel y ofrece los dos a cada invitado.
+
+Aquí vive Brelise Rusmoor, de 66 años, que trabaja como alquimista en La Estrella Errante. Aspira a compartir el último vino con quienes pasan frío. Es difícil no darse cuenta de que lleva un alfiler clavado en la solapa de cada abrigo que tiene. Vive con su esposo y una hija de 24 años, dentro de la familia Rusmoor, mercaderes.
+
+Olrik Ordevik es el herbolario de La Hierba Firme. Tiene 30 años. Es el esposo de Osmara Ordevik, cabeza de la familia Ordevik. Es, sobre todo, alguien que toma el pulso con la mirada perdida, como si escuchara un tambor lejano. Tarde o temprano pretende saber qué vive en el estanque que siempre está quieto.
+
+Halolf Rusmoor (61) lleva El Mojón Fiel como maestro de carretas. Anhela ser parada favorita en el camino de todo viajero. Es el esposo de Brelise Rusmoor, cabeza de la familia Rusmoor. Hay algo que conviene saber: explica lo obvio con todo detalle y se salta la parte difícil.
+
+Ulmira Marlane, con 46 años, responde de La Herradura Terca como herrera. Es esa clase de persona que tira de la manga de quien pasa para que le hagan caso, aunque todos ya se lo hacen. Es de los Marlane, gente corriente. Vive en Blue Bank con una hija de 18 años. Lo que más desea es llevar una cinta en el sombrero como señal de buena suerte.
+
+A los 32 años, Marden Derivant no ocupa ningún cargo en Underhill, pero, como carretero, es a quien todos acuden. Daría lo que fuera por encontrar compañía para las tardes largas que no hable demasiado. Es alguien que lleva un relojito de sol y lo consulta dentro de casa, de noche. Es cabeza de la familia Derivant, gente de pocos recursos, y tiene a un hijo de 2 años en casa.
+
+Entre quienes cuentan aquí está Randel Harnor, de 61 años, que no tiene mando oficial en Underhill, pero, como herbolario, su palabra pesa. Nadie duda de que muele hierbas en un mortero de piedra y habla con la mano del mortero. Sueña con el día en que pueda conseguir que el paciente más quisquilloso tome la medicina sin discursos. La familia Harnor, gente corriente, es la suya, y bajo su techo en West Underhill tiene a su esposa.
+
+Conviene preguntar por Arnolf Hulkamp, un hombre de sesenta y pocos, que no tiene rango en Underhill, pero, como abogado, se le hace caso igualmente. Pertenece a la familia Hulkamp, gente de oficio, y mantiene casa con su esposa y tres hijos. Lo primero que se nota es que no toma dos veces el mismo camino, ni siquiera para el mismo sitio. Busca la manera de duplicar las existencias del almacén en un solo año.
+
+Dunric Rendorn, un hombre de sesenta y pocos, no lleva título en Underhill, pero, como predicador callejero, habla en nombre de muchos. Dicen que ayuna un día cada vez que se ha enorgullecido de algo. Encabeza a la familia Rendorn, gente de pocos recursos, y vive en Noon Docks con un hijo de 18 años y una nieta. Vive con la esperanza de poder hacer una peregrinación a un lugar sagrado muy lejano y volver cambiado.
+
+Cornelle Hulkamp tiene 39 años y no ejerce cargo oficial en Underhill, aunque, como comerciante extranjera, a menudo le piden consejo. Es la hija de Arnolf Hulkamp, cabeza de la familia Hulkamp. Nada le gustaría más que comprender por qué una oración fue atendida y otra no. De ella se dice que llega con un regalito y una larga disculpa por su tamaño.
+
+Torben Holberg no tiene cargo en Underhill, pero, como estudioso sin cátedra, es a quien todos escuchan. Es un hombre de cuarenta y pocos. Quiere oír repicar a la vez todas las campanas de la comarca. Quien trata con él aprende pronto que alinea los zapatos junto a la puerta, con las puntas hacia fuera, y avergüenza a quien no lo hace. Nació en la familia Holberg, gente de pocos recursos, y vive en Low Pass con una hija de 21 años.
+
+Tavo Drester, de 45 años, no ocupa ningún cargo en Underhill, pero, como intermediario, es a quien todos acuden. Comparte techo con su esposa y dos hijos: la familia Drester, gente corriente. Maldice sus herramientas con mucha educación. Se ha propuesto recorrer toda la playa con la marea baja.
+
+FACCIONES:
+Los Alumnos del Último Maestro son una escuela de duelistas que lleva Ulmira Marlane, herrera. Los suyos trabajan para procurar que un duelo tenga siempre dos padrinos y un testigo. Tiene su peso en el lugar. Los Alumnos del Último Maestro y Los Enemigos de los Bigotes se intercambian favores en una cuenta que ninguno lleva del todo limpia.
+
+Los Guardas de Stern, una compañía de guardacaminos, siguen la guía de Halolf Rusmoor, maestro de carretas. Espera mantener oculto a todo forastero el horario de las patrullas. No es un gran poder, pero tampoco es nada.
+
+Los Arrieros de la Mula Gris son una cofradía de carreteros. A su cabeza está Marden Derivant, carretero. Importa en el lugar sin llegar a mandar. Se ha propuesto hacer bendecir a los caballos y bueyes al empezar cada estación.
+
+Los Enemigos de los Bigotes responden ante Torben Holberg, estudioso sin cátedra. Son una liga de cazarratas. Algunos escuchan cuando habla, aunque la mayoría no. No oculta que quiere dar a los aprendices una cama limpia y una comida caliente tras una noche dura.
+
+Brelise Rusmoor, alquimista, dirige Las Tutoras de los Herederos, un círculo de viudas. Es fácil no reparar en él. Tiene entre los suyos a Randel Harnor. Su propósito declarado es conservar la casa y el huerto donde nació la viuda. La Fuente Paciente ocupó el asiento que por costumbre tenían Las Tutoras de los Herederos en la asamblea anual.
+
+La Fuente Paciente es una liga de burgueses que dirige Calder Collivar, prefecto. Entre los suyos están Danessa Dellrake y Cornelle Hulkamp. Lo que busca es que las normas de la ciudad se escriban donde todos puedan leerlas. Pocos han oído hablar de ella, y menos aún la toman en serio.
+
+Hay lazos entre vecinos que todo el mundo conoce. Danessa Dellrake y Rikena Rillbrek discuten en bandos opuestos en cada reunión y comparten una jarra después. Dunric Rendorn ha estado al lado de Ulmira Marlane en dos desastres, y estará en el siguiente. Halolf Rusmoor se casó con la persona a quien cortejaba Osmara Ordevik, y desde entonces no se hablan. Olrik Ordevik escondió a Brelise Rusmoor de unos acreedores en un pajar durante dos noches. Marden Derivant y Torben Holberg se han avalado mutuamente ante los mercaderes del valle vecino. Calder Collivar volvió tras años fuera solo porque Arnolf Hulkamp se lo pidió. Rodvik Dellrake y Tavo Drester afirman cada cual haber abierto el viejo sendero hacia el pasto de altura. Marden Derivant repitió en público lo que Brelise Rusmoor dijo en un funeral, aún en pleno duelo.
+
+RUMORES:
+1. Los guías de El Mojón Fiel han empezado a preguntar a cada viajero lo mismo: «¿Por dónde viniste?» y a anotar la respuesta.
+2. Dicen que una puertecita al fondo de La Estrella Errante se abre sola de madrugada y que algo pequeño entra y sale.
+3. Cada noche suena una campana de queda, y los vecinos dicen que no es para ellos sino para alguien que anda en la oscuridad y nunca para.
+4. Danessa Dellrake faltó a tres reuniones y luego llegó con un discurso que todos creen escrito por otro.
+5. Brelise Rusmoor compró la casa de al lado de la de Marden Derivant, y pasa las tardes en una ventana que da a ella.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. Están anotando qué caminos están vigilados, porque una compañía rival planea quitarles el negocio emboscando a los viajeros en los más transitados. Un guía amigo del rival vende las notas. Cabe encontrarlo, o avisar a quienes usan los caminos.
+2. Un hurón domesticado, adiestrado por un aprendiz, lleva mensajes a una casa cercana, y el aprendiz está enamorado de alguien de allí. El hurón es rápido y obediente. Los mensajes avergonzarían a varias personas. Una palabra amable podría librar al aprendiz del escándalo.
+3. La campana avisa a las patrullas para que revisen cierta calle, donde una mujer esconde a un fugitivo en su sótano. Es una viuda que le debe la vida al fugitivo. Las patrullas están cerca. Aceptará ayuda para trasladarlo si es rápida y discreta.
+4. Así fue, y el autor es un forastero inteligente al que le interesa que Danessa Dellrake logre su propósito privado. El discurso fue bueno, y el forastero no trabaja gratis. Un poco de averiguación encontraría a su verdadero amo.
+5. Brelise Rusmoor se mudó para estar más cerca de una disputa, no para acabarla. Marden Derivant repitió en público lo que Brelise Rusmoor dijo en un funeral, aún en pleno duelo. Marden Derivant finge no verlo y ha puesto un postigo. El postigo es una forma de decir que la guerra continúa. Un vecino invitado a las dos cenas oiría muchas cosas.
+
+SECRETOS:
+- Danessa Dellrake (jueza): Heredó una deuda de honor con una dinastía, y la paga con el poder del cargo.
+- Calder Collivar (prefecto): Lleva en el interior de una puerta de alacena la cuenta de favores hechos, y otra más larga de los que le deben.
+- Rodvik Dellrake (juez): Deja a un mercader favorito eludir los peajes a cambio de una parte, y no se lo ha dicho a nadie.
+- Rikena Rillbrek (mariscal de la guardia): Encerró una vez a la persona equivocada y ha mantenido fuera del registro el nombre de la acertada, por vergüenza.
+- Osmara Ordevik (deana): Tiene una herramienta que abre cualquier cerradura de aquí, y debió ser destruida.
+- Brelise Rusmoor (alquimista): Ocupa un cargo que debe rotarse cada año y se las ha arreglado para que la vuelvan a elegir.
+- Olrik Ordevik (herbolario): Encontró un yelmo abollado en el barro y lo escondió, porque lleva un blasón que aún es odiado.
+- Halolf Rusmoor (maestro de carretas): Recarga a los clientes el coste del transporte mientras un carretero le hace en secreto un descuento.
+- Ulmira Marlane (herrera): Ha escondido a una persona de alguien que la buscaba.
+- Marden Derivant (carretero): Paga en secreto a un curandero por una medicina contra una enfermedad que toda la calle compadecería.
+- Randel Harnor (herbolario): Arma mal los huesos de los pacientes de un rival, y luego se ofrece a corregirlos por una tarifa.
+- Arnolf Hulkamp (abogado): Sufre una enfermedad que le hace temblar las manos, y solo sostiene una copa con mucho cuidado.
+- Dunric Rendorn (predicador callejero): Tiene un amigo de otra fe, y lo visita encapuchado en las fiestas de esa fe.
+- Cornelle Hulkamp (comerciante extranjera): Vende el mismo trecho de tierra a dos compradores, que se encontrarán en la próxima fiesta.
+- Torben Holberg (estudioso sin cátedra): Rechaza cada propuesta de matrimonio con una excusa distinta, para que nadie adivine la verdadera.
+- Tavo Drester (intermediario): Guarda rencor a un funcionario, y ese es el verdadero motivo de una reforma muy pública.
+
+FACCIONES EN ACCIÓN:
+- Los Alumnos del Último Maestro: actúan mostrando una finta ante la multitud de la fiesta. Influencia 3 de 5.
+- Los Guardas de Stern: actúan llevando un libro de quién debe a la compañía por un rescate. Influencia 2 de 5.
+- Los Arrieros de la Mula Gris: actúan llevando una gorra de cuero que distingue a la cofradía. Influencia 3 de 5.
+- Los Enemigos de los Bigotes: actúan evitando que los perros se peleen con una voz firme. Influencia 2 de 5.
+- Las Tutoras de los Herederos: actúan prestando una habitación libre a una viuda necesitada durante una estación. Influencia 1 de 5.
+- La Fuente Paciente: actúa haciendo gala de ahorro en público y de esplendor en casa. Influencia 1 de 5.
+- Los Informantes del Camino (oculta: una red de espías extranjeros), dirigida por Rikena Rillbrek con Rodvik Dellrake. Quieren conocer el precio del grano y la sal en cada pueblo del camino. Actúan poniendo a una viuda alegre en el centro de los chismes del pueblo. Influencia 1 de 5.
+
+RELACIONES SECRETAS:
+- Deuda: Los Arrieros de la Mula Gris deben una compensación a Los Guardas de Stern por un puesto que sus miembros destrozaron en una feria.
+- Viejo rencor: Las Tutoras de los Herederos y Los Informantes del Camino se separaron por el nombre de la fiesta, y desde entonces la celebran en días distintos.
+- Chantaje: Randel Harnor tiene la prueba de que las cuentas de Cornelle Hulkamp no cuadran, y solo le pide un poco cada vez.
+- Deuda: Los Informantes del Camino aún deben a Los Arrieros de la Mula Gris el coste de un banquete que dieron sin poder pagarlo.
+
+==========================================================================================

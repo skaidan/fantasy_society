@@ -196,11 +196,14 @@ def _indexes(s, relation) -> list[int]:
     pair = ("p" if relation.source_type == "person" else "f") + (
         "p" if relation.target_type == "person" else "f"
     )
-    return [
-        i
-        for i in range(len(REASONS[relation.kind, pair]))
-        if render_reason(relation.kind, pair, i, source, target) == relation.reason
-    ]
+    # the reasons are read as the version of the settlement reads them (the Spanish of version 15
+    # agrees with the names of the factions)
+    with content.using_content(s.content):
+        return [
+            i
+            for i in range(len(REASONS[relation.kind, pair]))
+            if render_reason(relation.kind, pair, i, source, target) == relation.reason
+        ]
 
 
 CASES = [(t, seed) for t in SettlementType for seed in (3, 11, 42, 97)]
