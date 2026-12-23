@@ -9,11 +9,19 @@ import random
 from dataclasses import dataclass
 
 from . import district_lore
-from .content import added, visible
+from .content import added, current, visible
 from .i18n import LocalizedText
 from .map_rules import noble_denied
 from .models import District, FamilyMember, Settlement
-from .society_names import FEMININE, MASCULINE, SURNAMES
+from .society_names import (
+    FEMININE,
+    FEMININE_14,
+    MASCULINE,
+    MASCULINE_14,
+    SURNAMES,
+    SURNAMES_14,
+    pool_for,
+)
 
 MAX_MEMBERS = 6
 MIN_PARENT_GAP = 16
@@ -61,8 +69,10 @@ class NamePool:
         self.used: dict[str, set[str]] = {"f": set(), "m": set(), "s": set()}
         self.full: set[str] = set()
 
-    def _pick(self, kind: str, pool: tuple[str, ...]) -> str:
-        source = visible(pool)
+    def _pick(self, kind: str, pool: tuple[str, ...], more: tuple[str, ...]) -> str:
+        # ``pool`` is the names of version 1 and ``more`` those of version 14, which a settlement
+        # of an earlier version does not see (``society_names.pool_for``)
+        source = visible(pool_for(pool, more, current()))
         fresh = [n for n in source if n not in self.used[kind]]
         if not fresh:
             self.used[kind].clear()
@@ -72,10 +82,12 @@ class NamePool:
         return name
 
     def given(self, gender: str) -> str:
-        return self._pick(gender, FEMININE if gender == "f" else MASCULINE)
+        if gender == "f":
+            return self._pick(gender, FEMININE, FEMININE_14)
+        return self._pick(gender, MASCULINE, MASCULINE_14)
 
     def surname(self) -> str:
-        return self._pick("s", SURNAMES)
+        return self._pick("s", SURNAMES, SURNAMES_14)
 
 
 def slug(text: str) -> str:

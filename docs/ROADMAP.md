@@ -135,7 +135,7 @@ the story.
 
 ## Phase 11 — Much more lore
 
-- [ ] Many more options everywhere the lore draws from: narrative sentences, people (traits, wants, secrets, roles), families, factions and their goals, relations, rumours and their truths, notable places, districts and names, in English and Spanish. Count today's variants per pool first, find the ones players see repeated soonest, and grow them by an order of magnitude. A new option in a dice table changes what an existing seed gives, so decide first how to keep old seeds (a content version in the output, or new options only in pools that are not dice tables). The count and the options are in [LORE_VARIANTS.md](LORE_VARIANTS.md). The steps of its section 5:
+- [x] Many more options everywhere the lore draws from: narrative sentences, people (traits, wants, secrets, roles), families, factions and their goals, relations, rumours and their truths, notable places, districts and names, in English and Spanish. Count today's variants per pool first, find the ones players see repeated soonest, and grow them by an order of magnitude. A new option in a dice table changes what an existing seed gives, so decide first how to keep old seeds (a content version in the output, or new options only in pools that are not dice tables). The count and the options are in [LORE_VARIANTS.md](LORE_VARIANTS.md). The steps of its section 5:
   - [x] Count the variants of every pool and how soon a reader meets a repeat (`scripts/count_lore_variants.py`)
   - [x] A content version, so old seeds keep their text (`--content N`, version 1 is the first lore)
   - [x] Traits, wants and secrets of the people (content versions 2 and 3)
@@ -149,7 +149,7 @@ the story.
   - [x] Professions, and the label prose of the fortification, village and other generators (content version 11)
   - [x] Districts, and the world and map sentences (content version 12)
   - [x] Ties between towns (content version 13)
-  - [ ] Names, last
+  - [x] Names, last (content version 14)
 - [ ] Spanish agreement with faction names that are feminine or plural ("Las Hermanas…"): reasons, rumours, goals and methods treat every faction as masculine singular today. Give each faction name a gender and number, as people have, and mark the words that depend on it
 
 ## Phase 12 — Building plans

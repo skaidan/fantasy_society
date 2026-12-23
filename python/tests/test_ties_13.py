@@ -254,6 +254,7 @@ def test_version_thirteen_tells_ties_that_older_versions_cannot(tmp_path):
 
 
 def test_the_pins_of_the_version():
-    assert content.CONTENT_VERSION == 13
-    with pytest.raises(content.ContentVersionError, match="from 1 to 13"):
-        content.check_content(14)
+    assert content.CONTENT_VERSION >= 13
+    latest = content.CONTENT_VERSION
+    with pytest.raises(content.ContentVersionError, match=f"from 1 to {latest}"):
+        content.check_content(latest + 1)

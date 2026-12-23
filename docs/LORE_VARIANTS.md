@@ -366,7 +366,7 @@ script and updates the numbers here):
    **Done** in content version 11: see "Step 7 results".
 8. Districts and the world and map sentences. **Done** in content version 12: see "Step 8 results".
 9. Ties between towns. **Done** in content version 13: see "Step 9 results".
-10. Names, last.
+10. Names, last. **Done** in content version 14: see "Step 10 results".
 
 ### Step 2 results (content version 2)
 
@@ -834,6 +834,51 @@ whole-world run (JSON in English and Markdown in Spanish, every page and the ind
 settlements as data and 4176 as the full text in both languages with and without the players'
 view, against the branch of version 12. The versions in between were not run again: the change
 is one list read through `visible`.
+
+### Step 10 results (content version 14, given names and surnames)
+
+Until version 13 the pools of `society_names` held 131 feminine and 127 masculine given names and
+200 surnames. A name is a plain string and cannot carry `added(...)`, so version 14 adds three
+tuples of its own, in the same module: `FEMININE_14` (171), `MASCULINE_14` (171) and `SURNAMES_14`
+(400). That makes 302 feminine and 298 masculine given names (600 together) and 600 surnames.
+`pool_for(old, new, version)` gives the pool a version sees: the old tuple itself below 14, and the
+old tuple followed by the new one from 14. `society_family.NamePool._pick` draws from it, with
+the same stream and the same rule (a name does not repeat in a settlement while some remain), so
+a settlement of version 13 or below draws from lists of the same length and order as before and
+gets the same names, byte for byte.
+
+The new names follow the rules of the old ones (`society_names`): invented, short, easy to say in
+English and Spanish, no `w`, `th`, `sh`, `ph`, `gh`, `ck` or `kn`, no accent, nothing of `REJECTED`
+inside, not a known character, famous person or word. A new name is also at least two letters away
+from every other given name and surname, old or new, and no name stands in two pools; a test
+(`tests/test_names_14.py`) checks all of it, and that the first letters and the endings are spread.
+The feminine names end in a vowel (`a`, `e`) and the masculine ones never in `a`, as the old ones do.
+
+The 3000 settlements of the mixed run (`count_lore_variants.py`, the topics of section 2), in
+English; the people of a settlement are the families and the key characters:
+
+| Names | Version 13 | Version 14 |
+|---|---:|---:|
+| Given names: distinct seen | 258 | 600 |
+| Given names: median settlements to a repeat | 3 | 4 |
+| Given names: repeats within 5 settlements | 98% | 82% |
+| Given names: repeats within 10 settlements | 100% | 100% |
+| Given names: recycled from the previous 10 settlements | 35% | 16% |
+| Surnames: distinct seen | 200 | 600 |
+| Surnames: median settlements to a repeat | 3 | 4 |
+| Surnames: repeats within 5 settlements | 96% | 73% |
+| Surnames: repeats within 10 settlements | 100% | 100% |
+| Surnames: recycled from the previous 10 settlements | 38% | 14% |
+
+A settlement shows 10.8 given names and 9.3 surnames, so a reader still meets a repeated name
+within ten settlements; what changed is how many of the names of a settlement are ones the reader
+saw lately (about half as many). Going on would need thousands of names, which the invented style
+does not give without becoming noise. The pool tables of the script list the version 1 tuples only.
+
+Versions 13 and 1 give byte for byte what they gave before: 4800 settlements as data and 4176
+as the full text in both languages with and without the players' view, and the 637 burgs of the
+sample world as a whole-world run, against the branch of version 13. The versions in between were
+not run again: the change is one list read through `pool_for`.
 
 ## What was not measured
 

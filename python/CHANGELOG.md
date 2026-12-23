@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Added: content version 14, the latest and the new default. Many more names: `FEMININE_14` and
+  `MASCULINE_14` (171 each) and `SURNAMES_14` (400) in `society_names`, and `pool_for` gives the
+  pool a version sees (the old tuple below 14, the old one and the new one from 14), which
+  `society_family.NamePool` draws from. `content=1` to `content=13` give byte for byte what they
+  gave before.
 - Added: content version 13, the latest and the new default. The ties between towns of a world run:
   every one of the 17 kinds has 15 wordings (12 more), the 11 kinds with a secret have 8 to 11
   and each mood has 13 colours, in `world_ties_text_13`, appended to the tables of

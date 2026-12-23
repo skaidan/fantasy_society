@@ -1,0 +1,455 @@
+==========================================================================================
+                                  SETTLEMENT: Underhill
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CITY
+  Seed:                14001
+  Content:             14
+  Location:            Coast
+  Size:                Large
+  Age:                 Mature
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Military Center - Strategic garrison
+  Visitor Flow:        Very High - Major destination
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Mostly Homogeneous
+  Population:          High - Urban density
+  Leadership:          Oligarchy
+  Law Enforcement:     Weak
+  Attitude:            Neutral
+  Crime Rate:          Very High
+  Wealth:              Average
+
+DISTRICTS
+------------------------------------------------------------------------------------------
+    - Green Mire: Medium, Rich
+    - Fortress: Small, Rich
+    - Iron Court: Large, Rich
+    - Downkey Water: Large, Rich
+    - Wine Shade: Large
+    - Cherry Fair: Small
+    - Low Pass: Small, Poor
+    - Greyway Road: Medium
+    - West Underhill: Large, Poor
+    - North Docks: Small
+    - Deep Docks: Small
+    - The Forge: Medium
+    - North Docks: Medium, Poor
+    - Noon Docks: Medium, Poor
+    - Blue Bank: Large
+
+MAP
+------------------------------------------------------------------------------------------
+    Walls: yes
+    River: yes
+    Open water: yes
+    Noble estates: 24
+    Merchant houses: 123
+    Craftsman workshops: 557
+    Common houses: 4068
+    Temples: 12
+    Taverns: 15
+    Inns: 14
+    Markets: 18
+    Guardhouses: 18
+    Administrative buildings: 12
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (20):
+    - Armor Smith (in Blue Bank)
+    - Butcher (in North Docks)
+    - Weaver (in Blue Bank)
+    - Baker (in Wine Shade)
+    - Leatherworker (in North Docks)
+    - Scribe (in Noon Docks)
+    - Alchemist (in Greyway Road)
+    - Stables (in The Forge)
+    - Blacksmith (in Blue Bank)
+    - Bank (in Iron Court)
+    - Mason (in Downkey Water)
+    - Inn (in Noon Docks)
+    - Herbalist (in West Underhill)
+    - Tinker (in West Underhill)
+    - Jeweler (in Downkey Water)
+    - Library (in Noon Docks)
+    - Tailor (in Blue Bank)
+    - Tavern (in Wine Shade)
+    - Potter (in The Forge)
+    - Carpenter (in Wine Shade)
+
+  Services (8):
+    - Mages Guild (in Greyway Road)
+    - Healers (in Green Mire)
+    - Information Broker (in West Underhill)
+    - Guides (in Blue Bank)
+    - Guard Hire (in North Docks)
+    - Inn (in Noon Docks)
+    - Stables (in Iron Court)
+    - Banking (in Downkey Water)
+
+  Worship Places (5):
+    - Cathedral (in Downkey Water)
+    - Shrines (in West Underhill)
+    - Great Temple (in North Docks)
+    - Sacred Sites (in Iron Court)
+    - Altars (in North Docks)
+
+  Landmarks (3):
+    - Castle/Fortress
+    - Bridges
+    - Monuments
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Fair Basket (Butcher, in North Docks)
+      The shop window is stacked with pastries in a tiny model of a castle, and each day one turret is quietly eaten.
+      The sourdough starter is said to be older than the oldest oven, and has been fed through every kind of hardship.
+    - The Hidden Prism (Alchemist, in Greyway Road)
+      Questions are written on slips of paper and fed to a brass mouth in the wall, and answers come back an hour later.
+      A child's lost tooth was turned into a ring here once, and the ring is still said to bring a particular kind of luck.
+    - The Patient Seal (Bank, in Iron Court)
+      A rule is posted that forbids coughing during a transaction, and it is strictly enforced.
+      A noble once pawned a crown here to pay for a feast, and redeemed it in time for the wedding.
+    - The Careful Awl (Carpenter, in Wine Shade)
+      Customers are asked to sit and watch the work for a moment before they speak, and many leave without asking anything.
+      A very old tool, handed on and mended so often that nothing of the original remains, is said to be the same tool all the same.
+    - Shrine of the Forgotten Star (Shrines, in West Underhill)
+      Offerings of bread are left on a flat stone and are gone by morning, whatever the weather.
+      A man who moved it three times found the stone back in place each spring, and eventually built a fence around it.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Kirsel Branness, elder burgher (woman, 52 years): sits on the council
+      The Forge
+      sniffs every dish before agreeing to eat it, and apologises; wants to eat a hot meal sitting down, in peace
+    - Idelsa Rastavel, elder burgher (woman, 55 years): sits on the council
+      The Forge
+      turns a thing three times in the hands before declaring it fine; wants to make sure that the weakest are fed before the strongest
+    - Isdor Kermark, oligarch (man, 58 years): sits on the council
+      Blue Bank
+      tests every new aide by asking something to which there is no answer; wants to take the advice that is hardest to hear
+    - Halvek Branness, oligarch (man, 54 years): sits on the council
+      The Forge
+      cannot taste a soup without suggesting one more herb; wants to make a wish at a spring and tell nobody what it was
+    - Hedric Parrimar, oligarch (man, 61 years): sits on the council
+      The Forge
+      carries a small stone that was a gift from a rival and keeps it in plain view; wants to let somebody else take the credit and be content
+    - Sedrik Sarnmoor, constable's deputy (man, 43 years): keeps order
+      Downkey Water
+      says "good day" so flatly that it sounds like a verdict; wants to juggle five balls without dropping any
+    - Amrik Edellag, dean (man, 30 years): leads worship
+      The Forge
+      turns round three times before sitting in a strange place, "to ask the place's leave"; wants to coax a shy owl to land on a gloved arm
+    - Barrel Dunnelik, master butcher (man, 26 years): runs a place
+      The Fair Basket; The Forge
+      ends every statement on a rising note, as if asking leave to be right; wants to set up a stall that is the first sight of the fair
+    - Dessa Dunnelik, assayer (woman, 32 years): runs a place
+      The Hidden Prism; The Forge
+      refuses to walk under ladders, scaffolds or low branches; wants to write down everything she has seen
+    - Marson Galdorin, treasurer (man, 35 years): runs a place
+      The Patient Seal; Blue Bank
+      gives credit to anyone who asks and then forgets who it was; wants to be warm all the winter through
+    - Ondira Frahold, cabinetmaker (woman, 58 years): runs a place
+      The Careful Awl; Deep Docks
+      has a way of going quite still, and the room goes still with her; wants to rid the shelves of everything bought in a hurry
+    - Tarsa Besmarch, keeper of the shrine (woman, 33 years): runs a place
+      The Shrine of the Forgotten Star; Wine Shade
+      carries a small bowl for collecting rain and offers it to the sick; wants to lose the weight of a heavy habit
+    - Odmar Kilkell, old beggar (man, 65 years): informal leader
+      West Underhill
+      insists the old tools are better, and has the scars to prove it; wants to sleep a night in a bed with fresh straw and clean linen
+    - Silvane Fosmoor, foreign trader (woman, 33 years): informal leader
+      Low Pass
+      sniffs every flower as if it might be a different flower; wants to have enough stock for the feast and nothing left after
+    - Nadelle Kerkamp, wealthy merchant (woman, 35 years): informal leader
+      Greyway Road
+      names a price and then looks away, as if it were embarrassing; wants to see a deer drink from her cupped hands
+    - Edmar Fanmond, scion of an old house (man, 58 years): informal leader
+      Deep Docks
+      turns over every coin found on the ground to see whose face it shows; wants to stop being first in every argument
+    - Fosara Galdorin, physician (woman, 39 years): informal leader
+      Blue Bank
+      cherishes a cracked mug and drinks from no other; wants to set a broken arm so cleanly that it is better than before
+    - Norla Prugren, minstrel (woman, 46 years): informal leader
+      The Forge
+      hums while others speak and stops the instant they finish; wants to learn which herb quiets a racing mind
+    - Derrin Rosmarch, old campaigner (woman, 45 years): informal leader
+      Greyway Road
+      complains in summer of the heat and in winter of the cold, and has never been seen to enjoy either; wants to walk the old processional road once, in full, barefoot
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Branness (craft) - The Forge
+        Kirsel Branness, 52: head of the family
+        Halvek Branness, 54: husband
+    - Rastavel (merchant) - The Forge
+        Idelsa Rastavel, 55: head of the family
+        Isolf Rastavel, 25: son
+        Ferrisa Rastavel, 4: granddaughter
+    - Kermark (merchant) - Blue Bank
+        Isdor Kermark, 58: head of the family
+        keeps so many animals that nobody else could bear the house
+    - Parrimar (merchant) - The Forge
+        Hedric Parrimar, 61: head of the family
+        is saving to bring someone here and lives alone until then
+    - Sarnmoor (common) - Downkey Water
+        Sedrik Sarnmoor, 43: head of the family
+        Adrel Sarnmoor, 40: wife
+        Quindra Sarnmoor, 23: daughter
+        Vivrenne Sarnmoor, 9: daughter
+        Garmina Sarnmoor, 6: daughter
+    - Edellag (common) - The Forge
+        Amrik Edellag, 30: head of the family
+        Zolena Edellag, 25: wife
+    - Dunnelik (craft) - The Forge
+        Barrel Dunnelik, 26: head of the family
+        Dessa Dunnelik, 32: wife
+        Arlo Dunnelik, 6: son
+        Helmina Dunnelik, 4: daughter
+    - Galdorin (merchant) - Blue Bank
+        Marson Galdorin, 35: head of the family
+        Fosara Galdorin, 39: wife
+        Rendisa Galdorin, 17: daughter
+    - Frahold (craft) - Deep Docks
+        Ondira Frahold, 58: head of the family
+        Berrin Frahold, 24: son
+    - Besmarch (common) - Wine Shade
+        Tarsa Besmarch, 33: head of the family
+        Viktor Besmarch, 39: husband
+    - Kilkell (poor) - West Underhill
+        Odmar Kilkell, 65: head of the family
+        Stavira Kilkell, 64: wife
+        Lavenne Kilkell, 43: daughter
+        Eldric Kilkell, 30: son
+        Isvard Kilkell, 20: son
+    - Fosmoor (craft) - Low Pass
+        Silvane Fosmoor, 33: head of the family
+        Bartol Fosmoor, 50: father
+    - Kerkamp (noble) - Greyway Road
+        Nadelle Kerkamp, 35: head of the family
+        Orvard Kerkamp, 54: father
+    - Fanmond (noble) - Deep Docks
+        Edmar Fanmond, 58: head of the family
+        Naldo Fanmond, 41: son
+        Mavrik Fanmond, 17: son
+    - Prugren (common) - The Forge
+        Norla Prugren, 46: head of the family
+        Norvane Prugren, 25: daughter
+    - Rosmarch (common) - Greyway Road
+        Derrin Rosmarch, 45: head of the family
+        never had children, and the house has grown quiet around her
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Howl Listeners (company of monster hunters; influence 3 of 5): led by Derrin Rosmarch
+      Aim: find out why the beasts are leaving the deep wild for the farms
+    - The Steady Compass (circle of scholars; influence 4 of 5): led by Dessa Dunnelik
+      Aim: pay a copyist to finish the book before the buyer leaves
+    - The Quiet Oak (noble house; influence 3 of 5): led by Edmar Fanmond
+      Members: Nadelle Kerkamp
+      Aim: host a great hunt that all the neighbouring houses will remember
+    - The Patient Plane (guild of craftsfolk; influence 2 of 5): led by Ondira Frahold
+      Aim: sell the guild's finished goods straight to buyers abroad
+    - The Tongue and the Table (council of foreign residents; influence 2 of 5): led by Silvane Fosmoor
+      Members: Norla Prugren
+      Aim: name a representative whom the lord must receive in person
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Old grudge: The Howl Listeners - The Quiet Oak
+    - Loyalty: Idelsa Rastavel > Amrik Edellag
+    - Debt: Fosara Galdorin > Kirsel Branness
+    - Rivalry: Norla Prugren - Ondira Frahold
+    - Alliance: Derrin Rosmarch - Nadelle Kerkamp
+    - Rivalry: The Howl Listeners - Marson Galdorin
+    - Loyalty: Sedrik Sarnmoor > Halvek Branness
+    - Rivalry: Hedric Parrimar - Marson Galdorin
+    - Rivalry: Barrel Dunnelik - Nadelle Kerkamp
+    - Alliance: The Howl Listeners - The Patient Plane
+    - Alliance: Barrel Dunnelik - Marson Galdorin
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+City: Underhill
+
+LOCATION: Coast
+AGE: Mature
+GOVERNMENT: Oligarchy
+SIZE: Large Urban Center
+SPECIALTY: Military Center - Strategic garrison
+
+Underhill lies behind a wall. One finds plenty of markets, merchant houses on the busier streets and workshops on every side. On top of that, one finds a good many guardhouses, a fair number of administrative buildings and noble estates in many quarters.
+
+This large city is divided into 15 distinct districts:
+
+Green Mire, with 174 inhabitants, buzzes with every sort of work, and everyone lives well.
+
+Fortress has the best-paid scribes in the land; it has 5 inhabitants.
+
+Iron Court, with 545 inhabitants, wears its wealth in silk, gilt and good horses. In this district stands The Patient Seal.
+
+Downkey Water offers a bit of everything, and plenty of coin passes through its streets; 513 people live there.
+
+Wine Shade, with 667 inhabitants, is busy at every hour, with all sorts of people passing. Here is where The Careful Awl stands.
+
+Cherry Fair turns on the price of things and the word of those who set it; it is home to 20 people.
+
+Low Pass, with 133 inhabitants, has shacks beside shops and nothing to spare in either.
+
+Greyway Road is hard to describe in a word; it has 485 inhabitants. Here one finds The Hidden Prism.
+
+West Underhill, with 689 inhabitants, swaps goods and favours because coin is scarce. The Shrine of the Forgotten Star is here.
+
+North Docks keeps its ledgers and its secrets in the same drawers; 83 people live there.
+
+Deep Docks, with 47 inhabitants, is loud with haggling from morning to dusk.
+
+The Forge swaps tools and tricks of the trade over fences; it is home to 184 people.
+
+A second district called North Docks, with 431 inhabitants, marks its prices low and its debts high. The district holds The Fair Basket.
+
+Noon Docks lays out its wares at dawn and packs most of them away again at dusk; it has 185 inhabitants.
+
+Blue Bank, with 804 inhabitants, is where trades, homes and taverns share a wall.
+
+COMMUNITY:
+- Visitor Flow: Very High - Major destination
+- Demographics: Mostly Homogeneous
+- Population Density: High - Urban density
+- Law Enforcement: Weak
+- Crime Rate: Very High
+- Wealth: Average
+- Attitude: Neutral
+
+MAJOR LANDMARKS:
+Castle/Fortress, Bridges, Monuments
+
+ESTABLISHMENTS:
+Shops: Armor Smith, Butcher, Weaver, Baker, Leatherworker, Scribe, Alchemist, Stables, Blacksmith, Bank, Mason, Inn, Herbalist, Tinker, Jeweler, Library, Tailor, Tavern, Potter, Carpenter
+Services: Mages Guild, Healers, Information Broker, Guides, Guard Hire, Inn, Stables, Banking
+Worship: Cathedral, Shrines, Great Temple, Sacred Sites, Altars
+
+NOTABLE PLACES:
+Not to be missed is The Fair Basket, a butcher's shop. It is in North Docks. The shop window is stacked with pastries in a tiny model of a castle, and each day one turret is quietly eaten. The sourdough starter is said to be older than the oldest oven, and has been fed through every kind of hardship.
+
+Among the places to know is The Hidden Prism, an alchemist's workshop. Greyway Road is where it stands. Questions are written on slips of paper and fed to a brass mouth in the wall, and answers come back an hour later. A child's lost tooth was turned into a ring here once, and the ring is still said to bring a particular kind of luck.
+
+Another place worth knowing is The Patient Seal, a bank. It is found in Iron Court. A rule is posted that forbids coughing during a transaction, and it is strictly enforced. A noble once pawned a crown here to pay for a feast, and redeemed it in time for the wedding.
+
+Then there is The Careful Awl, a carpenter's workshop. It is to be found in Wine Shade. Customers are asked to sit and watch the work for a moment before they speak, and many leave without asking anything. A very old tool, handed on and mended so often that nothing of the original remains, is said to be the same tool all the same.
+
+The Shrine of the Forgotten Star is a place of worship. It lies in West Underhill. Offerings of bread are left on a flat stone and are gone by morning, whatever the weather. A man who moved it three times found the stone back in place each spring, and eventually built a fence around it.
+
+PEOPLE:
+At 52, Kirsel Branness counts among the rulers of Underhill as an elder burgher. She was born into the Branness family, craftsfolk, and lives in The Forge with her husband. She is the sort who sniffs every dish before agreeing to eat it, and apologises. More than anything, she wants to eat a hot meal sitting down, in peace.
+
+Idelsa Rastavel takes part in the government of Underhill as an elder burgher. She is a woman in her mid-fifties. She hopes to make sure that the weakest are fed before the strongest. Those who meet her notice that she turns a thing three times in the hands before declaring it fine. The Rastavel family, merchants, is her own, and she has a 25-year-old son and a granddaughter under her roof.
+
+It is worth asking after Isdor Kermark, a man in his late fifties, who sits among the rulers of Underhill as an oligarch. He is one of the Kermark family, merchants. He keeps so many animals that nobody else could bear the house. His home is in Blue Bank. What he wants most is to take the advice that is hardest to hear. He tests every new aide by asking something to which there is no answer.
+
+Halvek Branness, aged 54, has a say in how Underhill is governed, as an oligarch. It is said of him that he cannot taste a soup without suggesting one more herb. He is the husband of Kirsel Branness, who heads the Branness family. He has made up his mind to make a wish at a spring and tell nobody what it was.
+
+Among those who matter here is Hedric Parrimar, 61, who is among those who decide matters in Underhill, as an oligarch. People say that he carries a small stone that was a gift from a rival and keeps it in plain view. He wants to let somebody else take the credit and be content. He belongs to the Parrimar family, merchants. He is saving to bring someone here and lives alone until then. His home is in The Forge.
+
+Sedrik Sarnmoor has seen 43 winters, and is the constable's deputy, who sees that the rules of Underhill are kept. He keeps his home with his wife and three daughters. The Sarnmoor family are common folk. One learns quickly that he says "good day" so flatly that it sounds like a verdict. He would give a great deal to juggle five balls without dropping any.
+
+Here lives Amrik Edellag, 30, who is a dean in charge of the worship of Underhill. He leads the Edellag family, common folk, and lives in The Forge with his wife. He means to coax a shy owl to land on a gloved arm. Everyone who deals with him learns that he turns round three times before sitting in a strange place, "to ask the place's leave".
+
+Barrel Dunnelik is a young man, and is the master butcher of The Fair Basket. He dreams of the day he can set up a stall that is the first sight of the fair. He lives with his wife and two children, as part of the Dunnelik family, craftsfolk. The first thing you notice is that he ends every statement on a rising note, as if asking leave to be right.
+
+Dessa Dunnelik has charge of The Hidden Prism as an assayer, and is 32 years old. She is, above all, someone who refuses to walk under ladders, scaffolds or low branches. She is the wife of Barrel Dunnelik, who heads the Dunnelik family. Sooner or later, she intends to write down everything she has seen.
+
+Marson Galdorin spends his days at The Patient Seal as a treasurer. He has lived 35 years. He shares a roof with his wife and a 17-year-old daughter: the Galdorin family, merchants. There is one thing to know: he gives credit to anyone who asks and then forgets who it was. He is determined to be warm all the winter through.
+
+Ondira Frahold, a woman in her late fifties, is in charge of The Careful Awl as a cabinetmaker. She is looking for a way to rid the shelves of everything bought in a hurry. She is someone who has a way of going quite still, and the room goes still with her. She is the head of the Frahold family, craftsfolk, and has a 24-year-old son at home in Deep Docks.
+
+Tarsa Besmarch, 33, keeps the Shrine of the Forgotten Star. She is one of the Besmarch family, common folk. She lives with her husband. She longs to lose the weight of a heavy habit. It is hard to miss that she carries a small bowl for collecting rain and offers it to the sick.
+
+Odmar Kilkell (65) holds no title in Underhill, but as an old beggar is the one people listen to. Nobody doubts that he insists the old tools are better, and has the scars to prove it. He was born into the Kilkell family, people of little means, and lives in West Underhill with his wife and three children. He would like nothing better than to sleep a night in a bed with fresh straw and clean linen.
+
+At 33, Silvane Fosmoor has no office in Underhill, yet as a foreign trader is the one people turn to. She is the sort who sniffs every flower as if it might be a different flower. She lives in hope of being able to have enough stock for the feast and nothing left after. The Fosmoor family, craftsfolk, is her own, and she has her father under her roof.
+
+Nadelle Kerkamp has no official say in Underhill, but as a wealthy merchant her word carries. She is a woman in her mid-thirties. She comes from the Kerkamp family, of noble stock, and shares a home in Greyway Road with her father. Those who meet her notice that she names a price and then looks away, as if it were embarrassing. More than anything, she wants to see a deer drink from her cupped hands.
+
+It is worth asking after Edmar Fanmond, a man in his late fifties, who holds no rank in Underhill, but as a scion of an old house is heeded all the same. He belongs to the Fanmond family, of noble stock, and keeps a household with two sons. He hopes to stop being first in every argument. He turns over every coin found on the ground to see whose face it shows.
+
+Fosara Galdorin, aged 39, holds no office in Underhill, though as a physician she is often asked for advice. What she wants most is to set a broken arm so cleanly that it is better than before. She is the wife of Marson Galdorin, who heads the Galdorin family. It is said of her that she cherishes a cracked mug and drinks from no other.
+
+Among those who matter here is Norla Prugren, 46, who wears no title in Underhill, yet as a minstrel speaks for many. People say that she hums while others speak and stops the instant they finish. She keeps her home with a 25-year-old daughter. The Prugren family are common folk. She has made up her mind to learn which herb quiets a racing mind.
+
+Derrin Rosmarch has seen 45 winters, and holds no title in Underhill, but as an old campaigner is the one people listen to. She was born into the Rosmarch family, common folk. She never had children, and the house has grown quiet around her. Her home is in Greyway Road. One learns quickly that she complains in summer of the heat and in winter of the cold, and has never been seen to enjoy either. She wants to walk the old processional road once, in full, barefoot.
+
+FACTIONS:
+The Howl Listeners is a company of monster hunters, led by Derrin Rosmarch, an old campaigner. Its aim is to find out why the beasts are leaving the deep wild for the farms. It matters here without ruling here. The Howl Listeners and The Quiet Oak fought over a stray herd that was never found. The Howl Listeners and Marson Galdorin each claim the same bequest, left for the good of the place. The Howl Listeners and The Patient Plane have an understanding that neither will recruit from the other's ranks.
+
+The Steady Compass is a circle of scholars, and its leader is Dessa Dunnelik, an assayer. It is hard to carry a point against it. These days it is busy trying to pay a copyist to finish the book before the buyer leaves.
+
+Edmar Fanmond, a scion of an old house, speaks for The Quiet Oak, a noble house. It has its share of a say here. It makes no secret of wanting to host a great hunt that all the neighbouring houses will remember. It counts Nadelle Kerkamp among its members.
+
+The Patient Plane, a guild of craftsfolk, takes its lead from Ondira Frahold, a cabinetmaker. It wants to sell the guild's finished goods straight to buyers abroad. A few doors open to it, and a few stay shut.
+
+The Tongue and the Table, a council of foreign residents, is headed by Silvane Fosmoor, a foreign trader. Its members include Norla Prugren. It makes itself heard in a small way. It intends to name a representative whom the lord must receive in person.
+
+Some ties between neighbours are common knowledge. Idelsa Rastavel never speaks of Amrik Edellag without taking off her hat. Kirsel Branness paid the damages of a tavern brawl that Fosara Galdorin started, and keeps the receipt. Norla Prugren and Ondira Frahold tell different tales of who saved the harvest of the wet year. Derrin Rosmarch sold Nadelle Kerkamp a tool at cost price, and Nadelle Kerkamp has sent her a steady stream of customers. Sedrik Sarnmoor has been on Halvek Branness's side for many years and cannot imagine taking another. Hedric Parrimar and Marson Galdorin keep orchards on either side of a hedge and compete for the first ripe fruit of the year. Barrel Dunnelik and Nadelle Kerkamp each claim to have first cleared the old path to the high pasture. Barrel Dunnelik and Marson Galdorin walked three days to recover a stolen cart and came home with the cart and a lasting respect.
+
+RUMOURS:
+1. A moneylender is said to have forgiven a debt without being asked, and the debtor does not know what to make of it.
+2. The glow of a small lamp can be seen at The Hidden Prism each night in a window with the shutters drawn, and a smell of burnt sugar drifts out.
+3. The ledger at The Patient Seal was found open on the counter one morning with one page torn out, and a clerk has not come to work since.
+4. They say a seat on the council will change hands soon, and Idelsa Rastavel is seen in new company.
+5. Hedric Parrimar has asked three times this year for more time to deliver something, and nobody knows what.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The moneylender is atoning for a sharp practice that he has recently regretted, and the forgiven debtor is the first of several. He will not say so, because it would show weakness. The debtors would like to thank him, and a gesture of friendship would be well received.
+2. A pupil is making a rare dye in secret to sell and pay for lessons, and the fumes are harmful if breathed too long. The pupil is clever and stubborn. A teacher who discovers it could punish the pupil; a friend could offer a safer way.
+3. The page recorded a loan to a great family, and the clerk tore it out after being threatened. The clerk is hiding. The family is not wicked but has much to lose. The clerk will return if protection is guaranteed.
+4. Nothing is certain, but Idelsa Rastavel is sounding out support to make sure that the weakest are fed before the strongest, and the new company is part of it. If the seat does change hands, the balance of the council moves with it.
+5. What is late is a payment, not a delivery, and the person who grants the time is Sedrik Sarnmoor. Hedric Parrimar borrowed a ring from Sedrik Sarnmoor for a wedding and never returned it. A fourth request will not be granted for free. A witness to the fourth would make Sedrik Sarnmoor either harsher or kinder.
+
+SECRETS:
+- Kirsel Branness (elder burgher): Claims to be a distant cousin of the great house, and has a long pedigree painted to prove it.
+- Idelsa Rastavel (elder burgher): Signed a decree in haste that ruined a whole street, and has had no courage to repeal it.
+- Isdor Kermark (oligarch): Arranged for a rival to win a prize that the rival needed more than he did.
+- Halvek Branness (oligarch): Knows how to read a seal at a glance and has quietly refused to say what some of them mean.
+- Hedric Parrimar (oligarch): Believes the community would be better off without him, and has been training a replacement.
+- Sedrik Sarnmoor (constable's deputy): Carries messages between two factions that both think he is neutral, and is paid by each.
+- Amrik Edellag (dean): Has a sacred oath that prevents him from speaking about a crime that was confessed.
+- Barrel Dunnelik (master butcher): Has an exclusive contract with a supplier who is secretly the owner of a rival firm.
+- Dessa Dunnelik (assayer): Walks home a person who is afraid of the dark every evening, and has never said a word about it.
+- Marson Galdorin (treasurer): Keeps a locked room of goods that cannot be sold openly, and the key is on a chain round his neck.
+- Ondira Frahold (cabinetmaker): Buys stolen goods and sells them to the victim's neighbour.
+- Tarsa Besmarch (keeper of the shrine): Takes the best cut for her own table and sells the worst as a bargain to strangers.
+- Odmar Kilkell (old beggar): Quietly sees to it that an old couple's roof is mended every autumn.
+- Silvane Fosmoor (foreign trader): Has the shakes every morning until the first cup, and tells nobody.
+- Nadelle Kerkamp (wealthy merchant): Owes a debt of honour to people who no longer remember it.
+- Edmar Fanmond (scion of an old house): Once paid a bribe to win a contest and has never dared to enter another.
+- Fosara Galdorin (physician): Has a standing wager with a stranger on the outcome of a feud.
+- Norla Prugren (minstrel): Takes credit for the work of a quiet assistant, who has not yet complained.
+- Derrin Rosmarch (old campaigner): Once let an enemy scout go because the scout was carrying a carved toy for somebody at home.
+
+FACTIONS AT WORK:
+- The Howl Listeners: works by trading stories of old hunts in the tavern for a free drink. Influence 3 of 5.
+- The Steady Compass: works by selling the explanation of every strange event. Influence 4 of 5.
+- The Quiet Oak: works by sending fine gifts to those who will soon need a favour. Influence 3 of 5.
+- The Green Rat (hidden: a band of criminals), led by Barrel Dunnelik with Tarsa Besmarch and Marson Galdorin. It wants to keep the old thieves' saint's day without the watch noticing. It works by lending out knives, picks and ladders for a share of the take. Influence 5 of 5.
+- The Patient Plane: works by dividing the trade into districts and keeping to them. Influence 2 of 5.
+- The Tongue and the Table: works by offering to buy the goods that the locals cannot sell. Influence 2 of 5.
+
+SECRET RELATIONS:
+- Debt: The Green Rat owes The Steady Compass the interest on a loan whose original sum was forgiven long ago.
+- Alliance: The Patient Plane and The Tongue and the Table sit at the same table whenever something is to be shared out.
+- Loyalty: Isdor Kermark walked to the next valley to fetch a healer for a child of Barrel Dunnelik.
+- Debt: Silvane Fosmoor promised Odmar Kilkell a share of whatever the old farm fetched, and Odmar Kilkell is still waiting for it.
+- Loyalty: Dessa Dunnelik refused a bribe to leave The Patient Plane and warned its leaders at once.
+- Loyalty: Tarsa Besmarch and Edmar Fanmond served in the same watch, and Tarsa Besmarch would take a blow for Edmar Fanmond again.
+- Debt: Hedric Parrimar borrowed a ring from Sedrik Sarnmoor for a wedding and never returned it.
+- Old grudge: Derrin Rosmarch and Norla Prugren fell out over a borrowed book that never came back.
+
+==========================================================================================

@@ -171,7 +171,15 @@ def test_criminal_groups_follow_the_crime_rate():
         crim = [f for f in s.society.factions if f.kind == "criminal"]
         if level == 0:
             assert not crim, (t, sd)
-        if level == 4 and s.society.factions:
+        # a criminal group needs someone to lead it: in a few settlements everyone who fits
+        # already leads another group
+        leaders = {f.leader for f in s.society.factions}
+        free = [
+            pid
+            for pid, info in sf._infos(s).items()
+            if pid not in leaders and sf.fit("criminal", info, s) > 0
+        ]
+        if level == 4 and s.society.factions and free:
             assert crim, (t, sd)
         for f in crim:
             assert f.public == (s.leadership.label == sf.UNDERWORLD), (t, sd)
