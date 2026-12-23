@@ -1,0 +1,402 @@
+==========================================================================================
+                                  SETTLEMENT: Underhill
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CITY
+  Seed:                12001
+  Content:             12
+  Location:            Coast
+  Size:                Large
+  Age:                 Old
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Trade Hub - Major commerce
+  Visitor Flow:        Very High - Major destination
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Very Diverse
+  Population:          High - Urban density
+  Leadership:          Monarchy
+  Law Enforcement:     Moderate
+  Attitude:            Unfriendly
+  Crime Rate:          Moderate
+  Wealth:              Poor
+
+DISTRICTS
+------------------------------------------------------------------------------------------
+    - Green Mire: Medium, Rich
+    - Fortress: Small, Rich
+    - Iron Court: Large, Rich
+    - Downkey Water: Large, Rich
+    - Wine Shade: Large
+    - Cherry Fair: Small
+    - Low Pass: Small, Poor
+    - Greyway Road: Medium
+    - West Underhill: Large, Poor
+    - North Docks: Small
+    - Deep Docks: Small
+    - The Forge: Medium
+    - North Docks: Medium, Poor
+    - Noon Docks: Medium, Poor
+    - Blue Bank: Large
+
+MAP
+------------------------------------------------------------------------------------------
+    Walls: yes
+    River: yes
+    Open water: yes
+    Noble estates: 24
+    Merchant houses: 123
+    Craftsman workshops: 557
+    Common houses: 4068
+    Temples: 12
+    Taverns: 15
+    Inns: 14
+    Markets: 18
+    Guardhouses: 18
+    Administrative buildings: 12
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (20):
+    - Scribe (in Wine Shade)
+    - Bank (in Blue Bank)
+    - Armor Smith (in Iron Court)
+    - Tinker (in Greyway Road)
+    - Tailor (in Wine Shade)
+    - Baker (in Iron Court)
+    - Alchemist (in Blue Bank)
+    - Herbalist (in Low Pass)
+    - Blacksmith (in Downkey Water)
+    - Jeweler (in The Forge)
+    - Carpenter (in The Forge)
+    - Library (in Noon Docks)
+    - Inn (in Wine Shade)
+    - Tavern (in Wine Shade)
+    - Stables (in Wine Shade)
+    - Potter (in Wine Shade)
+    - Mason (in Wine Shade)
+    - Leatherworker (in North Docks)
+    - Weaver (in Noon Docks)
+    - Butcher (in Iron Court)
+
+  Services (8):
+    - Banking (in West Underhill)
+    - Stables (in Wine Shade)
+    - Healers (in Greyway Road)
+    - Information Broker (in Greyway Road)
+    - Guides (in Blue Bank)
+    - Mages Guild (in Downkey Water)
+    - Inn (in Noon Docks)
+    - Caravan Master (in West Underhill)
+
+  Worship Places (5):
+    - Great Temple (in North Docks)
+    - Cathedral (in Iron Court)
+    - Sacred Sites (in Noon Docks)
+    - Shrines (in Noon Docks)
+    - Altars (in North Docks)
+
+  Landmarks (6):
+    - Grand Temple
+    - Castle/Fortress
+    - Theater
+    - Market Hall
+    - Bridges
+    - Library
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Steady Vault (Bank, in Blue Bank)
+      Brass grilles divide the room into narrow lanes, and a different clerk waits at the end of each.
+      A ledger entry from the first year reads 'lent: one favour', and nobody knows who owes it.
+    - The Heavy Flame (Blacksmith, in Downkey Water)
+      A blessing is murmured over every blade before it leaves, and every blade is guaranteed against a particular kind of rust.
+      It is said that the first customer paid with a handful of nails, and each owner since has kept at least one in a pocket for good luck.
+    - The Long Ladder (Library, in Noon Docks)
+      A rolling cart carries tomorrow's returned books through the rooms, and its squeak is the only clock anyone trusts.
+      A child once hid in the stacks for two days with a lantern and a loaf, and the keepers say she now knows every shelf by heart.
+    - The Dusty Boot (Guides, in Blue Bank)
+      Tickets are cut from thin slate and kept in a wooden trough, and a broken one is considered a bad omen.
+      A noble once offered a fortune for a route nobody had ever walked, and the guides took a month to admit it did not exist.
+    - Temple of the Gentle Rain (Great Temple, in North Docks)
+      The faithful stand to sing and kneel to listen, a reversal that visitors find charming and then, oddly, sensible.
+      A vow made here by two quarrelling families is still read aloud on the same day each year, and neither family remembers the cause of the quarrel.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Garrel Dammar, regent (man, 57 years): rules
+      Greyway Road
+      takes credit for the weather when it is fine and blames the neighbours when it is not; wants to reconcile two bitter factions without raising either
+    - Lisenne Hurrimar, captain of the watch (woman, 34 years): keeps order
+      Fortress
+      keeps goats and prefers their company to most people's; wants to share a good harvest with those who had a bad one
+    - Salvine Bevmoor, archdeacon (woman, 67 years): leads worship
+      The Temple of the Gentle Rain; Noon Docks
+      invites every acquaintance to dinner and is relieved when none comes; wants to teach somebody the one thing she knows that nobody else does
+    - Berrin Arbrek, banker (man, 44 years): runs a place
+      The Steady Vault; Downkey Water
+      tells each customer that the item was meant for somebody else, until the price is agreed; wants to open the shop on the first morning of a new season to a queue
+    - Tarsa Bellrake, nailsmith (woman, 57 years): runs a place
+      The Heavy Flame; West Underhill
+      dusts the goods with a feather and the customers with a smile; wants to settle the one account that has stayed open for years
+    - Elvane Ardane, cataloguer (woman, 62 years): runs a place
+      The Long Ladder; Downkey Water
+      smooths over a quarrel by saying the same thing to both sides, and meaning it; wants to visit a place that is only a name in an old song
+    - Corbin Aspendrake, guide (man, 35 years): runs a place
+      The Dusty Boot; Blue Bank
+      stoops at every low doorway, including the ones that are high enough; wants to run the length of the field and not be breathless
+    - Erlan Urdmoor, advocate (man, 49 years): informal leader
+      Blue Bank
+      braids a lock of hair in front and lets it hang like a mark; wants to pickle enough cabbages to last until spring
+    - Perrine Garravin, moneychanger (woman, 64 years): informal leader
+      Iron Court
+      holds that the first sale of the day must be a small one, for luck; wants to be a favourite stop on the road of every traveller
+    - Rahel Fenvik, sellsword captain (woman, 37 years): informal leader
+      Greyway Road
+      carries a rope everywhere, "in case"; wants to find the old sword that was lost on the long retreat
+    - Ulmar Skelmar, old huntsman (man, 59 years): informal leader
+      Wine Shade
+      speaks of those who are gone as if they were in the next room; wants to find the origin of a custom nobody can explain
+    - Orlan Bellrake, trapper (man, 60 years): informal leader
+      West Underhill
+      keeps a few well-polished opinions and trots them out on cue; wants to skim a flat stone across the water more than ten times
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Dammar (merchant) - Greyway Road
+        Garrel Dammar, 57: head of the family
+        Ulric Dammar, 51: husband
+        Anessa Dammar, 11: daughter
+    - Hurrimar (craft) - Fortress
+        Lisenne Hurrimar, 34: head of the family
+        Nessa Hurrimar, 56: mother
+    - Bevmoor (craft) - Noon Docks
+        Salvine Bevmoor, 67: head of the family
+        Benna Bevmoor, 44: daughter
+    - Arbrek (merchant) - Downkey Water
+        Berrin Arbrek, 44: head of the family
+        Tristel Arbrek, 73: father
+    - Bellrake (common) - West Underhill
+        Tarsa Bellrake, 57: head of the family
+        Orlan Bellrake, 60: husband
+        Branko Bellrake, 82: father
+        Madrin Bellrake, 21: son
+    - Ardane (merchant) - Downkey Water
+        Elvane Ardane, 62: head of the family
+        Tadeo Ardane, 60: husband
+        Halvar Ardane, 84: father
+        Esben Ardane, 21: son
+    - Aspendrake (merchant) - Blue Bank
+        Corbin Aspendrake, 35: head of the family
+        Ingrel Aspendrake, 34: wife
+        Barrel Aspendrake, 8: son
+    - Urdmoor (craft) - Blue Bank
+        Erlan Urdmoor, 49: head of the family
+        Torben Urdmoor, 44: husband
+        Amris Urdmoor, 76: mother
+        Sarnia Urdmoor, 13: daughter
+    - Garravin (merchant) - Iron Court
+        Perrine Garravin, 64: head of the family
+        Ludvik Garravin, 67: husband
+        Velissa Garravin, 44: daughter
+        Salmar Garravin, 41: son
+        Tamrel Garravin, 32: daughter
+    - Fenvik (common) - Greyway Road
+        Rahel Fenvik, 37: head of the family
+        lost a spouse to a fever and has never wished to marry again
+    - Skelmar (common) - Wine Shade
+        Ulmar Skelmar, 59: head of the family
+        Arlo Skelmar, 66: brother
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Bread and Candle (religious charity; influence 2 of 5): led by Salvine Bevmoor
+      Aim: win the blessing of the high priest on the work of the brotherhood
+    - The Trail Wardens of the Shire (company of road wardens; influence 3 of 5): led by Rahel Fenvik
+      Aim: agree with the watch on who handles a crime on the road
+    - The Golden Purse (company of merchants; influence 2 of 5): led by Berrin Arbrek
+      Members: Corbin Aspendrake, Perrine Garravin
+      Aim: strike a deal with the guild so neither undercuts the other
+    - The Common Ruin (league of debtors; influence 4 of 5): led by Erlan Urdmoor
+      Members: Tarsa Bellrake
+      Aim: set up a shared fund that lends coin to members in the worst winters
+    - The Dirty Hands (gang of street youths; influence 4 of 5): led by Ulmar Skelmar
+      Members: Tarsa Bellrake
+      Aim: decide once and for all what happens to a member who steals from the gang
+    - The White Roof (league of burghers; influence 3 of 5): led by Orlan Bellrake
+      Aim: give the city a proper bell and a clock
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Debt: The Dirty Hands > The Trail Wardens of the Shire
+    - Rivalry: The Common Ruin - The Golden Purse
+    - Debt: Salvine Bevmoor > Elvane Ardane
+    - Old grudge: Rahel Fenvik - Ulmar Skelmar
+    - Debt: Lisenne Hurrimar > Garrel Dammar
+    - Debt: Berrin Arbrek > The Dirty Hands
+    - Rivalry: The Golden Purse - Erlan Urdmoor
+    - Debt: Lisenne Hurrimar > Tarsa Bellrake
+    - Old grudge: The Common Ruin - The White Roof
+    - Rivalry: Lisenne Hurrimar - Perrine Garravin
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+City: Underhill
+
+LOCATION: Coast
+AGE: Old
+GOVERNMENT: Monarchy
+SIZE: Large Urban Center
+SPECIALTY: Trade Hub - Major commerce
+
+The settlement stands within walls. It has plenty of markets, merchant houses on the busier streets and workshops at every turn. Apart from that, it has a good many guardhouses, a fair number of administrative buildings and a good many noble estates.
+
+This large city is divided into 15 distinct districts:
+
+Green Mire, with 174 inhabitants, buzzes with every sort of work, and everyone lives well.
+
+Fortress has the best-paid scribes in the land; it has 5 inhabitants.
+
+Iron Court, with 545 inhabitants, wears its wealth in silk, gilt and good horses.
+
+Downkey Water offers a bit of everything, and plenty of coin passes through its streets; 513 people live there. Here one finds The Heavy Flame.
+
+Wine Shade, with 667 inhabitants, is busy at every hour, with all sorts of people passing.
+
+Cherry Fair turns on the price of things and the word of those who set it; it is home to 20 people.
+
+Low Pass, with 133 inhabitants, has shacks beside shops and nothing to spare in either.
+
+Greyway Road is hard to describe in a word; it has 485 inhabitants.
+
+West Underhill, with 689 inhabitants, swaps goods and favours because coin is scarce.
+
+North Docks keeps its ledgers and its secrets in the same drawers; 83 people live there.
+
+Deep Docks, with 47 inhabitants, is loud with haggling from morning to dusk.
+
+The Forge swaps tools and tricks of the trade over fences; it is home to 184 people.
+
+A second district called North Docks, with 431 inhabitants, marks its prices low and its debts high. Here you will come upon the Temple of the Gentle Rain.
+
+Noon Docks lays out its wares at dawn and packs most of them away again at dusk; it has 185 inhabitants. You will find The Long Ladder here.
+
+Blue Bank, with 804 inhabitants, is where trades, homes and taverns share a wall. The Steady Vault is here. Close by stands The Dusty Boot.
+
+COMMUNITY:
+- Visitor Flow: Very High - Major destination
+- Demographics: Very Diverse
+- Population Density: High - Urban density
+- Law Enforcement: Moderate
+- Crime Rate: Moderate
+- Wealth: Poor
+- Attitude: Unfriendly
+
+MAJOR LANDMARKS:
+Grand Temple, Castle/Fortress, Theater, Market Hall, Bridges, Library
+
+ESTABLISHMENTS:
+Shops: Scribe, Bank, Armor Smith, Tinker, Tailor, Baker, Alchemist, Herbalist, Blacksmith, Jeweler, Carpenter, Library, Inn, Tavern, Stables, Potter, Mason, Leatherworker, Weaver, Butcher
+Services: Banking, Stables, Healers, Information Broker, Guides, Mages Guild, Inn, Caravan Master
+Worship: Great Temple, Cathedral, Sacred Sites, Shrines, Altars
+
+NOTABLE PLACES:
+Not to be missed is The Steady Vault, a bank. It stands in Blue Bank. Brass grilles divide the room into narrow lanes, and a different clerk waits at the end of each. A ledger entry from the first year reads 'lent: one favour', and nobody knows who owes it.
+
+The Heavy Flame is a smithy. It lies in Downkey Water. A blessing is murmured over every blade before it leaves, and every blade is guaranteed against a particular kind of rust. It is said that the first customer paid with a handful of nails, and each owner since has kept at least one in a pocket for good luck.
+
+A library is called The Long Ladder. Noon Docks is where it is. A rolling cart carries tomorrow's returned books through the rooms, and its squeak is the only clock anyone trusts. A child once hid in the stacks for two days with a lantern and a loaf, and the keepers say she now knows every shelf by heart.
+
+The Dusty Boot, a guides' lodge, deserves a mention. Its place is in Blue Bank. Tickets are cut from thin slate and kept in a wooden trough, and a broken one is considered a bad omen. A noble once offered a fortune for a route nobody had ever walked, and the guides took a month to admit it did not exist.
+
+The Temple of the Gentle Rain is a place of worship. It is found in North Docks. The faithful stand to sing and kneel to listen, a reversal that visitors find charming and then, oddly, sensible. A vow made here by two quarrelling families is still read aloud on the same day each year, and neither family remembers the cause of the quarrel.
+
+PEOPLE:
+Garrel Dammar, aged 57, governs Underhill as a regent. He means to reconcile two bitter factions without raising either. He keeps his home in Greyway Road with his husband and an 11-year-old daughter. The Dammar family are merchants. Everyone who deals with him learns that he takes credit for the weather when it is fine and blames the neighbours when it is not.
+
+Lisenne Hurrimar, a woman in her mid-thirties, keeps order in Underhill as a captain of the watch. It is said of her that she keeps goats and prefers their company to most people's. She comes of the Hurrimar family, craftsfolk, and shares her table with her mother. She would like nothing better than to share a good harvest with those who had a bad one.
+
+Salvine Bevmoor leads the worship at the Temple of the Gentle Rain as an archdeacon. She is an elderly woman. She lives in Noon Docks with a 44-year-old daughter, as part of the Bevmoor family, craftsfolk. She would give a great deal to teach somebody the one thing she knows that nobody else does. The first thing you notice is that she invites every acquaintance to dinner and is relieved when none comes.
+
+Berrin Arbrek is a man in his mid-forties, and is in charge of The Steady Vault as a banker. More than anything, he wants to open the shop on the first morning of a new season to a queue. He is the sort who tells each customer that the item was meant for somebody else, until the price is agreed. He is one of the Arbrek family, merchants. He lives with his father.
+
+Among those who matter here is Tarsa Bellrake, 57, who is a nailsmith and runs The Heavy Flame. She is someone who dusts the goods with a feather and the customers with a smile. Sooner or later, she intends to settle the one account that has stayed open for years. She comes from the Bellrake family, common folk, and shares a home in West Underhill with her husband, her father and a 21-year-old son.
+
+It is worth asking after Elvane Ardane, a woman in her early sixties, who works as a cataloguer at The Long Ladder. She hopes to visit a place that is only a name in an old song. Her people, the Ardane family, are merchants. At home she has her husband, her father and a 21-year-old son. One learns quickly that she smooths over a quarrel by saying the same thing to both sides, and meaning it.
+
+Corbin Aspendrake has seen 35 winters, and is the guide of The Dusty Boot. He leads the Aspendrake family, merchants, and lives in Blue Bank with his wife and an 8-year-old son. He is determined to run the length of the field and not be breathless. People say that he stoops at every low doorway, including the ones that are high enough.
+
+Erlan Urdmoor, 49, has no office in Underhill, yet as an advocate is the one people turn to. He belongs to the Urdmoor family, craftsfolk, and keeps a household with his husband, his mother and a 13-year-old daughter. There is one thing to know: he braids a lock of hair in front and lets it hang like a mark. He dreams of the day he can pickle enough cabbages to last until spring.
+
+Here lives Perrine Garravin, 64, who holds no title in Underhill, but as a moneychanger is the one people listen to. She lives in hope of being able to be a favourite stop on the road of every traveller. Those who meet her notice that she holds that the first sale of the day must be a small one, for luck. She shares a roof in Iron Court with her husband and three children: the Garravin family, merchants.
+
+Rahel Fenvik holds no rank in Underhill, but as a sellsword captain is heeded all the same. She has lived 37 years. She wants to find the old sword that was lost on the long retreat. Her people, the Fenvik family, are common folk. She lost a spouse to a fever and has never wished to marry again. She is, above all, someone who carries a rope everywhere, "in case".
+
+At 59, Ulmar Skelmar holds no office in Underhill, though as an old huntsman he is often asked for advice. Nobody doubts that he speaks of those who are gone as if they were in the next room. The Skelmar family, common folk, is his own, and he has his brother under his roof in Wine Shade. He has made up his mind to find the origin of a custom nobody can explain.
+
+Orlan Bellrake (60) has no official say in Underhill, but as a trapper his word carries. He is the husband of Tarsa Bellrake, who heads the Bellrake family. What he wants most is to skim a flat stone across the water more than ten times. It is hard to miss that he keeps a few well-polished opinions and trots them out on cue.
+
+FACTIONS:
+The Bread and Candle, a religious charity, is headed by Salvine Bevmoor, an archdeacon. It has a little influence, enough to be noticed. It wants to win the blessing of the high priest on the work of the brotherhood.
+
+Rahel Fenvik, a sellsword captain, leads The Trail Wardens of the Shire, a company of road wardens. What it wants is to agree with the watch on who handles a crime on the road. It cannot be left out, though it does not take the lead. The Dirty Hands mortgaged its share of the common pasture to The Trail Wardens of the Shire.
+
+The Golden Purse is a company of merchants, led by Berrin Arbrek, a banker. Few fear it, and a few rely on it. It makes no secret of wanting to strike a deal with the guild so neither undercuts the other. Its ranks include Corbin Aspendrake and Perrine Garravin. The Common Ruin and The Golden Purse outbid each other for every skilled hire, and wages have risen because of it. Erlan Urdmoor won a lawsuit that cost The Golden Purse a quarter of its land.
+
+The Common Ruin is a league of debtors. At its head is Erlan Urdmoor, an advocate. Little is decided here without hearing it. It has Tarsa Bellrake among its own. It intends to set up a shared fund that lends coin to members in the worst winters. The White Roof turned the patron of The Common Ruin against it in a single supper.
+
+Ulmar Skelmar, an old huntsman, speaks for The Dirty Hands, a gang of street youths. It counts Tarsa Bellrake among its members. Its aim is to decide once and for all what happens to a member who steals from the gang. It is hard to carry a point against it. The Dirty Hands paid for rebuilding the barn of Berrin Arbrek after a fire, and Berrin Arbrek signed a note for the sum.
+
+The White Roof, a league of burghers, takes its lead from Orlan Bellrake, a trapper. It matters here without ruling here. In the open, it is trying to give the city a proper bell and a clock.
+
+Some ties between neighbours are common knowledge. The herd of Salvine Bevmoor trampled Elvane Ardane's crop, and Salvine Bevmoor agreed to pay in labour. Ulmar Skelmar won a prize that Rahel Fenvik had trained for a whole year to win. Lisenne Hurrimar owes Garrel Dammar a debt of honour for a lie that he once told on her behalf. Lisenne Hurrimar sold Tarsa Bellrake a cow that turned out to be barren, and owes the price back. Lisenne Hurrimar and Perrine Garravin both claim the same turn on the festival stage, and the programme cannot begin until one gives way.
+
+RUMOURS:
+1. A customer at The Steady Vault paid in full a debt that was thought lost, and was thanked by an official in front of everyone, and then fled.
+2. A merchant has paid a month in advance at The Dusty Boot for a place in a caravan that does not exist, and still insists it is leaving.
+3. A purse snatched in the morning was returned by noon, with a note that said the thief had been in a hurry and was sorry.
+4. The weights in the market were changed overnight, and the inspector saw nothing.
+5. The oldest customer of The Long Ladder has not come in for a month, and Elvane Ardane does not speak of it.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The customer had been paid to do it by a rival of the debtor, who wanted the debtor's creditor humiliated. The payment was a trap: the money was marked and traced to a theft. The house is now quietly being investigated. Find the rival, or tip off the debtor.
+2. A swindler sold the merchant the place and has vanished with the money, and the merchant is too proud to admit it. The merchant is wealthy and would reward whoever finds the swindler quietly. The swindler has done the same elsewhere.
+3. The thief is a young woman who needed the coin for a single night, to bribe a gatekeeper into letting her sick father through. She repaid it with interest the next day and is mortified. A magistrate has heard and means to make an example.
+4. The Golden Purse, led by Berrin Arbrek, wants to strike a deal with the guild so neither undercuts the other, and it goes about it by holding its stock back to make a shortage out of nothing. The inspector is paid by The Golden Purse, whose profit depends on it. If the fraud is proved, The Golden Purse will sacrifice the inspector; if it is not, the next change will be bigger.
+5. The customer has died or left, and the loss is bigger than it seems: the customer used to pay for Elvane Ardane's private aim. Elvane Ardane grieves in private, and the till shows it. A kind word would be remembered.
+
+SECRETS:
+- Garrel Dammar (regent): Rewards friends with offices that they cannot fill, and covers their mistakes at night.
+- Lisenne Hurrimar (captain of the watch): Poached a deer on land that was not her own, and has hidden the fact from the lord's gamekeeper for years.
+- Salvine Bevmoor (archdeacon): Once lied to the faithful for their own good.
+- Berrin Arbrek (banker): Runs a false auction in which the highest bidder is always a friend.
+- Tarsa Bellrake (nailsmith): Keeps a cellar full of furniture that belongs to no one, left behind by lodgers who never came back.
+- Elvane Ardane (cataloguer): Has built a bench beside the tomb of a stranger who has died, and tends it without ever telling whose it is.
+- Corbin Aspendrake (guide): Buys stolen goods and sells them to the victim's neighbour.
+- Erlan Urdmoor (advocate): Knows the recipe for a dye, a poison or a bread — and which of the three is a secret.
+- Perrine Garravin (moneychanger): Has a knack for finding lost things, and has begun to find things that were never lost.
+- Rahel Fenvik (sellsword captain): Lost a game of chance and handed over something that was not her to give.
+- Ulmar Skelmar (old huntsman): Makes a living by pointing out small faults in the goods of others and then buying them cheap.
+- Orlan Bellrake (trapper): Was somebody else in another place, a mason who built a secret passage for a lord and then vanished from the records.
+
+FACTIONS AT WORK:
+- The Bread and Candle: works by walking in procession with the sick on feast days. Influence 2 of 5.
+- The Trail Wardens of the Shire: works by patrolling in pairs and never telling the route. Influence 3 of 5.
+- The Golden Purse: works by holding its stock back to make a shortage out of nothing. Influence 2 of 5.
+- The Common Ruin: works by sending the children with notes to every door in the street. Influence 4 of 5.
+- The Dirty Hands: works by begging with a very sad face outside the finest houses. Influence 4 of 5.
+- The White Roof: works by trading its vote for a road repaired in its own district. Influence 3 of 5.
+
+SECRET RELATIONS:
+- Alliance: The Bread and Candle and The White Roof sit at the same table whenever something is to be shared out.
+- Rivalry: Perrine Garravin opened a shop selling exactly what Corbin Aspendrake sells, three doors down.
+- Old grudge: Orlan Bellrake and Ulmar Skelmar were close until they quarrelled over a clause in a will.
+- Alliance: The Bread and Candle and The Trail Wardens of the Shire keep each other's goods dry and safe when the roads are bad.
+- Debt: The Bread and Candle signed a paper for The Golden Purse that it now wishes it had read.
+
+==========================================================================================

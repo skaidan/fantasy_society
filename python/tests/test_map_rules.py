@@ -312,8 +312,16 @@ def test_the_lore_paragraph_tells_the_map_in_both_languages():
             if s.districts and "DISTRICTS:" in s.lore.en:
                 assert s.lore.en.index(en) < s.lore.en.index("DISTRICTS:")
                 assert s.lore.es.index(es) < s.lore.es.index("DISTRITOS:")
-            assert (
-                "sin murallas" in es or "No tiene murallas" in es or "Ninguna muralla" in es
+            assert any(
+                x in es
+                for x in (
+                    "sin murallas",
+                    "No tiene murallas",
+                    "Ninguna muralla",
+                    "sin muralla",
+                    "Carece de murallas",
+                    "no hay murallas",
+                )
             ) == (not walls_of(s))
             assert "  " not in en and "  " not in es
             # no chains of "y ... y ...": one "y" at most in each sentence

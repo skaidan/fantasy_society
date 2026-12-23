@@ -1,0 +1,534 @@
+==========================================================================================
+                                SETTLEMENT: Greenway Wharf
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CAPITAL
+  Seed:                12002
+  Content:             12
+  Location:            Delta
+  Size:                Huge
+  Age:                 Historic
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Military Capital - Defense focus
+  Visitor Flow:        Extreme - International pilgrimage
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Extremely Diverse
+  Population:          Extremely High - Dense urban core
+  Leadership:          Constitutional Monarchy
+  Law Enforcement:     Elite guard
+  Attitude:            Professional
+  Crime Rate:          Moderate
+  Wealth:              Extremely Wealthy
+
+REGIONAL INFLUENCE
+------------------------------------------------------------------------------------------
+  Regions Governed:    3
+
+DISTRICTS
+------------------------------------------------------------------------------------------
+    - Old City: Large
+    - Castle: Small, Rich
+    - Silkgate: Medium
+    - Bright Bank: Medium
+    - White Docks: Medium, Poor
+    - North Docks: Small
+    - Dark Heath: Small
+    - Northern Slums: Medium, Poor
+    - North Hill: Medium
+
+MAP
+------------------------------------------------------------------------------------------
+    Walls: yes
+    River: yes
+    Open water: yes
+    Noble estates: 14
+    Merchant houses: 10
+    Craftsman workshops: 69
+    Common houses: 463
+    Temples: 2
+    Taverns: 3
+    Inns: 3
+    Markets: 2
+    Guardhouses: 3
+    Administrative buildings: 4
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (22):
+    - Armor Smith (in White Docks)
+    - Baker (in Silkgate)
+    - Bank (in Old City)
+    - Blacksmith (in Old City)
+    - Butcher (in Silkgate)
+    - Carpenter (in Dark Heath)
+    - Herbalist (in Silkgate)
+    - Inn (in Old City)
+    - Jeweler (in White Docks)
+    - Leatherworker (in Northern Slums)
+    - Library (in Old City)
+    - Mason (in Old City)
+    - Potter (in Old City)
+    - Scribe (in Old City)
+    - Stables (in Silkgate)
+    - Tailor (in Silkgate)
+    - Tavern (in Old City)
+    - Tinker (in Old City)
+    - Weaver (in Old City)
+    - Alchemist (in Silkgate)
+    - Mage Shop (in North Docks)
+    - Artificer (in North Docks)
+
+  Services (11):
+    - Grand Inns (in Silkgate)
+    - Stables (in Old City)
+    - Master Healers (in Silkgate)
+    - Banking Houses (in Old City)
+    - Blacksmiths (in Old City)
+    - Guard Companies (in Old City)
+    - Information Network
+    - Caravan Master (in Old City)
+    - Mages Guild (in Dark Heath)
+    - Thieves Den (in North Hill)
+    - Scholars
+
+  Worship Places (2):
+    - Grand Cathedral (in Old City)
+    - Temple District
+
+  Landmarks (8):
+    - Harbor Complex
+    - Central Temple
+    - Great Library
+    - University
+    - Academy
+    - Gates
+    - Theater
+    - Monument District
+
+  Government Buildings (4):
+    - Royal Palace
+    - Parliament
+    - Treasury
+    - Courts of Law
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Clever Mallet (Leatherworker, in Northern Slums)
+      Half-finished work covers the benches, and every piece wears a tag with the name of the person who asked for it.
+      A drawer of unfinished commissions is said to hold the one that the maker is most proud of and never expects to complete.
+    - The Faithful Spine (Library, in Old City)
+      A great globe stands in the middle, so worn at the equator that the oceans have been repainted twice.
+      A scholar who came for an afternoon is said to have stayed twenty years, and is still thanked in the preface of every new book.
+    - The Dry Page (Scribe, in Old City)
+      The smell of paste and warm paper is so homely that people ask for a pen before they know whom to write to.
+      A letter dictated in rage was held back for three days by the scribe, who then asked if it should still be sent.
+    - The Dusty Mule (Stables, in Silkgate)
+      A scruffy goat roams the yard and calms the nervous horses, and is treated with the greatest respect.
+      A horseshoe found in the yard is said to bring luck, and one found in the loft to bring a horse.
+    - The Blue Compass (Alchemist, in Silkgate)
+      A tall hat hangs on a hook, and every visitor feels an urge to try it on and then thinks better of it.
+      The house was founded by a student who failed an examination elsewhere and set out to prove the examiners wrong; the examiners still send letters.
+    - Cathedral of the Gentle Rain (Grand Cathedral, in Old City)
+      A broom stands in every corner, and anyone who sees dust is expected to use one.
+      A dispute over the right order of a hymn was settled by letting a sparrow pick the verse, and the sparrow has since been given a tiny perch.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Maelis Gorvane, princess (woman, 47 years): rules
+      North Docks
+      seats visitors lower than herself and apologises for the furniture; wants to keep a calm head on the day that matters most
+    - Halsa Sarnmoor, sworn guard commander (woman, 55 years): keeps order
+      Dark Heath
+      prefers to talk a quarrel out and hates to be thanked for it; wants to give something away to somebody who truly needs it, and make sure it is used
+    - Lorcan Seldrake, dean (man, 43 years): leads worship
+      The Cathedral of the Gentle Rain; Dark Heath
+      talks to the dough, the clay or the wool, according to the trade, and expects replies; wants to give a very fine gift to somebody who cannot repay it
+    - Senna Tellmar, harness maker (woman, 55 years): runs a place
+      The Clever Mallet; White Docks
+      keeps the best goods under the counter, and the second best on show; wants to play a fiddle at a dance until dawn
+    - Darrek Fildrake, librarian (man, 35 years): runs a place
+      The Faithful Spine; White Docks
+      fears fords and trusts only bridges, however rotten; wants to get over a fear of heights by climbing something small, then something bigger
+    - Verran Asmark, scribe (man, 27 years): runs a place
+      The Dry Page; North Hill
+      claims to dislike company and is always the last to leave a gathering; wants to find a buyer for the thing nobody wants and has not sold in years
+    - Branko Aspendrake, horse breaker (man, 34 years): runs a place
+      The Dusty Mule; North Hill
+      keeps a stool for the one customer who is always on his feet; wants to tell a friend how much they mean, plainly
+    - Falmor Granmere, assayer (man, 65 years): runs a place
+      The Blue Compass; Dark Heath
+      weaves a pattern of his own into every cloth, as a mark of the maker; wants to make a ruling that both sides can live with
+    - Tamrel Brannel, scion of an old house (woman, 49 years): informal leader
+      North Hill
+      cools her temper by pacing a measured distance, to the step; wants to find a good home for a stray dog that nobody wants
+    - Kaelin Dunvik, sellsword captain (woman, 39 years): informal leader
+      North Hill
+      polishes the boots before the weapons; wants to walk the last mile of a long march at an easy pace
+    - Alvar Hendrake, carter (man, 38 years): informal leader
+      Old City
+      watches every newcomer for a week before saying a word to them; wants to learn how glass is made
+    - Brisen Ovenmoor, herbalist (man, 65 years): informal leader
+      Bright Bank
+      lights a candle for any bad news, however small; wants to raise a vine that gives grapes in a cold place
+    - Brandel Merrimoor, advocate (man, 49 years): informal leader
+      Dark Heath
+      will argue the opposite of whatever is said, just to hear the answer; wants to put up every traveller stranded on the road by a gale
+    - Ilvane Tavbrake, public scribe (woman, 53 years): informal leader
+      North Hill
+      eats a huge breakfast and nothing else all day; wants to get the water to reach the dry end of the field
+    - Sarnia Ovenmoor, trapper (woman, 33 years): informal leader
+      Bright Bank
+      is the first to leave a quarrel and the last to stop thinking about it; wants to see the whole street hung with ribbons for a wedding
+    - Serafel Zelbrek, wealthy merchant (woman, 60 years): informal leader
+      Bright Bank
+      sniffs, squeezes and shakes everything before naming a price; wants to master a language that only seven people speak
+    - Vidal Dammar, scholar without a chair (man, 51 years): informal leader
+      Silkgate
+      says "measure twice" and then measures four times; wants to return a lost thing to an owner who gave up looking
+    - Lemar Corbel, master craftsman (man, 37 years): informal leader
+      North Docks
+      always arrives a quarter of an hour before the appointed time, and waits sulking; wants to buy a field with a view of nothing at all, just to have it
+    - Garrel Vesmoor, old huntsman (man, 47 years): informal leader
+      Silkgate
+      whistles the tunes of other people's work and is proud of it; wants to stand next to a friend at an important moment, as promised
+    - Ingvar Hornbrek, moneychanger (man, 54 years): informal leader
+      North Docks
+      weighs a coin on the palm, then on the scale, then on the conscience; wants to have a long hot summer evening with the windows open
+    - Amrik Elmarin, old beggar (man, 52 years): informal leader
+      Northern Slums
+      turns round three times before sitting in a strange place, "to ask the place's leave"; wants to be the one that others ask to settle an argument
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Gorvane (noble) - North Docks
+        Maelis Gorvane, 47: head of the family
+        Rolan Gorvane, 41: husband
+    - Sarnmoor (noble) - Dark Heath
+        Halsa Sarnmoor, 55: head of the family
+        Ivonne Sarnmoor, 35: daughter
+        Finlo Sarnmoor, 21: son
+    - Seldrake (common) - Dark Heath
+        Lorcan Seldrake, 43: head of the family
+        cannot abide another person's habits and has stopped trying
+    - Tellmar (craft) - White Docks
+        Senna Tellmar, 55: head of the family
+        Dessa Tellmar, 73: mother
+    - Fildrake (craft) - White Docks
+        Darrek Fildrake, 35: head of the family
+        Merric Fildrake, 52: father
+    - Asmark (craft) - North Hill
+        Verran Asmark, 27: head of the family
+        Galenne Asmark, 22: wife
+        Torben Asmark, 48: father
+        Benna Asmark, 0: daughter
+    - Aspendrake (craft) - North Hill
+        Branko Aspendrake, 34: head of the family
+        lives alone, and the work takes all his time
+    - Granmere (merchant) - Dark Heath
+        Falmor Granmere, 65: head of the family
+        Silvane Granmere, 39: daughter
+    - Brannel (noble) - North Hill
+        Tamrel Brannel, 49: head of the family
+        Herlan Brannel, 18: son
+    - Dunvik (common) - North Hill
+        Kaelin Dunvik, 39: head of the family
+        Hedric Dunvik, 6: son
+    - Hendrake (common) - Old City
+        Alvar Hendrake, 38: head of the family
+        Lucenne Hendrake, 37: wife
+        Erlan Hendrake, 15: son
+        Brisel Hendrake, 2: daughter
+        Varek Hendrake, 1: son
+    - Ovenmoor (common) - Bright Bank
+        Brisen Ovenmoor, 65: head of the family
+        Ottilie Ovenmoor, 64: wife
+        Sarnia Ovenmoor, 33: daughter
+        Hilmar Ovenmoor, 32: son
+    - Merrimoor (merchant) - Dark Heath
+        Brandel Merrimoor, 49: head of the family
+        Ulrica Merrimoor, 50: wife
+    - Tavbrake (common) - North Hill
+        Ilvane Tavbrake, 53: head of the family
+        Fiora Tavbrake, 36: daughter
+    - Zelbrek (merchant) - Bright Bank
+        Serafel Zelbrek, 60: head of the family
+        Mattis Zelbrek, 66: husband
+    - Dammar (common) - Silkgate
+        Vidal Dammar, 51: head of the family
+        Ludvik Dammar, 50: husband
+        Derric Dammar, 73: father
+        Korvan Dammar, 21: son
+    - Corbel (craft) - North Docks
+        Lemar Corbel, 37: head of the family
+        Perrine Corbel, 17: daughter
+        Rovena Corbel, 0: daughter
+    - Vesmoor (noble) - Silkgate
+        Garrel Vesmoor, 47: head of the family
+        Dalmira Vesmoor, 69: mother
+    - Hornbrek (merchant) - North Docks
+        Ingvar Hornbrek, 54: head of the family
+        Lurina Hornbrek, 28: daughter
+        Atrel Hornbrek, 2: granddaughter
+    - Elmarin (poor) - Northern Slums
+        Amrik Elmarin, 52: head of the family
+        Rilan Elmarin, 35: son
+        Marek Elmarin, 31: son
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Brotherhood of the Cold Stone (brotherhood of beggars; influence 4 of 5): led by Amrik Elmarin
+      Aim: teach the orphans a trade so they need not beg
+    - The Motley Company (company of players; influence 4 of 5): led by Senna Tellmar
+      Aim: earn the full price of a ticket from every visitor to the fair
+    - The Sunburnt Company (mercenary company; influence 3 of 5): led by Kaelin Dunvik
+      Aim: learn the weak points of a place that may soon hire them
+    - The Sisters of the Warm Bowl (religious charity; influence 4 of 5): led by Lorcan Seldrake
+      Aim: win the use of an empty house for a hospice of the poor
+    - The Traveller's Friends (company of road wardens; influence 3 of 5): led by Alvar Hendrake
+      Aim: charge for guarding a load that nobody else dares to carry
+    - The Old Purse (company of merchants; influence 2 of 5): led by Ingvar Hornbrek
+      Members: Brandel Merrimoor
+      Aim: see one of its own named to the body that rules the market
+    - The Last Ingredient (circle of alchemists; influence 2 of 5): led by Vidal Dammar
+      Members: Falmor Granmere, Ilvane Tavbrake
+      Aim: arrange the shelves so that nothing dangerous sits beside the wrong powder
+    - The Hearth Across the Sea (council of foreign residents; influence 1 of 5): led by Lemar Corbel
+      Members: Ilvane Tavbrake
+      Aim: keep the old feast days even when they fall on a working day
+    - The Patient Snare Society (league of ratcatchers; influence 1 of 5): led by Sarnia Ovenmoor
+      Members: Garrel Vesmoor, Falmor Granmere, Darrek Fildrake, Verran Asmark
+      Aim: agree on who hunts in which lane and which cellar
+    - The Silver Mirror (party of the court; influence 1 of 5): led by Tamrel Brannel
+      Members: Maelis Gorvane, Garrel Vesmoor, Verran Asmark, Darrek Fildrake
+      Aim: have the sovereign's confessor replaced with someone more friendly
+    - The Friends of the Fevered (order of healers and herbalists; influence 1 of 5): led by Brisen Ovenmoor
+      Aim: have the temple bless the herbs before every cure
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Alliance: The Brotherhood of the Cold Stone - The Old Purse
+    - Alliance: The Silver Mirror - The Sunburnt Company
+    - Old grudge: The Sisters of the Warm Bowl - The Traveller's Friends
+    - Alliance: The Last Ingredient - The Patient Snare Society
+    - Debt: The Friends of the Fevered > The Sunburnt Company
+    - Old grudge: Darrek Fildrake - Lemar Corbel
+    - Alliance: Falmor Granmere - Lorcan Seldrake
+    - Rivalry: Verran Asmark - Vidal Dammar
+    - Debt: Halsa Sarnmoor > The Sunburnt Company
+    - Loyalty: Senna Tellmar > Amrik Elmarin
+    - Alliance: The Motley Company - Tamrel Brannel
+    - Debt: Alvar Hendrake > Ingvar Hornbrek
+    - Loyalty: Kaelin Dunvik > The Last Ingredient
+    - Rivalry: Brandel Merrimoor - Maelis Gorvane
+    - Alliance: The Friends of the Fevered - Serafel Zelbrek
+    - Alliance: The Brotherhood of the Cold Stone - The Sisters of the Warm Bowl
+    - Love: Ilvane Tavbrake - Senna Tellmar
+    - Loyalty: Vidal Dammar > Halsa Sarnmoor
+    - Old grudge: The Brotherhood of the Cold Stone - The Patient Snare Society
+    - Alliance: The Motley Company - The Old Purse
+    - Alliance: The Friends of the Fevered - The Silver Mirror
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Capital: Greenway Wharf
+
+LOCATION: Delta
+AGE: Historic
+GOVERNMENT: Constitutional Monarchy
+SIZE: Huge Imperial City
+SPECIALTY: Military Capital - Defense focus
+REGIONAL INFLUENCE: Governs 3 regions
+
+This enormous capital serves as the administrative and cultural center of a vast realm. The city combines governance infrastructure with grand architecture and extensive commerce.
+
+GOVERNMENT BUILDINGS:
+Royal Palace, Parliament, Treasury, Courts of Law
+
+MAJOR LANDMARKS:
+Harbor Complex, Central Temple, Great Library, University, Academy, Gates, Theater, Monument District
+
+The place is walled. It has two markets, a handful of merchant houses and workshops along many streets. On top of that, it has three guardhouses, administrative buildings in many quarters and quite a few noble estates.
+
+DISTRICTS:
+Old City belongs to nobody in particular and to everybody; 691 people live there. The Faithful Spine sits here. Another place here is The Dry Page. In the same district stands the Cathedral of the Gentle Rain.
+
+Castle is a wealthy noble district that nobody calls home.
+
+Silkgate, with 164 inhabitants, mixes homes, stalls and workshops on the same streets. Here stands The Dusty Mule. In the same district stands The Blue Compass.
+
+Bright Bank has a bit of everything, and nobody agrees what it is for; 179 people live there.
+
+White Docks, with 213 inhabitants, has more peddlers than customers.
+
+North Docks is a district of buyers, sellers and brokers; it is home to 78 people.
+
+Dark Heath, with 74 inhabitants, is busy at every hour, with all sorts of people passing.
+
+Northern Slums is where the lamp oil runs out before the night does; it has 240 inhabitants. Here you will come upon The Clever Mallet.
+
+North Hill, with 148 inhabitants, is where trades, homes and taverns share a wall.
+
+COMMUNITY:
+- Visitor Flow: Extreme - International pilgrimage
+- Demographics: Extremely Diverse
+- Population Density: Extremely High - Dense urban core
+- Law Enforcement: Elite guard
+- Crime Rate: Moderate
+- Wealth: Extremely Wealthy
+- Attitude: Professional
+
+COMMERCE & SERVICES:
+Shops & Traders: Armor Smith, Baker, Bank, Blacksmith, Butcher, Carpenter, Herbalist, Inn, Jeweler, Leatherworker, Library, Mason, Potter, Scribe, Stables, Tailor, Tavern, Tinker, Weaver, Alchemist, Mage Shop, Artificer
+Services: Grand Inns, Stables, Master Healers, Banking Houses, Blacksmiths, Guard Companies, Information Network, Caravan Master, Mages Guild, Thieves Den, Scholars
+Worship Sites: Grand Cathedral, Temple District
+
+NOTABLE PLACES:
+A leatherworker's workshop is called The Clever Mallet. Its place is in Northern Slums. Half-finished work covers the benches, and every piece wears a tag with the name of the person who asked for it. A drawer of unfinished commissions is said to hold the one that the maker is most proud of and never expects to complete.
+
+Nor should The Faithful Spine, a library, be forgotten. Old City is where it stands. A great globe stands in the middle, so worn at the equator that the oceans have been repainted twice. A scholar who came for an afternoon is said to have stayed twenty years, and is still thanked in the preface of every new book.
+
+Here is The Dry Page, a scribe's office. Old City is where it is. The smell of paste and warm paper is so homely that people ask for a pen before they know whom to write to. A letter dictated in rage was held back for three days by the scribe, who then asked if it should still be sent.
+
+The Dusty Mule, a stable, deserves a mention. It lies in Silkgate. A scruffy goat roams the yard and calms the nervous horses, and is treated with the greatest respect. A horseshoe found in the yard is said to bring luck, and one found in the loft to bring a horse.
+
+The Blue Compass is a name worth knowing: an alchemist's workshop. It is set in Silkgate. A tall hat hangs on a hook, and every visitor feels an urge to try it on and then thinks better of it. The house was founded by a student who failed an examination elsewhere and set out to prove the examiners wrong; the examiners still send letters.
+
+The Cathedral of the Gentle Rain is worth a visit. It is found in Old City. A broom stands in every corner, and anyone who sees dust is expected to use one. A dispute over the right order of a hymn was settled by letting a sparrow pick the verse, and the sparrow has since been given a tiny perch.
+
+PEOPLE:
+Maelis Gorvane is the princess who rules Greenway Wharf. She has lived 47 years. It is said of her that she seats visitors lower than herself and apologises for the furniture. She longs to keep a calm head on the day that matters most. She is one of the Gorvane family, of noble stock. She lives in North Docks with her husband.
+
+At 55, Halsa Sarnmoor keeps the peace in Greenway Wharf as a sworn guard commander. She lives in hope of being able to give something away to somebody who truly needs it, and make sure it is used. She prefers to talk a quarrel out and hates to be thanked for it. She comes from the Sarnmoor family, of noble stock, and shares a home with two children.
+
+Lorcan Seldrake, 43, is the dean of the Cathedral of the Gentle Rain, where he leads the worship. He is one of the Seldrake family, common folk. He cannot abide another person's habits and has stopped trying. His home is in Dark Heath. People say that he talks to the dough, the clay or the wool, according to the trade, and expects replies. He is looking for a way to give a very fine gift to somebody who cannot repay it.
+
+Senna Tellmar (55) looks after The Clever Mallet as a harness maker. She is someone who keeps the best goods under the counter, and the second best on show. She lives with her mother, as part of the Tellmar family, craftsfolk. Sooner or later, she intends to play a fiddle at a dance until dawn.
+
+Among those who matter here is Darrek Fildrake, 35, who spends his days at The Faithful Spine as a librarian. He was born into the Fildrake family, craftsfolk, and lives in White Docks with his father. He is determined to get over a fear of heights by climbing something small, then something bigger. There is one thing to know: he fears fords and trusts only bridges, however rotten.
+
+Verran Asmark has charge of The Dry Page as a scribe, and is 27 years old. He is, above all, someone who claims to dislike company and is always the last to leave a gathering. What he wants most is to find a buyer for the thing nobody wants and has not sold in years. He keeps his home with his wife, his father and a newborn daughter. The Asmark family are craftsfolk.
+
+Branko Aspendrake is a man in his mid-thirties, and works as a horse breaker at The Dusty Mule. His people, the Aspendrake family, are craftsfolk. He lives alone, and the work takes all his time. His home is in North Hill. Everyone who deals with him learns that he keeps a stool for the one customer who is always on his feet. He dreams of the day he can tell a friend how much they mean, plainly.
+
+Falmor Granmere has seen 65 winters, and manages The Blue Compass as an assayer. More than anything, he wants to make a ruling that both sides can live with. He is the head of the Granmere family, merchants, and has a 39-year-old daughter at home. Those who meet him notice that he weaves a pattern of his own into every cloth, as a mark of the maker.
+
+Here lives Tamrel Brannel, 49, who holds no office in Greenway Wharf, though as a scion of an old house she is often asked for advice. It is hard to miss that she cools her temper by pacing a measured distance, to the step. She comes of the Brannel family, of noble stock, and shares her table in North Hill with an 18-year-old son. She has made up her mind to find a good home for a stray dog that nobody wants.
+
+Kaelin Dunvik wears no title in Greenway Wharf, yet as a sellsword captain speaks for many. She is a woman in her late thirties. Nobody doubts that she polishes the boots before the weapons. She would like nothing better than to walk the last mile of a long march at an easy pace. She leads the Dunvik family, common folk, and lives with a 6-year-old son.
+
+Alvar Hendrake, a man in his late thirties, holds no rank in Greenway Wharf, but as a carter is heeded all the same. He means to learn how glass is made. The first thing you notice is that he watches every newcomer for a week before saying a word to them. He shares a roof in Old City with his wife and three children: the Hendrake family, common folk.
+
+It is worth asking after Brisen Ovenmoor, an elderly man, who has no office in Greenway Wharf, yet as a herbalist is the one people turn to. The Ovenmoor family, common folk, is his own, and he has his wife and two children under his roof. One learns quickly that he lights a candle for any bad news, however small. He hopes to raise a vine that gives grapes in a cold place.
+
+Brandel Merrimoor, aged 49, has no official say in Greenway Wharf, but as an advocate his word carries. He is the sort who will argue the opposite of whatever is said, just to hear the answer. He is one of the Merrimoor family, merchants. He lives in Dark Heath with his wife. He wants to put up every traveller stranded on the road by a gale.
+
+Ilvane Tavbrake holds no title in Greenway Wharf, but as a public scribe is the one people listen to. She has lived 53 years. She comes from the Tavbrake family, common folk, and shares a home with a 36-year-old daughter. She would give a great deal to get the water to reach the dry end of the field. It is said of her that she eats a huge breakfast and nothing else all day.
+
+At 33, Sarnia Ovenmoor holds no office in Greenway Wharf, though as a trapper she is often asked for advice. She is the first to leave a quarrel and the last to stop thinking about it. She longs to see the whole street hung with ribbons for a wedding. She is the daughter of Brisen Ovenmoor, who heads the Ovenmoor family.
+
+Serafel Zelbrek, 60, wears no title in Greenway Wharf, yet as a wealthy merchant speaks for many. She lives with her husband, as part of the Zelbrek family, merchants. People say that she sniffs, squeezes and shakes everything before naming a price. She lives in hope of being able to master a language that only seven people speak.
+
+Vidal Dammar (51) holds no rank in Greenway Wharf, but as a scholar without a chair is heeded all the same. He is looking for a way to return a lost thing to an owner who gave up looking. He was born into the Dammar family, common folk, and lives in Silkgate with his husband, his father and a 21-year-old son. He is someone who says "measure twice" and then measures four times.
+
+Among those who matter here is Lemar Corbel, 37, who has no office in Greenway Wharf, yet as a master craftsman is the one people turn to. There is one thing to know: he always arrives a quarter of an hour before the appointed time, and waits sulking. He keeps his home with two daughters. The Corbel family are craftsfolk. Sooner or later, he intends to buy a field with a view of nothing at all, just to have it.
+
+Garrel Vesmoor has no official say in Greenway Wharf, but as an old huntsman his word carries, and is 47 years old. He is, above all, someone who whistles the tunes of other people's work and is proud of it. He is determined to stand next to a friend at an important moment, as promised. His people, the Vesmoor family, are of noble stock. At home in Silkgate he has his mother.
+
+Ingvar Hornbrek is a man in his mid-fifties, and holds no title in Greenway Wharf, but as a moneychanger is the one people listen to. What he wants most is to have a long hot summer evening with the windows open. Everyone who deals with him learns that he weighs a coin on the palm, then on the scale, then on the conscience. He is the head of the Hornbrek family, merchants, and has a 28-year-old daughter and a granddaughter at home.
+
+Amrik Elmarin has seen 52 winters, and holds no office in Greenway Wharf, though as an old beggar he is often asked for advice. He comes of the Elmarin family, people of little means, and shares his table in Northern Slums with two sons. Those who meet him notice that he turns round three times before sitting in a strange place, "to ask the place's leave". He dreams of the day he can be the one that others ask to settle an argument.
+
+FACTIONS:
+The Brotherhood of the Cold Stone is a brotherhood of beggars, led by Amrik Elmarin, an old beggar. It hopes to teach the orphans a trade so they need not beg. Many wait to learn what it thinks before they act. The Brotherhood of the Cold Stone and The Old Purse planted a single hedge between their lands and trim it in turns. The Brotherhood of the Cold Stone and The Sisters of the Warm Bowl drill their recruits on the same field, and on feast days the recruits form a single team. The Brotherhood of the Cold Stone and The Patient Snare Society broke apart over whether to swear loyalty to the new ruler.
+
+The head of The Motley Company, a company of players, is Senna Tellmar, a harness maker. Few dare to cross it openly. Its declared aim is to earn the full price of a ticket from every visitor to the fair. The Motley Company gave work to Tamrel Brannel's family when the harvest failed. The Motley Company stood surety for The Old Purse before those who rule, and The Old Purse has never given it cause to regret it.
+
+The Sunburnt Company is a mercenary company, and its leader is Kaelin Dunvik, a sellsword captain. It carries some weight in the settlement. It makes no secret of wanting to learn the weak points of a place that may soon hire them. The Silver Mirror and The Sunburnt Company pay one offering to the temple between them, and the priests have stopped asking who gave more. The Sunburnt Company paid the costs of the last trial of The Friends of the Fevered, and the account is still not settled. Halsa Sarnmoor agreed to serve at every feast of The Sunburnt Company for a year to clear a debt.
+
+Lorcan Seldrake, a dean, leads The Sisters of the Warm Bowl, a religious charity. It intends to win the use of an empty house for a hospice of the poor. It is listened to in most of the streets. The Sisters of the Warm Bowl and The Traveller's Friends trace themselves to one founder, and each says the other betrayed that founder's wishes.
+
+The Traveller's Friends, a company of road wardens, takes its lead from Alvar Hendrake, a carter. It has its share of a say here. What it wants is to charge for guarding a load that nobody else dares to carry.
+
+The Old Purse is a company of merchants run by Ingvar Hornbrek, a moneychanger. It wants to see one of its own named to the body that rules the market. It can count on Brandel Merrimoor. It is heard now and then, and seldom obeyed.
+
+Vidal Dammar, a scholar without a chair, speaks for The Last Ingredient, a circle of alchemists. Some listen when it speaks, though most do not. These days it is busy trying to arrange the shelves so that nothing dangerous sits beside the wrong powder. Its ranks include Falmor Granmere and Ilvane Tavbrake. The Last Ingredient and The Patient Snare Society joined forces to win a contract too large for either group, and have never said who contributed more. Kaelin Dunvik mends the banners of The Last Ingredient every spring.
+
+Lemar Corbel, a master craftsman, is the head of The Hearth Across the Sea, a council of foreign residents. Its stated purpose is to keep the old feast days even when they fall on a working day. Few have heard of it, and fewer take it seriously. Ilvane Tavbrake is among its members.
+
+The Patient Snare Society is a league of ratcatchers. Its head is Sarnia Ovenmoor, a trapper. Among its people are Garrel Vesmoor, Falmor Granmere, Darrek Fildrake and Verran Asmark. Its aim is to agree on who hunts in which lane and which cellar. It counts for little in the streets.
+
+The Silver Mirror, a party of the court, is headed by Tamrel Brannel, a scion of an old house. It has set itself to have the sovereign's confessor replaced with someone more friendly. Also in its ranks are Maelis Gorvane, Garrel Vesmoor, Verran Asmark and Darrek Fildrake. Few outside its own walls give it a thought. The Friends of the Fevered and The Silver Mirror have met under one roof since a single fire took both their halls, and neither has looked for another.
+
+The Friends of the Fevered is an order of healers and herbalists. At its head is Brisen Ovenmoor, a herbalist. It barely makes itself felt here. For now it is working to have the temple bless the herbs before every cure. The Friends of the Fevered has named Serafel Zelbrek a member of honour, with a sash and no dues.
+
+Some ties between neighbours are common knowledge. Lemar Corbel sold Darrek Fildrake a sick ox and never apologised. Falmor Granmere and Lorcan Seldrake served together through a hard winter and have backed each other ever since. The quarrel of Verran Asmark and Vidal Dammar began as a joke at a wedding and no longer has a name. Amrik Elmarin gave Senna Tellmar a first chance when nobody else would, and she repays it with loyalty. Ingvar Hornbrek paid for the burial of somebody dear to Alvar Hendrake, and he has been repaying it ever since. Brandel Merrimoor and Maelis Gorvane keep rival stalls, and each swears that the other waters the wine. Whenever Senna Tellmar goes to a far fair, Ilvane Tavbrake waits at the bend of the road at dusk. Vidal Dammar ran Halsa Sarnmoor's business for a season while Halsa Sarnmoor was away, and brought back every coin.
+
+RUMOURS:
+1. Visitors to the Cathedral of the Gentle Rain have begun to leave their shoes at the door, and somebody has begun to take the best pairs.
+2. A customer at The Blue Compass bought a charm for fair weather, and it has rained on the customer's house every day since.
+3. It is said that on the anniversary of a famous victory a stranger lays a wreath and weeps, and that nobody has ever seen him arrive or depart.
+4. Whoever was last arrested here was let go the same night, and the watch will not say why.
+5. Garrel Vesmoor keeps checking the pockets of his coats and finding nothing.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The thief is a boy who sells them to buy bread, and the boy's mother is ill. The boy is not hardened. A kind soul who caught the thief could find some work for the boy, but the congregation wants an example made.
+2. The charm is a harmless trinket, and the rain is a leak in the roof that has not been found. But the customer has begun to harass the shop, and the neighbours think the charm cursed. A friendly roofer would end the matter, and a refund would ease the customer's mind.
+3. He is a veteran of the losing side who comes in disguise to honour his fallen friends, and he has taken a risk every year. An officer who knew would turn a blind eye. A newcomer who learned of it could betray him for a reward.
+4. Halsa Sarnmoor let the prisoner go, and the reason is bound up with what she wants most: to give something away to somebody who truly needs it, and make sure it is used. The charge would have exposed the wrong person, or a matter better left closed. If it is reopened, not everybody will stand by her.
+5. Garrel Vesmoor is looking for a note that Brisen Ovenmoor promised would be left there, and which has not come. The delay is a punishment: Brisen Ovenmoor wants Garrel Vesmoor to be afraid. Brisen Ovenmoor has the second key to Garrel Vesmoor's strongbox and knows what lies inside. A note planted by somebody else would be taken as Brisen Ovenmoor's and obeyed.
+
+SECRETS:
+- Maelis Gorvane (princess): Is prone to long, bitter silences after wine and pays for them in apologies.
+- Halsa Sarnmoor (sworn guard commander): Has an informer in the circle around the ruler, who is also on the payroll of somebody else.
+- Lorcan Seldrake (dean): Has been mistaken for a holy person and has not corrected the error, because the awe is good for the shrine.
+- Senna Tellmar (harness maker): Has an agreement with the local guards: a free meal for a blind eye.
+- Darrek Fildrake (librarian): Speaks three languages well and pretends to know one, so as to listen in on foreigners.
+- Verran Asmark (scribe): Practises a banned rite in the cellar and says it is a bread oven.
+- Branko Aspendrake (horse breaker): Promised a friend, near the end of that friend's days, to look after a stranger, and has grown fonder of the stranger than is wise.
+- Falmor Granmere (assayer): Repaired the chimney with stones from a wall that was not his to dismantle.
+- Tamrel Brannel (scion of an old house): Swore to protect a person from a certain danger and has been inventing dangers to justify it.
+- Kaelin Dunvik (sellsword captain): Dreams of a battle that has not happened yet and wakes with the wounds of the dream on the skin.
+- Alvar Hendrake (carter): Is bound by an oath that nobody else remembers, and has been quietly honouring it at great cost.
+- Brisen Ovenmoor (herbalist): Gave a patient the wrong herb after misreading a label, and the patient recovered, which has been a heavier burden than any failure.
+- Brandel Merrimoor (advocate): Stood by while a wrong was done, and has been making amends in small ways since.
+- Ilvane Tavbrake (public scribe): Took an oath of silence for a year, which ended months ago, and has not dared to break it.
+- Sarnia Ovenmoor (trapper): Has the only complete record of a vanished custom and is slowly forgetting it.
+- Serafel Zelbrek (wealthy merchant): Once ruined a partner with a clause that the partner did not understand, and sent the partner a gift for the festival.
+- Vidal Dammar (scholar without a chair): Was somebody else in another place, a treasurer who vanished with the strongbox.
+- Lemar Corbel (master craftsman): Tells nobody that the headaches have returned, since the last time they came, a post was lost.
+- Garrel Vesmoor (old huntsman): Slips a small keepsake into a sleeve at every host's house, and has never once been caught.
+- Ingvar Hornbrek (moneychanger): Was somebody else in another place, a drover who sold a herd that was not his own and ran.
+- Amrik Elmarin (old beggar): Carries messages between two factions that both think he is neutral, and is paid by each.
+
+FACTIONS AT WORK:
+- The Brotherhood of the Cold Stone: works by putting a stone on a doorstep to mark a kind house. Influence 4 of 5.
+- The Motley Company: works by keeping a chest of old scripts with the best lines marked. Influence 4 of 5.
+- The Dice Shakers (hidden: a gambling ring), led by Branko Aspendrake. It wants to take a lease on the fairground for the days of the great festival. It works by offering credit to the desperate on the worst terms. Influence 3 of 5.
+- The Sunburnt Company: works by rewarding the first to fight with a share of the pay. Influence 3 of 5.
+- The Sisters of the Warm Bowl: works by sewing a small cross on the sleeves of the helpers. Influence 4 of 5.
+- The Traveller's Friends: works by leaving food and a blanket in a hut for the lost. Influence 3 of 5.
+- The Muleteers of the Dark (hidden: a ring of smugglers), led by Serafel Zelbrek with Halsa Sarnmoor. It wants to win the goodwill of the families that live beside the route. It works by dressing carriers as pilgrims, peddlers or mourners. Influence 2 of 5.
+- The Old Purse: works by swapping goods for land when the owners are in need. Influence 2 of 5.
+- The Last Ingredient: works by meeting only on moonless nights when the neighbours are asleep. Influence 2 of 5.
+- The Hearth Across the Sea: works by cooking the dishes of the old country for the curious neighbours. Influence 1 of 5.
+- The Patient Snare Society: works by hanging a line of tails at the door of the league as a sign. Influence 1 of 5.
+- The Silver Mirror: works by hosting readings and plays whose villains resemble its rivals. Influence 1 of 5.
+- The Friends of the Fevered: works by marking each remedy with a coloured thread to tell them apart. Influence 1 of 5.
+
+SECRET RELATIONS:
+- Debt: The Motley Company says that the silver given to The Muleteers of the Dark was a loan, and has witnesses to prove it.
+- Debt: The Dice Shakers owes The Hearth Across the Sea the interest on a loan whose original sum was forgiven long ago.
+- Old grudge: Ilvane Tavbrake kept the key to a hall that The Dice Shakers says it was owed.
+- Old grudge: Years ago Sarnia Ovenmoor took a place that Branko Aspendrake had been promised.
+- Blackmail: Brisen Ovenmoor has the second key to Garrel Vesmoor's strongbox and knows what lies inside.
+- Alliance: The Dice Shakers and The Traveller's Friends use the same signal: three knocks mean friends.
+- Old grudge: The Dice Shakers remembers a winter in which The Muleteers of the Dark sold grain at triple the price.
+- Debt: The Patient Snare Society owes The Sisters of the Warm Bowl favours from the time it was weak, and The Sisters of the Warm Bowl has a long memory.
+
+==========================================================================================

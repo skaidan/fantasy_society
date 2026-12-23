@@ -1,0 +1,278 @@
+==========================================================================================
+                                  SETTLEMENT: Underhill
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                VILLAGE
+  Seed:                12005
+  Content:             12
+  Location:            Coast - Near water and maritime trade
+  Size:                Tiny
+  Age:                 Recent
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Fishing - Aquatic resources
+  Visitor Flow:        Very Low - Remote isolation
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Mostly Homogeneous - 80/20 split
+  Population:          Very Sparse
+  Leadership:          Hereditary elder
+  Law Enforcement:     Militia
+  Attitude:            Friendly - Welcoming
+  Crime Rate:          Moderate - Average crime
+  Wealth:              Average
+
+ADVERSITIES
+------------------------------------------------------------------------------------------
+    - Conflict - Internal strife (Moderate)
+    - Conflict - Internal strife (Moderate)
+
+DISTRICTS
+------------------------------------------------------------------------------------------
+    - Green Mire: Medium, Rich
+    - Fortress: Small, Rich
+    - Iron Court: Large, Rich
+    - Downkey Water: Large, Rich
+    - Wine Shade: Large
+    - Cherry Fair: Small
+    - Low Pass: Small, Poor
+    - Greyway Road: Medium
+    - West Underhill: Large, Poor
+    - North Docks: Small
+    - Deep Docks: Small
+    - The Forge: Medium
+    - North Docks: Medium, Poor
+    - Noon Docks: Medium, Poor
+    - Blue Bank: Large
+
+MAP
+------------------------------------------------------------------------------------------
+    Walls: yes
+    River: yes
+    Open water: yes
+    Noble estates: 24
+    Merchant houses: 123
+    Craftsman workshops: 557
+    Common houses: 4068
+    Temples: 12
+    Taverns: 15
+    Inns: 14
+    Markets: 18
+    Guardhouses: 18
+    Administrative buildings: 12
+
+WORLD
+------------------------------------------------------------------------------------------
+    Burg group: city
+    State: Blesian Empire
+    Form of government: monarchy (Empire)
+    Province: Condica County
+    Culture: Romian
+    Religion: Romian Beliefs (Folk, Shamanism)
+    Deity: Lepidus, The Teal Antelope
+    Biome: temperate rainforest
+    Neighbours: Flubuz (friendly); Shas'nek (suspicion); Rhaesh Mahrisi (enemy); Runjord (rival); Vicia (suspicion)
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (3):
+    - Blacksmith (in North Docks)
+    - Alchemist (in Green Mire)
+    - Tinker (in Wine Shade)
+
+  Services (1):
+    - Herbalist (in Low Pass)
+
+  Worship Places (2):
+    - Sacred Grove (in Downkey Water)
+    - Temple (in Downkey Water)
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Restless Cauldron (Alchemist, in Green Mire)
+      A cat with a faint glow in its fur sleeps on the warmest shelf and is never disturbed.
+      The cellar is said to be larger than the house, and the stairs down are counted differently by each person.
+    - The Tall Yew (Sacred Grove, in Downkey Water)
+      Sunbeams reach the ground in only three places, and each is marked with a flat stone.
+      A lost ring was found years later grown into a branch, and the owner chose to leave it there. Its keepers follow Romian Beliefs, which honours Lepidus, The Teal Antelope.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Rovena Dalbrek, clan elder (woman, 68 years): rules
+      Low Pass
+      is sure that everyone is secretly planning a surprise; wants to put an unfair rule right without admitting it was unfair
+    - Benna Orsmoor, muster master (woman, 51 years): keeps order
+      Low Pass
+      touches the wall at every corner, to feel the day's heat; wants to teach a stubborn friend the rules of a game and win the first match
+    - Velissa Ovenmoor, druid (woman, 73 years): leads worship
+      The Tall Yew; The Forge
+      sings softly to a plant on the altar, which flourishes; wants to outface a bully without raising her voice
+    - Bartol Ilbrake, alchemist (man, 63 years): runs a place
+      The Restless Cauldron; North Docks
+      believes every hard-luck story and gives something to each; wants to stay up until the last guest has gone home
+    - Tarvin Yorrimar, street preacher (man, 48 years): informal leader
+      Low Pass
+      wears a ring on a cord round the neck instead of on a finger; wants to finish a work of devotion that others abandoned
+    - Roderic Aspendrake, carter (man, 50 years): informal leader
+      Greyway Road
+      raises two fingers to every passer-by, whether known or not; wants to find a bench in the shade of a tree he planted
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Dalbrek (common) - Low Pass
+        Rovena Dalbrek, 68: head of the family
+        Harlan Dalbrek, 67: husband
+        Anselm Dalbrek, 87: father
+        Barrel Dalbrek, 27: son
+    - Orsmoor (common) - Low Pass
+        Benna Orsmoor, 51: head of the family
+        sends what she earns to children who settled far away
+    - Ovenmoor (craft) - The Forge
+        Velissa Ovenmoor, 73: head of the family
+        Amelin Ovenmoor, 89: mother
+    - Ilbrake (craft) - North Docks
+        Bartol Ilbrake, 63: head of the family
+        Berit Ilbrake, 63: wife
+        Atrel Ilbrake, 46: daughter
+        Leofric Ilbrake, 44: son
+        Avela Ilbrake, 20: daughter
+    - Yorrimar (common) - Low Pass
+        Tarvin Yorrimar, 48: head of the family
+        Camrin Yorrimar, 77: father
+    - Aspendrake (poor) - Greyway Road
+        Roderic Aspendrake, 50: head of the family
+        Isendra Aspendrake, 48: wife
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Steady Sheaf (league of farmers; influence 2 of 5): led by Bartol Ilbrake
+      Members: Tarvin Yorrimar, Roderic Aspendrake
+      Aim: re-plant the field that the wind stripped bare
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Rivalry: The Steady Sheaf - Rovena Dalbrek
+    - Old grudge: Bartol Ilbrake - Roderic Aspendrake
+    - Love: Benna Orsmoor - Tarvin Yorrimar
+
+MODIFIERS
+------------------------------------------------------------------------------------------
+  density: -9
+  adversity: -4
+  wealth: -4
+  crime: -2
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Village: Underhill
+
+LOCATION: Coast - Near water and maritime trade
+AGE: Recent
+SPECIALTY: Fishing - Aquatic resources
+
+This tiny village lives mostly from fishing and the resources of the water.
+The community is mostly homogeneous, split roughly 80/20. Houses stand far apart from one another.
+Most people have enough to get by. The villagers are kind and hospitable.
+
+The village has suffered 2 adversities: a sizeable conflict sparked by disputes among its own people and a sizeable conflict sparked by disputes among its own people.
+
+Underhill serves as the capital of the Blesian Empire. It lies in Condica County, and the lands about it are temperate rainforest. Its people belong to the Romian culture, and the local faith is Romian Beliefs, which reveres Lepidus, The Teal Antelope. As for its neighbours, Blesia is friendly toward Flubuz, suspicious of Shas'nek and Vicia, a rival of Runjord and at war with Rhaesh Mahrisi.
+
+The place is walled. One finds plenty of markets, merchant houses lining the main streets and workshops at every turn. Besides, one finds guardhouses along many streets, a good many administrative buildings and quite a few noble estates.
+
+DISTRICTS:
+Green Mire, with 174 inhabitants, buzzes with every sort of work, and everyone lives well. Here is where The Restless Cauldron stands.
+
+Fortress has the best-paid scribes in the land; it has 5 inhabitants.
+
+Iron Court, with 545 inhabitants, wears its wealth in silk, gilt and good horses.
+
+Downkey Water offers a bit of everything, and plenty of coin passes through its streets; 513 people live there. The district holds The Tall Yew.
+
+Wine Shade, with 667 inhabitants, is busy at every hour, with all sorts of people passing.
+
+Cherry Fair turns on the price of things and the word of those who set it; it is home to 20 people.
+
+Low Pass, with 133 inhabitants, has shacks beside shops and nothing to spare in either.
+
+Greyway Road is hard to describe in a word; it has 485 inhabitants.
+
+West Underhill, with 689 inhabitants, swaps goods and favours because coin is scarce.
+
+North Docks keeps its ledgers and its secrets in the same drawers; 83 people live there.
+
+Deep Docks, with 47 inhabitants, is loud with haggling from morning to dusk.
+
+The Forge swaps tools and tricks of the trade over fences; it is home to 184 people.
+
+A second district called North Docks, with 431 inhabitants, marks its prices low and its debts high.
+
+Noon Docks lays out its wares at dawn and packs most of them away again at dusk; it has 185 inhabitants.
+
+Blue Bank, with 804 inhabitants, is where trades, homes and taverns share a wall.
+
+COMMUNITY:
+- Visitor Flow: Very Low - Remote isolation
+- Leadership: Hereditary elder
+- Law Enforcement: Militia
+- Crime Rate: Moderate - Average crime
+- Population Wealth: Average
+- Community Attitude: Friendly - Welcoming
+
+ESTABLISHMENTS:
+Shops: Blacksmith, Alchemist, Tinker
+Services: Herbalist
+Worship: Sacred Grove, Temple
+
+NOTABLE PLACES:
+The Restless Cauldron is an alchemist's workshop, and worth a visit. It is in Green Mire. A cat with a faint glow in its fur sleeps on the warmest shelf and is never disturbed. The cellar is said to be larger than the house, and the stairs down are counted differently by each person.
+
+Visitors will hear of The Tall Yew, a sacred grove. Its place is in Downkey Water. Sunbeams reach the ground in only three places, and each is marked with a flat stone. A lost ring was found years later grown into a branch, and the owner chose to leave it there. Its keepers follow Romian Beliefs, which honours Lepidus, The Teal Antelope.
+
+PEOPLE:
+Rovena Dalbrek is an elderly woman, and leads Underhill as a clan elder. Everyone who deals with her learns that she is sure that everyone is secretly planning a surprise. She belongs to the Dalbrek family, common folk, and keeps a household in Low Pass with her husband, her father and a 27-year-old son. She is determined to put an unfair rule right without admitting it was unfair.
+
+Benna Orsmoor is the muster master, who sees that the rules of Underhill are kept. She has lived 51 years. What she wants most is to teach a stubborn friend the rules of a game and win the first match. It is said of her that she touches the wall at every corner, to feel the day's heat. She is counted among the Orsmoor family, common folk. She sends what she earns to children who settled far away.
+
+Velissa Ovenmoor, 73, leads the worship at The Tall Yew. She hopes to outface a bully without raising her voice. She shares a roof in The Forge with her mother: the Ovenmoor family, craftsfolk. She sings softly to a plant on the altar, which flourishes.
+
+Bartol Ilbrake has seen 63 winters, and runs The Restless Cauldron as an alchemist. There is one thing to know: he believes every hard-luck story and gives something to each. More than anything, he wants to stay up until the last guest has gone home. The Ilbrake family, craftsfolk, is his own, and he has his wife and three children under his roof.
+
+Among those who matter here is Tarvin Yorrimar, 48, who holds no rank in Underhill, but as a street preacher is heeded all the same. He keeps his home in Low Pass with his father. The Yorrimar family are common folk. One learns quickly that he wears a ring on a cord round the neck instead of on a finger. He means to finish a work of devotion that others abandoned.
+
+Here lives Roderic Aspendrake, 50, who has no office in Underhill, yet as a carter is the one people turn to. It is hard to miss that he raises two fingers to every passer-by, whether known or not. He was born into the Aspendrake family, people of little means, and lives with his wife. He longs to find a bench in the shade of a tree he planted.
+
+FACTIONS:
+The Steady Sheaf answers to Bartol Ilbrake, an alchemist. It is a league of farmers. It has a little influence, enough to be noticed. These days it is busy trying to re-plant the field that the wind stripped bare. Tarvin Yorrimar and Roderic Aspendrake are among its members. Rovena Dalbrek once refused The Steady Sheaf a favour in public, and it has not forgotten.
+
+Some ties between neighbours are common knowledge. Roderic Aspendrake sold something that had belonged to the one who taught Bartol Ilbrake, and he has kept count of the years. Benna Orsmoor keeps Tarvin Yorrimar's lamp full of oil all winter without being asked.
+
+RUMOURS:
+1. The fishers say a very old fish, longer than a man, has been seen circling their nets every dawn, and no one has dared to harm it.
+2. A sealed letter is pinned on a post with the words "for the one who is still waiting", and three people have already cried after reading the first line.
+3. The elders of The Steady Sheaf say a hard winter is coming and are storing double.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The creature is a giant sturgeon that has lived for a century, and an old fisher has been feeding it. The fish is worth a fortune to a certain collector, and the fisher is tempted. If the fish is taken, the old man's heart will break.
+2. The letter is a farewell from a man who did not come home, written years ago and delivered late by a courier who lost his way. Each reader sees the face of whoever they lost, and the sorrow is real. The courier is ashamed, and the letter's seal hides his true last wish, which concerns buried money.
+3. Bartol Ilbrake leads The Steady Sheaf with a single aim: to re-plant the field that the wind stripped bare. It works by leaving nothing written and remembering everything. They know of a levy to be called and are hiding grain under the story of the weather. The story is convincing because the sky does look uncertain. A forecaster who said the winter would be mild would be accused of working for the levy.
+
+SECRETS:
+- Rovena Dalbrek (clan elder): Tells everybody the business is ruined, to avoid lending a single coin to the neighbours.
+- Benna Orsmoor (muster master): Is quietly teaching a rising talent every trick of intrigue, to have a successor.
+- Velissa Ovenmoor (druid): Keeps a hidden store of the offerings in case a lean year comes, and nobody knows that it is there.
+- Bartol Ilbrake (alchemist): Was the only witness to a duel and swore to say nothing about how it ended.
+- Tarvin Yorrimar (street preacher): Stole a purse at a feast and found a letter inside that he cannot stop thinking about.
+- Roderic Aspendrake (carter): Still sets aside a coin from every sale for a debt that was forgiven years ago, and has told nobody.
+
+FACTIONS AT WORK:
+- The Steady Sheaf: works by leaving nothing written and remembering everything. Influence 2 of 5.
+
+SECRET RELATIONS:
+- Blackmail: Velissa Ovenmoor saw Benna Orsmoor take something that was not her and has kept quiet in return for small things.
+
+==========================================================================================

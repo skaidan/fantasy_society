@@ -79,7 +79,7 @@ settlement records the **content version** it was made with, and a seed and its 
 the same settlement, byte for byte, however many options later versions add.
 
 - **Version 1** is exactly the lore of the first release. `CONTENT_VERSION` (in
-  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `11`
+  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `12`
   today. **Version 2** adds many traits, wants and secrets for the people (and for each role: ruler,
   guard, priest, trader, healer, soldier): 446 traits, 332 wants and 350 secrets in the general lists,
   and 25 to 31 more of each in every role list. They live in `society_traits_2.py`,
@@ -166,6 +166,21 @@ the same settlement, byte for byte, however many options later versions add.
   old one before version 11, and from then on one of the three, by a stable hash of the settlement
   and the table (`prose_more.phrase`), so every label of a table uses the same position in both
   languages and a Spanish shop that is also a service is still named once.
+  **Version 12** adds sentences for the districts and more wordings for the sentences of the world
+  and of the map. Every rich and every poor pool of `district_lore.BODIES` grows from 3 to 12
+  sentences and every pool of moderate districts of version 10 to 12, appended with `added(12, ...)`
+  from `district_lore_12.py` (one `English || Español` line each; a moderate sentence never names
+  wealth, a rich or poor one says it in other words), read through the same counting as before, so a
+  version below 12 sees the old lists. The sentences of `world_lore`, `map_lore` and
+  `world_sheet_lore` (60 slots: the state, the land, the people, the relations, the nearby places,
+  the faith of a place of worship, the walls, the "it has A but no B" clauses, the phrases of the
+  levels of a count of buildings, the coat of arms, the meaning of the name, the markers and the
+  battles) have their old wording and two more in `world_more.py`, one block `[module:slot:n]` a
+  slot; the wording is `world_more.say`, a stable hash of the settlement (or of the burg of its
+  world) and of the slot, the same position in both languages, and the old wording before version
+  12. Skipped because they are data and not a sentence: names, numbers and lists, the heraldry
+  tables, headings and labels, `BUILDING_NAMES`, the words of `name_meaning` and
+  `world_lore.faction_kind`.
 - **Where it shows.** `"content": 1` in the JSON, right after `"seed"`; a `Content: 1` row next to
   the seed in the full report, the Markdown and the HTML (`Contenido: 1` in Spanish), so the web
   page shows it too.
@@ -183,8 +198,8 @@ the same settlement, byte for byte, however many options later versions add.
   ```
 
   A version below 1 or above the latest is an error (`ContentVersionError`, a `ValueError`; the
-  command line stops with `argument --content: content version 12 does not exist: choose a number
-  from 1 to 11`). The same version applies to every burg and every tie of a world run.
+  command line stops with `argument --content: content version 13 does not exist: choose a number
+  from 1 to 12`). The same version applies to every burg and every tie of a world run.
 - **Not in the city profile.** The version is the choice of the reader, not a fact about the map,
   so a profile (`city-profile.schema.json`) never carries it and the same profile gives the
   settlement of whichever version is asked for.

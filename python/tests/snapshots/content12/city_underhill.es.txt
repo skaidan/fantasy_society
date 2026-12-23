@@ -1,0 +1,402 @@
+==========================================================================================
+                                    ENCLAVE: Underhill
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Ciudad
+  Semilla:                   12001
+  Contenido:                 12
+  Ubicación:                 Costa
+  Tamaño:                    Grande
+  Antigüedad:                Vieja
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Nudo comercial - Gran actividad comercial
+  Afluencia de visitantes:   Muy alta - Destino de primer orden
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Muy diversa
+  Densidad de población:     Alta - Densidad urbana
+  Liderazgo:                 Monarquía
+  Fuerzas del orden:         Moderadas
+  Actitud:                   Antipática
+  Delincuencia:              Moderada
+  Riqueza:                   Pobre
+
+DISTRITOS
+------------------------------------------------------------------------------------------
+    - Green Mire: población mediana, carácter acomodado
+    - Fortress: población pequeña, carácter acomodado
+    - Iron Court: población grande, carácter acomodado
+    - Downkey Water: población grande, carácter acomodado
+    - Wine Shade: población grande
+    - Cherry Fair: población pequeña
+    - Low Pass: población pequeña, carácter humilde
+    - Greyway Road: población mediana
+    - West Underhill: población grande, carácter humilde
+    - North Docks: población pequeña
+    - Deep Docks: población pequeña
+    - The Forge: población mediana
+    - North Docks: población mediana, carácter humilde
+    - Noon Docks: población mediana, carácter humilde
+    - Blue Bank: población grande
+
+MAPA
+------------------------------------------------------------------------------------------
+    Murallas: sí
+    Río: sí
+    Agua abierta: sí
+    Casas señoriales: 24
+    Casas mercantiles: 123
+    Talleres de oficio: 557
+    Casas del común: 4068
+    Templos: 12
+    Tabernas: 15
+    Posadas: 14
+    Mercados: 18
+    Puestos de guardia: 18
+    Edificios administrativos: 12
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (20):
+    - Escriba (en Wine Shade)
+    - Banco (en Blue Bank)
+    - Fabricante de armaduras (en Iron Court)
+    - Calderero (en Greyway Road)
+    - Sastre (en Wine Shade)
+    - Panadero (en Iron Court)
+    - Alquimista (en Blue Bank)
+    - Herborista (en Low Pass)
+    - Herrero (en Downkey Water)
+    - Joyero (en The Forge)
+    - Carpintero (en The Forge)
+    - Librería (en Noon Docks)
+    - Posada (en Wine Shade)
+    - Taberna (en Wine Shade)
+    - Establos (en Wine Shade)
+    - Alfarero (en Wine Shade)
+    - Cantero (en Wine Shade)
+    - Artesano del cuero (en North Docks)
+    - Tejedor (en Noon Docks)
+    - Carnicero (en Iron Court)
+
+  Servicios (8):
+    - Servicios bancarios (en West Underhill)
+    - Establos (en Wine Shade)
+    - Curanderos (en Greyway Road)
+    - Corredor de información (en Greyway Road)
+    - Guías (en Blue Bank)
+    - Gremio de magos (en Downkey Water)
+    - Posada (en Noon Docks)
+    - Maestro de caravanas (en West Underhill)
+
+  Lugares de culto (5):
+    - Gran templo (en North Docks)
+    - Catedral (en Iron Court)
+    - Lugares sagrados (en Noon Docks)
+    - Santuarios (en Noon Docks)
+    - Altares (en North Docks)
+
+  Lugares emblemáticos (6):
+    - Gran templo
+    - Castillo o fortaleza
+    - Teatro
+    - Mercado cubierto
+    - Puentes
+    - Biblioteca
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Cámara Firme (Banco, en Blue Bank)
+      Rejas de latón dividen la sala en pasillos estrechos, y al final de cada uno espera alguien distinto.
+      Un asiento del primer año dice 'prestado: un favor', y nadie sabe quién lo debe.
+    - La Llama Pesada (Herrero, en Downkey Water)
+      Sobre cada hoja se murmura una bendición antes de entregarla, y todas están garantizadas contra un tipo concreto de óxido.
+      Se dice que quien fue primero cliente pagó con un puñado de clavos, y cada persona que ha llevado el taller ha guardado desde entonces al menos uno en un bolsillo, de suerte.
+    - La Escalera Larga (Librería, en Noon Docks)
+      Un carrito va llevando por las salas los libros devueltos, y su chirrido es el único reloj en que se confía.
+      Una niña se escondió una vez entre las estanterías dos días con un farol y una hogaza, y los bibliotecarios dicen que hoy conoce cada estante de memoria.
+    - La Bota Polvorienta (Guías, en Blue Bank)
+      Los pasajes se cortan en pizarra fina y se guardan en un cajón de madera, y uno roto se tiene por mal augurio.
+      Alguien de alta cuna ofreció una fortuna por una ruta que nadie había recorrido, y los guías tardaron un mes en reconocer que no existía.
+    - Templo de la Lluvia Suave (Gran templo, en North Docks)
+      Quienes rezan cantan de pie y escuchan de rodillas, una inversión que a las visitas les parece encantadora y luego, curiosamente, razonable.
+      Un voto hecho aquí por dos familias enemistadas se lee todavía en voz alta el mismo día cada año, y ninguna familia recuerda la causa de la disputa.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Garrel Dammar, regente (hombre, 57 años): gobierna
+      Greyway Road
+      se atribuye el tiempo cuando es bueno y culpa a los vecinos cuando no; quiere reconciliar a dos facciones enfrentadas sin favorecer a ninguna
+    - Lisenne Hurrimar, capitana de la ronda (mujer, 34 años): mantiene el orden
+      Fortress
+      cría cabras y prefiere su compañía a la de la mayoría de la gente; quiere compartir una buena cosecha con quienes tuvieron una mala
+    - Salvine Bevmoor, arcediana (mujer, 67 años): dirige el culto
+      El Templo de la Lluvia Suave; Noon Docks
+      invita a cenar a todos los conocidos y respira aliviada cuando ninguno viene; quiere enseñar a alguien lo único que sabe que nadie más sabe
+    - Berrin Arbrek, banquero (hombre, 44 años): lleva un lugar
+      La Cámara Firme; Downkey Water
+      dice a cada cliente que el artículo estaba reservado para otra persona, hasta que se pacta el precio; quiere abrir la tienda la primera mañana de la nueva temporada con cola en la puerta
+    - Tarsa Bellrake, clavera (mujer, 57 años): lleva un lugar
+      La Llama Pesada; West Underhill
+      quita el polvo al género con una pluma y a los clientes con una sonrisa; quiere cerrar la única cuenta que lleva años abierta
+    - Elvane Ardane, catalogadora (mujer, 62 años): lleva un lugar
+      La Escalera Larga; Downkey Water
+      zanja una riña diciendo lo mismo a las dos partes, y lo dice en serio; quiere visitar un lugar que solo es un nombre en una canción antigua
+    - Corbin Aspendrake, guía (hombre, 35 años): lleva un lugar
+      La Bota Polvorienta; Blue Bank
+      se agacha en todas las puertas bajas, incluso en las que son lo bastante altas; quiere correr de un extremo a otro del campo sin quedarse sin aliento
+    - Erlan Urdmoor, abogado (hombre, 49 años): líder informal
+      Blue Bank
+      trenza un mechón por delante y lo deja caer como una señal; quiere poner en salmuera coles suficientes para llegar a la primavera
+    - Perrine Garravin, cambista (mujer, 64 años): líder informal
+      Iron Court
+      sostiene que la primera venta del día ha de ser pequeña, por suerte; quiere ser parada favorita en el camino de todo viajero
+    - Rahel Fenvik, capitana de mercenarios (mujer, 37 años): líder informal
+      Greyway Road
+      lleva una cuerda a todas partes, «por si acaso»; quiere encontrar la vieja espada que se perdió en la larga retirada
+    - Ulmar Skelmar, viejo cazador (hombre, 59 años): líder informal
+      Wine Shade
+      habla de quienes ya no están como si se hallaran en la habitación de al lado; quiere hallar el origen de una costumbre que nadie sabe explicar
+    - Orlan Bellrake, trampero (hombre, 60 años): líder informal
+      West Underhill
+      tiene unas pocas opiniones bien pulidas y las saca a pasear a la menor ocasión; quiere hacer rebotar una piedra plana en el agua más de diez veces
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Dammar (mercantil) - Greyway Road
+        Garrel Dammar, 57: cabeza de familia
+        Ulric Dammar, 51: esposo
+        Anessa Dammar, 11: hija
+    - Hurrimar (artesana) - Fortress
+        Lisenne Hurrimar, 34: cabeza de familia
+        Nessa Hurrimar, 56: madre
+    - Bevmoor (artesana) - Noon Docks
+        Salvine Bevmoor, 67: cabeza de familia
+        Benna Bevmoor, 44: hija
+    - Arbrek (mercantil) - Downkey Water
+        Berrin Arbrek, 44: cabeza de familia
+        Tristel Arbrek, 73: padre
+    - Bellrake (corriente) - West Underhill
+        Tarsa Bellrake, 57: cabeza de familia
+        Orlan Bellrake, 60: esposo
+        Branko Bellrake, 82: padre
+        Madrin Bellrake, 21: hijo
+    - Ardane (mercantil) - Downkey Water
+        Elvane Ardane, 62: cabeza de familia
+        Tadeo Ardane, 60: esposo
+        Halvar Ardane, 84: padre
+        Esben Ardane, 21: hijo
+    - Aspendrake (mercantil) - Blue Bank
+        Corbin Aspendrake, 35: cabeza de familia
+        Ingrel Aspendrake, 34: esposa
+        Barrel Aspendrake, 8: hijo
+    - Urdmoor (artesana) - Blue Bank
+        Erlan Urdmoor, 49: cabeza de familia
+        Torben Urdmoor, 44: esposo
+        Amris Urdmoor, 76: madre
+        Sarnia Urdmoor, 13: hija
+    - Garravin (mercantil) - Iron Court
+        Perrine Garravin, 64: cabeza de familia
+        Ludvik Garravin, 67: esposo
+        Velissa Garravin, 44: hija
+        Salmar Garravin, 41: hijo
+        Tamrel Garravin, 32: hija
+    - Fenvik (corriente) - Greyway Road
+        Rahel Fenvik, 37: cabeza de familia
+        perdió a su cónyuge por unas fiebres y no ha querido volver a casarse
+    - Skelmar (corriente) - Wine Shade
+        Ulmar Skelmar, 59: cabeza de familia
+        Arlo Skelmar, 66: hermano
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - El Pan y la Vela (hermandad de caridad; influencia 2 de 5): dirige Salvine Bevmoor
+      Objetivo: conseguir la bendición del sumo sacerdote para la obra de la hermandad
+    - Los Guardas del Sendero del Condado (compañía de guardacaminos; influencia 3 de 5): dirige Rahel Fenvik
+      Objetivo: acordar con la guardia quién se ocupa de un delito en el camino
+    - La Bolsa Dorada (compañía de mercaderes; influencia 2 de 5): dirige Berrin Arbrek
+      Miembros: Corbin Aspendrake, Perrine Garravin
+      Objetivo: cerrar un trato con el gremio para que ninguno rebaje los precios del otro
+    - La Ruina Común (liga de deudores; influencia 4 de 5): dirige Erlan Urdmoor
+      Miembros: Tarsa Bellrake
+      Objetivo: crear un fondo común que preste monedas a los miembros en los peores inviernos
+    - Las Manos Sucias (pandilla de jóvenes de la calle; influencia 4 de 5): dirige Ulmar Skelmar
+      Miembros: Tarsa Bellrake
+      Objetivo: decidir de una vez qué ocurre con un miembro que roba a la pandilla
+    - El Tejado Blanco (liga de burgueses; influencia 3 de 5): dirige Orlan Bellrake
+      Objetivo: dotar a la ciudad de una buena campana y un reloj
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Deuda: Las Manos Sucias > Los Guardas del Sendero del Condado
+    - Rivalidad: La Ruina Común - La Bolsa Dorada
+    - Deuda: Salvine Bevmoor > Elvane Ardane
+    - Viejo rencor: Rahel Fenvik - Ulmar Skelmar
+    - Deuda: Lisenne Hurrimar > Garrel Dammar
+    - Deuda: Berrin Arbrek > Las Manos Sucias
+    - Rivalidad: La Bolsa Dorada - Erlan Urdmoor
+    - Deuda: Lisenne Hurrimar > Tarsa Bellrake
+    - Viejo rencor: La Ruina Común - El Tejado Blanco
+    - Rivalidad: Lisenne Hurrimar - Perrine Garravin
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Ciudad: Underhill
+
+UBICACIÓN: Costa
+ANTIGÜEDAD: Vieja
+GOBIERNO: Monarquía
+TAMAÑO: Gran centro urbano
+ESPECIALIDAD: Nudo comercial - Gran actividad comercial
+
+El lugar se levanta entre murallas. Cuenta con mercados en abundancia, casas mercantiles en las calles más concurridas y talleres a cada paso. Aparte de eso, cuenta con no pocos puestos de guardia, un buen número de edificios administrativos y bastantes casas señoriales.
+
+Esta gran ciudad se divide en 15 distritos diferenciados:
+
+Green Mire, de 174 habitantes, bulle de todo tipo de trabajo, y todos viven bien.
+
+Fortress tiene a los escribas mejor pagados de la comarca; tiene 5 habitantes.
+
+Iron Court, de 545 habitantes, luce su riqueza en sedas, dorados y buenos caballos.
+
+Downkey Water ofrece de todo un poco, y por sus calles pasa mucha moneda; allí viven 513 personas. Aquí se halla La Llama Pesada.
+
+Wine Shade, de 667 habitantes, bulle a cualquier hora, con gente de toda clase de paso.
+
+Cherry Fair gira en torno al precio de las cosas y a la palabra de quienes lo fijan; cuenta con 20 habitantes.
+
+Low Pass, de 133 habitantes, tiene chamizos junto a tiendas, y en ninguno sobra nada.
+
+Greyway Road es difícil de describir en una palabra; tiene 485 habitantes.
+
+West Underhill, de 689 habitantes, intercambia géneros y favores porque la moneda escasea.
+
+North Docks guarda sus libros de cuentas y sus secretos en los mismos cajones; allí viven 83 personas.
+
+Deep Docks, de 47 habitantes, resuena de regateos de la mañana al anochecer.
+
+The Forge intercambia herramientas y trucos del oficio por encima de las vallas; cuenta con 184 habitantes.
+
+Otro distrito llamado North Docks, de 431 habitantes, pone los precios bajos y las deudas altas. Aquí puede verse el Templo de la Lluvia Suave.
+
+Noon Docks saca su género al alba y casi todo vuelve a guardarse al anochecer; tiene 185 habitantes. En este distrito se encuentra La Escalera Larga.
+
+Blue Bank, de 804 habitantes, es donde oficios, casas y tabernas comparten pared. La Cámara Firme está aquí. Cerca se alza La Bota Polvorienta.
+
+COMUNIDAD:
+- Afluencia de visitantes: Muy alta - Destino de primer orden
+- Demografía: Muy diversa
+- Densidad de población: Alta - Densidad urbana
+- Fuerzas del orden: Moderadas
+- Delincuencia: Moderada
+- Riqueza: Pobre
+- Actitud: Antipática
+
+LUGARES EMBLEMÁTICOS:
+gran templo, castillo o fortaleza, teatro, mercado cubierto, puentes, biblioteca
+
+ESTABLECIMIENTOS:
+Tiendas: escriba, banco, fabricante de armaduras, calderero, sastre, panadero, alquimista, herborista, herrero, joyero, carpintero, librería, posada, taberna, establos, alfarero, cantero, artesano del cuero, tejedor, carnicero
+Servicios: servicios bancarios, establos, curanderos, corredor de información, guías, gremio de magos, posada, maestro de caravanas
+Lugares de culto: gran templo, catedral, lugares sagrados, santuarios, altares
+
+LUGARES DESTACADOS:
+No hay que dejar de ver La Cámara Firme, un banco. Está en Blue Bank. Rejas de latón dividen la sala en pasillos estrechos, y al final de cada uno espera alguien distinto. Un asiento del primer año dice 'prestado: un favor', y nadie sabe quién lo debe.
+
+La Llama Pesada es una herrería. Se encuentra en Downkey Water. Sobre cada hoja se murmura una bendición antes de entregarla, y todas están garantizadas contra un tipo concreto de óxido. Se dice que quien fue primero cliente pagó con un puñado de clavos, y cada persona que ha llevado el taller ha guardado desde entonces al menos uno en un bolsillo, de suerte.
+
+Una biblioteca se llama La Escalera Larga. Noon Docks es donde está. Un carrito va llevando por las salas los libros devueltos, y su chirrido es el único reloj en que se confía. Una niña se escondió una vez entre las estanterías dos días con un farol y una hogaza, y los bibliotecarios dicen que hoy conoce cada estante de memoria.
+
+La Bota Polvorienta, una casa de guías, merece una mención. Su sitio está en Blue Bank. Los pasajes se cortan en pizarra fina y se guardan en un cajón de madera, y uno roto se tiene por mal augurio. Alguien de alta cuna ofreció una fortuna por una ruta que nadie había recorrido, y los guías tardaron un mes en reconocer que no existía.
+
+El Templo de la Lluvia Suave es un lugar de culto. Se halla en North Docks. Quienes rezan cantan de pie y escuchan de rodillas, una inversión que a las visitas les parece encantadora y luego, curiosamente, razonable. Un voto hecho aquí por dos familias enemistadas se lee todavía en voz alta el mismo día cada año, y ninguna familia recuerda la causa de la disputa.
+
+GENTE:
+Garrel Dammar, con 57 años, gobierna Underhill como regente. Tiene la intención de reconciliar a dos facciones enfrentadas sin favorecer a ninguna. Su hogar en Greyway Road lo comparte con su esposo y una hija de 11 años. Los Dammar son mercaderes. Quien trata con él aprende pronto que se atribuye el tiempo cuando es bueno y culpa a los vecinos cuando no.
+
+Lisenne Hurrimar, una mujer de unos treinta y cinco, mantiene el orden en Underhill como capitana de la ronda. De ella se dice que cría cabras y prefiere su compañía a la de la mayoría de la gente. Viene de la familia Hurrimar, gente de oficio, y comparte su mesa con su madre. Nada le gustaría más que compartir una buena cosecha con quienes tuvieron una mala.
+
+Salvine Bevmoor dirige el culto del Templo de la Lluvia Suave como arcediana. Es una mujer ya mayor. Vive en Noon Docks con una hija de 44 años, dentro de la familia Bevmoor, gente de oficio. Daría lo que fuera por enseñar a alguien lo único que sabe que nadie más sabe. Lo primero que se nota es que invita a cenar a todos los conocidos y respira aliviada cuando ninguno viene.
+
+Berrin Arbrek es un hombre de unos cuarenta y cinco, y está al frente de La Cámara Firme como banquero. Más que nada, quiere abrir la tienda la primera mañana de la nueva temporada con cola en la puerta. Es esa clase de persona que dice a cada cliente que el artículo estaba reservado para otra persona, hasta que se pacta el precio. Es de los Arbrek, mercaderes. Vive con su padre.
+
+Entre quienes cuentan aquí está Tarsa Bellrake, de 57 años, que es clavera y lleva La Llama Pesada. Es alguien que quita el polvo al género con una pluma y a los clientes con una sonrisa. Tarde o temprano pretende cerrar la única cuenta que lleva años abierta. Es de la familia Bellrake, gente corriente, y comparte casa en West Underhill con su esposo, su padre y un hijo de 21 años.
+
+Conviene preguntar por Elvane Ardane, una mujer de sesenta y pocos, que trabaja como catalogadora en La Escalera Larga. Aspira a visitar un lugar que solo es un nombre en una canción antigua. Los Ardane, su familia, son mercaderes. En su casa tiene a su esposo, su padre y un hijo de 21 años. Enseguida se aprende que zanja una riña diciendo lo mismo a las dos partes, y lo dice en serio.
+
+Corbin Aspendrake ha visto pasar 35 inviernos y es el guía de La Bota Polvorienta. Encabeza a la familia Aspendrake, mercaderes, y vive en Blue Bank con su esposa y un hijo de 8 años. Se ha propuesto correr de un extremo a otro del campo sin quedarse sin aliento. Dicen que se agacha en todas las puertas bajas, incluso en las que son lo bastante altas.
+
+Erlan Urdmoor, de 49 años, no ocupa ningún cargo en Underhill, pero, como abogado, es a quien todos acuden. Pertenece a la familia Urdmoor, gente de oficio, y mantiene casa con su esposo, su madre y una hija de 13 años. Hay algo que conviene saber: trenza un mechón por delante y lo deja caer como una señal. Sueña con el día en que pueda poner en salmuera coles suficientes para llegar a la primavera.
+
+Aquí vive Perrine Garravin, de 64 años, que no tiene cargo en Underhill, pero, como cambista, es a quien todos escuchan. Vive con la esperanza de poder ser parada favorita en el camino de todo viajero. Quien la conoce nota que sostiene que la primera venta del día ha de ser pequeña, por suerte. Comparte techo en Iron Court con su esposo y tres hijos: la familia Garravin, mercaderes.
+
+Rahel Fenvik no tiene rango en Underhill, pero, como capitana de mercenarios, se le hace caso igualmente. Tiene 37 años. Quiere encontrar la vieja espada que se perdió en la larga retirada. Los Fenvik, su familia, son gente corriente. Perdió a su cónyuge por unas fiebres y no ha querido volver a casarse. Es, sobre todo, alguien que lleva una cuerda a todas partes, «por si acaso».
+
+A los 59 años, Ulmar Skelmar no ejerce cargo oficial en Underhill, aunque, como viejo cazador, a menudo le piden consejo. Nadie duda de que habla de quienes ya no están como si se hallaran en la habitación de al lado. La familia Skelmar, gente corriente, es la suya, y bajo su techo en Wine Shade tiene a su hermano. Ha decidido hallar el origen de una costumbre que nadie sabe explicar.
+
+Orlan Bellrake (60) no tiene mando oficial en Underhill, pero, como trampero, su palabra pesa. Es el esposo de Tarsa Bellrake, cabeza de la familia Bellrake. Lo que más desea es hacer rebotar una piedra plana en el agua más de diez veces. Es difícil no darse cuenta de que tiene unas pocas opiniones bien pulidas y las saca a pasear a la menor ocasión.
+
+FACCIONES:
+Al frente de El Pan y la Vela, una hermandad de caridad, está Salvine Bevmoor, arcediana. Tiene algo de influencia, lo bastante para hacerse notar. Quiere conseguir la bendición del sumo sacerdote para la obra de la hermandad.
+
+Rahel Fenvik, capitana de mercenarios, dirige Los Guardas del Sendero del Condado, una compañía de guardacaminos. Lo que busca es acordar con la guardia quién se ocupa de un delito en el camino. No se le puede dejar fuera, aunque no lleve la voz cantante. Las Manos Sucias hipotecó a Los Guardas del Sendero del Condado su parte del pasto común.
+
+La Bolsa Dorada es una compañía de mercaderes que dirige Berrin Arbrek, banquero. Pocos la temen, y unos cuantos cuentan con ella. No oculta que quiere cerrar un trato con el gremio para que ninguno rebaje los precios del otro. Entre sus filas se cuentan Corbin Aspendrake y Perrine Garravin. La Ruina Común y La Bolsa Dorada se superan en ofertas por cada contratación de importancia, y los salarios han subido por ello. Erlan Urdmoor ganó un pleito que costó a La Bolsa Dorada la cuarta parte de sus tierras.
+
+La Ruina Común es una liga de deudores. A su cabeza está Erlan Urdmoor, abogado. Aquí se decide poco sin escuchar su opinión. Tiene entre los suyos a Tarsa Bellrake. Pretende crear un fondo común que preste monedas a los miembros en los peores inviernos. El Tejado Blanco puso al mecenas de La Ruina Común en su contra en una sola cena.
+
+Ulmar Skelmar, viejo cazador, habla en nombre de Las Manos Sucias, una pandilla de jóvenes de la calle. Cuenta con Tarsa Bellrake entre sus miembros. Su meta es decidir de una vez qué ocurre con un miembro que roba a la pandilla. Es difícil sacar adelante algo en su contra. Las Manos Sucias pagó la reconstrucción del granero de Berrin Arbrek tras un incendio, y Berrin Arbrek firmó un pagaré por la suma.
+
+El Tejado Blanco, una liga de burgueses, sigue la guía de Orlan Bellrake, trampero. Importa en el lugar sin llegar a mandar. A las claras, intenta dotar a la ciudad de una buena campana y un reloj.
+
+Hay lazos entre vecinos que todo el mundo conoce. El ganado de Salvine Bevmoor pisoteó el sembrado de Elvane Ardane, y Salvine Bevmoor acordó pagar con trabajo. Ulmar Skelmar ganó un premio para el que Rahel Fenvik se había preparado durante un año. Lisenne Hurrimar está en deuda de honor con Garrel Dammar por una mentira que él dijo una vez en su favor. Lisenne Hurrimar vendió a Tarsa Bellrake una vaca que resultó estéril, y debe devolver el precio. Lisenne Hurrimar y Perrine Garravin reclaman el mismo turno en el escenario de la fiesta, y el programa no puede empezar hasta que una de las dos personas ceda.
+
+RUMORES:
+1. Un cliente en La Cámara Firme pagó por completo una deuda que se daba por perdida, y un encargado le dio las gracias ante todos, y luego huyó.
+2. Un mercader ha pagado un mes por adelantado en La Bota Polvorienta un puesto en una caravana que no existe, y aun así insiste en que sale.
+3. Una bolsa robada por la mañana fue devuelta al mediodía, con una nota que decía que el ladrón tenía prisa y lo sentía.
+4. Las pesas del mercado cambiaron de la noche a la mañana, y el inspector no vio nada.
+5. El cliente más antiguo de La Escalera Larga no ha venido en un mes, y Elvane Ardane no habla de ello.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. Le habían pagado para hacerlo un rival del deudor, que quería humillar al acreedor del deudor. El pago era una trampa: el dinero estaba marcado y se rastreó hasta un robo. La casa es ahora investigada en silencio. Cabe hallar al rival, o avisar al deudor.
+2. Un estafador le vendió el puesto y se ha esfumado con el dinero, y el mercader es demasiado orgulloso para admitirlo. Es rico y recompensaría a quien halle al estafador con discreción. El estafador ha hecho lo mismo en otros sitios.
+3. La ladrona es una joven que necesitaba la moneda para una sola noche, a fin de sobornar a un portero y que dejara pasar a su padre enfermo. La devolvió con intereses al día siguiente y está avergonzada. Un magistrado se ha enterado y quiere dar ejemplo.
+4. La Bolsa Dorada, que dirige Berrin Arbrek, quiere cerrar un trato con el gremio para que ninguno rebaje los precios del otro. Actúa reteniendo el género para crear una escasez de la nada. El inspector cobra de La Bolsa Dorada, cuyos beneficios dependen de ello. Si se prueba el fraude, La Bolsa Dorada sacrificará al inspector; si no, el próximo cambio será mayor.
+5. El cliente ha muerto o se ha ido, y la pérdida es mayor de lo que parece: él costeaba el propósito privado de Elvane Ardane. Elvane Ardane lo llora en privado, y la caja lo muestra. Una palabra amable se recordaría.
+
+SECRETOS:
+- Garrel Dammar (regente): Premia a los amigos con cargos que no saben desempeñar, y encubre sus errores de noche.
+- Lisenne Hurrimar (capitana de la ronda): Cazó furtivamente un ciervo en tierras ajenas, y ha ocultado el hecho al guardabosque del señor durante años.
+- Salvine Bevmoor (arcediana): Mintió una vez a los fieles por su propio bien.
+- Berrin Arbrek (banquero): Organiza una subasta falsa en la que el mejor postor es siempre un amigo.
+- Tarsa Bellrake (clavera): Guarda una bodega llena de muebles que no son de nadie, dejados por huéspedes que nunca volvieron.
+- Elvane Ardane (catalogadora): Ha construido un banco junto a la tumba de un forastero que ha muerto, y lo cuida sin decir nunca de quién es.
+- Corbin Aspendrake (guía): Compra bienes robados y los vende al vecino de la víctima.
+- Erlan Urdmoor (abogado): Sabe la receta de un tinte, un veneno o un pan, y cuál de los tres es secreto.
+- Perrine Garravin (cambista): Tiene don para encontrar cosas perdidas, y ha empezado a encontrar cosas que nunca se perdieron.
+- Rahel Fenvik (capitana de mercenarios): Perdió una partida de azar y entregó algo que no era suyo.
+- Ulmar Skelmar (viejo cazador): Vive de señalar pequeños defectos en las mercancías ajenas y luego comprarlas baratas.
+- Orlan Bellrake (trampero): Fue otra persona en otro lugar, un albañil que construyó un pasadizo secreto para un señor y luego desapareció de los registros.
+
+FACCIONES EN ACCIÓN:
+- El Pan y la Vela: actúa yendo en procesión con los enfermos los días de fiesta. Influencia 2 de 5.
+- Los Guardas del Sendero del Condado: actúa patrullando en parejas y sin contar nunca la ruta. Influencia 3 de 5.
+- La Bolsa Dorada: actúa reteniendo el género para crear una escasez de la nada. Influencia 2 de 5.
+- La Ruina Común: actúa enviando a los niños con notas a todas las puertas de la calle. Influencia 4 de 5.
+- Las Manos Sucias: actúa mendigando con cara muy triste a la puerta de las mejores casas. Influencia 4 de 5.
+- El Tejado Blanco: actúa cambiando su voto por un camino arreglado en su propio barrio. Influencia 3 de 5.
+
+RELACIONES SECRETAS:
+- Alianza: El Pan y la Vela y El Tejado Blanco se sientan a la misma mesa cuando hay algo que repartir.
+- Rivalidad: Perrine Garravin abrió un negocio que vende justo lo que vende Corbin Aspendrake, tres puertas más allá.
+- Viejo rencor: Orlan Bellrake y Ulmar Skelmar fueron muy cercanos hasta que discutieron por una cláusula de un testamento.
+- Alianza: El Pan y la Vela y Los Guardas del Sendero del Condado se guardan mutuamente las mercancías, secas y a salvo, cuando los caminos están malos.
+- Deuda: El Pan y la Vela firmó con La Bolsa Dorada un papel que ahora desearía haber leído.
+
+==========================================================================================

@@ -1,0 +1,487 @@
+==========================================================================================
+                                    ENCLAVE: Moonlight
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Capital
+  Semilla:                   12003
+  Contenido:                 12
+  Ubicación:                 Paso del río
+  Tamaño:                    Enorme
+  Antigüedad:                Antigua
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Centro cultural - Artes y saber
+  Afluencia de visitantes:   Extrema - Peregrinación internacional
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Muy mixta
+  Densidad de población:     Extremadamente alta - Núcleo urbano denso
+  Liderazgo:                 Monarquía absoluta
+  Fuerzas del orden:         Guarnición del ejército
+  Actitud:                   Profesional
+  Delincuencia:              Muy alta
+  Riqueza:                   Extremadamente pudiente
+
+INFLUENCIA REGIONAL
+------------------------------------------------------------------------------------------
+  Regiones gobernadas:       6
+
+DISTRITOS
+------------------------------------------------------------------------------------------
+    - Dragonsoul Shade: población grande
+    - Military Ward: población pequeña, carácter acomodado
+    - Fargate: población mediana
+    - Cherry Road: población mediana
+    - Forest Mile: población mediana, carácter humilde
+    - Western Moonlight: población mediana
+    - Frosthill Quarter: población pequeña, carácter humilde
+    - Southern Slums: población mediana, carácter humilde
+
+MAPA
+------------------------------------------------------------------------------------------
+    Murallas: sí
+    Río: sí
+    Agua abierta: no
+    Casas señoriales: 14
+    Casas mercantiles: 13
+    Talleres de oficio: 77
+    Casas del común: 502
+    Templos: 1
+    Tabernas: 2
+    Posadas: 4
+    Mercados: 5
+    Puestos de guardia: 3
+    Edificios administrativos: 1
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (22):
+    - Fabricante de armaduras (en Fargate)
+    - Panadero (en Dragonsoul Shade)
+    - Banco (en Cherry Road)
+    - Herrero (en Frosthill Quarter)
+    - Carnicero (en Dragonsoul Shade)
+    - Carpintero (en Southern Slums)
+    - Herborista (en Forest Mile)
+    - Posada (en Forest Mile)
+    - Joyero (en Dragonsoul Shade)
+    - Artesano del cuero (en Southern Slums)
+    - Librería (en Fargate)
+    - Cantero (en Southern Slums)
+    - Alfarero (en Fargate)
+    - Escriba (en Fargate)
+    - Establos (en Western Moonlight)
+    - Sastre (en Cherry Road)
+    - Taberna (en Military Ward)
+    - Calderero (en Dragonsoul Shade)
+    - Tejedor (en Dragonsoul Shade)
+    - Alquimista (en Forest Mile)
+    - Tienda de magia (en Military Ward)
+    - Artífice (en Dragonsoul Shade)
+
+  Servicios (11):
+    - Grandes posadas (en Dragonsoul Shade)
+    - Establos (en Western Moonlight)
+    - Maestros curanderos (en Dragonsoul Shade)
+    - Casas de banca (en Dragonsoul Shade)
+    - Herreros (en Dragonsoul Shade)
+    - Compañías de guardia (en Fargate)
+    - Red de información
+    - Maestro de caravanas (en Cherry Road)
+    - Gremio de magos (en Frosthill Quarter)
+    - Guarida de ladrones (en Fargate)
+    - Eruditos
+
+  Lugares de culto (1):
+    - Gran catedral (en Dragonsoul Shade)
+
+  Lugares emblemáticos (8):
+    - Teatro
+    - Distrito de los monumentos
+    - Museo
+    - Gran biblioteca
+    - Academia
+    - Universidad
+    - Gran palacio
+    - Templo central
+
+  Edificios gubernamentales (1):
+    - Palacio real
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Lanzadera Paciente (Carpintero, en Southern Slums)
+      Un coro de tictacs, golpecitos y limas se oye mucho antes de ver el taller.
+      Quien trabaja reparó una vez un objeto precioso tan bien que quien lo guardaba se negó a creer que se hubiera roto y exigió que le devolvieran el dinero.
+    - El Caldero Hambriento (Taberna, en Military Ward)
+      Quien atiende la taberna toca una campana rajada una vez por cada forastero que entra.
+      Cada primera noche del año se deja una olla ante la puerta para quien haya caminado más lejos, y nunca ha vuelto vacía.
+    - La Polilla Oculta (Tienda de magia, en Military Ward)
+      Estantes con rayos embotellados, cada uno en un tarro con tapón de corcho, zumban débilmente en hilera.
+      Se dice que una campana del desván suena solo ante las mentiras dichas a la propia casa, y lleva años sin sonar, lo que preocupa a todos.
+    - La Garza Última (Grandes posadas, en Dragonsoul Shade)
+      El tejado está cubierto de un musgo tan espeso que anidan gorriones en él, y su parloteo forma parte de cada mañana.
+      A veces un farol recorre el pasillo de noche sin que nadie lo lleve, y se advierte a los huéspedes de que no atranquen la puerta ante él.
+    - La Brasa Sonora (Herreros, en Dragonsoul Shade)
+      Una fina capa de limaduras de hierro lo cubre todo, y cada visitante deja en el quicio un leve contorno de su mano color óxido.
+      Un desconocido encargó mil clavos, pagó por adelantado y no volvió; los clavos están apilados en el altillo, contados y vueltos a contar.
+    - Catedral de la Piedra Olvidada (Gran catedral, en Dragonsoul Shade)
+      La manilla de la puerta es un aro en forma de serpiente que se muerde la cola, y está fría incluso en verano.
+      Un año seco quienes rezaban oraron una semana sin descanso, y las primeras gotas cayeron en la hora exacta en que se durmió la persona de menos edad.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Korvan Doremar, duque (hombre, 33 años): gobierna
+      Military Ward
+      hace una pequeña reverencia ante cada puerta baja; quiere mandar construir un puente que una las dos mitades de la tierra
+    - Kelver Volfmar, coronel de la guarnición (hombre, 38 años): mantiene el orden
+      Fargate
+      prueba cada cuerda, cada escalera y cada puente antes de fiarse de ellos; quiere dar a un recluta novato el valor que nadie le dio a él
+    - Aurelo Karravin, deán (hombre, 66 años): dirige el culto
+      La Catedral de la Piedra Olvidada; Southern Slums
+      alza un poco la barbilla con cada mentira, y un poco más con cada verdad; quiere saber con certeza si era cierta una historia que oyó hace mucho
+    - Brandel Dalbrek, ensamblador (hombre, 35 años): lleva un lugar
+      La Lanzadera Paciente; Southern Slums
+      estrecha la mano de cada cliente con un apretón distinto, para ver quién se fija; quiere recuperar un préstamo hecho con un apretón de manos
+    - Herlan Urdmoor, tabernero (hombre, 62 años): lleva un lugar
+      El Caldero Hambriento; Dragonsoul Shade
+      prueba el aire antes de una tormenta y dice a todos a qué sabe; quiere encontrar a alguien con quien compartir las tardes tranquilas
+    - Hilmar Elmoor, mago (hombre, 58 años): lleva un lugar
+      La Polilla Oculta; Dragonsoul Shade
+      barre el suelo con la mirada antes de entrar en cualquier sala; quiere ver dictar una sentencia justa en una disputa de lindes
+    - Teodor Jarvane, administrador (hombre, 55 años): lleva un lugar
+      La Garza Última; Frosthill Quarter
+      cuenta a los recién llegados la mentira más alta de la región y observa si se la creen; quiere ver fracasar a un viejo rival, con toda cortesía
+    - Leona Skarmoor, herradora (mujer, 33 años): lleva un lugar
+      La Brasa Sonora; Forest Mile
+      reconoce el origen de cualquier tela, especia o madera con un olfateo; quiere ganarse la confianza del cliente más duro de la región
+    - Lucenne Trebmar, rica mercader (mujer, 60 años): líder informal
+      Western Moonlight
+      toca una campana cuando alguien entra y otra cuando sale, «para llevar la cuenta»; quiere cobrar el primer día en vez del quinto
+    - Brisel Calvern, abogada (mujer, 40 años): líder informal
+      Military Ward
+      prensa una hoja de cada paseo y las guarda en un saco; quiere hacer un ramo que cuente toda una historia
+    - Serafel Vendrake, escribana pública (mujer, 37 años): líder informal
+      Cherry Road
+      cuenta el mismo acertijo todo el año y se niega a dar la solución; quiere plantarse por algo pequeño y ganar
+    - Rilan Rusmoor, sacerdote caído en desgracia (hombre, 57 años): líder informal
+      Forest Mile
+      visita el mismo rincón de la colina cada anochecer y no dice nada de ello; quiere pasar un año entero sin deber un favor a nadie
+    - Osmund Brismar, capitán de mercenarios (hombre, 48 años): líder informal
+      Frosthill Quarter
+      no puede caminar al paso de nadie salvo de un antiguo camarada; quiere saldar una vieja cuenta de una campaña pasada
+    - Orlan Ivanmar, viejo mendigo (hombre, 59 años): líder informal
+      Southern Slums
+      cree que el tercer intento es siempre el afortunado y deja fallar a propósito los dos primeros; quiere volver a ver con claridad, al menos un día
+    - Esmera Selmoor, intermediaria (mujer, 33 años): líder informal
+      Forest Mile
+      lleva una bolsita de lavanda seca y la huele antes de cada reunión difícil; quiere ver cómo dos vecinos tercos acaban compartiendo un pozo
+    - Ivonne Edmoor, hija menor de una gran casa (mujer, 34 años): líder informal
+      Cherry Road
+      lo promete todo y entrega un poco, siempre bien envuelto; quiere patinar por el lago helado de orilla a orilla
+    - Harlan Nordrake, maestro artesano (hombre, 47 años): líder informal
+      Western Moonlight
+      guarda una pluma del primer pájaro que oye cada año; quiere mirar una vieja herida sin hacer una mueca
+    - Lavenne Brismar, carretera (mujer, 44 años): líder informal
+      Frosthill Quarter
+      tiene una carcajada que se oye desde muy lejos; quiere ser la persona a la que todos preguntan el precio justo
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Doremar (noble) - Military Ward
+        Korvan Doremar, 33: cabeza de familia
+        Fabrel Doremar, 63: madre
+    - Volfmar (noble) - Fargate
+        Kelver Volfmar, 38: cabeza de familia
+        Salvine Volfmar, 33: hermana
+    - Karravin (corriente) - Southern Slums
+        Aurelo Karravin, 66: cabeza de familia
+        Kalvira Karravin, 67: esposa
+        Isendra Karravin, 47: hija
+        Renvar Karravin, 31: hijo
+    - Dalbrek (artesana) - Southern Slums
+        Brandel Dalbrek, 35: cabeza de familia
+        Gerda Dalbrek, 65: madre
+    - Urdmoor (corriente) - Dragonsoul Shade
+        Herlan Urdmoor, 62: cabeza de familia
+        estuvo prometido con alguien que se marchó, y desde entonces no ha buscado a nadie
+    - Elmoor (mercantil) - Dragonsoul Shade
+        Hilmar Elmoor, 58: cabeza de familia
+        Salmar Elmoor, 37: hijo
+    - Jarvane (artesana) - Frosthill Quarter
+        Teodor Jarvane, 55: cabeza de familia
+        Telvira Jarvane, 76: madre
+    - Skarmoor (artesana) - Forest Mile
+        Leona Skarmoor, 33: cabeza de familia
+        Benric Skarmoor, 37: esposo
+        Soraya Skarmoor, 17: hija
+        Fenna Skarmoor, 13: hija
+        Maelis Skarmoor, 8: hija
+    - Trebmar (mercantil) - Western Moonlight
+        Lucenne Trebmar, 60: cabeza de familia
+        no tuvo hijos, y la casa se ha quedado en silencio a su alrededor
+    - Calvern (mercantil) - Military Ward
+        Brisel Calvern, 40: cabeza de familia
+        Belmar Calvern, 35: esposo
+    - Vendrake (corriente) - Cherry Road
+        Serafel Vendrake, 37: cabeza de familia
+        Ralvik Vendrake, 42: esposo
+    - Rusmoor (pobre) - Forest Mile
+        Rilan Rusmoor, 57: cabeza de familia
+        Marvela Rusmoor, 19: hija
+    - Brismar (corriente) - Frosthill Quarter
+        Osmund Brismar, 48: cabeza de familia
+        Lavenne Brismar, 44: esposa
+        Rurik Brismar, 22: hijo
+    - Ivanmar (pobre) - Southern Slums
+        Orlan Ivanmar, 59: cabeza de familia
+        es el último de su linaje aquí y mantiene abierta la vieja casa
+    - Selmoor (pobre) - Forest Mile
+        Esmera Selmoor, 33: cabeza de familia
+        Anselm Selmoor, 33: esposo
+        Gorvan Selmoor, 5: hijo
+    - Edmoor (noble) - Cherry Road
+        Ivonne Edmoor, 34: cabeza de familia
+        Stellan Edmoor, 38: esposo
+    - Nordrake (artesana) - Western Moonlight
+        Harlan Nordrake, 47: cabeza de familia
+        Valdric Nordrake, 46: esposo
+        Jorel Nordrake, 28: hijo
+        Branko Nordrake, 20: hijo
+        Helmer Nordrake, 7: hijo
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Orden del Eje Roto (cofradía de carreteros; influencia 4 de 5): dirige Lavenne Brismar
+      Objetivo: fijar un límite de lo que puede llevar una carreta
+    - Los Hermanos de la Séptima Hora (hermandad de vigilantes; influencia 4 de 5): dirige Kelver Volfmar
+      Objetivo: proteger al único testigo que vio el crimen y ahora teme por su familia
+    - La Lente Gris (círculo de estudiosos; influencia 3 de 5): dirige Hilmar Elmoor
+      Objetivo: introducir un sistema único de pesas que se enseñe en todas las escuelas
+    - La Hermandad de la Página Manchada (cofradía de escribanos públicos; influencia 3 de 5): dirige Serafel Vendrake
+      Miembros: Brisel Calvern
+      Objetivo: ganar un sitio fijo en la plaza para sus pupitres
+    - El Descanso del Peregrino (hermandad de hospederos de peregrinos; influencia 2 de 5): dirige Herlan Urdmoor
+      Miembros: Aurelo Karravin
+      Objetivo: dar cama y comida a todo peregrino que recorre el camino santo
+    - La Lezna Roja (gremio de gente de oficio; influencia 2 de 5): dirige Teodor Jarvane
+      Miembros: Harlan Nordrake
+      Objetivo: evitar que los jóvenes maestros se marchen a pueblos más ricos
+    - La Moneda Roja (compañía de mercaderes; influencia 2 de 5): dirige Brandel Dalbrek
+      Miembros: Lucenne Trebmar, Brisel Calvern
+      Objetivo: dar a los pobres en los días santos para que el templo hable bien del negocio
+    - La Banda de Nell la Roja (pandilla de jóvenes de la calle; influencia 1 de 5): dirige Orlan Ivanmar
+      Miembros: Harlan Nordrake
+      Objetivo: mantener un puesto de vigía en el tejado más alto desde donde se ve toda la calle
+    - El Abanico Viejo (partido de la corte; influencia 5 de 5): dirige Korvan Doremar
+      Miembros: Ivonne Edmoor
+      Objetivo: recibir las tierras de una familia caída en desgracia
+    - El Adoquín Paciente (liga de burgueses; influencia 1 de 5): dirige Osmund Brismar
+      Miembros: Ivonne Edmoor
+      Objetivo: repartir con justicia el impuesto sobre el comercio entre las tiendas grandes y las pequeñas
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Viejo rencor: Los Hermanos de la Séptima Hora - La Lezna Roja
+    - Viejo rencor: La Hermandad de la Página Manchada - La Lente Gris
+    - Viejo rencor: El Adoquín Paciente - La Moneda Roja
+    - Rivalidad: Harlan Nordrake - Rilan Rusmoor
+    - Deuda: Brandel Dalbrek > La Hermandad de la Página Manchada
+    - Viejo rencor: Brisel Calvern - Orlan Ivanmar
+    - Rivalidad: La Lente Gris - Teodor Jarvane
+    - Deuda: Serafel Vendrake > Osmund Brismar
+    - Rivalidad: Aurelo Karravin - Ivonne Edmoor
+    - Alianza: Leona Skarmoor - Lucenne Trebmar
+    - Viejo rencor: Hilmar Elmoor - Kelver Volfmar
+    - Deuda: Esmera Selmoor > Lucenne Trebmar
+    - Rivalidad: Korvan Doremar - Leona Skarmoor
+    - Viejo rencor: La Lente Gris - El Adoquín Paciente
+    - Deuda: Herlan Urdmoor > Lucenne Trebmar
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Capital: Moonlight
+
+UBICACIÓN: Paso del río
+ANTIGÜEDAD: Antigua
+GOBIERNO: Monarquía absoluta
+TAMAÑO: Enorme ciudad imperial
+ESPECIALIDAD: Centro cultural - Artes y saber
+INFLUENCIA REGIONAL: Gobierna 6 regiones
+
+Esta enorme capital es el centro administrativo y cultural de un vasto reino. La ciudad combina una infraestructura de gobierno con una arquitectura grandiosa y un extenso comercio.
+
+EDIFICIOS GUBERNAMENTALES:
+palacio real
+
+LUGARES EMBLEMÁTICOS:
+teatro, distrito de los monumentos, museo, gran biblioteca, academia, universidad, gran palacio, templo central
+
+Una muralla rodea Moonlight. Dispone de mercados en abundancia, unas pocas casas mercantiles y no pocos talleres. Por añadidura, dispone de tres puestos de guardia, un único edificio administrativo y casas señoriales en muchos barrios.
+
+DISTRITOS:
+Dragonsoul Shade tiene un poco de todo, y nadie se pone de acuerdo en para qué sirve; allí viven 515 personas. En este distrito se alza La Garza Última. Otro sitio de este distrito es La Brasa Sonora. Aquí también encontrarás la Catedral de la Piedra Olvidada.
+
+Military Ward, donde viven 67 personas, nunca carece de tinta, papel ni lacre. El Caldero Hambriento está aquí. Aquí también encontrarás La Polilla Oculta.
+
+Fargate es difícil de describir en una palabra; cuenta con 290 habitantes.
+
+Cherry Road, donde viven 349 personas, es donde oficios, casas y tabernas comparten pared.
+
+Forest Mile tiene de todo un poco y poco dinero; tiene 143 habitantes.
+
+Western Moonlight, donde viven 308 personas, tiene gente en cada esquina y una historia tras cada puerta.
+
+Frosthill Quarter tiene un oficio en cada esquina y una moneda en ningún bolsillo; allí viven 60 personas.
+
+Southern Slums, donde viven 267 personas, cuenta sus alegrías con los dedos de una mano. La Lanzadera Paciente se halla aquí.
+
+COMUNIDAD:
+- Afluencia de visitantes: Extrema - Peregrinación internacional
+- Demografía: Muy mixta
+- Densidad de población: Extremadamente alta - Núcleo urbano denso
+- Fuerzas del orden: Guarnición del ejército
+- Delincuencia: Muy alta
+- Riqueza: Extremadamente pudiente
+- Actitud: Profesional
+
+COMERCIO Y SERVICIOS:
+Tiendas y comerciantes: fabricante de armaduras, panadero, banco, herrero, carnicero, carpintero, herborista, posada, joyero, artesano del cuero, librería, cantero, alfarero, escriba, establos, sastre, taberna, calderero, tejedor, alquimista, tienda de magia, artífice
+Servicios: grandes posadas, establos, maestros curanderos, casas de banca, herreros, compañías de guardia, red de información, maestro de caravanas, gremio de magos, guarida de ladrones, eruditos
+Lugares de culto: gran catedral
+
+LUGARES DESTACADOS:
+La Lanzadera Paciente es una carpintería. Se halla en Southern Slums. Un coro de tictacs, golpecitos y limas se oye mucho antes de ver el taller. Quien trabaja reparó una vez un objeto precioso tan bien que quien lo guardaba se negó a creer que se hubiera roto y exigió que le devolvieran el dinero.
+
+Entre los lugares que conviene conocer está El Caldero Hambriento, una taberna. Puede verse en Military Ward. Quien atiende la taberna toca una campana rajada una vez por cada forastero que entra. Cada primera noche del año se deja una olla ante la puerta para quien haya caminado más lejos, y nunca ha vuelto vacía.
+
+Una tienda de magia lleva el nombre de La Polilla Oculta. Su sitio está en Military Ward. Estantes con rayos embotellados, cada uno en un tarro con tapón de corcho, zumban débilmente en hilera. Se dice que una campana del desván suena solo ante las mentiras dichas a la propia casa, y lleva años sin sonar, lo que preocupa a todos.
+
+Cualquier visitante oirá hablar de La Garza Última, una gran posada. Se levanta en Dragonsoul Shade. El tejado está cubierto de un musgo tan espeso que anidan gorriones en él, y su parloteo forma parte de cada mañana. A veces un farol recorre el pasillo de noche sin que nadie lo lleve, y se advierte a los huéspedes de que no atranquen la puerta ante él.
+
+Tampoco hay que olvidar La Brasa Sonora, una herrería. Está en Dragonsoul Shade. Una fina capa de limaduras de hierro lo cubre todo, y cada visitante deja en el quicio un leve contorno de su mano color óxido. Un desconocido encargó mil clavos, pagó por adelantado y no volvió; los clavos están apilados en el altillo, contados y vueltos a contar.
+
+En la Catedral de la Piedra Olvidada se elevan oraciones. Se alza en Dragonsoul Shade. La manilla de la puerta es un aro en forma de serpiente que se muerde la cola, y está fría incluso en verano. Un año seco quienes rezaban oraron una semana sin descanso, y las primeras gotas cayeron en la hora exacta en que se durmió la persona de menos edad.
+
+GENTE:
+Korvan Doremar, un hombre de treinta y pocos, es el duque que responde de Moonlight. Se ha propuesto mandar construir un puente que una las dos mitades de la tierra. Enseguida se aprende que hace una pequeña reverencia ante cada puerta baja. Su hogar en Military Ward lo comparte con su madre. Los Doremar son de sangre noble.
+
+A los 38 años, Kelver Volfmar hace respetar la paz de Moonlight como coronel de la guarnición. Es de la familia Volfmar, de sangre noble, y comparte casa con su hermana. Es, sobre todo, alguien que prueba cada cuerda, cada escalera y cada puente antes de fiarse de ellos. Sueña con el día en que pueda dar a un recluta novato el valor que nadie le dio a él.
+
+Entre quienes cuentan aquí está Aurelo Karravin, de 66 años, que es deán de la Catedral de la Piedra Olvidada y dirige allí el culto. Hay algo que conviene saber: alza un poco la barbilla con cada mentira, y un poco más con cada verdad. Lo que más desea es saber con certeza si era cierta una historia que oyó hace mucho. Vive en Southern Slums con su esposa y dos hijos, dentro de la familia Karravin, gente corriente.
+
+Brandel Dalbrek tiene a su cargo La Lanzadera Paciente como ensamblador. Es un hombre de unos treinta y cinco. De él se dice que estrecha la mano de cada cliente con un apretón distinto, para ver quién se fija. Viene de la familia Dalbrek, gente de oficio, y comparte su mesa con su madre. Tarde o temprano pretende recuperar un préstamo hecho con un apretón de manos.
+
+Herlan Urdmoor tiene 62 años y mantiene El Caldero Hambriento como tabernero. Anhela encontrar a alguien con quien compartir las tardes tranquilas. Su apellido es Urdmoor, y los suyos son gente corriente. Estuvo prometido con alguien que se marchó, y desde entonces no ha buscado a nadie. Su casa está en Dragonsoul Shade. Prueba el aire antes de una tormenta y dice a todos a qué sabe.
+
+Hilmar Elmoor, con 58 años, es el mago de La Polilla Oculta. Quiere ver dictar una sentencia justa en una disputa de lindes. Quien trata con él aprende pronto que barre el suelo con la mirada antes de entrar en cualquier sala. Es de los Elmoor, mercaderes. Vive con un hijo de 37 años.
+
+Aquí vive Teodor Jarvane, de 55 años, que es administrador y lleva La Garza Última. Lo primero que se nota es que cuenta a los recién llegados la mentira más alta de la región y observa si se la creen. Ha decidido ver fracasar a un viejo rival, con toda cortesía. La familia Jarvane, gente de oficio, es la suya, y bajo su techo en Frosthill Quarter tiene a su madre.
+
+Leona Skarmoor, de 33 años, pasa sus días en La Brasa Sonora como herradora. Comparte techo con su esposo y tres hijas: la familia Skarmoor, gente de oficio. Aspira a ganarse la confianza del cliente más duro de la región. Quien la conoce nota que reconoce el origen de cualquier tela, especia o madera con un olfateo.
+
+Lucenne Trebmar no ocupa ningún cargo en Moonlight, pero, como rica mercader, es a quien todos acuden. Tiene 60 años. Dicen que toca una campana cuando alguien entra y otra cuando sale, «para llevar la cuenta». Pertenece a la familia Trebmar, mercaderes. No tuvo hijos, y la casa se ha quedado en silencio a su alrededor. Su casa está en Western Moonlight. Vive con la esperanza de poder cobrar el primer día en vez del quinto.
+
+Brisel Calvern ha visto pasar 40 inviernos y no tiene mando oficial en Moonlight, pero, como abogada, su palabra pesa. Daría lo que fuera por hacer un ramo que cuente toda una historia. Es esa clase de persona que prensa una hoja de cada paseo y las guarda en un saco. Pertenece a la familia Calvern, mercaderes, y mantiene casa con su esposo.
+
+Serafel Vendrake es una mujer de treinta y tantos, y no lleva título en Moonlight, pero, como escribana pública, habla en nombre de muchos. Nació en la familia Vendrake, gente corriente, y vive en Cherry Road con su esposo. Es alguien que cuenta el mismo acertijo todo el año y se niega a dar la solución. Más que nada, quiere plantarse por algo pequeño y ganar.
+
+Rilan Rusmoor (57) no tiene cargo en Moonlight, pero, como sacerdote caído en desgracia, es a quien todos escuchan. Nadie duda de que visita el mismo rincón de la colina cada anochecer y no dice nada de ello. Nada le gustaría más que pasar un año entero sin deber un favor a nadie. Los Rusmoor, su familia, son gente de pocos recursos. En su casa tiene a una hija de 19 años.
+
+Conviene preguntar por Osmund Brismar, un hombre de cuarenta y tantos, que no tiene rango en Moonlight, pero, como capitán de mercenarios, se le hace caso igualmente. Es difícil no darse cuenta de que no puede caminar al paso de nadie salvo de un antiguo camarada. Su hogar en Frosthill Quarter lo comparte con su esposa y un hijo de 22 años. Los Brismar son gente corriente. Busca la manera de saldar una vieja cuenta de una campaña pasada.
+
+Orlan Ivanmar, un hombre de cincuenta y tantos, no ejerce cargo oficial en Moonlight, aunque, como viejo mendigo, a menudo le piden consejo. Tiene la intención de volver a ver con claridad, al menos un día. Los Ivanmar, su familia, son gente de pocos recursos. Es el último de su linaje aquí y mantiene abierta la vieja casa. Enseguida se aprende que cree que el tercer intento es siempre el afortunado y deja fallar a propósito los dos primeros.
+
+A los 33 años, Esmera Selmoor no ocupa ningún cargo en Moonlight, pero, como intermediaria, es a quien todos acuden. Se ha propuesto ver cómo dos vecinos tercos acaban compartiendo un pozo. Es, sobre todo, alguien que lleva una bolsita de lavanda seca y la huele antes de cada reunión difícil. Vive en Forest Mile con su esposo y un hijo de 5 años, dentro de la familia Selmoor, gente de pocos recursos.
+
+Entre quienes cuentan aquí está Ivonne Edmoor, de 34 años, que no tiene mando oficial en Moonlight, pero, como hija menor de una gran casa, su palabra pesa. Hay algo que conviene saber: lo promete todo y entrega un poco, siempre bien envuelto. Sueña con el día en que pueda patinar por el lago helado de orilla a orilla. Viene de la familia Edmoor, de sangre noble, y comparte su mesa con su esposo.
+
+Harlan Nordrake no lleva título en Moonlight, pero, como maestro artesano, habla en nombre de muchos. Es un hombre de cuarenta y tantos. Encabeza a la familia Nordrake, gente de oficio, y vive en Western Moonlight con su esposo y tres hijos. Lo que más desea es mirar una vieja herida sin hacer una mueca. De él se dice que guarda una pluma del primer pájaro que oye cada año.
+
+Lavenne Brismar tiene 44 años y no tiene cargo en Moonlight, pero, como carretera, es a quien todos escuchan. Tiene una carcajada que se oye desde muy lejos. Es la esposa de Osmund Brismar, cabeza de la familia Brismar. Tarde o temprano pretende ser la persona a la que todos preguntan el precio justo.
+
+FACCIONES:
+La Orden del Eje Roto es una cofradía de carreteros. Su responsable es Lavenne Brismar, carretera. Se ha propuesto fijar un límite de lo que puede llevar una carreta. Su palabra llega bastante más lejos que su puerta.
+
+La cabeza de Los Hermanos de la Séptima Hora, una hermandad de vigilantes, es Kelver Volfmar, coronel de la guarnición. Se la escucha en casi todas las calles. Estos días se afana en proteger al único testigo que vio el crimen y ahora teme por su familia. Los fundadores de Los Hermanos de la Séptima Hora y de La Lezna Roja se pelearon por una campana, y nunca se colgó.
+
+La Lente Gris es un círculo de estudiosos que dirige Hilmar Elmoor, mago. A las claras, intenta introducir un sistema único de pesas que se enseñe en todas las escuelas. No se le puede dejar fuera, aunque no lleve la voz cantante. La Hermandad de la Página Manchada no ha perdonado a La Lente Gris la condena de uno de sus miembros, que pudo haber suavizado. La Lente Gris pidió a sus miembros que no compren nada a Teodor Jarvane, y algunos aun así compran de noche. La Lente Gris enseña a sus jóvenes que El Adoquín Paciente le hizo trampa, y El Adoquín Paciente enseña lo mismo sobre La Lente Gris.
+
+La Hermandad de la Página Manchada es una cofradía de escribanos públicos. A su cabeza está Serafel Vendrake, escribana pública. Tiene su peso en el lugar. Pretende ganar un sitio fijo en la plaza para sus pupitres. Cuenta con Brisel Calvern entre sus miembros. La Hermandad de la Página Manchada compró herramientas nuevas para Brandel Dalbrek tras un incendio, y Brandel Dalbrek se las va pagando con cada encargo.
+
+Al frente de El Descanso del Peregrino, una hermandad de hospederos de peregrinos, está Herlan Urdmoor, tabernero. Se la oye de vez en cuando y pocas veces se la obedece. Puede contar con Aurelo Karravin. Su objetivo declarado es dar cama y comida a todo peregrino que recorre el camino santo.
+
+Teodor Jarvane, administrador, dirige La Lezna Roja, un gremio de gente de oficio. Harlan Nordrake está entre sus miembros. Quiere evitar que los jóvenes maestros se marchen a pueblos más ricos. Algunos escuchan cuando habla, aunque la mayoría no.
+
+Brandel Dalbrek, ensamblador, habla en nombre de La Moneda Roja, una compañía de mercaderes. Su meta es dar a los pobres en los días santos para que el templo hable bien del negocio. Puede contar con Lucenne Trebmar y Brisel Calvern. Es pequeña, pero no pasa inadvertida. El Adoquín Paciente y La Moneda Roja discrepan sobre cuál de las dos partes rompió una tregua que duró diez años.
+
+La Banda de Nell la Roja es una pandilla de jóvenes de la calle que lleva Orlan Ivanmar, viejo mendigo. Su propósito declarado es mantener un puesto de vigía en el tejado más alto desde donde se ve toda la calle. Es fácil no reparar en ella. También figura en sus filas Harlan Nordrake.
+
+El Abanico Viejo, un partido de la corte, sigue la guía de Korvan Doremar, duque. Los demás se pliegan a su voluntad o buscan cómo rodear su poder. Los suyos trabajan para recibir las tierras de una familia caída en desgracia. Entre los suyos está Ivonne Edmoor.
+
+El Adoquín Paciente es una liga de burgueses, y su líder es Osmund Brismar, capitán de mercenarios. Tiene entre los suyos a Ivonne Edmoor. Espera repartir con justicia el impuesto sobre el comercio entre las tiendas grandes y las pequeñas. Apenas se hace notar en el lugar.
+
+Hay lazos entre vecinos que todo el mundo conoce. Harlan Nordrake y Rilan Rusmoor se formaron con el mismo maestro, y cada cual dice haber sacado más provecho. Orlan Ivanmar se negó a cumplir el último deseo de la madre de Brisel Calvern. Serafel Vendrake debe a Osmund Brismar un día de trabajo por cada día que Osmund Brismar cubrió un puesto durante una enfermedad. Aurelo Karravin e Ivonne Edmoor iban a la par hasta que la suerte se inclinó de un lado, y desde entonces compiten. Leona Skarmoor y Lucenne Trebmar recogieron a la luz de la luna las últimas gavillas de un vecino, y el único pago fueron las gracias. Kelver Volfmar ganó un premio para el que Hilmar Elmoor se había preparado durante un año. Esmera Selmoor debe a Lucenne Trebmar un carro de leña de aquel invierno en que se le acabó la suya. Korvan Doremar y Leona Skarmoor se disputan la misma clientela y lo han dicho en público. Lucenne Trebmar pagó a los acreedores de Herlan Urdmoor, que ahora solo debe dinero a Lucenne Trebmar.
+
+RUMORES:
+1. Un viajero pagó una habitación en La Garza Última con un anillo demasiado fino para su ropa, y no se le ha vuelto a ver.
+2. Cada semana se enciende una vela en la Catedral de la Piedra Olvidada por una persona que nadie de la congregación ha oído nombrar jamás, y nunca la enciende la misma mano.
+3. Dicen que la dotación de la academia se ha invertido en algo que nadie quiere nombrar, y que el tesorero sonríe demasiado.
+4. Alguien ha estado midiendo las puertas de todos los talleres.
+5. La Lente Gris ha empezado a enseñar a leer a los niños sin cobrar.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. El anillo se lo quitó a un heredero ahogado y el viajero es un impostor que ha huido para evitar que lo desenmascaren. La familia del heredero verdadero busca el anillo y pagará con largueza. El rastro del impostor lleva por el camino del este.
+2. El nombre es el de un niño que una familia declaró muerto para quedarse con una herencia. Los criados de la casa encienden la vela por remordimiento, uno cada vez, y el niño vive en un orfanato lejano con otro nombre. Hay que encontrar al niño antes de que la familia sepa de las velas, o denunciar a la familia.
+3. El tesorero ha prestado el dinero a una arriesgada empresa comercial, creyendo que podrá recuperarlo antes de la auditoría. La empresa fracasa. Si se le confronta, podría entrar en pánico y huir con lo que queda. Una intervención serena podría rescatar parte de los fondos.
+4. La Lezna Roja, que dirige Teodor Jarvane, quiere evitar que los jóvenes maestros se marchen a pueblos más ricos. Actúa dejando sin materiales ni clientes a un taller rebelde. La Lezna Roja está preparando un registro de quién es lo bastante grande para pagar cuota y quién puede ser absorbido. Quien mide es un escribiente honrado que ignora el fin. Quien lo haga su amigo podrá leer el registro.
+5. Hilmar Elmoor dirige La Lente Gris, cuyo objetivo es introducir un sistema único de pesas que se enseñe en todas las escuelas. Lo intenta levantando horóscopos más amables con sus protectores. Quiere una generación que lea sus escritos, una inversión de muchos años. Hay una condición oculta: cada alumno debe copiar un texto cada año. Las copias son lo que La Lente Gris quiere de verdad.
+
+SECRETOS:
+- Korvan Doremar (duque): Sabe de un fallo en un puente que mucha gente cruza cada día, y teme decirlo.
+- Kelver Volfmar (coronel de la guarnición): Huyó de una escaramuza y se le registró como héroe, porque el registro era erróneo.
+- Aurelo Karravin (deán): Ha robado cosas pequeñas toda la vida, ninguna de valor, ninguna devuelta.
+- Brandel Dalbrek (ensamblador): Duerme en la cocina desde hace un año, por lo que hay en la pared del dormitorio.
+- Herlan Urdmoor (tabernero): Ha comprado las deudas de un vecino y las dejará mientras el vecino siga siéndole leal.
+- Hilmar Elmoor (mago): Cena cada semana con los enemigos de quien le paga el sueldo, y lo llama escuchar.
+- Teodor Jarvane (administrador): Muestra buena cara a quienes sufrirían si supieran lo que dice a sus espaldas.
+- Leona Skarmoor (herradora): Dejó que un ser querido creyera ser culpable de una disputa que empezó ella.
+- Lucenne Trebmar (rica mercader): Tiene dinero de una fuente que no nombra.
+- Brisel Calvern (abogada): Está protegida por un amigo en las alturas que le debe un viejo favor.
+- Serafel Vendrake (escribana pública): Fue otra persona en otro lugar, una mercenaria que dejó la espada para siempre y prefiere que no la encuentren.
+- Rilan Rusmoor (sacerdote caído en desgracia): Tapió una ventana una noche y nunca ha explicado por qué, ni a los de la casa.
+- Osmund Brismar (capitán de mercenarios): Rompió filas una vez para salvar a un forastero y lo azotaron por ello, y volvería a hacerlo.
+- Orlan Ivanmar (viejo mendigo): Sabe la receta de un tinte, un veneno o un pan, y cuál de los tres es secreto.
+- Esmera Selmoor (intermediaria): Compra pescado a un furtivo y lo vende como captura de una barca con licencia.
+- Ivonne Edmoor (hija menor de una gran casa): Salvó una vida una vez y nunca lo ha contado por lo que costó.
+- Harlan Nordrake (maestro artesano): No sabe negarse a un pedido de cierta persona, y esa persona se aprovecha desde entonces.
+- Lavenne Brismar (carretera): Vende planos de un camino seguro que pasa junto a un campamento de bandoleros, y cobra una parte a los bandoleros.
+
+FACCIONES EN ACCIÓN:
+- La Orden del Eje Roto: actúa enviando al carretero más ruidoso a discutir con los mercaderes. Influencia 4 de 5.
+- Los Hermanos de la Séptima Hora: actúa montando doble guardia en la puerta de una casa donde se cuece una enemistad. Influencia 4 de 5.
+- La Lente Gris: actúa levantando horóscopos más amables con sus protectores. Influencia 3 de 5.
+- La Hermandad de la Página Manchada: actúa vistiendo un pequeño delantal manchado de tinta como señal del oficio. Influencia 3 de 5.
+- Los Maestros sin Nombre (oculta: un grupo de herejes), dirigida por Rilan Rusmoor con Aurelo Karravin. Quiere ocultar a un predicador fugitivo de los agentes del templo. Actúa llevando una lista de las preguntas que temen los sacerdotes. Influencia 3 de 5.
+- El Descanso del Peregrino: actúa señalando el camino y sus peligros en un mapa tosco. Influencia 2 de 5.
+- La Lezna Roja: actúa dejando sin materiales ni clientes a un taller rebelde. Influencia 2 de 5.
+- La Rata Vieja (oculta: una banda criminal), dirigida por Leona Skarmoor. Quiere chantajear a una persona respetable con un secreto que se compró. Actúa no sacando nunca a una casa más de lo que puede soportar. Influencia 4 de 5.
+- La Moneda Roja: actúa pagando a los vigilantes del mercado para que miren a otro lado. Influencia 2 de 5.
+- Los Cascos Amortiguados (oculta: una red de contrabandistas), dirigida por Esmera Selmoor con Lucenne Trebmar. Quiere proteger a una viuda cuyo marido murió en un viaje. Actúa moviéndolo todo a la vez en la noche de una gran fiesta. Influencia 1 de 5.
+- La Banda de Nell la Roja: actúa intercambiando favores con carreteros, mozos de carga y faroleros. Influencia 1 de 5.
+- El Abanico Viejo: actúa patrocinando una fiesta y contando a quienes no acuden. Influencia 5 de 5.
+- El Adoquín Paciente: actúa prestando a los artesanos a un interés soportable y nada más. Influencia 1 de 5.
+
+RELACIONES SECRETAS:
+- Deuda: La Banda de Nell la Roja tomó prestados a tres de los mejores miembros de La Orden del Eje Roto durante una temporada y no ha pagado sus jornales.
+- Viejo rencor: Los Maestros sin Nombre no ha perdonado a El Abanico Viejo una noche en que se quedó sin ayuda ante el problema.
+- Alianza: La Rata Vieja y El Descanso del Peregrino unieron fuerzas para ganar un contrato demasiado grande para cualquiera de los dos grupos, y nunca han dicho quién aportó más.
+- Alianza: Los Hermanos de la Séptima Hora y Los Cascos Amortiguados se guardan mutuamente las mercancías, secas y a salvo, cuando los caminos están malos.
+- Rivalidad: Lavenne Brismar denunció una medida corta en un puesto de La Rata Vieja, y la multa dividió a sus miembros.
+- Viejo rencor: Herlan Urdmoor todavía cruza la calle para no encontrarse con Korvan Doremar, veinte años después.
+
+==========================================================================================

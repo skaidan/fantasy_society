@@ -1,0 +1,487 @@
+==========================================================================================
+                                  SETTLEMENT: Moonlight
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CAPITAL
+  Seed:                12003
+  Content:             12
+  Location:            River Crossing
+  Size:                Huge
+  Age:                 Ancient
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Cultural Center - Arts & learning
+  Visitor Flow:        Extreme - International pilgrimage
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Very Mixed
+  Population:          Extremely High - Dense urban core
+  Leadership:          Absolute Monarchy
+  Law Enforcement:     Army garrison
+  Attitude:            Professional
+  Crime Rate:          Very High
+  Wealth:              Extremely Wealthy
+
+REGIONAL INFLUENCE
+------------------------------------------------------------------------------------------
+  Regions Governed:    6
+
+DISTRICTS
+------------------------------------------------------------------------------------------
+    - Dragonsoul Shade: Large
+    - Military Ward: Small, Rich
+    - Fargate: Medium
+    - Cherry Road: Medium
+    - Forest Mile: Medium, Poor
+    - Western Moonlight: Medium
+    - Frosthill Quarter: Small, Poor
+    - Southern Slums: Medium, Poor
+
+MAP
+------------------------------------------------------------------------------------------
+    Walls: yes
+    River: yes
+    Open water: no
+    Noble estates: 14
+    Merchant houses: 13
+    Craftsman workshops: 77
+    Common houses: 502
+    Temples: 1
+    Taverns: 2
+    Inns: 4
+    Markets: 5
+    Guardhouses: 3
+    Administrative buildings: 1
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (22):
+    - Armor Smith (in Fargate)
+    - Baker (in Dragonsoul Shade)
+    - Bank (in Cherry Road)
+    - Blacksmith (in Frosthill Quarter)
+    - Butcher (in Dragonsoul Shade)
+    - Carpenter (in Southern Slums)
+    - Herbalist (in Forest Mile)
+    - Inn (in Forest Mile)
+    - Jeweler (in Dragonsoul Shade)
+    - Leatherworker (in Southern Slums)
+    - Library (in Fargate)
+    - Mason (in Southern Slums)
+    - Potter (in Fargate)
+    - Scribe (in Fargate)
+    - Stables (in Western Moonlight)
+    - Tailor (in Cherry Road)
+    - Tavern (in Military Ward)
+    - Tinker (in Dragonsoul Shade)
+    - Weaver (in Dragonsoul Shade)
+    - Alchemist (in Forest Mile)
+    - Mage Shop (in Military Ward)
+    - Artificer (in Dragonsoul Shade)
+
+  Services (11):
+    - Grand Inns (in Dragonsoul Shade)
+    - Stables (in Western Moonlight)
+    - Master Healers (in Dragonsoul Shade)
+    - Banking Houses (in Dragonsoul Shade)
+    - Blacksmiths (in Dragonsoul Shade)
+    - Guard Companies (in Fargate)
+    - Information Network
+    - Caravan Master (in Cherry Road)
+    - Mages Guild (in Frosthill Quarter)
+    - Thieves Den (in Fargate)
+    - Scholars
+
+  Worship Places (1):
+    - Grand Cathedral (in Dragonsoul Shade)
+
+  Landmarks (8):
+    - Theater
+    - Monument District
+    - Museum
+    - Great Library
+    - Academy
+    - University
+    - Grand Palace
+    - Central Temple
+
+  Government Buildings (1):
+    - Royal Palace
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Patient Shuttle (Carpenter, in Southern Slums)
+      A chorus of ticking, tapping and filing is audible long before the shop comes into sight.
+      The maker once repaired a precious object so well that its keeper refused to believe it had ever been broken, and demanded a refund.
+    - The Hungry Kettle (Tavern, in Military Ward)
+      The tavern keeper rings a cracked bell once for every stranger who walks in.
+      Every first evening of the year a pot is left outside the door for whoever has walked the farthest, and the pot has never come back empty.
+    - The Hidden Moth (Mage Shop, in Military Ward)
+      Shelves of bottled lightning, each in a jar with a cork stopper, hum faintly in a row.
+      A bell in the attic is said to ring only for lies told to the house itself, and it has not rung in years, which worries everyone.
+    - The Last Heron (Grand Inns, in Dragonsoul Shade)
+      The roof is covered in moss so thick that sparrows nest in it, and their chatter is part of every morning.
+      A lantern sometimes moves along the corridor at night with nobody holding it, and guests are told not to bar their doors against it.
+    - The Ringing Ember (Blacksmiths, in Dragonsoul Shade)
+      A fine layer of iron dust coats everything, and every visitor leaves with a faint rust-coloured outline of their hand on the doorpost.
+      An order for a thousand nails was placed by a stranger who paid in advance and never came back; the nails are stacked in the loft, counted and recounted.
+    - Cathedral of the Forgotten Stone (Grand Cathedral, in Dragonsoul Shade)
+      The door handle is a ring in the shape of a snake biting its own tail, and it is cold even in summer.
+      In a dry year the faithful prayed for a week without rest, and the first drops fell in the very hour the youngest of them fell asleep.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Korvan Doremar, duke (man, 33 years): rules
+      Military Ward
+      bows slightly to every low doorway; wants to have a bridge built that joins two halves of the land
+    - Kelver Volfmar, garrison colonel (man, 38 years): keeps order
+      Fargate
+      tests every rope, every stair and every bridge before trusting it; wants to give a green recruit the courage that nobody gave him
+    - Aurelo Karravin, dean (man, 66 years): leads worship
+      The Cathedral of the Forgotten Stone; Southern Slums
+      raises his chin a little with every lie, and a little more with every truth; wants to know for certain whether a story heard long ago was true
+    - Brandel Dalbrek, joiner (man, 35 years): runs a place
+      The Patient Shuttle; Southern Slums
+      shakes every customer's hand with a different grip, to see who notices; wants to get back a loan that was given with a handshake
+    - Herlan Urdmoor, tavern keeper (man, 62 years): runs a place
+      The Hungry Kettle; Dragonsoul Shade
+      tastes the air before a storm and tells everyone what it tastes of; wants to find somebody to share the quiet evenings with
+    - Hilmar Elmoor, mage (man, 58 years): runs a place
+      The Hidden Moth; Dragonsoul Shade
+      sweeps the floor with a glance before stepping into any room; wants to see a fair judgement given in a dispute over a boundary
+    - Teodor Jarvane, steward (man, 55 years): runs a place
+      The Last Heron; Frosthill Quarter
+      tells newcomers the tallest tale in the region and watches whether they believe it; wants to watch an old rival fail, politely
+    - Leona Skarmoor, farrier (woman, 33 years): runs a place
+      The Ringing Ember; Forest Mile
+      can name the origin of any cloth, spice or timber with a sniff; wants to win the trust of the hardest client around
+    - Lucenne Trebmar, wealthy merchant (woman, 60 years): informal leader
+      Western Moonlight
+      rings a bell when somebody enters and again when somebody leaves, "to keep the tally"; wants to get paid on the first day instead of the fifth
+    - Brisel Calvern, advocate (woman, 40 years): informal leader
+      Military Ward
+      presses a leaf from every walk and keeps them in a sack; wants to make a bouquet that tells a whole story
+    - Serafel Vendrake, public scribe (woman, 37 years): informal leader
+      Cherry Road
+      tells the same riddle all year and refuses to give the answer; wants to make a stand over something small and win
+    - Rilan Rusmoor, disgraced priest (man, 57 years): informal leader
+      Forest Mile
+      visits the same spot on the hill every dusk and says nothing of it; wants to go a whole year without owing a favour to anyone
+    - Osmund Brismar, sellsword captain (man, 48 years): informal leader
+      Frosthill Quarter
+      cannot walk in step with anyone but a former comrade; wants to settle an old score from a past campaign
+    - Orlan Ivanmar, old beggar (man, 59 years): informal leader
+      Southern Slums
+      believes the third attempt is always the lucky one and lets the first two fail on purpose; wants to see clearly again, at least for one day
+    - Esmera Selmoor, fixer (woman, 33 years): informal leader
+      Forest Mile
+      carries a pouch of dried lavender and sniffs it before every difficult meeting; wants to see two stubborn neighbours finally share a well
+    - Ivonne Edmoor, younger daughter of a great house (woman, 34 years): informal leader
+      Cherry Road
+      promises everything and delivers a little of it, always handsomely wrapped; wants to skate across the frozen lake from shore to shore
+    - Harlan Nordrake, master craftsman (man, 47 years): informal leader
+      Western Moonlight
+      keeps a feather from the first bird heard each year; wants to look at an old wound without wincing
+    - Lavenne Brismar, carter (woman, 44 years): informal leader
+      Frosthill Quarter
+      has a laugh that can be heard from very far away; wants to become the person that everyone asks for the right price
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Doremar (noble) - Military Ward
+        Korvan Doremar, 33: head of the family
+        Fabrel Doremar, 63: mother
+    - Volfmar (noble) - Fargate
+        Kelver Volfmar, 38: head of the family
+        Salvine Volfmar, 33: sister
+    - Karravin (common) - Southern Slums
+        Aurelo Karravin, 66: head of the family
+        Kalvira Karravin, 67: wife
+        Isendra Karravin, 47: daughter
+        Renvar Karravin, 31: son
+    - Dalbrek (craft) - Southern Slums
+        Brandel Dalbrek, 35: head of the family
+        Gerda Dalbrek, 65: mother
+    - Urdmoor (common) - Dragonsoul Shade
+        Herlan Urdmoor, 62: head of the family
+        was promised to someone who left, and has looked for nobody since
+    - Elmoor (merchant) - Dragonsoul Shade
+        Hilmar Elmoor, 58: head of the family
+        Salmar Elmoor, 37: son
+    - Jarvane (craft) - Frosthill Quarter
+        Teodor Jarvane, 55: head of the family
+        Telvira Jarvane, 76: mother
+    - Skarmoor (craft) - Forest Mile
+        Leona Skarmoor, 33: head of the family
+        Benric Skarmoor, 37: husband
+        Soraya Skarmoor, 17: daughter
+        Fenna Skarmoor, 13: daughter
+        Maelis Skarmoor, 8: daughter
+    - Trebmar (merchant) - Western Moonlight
+        Lucenne Trebmar, 60: head of the family
+        never had children, and the house has grown quiet around her
+    - Calvern (merchant) - Military Ward
+        Brisel Calvern, 40: head of the family
+        Belmar Calvern, 35: husband
+    - Vendrake (common) - Cherry Road
+        Serafel Vendrake, 37: head of the family
+        Ralvik Vendrake, 42: husband
+    - Rusmoor (poor) - Forest Mile
+        Rilan Rusmoor, 57: head of the family
+        Marvela Rusmoor, 19: daughter
+    - Brismar (common) - Frosthill Quarter
+        Osmund Brismar, 48: head of the family
+        Lavenne Brismar, 44: wife
+        Rurik Brismar, 22: son
+    - Ivanmar (poor) - Southern Slums
+        Orlan Ivanmar, 59: head of the family
+        is the last of his line here and keeps the old house open
+    - Selmoor (poor) - Forest Mile
+        Esmera Selmoor, 33: head of the family
+        Anselm Selmoor, 33: husband
+        Gorvan Selmoor, 5: son
+    - Edmoor (noble) - Cherry Road
+        Ivonne Edmoor, 34: head of the family
+        Stellan Edmoor, 38: husband
+    - Nordrake (craft) - Western Moonlight
+        Harlan Nordrake, 47: head of the family
+        Valdric Nordrake, 46: husband
+        Jorel Nordrake, 28: son
+        Branko Nordrake, 20: son
+        Helmer Nordrake, 7: son
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Order of the Broken Axle (fellowship of carters; influence 4 of 5): led by Lavenne Brismar
+      Aim: set a limit on how much a cart may carry
+    - The Brothers of the Seventh Hour (brotherhood of watchmen; influence 4 of 5): led by Kelver Volfmar
+      Aim: protect the one witness who saw the crime and now fears for the family
+    - The Grey Lens (circle of scholars; influence 3 of 5): led by Hilmar Elmoor
+      Aim: introduce a single system of weights taught in every school
+    - The Brotherhood of the Blotted Page (fellowship of public scribes; influence 3 of 5): led by Serafel Vendrake
+      Members: Brisel Calvern
+      Aim: gain a permanent place in the square for their desks
+    - The Pilgrim's Rest (brotherhood of pilgrims' hosts; influence 2 of 5): led by Herlan Urdmoor
+      Members: Aurelo Karravin
+      Aim: give a bed and a meal to every pilgrim who walks the holy road
+    - The Red Awl (guild of craftsfolk; influence 2 of 5): led by Teodor Jarvane
+      Members: Harlan Nordrake
+      Aim: keep young masters from leaving for richer towns
+    - The Red Coin (company of merchants; influence 2 of 5): led by Brandel Dalbrek
+      Members: Lucenne Trebmar, Brisel Calvern
+      Aim: give to the poor on the holy days so that the temple speaks well of the trade
+    - Red Nell's Crew (gang of street youths; influence 1 of 5): led by Orlan Ivanmar
+      Members: Harlan Nordrake
+      Aim: keep a lookout post on the highest roof from which the whole lane can be seen
+    - The Old Fan (party of the court; influence 5 of 5): led by Korvan Doremar
+      Members: Ivonne Edmoor
+      Aim: be granted the lands of a family that has fallen from favour
+    - The Patient Cobblestone (league of burghers; influence 1 of 5): led by Osmund Brismar
+      Members: Ivonne Edmoor
+      Aim: get the tax on trade split fairly between the large and the small shops
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Old grudge: The Brothers of the Seventh Hour - The Red Awl
+    - Old grudge: The Brotherhood of the Blotted Page - The Grey Lens
+    - Old grudge: The Patient Cobblestone - The Red Coin
+    - Rivalry: Harlan Nordrake - Rilan Rusmoor
+    - Debt: Brandel Dalbrek > The Brotherhood of the Blotted Page
+    - Old grudge: Brisel Calvern - Orlan Ivanmar
+    - Rivalry: The Grey Lens - Teodor Jarvane
+    - Debt: Serafel Vendrake > Osmund Brismar
+    - Rivalry: Aurelo Karravin - Ivonne Edmoor
+    - Alliance: Leona Skarmoor - Lucenne Trebmar
+    - Old grudge: Hilmar Elmoor - Kelver Volfmar
+    - Debt: Esmera Selmoor > Lucenne Trebmar
+    - Rivalry: Korvan Doremar - Leona Skarmoor
+    - Old grudge: The Grey Lens - The Patient Cobblestone
+    - Debt: Herlan Urdmoor > Lucenne Trebmar
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Capital: Moonlight
+
+LOCATION: River Crossing
+AGE: Ancient
+GOVERNMENT: Absolute Monarchy
+SIZE: Huge Imperial City
+SPECIALTY: Cultural Center - Arts & learning
+REGIONAL INFLUENCE: Governs 6 regions
+
+This enormous capital serves as the administrative and cultural center of a vast realm. The city combines governance infrastructure with grand architecture and extensive commerce.
+
+GOVERNMENT BUILDINGS:
+Royal Palace
+
+MAJOR LANDMARKS:
+Theater, Monument District, Museum, Great Library, Academy, University, Grand Palace, Central Temple
+
+A wall rings Moonlight. It holds plenty of markets, a few merchant houses and a good many workshops. On top of that, it holds three guardhouses, a single administrative building and noble estates in many quarters.
+
+DISTRICTS:
+Dragonsoul Shade has a bit of everything, and nobody agrees what it is for; 515 people live there. In this district stands The Last Heron. Another place here is The Ringing Ember. You will also find the Cathedral of the Forgotten Stone here.
+
+Military Ward, home to 67 people, never runs short of ink, paper or wax. The Hungry Kettle is here. You will also find The Hidden Moth here.
+
+Fargate is hard to describe in a word; it is home to 290 people.
+
+Cherry Road, home to 349 people, is where trades, homes and taverns share a wall.
+
+Forest Mile has a little of everything and not much money; it has 143 inhabitants.
+
+Western Moonlight, home to 308 people, has a crowd at every corner and a story behind every door.
+
+Frosthill Quarter has a trade on every corner and a coin in no pocket; 60 people live there.
+
+Southern Slums, home to 267 people, counts its blessings on one hand. The Patient Shuttle can be found here.
+
+COMMUNITY:
+- Visitor Flow: Extreme - International pilgrimage
+- Demographics: Very Mixed
+- Population Density: Extremely High - Dense urban core
+- Law Enforcement: Army garrison
+- Crime Rate: Very High
+- Wealth: Extremely Wealthy
+- Attitude: Professional
+
+COMMERCE & SERVICES:
+Shops & Traders: Armor Smith, Baker, Bank, Blacksmith, Butcher, Carpenter, Herbalist, Inn, Jeweler, Leatherworker, Library, Mason, Potter, Scribe, Stables, Tailor, Tavern, Tinker, Weaver, Alchemist, Mage Shop, Artificer
+Services: Grand Inns, Stables, Master Healers, Banking Houses, Blacksmiths, Guard Companies, Information Network, Caravan Master, Mages Guild, Thieves Den, Scholars
+Worship Sites: Grand Cathedral
+
+NOTABLE PLACES:
+The Patient Shuttle is a carpenter's workshop. It is found in Southern Slums. A chorus of ticking, tapping and filing is audible long before the shop comes into sight. The maker once repaired a precious object so well that its keeper refused to believe it had ever been broken, and demanded a refund.
+
+Among the places to know is The Hungry Kettle, a tavern. It is to be found in Military Ward. The tavern keeper rings a cracked bell once for every stranger who walks in. Every first evening of the year a pot is left outside the door for whoever has walked the farthest, and the pot has never come back empty.
+
+A mage's shop goes by the name of The Hidden Moth. Its place is in Military Ward. Shelves of bottled lightning, each in a jar with a cork stopper, hum faintly in a row. A bell in the attic is said to ring only for lies told to the house itself, and it has not rung in years, which worries everyone.
+
+Visitors will hear of The Last Heron, a grand inn. It is set in Dragonsoul Shade. The roof is covered in moss so thick that sparrows nest in it, and their chatter is part of every morning. A lantern sometimes moves along the corridor at night with nobody holding it, and guests are told not to bar their doors against it.
+
+Nor should The Ringing Ember, a smithy, be forgotten. It stands in Dragonsoul Shade. A fine layer of iron dust coats everything, and every visitor leaves with a faint rust-coloured outline of their hand on the doorpost. An order for a thousand nails was placed by a stranger who paid in advance and never came back; the nails are stacked in the loft, counted and recounted.
+
+Prayers are offered at the Cathedral of the Forgotten Stone. Dragonsoul Shade is where it stands. The door handle is a ring in the shape of a snake biting its own tail, and it is cold even in summer. In a dry year the faithful prayed for a week without rest, and the first drops fell in the very hour the youngest of them fell asleep.
+
+PEOPLE:
+Korvan Doremar, a man in his early thirties, is the duke who answers for Moonlight. He is determined to have a bridge built that joins two halves of the land. One learns quickly that he bows slightly to every low doorway. He keeps his home in Military Ward with his mother. The Doremar family are of noble stock.
+
+At 38, Kelver Volfmar enforces the peace of Moonlight as a garrison colonel. He comes from the Volfmar family, of noble stock, and shares a home with his sister. He is, above all, someone who tests every rope, every stair and every bridge before trusting it. He dreams of the day he can give a green recruit the courage that nobody gave him.
+
+Among those who matter here is Aurelo Karravin, 66, who is a dean at the Cathedral of the Forgotten Stone, and leads the worship there. There is one thing to know: he raises his chin a little with every lie, and a little more with every truth. What he wants most is to know for certain whether a story heard long ago was true. He lives in Southern Slums with his wife and two children, as part of the Karravin family, common folk.
+
+Brandel Dalbrek has charge of The Patient Shuttle as a joiner. He is a man in his mid-thirties. It is said of him that he shakes every customer's hand with a different grip, to see who notices. He comes of the Dalbrek family, craftsfolk, and shares his table with his mother. Sooner or later, he intends to get back a loan that was given with a handshake.
+
+Herlan Urdmoor keeps The Hungry Kettle as a tavern keeper, and is 62 years old. He longs to find somebody to share the quiet evenings with. His family name is Urdmoor, and they are common folk. He was promised to someone who left, and has looked for nobody since. His home is in Dragonsoul Shade. He tastes the air before a storm and tells everyone what it tastes of.
+
+Hilmar Elmoor, aged 58, is the mage of The Hidden Moth. He wants to see a fair judgement given in a dispute over a boundary. Everyone who deals with him learns that he sweeps the floor with a glance before stepping into any room. He is one of the Elmoor family, merchants. He lives with a 37-year-old son.
+
+Here lives Teodor Jarvane, 55, who is a steward and runs The Last Heron. The first thing you notice is that he tells newcomers the tallest tale in the region and watches whether they believe it. He has made up his mind to watch an old rival fail, politely. The Jarvane family, craftsfolk, is his own, and he has his mother under his roof in Frosthill Quarter.
+
+Leona Skarmoor, 33, spends her days at The Ringing Ember as a farrier. She shares a roof with her husband and three daughters: the Skarmoor family, craftsfolk. She hopes to win the trust of the hardest client around. Those who meet her notice that she can name the origin of any cloth, spice or timber with a sniff.
+
+Lucenne Trebmar has no office in Moonlight, yet as a wealthy merchant is the one people turn to. She has lived 60 years. People say that she rings a bell when somebody enters and again when somebody leaves, "to keep the tally". She belongs to the Trebmar family, merchants. She never had children, and the house has grown quiet around her. Her home is in Western Moonlight. She lives in hope of being able to get paid on the first day instead of the fifth.
+
+Brisel Calvern has seen 40 winters, and has no official say in Moonlight, but as an advocate her word carries. She would give a great deal to make a bouquet that tells a whole story. She is the sort who presses a leaf from every walk and keeps them in a sack. She belongs to the Calvern family, merchants, and keeps a household with her husband.
+
+Serafel Vendrake is a woman in her late thirties, and wears no title in Moonlight, yet as a public scribe speaks for many. She was born into the Vendrake family, common folk, and lives in Cherry Road with her husband. She is someone who tells the same riddle all year and refuses to give the answer. More than anything, she wants to make a stand over something small and win.
+
+Rilan Rusmoor (57) holds no title in Moonlight, but as a disgraced priest is the one people listen to. Nobody doubts that he visits the same spot on the hill every dusk and says nothing of it. He would like nothing better than to go a whole year without owing a favour to anyone. His people, the Rusmoor family, are people of little means. At home he has a 19-year-old daughter.
+
+It is worth asking after Osmund Brismar, a man in his late forties, who holds no rank in Moonlight, but as a sellsword captain is heeded all the same. It is hard to miss that he cannot walk in step with anyone but a former comrade. He keeps his home in Frosthill Quarter with his wife and a 22-year-old son. The Brismar family are common folk. He is looking for a way to settle an old score from a past campaign.
+
+Orlan Ivanmar, a man in his late fifties, holds no office in Moonlight, though as an old beggar he is often asked for advice. He means to see clearly again, at least for one day. His people, the Ivanmar family, are people of little means. He is the last of his line here and keeps the old house open. One learns quickly that he believes the third attempt is always the lucky one and lets the first two fail on purpose.
+
+At 33, Esmera Selmoor has no office in Moonlight, yet as a fixer is the one people turn to. She is determined to see two stubborn neighbours finally share a well. She is, above all, someone who carries a pouch of dried lavender and sniffs it before every difficult meeting. She lives in Forest Mile with her husband and a 5-year-old son, as part of the Selmoor family, people of little means.
+
+Among those who matter here is Ivonne Edmoor, 34, who has no official say in Moonlight, but as a younger daughter of a great house her word carries. There is one thing to know: she promises everything and delivers a little of it, always handsomely wrapped. She dreams of the day she can skate across the frozen lake from shore to shore. She comes of the Edmoor family, of noble stock, and shares her table with her husband.
+
+Harlan Nordrake wears no title in Moonlight, yet as a master craftsman speaks for many. He is a man in his late forties. He leads the Nordrake family, craftsfolk, and lives in Western Moonlight with his husband and three sons. What he wants most is to look at an old wound without wincing. It is said of him that he keeps a feather from the first bird heard each year.
+
+Lavenne Brismar holds no title in Moonlight, but as a carter is the one people listen to, and is 44 years old. She has a laugh that can be heard from very far away. She is the wife of Osmund Brismar, who heads the Brismar family. Sooner or later, she intends to become the person that everyone asks for the right price.
+
+FACTIONS:
+The Order of the Broken Axle is a fellowship of carters. Its head is Lavenne Brismar, a carter. It has set itself to set a limit on how much a cart may carry. Its word reaches well beyond its own door.
+
+The head of The Brothers of the Seventh Hour, a brotherhood of watchmen, is Kelver Volfmar, a garrison colonel. It is listened to in most of the streets. These days it is busy trying to protect the one witness who saw the crime and now fears for the family. The founders of The Brothers of the Seventh Hour and The Red Awl quarrelled over a bell, and it was never hung.
+
+The Grey Lens is a circle of scholars, led by Hilmar Elmoor, a mage. In the open, it is trying to introduce a single system of weights taught in every school. It cannot be left out, though it does not take the lead. The Brotherhood of the Blotted Page has not forgiven The Grey Lens for a sentence on one of its members that The Grey Lens could have softened. The Grey Lens asked its members to buy nothing from Teodor Jarvane, and some still do by night. The Grey Lens teaches its young that The Patient Cobblestone played it false, and The Patient Cobblestone teaches the same about The Grey Lens.
+
+The Brotherhood of the Blotted Page is a fellowship of public scribes. At its head is Serafel Vendrake, a public scribe. It carries some weight in the settlement. It intends to gain a permanent place in the square for their desks. It counts Brisel Calvern among its members. The Brotherhood of the Blotted Page bought Brandel Dalbrek new tools after a fire, and Brandel Dalbrek repays it out of every job.
+
+The Pilgrim's Rest, a brotherhood of pilgrims' hosts, is headed by Herlan Urdmoor, a tavern keeper. It is heard now and then, and seldom obeyed. It can count on Aurelo Karravin. Its declared aim is to give a bed and a meal to every pilgrim who walks the holy road.
+
+Teodor Jarvane, a steward, leads The Red Awl, a guild of craftsfolk. Harlan Nordrake is among its members. It wants to keep young masters from leaving for richer towns. Some listen when it speaks, though most do not.
+
+Brandel Dalbrek, a joiner, speaks for The Red Coin, a company of merchants. Its aim is to give to the poor on the holy days so that the temple speaks well of the trade. It can count on Lucenne Trebmar and Brisel Calvern. It is small, but it is not ignored. The Patient Cobblestone and The Red Coin disagree over which side broke a truce that held for ten years.
+
+Red Nell's Crew is a gang of street youths run by Orlan Ivanmar, an old beggar. Its stated purpose is to keep a lookout post on the highest roof from which the whole lane can be seen. It is easy to overlook. Also in its ranks is Harlan Nordrake.
+
+The Old Fan, a party of the court, takes its lead from Korvan Doremar, a duke. Others here bend to it, or look for ways around its power. Its people are working to be granted the lands of a family that has fallen from favour. Ivonne Edmoor is one of its people.
+
+The Patient Cobblestone is a league of burghers, and its leader is Osmund Brismar, a sellsword captain. It has Ivonne Edmoor among its own. It hopes to get the tax on trade split fairly between the large and the small shops. It barely makes itself felt here.
+
+Some ties between neighbours are common knowledge. Harlan Nordrake and Rilan Rusmoor trained under the same teacher, and each claims to have got more out of it. Orlan Ivanmar refused to honour the last wish of Brisel Calvern's mother. Serafel Vendrake owes Osmund Brismar a day's work for every day that Osmund Brismar covered a post during an illness. Aurelo Karravin and Ivonne Edmoor were equals until one of them prospered, and they have not been since. Leona Skarmoor and Lucenne Trebmar brought in a neighbour's last sheaves by moonlight, and the only pay was thanks. Kelver Volfmar won a prize that Hilmar Elmoor had trained for a whole year to win. Esmera Selmoor owes Lucenne Trebmar a cartload of firewood from the winter when her own ran out. Korvan Doremar and Leona Skarmoor want the same customers and have said so in public. Lucenne Trebmar paid off the creditors of Herlan Urdmoor, who now owes the money to Lucenne Trebmar alone.
+
+RUMOURS:
+1. A traveller paid for a room at The Last Heron with a ring that is too fine for the clothes, and has not been seen since.
+2. Every week a candle is lit at the Cathedral of the Forgotten Stone for a person nobody in the congregation has ever heard of, and never by the same hand.
+3. They say the academy's endowment has been invested in something nobody will name, and that the treasurer smiles too much.
+4. Somebody has been measuring the doors of every workshop.
+5. The Grey Lens has begun to teach reading to children for nothing.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The ring was taken from a drowned heir and the traveller is an impostor who has fled to avoid being unmasked. The true heir's family is looking for the ring and will pay generously. The impostor's trail leads along the east road.
+2. The name is that of a child declared dead by a family to keep an inheritance. The servants of the house light the candle out of guilt, one at a time, and the child lives in a distant orphanage under another name. Find the child before the family hears of the candles, or expose the family.
+3. The treasurer has lent the money to a risky trading venture, believing he can recover it before the audit. The venture is failing. If he is confronted, he may panic and flee with what is left. A calm intervention could rescue part of the funds.
+4. The Red Awl, led by Teodor Jarvane, wants to keep young masters from leaving for richer towns, and it goes about it by starving a defiant workshop of materials and customers. The Red Awl is drawing up a register of who is big enough to be taxed and who can be swallowed. The measurer is an honest clerk who does not know the purpose. Befriend the clerk and you can read the register.
+5. Hilmar Elmoor runs The Grey Lens, whose aim is to introduce a single system of weights taught in every school. Its way of going about it is casting horoscopes that are kinder to its patrons. It wants a generation that reads its writings, an investment over many years. There is a hidden condition: each pupil must copy a text every year. The copies are what The Grey Lens really wants.
+
+SECRETS:
+- Korvan Doremar (duke): Knows of a flaw in a bridge that many cross every day, and fears to say so.
+- Kelver Volfmar (garrison colonel): Once ran from a skirmish and was recorded as a hero, because the record was wrong.
+- Aurelo Karravin (dean): Has stolen small things all his life, none of them valuable, none of them returned.
+- Brandel Dalbrek (joiner): Has been sleeping in the kitchen for a year, because of what lies in the bedroom wall.
+- Herlan Urdmoor (tavern keeper): Has bought up the debts of a neighbour and will let them stand while the neighbour stays loyal.
+- Hilmar Elmoor (mage): Dines weekly with the enemies of the one who pays his wages, and calls it listening.
+- Teodor Jarvane (steward): Shows a friendly face to those who would be hurt to know what he says behind their backs.
+- Leona Skarmoor (farrier): Let a loved one believe that she was the cause of a quarrel that she started.
+- Lucenne Trebmar (wealthy merchant): Has money from a source she will not name.
+- Brisel Calvern (advocate): Is protected by a friend in high places who owes her one old favour.
+- Serafel Vendrake (public scribe): Was somebody else in another place, a mercenary who put down the blade for good and would rather not be found.
+- Rilan Rusmoor (disgraced priest): Bricked up a window one night and has never explained why, even to those of the house.
+- Osmund Brismar (sellsword captain): Broke ranks once to save a stranger and was flogged for it, and would do it again.
+- Orlan Ivanmar (old beggar): Knows the recipe for a dye, a poison or a bread — and which of the three is a secret.
+- Esmera Selmoor (fixer): Buys fish from a poacher and sells it as the catch of a licensed boat.
+- Ivonne Edmoor (younger daughter of a great house): Saved a life once and never told anyone because of what it cost.
+- Harlan Nordrake (master craftsman): Cannot refuse a request from a certain person and has been used by that person ever since.
+- Lavenne Brismar (carter): Sells maps of a safe road that goes by a robbers' camp, and takes a share from the robbers.
+
+FACTIONS AT WORK:
+- The Order of the Broken Axle: works by sending the loudest carter to argue with the merchants. Influence 4 of 5.
+- The Brothers of the Seventh Hour: works by standing a double watch at the doors of a house where a feud is brewing. Influence 4 of 5.
+- The Grey Lens: works by casting horoscopes that are kinder to its patrons. Influence 3 of 5.
+- The Brotherhood of the Blotted Page: works by wearing a small ink-stained apron as the sign of the trade. Influence 3 of 5.
+- The Nameless Teachers (hidden: a band of heretics), led by Rilan Rusmoor with Aurelo Karravin. It wants to hide a fugitive preacher from the temple's officers. It works by keeping a list of the questions the priests dread. Influence 3 of 5.
+- The Pilgrim's Rest: works by pointing out the road and its dangers on a rough map. Influence 2 of 5.
+- The Red Awl: works by starving a defiant workshop of materials and customers. Influence 2 of 5.
+- The Old Rat (hidden: a band of criminals), led by Leona Skarmoor. It wants to blackmail a respectable person with a secret that was bought. It works by never taking more from one house than it can bear. Influence 4 of 5.
+- The Red Coin: works by paying the guards of the market to look elsewhere. Influence 2 of 5.
+- The Muffled Hooves (hidden: a ring of smugglers), led by Esmera Selmoor with Lucenne Trebmar. It wants to protect a widow whose husband died on a run. It works by moving everything at once on the night of a great feast. Influence 1 of 5.
+- Red Nell's Crew: works by trading favours with the carters, the porters and the lamp lighters. Influence 1 of 5.
+- The Old Fan: works by sponsoring a feast and counting who does not come. Influence 5 of 5.
+- The Patient Cobblestone: works by lending to the artisans at a rate they can bear and no more. Influence 1 of 5.
+
+SECRET RELATIONS:
+- Debt: Red Nell's Crew borrowed three of the best members of The Order of the Broken Axle for a season and has not paid their wages.
+- Old grudge: The Nameless Teachers has never forgiven The Old Fan for a night when it was left to face the trouble without help.
+- Alliance: The Old Rat and The Pilgrim's Rest joined forces to win a contract too large for either group, and have never said who contributed more.
+- Alliance: The Brothers of the Seventh Hour and The Muffled Hooves keep each other's goods dry and safe when the roads are bad.
+- Rivalry: Lavenne Brismar reported a short measure at a stall of The Old Rat, and the fine split its members.
+- Old grudge: Herlan Urdmoor still crosses the street to avoid Korvan Doremar, after twenty years.
+
+==========================================================================================

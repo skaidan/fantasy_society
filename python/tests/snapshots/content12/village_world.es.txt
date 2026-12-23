@@ -1,0 +1,278 @@
+==========================================================================================
+                                    ENCLAVE: Underhill
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Pueblo
+  Semilla:                   12005
+  Contenido:                 12
+  Ubicación:                 Costa - Cerca del agua y del comercio marítimo
+  Tamaño:                    Diminuto
+  Antigüedad:                Reciente
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Pesca - Recursos acuáticos
+  Afluencia de visitantes:   Muy baja - Aislamiento remoto
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Mayormente homogénea - Reparto 80/20
+  Densidad de población:     Muy dispersa
+  Liderazgo:                 Anciano hereditario
+  Fuerzas del orden:         Milicia
+  Actitud:                   Amistosa - Acogedora
+  Delincuencia:              Moderada - Delincuencia media
+  Riqueza:                   Media
+
+ADVERSIDADES
+------------------------------------------------------------------------------------------
+    - Conflicto - Disputas internas (gravedad moderada)
+    - Conflicto - Disputas internas (gravedad moderada)
+
+DISTRITOS
+------------------------------------------------------------------------------------------
+    - Green Mire: población mediana, carácter acomodado
+    - Fortress: población pequeña, carácter acomodado
+    - Iron Court: población grande, carácter acomodado
+    - Downkey Water: población grande, carácter acomodado
+    - Wine Shade: población grande
+    - Cherry Fair: población pequeña
+    - Low Pass: población pequeña, carácter humilde
+    - Greyway Road: población mediana
+    - West Underhill: población grande, carácter humilde
+    - North Docks: población pequeña
+    - Deep Docks: población pequeña
+    - The Forge: población mediana
+    - North Docks: población mediana, carácter humilde
+    - Noon Docks: población mediana, carácter humilde
+    - Blue Bank: población grande
+
+MAPA
+------------------------------------------------------------------------------------------
+    Murallas: sí
+    Río: sí
+    Agua abierta: sí
+    Casas señoriales: 24
+    Casas mercantiles: 123
+    Talleres de oficio: 557
+    Casas del común: 4068
+    Templos: 12
+    Tabernas: 15
+    Posadas: 14
+    Mercados: 18
+    Puestos de guardia: 18
+    Edificios administrativos: 12
+
+MUNDO
+------------------------------------------------------------------------------------------
+    Grupo del burgo: city
+    Estado: Blesian Empire
+    Forma de gobierno: monarquía (Empire)
+    Provincia: Condica County
+    Cultura: Romian
+    Religión: Romian Beliefs (Folk, Shamanism)
+    Deidad: Lepidus, The Teal Antelope
+    Bioma: selva templada
+    Vecinos: Flubuz (buenas relaciones); Shas'nek (recelo); Rhaesh Mahrisi (guerra); Runjord (rivalidad); Vicia (recelo)
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (3):
+    - Herrero (en North Docks)
+    - Alquimista (en Green Mire)
+    - Calderero (en Wine Shade)
+
+  Servicios (1):
+    - Herborista (en Low Pass)
+
+  Lugares de culto (2):
+    - Arboleda sagrada (en Downkey Water)
+    - Templo (en Downkey Water)
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - El Caldero Inquieto (Alquimista, en Green Mire)
+      Un gato con un leve resplandor en el pelo duerme en el estante más cálido y nadie lo molesta.
+      Se dice que el sótano es más grande que la casa, y que cada persona cuenta los peldaños de distinta manera.
+    - El Tejo Alto (Arboleda sagrada, en Downkey Water)
+      Los rayos de sol solo llegan al suelo en tres sitios, y cada uno está señalado con una piedra plana.
+      Un anillo perdido apareció años después incrustado en una rama, y quien lo perdió prefirió dejarlo allí. Sus guardianes siguen Romian Beliefs, que venera a Lepidus, The Teal Antelope.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Rovena Dalbrek, anciana del clan (mujer, 68 años): gobierna
+      Low Pass
+      está segura de que todo el mundo prepara en secreto una sorpresa; quiere corregir una norma injusta sin admitir que lo era
+    - Benna Orsmoor, jefa de la leva (mujer, 51 años): mantiene el orden
+      Low Pass
+      toca la pared en cada esquina, para sentir el calor del día; quiere enseñar a un amigo terco las reglas de un juego y ganar la primera partida
+    - Velissa Ovenmoor, druidesa (mujer, 73 años): dirige el culto
+      El Tejo Alto; The Forge
+      canta bajito a una planta del altar, que florece; quiere plantar cara a un matón sin levantar la voz
+    - Bartol Ilbrake, alquimista (hombre, 63 años): lleva un lugar
+      El Caldero Inquieto; North Docks
+      se cree toda historia de mala suerte y da algo a cada una; quiere quedarse despierto hasta que se vaya el último invitado
+    - Tarvin Yorrimar, predicador callejero (hombre, 48 años): líder informal
+      Low Pass
+      lleva un anillo colgado de un cordón al cuello, no en el dedo; quiere terminar una obra de devoción que otros abandonaron
+    - Roderic Aspendrake, carretero (hombre, 50 años): líder informal
+      Greyway Road
+      levanta dos dedos ante todo el que pasa, lo conozca o no; quiere encontrar un banco a la sombra de un árbol que plantó él
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Dalbrek (corriente) - Low Pass
+        Rovena Dalbrek, 68: cabeza de familia
+        Harlan Dalbrek, 67: esposo
+        Anselm Dalbrek, 87: padre
+        Barrel Dalbrek, 27: hijo
+    - Orsmoor (corriente) - Low Pass
+        Benna Orsmoor, 51: cabeza de familia
+        manda lo que gana a unos hijos que se establecieron lejos
+    - Ovenmoor (artesana) - The Forge
+        Velissa Ovenmoor, 73: cabeza de familia
+        Amelin Ovenmoor, 89: madre
+    - Ilbrake (artesana) - North Docks
+        Bartol Ilbrake, 63: cabeza de familia
+        Berit Ilbrake, 63: esposa
+        Atrel Ilbrake, 46: hija
+        Leofric Ilbrake, 44: hijo
+        Avela Ilbrake, 20: hija
+    - Yorrimar (corriente) - Low Pass
+        Tarvin Yorrimar, 48: cabeza de familia
+        Camrin Yorrimar, 77: padre
+    - Aspendrake (pobre) - Greyway Road
+        Roderic Aspendrake, 50: cabeza de familia
+        Isendra Aspendrake, 48: esposa
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Gavilla Firme (liga de campesinos; influencia 2 de 5): dirige Bartol Ilbrake
+      Miembros: Tarvin Yorrimar, Roderic Aspendrake
+      Objetivo: replantar el campo que el viento dejó pelado
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Rivalidad: La Gavilla Firme - Rovena Dalbrek
+    - Viejo rencor: Bartol Ilbrake - Roderic Aspendrake
+    - Amor: Benna Orsmoor - Tarvin Yorrimar
+
+MODIFICADORES
+------------------------------------------------------------------------------------------
+  densidad de población: -9
+  adversidades: -4
+  riqueza: -4
+  delincuencia: -2
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Pueblo: Underhill
+
+UBICACIÓN: Costa - Cerca del agua y del comercio marítimo
+ANTIGÜEDAD: Reciente
+ESPECIALIDAD: Pesca - Recursos acuáticos
+
+Este pueblo, de tamaño diminuto, vive sobre todo de la pesca y de los recursos acuáticos.
+La comunidad es mayormente homogénea, con un reparto de 80/20. Las casas quedan muy separadas unas de otras.
+La mayoría tiene lo suficiente para vivir. Sus gentes son cordiales y hospitalarias.
+
+El pueblo ha sufrido 2 adversidades: un conflicto nacido de disputas entre sus propios vecinos de gravedad mediana y un conflicto nacido de disputas entre sus propios vecinos de gravedad mediana.
+
+Underhill hace de capital del estado de Blesian Empire. Se halla en Condica County, y las tierras de su entorno son de selva templada. Su gente es de cultura Romian, y la fe del lugar es Romian Beliefs, que reverencia a Lepidus, The Teal Antelope. En cuanto a sus vecinos, Blesia mantiene un trato cordial con Flubuz, no se fía de Shas'nek y Vicia, es rival de Runjord y está en guerra con Rhaesh Mahrisi.
+
+El lugar está amurallado. Hay mercados en abundancia, casas mercantiles bordeando las calles principales y talleres a cada paso. Además, hay puestos de guardia en muchas calles, bastantes edificios administrativos y no pocas casas señoriales.
+
+DISTRITOS:
+Green Mire, de 174 habitantes, bulle de todo tipo de trabajo, y todos viven bien. Aquí es donde está El Caldero Inquieto.
+
+Fortress tiene a los escribas mejor pagados de la comarca; tiene 5 habitantes.
+
+Iron Court, de 545 habitantes, luce su riqueza en sedas, dorados y buenos caballos.
+
+Downkey Water ofrece de todo un poco, y por sus calles pasa mucha moneda; allí viven 513 personas. El distrito acoge El Tejo Alto.
+
+Wine Shade, de 667 habitantes, bulle a cualquier hora, con gente de toda clase de paso.
+
+Cherry Fair gira en torno al precio de las cosas y a la palabra de quienes lo fijan; cuenta con 20 habitantes.
+
+Low Pass, de 133 habitantes, tiene chamizos junto a tiendas, y en ninguno sobra nada.
+
+Greyway Road es difícil de describir en una palabra; tiene 485 habitantes.
+
+West Underhill, de 689 habitantes, intercambia géneros y favores porque la moneda escasea.
+
+North Docks guarda sus libros de cuentas y sus secretos en los mismos cajones; allí viven 83 personas.
+
+Deep Docks, de 47 habitantes, resuena de regateos de la mañana al anochecer.
+
+The Forge intercambia herramientas y trucos del oficio por encima de las vallas; cuenta con 184 habitantes.
+
+Otro distrito llamado North Docks, de 431 habitantes, pone los precios bajos y las deudas altas.
+
+Noon Docks saca su género al alba y casi todo vuelve a guardarse al anochecer; tiene 185 habitantes.
+
+Blue Bank, de 804 habitantes, es donde oficios, casas y tabernas comparten pared.
+
+COMUNIDAD:
+- Afluencia de visitantes: Muy baja - Aislamiento remoto
+- Liderazgo: Anciano hereditario
+- Fuerzas del orden: Milicia
+- Delincuencia: Moderada - Delincuencia media
+- Riqueza de la población: Media
+- Actitud de la comunidad: Amistosa - Acogedora
+
+ESTABLECIMIENTOS:
+Tiendas: herrero, alquimista, calderero
+Servicios: herborista
+Lugares de culto: arboleda sagrada, templo
+
+LUGARES DESTACADOS:
+El Caldero Inquieto es un taller de alquimista, y merece una visita. Queda en Green Mire. Un gato con un leve resplandor en el pelo duerme en el estante más cálido y nadie lo molesta. Se dice que el sótano es más grande que la casa, y que cada persona cuenta los peldaños de distinta manera.
+
+Cualquier visitante oirá hablar de El Tejo Alto, una arboleda sagrada. Su sitio está en Downkey Water. Los rayos de sol solo llegan al suelo en tres sitios, y cada uno está señalado con una piedra plana. Un anillo perdido apareció años después incrustado en una rama, y quien lo perdió prefirió dejarlo allí. Sus guardianes siguen Romian Beliefs, que venera a Lepidus, The Teal Antelope.
+
+GENTE:
+Rovena Dalbrek es una mujer ya mayor, y dirige Underhill como anciana del clan. Quien trata con ella aprende pronto que está segura de que todo el mundo prepara en secreto una sorpresa. Pertenece a la familia Dalbrek, gente corriente, y mantiene casa en Low Pass con su esposo, su padre y un hijo de 27 años. Se ha propuesto corregir una norma injusta sin admitir que lo era.
+
+Benna Orsmoor es la jefa de la leva, que vela por que se cumplan las normas de Underhill. Tiene 51 años. Lo que más desea es enseñar a un amigo terco las reglas de un juego y ganar la primera partida. De ella se dice que toca la pared en cada esquina, para sentir el calor del día. Se cuenta entre los Orsmoor, gente corriente. Manda lo que gana a unos hijos que se establecieron lejos.
+
+Velissa Ovenmoor, de 73 años, dirige el culto de El Tejo Alto. Aspira a plantar cara a un matón sin levantar la voz. Comparte techo en The Forge con su madre: la familia Ovenmoor, gente de oficio. Canta bajito a una planta del altar, que florece.
+
+Bartol Ilbrake ha visto pasar 63 inviernos y lleva El Caldero Inquieto como alquimista. Hay algo que conviene saber: se cree toda historia de mala suerte y da algo a cada una. Más que nada, quiere quedarse despierto hasta que se vaya el último invitado. La familia Ilbrake, gente de oficio, es la suya, y bajo su techo tiene a su esposa y tres hijos.
+
+Entre quienes cuentan aquí está Tarvin Yorrimar, de 48 años, que no tiene rango en Underhill, pero, como predicador callejero, se le hace caso igualmente. Su hogar en Low Pass lo comparte con su padre. Los Yorrimar son gente corriente. Enseguida se aprende que lleva un anillo colgado de un cordón al cuello, no en el dedo. Tiene la intención de terminar una obra de devoción que otros abandonaron.
+
+Aquí vive Roderic Aspendrake, de 50 años, que no ocupa ningún cargo en Underhill, pero, como carretero, es a quien todos acuden. Es difícil no darse cuenta de que levanta dos dedos ante todo el que pasa, lo conozca o no. Nació en la familia Aspendrake, gente de pocos recursos, y vive con su esposa. Anhela encontrar un banco a la sombra de un árbol que plantó él.
+
+FACCIONES:
+La Gavilla Firme responde ante Bartol Ilbrake, alquimista. Es una liga de campesinos. Tiene algo de influencia, lo bastante para hacerse notar. Estos días se afana en replantar el campo que el viento dejó pelado. Tarvin Yorrimar y Roderic Aspendrake están entre sus miembros. Rovena Dalbrek negó en público un favor a La Gavilla Firme, y no lo ha olvidado.
+
+Hay lazos entre vecinos que todo el mundo conoce. Roderic Aspendrake vendió algo que había sido de quien enseñó a Bartol Ilbrake, y él lleva la cuenta de los años. Benna Orsmoor mantiene llena de aceite la lámpara de Tarvin Yorrimar todo el invierno sin que nadie se lo pida.
+
+RUMORES:
+1. Los pescadores dicen que un pez muy viejo, más largo que un hombre, ronda sus redes cada alba, y nadie se ha atrevido a hacerle daño.
+2. Una carta lacrada está clavada en un poste con las palabras «para quien aún espera», y tres personas ya han llorado al leer la primera línea.
+3. Los ancianos de La Gavilla Firme dicen que viene un invierno duro y almacenan el doble.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. La criatura es un esturión gigante que ha vivido un siglo, y un viejo pescador lo ha estado alimentando. El pez vale una fortuna para cierto coleccionista, y el pescador está tentado. Si se llevan al pez, al viejo se le romperá el corazón.
+2. La carta es una despedida de un hombre que no volvió, escrita hace años y entregada tarde por un correo que se extravió. Cada lector ve el rostro de quien perdió, y la pena es auténtica. El correo está avergonzado, y el sello de la carta oculta su último deseo, que trata de dinero enterrado.
+3. Bartol Ilbrake dirige La Gavilla Firme con un solo objetivo: replantar el campo que el viento dejó pelado. Actúa evitando escribir nada y recordándolo todo. Saben que se va a decretar una cuota y esconden grano bajo el cuento del tiempo. El cuento resulta convincente porque el cielo sí se ve incierto. Un augur que dijera que el invierno será suave sería acusado de trabajar para la cuota.
+
+SECRETOS:
+- Rovena Dalbrek (anciana del clan): Cuenta a todos que el negocio está arruinado, para no prestar ni una moneda a los vecinos.
+- Benna Orsmoor (jefa de la leva): Enseña en silencio a un talento emergente todas las artes de la intriga, para tener un sucesor.
+- Velissa Ovenmoor (druidesa): Guarda una reserva escondida de las ofrendas por si llega un año flaco, y nadie sabe que existe.
+- Bartol Ilbrake (alquimista): Fue el único testigo de un duelo y juró callar cómo terminó.
+- Tarvin Yorrimar (predicador callejero): Robó una bolsa en una fiesta y encontró dentro una carta en la que no puede dejar de pensar.
+- Roderic Aspendrake (carretero): Sigue apartando una moneda de cada venta para una deuda que se perdonó hace años, y no se lo ha dicho a nadie.
+
+FACCIONES EN ACCIÓN:
+- La Gavilla Firme: actúa evitando escribir nada y recordándolo todo. Influencia 2 de 5.
+
+RELACIONES SECRETAS:
+- Chantaje: Velissa Ovenmoor vio a Benna Orsmoor llevarse algo que no era suyo y calla a cambio de pequeñas cosas.
+
+==========================================================================================

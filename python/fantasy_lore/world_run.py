@@ -300,7 +300,9 @@ def run_world(
     if done:
         groups = group_records(done)
         index = {"html": html_index, "markdown": markdown_index, "json": json_index}[fmt]
-        write_file(out, file_name(INDEX_STEM, fmt), index(groups, language, state))
+        with using_content(content):  # the relations of a state are worded by the version
+            text = index(groups, language, state)
+        write_file(out, file_name(INDEX_STEM, fmt), text)
     say(
         f"{result.written} settlements written to {out} with {result.ties} ties"
         + (f"; {result.skipped} skipped" if result.skipped else "")

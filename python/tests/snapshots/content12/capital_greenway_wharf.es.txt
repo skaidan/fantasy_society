@@ -1,0 +1,534 @@
+==========================================================================================
+                                 ENCLAVE: Greenway Wharf
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Capital
+  Semilla:                   12002
+  Contenido:                 12
+  Ubicación:                 Delta
+  Tamaño:                    Enorme
+  Antigüedad:                Histórica
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Capital militar - Enfoque defensivo
+  Afluencia de visitantes:   Extrema - Peregrinación internacional
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Extremadamente diversa
+  Densidad de población:     Extremadamente alta - Núcleo urbano denso
+  Liderazgo:                 Monarquía constitucional
+  Fuerzas del orden:         Guardia de élite
+  Actitud:                   Profesional
+  Delincuencia:              Moderada
+  Riqueza:                   Extremadamente pudiente
+
+INFLUENCIA REGIONAL
+------------------------------------------------------------------------------------------
+  Regiones gobernadas:       3
+
+DISTRITOS
+------------------------------------------------------------------------------------------
+    - Old City: población grande
+    - Castle: población pequeña, carácter acomodado
+    - Silkgate: población mediana
+    - Bright Bank: población mediana
+    - White Docks: población mediana, carácter humilde
+    - North Docks: población pequeña
+    - Dark Heath: población pequeña
+    - Northern Slums: población mediana, carácter humilde
+    - North Hill: población mediana
+
+MAPA
+------------------------------------------------------------------------------------------
+    Murallas: sí
+    Río: sí
+    Agua abierta: sí
+    Casas señoriales: 14
+    Casas mercantiles: 10
+    Talleres de oficio: 69
+    Casas del común: 463
+    Templos: 2
+    Tabernas: 3
+    Posadas: 3
+    Mercados: 2
+    Puestos de guardia: 3
+    Edificios administrativos: 4
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (22):
+    - Fabricante de armaduras (en White Docks)
+    - Panadero (en Silkgate)
+    - Banco (en Old City)
+    - Herrero (en Old City)
+    - Carnicero (en Silkgate)
+    - Carpintero (en Dark Heath)
+    - Herborista (en Silkgate)
+    - Posada (en Old City)
+    - Joyero (en White Docks)
+    - Artesano del cuero (en Northern Slums)
+    - Librería (en Old City)
+    - Cantero (en Old City)
+    - Alfarero (en Old City)
+    - Escriba (en Old City)
+    - Establos (en Silkgate)
+    - Sastre (en Silkgate)
+    - Taberna (en Old City)
+    - Calderero (en Old City)
+    - Tejedor (en Old City)
+    - Alquimista (en Silkgate)
+    - Tienda de magia (en North Docks)
+    - Artífice (en North Docks)
+
+  Servicios (11):
+    - Grandes posadas (en Silkgate)
+    - Establos (en Old City)
+    - Maestros curanderos (en Silkgate)
+    - Casas de banca (en Old City)
+    - Herreros (en Old City)
+    - Compañías de guardia (en Old City)
+    - Red de información
+    - Maestro de caravanas (en Old City)
+    - Gremio de magos (en Dark Heath)
+    - Guarida de ladrones (en North Hill)
+    - Eruditos
+
+  Lugares de culto (2):
+    - Gran catedral (en Old City)
+    - Distrito de los templos
+
+  Lugares emblemáticos (8):
+    - Complejo portuario
+    - Templo central
+    - Gran biblioteca
+    - Universidad
+    - Academia
+    - Puertas
+    - Teatro
+    - Distrito de los monumentos
+
+  Edificios gubernamentales (4):
+    - Palacio real
+    - Parlamento
+    - Tesorería
+    - Tribunales
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - El Mazo Ingenioso (Artesano del cuero, en Northern Slums)
+      Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó.
+      Se dice que un cajón de encargos sin acabar guarda el que más enorgullece a quien trabaja y que nunca espera terminar.
+    - El Lomo Fiel (Librería, en Old City)
+      Un gran globo terráqueo ocupa el centro, tan gastado en el ecuador que se han repintado dos veces los océanos.
+      Se dice que una persona erudita que vino por una tarde se quedó veinte años, y aún se le da las gracias en el prefacio de cada libro nuevo.
+    - La Página Seca (Escriba, en Old City)
+      El olor a engrudo y a papel tibio es tan hogareño que la gente pide una pluma antes de saber a quién escribir.
+      Quien escribía retuvo tres días una carta dictada con furia y luego preguntó si aún quería enviarla.
+    - La Mula Polvorienta (Establos, en Silkgate)
+      Una cabra desaliñada deambula por el patio y calma a los caballos nerviosos, y se la trata con el mayor respeto.
+      Se dice que una herradura hallada en el patio trae suerte, y una hallada en el pajar, un caballo.
+    - La Brújula Azul (Alquimista, en Silkgate)
+      Un sombrero alto cuelga de un gancho, y todo visitante siente ganas de probárselo y luego lo piensa mejor.
+      La casa la fundó un estudiante que suspendió un examen en otro sitio y se propuso demostrar que los examinadores se equivocaban; los examinadores aún escriben cartas.
+    - Catedral de la Lluvia Suave (Gran catedral, en Old City)
+      En cada rincón hay una escoba, y quien vea polvo debe usarla.
+      Una disputa sobre el orden de un himno se zanjó dejando que un gorrión eligiera el verso, y desde entonces el gorrión tiene un pequeño poste.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Maelis Gorvane, princesa (mujer, 47 años): gobierna
+      North Docks
+      sienta a las visitas en asientos más bajos que el propio y se disculpa por los muebles; quiere mantener la cabeza fría el día que más importa
+    - Halsa Sarnmoor, comandante de la guardia jurada (mujer, 55 años): mantiene el orden
+      Dark Heath
+      prefiere zanjar una pelea hablando y odia que se lo agradezcan; quiere dar algo a quien de verdad lo necesita y asegurarse de que se use
+    - Lorcan Seldrake, deán (hombre, 43 años): dirige el culto
+      La Catedral de la Lluvia Suave; Dark Heath
+      habla a la masa, al barro o a la lana, según el oficio, y espera respuestas; quiere hacer un regalo muy fino a alguien que no puede devolverlo
+    - Senna Tellmar, arnesera (mujer, 55 años): lleva un lugar
+      El Mazo Ingenioso; White Docks
+      guarda lo mejor bajo el mostrador y expone lo segundo mejor; quiere tocar el violín en un baile hasta el amanecer
+    - Darrek Fildrake, bibliotecario (hombre, 35 años): lleva un lugar
+      El Lomo Fiel; White Docks
+      teme los vados y solo se fía de los puentes, por podridos que estén; quiere vencer el miedo a las alturas subiendo a algo pequeño y luego a algo mayor
+    - Verran Asmark, escriba (hombre, 27 años): lleva un lugar
+      La Página Seca; North Hill
+      dice que le molesta la compañía y es siempre quien más tarde se va de una reunión; quiere encontrar comprador para lo que nadie quiere y no se vende desde hace años
+    - Branko Aspendrake, domador de caballos (hombre, 34 años): lleva un lugar
+      La Mula Polvorienta; North Hill
+      guarda un taburete para el único cliente que siempre va de pie; quiere decir a un amigo lo mucho que significa, sin rodeos
+    - Falmor Granmere, ensayador (hombre, 65 años): lleva un lugar
+      La Brújula Azul; Dark Heath
+      teje un dibujo propio en cada tela, como otro estamparía su nombre; quiere dictar una decisión con la que puedan vivir las dos partes
+    - Tamrel Brannel, vástaga de una casa antigua (mujer, 49 años): líder informal
+      North Hill
+      enfría el genio caminando una distancia medida, al paso; quiere dar buen hogar a un perro perdido que nadie quiere
+    - Kaelin Dunvik, capitana de mercenarios (mujer, 39 años): líder informal
+      North Hill
+      lustra primero las botas y después las armas; quiere andar la última milla de una larga marcha a paso tranquilo
+    - Alvar Hendrake, carretero (hombre, 38 años): líder informal
+      Old City
+      observa a cada recién llegado durante una semana antes de dirigirle la palabra; quiere aprender cómo se hace el vidrio
+    - Brisen Ovenmoor, herbolario (hombre, 65 años): líder informal
+      Bright Bank
+      enciende una vela por cualquier mala noticia, por pequeña que sea; quiere criar una vid que dé uvas en un sitio frío
+    - Brandel Merrimoor, abogado (hombre, 49 años): líder informal
+      Dark Heath
+      sostiene lo contrario de lo que se dice, solo por oír la respuesta; quiere alojar a todo viajero que un vendaval deje varado en el camino
+    - Ilvane Tavbrake, escribana pública (mujer, 53 años): líder informal
+      North Hill
+      desayuna muchísimo y no come nada más en todo el día; quiere conseguir que el agua llegue al extremo seco del campo
+    - Sarnia Ovenmoor, trampera (mujer, 33 años): líder informal
+      Bright Bank
+      es la primera en abandonar una riña y la última en dejar de pensar en ella; quiere ver toda la calle engalanada con cintas para una boda
+    - Serafel Zelbrek, rica mercader (mujer, 60 años): líder informal
+      Bright Bank
+      huele, estruja y sacude todo antes de decir un precio; quiere dominar una lengua que solo hablan siete personas
+    - Vidal Dammar, estudioso sin cátedra (hombre, 51 años): líder informal
+      Silkgate
+      dice «mide dos veces» y luego mide cuatro; quiere devolver una cosa perdida a su dueño, que ya había dejado de buscarla
+    - Lemar Corbel, maestro artesano (hombre, 37 años): líder informal
+      North Docks
+      llega siempre un cuarto de hora antes de la hora fijada, y espera enfurruñado; quiere comprar un campo sin vistas de ninguna clase, solo por tenerlo
+    - Garrel Vesmoor, viejo cazador (hombre, 47 años): líder informal
+      Silkgate
+      silba las melodías del trabajo ajeno y está orgulloso de ello; quiere estar junto a un amigo en un momento importante, como prometió
+    - Ingvar Hornbrek, cambista (hombre, 54 años): líder informal
+      North Docks
+      pesa una moneda en la palma, luego en la balanza y luego en la conciencia; quiere vivir una larga y cálida tarde de verano con las ventanas abiertas
+    - Amrik Elmarin, viejo mendigo (hombre, 52 años): líder informal
+      Northern Slums
+      da tres vueltas antes de sentarse en un lugar extraño, «para pedirle permiso»; quiere ser a quien piden los demás que zanje una discusión
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Gorvane (noble) - North Docks
+        Maelis Gorvane, 47: cabeza de familia
+        Rolan Gorvane, 41: esposo
+    - Sarnmoor (noble) - Dark Heath
+        Halsa Sarnmoor, 55: cabeza de familia
+        Ivonne Sarnmoor, 35: hija
+        Finlo Sarnmoor, 21: hijo
+    - Seldrake (corriente) - Dark Heath
+        Lorcan Seldrake, 43: cabeza de familia
+        no soporta las costumbres ajenas y ha dejado de intentarlo
+    - Tellmar (artesana) - White Docks
+        Senna Tellmar, 55: cabeza de familia
+        Dessa Tellmar, 73: madre
+    - Fildrake (artesana) - White Docks
+        Darrek Fildrake, 35: cabeza de familia
+        Merric Fildrake, 52: padre
+    - Asmark (artesana) - North Hill
+        Verran Asmark, 27: cabeza de familia
+        Galenne Asmark, 22: esposa
+        Torben Asmark, 48: padre
+        Benna Asmark, 0: hija
+    - Aspendrake (artesana) - North Hill
+        Branko Aspendrake, 34: cabeza de familia
+        vive solo, y el trabajo le ocupa todo el tiempo
+    - Granmere (mercantil) - Dark Heath
+        Falmor Granmere, 65: cabeza de familia
+        Silvane Granmere, 39: hija
+    - Brannel (noble) - North Hill
+        Tamrel Brannel, 49: cabeza de familia
+        Herlan Brannel, 18: hijo
+    - Dunvik (corriente) - North Hill
+        Kaelin Dunvik, 39: cabeza de familia
+        Hedric Dunvik, 6: hijo
+    - Hendrake (corriente) - Old City
+        Alvar Hendrake, 38: cabeza de familia
+        Lucenne Hendrake, 37: esposa
+        Erlan Hendrake, 15: hijo
+        Brisel Hendrake, 2: hija
+        Varek Hendrake, 1: hijo
+    - Ovenmoor (corriente) - Bright Bank
+        Brisen Ovenmoor, 65: cabeza de familia
+        Ottilie Ovenmoor, 64: esposa
+        Sarnia Ovenmoor, 33: hija
+        Hilmar Ovenmoor, 32: hijo
+    - Merrimoor (mercantil) - Dark Heath
+        Brandel Merrimoor, 49: cabeza de familia
+        Ulrica Merrimoor, 50: esposa
+    - Tavbrake (corriente) - North Hill
+        Ilvane Tavbrake, 53: cabeza de familia
+        Fiora Tavbrake, 36: hija
+    - Zelbrek (mercantil) - Bright Bank
+        Serafel Zelbrek, 60: cabeza de familia
+        Mattis Zelbrek, 66: esposo
+    - Dammar (corriente) - Silkgate
+        Vidal Dammar, 51: cabeza de familia
+        Ludvik Dammar, 50: esposo
+        Derric Dammar, 73: padre
+        Korvan Dammar, 21: hijo
+    - Corbel (artesana) - North Docks
+        Lemar Corbel, 37: cabeza de familia
+        Perrine Corbel, 17: hija
+        Rovena Corbel, 0: hija
+    - Vesmoor (noble) - Silkgate
+        Garrel Vesmoor, 47: cabeza de familia
+        Dalmira Vesmoor, 69: madre
+    - Hornbrek (mercantil) - North Docks
+        Ingvar Hornbrek, 54: cabeza de familia
+        Lurina Hornbrek, 28: hija
+        Atrel Hornbrek, 2: nieta
+    - Elmarin (pobre) - Northern Slums
+        Amrik Elmarin, 52: cabeza de familia
+        Rilan Elmarin, 35: hijo
+        Marek Elmarin, 31: hijo
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Hermandad de la Piedra Fría (hermandad de mendigos; influencia 4 de 5): dirige Amrik Elmarin
+      Objetivo: enseñar un oficio a los huérfanos para que no tengan que mendigar
+    - La Compañía de los Harapos de Colores (compañía de comediantes; influencia 4 de 5): dirige Senna Tellmar
+      Objetivo: cobrar la entrada completa de cada visitante de la feria
+    - La Compañía Quemada por el Sol (compañía de mercenarios; influencia 3 de 5): dirige Kaelin Dunvik
+      Objetivo: conocer los puntos débiles de un lugar que pronto podría contratarlos
+    - Las Hermanas del Cuenco Caliente (hermandad de caridad; influencia 4 de 5): dirige Lorcan Seldrake
+      Objetivo: conseguir el uso de una casa vacía para un hospicio de pobres
+    - Los Amigos del Viajero (compañía de guardacaminos; influencia 3 de 5): dirige Alvar Hendrake
+      Objetivo: cobrar por custodiar una carga que nadie más se atreve a llevar
+    - La Bolsa Vieja (compañía de mercaderes; influencia 2 de 5): dirige Ingvar Hornbrek
+      Miembros: Brandel Merrimoor
+      Objetivo: ver a uno de los suyos en el cuerpo que manda en el mercado
+    - El Último Ingrediente (círculo de alquimistas; influencia 2 de 5): dirige Vidal Dammar
+      Miembros: Falmor Granmere, Ilvane Tavbrake
+      Objetivo: ordenar los estantes para que nada peligroso quede junto al polvo equivocado
+    - El Hogar Allende los Mares (consejo de residentes extranjeros; influencia 1 de 5): dirige Lemar Corbel
+      Miembros: Ilvane Tavbrake
+      Objetivo: guardar las viejas fiestas aunque caigan en día de trabajo
+    - La Sociedad del Lazo Paciente (liga de cazarratas; influencia 1 de 5): dirige Sarnia Ovenmoor
+      Miembros: Garrel Vesmoor, Falmor Granmere, Darrek Fildrake, Verran Asmark
+      Objetivo: acordar quién caza en qué callejón y en qué sótano
+    - El Espejo Plateado (partido de la corte; influencia 1 de 5): dirige Tamrel Brannel
+      Miembros: Maelis Gorvane, Garrel Vesmoor, Verran Asmark, Darrek Fildrake
+      Objetivo: lograr que el confesor del soberano sea sustituido por alguien más afín
+    - Los Amigos de los Afiebrados (orden de sanadores y herbolarios; influencia 1 de 5): dirige Brisen Ovenmoor
+      Objetivo: lograr que el templo bendiga las hierbas antes de cada cura
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Alianza: La Hermandad de la Piedra Fría - La Bolsa Vieja
+    - Alianza: El Espejo Plateado - La Compañía Quemada por el Sol
+    - Viejo rencor: Las Hermanas del Cuenco Caliente - Los Amigos del Viajero
+    - Alianza: El Último Ingrediente - La Sociedad del Lazo Paciente
+    - Deuda: Los Amigos de los Afiebrados > La Compañía Quemada por el Sol
+    - Viejo rencor: Darrek Fildrake - Lemar Corbel
+    - Alianza: Falmor Granmere - Lorcan Seldrake
+    - Rivalidad: Verran Asmark - Vidal Dammar
+    - Deuda: Halsa Sarnmoor > La Compañía Quemada por el Sol
+    - Lealtad: Senna Tellmar > Amrik Elmarin
+    - Alianza: La Compañía de los Harapos de Colores - Tamrel Brannel
+    - Deuda: Alvar Hendrake > Ingvar Hornbrek
+    - Lealtad: Kaelin Dunvik > El Último Ingrediente
+    - Rivalidad: Brandel Merrimoor - Maelis Gorvane
+    - Alianza: Los Amigos de los Afiebrados - Serafel Zelbrek
+    - Alianza: La Hermandad de la Piedra Fría - Las Hermanas del Cuenco Caliente
+    - Amor: Ilvane Tavbrake - Senna Tellmar
+    - Lealtad: Vidal Dammar > Halsa Sarnmoor
+    - Viejo rencor: La Hermandad de la Piedra Fría - La Sociedad del Lazo Paciente
+    - Alianza: La Compañía de los Harapos de Colores - La Bolsa Vieja
+    - Alianza: Los Amigos de los Afiebrados - El Espejo Plateado
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Capital: Greenway Wharf
+
+UBICACIÓN: Delta
+ANTIGÜEDAD: Histórica
+GOBIERNO: Monarquía constitucional
+TAMAÑO: Enorme ciudad imperial
+ESPECIALIDAD: Capital militar - Enfoque defensivo
+INFLUENCIA REGIONAL: Gobierna 3 regiones
+
+Esta enorme capital es el centro administrativo y cultural de un vasto reino. La ciudad combina una infraestructura de gobierno con una arquitectura grandiosa y un extenso comercio.
+
+EDIFICIOS GUBERNAMENTALES:
+palacio real, parlamento, tesorería, tribunales
+
+LUGARES EMBLEMÁTICOS:
+complejo portuario, templo central, gran biblioteca, universidad, academia, puertas, teatro, distrito de los monumentos
+
+El lugar está amurallado. Tiene dos mercados, un puñado de casas mercantiles y talleres en buena parte de las calles. Por añadidura, tiene tres puestos de guardia, edificios administrativos en muchos barrios y no pocas casas señoriales.
+
+DISTRITOS:
+Old City no es de nadie en particular y es de todos; allí viven 691 personas. El Lomo Fiel queda aquí. Otro sitio de este distrito es La Página Seca. En el mismo distrito está la Catedral de la Lluvia Suave.
+
+Castle es un distrito noble y acomodado en el que no vive nadie.
+
+Silkgate, de 164 habitantes, mezcla viviendas, puestos y talleres en las mismas calles. Aquí se encuentra La Mula Polvorienta. En el mismo distrito está La Brújula Azul.
+
+Bright Bank tiene un poco de todo, y nadie se pone de acuerdo en para qué sirve; allí viven 179 personas.
+
+White Docks, de 213 habitantes, tiene más buhoneros que clientes.
+
+North Docks es un distrito de compradores, vendedores y corredores; cuenta con 78 habitantes.
+
+Dark Heath, de 74 habitantes, bulle a cualquier hora, con gente de toda clase de paso.
+
+Northern Slums ve acabarse el aceite de las lámparas antes que la noche; tiene 240 habitantes. Aquí puede verse El Mazo Ingenioso.
+
+North Hill, de 148 habitantes, es donde oficios, casas y tabernas comparten pared.
+
+COMUNIDAD:
+- Afluencia de visitantes: Extrema - Peregrinación internacional
+- Demografía: Extremadamente diversa
+- Densidad de población: Extremadamente alta - Núcleo urbano denso
+- Fuerzas del orden: Guardia de élite
+- Delincuencia: Moderada
+- Riqueza: Extremadamente pudiente
+- Actitud: Profesional
+
+COMERCIO Y SERVICIOS:
+Tiendas y comerciantes: fabricante de armaduras, panadero, banco, herrero, carnicero, carpintero, herborista, posada, joyero, artesano del cuero, librería, cantero, alfarero, escriba, establos, sastre, taberna, calderero, tejedor, alquimista, tienda de magia, artífice
+Servicios: grandes posadas, establos, maestros curanderos, casas de banca, herreros, compañías de guardia, red de información, maestro de caravanas, gremio de magos, guarida de ladrones, eruditos
+Lugares de culto: gran catedral, distrito de los templos
+
+LUGARES DESTACADOS:
+Un taller de cuero se llama El Mazo Ingenioso. Su sitio está en Northern Slums. Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó. Se dice que un cajón de encargos sin acabar guarda el que más enorgullece a quien trabaja y que nunca espera terminar.
+
+Tampoco hay que olvidar El Lomo Fiel, una biblioteca. Se alza en Old City. Un gran globo terráqueo ocupa el centro, tan gastado en el ecuador que se han repintado dos veces los océanos. Se dice que una persona erudita que vino por una tarde se quedó veinte años, y aún se le da las gracias en el prefacio de cada libro nuevo.
+
+Aquí está La Página Seca, un despacho de escriba. Old City es donde está. El olor a engrudo y a papel tibio es tan hogareño que la gente pide una pluma antes de saber a quién escribir. Quien escribía retuvo tres días una carta dictada con furia y luego preguntó si aún quería enviarla.
+
+La Mula Polvorienta, un establo, merece una mención. Se encuentra en Silkgate. Una cabra desaliñada deambula por el patio y calma a los caballos nerviosos, y se la trata con el mayor respeto. Se dice que una herradura hallada en el patio trae suerte, y una hallada en el pajar, un caballo.
+
+La Brújula Azul es un nombre que conviene conocer: un taller de alquimista. Se levanta en Silkgate. Un sombrero alto cuelga de un gancho, y todo visitante siente ganas de probárselo y luego lo piensa mejor. La casa la fundó un estudiante que suspendió un examen en otro sitio y se propuso demostrar que los examinadores se equivocaban; los examinadores aún escriben cartas.
+
+La Catedral de la Lluvia Suave merece una visita. Se halla en Old City. En cada rincón hay una escoba, y quien vea polvo debe usarla. Una disputa sobre el orden de un himno se zanjó dejando que un gorrión eligiera el verso, y desde entonces el gorrión tiene un pequeño poste.
+
+GENTE:
+Maelis Gorvane es la princesa que gobierna Greenway Wharf. Tiene 47 años. De ella se dice que sienta a las visitas en asientos más bajos que el propio y se disculpa por los muebles. Anhela mantener la cabeza fría el día que más importa. Es de los Gorvane, de sangre noble. Vive en North Docks con su esposo.
+
+A los 55 años, Halsa Sarnmoor guarda la paz en Greenway Wharf como comandante de la guardia jurada. Vive con la esperanza de poder dar algo a quien de verdad lo necesita y asegurarse de que se use. Prefiere zanjar una pelea hablando y odia que se lo agradezcan. Es de la familia Sarnmoor, de sangre noble, y comparte casa con dos hijos.
+
+Lorcan Seldrake, de 43 años, es el deán de la Catedral de la Lluvia Suave, donde dirige el culto. Es de los Seldrake, gente corriente. No soporta las costumbres ajenas y ha dejado de intentarlo. Su casa está en Dark Heath. Dicen que habla a la masa, al barro o a la lana, según el oficio, y espera respuestas. Busca la manera de hacer un regalo muy fino a alguien que no puede devolverlo.
+
+Senna Tellmar (55) se ocupa de El Mazo Ingenioso como arnesera. Es alguien que guarda lo mejor bajo el mostrador y expone lo segundo mejor. Vive con su madre, dentro de la familia Tellmar, gente de oficio. Tarde o temprano pretende tocar el violín en un baile hasta el amanecer.
+
+Entre quienes cuentan aquí está Darrek Fildrake, de 35 años, que pasa sus días en El Lomo Fiel como bibliotecario. Nació en la familia Fildrake, gente de oficio, y vive en White Docks con su padre. Se ha propuesto vencer el miedo a las alturas subiendo a algo pequeño y luego a algo mayor. Hay algo que conviene saber: teme los vados y solo se fía de los puentes, por podridos que estén.
+
+Verran Asmark tiene 27 años y tiene a su cargo La Página Seca como escriba. Es, sobre todo, alguien que dice que le molesta la compañía y es siempre quien más tarde se va de una reunión. Lo que más desea es encontrar comprador para lo que nadie quiere y no se vende desde hace años. Su hogar lo comparte con su esposa, su padre y una hija recién nacida. Los Asmark son gente de oficio.
+
+Branko Aspendrake es un hombre de unos treinta y cinco, y trabaja como domador de caballos en La Mula Polvorienta. Los Aspendrake, su familia, son gente de oficio. Vive solo, y el trabajo le ocupa todo el tiempo. Su casa está en North Hill. Quien trata con él aprende pronto que guarda un taburete para el único cliente que siempre va de pie. Sueña con el día en que pueda decir a un amigo lo mucho que significa, sin rodeos.
+
+Falmor Granmere ha visto pasar 65 inviernos y administra La Brújula Azul como ensayador. Más que nada, quiere dictar una decisión con la que puedan vivir las dos partes. Es cabeza de la familia Granmere, mercaderes, y tiene a una hija de 39 años en casa. Quien lo conoce nota que teje un dibujo propio en cada tela, como otro estamparía su nombre.
+
+Aquí vive Tamrel Brannel, de 49 años, que no ejerce cargo oficial en Greenway Wharf, aunque, como vástaga de una casa antigua, a menudo le piden consejo. Es difícil no darse cuenta de que enfría el genio caminando una distancia medida, al paso. Viene de la familia Brannel, de sangre noble, y comparte su mesa en North Hill con un hijo de 18 años. Ha decidido dar buen hogar a un perro perdido que nadie quiere.
+
+Kaelin Dunvik no lleva título en Greenway Wharf, pero, como capitana de mercenarios, habla en nombre de muchos. Es una mujer de treinta y tantos. Nadie duda de que lustra primero las botas y después las armas. Nada le gustaría más que andar la última milla de una larga marcha a paso tranquilo. Encabeza a la familia Dunvik, gente corriente, y vive con un hijo de 6 años.
+
+Alvar Hendrake, un hombre de treinta y tantos, no tiene rango en Greenway Wharf, pero, como carretero, se le hace caso igualmente. Tiene la intención de aprender cómo se hace el vidrio. Lo primero que se nota es que observa a cada recién llegado durante una semana antes de dirigirle la palabra. Comparte techo en Old City con su esposa y tres hijos: la familia Hendrake, gente corriente.
+
+Conviene preguntar por Brisen Ovenmoor, un hombre ya mayor, que no ocupa ningún cargo en Greenway Wharf, pero, como herbolario, es a quien todos acuden. La familia Ovenmoor, gente corriente, es la suya, y bajo su techo tiene a su esposa y dos hijos. Enseguida se aprende que enciende una vela por cualquier mala noticia, por pequeña que sea. Aspira a criar una vid que dé uvas en un sitio frío.
+
+Brandel Merrimoor, con 49 años, no tiene mando oficial en Greenway Wharf, pero, como abogado, su palabra pesa. Es esa clase de persona que sostiene lo contrario de lo que se dice, solo por oír la respuesta. Es de los Merrimoor, mercaderes. Vive en Dark Heath con su esposa. Quiere alojar a todo viajero que un vendaval deje varado en el camino.
+
+Ilvane Tavbrake no tiene cargo en Greenway Wharf, pero, como escribana pública, es a quien todos escuchan. Tiene 53 años. Es de la familia Tavbrake, gente corriente, y comparte casa con una hija de 36 años. Daría lo que fuera por conseguir que el agua llegue al extremo seco del campo. De ella se dice que desayuna muchísimo y no come nada más en todo el día.
+
+A los 33 años, Sarnia Ovenmoor no ejerce cargo oficial en Greenway Wharf, aunque, como trampera, a menudo le piden consejo. Es la primera en abandonar una riña y la última en dejar de pensar en ella. Anhela ver toda la calle engalanada con cintas para una boda. Es la hija de Brisen Ovenmoor, cabeza de la familia Ovenmoor.
+
+Serafel Zelbrek, de 60 años, no lleva título en Greenway Wharf, pero, como rica mercader, habla en nombre de muchos. Vive con su esposo, dentro de la familia Zelbrek, mercaderes. Dicen que huele, estruja y sacude todo antes de decir un precio. Vive con la esperanza de poder dominar una lengua que solo hablan siete personas.
+
+Vidal Dammar (51) no tiene rango en Greenway Wharf, pero, como estudioso sin cátedra, se le hace caso igualmente. Busca la manera de devolver una cosa perdida a su dueño, que ya había dejado de buscarla. Nació en la familia Dammar, gente corriente, y vive en Silkgate con su esposo, su padre y un hijo de 21 años. Es alguien que dice «mide dos veces» y luego mide cuatro.
+
+Entre quienes cuentan aquí está Lemar Corbel, de 37 años, que no ocupa ningún cargo en Greenway Wharf, pero, como maestro artesano, es a quien todos acuden. Hay algo que conviene saber: llega siempre un cuarto de hora antes de la hora fijada, y espera enfurruñado. Su hogar lo comparte con dos hijas. Los Corbel son gente de oficio. Tarde o temprano pretende comprar un campo sin vistas de ninguna clase, solo por tenerlo.
+
+Garrel Vesmoor tiene 47 años y no tiene mando oficial en Greenway Wharf, pero, como viejo cazador, su palabra pesa. Es, sobre todo, alguien que silba las melodías del trabajo ajeno y está orgulloso de ello. Se ha propuesto estar junto a un amigo en un momento importante, como prometió. Los Vesmoor, su familia, son de sangre noble. En su casa en Silkgate tiene a su madre.
+
+Ingvar Hornbrek es un hombre de unos cincuenta y cinco, y no tiene cargo en Greenway Wharf, pero, como cambista, es a quien todos escuchan. Lo que más desea es vivir una larga y cálida tarde de verano con las ventanas abiertas. Quien trata con él aprende pronto que pesa una moneda en la palma, luego en la balanza y luego en la conciencia. Es cabeza de la familia Hornbrek, mercaderes, y tiene a una hija de 28 años y una nieta en casa.
+
+Amrik Elmarin ha visto pasar 52 inviernos y no ejerce cargo oficial en Greenway Wharf, aunque, como viejo mendigo, a menudo le piden consejo. Viene de la familia Elmarin, gente de pocos recursos, y comparte su mesa en Northern Slums con dos hijos. Quien lo conoce nota que da tres vueltas antes de sentarse en un lugar extraño, «para pedirle permiso». Sueña con el día en que pueda ser a quien piden los demás que zanje una discusión.
+
+FACCIONES:
+La Hermandad de la Piedra Fría es una hermandad de mendigos que dirige Amrik Elmarin, viejo mendigo. Espera enseñar un oficio a los huérfanos para que no tengan que mendigar. Muchos esperan a saber qué opina antes de actuar. La Hermandad de la Piedra Fría y La Bolsa Vieja plantaron un único seto entre sus tierras y lo podan por turnos. La Hermandad de la Piedra Fría y Las Hermanas del Cuenco Caliente entrenan a sus reclutas en el mismo campo, y en los días de fiesta sus reclutas forman un solo equipo. La Hermandad de la Piedra Fría y La Sociedad del Lazo Paciente rompieron por discrepar sobre jurar lealtad al nuevo gobernante.
+
+La cabeza de La Compañía de los Harapos de Colores, una compañía de comediantes, es Senna Tellmar, arnesera. Pocos se atreven a plantarle cara. Su objetivo declarado es cobrar la entrada completa de cada visitante de la feria. La Compañía de los Harapos de Colores dio trabajo a la familia de Tamrel Brannel cuando fracasó la cosecha. La Compañía de los Harapos de Colores salió como garante de La Bolsa Vieja ante quienes mandan, y La Bolsa Vieja nunca le ha dado motivos para lamentarlo.
+
+La Compañía Quemada por el Sol es una compañía de mercenarios, y su líder es Kaelin Dunvik, capitana de mercenarios. Tiene su peso en el lugar. No oculta que quiere conocer los puntos débiles de un lugar que pronto podría contratarlos. El Espejo Plateado y La Compañía Quemada por el Sol pagan a medias una sola ofrenda al templo, y los sacerdotes han dejado de preguntar quién dio más. La Compañía Quemada por el Sol pagó las costas del último juicio de Los Amigos de los Afiebrados, y la cuenta sigue sin saldarse. Halsa Sarnmoor acordó servir en todas las fiestas de La Compañía Quemada por el Sol durante un año para saldar una deuda.
+
+Lorcan Seldrake, deán, dirige Las Hermanas del Cuenco Caliente, una hermandad de caridad. Pretende conseguir el uso de una casa vacía para un hospicio de pobres. Se la escucha en casi todas las calles. Las Hermanas del Cuenco Caliente y Los Amigos del Viajero remontan su origen a una misma persona fundadora, y cada cual dice que la otra parte traicionó su voluntad.
+
+Los Amigos del Viajero, una compañía de guardacaminos, sigue la guía de Alvar Hendrake, carretero. Tiene su parte de voz en el lugar. Lo que busca es cobrar por custodiar una carga que nadie más se atreve a llevar.
+
+La Bolsa Vieja es una compañía de mercaderes que lleva Ingvar Hornbrek, cambista. Quiere ver a uno de los suyos en el cuerpo que manda en el mercado. Puede contar con Brandel Merrimoor. Se la oye de vez en cuando y pocas veces se la obedece.
+
+Vidal Dammar, estudioso sin cátedra, habla en nombre de El Último Ingrediente, un círculo de alquimistas. Algunos escuchan cuando habla, aunque la mayoría no. Estos días se afana en ordenar los estantes para que nada peligroso quede junto al polvo equivocado. Entre sus filas se cuentan Falmor Granmere e Ilvane Tavbrake. El Último Ingrediente y La Sociedad del Lazo Paciente unieron fuerzas para ganar un contrato demasiado grande para cualquiera de los dos grupos, y nunca han dicho quién aportó más. Kaelin Dunvik remienda cada primavera los estandartes de El Último Ingrediente.
+
+Lemar Corbel, maestro artesano, es quien encabeza El Hogar Allende los Mares, un consejo de residentes extranjeros. Su propósito declarado es guardar las viejas fiestas aunque caigan en día de trabajo. Pocos han oído hablar de él, y menos aún lo toman en serio. Ilvane Tavbrake está entre sus miembros.
+
+La Sociedad del Lazo Paciente es una liga de cazarratas. Su responsable es Sarnia Ovenmoor, trampera. Entre los suyos están Garrel Vesmoor, Falmor Granmere, Darrek Fildrake y Verran Asmark. Su meta es acordar quién caza en qué callejón y en qué sótano. Cuenta poco en las calles.
+
+Al frente de El Espejo Plateado, un partido de la corte, está Tamrel Brannel, vástaga de una casa antigua. Se ha propuesto que el confesor del soberano sea sustituido por alguien más afín. También figuran en sus filas Maelis Gorvane, Garrel Vesmoor, Verran Asmark y Darrek Fildrake. Pocos fuera de sus puertas piensan en él. Los Amigos de los Afiebrados y El Espejo Plateado se reúnen bajo un mismo techo desde que un único incendio se llevó sus dos sedes, y no han buscado otra.
+
+Los Amigos de los Afiebrados es una orden de sanadores y herbolarios. A su cabeza está Brisen Ovenmoor, herbolario. Apenas se hace notar en el lugar. Por ahora trabaja para que el templo bendiga las hierbas antes de cada cura. Los Amigos de los Afiebrados ha nombrado a Serafel Zelbrek miembro de honor, con banda y sin cuotas.
+
+Hay lazos entre vecinos que todo el mundo conoce. Lemar Corbel vendió un buey enfermo a Darrek Fildrake y nunca pidió perdón. Falmor Granmere y Lorcan Seldrake compartieron un invierno muy duro y desde entonces se respaldan. La pelea entre Verran Asmark y Vidal Dammar empezó como una broma en una boda y ya no tiene nombre. Amrik Elmarin dio una primera oportunidad a Senna Tellmar cuando nadie más quiso, y ella se lo agradece con lealtad. Ingvar Hornbrek pagó el entierro de alguien querido para Alvar Hendrake, y él lleva años devolviéndolo. Brandel Merrimoor y Maelis Gorvane tienen puestos rivales, y cada cual jura que la otra persona aguó el vino. Siempre que Senna Tellmar va a una feria lejana, Ilvane Tavbrake espera al anochecer en la curva del camino. Vidal Dammar llevó el negocio de Halsa Sarnmoor durante una temporada de ausencia, y devolvió hasta la última moneda.
+
+RUMORES:
+1. Los visitantes en la Catedral de la Lluvia Suave han empezado a dejar los zapatos en la puerta, y alguien ha empezado a llevarse los mejores pares.
+2. Un cliente compró en La Brújula Azul un amuleto para el buen tiempo, y desde entonces llueve en su casa todos los días.
+3. Se dice que en el aniversario de una famosa victoria un forastero deposita una corona y llora, y que nadie lo ha visto nunca llegar ni marcharse.
+4. A quien detuvieron la última vez lo soltaron esa misma noche, y la guardia no quiere decir por qué.
+5. Garrel Vesmoor registra una y otra vez los bolsillos de sus abrigos y no encuentra nada.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. El ladrón es un chico que los vende para comprar pan, y su madre está enferma. No está endurecido. Una persona amable que lo cogiese podría hallarle trabajo, pero la congregación quiere dar un escarmiento.
+2. El amuleto es una baratija inofensiva, y la lluvia es una gotera de su tejado que no ha hallado. Pero ha empezado a acosar la tienda, y sus vecinos creen que el amuleto está maldito. Un tejador amigo acabaría con el asunto, y un reembolso tranquilizaría al cliente.
+3. Es un veterano del bando vencido que viene disfrazado a honrar a sus amigos caídos, y cada año corre un riesgo. Un oficial que lo supiera haría la vista gorda. Un recién llegado que se enterase podría delatarlo por una recompensa.
+4. Halsa Sarnmoor soltó al detenido, y el motivo tiene que ver con lo que más desea: dar algo a quien de verdad lo necesita y asegurarse de que se use. La acusación habría dejado al descubierto a la persona equivocada, o un asunto mejor cerrado. Si se reabre el caso, no todos respaldarán a Halsa Sarnmoor.
+5. Garrel Vesmoor busca una nota que Brisen Ovenmoor prometió dejar allí y que no ha llegado. El retraso es un castigo: Brisen Ovenmoor quiere que Garrel Vesmoor tenga miedo. Brisen Ovenmoor tiene la segunda llave del cofre de Garrel Vesmoor y sabe lo que hay dentro. Una nota puesta por otra persona se tomaría por la de Brisen Ovenmoor y se obedecería.
+
+SECRETOS:
+- Maelis Gorvane (princesa): Es dada a largos silencios amargos tras el vino y los paga con disculpas.
+- Halsa Sarnmoor (comandante de la guardia jurada): Tiene un informante en el círculo del gobernante, que además cobra de otra persona.
+- Lorcan Seldrake (deán): Lo han tomado por una persona santa y no ha corregido el error, porque el asombro conviene al santuario.
+- Senna Tellmar (arnesera): Tiene un trato con la guardia: una comida gratis a cambio de hacer la vista gorda.
+- Darrek Fildrake (bibliotecario): Habla tres lenguas con soltura y finge conocer una sola, para escuchar a los extranjeros.
+- Verran Asmark (escriba): Practica un rito prohibido en la bodega y dice que es un horno de pan.
+- Branko Aspendrake (domador de caballos): Prometió a una amiga, al final de sus días, cuidar de un desconocido, y le ha tomado más cariño del prudente.
+- Falmor Granmere (ensayador): Arregló la chimenea con piedras de un muro que no le correspondía desmontar.
+- Tamrel Brannel (vástaga de una casa antigua): Juró proteger a una persona de cierto peligro y se inventa peligros para justificarlo.
+- Kaelin Dunvik (capitana de mercenarios): Sueña con una batalla que aún no ha ocurrido y despierta con las heridas del sueño en la piel.
+- Alvar Hendrake (carretero): Está atado por un juramento que nadie más recuerda, y lo cumple en silencio a un coste muy alto.
+- Brisen Ovenmoor (herbolario): Dio una hierba equivocada a un paciente tras leer mal una etiqueta, y el paciente se recuperó, lo que ha sido una carga más pesada que cualquier fracaso.
+- Brandel Merrimoor (abogado): Se quedó mirando mientras se cometía una injusticia, y desde entonces lo compensa con pequeños gestos.
+- Ilvane Tavbrake (escribana pública): Hizo un voto de silencio por un año, que terminó hace meses, y no se ha atrevido a romperlo.
+- Sarnia Ovenmoor (trampera): Tiene la única versión completa de una costumbre desaparecida y la va olvidando poco a poco.
+- Serafel Zelbrek (rica mercader): Arruinó una vez a un socio con una cláusula que este no entendió, y le envió un regalo por la fiesta.
+- Vidal Dammar (estudioso sin cátedra): Fue otra persona en otro lugar, un tesorero que desapareció con el arca.
+- Lemar Corbel (maestro artesano): No dice a nadie que han vuelto los dolores de cabeza, porque la última vez perdió un puesto.
+- Garrel Vesmoor (viejo cazador): Se guarda un pequeño recuerdo en la manga en casa de cada anfitrión, y nunca lo han pillado.
+- Ingvar Hornbrek (cambista): Fue otra persona en otro lugar, un arriero que vendió un rebaño ajeno y huyó.
+- Amrik Elmarin (viejo mendigo): Lleva mensajes entre dos facciones que creen que es neutral, y cobra de ambas.
+
+FACCIONES EN ACCIÓN:
+- La Hermandad de la Piedra Fría: actúa poniendo una piedra en un umbral para marcar una casa amable. Influencia 4 de 5.
+- La Compañía de los Harapos de Colores: actúa guardando un baúl de viejos guiones con las mejores frases marcadas. Influencia 4 de 5.
+- Los Sacudidores de Dados (oculta: un círculo de apostadores), dirigida por Branko Aspendrake. Quiere conseguir el arrendamiento del recinto de la feria en los días de la gran fiesta. Actúa ofreciendo crédito a los desesperados en las peores condiciones. Influencia 3 de 5.
+- La Compañía Quemada por el Sol: actúa premiando al primero en combatir con una parte de la paga. Influencia 3 de 5.
+- Las Hermanas del Cuenco Caliente: actúa cosiendo una pequeña cruz en las mangas de los ayudantes. Influencia 4 de 5.
+- Los Amigos del Viajero: actúa dejando comida y una manta en una choza para los perdidos. Influencia 3 de 5.
+- Los Arrieros de la Oscuridad (oculta: una red de contrabandistas), dirigida por Serafel Zelbrek con Halsa Sarnmoor. Quiere ganarse el favor de las familias que viven junto a la ruta. Actúa vistiendo a los porteadores de peregrinos, buhoneros o plañideras. Influencia 2 de 5.
+- La Bolsa Vieja: actúa cambiando mercancía por tierras cuando los dueños están apurados. Influencia 2 de 5.
+- El Último Ingrediente: actúa reuniéndose solo en noches sin luna cuando los vecinos duermen. Influencia 2 de 5.
+- El Hogar Allende los Mares: actúa cocinando los platos del país de origen para los vecinos curiosos. Influencia 1 de 5.
+- La Sociedad del Lazo Paciente: actúa colgando una hilera de colas en la puerta de la liga como señal. Influencia 1 de 5.
+- El Espejo Plateado: actúa organizando lecturas y comedias cuyos villanos se parecen a sus rivales. Influencia 1 de 5.
+- Los Amigos de los Afiebrados: actúa marcando cada remedio con un hilo de color para distinguirlos. Influencia 1 de 5.
+
+RELACIONES SECRETAS:
+- Deuda: La Compañía de los Harapos de Colores sostiene que la plata entregada a Los Arrieros de la Oscuridad fue un préstamo, y tiene testigos.
+- Deuda: Los Sacudidores de Dados debe a El Hogar Allende los Mares los intereses de un préstamo cuyo capital se perdonó hace mucho.
+- Viejo rencor: Ilvane Tavbrake se quedó con la llave de una sala que Los Sacudidores de Dados dice que le correspondía.
+- Viejo rencor: Hace años Sarnia Ovenmoor ocupó un puesto que habían prometido a Branko Aspendrake.
+- Chantaje: Brisen Ovenmoor tiene la segunda llave del cofre de Garrel Vesmoor y sabe lo que hay dentro.
+- Alianza: Los Sacudidores de Dados y Los Amigos del Viajero usan la misma contraseña: tres golpes significan amistad.
+- Viejo rencor: Los Sacudidores de Dados recuerda un invierno en que Los Arrieros de la Oscuridad vendió el grano al triple.
+- Deuda: La Sociedad del Lazo Paciente debe favores a Las Hermanas del Cuenco Caliente de cuando era débil, y Las Hermanas del Cuenco Caliente tiene buena memoria.
+
+==========================================================================================
