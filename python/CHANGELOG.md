@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Added: content version 13, the latest and the new default. The ties between towns of a world run:
+  every one of the 17 kinds has 15 wordings (12 more), the 11 kinds with a secret have 8 to 11
+  and each mood has 13 colours, in `world_ties_text_13`, appended to the tables of
+  `world_ties_text` with `added(13, ...)` and read through `visible` as before. `content=1` to
+  `content=12` give byte for byte what they gave before.
 - Added: content version 12, the latest and the new default. The districts: every rich and poor
   pool of `district_lore.BODIES` and every moderate pool of `district_lore_10` has 12 sentences
   (`district_lore_12`, appended with `added(12, ...)`). The world and the map: the 60 sentence

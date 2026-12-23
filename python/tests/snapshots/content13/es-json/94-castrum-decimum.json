@@ -1,0 +1,976 @@
+{
+  "settlement_type": "fortification",
+  "name": "Castrum Decimum",
+  "seed": 1234567890094,
+  "content": 13,
+  "location": {
+    "label": "Coastal Defense",
+    "description": ""
+  },
+  "age": {
+    "label": "Recent",
+    "description": ""
+  },
+  "specialty": {
+    "label": "Resource defense",
+    "description": ""
+  },
+  "visitor_flow": {
+    "label": "Very Low",
+    "description": "Restricted access"
+  },
+  "condition": {
+    "label": "Fair",
+    "description": ""
+  },
+  "size": {
+    "label": "Medium",
+    "description": ""
+  },
+  "demographics": {
+    "label": "",
+    "description": ""
+  },
+  "attitude": {
+    "label": "Hostile",
+    "description": ""
+  },
+  "population_density": {
+    "label": "Military",
+    "description": "Disciplined"
+  },
+  "leadership": {
+    "label": "Autonomous",
+    "description": ""
+  },
+  "law_enforcement": {
+    "label": "",
+    "description": ""
+  },
+  "crime_rate": {
+    "label": "Low",
+    "description": "Well controlled"
+  },
+  "wealth": {
+    "label": "Poor",
+    "description": "Basic supplies only"
+  },
+  "shops": [
+    "Leatherworker"
+  ],
+  "services": [
+    "Blacksmith",
+    "Quartermaster",
+    "Healer",
+    "Armorer",
+    "Tavern"
+  ],
+  "worship_places": [
+    "Chapel",
+    "Shrine"
+  ],
+  "modifiers": {},
+  "districts": [],
+  "map": {
+    "features": {
+      "walls": false,
+      "river": false,
+      "water": true
+    },
+    "buildings": {},
+    "mapless": true
+  },
+  "notable_places": [
+    {
+      "kind": "Leatherworker",
+      "group": "shop",
+      "name": {
+        "en": "The Patient Plane",
+        "es": "El Cepillo Paciente"
+      },
+      "trait": {
+        "en": "The maker will not take a commission without first being told who it is for and what they are like.",
+        "es": "Quien lleva el taller no acepta un encargo sin que antes le digan para quién es y cómo es esa persona."
+      },
+      "story": {
+        "en": "A rival once tried to hire away the maker's apprentice, and the apprentice declined on the grounds that the rival's tools were arranged badly.",
+        "es": "Un rival intentó una vez llevarse al aprendiz de quien lleva el taller, y el aprendiz declinó alegando que las herramientas del rival estaban mal ordenadas."
+      }
+    },
+    {
+      "kind": "Shrine",
+      "group": "worship",
+      "name": {
+        "en": "Shrine of the Faithful Rain",
+        "es": "Santuario de la Lluvia Fiel"
+      },
+      "trait": {
+        "en": "A handful of grain is scattered on the ground each dawn, and the birds that eat it do not fly away when people pass.",
+        "es": "Cada alba se esparce un puñado de grano por el suelo, y los pájaros que lo comen no huyen al pasar la gente."
+      },
+      "story": {
+        "en": "On a night of falling stars, the stone is said to have hummed a note so low that the people felt it in their teeth; the note is still talked of. Those who keep it follow Colonese Religion, in which Flavia, The Pure is honoured.",
+        "es": "En una noche de estrellas fugaces se dice que la piedra emitió una nota tan grave que la gente la sintió en los dientes; aún se habla de esa nota. Quienes lo guardan siguen Colonese Religion, en la que se honra a Flavia, The Pure."
+      }
+    }
+  ],
+  "society": {
+    "people": [
+      {
+        "id": "tamrel-ostmar",
+        "name": "Tamrel Ostmar",
+        "gender": "f",
+        "age": 45,
+        "family": "family-ostmar",
+        "profession": {
+          "en": "independent commander",
+          "es": "comandante independiente"
+        },
+        "role": "ruler",
+        "trait": {
+          "en": "gestures with an unlit pipe that nobody has ever seen smoked",
+          "es": "gesticula con una pipa apagada que nadie ha visto fumar"
+        },
+        "motivation": {
+          "en": "lose the weight of a heavy habit",
+          "es": "perder el peso de una costumbre pesada"
+        },
+        "secret": {
+          "en": "uses a measure that is a finger short, and gives a finger more to the one who notices",
+          "es": "usa una medida un dedo más corta, y da un dedo más a quien lo nota"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "falmor-meldrake",
+        "name": "Falmor Meldrake",
+        "gender": "m",
+        "age": 26,
+        "family": "family-meldrake",
+        "profession": {
+          "en": "gate officer",
+          "es": "oficial de puertas"
+        },
+        "role": "officer",
+        "trait": {
+          "en": "oils the same old blade each night, and never draws it",
+          "es": "engrasa cada noche la misma espada vieja y nunca la desenvaina"
+        },
+        "motivation": {
+          "en": "sit in the sun on a stone bench and do nothing at all",
+          "es": "sentarse al sol en un banco de piedra y no hacer absolutamente nada"
+        },
+        "secret": {
+          "en": "takes a pinch from every offering plate and replaces it with a button of the same weight",
+          "es": "toma un puñado de cada cepillo de limosnas y lo cambia por un botón del mismo peso"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "varek-ardane",
+        "name": "Varek Ardane",
+        "gender": "m",
+        "age": 60,
+        "family": "family-ardane",
+        "profession": {
+          "en": "bell ringer",
+          "es": "campanero"
+        },
+        "role": "worship",
+        "trait": {
+          "en": "remembers what each friend cannot eat and cooks around it",
+          "es": "recuerda lo que cada amigo no puede comer y cocina sorteándolo"
+        },
+        "motivation": {
+          "en": "climb the hill behind the house without stopping",
+          "es": "subir la colina de detrás de casa sin detenerse"
+        },
+        "secret": {
+          "en": "was somebody else in another place, a priest who left the order the night before a great rite",
+          "es": "fue otra persona en otro lugar, un sacerdote que dejó la orden la víspera de un gran rito"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "vilmara-belcast",
+        "name": "Vilmara Belcast",
+        "gender": "f",
+        "age": 25,
+        "family": "family-belcast",
+        "profession": {
+          "en": "harness maker",
+          "es": "arnesera"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "rings a bell when somebody enters and again when somebody leaves, \"to keep the tally\"",
+          "es": "toca una campana cuando alguien entra y otra cuando sale, «para llevar la cuenta»"
+        },
+        "motivation": {
+          "en": "have enough stock for the feast and nothing left after",
+          "es": "tener existencias para la fiesta y que no sobre nada después"
+        },
+        "secret": {
+          "en": "turned down a high position out of fear that the work would show her limits",
+          "es": "rechazó un puesto elevado por miedo a que el trabajo mostrara sus límites"
+        },
+        "district": null,
+        "place": 0
+      },
+      {
+        "id": "derric-larrimer",
+        "name": "Derric Larrimer",
+        "gender": "m",
+        "age": 30,
+        "family": "family-larrimer",
+        "profession": {
+          "en": "keeper of the shrine",
+          "es": "guardián del santuario"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "bites every coin and is never satisfied with the taste",
+          "es": "muerde cada moneda y nunca queda conforme con el sabor"
+        },
+        "motivation": {
+          "en": "learn to laugh at his own sermons",
+          "es": "aprender a reírse de sus propios sermones"
+        },
+        "secret": {
+          "en": "can pick any lock on the street and has promised the others in the house never to do it again",
+          "es": "sabe abrir cualquier cerradura de la calle y ha prometido a los de casa no volver a hacerlo"
+        },
+        "district": null,
+        "place": 1
+      },
+      {
+        "id": "halvar-belcast",
+        "name": "Halvar Belcast",
+        "gender": "m",
+        "age": 47,
+        "family": "family-belcast",
+        "profession": {
+          "en": "trapper",
+          "es": "trampero"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "strums an instrument with two strings and swears it needs no more",
+          "es": "rasga un instrumento de dos cuerdas y jura que no necesita más"
+        },
+        "motivation": {
+          "en": "learn to judge the weather as well as a shepherd",
+          "es": "aprender a juzgar el tiempo tan bien como un pastor"
+        },
+        "secret": {
+          "en": "still sets aside a coin from every sale for a debt that was forgiven years ago, and has told nobody",
+          "es": "sigue apartando una moneda de cada venta para una deuda que se perdonó hace años, y no se lo ha dicho a nadie"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "helmer-abrimar",
+        "name": "Helmer Abrimar",
+        "gender": "m",
+        "age": 46,
+        "family": "family-abrimar",
+        "profession": {
+          "en": "master craftsman",
+          "es": "maestro artesano"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "does the washing on the same weekday for decades and resents any other",
+          "es": "hace la colada el mismo día de la semana desde hace décadas y se ofende si otro la hace"
+        },
+        "motivation": {
+          "en": "have a chair by the fire that nobody else is allowed to sit in",
+          "es": "tener junto al fuego una silla en la que nadie más pueda sentarse"
+        },
+        "secret": {
+          "en": "has inherited a door with no house attached to it, and has put it up in the barn",
+          "es": "ha heredado una puerta sin casa, y la ha puesto en el establo"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "brenna-ardane",
+        "name": "Brenna Ardane",
+        "gender": "f",
+        "age": 37,
+        "family": "family-ardane",
+        "profession": {
+          "en": "painter",
+          "es": "pintora"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "makes friends with anyone who laughs at her jokes, and keeps them for life",
+          "es": "se hace amiga de cualquiera que se ría de sus bromas, y lo conserva toda la vida"
+        },
+        "motivation": {
+          "en": "recover her strength after a hard winter and feel strong again",
+          "es": "recuperar las fuerzas tras un invierno duro y sentirse fuerte otra vez"
+        },
+        "secret": {
+          "en": "learned a mage's cantrip from a book left on a bench and has been afraid to try the second page",
+          "es": "aprendió un truco de mago de un libro olvidado en un banco y no se ha atrevido a probar la segunda página"
+        },
+        "district": null,
+        "place": null
+      }
+    ],
+    "families": [
+      {
+        "id": "family-ostmar",
+        "surname": "Ostmar",
+        "standing": "craft",
+        "head": "tamrel-ostmar",
+        "members": [
+          {
+            "name": "Tamrel Ostmar",
+            "gender": "f",
+            "age": 45,
+            "kinship": "head",
+            "person": "tamrel-ostmar"
+          },
+          {
+            "name": "Asmira Ostmar",
+            "gender": "f",
+            "age": 6,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-meldrake",
+        "surname": "Meldrake",
+        "standing": "common",
+        "head": "falmor-meldrake",
+        "members": [
+          {
+            "name": "Falmor Meldrake",
+            "gender": "m",
+            "age": 26,
+            "kinship": "head",
+            "person": "falmor-meldrake"
+          },
+          {
+            "name": "Armine Meldrake",
+            "gender": "f",
+            "age": 46,
+            "kinship": "parent",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-ardane",
+        "surname": "Ardane",
+        "standing": "common",
+        "head": "varek-ardane",
+        "members": [
+          {
+            "name": "Varek Ardane",
+            "gender": "m",
+            "age": 60,
+            "kinship": "head",
+            "person": "varek-ardane"
+          },
+          {
+            "name": "Kaelin Ardane",
+            "gender": "f",
+            "age": 54,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Brenna Ardane",
+            "gender": "f",
+            "age": 37,
+            "kinship": "child",
+            "person": "brenna-ardane"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-belcast",
+        "surname": "Belcast",
+        "standing": "common",
+        "head": "vilmara-belcast",
+        "members": [
+          {
+            "name": "Vilmara Belcast",
+            "gender": "f",
+            "age": 25,
+            "kinship": "head",
+            "person": "vilmara-belcast"
+          },
+          {
+            "name": "Halvar Belcast",
+            "gender": "m",
+            "age": 47,
+            "kinship": "parent",
+            "person": "halvar-belcast"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-larrimer",
+        "surname": "Larrimer",
+        "standing": "poor",
+        "head": "derric-larrimer",
+        "members": [
+          {
+            "name": "Derric Larrimer",
+            "gender": "m",
+            "age": 30,
+            "kinship": "head",
+            "person": "derric-larrimer"
+          },
+          {
+            "name": "Vidal Larrimer",
+            "gender": "m",
+            "age": 29,
+            "kinship": "spouse",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-abrimar",
+        "surname": "Abrimar",
+        "standing": "craft",
+        "head": "helmer-abrimar",
+        "members": [
+          {
+            "name": "Helmer Abrimar",
+            "gender": "m",
+            "age": 46,
+            "kinship": "head",
+            "person": "helmer-abrimar"
+          },
+          {
+            "name": "Zinna Abrimar",
+            "gender": "f",
+            "age": 47,
+            "kinship": "spouse",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      }
+    ],
+    "factions": [
+      {
+        "id": "faction-birthing-stool-sisters",
+        "kind": "midwives",
+        "name": {
+          "en": "The Birthing Stool Sisters",
+          "es": "Las Hermanas de la Silla de Parir"
+        },
+        "leader": "varek-ardane",
+        "members": [],
+        "goal": {
+          "en": "resist the physicians who want every birth under their own orders",
+          "es": "resistir a los médicos que quieren todos los partos bajo sus órdenes"
+        },
+        "method": {
+          "en": "guiding frightened young women quietly to a safe room",
+          "es": "guiando discretamente a jóvenes asustadas y sin nadie hacia una habitación segura"
+        },
+        "influence": 3,
+        "public": true
+      },
+      {
+        "id": "faction-lost-saint-s-agents",
+        "kind": "relic_dealers",
+        "name": {
+          "en": "The Lost Saint's Agents",
+          "es": "Los Agentes del Santo Perdido"
+        },
+        "leader": "derric-larrimer",
+        "members": [],
+        "goal": {
+          "en": "secure a quiet warehouse far from the road to keep the stock safe",
+          "es": "asegurar un almacén tranquilo lejos del camino para guardar el género a salvo"
+        },
+        "method": {
+          "en": "placing a false trail in front of the temple's inquirers",
+          "es": "dejando una pista falsa ante los indagadores del templo"
+        },
+        "influence": 1,
+        "public": false
+      },
+      {
+        "id": "faction-candle-and-ring-society",
+        "kind": "widows",
+        "name": {
+          "en": "The Candle and Ring Society",
+          "es": "La Sociedad de la Vela y el Anillo"
+        },
+        "leader": "vilmara-belcast",
+        "members": [
+          "halvar-belcast",
+          "brenna-ardane"
+        ],
+        "goal": {
+          "en": "teach the girls a trade so that they never depend on a husband",
+          "es": "enseñar un oficio a las muchachas para que nunca dependan de un marido"
+        },
+        "method": {
+          "en": "writing a will for the widow who cannot write",
+          "es": "redactando un testamento para la viuda que no sabe escribir"
+        },
+        "influence": 3,
+        "public": true
+      },
+      {
+        "id": "faction-faithful-of-the-deep-well",
+        "kind": "cult",
+        "name": {
+          "en": "The Faithful of the Deep Well",
+          "es": "Los Fieles del Pozo Hondo"
+        },
+        "leader": "helmer-abrimar",
+        "members": [
+          "halvar-belcast"
+        ],
+        "goal": {
+          "en": "read the omens of the night sky before the turn of the season",
+          "es": "leer los presagios del cielo nocturno antes del cambio de estación"
+        },
+        "method": {
+          "en": "sending dreams of calm to the troubled with gifts of tea",
+          "es": "enviando sueños de calma a los atribulados con regalos de té"
+        },
+        "influence": 2,
+        "public": false
+      }
+    ],
+    "relations": [
+      {
+        "source": "faction-birthing-stool-sisters",
+        "source_type": "faction",
+        "target": "faction-faithful-of-the-deep-well",
+        "target_type": "faction",
+        "kind": "debt",
+        "reason": {
+          "en": "The Birthing Stool Sisters offered The Faithful of the Deep Well a vote at its council as the price of a loan, and the vote has never been counted.",
+          "es": "Las Hermanas de la Silla de Parir ofreció a Los Fieles del Pozo Hondo voto en su consejo como precio de un préstamo, y ese voto nunca se ha contado."
+        },
+        "known": false
+      },
+      {
+        "source": "faction-candle-and-ring-society",
+        "source_type": "faction",
+        "target": "faction-lost-saint-s-agents",
+        "target_type": "faction",
+        "kind": "debt",
+        "reason": {
+          "en": "The Candle and Ring Society promised The Lost Saint's Agents a favour in return for a loan, and the day to pay is near.",
+          "es": "La Sociedad de la Vela y el Anillo prometió un favor a Los Agentes del Santo Perdido a cambio de un préstamo, y se acerca la fecha de pagarlo."
+        },
+        "known": false
+      },
+      {
+        "source": "helmer-abrimar",
+        "source_type": "person",
+        "target": "varek-ardane",
+        "target_type": "person",
+        "kind": "loyalty",
+        "reason": {
+          "en": "Helmer Abrimar has worked beside Varek Ardane for twenty years and never taken a day off without asking leave.",
+          "es": "Helmer Abrimar trabaja con Varek Ardane desde hace veinte años y nunca ha tomado un día libre sin pedirle permiso."
+        },
+        "known": true
+      },
+      {
+        "source": "halvar-belcast",
+        "source_type": "person",
+        "target": "tamrel-ostmar",
+        "target_type": "person",
+        "kind": "old_grudge",
+        "reason": {
+          "en": "Tamrel Ostmar left Halvar Belcast off the guest list of a wedding, and the slight is still remembered.",
+          "es": "Tamrel Ostmar dejó a Halvar Belcast fuera de la lista de invitados de una boda, y el desaire aún se recuerda."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-faithful-of-the-deep-well",
+        "source_type": "faction",
+        "target": "derric-larrimer",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "Derric Larrimer once refused The Faithful of the Deep Well a favour in public, and it has not forgotten.",
+          "es": "Derric Larrimer negó en público un favor a Los Fieles del Pozo Hondo, y no lo ha olvidado."
+        },
+        "known": false
+      },
+      {
+        "source": "brenna-ardane",
+        "source_type": "person",
+        "target": "vilmara-belcast",
+        "target_type": "person",
+        "kind": "shared_secret",
+        "reason": {
+          "en": "Brenna Ardane and Vilmara Belcast sold the same relic twice and split the profit.",
+          "es": "Brenna Ardane y Vilmara Belcast vendieron dos veces la misma reliquia y se repartieron la ganancia."
+        },
+        "known": false
+      },
+      {
+        "source": "falmor-meldrake",
+        "source_type": "person",
+        "target": "vilmara-belcast",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "Falmor Meldrake and Vilmara Belcast breed rival lines of hounds, and the pups are never allowed to meet.",
+          "es": "Falmor Meldrake y Vilmara Belcast crían líneas rivales de perros, y los cachorros nunca se encuentran."
+        },
+        "known": true
+      },
+      {
+        "source": "derric-larrimer",
+        "source_type": "person",
+        "target": "falmor-meldrake",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "Derric Larrimer and Falmor Meldrake bid for the same plot of land, and the auction ended in a shouting match.",
+          "es": "Derric Larrimer y Falmor Meldrake pujaron por el mismo solar, y la subasta acabó a gritos."
+        },
+        "known": true
+      },
+      {
+        "source": "helmer-abrimar",
+        "source_type": "person",
+        "target": "tamrel-ostmar",
+        "target_type": "person",
+        "kind": "old_grudge",
+        "reason": {
+          "en": "Tamrel Ostmar spread a rumour that Helmer Abrimar's bread was short in weight, and the bakery never recovered.",
+          "es": "Tamrel Ostmar corrió el rumor de que el pan de Helmer Abrimar pesaba poco, y la panadería no se recuperó."
+        },
+        "known": true
+      }
+    ]
+  },
+  "world": {
+    "generator": "azgaar",
+    "version": "1.162.0",
+    "port": false,
+    "capital_of_state": false,
+    "group": "fort",
+    "state": {
+      "name": "Vicia",
+      "full_name": "Vician Theocracy",
+      "form": "Theocracy",
+      "form_name": "Theocracy"
+    },
+    "province": {
+      "name": "Humile Forum",
+      "full_name": "Humile Forum Parish"
+    },
+    "culture": "Romian",
+    "religion": {
+      "name": "Colonese Religion",
+      "type": "Organized",
+      "form": "Deism",
+      "deity": "Flavia, The Pure"
+    },
+    "biome": "Temperate rainforest",
+    "height": 21,
+    "coast": true,
+    "river": false,
+    "island": false,
+    "neighbours": [
+      {
+        "name": "Blesia",
+        "relation": "Suspicion"
+      },
+      {
+        "name": "Runjord",
+        "relation": "Suspicion"
+      }
+    ],
+    "id": 94,
+    "nearby": [
+      {
+        "id": 2,
+        "name": "Ad Ostia",
+        "direction": "NW",
+        "group": "capital",
+        "state": "Blesia",
+        "distance": 98,
+        "unit": "km",
+        "by": "trail"
+      },
+      {
+        "id": 69,
+        "name": "Vigdiszar",
+        "direction": "SE",
+        "group": "town",
+        "state": "Vicia",
+        "distance": 154,
+        "unit": "km",
+        "by": "trail"
+      },
+      {
+        "id": 1,
+        "name": "Lal'raz",
+        "direction": "NW",
+        "group": "capital",
+        "state": "Shas'nek",
+        "distance": 300.6,
+        "unit": "km"
+      },
+      {
+        "id": 16,
+        "name": "Zassen",
+        "direction": "NW",
+        "group": "town",
+        "state": "Blesia",
+        "distance": 405.5,
+        "unit": "km"
+      },
+      {
+        "id": 30,
+        "name": "Deepdean",
+        "direction": "SE",
+        "group": "village",
+        "state": "Thornland",
+        "distance": 551.6,
+        "unit": "km"
+      }
+    ],
+    "sheet": {
+      "arms": {
+        "field": "vert",
+        "ordinaries": [
+          {
+            "kind": "fessDoubleCotissed",
+            "tincture": "argent",
+            "line": "straight"
+          }
+        ]
+      }
+    }
+  },
+  "ties": [
+    {
+      "kind": "letters",
+      "town": "Ad Ostia",
+      "town_id": 2,
+      "text": {
+        "en": "Brenna Ardane and Tirsa Tarnmoor of Ad Ostia sign their letters with nicknames that only the two of them understand. Since Vicia and Blesia fell out, it is spoken of only behind closed doors.",
+        "es": "Brenna Ardane y Tirsa Tarnmoor, de Ad Ostia, firman sus cartas con apodos que solo entienden ellas dos. Desde que Vicia y Blesia se enemistaron, solo se habla de ello a puerta cerrada."
+      },
+      "secret": {
+        "en": "The letters are the only record of a promise that would shame one of the two families if it were read out.",
+        "es": "Las cartas son el único registro de una promesa que avergonzaría a una de las dos familias si se leyera en voz alta."
+      },
+      "people": [
+        "brenna-ardane"
+      ],
+      "factions": []
+    },
+    {
+      "kind": "split_family",
+      "town": "Ad Ostia",
+      "town_id": 2,
+      "text": {
+        "en": "Falmor Meldrake and Marek Zandrake of Ad Ostia agree on one thing: whoever is to blame for the quarrel between Vicia and Blesia, nobody of theirs is.",
+        "es": "Falmor Meldrake y Marek Zandrake, de Ad Ostia, coinciden en una cosa: sea quien sea el culpable de la disputa entre Vicia y Blesia, no es nadie de su familia."
+      },
+      "secret": {
+        "en": "The quarrel that split the family was staged: the two branches agreed to stay on different sides so that one of them would always be safe.",
+        "es": "La disputa que partió a la familia fue una puesta en escena: las dos ramas acordaron quedarse en lados distintos para que una de ellas estuviera siempre a salvo."
+      },
+      "people": [
+        "falmor-meldrake"
+      ],
+      "factions": []
+    },
+    {
+      "kind": "councils",
+      "town": "Deepdean",
+      "town_id": 30,
+      "text": {
+        "en": "Halvar Belcast has sat across the same table as Savrin Helmark of Deepdean more than once, and each knows what the other will not concede.",
+        "es": "Halvar Belcast se ha sentado más de una vez a la misma mesa que Savrin Helmark, de Deepdean, y cada uno sabe lo que el otro no cederá."
+      },
+      "secret": {
+        "en": "A joint decision of the two places is a forgery: the seal of one of them was used without its holder knowing.",
+        "es": "Una decisión conjunta de los dos lugares es falsa: se usó el sello de uno de ellos sin que su portador lo supiera."
+      },
+      "people": [
+        "halvar-belcast"
+      ],
+      "factions": []
+    },
+    {
+      "kind": "letters",
+      "town": "Vigdiszar",
+      "town_id": 69,
+      "text": {
+        "en": "Brenna Ardane and Lorvin Quarrel of Vigdiszar have never met. They began by letter over a misdirected order, and are firm friends.",
+        "es": "Brenna Ardane y Lorvin Quarrel, de Vigdiszar, no se conocen en persona. Empezaron escribiéndose por un encargo mal enviado y son amigos de verdad."
+      },
+      "people": [
+        "brenna-ardane"
+      ],
+      "factions": []
+    }
+  ],
+  "details": {
+    "fortification_type": {
+      "label": "Tower",
+      "description": ""
+    },
+    "garrison_size": {
+      "label": "Huge",
+      "description": ""
+    },
+    "garrison_soldiers": 960,
+    "purpose": {
+      "label": "Prisoner Holding",
+      "description": ""
+    },
+    "morale": {
+      "label": "Excellent",
+      "description": ""
+    },
+    "military_features": [
+      "Barracks",
+      "Armory",
+      "Training Grounds",
+      "Watchtowers",
+      "Stables"
+    ],
+    "support_features": [
+      "Chapel"
+    ]
+  },
+  "lore": {
+    "en": "Fortification: Castrum Decimum - Newly constructed well-established fortification\n\nLOCATION: Coastal Defense\n\nThis newly constructed tower serves as a secure detention facility. Its huge garrison of 960 soldiers maintains order and security under self-rule. Life inside is that of a disciplined military community. Its daily business is guarding resources.\n\nSTRUCTURAL STATUS:\nThe fortification is in reasonable repair. Currently, spirits are remarkably high among the stationed forces.\n\nTACTICAL POSITION:\nIt is openly at odds with its neighbors. Entry is tightly restricted: almost no one is admitted.\n\nORDER & RESOURCES:\nThere is little crime, and it is well controlled. Supplies are basic, with little to spare.\n\nCastrum Decimum belongs to the Vician Theocracy. It is found in Humile Forum Parish, and the country around it is temperate rainforest. The folk here are of the Romian culture, and worship here is that of Colonese Religion, which reveres Flavia, The Pure. In its dealings with its neighbours, Vicia is distrustful of Blesia and Runjord. The closest places are Ad Ostia (98 km to the north-west, by a trail), Vigdiszar (154 km to the south-east, by a trail) and Lal'raz (301 km to the north-west). Its coat of arms is blazoned vert, a fess doubly cotised argent.\n\nIt lacks walls. Its streets and buildings have no map, so they are left to the storyteller.\n\nMILITARY INFRASTRUCTURE:\nKey facilities include the barracks, the armory, the training grounds, the watchtowers and the stables for defensive operations.\n\nSERVICES & AMENITIES:\nThe garrison relies on its blacksmith, quartermaster, healer, armorer and tavern for essential needs. Trade within the fortification is handled by its leatherworker. For spiritual comfort there is an oratory and a sanctuary.\n\nNOTABLE PLACES:\nHere is The Patient Plane, a leatherworker's workshop. The maker will not take a commission without first being told who it is for and what they are like. A rival once tried to hire away the maker's apprentice, and the apprentice declined on the grounds that the rival's tools were arranged badly.\n\nThe faithful gather at the Shrine of the Faithful Rain. A handful of grain is scattered on the ground each dawn, and the birds that eat it do not fly away when people pass. On a night of falling stars, the stone is said to have hummed a note so low that the people felt it in their teeth; the note is still talked of. Those who keep it follow Colonese Religion, in which Flavia, The Pure is honoured.\n\nPEOPLE:\nTamrel Ostmar, aged 45, is the independent commander who rules Castrum Decimum. She is looking for a way to lose the weight of a heavy habit. The Ostmar family, craftsfolk, is her own, and she has a 6-year-old daughter under her roof. She gestures with an unlit pipe that nobody has ever seen smoked.\n\nFalmor Meldrake, a young man, serves as a gate officer and answers to those who command Castrum Decimum. He keeps his home with his mother. The Meldrake family are common folk. People say that he oils the same old blade each night, and never draws it. He is determined to sit in the sun on a stone bench and do nothing at all.\n\nVarek Ardane has seen 60 winters, and guides the worship of Castrum Decimum as a bell ringer. Everyone who deals with him learns that he remembers what each friend cannot eat and cooks around it. He comes from the Ardane family, common folk, and shares a home with his wife and a 37-year-old daughter. He would give a great deal to climb the hill behind the house without stopping.\n\nVilmara Belcast keeps The Patient Plane as a harness maker. She has lived 25 years. The first thing you notice is that she rings a bell when somebody enters and again when somebody leaves, \"to keep the tally\". She has made up her mind to have enough stock for the feast and nothing left after. She is the head of the Belcast family, common folk, and has her father at home.\n\nIt is worth asking after Derric Larrimer, a man in his early thirties, who watches over the Shrine of the Faithful Rain. He lives in hope of being able to learn to laugh at his own sermons. He is the sort who bites every coin and is never satisfied with the taste. He is one of the Larrimer family, people of little means. He lives with his husband.\n\nHere lives Halvar Belcast, 47, who holds no rank in Castrum Decimum, but as a trapper is heeded all the same. Sooner or later, he intends to learn to judge the weather as well as a shepherd. He is the father of Vilmara Belcast, who heads the Belcast family. Those who meet him notice that he strums an instrument with two strings and swears it needs no more.\n\nHelmer Abrimar holds no title in Castrum Decimum, but as a master craftsman is the one people listen to, and is 46 years old. It is hard to miss that he does the washing on the same weekday for decades and resents any other. His people, the Abrimar family, are craftsfolk. At home he has his wife. What he wants most is to have a chair by the fire that nobody else is allowed to sit in.\n\nBrenna Ardane has no official say in Castrum Decimum, but as a painter her word carries. She is a woman in her late thirties. She is the daughter of Varek Ardane, who heads the Ardane family. She dreams of the day she can recover her strength after a hard winter and feel strong again. There is one thing to know: she makes friends with anyone who laughs at her jokes, and keeps them for life.\n\nFACTIONS:\nThe Birthing Stool Sisters is a circle of midwives and wise women run by Varek Ardane, a bell ringer. It has set itself to resist the physicians who want every birth under their own orders. It is one of the voices that count.\n\nThe Candle and Ring Society, a circle of widows, is headed by Vilmara Belcast, a harness maker. Halvar Belcast and Brenna Ardane are among its members. It has its share of a say here. In the open, it is trying to teach the girls a trade so that they never depend on a husband.\n\nSome ties between neighbours are common knowledge. Helmer Abrimar has worked beside Varek Ardane for twenty years and never taken a day off without asking leave. Tamrel Ostmar left Halvar Belcast off the guest list of a wedding, and the slight is still remembered. Falmor Meldrake and Vilmara Belcast breed rival lines of hounds, and the pups are never allowed to meet. Derric Larrimer and Falmor Meldrake bid for the same plot of land, and the auction ended in a shouting match. Tamrel Ostmar spread a rumour that Helmer Abrimar's bread was short in weight, and the bakery never recovered.\n\nOVERVIEW:\nThis tower represents an important military installation, maintaining difficult circumstances.\n\nRUMOURS:\n1. A traveller says the healer cured her by singing, and that she cannot remember the tune.\n2. The soldiers say they have not been so well fed in years, and a few suspect that someone is paying for it who does not want it known.\n3. Vilmara Belcast sleeps in The Patient Plane now, and has sold the house.",
+    "es": "Fortificación: Castrum Decimum - Fortificación consolidada de construcción reciente\n\nUBICACIÓN: Defensa costera\n\nEsta fortificación, de tipo torreón y de construcción reciente, sirve como centro de detención seguro. Su guarnición, enorme y compuesta por 960 soldados, vela por el orden y la seguridad con mando independiente. La vida en su interior es la de una comunidad militar disciplinada. Su trabajo de cada día es guardar los recursos.\n\nESTADO ESTRUCTURAL:\nLa fortificación está en condiciones aceptables. Actualmente, la moral de las tropas acuarteladas es sobresaliente.\n\nPOSICIÓN TÁCTICA:\nMantiene una abierta hostilidad con sus vecinos. El acceso está muy limitado: casi nadie logra entrar.\n\nORDEN Y RECURSOS:\nEl crimen es escaso y se mantiene a raya. Los suministros son básicos y sobra poco.\n\nCastrum Decimum pertenece al estado de Vician Theocracy. Se encuentra en Humile Forum Parish, y el paisaje de alrededor es de selva templada. La gente de aquí pertenece a la cultura Romian, y aquí se rinde culto a Colonese Religion, que reverencia a Flavia, The Pure. En sus tratos con los vecinos, Vicia recela de Blesia y Runjord. Los lugares más próximos son Ad Ostia (a 98 km al noroeste, por un sendero), Vigdiszar (a 154 km al sureste, por un sendero) y Lal'raz (a 301 km al noroeste). Su escudo se blasona de sinople, una faja doblemente cotizada de plata.\n\nCarece de murallas. Sus calles y edificios no tienen mapa, así que quedan en manos del narrador.\n\nINFRAESTRUCTURA MILITAR:\nEntre sus instalaciones clave figuran los cuarteles, la armería, los campos de entrenamiento, las atalayas y los establos, pensadas para las operaciones defensivas.\n\nSERVICIOS Y COMODIDADES:\nLa guarnición cubre sus necesidades básicas con el forjador de hierro, el despensero, el curandero de la tropa, el maestro armero y el mesón. El comercio dentro de la fortificación corre a cargo del trabajador del cuero. Para el consuelo espiritual de la tropa hay un oratorio y un altar sagrado.\n\nLUGARES DESTACADOS:\nAquí está El Cepillo Paciente, un taller de cuero. Quien lleva el taller no acepta un encargo sin que antes le digan para quién es y cómo es esa persona. Un rival intentó una vez llevarse al aprendiz de quien lleva el taller, y el aprendiz declinó alegando que las herramientas del rival estaban mal ordenadas.\n\nLos fieles se reúnen en el Santuario de la Lluvia Fiel. Cada alba se esparce un puñado de grano por el suelo, y los pájaros que lo comen no huyen al pasar la gente. En una noche de estrellas fugaces se dice que la piedra emitió una nota tan grave que la gente la sintió en los dientes; aún se habla de esa nota. Quienes lo guardan siguen Colonese Religion, en la que se honra a Flavia, The Pure.\n\nGENTE:\nTamrel Ostmar, con 45 años, es la comandante independiente que gobierna Castrum Decimum. Busca la manera de perder el peso de una costumbre pesada. La familia Ostmar, gente de oficio, es la suya, y bajo su techo tiene a una hija de 6 años. Gesticula con una pipa apagada que nadie ha visto fumar.\n\nFalmor Meldrake, un hombre joven, sirve como oficial de puertas a las órdenes de quienes mandan en Castrum Decimum. Su hogar lo comparte con su madre. Los Meldrake son gente corriente. Dicen que engrasa cada noche la misma espada vieja y nunca la desenvaina. Se ha propuesto sentarse al sol en un banco de piedra y no hacer absolutamente nada.\n\nVarek Ardane ha visto pasar 60 inviernos y guía el culto de Castrum Decimum como campanero. Quien trata con él aprende pronto que recuerda lo que cada amigo no puede comer y cocina sorteándolo. Es de la familia Ardane, gente corriente, y comparte casa con su esposa y una hija de 37 años. Daría lo que fuera por subir la colina de detrás de casa sin detenerse.\n\nVilmara Belcast mantiene El Cepillo Paciente como arnesera. Tiene 25 años. Lo primero que se nota es que toca una campana cuando alguien entra y otra cuando sale, «para llevar la cuenta». Ha decidido tener existencias para la fiesta y que no sobre nada después. Es cabeza de la familia Belcast, gente corriente, y tiene a su padre en casa.\n\nConviene preguntar por Derric Larrimer, un hombre de treinta y pocos, que vela por el Santuario de la Lluvia Fiel. Vive con la esperanza de poder aprender a reírse de sus propios sermones. Es esa clase de persona que muerde cada moneda y nunca queda conforme con el sabor. Es de los Larrimer, gente de pocos recursos. Vive con su esposo.\n\nAquí vive Halvar Belcast, de 47 años, que no tiene rango en Castrum Decimum, pero, como trampero, se le hace caso igualmente. Tarde o temprano pretende aprender a juzgar el tiempo tan bien como un pastor. Es el padre de Vilmara Belcast, cabeza de la familia Belcast. Quien lo conoce nota que rasga un instrumento de dos cuerdas y jura que no necesita más.\n\nHelmer Abrimar tiene 46 años y no tiene cargo en Castrum Decimum, pero, como maestro artesano, es a quien todos escuchan. Es difícil no darse cuenta de que hace la colada el mismo día de la semana desde hace décadas y se ofende si otro la hace. Los Abrimar, su familia, son gente de oficio. En su casa tiene a su esposa. Lo que más desea es tener junto al fuego una silla en la que nadie más pueda sentarse.\n\nBrenna Ardane no tiene mando oficial en Castrum Decimum, pero, como pintora, su palabra pesa. Es una mujer de treinta y tantos. Es la hija de Varek Ardane, cabeza de la familia Ardane. Sueña con el día en que pueda recuperar las fuerzas tras un invierno duro y sentirse fuerte otra vez. Hay algo que conviene saber: se hace amiga de cualquiera que se ría de sus bromas, y lo conserva toda la vida.\n\nFACCIONES:\nLas Hermanas de la Silla de Parir es un círculo de parteras y sabias que lleva Varek Ardane, campanero. Se ha propuesto resistir a los médicos que quieren todos los partos bajo sus órdenes. Es una de las voces que cuentan.\n\nAl frente de La Sociedad de la Vela y el Anillo, un círculo de viudas, está Vilmara Belcast, arnesera. Halvar Belcast y Brenna Ardane están entre sus miembros. Tiene su parte de voz en el lugar. A las claras, intenta enseñar un oficio a las muchachas para que nunca dependan de un marido.\n\nHay lazos entre vecinos que todo el mundo conoce. Helmer Abrimar trabaja con Varek Ardane desde hace veinte años y nunca ha tomado un día libre sin pedirle permiso. Tamrel Ostmar dejó a Halvar Belcast fuera de la lista de invitados de una boda, y el desaire aún se recuerda. Falmor Meldrake y Vilmara Belcast crían líneas rivales de perros, y los cachorros nunca se encuentran. Derric Larrimer y Falmor Meldrake pujaron por el mismo solar, y la subasta acabó a gritos. Tamrel Ostmar corrió el rumor de que el pan de Helmer Abrimar pesaba poco, y la panadería no se recuperó.\n\nRESUMEN:\nEn resumen, esta fortificación de tipo torreón es una instalación militar importante que sobrelleva circunstancias difíciles.\n\nRUMORES:\n1. Una viajera dice que el curandero la curó cantando, y que no recuerda la melodía.\n2. Los soldados dicen que no han comido tan bien en años, y unos cuantos sospechan que alguien lo paga sin querer que se sepa.\n3. Vilmara Belcast duerme ahora en El Cepillo Paciente, y ha vendido la casa."
+  },
+  "hooks": [
+    {
+      "key": "place_healer",
+      "rumour": {
+        "en": "A traveller says the healer cured her by singing, and that she cannot remember the tune.",
+        "es": "Una viajera dice que el curandero la curó cantando, y que no recuerda la melodía."
+      },
+      "truth": {
+        "en": "The healer used a mild sleeping draught and a lullaby to calm the traveller, whose fever broke in the night. The song is nothing special, but the traveller believes in it, and a story is spreading that may bring many sick people with false hopes.",
+        "es": "El curandero usó un somnífero suave y una nana para calmar a la viajera, cuya fiebre cedió por la noche. La canción no tiene nada de especial, pero la viajera cree en ella, y se extiende una historia que puede traer a muchos enfermos con falsas esperanzas."
+      },
+      "sources": [
+        "services"
+      ]
+    },
+    {
+      "key": "fort_morale_high",
+      "rumour": {
+        "en": "The soldiers say they have not been so well fed in years, and a few suspect that someone is paying for it who does not want it known.",
+        "es": "Los soldados dicen que no han comido tan bien en años, y unos cuantos sospechan que alguien lo paga sin querer que se sepa."
+      },
+      "truth": {
+        "en": "A rich widow in the nearby lands is sending supplies in memory of her son, who died at the fort, and has asked for no thanks. The commander has guessed and has kept it quiet to respect her wishes. The soldiers would like to honour her.",
+        "es": "Una rica viuda de las tierras cercanas envía provisiones en memoria de su hijo, que murió en el fuerte, y no ha pedido agradecimiento. El comandante lo ha adivinado y lo ha callado para respetar sus deseos. A los soldados les gustaría honrarla."
+      },
+      "sources": [
+        "morale"
+      ]
+    },
+    {
+      "key": "society_0bf96337",
+      "rumour": {
+        "en": "Vilmara Belcast sleeps in The Patient Plane now, and has sold the house.",
+        "es": "Vilmara Belcast duerme ahora en El Cepillo Paciente, y ha vendido la casa."
+      },
+      "truth": {
+        "en": "The house was sold to raise the money to reach a private aim, and nobody has been told. The shop has a bed in the back that smells of damp. A buyer who knew would offer less for the shop too.",
+        "es": "La casa se vendió para reunir el dinero con que lograr un propósito privado, y nadie lo sabe. El local tiene una cama en la trastienda que huele a humedad. Un comprador que lo supiera ofrecería menos también por el local."
+      },
+      "sources": [
+        "society"
+      ]
+    }
+  ],
+  "links": {
+    "index": "index.json",
+    "nearby": [
+      {
+        "id": 2,
+        "name": "Ad Ostia",
+        "file": "2-ad-ostia.json",
+        "where": "a 98 km al noroeste, por un sendero"
+      },
+      {
+        "id": 69,
+        "name": "Vigdiszar",
+        "file": "69-vigdiszar.json",
+        "where": "a 154 km al sureste, por un sendero"
+      },
+      {
+        "id": 1,
+        "name": "Lal'raz",
+        "file": "1-lal-raz.json",
+        "where": "a 301 km al noroeste"
+      },
+      {
+        "id": 16,
+        "name": "Zassen",
+        "file": "16-zassen.json",
+        "where": "a 406 km al noroeste"
+      },
+      {
+        "id": 30,
+        "name": "Deepdean",
+        "file": "30-deepdean.json",
+        "where": "a 552 km al sureste"
+      }
+    ]
+  }
+}

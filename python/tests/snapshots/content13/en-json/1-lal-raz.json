@@ -1,0 +1,2020 @@
+{
+  "settlement_type": "capital",
+  "name": "Lal'raz",
+  "seed": 1234567890001,
+  "content": 13,
+  "location": {
+    "label": "Coastal Harbor",
+    "description": ""
+  },
+  "age": {
+    "label": "Historic",
+    "description": ""
+  },
+  "specialty": {
+    "label": "Military Capital",
+    "description": "Defense focus"
+  },
+  "visitor_flow": {
+    "label": "Extreme",
+    "description": "International pilgrimage"
+  },
+  "condition": {
+    "label": "",
+    "description": ""
+  },
+  "size": {
+    "label": "Huge",
+    "description": ""
+  },
+  "demographics": {
+    "label": "Very Mixed",
+    "description": ""
+  },
+  "attitude": {
+    "label": "Professional",
+    "description": ""
+  },
+  "population_density": {
+    "label": "Extremely High",
+    "description": "Dense urban core"
+  },
+  "leadership": {
+    "label": "Theocracy",
+    "description": ""
+  },
+  "law_enforcement": {
+    "label": "Army garrison",
+    "description": ""
+  },
+  "crime_rate": {
+    "label": "Low",
+    "description": ""
+  },
+  "wealth": {
+    "label": "Very Wealthy",
+    "description": ""
+  },
+  "shops": [
+    "Armor Smith",
+    "Baker",
+    "Bank",
+    "Blacksmith",
+    "Butcher",
+    "Carpenter",
+    "Herbalist",
+    "Inn",
+    "Jeweler",
+    "Leatherworker",
+    "Library",
+    "Mason",
+    "Potter",
+    "Scribe",
+    "Stables",
+    "Tailor",
+    "Tavern",
+    "Tinker",
+    "Weaver",
+    "Alchemist",
+    "Mage Shop",
+    "Artificer"
+  ],
+  "services": [
+    "Grand Inns",
+    "Stables",
+    "Master Healers",
+    "Banking Houses",
+    "Blacksmiths",
+    "Guard Companies",
+    "Information Network",
+    "Caravan Master",
+    "Mages Guild",
+    "Thieves Den",
+    "Scholars"
+  ],
+  "worship_places": [
+    "Grand Cathedral",
+    "Temple District",
+    "Sacred Temples",
+    "Shrines",
+    "Altars",
+    "Monastic Communities",
+    "Holy Orders"
+  ],
+  "modifiers": {},
+  "districts": [],
+  "map": {
+    "features": {
+      "walls": true,
+      "river": false,
+      "water": true
+    },
+    "buildings": {},
+    "mapless": true
+  },
+  "notable_places": [
+    {
+      "kind": "Armor Smith",
+      "group": "shop",
+      "name": {
+        "en": "The Seven Anvils",
+        "es": "Los Siete Yunques"
+      },
+      "trait": {
+        "en": "A fine layer of iron dust coats everything, and every visitor leaves with a faint rust-coloured outline of their hand on the doorpost.",
+        "es": "Una fina capa de limaduras de hierro lo cubre todo, y cada visitante deja en el quicio un leve contorno de su mano color óxido."
+      },
+      "story": {
+        "en": "A trick of the draught makes the flames in the forge lean toward whoever is lying, and the smith is said to charge less when they do.",
+        "es": "Un truco de la corriente hace que las llamas de la fragua se inclinen hacia quien miente, y se dice que quien forja cobra menos cuando lo hacen."
+      }
+    },
+    {
+      "kind": "Stables",
+      "group": "shop",
+      "name": {
+        "en": "The Patient Saddle",
+        "es": "La Silla Paciente"
+      },
+      "trait": {
+        "en": "A battered saddle hangs by the door and is never for sale, however much is offered.",
+        "es": "Una silla de montar maltrecha cuelga junto a la puerta y nunca está en venta, por mucho que se ofrezca."
+      },
+      "story": {
+        "en": "A famous horse-thief is said to have broken in once, found the horses so well kept that he stayed a week to work, and left an apology.",
+        "es": "Se dice que una persona famosa por robar caballos entró una vez, los halló tan bien cuidados que se quedó una semana trabajando, y dejó una disculpa."
+      }
+    },
+    {
+      "kind": "Mage Shop",
+      "group": "shop",
+      "name": {
+        "en": "The Hidden Moth",
+        "es": "La Polilla Oculta"
+      },
+      "trait": {
+        "en": "A heavy wooden chest stands against the wall, tied with three ribbons, and no one has seen it opened.",
+        "es": "Un pesado arcón de madera se apoya en la pared, atado con tres cintas, y nadie lo ha visto abrir."
+      },
+      "story": {
+        "en": "The head of the house is said to have once traded a name for a favour, and now answers to whatever is shouted.",
+        "es": "Se dice que quien dirigía la casa cambió una vez su nombre por un favor, y ahora responde a lo primero que le gritan."
+      }
+    },
+    {
+      "kind": "Grand Inns",
+      "group": "service",
+      "name": {
+        "en": "The Nine Keys",
+        "es": "Las Nueve Llaves"
+      },
+      "trait": {
+        "en": "Breakfast is served on a single long table, and sitting anywhere but the end is thought rude.",
+        "es": "El desayuno se sirve en una sola mesa larga, y sentarse en cualquier sitio que no sea la cabecera se considera una descortesía."
+      },
+      "story": {
+        "en": "A drunk guest once climbed onto the roof to sing to the moon and was found in the morning asleep in the chimney, perfectly clean.",
+        "es": "Alguien con una copa de más se subió una vez al tejado para cantarle a la luna y por la mañana lo encontraron dormido en la chimenea, perfectamente limpio."
+      }
+    },
+    {
+      "kind": "Banking Houses",
+      "group": "service",
+      "name": {
+        "en": "The Steady Abacus",
+        "es": "El Ábaco Firme"
+      },
+      "trait": {
+        "en": "Papers are never thrown away but folded into boats and stacked in the cellar.",
+        "es": "Los papeles nunca se tiran, sino que se doblan en forma de barquito y se apilan en el sótano."
+      },
+      "story": {
+        "en": "A clerk once vanished with the day's takings, and the money returned a year later with interest and an apology.",
+        "es": "Una persona empleada desapareció con la recaudación del día, y el dinero volvió un año después con intereses y una disculpa."
+      }
+    },
+    {
+      "kind": "Altars",
+      "group": "worship",
+      "name": {
+        "en": "Altar of the Open Star",
+        "es": "Altar de la Estrella Abierta"
+      },
+      "trait": {
+        "en": "A path of flat stones leads to it, and each stone bears the name of someone who gave a coin for it.",
+        "es": "Un sendero de piedras planas lleva hasta él, y cada piedra lleva el nombre de quien dio una moneda por ella."
+      },
+      "story": {
+        "en": "A letter addressed to the shrine arrived by courier and was answered, in an unknown hand, in the same week; the reply is pinned to a post. Its keepers hold to Lal'raz Faith, which honours Kassesh, The White Transcendent.",
+        "es": "Una carta dirigida al santuario llegó por correo y se contestó, con letra desconocida, la misma semana; la respuesta está clavada en un poste. Sus guardianes se atienen a Lal'raz Faith, que venera a Kassesh, The White Transcendent."
+      }
+    }
+  ],
+  "society": {
+    "people": [
+      {
+        "id": "isaura-ebbrake",
+        "name": "Isaura Ebbrake",
+        "gender": "f",
+        "age": 45,
+        "family": "family-ebbrake",
+        "profession": {
+          "en": "oracle",
+          "es": "oráculo"
+        },
+        "role": "ruler",
+        "trait": {
+          "en": "calls a servant by a different name each week, and is answered to all of them",
+          "es": "llama a un criado con un nombre distinto cada semana, y contesta a todos"
+        },
+        "motivation": {
+          "en": "make one decision that nobody can call a compromise",
+          "es": "tomar una decisión que nadie pueda llamar un arreglo a medias"
+        },
+        "secret": {
+          "en": "was somebody else in another place, a ship's captain who lost the vessel through one small mistake",
+          "es": "fue otra persona en otro lugar, una capitana que perdió el barco por un solo error pequeño"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "viktor-ronmoor",
+        "name": "Viktor Ronmoor",
+        "gender": "m",
+        "age": 42,
+        "family": "family-ronmoor",
+        "profession": {
+          "en": "garrison governor",
+          "es": "gobernador de la guarnición"
+        },
+        "role": "law",
+        "trait": {
+          "en": "has the habit of stopping to smell the earth after rain",
+          "es": "tiene la costumbre de detenerse a oler la tierra después de la lluvia"
+        },
+        "motivation": {
+          "en": "be trusted with the key to the last locked door",
+          "es": "ganarse que le confíen la llave de la última puerta cerrada"
+        },
+        "secret": {
+          "en": "has a debt to a gambler who wants a small favour in return",
+          "es": "tiene una deuda con un jugador que quiere un pequeño favor a cambio"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "ludvik-eldrin",
+        "name": "Ludvik Eldrin",
+        "gender": "m",
+        "age": 32,
+        "family": "family-eldrin",
+        "profession": {
+          "en": "canon",
+          "es": "canónigo"
+        },
+        "role": "worship",
+        "trait": {
+          "en": "carries a small bowl for collecting rain and offers it to the sick",
+          "es": "lleva un cuenco para recoger lluvia y se lo ofrece a los enfermos"
+        },
+        "motivation": {
+          "en": "see a coin from a land he has never heard of",
+          "es": "ver una moneda de una tierra de la que nunca ha oído hablar"
+        },
+        "secret": {
+          "en": "refuses to dance, because the last time he danced the partner was never seen again",
+          "es": "se niega a bailar, porque la última vez que bailó nadie volvió a ver a la pareja"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "isarn-lanbrek",
+        "name": "Isarn Lanbrek",
+        "gender": "m",
+        "age": 56,
+        "family": "family-lanbrek",
+        "profession": {
+          "en": "mail maker",
+          "es": "fabricante de cotas de malla"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "polishes the same three goods each morning and never sells them",
+          "es": "pule cada mañana los mismos tres géneros y nunca los vende"
+        },
+        "motivation": {
+          "en": "have enough stock for the feast and nothing left after",
+          "es": "tener existencias para la fiesta y que no sobre nada después"
+        },
+        "secret": {
+          "en": "can climb any wall and has been seen on the roof of a house where he has no business",
+          "es": "trepa por cualquier muro y han visto a alguien en el tejado de una casa donde no tenía nada que hacer"
+        },
+        "district": null,
+        "place": 0
+      },
+      {
+        "id": "adrel-iselbrek",
+        "name": "Adrel Iselbrek",
+        "gender": "f",
+        "age": 57,
+        "family": "family-iselbrek",
+        "profession": {
+          "en": "horse breaker",
+          "es": "domadora de caballos"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "sharpens the same knife every evening, to the point of worry",
+          "es": "afila el mismo cuchillo cada tarde, hasta preocupar"
+        },
+        "motivation": {
+          "en": "ask a thousand questions in a single day",
+          "es": "hacer mil preguntas en un solo día"
+        },
+        "secret": {
+          "en": "takes the blame for small damages that a hungry apprentice caused",
+          "es": "carga con la culpa de pequeños desperfectos que causó un aprendiz hambriento"
+        },
+        "district": null,
+        "place": 1
+      },
+      {
+        "id": "tarvin-irrimar",
+        "name": "Tarvin Irrimar",
+        "gender": "m",
+        "age": 31,
+        "family": "family-irrimar",
+        "profession": {
+          "en": "enchanter",
+          "es": "encantador"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "keeps score of every argument, and has never lost one",
+          "es": "lleva la cuenta de todas las discusiones, y no ha perdido ninguna"
+        },
+        "motivation": {
+          "en": "tell a friend how much they mean, plainly",
+          "es": "decir a un amigo lo mucho que significa, sin rodeos"
+        },
+        "secret": {
+          "en": "has followed a wandering priest for a season without ever being noticed, and copied down everything said",
+          "es": "siguió a un sacerdote errante durante una temporada sin que lo notara, y apuntó todo lo que decía"
+        },
+        "district": null,
+        "place": 2
+      },
+      {
+        "id": "elmar-corbel",
+        "name": "Elmar Corbel",
+        "gender": "m",
+        "age": 51,
+        "family": "family-corbel",
+        "profession": {
+          "en": "innkeeper",
+          "es": "posadero"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "keeps the best room for guests who never come",
+          "es": "reserva la mejor habitación para unas visitas que nunca llegan"
+        },
+        "motivation": {
+          "en": "be known as the place where one always finds what one needs",
+          "es": "lograr que su casa sea conocida como el sitio donde siempre se encuentra lo que se necesita"
+        },
+        "secret": {
+          "en": "rented out the same stall to two vendors, and takes a bit of both",
+          "es": "alquiló el mismo puesto a dos vendedores, y cobra un poco a los dos"
+        },
+        "district": null,
+        "place": 3
+      },
+      {
+        "id": "salvine-hammerin",
+        "name": "Salvine Hammerin",
+        "gender": "f",
+        "age": 68,
+        "family": "family-hammerin",
+        "profession": {
+          "en": "factor of the house",
+          "es": "factora de la casa"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "talks of the goods as if they were old friends who must find a good home",
+          "es": "habla de la mercancía como de viejos amigos que han de encontrar buena casa"
+        },
+        "motivation": {
+          "en": "eat a hot meal sitting down, in peace",
+          "es": "comer caliente y sentado, con tranquilidad"
+        },
+        "secret": {
+          "en": "sells to a particular customer at a price that does not even cover the cost, for reasons she will not say",
+          "es": "vende a cierto cliente a un precio que no cubre ni el coste, por razones que no dice"
+        },
+        "district": null,
+        "place": 4
+      },
+      {
+        "id": "herlan-hendrake",
+        "name": "Herlan Hendrake",
+        "gender": "m",
+        "age": 47,
+        "family": "family-hendrake",
+        "profession": {
+          "en": "sexton",
+          "es": "sacristán"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "sweeps the shrine at dawn before lighting anything, \"so the gods see it clean\"",
+          "es": "barre el santuario al alba antes de encender nada, «para que los dioses lo vean limpio»"
+        },
+        "motivation": {
+          "en": "find a quiet hour each day that belongs to nobody else",
+          "es": "encontrar cada día una hora tranquila que no sea de nadie más"
+        },
+        "secret": {
+          "en": "lent a weapon to somebody who used it badly and has told nobody",
+          "es": "prestó un arma a alguien que la usó mal y no se lo ha dicho a nadie"
+        },
+        "district": null,
+        "place": 5
+      },
+      {
+        "id": "lerrin-cerrimar",
+        "name": "Lerrin Cerrimar",
+        "gender": "f",
+        "age": 33,
+        "family": "family-cerrimar",
+        "profession": {
+          "en": "fixer",
+          "es": "intermediaria"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "frowns at good news and beams at bad, from sheer nerves",
+          "es": "frunce el ceño ante las buenas noticias y sonríe ante las malas, de puros nervios"
+        },
+        "motivation": {
+          "en": "have a friend who laughs at her worst jokes",
+          "es": "tener un amigo que se ría de sus peores chistes"
+        },
+        "secret": {
+          "en": "was the matchmaker of a union that has since gone badly, and sends gifts to apologise",
+          "es": "fue la casamentera de una unión que ha ido mal, y manda regalos para disculparse"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "talbor-pellmoor",
+        "name": "Talbor Pellmoor",
+        "gender": "m",
+        "age": 51,
+        "family": "family-pellmoor",
+        "profession": {
+          "en": "scholar without a chair",
+          "es": "estudioso sin cátedra"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "sleeps on the roof in summer and under the table in winter",
+          "es": "duerme en el tejado en verano y bajo la mesa en invierno"
+        },
+        "motivation": {
+          "en": "master a game of knucklebones",
+          "es": "dominar el juego de las tabas"
+        },
+        "secret": {
+          "en": "whispers a good word for a stranger to every employer in the neighbourhood",
+          "es": "susurra una buena palabra por un forastero a todos los que dan empleo en el vecindario"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "delmira-lorbrek",
+        "name": "Delmira Lorbrek",
+        "gender": "f",
+        "age": 64,
+        "family": "family-lorbrek",
+        "profession": {
+          "en": "old huntsman",
+          "es": "vieja cazadora"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "counts silently to three before answering anything",
+          "es": "cuenta en silencio hasta tres antes de contestar a cualquier cosa"
+        },
+        "motivation": {
+          "en": "walk away from everything for one season and see who notices",
+          "es": "marcharse de todo por una temporada y ver quién se da cuenta"
+        },
+        "secret": {
+          "en": "rows a sick neighbour across the river each week and says it is for the fishing",
+          "es": "lleva en barca a un vecino enfermo al otro lado del río cada semana y dice que es por la pesca"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "derrin-valbrek",
+        "name": "Derrin Valbrek",
+        "gender": "f",
+        "age": 30,
+        "family": "family-valbrek",
+        "profession": {
+          "en": "foreign trader",
+          "es": "comerciante extranjera"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "weighs every coin in the palm before putting it away",
+          "es": "sopesa cada moneda en la palma antes de guardarla"
+        },
+        "motivation": {
+          "en": "learn the price of grain in three places before it changes",
+          "es": "saber el precio del grano en tres sitios antes de que cambie"
+        },
+        "secret": {
+          "en": "quietly overcharges whoever never checks",
+          "es": "cobra de más, sin hacer ruido, a quien nunca comprueba"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "naldo-dalbrek",
+        "name": "Naldo Dalbrek",
+        "gender": "m",
+        "age": 41,
+        "family": "family-dalbrek",
+        "profession": {
+          "en": "moneychanger",
+          "es": "cambista"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "cannot stay still while others are working, but is useless when asked to help",
+          "es": "no puede estarse quieto mientras otros trabajan, pero no sirve de nada cuando le piden ayuda"
+        },
+        "motivation": {
+          "en": "see a hard frost pass without losing a single seedling",
+          "es": "ver pasar una helada dura sin perder ni una plantita"
+        },
+        "secret": {
+          "en": "has a map with a place circled in red that he has been avoiding all his life",
+          "es": "tiene un mapa con un lugar marcado en rojo que ha evitado toda su vida"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "ferran-dunmar",
+        "name": "Ferran Dunmar",
+        "gender": "m",
+        "age": 36,
+        "family": "family-dunmar",
+        "profession": {
+          "en": "wealthy merchant",
+          "es": "rico mercader"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "keeps a jar of nails for repairs that have not yet broken",
+          "es": "guarda un tarro de clavos para reparaciones que todavía no se han roto"
+        },
+        "motivation": {
+          "en": "find a use for the oddments at the back of the shop",
+          "es": "encontrar utilidad a los cachivaches del fondo de la tienda"
+        },
+        "secret": {
+          "en": "uses poor stuff and hides it under a very good finish",
+          "es": "usa material malo y lo disimula con un acabado excelente"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "kolben-varravin",
+        "name": "Kolben Varravin",
+        "gender": "m",
+        "age": 57,
+        "family": "family-varravin",
+        "profession": {
+          "en": "herbalist",
+          "es": "herbolario"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "smells of mint, vinegar and something fainter that nobody names",
+          "es": "huele a menta, a vinagre y a algo más tenue que nadie nombra"
+        },
+        "motivation": {
+          "en": "cure a long-standing toothache for the whole street",
+          "es": "curar el viejo dolor de muelas de toda la calle"
+        },
+        "secret": {
+          "en": "is carrying an illness that the healers cannot name, and hides the first signs",
+          "es": "arrastra una enfermedad que los curanderos no saben nombrar, y oculta los primeros síntomas"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "isendra-salvane",
+        "name": "Isendra Salvane",
+        "gender": "f",
+        "age": 59,
+        "family": "family-salvane",
+        "profession": {
+          "en": "painter",
+          "es": "pintora"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "claims a friend among the important people of every corner of the land",
+          "es": "asegura tener un amigo entre los personajes importantes de cada rincón del país"
+        },
+        "motivation": {
+          "en": "dive into the cold deep pool to the bottom",
+          "es": "zambullirse hasta el fondo de la poza fría y honda"
+        },
+        "secret": {
+          "en": "wants to be remembered for a work that others did, and has been buying up the credit",
+          "es": "quiere que la recuerden por una obra que hicieron otros, y va comprando los méritos"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "merric-iselbrek",
+        "name": "Merric Iselbrek",
+        "gender": "m",
+        "age": 56,
+        "family": "family-iselbrek",
+        "profession": {
+          "en": "disgraced priest",
+          "es": "sacerdote caído en desgracia"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "steps round shadows of crossed beams, as if they were traps",
+          "es": "esquiva las sombras de vigas cruzadas como si fueran trampas"
+        },
+        "motivation": {
+          "en": "fill a whole cart with one honest day's work",
+          "es": "llenar un carro entero con el trabajo honrado de un solo día"
+        },
+        "secret": {
+          "en": "keeps a forbidden book hidden in a bread box",
+          "es": "guarda un libro prohibido escondido en una panera"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "kaelin-lorbrek",
+        "name": "Kaelin Lorbrek",
+        "gender": "f",
+        "age": 57,
+        "family": "family-lorbrek",
+        "profession": {
+          "en": "minstrel",
+          "es": "juglaresa"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "speaks to strangers as to old friends and to old friends as to strangers",
+          "es": "habla a los desconocidos como a viejos amigos y a los viejos amigos como a desconocidos"
+        },
+        "motivation": {
+          "en": "dig a ditch that finally keeps the spring floods out",
+          "es": "cavar una zanja que por fin detenga las crecidas de primavera"
+        },
+        "secret": {
+          "en": "sends a servant to deliver messages to a person who has asked, twice, to be left alone",
+          "es": "envía a un criado con mensajes a una persona que ha pedido, dos veces, que la dejen en paz"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "bertan-skelmar",
+        "name": "Bertan Skelmar",
+        "gender": "m",
+        "age": 34,
+        "family": "family-skelmar",
+        "profession": {
+          "en": "carter",
+          "es": "carretero"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "knots a rope in a pattern of his own and can pick it out among a hundred",
+          "es": "anuda las cuerdas con un nudo propio y lo distingue entre cien"
+        },
+        "motivation": {
+          "en": "know for certain whether a story heard long ago was true",
+          "es": "saber con certeza si era cierta una historia que oyó hace mucho"
+        },
+        "secret": {
+          "en": "smuggles seed corn to a farmer whose fields have been ruined, and burns the sacks",
+          "es": "pasa de contrabando grano de siembra a un campesino cuyos campos se han arruinado, y quema los sacos"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "mirkal-ebbrake",
+        "name": "Mirkal Ebbrake",
+        "gender": "m",
+        "age": 42,
+        "family": "family-ebbrake",
+        "profession": {
+          "en": "scion of an old house",
+          "es": "vástago de una casa antigua"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "sits where he can see everyone's faces and watches them all",
+          "es": "se sienta donde puede ver la cara de todos y los vigila a todos"
+        },
+        "motivation": {
+          "en": "lose the weight of a heavy habit",
+          "es": "perder el peso de una costumbre pesada"
+        },
+        "secret": {
+          "en": "is prone to long, bitter silences after wine and pays for them in apologies",
+          "es": "es dado a largos silencios amargos tras el vino y los paga con disculpas"
+        },
+        "district": null,
+        "place": null
+      }
+    ],
+    "families": [
+      {
+        "id": "family-ebbrake",
+        "surname": "Ebbrake",
+        "standing": "noble",
+        "head": "isaura-ebbrake",
+        "members": [
+          {
+            "name": "Isaura Ebbrake",
+            "gender": "f",
+            "age": 45,
+            "kinship": "head",
+            "person": "isaura-ebbrake"
+          },
+          {
+            "name": "Mirkal Ebbrake",
+            "gender": "m",
+            "age": 42,
+            "kinship": "spouse",
+            "person": "mirkal-ebbrake"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-ronmoor",
+        "surname": "Ronmoor",
+        "standing": "craft",
+        "head": "viktor-ronmoor",
+        "members": [
+          {
+            "name": "Viktor Ronmoor",
+            "gender": "m",
+            "age": 42,
+            "kinship": "head",
+            "person": "viktor-ronmoor"
+          },
+          {
+            "name": "Fressa Ronmoor",
+            "gender": "f",
+            "age": 44,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Nadrine Ronmoor",
+            "gender": "f",
+            "age": 64,
+            "kinship": "parent",
+            "person": null
+          },
+          {
+            "name": "Aurelo Ronmoor",
+            "gender": "m",
+            "age": 20,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-eldrin",
+        "surname": "Eldrin",
+        "standing": "craft",
+        "head": "ludvik-eldrin",
+        "members": [
+          {
+            "name": "Ludvik Eldrin",
+            "gender": "m",
+            "age": 32,
+            "kinship": "head",
+            "person": "ludvik-eldrin"
+          },
+          {
+            "name": "Zelmira Eldrin",
+            "gender": "f",
+            "age": 35,
+            "kinship": "spouse",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-lanbrek",
+        "surname": "Lanbrek",
+        "standing": "craft",
+        "head": "isarn-lanbrek",
+        "members": [
+          {
+            "name": "Isarn Lanbrek",
+            "gender": "m",
+            "age": 56,
+            "kinship": "head",
+            "person": "isarn-lanbrek"
+          },
+          {
+            "name": "Lesbet Lanbrek",
+            "gender": "f",
+            "age": 50,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Ulrica Lanbrek",
+            "gender": "f",
+            "age": 26,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-iselbrek",
+        "surname": "Iselbrek",
+        "standing": "common",
+        "head": "adrel-iselbrek",
+        "members": [
+          {
+            "name": "Adrel Iselbrek",
+            "gender": "f",
+            "age": 57,
+            "kinship": "head",
+            "person": "adrel-iselbrek"
+          },
+          {
+            "name": "Merric Iselbrek",
+            "gender": "m",
+            "age": 56,
+            "kinship": "spouse",
+            "person": "merric-iselbrek"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-irrimar",
+        "surname": "Irrimar",
+        "standing": "merchant",
+        "head": "tarvin-irrimar",
+        "members": [
+          {
+            "name": "Tarvin Irrimar",
+            "gender": "m",
+            "age": 31,
+            "kinship": "head",
+            "person": "tarvin-irrimar"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "came back after years away to find nobody left at home",
+          "es": "volvió tras años fuera y ya no quedaba nadie en casa"
+        }
+      },
+      {
+        "id": "family-corbel",
+        "surname": "Corbel",
+        "standing": "craft",
+        "head": "elmar-corbel",
+        "members": [
+          {
+            "name": "Elmar Corbel",
+            "gender": "m",
+            "age": 51,
+            "kinship": "head",
+            "person": "elmar-corbel"
+          },
+          {
+            "name": "Petra Corbel",
+            "gender": "f",
+            "age": 50,
+            "kinship": "spouse",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-hammerin",
+        "surname": "Hammerin",
+        "standing": "merchant",
+        "head": "salvine-hammerin",
+        "members": [
+          {
+            "name": "Salvine Hammerin",
+            "gender": "f",
+            "age": 68,
+            "kinship": "head",
+            "person": "salvine-hammerin"
+          },
+          {
+            "name": "Belmar Hammerin",
+            "gender": "m",
+            "age": 67,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Varek Hammerin",
+            "gender": "m",
+            "age": 23,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-hendrake",
+        "surname": "Hendrake",
+        "standing": "poor",
+        "head": "herlan-hendrake",
+        "members": [
+          {
+            "name": "Herlan Hendrake",
+            "gender": "m",
+            "age": 47,
+            "kinship": "head",
+            "person": "herlan-hendrake"
+          },
+          {
+            "name": "Brannic Hendrake",
+            "gender": "m",
+            "age": 7,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-cerrimar",
+        "surname": "Cerrimar",
+        "standing": "poor",
+        "head": "lerrin-cerrimar",
+        "members": [
+          {
+            "name": "Lerrin Cerrimar",
+            "gender": "f",
+            "age": 33,
+            "kinship": "head",
+            "person": "lerrin-cerrimar"
+          },
+          {
+            "name": "Alvira Cerrimar",
+            "gender": "f",
+            "age": 62,
+            "kinship": "parent",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-pellmoor",
+        "surname": "Pellmoor",
+        "standing": "common",
+        "head": "talbor-pellmoor",
+        "members": [
+          {
+            "name": "Talbor Pellmoor",
+            "gender": "m",
+            "age": 51,
+            "kinship": "head",
+            "person": "talbor-pellmoor"
+          },
+          {
+            "name": "Fabrel Pellmoor",
+            "gender": "f",
+            "age": 52,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Verran Pellmoor",
+            "gender": "m",
+            "age": 30,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Kelver Pellmoor",
+            "gender": "m",
+            "age": 14,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-lorbrek",
+        "surname": "Lorbrek",
+        "standing": "common",
+        "head": "delmira-lorbrek",
+        "members": [
+          {
+            "name": "Delmira Lorbrek",
+            "gender": "f",
+            "age": 64,
+            "kinship": "head",
+            "person": "delmira-lorbrek"
+          },
+          {
+            "name": "Kaelin Lorbrek",
+            "gender": "f",
+            "age": 57,
+            "kinship": "sibling",
+            "person": "kaelin-lorbrek"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-valbrek",
+        "surname": "Valbrek",
+        "standing": "merchant",
+        "head": "derrin-valbrek",
+        "members": [
+          {
+            "name": "Derrin Valbrek",
+            "gender": "f",
+            "age": 30,
+            "kinship": "head",
+            "person": "derrin-valbrek"
+          },
+          {
+            "name": "Osmund Valbrek",
+            "gender": "m",
+            "age": 52,
+            "kinship": "parent",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-dalbrek",
+        "surname": "Dalbrek",
+        "standing": "craft",
+        "head": "naldo-dalbrek",
+        "members": [
+          {
+            "name": "Naldo Dalbrek",
+            "gender": "m",
+            "age": 41,
+            "kinship": "head",
+            "person": "naldo-dalbrek"
+          },
+          {
+            "name": "Merrin Dalbrek",
+            "gender": "f",
+            "age": 47,
+            "kinship": "spouse",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-dunmar",
+        "surname": "Dunmar",
+        "standing": "merchant",
+        "head": "ferran-dunmar",
+        "members": [
+          {
+            "name": "Ferran Dunmar",
+            "gender": "m",
+            "age": 36,
+            "kinship": "head",
+            "person": "ferran-dunmar"
+          },
+          {
+            "name": "Kirsel Dunmar",
+            "gender": "f",
+            "age": 40,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Alenne Dunmar",
+            "gender": "f",
+            "age": 11,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Garmina Dunmar",
+            "gender": "f",
+            "age": 11,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Ralvik Dunmar",
+            "gender": "m",
+            "age": 7,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-varravin",
+        "surname": "Varravin",
+        "standing": "common",
+        "head": "kolben-varravin",
+        "members": [
+          {
+            "name": "Kolben Varravin",
+            "gender": "m",
+            "age": 57,
+            "kinship": "head",
+            "person": "kolben-varravin"
+          },
+          {
+            "name": "Falise Varravin",
+            "gender": "f",
+            "age": 57,
+            "kinship": "spouse",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-salvane",
+        "surname": "Salvane",
+        "standing": "craft",
+        "head": "isendra-salvane",
+        "members": [
+          {
+            "name": "Isendra Salvane",
+            "gender": "f",
+            "age": 59,
+            "kinship": "head",
+            "person": "isendra-salvane"
+          },
+          {
+            "name": "Danessa Salvane",
+            "gender": "f",
+            "age": 65,
+            "kinship": "sibling",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-skelmar",
+        "surname": "Skelmar",
+        "standing": "common",
+        "head": "bertan-skelmar",
+        "members": [
+          {
+            "name": "Bertan Skelmar",
+            "gender": "m",
+            "age": 34,
+            "kinship": "head",
+            "person": "bertan-skelmar"
+          },
+          {
+            "name": "Lorvin Skelmar",
+            "gender": "m",
+            "age": 59,
+            "kinship": "parent",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      }
+    ],
+    "factions": [
+      {
+        "id": "faction-weary-pilgrims-of-the-road",
+        "kind": "beggars",
+        "name": {
+          "en": "The Weary Pilgrims of the Road",
+          "es": "Los Peregrinos Cansados del Camino"
+        },
+        "leader": "herlan-hendrake",
+        "members": [],
+        "goal": {
+          "en": "pool the day's alms in one pot so that none go hungry",
+          "es": "juntar las limosnas del día en un solo bote para que nadie pase hambre"
+        },
+        "method": {
+          "en": "walking in a long line behind the blind and the lame",
+          "es": "caminando en larga fila tras los ciegos y los cojos"
+        },
+        "influence": 3,
+        "public": true
+      },
+      {
+        "id": "faction-order-of-the-empty-throne",
+        "kind": "loyalists",
+        "name": {
+          "en": "The Order of the Empty Throne",
+          "es": "La Orden del Trono Vacío"
+        },
+        "leader": "mirkal-ebbrake",
+        "members": [],
+        "goal": {
+          "en": "gather a secret fund to support the rightful heir when the day comes",
+          "es": "reunir un fondo secreto para sostener al heredero legítimo cuando llegue el día"
+        },
+        "method": {
+          "en": "telling the old stories to children at the fireside in the evening",
+          "es": "contando las viejas historias a los niños junto al fuego por la noche"
+        },
+        "influence": 4,
+        "public": true
+      },
+      {
+        "id": "faction-swept-hearth-society",
+        "kind": "followers",
+        "name": {
+          "en": "The Swept Hearth Society",
+          "es": "La Sociedad del Hogar Barrido"
+        },
+        "leader": "merric-iselbrek",
+        "members": [],
+        "goal": {
+          "en": "collect enough to build a place where the prophet can speak in the dry season",
+          "es": "reunir lo bastante para levantar un lugar donde el profeta hable en la estación seca"
+        },
+        "method": {
+          "en": "refusing to carry any weapon, even against thieves on the road",
+          "es": "negándose a llevar armas, incluso contra ladrones en el camino"
+        },
+        "influence": 5,
+        "public": false
+      },
+      {
+        "id": "faction-patient-anvil",
+        "kind": "guild",
+        "name": {
+          "en": "The Patient Anvil",
+          "es": "El Yunque Paciente"
+        },
+        "leader": "isarn-lanbrek",
+        "members": [
+          "elmar-corbel",
+          "isendra-salvane"
+        ],
+        "goal": {
+          "en": "buy raw materials in bulk so every member pays less",
+          "es": "comprar materias primas al por mayor para que cada socio pague menos"
+        },
+        "method": {
+          "en": "meeting behind closed doors before every public vote",
+          "es": "reuniéndose a puerta cerrada antes de cada votación pública"
+        },
+        "influence": 3,
+        "public": true
+      },
+      {
+        "id": "faction-patient-ledger",
+        "kind": "merchants",
+        "name": {
+          "en": "The Patient Ledger",
+          "es": "El Libro Paciente"
+        },
+        "leader": "salvine-hammerin",
+        "members": [
+          "adrel-iselbrek",
+          "derrin-valbrek"
+        ],
+        "goal": {
+          "en": "decode the price lists that foreign merchants send in cipher",
+          "es": "descifrar las listas de precios que los mercaderes extranjeros envían en clave"
+        },
+        "method": {
+          "en": "keeping a ledger of every favour owed in the market",
+          "es": "llevando un libro de todos los favores que se deben en el mercado"
+        },
+        "influence": 4,
+        "public": true
+      },
+      {
+        "id": "faction-settled-strangers",
+        "kind": "foreigners",
+        "name": {
+          "en": "The Settled Strangers",
+          "es": "Los Forasteros Asentados"
+        },
+        "leader": "naldo-dalbrek",
+        "members": [
+          "derrin-valbrek",
+          "elmar-corbel"
+        ],
+        "goal": {
+          "en": "find out who among the locals wishes the community to leave",
+          "es": "averiguar quién entre los vecinos desea que la comunidad se marche"
+        },
+        "method": {
+          "en": "sending the cleverest child to learn the local law",
+          "es": "mandando al niño más listo a aprender la ley local"
+        },
+        "influence": 2,
+        "public": true
+      },
+      {
+        "id": "faction-brothers-of-the-cold-earth",
+        "kind": "gravediggers",
+        "name": {
+          "en": "The Brothers of the Cold Earth",
+          "es": "Los Hermanos de la Tierra Fría"
+        },
+        "leader": "lerrin-cerrimar",
+        "members": [
+          "ferran-dunmar",
+          "delmira-lorbrek"
+        ],
+        "goal": {
+          "en": "teach the village that the dead are not to be feared",
+          "es": "enseñar al pueblo que a los muertos no hay que temerlos"
+        },
+        "method": {
+          "en": "writing the name on a plain stone with a chisel",
+          "es": "escribiendo el nombre en una piedra lisa con un cincel"
+        },
+        "influence": 2,
+        "public": true
+      },
+      {
+        "id": "faction-eyes-beneath-the-floor",
+        "kind": "cult",
+        "name": {
+          "en": "The Eyes Beneath the Floor",
+          "es": "Los Ojos bajo el Suelo"
+        },
+        "leader": "tarvin-irrimar",
+        "members": [
+          "isendra-salvane",
+          "ferran-dunmar"
+        ],
+        "goal": {
+          "en": "expel a member who has questioned the old teaching",
+          "es": "expulsar a un miembro que ha puesto en duda la vieja enseñanza"
+        },
+        "method": {
+          "en": "leaving a single black feather as a sign of favour",
+          "es": "dejando una sola pluma negra como señal de favor"
+        },
+        "influence": 1,
+        "public": false
+      },
+      {
+        "id": "faction-long-ladder",
+        "kind": "reformers",
+        "name": {
+          "en": "The Long Ladder",
+          "es": "La Escalera Larga"
+        },
+        "leader": "kaelin-lorbrek",
+        "members": [
+          "talbor-pellmoor"
+        ],
+        "goal": {
+          "en": "replace the old custom of judging by favour with written rules",
+          "es": "sustituir la vieja costumbre de juzgar por favor con reglas escritas"
+        },
+        "method": {
+          "en": "reading the laws aloud in the square on feast days",
+          "es": "leyendo las leyes en voz alta en la plaza los días de fiesta"
+        },
+        "influence": 1,
+        "public": true
+      },
+      {
+        "id": "faction-grey-mirror",
+        "kind": "court",
+        "name": {
+          "en": "The Grey Mirror",
+          "es": "El Espejo Gris"
+        },
+        "leader": "bertan-skelmar",
+        "members": [],
+        "goal": {
+          "en": "have a day of prayer proclaimed for the sovereign's recovery",
+          "es": "lograr que se proclame un día de oración por la recuperación del soberano"
+        },
+        "method": {
+          "en": "choosing what the sovereign hears first each day",
+          "es": "escogiendo lo primero que oye el soberano cada día"
+        },
+        "influence": 1,
+        "public": true
+      }
+    ],
+    "relations": [
+      {
+        "source": "faction-patient-anvil",
+        "source_type": "faction",
+        "target": "faction-weary-pilgrims-of-the-road",
+        "target_type": "faction",
+        "kind": "alliance",
+        "reason": {
+          "en": "The Patient Anvil and The Weary Pilgrims of the Road walked behind one banner in the last great procession, and a few of their members still wear both colours.",
+          "es": "El Yunque Paciente y Los Peregrinos Cansados del Camino desfilaron tras un mismo estandarte en la última gran procesión, y algunos de sus miembros todavía llevan ambos colores."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-order-of-the-empty-throne",
+        "source_type": "faction",
+        "target": "faction-settled-strangers",
+        "target_type": "faction",
+        "kind": "alliance",
+        "reason": {
+          "en": "The Order of the Empty Throne and The Settled Strangers founded a school together, and each still names one of its teachers.",
+          "es": "La Orden del Trono Vacío y Los Forasteros Asentados fundaron una escuela entre las dos partes, y cada cual sigue eligiendo a uno de sus maestros."
+        },
+        "known": false
+      },
+      {
+        "source": "faction-brothers-of-the-cold-earth",
+        "source_type": "faction",
+        "target": "faction-swept-hearth-society",
+        "target_type": "faction",
+        "kind": "old_grudge",
+        "reason": {
+          "en": "The Brothers of the Cold Earth and The Swept Hearth Society fought over a stray herd that was never found.",
+          "es": "Los Hermanos de la Tierra Fría y La Sociedad del Hogar Barrido se pelearon por un rebaño perdido que nunca apareció."
+        },
+        "known": false
+      },
+      {
+        "source": "faction-eyes-beneath-the-floor",
+        "source_type": "faction",
+        "target": "faction-patient-ledger",
+        "target_type": "faction",
+        "kind": "alliance",
+        "reason": {
+          "en": "The Eyes Beneath the Floor stood surety for The Patient Ledger before those who rule, and The Patient Ledger has never given it cause to regret it.",
+          "es": "Los Ojos bajo el Suelo salió como garante de El Libro Paciente ante quienes mandan, y El Libro Paciente nunca le ha dado motivos para lamentarlo."
+        },
+        "known": false
+      },
+      {
+        "source": "faction-grey-mirror",
+        "source_type": "faction",
+        "target": "faction-long-ladder",
+        "target_type": "faction",
+        "kind": "debt",
+        "reason": {
+          "en": "The Grey Mirror holds its meeting place on terms that The Long Ladder set.",
+          "es": "El Espejo Gris ocupa su lugar de reunión en las condiciones que fijó La Escalera Larga."
+        },
+        "known": true
+      },
+      {
+        "source": "ferran-dunmar",
+        "source_type": "person",
+        "target": "tarvin-irrimar",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "Ferran Dunmar and Tarvin Irrimar served together through a hard winter and have backed each other ever since.",
+          "es": "Ferran Dunmar y Tarvin Irrimar compartieron un invierno muy duro y desde entonces se respaldan."
+        },
+        "known": true
+      },
+      {
+        "source": "viktor-ronmoor",
+        "source_type": "person",
+        "target": "isendra-salvane",
+        "target_type": "person",
+        "kind": "blackmail",
+        "reason": {
+          "en": "Viktor Ronmoor knows what Isendra Salvane did on a night years ago and reminds her of it whenever a favour is needed.",
+          "es": "Viktor Ronmoor sabe lo que hizo Isendra Salvane una noche de hace años y se lo recuerda cada vez que necesita un favor."
+        },
+        "known": false
+      },
+      {
+        "source": "isaura-ebbrake",
+        "source_type": "person",
+        "target": "adrel-iselbrek",
+        "target_type": "person",
+        "kind": "debt",
+        "reason": {
+          "en": "Adrel Iselbrek paid the fine that kept Isaura Ebbrake out of the stocks, and Isaura Ebbrake is working it off by the week.",
+          "es": "Adrel Iselbrek pagó la multa que libró a Isaura Ebbrake del cepo, e Isaura Ebbrake la va saldando semana a semana."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-grey-mirror",
+        "source_type": "faction",
+        "target": "mirkal-ebbrake",
+        "target_type": "person",
+        "kind": "old_grudge",
+        "reason": {
+          "en": "The Grey Mirror never forgave Mirkal Ebbrake for leaving the founding feast before the toast.",
+          "es": "El Espejo Gris nunca perdonó a Mirkal Ebbrake que se marchara del banquete de fundación antes del brindis."
+        },
+        "known": true
+      },
+      {
+        "source": "lerrin-cerrimar",
+        "source_type": "person",
+        "target": "delmira-lorbrek",
+        "target_type": "person",
+        "kind": "blackmail",
+        "reason": {
+          "en": "Lerrin Cerrimar keeps a letter from Delmira Lorbrek promising a verdict in return for a payment.",
+          "es": "Lerrin Cerrimar guarda una carta de Delmira Lorbrek en que promete una sentencia a cambio de un pago."
+        },
+        "known": false
+      },
+      {
+        "source": "isarn-lanbrek",
+        "source_type": "person",
+        "target": "naldo-dalbrek",
+        "target_type": "person",
+        "kind": "loyalty",
+        "reason": {
+          "en": "Naldo Dalbrek taught Isarn Lanbrek his craft, and Isarn Lanbrek still calls Naldo Dalbrek teacher.",
+          "es": "Naldo Dalbrek enseñó su oficio a Isarn Lanbrek, e Isarn Lanbrek todavía llama maestro a Naldo Dalbrek."
+        },
+        "known": true
+      },
+      {
+        "source": "kaelin-lorbrek",
+        "source_type": "person",
+        "target": "salvine-hammerin",
+        "target_type": "person",
+        "kind": "old_grudge",
+        "reason": {
+          "en": "Salvine Hammerin never returned the visit that Kaelin Lorbrek made when Salvine Hammerin's house burned.",
+          "es": "Salvine Hammerin nunca devolvió la visita que Kaelin Lorbrek le hizo cuando se quemó la casa de Salvine Hammerin."
+        },
+        "known": false
+      },
+      {
+        "source": "derrin-valbrek",
+        "source_type": "person",
+        "target": "faction-patient-anvil",
+        "target_type": "faction",
+        "kind": "debt",
+        "reason": {
+          "en": "Derrin Valbrek signed a note to The Patient Anvil that falls due at the next fair.",
+          "es": "Derrin Valbrek firmó un pagaré a El Yunque Paciente que vence en la próxima feria."
+        },
+        "known": true
+      },
+      {
+        "source": "ludvik-eldrin",
+        "source_type": "person",
+        "target": "talbor-pellmoor",
+        "target_type": "person",
+        "kind": "loyalty",
+        "reason": {
+          "en": "Ludvik Eldrin keeps Talbor Pellmoor's confidences, and has never had to be asked twice.",
+          "es": "Ludvik Eldrin guarda las confidencias de Talbor Pellmoor, y nunca ha hecho falta pedírselo dos veces."
+        },
+        "known": false
+      },
+      {
+        "source": "elmar-corbel",
+        "source_type": "person",
+        "target": "kolben-varravin",
+        "target_type": "person",
+        "kind": "debt",
+        "reason": {
+          "en": "The herd of Elmar Corbel trampled Kolben Varravin's crop, and Elmar Corbel agreed to pay in labour.",
+          "es": "El ganado de Elmar Corbel pisoteó el sembrado de Kolben Varravin, y Elmar Corbel acordó pagar con trabajo."
+        },
+        "known": false
+      },
+      {
+        "source": "faction-settled-strangers",
+        "source_type": "faction",
+        "target": "merric-iselbrek",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "The Settled Strangers would like to see Merric Iselbrek out of his post.",
+          "es": "Los Forasteros Asentados querría ver a Merric Iselbrek fuera de su puesto."
+        },
+        "known": true
+      },
+      {
+        "source": "bertan-skelmar",
+        "source_type": "person",
+        "target": "herlan-hendrake",
+        "target_type": "person",
+        "kind": "old_grudge",
+        "reason": {
+          "en": "Herlan Hendrake sold Bertan Skelmar a sick ox and never apologised.",
+          "es": "Herlan Hendrake vendió un buey enfermo a Bertan Skelmar y nunca pidió perdón."
+        },
+        "known": true
+      }
+    ]
+  },
+  "world": {
+    "generator": "azgaar",
+    "version": "1.162.0",
+    "port": true,
+    "capital_of_state": true,
+    "group": "capital",
+    "state": {
+      "name": "Shas'nek",
+      "full_name": "Shas'nek Theocracy",
+      "form": "Theocracy",
+      "form_name": "Theocracy"
+    },
+    "province": {
+      "name": "Lal'raz",
+      "full_name": "Lal'raz Parish"
+    },
+    "culture": "Aj'Snaga",
+    "religion": {
+      "name": "Lal'raz Faith",
+      "type": "Organized",
+      "form": "Syncretism",
+      "deity": "Kassesh, The White Transcendent"
+    },
+    "biome": "Temperate deciduous forest",
+    "height": 21,
+    "coast": true,
+    "river": false,
+    "island": false,
+    "neighbours": [
+      {
+        "name": "Blesia",
+        "relation": "Suspicion"
+      }
+    ],
+    "id": 1,
+    "nearby": [
+      {
+        "id": 16,
+        "name": "Zassen",
+        "direction": "NW",
+        "group": "town",
+        "state": "Blesia",
+        "distance": 110.2,
+        "unit": "km",
+        "by": "road"
+      },
+      {
+        "id": 2,
+        "name": "Ad Ostia",
+        "direction": "SE",
+        "group": "capital",
+        "state": "Blesia",
+        "distance": 204.3,
+        "unit": "km",
+        "by": "road"
+      },
+      {
+        "id": 94,
+        "name": "Castrum Decimum",
+        "direction": "SE",
+        "group": "fort",
+        "state": "Vicia",
+        "distance": 300.6,
+        "unit": "km"
+      },
+      {
+        "id": 69,
+        "name": "Vigdiszar",
+        "direction": "SE",
+        "group": "town",
+        "state": "Vicia",
+        "distance": 454.5,
+        "unit": "km"
+      },
+      {
+        "id": 20,
+        "name": "Hamon's Tor",
+        "direction": "W",
+        "group": "village",
+        "state": "Launland",
+        "distance": 785.7,
+        "unit": "km"
+      }
+    ],
+    "sheet": {
+      "arms": {
+        "field": "azure",
+        "charges": [
+          {
+            "charge": "drakkar",
+            "tincture": "or",
+            "count": 1
+          }
+        ]
+      },
+      "meaning": {
+        "pattern": "modifier-generic",
+        "tokens": [
+          "red",
+          "meadow"
+        ]
+      }
+    }
+  },
+  "ties": [
+    {
+      "kind": "cousins",
+      "town": "Ad Ostia",
+      "town_id": 2,
+      "text": {
+        "en": "Delmira Lorbrek has a cousin in Ad Ostia: Erlan Norbrek. The two have not met in years, but they send word at every festival. The officers of Shas'nek and Blesia would call it treason.",
+        "es": "En Ad Ostia vive un primo de Delmira Lorbrek: Erlan Norbrek. Hace años que no se ven, pero se mandan recado en cada fiesta. Los oficiales de Shas'nek y de Blesia lo llamarían traición."
+      },
+      "people": [
+        "delmira-lorbrek"
+      ],
+      "factions": []
+    },
+    {
+      "kind": "half_siblings",
+      "town": "Millminster",
+      "town_id": 3,
+      "text": {
+        "en": "Derrin Valbrek was the first to write to Kaelin Esterin of Millminster when the secret came out, and waited a season for the answer.",
+        "es": "Derrin Valbrek fue la primera en escribir a Kaelin Esterin, de Millminster, cuando se supo la verdad, y esperó una estación la respuesta."
+      },
+      "people": [
+        "derrin-valbrek"
+      ],
+      "factions": []
+    },
+    {
+      "kind": "childhood",
+      "town": "Zassen",
+      "town_id": 16,
+      "text": {
+        "en": "When Derrin Valbrek left Zassen for Lal'raz, Sabrel Arbrek kept the other half of a broken coin, and neither half has ever been spent.",
+        "es": "Cuando Derrin Valbrek dejó Zassen por Lal'raz, Sabrel Arbrek se quedó con la otra mitad de una moneda partida, y ninguna de las dos mitades se ha gastado nunca."
+      },
+      "people": [
+        "derrin-valbrek"
+      ],
+      "factions": []
+    },
+    {
+      "kind": "kin_elder",
+      "town": "Deepdean",
+      "town_id": 30,
+      "text": {
+        "en": "Ferran Dunmar says that Danvel Hendrake, an uncle who lives in Deepdean, has the family chin and the family temper; Danvel Hendrake says the same of Ferran Dunmar.",
+        "es": "Ferran Dunmar dice que Danvel Hendrake, un tío que vive en Deepdean, tiene la barbilla y el genio de la familia; Danvel Hendrake dice lo mismo de Ferran Dunmar."
+      },
+      "people": [
+        "ferran-dunmar"
+      ],
+      "factions": []
+    }
+  ],
+  "details": {
+    "regions_influenced": 3,
+    "government_buildings": [
+      "Royal Palace",
+      "Parliament",
+      "Treasury",
+      "Courts of Law",
+      "Archives",
+      "Ministry Buildings"
+    ],
+    "landmarks": [
+      "University",
+      "Great Library",
+      "Museum",
+      "Harbor Complex",
+      "Grand Palace",
+      "Central Temple",
+      "Theater",
+      "Monument District"
+    ]
+  },
+  "lore": {
+    "en": "Capital: Lal'raz\n\nLOCATION: Coastal Harbor\nAGE: Historic\nGOVERNMENT: Theocracy\nSIZE: Huge Imperial City\nSPECIALTY: Military Capital - Defense focus\nREGIONAL INFLUENCE: Governs 3 regions\n\nThis enormous capital serves as the administrative and cultural center of a vast realm. The city combines governance infrastructure with grand architecture and extensive commerce.\n\nGOVERNMENT BUILDINGS:\nRoyal Palace, Parliament, Treasury, Courts of Law, Archives, Ministry Buildings\n\nMAJOR LANDMARKS:\nUniversity, Great Library, Museum, Harbor Complex, Grand Palace, Central Temple, Theater, Monument District\n\nLal'raz serves as the capital of the Shas'nek Theocracy. It sits in Lal'raz Parish, and the country around it is temperate deciduous forest. Its people belong to the Aj'Snaga culture, and the faith here is Lal'raz Faith, which honours Kassesh, The White Transcendent. Shas'nek is wary of Blesia. Not far off are Zassen (110 km to the north-west, by road), Ad Ostia (204 km to the south-east, by road) and Castrum Decimum (301 km to the south-east). The place bears arms blazoned azure, a drakkar or. The name Lal'raz translates as \"red meadow\".\n\nWalls enclose the settlement. No map of its streets and buildings exists, so they are left to the storyteller.\n\nCOMMUNITY:\n- Visitor Flow: Extreme - International pilgrimage\n- Demographics: Very Mixed\n- Population Density: Extremely High - Dense urban core\n- Law Enforcement: Army garrison\n- Crime Rate: Low\n- Wealth: Very Wealthy\n- Attitude: Professional\n\nCOMMERCE & SERVICES:\nShops & Traders: Armor Smith, Baker, Bank, Blacksmith, Butcher, Carpenter, Herbalist, Inn, Jeweler, Leatherworker, Library, Mason, Potter, Scribe, Stables, Tailor, Tavern, Tinker, Weaver, Alchemist, Mage Shop, Artificer\nServices: Grand Inns, Stables, Master Healers, Banking Houses, Blacksmiths, Guard Companies, Information Network, Caravan Master, Mages Guild, Thieves Den, Scholars\nWorship Sites: Grand Cathedral, Temple District, Sacred Temples, Shrines, Altars, Monastic Communities, Holy Orders\n\nNOTABLE PLACES:\nAmong the places to know is The Seven Anvils, an armorer's forge. A fine layer of iron dust coats everything, and every visitor leaves with a faint rust-coloured outline of their hand on the doorpost. A trick of the draught makes the flames in the forge lean toward whoever is lying, and the smith is said to charge less when they do.\n\nNot to be missed is The Patient Saddle, a stable. A battered saddle hangs by the door and is never for sale, however much is offered. A famous horse-thief is said to have broken in once, found the horses so well kept that he stayed a week to work, and left an apology.\n\nThe Hidden Moth, a mage's shop, deserves a mention. A heavy wooden chest stands against the wall, tied with three ribbons, and no one has seen it opened. The head of the house is said to have once traded a name for a favour, and now answers to whatever is shouted.\n\nAnother place worth knowing is The Nine Keys, a grand inn. Breakfast is served on a single long table, and sitting anywhere but the end is thought rude. A drunk guest once climbed onto the roof to sing to the moon and was found in the morning asleep in the chimney, perfectly clean.\n\nHere is The Steady Abacus, a banking house. Papers are never thrown away but folded into boats and stacked in the cellar. A clerk once vanished with the day's takings, and the money returned a year later with interest and an apology.\n\nThe Altar of the Open Star is a place the faithful know well. A path of flat stones leads to it, and each stone bears the name of someone who gave a coin for it. A letter addressed to the shrine arrived by courier and was answered, in an unknown hand, in the same week; the reply is pinned to a post. Its keepers hold to Lal'raz Faith, which honours Kassesh, The White Transcendent.\n\nPEOPLE:\nIsaura Ebbrake governs Lal'raz as an oracle. She is a woman in her mid-forties. Sooner or later, she intends to make one decision that nobody can call a compromise. She is, above all, someone who calls a servant by a different name each week, and is answered to all of them. She shares a roof with her husband: the Ebbrake family, of noble stock.\n\nViktor Ronmoor, 42, is the garrison governor, in charge of keeping order in Lal'raz. He means to be trusted with the key to the last locked door. He leads the Ronmoor family, craftsfolk, and lives with his wife, his mother and a 20-year-old son. The first thing you notice is that he has the habit of stopping to smell the earth after rain.\n\nLudvik Eldrin, aged 32, looks after the worship of Lal'raz as a canon. He is someone who carries a small bowl for collecting rain and offers it to the sick. He lives with his wife, as part of the Eldrin family, craftsfolk. He has made up his mind to see a coin from a land he has never heard of.\n\nIsarn Lanbrek has seen 56 winters, and runs The Seven Anvils as a mail maker. There is one thing to know: he polishes the same three goods each morning and never sells them. He hopes to have enough stock for the feast and nothing left after. He belongs to the Lanbrek family, craftsfolk, and keeps a household with his wife and a 26-year-old daughter.\n\nHere lives Adrel Iselbrek, 57, who is the horse breaker of The Patient Saddle. She was born into the Iselbrek family, common folk, and lives with her husband. What she wants most is to ask a thousand questions in a single day. One learns quickly that she sharpens the same knife every evening, to the point of worry.\n\nTarvin Irrimar is a man in his early thirties, and answers for The Hidden Moth as an enchanter. He longs to tell a friend how much they mean, plainly. People say that he keeps score of every argument, and has never lost one. He is counted among the Irrimar family, merchants. He came back after years away to find nobody left at home.\n\nElmar Corbel, a man in his early fifties, works as an innkeeper at The Nine Keys. Everyone who deals with him learns that he keeps the best room for guests who never come. The Corbel family, craftsfolk, is his own, and he has his wife under his roof. He is looking for a way to be known as the place where one always finds what one needs.\n\nAmong those who matter here is Salvine Hammerin, 68, who keeps The Steady Abacus as a factor of the house. Her people, the Hammerin family, are merchants. At home she has her husband and a 23-year-old son. It is hard to miss that she talks of the goods as if they were old friends who must find a good home. She lives in hope of being able to eat a hot meal sitting down, in peace.\n\nIt is worth asking after Herlan Hendrake, a man in his late forties, who takes care of the Altar of the Open Star. Nobody doubts that he sweeps the shrine at dawn before lighting anything, \"so the gods see it clean\". He wants to find a quiet hour each day that belongs to nobody else. He comes from the Hendrake family, people of little means, and shares a home with a 7-year-old son.\n\nAt 33, Lerrin Cerrimar holds no title in Lal'raz, but as a fixer is the one people listen to. She is determined to have a friend who laughs at her worst jokes. She frowns at good news and beams at bad, from sheer nerves. She comes of the Cerrimar family, people of little means, and shares her table with her mother.\n\nTalbor Pellmoor (51) wears no title in Lal'raz, yet as a scholar without a chair speaks for many. More than anything, he wants to master a game of knucklebones. He is one of the Pellmoor family, common folk. He lives with his wife and two sons. It is said of him that he sleeps on the roof in summer and under the table in winter.\n\nDelmira Lorbrek holds no office in Lal'raz, though as an old huntsman she is often asked for advice, and is 64 years old. Those who meet her notice that she counts silently to three before answering anything. She keeps her home with her sister. The Lorbrek family are common folk. She would like nothing better than to walk away from everything for one season and see who notices.\n\nDerrin Valbrek has no office in Lal'raz, yet as a foreign trader is the one people turn to. She has lived 30 years. She is the sort who weighs every coin in the palm before putting it away. She would give a great deal to learn the price of grain in three places before it changes. She shares a roof with her father: the Valbrek family, merchants.\n\nNaldo Dalbrek holds no rank in Lal'raz, but as a moneychanger is heeded all the same. He is a man in his early forties. He leads the Dalbrek family, craftsfolk, and lives with his wife. He dreams of the day he can see a hard frost pass without losing a single seedling. He is, above all, someone who cannot stay still while others are working, but is useless when asked to help.\n\nFerran Dunmar, 36, has no official say in Lal'raz, but as a wealthy merchant his word carries. Sooner or later, he intends to find a use for the oddments at the back of the shop. The first thing you notice is that he keeps a jar of nails for repairs that have not yet broken. He lives with his wife and three children, as part of the Dunmar family, merchants.\n\nKolben Varravin, aged 57, holds no title in Lal'raz, but as a herbalist is the one people listen to. He is someone who smells of mint, vinegar and something fainter that nobody names. He belongs to the Varravin family, common folk, and keeps a household with his wife. He means to cure a long-standing toothache for the whole street.\n\nIsendra Salvane has seen 59 winters, and wears no title in Lal'raz, yet as a painter speaks for many. She was born into the Salvane family, craftsfolk, and lives with her sister. There is one thing to know: she claims a friend among the important people of every corner of the land. She has made up her mind to dive into the cold deep pool to the bottom.\n\nHere lives Merric Iselbrek, 56, who holds no office in Lal'raz, though as a disgraced priest he is often asked for advice. One learns quickly that he steps round shadows of crossed beams, as if they were traps. He hopes to fill a whole cart with one honest day's work. He is the husband of Adrel Iselbrek, who heads the Iselbrek family.\n\nKaelin Lorbrek is a woman in her late fifties, and has no office in Lal'raz, yet as a minstrel is the one people turn to. What she wants most is to dig a ditch that finally keeps the spring floods out. People say that she speaks to strangers as to old friends and to old friends as to strangers. She is the sister of Delmira Lorbrek, who heads the Lorbrek family.\n\nBertan Skelmar, a man in his mid-thirties, holds no rank in Lal'raz, but as a carter is heeded all the same. He longs to know for certain whether a story heard long ago was true. His people, the Skelmar family, are common folk. At home he has his father. Everyone who deals with him learns that he knots a rope in a pattern of his own and can pick it out among a hundred.\n\nAmong those who matter here is Mirkal Ebbrake, 42, who has no official say in Lal'raz, but as a scion of an old house his word carries. It is hard to miss that he sits where he can see everyone's faces and watches them all. He is the husband of Isaura Ebbrake, who heads the Ebbrake family. He is looking for a way to lose the weight of a heavy habit.\n\nFACTIONS:\nThe Weary Pilgrims of the Road is a brotherhood of beggars. At its head is Herlan Hendrake, a sexton. For now it is working to pool the day's alms in one pot so that none go hungry. It is one of the voices that count. The Patient Anvil and The Weary Pilgrims of the Road walked behind one banner in the last great procession, and a few of their members still wear both colours.\n\nThe Order of the Empty Throne, a party of the old dynasty's loyalists, takes its lead from Mirkal Ebbrake, a scion of an old house. Its aim is to gather a secret fund to support the rightful heir when the day comes. Few dare to cross it openly.\n\nThe Patient Anvil answers to Isarn Lanbrek, a mail maker. It is a guild of craftsfolk. Elmar Corbel and Isendra Salvane are among its members. Its opinion is asked for more often than it is ignored. Its declared aim is to buy raw materials in bulk so every member pays less. Derrin Valbrek signed a note to The Patient Anvil that falls due at the next fair.\n\nThe head of The Patient Ledger, a company of merchants, is Salvine Hammerin, a factor of the house. It is one of the strongest voices in the settlement. It numbers Adrel Iselbrek and Derrin Valbrek among its people. In the open, it is trying to decode the price lists that foreign merchants send in cipher.\n\nThe Settled Strangers is a council of foreign residents run by Naldo Dalbrek, a moneychanger. A few doors open to it, and a few stay shut. It wants to find out who among the locals wishes the community to leave. Its members include Derrin Valbrek and Elmar Corbel. The Settled Strangers would like to see Merric Iselbrek out of his post.\n\nLerrin Cerrimar, a fixer, leads The Brothers of the Cold Earth, a brotherhood of gravediggers. It can count on Ferran Dunmar and Delmira Lorbrek. It has set itself to teach the village that the dead are not to be feared. It is small, but it is not ignored.\n\nThe Long Ladder is a party of reformers. Its head is Kaelin Lorbrek, a minstrel. It numbers Talbor Pellmoor among its people. It hardly counts in the settlement. What it wants is to replace the old custom of judging by favour with written rules. The Grey Mirror holds its meeting place on terms that The Long Ladder set.\n\nThe Grey Mirror is a party of the court, led by Bertan Skelmar, a carter. These days it is busy trying to have a day of prayer proclaimed for the sovereign's recovery. Few have heard of it, and fewer take it seriously. The Grey Mirror never forgave Mirkal Ebbrake for leaving the founding feast before the toast.\n\nSome ties between neighbours are common knowledge. Ferran Dunmar and Tarvin Irrimar served together through a hard winter and have backed each other ever since. Adrel Iselbrek paid the fine that kept Isaura Ebbrake out of the stocks, and Isaura Ebbrake is working it off by the week. Naldo Dalbrek taught Isarn Lanbrek his craft, and Isarn Lanbrek still calls Naldo Dalbrek teacher. Herlan Hendrake sold Bertan Skelmar a sick ox and never apologised.\n\nRUMOURS:\n1. A guest of The Nine Keys left a letter addressed to whoever sleeps in the room next, and the last three guests have answered it.\n2. A visitor to the Altar of the Open Star left a single white flower every day for a week and then stopped, and a second visitor has begun to bring red ones.\n3. Strangers in plain coats have started counting windows and chimneys, and they will not say who sent them.\n4. Offers have come to Isarn Lanbrek from elsewhere, and Isarn Lanbrek keeps refusing them for Naldo Dalbrek's sake.\n5. The Dunmar and Irrimar families have bought a field together, and neither will say what it grows.",
+    "es": "Capital: Lal'raz\n\nUBICACIÓN: Puerto costero\nANTIGÜEDAD: Histórica\nGOBIERNO: Teocracia\nTAMAÑO: Enorme ciudad imperial\nESPECIALIDAD: Capital militar - Enfoque defensivo\nINFLUENCIA REGIONAL: Gobierna 3 regiones\n\nEsta enorme capital es el centro administrativo y cultural de un vasto reino. La ciudad combina una infraestructura de gobierno con una arquitectura grandiosa y un extenso comercio.\n\nEDIFICIOS GUBERNAMENTALES:\npalacio real, parlamento, tesorería, tribunales, archivos, edificios ministeriales\n\nLUGARES EMBLEMÁTICOS:\nuniversidad, gran biblioteca, museo, complejo portuario, gran palacio, templo central, teatro, distrito de los monumentos\n\nLal'raz hace de capital del estado de Shas'nek Theocracy. Está en Lal'raz Parish, y el paisaje de alrededor es de bosque caducifolio templado. Su gente es de cultura Aj'Snaga, y la fe de aquí es Lal'raz Faith, que venera a Kassesh, The White Transcendent. Shas'nek desconfía de Blesia. A poca distancia están Zassen (a 110 km al noroeste, por camino), Ad Ostia (a 204 km al sureste, por camino) y Castrum Decimum (a 301 km al sureste). El lugar lleva un escudo que se blasona de azur, un drakkar de oro. El nombre Lal'raz se traduce como \"prado rojo\".\n\nUnas murallas cierran el recinto. No existe un mapa de sus calles y edificios, así que quedan en manos del narrador.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Extrema - Peregrinación internacional\n- Demografía: Muy mixta\n- Densidad de población: Extremadamente alta - Núcleo urbano denso\n- Fuerzas del orden: Guarnición del ejército\n- Delincuencia: Baja\n- Riqueza: Muy pudiente\n- Actitud: Profesional\n\nCOMERCIO Y SERVICIOS:\nTiendas y comerciantes: fabricante de armaduras, panadero, banco, herrero, carnicero, carpintero, herborista, posada, joyero, artesano del cuero, librería, cantero, alfarero, escriba, establos, sastre, taberna, calderero, tejedor, alquimista, tienda de magia, artífice\nServicios: grandes posadas, establos, maestros curanderos, casas de banca, herreros, compañías de guardia, red de información, maestro de caravanas, gremio de magos, guarida de ladrones, eruditos\nLugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas\n\nLUGARES DESTACADOS:\nEntre los lugares que conviene conocer está Los Siete Yunques, un taller de armero. Una fina capa de limaduras de hierro lo cubre todo, y cada visitante deja en el quicio un leve contorno de su mano color óxido. Un truco de la corriente hace que las llamas de la fragua se inclinen hacia quien miente, y se dice que quien forja cobra menos cuando lo hacen.\n\nNo hay que dejar de ver La Silla Paciente, un establo. Una silla de montar maltrecha cuelga junto a la puerta y nunca está en venta, por mucho que se ofrezca. Se dice que una persona famosa por robar caballos entró una vez, los halló tan bien cuidados que se quedó una semana trabajando, y dejó una disculpa.\n\nLa Polilla Oculta, una tienda de magia, merece una mención. Un pesado arcón de madera se apoya en la pared, atado con tres cintas, y nadie lo ha visto abrir. Se dice que quien dirigía la casa cambió una vez su nombre por un favor, y ahora responde a lo primero que le gritan.\n\nOtro lugar que conviene conocer es Las Nueve Llaves, una gran posada. El desayuno se sirve en una sola mesa larga, y sentarse en cualquier sitio que no sea la cabecera se considera una descortesía. Alguien con una copa de más se subió una vez al tejado para cantarle a la luna y por la mañana lo encontraron dormido en la chimenea, perfectamente limpio.\n\nAquí está El Ábaco Firme, una casa de banca. Los papeles nunca se tiran, sino que se doblan en forma de barquito y se apilan en el sótano. Una persona empleada desapareció con la recaudación del día, y el dinero volvió un año después con intereses y una disculpa.\n\nEl Altar de la Estrella Abierta es un lugar que los fieles conocen bien. Un sendero de piedras planas lleva hasta él, y cada piedra lleva el nombre de quien dio una moneda por ella. Una carta dirigida al santuario llegó por correo y se contestó, con letra desconocida, la misma semana; la respuesta está clavada en un poste. Sus guardianes se atienen a Lal'raz Faith, que venera a Kassesh, The White Transcendent.\n\nGENTE:\nIsaura Ebbrake gobierna Lal'raz como oráculo. Es una mujer de unos cuarenta y cinco. Tarde o temprano pretende tomar una decisión que nadie pueda llamar un arreglo a medias. Es, sobre todo, alguien que llama a un criado con un nombre distinto cada semana, y contesta a todos. Comparte techo con su esposo: la familia Ebbrake, de sangre noble.\n\nViktor Ronmoor, de 42 años, es el gobernador de la guarnición, a cargo del orden en Lal'raz. Tiene la intención de ganarse que le confíen la llave de la última puerta cerrada. Encabeza a la familia Ronmoor, gente de oficio, y vive con su esposa, su madre y un hijo de 20 años. Lo primero que se nota es que tiene la costumbre de detenerse a oler la tierra después de la lluvia.\n\nLudvik Eldrin, con 32 años, se ocupa del culto de Lal'raz como canónigo. Es alguien que lleva un cuenco para recoger lluvia y se lo ofrece a los enfermos. Vive con su esposa, dentro de la familia Eldrin, gente de oficio. Ha decidido ver una moneda de una tierra de la que nunca ha oído hablar.\n\nIsarn Lanbrek ha visto pasar 56 inviernos y lleva Los Siete Yunques como fabricante de cotas de malla. Hay algo que conviene saber: pule cada mañana los mismos tres géneros y nunca los vende. Aspira a tener existencias para la fiesta y que no sobre nada después. Pertenece a la familia Lanbrek, gente de oficio, y mantiene casa con su esposa y una hija de 26 años.\n\nAquí vive Adrel Iselbrek, de 57 años, que es la domadora de caballos de La Silla Paciente. Nació en la familia Iselbrek, gente corriente, y vive con su esposo. Lo que más desea es hacer mil preguntas en un solo día. Enseguida se aprende que afila el mismo cuchillo cada tarde, hasta preocupar.\n\nTarvin Irrimar es un hombre de treinta y pocos, y responde de La Polilla Oculta como encantador. Anhela decir a un amigo lo mucho que significa, sin rodeos. Dicen que lleva la cuenta de todas las discusiones, y no ha perdido ninguna. Se cuenta entre los Irrimar, mercaderes. Volvió tras años fuera y ya no quedaba nadie en casa.\n\nElmar Corbel, un hombre de cincuenta y pocos, trabaja como posadero en Las Nueve Llaves. Quien trata con él aprende pronto que reserva la mejor habitación para unas visitas que nunca llegan. La familia Corbel, gente de oficio, es la suya, y bajo su techo tiene a su esposa. Busca la manera de lograr que su casa sea conocida como el sitio donde siempre se encuentra lo que se necesita.\n\nEntre quienes cuentan aquí está Salvine Hammerin, de 68 años, que mantiene El Ábaco Firme como factora de la casa. Los Hammerin, su familia, son mercaderes. En su casa tiene a su esposo y un hijo de 23 años. Es difícil no darse cuenta de que habla de la mercancía como de viejos amigos que han de encontrar buena casa. Vive con la esperanza de poder comer caliente y sentado, con tranquilidad.\n\nConviene preguntar por Herlan Hendrake, un hombre de cuarenta y tantos, que tiene a su cargo el Altar de la Estrella Abierta. Nadie duda de que barre el santuario al alba antes de encender nada, «para que los dioses lo vean limpio». Quiere encontrar cada día una hora tranquila que no sea de nadie más. Es de la familia Hendrake, gente de pocos recursos, y comparte casa con un hijo de 7 años.\n\nA los 33 años, Lerrin Cerrimar no tiene cargo en Lal'raz, pero, como intermediaria, es a quien todos escuchan. Se ha propuesto tener un amigo que se ría de sus peores chistes. Frunce el ceño ante las buenas noticias y sonríe ante las malas, de puros nervios. Viene de la familia Cerrimar, gente de pocos recursos, y comparte su mesa con su madre.\n\nTalbor Pellmoor (51) no lleva título en Lal'raz, pero, como estudioso sin cátedra, habla en nombre de muchos. Más que nada, quiere dominar el juego de las tabas. Es de los Pellmoor, gente corriente. Vive con su esposa y dos hijos. De él se dice que duerme en el tejado en verano y bajo la mesa en invierno.\n\nDelmira Lorbrek tiene 64 años y no ejerce cargo oficial en Lal'raz, aunque, como vieja cazadora, a menudo le piden consejo. Quien la conoce nota que cuenta en silencio hasta tres antes de contestar a cualquier cosa. Su hogar lo comparte con su hermana. Los Lorbrek son gente corriente. Nada le gustaría más que marcharse de todo por una temporada y ver quién se da cuenta.\n\nDerrin Valbrek no ocupa ningún cargo en Lal'raz, pero, como comerciante extranjera, es a quien todos acuden. Tiene 30 años. Es esa clase de persona que sopesa cada moneda en la palma antes de guardarla. Daría lo que fuera por saber el precio del grano en tres sitios antes de que cambie. Comparte techo con su padre: la familia Valbrek, mercaderes.\n\nNaldo Dalbrek no tiene rango en Lal'raz, pero, como cambista, se le hace caso igualmente. Es un hombre de cuarenta y pocos. Encabeza a la familia Dalbrek, gente de oficio, y vive con su esposa. Sueña con el día en que pueda ver pasar una helada dura sin perder ni una plantita. Es, sobre todo, alguien que no puede estarse quieto mientras otros trabajan, pero no sirve de nada cuando le piden ayuda.\n\nFerran Dunmar, de 36 años, no tiene mando oficial en Lal'raz, pero, como rico mercader, su palabra pesa. Tarde o temprano pretende encontrar utilidad a los cachivaches del fondo de la tienda. Lo primero que se nota es que guarda un tarro de clavos para reparaciones que todavía no se han roto. Vive con su esposa y tres hijos, dentro de la familia Dunmar, mercaderes.\n\nKolben Varravin, con 57 años, no tiene cargo en Lal'raz, pero, como herbolario, es a quien todos escuchan. Es alguien que huele a menta, a vinagre y a algo más tenue que nadie nombra. Pertenece a la familia Varravin, gente corriente, y mantiene casa con su esposa. Tiene la intención de curar el viejo dolor de muelas de toda la calle.\n\nIsendra Salvane ha visto pasar 59 inviernos y no lleva título en Lal'raz, pero, como pintora, habla en nombre de muchos. Nació en la familia Salvane, gente de oficio, y vive con su hermana. Hay algo que conviene saber: asegura tener un amigo entre los personajes importantes de cada rincón del país. Ha decidido zambullirse hasta el fondo de la poza fría y honda.\n\nAquí vive Merric Iselbrek, de 56 años, que no ejerce cargo oficial en Lal'raz, aunque, como sacerdote caído en desgracia, a menudo le piden consejo. Enseguida se aprende que esquiva las sombras de vigas cruzadas como si fueran trampas. Aspira a llenar un carro entero con el trabajo honrado de un solo día. Es el esposo de Adrel Iselbrek, cabeza de la familia Iselbrek.\n\nKaelin Lorbrek es una mujer de cincuenta y tantos, y no ocupa ningún cargo en Lal'raz, pero, como juglaresa, es a quien todos acuden. Lo que más desea es cavar una zanja que por fin detenga las crecidas de primavera. Dicen que habla a los desconocidos como a viejos amigos y a los viejos amigos como a desconocidos. Es la hermana de Delmira Lorbrek, cabeza de la familia Lorbrek.\n\nBertan Skelmar, un hombre de unos treinta y cinco, no tiene rango en Lal'raz, pero, como carretero, se le hace caso igualmente. Anhela saber con certeza si era cierta una historia que oyó hace mucho. Los Skelmar, su familia, son gente corriente. En su casa tiene a su padre. Quien trata con él aprende pronto que anuda las cuerdas con un nudo propio y lo distingue entre cien.\n\nEntre quienes cuentan aquí está Mirkal Ebbrake, de 42 años, que no tiene mando oficial en Lal'raz, pero, como vástago de una casa antigua, su palabra pesa. Es difícil no darse cuenta de que se sienta donde puede ver la cara de todos y los vigila a todos. Es el esposo de Isaura Ebbrake, cabeza de la familia Ebbrake. Busca la manera de perder el peso de una costumbre pesada.\n\nFACCIONES:\nLos Peregrinos Cansados del Camino es una hermandad de mendigos. A su cabeza está Herlan Hendrake, sacristán. Por ahora trabaja para juntar las limosnas del día en un solo bote para que nadie pase hambre. Es una de las voces que cuentan. El Yunque Paciente y Los Peregrinos Cansados del Camino desfilaron tras un mismo estandarte en la última gran procesión, y algunos de sus miembros todavía llevan ambos colores.\n\nLa Orden del Trono Vacío, un partido de leales a la antigua dinastía, sigue la guía de Mirkal Ebbrake, vástago de una casa antigua. Su meta es reunir un fondo secreto para sostener al heredero legítimo cuando llegue el día. Pocos se atreven a plantarle cara.\n\nEl Yunque Paciente responde ante Isarn Lanbrek, fabricante de cotas de malla. Es un gremio de gente de oficio. Elmar Corbel e Isendra Salvane están entre sus miembros. Se pide su opinión más a menudo de lo que se la ignora. Su objetivo declarado es comprar materias primas al por mayor para que cada socio pague menos. Derrin Valbrek firmó un pagaré a El Yunque Paciente que vence en la próxima feria.\n\nLa cabeza de El Libro Paciente, una compañía de mercaderes, es Salvine Hammerin, factora de la casa. Es una de las voces más fuertes del lugar. Cuenta a Adrel Iselbrek y Derrin Valbrek entre los suyos. A las claras, intenta descifrar las listas de precios que los mercaderes extranjeros envían en clave.\n\nLos Forasteros Asentados es un consejo de residentes extranjeros que lleva Naldo Dalbrek, cambista. Se le abren algunas puertas, y otras siguen cerradas. Quiere averiguar quién entre los vecinos desea que la comunidad se marche. Entre sus miembros están Derrin Valbrek y Elmar Corbel. Los Forasteros Asentados querría ver a Merric Iselbrek fuera de su puesto.\n\nLerrin Cerrimar, intermediaria, dirige Los Hermanos de la Tierra Fría, una hermandad de sepultureros. Puede contar con Ferran Dunmar y Delmira Lorbrek. Se ha propuesto enseñar al pueblo que a los muertos no hay que temerlos. Es pequeña, pero no pasa inadvertida.\n\nLa Escalera Larga es un partido de reformistas. Su responsable es Kaelin Lorbrek, juglaresa. Cuenta a Talbor Pellmoor entre los suyos. Apenas cuenta en el lugar. Lo que busca es sustituir la vieja costumbre de juzgar por favor con reglas escritas. El Espejo Gris ocupa su lugar de reunión en las condiciones que fijó La Escalera Larga.\n\nEl Espejo Gris es un partido de la corte que dirige Bertan Skelmar, carretero. Estos días se afana en que se proclame un día de oración por la recuperación del soberano. Pocos han oído hablar de él, y menos aún lo toman en serio. El Espejo Gris nunca perdonó a Mirkal Ebbrake que se marchara del banquete de fundación antes del brindis.\n\nHay lazos entre vecinos que todo el mundo conoce. Ferran Dunmar y Tarvin Irrimar compartieron un invierno muy duro y desde entonces se respaldan. Adrel Iselbrek pagó la multa que libró a Isaura Ebbrake del cepo, e Isaura Ebbrake la va saldando semana a semana. Naldo Dalbrek enseñó su oficio a Isarn Lanbrek, e Isarn Lanbrek todavía llama maestro a Naldo Dalbrek. Herlan Hendrake vendió un buey enfermo a Bertan Skelmar y nunca pidió perdón.\n\nRUMORES:\n1. Un huésped dejó en Las Nueve Llaves una carta dirigida a quien duerma después en la habitación, y los tres últimos huéspedes le han hecho caso.\n2. Un visitante dejó en el Altar de la Estrella Abierta una sola flor blanca cada día durante una semana y luego paró, y un segundo visitante ha empezado a traer flores rojas.\n3. Unos forasteros con abrigos sencillos han empezado a contar ventanas y chimeneas, y no quieren decir quién los envía.\n4. Isarn Lanbrek ha recibido ofertas de fuera y las rechaza una tras otra por no dejar a Naldo Dalbrek.\n5. Las familias Dunmar e Irrimar han comprado un campo entre las dos, y ninguna dice qué se cultiva."
+  },
+  "hooks": [
+    {
+      "key": "np_inn_letter",
+      "rumour": {
+        "en": "A guest of The Nine Keys left a letter addressed to whoever sleeps in the room next, and the last three guests have answered it.",
+        "es": "Un huésped dejó en Las Nueve Llaves una carta dirigida a quien duerma después en la habitación, y los tres últimos huéspedes le han hecho caso."
+      },
+      "truth": {
+        "en": "The letter is from a steward kept prisoner by a noble, asking the reader to carry a message to an ally. Two earlier readers handed it to the wrong person, a rival who intercepts it and has not yet learned who wrote it. Deliver the message to the ally before the rival does, or free the steward.",
+        "es": "La carta es de un mayordomo que un noble tiene preso, y pide a quien la lea que lleve un mensaje a un aliado. Dos lectores anteriores se la dieron a la persona equivocada, un rival que la intercepta y aún no sabe quién la escribió. Hay que entregar el mensaje al aliado antes que el rival, o liberar al mayordomo."
+      },
+      "sources": [
+        "notable_places"
+      ]
+    },
+    {
+      "key": "np_shrine_notes",
+      "rumour": {
+        "en": "A visitor to the Altar of the Open Star left a single white flower every day for a week and then stopped, and a second visitor has begun to bring red ones.",
+        "es": "Un visitante dejó en el Altar de la Estrella Abierta una sola flor blanca cada día durante una semana y luego paró, y un segundo visitante ha empezado a traer flores rojas."
+      },
+      "truth": {
+        "en": "The two visitors are rivals in love for the same woman, and are using the place for messages. The woman does not know. The woman would be surprised, and prefers a third person altogether. The rivals could be brought to see sense.",
+        "es": "Los dos visitantes son rivales en amores por la misma mujer, y usan el lugar para enviarse mensajes. Ella no lo sabe. Se sorprendería, y prefiere a una tercera persona. Se podría hacer entrar en razón a los rivales."
+      },
+      "sources": [
+        "notable_places"
+      ]
+    },
+    {
+      "key": "g_odd_tax",
+      "rumour": {
+        "en": "Strangers in plain coats have started counting windows and chimneys, and they will not say who sent them.",
+        "es": "Unos forasteros con abrigos sencillos han empezado a contar ventanas y chimeneas, y no quieren decir quién los envía."
+      },
+      "truth": {
+        "en": "They are assessors for a new levy that has not yet been announced, and they have been ordered not to speak. A friendly bribe could persuade one of them to hint at the sum. The levy is high, and a quiet arrangement among the households might lower the count.",
+        "es": "Son tasadores de un nuevo gravamen que aún no se ha anunciado, y les han ordenado no hablar. Un soborno amistoso podría convencer a uno de insinuar la suma. El gravamen es alto, y un arreglo discreto entre los hogares podría rebajar el recuento."
+      },
+      "sources": []
+    },
+    {
+      "key": "society_08df65da",
+      "rumour": {
+        "en": "Offers have come to Isarn Lanbrek from elsewhere, and Isarn Lanbrek keeps refusing them for Naldo Dalbrek's sake.",
+        "es": "Isarn Lanbrek ha recibido ofertas de fuera y las rechaza una tras otra por no dejar a Naldo Dalbrek."
+      },
+      "truth": {
+        "en": "Three offers so far, the last from someone who knows exactly whom to approach. Isarn Lanbrek has not told Naldo Dalbrek. If Naldo Dalbrek learns it, he will be moved; if the other side learns that the price is not money, they will find it.",
+        "es": "Van tres ofertas, la última de alguien que sabe muy bien a quién dirigirse. Isarn Lanbrek no se lo ha contado a Naldo Dalbrek. Si Naldo Dalbrek se entera, se emocionará; si la otra parte descubre que el precio no es el dinero, lo encontrará."
+      },
+      "sources": [
+        "society"
+      ]
+    },
+    {
+      "key": "society_d4bbca99",
+      "rumour": {
+        "en": "The Dunmar and Irrimar families have bought a field together, and neither will say what it grows.",
+        "es": "Las familias Dunmar e Irrimar han comprado un campo entre las dos, y ninguna dice qué se cultiva."
+      },
+      "truth": {
+        "en": "The field grows nothing: it is a pretext for Ferran Dunmar and Tarvin Irrimar to meet at the edge of the settlement and talk about what the families would not allow. Ferran Dunmar and Tarvin Irrimar served together through a hard winter and have backed each other ever since. A surveyor would find the field is unploughed.",
+        "es": "En el campo no crece nada: es un pretexto para que Ferran Dunmar y Tarvin Irrimar se vean en las afueras y hablen de lo que las familias no permitirían. Ferran Dunmar y Tarvin Irrimar compartieron un invierno muy duro y desde entonces se respaldan. Un agrimensor vería que el campo está sin arar."
+      },
+      "sources": [
+        "society"
+      ]
+    }
+  ],
+  "links": {
+    "index": "index.json",
+    "nearby": [
+      {
+        "id": 16,
+        "name": "Zassen",
+        "file": "16-zassen.json",
+        "where": "110 km to the north-west, by road"
+      },
+      {
+        "id": 2,
+        "name": "Ad Ostia",
+        "file": "2-ad-ostia.json",
+        "where": "204 km to the south-east, by road"
+      },
+      {
+        "id": 94,
+        "name": "Castrum Decimum",
+        "file": "94-castrum-decimum.json",
+        "where": "301 km to the south-east"
+      },
+      {
+        "id": 69,
+        "name": "Vigdiszar",
+        "file": "69-vigdiszar.json",
+        "where": "454 km to the south-east"
+      },
+      {
+        "id": 20,
+        "name": "Hamon's Tor",
+        "file": "20-hamon-s-tor.json",
+        "where": "786 km to the west"
+      }
+    ]
+  }
+}

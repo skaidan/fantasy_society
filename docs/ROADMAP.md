@@ -148,7 +148,7 @@ the story.
   - [x] Many more factions, 36 more kinds of faction, more named people to lead them, and no "moderate" wealth in the text (content version 10)
   - [x] Professions, and the label prose of the fortification, village and other generators (content version 11)
   - [x] Districts, and the world and map sentences (content version 12)
-  - [ ] Ties between towns
+  - [x] Ties between towns (content version 13)
   - [ ] Names, last
 - [ ] Spanish agreement with faction names that are feminine or plural ("Las Hermanas…"): reasons, rumours, goals and methods treat every faction as masculine singular today. Give each faction name a gender and number, as people have, and mark the words that depend on it
 

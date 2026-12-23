@@ -1,0 +1,706 @@
+{
+  "settlement_type": "village",
+  "name": "Hamon's Tor",
+  "seed": 1234567890020,
+  "content": 13,
+  "location": {
+    "label": "Coast",
+    "description": "Near water and maritime trade"
+  },
+  "age": {
+    "label": "Old",
+    "description": ""
+  },
+  "specialty": {
+    "label": "Fishing",
+    "description": "Aquatic resources"
+  },
+  "visitor_flow": {
+    "label": "Very Low",
+    "description": "Remote isolation"
+  },
+  "condition": {
+    "label": "",
+    "description": ""
+  },
+  "size": {
+    "label": "Tiny",
+    "description": ""
+  },
+  "demographics": {
+    "label": "Homogeneous",
+    "description": "Single dominant culture"
+  },
+  "attitude": {
+    "label": "Neutral",
+    "description": "Tolerant"
+  },
+  "population_density": {
+    "label": "Sparse",
+    "description": ""
+  },
+  "leadership": {
+    "label": "No formal leader",
+    "description": ""
+  },
+  "law_enforcement": {
+    "label": "Organized guard",
+    "description": ""
+  },
+  "crime_rate": {
+    "label": "Very High",
+    "description": "Constant crime"
+  },
+  "wealth": {
+    "label": "Poor",
+    "description": ""
+  },
+  "shops": [
+    "Healer",
+    "Tailor",
+    "Baker",
+    "Tinker"
+  ],
+  "services": [
+    "Blacksmith"
+  ],
+  "worship_places": [
+    "Temple",
+    "Shrine"
+  ],
+  "modifiers": {
+    "density": -13,
+    "adversity": 2,
+    "wealth": -13,
+    "crime": 4
+  },
+  "districts": [],
+  "map": {
+    "features": {
+      "walls": false,
+      "river": false,
+      "water": true
+    },
+    "buildings": {},
+    "mapless": true
+  },
+  "notable_places": [
+    {
+      "kind": "Baker",
+      "group": "shop",
+      "name": {
+        "en": "The Generous Ladle",
+        "es": "El Cucharón Generoso"
+      },
+      "trait": {
+        "en": "The whole place smells of cinnamon, pepper and wet stone, and a stranger's first sneeze is a kind of welcome.",
+        "es": "Todo el local huele a canela, pimienta y piedra mojada, y el primer estornudo de un forastero es una forma de bienvenida."
+      },
+      "story": {
+        "en": "The sourdough starter is said to be older than the oldest oven, and has been fed through every kind of hardship.",
+        "es": "Se dice que la masa fermentada es más vieja que el horno más antiguo, y la han alimentado en toda clase de apuros."
+      }
+    },
+    {
+      "kind": "Blacksmith",
+      "group": "service",
+      "name": {
+        "en": "The Silent Horseshoe",
+        "es": "La Herradura Silenciosa"
+      },
+      "trait": {
+        "en": "A faint hum comes from the largest hammer when no one touches it, and the smith will not store it in the shop at night.",
+        "es": "Del martillo mayor sale un zumbido leve cuando nadie lo toca, y quien forja no lo deja en el taller por la noche."
+      },
+      "story": {
+        "en": "The smith once copied a rusty old knife brought in by a customer and by mistake handed back the original; the customer left with the rust, none the wiser.",
+        "es": "Quien forja copió una vez un viejo cuchillo oxidado que trajo un cliente y por error devolvió el original; el cliente se fue con el óxido, sin saber nada."
+      }
+    }
+  ],
+  "society": {
+    "people": [
+      {
+        "id": "olrik-edmoor",
+        "name": "Olrik Edmoor",
+        "gender": "m",
+        "age": 69,
+        "family": "family-edmoor",
+        "profession": {
+          "en": "old shepherd",
+          "es": "viejo pastor"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "claims a pinch of salt in the pocket keeps witches away, and keeps a handful",
+          "es": "asegura que una pizca de sal en el bolsillo ahuyenta a las brujas, y lleva un puñado"
+        },
+        "motivation": {
+          "en": "work out the pattern in the stars before the sun is next hidden",
+          "es": "descubrir el dibujo de las estrellas antes del próximo eclipse"
+        },
+        "secret": {
+          "en": "is carrying a stranger's seed in a pouch and has promised to plant it where it will never be found",
+          "es": "lleva en una bolsita la semilla de un forastero y ha prometido plantarla donde nunca se encuentre"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "velmar-berravel",
+        "name": "Velmar Berravel",
+        "gender": "m",
+        "age": 31,
+        "family": "family-berravel",
+        "profession": {
+          "en": "watch commander",
+          "es": "comandante de la ronda"
+        },
+        "role": "law",
+        "trait": {
+          "en": "remembers a grudge to the day and never mentions it",
+          "es": "recuerda un agravio hasta el día exacto y nunca lo menciona"
+        },
+        "motivation": {
+          "en": "make a wish on the first star and have it come true",
+          "es": "pedir un deseo a la primera estrella y verlo cumplido"
+        },
+        "secret": {
+          "en": "conceals the fact that the best product is made by somebody else entirely",
+          "es": "oculta que el mejor producto lo fabrica otra persona"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "yarina-edmoor",
+        "name": "Yarina Edmoor",
+        "gender": "f",
+        "age": 68,
+        "family": "family-edmoor",
+        "profession": {
+          "en": "steward",
+          "es": "mayordoma"
+        },
+        "role": "worship",
+        "trait": {
+          "en": "blesses each visitor's hands before shaking them",
+          "es": "bendice las manos de cada visitante antes de estrecharlas"
+        },
+        "motivation": {
+          "en": "see the shrine at the crossroads honoured again",
+          "es": "ver honrado otra vez el altar del cruce de caminos"
+        },
+        "secret": {
+          "en": "sold a relic that was a fake and then discovered that the buyer was a believer, and has been paying the buyer back in prayers",
+          "es": "vendió una reliquia falsa y descubrió después que el comprador era creyente, y se lo compensa con plegarias"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "eldric-ilbrake",
+        "name": "Eldric Ilbrake",
+        "gender": "m",
+        "age": 64,
+        "family": "family-ilbrake",
+        "profession": {
+          "en": "oven keeper",
+          "es": "hornero"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "blushes to the ears at the slightest compliment and takes it badly",
+          "es": "se sonroja hasta las orejas ante el menor cumplido y lo lleva mal"
+        },
+        "motivation": {
+          "en": "settle the one account that has stayed open for years",
+          "es": "cerrar la única cuenta que lleva años abierta"
+        },
+        "secret": {
+          "en": "buys cheap from desperate sellers who do not realise that the buyer has a standing order for ten times the price",
+          "es": "compra barato a vendedores desesperados que no saben que el comprador tiene un encargo fijo a diez veces el precio"
+        },
+        "district": null,
+        "place": 0
+      },
+      {
+        "id": "kelver-varravin",
+        "name": "Kelver Varravin",
+        "gender": "m",
+        "age": 43,
+        "family": "family-varravin",
+        "profession": {
+          "en": "farrier",
+          "es": "herrador"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "sends a gift to anyone who has complained, usually something unsold",
+          "es": "envía un regalo a quien se ha quejado, normalmente algo que no se vende"
+        },
+        "motivation": {
+          "en": "see clearly again, at least for one day",
+          "es": "volver a ver con claridad, al menos un día"
+        },
+        "secret": {
+          "en": "once proposed in earnest to a person who laughed, and has avoided laughter ever since",
+          "es": "se declaró una vez en serio a una persona que se rio, y desde entonces evita la risa"
+        },
+        "district": null,
+        "place": 1
+      }
+    ],
+    "families": [
+      {
+        "id": "family-edmoor",
+        "surname": "Edmoor",
+        "standing": "common",
+        "head": "olrik-edmoor",
+        "members": [
+          {
+            "name": "Olrik Edmoor",
+            "gender": "m",
+            "age": 69,
+            "kinship": "head",
+            "person": "olrik-edmoor"
+          },
+          {
+            "name": "Yarina Edmoor",
+            "gender": "f",
+            "age": 68,
+            "kinship": "spouse",
+            "person": "yarina-edmoor"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-berravel",
+        "surname": "Berravel",
+        "standing": "common",
+        "head": "velmar-berravel",
+        "members": [
+          {
+            "name": "Velmar Berravel",
+            "gender": "m",
+            "age": 31,
+            "kinship": "head",
+            "person": "velmar-berravel"
+          },
+          {
+            "name": "Sigrun Berravel",
+            "gender": "f",
+            "age": 9,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-ilbrake",
+        "surname": "Ilbrake",
+        "standing": "craft",
+        "head": "eldric-ilbrake",
+        "members": [
+          {
+            "name": "Eldric Ilbrake",
+            "gender": "m",
+            "age": 64,
+            "kinship": "head",
+            "person": "eldric-ilbrake"
+          },
+          {
+            "name": "Arlo Ilbrake",
+            "gender": "m",
+            "age": 41,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Zander Ilbrake",
+            "gender": "m",
+            "age": 22,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-varravin",
+        "surname": "Varravin",
+        "standing": "common",
+        "head": "kelver-varravin",
+        "members": [
+          {
+            "name": "Kelver Varravin",
+            "gender": "m",
+            "age": 43,
+            "kinship": "head",
+            "person": "kelver-varravin"
+          },
+          {
+            "name": "Celdra Varravin",
+            "gender": "f",
+            "age": 18,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Aurelo Varravin",
+            "gender": "m",
+            "age": 4,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      }
+    ],
+    "factions": [
+      {
+        "id": "faction-patient-raven",
+        "kind": "criminal",
+        "name": {
+          "en": "The Patient Raven",
+          "es": "El Cuervo Paciente"
+        },
+        "leader": "kelver-varravin",
+        "members": [
+          "eldric-ilbrake"
+        ],
+        "goal": {
+          "en": "smuggle in a load of untaxed wine before the roads are watched",
+          "es": "introducir una carga de vino sin gravar antes de que vigilen los caminos"
+        },
+        "method": {
+          "en": "renting out hiding places by the night",
+          "es": "alquilando escondites por noches"
+        },
+        "influence": 5,
+        "public": false
+      }
+    ],
+    "relations": [
+      {
+        "source": "olrik-edmoor",
+        "source_type": "person",
+        "target": "faction-patient-raven",
+        "target_type": "faction",
+        "kind": "debt",
+        "reason": {
+          "en": "Olrik Edmoor owes The Patient Raven the price of a horse that carried him out of danger.",
+          "es": "Olrik Edmoor debe a El Cuervo Paciente el precio de un caballo que le sacó de un apuro."
+        },
+        "known": false
+      },
+      {
+        "source": "eldric-ilbrake",
+        "source_type": "person",
+        "target": "velmar-berravel",
+        "target_type": "person",
+        "kind": "debt",
+        "reason": {
+          "en": "Eldric Ilbrake borrowed from Velmar Berravel the money to start out and has not yet finished paying it back.",
+          "es": "Eldric Ilbrake pidió prestado a Velmar Berravel el dinero para empezar y aún no ha acabado de devolverlo."
+        },
+        "known": true
+      },
+      {
+        "source": "kelver-varravin",
+        "source_type": "person",
+        "target": "yarina-edmoor",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "Kelver Varravin and Yarina Edmoor bid for the same plot of land, and the auction ended in a shouting match.",
+          "es": "Kelver Varravin y Yarina Edmoor pujaron por el mismo solar, y la subasta acabó a gritos."
+        },
+        "known": true
+      }
+    ]
+  },
+  "world": {
+    "generator": "azgaar",
+    "version": "1.162.0",
+    "port": false,
+    "capital_of_state": false,
+    "group": "village",
+    "state": {
+      "name": "Launland",
+      "full_name": "Kingdom of Launland",
+      "form": "Monarchy",
+      "form_name": "Kingdom"
+    },
+    "province": {
+      "name": "Houndshire",
+      "full_name": "Houndshire County"
+    },
+    "culture": "Kentian",
+    "religion": {
+      "name": "Redwald Deities",
+      "type": "Organized",
+      "form": "Polytheism",
+      "deity": "Offa, The Friendly"
+    },
+    "biome": "Temperate deciduous forest",
+    "height": 21,
+    "coast": true,
+    "river": false,
+    "island": true,
+    "neighbours": [
+      {
+        "name": "Jimarhaesh",
+        "relation": "Suzerain"
+      },
+      {
+        "name": "Rhaesh Titi",
+        "relation": "Rival"
+      },
+      {
+        "name": "Oxshire",
+        "relation": "Suzerain"
+      }
+    ],
+    "id": 20,
+    "nearby": [
+      {
+        "id": 3,
+        "name": "Millminster",
+        "direction": "W",
+        "group": "capital",
+        "state": "Launland",
+        "distance": 336.1,
+        "unit": "km",
+        "by": "trail"
+      },
+      {
+        "id": 16,
+        "name": "Zassen",
+        "direction": "NE",
+        "group": "town",
+        "state": "Blesia",
+        "distance": 715.7,
+        "unit": "km"
+      },
+      {
+        "id": 1,
+        "name": "Lal'raz",
+        "direction": "E",
+        "group": "capital",
+        "state": "Shas'nek",
+        "distance": 785.7,
+        "unit": "km"
+      },
+      {
+        "id": 2,
+        "name": "Ad Ostia",
+        "direction": "E",
+        "group": "capital",
+        "state": "Blesia",
+        "distance": 894.7,
+        "unit": "km"
+      },
+      {
+        "id": 94,
+        "name": "Castrum Decimum",
+        "direction": "E",
+        "group": "fort",
+        "state": "Vicia",
+        "distance": 939.9,
+        "unit": "km"
+      }
+    ],
+    "sheet": {
+      "arms": {
+        "field": "or",
+        "division": {
+          "kind": "perBend",
+          "tincture": "fretty-sable-argent",
+          "line": "nowy"
+        },
+        "charges": [
+          {
+            "charge": "crossCeltic2",
+            "tincture": "gules",
+            "count": 1
+          },
+          {
+            "charge": "mullet6Pierced",
+            "tincture": "azure",
+            "count": 1
+          }
+        ]
+      }
+    }
+  },
+  "ties": [
+    {
+      "kind": "apprentice",
+      "town": "Millminster",
+      "town_id": 3,
+      "text": {
+        "en": "Velmar Berravel learned the trade from Benric Kerrmoor, who now lives in Millminster, and has not forgotten a word of it.",
+        "es": "Velmar Berravel aprendió el oficio con Benric Kerrmoor, que ahora vive en Millminster, y no ha olvidado nada."
+      },
+      "people": [
+        "velmar-berravel"
+      ],
+      "factions": []
+    },
+    {
+      "kind": "half_siblings",
+      "town": "Millminster",
+      "town_id": 3,
+      "text": {
+        "en": "Kelver Varravin and Marvela Gorvane of Millminster keep different houses, but have one temper and the same way of closing a door.",
+        "es": "Kelver Varravin y Marvela Gorvane, de Millminster, tienen casas distintas, pero un mismo genio y la misma manera de cerrar una puerta."
+      },
+      "people": [
+        "kelver-varravin"
+      ],
+      "factions": []
+    },
+    {
+      "kind": "letters",
+      "town": "Zassen",
+      "town_id": 16,
+      "text": {
+        "en": "Yarina Edmoor and Danessa Seldrake of Zassen have written to each other for twenty years and never once about anything that mattered, which both take as the sign of a good friendship.",
+        "es": "Yarina Edmoor y Danessa Seldrake, de Zassen, se escriben desde hace veinte años y nunca han hablado de nada importante, lo que ambas toman por señal de buena amistad."
+      },
+      "secret": {
+        "en": "The letters are the only record of a promise that would shame one of the two families if it were read out.",
+        "es": "Las cartas son el único registro de una promesa que avergonzaría a una de las dos familias si se leyera en voz alta."
+      },
+      "people": [
+        "yarina-edmoor"
+      ],
+      "factions": []
+    },
+    {
+      "kind": "watch",
+      "town": "Zassen",
+      "town_id": 16,
+      "text": {
+        "en": "Velmar Berravel does not trust the patrols of Zassen, but trusts Enrel Zandrake, and says so only after the second cup.",
+        "es": "Velmar Berravel no se fía de las patrullas de Zassen, pero sí de Enrel Zandrake, y solo lo dice tras la segunda copa."
+      },
+      "secret": {
+        "en": "A prisoner listed in the books of both places does not exist: the name was invented to justify a sum paid from two treasuries.",
+        "es": "Un preso que figura en los registros de los dos lugares no existe: el nombre se inventó para justificar una suma sacada de dos tesorerías."
+      },
+      "people": [
+        "velmar-berravel"
+      ],
+      "factions": []
+    }
+  ],
+  "details": {
+    "adversities": [
+      "Famine - Food shortage (Catastrophic)",
+      "Betrayal - Treachery or theft (Severe)",
+      "Plague - Disease outbreak (Catastrophic)"
+    ],
+    "adversities_count": 3
+  },
+  "lore": {
+    "en": "Village: Hamon's Tor\n\nLOCATION: Coast - Near water and maritime trade\nAGE: Old\nSPECIALTY: Fishing - Aquatic resources\n\nThis tiny village depends chiefly on the catch from its waters.\nThe community is uniform, sharing one prevailing culture. Homes are a little scattered.\nMost people are poor. The villagers are neutral and tolerate outsiders.\n\nThe village has suffered 3 adversities: a devastating famine after food ran short, a serious betrayal, whether by treachery or theft and a devastating plague once disease broke out.\n\nHamon's Tor is part of the Kingdom of Launland. It is found in Houndshire County, and the lands about it are temperate deciduous forest. Its people are of the Kentian culture, and the faith here is Redwald Deities, which reveres Offa, The Friendly. Launland is a rival of Rhaesh Titi and overlord of Jimarhaesh and Oxshire. Not far off are Millminster (336 km to the west, by a trail), Zassen (716 km to the north-east) and Lal'raz (786 km to the east). The place bears arms blazoned per bend nowy, or, and fretty sable and argent, a Celtic cross gules, a pierced mullet of six points azure.\n\nThe place lies open, with no wall to close it. No map of its streets and buildings exists, so they are left to the storyteller.\n\nCOMMUNITY:\n- Visitor Flow: Very Low - Remote isolation\n- Leadership: No formal leader\n- Law Enforcement: Organized guard\n- Crime Rate: Very High - Constant crime\n- Population Wealth: Poor\n- Community Attitude: Neutral - Tolerant\n\nESTABLISHMENTS:\nShops: Healer, Tailor, Baker, Tinker\nServices: Blacksmith\nWorship: Temple, Shrine\n\nNOTABLE PLACES:\nThe Generous Ladle is a bakery. The whole place smells of cinnamon, pepper and wet stone, and a stranger's first sneeze is a kind of welcome. The sourdough starter is said to be older than the oldest oven, and has been fed through every kind of hardship.\n\nA smithy goes by the name of The Silent Horseshoe. A faint hum comes from the largest hammer when no one touches it, and the smith will not store it in the shop at night. The smith once copied a rusty old knife brought in by a customer and by mistake handed back the original; the customer left with the rust, none the wiser.\n\nPEOPLE:\nOlrik Edmoor has no office in Hamon's Tor, yet as an old shepherd is the one people turn to. He has lived 69 years. He is, above all, someone who claims a pinch of salt in the pocket keeps witches away, and keeps a handful. He would give a great deal to work out the pattern in the stars before the sun is next hidden. He leads the Edmoor family, common folk, and lives with his wife.\n\nIt is worth asking after Velmar Berravel, a man in his early thirties, who answers for the order of Hamon's Tor as a watch commander. He belongs to the Berravel family, common folk, and keeps a household with a 9-year-old daughter. What he wants most is to make a wish on the first star and have it come true. One learns quickly that he remembers a grudge to the day and never mentions it.\n\nYarina Edmoor, 68, serves the faithful of Hamon's Tor as a steward. She is someone who blesses each visitor's hands before shaking them. She is the wife of Olrik Edmoor, who heads the Edmoor family. She dreams of the day she can see the shrine at the crossroads honoured again.\n\nAmong those who matter here is Eldric Ilbrake, 64, who is an oven keeper and runs The Generous Ladle. He is determined to settle the one account that has stayed open for years. He blushes to the ears at the slightest compliment and takes it badly. He lives with two sons, as part of the Ilbrake family, craftsfolk.\n\nKelver Varravin (43) runs The Silent Horseshoe as a farrier. He comes of the Varravin family, common folk, and shares his table with two children. It is hard to miss that he sends a gift to anyone who has complained, usually something unsold. He lives in hope of being able to see clearly again, at least for one day.\n\nTIES:\nSome ties between neighbours are common knowledge. Eldric Ilbrake borrowed from Velmar Berravel the money to start out and has not yet finished paying it back. Kelver Varravin and Yarina Edmoor bid for the same plot of land, and the auction ended in a shouting match.\n\nRUMOURS:\n1. A rider leaves a package at The Silent Horseshoe every month, and the work it asks for is always a lock without a key.\n2. They say a bride was seen crying in the dress shop, and that it was happiness.\n3. Whenever Kelver Varravin proposes something, Yarina Edmoor proposes the opposite, and people have started betting on it.",
+    "es": "Pueblo: Hamon's Tor\n\nUBICACIÓN: Costa - Cerca del agua y del comercio marítimo\nANTIGÜEDAD: Vieja\nESPECIALIDAD: Pesca - Recursos acuáticos\n\nEste pueblo, de tamaño diminuto, depende sobre todo de lo que dan las aguas y de la pesca.\nLa comunidad es uniforme y comparte una sola cultura predominante. Las viviendas están algo dispersas.\nLa mayoría es pobre. Sus gentes son neutrales y toleran a los forasteros.\n\nEl pueblo ha sufrido 3 adversidades: una hambruna debida a la escasez de víveres de gravedad devastadora, una traición por infidelidad o hurto de gravedad considerable y una peste originada por una epidemia de gravedad devastadora.\n\nHamon's Tor forma parte del estado de Kingdom of Launland. Se encuentra en Houndshire County, y las tierras de su entorno son de bosque caducifolio templado. Su gente pertenece a la cultura Kentian, y la fe de aquí es Redwald Deities, que reverencia a Offa, The Friendly. Launland es rival de Rhaesh Titi y ostenta el señorío sobre Jimarhaesh y Oxshire. A poca distancia están Millminster (a 336 km al oeste, por un sendero), Zassen (a 716 km al noreste) y Lal'raz (a 786 km al este). El lugar lleva un escudo que se blasona tronchado anudado, de oro, y fretado de sable y plata, una cruz céltica de gules, una estrella de seis puntas perforada de azur.\n\nEl lugar queda abierto, sin muralla que lo cierre. No existe un mapa de sus calles y edificios, así que quedan en manos del narrador.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Muy baja - Aislamiento remoto\n- Liderazgo: Sin líder formal\n- Fuerzas del orden: Guardia organizada\n- Delincuencia: Muy alta - Delincuencia constante\n- Riqueza de la población: Pobre\n- Actitud de la comunidad: Neutral - Tolerante\n\nESTABLECIMIENTOS:\nTiendas: curandero, sastre, panadero, calderero\nServicios: herrero\nLugares de culto: templo, santuario\n\nLUGARES DESTACADOS:\nEl Cucharón Generoso es una panadería. Todo el local huele a canela, pimienta y piedra mojada, y el primer estornudo de un forastero es una forma de bienvenida. Se dice que la masa fermentada es más vieja que el horno más antiguo, y la han alimentado en toda clase de apuros.\n\nUna herrería lleva el nombre de La Herradura Silenciosa. Del martillo mayor sale un zumbido leve cuando nadie lo toca, y quien forja no lo deja en el taller por la noche. Quien forja copió una vez un viejo cuchillo oxidado que trajo un cliente y por error devolvió el original; el cliente se fue con el óxido, sin saber nada.\n\nGENTE:\nOlrik Edmoor no ocupa ningún cargo en Hamon's Tor, pero, como viejo pastor, es a quien todos acuden. Tiene 69 años. Es, sobre todo, alguien que asegura que una pizca de sal en el bolsillo ahuyenta a las brujas, y lleva un puñado. Daría lo que fuera por descubrir el dibujo de las estrellas antes del próximo eclipse. Encabeza a la familia Edmoor, gente corriente, y vive con su esposa.\n\nConviene preguntar por Velmar Berravel, un hombre de treinta y pocos, que responde del orden de Hamon's Tor como comandante de la ronda. Pertenece a la familia Berravel, gente corriente, y mantiene casa con una hija de 9 años. Lo que más desea es pedir un deseo a la primera estrella y verlo cumplido. Enseguida se aprende que recuerda un agravio hasta el día exacto y nunca lo menciona.\n\nYarina Edmoor, de 68 años, atiende a los fieles de Hamon's Tor como mayordoma. Es alguien que bendice las manos de cada visitante antes de estrecharlas. Es la esposa de Olrik Edmoor, cabeza de la familia Edmoor. Sueña con el día en que pueda ver honrado otra vez el altar del cruce de caminos.\n\nEntre quienes cuentan aquí está Eldric Ilbrake, de 64 años, que es hornero y lleva El Cucharón Generoso. Se ha propuesto cerrar la única cuenta que lleva años abierta. Se sonroja hasta las orejas ante el menor cumplido y lo lleva mal. Vive con dos hijos, dentro de la familia Ilbrake, gente de oficio.\n\nKelver Varravin (43) lleva La Herradura Silenciosa como herrador. Viene de la familia Varravin, gente corriente, y comparte su mesa con dos hijos. Es difícil no darse cuenta de que envía un regalo a quien se ha quejado, normalmente algo que no se vende. Vive con la esperanza de poder volver a ver con claridad, al menos un día.\n\nLAZOS:\nHay lazos entre vecinos que todo el mundo conoce. Eldric Ilbrake pidió prestado a Velmar Berravel el dinero para empezar y aún no ha acabado de devolverlo. Kelver Varravin y Yarina Edmoor pujaron por el mismo solar, y la subasta acabó a gritos.\n\nRUMORES:\n1. Un jinete deja un paquete en La Herradura Silenciosa cada mes, y el trabajo que pide es siempre una cerradura sin llave.\n2. Dicen que una novia fue vista llorando en la sastrería, y que era de felicidad.\n3. Cuando Kelver Varravin propone algo, Yarina Edmoor propone lo contrario, y ya hay quien apuesta por ello."
+  },
+  "hooks": [
+    {
+      "key": "np_smith_orders",
+      "rumour": {
+        "en": "A rider leaves a package at The Silent Horseshoe every month, and the work it asks for is always a lock without a key.",
+        "es": "Un jinete deja un paquete en La Herradura Silenciosa cada mes, y el trabajo que pide es siempre una cerradura sin llave."
+      },
+      "truth": {
+        "en": "The locks are for the cells of a private prison run by a lord who holds debtors, and the work is paid in advance by an agent. The forge does not know. A debtor's family has begun to ask about the locks. Find the cells, or sell the lord the next lock.",
+        "es": "Las cerraduras son para las celdas de una cárcel privada que dirige un señor que retiene a deudores, y el trabajo lo paga por adelantado un agente. La fragua no lo sabe. La familia de un deudor ha empezado a preguntar por las cerraduras. Cabe hallar las celdas, o vender al señor la próxima cerradura."
+      },
+      "sources": [
+        "notable_places"
+      ]
+    },
+    {
+      "key": "wedding",
+      "rumour": {
+        "en": "They say a bride was seen crying in the dress shop, and that it was happiness.",
+        "es": "Dicen que una novia fue vista llorando en la sastrería, y que era de felicidad."
+      },
+      "truth": {
+        "en": "It was not happiness. She has been promised to a widower much older than herself in exchange for settling her family's debts, and she wants to run. Her brother knows and is deciding whether to help her or keep the peace. She may be glad to be rescued.",
+        "es": "No era felicidad. La han prometido a un viudo mucho mayor que ella a cambio de saldar las deudas de su familia, y quiere huir. Su hermano lo sabe y duda entre ayudarla o mantener la paz. Quizá le alegre que la rescaten."
+      },
+      "sources": []
+    },
+    {
+      "key": "society_f1a50fb7",
+      "rumour": {
+        "en": "Whenever Kelver Varravin proposes something, Yarina Edmoor proposes the opposite, and people have started betting on it.",
+        "es": "Cuando Kelver Varravin propone algo, Yarina Edmoor propone lo contrario, y ya hay quien apuesta por ello."
+      },
+      "truth": {
+        "en": "Beneath the habit there is a real grievance. Kelver Varravin and Yarina Edmoor bid for the same plot of land, and the auction ended in a shouting match. Whoever settles that will have both as friends; whoever uses it will have both as enemies.",
+        "es": "Bajo la costumbre hay un agravio real. Kelver Varravin y Yarina Edmoor pujaron por el mismo solar, y la subasta acabó a gritos. Quien lo resuelva se ganará la amistad de Kelver Varravin y de Yarina Edmoor; quien lo aproveche, su enemistad."
+      },
+      "sources": [
+        "society"
+      ]
+    }
+  ],
+  "links": {
+    "index": "index.json",
+    "nearby": [
+      {
+        "id": 3,
+        "name": "Millminster",
+        "file": "3-millminster.json",
+        "where": "336 km to the west, by a trail"
+      },
+      {
+        "id": 16,
+        "name": "Zassen",
+        "file": "16-zassen.json",
+        "where": "716 km to the north-east"
+      },
+      {
+        "id": 1,
+        "name": "Lal'raz",
+        "file": "1-lal-raz.json",
+        "where": "786 km to the east"
+      },
+      {
+        "id": 2,
+        "name": "Ad Ostia",
+        "file": "2-ad-ostia.json",
+        "where": "895 km to the east"
+      },
+      {
+        "id": 94,
+        "name": "Castrum Decimum",
+        "file": "94-castrum-decimum.json",
+        "where": "940 km to the east"
+      }
+    ]
+  }
+}
