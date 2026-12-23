@@ -19,7 +19,7 @@ Every pull request adds its line here.
 The lore grows in content versions: a new version only adds options, so `--content N` gives an old
 seed the same text forever, and the latest version is the default.
 
-- Content version 13: the ties between neighbouring towns of a world have 15 wordings for each of the 17 kinds (3 before), 8 to 11 secrets for the kinds that have one and 13 colours for each mood; `--content 12` and below give the same ties as before (#?).
+- Content version 13: the ties between neighbouring towns of a world have 15 wordings for each of the 17 kinds (3 before), 8 to 11 secrets for the kinds that have one and 13 colours for each mood; `--content 12` and below give the same ties as before (#72).
 - Content version 12: many more sentences for the districts (12 for every rich, poor and moderate
   kind of district instead of 3 to 8) and three wordings for each sentence of the world and of the
   map (the state, the land, the neighbours, the walls, the buildings, the coat of arms...), in
