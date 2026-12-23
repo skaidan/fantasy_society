@@ -243,12 +243,26 @@ and the watabou preview link.
 
 ### Building plan links (`plans/`)
 
-Steps 1 to 4 of [BUILDING_PLANS_STUDY.md](BUILDING_PLANS_STUDY.md) section 6.6. Links only: the owner chose not to store plan data. No command, no file and no profile field uses this yet, and nothing here touches the network.
+Steps 1 to 5 of [BUILDING_PLANS_STUDY.md](BUILDING_PLANS_STUDY.md) section 6.6. Links only: the owner chose not to store plan data. Only the `plans` command uses this (no profile field yet), and nothing here touches the network.
 
 - `buildingId(mapSeed, index)` is `building:<mapSeed>:<index>`; `planSeed(mapSeed, index)` is `1 + fnv1a(id) mod 2147483646`. The type is not part of it.
 - `dwellingsUrl({ seed, tags, floors, rooms, footprint, name })` and `onePageDungeonUrl({ seed, tags, name })` build the links; `parseDwellingsUrl` and `parseOnePageDungeonUrl` read them back and throw `PlanUrlError` for another host, scheme, path, user info, port, repeated parameter or unknown tag. `entrance` is left out (TODO: untested).
 - `PLAN_RULES[type]` gives tool, tags, room set and floors (poor houses 1, common 2, merchants and nobles 3). `buildingPlan({ type, mapSeed, index, polygon?, cellSize?, poor?, name? })` gives `{ tool, recipe, url }`, plus `footprint` (with `overlap`) when a polygon and a cell size are given, or `{ tool: null, reason }` for warehouse, mill, forge, market, castle and other.
 - `cellSizeFromAreas(areas)` is one cell size per city (side whose square is a twentieth of the median building area). `footprintToPlan(ring, cellSize)` returns `{ plan, w, h, cells, overlap, cellSize, shrunk }`, or `undefined` for a degenerate polygon. On the three samples it fits 11 by 11 for 98.3 to 99.2 percent of the buildings, with a mean overlap of 0.884 to 0.890.
+
+#### The `plans` command (sidecar)
+
+```bash
+node dist/cli.js plans ../data/samples/moonlight.json --profile ../data/city_profiles/moonlight.json --output moonlight.plans.json
+node dist/cli.js plans map.json --seed 12345 --building 7 --building 90     # also buildings 7 and 90
+```
+
+Writes `<city>.plans.json` (`planFormat: 1`, schema `data/city_profiles/city-plans.schema.json`, example `data/city_profiles/moonlight.plans.json`): the map's seed text (`mapSeed`: the seed of the profile's `source.url`, else the profile's seed) and the seed that drew the types (`typeSeed`), the generator and its version, one `cellSize` for the city and a list of `recipes` sorted by building `index`. The map file has no seed, so give `--profile` (its `seed` draws the building types as `profile` does, so the types match the profile's counts) or `--seed N`.
+
+- By default a recipe for each public building: temple, tavern, inn, market, guardhouse, administrative. `--building N` (repeatable) adds any index; a bad index is a usage error (exit 2). `--only-public` says the default out loud and cannot be combined with `--building`.
+- A Dwellings recipe has `tool`, `seed`, `tags`, `floors`, `rooms` (when there is a room set), the footprint `plan` bit map with `w` and `h` (null when the polygon is degenerate), the `url` and `toolVersion: null`. The temple is a One Page Dungeon recipe (`seed`, `tags`, `url`). A type with no good tool (market, warehouse, mill, forge, other) is listed with `tool: null`, `plan: null` and a `reason`, and no URL.
+- `toolVersion` is always null: nothing is fetched, no network at all, and the tool's version is unknown. `entrance` is not written (its edge encoding is untested; the TODO stays in `footprint.ts`).
+- The text is the same byte for byte for the same map and options. Public buildings per sample: Moonlight 16 (11 with a plan, the 5 markets without), Underhill 89 (71), Greenway Wharf 17 (15).
 
 ### Planned
 

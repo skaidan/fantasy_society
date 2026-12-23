@@ -16,6 +16,7 @@ describe('packaging', () => {
     expect(pkg.license).toBe('MIT');
     expect(pkg.files).toEqual(['dist', 'README.md', 'LICENSE']);
     expect(pkg.exports['./city-profile.schema.json']).toBe('./dist/city-profile.schema.json');
+    expect(pkg.exports['./city-plans.schema.json']).toBe('./dist/city-plans.schema.json');
     expect(pkg.scripts.prepublishOnly).toContain('npm run build');
     expect(pkg.scripts.prepublishOnly).toContain('npm test');
     expect(existsSync(join(PACKAGE, 'README.md'))).toBe(true);

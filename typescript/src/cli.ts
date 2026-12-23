@@ -5,6 +5,7 @@
  *   fantasy-city profile <export.json> --name N --population N --seed N [--output FILE]
  *   fantasy-city profile --url <watabou URL> [--name N] [--population N] [--seed N] [--output FILE]
  *   fantasy-city fetch <watabou URL> [--output FILE]
+ *   fantasy-city plans <map> [--profile P | --seed N] [--only-public] [--building N ...] [--output FILE]
  *   fantasy-city world <azgaar export> [--profiles DIR [--fetch]] [--burg ID|NAME] [--state ID|NAME]
  *
  * Exit codes: 0 ok, 1 runtime error (file, JSON, city, write), 2 usage error.
@@ -32,6 +33,7 @@ import {
 } from './azgaar';
 import { worldProfiles, type MapFetcher } from './azgaar/profiles';
 import path from 'path';
+import { plansFromJson, PlansOptionsError, serializePlans } from './plans';
 
 export interface CliIo {
   stdout: (text: string) => void;
@@ -41,6 +43,7 @@ export interface CliIo {
 export const USAGE = `Usage: fantasy-city profile <export.json> --name NAME --population N --seed N [--output FILE]
        fantasy-city profile --url URL [--name NAME] [--population N] [--seed N] [--output FILE]
        fantasy-city fetch URL [--output FILE]
+       fantasy-city plans FILE [--profile P | --seed N] [--only-public] [--building N ...] [--output FILE]
        fantasy-city world FILE [--burg ID|NAME] [--state ID|NAME] [--profiles DIR [--fetch]]
 
 Build a city profile (JSON) from a city exported by watabou's generator, or from its URL.
@@ -58,6 +61,17 @@ fetch writes the watabou JSON export of a URL. A URL needs Microsoft Edge or Goo
 the optional package playwright-core: the page is opened in a headless browser, which downloads
 the export itself. Set FANTASY_CITY_BROWSER to the path of another Chromium-based browser.
   --timeout SECONDS  How long to wait for the download (default 60)
+
+plans writes the plan links of a city map as a sidecar JSON (<city>.plans.json): a recipe (tool, seed,
+tags, floors, footprint bit map, URL) for each public building (temple, tavern, inn, market,
+guardhouse, administrative; a type with no good tool is listed with plan null and a reason). It only
+builds links: no network, nothing is fetched, and the plan tool's version is left null.
+  --profile P        The profile of the city (its seed draws the types; its source URL's seed
+                     names the buildings). Without it, give --seed
+  --seed N           The seed, integer, when there is no profile
+  --building N       Also the building with this index (repeat for more)
+  --only-public      Only the public buildings (the default); not with --building
+  --output FILE      Write to FILE instead of stdout
 
 world reads an export of Azgaar's Fantasy Map Generator (the Full or Minimal JSON export, or the
 .map save, plain, base64 or gzip) and prints the burgs with the world around them as JSON.
@@ -89,7 +103,7 @@ export interface CliDeps {
   launcher?: BrowserLauncher;
 }
 
-type OptionSet = Record<string, { type: 'string' | 'boolean'; short?: string }>;
+type OptionSet = Record<string, { type: 'string' | 'boolean'; short?: string; multiple?: boolean }>;
 
 /**
  * Parse the arguments of a command. Returns undefined when it asked for help (printed here):
@@ -182,6 +196,81 @@ function runProfile(args: string[], io: CliIo): number {
     return 1;
   }
   return emitProfile(raw, { name: values.name as string, population, seed }, values.output, io);
+}
+
+/** The seed and the URL of a profile file; undefined (the error printed) when it is unusable. */
+function readProfileSeed(
+  file: string,
+  io: CliIo
+): { seed: number; sourceUrl?: string } | undefined {
+  try {
+    const profile = JSON.parse(fs.readFileSync(file, 'utf-8')) as {
+      seed?: unknown;
+      source?: { url?: unknown };
+    };
+    if (typeof profile !== 'object' || profile === null || !Number.isSafeInteger(profile.seed)) {
+      throw new Error('it has no integer "seed"');
+    }
+    const url = profile.source?.url;
+    return {
+      seed: profile.seed as number,
+      ...(typeof url === 'string' && { sourceUrl: url }),
+    };
+  } catch (error) {
+    io.stderr(`Error: cannot read profile ${file}: ${errorMessage(error)}\n`);
+    return undefined;
+  }
+}
+
+/** `plans`: the sidecar of plan links of a city map. */
+function runPlans(args: string[], io: CliIo): number {
+  const parsed = parseCommand(
+    args,
+    {
+      profile: { type: 'string' },
+      seed: { type: 'string' },
+      building: { type: 'string', multiple: true },
+      'only-public': { type: 'boolean' },
+      output: { type: 'string' },
+    },
+    io
+  );
+  if (parsed === undefined) return 0;
+  const { values, positionals } = parsed;
+  if (positionals.length !== 1) throw new UsageError('expected exactly one map file');
+  if (values.profile !== undefined && values.seed !== undefined) {
+    throw new UsageError('give --profile or --seed, not both');
+  }
+  if (values.profile === undefined && values.seed === undefined) {
+    throw new UsageError('give --profile or --seed: the building types are drawn from a seed');
+  }
+  const buildings = (values.building ?? []).map((value) => parseInteger('building', value));
+  if (buildings.some((index) => index < 0)) throw new UsageError('--building must not be negative');
+  let source: { seed: number; sourceUrl?: string } | undefined;
+  if (values.profile !== undefined) {
+    source = readProfileSeed(values.profile, io);
+    if (source === undefined) return 1;
+  } else {
+    source = { seed: parseInteger('seed', values.seed as string) };
+  }
+  let raw: string;
+  try {
+    raw = fs.readFileSync(positionals[0], 'utf-8');
+  } catch (error) {
+    io.stderr(`Error: cannot read ${positionals[0]}: ${errorMessage(error)}\n`);
+    return 1;
+  }
+  let output: string;
+  try {
+    output = serializePlans(
+      plansFromJson(raw, { ...source, buildings, onlyPublic: values['only-public'] })
+    );
+  } catch (error) {
+    if (error instanceof PlansOptionsError) throw new UsageError(error.message);
+    io.stderr(`Error: ${errorMessage(error)}\n`);
+    return 1;
+  }
+  return emit(output, values.output, io);
 }
 
 async function runFetch(args: string[], io: CliIo, deps: CliDeps): Promise<number> {
@@ -405,6 +494,7 @@ const COMMANDS: Record<
 > = {
   profile: profileCommand,
   fetch: runFetch,
+  plans: runPlans,
   world: runWorld,
 };
 

@@ -24,6 +24,7 @@
       "default": "./dist/index.js"
     },
     "./city-profile.schema.json": "./dist/city-profile.schema.json",
+    "./city-plans.schema.json": "./dist/city-plans.schema.json",
     "./package.json": "./package.json"
   },
   "files": [

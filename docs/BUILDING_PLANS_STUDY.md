@@ -388,13 +388,13 @@ recipes keyed by building index), written by a new command, with the profile unc
 
 ### 6.6 Implementation split
 
-Steps 1 to 4 are built in `typescript/src/plans/` (see `typescript-cities.md`); the entrance edge is left as a TODO. Each step is one small branch, with tests, and none changes today's generated output.
+Steps 1 to 5 are built in `typescript/src/plans/` (see `typescript-cities.md`); the entrance edge is left as a TODO. Each step is one small branch, with tests, and none changes today's generated output.
 
 1. **Identity (done).** `buildingId(mapSeed, index)` and `planSeed(...)` in `typescript/src/`, built on the existing `fnv1a`. Unit tests with fixed expected numbers.
 2. **URL builders (done).** `dwellingsUrl(recipe)` and `onePageDungeonUrl(recipe)` (and a parser that refuses other hosts, as `parseWatabouUrl` does); golden URL tests. Includes the tag validation list of section 2.1 so a typo is caught.
 3. **Type table (done).** The table of 6.2 as data with tests per building type; plus floors.
 4. **Footprint to bit map (done).** `footprintToPlan(polygon, cellSize)`: oriented bounding rectangle, grid, half-cell rule, hexadecimal encoding, the 11 by 11 limit, entrance edge toward the nearest road. Tests with squares, an L, a rotated rectangle, and the three samples (fit rate at least 97 percent and mean overlap at least 0.85, as measured here).
-5. **Sidecar command.** `fantasy-city plans <map> [--profile P] [--only-public] --output FILE`; writes recipes for the public buildings and any index asked for. Schema and a committed small example (our own synthetic one, not a watabou export).
+5. **Sidecar command (done).** `fantasy-city plans <map> [--profile P] [--only-public] --output FILE`; writes recipes for the public buildings and any index asked for. Schema and a committed small example (our own synthetic one, not a watabou export).
 6. **Profile and lore.** Optional public-building index per district in the profile; Python picks a building for each notable place and household (new key, off if the list is missing). Snapshot tests must still pass.
 7. **Web page.** Click a building: card with the link; a link in the lore for each named place. Static, no new network call.
 8. **Optional later.** One Page Dungeon JSON by the headless browser for temples, with a live test behind an environment flag like `FANTASY_CITY_LIVE`; a Dwellings JSON path only if the author adds a URL parameter.
