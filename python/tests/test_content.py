@@ -87,7 +87,7 @@ def test_the_default_is_the_latest_and_a_block_chooses_a_version():
         with content.using_content(None):  # no change
             assert content.current() == 1
     assert content.current() == content.latest()
-    with pytest.raises(content.ContentVersionError), content.using_content(16):
+    with pytest.raises(content.ContentVersionError), content.using_content(17):
         pass
 
 
@@ -183,7 +183,7 @@ def test_cli_content_option(capsys):
 
 
 @pytest.mark.parametrize("command", [["generate"], ["world", str(WHOLE), "-o", "unused"]])
-@pytest.mark.parametrize("bad", ["0", "16", "-3", "one", "1.5"])
+@pytest.mark.parametrize("bad", ["0", "17", "-3", "one", "1.5"])
 def test_cli_rejects_a_version_that_does_not_exist(capsys, command, bad):
     assert main([*command, "--content", bad]) == 2
     error = capsys.readouterr().err
@@ -200,7 +200,7 @@ def test_cli_world_accepts_content(tmp_path, capsys):
 
 def test_run_world_rejects_a_version_that_does_not_exist(tmp_path):
     with pytest.raises(content.ContentVersionError):
-        run_world(WHOLE, tmp_path / "w", content=16, say=lambda _line: None)
+        run_world(WHOLE, tmp_path / "w", content=17, say=lambda _line: None)
     assert not (tmp_path / "w").exists()
 
 
@@ -584,7 +584,8 @@ def test_every_pool_lists_its_versions_in_order_and_starts_in_version_one(slots)
 
 
 def test_content_one_still_has_no_fake_after_the_test_took_them_out(slots):
-    # the names of version 14 are plain strings (``society_names.pool_for``), not ``added(...)``
-    assert content.CONTENT_VERSION == NEWEST and content._newest in (NEWEST, NEWEST - 1, NEWEST - 2)
+    # the names of version 14 are plain strings (``society_names.pool_for``), not ``added(...)``, and
+    # versions 15 and 16 read their words through tables of agreement: none is an ``added`` option
+    assert content.CONTENT_VERSION == NEWEST and content._newest in range(NEWEST - 3, NEWEST + 1)
     assert MARK not in "\n".join(panel(1).values()).lower()
     assert MARK not in "\n".join(panel(NEWEST).values()).lower()
