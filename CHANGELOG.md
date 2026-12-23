@@ -19,7 +19,7 @@ Every pull request adds its line here.
 The lore grows in content versions: a new version only adds options, so `--content N` gives an old
 seed the same text forever, and the latest version is the default.
 
-- Content version 15: the Spanish agrees with factions whose name is feminine or plural ("Las Lanzas Libres deben ...", "La Puerta Roja ... sola"): the gender and number are read from the name and 449 texts (reasons, rumours, ties, goals, methods and openings) carry agreement marks; `--content 14` and below give the same text as before (#?).
+- Content version 15: the Spanish agrees with factions whose name is feminine or plural ("Las Lanzas Libres deben ...", "La Puerta Roja ... sola"): the gender and number are read from the name and 449 texts (reasons, rumours, ties, goals, methods and openings) carry agreement marks; `--content 14` and below give the same text as before (#74).
 - Content version 14: many more given names and surnames (600 given names, 302 feminine and 298 masculine, and 600 surnames, 400 more than before), in the same style as the old ones; `--content 13` and below give the same names as before (#73).
 - Content version 13: the ties between neighbouring towns of a world have 15 wordings for each of the 17 kinds (3 before), 8 to 11 secrets for the kinds that have one and 13 colours for each mood; `--content 12` and below give the same ties as before (#72).
 - Content version 12: many more sentences for the districts (12 for every rich, poor and moderate
