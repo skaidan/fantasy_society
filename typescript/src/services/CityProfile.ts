@@ -14,6 +14,8 @@ import { errorMessage } from '../utils/errors';
 import { parseWatabouUrl } from '../watabou/url';
 import { BuildingClassifier } from './BuildingClassifier';
 import { CityAnalyzer } from './CityAnalyzer';
+import { districtEvidence } from './districtEvidence';
+import { wealthScores } from './districtWealth';
 import { PopulationDistributor } from './PopulationDistributor';
 import { generateStatistics } from './population/statistics';
 import {
@@ -293,11 +295,17 @@ export function buildCityProfile(city: City, options: CityProfileOptions): CityP
     if (count) buildingsOut[type] = count;
   }
 
-  const districts = new CityAnalyzer(city).getDistricts().map((district): CityProfileDistrict => {
+  const analyzedDistricts = new CityAnalyzer(city).getDistricts();
+  const scores = wealthScores(
+    districtEvidence(city, analyzedDistricts, buildings, districtCounts),
+    cityCounts
+  );
+  const districts = analyzedDistricts.map((district, index): CityProfileDistrict => {
     const character = deriveDistrictCharacter(
       district.name,
       districtCounts.get(district.id) ?? {},
-      cityCounts
+      cityCounts,
+      scores[index]
     );
     const entry: CityProfileDistrict = {
       id: district.id,

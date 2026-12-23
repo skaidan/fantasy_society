@@ -10,6 +10,7 @@
  */
 
 import type { BuildingType, DistrictType, DistrictWealth } from '../types/city-config.types';
+import { wealthFromScore } from './districtWealth';
 
 export interface DistrictCharacter {
   type: DistrictType;
@@ -142,12 +143,22 @@ export function characterFromMix(
 
 /**
  * Derive a district's type and wealth: name keywords first, then building
- * shares clearly above the city average, else `mixed` / `moderate`.
+ * shares clearly above the city average, else `mixed`.
+ *
+ * Wealth: a name or a mix that says `wealthy` or `poor` (castle, slum, noble estates) decides.
+ * Otherwise `scoreWealth` (the map's guess, see `districtWealth.ts`) decides, and `moderate`
+ * when it is not given.
  */
 export function deriveDistrictCharacter(
   name: string,
   district: BuildingCounts,
-  city: BuildingCounts
+  city: BuildingCounts,
+  scoreWealth?: number
 ): DistrictCharacter {
-  return characterFromName(name) ?? characterFromMix(district, city) ?? { ...DEFAULT_CHARACTER };
+  const character = characterFromName(name) ??
+    characterFromMix(district, city) ?? { ...DEFAULT_CHARACTER };
+  if (character.wealth === 'moderate' && scoreWealth !== undefined) {
+    character.wealth = wealthFromScore(scoreWealth);
+  }
+  return character;
 }

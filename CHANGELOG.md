@@ -10,6 +10,10 @@ Every pull request adds its line here.
 
 ## Unreleased
 
+### Maps
+
+- A district's wealth is guessed from the map (size and density of its houses, distance to the centre, inside or outside the walls, noble, merchant and temple buildings), relative to the same city, so far fewer districts are all `moderate` (#?).
+
 ### Much more lore (phase 11)
 
 The lore grows in content versions: a new version only adds options, so `--content N` gives an old

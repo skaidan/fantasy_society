@@ -101,6 +101,7 @@ In this order:
 - [x] Use the rest of the city profile: walls, markets, guardhouses, noble estates and workshops are exported today but ignored by Python
 - [x] Place shops, services and temples in their district; needs building counts per district in the profile
 - [x] One command from the watabou JSON to the finished lore: `fantasy-city profile ... | fantasy-lore generate --profile -`, checked byte for byte in the integration CI job
+- [x] A better guess of each district's wealth from the map (house size and density, distance to the centre, walls, noble, merchant and temple buildings), relative to the city, so not almost every district is moderate
 
 ## Phase 7 — Output and distribution
 
