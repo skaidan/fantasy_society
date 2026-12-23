@@ -48,7 +48,7 @@ const EN = {
   noPlan: 'No plan',
   noDistrict: 'Outside the districts',
   planCredit:
-    "Plans are drawn by watabou's generators. The link opens his site in a new tab; nothing is sent from this page.",
+    "Plans are drawn by watabou's generators. The link opens watabou's site in a new tab; nothing is sent from this page.",
   reportHeading: 'Settlement',
   mapTitle: 'Map of {name} with its districts',
   reportTitle: 'Report of the settlement',

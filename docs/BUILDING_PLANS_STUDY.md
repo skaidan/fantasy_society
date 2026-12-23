@@ -240,7 +240,7 @@ The quotes for Dwellings and One Page Dungeon were checked against the raw pages
 - Taverns (`https://watabou.itch.io/taverns`): the same sentence, for "plans". Procgen Mansion
   (`https://watabou.itch.io/procgen-mansion`) and Castle in The Mist (`https://watabou.itch.io/castle-in-the-mist`): the same, for "images"; the Mansion page adds that the generator itself is not covered and that permission for it depends on the use (as summarised; check).
 - Each page asks the reader to consider supporting the project on Patreon.
-- On automation, the author's comment on One Page Dungeon: an API is not possible "since all my generators are purely client-side applications" (as returned by the fetch tool). On Dwellings, he gave a link with `seed` and `tags` to a user asking how to share a house.
+- On automation, the author's comment on One Page Dungeon: an API is not possible "since all my generators are purely client-side applications" (as returned by the fetch tool). On Dwellings, the author gave a link with `seed` and `tags` to a user asking how to share a house.
 - The root page `https://watabou.github.io/` carries only "(c) 2022-2026 Oleg Dolya".
 
 **Not stated anywhere I read:**
@@ -405,7 +405,7 @@ Steps 1 to 5 are built in `typescript/src/plans/` (see `typescript-cities.md`); 
 1. **Link, recipe or data?** **Taken: links only** (no plan data stored; a small recipe only for the places the lore names). Recommendation was: link for all buildings, recipe (about 100 bytes) for the named ones, no stored plan data in v1. Reason: Dwellings gives data only through a menu, and the terms for data are unstated.
 2. **Where the plans live.** Recommendation: a sidecar `<city>.plans.json`, not a change to watabou's map file, and an optional public-building index in the profile.
 3. **Which tools in v1.** Recommendation: Dwellings only (regular, tavern, gothic rooms). Add One Page Dungeon for temples after the terms question is settled. Leave out Procgen Mansion (not run), Taverns (no seed in the link), Castle in The Mist (no parameters).
-4. **Match the footprint or only the size tags?** Recommendation: match it by the bit map (cheap, offline, mean overlap about 0.89), with a switch to turn it off. Risk: the bit map is a feature of the author's own editor; if he changes its format the link breaks, so the recipe records the version.
+4. **Match the footprint or only the size tags?** Recommendation: match it by the bit map (cheap, offline, mean overlap about 0.89), with a switch to turn it off. Risk: the bit map is a feature of the author's own editor; if the author changes its format the link breaks, so the recipe records the version.
 5. **Cell size.** Recommendation: one cell size per city from its median building, so relative sizes hold, and say plainly that plans have no real scale. Confirm against what a cell means in Dwellings before printing a size in metres anywhere.
 6. **Floors and wealth.** Recommendation: one floor for poor houses, two for common, three for merchants and nobles, via `floors`. This is a design choice of ours, not data from the map (every `Building` has `floors: 1` today).
 7. **Terms.** Recommendation: rely on the stated "use as you like" for plans, link and do not host or mirror, add a credit line, commit no exports. Ask the author about automated fetching and embedding only if the owner wants to automate beyond opening a link; this study asked nobody.
