@@ -512,5 +512,5 @@ def test_the_lines_of_the_game_master_use_the_plural_for_a_plural_name():
     with content.using_content(15):
         text = factions_master(settlement, Language.ES)
     assert "Quieren comprar. Actúan prestando poco." in text
-    with content.using_content(14):
-        assert "Quiere comprar. Actúa prestando poco." in factions_master(settlement, Language.ES)
+    settlement.content = 14
+    assert "Quiere comprar. Actúa prestando poco." in factions_master(settlement, Language.ES)
