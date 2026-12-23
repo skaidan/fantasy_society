@@ -1,0 +1,241 @@
+{
+  "planFormat": 1,
+  "mapSeed": "12345",
+  "typeSeed": 12345,
+  "generator": "mfcg",
+  "version": "0.11.5",
+  "cellSize": 3.470524,
+  "recipes": [
+    {
+      "index": 32,
+      "id": "building:12345:32",
+      "type": "market",
+      "tool": null,
+      "reason": "no watabou tool draws this kind of building: a market is open ground, not a plan",
+      "plan": null
+    },
+    {
+      "index": 42,
+      "id": "building:12345:42",
+      "type": "market",
+      "tool": null,
+      "reason": "no watabou tool draws this kind of building: a market is open ground, not a plan",
+      "plan": null
+    },
+    {
+      "index": 43,
+      "id": "building:12345:43",
+      "type": "temple",
+      "tool": "one-page-dungeon",
+      "seed": 1866345992,
+      "tags": [
+        "small",
+        "temple",
+        "compact",
+        "single-level"
+      ],
+      "url": "https://watabou.github.io/one-page-dungeon/?seed=1866345992&tags=small,temple,compact,single-level",
+      "toolVersion": null
+    },
+    {
+      "index": 82,
+      "id": "building:12345:82",
+      "type": "guardhouse",
+      "tool": "dwellings",
+      "seed": 1446265555,
+      "tags": [
+        "medium",
+        "generic"
+      ],
+      "floors": 2,
+      "plan": "FFFFFF3F7E70",
+      "w": 9,
+      "h": 5,
+      "url": "https://watabou.github.io/dwellings/?seed=1446265555&tags=medium,generic&floors=2&plan=FFFFFF3F7E70&w=9&h=5",
+      "toolVersion": null
+    },
+    {
+      "index": 98,
+      "id": "building:12345:98",
+      "type": "market",
+      "tool": null,
+      "reason": "no watabou tool draws this kind of building: a market is open ground, not a plan",
+      "plan": null
+    },
+    {
+      "index": 122,
+      "id": "building:12345:122",
+      "type": "inn",
+      "tool": "dwellings",
+      "seed": 63772976,
+      "tags": [
+        "large",
+        "basement"
+      ],
+      "floors": 3,
+      "rooms": "tavern",
+      "plan": "FFFFFF",
+      "w": 6,
+      "h": 4,
+      "url": "https://watabou.github.io/dwellings/?seed=63772976&tags=large,basement&floors=3&rooms=tavern&plan=FFFFFF&w=6&h=4",
+      "toolVersion": null
+    },
+    {
+      "index": 176,
+      "id": "building:12345:176",
+      "type": "tavern",
+      "tool": "dwellings",
+      "seed": 2109752265,
+      "tags": [
+        "medium",
+        "basement"
+      ],
+      "floors": 2,
+      "rooms": "tavern",
+      "plan": "FB7E01",
+      "w": 6,
+      "h": 4,
+      "url": "https://watabou.github.io/dwellings/?seed=2109752265&tags=medium,basement&floors=2&rooms=tavern&plan=FB7E01&w=6&h=4",
+      "toolVersion": null
+    },
+    {
+      "index": 199,
+      "id": "building:12345:199",
+      "type": "guardhouse",
+      "tool": "dwellings",
+      "seed": 2024878432,
+      "tags": [
+        "medium",
+        "generic"
+      ],
+      "floors": 2,
+      "plan": "FFFFF",
+      "w": 5,
+      "h": 4,
+      "url": "https://watabou.github.io/dwellings/?seed=2024878432&tags=medium,generic&floors=2&plan=FFFFF&w=5&h=4",
+      "toolVersion": null
+    },
+    {
+      "index": 240,
+      "id": "building:12345:240",
+      "type": "market",
+      "tool": null,
+      "reason": "no watabou tool draws this kind of building: a market is open ground, not a plan",
+      "plan": null
+    },
+    {
+      "index": 246,
+      "id": "building:12345:246",
+      "type": "administrative",
+      "tool": "dwellings",
+      "seed": 649779715,
+      "tags": [
+        "medium",
+        "generic"
+      ],
+      "floors": 2,
+      "plan": "FFFFF",
+      "w": 5,
+      "h": 4,
+      "url": "https://watabou.github.io/dwellings/?seed=649779715&tags=medium,generic&floors=2&plan=FFFFF&w=5&h=4",
+      "toolVersion": null
+    },
+    {
+      "index": 325,
+      "id": "building:12345:325",
+      "type": "tavern",
+      "tool": "dwellings",
+      "seed": 664007537,
+      "tags": [
+        "medium",
+        "basement"
+      ],
+      "floors": 2,
+      "rooms": "tavern",
+      "plan": "FFF",
+      "w": 6,
+      "h": 2,
+      "url": "https://watabou.github.io/dwellings/?seed=664007537&tags=medium,basement&floors=2&rooms=tavern&plan=FFF&w=6&h=2",
+      "toolVersion": null
+    },
+    {
+      "index": 397,
+      "id": "building:12345:397",
+      "type": "inn",
+      "tool": "dwellings",
+      "seed": 631930904,
+      "tags": [
+        "large",
+        "basement"
+      ],
+      "floors": 3,
+      "rooms": "tavern",
+      "plan": "FFFFF7",
+      "w": 6,
+      "h": 4,
+      "url": "https://watabou.github.io/dwellings/?seed=631930904&tags=large,basement&floors=3&rooms=tavern&plan=FFFFF7&w=6&h=4",
+      "toolVersion": null
+    },
+    {
+      "index": 400,
+      "id": "building:12345:400",
+      "type": "market",
+      "tool": null,
+      "reason": "no watabou tool draws this kind of building: a market is open ground, not a plan",
+      "plan": null
+    },
+    {
+      "index": 473,
+      "id": "building:12345:473",
+      "type": "guardhouse",
+      "tool": "dwellings",
+      "seed": 1524120345,
+      "tags": [
+        "medium",
+        "generic"
+      ],
+      "floors": 2,
+      "plan": "FFFFF",
+      "w": 5,
+      "h": 4,
+      "url": "https://watabou.github.io/dwellings/?seed=1524120345&tags=medium,generic&floors=2&plan=FFFFF&w=5&h=4",
+      "toolVersion": null
+    },
+    {
+      "index": 478,
+      "id": "building:12345:478",
+      "type": "inn",
+      "tool": "dwellings",
+      "seed": 1440232250,
+      "tags": [
+        "large",
+        "basement"
+      ],
+      "floors": 3,
+      "rooms": "tavern",
+      "plan": "FFFFFFF1",
+      "w": 6,
+      "h": 5,
+      "url": "https://watabou.github.io/dwellings/?seed=1440232250&tags=large,basement&floors=3&rooms=tavern&plan=FFFFFFF1&w=6&h=5",
+      "toolVersion": null
+    },
+    {
+      "index": 505,
+      "id": "building:12345:505",
+      "type": "inn",
+      "tool": "dwellings",
+      "seed": 1026382019,
+      "tags": [
+        "large",
+        "basement"
+      ],
+      "floors": 3,
+      "rooms": "tavern",
+      "plan": "FFFF",
+      "w": 4,
+      "h": 4,
+      "url": "https://watabou.github.io/dwellings/?seed=1026382019&tags=large,basement&floors=3&rooms=tavern&plan=FFFF&w=4&h=4",
+      "toolVersion": null
+    }
+  ]
+}

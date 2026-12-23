@@ -1,0 +1,197 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/skaidan/fantasy_society/data/city_profiles/city-plans.schema.json",
+  "title": "City plans sidecar",
+  "description": "Recipes of building plans (links to watabou's Dwellings and One Page Dungeon) for the buildings of a city map, written by `fantasy-city plans` to <city>.plans.json. Nothing is fetched: the tool version is unknown (null). See docs/BUILDING_PLANS_STUDY.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "planFormat",
+    "mapSeed",
+    "typeSeed",
+    "generator",
+    "version",
+    "cellSize",
+    "recipes"
+  ],
+  "properties": {
+    "planFormat": {
+      "const": 1,
+      "description": "Changes only when a field is removed or changes meaning."
+    },
+    "mapSeed": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The seed text the building identities are made from: the seed of the profile's source URL, else the profile's seed."
+    },
+    "typeSeed": {
+      "type": "integer",
+      "description": "The seed that drew the building types (the profile's seed)."
+    },
+    "generator": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The city generator of the map ('mfcg')."
+    },
+    "version": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Version of the city generator that wrote the map."
+    },
+    "cellSize": {
+      "type": ["number", "null"],
+      "exclusiveMinimum": 0,
+      "description": "Side of one Dwellings cell in map units, one for the whole city; null when no building has an area."
+    },
+    "recipes": {
+      "type": "array",
+      "description": "Sorted by index, one per building.",
+      "items": {
+        "$ref": "#/$defs/recipe"
+      }
+    }
+  },
+  "$defs": {
+    "recipe": {
+      "type": "object",
+      "required": ["index", "id", "type", "tool"],
+      "properties": {
+        "index": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Index in the map's `buildings` list."
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^building:.+:[0-9]+$"
+        },
+        "type": {
+          "enum": [
+            "noble_estate",
+            "merchant_house",
+            "craftsman_workshop",
+            "common_house",
+            "tenement",
+            "temple",
+            "tavern",
+            "inn",
+            "market",
+            "guardhouse",
+            "administrative",
+            "warehouse",
+            "mill",
+            "forge",
+            "other"
+          ]
+        },
+        "tool": {
+          "enum": ["dwellings", "one-page-dungeon", null]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Why there is no plan."
+        },
+        "seed": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2147483646
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "floors": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9
+        },
+        "rooms": {
+          "enum": ["gothic", "tavern"]
+        },
+        "plan": {
+          "type": ["string", "null"],
+          "pattern": "^[0-9A-F]+$",
+          "description": "Dwellings footprint bit map in hexadecimal; null when there is none."
+        },
+        "w": {
+          "type": ["integer", "null"],
+          "minimum": 1,
+          "maximum": 11
+        },
+        "h": {
+          "type": ["integer", "null"],
+          "minimum": 1,
+          "maximum": 11
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://watabou\\.github\\.io/"
+        },
+        "toolVersion": {
+          "type": "null",
+          "description": "Always null: nothing is fetched."
+        }
+      },
+      "oneOf": [
+        {
+          "properties": {
+            "tool": {
+              "const": null
+            },
+            "seed": false,
+            "url": false,
+            "reason": true,
+            "plan": true
+          },
+          "required": ["reason", "plan"]
+        },
+        {
+          "properties": {
+            "tool": {
+              "const": "dwellings"
+            },
+            "reason": false,
+            "seed": true,
+            "tags": true,
+            "floors": true,
+            "plan": true,
+            "w": true,
+            "h": true,
+            "url": true,
+            "toolVersion": true
+          },
+          "required": [
+            "seed",
+            "tags",
+            "floors",
+            "plan",
+            "w",
+            "h",
+            "url",
+            "toolVersion"
+          ]
+        },
+        {
+          "properties": {
+            "tool": {
+              "const": "one-page-dungeon"
+            },
+            "reason": false,
+            "plan": false,
+            "seed": true,
+            "tags": true,
+            "url": true,
+            "toolVersion": true
+          },
+          "required": ["seed", "tags", "url", "toolVersion"]
+        }
+      ],
+      "unevaluatedProperties": false
+    }
+  }
+}

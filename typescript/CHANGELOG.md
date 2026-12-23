@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+Added:
+
+- `fantasy-city plans <map> [--profile P | --seed N] [--only-public] [--building N ...] [--output FILE]` and `plansFromJson`, `serializePlans`, `mapSeedOf`, `PUBLIC_BUILDING_TYPES` (`plans/sidecar.ts`): the sidecar `<city>.plans.json` (`planFormat: 1`) with a recipe (tool, seed, tags, floors, footprint bit map, URL, `toolVersion: null`) for each public building and any index asked for; types with no tool are listed with `plan: null` and a reason. Offline: nothing is fetched. JSON Schema `data/city_profiles/city-plans.schema.json` (also exported as `fantasy-society/city-plans.schema.json`) and the example `data/city_profiles/moonlight.plans.json`.
+
 Changed:
 
 - A district's `wealth` in the profile is guessed from the map, relative to the same city (`districtWealth.ts`, `districtEvidence.ts`): footprint of its houses, building density, distance to the plazas, inside or outside the walls, and its share of noble, merchant and temple buildings. Names such as castle or slum still decide; the three committed profiles are regenerated (Underhill 4 wealthy, 7 moderate, 4 poor; Moonlight 1, 4, 3; Greenway Wharf 1, 6, 2; before, almost every district was moderate). `deriveDistrictCharacter` takes an optional score as fourth argument.

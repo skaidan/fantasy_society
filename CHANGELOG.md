@@ -12,6 +12,7 @@ Every pull request adds its line here.
 
 ### Maps
 
+- `fantasy-city plans` writes a sidecar `<city>.plans.json` with the plan links (Dwellings, One Page Dungeon) of the public buildings of a city map and any building asked for, with a JSON schema and an example; offline, nothing is fetched (phase 12, building plans) (#?).
 - A district's wealth is guessed from the map (size and density of its houses, distance to the centre, inside or outside the walls, noble, merchant and temple buildings), relative to the same city, so far fewer districts are all `moderate` (#68).
 
 ### Much more lore (phase 11)
