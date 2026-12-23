@@ -21,6 +21,7 @@ from dataclasses import dataclass
 from . import tables
 from .content import current, visible
 from .dice import derived_rng
+from .faction_agreement import grammar, said
 from .faction_goals import ALL_KINDS, GOALS, KINDS, METHODS, NEW_KINDS, public_goals
 from .faction_names import NAMES
 from .i18n import LocalizedText
@@ -483,6 +484,9 @@ def add_factions(s: Settlement) -> None:
         goals = [g for g in goals if allowed(s, g[1])]
         goal = rng.choice(goals)
         method = rng.choice([m for m in visible(METHODS[d.kind]) if allowed(s, m[0])])
+        # From content version 15 a goal or a method agrees with the name of its faction
+        own = {"f": grammar(es)}
+        goal_es, method_es = said(goal[2], own), said(method[1], own)
         factions.append(
             Faction(
                 id=_slug(en),
@@ -490,8 +494,8 @@ def add_factions(s: Settlement) -> None:
                 name=LocalizedText(en, es),
                 leader=d.leader,
                 members=list(d.members),
-                goal=LocalizedText(goal[1], goal[2]),
-                method=LocalizedText(*method),
+                goal=LocalizedText(goal[1], goal_es),
+                method=LocalizedText(method[0], method_es),
                 influence=_influence(d, s, infos[d.leader], rng),
                 public=d.public,
             )

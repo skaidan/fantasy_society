@@ -7,6 +7,7 @@ builds the bonds between people and factions); neither imports the other for the
 
 import re
 
+from .faction_agreement import grammar, said
 from .i18n import LocalizedText, euphony_es
 from .models import Faction, Person
 from .relation_reasons import REASONS
@@ -54,7 +55,13 @@ def render_reason(
 ) -> LocalizedText:
     """The reason ``index`` of (``kind``, ``pair``) told of two actors, gender and all."""
     en, es = REASONS[kind, pair][index]
-    texts = {"en": en, "es": es}
+    # From content version 15 the words that depend on a faction agree with its name
+    grammars = {
+        slot: grammar(actor.name.es)
+        for slot, actor in (("a", source), ("b", target))
+        if isinstance(actor, Faction)
+    }
+    texts = {"en": en, "es": said(es, grammars)}
     for slot, actor in (("a", source), ("b", target)):
         if isinstance(actor, Faction):
             for language, forms in _forms(actor.name).items():

@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Added: content version 15, the latest and the new default. Spanish agreement with feminine and
+  plural faction names: `faction_agreement` (`grammar`, `agreed`, `corrected`, `said`) reads the
+  gender and number of a faction from its name and fills the marks `<slot:a|b>`, `<slot:m|f|mp|fp>`,
+  `<a+b:m|f>` and `<slot=k:...>` of the 449 texts of `agreement_texts_15`, which are read only
+  from version 15. `content=1` to `content=14` give byte for byte what they gave before.
 - Added: content version 14, the latest and the new default. Many more names: `FEMININE_14` and
   `MASCULINE_14` (171 each) and `SURNAMES_14` (400) in `society_names`, and `pool_for` gives the
   pool a version sees (the old tuple below 14, the old one and the new one from 14), which

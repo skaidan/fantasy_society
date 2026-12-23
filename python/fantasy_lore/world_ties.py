@@ -26,6 +26,7 @@ from dataclasses import dataclass
 
 from .content import visible
 from .dice import derived_rng
+from .faction_agreement import grammar, said
 from .i18n import Language, LocalizedText, euphony_es
 from .models import Faction, Family, Person, Settlement, Tie
 from .relation_render import allows
@@ -516,6 +517,16 @@ def _fill(
         "yourleader": theirs.leaders.get(you.id, "") if isinstance(you, Faction) else "",
     }
     # the marks of gender first, then the names: a name of the user's is never read as a mark
+    if not en:
+        # From content version 15 the words that depend on a faction agree with its name
+        text = said(
+            text,
+            {
+                slot: grammar(actor.name.es)
+                for slot, actor in (("me", me), ("you", you))
+                if isinstance(actor, Faction)
+            },
+        )
     text = agree(text, _gender(me))
     other = _gender(you)
     text = _OTHER_MARK.sub(lambda m: m.group(2) if other == "f" else m.group(1), text)
