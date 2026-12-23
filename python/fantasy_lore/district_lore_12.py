@@ -20,7 +20,7 @@ TEXT = """
 {name} gives balls that everybody talks about for weeks{tail}. || {name} da bailes de los que todos hablan durante semanas{tail}.
 {name}{app} has old families whose purses are as deep as their pedigrees. || {name}{app} tiene familias antiguas con bolsas tan hondas como sus linajes.
 {name} lacks for nothing, and its families make sure everyone knows it{tail}. || {name} no echa nada en falta, y sus familias se aseguran de que todos lo sepan{tail}.
-{name}{app} is all clipped hedges, gilded railings and unhurried leisure. || {name}{app} es todo setos podados, verjas doradas y ocio sin prisa.
+{name}{app} is all clipped hedges, gilded railings and unhurried leisure. || {name}{app} es un lugar de setos podados, verjas doradas y ocio sin prisa.
 {name} lives on old fortune, carefully kept and freely spent{tail}. || {name} vive de una vieja fortuna, bien guardada y gastada sin reparo{tail}.
 {name}{app} dines late, dresses well and never counts the cost. || {name}{app} cena tarde, viste bien y nunca cuenta lo que cuesta.
 
