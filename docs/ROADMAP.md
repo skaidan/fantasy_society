@@ -146,7 +146,7 @@ the story.
   - [x] Notable places: traits and stories (content version 8)
   - [x] Frames chosen by position (people, faction and place paragraphs): a hash of the settlement instead, and many more frames (content version 9)
   - [x] Many more factions, 36 more kinds of faction, more named people to lead them, and no "moderate" wealth in the text (content version 10)
-  - [ ] Professions, and the label prose of the fortification, village and other generators
+  - [x] Professions, and the label prose of the fortification, village and other generators (content version 11)
   - [ ] Districts, and the world and map sentences
   - [ ] Ties between towns
   - [ ] Names, last

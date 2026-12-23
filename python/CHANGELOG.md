@@ -2,7 +2,16 @@
 
 ## Unreleased
 
-- Added: content version 10, the latest and the new default. A settlement has about twice as many
+- Added: content version 11, the latest and the new default. More professions: new weighted jobs in the pools of `society_work` (by location,
+  specialty, crafts, merchants, poor, nobles, common folk and the young) and, in
+  `society_prof_more`, other professions for the roles that had one (keepers of shops and places of
+  worship, the law, the leadership of every form of government), chosen by a stable hash of the
+  settlement, the slot and the person (`content.stable_pick`; no random stream, so names, ages and
+  families do not move). More phrases for the labels: `prose_more` gives each label of the 26
+  tables of `prose_en` and `prose_es` two more phrases, the same one for every label of a table in
+  one settlement. They are appended with `added(11, ...)` or chosen only from version 11, so
+  `content=1` to `content=10` give byte for byte what they gave before.
+- Added: content version 10. A settlement has about twice as many
   factions (village 1 to 3, trading post and fortification 2 to 4, villa 4 to 6, city 6 to 9,
   capital 10 to 14) and 36 new kinds of faction join the 14 old ones (`faction_goals.NEW_KINDS`),
   each with its names, goals, methods and phrase in English and Spanish and its own rules for where

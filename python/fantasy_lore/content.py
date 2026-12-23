@@ -28,7 +28,7 @@ from contextlib import contextmanager
 from contextvars import ContextVar
 from typing import Any, TypeVar
 
-CONTENT_VERSION = 10  # the latest version; version 1 is exactly the content of the first release
+CONTENT_VERSION = 11  # the latest version; version 1 is exactly the content of the first release
 
 T = TypeVar("T")
 
@@ -198,6 +198,20 @@ def framed(options: Sequence[T], number: int, key: str, version: int | None = No
     settlement does not open the same way. Neighbours still never repeat until the list is used up."""
     frames = framed_order(options, key, version)
     return frames[number % len(frames)]
+
+
+PROFESSIONS_FROM = 11  # the first content version with more professions
+PROSE_FROM = 11  # the first content version with more phrases for the labels of the tables
+
+
+def stable_pick(options: Sequence[T], key: str) -> T:
+    """One of ``options`` by a stable hash of ``key`` (never Python's ``hash()``, no random stream).
+
+    The caller puts the option every older version uses first and passes only the options its
+    version may use, so an older version, with one option, always gets that one.
+    """
+    digest = hashlib.sha256(key.encode()).digest()
+    return options[int.from_bytes(digest[:8], "big") % len(options)]
 
 
 def top(options: Sequence[Any], version: int | None = None) -> int:

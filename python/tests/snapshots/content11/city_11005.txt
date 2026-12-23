@@ -1,0 +1,365 @@
+==========================================================================================
+                                   SETTLEMENT: Lornacre
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CITY
+  Seed:                11005
+  Content:             11
+  Location:            Plains
+  Size:                Large
+  Age:                 Old
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Mixed - Balanced development
+  Visitor Flow:        Very High - Major destination
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Very Diverse
+  Population:          High - Urban density
+  Leadership:          Monarchy
+  Law Enforcement:     Overwhelming
+  Attitude:            Unfriendly
+  Crime Rate:          High
+  Wealth:              Average
+
+DISTRICTS
+------------------------------------------------------------------------------------------
+    - Noble Quarter: Large
+    - Slums: Small, Rich
+    - Temple Quarter: Small, Rich
+    - Common District: Large
+    - Market Square: Small, Poor
+    - Administrative Center: Medium
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (20):
+    - Baker
+    - Tailor
+    - Leatherworker
+    - Tinker
+    - Stables
+    - Library
+    - Jeweler
+    - Herbalist
+    - Inn
+    - Tavern
+    - Potter
+    - Mason
+    - Alchemist
+    - Armor Smith
+    - Blacksmith
+    - Weaver
+    - Scribe
+    - Carpenter
+    - Bank
+    - Butcher
+
+  Services (8):
+    - Blacksmith
+    - Inn
+    - Guides
+    - Mages Guild
+    - Healers
+    - Guard Hire
+    - Information Broker
+    - Stables
+
+  Worship Places (5):
+    - Shrines
+    - Cathedral
+    - Great Temple
+    - Altars
+    - Sacred Sites
+
+  Landmarks (5):
+    - Plazas
+    - Library
+    - Gates
+    - Market Hall
+    - Academy
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Patient Plane (Tailor)
+      A pile of shavings by the door is swept out each night and, by morning, is there again.
+      A commission here once took so long that the customer's whole opinion about the thing changed twice and finally came back to the beginning.
+    - The Stubborn Hoof (Stables)
+      Each animal has a ribbon in its mane, and the colour tells which feed it prefers.
+      A famous knight once stabled a horse here for a night and left it for a year, with a note asking that it not be told.
+    - The Faithful Bell (Inn)
+      Cats of every colour doze on the beds in the empty rooms, and a guest is expected to ask politely before moving one.
+      It is said that anyone who sleeps in the third room dreams of the way they will take next, though they rarely agree on it afterwards.
+    - The Quiet Prism (Alchemist)
+      A tall mirror shows the room slightly differently from how it is: the chairs are always better arranged.
+      A spell to find lost objects found every lost thing in the building, and the heap is still being sorted.
+    - Shrine of the Three Lamps (Shrines)
+      Hand-sized stones painted with eyes are stacked in a pile, and visitors turn them face down if they feel watched.
+      Once, a sceptic came to prove it was only a rock, and spent the night beside it; the next morning the sceptic left a note that has never been shown.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Rolan Cerrimar, prince (man, 36 years): rules
+      Temple Quarter
+      signs with a flourish that takes longer than the decision itself; wants to finish a hall or a bridge that a predecessor began
+    - Edrina Brenmoor, high warden (woman, 59 years): keeps order
+      Administrative Center
+      stands with arms folded so tightly that it looks like a hug; wants to be given a hint about a decision that cannot be made by reason
+    - Lorcan Arbrek, hermit (man, 32 years): leads worship
+      The Shrine of the Three Lamps; Common District
+      tells a story in the wrong order and swears it is the right one; wants to answer the question of a sinner without giving a sermon
+    - Elsbet Baldmar, glover (woman, 59 years): runs a place
+      The Patient Plane; Common District
+      harvests a day too early rather than a day too late; wants to spend a coin to see a wonder, and not regret it
+    - Sarnia Halbrek, ostler (woman, 48 years): runs a place
+      The Stubborn Hoof; Common District
+      is uneasy near wells and always asks how deep they are; wants to sew buttons of horn on a coat that will last a lifetime
+    - Salvine Trebmar, landlady (woman, 52 years): runs a place
+      The Faithful Bell; Common District
+      introduces every old story with the words "this will amuse you"; wants to have a fair price known and respected across the valley
+    - Amrik Armoor, distiller (man, 41 years): runs a place
+      The Quiet Prism; Noble Quarter
+      sniffs every flower as if it might be a different flower; wants to carry out a vow made on a very bad night
+    - Fressa Cerrimar, scion of an old house (woman, 53 years): informal leader
+      Temple Quarter
+      passes a finger over every surface before declaring it sound; wants to help a stranger find the thing they came all this way for
+    - Alenne Redbrake, trapper (woman, 49 years): informal leader
+      Common District
+      sprinkles water on the threshold before a journey and after a return; wants to find the courage to knock on a door that has been closed for years
+    - Orrin Jarvane, wealthy merchant (man, 53 years): informal leader
+      Slums
+      names a price and then looks away, as if it were embarrassing; wants to ship a load of goods by river and have it arrive dry
+    - Isarn Jarvane, moneychanger (man, 51 years): informal leader
+      Slums
+      gives a pinch of salt with every deal, for luck; wants to lose a bargain gracefully and win the next one
+    - Fenna Durvale, master craftsman (woman, 40 years): informal leader
+      Common District
+      turns work down with the same words each time: "not this season"; wants to be missed for a day by somebody who never says so
+    - Leona Bolverin, old beggar (woman, 72 years): informal leader
+      Market Square
+      wakes before dawn and resents everyone who does not; wants to see something in the mist that does not look back
+    - Calder Marlane, head of an old family (man, 50 years): informal leader
+      Noble Quarter
+      fears the dark only when it is perfectly quiet; wants to find a dream that is worth remembering
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Cerrimar (noble) - Temple Quarter
+        Rolan Cerrimar, 36: head of the family
+        Fressa Cerrimar, 53: mother
+    - Brenmoor (common) - Administrative Center
+        Edrina Brenmoor, 59: head of the family
+        Elvane Brenmoor, 62: wife
+    - Arbrek (common) - Common District
+        Lorcan Arbrek, 32: head of the family
+        Atrel Arbrek, 32: wife
+        Kalvira Arbrek, 14: daughter
+        Lander Arbrek, 11: son
+        Vanrel Arbrek, 10: daughter
+    - Baldmar (craft) - Common District
+        Elsbet Baldmar, 59: head of the family
+        Corisa Baldmar, 60: wife
+    - Halbrek (craft) - Common District
+        Sarnia Halbrek, 48: head of the family
+        Osmund Halbrek, 8: son
+    - Trebmar (craft) - Common District
+        Salvine Trebmar, 52: head of the family
+        Ulmar Trebmar, 50: husband
+        Zelmira Trebmar, 34: daughter
+        Herrin Trebmar, 31: daughter
+        Isaura Trebmar, 24: daughter
+    - Armoor (merchant) - Noble Quarter
+        Amrik Armoor, 41: head of the family
+        Delmira Armoor, 20: daughter
+    - Redbrake (poor) - Common District
+        Alenne Redbrake, 49: head of the family
+        Tarsa Redbrake, 22: daughter
+    - Jarvane (merchant) - Slums
+        Orrin Jarvane, 53: head of the family
+        Isarn Jarvane, 51: brother
+    - Durvale (craft) - Common District
+        Fenna Durvale, 40: head of the family
+        Silvane Durvale, 22: daughter
+    - Bolverin (poor) - Market Square
+        Leona Bolverin, 72: head of the family
+        never had children, and the house has grown quiet around her
+    - Marlane (merchant) - Noble Quarter
+        Calder Marlane, 50: head of the family
+        Brevin Marlane, 50: wife
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Silver Flame (religious order; influence 2 of 5): led by Lorcan Arbrek
+      Aim: decide whether the visions of a young initiate are true
+    - The Gilt Armour Lodge (lodge of wandering knights; influence 2 of 5): led by Fressa Cerrimar
+      Aim: defend the villagers from the beast that has taken sheep for three winters
+    - The Lion's Faithful (party of the old dynasty's loyalists; influence 1 of 5): led by Calder Marlane
+      Aim: have the priests bless the rightful line again in public ceremonies
+    - The Faithful Lion (noble house; influence 4 of 5): led by Rolan Cerrimar
+      Aim: have the house's founder honoured with a feast day
+    - The Quiet Chisel (guild of craftsfolk; influence 1 of 5): led by Elsbet Baldmar
+      Members: Fenna Durvale, Salvine Trebmar
+      Aim: buy the street where the oldest workshops stand
+    - The Dawn Patrol of the Wild (company of monster hunters; influence 3 of 5): led by Alenne Redbrake
+      Aim: keep quiet the cost in lives of the last hunt
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Alliance: The Dawn Patrol of the Wild - The Silver Flame
+    - Alliance: The Faithful Lion - The Gilt Armour Lodge
+    - Alliance: Edrina Brenmoor - Sarnia Halbrek
+    - Old grudge: Fenna Durvale - Rolan Cerrimar
+    - Loyalty: Isarn Jarvane > Lorcan Arbrek
+    - Debt: Amrik Armoor > Elsbet Baldmar
+    - Love: Fressa Cerrimar - Isarn Jarvane
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+City: Lornacre
+
+LOCATION: Plains
+AGE: Old
+GOVERNMENT: Monarchy
+SIZE: Large Urban Center
+SPECIALTY: Mixed - Balanced development
+
+This large city is divided into 6 distinct districts:
+
+The Noble Quarter, with a large population, keeps its old titles and the manners that go with them.
+
+The Slums offer comfortable living to those who can afford it; they have a small population.
+
+The Temple Quarter, with a small population, lives for its faith, and faith has made it rich.
+
+The Common District is a place of doorsteps, neighbours and small gardens; its population is large.
+
+The Market Square, with a small population, depends on trade, but there is little profit in it.
+
+The Administrative Center is a district of clerks, offices and queues; the population is middling.
+
+COMMUNITY:
+- Visitor Flow: Very High - Major destination
+- Demographics: Very Diverse
+- Population Density: High - Urban density
+- Law Enforcement: Overwhelming
+- Crime Rate: High
+- Wealth: Average
+- Attitude: Unfriendly
+
+MAJOR LANDMARKS:
+Plazas, Library, Gates, Market Hall, Academy
+
+ESTABLISHMENTS:
+Shops: Baker, Tailor, Leatherworker, Tinker, Stables, Library, Jeweler, Herbalist, Inn, Tavern, Potter, Mason, Alchemist, Armor Smith, Blacksmith, Weaver, Scribe, Carpenter, Bank, Butcher
+Services: Blacksmith, Inn, Guides, Mages Guild, Healers, Guard Hire, Information Broker, Stables
+Worship: Shrines, Cathedral, Great Temple, Altars, Sacred Sites
+
+NOTABLE PLACES:
+The Patient Plane is a tailor's shop, and worth a visit. A pile of shavings by the door is swept out each night and, by morning, is there again. A commission here once took so long that the customer's whole opinion about the thing changed twice and finally came back to the beginning.
+
+Then there is The Stubborn Hoof, a stable. Each animal has a ribbon in its mane, and the colour tells which feed it prefers. A famous knight once stabled a horse here for a night and left it for a year, with a note asking that it not be told.
+
+Visitors will hear of The Faithful Bell, an inn. Cats of every colour doze on the beds in the empty rooms, and a guest is expected to ask politely before moving one. It is said that anyone who sleeps in the third room dreams of the way they will take next, though they rarely agree on it afterwards.
+
+An alchemist's workshop goes by the name of The Quiet Prism. A tall mirror shows the room slightly differently from how it is: the chairs are always better arranged. A spell to find lost objects found every lost thing in the building, and the heap is still being sorted.
+
+The Shrine of the Three Lamps is a holy place. Hand-sized stones painted with eyes are stacked in a pile, and visitors turn them face down if they feel watched. Once, a sceptic came to prove it was only a rock, and spent the night beside it; the next morning the sceptic left a note that has never been shown.
+
+PEOPLE:
+Rolan Cerrimar holds the rule of Lornacre as a prince. He is a man in his mid-thirties. He comes of the Cerrimar family, of noble stock, and shares his table in the Temple Quarter with his mother. He signs with a flourish that takes longer than the decision itself. Sooner or later, he intends to finish a hall or a bridge that a predecessor began.
+
+Edrina Brenmoor, a woman in her late fifties, keeps order in Lornacre as a high warden. There is one thing to know: she stands with arms folded so tightly that it looks like a hug. She lives with her wife, as part of the Brenmoor family, common folk. She is looking for a way to be given a hint about a decision that cannot be made by reason.
+
+At 32, Lorcan Arbrek leads the worship at the Shrine of the Three Lamps as a hermit. The Arbrek family, common folk, is his own, and he has his wife and three children under his roof in the Common District. He means to answer the question of a sinner without giving a sermon. He is the sort who tells a story in the wrong order and swears it is the right one.
+
+Elsbet Baldmar, 59, is a glover and runs The Patient Plane. She wants to spend a coin to see a wonder, and not regret it. People say that she harvests a day too early rather than a day too late. She belongs to the Baldmar family, craftsfolk, and keeps a household with her wife.
+
+Sarnia Halbrek manages The Stubborn Hoof as an ostler. She has lived 48 years. Those who meet her notice that she is uneasy near wells and always asks how deep they are. What she wants most is to sew buttons of horn on a coat that will last a lifetime. Her people, the Halbrek family, are craftsfolk. At home in the Common District she has an 8-year-old son.
+
+Salvine Trebmar (52) spends her days at The Faithful Bell as a landlady. She is one of the Trebmar family, craftsfolk. She lives with her husband and three daughters. One learns quickly that she introduces every old story with the words "this will amuse you". She would like nothing better than to have a fair price known and respected across the valley.
+
+Here lives Amrik Armoor, 41, who has charge of The Quiet Prism as a distiller. He shares a roof in the Noble Quarter with a 20-year-old daughter: the Armoor family, merchants. He would give a great deal to carry out a vow made on a very bad night. It is hard to miss that he sniffs every flower as if it might be a different flower.
+
+It is worth asking after Fressa Cerrimar, a woman in her early fifties, who holds no rank in Lornacre, but as a scion of an old house is heeded all the same. She dreams of the day she can help a stranger find the thing they came all this way for. She is the mother of Rolan Cerrimar, who heads the Cerrimar family. It is said of her that she passes a finger over every surface before declaring it sound.
+
+Alenne Redbrake is a woman in her late forties, and has no official say in Lornacre, but as a trapper her word carries. She has made up her mind to find the courage to knock on a door that has been closed for years. Everyone who deals with her learns that she sprinkles water on the threshold before a journey and after a return. She leads the Redbrake family, people of little means, and lives in the Common District with a 22-year-old daughter.
+
+Among those who matter here is Orrin Jarvane, 53, who holds no office in Lornacre, though as a wealthy merchant he is often asked for advice. He is the head of the Jarvane family, merchants, and has his brother at home. He is someone who names a price and then looks away, as if it were embarrassing. He hopes to ship a load of goods by river and have it arrive dry.
+
+Isarn Jarvane has seen 51 winters, and has no office in Lornacre, yet as a moneychanger is the one people turn to. He is, above all, someone who gives a pinch of salt with every deal, for luck. He is the brother of Orrin Jarvane, who heads the Jarvane family. He lives in hope of being able to lose a bargain gracefully and win the next one.
+
+Fenna Durvale holds no title in Lornacre, but as a master craftsman is the one people listen to, and is 40 years old. She keeps her home with a 22-year-old daughter. The Durvale family are craftsfolk. More than anything, she wants to be missed for a day by somebody who never says so. The first thing you notice is that she turns work down with the same words each time: "not this season".
+
+Leona Bolverin, aged 72, wears no title in Lornacre, yet as an old beggar speaks for many. She is determined to see something in the mist that does not look back. Nobody doubts that she wakes before dawn and resents everyone who does not. She carries the name of the Bolverin family, people of little means. She never had children, and the house has grown quiet around her. Her home is in the Market Square.
+
+Calder Marlane holds no rank in Lornacre, but as a head of an old family is heeded all the same. He is a man in his early fifties. He fears the dark only when it is perfectly quiet. He longs to find a dream that is worth remembering. He lives with his wife, as part of the Marlane family, merchants.
+
+FACTIONS:
+The Silver Flame answers to Lorcan Arbrek, a hermit. It is a religious order. Its aim is to decide whether the visions of a young initiate are true. Few fear it, and a few rely on it. The Dawn Patrol of the Wild and The Silver Flame sit at the same table whenever something is to be shared out.
+
+The Gilt Armour Lodge, a lodge of wandering knights, is headed by Fressa Cerrimar, a scion of an old house. In the open, it is trying to defend the villagers from the beast that has taken sheep for three winters. It is heard now and then, and seldom obeyed. The Faithful Lion and The Gilt Armour Lodge drill their recruits on the same field, and on feast days the recruits form a single team.
+
+Calder Marlane, a head of an old family, leads The Lion's Faithful, a party of the old dynasty's loyalists. It wants to have the priests bless the rightful line again in public ceremonies. Few have heard of it, and fewer take it seriously.
+
+The Faithful Lion is a noble house run by Rolan Cerrimar, a prince. Little is decided here without hearing it. It has set itself to have the house's founder honoured with a feast day.
+
+The Quiet Chisel, a guild of craftsfolk, takes its lead from Elsbet Baldmar, a glover. It has Fenna Durvale and Salvine Trebmar among its own. It counts for little in the streets. What it wants is to buy the street where the oldest workshops stand.
+
+The Dawn Patrol of the Wild is a company of monster hunters. At its head is Alenne Redbrake, a trapper. It intends to keep quiet the cost in lives of the last hunt. It is neither the loudest voice nor the quietest.
+
+Some ties between neighbours are common knowledge. Edrina Brenmoor and Sarnia Halbrek trade seedlings every spring and swear that their orchards taste alike. Rolan Cerrimar wrote the verse that the whole place still sings about the bad luck of Fenna Durvale. Isarn Jarvane has worked beside Lorcan Arbrek for twenty years and never taken a day off without asking leave. Amrik Armoor lost a wager to Elsbet Baldmar and pays a little every month. Fressa Cerrimar and Isarn Jarvane played in the same street as children and still call each other by the pet names of then.
+
+RUMOURS:
+1. Customers at The Patient Plane say that the thread of every garment finished this month has a single red stitch hidden in a seam.
+2. A man with a ledger and a bored face has begun asking households for a "portion of the fifth", and nobody knows what it is the fifth of.
+3. A night stall sells clocks that all show a different hour, and each tells the right time to whoever buys it.
+4. People say The Quiet Chisel never forgets a slight and keeps a book of names.
+5. A boy was paid a coin by Calder Marlane to carry an empty basket to a house across the settlement and to say nothing about it.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The red stitch is a sign that the garment was made by a worker under duress, and a sympathetic hand is signalling for help. A debt-bound worker is held in the back room against all will by a cruel creditor. The signal could be answered.
+2. It is an ancient levy, long forgotten, and the man found it in an old charter. It is real, if unenforced, and the collector is honest. A powerful family wishes to use it against a rival. A person who knows the charter well could defend the households.
+3. The clocks are the lifework of a hermit craftsman who has gone blind, and he has little time left. He sells them at a loss to make sure they find homes. One clock holds a hidden compartment with a will, and a nephew is looking for it.
+4. Elsbet Baldmar runs The Quiet Chisel, whose aim is to buy the street where the oldest workshops stand. Its way of going about it is fining members who work on the holy days. There is a book, but it mostly records debts of gratitude. The slights are in a second book kept elsewhere. Whoever finds the second book knows who will be squeezed next.
+5. The basket was not empty: it held a message folded into the wicker, for Leona Bolverin. They use children because nobody listens to them. Catch the boy and you hold the thread of an alliance that neither would admit.
+
+SECRETS:
+- Rolan Cerrimar (prince): Keeps a locked chest of petitions that were never answered, and cannot bring himself to burn them.
+- Edrina Brenmoor (high warden): Is on the payroll of two houses at once, and dares not wear the badge of either.
+- Lorcan Arbrek (hermit): Has kept a vigil every night for a year and has begun to fall asleep during it, and tells nobody.
+- Elsbet Baldmar (glover): Was somebody else in another place, a watchman who opened a postern to an army and has been counting the cost.
+- Sarnia Halbrek (ostler): Found a purse of foreign coins and has been trying to spend them one at a time.
+- Salvine Trebmar (landlady): Trades in objects once owned by somebody who has died, and has cleaned each one carefully.
+- Amrik Armoor (distiller): Can feel where water runs under the ground, and has been quietly selling the knowledge as luck.
+- Fressa Cerrimar (scion of an old house): Knows who really started an old quarrel, and it was not the one who is blamed.
+- Alenne Redbrake (trapper): Arranged for a rival to win a prize that the rival needed more than she did.
+- Orrin Jarvane (wealthy merchant): Has been marking up the cost of freight to customers while a carter secretly gives a rebate.
+- Isarn Jarvane (moneychanger): Has bought up the debts of the customers who owe him for goods, to keep them close.
+- Fenna Durvale (master craftsman): Takes in strays of every kind in an outhouse and has told nobody.
+- Leona Bolverin (old beggar): Skims a little grain from every sack that crosses the scales and gives it to a woman left alone who has no idea.
+- Calder Marlane (head of an old family): Has a chest that rattles in the cold, and wishes for the warm months without saying so.
+
+FACTIONS AT WORK:
+- The Silver Flame: works by watching closely the doubts of the faithful. Influence 2 of 5.
+- The Gilt Armour Lodge: works by asking the old soldiers of the settlement about the paths of old wars. Influence 2 of 5.
+- The Seekers of the Broken Seal (hidden: a circle of forbidden lore), led by Amrik Armoor. It wants to map the odd places where the old writings say the air is strange. It works by speaking of the work as a hobby of astronomy and old tales. Influence 3 of 5.
+- The Lion's Faithful: works by passing coded messages inside the lining of a travelling cloak. Influence 1 of 5.
+- The Faithful Lion: works by reminding the poorer families of their obligations at every meeting. Influence 4 of 5.
+- The Quiet Chisel: works by fining members who work on the holy days. Influence 1 of 5.
+- The Dawn Patrol of the Wild: works by offering the farmers a night of guard for a hot meal. Influence 3 of 5.
+- The Unmarked Wagon (hidden: a ring of smugglers), led by Sarnia Halbrek with Salvine Trebmar and Edrina Brenmoor. It wants to learn the hours when the toll watchers change their shifts. It works by teaching its children to carry parcels without a question. Influence 4 of 5.
+
+SECRET RELATIONS:
+- Alliance: The Quiet Chisel and The Seekers of the Broken Seal have met under one roof since a single fire took both their halls, and neither has looked for another.
+- Old grudge: The Lion's Faithful and The Unmarked Wagon broke apart over whether to swear loyalty to the new ruler.
+- Alliance: Calder Marlane sheltered Leona Bolverin from a storm on a bad road, and they dine at the same table on that date each year.
+- Alliance: Fressa Cerrimar was among the first to join The Unmarked Wagon and is still first to arrive at its meetings.
+- Alliance: The Unmarked Wagon paid the fine when Alenne Redbrake was caught in the street after curfew carrying its messages.
+- Alliance: Orrin Jarvane and Salvine Trebmar agreed long ago never to bid against each other at an auction, and both keep to it.
+- Alliance: The Quiet Chisel shares its schedule of night guards with The Silver Flame so that every lane has a lantern lit.
+
+==========================================================================================

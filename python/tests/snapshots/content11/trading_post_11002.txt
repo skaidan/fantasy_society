@@ -1,0 +1,232 @@
+==========================================================================================
+                                  SETTLEMENT: Balestand
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                TRADING_POST
+  Seed:                11002
+  Content:             11
+  Location:            Swamp - Stagnant waters
+  Size:                Huge
+  Age:                 Old
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Unscrupulous contractors - Mercenaries
+  Visitor Flow:        Clusters - Regular visitors
+  Condition:           Decent
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Two races - 60/40
+  Population:          Congested
+  Leadership:          Oligarchy - Multiple rulers
+  Law Enforcement:     Small guard
+  Attitude:            Neutral - Distant but can be pleasant
+  Crime Rate:          Average crime
+  Wealth:              Impoverished
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (15):
+    - Tailor
+    - Armor Smith
+    - Tavern
+    - Weaver
+    - Baker
+    - Butcher
+    - Herbalist
+    - Bank
+    - Jeweler
+    - Mage's Tower
+    - Leatherworker
+    - Blacksmith
+    - Mason
+    - Scribe
+    - Alchemist
+
+  Services (4):
+    - Moneylender
+    - Guides
+    - Stables
+    - Inn
+
+  Worship Places (2):
+    - Shrine
+    - Cult Location
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Open Needle (Herbalist)
+      A kettle always murmurs on the stove, and the keeper refills it with a different herb each hour.
+      Some say the pestle was carved from a tree struck by lightning, and that it mashes only what the keeper wishes to heal.
+    - The Early Mare (Stables)
+      The ostler knows each animal by its footfall alone and calls its name before it comes through the gate.
+      A famous horse-thief is said to have broken in once, found the horses so well kept that he stayed a week to work, and left an apology.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Ulric Armoor, oligarch (man, 50 years): sits on the council
+      never finishes a drink in the presence of a guest, in case of being found wanting; wants to be told the truth by somebody who has something to lose
+    - Delric Stenmoor, patrician (man, 63 years): sits on the council
+      keeps his door open and his thoughts shut; wants to find a quiet place for prayer that nobody else knows
+    - Alenne Stenmoor, patrician (woman, 66 years): sits on the council
+      keeps a bit of bread in a pocket against bad luck, and replaces it weekly; wants to keep a calm head on the day that matters most
+    - Petra Gellert, oligarch (woman, 67 years): sits on the council
+      asks visitors what they would change and takes no heed of it, nor does anything either; wants to walk through the whole place unrecognised for one afternoon
+    - Amelin Seldrake, gate captain (woman, 48 years): keeps order
+      writes every promise on the back of her hand; wants to walk the round in daylight for a change
+    - Marvela Adlerin, hermit (woman, 56 years): leads worship
+      tends a single flowering tree with the care of a bedridden friend; wants to bring back one of the faithful who stopped coming
+    - Valmira Bevmoor, apothecary (woman, 46 years): runs a place
+      The Open Needle
+      washes her hands between the sentences of bad news; wants to see a scarecrow of her own making scare off a real crow
+    - Celdra Orrimar, stable master (woman, 48 years): runs a place
+      The Early Mare
+      weighs every coin in the palm before putting it away; wants to lead the first dance of the season
+    - Yorric Stenmoor, sellsword captain (man, 39 years): informal leader
+      dislikes rain, mud and surprises, in that order; wants to hear rain on a roof that does not leak
+    - Anessa Gellert, trapper (woman, 45 years): informal leader
+      collects buttons from every garment that loses one and sorts them by colour; wants to speak the name of somebody that is never spoken at the table
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Armoor (common)
+        Ulric Armoor, 50: head of the family
+        Helmer Armoor, 14: son
+        Perric Armoor, 7: son
+    - Stenmoor (common)
+        Delric Stenmoor, 63: head of the family
+        Alenne Stenmoor, 66: wife
+        Yorric Stenmoor, 39: son
+        Vanrel Stenmoor, 37: daughter
+        Faren Stenmoor, 24: son
+    - Gellert (common)
+        Petra Gellert, 67: head of the family
+        Anessa Gellert, 45: daughter
+    - Seldrake (common)
+        Amelin Seldrake, 48: head of the family
+        Perrine Seldrake, 78: mother
+    - Adlerin (common)
+        Marvela Adlerin, 56: head of the family
+        Aubrin Adlerin, 30: daughter
+    - Bevmoor (poor)
+        Valmira Bevmoor, 46: head of the family
+        Larkin Bevmoor, 51: husband
+        Evrin Bevmoor, 8: son
+        Amris Bevmoor, 3: daughter
+    - Orrimar (poor)
+        Celdra Orrimar, 48: head of the family
+        Verran Orrimar, 25: son
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Quiet Wheel (league of caravan hands; influence 1 of 5): led by Petra Gellert
+      Members: Alenne Stenmoor, Anessa Gellert
+      Aim: punish the driver who left a wagon behind in danger
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Old grudge: The Quiet Wheel - Ulric Armoor
+    - Rivalry: Celdra Orrimar - Valmira Bevmoor
+    - Loyalty: Delric Stenmoor > The Quiet Wheel
+    - Debt: Amelin Seldrake > The Quiet Wheel
+    - Old grudge: Alenne Stenmoor - Amelin Seldrake
+
+MODIFIERS
+------------------------------------------------------------------------------------------
+  visitor_flow: +2
+  size: +5
+  crime: -1
+  wealth: +0
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Trading Post: Balestand
+
+LOCATION: Swamp - Stagnant waters
+AGE: Old
+SPECIALTY: Unscrupulous contractors - Mercenaries
+
+This huge trading post serves as a meeting place for travelers, and strangers arrive nearly every day.
+The settlement is clean and soberly decorated, and its people are distant, though they can be pleasant.
+
+POPULATION & GOVERNANCE:
+- Demographics: Two races - 60/40
+- Population Density: Congested
+- Leadership: Oligarchy - Multiple rulers
+- Law Enforcement: Small guard
+- Crime Rate: Average crime
+- Population Wealth: Impoverished
+
+ESTABLISHMENTS:
+Shops: Tailor, Armor Smith, Tavern, Weaver, Baker, Butcher, Herbalist, Bank, Jeweler, Mage's Tower, Leatherworker, Blacksmith, Mason, Scribe, Alchemist
+Services: Moneylender, Guides, Stables, Inn
+Worship: Shrine, Cult Location
+
+NOTABLE PLACES:
+Among the places to know is The Open Needle, an herbalist's shop. A kettle always murmurs on the stove, and the keeper refills it with a different herb each hour. Some say the pestle was carved from a tree struck by lightning, and that it mashes only what the keeper wishes to heal.
+
+The Early Mare is a stable, and worth a visit. The ostler knows each animal by its footfall alone and calls its name before it comes through the gate. A famous horse-thief is said to have broken in once, found the horses so well kept that he stayed a week to work, and left an apology.
+
+PEOPLE:
+Ulric Armoor, a man in his early fifties, is one of those who govern Balestand, as an oligarch. Everyone who deals with him learns that he never finishes a drink in the presence of a guest, in case of being found wanting. He would like nothing better than to be told the truth by somebody who has something to lose. He is the head of the Armoor family, common folk, and has two sons at home.
+
+Delric Stenmoor has seen 63 winters, and counts among the rulers of Balestand as a patrician. Sooner or later, he intends to find a quiet place for prayer that nobody else knows. He comes of the Stenmoor family, common folk, and shares his table with his wife and three children. He is, above all, someone who keeps his door open and his thoughts shut.
+
+Alenne Stenmoor sits among the rulers of Balestand as a patrician, and is 66 years old. She is the wife of Delric Stenmoor, who heads the Stenmoor family. Those who meet her notice that she keeps a bit of bread in a pocket against bad luck, and replaces it weekly. More than anything, she wants to keep a calm head on the day that matters most.
+
+Petra Gellert, aged 67, takes part in the government of Balestand as an oligarch. She keeps her home with a 45-year-old daughter. The Gellert family are common folk. She dreams of the day she can walk through the whole place unrecognised for one afternoon. One learns quickly that she asks visitors what they would change and takes no heed of it, nor does anything either.
+
+Amelin Seldrake is a woman in her late forties, and keeps the peace in Balestand as a gate captain. It is hard to miss that she writes every promise on the back of her hand. Her people, the Seldrake family, are common folk. At home she has her mother. She wants to walk the round in daylight for a change.
+
+Among those who matter here is Marvela Adlerin, 56, who leads the worship of Balestand as a hermit. Nobody doubts that she tends a single flowering tree with the care of a bedridden friend. She is looking for a way to bring back one of the faithful who stopped coming. She belongs to the Adlerin family, common folk, and keeps a household with a 30-year-old daughter.
+
+Valmira Bevmoor runs The Open Needle as an apothecary. She is a woman in her mid-forties. She lives with her husband and two children, as part of the Bevmoor family, people of little means. People say that she washes her hands between the sentences of bad news. She lives in hope of being able to see a scarecrow of her own making scare off a real crow.
+
+Celdra Orrimar, 48, works as a stable master at The Early Mare. What she wants most is to lead the first dance of the season. She is the sort who weighs every coin in the palm before putting it away. She shares a roof with a 25-year-old son: the Orrimar family, people of little means.
+
+It is worth asking after Yorric Stenmoor, a man in his late thirties, who has no office in Balestand, yet as a sellsword captain is the one people turn to. He is the son of Delric Stenmoor, who heads the Stenmoor family. He longs to hear rain on a roof that does not leak. There is one thing to know: he dislikes rain, mud and surprises, in that order.
+
+Anessa Gellert wears no title in Balestand, yet as a trapper speaks for many. She has lived 45 years. It is said of her that she collects buttons from every garment that loses one and sorts them by colour. She means to speak the name of somebody that is never spoken at the table. She is the daughter of Petra Gellert, who heads the Gellert family.
+
+FACTIONS:
+The Quiet Wheel is a league of caravan hands run by Petra Gellert, an oligarch. Its stated purpose is to punish the driver who left a wagon behind in danger. Its ranks include Alenne Stenmoor and Anessa Gellert. Its voice is faint, and few turn to hear it. The Quiet Wheel has not forgiven Ulric Armoor for a funeral speech that insulted its dead. The Quiet Wheel taught Delric Stenmoor a trade, and Delric Stenmoor repays it by training those who come after. The Quiet Wheel paid for rebuilding the barn of Amelin Seldrake after a fire, and Amelin Seldrake signed a note for the sum.
+
+Some ties between neighbours are common knowledge. Celdra Orrimar and Valmira Bevmoor tell different tales of who saved the harvest of the wet year. Alenne Stenmoor and Amelin Seldrake divided the flock of a dead uncle and still disagree about the count.
+
+RUMOURS:
+1. A mare at The Early Mare has begun to refuse the saddle of everyone but one old woman who walks in only at dawn.
+2. They say the smith has taken an apprentice who is far too skilled for her age, and that she will not say who taught her.
+3. Hands of The Quiet Wheel refuse to travel the old road without a double guard.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The old woman is the horse's former mistress, who sold it in poverty, and the horse remembers. The old woman comes secretly to ride at dawn. The new master is a hard man and would bar the way if it were known. A purchase by a kind person could end their separation.
+2. She was trained by an armourer of a noble house, who was dismissed, and she fled with her master's tools. The house wants her back. The smith has guessed and has said nothing. If the house sends an agent, the smith must choose.
+3. Petra Gellert runs The Quiet Wheel, whose aim is to punish the driver who left a wagon behind in danger. Its way of going about it is carrying gifts for every settlement on the route and bringing small debts back. There is a danger on the road, a band or a feud, and The Quiet Wheel keeps the details to bargain for a higher fee. The danger is partly real. A traveller who goes alone may learn how much.
+
+SECRETS:
+- Ulric Armoor (oligarch): Quarrelled with a lifelong friend over nothing, and both are too proud to speak.
+- Delric Stenmoor (patrician): Is far less well off than he lets it be known, and the treasury is hollow.
+- Alenne Stenmoor (patrician): Intends to hand the office to somebody unpopular and is waiting for the right moment.
+- Petra Gellert (oligarch): Has been using the common treasury to pay a private debt, and has marked every coin to put it back.
+- Amelin Seldrake (gate captain): Once let a drunken noble go free and received a favour that has hung over her ever since.
+- Marvela Adlerin (hermit): Gave a sacred vessel as pledge for a loan, and hopes the pledge will not be called.
+- Valmira Bevmoor (apothecary): Turned a small misfortune into a legend and now depends on the audience for it.
+- Celdra Orrimar (stable master): Knows that the guild's famous recipe was invented by a servant, and has the servant's notes.
+- Yorric Stenmoor (sellsword captain): Sells information to anyone who pays and lies to those who do not.
+- Anessa Gellert (trapper): Secretly supports the faction that she loudly denounces, and has done for years.
+
+FACTIONS AT WORK:
+- The Open Palm (hidden: a ring of smugglers), led by Celdra Orrimar with Amelin Seldrake. It wants to bring in a cart of untaxed wine before the next festival. It works by trading favours with the clerks who stamp the papers. Influence 2 of 5.
+- The Quiet Wheel: works by carrying gifts for every settlement on the route and bringing small debts back. Influence 1 of 5.
+
+SECRET RELATIONS:
+- Debt: The Open Palm borrowed the banner of The Quiet Wheel for a procession, and the cloth was lost.
+- Blackmail: The Quiet Wheel watched Marvela Adlerin sell a part of the common land that was not her to sell.
+- Alliance: The Open Palm backed Alenne Stenmoor in a dispute over a boundary stone, and the stone stands where Alenne Stenmoor said.
+- Rivalry: Anessa Gellert was chosen over Yorric Stenmoor to lead the feast, and Yorric Stenmoor has organised a better one.
+- Alliance: Alenne Stenmoor and Petra Gellert keep the same household god and light its lamp on the same night each year.
+
+==========================================================================================

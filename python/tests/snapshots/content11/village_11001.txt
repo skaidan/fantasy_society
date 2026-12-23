@@ -1,0 +1,198 @@
+==========================================================================================
+                                  SETTLEMENT: Cerrenton
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                VILLAGE
+  Seed:                11001
+  Content:             11
+  Location:            Plains - Agricultural lands
+  Size:                Small
+  Age:                 Old
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Fishing - Aquatic resources
+  Visitor Flow:        Very Low - Remote isolation
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Homogeneous - Single dominant culture
+  Population:          Very Sparse
+  Leadership:          Elected leader
+  Law Enforcement:     Local watch
+  Attitude:            Friendly - Welcoming
+  Crime Rate:          Very Low - Rare crime
+  Wealth:              Impoverished
+
+ADVERSITIES
+------------------------------------------------------------------------------------------
+    - Plague - Disease outbreak (Catastrophic)
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (4):
+    - Scribe
+    - Healer
+    - Leatherworker
+    - Baker
+
+  Services (1):
+    - Herbalist
+
+  Worship Places (2):
+    - Shrine
+    - Temple
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Golden Oven (Baker)
+      A shy dog sits under the counter and receives a heel of bread from every customer who notices.
+      A thief who broke in one night left a note thanking the owners for the pie he found on the table, and a coin to pay for it.
+    - Temple of the Open Door (Temple)
+      A wooden gate within the hall divides the sacred space from the ordinary, and it is only opened on holy days.
+      Once every lamp in the hall went out at the same moment and came back on one by one, in the order in which the congregation had first arrived.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Kaspar Hartbrek, reeve (man, 65 years): rules
+      keeps his door open and his thoughts shut; wants to be praised in public and know how to take it
+    - Velissa Hartbrek, watch master (woman, 40 years): keeps order
+      oils a hinge at every door, whoever's it is; wants to become so well known that prices do not need to be named
+    - Zander Falmar, warden (man, 33 years): leads worship
+      has a temper that is cold, which is worse; wants to get a tool made to his own measure by the finest smith
+    - Kelmira Doremar, master baker (woman, 29 years): runs a place
+      The Golden Oven
+      prunes everything severely and wonders why it sulks; wants to lose a bargain gracefully and win the next one
+    - Salvine Falmar, steward (woman, 32 years): runs a place
+      The Temple of the Open Door
+      kneels easily, to the young and to the old as readily as in prayer; wants to find the last piece of a relic that has been in two halves for years
+    - Delmira Darbrek, younger daughter of a great house (woman, 32 years): informal leader
+      fears fords and trusts only bridges, however rotten; wants to have the first tulips of the year, a week before anyone else
+    - Ingvar Denholt, painter (man, 61 years): informal leader
+      talks in his sleep, and answers when spoken to; wants to see an old friend's face light up at the door
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Hartbrek (common)
+        Kaspar Hartbrek, 65: head of the family
+        Nessa Hartbrek, 71: wife
+        Velissa Hartbrek, 40: daughter
+        Fabrel Hartbrek, 40: daughter
+        Teodor Hartbrek, 27: son
+    - Falmar (common)
+        Zander Falmar, 33: head of the family
+        Salvine Falmar, 32: wife
+    - Doremar (common)
+        Kelmira Doremar, 29: head of the family
+        Ralvik Doremar, 35: husband
+        Mirel Doremar, 8: daughter
+        Vidal Doremar, 4: son
+        Arlen Doremar, 4: daughter
+    - Darbrek (common)
+        Delmira Darbrek, 32: head of the family
+        Salmar Darbrek, 37: husband
+        Nilda Darbrek, 8: daughter
+        Ilvane Darbrek, 6: daughter
+    - Denholt (common)
+        Ingvar Denholt, 61: head of the family
+        Benna Denholt, 59: wife
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Faithful Hound (circle of the guard; influence 1 of 5): led by Velissa Hartbrek
+      Aim: win an extra month's pay for the watch at midwinter
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Rivalry: The Faithful Hound - Delmira Darbrek
+    - Alliance: Ingvar Denholt - Kelmira Doremar
+    - Old grudge: Delmira Darbrek - Kaspar Hartbrek
+
+MODIFIERS
+------------------------------------------------------------------------------------------
+  density: -5
+  adversity: +2
+  wealth: -5
+  crime: +2
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Village: Cerrenton
+
+LOCATION: Plains - Agricultural lands
+AGE: Old
+SPECIALTY: Fishing - Aquatic resources
+
+This small village lives mostly from fishing and the resources of the water.
+The community is uniform, sharing one prevailing culture. The houses lie far apart.
+Most people live in dire want. The villagers are kind and hospitable.
+
+The village has suffered 1 adversity: a catastrophic plague after an outbreak of disease.
+
+COMMUNITY:
+- Visitor Flow: Very Low - Remote isolation
+- Leadership: Elected leader
+- Law Enforcement: Local watch
+- Crime Rate: Very Low - Rare crime
+- Population Wealth: Impoverished
+- Community Attitude: Friendly - Welcoming
+
+ESTABLISHMENTS:
+Shops: Scribe, Healer, Leatherworker, Baker
+Services: Herbalist
+Worship: Shrine, Temple
+
+NOTABLE PLACES:
+Visitors will hear of The Golden Oven, a bakery. A shy dog sits under the counter and receives a heel of bread from every customer who notices. A thief who broke in one night left a note thanking the owners for the pie he found on the table, and a coin to pay for it.
+
+The Temple of the Open Door is a place the faithful know well. A wooden gate within the hall divides the sacred space from the ordinary, and it is only opened on holy days. Once every lamp in the hall went out at the same moment and came back on one by one, in the order in which the congregation had first arrived.
+
+PEOPLE:
+Kaspar Hartbrek, 65, holds the rule of Cerrenton as a reeve. There is one thing to know: he keeps his door open and his thoughts shut. He belongs to the Hartbrek family, common folk, and keeps a household with his wife and three children. He wants to be praised in public and know how to take it.
+
+Velissa Hartbrek enforces the peace of Cerrenton as a watch master. She has lived 40 years. She dreams of the day she can become so well known that prices do not need to be named. She oils a hinge at every door, whoever's it is. She is the daughter of Kaspar Hartbrek, who heads the Hartbrek family.
+
+Zander Falmar, aged 33, serves the faithful of Cerrenton as a warden. He keeps his home with his wife. The Falmar family are common folk. It is hard to miss that he has a temper that is cold, which is worse. More than anything, he wants to get a tool made to his own measure by the finest smith.
+
+Here lives Kelmira Doremar, 29, who spends her days at The Golden Oven as a master baker. She leads the Doremar family, common folk, and lives with her husband and three children. She longs to lose a bargain gracefully and win the next one. The first thing you notice is that she prunes everything severely and wonders why it sulks.
+
+Salvine Falmar has seen 32 winters, and is the steward of the Temple of the Open Door. Everyone who deals with her learns that she kneels easily, to the young and to the old as readily as in prayer. She is determined to find the last piece of a relic that has been in two halves for years. She is the wife of Zander Falmar, who heads the Falmar family.
+
+It is worth asking after Delmira Darbrek, a woman in her early thirties, who has no office in Cerrenton, yet as a younger daughter of a great house is the one people turn to. One learns quickly that she fears fords and trusts only bridges, however rotten. Her people, the Darbrek family, are common folk. At home she has her husband and two daughters. She would give a great deal to have the first tulips of the year, a week before anyone else.
+
+At 61, Ingvar Denholt has no official say in Cerrenton, but as a painter his word carries. The Denholt family, common folk, is his own, and he has his wife under his roof. People say that he talks in his sleep, and answers when spoken to. He hopes to see an old friend's face light up at the door.
+
+FACTIONS:
+Velissa Hartbrek, a watch master, speaks for The Faithful Hound, a circle of the guard. It is among the smallest voices here. It intends to win an extra month's pay for the watch at midwinter. Delmira Darbrek reported a short measure at a stall of The Faithful Hound, and the fine split its members.
+
+Some ties between neighbours are common knowledge. Ingvar Denholt and Kelmira Doremar each married into a family that hates the other's, and their friendship has survived it. Delmira Darbrek believes that Kaspar Hartbrek took credit for an act of courage that was Delmira Darbrek's.
+
+RUMOURS:
+1. Those who go to pray say that a stranger sits at the back each week and leaves before the end, always with a different name on a different coin.
+2. A traveller says the healer cured her by singing, and that she cannot remember the tune.
+3. Members of The Faithful Hound were seen at dawn practising a drill that nobody recognised.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The coins are payments from a debtor to a creditor through the offering-plate, a way of paying without meeting. The two men are estranged brothers who cannot speak. The offering box is their post. A kind hand could bring them together.
+2. The healer used a mild sleeping draught and a lullaby to calm the traveller, whose fever broke in the night. The song is nothing special, but the traveller believes in it, and a story is spreading that may bring many sick people with false hopes.
+3. Under Velissa Hartbrek, The Faithful Hound exists for one thing: to win an extra month's pay for the watch at midwinter. It works by answering to the captain and to nobody else. It is a drill from another army, learned from a deserter, and meant for a danger not yet named. The circle cannot admit it knows the foreign way. A deserter who is found would be a gift or a scandal.
+
+SECRETS:
+- Kaspar Hartbrek (reeve): Has a secret way out of the hall and has used it to avoid three quarrels and one visit.
+- Velissa Hartbrek (watch master): Uses a trick of the trade that is forbidden by every guild, and is envied for the results.
+- Zander Falmar (warden): Once absolved somebody of a wrong that was never confessed, and regrets it.
+- Kelmira Doremar (master baker): Knows a way in through the rear of the treasury and has used it once.
+- Salvine Falmar (steward): Does an unpaid job in the dark hours and wants no thanks.
+- Delmira Darbrek (younger daughter of a great house): Has a second front door, behind a woodpile, which visitors are never told about.
+- Ingvar Denholt (painter): Has an illness that no one has recognised, and is secretly keeping a record of the symptoms.
+
+FACTIONS AT WORK:
+- The Faithful Hound: works by answering to the captain and to nobody else. Influence 1 of 5.
+
+SECRET RELATIONS:
+- Shared secret: Kaspar Hartbrek and Salvine Falmar keep a hiding place that neither has told anyone about.
+- Blackmail: Velissa Hartbrek knows that Zander Falmar took money from both sides of a lawsuit.
+
+==========================================================================================

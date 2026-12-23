@@ -18,6 +18,7 @@ from ..prose_es import (
     VILLAGE_WEALTH_ES,
     adversity_phrase,
 )
+from ..prose_more import phrase
 from ..tables import (
     VILLAGE_ADVERSITY_COUNT,
     VILLAGE_ADVERSITY_KINDS,
@@ -152,7 +153,7 @@ class VillageGenerator(SettlementGenerator):
         """The narrative in English or Spanish"""
         s = self.settlement
         if language is Language.EN:
-            adversities = [adversity_phrase_en(a) for a in self.details.adversities]
+            adversities = [adversity_phrase_en(a, s) for a in self.details.adversities]
             noun = "adversity" if len(adversities) == 1 else "adversities"
             adversity_text = (
                 f"\n\nThe village has suffered {len(adversities)} {noun}: {join_en(adversities)}."
@@ -160,13 +161,13 @@ class VillageGenerator(SettlementGenerator):
                 else ""
             )
             intro = (
-                f"This {str(s.size).lower()} village {VILLAGE_PRODUCTION_EN[s.specialty.label]}.\n"
-                f"{VILLAGE_DEMOGRAPHICS_EN[s.demographics.label]} "
-                f"{VILLAGE_DENSITY_EN[s.population_density.label]}\n"
-                f"{VILLAGE_WEALTH_EN[s.wealth.label]} {VILLAGE_ATTITUDE_EN[s.attitude.label]}"
+                f"This {str(s.size).lower()} village {phrase(VILLAGE_PRODUCTION_EN, s.specialty.label, s)}.\n"
+                f"{phrase(VILLAGE_DEMOGRAPHICS_EN, s.demographics.label, s)} "
+                f"{phrase(VILLAGE_DENSITY_EN, s.population_density.label, s)}\n"
+                f"{phrase(VILLAGE_WEALTH_EN, s.wealth.label, s)} {phrase(VILLAGE_ATTITUDE_EN, s.attitude.label, s)}"
             )
         else:
-            adversities = [adversity_phrase(a) for a in self.details.adversities]
+            adversities = [adversity_phrase(a, s) for a in self.details.adversities]
             noun = "adversidad" if len(adversities) == 1 else "adversidades"
             adversity_text = (
                 f"\n\nEl pueblo ha sufrido {len(adversities)} {noun}: {join_es(adversities)}."
@@ -175,10 +176,10 @@ class VillageGenerator(SettlementGenerator):
             )
             intro = (
                 f"Este pueblo, de tamaño {self._es_prose(s.size, 'size')}, "
-                f"{VILLAGE_PRODUCTION_ES[s.specialty.label]}.\n"
-                f"{VILLAGE_DEMOGRAPHICS_ES[s.demographics.label]} "
-                f"{VILLAGE_DENSITY_ES[s.population_density.label]}\n"
-                f"{VILLAGE_WEALTH_ES[s.wealth.label]} {VILLAGE_ATTITUDE_ES[s.attitude.label]}"
+                f"{phrase(VILLAGE_PRODUCTION_ES, s.specialty.label, s)}.\n"
+                f"{phrase(VILLAGE_DEMOGRAPHICS_ES, s.demographics.label, s)} "
+                f"{phrase(VILLAGE_DENSITY_ES, s.population_density.label, s)}\n"
+                f"{phrase(VILLAGE_WEALTH_ES, s.wealth.label, s)} {phrase(VILLAGE_ATTITUDE_ES, s.attitude.label, s)}"
             )
         return self._compose(
             language,

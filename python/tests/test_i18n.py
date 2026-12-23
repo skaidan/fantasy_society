@@ -6,7 +6,7 @@ import re
 import pytest
 from support import generate
 
-from fantasy_lore import tables
+from fantasy_lore import prose_more, tables
 from fantasy_lore.enclave import EnclaveGenerator, settlement_to_dict
 from fantasy_lore.formatting import settlement_full, settlement_summary
 from fantasy_lore.i18n import (
@@ -33,6 +33,9 @@ TOKEN = re.compile(r"[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+")
 
 # English words that are also correct Spanish (or proper names the rulebook keeps)
 SHARED_WORDS = {
+    # cognates of the professions and the label prose of content version 11
+    "magnate", "clan", "cantor", "preceptor", "factor", "inventor", "canon", "formidable",
+    "cordial",
     "a", "altar", "animal", "base", "capital", "central", "control", "criminal", "cultural",
     "delta", "dice", "error", "etc", "extra", "formal", "funeral", "habitual", "hay", "imperial",
     "local", "lore", "multicultural", "natural", "neutral", "no", "noble", "normal", "original",
@@ -237,11 +240,19 @@ def test_both_languages_carry_the_same_facts(settlements: list[Settlement]) -> N
         assert _sections(en) == _sections(es), (s.settlement_type.name, s.seed)
         spanish = es.lower()
         for item, context in _listed(s):
-            assert translate(item, Language.ES, context).lower() in spanish, (s.seed, item)
+            options = [translate(item, Language.ES, context)]
+            if s.settlement_type is SettlementType.FORTIFICATION:  # content 11: more phrases
+                for table in (
+                    "FORTIFICATION_FEATURES",
+                    "FORTIFICATION_PROVISIONS",
+                    "FORTIFICATION_WORSHIP",
+                ):
+                    options += prose_more.MORE_ES[table].get(item, ())
+            assert any(o.lower() in spanish for o in options), (s.seed, item)
         if isinstance(s.details, VillageDetails):
             assert str(len(s.details.adversities)) in es or not s.details.adversities
             for adversity in s.details.adversities:
-                assert adversity_phrase(adversity).lower() in spanish
+                assert adversity_phrase(adversity, s).lower() in spanish
         if isinstance(s.details, CityDetails):
             for district in s.districts:
                 assert translate(district.name, Language.ES, "district") in es
@@ -284,7 +295,7 @@ def test_user_given_names_are_never_translated(system: EnclaveGenerator) -> None
 
 def test_both_languages_come_from_the_same_rolls(system: EnclaveGenerator) -> None:
     # the English lore is exactly what the generator wrote before the Spanish one existed
-    s = system.generate_settlement(SettlementType.FORTIFICATION, seed=42)
+    s = system.generate_settlement(SettlementType.FORTIFICATION, seed=42, content=10)
     assert s.lore.en.startswith(
         f"Fortification: {s.name} - Long-standing well-established fortification"
     )

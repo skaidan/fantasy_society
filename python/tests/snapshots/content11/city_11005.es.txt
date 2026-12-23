@@ -1,0 +1,365 @@
+==========================================================================================
+                                    ENCLAVE: Lornacre
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Ciudad
+  Semilla:                   11005
+  Contenido:                 11
+  Ubicación:                 Llanuras
+  Tamaño:                    Grande
+  Antigüedad:                Vieja
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Mixta - Desarrollo equilibrado
+  Afluencia de visitantes:   Muy alta - Destino de primer orden
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Muy diversa
+  Densidad de población:     Alta - Densidad urbana
+  Liderazgo:                 Monarquía
+  Fuerzas del orden:         Abrumadoras
+  Actitud:                   Antipática
+  Delincuencia:              Alta
+  Riqueza:                   Media
+
+DISTRITOS
+------------------------------------------------------------------------------------------
+    - Barrio noble: población grande
+    - Barrios bajos: población pequeña, carácter acomodado
+    - Barrio de los templos: población pequeña, carácter acomodado
+    - Barrio popular: población grande
+    - Plaza del mercado: población pequeña, carácter humilde
+    - Centro administrativo: población mediana
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (20):
+    - Panadero
+    - Sastre
+    - Artesano del cuero
+    - Calderero
+    - Establos
+    - Librería
+    - Joyero
+    - Herborista
+    - Posada
+    - Taberna
+    - Alfarero
+    - Cantero
+    - Alquimista
+    - Fabricante de armaduras
+    - Herrero
+    - Tejedor
+    - Escriba
+    - Carpintero
+    - Banco
+    - Carnicero
+
+  Servicios (8):
+    - Herrero
+    - Posada
+    - Guías
+    - Gremio de magos
+    - Curanderos
+    - Alquiler de guardias
+    - Corredor de información
+    - Establos
+
+  Lugares de culto (5):
+    - Santuarios
+    - Catedral
+    - Gran templo
+    - Altares
+    - Lugares sagrados
+
+  Lugares emblemáticos (5):
+    - Plazas
+    - Biblioteca
+    - Puertas
+    - Mercado cubierto
+    - Academia
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - El Cepillo Paciente (Sastre)
+      Un montón de virutas junto a la puerta se barre cada noche y, por la mañana, vuelve a estar ahí.
+      Un encargo tardó aquí tanto que la opinión del cliente sobre la pieza cambió dos veces y por fin volvió al principio.
+    - El Casco Terco (Establos)
+      Cada animal lleva una cinta en la crin, y el color indica qué pienso prefiere.
+      Un famoso caballero dejó una noche aquí a su caballo y lo olvidó un año, con una nota pidiendo que no se le dijera.
+    - La Campana Fiel (Posada)
+      Gatos de todos los colores dormitan en las camas de las habitaciones vacías, y quien llega debe pedir permiso con cortesía antes de mover a uno.
+      Se dice que quien duerme en la tercera habitación sueña con el camino que tomará después, aunque luego casi nunca coincide.
+    - El Prisma Callado (Alquimista)
+      Un alto espejo muestra la sala algo distinta de como es: las sillas siempre están mejor colocadas.
+      Un conjuro para hallar objetos perdidos encontró todo lo perdido en el edificio, y el montón aún se está clasificando.
+    - Santuario de las Tres Lámparas (Santuarios)
+      Piedras del tamaño de una mano pintadas con ojos se amontonan en un lado, y quien visita las vuelve boca abajo si se siente observado.
+      Una vez alguien escéptico vino a demostrar que era solo una roca y pasó la noche a su lado; a la mañana siguiente dejó una nota que nunca se ha mostrado.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Rolan Cerrimar, príncipe (hombre, 36 años): gobierna
+      Barrio de los templos
+      firma con un garabato que lleva más tiempo que la propia decisión; quiere terminar un edificio o un puente que empezó un predecesor
+    - Edrina Brenmoor, alcaidesa mayor (mujer, 59 años): mantiene el orden
+      Centro administrativo
+      se planta con los brazos tan apretados que parece un abrazo; quiere recibir una pista sobre una decisión que la razón no puede tomar
+    - Lorcan Arbrek, ermitaño (hombre, 32 años): dirige el culto
+      El Santuario de las Tres Lámparas; Barrio popular
+      cuenta las historias en el orden equivocado y jura que es el bueno; quiere responder a la pregunta de un pecador sin dar un sermón
+    - Elsbet Baldmar, guantera (mujer, 59 años): lleva un lugar
+      El Cepillo Paciente; Barrio popular
+      cosecha un día antes y no un día después; quiere gastar una moneda por ver una maravilla, y no arrepentirse
+    - Sarnia Halbrek, encargada de las cuadras (mujer, 48 años): lleva un lugar
+      El Casco Terco; Barrio popular
+      se inquieta junto a los pozos y siempre pregunta cuán hondos son; quiere coser botones de asta en un abrigo que dure toda la vida
+    - Salvine Trebmar, dueña de la posada (mujer, 52 años): lleva un lugar
+      La Campana Fiel; Barrio popular
+      presenta cada historia vieja con las palabras «esto te va a divertir»; quiere lograr que su precio justo sea conocido y respetado en todo el valle
+    - Amrik Armoor, destilador (hombre, 41 años): lleva un lugar
+      El Prisma Callado; Barrio noble
+      huele cada flor como si pudiera ser otra; quiere cumplir un voto hecho en una noche muy mala
+    - Fressa Cerrimar, vástaga de una casa antigua (mujer, 53 años): líder informal
+      Barrio de los templos
+      pasa un dedo por cada superficie antes de declararla en buen estado; quiere ayudar a un forastero a encontrar aquello a lo que vino desde tan lejos
+    - Alenne Redbrake, trampera (mujer, 49 años): líder informal
+      Barrio popular
+      rocía agua en el umbral antes de un viaje y tras un regreso; quiere reunir el valor de llamar a una puerta cerrada desde hace años
+    - Orrin Jarvane, rico mercader (hombre, 53 años): líder informal
+      Barrios bajos
+      dice un precio y mira hacia otro lado, como si le diera apuro; quiere enviar una carga de mercancías por el río y que llegue seca
+    - Isarn Jarvane, cambista (hombre, 51 años): líder informal
+      Barrios bajos
+      regala una pizca de sal con cada trato, para dar suerte; quiere perder un trato con elegancia y ganar el siguiente
+    - Fenna Durvale, maestra artesana (mujer, 40 años): líder informal
+      Barrio popular
+      rechaza trabajos con las mismas palabras siempre: «esta temporada no»; quiere ser echada de menos un solo día por alguien que nunca lo dice
+    - Leona Bolverin, vieja mendiga (mujer, 72 años): líder informal
+      Plaza del mercado
+      se despierta antes del alba y guarda rencor a quien no lo hace; quiere ver algo en la niebla que no devuelva la mirada
+    - Calder Marlane, cabeza de una familia antigua (hombre, 50 años): líder informal
+      Barrio noble
+      solo teme la oscuridad cuando hay un silencio absoluto; quiere tener un sueño que valga la pena recordar
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Cerrimar (noble) - Barrio de los templos
+        Rolan Cerrimar, 36: cabeza de familia
+        Fressa Cerrimar, 53: madre
+    - Brenmoor (corriente) - Centro administrativo
+        Edrina Brenmoor, 59: cabeza de familia
+        Elvane Brenmoor, 62: esposa
+    - Arbrek (corriente) - Barrio popular
+        Lorcan Arbrek, 32: cabeza de familia
+        Atrel Arbrek, 32: esposa
+        Kalvira Arbrek, 14: hija
+        Lander Arbrek, 11: hijo
+        Vanrel Arbrek, 10: hija
+    - Baldmar (artesana) - Barrio popular
+        Elsbet Baldmar, 59: cabeza de familia
+        Corisa Baldmar, 60: esposa
+    - Halbrek (artesana) - Barrio popular
+        Sarnia Halbrek, 48: cabeza de familia
+        Osmund Halbrek, 8: hijo
+    - Trebmar (artesana) - Barrio popular
+        Salvine Trebmar, 52: cabeza de familia
+        Ulmar Trebmar, 50: esposo
+        Zelmira Trebmar, 34: hija
+        Herrin Trebmar, 31: hija
+        Isaura Trebmar, 24: hija
+    - Armoor (mercantil) - Barrio noble
+        Amrik Armoor, 41: cabeza de familia
+        Delmira Armoor, 20: hija
+    - Redbrake (pobre) - Barrio popular
+        Alenne Redbrake, 49: cabeza de familia
+        Tarsa Redbrake, 22: hija
+    - Jarvane (mercantil) - Barrios bajos
+        Orrin Jarvane, 53: cabeza de familia
+        Isarn Jarvane, 51: hermano
+    - Durvale (artesana) - Barrio popular
+        Fenna Durvale, 40: cabeza de familia
+        Silvane Durvale, 22: hija
+    - Bolverin (pobre) - Plaza del mercado
+        Leona Bolverin, 72: cabeza de familia
+        no tuvo hijos, y la casa se ha quedado en silencio a su alrededor
+    - Marlane (mercantil) - Barrio noble
+        Calder Marlane, 50: cabeza de familia
+        Brevin Marlane, 50: esposa
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Llama Plateada (orden religiosa; influencia 2 de 5): dirige Lorcan Arbrek
+      Objetivo: decidir si son verdaderas las visiones de una joven novicia
+    - La Logia de la Armadura Dorada (logia de caballeros errantes; influencia 2 de 5): dirige Fressa Cerrimar
+      Objetivo: defender a los aldeanos de la bestia que lleva tres inviernos llevándose ovejas
+    - Los Fieles del León (partido de leales a la antigua dinastía; influencia 1 de 5): dirige Calder Marlane
+      Objetivo: lograr que los sacerdotes vuelvan a bendecir la estirpe legítima en ceremonias públicas
+    - El León Fiel (casa noble; influencia 4 de 5): dirige Rolan Cerrimar
+      Objetivo: conseguir que se honre al fundador de la casa con una fiesta
+    - El Cincel Callado (gremio de gente de oficio; influencia 1 de 5): dirige Elsbet Baldmar
+      Miembros: Fenna Durvale, Salvine Trebmar
+      Objetivo: comprar la calle donde se alzan los talleres más antiguos
+    - La Patrulla del Alba de lo Salvaje (compañía de cazadores de monstruos; influencia 3 de 5): dirige Alenne Redbrake
+      Objetivo: callar el coste en vidas de la última cacería
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Alianza: La Patrulla del Alba de lo Salvaje - La Llama Plateada
+    - Alianza: El León Fiel - La Logia de la Armadura Dorada
+    - Alianza: Edrina Brenmoor - Sarnia Halbrek
+    - Viejo rencor: Fenna Durvale - Rolan Cerrimar
+    - Lealtad: Isarn Jarvane > Lorcan Arbrek
+    - Deuda: Amrik Armoor > Elsbet Baldmar
+    - Amor: Fressa Cerrimar - Isarn Jarvane
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Ciudad: Lornacre
+
+UBICACIÓN: Llanuras
+ANTIGÜEDAD: Vieja
+GOBIERNO: Monarquía
+TAMAÑO: Gran centro urbano
+ESPECIALIDAD: Mixta - Desarrollo equilibrado
+
+Esta gran ciudad se divide en 6 distritos diferenciados:
+
+El Barrio noble, de población numerosa, conserva sus viejos títulos y los modales que los acompañan.
+
+Los Barrios bajos ofrecen una vida cómoda a quien puede pagarla; tienen una población pequeña.
+
+El Barrio de los templos, de población pequeña, vive para su fe, y la fe lo ha enriquecido.
+
+El Barrio popular es un lugar de umbrales, vecinos y pequeños huertos; su población es numerosa.
+
+La Plaza del mercado, de población pequeña, depende del comercio, que le deja poco beneficio.
+
+El Centro administrativo es un distrito de escribientes, oficinas y colas; la población es mediana.
+
+COMUNIDAD:
+- Afluencia de visitantes: Muy alta - Destino de primer orden
+- Demografía: Muy diversa
+- Densidad de población: Alta - Densidad urbana
+- Fuerzas del orden: Abrumadoras
+- Delincuencia: Alta
+- Riqueza: Media
+- Actitud: Antipática
+
+LUGARES EMBLEMÁTICOS:
+plazas, biblioteca, puertas, mercado cubierto, academia
+
+ESTABLECIMIENTOS:
+Tiendas: panadero, sastre, artesano del cuero, calderero, establos, librería, joyero, herborista, posada, taberna, alfarero, cantero, alquimista, fabricante de armaduras, herrero, tejedor, escriba, carpintero, banco, carnicero
+Servicios: herrero, posada, guías, gremio de magos, curanderos, alquiler de guardias, corredor de información, establos
+Lugares de culto: santuarios, catedral, gran templo, altares, lugares sagrados
+
+LUGARES DESTACADOS:
+El Cepillo Paciente es una sastrería, y merece una visita. Un montón de virutas junto a la puerta se barre cada noche y, por la mañana, vuelve a estar ahí. Un encargo tardó aquí tanto que la opinión del cliente sobre la pieza cambió dos veces y por fin volvió al principio.
+
+Otro nombre conocido es El Casco Terco, un establo. Cada animal lleva una cinta en la crin, y el color indica qué pienso prefiere. Un famoso caballero dejó una noche aquí a su caballo y lo olvidó un año, con una nota pidiendo que no se le dijera.
+
+Cualquier visitante oirá hablar de La Campana Fiel, una posada. Gatos de todos los colores dormitan en las camas de las habitaciones vacías, y quien llega debe pedir permiso con cortesía antes de mover a uno. Se dice que quien duerme en la tercera habitación sueña con el camino que tomará después, aunque luego casi nunca coincide.
+
+Un taller de alquimista lleva el nombre de El Prisma Callado. Un alto espejo muestra la sala algo distinta de como es: las sillas siempre están mejor colocadas. Un conjuro para hallar objetos perdidos encontró todo lo perdido en el edificio, y el montón aún se está clasificando.
+
+El Santuario de las Tres Lámparas es un lugar sagrado. Piedras del tamaño de una mano pintadas con ojos se amontonan en un lado, y quien visita las vuelve boca abajo si se siente observado. Una vez alguien escéptico vino a demostrar que era solo una roca y pasó la noche a su lado; a la mañana siguiente dejó una nota que nunca se ha mostrado.
+
+GENTE:
+Rolan Cerrimar ejerce el gobierno de Lornacre como príncipe. Es un hombre de unos treinta y cinco. Viene de la familia Cerrimar, de sangre noble, y comparte su mesa en el Barrio de los templos con su madre. Firma con un garabato que lleva más tiempo que la propia decisión. Tarde o temprano pretende terminar un edificio o un puente que empezó un predecesor.
+
+Edrina Brenmoor, una mujer de cincuenta y tantos, mantiene el orden en Lornacre como alcaidesa mayor. Hay algo que conviene saber: se planta con los brazos tan apretados que parece un abrazo. Vive con su esposa, dentro de la familia Brenmoor, gente corriente. Busca la manera de recibir una pista sobre una decisión que la razón no puede tomar.
+
+A los 32 años, Lorcan Arbrek dirige el culto del Santuario de las Tres Lámparas como ermitaño. La familia Arbrek, gente corriente, es la suya, y bajo su techo en el Barrio popular tiene a su esposa y tres hijos. Tiene la intención de responder a la pregunta de un pecador sin dar un sermón. Es esa clase de persona que cuenta las historias en el orden equivocado y jura que es el bueno.
+
+Elsbet Baldmar, de 59 años, es guantera y lleva El Cepillo Paciente. Quiere gastar una moneda por ver una maravilla, y no arrepentirse. Dicen que cosecha un día antes y no un día después. Pertenece a la familia Baldmar, gente de oficio, y mantiene casa con su esposa.
+
+Sarnia Halbrek administra El Casco Terco como encargada de las cuadras. Tiene 48 años. Quien la conoce nota que se inquieta junto a los pozos y siempre pregunta cuán hondos son. Lo que más desea es coser botones de asta en un abrigo que dure toda la vida. Los Halbrek, su familia, son gente de oficio. En su casa en el Barrio popular tiene a un hijo de 8 años.
+
+Salvine Trebmar (52) pasa sus días en La Campana Fiel como dueña de la posada. Es de los Trebmar, gente de oficio. Vive con su esposo y tres hijas. Enseguida se aprende que presenta cada historia vieja con las palabras «esto te va a divertir». Nada le gustaría más que lograr que su precio justo sea conocido y respetado en todo el valle.
+
+Aquí vive Amrik Armoor, de 41 años, que tiene a su cargo El Prisma Callado como destilador. Comparte techo en el Barrio noble con una hija de 20 años: la familia Armoor, mercaderes. Daría lo que fuera por cumplir un voto hecho en una noche muy mala. Es difícil no darse cuenta de que huele cada flor como si pudiera ser otra.
+
+Conviene preguntar por Fressa Cerrimar, una mujer de cincuenta y pocos, que no tiene rango en Lornacre, pero, como vástaga de una casa antigua, se le hace caso igualmente. Sueña con el día en que pueda ayudar a un forastero a encontrar aquello a lo que vino desde tan lejos. Es la madre de Rolan Cerrimar, cabeza de la familia Cerrimar. De ella se dice que pasa un dedo por cada superficie antes de declararla en buen estado.
+
+Alenne Redbrake es una mujer de cuarenta y tantos, y no tiene mando oficial en Lornacre, pero, como trampera, su palabra pesa. Ha decidido reunir el valor de llamar a una puerta cerrada desde hace años. Quien trata con ella aprende pronto que rocía agua en el umbral antes de un viaje y tras un regreso. Encabeza a la familia Redbrake, gente de pocos recursos, y vive en el Barrio popular con una hija de 22 años.
+
+Entre quienes cuentan aquí está Orrin Jarvane, de 53 años, que no ejerce cargo oficial en Lornacre, aunque, como rico mercader, a menudo le piden consejo. Es cabeza de la familia Jarvane, mercaderes, y tiene a su hermano en casa. Es alguien que dice un precio y mira hacia otro lado, como si le diera apuro. Aspira a enviar una carga de mercancías por el río y que llegue seca.
+
+Isarn Jarvane ha visto pasar 51 inviernos y no ocupa ningún cargo en Lornacre, pero, como cambista, es a quien todos acuden. Es, sobre todo, alguien que regala una pizca de sal con cada trato, para dar suerte. Es el hermano de Orrin Jarvane, cabeza de la familia Jarvane. Vive con la esperanza de poder perder un trato con elegancia y ganar el siguiente.
+
+Fenna Durvale tiene 40 años y no tiene cargo en Lornacre, pero, como maestra artesana, es a quien todos escuchan. Su hogar lo comparte con una hija de 22 años. Los Durvale son gente de oficio. Más que nada, quiere ser echada de menos un solo día por alguien que nunca lo dice. Lo primero que se nota es que rechaza trabajos con las mismas palabras siempre: «esta temporada no».
+
+Leona Bolverin, con 72 años, no lleva título en Lornacre, pero, como vieja mendiga, habla en nombre de muchos. Se ha propuesto ver algo en la niebla que no devuelva la mirada. Nadie duda de que se despierta antes del alba y guarda rencor a quien no lo hace. Lleva el nombre de la familia Bolverin, gente de pocos recursos. No tuvo hijos, y la casa se ha quedado en silencio a su alrededor. Su casa está en la Plaza del mercado.
+
+Calder Marlane no tiene rango en Lornacre, pero, como cabeza de una familia antigua, se le hace caso igualmente. Es un hombre de cincuenta y pocos. Solo teme la oscuridad cuando hay un silencio absoluto. Anhela tener un sueño que valga la pena recordar. Vive con su esposa, dentro de la familia Marlane, mercaderes.
+
+FACCIONES:
+La Llama Plateada responde ante Lorcan Arbrek, ermitaño. Es una orden religiosa. Su meta es decidir si son verdaderas las visiones de una joven novicia. Pocos la temen, y unos cuantos cuentan con ella. La Patrulla del Alba de lo Salvaje y La Llama Plateada se sientan a la misma mesa cuando hay algo que repartir.
+
+Al frente de La Logia de la Armadura Dorada, una logia de caballeros errantes, está Fressa Cerrimar, vástaga de una casa antigua. A las claras, intenta defender a los aldeanos de la bestia que lleva tres inviernos llevándose ovejas. Se la oye de vez en cuando y pocas veces se la obedece. El León Fiel y La Logia de la Armadura Dorada entrenan a sus reclutas en el mismo campo, y en los días de fiesta sus reclutas forman un solo equipo.
+
+Calder Marlane, cabeza de una familia antigua, dirige Los Fieles del León, un partido de leales a la antigua dinastía. Quiere que los sacerdotes vuelvan a bendecir la estirpe legítima en ceremonias públicas. Pocos han oído hablar de él, y menos aún lo toman en serio.
+
+El León Fiel es una casa noble que lleva Rolan Cerrimar, príncipe. Aquí se decide poco sin escuchar su opinión. Se ha propuesto que se honre al fundador de la casa con una fiesta.
+
+El Cincel Callado, un gremio de gente de oficio, sigue la guía de Elsbet Baldmar, guantera. Tiene entre los suyos a Fenna Durvale y Salvine Trebmar. Cuenta poco en las calles. Lo que busca es comprar la calle donde se alzan los talleres más antiguos.
+
+La Patrulla del Alba de lo Salvaje es una compañía de cazadores de monstruos. A su cabeza está Alenne Redbrake, trampera. Pretende callar el coste en vidas de la última cacería. No es la voz más fuerte ni la más débil.
+
+Hay lazos entre vecinos que todo el mundo conoce. Edrina Brenmoor y Sarnia Halbrek intercambian esquejes cada primavera y juran que sus huertos saben igual. Rolan Cerrimar escribió el verso con que todo el lugar canta aún la mala suerte de Fenna Durvale. Isarn Jarvane trabaja con Lorcan Arbrek desde hace veinte años y nunca ha tomado un día libre sin pedirle permiso. Amrik Armoor perdió una apuesta con Elsbet Baldmar y va pagando un poco cada mes. Fressa Cerrimar e Isarn Jarvane jugaron de niños en la misma calle, y todavía se llaman por los motes de entonces.
+
+RUMORES:
+1. Los clientes de El Cepillo Paciente dicen que el hilo de cada prenda terminada este mes lleva una única puntada roja oculta en una costura.
+2. Un hombre con un libro de cuentas y cara de aburrimiento ha empezado a pedir a los hogares una «parte del quinto», y nadie sabe de qué es el quinto.
+3. Un puesto nocturno vende relojes que marcan cada uno una hora distinta, y cada uno da la hora exacta a quien lo compra.
+4. Dicen que El Cincel Callado no olvida nunca un agravio y que guarda un libro de nombres.
+5. Calder Marlane pagó una moneda a un chico para que llevara una cesta vacía a una casa al otro lado del lugar y no dijera nada.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. La puntada roja es señal de que la prenda la hizo una obrera bajo coacción, y una mano compasiva pide auxilio. Una trabajadora endeudada está retenida en la trastienda contra su voluntad por un acreedor cruel. La señal puede ser atendida.
+2. Es un antiguo gravamen, olvidado hace siglos, y el hombre lo halló en una vieja carta. Es real, aunque no se aplicaba, y el cobrador es honrado. Una familia poderosa quiere usarlo contra un rival. Quien conozca bien la carta podría defender a los hogares.
+3. Los relojes son la obra de toda la vida de un artesano ermitaño que se ha quedado ciego y le queda poco tiempo. Los vende con pérdida para asegurarse de que encuentren casa. Uno de los relojes guarda un compartimento oculto con un testamento, y un sobrino lo busca.
+4. Elsbet Baldmar dirige El Cincel Callado, cuyo objetivo es comprar la calle donde se alzan los talleres más antiguos. Lo intenta multando a los socios que trabajan en días santos. Existe el libro, pero sobre todo anota deudas de gratitud. Los agravios están en un segundo libro guardado en otro sitio. Quien encuentre el segundo libro sabrá a quién van a apretar la próxima vez.
+5. La cesta no estaba vacía: llevaba un mensaje doblado entre el mimbre, para Leona Bolverin. Usan a los niños porque nadie les presta atención. Quien atrape al chico tendrá el hilo de una alianza que ninguno de los dos admitiría.
+
+SECRETOS:
+- Rolan Cerrimar (príncipe): Guarda un cofre cerrado con peticiones que nunca se respondieron, y no se decide a quemarlas.
+- Edrina Brenmoor (alcaidesa mayor): Cobra de dos casas a la vez y no se atreve a llevar la insignia de ninguna.
+- Lorcan Arbrek (ermitaño): Vela cada noche desde hace un año y ha empezado a dormirse durante la vigilia, y no se lo dice a nadie.
+- Elsbet Baldmar (guantera): Fue otra persona en otro lugar, una vigía que abrió un postigo a un ejército y desde entonces cuenta el precio.
+- Sarnia Halbrek (encargada de las cuadras): Encontró una bolsa de monedas extranjeras y trata de gastarlas de una en una.
+- Salvine Trebmar (dueña de la posada): Comercia con objetos que fueron de alguien que ha muerto, y ha limpiado cada uno con cuidado.
+- Amrik Armoor (destilador): Nota dónde corre el agua bajo la tierra, y vende ese saber en silencio como si fuera suerte.
+- Fressa Cerrimar (vástaga de una casa antigua): Sabe quién empezó de verdad una vieja disputa, y no fue a quien se culpa.
+- Alenne Redbrake (trampera): Arregló que un rival ganara un premio que necesitaba más que ella.
+- Orrin Jarvane (rico mercader): Recarga a los clientes el coste del transporte mientras un carretero le hace en secreto un descuento.
+- Isarn Jarvane (cambista): Ha comprado las deudas de los clientes que le deben por la mercancía, para tenerlos cerca.
+- Fenna Durvale (maestra artesana): Acoge en un cobertizo a todo tipo de animales perdidos y no se lo ha dicho a nadie.
+- Leona Bolverin (vieja mendiga): Separa un poco de grano de cada saco que cruza la balanza y se lo da a una mujer sola que no lo sospecha.
+- Calder Marlane (cabeza de una familia antigua): Tiene un pecho que silba con el frío, y desea los meses cálidos sin decirlo.
+
+FACCIONES EN ACCIÓN:
+- La Llama Plateada: actúa vigilando de cerca las dudas de los fieles. Influencia 2 de 5.
+- La Logia de la Armadura Dorada: actúa preguntando a los viejos soldados del lugar por los caminos de guerras pasadas. Influencia 2 de 5.
+- Los Buscadores del Sello Roto (oculta: un círculo de saber prohibido), dirigida por Amrik Armoor. Quiere cartografiar los lugares extraños donde los viejos escritos dicen que el aire es raro. Actúa hablando de la labor como una afición a las estrellas y los cuentos antiguos. Influencia 3 de 5.
+- Los Fieles del León: actúa pasando mensajes cifrados en el forro de una capa de viaje. Influencia 1 de 5.
+- El León Fiel: actúa recordando a las familias más pobres sus obligaciones en cada reunión. Influencia 4 de 5.
+- El Cincel Callado: actúa multando a los socios que trabajan en días santos. Influencia 1 de 5.
+- La Patrulla del Alba de lo Salvaje: actúa ofreciendo a los granjeros una noche de guardia a cambio de una comida caliente. Influencia 3 de 5.
+- El Carro sin Marca (oculta: una red de contrabandistas), dirigida por Sarnia Halbrek con Salvine Trebmar y Edrina Brenmoor. Quiere saber a qué hora cambian de turno los vigilantes del peaje. Actúa enseñando a sus hijos a llevar paquetes sin preguntar. Influencia 4 de 5.
+
+RELACIONES SECRETAS:
+- Alianza: El Cincel Callado y Los Buscadores del Sello Roto se reúnen bajo un mismo techo desde que un único incendio se llevó sus dos sedes, y no han buscado otra.
+- Viejo rencor: Los Fieles del León y El Carro sin Marca rompieron por discrepar sobre jurar lealtad al nuevo gobernante.
+- Alianza: Calder Marlane dio cobijo a Leona Bolverin durante una tormenta en un mal camino, y cada año se sientan a cenar a la misma mesa ese día.
+- Alianza: Fressa Cerrimar fue de las primeras personas en unirse a El Carro sin Marca y sigue siendo la primera en llegar a sus reuniones.
+- Alianza: El Carro sin Marca pagó la multa cuando sorprendieron a Alenne Redbrake en la calle pasado el toque de queda llevando sus mensajes.
+- Alianza: Orrin Jarvane y Salvine Trebmar acordaron hace tiempo no pujar entre sí en las subastas, y lo han cumplido siempre.
+- Alianza: El Cincel Callado comparte con La Llama Plateada sus turnos de vigilancia nocturna para que cada callejón tenga una linterna encendida.
+
+==========================================================================================

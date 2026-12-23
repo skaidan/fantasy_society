@@ -10,6 +10,7 @@ from its size (``POPULATION_RANGES``), or the sum of the inhabitants of the dist
 from dataclasses import dataclass
 
 from .city_profile import CityProfile
+from .content import settlement_key
 from .dice import derived_rng
 from .i18n import LocalizedText
 from .models import Household, Resident, Settlement, SettlementType
@@ -26,8 +27,9 @@ from .society_family import (
     settlement_cap,
     sort_members,
 )
+from .society_prof_more import KEEPER_ALTS, alternative
 from .society_roles import KEEPERS, Prof
-from .society_work import RETIRED, YOUTH, choose, pool_for
+from .society_work import RETIRED, YOUTH, choose, pool_for, youth_job
 
 MAX_POPULATION = 1000
 
@@ -287,7 +289,9 @@ class _Census:
             index = self.rng.choices(options, weights)[0]
             self.taken.add(index)
             e = self.entries[index]
-            e.resident.occupation = KEEPERS[kind].text(e.resident.gender)
+            where = f"{settlement_key(self.s)}/prof.staff.{kind}/{index}"
+            prof = alternative(KEEPERS[kind], KEEPER_ALTS.get(kind, ()), where)
+            e.resident.occupation = prof.text(e.resident.gender)
 
     def _work(self) -> None:
         s = self.s
@@ -301,6 +305,7 @@ class _Census:
                 continue
             if r.age < YOUTH_AGE:
                 job: Prof = self.rng.choice(YOUTH)
+                job = youth_job(job, f"{settlement_key(s)}/prof.youth/{i}")
             elif r.age >= OLD_AGE and self.rng.random() < (
                 RETIRE_CHANCE_OLD if r.age >= 75 else RETIRE_CHANCE
             ):

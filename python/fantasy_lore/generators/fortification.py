@@ -37,6 +37,7 @@ from ..prose_es import (
     FORTIFICATION_WEALTH_ES,
     FORTIFICATION_WORSHIP_ES,
 )
+from ..prose_more import phrase
 from ..tables import (
     FORTIFICATION_AGE,
     FORTIFICATION_COMMANDER_TYPE,
@@ -147,7 +148,7 @@ class FortificationGenerator(SettlementGenerator):
         """English narrative: every generated fact, as sentences"""
         s = self.settlement
         d = self.details
-        age = FORTIFICATION_AGE_EN[s.age.label]
+        age = phrase(FORTIFICATION_AGE_EN, s.age.label, s)
         fort_type = str(d.fortification_type).lower()
 
         # The chapel is told once: with the worship places when the map has one
@@ -173,27 +174,27 @@ class FortificationGenerator(SettlementGenerator):
         if not provisions:
             provisions.append("The garrison has no services or shops of its own.")
         if s.worship_places:
-            worship = join_en([FORTIFICATION_WORSHIP_EN[w] for w in s.worship_places])
+            worship = join_en([phrase(FORTIFICATION_WORSHIP_EN, w, s) for w in s.worship_places])
             provisions.append(f"For spiritual comfort there is {worship}.")
 
         critical = "a critical" if d.purpose.label == "Strategic Position" else "an important"
         struggling = "struggling with" if d.morale.label == "Low" else "maintaining"
         difficult = "difficult" if s.attitude.label == "Hostile" else "manageable"
 
-        return f"""Fortification: {s.name} - {age.capitalize()} {FORTIFICATION_SIZE_EN[s.size.label]}
+        return f"""Fortification: {s.name} - {age.capitalize()} {phrase(FORTIFICATION_SIZE_EN, s.size.label, s)}
 
 LOCATION: {s.location}
 
-This {age} {fort_type} {FORTIFICATION_PURPOSE_EN[d.purpose.label]}. Its {FORTIFICATION_GARRISON_EN[d.garrison_size.label]} garrison of {d.garrison_soldiers} soldiers maintains order and security {FORTIFICATION_COMMAND_EN[s.leadership.label]}. {FORTIFICATION_DENSITY_EN[s.population_density.label]} {FORTIFICATION_SPECIALTY_EN[s.specialty.label]}
+This {age} {fort_type} {phrase(FORTIFICATION_PURPOSE_EN, d.purpose.label, s)}. Its {phrase(FORTIFICATION_GARRISON_EN, d.garrison_size.label, s)} garrison of {d.garrison_soldiers} soldiers maintains order and security {phrase(FORTIFICATION_COMMAND_EN, s.leadership.label, s)}. {phrase(FORTIFICATION_DENSITY_EN, s.population_density.label, s)} {phrase(FORTIFICATION_SPECIALTY_EN, s.specialty.label, s)}
 
 STRUCTURAL STATUS:
-The fortification is {FORTIFICATION_CONDITION_EN[s.condition.label]}. Currently, {FORTIFICATION_MORALE_EN[d.morale.label]} among the stationed forces.
+The fortification is {phrase(FORTIFICATION_CONDITION_EN, s.condition.label, s)}. Currently, {phrase(FORTIFICATION_MORALE_EN, d.morale.label, s)} among the stationed forces.
 
 TACTICAL POSITION:
-{FORTIFICATION_RELATIONS_EN[s.attitude.label]} {FORTIFICATION_VISITORS_EN[s.visitor_flow.label]}
+{phrase(FORTIFICATION_RELATIONS_EN, s.attitude.label, s)} {phrase(FORTIFICATION_VISITORS_EN, s.visitor_flow.label, s)}
 
 ORDER & RESOURCES:
-{FORTIFICATION_CRIME_EN[s.crime_rate.label]} {FORTIFICATION_WEALTH_EN[s.wealth.label]}
+{phrase(FORTIFICATION_CRIME_EN, s.crime_rate.label, s)} {phrase(FORTIFICATION_WEALTH_EN, s.wealth.label, s)}
 
 {self._districts(Language.EN)}MILITARY INFRASTRUCTURE:
 Key facilities include {join_en([f"the {f.lower()}" for f in d.military_features])} for defensive operations{support_clause}.
@@ -208,14 +209,14 @@ This {fort_type} represents {critical} military installation, {struggling} {diff
         """Spanish narrative"""
         s = self.settlement
         d = self.details
-        size_desc = FORTIFICATION_SIZE_ES[s.size.label]
-        age_desc = FORTIFICATION_AGE_ES[s.age.label]
+        size_desc = phrase(FORTIFICATION_SIZE_ES, s.size.label, s)
+        age_desc = phrase(FORTIFICATION_AGE_ES, s.age.label, s)
         fort_type = lower_first(translate(d.fortification_type.label, Language.ES))
 
         # The chapel is told once: with the worship places when the map has one
         support = join_es(
             [
-                FORTIFICATION_FEATURES_ES[f]
+                phrase(FORTIFICATION_FEATURES_ES, f, s)
                 for f in d.support_features
                 if not (f == "Chapel" and "Chapel" in s.worship_places)
             ]
@@ -226,11 +227,11 @@ This {fort_type} represents {critical} military installation, {struggling} {diff
             else ""
         )
         # An item that is both a service and a shop is named once
-        services = [FORTIFICATION_PROVISIONS_ES[x] for x in s.services]
+        services = [phrase(FORTIFICATION_PROVISIONS_ES, x, s) for x in s.services]
         trades = [
-            FORTIFICATION_PROVISIONS_ES[x]
+            phrase(FORTIFICATION_PROVISIONS_ES, x, s)
             for x in s.shops
-            if FORTIFICATION_PROVISIONS_ES[x] not in services
+            if phrase(FORTIFICATION_PROVISIONS_ES, x, s) not in services
         ]
         provisions = []
         inside = "sus muros" if "Walls" in d.military_features else "la fortificación"
@@ -243,7 +244,7 @@ This {fort_type} represents {critical} military installation, {struggling} {diff
         if not provisions:
             provisions.append("La guarnición no cuenta con servicios ni comercios propios.")
         if s.worship_places:
-            worship = join_es([FORTIFICATION_WORSHIP_ES[w] for w in s.worship_places])
+            worship = join_es([phrase(FORTIFICATION_WORSHIP_ES, w, s) for w in s.worship_places])
             provisions.append(f"Para el consuelo espiritual de la tropa hay {worship}.")
 
         critical = "crítica" if d.purpose.label == "Strategic Position" else "importante"
@@ -257,19 +258,19 @@ This {fort_type} represents {critical} military installation, {struggling} {diff
 
 UBICACIÓN: {self._es(s.location, "location")}
 
-Esta fortificación, de tipo {fort_type} y {age_desc}, {FORTIFICATION_PURPOSE_ES[d.purpose.label]}. Su guarnición, {FORTIFICATION_GARRISON_ES[d.garrison_size.label]} y compuesta por {d.garrison_soldiers} soldados, vela por el orden y la seguridad {FORTIFICATION_COMMAND_ES[s.leadership.label]}. {FORTIFICATION_DENSITY_ES[s.population_density.label]} {FORTIFICATION_SPECIALTY_ES[s.specialty.label]}
+Esta fortificación, de tipo {fort_type} y {age_desc}, {phrase(FORTIFICATION_PURPOSE_ES, d.purpose.label, s)}. Su guarnición, {phrase(FORTIFICATION_GARRISON_ES, d.garrison_size.label, s)} y compuesta por {d.garrison_soldiers} soldados, vela por el orden y la seguridad {phrase(FORTIFICATION_COMMAND_ES, s.leadership.label, s)}. {phrase(FORTIFICATION_DENSITY_ES, s.population_density.label, s)} {phrase(FORTIFICATION_SPECIALTY_ES, s.specialty.label, s)}
 
 ESTADO ESTRUCTURAL:
-La fortificación {FORTIFICATION_CONDITION_ES[s.condition.label]}. Actualmente, la moral de las tropas acuarteladas es {FORTIFICATION_MORALE_ES[d.morale.label]}.
+La fortificación {phrase(FORTIFICATION_CONDITION_ES, s.condition.label, s)}. Actualmente, la moral de las tropas acuarteladas es {phrase(FORTIFICATION_MORALE_ES, d.morale.label, s)}.
 
 POSICIÓN TÁCTICA:
-{FORTIFICATION_RELATIONS_ES[s.attitude.label]} {FORTIFICATION_VISITORS_ES[s.visitor_flow.label]}
+{phrase(FORTIFICATION_RELATIONS_ES, s.attitude.label, s)} {phrase(FORTIFICATION_VISITORS_ES, s.visitor_flow.label, s)}
 
 ORDEN Y RECURSOS:
-{FORTIFICATION_CRIME_ES[s.crime_rate.label]} {FORTIFICATION_WEALTH_ES[s.wealth.label]}
+{phrase(FORTIFICATION_CRIME_ES, s.crime_rate.label, s)} {phrase(FORTIFICATION_WEALTH_ES, s.wealth.label, s)}
 
 {self._districts(Language.ES)}INFRAESTRUCTURA MILITAR:
-Entre sus instalaciones clave figuran {join_es([FORTIFICATION_FEATURES_ES[f] for f in d.military_features])}, pensadas para las operaciones defensivas{support_clause}.
+Entre sus instalaciones clave figuran {join_es([phrase(FORTIFICATION_FEATURES_ES, f, s) for f in d.military_features])}, pensadas para las operaciones defensivas{support_clause}.
 
 SERVICIOS Y COMODIDADES:
 {" ".join(provisions)}

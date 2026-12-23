@@ -1,0 +1,200 @@
+==========================================================================================
+                                  SETTLEMENT: Raeldguard
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                FORTIFICATION
+  Seed:                11003
+  Content:             11
+  Location:            River Crossing
+  Size:                Massive
+  Age:                 Established
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Resource defense
+  Visitor Flow:        Very Low - Restricted access
+  Condition:           Poor
+  Fortification Type:  Castle
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Population:          Military - Disciplined
+  Leadership:          Military Commander
+  Attitude:            Tense
+  Crime Rate:          Moderate - Some petty crime
+  Wealth:              Excellent - Abundant resources
+
+MILITARY INFORMATION
+------------------------------------------------------------------------------------------
+  Garrison Size:       Huge
+  Soldiers:            506
+  Purpose:             Outpost
+  Morale:              Good
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (2):
+    - Herbalist
+    - Weaponsmith
+
+  Services (5):
+    - Tavern
+    - Armorer
+    - Quartermaster
+    - Healer
+    - Blacksmith
+
+  Worship Places (2):
+    - Chapel
+    - Shrine
+
+  Military Features (7):
+    - Barracks
+    - Armory
+    - Training Grounds
+    - Watchtowers
+    - Walls
+    - Gates
+    - Stables
+
+  Support Features (3):
+    - Supply Store
+    - Infirmary
+    - Kitchen
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Red Flame (Armorer)
+      An anvil older than the building sits in the yard, and children are dared to lift its rusted chain.
+      A well-known thief commissioned a set of picks and tipped the smith with a promise never to steal here, and has kept to it with some ostentation.
+    - Shrine of the Faithful Star (Shrine)
+      A handful of grain is scattered on the ground each dawn, and the birds that eat it do not fly away when people pass.
+      Folk say the shrine was a gift from a god who had lost a wager and who still comes on the anniversary to see if the wager has been repaid.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Orrin Oakhalvane, fort commander (man, 46 years): rules
+      sings alone on night watches, very quietly, to the stars; wants to play one perfect hand of cards
+    - Ulvane Redbrake, siege engineer (woman, 49 years): officer under the command
+      dislikes a feather bed, a soft chair and a long speech; wants to find a rare coin at the bottom of a purse
+    - Brisen Hornbrek, bell ringer (man, 38 years): leads worship
+      lets the candle burn to the stub before opening the doors; wants to get through one winter without a single job going wrong
+    - Irena Redbrake, plate smith (woman, 32 years): runs a place
+      The Red Flame
+      insists on opening every window at the first hint of a quarrel; wants to hear a song from a country she has never visited
+    - Erlan Redbrake, hermit (man, 48 years): runs a place
+      The Shrine of the Faithful Star
+      smiles only with the left side of his mouth; wants to go a whole season without catching a cold
+    - Felmar Dammar, old beggar (man, 56 years): informal leader
+      insists on one chair as his own wherever he goes; wants to become the person that everyone asks for the right price
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Oakhalvane (common)
+        Orrin Oakhalvane, 46: head of the family
+        likes the quiet and says so to anyone who offers company
+    - Redbrake (common)
+        Ulvane Redbrake, 49: head of the family
+        Erlan Redbrake, 48: husband
+        Fenna Redbrake, 67: mother
+        Irena Redbrake, 32: daughter
+    - Hornbrek (noble)
+        Brisen Hornbrek, 38: head of the family
+        Liora Hornbrek, 36: wife
+        Dalmar Hornbrek, 58: father
+        Garrel Hornbrek, 3: son
+    - Dammar (poor)
+        Felmar Dammar, 56: head of the family
+        lives alone since the children grew up and left
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The League of the Black Sack (league of ratcatchers; influence 3 of 5): led by Felmar Dammar
+      Members: Erlan Redbrake
+      Aim: prove that the rat king of the old tale was never a curse
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Old grudge: Erlan Redbrake - Felmar Dammar
+    - Alliance: The League of the Black Sack - Brisen Hornbrek
+    - Debt: Orrin Oakhalvane > Ulvane Redbrake
+    - Alliance: Brisen Hornbrek - Erlan Redbrake
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Fortification: Raeldguard - Well-founded towering citadel of war
+
+LOCATION: River Crossing
+
+This well-founded castle serves as a remote outpost. Its vast garrison of 506 soldiers maintains order and security led by a military commander. Inside, life runs like that of a well-drilled military community. Day to day, it protects resources.
+
+STRUCTURAL STATUS:
+The fortification is badly worn, its damage easy to see. Currently, morale is strong among the stationed forces.
+
+TACTICAL POSITION:
+It is on uneasy terms with its neighbors. Access is highly restricted: hardly anyone is let in.
+
+ORDER & RESOURCES:
+Minor offenses happen within the ranks. Its resources are abundant.
+
+MILITARY INFRASTRUCTURE:
+Key facilities include the barracks, the armory, the training grounds, the watchtowers, the walls, the gates and the stables for defensive operations, supplemented by the supply store, the infirmary and the kitchen for garrison support.
+
+SERVICES & AMENITIES:
+The garrison relies on its tavern, armorer, quartermaster, healer and blacksmith for essential needs. Trade within the walls is handled by its herbalist and weaponsmith. For spiritual comfort there is an oratory and a sanctuary.
+
+NOTABLE PLACES:
+The Red Flame is a name worth knowing: an armorer's forge. An anvil older than the building sits in the yard, and children are dared to lift its rusted chain. A well-known thief commissioned a set of picks and tipped the smith with a promise never to steal here, and has kept to it with some ostentation.
+
+Nor is the Shrine of the Faithful Star to be forgotten. A handful of grain is scattered on the ground each dawn, and the birds that eat it do not fly away when people pass. Folk say the shrine was a gift from a god who had lost a wager and who still comes on the anniversary to see if the wager has been repaid.
+
+PEOPLE:
+Orrin Oakhalvane is a man in his mid-forties, and is the fort commander who rules Raeldguard. His people, the Oakhalvane family, are common folk. He likes the quiet and says so to anyone who offers company. He is the sort who sings alone on night watches, very quietly, to the stars. He is looking for a way to play one perfect hand of cards.
+
+Ulvane Redbrake works as a siege engineer under those who command Raeldguard. She has lived 49 years. It is said of her that she dislikes a feather bed, a soft chair and a long speech. She is the head of the Redbrake family, common folk, and has her husband, her mother and a 32-year-old daughter at home. She is determined to find a rare coin at the bottom of a purse.
+
+Brisen Hornbrek (38) guides the worship of Raeldguard as a bell ringer. He wants to get through one winter without a single job going wrong. The Hornbrek family, of noble stock, is his own, and he has his wife, his father and a 3-year-old son under his roof. It is hard to miss that he lets the candle burn to the stub before opening the doors.
+
+Irena Redbrake spends her days at The Red Flame as a plate smith. She is a woman in her early thirties. She is, above all, someone who insists on opening every window at the first hint of a quarrel. She longs to hear a song from a country she has never visited. She is the daughter of Ulvane Redbrake, who heads the Redbrake family.
+
+Erlan Redbrake has seen 48 winters, and keeps the Shrine of the Faithful Star. He would give a great deal to go a whole season without catching a cold. People say that he smiles only with the left side of his mouth. He is the husband of Ulvane Redbrake, who heads the Redbrake family.
+
+At 56, Felmar Dammar holds no office in Raeldguard, though as an old beggar he is often asked for advice. He belongs to the Dammar family, people of little means. He lives alone since the children grew up and left. Those who meet him notice that he insists on one chair as his own wherever he goes. He dreams of the day he can become the person that everyone asks for the right price.
+
+FACTIONS:
+The League of the Black Sack, a league of ratcatchers, is headed by Felmar Dammar, an old beggar. Its opinion is asked for more often than it is ignored. These days it is busy trying to prove that the rat king of the old tale was never a curse. It has Erlan Redbrake among its own. Brisen Hornbrek is the only outsider with a seat at the meetings of The League of the Black Sack.
+
+Some ties between neighbours are common knowledge. Felmar Dammar refused to honour the last wish of Erlan Redbrake's mother. Orrin Oakhalvane owes Ulvane Redbrake a season of labour for the seed grain that kept his family fed. Brisen Hornbrek and Erlan Redbrake go on the same pilgrimage every spring and carry each other's offerings.
+
+OVERVIEW:
+This castle represents an important military installation, maintaining manageable circumstances.
+
+RUMOURS:
+1. A line of children follows a cart to The Red Flame each week, and each child is given a nail to keep.
+2. The nearest settlements have stopped selling to the fort, and sell instead to a stranger who pays double.
+3. Orrin Oakhalvane was seen at the meeting place of The League of the Black Sack, and the street says it was a mistake.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The nails are tokens in a game run by a cooper who rewards good deeds, and the children trade them for treats. It is harmless, but a rival has started to give out cheaper nails and is stealing the children's goodwill. A fair arrangement would settle it.
+2. The stranger is stockpiling for a force that means to besiege the fort, and has warned the neighbours to stop trading with it. Some are afraid, some are paid. Win them back, or break the stranger's stores before the siege is ready.
+3. It was no mistake: Orrin Oakhalvane was invited by Felmar Dammar to hear the aim of The League of the Black Sack, which is to prove that the rat king of the old tale was never a curse, and went to find out whether to fear it. The rumour of an error was started by Orrin Oakhalvane's household. A second visit would be a decision.
+
+SECRETS:
+- Orrin Oakhalvane (fort commander): Buys things on credit that he does not need, and hides them.
+- Ulvane Redbrake (siege engineer): Has never actually fought a battle, and has borrowed the stories of others.
+- Brisen Hornbrek (bell ringer): Has an unreasonable dislike of the colour yellow that began with a single bad summer.
+- Irena Redbrake (plate smith): Puts the worst fruit at the bottom of every basket and the best on top, and has done for twenty years.
+- Erlan Redbrake (hermit): Once lied to the faithful for their own good.
+- Felmar Dammar (old beggar): Has nobody to leave the trade to, and has told a lie about a promised successor.
+
+FACTIONS AT WORK:
+- The Grey Dagger (hidden: a band of criminals), led by Irena Redbrake with Erlan Redbrake. It wants to burn down a shop whose owner refuses to pay. It works by buying stolen goods at a fraction of their worth and reselling them far away. Influence 3 of 5.
+- The League of the Black Sack: works by dropping a dead rat on the doorstep to show proof of the work. Influence 3 of 5.
+
+SECRET RELATIONS:
+- Alliance: The Grey Dagger and The League of the Black Sack once faced the same threat and still keep the date.
+- Loyalty: Irena Redbrake learned a trade from a member of The League of the Black Sack and speaks well of all the rest.
+
+==========================================================================================

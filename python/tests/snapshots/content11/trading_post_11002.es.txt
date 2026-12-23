@@ -1,0 +1,232 @@
+==========================================================================================
+                                    ENCLAVE: Balestand
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Puesto comercial
+  Semilla:                   11002
+  Contenido:                 11
+  Ubicación:                 Ciénaga - Aguas estancadas
+  Tamaño:                    Enorme
+  Antigüedad:                Vieja
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Contratistas sin escrúpulos - Mercenarios
+  Afluencia de visitantes:   Aglomeraciones - Visitantes habituales
+  Estado:                    Decente
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Dos razas - 60/40
+  Densidad de población:     Congestionada
+  Liderazgo:                 Oligarquía - Varios gobernantes
+  Fuerzas del orden:         Pequeña guardia local
+  Actitud:                   Neutral - Distante, aunque puede ser agradable
+  Delincuencia:              Media
+  Riqueza:                   Empobrecida
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (15):
+    - Sastre
+    - Fabricante de armaduras
+    - Taberna
+    - Tejedor
+    - Panadero
+    - Carnicero
+    - Herborista
+    - Banco
+    - Joyero
+    - Torre del mago
+    - Artesano del cuero
+    - Herrero
+    - Cantero
+    - Escriba
+    - Alquimista
+
+  Servicios (4):
+    - Prestamista
+    - Guías
+    - Establos
+    - Posada
+
+  Lugares de culto (2):
+    - Santuario
+    - Lugar de culto
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Aguja Abierta (Herborista)
+      Una tetera murmura siempre sobre la estufa, y quien atiende la rellena cada hora con una hierba distinta.
+      Algunos dicen que la mano del mortero se talló de un árbol alcanzado por un rayo, y que solo machaca lo que quien atiende quiere sanar.
+    - La Yegua Temprana (Establos)
+      Quien cuida las cuadras reconoce a cada animal solo por sus pasos y dice su nombre antes de que cruce la puerta.
+      Se dice que una persona famosa por robar caballos entró una vez, los halló tan bien cuidados que se quedó una semana trabajando, y dejó una disculpa.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Ulric Armoor, oligarca (hombre, 50 años): forma parte del consejo
+      nunca apura una copa ante un invitado, por si lo encuentran falto de ella; quiere oír la verdad de alguien que tiene algo que perder
+    - Delric Stenmoor, patricio (hombre, 63 años): forma parte del consejo
+      tiene la puerta abierta y los pensamientos bajo llave; quiere encontrar un lugar tranquilo para rezar que nadie más conozca
+    - Alenne Stenmoor, patricia (mujer, 66 años): forma parte del consejo
+      lleva un trozo de pan en el bolsillo contra el mal fario y lo cambia cada semana; quiere mantener la cabeza fría el día que más importa
+    - Petra Gellert, oligarca (mujer, 67 años): forma parte del consejo
+      pregunta a los visitantes qué cambiarían, y no toma nota ni hace nada tampoco; quiere recorrer todo el lugar una tarde sin que nadie la reconozca
+    - Amelin Seldrake, capitana de la puerta (mujer, 48 años): mantiene el orden
+      se apunta cada promesa en el dorso de la mano; quiere hacer la ronda a plena luz del día por una vez
+    - Marvela Adlerin, ermitaña (mujer, 56 años): dirige el culto
+      cuida un solo árbol en flor con el esmero que se dedica a un amigo enfermo; quiere recuperar a un fiel que dejó de venir
+    - Valmira Bevmoor, boticaria (mujer, 46 años): lleva un lugar
+      La Aguja Abierta
+      se lava las manos entre frase y frase cuando da malas noticias; quiere ver cómo un espantapájaros hecho por ella espanta de verdad a un cuervo
+    - Celdra Orrimar, jefa de cuadras (mujer, 48 años): lleva un lugar
+      La Yegua Temprana
+      sopesa cada moneda en la palma antes de guardarla; quiere abrir el primer baile de la temporada
+    - Yorric Stenmoor, capitán de mercenarios (hombre, 39 años): líder informal
+      detesta la lluvia, el barro y las sorpresas, por ese orden; quiere oír la lluvia sobre un tejado que no gotee
+    - Anessa Gellert, trampera (mujer, 45 años): líder informal
+      reúne los botones que pierde cualquier prenda y los ordena por colores; quiere pronunciar el nombre de alguien que nunca se dice en la mesa
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Armoor (corriente)
+        Ulric Armoor, 50: cabeza de familia
+        Helmer Armoor, 14: hijo
+        Perric Armoor, 7: hijo
+    - Stenmoor (corriente)
+        Delric Stenmoor, 63: cabeza de familia
+        Alenne Stenmoor, 66: esposa
+        Yorric Stenmoor, 39: hijo
+        Vanrel Stenmoor, 37: hija
+        Faren Stenmoor, 24: hijo
+    - Gellert (corriente)
+        Petra Gellert, 67: cabeza de familia
+        Anessa Gellert, 45: hija
+    - Seldrake (corriente)
+        Amelin Seldrake, 48: cabeza de familia
+        Perrine Seldrake, 78: madre
+    - Adlerin (corriente)
+        Marvela Adlerin, 56: cabeza de familia
+        Aubrin Adlerin, 30: hija
+    - Bevmoor (pobre)
+        Valmira Bevmoor, 46: cabeza de familia
+        Larkin Bevmoor, 51: esposo
+        Evrin Bevmoor, 8: hijo
+        Amris Bevmoor, 3: hija
+    - Orrimar (pobre)
+        Celdra Orrimar, 48: cabeza de familia
+        Verran Orrimar, 25: hijo
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Rueda Callada (hermandad de caravaneros; influencia 1 de 5): dirige Petra Gellert
+      Miembros: Alenne Stenmoor, Anessa Gellert
+      Objetivo: castigar al conductor que dejó atrás un carro en peligro
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Viejo rencor: La Rueda Callada - Ulric Armoor
+    - Rivalidad: Celdra Orrimar - Valmira Bevmoor
+    - Lealtad: Delric Stenmoor > La Rueda Callada
+    - Deuda: Amelin Seldrake > La Rueda Callada
+    - Viejo rencor: Alenne Stenmoor - Amelin Seldrake
+
+MODIFICADORES
+------------------------------------------------------------------------------------------
+  afluencia de visitantes: +2
+  tamaño: +5
+  delincuencia: -1
+  riqueza: +0
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Puesto comercial: Balestand
+
+UBICACIÓN: Ciénaga - Aguas estancadas
+ANTIGÜEDAD: Vieja
+ESPECIALIDAD: Contratistas sin escrúpulos - Mercenarios
+
+Este puesto comercial, de tamaño enorme, sirve de punto de encuentro a los viajeros, y casi cada día se ven forasteros.
+El asentamiento está limpio y decorado con sobriedad, y sus habitantes son distantes, aunque pueden resultar agradables.
+
+POBLACIÓN Y GOBIERNO:
+- Demografía: Dos razas - 60/40
+- Densidad de población: Congestionada
+- Liderazgo: Oligarquía - Varios gobernantes
+- Fuerzas del orden: Pequeña guardia local
+- Delincuencia: Media
+- Riqueza de la población: Empobrecida
+
+ESTABLECIMIENTOS:
+Tiendas: sastre, fabricante de armaduras, taberna, tejedor, panadero, carnicero, herborista, banco, joyero, torre del mago, artesano del cuero, herrero, cantero, escriba, alquimista
+Servicios: prestamista, guías, establos, posada
+Lugares de culto: santuario, lugar de culto
+
+LUGARES DESTACADOS:
+Entre los lugares que conviene conocer está La Aguja Abierta, una herboristería. Una tetera murmura siempre sobre la estufa, y quien atiende la rellena cada hora con una hierba distinta. Algunos dicen que la mano del mortero se talló de un árbol alcanzado por un rayo, y que solo machaca lo que quien atiende quiere sanar.
+
+La Yegua Temprana es un establo, y merece una visita. Quien cuida las cuadras reconoce a cada animal solo por sus pasos y dice su nombre antes de que cruce la puerta. Se dice que una persona famosa por robar caballos entró una vez, los halló tan bien cuidados que se quedó una semana trabajando, y dejó una disculpa.
+
+GENTE:
+Ulric Armoor, un hombre de cincuenta y pocos, forma parte de quienes gobiernan Balestand como oligarca. Quien trata con él aprende pronto que nunca apura una copa ante un invitado, por si lo encuentran falto de ella. Nada le gustaría más que oír la verdad de alguien que tiene algo que perder. Es cabeza de la familia Armoor, gente corriente, y tiene a dos hijos en casa.
+
+Delric Stenmoor ha visto pasar 63 inviernos y cuenta entre quienes gobiernan Balestand como patricio. Tarde o temprano pretende encontrar un lugar tranquilo para rezar que nadie más conozca. Viene de la familia Stenmoor, gente corriente, y comparte su mesa con su esposa y tres hijos. Es, sobre todo, alguien que tiene la puerta abierta y los pensamientos bajo llave.
+
+Alenne Stenmoor tiene 66 años y se sienta entre quienes gobiernan Balestand como patricia. Es la esposa de Delric Stenmoor, cabeza de la familia Stenmoor. Quien la conoce nota que lleva un trozo de pan en el bolsillo contra el mal fario y lo cambia cada semana. Más que nada, quiere mantener la cabeza fría el día que más importa.
+
+Petra Gellert, con 67 años, participa en el gobierno de Balestand como oligarca. Su hogar lo comparte con una hija de 45 años. Los Gellert son gente corriente. Sueña con el día en que pueda recorrer todo el lugar una tarde sin que nadie la reconozca. Enseguida se aprende que pregunta a los visitantes qué cambiarían, y no toma nota ni hace nada tampoco.
+
+Amelin Seldrake es una mujer de cuarenta y tantos, y guarda la paz en Balestand como capitana de la puerta. Es difícil no darse cuenta de que se apunta cada promesa en el dorso de la mano. Los Seldrake, su familia, son gente corriente. En su casa tiene a su madre. Quiere hacer la ronda a plena luz del día por una vez.
+
+Entre quienes cuentan aquí está Marvela Adlerin, de 56 años, que dirige el culto de Balestand como ermitaña. Nadie duda de que cuida un solo árbol en flor con el esmero que se dedica a un amigo enfermo. Busca la manera de recuperar a un fiel que dejó de venir. Pertenece a la familia Adlerin, gente corriente, y mantiene casa con una hija de 30 años.
+
+Valmira Bevmoor lleva La Aguja Abierta como boticaria. Es una mujer de unos cuarenta y cinco. Vive con su esposo y dos hijos, dentro de la familia Bevmoor, gente de pocos recursos. Dicen que se lava las manos entre frase y frase cuando da malas noticias. Vive con la esperanza de poder ver cómo un espantapájaros hecho por ella espanta de verdad a un cuervo.
+
+Celdra Orrimar, de 48 años, trabaja como jefa de cuadras en La Yegua Temprana. Lo que más desea es abrir el primer baile de la temporada. Es esa clase de persona que sopesa cada moneda en la palma antes de guardarla. Comparte techo con un hijo de 25 años: la familia Orrimar, gente de pocos recursos.
+
+Conviene preguntar por Yorric Stenmoor, un hombre de treinta y tantos, que no ocupa ningún cargo en Balestand, pero, como capitán de mercenarios, es a quien todos acuden. Es el hijo de Delric Stenmoor, cabeza de la familia Stenmoor. Anhela oír la lluvia sobre un tejado que no gotee. Hay algo que conviene saber: detesta la lluvia, el barro y las sorpresas, por ese orden.
+
+Anessa Gellert no lleva título en Balestand, pero, como trampera, habla en nombre de muchos. Tiene 45 años. De ella se dice que reúne los botones que pierde cualquier prenda y los ordena por colores. Tiene la intención de pronunciar el nombre de alguien que nunca se dice en la mesa. Es la hija de Petra Gellert, cabeza de la familia Gellert.
+
+FACCIONES:
+La Rueda Callada es una hermandad de caravaneros que lleva Petra Gellert, oligarca. Su propósito declarado es castigar al conductor que dejó atrás un carro en peligro. Entre sus filas se cuentan Alenne Stenmoor y Anessa Gellert. Su voz es débil, y pocos se vuelven a oírla. La Rueda Callada no ha perdonado a Ulric Armoor un discurso en un funeral que ofendió a sus muertos. La Rueda Callada enseñó un oficio a Delric Stenmoor, y Delric Stenmoor lo devuelve formando a quienes vienen detrás. La Rueda Callada pagó la reconstrucción del granero de Amelin Seldrake tras un incendio, y Amelin Seldrake firmó un pagaré por la suma.
+
+Hay lazos entre vecinos que todo el mundo conoce. Celdra Orrimar y Valmira Bevmoor cuentan versiones distintas de quién salvó la cosecha del año lluvioso. Alenne Stenmoor y Amelin Seldrake se repartieron el rebaño de un tío difunto, y todavía discrepan sobre el reparto.
+
+RUMORES:
+1. Una yegua en La Yegua Temprana ha empezado a rechazar la silla de todos menos de una anciana que solo viene al alba.
+2. Dicen que el herrero ha tomado una aprendiza demasiado hábil para su edad, y que ella no quiere decir quién la enseñó.
+3. Los miembros de La Rueda Callada se niegan a viajar por el camino viejo sin guardia doble.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. La anciana es la antigua ama de la yegua, que la vendió por pobreza, y la yegua se acuerda. Viene en secreto a montarla al alba. El nuevo amo de la yegua es un hombre duro. Si se enterase, se lo prohibiría. Una compra de una persona amable podría poner fin a su separación.
+2. La adiestró el armero de una casa noble, que fue despedido, y ella huyó con las herramientas de su maestro. La casa la quiere de vuelta. El herrero lo ha adivinado y no ha dicho nada. Si la casa envía un agente, el herrero tendrá que elegir.
+3. Petra Gellert dirige La Rueda Callada, cuyo objetivo es castigar al conductor que dejó atrás un carro en peligro. Lo intenta llevando regalos para cada lugar de la ruta y trayendo pequeñas deudas. Hay un peligro en el camino, una banda o una enemistad, y La Rueda Callada guarda los detalles para negociar una tarifa mayor. El peligro es en parte real. Un viajero que vaya solo podría descubrir cuánto.
+
+SECRETOS:
+- Ulric Armoor (oligarca): Se enemistó con un amigo de toda la vida por una tontería, y ninguno de los dos da el primer paso por orgullo.
+- Delric Stenmoor (patricio): Tiene muchos menos recursos de los que deja ver, y la tesorería está vacía.
+- Alenne Stenmoor (patricia): Piensa entregar el cargo a alguien impopular y espera el momento oportuno.
+- Petra Gellert (oligarca): Usa el tesoro común para pagar una deuda privada, y ha marcado cada moneda para devolverla.
+- Amelin Seldrake (capitana de la puerta): Soltó una vez a un noble borracho y recibió un favor que desde entonces pende sobre ella.
+- Marvela Adlerin (ermitaña): Entregó un vaso sagrado en prenda por un préstamo, y espera que no reclamen la prenda.
+- Valmira Bevmoor (boticaria): Convirtió una pequeña desgracia en leyenda y ahora depende del público para sostenerla.
+- Celdra Orrimar (jefa de cuadras): Sabe que la famosa receta del gremio la inventó una sirvienta, y guarda las notas de ella.
+- Yorric Stenmoor (capitán de mercenarios): Vende información a quien paga y miente a quien no.
+- Anessa Gellert (trampera): Apoya en secreto a la facción que denuncia a voces, y lo ha hecho durante años.
+
+FACCIONES EN ACCIÓN:
+- La Palma Abierta (oculta: una red de contrabandistas), dirigida por Celdra Orrimar con Amelin Seldrake. Quiere meter un carro de vino sin gravar antes de la próxima fiesta. Actúa cambiando favores con los escribientes que sellan los papeles. Influencia 2 de 5.
+- La Rueda Callada: actúa llevando regalos para cada lugar de la ruta y trayendo pequeñas deudas. Influencia 1 de 5.
+
+RELACIONES SECRETAS:
+- Deuda: La Palma Abierta pidió prestado el estandarte de La Rueda Callada para una procesión, y la tela se perdió.
+- Chantaje: La Rueda Callada vio cómo Marvela Adlerin vendía una parte del terreno común que no le pertenecía.
+- Alianza: La Palma Abierta respaldó a Alenne Stenmoor en una disputa por un mojón, y el mojón sigue donde dijo Alenne Stenmoor.
+- Rivalidad: Eligieron a Anessa Gellert antes que a Yorric Stenmoor para dirigir la fiesta, y Yorric Stenmoor ha organizado otra mejor.
+- Alianza: Alenne Stenmoor y Petra Gellert veneran al mismo dios del hogar y encienden su lámpara la misma noche cada año.
+
+==========================================================================================

@@ -8,6 +8,7 @@ from ..prose_en import (
     TRADING_POST_VISITORS_EN,
 )
 from ..prose_es import TRADING_POST_ATTITUDE_ES, TRADING_POST_CONDITION_ES, TRADING_POST_VISITORS_ES
+from ..prose_more import phrase
 from ..tables import (
     TRADING_POST_AGE,
     TRADING_POST_ATTITUDE,
@@ -136,16 +137,16 @@ class TradingPostGenerator(SettlementGenerator):
         if language is Language.EN:
             intro = (
                 f"This {str(s.size).lower()} trading post serves as a meeting place for "
-                f"travelers, and {TRADING_POST_VISITORS_EN[s.visitor_flow.label]}.\n"
-                f"The settlement {TRADING_POST_CONDITION_EN[s.condition.label]}, and "
-                f"{TRADING_POST_ATTITUDE_EN[s.attitude.label]}."
+                f"travelers, and {phrase(TRADING_POST_VISITORS_EN, s.visitor_flow.label, s)}.\n"
+                f"The settlement {phrase(TRADING_POST_CONDITION_EN, s.condition.label, s)}, and "
+                f"{phrase(TRADING_POST_ATTITUDE_EN, s.attitude.label, s)}."
             )
         else:
             intro = (
                 f"Este puesto comercial, de tamaño {self._es_prose(s.size, 'size')}, sirve de "
-                f"punto de encuentro a los viajeros, y {TRADING_POST_VISITORS_ES[s.visitor_flow.label]}.\n"
-                f"El asentamiento {TRADING_POST_CONDITION_ES[s.condition.label]}, y "
-                f"{TRADING_POST_ATTITUDE_ES[s.attitude.label]}."
+                f"punto de encuentro a los viajeros, y {phrase(TRADING_POST_VISITORS_ES, s.visitor_flow.label, s)}.\n"
+                f"El asentamiento {phrase(TRADING_POST_CONDITION_ES, s.condition.label, s)}, y "
+                f"{phrase(TRADING_POST_ATTITUDE_ES, s.attitude.label, s)}."
             )
         return self._compose(
             language,

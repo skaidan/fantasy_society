@@ -19,6 +19,9 @@ Every pull request adds its line here.
 The lore grows in content versions: a new version only adds options, so `--content N` gives an old
 seed the same text forever, and the latest version is the default.
 
+- Content version 11: many more professions (the work of a village, the keeper of each shop and
+  place of worship, the heads of order and government) and three phrases for every label of the
+  village, trading post and fortification texts instead of one, in English and Spanish (#70).
 - Content version 10: about twice as many factions in every settlement, 36 new kinds of faction
   (smugglers, a secret cult, a rival house, a company of players, gravediggers...), more named
   people to lead them, and the text no longer says that a district has moderate wealth (#69).

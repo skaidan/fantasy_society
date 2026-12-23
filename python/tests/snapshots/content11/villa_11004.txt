@@ -1,0 +1,224 @@
+==========================================================================================
+                                 SETTLEMENT: Yorlborough
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                VILLA
+  Seed:                11004
+  Content:             11
+  Location:            Coast
+  Size:                Very Large
+  Age:                 Established
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Mixed - Balanced economy
+  Visitor Flow:        Very Low - Rarely visits
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Mostly Homogeneous
+  Population:          Dense
+  Leadership:          Elected leader
+  Law Enforcement:     Militia
+  Attitude:            Unfriendly
+  Crime Rate:          Very High
+  Wealth:              Average
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (19):
+    - Healer
+    - Tinker
+    - Carpenter
+    - Butcher
+    - Baker
+    - Tavern
+    - Weaver
+    - Inn
+    - Leatherworker
+    - Jeweler
+    - Alchemist
+    - Blacksmith
+    - Armor Smith
+    - Mason
+    - Stables
+    - Bank
+    - Tailor
+    - Scribe
+    - Potter
+
+  Services (3):
+    - Healer
+    - Guides
+    - Stables
+
+  Worship Places (1):
+    - Altar
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Late Wagon (Inn)
+      The hearth is never allowed to be lit twice in a day with the same flame: the innkeeper snuffs and relights it with a fresh taper at noon.
+      Lodging here was once offered as the prize of a riddle contest, and the winner stayed so long that the riddle became a question about when they would leave.
+    - The Faithful Compass (Guides)
+      All departures are announced by a flag on the roof: white for good weather, grey for doubt and red for none at all.
+      A festival party hired the whole lodge to guide them to a ceremony and were so well led that they arrived a year late.
+    - Altar of the Seven Bells (Altar)
+      Visitors touch the stone with two fingers and then their lips, a gesture so old nobody knows its meaning.
+      A rumour holds that a coin left here at midnight is returned, transformed into something that its giver needs more.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Vidal Nordrake, mayor (man, 45 years): rules
+      answers a question with the same question, only slower; wants to drive a herd over a flooded ford without losing one beast
+    - Anessa Vorlane, muster master (woman, 55 years): keeps order
+      counts the doors of every street, as a habit that has saved a life; wants to wear a mask at the winter masquerade and not be recognised
+    - Tarvin Gorsten, sexton (man, 35 years): leads worship
+      The Altar of the Seven Bells
+      speaks to the frightened and the delighted in exactly the same tone; wants to make the festival of the year so joyful that nobody remembers the cold
+    - Derric Garrimar, steward (man, 59 years): runs a place
+      The Late Wagon
+      can name the origin of any cloth, spice or timber with a sniff; wants to have a fair price known and respected across the valley
+    - Salvine Hellbrek, pathfinder (woman, 37 years): runs a place
+      The Faithful Compass
+      keeps a bowl of sweets on the counter and counts them at night; wants to keep a regular customer who tells every friend about the shop
+    - Halvar Dalmoor, trapper (man, 43 years): informal leader
+      is shy of newcomers for a season and then does not let go of them; wants to juggle five balls without dropping any
+    - Odelle Garrimar, master craftsman (woman, 56 years): informal leader
+      tells a tale of the wild hunt at every occasion, however cheerful; wants to be lost in the woods for an hour on purpose
+    - Emelin Vorlane, public scribe (woman, 28 years): informal leader
+      never eats before somebody else has started; wants to give a first lesson that is also a good laugh
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Nordrake (common)
+        Vidal Nordrake, 45: head of the family
+        Elsbet Nordrake, 41: wife
+    - Vorlane (common)
+        Anessa Vorlane, 55: head of the family
+        Emelin Vorlane, 28: daughter
+    - Gorsten (poor)
+        Tarvin Gorsten, 35: head of the family
+        Arlen Gorsten, 13: daughter
+    - Garrimar (craft)
+        Derric Garrimar, 59: head of the family
+        Odelle Garrimar, 56: wife
+        Eldric Garrimar, 35: son
+    - Hellbrek (merchant)
+        Salvine Hellbrek, 37: head of the family
+        Belmar Hellbrek, 32: husband
+    - Dalmoor (common)
+        Halvar Dalmoor, 43: head of the family
+        Rahel Dalmoor, 42: wife
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Snow Trackers (league of hunters and trappers; influence 2 of 5): led by Halvar Dalmoor
+      Aim: hold a yearly feast of the hunt that draws every family
+    - The Grey Hearth (circle of retainers; influence 4 of 5): led by Vidal Nordrake
+      Members: Odelle Garrimar, Emelin Vorlane, Tarvin Gorsten
+      Aim: find out what the visitors say when they think the servants are deaf
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Old grudge: The Grey Hearth - The Snow Trackers
+    - Rivalry: Anessa Vorlane - Salvine Hellbrek
+    - Loyalty: Vidal Nordrake > Emelin Vorlane
+    - Rivalry: Odelle Garrimar - Tarvin Gorsten
+    - Rivalry: Salvine Hellbrek - Tarvin Gorsten
+    - Debt: Halvar Dalmoor > Vidal Nordrake
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Villa: Yorlborough
+
+LOCATION: Coast
+AGE: Established
+SPECIALTY: Mixed - Balanced economy
+
+This very large villa combines commerce and community. The settlement features both merchant activity and established community structures.
+
+COMMUNITY:
+- Visitor Flow: Very Low - Rarely visits
+- Demographics: Mostly Homogeneous
+- Population Density: Dense
+- Leadership: Elected leader
+- Law Enforcement: Militia
+- Crime Rate: Very High
+- Wealth: Average
+- Attitude: Unfriendly
+
+ESTABLISHMENTS:
+Shops: Healer, Tinker, Carpenter, Butcher, Baker, Tavern, Weaver, Inn, Leatherworker, Jeweler, Alchemist, Blacksmith, Armor Smith, Mason, Stables, Bank, Tailor, Scribe, Potter
+Services: Healer, Guides, Stables
+Worship: Altar
+
+NOTABLE PLACES:
+Not to be missed is The Late Wagon, an inn. The hearth is never allowed to be lit twice in a day with the same flame: the innkeeper snuffs and relights it with a fresh taper at noon. Lodging here was once offered as the prize of a riddle contest, and the winner stayed so long that the riddle became a question about when they would leave.
+
+Another place worth knowing is The Faithful Compass, a guides' lodge. All departures are announced by a flag on the roof: white for good weather, grey for doubt and red for none at all. A festival party hired the whole lodge to guide them to a ceremony and were so well led that they arrived a year late.
+
+Another place of worship is the Altar of the Seven Bells. Visitors touch the stone with two fingers and then their lips, a gesture so old nobody knows its meaning. A rumour holds that a coin left here at midnight is returned, transformed into something that its giver needs more.
+
+PEOPLE:
+Vidal Nordrake (45) is the mayor who answers for Yorlborough. He is, above all, someone who answers a question with the same question, only slower. The Nordrake family, common folk, is his own, and he has his wife under his roof. He lives in hope of being able to drive a herd over a flooded ford without losing one beast.
+
+Anessa Vorlane has seen 55 winters, and keeps order in Yorlborough as a muster master. It is said of her that she counts the doors of every street, as a habit that has saved a life. She has made up her mind to wear a mask at the winter masquerade and not be recognised. She is one of the Vorlane family, common folk. She lives with a 28-year-old daughter.
+
+It is worth asking after Tarvin Gorsten, a man in his mid-thirties, who leads the worship at the Altar of the Seven Bells as a sexton. He comes from the Gorsten family, people of little means, and shares a home with a 13-year-old daughter. He would give a great deal to make the festival of the year so joyful that nobody remembers the cold. People say that he speaks to the frightened and the delighted in exactly the same tone.
+
+Derric Garrimar is a steward and runs The Late Wagon, and is 59 years old. He keeps his home with his wife and a 35-year-old son. The Garrimar family are craftsfolk. Those who meet him notice that he can name the origin of any cloth, spice or timber with a sniff. More than anything, he wants to have a fair price known and respected across the valley.
+
+At 37, Salvine Hellbrek works as a pathfinder at The Faithful Compass. She would like nothing better than to keep a regular customer who tells every friend about the shop. She lives with her husband, as part of the Hellbrek family, merchants. She is someone who keeps a bowl of sweets on the counter and counts them at night.
+
+Among those who matter here is Halvar Dalmoor, 43, who holds no office in Yorlborough, though as a trapper he is often asked for advice. He is shy of newcomers for a season and then does not let go of them. His people, the Dalmoor family, are common folk. At home he has his wife. He hopes to juggle five balls without dropping any.
+
+Here lives Odelle Garrimar, 56, who has no office in Yorlborough, yet as a master craftsman is the one people turn to. She is the wife of Derric Garrimar, who heads the Garrimar family. Sooner or later, she intends to be lost in the woods for an hour on purpose. One learns quickly that she tells a tale of the wild hunt at every occasion, however cheerful.
+
+Emelin Vorlane, a young woman, holds no rank in Yorlborough, but as a public scribe is heeded all the same. She longs to give a first lesson that is also a good laugh. There is one thing to know: she never eats before somebody else has started. She is the daughter of Anessa Vorlane, who heads the Vorlane family.
+
+FACTIONS:
+The Snow Trackers, a league of hunters and trappers, is headed by Halvar Dalmoor, a trapper. Its aim is to hold a yearly feast of the hunt that draws every family. It makes itself heard in a small way. The Grey Hearth and The Snow Trackers have not sat at the same table since a wedding between their families ended in a brawl.
+
+Vidal Nordrake, a mayor, leads The Grey Hearth, a circle of retainers. It can count on Odelle Garrimar, Emelin Vorlane and Tarvin Gorsten. It is hard to carry a point against it. In the open, it is trying to find out what the visitors say when they think the servants are deaf.
+
+Some ties between neighbours are common knowledge. Two different people appointed Anessa Vorlane and Salvine Hellbrek to the same post, and neither of the two will yield. Vidal Nordrake has volunteered for every job that Emelin Vorlane disliked giving out. Odelle Garrimar and Tarvin Gorsten have not spoken since an argument over whose turn it was to tend the festival lamp. Salvine Hellbrek and Tarvin Gorsten each swear that the other's measure is short, and the weigh-master has been called twice. Halvar Dalmoor sold a field that was half Vidal Nordrake's and owes Vidal Nordrake the difference.
+
+RUMOURS:
+1. A young guide boasts that he knows a way through that no one else does, and a number of travellers have hired him.
+2. A traveller paid for a room at The Late Wagon with a ring that is too fine for the clothes, and has not been seen since.
+3. Offers have come to Vidal Nordrake from elsewhere, and Vidal Nordrake keeps refusing them for Emelin Vorlane's sake.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The way exists, but it crosses private land, and the owner has begun to set traps. The young man has been lucky so far. The owner is a recluse who will not listen to appeals, but he can be persuaded by a good offer for a right of way.
+2. The ring was taken from a drowned heir and the traveller is an impostor who has fled to avoid being unmasked. The true heir's family is looking for the ring and will pay generously. The impostor's trail leads along the east road.
+3. Three offers so far, the last from someone who knows exactly whom to approach. Vidal Nordrake has not told Emelin Vorlane. If Emelin Vorlane learns it, she will be moved; if the other side learns that the price is not money, they will find it.
+
+SECRETS:
+- Vidal Nordrake (mayor): Has a double who steps in at certain events, and nobody knows.
+- Anessa Vorlane (muster master): Once saved a rich traveller from robbers and was rewarded with a promise, and the promise is overdue.
+- Tarvin Gorsten (sexton): Has accepted a gift from a person who stole it, and has not said where it came from.
+- Derric Garrimar (steward): Once ruined a partner with a clause that the partner did not understand, and sent the partner a gift for the festival.
+- Salvine Hellbrek (pathfinder): Is a natural mimic and has been taking the voice of a neighbour at night, only to hear the replies.
+- Halvar Dalmoor (trapper): Once drew an exact copy of the coat of arms of a house that has never forgiven him.
+- Odelle Garrimar (master craftsman): Has taken on a piece of work far beyond her skill and is secretly learning as she goes.
+- Emelin Vorlane (public scribe): Plucks out her own eyebrows one by one in the dark, and hides the gaps behind a fringe.
+
+FACTIONS AT WORK:
+- The Silent Ante (hidden: a gambling ring), led by Derric Garrimar. It wants to keep a small shrine of luck with a candle that never goes out. It works by keeping two sets of dice, one honest and one not. Influence 1 of 5.
+- The Snow Trackers: works by drying the meat for the lean months and sharing it out. Influence 2 of 5.
+- The Faithful Rat (hidden: a band of criminals), led by Salvine Hellbrek. It wants to dig a tunnel between two cellars so cargo can move unseen. It works by pretending to be a lost cause until the day it strikes. Influence 5 of 5.
+- The Dusk Haulers (hidden: a ring of smugglers), led by Anessa Vorlane. It wants to sink the wagon of a rival ring before it reaches the town. It works by using false bottoms in carts, chests and coffins. Influence 2 of 5.
+- The Grey Hearth: works by serving the dinner that suits whoever is being flattered. Influence 4 of 5.
+
+SECRET RELATIONS:
+- Alliance: The Silent Ante sends its youngest members to learn from The Snow Trackers, and The Snow Trackers sends its own to learn from The Silent Ante.
+- Old grudge: The Dusk Haulers and The Faithful Rat fought over a stray herd that was never found.
+- Blackmail: Derric Garrimar knows what Halvar Dalmoor did on a night years ago and reminds him of it whenever a favour is needed.
+- Blackmail: Tarvin Gorsten keeps the ledger page that shows Derric Garrimar was paid by a rival.
+- Debt: The Silent Ante promised the road would be safe for the carts of The Dusk Haulers, and The Dusk Haulers still claims the price of what was lost.
+- Old grudge: The founders of The Faithful Rat and The Snow Trackers fell out, and the quarrel has outlived them.
+
+==========================================================================================

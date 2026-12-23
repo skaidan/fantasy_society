@@ -95,13 +95,18 @@ VILLAGE_ADVERSITY_SEVERITY_ES = {
 }
 
 
-def adversity_phrase(adversity: str) -> str:
+def adversity_phrase(adversity: str, settlement: object | None = None) -> str:
     """ "Incursion - External attack (Moderate)" -> "una incursión, un ataque externo, de gravedad moderada"."""
     match = re.fullmatch(r"(.*?)(?: - .*)? \((.*)\)", adversity)
     assert match is not None, adversity
     kind, severity = match.groups()
-    phrase = VILLAGE_ADVERSITY_KINDS_ES[kind]
-    return f"{phrase} de gravedad {VILLAGE_ADVERSITY_SEVERITY_ES[severity]}"
+    if settlement is None:  # the old phrases, whatever the content version
+        phrase = VILLAGE_ADVERSITY_KINDS_ES[kind]
+        return f"{phrase} de gravedad {VILLAGE_ADVERSITY_SEVERITY_ES[severity]}"
+    from .prose_more import phrase as more  # here: prose_more reads this module
+
+    kind_text = more(VILLAGE_ADVERSITY_KINDS_ES, kind, settlement)
+    return f"{kind_text} de gravedad {more(VILLAGE_ADVERSITY_SEVERITY_ES, severity, settlement)}"
 
 
 # -- fortification -----------------------------------------------------------

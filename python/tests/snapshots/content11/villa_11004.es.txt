@@ -1,0 +1,224 @@
+==========================================================================================
+                                   ENCLAVE: Yorlborough
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Villa
+  Semilla:                   11004
+  Contenido:                 11
+  Ubicación:                 Costa
+  Tamaño:                    Muy grande
+  Antigüedad:                Consolidada
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Mixta - Economía equilibrada
+  Afluencia de visitantes:   Muy baja - Visitas escasas
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Mayormente homogénea
+  Densidad de población:     Densa
+  Liderazgo:                 Líder electo
+  Fuerzas del orden:         Milicia
+  Actitud:                   Antipática
+  Delincuencia:              Muy alta
+  Riqueza:                   Media
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (19):
+    - Curandero
+    - Calderero
+    - Carpintero
+    - Carnicero
+    - Panadero
+    - Taberna
+    - Tejedor
+    - Posada
+    - Artesano del cuero
+    - Joyero
+    - Alquimista
+    - Herrero
+    - Fabricante de armaduras
+    - Cantero
+    - Establos
+    - Banco
+    - Sastre
+    - Escriba
+    - Alfarero
+
+  Servicios (3):
+    - Curandero
+    - Guías
+    - Establos
+
+  Lugares de culto (1):
+    - Altar
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Carreta Tardía (Posada)
+      El hogar nunca se enciende dos veces al día con la misma llama: al mediodía quien lleva la posada la apaga y la vuelve a prender con una candela nueva.
+      Una vez se ofreció alojamiento aquí como premio de un concurso de acertijos, y quien ganó se quedó tanto tiempo que el acertijo pasó a ser cuándo se marcharía.
+    - La Brújula Fiel (Guías)
+      Las salidas se anuncian con una bandera en el tejado: blanca si hace buen tiempo, gris si hay dudas y roja si no hay salida.
+      Un cortejo de fiesta contrató toda la casa para que los guiara a la ceremonia y los guiaron tan bien que llegaron con un año de retraso.
+    - Altar de las Siete Campanas (Altar)
+      Los visitantes tocan la piedra con dos dedos y luego se los llevan a los labios, un gesto tan antiguo que nadie sabe qué significa.
+      Corre el rumor de que una moneda dejada aquí a medianoche se devuelve convertida en algo que quien la dejó necesita más.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Vidal Nordrake, alcalde (hombre, 45 años): gobierna
+      contesta a una pregunta con la misma pregunta, pero más despacio; quiere pasar un rebaño por un vado crecido sin perder una sola res
+    - Anessa Vorlane, jefa de la leva (mujer, 55 años): mantiene el orden
+      cuenta las puertas de cada calle, por una costumbre que ya ha salvado una vida; quiere llevar máscara en el baile de invierno y que nadie la reconozca
+    - Tarvin Gorsten, sacristán (hombre, 35 años): dirige el culto
+      El Altar de las Siete Campanas
+      habla a los asustados y a los encantados en el mismo tono; quiere hacer la fiesta del año tan alegre que nadie recuerde el frío
+    - Derric Garrimar, administrador (hombre, 59 años): lleva un lugar
+      La Carreta Tardía
+      reconoce el origen de cualquier tela, especia o madera con un olfateo; quiere lograr que su precio justo sea conocido y respetado en todo el valle
+    - Salvine Hellbrek, exploradora (mujer, 37 años): lleva un lugar
+      La Brújula Fiel
+      tiene un cuenco de dulces en el mostrador y los cuenta por la noche; quiere conservar a un cliente fiel que hable de la tienda a todos sus amigos
+    - Halvar Dalmoor, trampero (hombre, 43 años): líder informal
+      es tímido con los recién llegados una estación, y luego no los suelta; quiere hacer malabares con cinco bolas sin que se caiga ninguna
+    - Odelle Garrimar, maestra artesana (mujer, 56 años): líder informal
+      cuenta un cuento de la cacería salvaje en cada ocasión, por alegre que sea; quiere perderse en el bosque una hora a propósito
+    - Emelin Vorlane, escribana pública (mujer, 28 años): líder informal
+      no empieza a comer hasta que alguien más ha empezado; quiere dar una primera lección que sea también una buena risa
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Nordrake (corriente)
+        Vidal Nordrake, 45: cabeza de familia
+        Elsbet Nordrake, 41: esposa
+    - Vorlane (corriente)
+        Anessa Vorlane, 55: cabeza de familia
+        Emelin Vorlane, 28: hija
+    - Gorsten (pobre)
+        Tarvin Gorsten, 35: cabeza de familia
+        Arlen Gorsten, 13: hija
+    - Garrimar (artesana)
+        Derric Garrimar, 59: cabeza de familia
+        Odelle Garrimar, 56: esposa
+        Eldric Garrimar, 35: hijo
+    - Hellbrek (mercantil)
+        Salvine Hellbrek, 37: cabeza de familia
+        Belmar Hellbrek, 32: esposo
+    - Dalmoor (corriente)
+        Halvar Dalmoor, 43: cabeza de familia
+        Rahel Dalmoor, 42: esposa
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - Los Rastreadores de la Nieve (liga de cazadores y tramperos; influencia 2 de 5): dirige Halvar Dalmoor
+      Objetivo: celebrar cada año una fiesta de caza que reúna a todas las familias
+    - El Hogar Gris (círculo de allegados; influencia 4 de 5): dirige Vidal Nordrake
+      Miembros: Odelle Garrimar, Emelin Vorlane, Tarvin Gorsten
+      Objetivo: averiguar qué dicen los visitantes cuando creen que el servicio es sordo
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Viejo rencor: El Hogar Gris - Los Rastreadores de la Nieve
+    - Rivalidad: Anessa Vorlane - Salvine Hellbrek
+    - Lealtad: Vidal Nordrake > Emelin Vorlane
+    - Rivalidad: Odelle Garrimar - Tarvin Gorsten
+    - Rivalidad: Salvine Hellbrek - Tarvin Gorsten
+    - Deuda: Halvar Dalmoor > Vidal Nordrake
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Villa: Yorlborough
+
+UBICACIÓN: Costa
+ANTIGÜEDAD: Consolidada
+ESPECIALIDAD: Mixta - Economía equilibrada
+
+Esta villa, de tamaño muy grande, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.
+
+COMUNIDAD:
+- Afluencia de visitantes: Muy baja - Visitas escasas
+- Demografía: Mayormente homogénea
+- Densidad de población: Densa
+- Liderazgo: Líder electo
+- Fuerzas del orden: Milicia
+- Delincuencia: Muy alta
+- Riqueza: Media
+- Actitud: Antipática
+
+ESTABLECIMIENTOS:
+Tiendas: curandero, calderero, carpintero, carnicero, panadero, taberna, tejedor, posada, artesano del cuero, joyero, alquimista, herrero, fabricante de armaduras, cantero, establos, banco, sastre, escriba, alfarero
+Servicios: curandero, guías, establos
+Lugares de culto: altar
+
+LUGARES DESTACADOS:
+No hay que dejar de ver La Carreta Tardía, una posada. El hogar nunca se enciende dos veces al día con la misma llama: al mediodía quien lleva la posada la apaga y la vuelve a prender con una candela nueva. Una vez se ofreció alojamiento aquí como premio de un concurso de acertijos, y quien ganó se quedó tanto tiempo que el acertijo pasó a ser cuándo se marcharía.
+
+Otro lugar que conviene conocer es La Brújula Fiel, una casa de guías. Las salidas se anuncian con una bandera en el tejado: blanca si hace buen tiempo, gris si hay dudas y roja si no hay salida. Un cortejo de fiesta contrató toda la casa para que los guiara a la ceremonia y los guiaron tan bien que llegaron con un año de retraso.
+
+Otro lugar de culto es el Altar de las Siete Campanas. Los visitantes tocan la piedra con dos dedos y luego se los llevan a los labios, un gesto tan antiguo que nadie sabe qué significa. Corre el rumor de que una moneda dejada aquí a medianoche se devuelve convertida en algo que quien la dejó necesita más.
+
+GENTE:
+Vidal Nordrake (45) es el alcalde que responde de Yorlborough. Es, sobre todo, alguien que contesta a una pregunta con la misma pregunta, pero más despacio. La familia Nordrake, gente corriente, es la suya, y bajo su techo tiene a su esposa. Vive con la esperanza de poder pasar un rebaño por un vado crecido sin perder una sola res.
+
+Anessa Vorlane ha visto pasar 55 inviernos y mantiene el orden en Yorlborough como jefa de la leva. De ella se dice que cuenta las puertas de cada calle, por una costumbre que ya ha salvado una vida. Ha decidido llevar máscara en el baile de invierno y que nadie la reconozca. Es de los Vorlane, gente corriente. Vive con una hija de 28 años.
+
+Conviene preguntar por Tarvin Gorsten, un hombre de unos treinta y cinco, que dirige el culto del Altar de las Siete Campanas como sacristán. Es de la familia Gorsten, gente de pocos recursos, y comparte casa con una hija de 13 años. Daría lo que fuera por hacer la fiesta del año tan alegre que nadie recuerde el frío. Dicen que habla a los asustados y a los encantados en el mismo tono.
+
+Derric Garrimar tiene 59 años y es administrador y lleva La Carreta Tardía. Su hogar lo comparte con su esposa y un hijo de 35 años. Los Garrimar son gente de oficio. Quien lo conoce nota que reconoce el origen de cualquier tela, especia o madera con un olfateo. Más que nada, quiere lograr que su precio justo sea conocido y respetado en todo el valle.
+
+A los 37 años, Salvine Hellbrek trabaja como exploradora en La Brújula Fiel. Nada le gustaría más que conservar a un cliente fiel que hable de la tienda a todos sus amigos. Vive con su esposo, dentro de la familia Hellbrek, mercaderes. Es alguien que tiene un cuenco de dulces en el mostrador y los cuenta por la noche.
+
+Entre quienes cuentan aquí está Halvar Dalmoor, de 43 años, que no ejerce cargo oficial en Yorlborough, aunque, como trampero, a menudo le piden consejo. Es tímido con los recién llegados una estación, y luego no los suelta. Los Dalmoor, su familia, son gente corriente. En su casa tiene a su esposa. Aspira a hacer malabares con cinco bolas sin que se caiga ninguna.
+
+Aquí vive Odelle Garrimar, de 56 años, que no ocupa ningún cargo en Yorlborough, pero, como maestra artesana, es a quien todos acuden. Es la esposa de Derric Garrimar, cabeza de la familia Garrimar. Tarde o temprano pretende perderse en el bosque una hora a propósito. Enseguida se aprende que cuenta un cuento de la cacería salvaje en cada ocasión, por alegre que sea.
+
+Emelin Vorlane, una mujer joven, no tiene rango en Yorlborough, pero, como escribana pública, se le hace caso igualmente. Anhela dar una primera lección que sea también una buena risa. Hay algo que conviene saber: no empieza a comer hasta que alguien más ha empezado. Es la hija de Anessa Vorlane, cabeza de la familia Vorlane.
+
+FACCIONES:
+Al frente de Los Rastreadores de la Nieve, una liga de cazadores y tramperos, está Halvar Dalmoor, trampero. Su meta es celebrar cada año una fiesta de caza que reúna a todas las familias. Se hace oír, aunque sin alzar mucho la voz. El Hogar Gris y Los Rastreadores de la Nieve no se sientan a la misma mesa desde que una boda entre sus familias acabó a golpes.
+
+Vidal Nordrake, alcalde, dirige El Hogar Gris, un círculo de allegados. Puede contar con Odelle Garrimar, Emelin Vorlane y Tarvin Gorsten. Es difícil sacar adelante algo en su contra. A las claras, intenta averiguar qué dicen los visitantes cuando creen que el servicio es sordo.
+
+Hay lazos entre vecinos que todo el mundo conoce. Dos personas distintas nombraron a Anessa Vorlane y a Salvine Hellbrek para un mismo puesto, y ninguna de las dos cede. Vidal Nordrake se ha ofrecido para cada tarea que Emelin Vorlane no quería encargar. Odelle Garrimar y Tarvin Gorsten no se dirigen la palabra desde una disputa sobre a quién le tocaba cuidar la lámpara de la fiesta. Salvine Hellbrek y Tarvin Gorsten juran cada cual que la medida de la otra persona es corta, y se ha llamado dos veces al pesador. Halvar Dalmoor vendió un campo que era a medias de Vidal Nordrake y le debe la parte que le correspondía.
+
+RUMORES:
+1. Un joven guía presume de conocer un camino que nadie más conoce, y varios viajeros lo han contratado.
+2. Un viajero pagó una habitación en La Carreta Tardía con un anillo demasiado fino para su ropa, y no se le ha vuelto a ver.
+3. Vidal Nordrake ha recibido ofertas de fuera y las rechaza una tras otra por no dejar a Emelin Vorlane.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. El camino existe, pero cruza terreno privado, y el dueño ha empezado a poner trampas. El joven ha tenido suerte hasta ahora. El dueño es un solitario que no atiende a súplicas, pero puede dejarse convencer con una buena oferta por un derecho de paso.
+2. El anillo se lo quitó a un heredero ahogado y el viajero es un impostor que ha huido para evitar que lo desenmascaren. La familia del heredero verdadero busca el anillo y pagará con largueza. El rastro del impostor lleva por el camino del este.
+3. Van tres ofertas, la última de alguien que sabe muy bien a quién dirigirse. Vidal Nordrake no se lo ha contado a Emelin Vorlane. Si Emelin Vorlane se entera, se emocionará; si la otra parte descubre que el precio no es el dinero, lo encontrará.
+
+SECRETOS:
+- Vidal Nordrake (alcalde): Tiene un doble que ocupa su lugar en ciertos actos, y nadie lo sabe.
+- Anessa Vorlane (jefa de la leva): Salvó una vez a un viajero rico de unos ladrones y recibió como premio una promesa, y la promesa ya vence.
+- Tarvin Gorsten (sacristán): Aceptó un regalo de una persona que lo había robado, y no ha dicho de dónde vino.
+- Derric Garrimar (administrador): Arruinó una vez a un socio con una cláusula que este no entendió, y le envió un regalo por la fiesta.
+- Salvine Hellbrek (exploradora): Es una imitadora nata y de noche toma la voz de un vecino, solo para oír las respuestas.
+- Halvar Dalmoor (trampero): Dibujó una vez un escudo de armas exacto de una casa que nunca lo ha perdonado.
+- Odelle Garrimar (maestra artesana): Ha aceptado una obra muy por encima de su habilidad y la aprende en secreto sobre la marcha.
+- Emelin Vorlane (escribana pública): Se arranca las cejas una a una en la oscuridad, y disimula los huecos con el flequillo.
+
+FACCIONES EN ACCIÓN:
+- La Puesta Callada (oculta: un círculo de apostadores), dirigida por Derric Garrimar. Quiere mantener un pequeño altar de la suerte con una vela que no se apague nunca. Actúa guardando dos juegos de dados, uno honrado y otro no. Influencia 1 de 5.
+- Los Rastreadores de la Nieve: actúa curando la carne para los meses flacos y repartiéndola. Influencia 2 de 5.
+- La Rata Fiel (oculta: una banda criminal), dirigida por Salvine Hellbrek. Quiere cavar un túnel entre dos sótanos para mover mercancía sin ser vistos. Actúa haciéndose pasar por una causa perdida hasta el día en que ataca. Influencia 5 de 5.
+- Los Acarreadores del Anochecer (oculta: una red de contrabandistas), dirigida por Anessa Vorlane. Quiere hundir la carreta de una red rival antes de que llegue al pueblo. Actúa usando dobles fondos en carros, arcones y ataúdes. Influencia 2 de 5.
+- El Hogar Gris: actúa sirviendo la cena que conviene a quien se quiere halagar. Influencia 4 de 5.
+
+RELACIONES SECRETAS:
+- Alianza: La Puesta Callada envía a sus miembros más jóvenes a aprender con Los Rastreadores de la Nieve, y Los Rastreadores de la Nieve envía a los suyos a aprender con La Puesta Callada.
+- Viejo rencor: Los Acarreadores del Anochecer y La Rata Fiel se pelearon por un rebaño perdido que nunca apareció.
+- Chantaje: Derric Garrimar sabe lo que hizo Halvar Dalmoor una noche de hace años y se lo recuerda cada vez que necesita un favor.
+- Chantaje: Tarvin Gorsten guarda la página de cuentas que muestra que a Derric Garrimar le pagaba un rival.
+- Deuda: La Puesta Callada prometió que el camino sería seguro para los carros de Los Acarreadores del Anochecer, y Los Acarreadores del Anochecer aún reclama el precio de lo perdido.
+- Viejo rencor: Quienes fundaron La Rata Fiel y Los Rastreadores de la Nieve se enemistaron, y la enemistad les ha sobrevivido.
+
+==========================================================================================
