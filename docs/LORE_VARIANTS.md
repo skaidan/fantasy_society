@@ -14,7 +14,10 @@ two parts: content version 5 has many more relation reasons (see "Step 4a result
 content version 6 has many more faction goals and methods (see "Step 4b results" below), and
 content version 7 has many more reasons why a head of household lives alone (see "Step 4c results"
 below). Step 5, content version 8 with many more traits and stories of the notable places, is done
-too (see "Step 5 results"). The numbers in
+too (see "Step 5 results"), and so are step 6 (content version 9, "Step 6 results"), many more
+factions (content version 10, "Factions results") and step 7 (content
+version 11, with many more professions and three phrases for every label of the village, trading
+post and fortification texts, "Step 7 results"). The numbers in
 sections 1 to 4 describe **version 1** (`--content 1`), which is the first release's lore and which
 the script still gives byte for byte.
 
@@ -360,6 +363,7 @@ script and updates the numbers here):
    paragraph, the place openings; this needs the version, because it changes the text of every
    old seed. **Done** in content version 9: see "Step 6 results". Many more factions and kinds of faction: content version 10, see "Factions results".
 7. Professions, and the label prose of the fortification, village and other generators.
+   **Done** in content version 11: see "Step 7 results".
 8. Districts and the world and map sentences.
 9. Ties between towns.
 10. Names, last.
@@ -715,6 +719,44 @@ settlements stays small because there are twice as many factions per settlement.
 `--content 9` give byte for byte what they gave before (1200 settlements as data and 1728 texts as the
 full text, in both languages, with and without the players' view, for each version, against the
 branch of version 9).
+
+### Step 7 results (content version 11, the professions and the label prose)
+
+Until version 10 a person had one of 137 professions (counted before the people of version 10 joined, by masculine form in 150 seeds of
+every settlement type, villages with their census: 27351 people), and most roles had one profession
+(the keeper of a smithy was always a smith), while every label of the tables of the village,
+trading post and fortification texts had one phrase. Version 11 changes both.
+
+* **Professions.** The weighted pools of `society_work` grow by appending, with `added(11, ...)`:
+  52 jobs of the work of a place (4 to 6 a location, each in the location that says so: no coast job
+  inland, no ferry job away from a river), 18 of what a village produces (3 to 4 a specialty), 30
+  crafts, 12 trades of merchants, 5 of the nobles, 11 of the poor, 8 of the common folk and 9 of the
+  young. The roles that had one profession get a list of others in `society_prof_more`: 187 for the
+  keepers of 61 kinds of shop, service and place (3 or 4 each), 50 for the heads of worship, 54 for
+  the law (18 labels), 85 for the leadership of 33 forms of government, and 5 for the officers of a
+  fortification; the old profession stays one of the options. A person's profession is
+  `alternative(old, alts, key)`, a stable hash of the settlement (seed and name), the slot and the
+  person (`content.stable_pick`, no random stream): the dice of the society are the same, so names,
+  ages and families of a seed do not move (a test checks it). Everything is in both genders and both
+  languages, and the Spanish feminine forms are checked by a test.
+* **The label prose.** Each label of the 26 tables of `prose_en` and `prose_es` (110 English and
+  130 Spanish labels; the Spanish fortification features and provisions have no English table) has
+  its old phrase and two more that fill the same slot with the same meaning: 220 new English and 260
+  new Spanish phrases, in `prose_more.py`, one `Label | English || Español` line each. From version
+  11 the phrase is one of the three, by a stable hash of the settlement and the table, so one table
+  uses one position in a settlement for every label and in both languages (the Spanish
+  fortification names a shop that is also a service once, and a test checks it).
+
+The same mixed run (150 seeds of each of the 6 types, villages with their census, 27351 people), by
+masculine form of the profession:
+
+| | Distinct professions, v10 | v11 | Most common, v10 | v11 |
+|---|---:|---:|---:|---:|
+| People and census | 137 | 502 | farmer, 10.4% | retired, 5.0% |
+
+Versions 1 to 10 give byte for byte what they gave before (4800 settlements as data and 4176 as the
+full text, in both languages, with and without the players' view, for each version, against
+the branch of version 10).
 
 ## What was not measured
 

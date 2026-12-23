@@ -7,7 +7,7 @@ and the players.
 from collections import Counter
 from functools import cache
 
-from . import society_roles, society_work
+from . import society_prof_more, society_roles, society_work
 from .i18n import Language, district_name
 from .models import Settlement
 from .report import Fields, Item, Items, Section
@@ -42,7 +42,7 @@ def _walk(value, found: set) -> None:
 def _generic() -> dict[str, tuple[str, str]]:
     """English name of an occupation (either gender) -> its masculine English and Spanish."""
     found: set = set()
-    for module in (society_roles, society_work):
+    for module in (society_roles, society_prof_more, society_work):
         for value in vars(module).values():
             _walk(value, found)
     table: dict[str, tuple[str, str]] = {}

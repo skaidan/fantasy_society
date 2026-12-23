@@ -4,7 +4,7 @@ The goldens of version 1 (every other golden of the suite) were written before v
 and are generated with content 1, so that they prove version 1 does not move. Those of
 ``snapshots/content2`` are generated with content 2 and prove that version 2 does not move once
 version 3 exists; those of ``snapshots/content3`` cover what version 3 adds (the people's traits,
-wants and secrets); those of ``snapshots/content4`` cover version 4 (the general rumours); those of ``snapshots/content5`` cover version 5 (the reasons of the relations); those of ``snapshots/content6`` cover version 6 (the goals and methods of the factions); those of ``snapshots/content7`` cover version 7 (why the head of a household lives alone); those of ``snapshots/content8`` cover version 8 (the notable places); those of ``snapshots/content9`` cover version 9 (the frames in the order of each settlement); those of ``snapshots/content10`` cover version 10 (many more factions and kinds, no moderate wealth in the text). Rewrite them on purpose with UPDATE_SNAPSHOTS=1, and never the older sets.
+wants and secrets); those of ``snapshots/content4`` cover version 4 (the general rumours); those of ``snapshots/content5`` cover version 5 (the reasons of the relations); those of ``snapshots/content6`` cover version 6 (the goals and methods of the factions); those of ``snapshots/content7`` cover version 7 (why the head of a household lives alone); those of ``snapshots/content8`` cover version 8 (the notable places); those of ``snapshots/content9`` cover version 9 (the frames in the order of each settlement); those of ``snapshots/content10`` cover version 10 (many more factions and kinds, no moderate wealth in the text); those of ``snapshots/content11`` cover version 11 (the professions and the label prose). Rewrite them on purpose with UPDATE_SNAPSHOTS=1, and never the older sets.
 """
 
 from pathlib import Path
@@ -26,6 +26,7 @@ GOLDEN_DIR_7 = Path(__file__).parent / "snapshots" / "content7"
 GOLDEN_DIR_8 = Path(__file__).parent / "snapshots" / "content8"
 GOLDEN_DIR_9 = Path(__file__).parent / "snapshots" / "content9"
 GOLDEN_DIR_10 = Path(__file__).parent / "snapshots" / "content10"
+GOLDEN_DIR_11 = Path(__file__).parent / "snapshots" / "content11"
 CASES = [
     (SettlementType.VILLA, 19773),
     (SettlementType.CITY, 85320),
@@ -218,4 +219,25 @@ def test_content_ten_faction_goldens(stype, seed, language):
     suffix = "" if language is Language.EN else ".es"
     check_golden(
         GOLDEN_DIR_10 / f"{stype.value}_{seed}{suffix}.txt", settlement_full(settlement, language)
+    )
+
+
+# Settlements whose people and whose label prose show what version 11 adds
+CASES_11 = [
+    (SettlementType.TRADING_POST, 11002),
+    (SettlementType.VILLAGE, 11001),
+    (SettlementType.FORTIFICATION, 11003),
+    (SettlementType.VILLA, 11004),
+    (SettlementType.CITY, 11005),
+]
+
+
+@pytest.mark.parametrize("language", list(Language))
+@pytest.mark.parametrize(("stype", "seed"), CASES_11)
+def test_content_eleven_profession_and_prose_goldens(stype, seed, language):
+    settlement = SYSTEM.generate_settlement(stype, seed=seed, content=11)
+    assert settlement.content == 11
+    suffix = "" if language is Language.EN else ".es"
+    check_golden(
+        GOLDEN_DIR_11 / f"{stype.value}_{seed}{suffix}.txt", settlement_full(settlement, language)
     )

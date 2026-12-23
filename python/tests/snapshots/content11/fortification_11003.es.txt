@@ -1,0 +1,188 @@
+==========================================================================================
+                                   ENCLAVE: Raeldguard
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Fortificación
+  Semilla:                   11003
+  Contenido:                 11
+  Ubicación:                 Paso del río
+  Tamaño:                    Descomunal
+  Antigüedad:                Consolidada
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Defensa de recursos
+  Afluencia de visitantes:   Muy baja - Acceso restringido
+  Estado:                    Pobre
+  Tipo de fortificación:     Castillo
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Densidad de población:     Militar - Disciplinada
+  Liderazgo:                 Comandante militar
+  Actitud:                   Tensa
+  Delincuencia:              Moderada - Algo de delincuencia menor
+  Riqueza:                   Excelente - Recursos abundantes
+
+INFORMACIÓN MILITAR
+------------------------------------------------------------------------------------------
+  Tamaño de la guarnición:   Enorme
+  Soldados:                  506
+  Propósito:                 Puesto avanzado
+  Moral:                     Buena
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (2):
+    - Herborista
+    - Forjador de armas
+
+  Servicios (5):
+    - Taberna
+    - Armero
+    - Intendente
+    - Curandero
+    - Herrero
+
+  Lugares de culto (2):
+    - Capilla
+    - Santuario
+
+  Instalaciones militares (7):
+    - Cuarteles
+    - Armería
+    - Campos de entrenamiento
+    - Atalayas
+    - Murallas
+    - Puertas
+    - Establos
+
+  Instalaciones de apoyo (3):
+    - Almacén de suministros
+    - Enfermería
+    - Cocina
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Llama Roja (Armero)
+      En el patio hay un yunque más viejo que el edificio, y a los niños los retan a levantar su cadena oxidada.
+      Alguien que vivía de lo ajeno encargó un juego de ganzúas y dio de propina la promesa de no robar jamás aquí, y la ha cumplido con cierto alarde.
+    - Santuario de la Estrella Fiel (Santuario)
+      Cada alba se esparce un puñado de grano por el suelo, y los pájaros que lo comen no huyen al pasar la gente.
+      Se dice que el santuario fue regalo de una divinidad que perdió una apuesta y que aún acude cada aniversario a ver si se ha saldado.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Marsia Calmar, comandante del fuerte (mujer, 50 años): gobierna
+      canta a solas durante las guardias nocturnas, muy bajito, a las estrellas; quiere jugar una mano de cartas perfecta
+    - Valdra Parrimar, ingeniera de asedio (mujer, 49 años): oficial a las órdenes del mando
+      le desagradan el colchón de plumas, la silla blanda y el discurso largo; quiere encontrar una moneda rara al fondo de una bolsa
+    - Brisen Hornbrek, campanero (hombre, 38 años): dirige el culto
+      deja que la vela se consuma hasta el cabo antes de abrir las puertas; quiere pasar un invierno sin que ningún trabajo salga mal
+    - Irena Parrimar, forjadora de placas (mujer, 32 años): lleva un lugar
+      La Llama Roja
+      se empeña en abrir todas las ventanas al primer indicio de riña; quiere oír una canción de un país que no ha visitado
+    - Erlan Parrimar, ermitaño (hombre, 48 años): lleva un lugar
+      El Santuario de la Estrella Fiel
+      sonríe solo con el lado izquierdo de la boca; quiere pasar una temporada entera sin resfriarse
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Calmar (corriente)
+        Marsia Calmar, 50: cabeza de familia
+        Dorrel Calmar, 75: padre
+    - Parrimar (corriente)
+        Valdra Parrimar, 49: cabeza de familia
+        Erlan Parrimar, 48: esposo
+        Fenna Parrimar, 67: madre
+        Irena Parrimar, 32: hija
+    - Hornbrek (noble)
+        Brisen Hornbrek, 38: cabeza de familia
+        Enora Hornbrek, 36: esposa
+        Dalmar Hornbrek, 58: padre
+        Garrel Hornbrek, 3: hijo
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Rosa Vieja (casa noble; influencia 3 de 5): dirige Brisen Hornbrek
+      Objetivo: cerrar los caminos comunes que cruzan las tierras de la casa
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Alianza: Brisen Hornbrek - Valdra Parrimar
+    - Viejo rencor: Irena Parrimar - Marsia Calmar
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Fortificación: Raeldguard - Inmenso baluarte de poder de larga existencia
+
+UBICACIÓN: Paso del río
+
+Esta fortificación, de tipo castillo y de larga existencia, funciona como un puesto avanzado remoto. Su guarnición, inmensa y compuesta por 506 soldados, vela por el orden y la seguridad a las órdenes de un comandante militar. Por dentro se vive como en una comunidad militar de férrea disciplina. En el día a día se dedica a proteger los recursos.
+
+ESTADO ESTRUCTURAL:
+La fortificación está en mal estado y muestra daños visibles. Actualmente, la moral de las tropas acuarteladas es sólida.
+
+POSICIÓN TÁCTICA:
+Su relación con los vecinos es incómoda y tirante. El acceso está muy restringido: apenas se deja entrar a nadie.
+
+ORDEN Y RECURSOS:
+Dentro de las filas ocurren pequeñas faltas. Sus recursos son abundantes.
+
+INFRAESTRUCTURA MILITAR:
+Entre sus instalaciones clave figuran los cuarteles, la armería, los campos de entrenamiento, las atalayas, las murallas, las puertas y los establos, pensadas para las operaciones defensivas, además del almacén de suministros, la enfermería y la cocina como apoyo a la guarnición.
+
+SERVICIOS Y COMODIDADES:
+La guarnición cubre sus necesidades básicas con el mesón, el maestro armero, el despensero, el curandero de la tropa y el forjador de hierro. El comercio dentro de sus muros corre a cargo del conocedor de hierbas y el espadero. Para el consuelo espiritual de la tropa hay un oratorio y un altar sagrado.
+
+LUGARES DESTACADOS:
+La Llama Roja es un nombre que conviene conocer: un taller de armero. En el patio hay un yunque más viejo que el edificio, y a los niños los retan a levantar su cadena oxidada. Alguien que vivía de lo ajeno encargó un juego de ganzúas y dio de propina la promesa de no robar jamás aquí, y la ha cumplido con cierto alarde.
+
+Tampoco hay que olvidar el Santuario de la Estrella Fiel. Cada alba se esparce un puñado de grano por el suelo, y los pájaros que lo comen no huyen al pasar la gente. Se dice que el santuario fue regalo de una divinidad que perdió una apuesta y que aún acude cada aniversario a ver si se ha saldado.
+
+GENTE:
+Marsia Calmar es una mujer de cincuenta y pocos, y es la comandante del fuerte que gobierna Raeldguard. Nació en la familia Calmar, gente corriente, y vive con su padre. Es esa clase de persona que canta a solas durante las guardias nocturnas, muy bajito, a las estrellas. Busca la manera de jugar una mano de cartas perfecta.
+
+Valdra Parrimar trabaja como ingeniera de asedio bajo quienes mandan en Raeldguard. Tiene 49 años. De ella se dice que le desagradan el colchón de plumas, la silla blanda y el discurso largo. Es cabeza de la familia Parrimar, gente corriente, y tiene a su esposo, su madre y una hija de 32 años en casa. Se ha propuesto encontrar una moneda rara al fondo de una bolsa.
+
+Brisen Hornbrek (38) guía el culto de Raeldguard como campanero. Quiere pasar un invierno sin que ningún trabajo salga mal. La familia Hornbrek, de sangre noble, es la suya, y bajo su techo tiene a su esposa, su padre y un hijo de 3 años. Es difícil no darse cuenta de que deja que la vela se consuma hasta el cabo antes de abrir las puertas.
+
+Irena Parrimar pasa sus días en La Llama Roja como forjadora de placas. Es una mujer de treinta y pocos. Es, sobre todo, alguien que se empeña en abrir todas las ventanas al primer indicio de riña. Anhela oír una canción de un país que no ha visitado. Es la hija de Valdra Parrimar, cabeza de la familia Parrimar.
+
+Erlan Parrimar ha visto pasar 48 inviernos y mantiene el Santuario de la Estrella Fiel. Daría lo que fuera por pasar una temporada entera sin resfriarse. Dicen que sonríe solo con el lado izquierdo de la boca. Es el esposo de Valdra Parrimar, cabeza de la familia Parrimar.
+
+FACCIONES:
+Al frente de La Rosa Vieja, una casa noble, está Brisen Hornbrek, campanero. Se pide su opinión más a menudo de lo que se la ignora. Estos días se afana en cerrar los caminos comunes que cruzan las tierras de la casa.
+
+Hay lazos entre vecinos que todo el mundo conoce. Brisen Hornbrek y Valdra Parrimar recogieron a la luz de la luna las últimas gavillas de un vecino, y el único pago fueron las gracias. Irena Parrimar y Marsia Calmar formaron parte del mismo jurado, y Marsia Calmar lo inclinó en contra de la familia de Irena Parrimar.
+
+RESUMEN:
+En resumen, esta fortificación de tipo castillo es una instalación militar importante que sobrelleva circunstancias manejables.
+
+RUMORES:
+1. Una fila de niños sigue a un carro hasta la puerta de La Llama Roja cada semana, y a cada niño se le da un clavo para guardar.
+2. Los pueblos vecinos han dejado de vender al fuerte y venden a un forastero que paga el doble.
+3. Cuando llaman a Brisen Hornbrek a dar cuentas de algo, Valdra Parrimar siempre está sentada en primera fila.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. Los clavos son fichas de un juego que dirige un tonelero que premia las buenas acciones, y los niños los cambian por golosinas. Es inofensivo, pero un rival ha empezado a repartir clavos más baratos y roba la simpatía de los niños. Un arreglo justo lo zanjaría.
+2. El forastero acumula provisiones para una fuerza que piensa asediar el fuerte, y ha advertido a los vecinos de que dejen de comerciar con él. Unos tienen miedo, otros cobran. Se les puede volver a ganar, o destruir los almacenes del forastero antes de que el asedio esté listo.
+3. En parte. Valdra Parrimar va a escuchar, no a defender: recoge cada palabra de Brisen Hornbrek para que luego nadie pueda tergiversarla. Brisen Hornbrek lo agradece y no sabe que Valdra Parrimar lo anota todo. Si esas notas las lee quien no debe, probarán la alianza y bastante más.
+
+SECRETOS:
+- Marsia Calmar (comandante del fuerte): Compra a crédito cosas que no necesita y las esconde.
+- Valdra Parrimar (ingeniera de asedio): Nunca ha librado una batalla de verdad y ha tomado prestadas las historias de otros.
+- Brisen Hornbrek (campanero): Tiene una aversión irracional al amarillo que empezó con un solo verano malo.
+- Irena Parrimar (forjadora de placas): Pone la peor fruta al fondo de cada cesta y la mejor encima, y lo hace desde hace veinte años.
+- Erlan Parrimar (ermitaño): Mintió una vez a los fieles por su propio bien.
+
+FACCIONES EN ACCIÓN:
+- La Rosa Vieja: actúa enviando regalos a cada boda y a cada entierro. Influencia 3 de 5.
+
+RELACIONES SECRETAS:
+- Alianza: La Rosa Vieja ha nombrado a Marsia Calmar miembro de honor, con banda y sin cuotas.
+- Alianza: Erlan Parrimar y Marsia Calmar son las únicas personas que recuerdan cómo se hacía la fiesta antigua, y cada año se la enseñan a los jóvenes.
+
+==========================================================================================

@@ -1,0 +1,195 @@
+==========================================================================================
+                                  SETTLEMENT: Balestand
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                TRADING_POST
+  Seed:                11002
+  Content:             11
+  Location:            Swamp - Stagnant waters
+  Size:                Huge
+  Age:                 Old
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Unscrupulous contractors - Mercenaries
+  Visitor Flow:        Clusters - Regular visitors
+  Condition:           Decent
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Two races - 60/40
+  Population:          Congested
+  Leadership:          Oligarchy - Multiple rulers
+  Law Enforcement:     Small guard
+  Attitude:            Neutral - Distant but can be pleasant
+  Crime Rate:          Average crime
+  Wealth:              Impoverished
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (15):
+    - Tailor
+    - Armor Smith
+    - Tavern
+    - Weaver
+    - Baker
+    - Butcher
+    - Herbalist
+    - Bank
+    - Jeweler
+    - Mage's Tower
+    - Leatherworker
+    - Blacksmith
+    - Mason
+    - Scribe
+    - Alchemist
+
+  Services (4):
+    - Moneylender
+    - Guides
+    - Stables
+    - Inn
+
+  Worship Places (2):
+    - Shrine
+    - Cult Location
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Open Needle (Herbalist)
+      A kettle always murmurs on the stove, and the keeper refills it with a different herb each hour.
+      Some say the pestle was carved from a tree struck by lightning, and that it mashes only what the keeper wishes to heal.
+    - The Early Mare (Stables)
+      The ostler knows each animal by its footfall alone and calls its name before it comes through the gate.
+      A famous horse-thief is said to have broken in once, found the horses so well kept that he stayed a week to work, and left an apology.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Danvel Orrimar, oligarch (man, 44 years): sits on the council
+      quotes the sayings of an old teacher no one else remembers; wants to see the great comet that the old almanacs promised
+    - Maelis Stenmoor, patrician (woman, 61 years): sits on the council
+      dislikes the smell of fish, though she lives by the water; wants to go a whole year without owing a favour to anyone
+    - Jorel Denholt, patrician (man, 70 years): sits on the council
+      likes to be told the weather by the newest servant and believes it; wants to keep a bargain made with something that lives in the wood
+    - Casmira Gerrane, oligarch (woman, 69 years): sits on the council
+      sets up the board and never finishes a game; wants to find out which friends are friends of the office alone
+    - Galenne Denholt, gate captain (woman, 52 years): keeps order
+      has a way of standing in a doorway that makes it seem narrower; wants to own one outfit that is good enough for any occasion
+    - Brisen Stenmoor, hermit (man, 64 years): leads worship
+      carries a small bowl for collecting rain and offers it to the sick; wants to give a sermon so short that nobody has time to fall asleep
+    - Halvar Denholt, apothecary (man, 46 years): runs a place
+      The Open Needle
+      keeps a hen indoors, calls it "the lodger" and defends its rights; wants to sell a team of horses to somebody who will love them
+    - Norvane Delmore, stable master (woman, 23 years): runs a place
+      The Early Mare
+      raises a price and sighs deeply when it is paid; wants to reach a faraway land of which the stories say too much
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Orrimar (common)
+        Danvel Orrimar, 44: head of the family
+        Isarn Orrimar, 21: son
+    - Stenmoor (common)
+        Maelis Stenmoor, 61: head of the family
+        Brisen Stenmoor, 64: husband
+        Hilmar Stenmoor, 30: son
+        Yselda Stenmoor, 29: daughter
+        Alenne Stenmoor, 16: daughter
+    - Denholt (common)
+        Jorel Denholt, 70: head of the family
+        Elsbet Denholt, 68: wife
+        Galenne Denholt, 52: daughter
+        Halvar Denholt, 46: son
+    - Gerrane (common)
+        Casmira Gerrane, 69: head of the family
+        Berit Gerrane, 48: daughter
+    - Delmore (common)
+        Norvane Delmore, 23: head of the family
+        Sorrel Delmore, 18: sister
+
+MODIFIERS
+------------------------------------------------------------------------------------------
+  visitor_flow: +2
+  size: +5
+  crime: -1
+  wealth: +0
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Trading Post: Balestand
+
+LOCATION: Swamp - Stagnant waters
+AGE: Old
+SPECIALTY: Unscrupulous contractors - Mercenaries
+
+This huge trading post serves as a meeting place for travelers, and strangers arrive nearly every day.
+The settlement is clean and soberly decorated, and its people are distant, though they can be pleasant.
+
+POPULATION & GOVERNANCE:
+- Demographics: Two races - 60/40
+- Population Density: Congested
+- Leadership: Oligarchy - Multiple rulers
+- Law Enforcement: Small guard
+- Crime Rate: Average crime
+- Population Wealth: Impoverished
+
+ESTABLISHMENTS:
+Shops: Tailor, Armor Smith, Tavern, Weaver, Baker, Butcher, Herbalist, Bank, Jeweler, Mage's Tower, Leatherworker, Blacksmith, Mason, Scribe, Alchemist
+Services: Moneylender, Guides, Stables, Inn
+Worship: Shrine, Cult Location
+
+NOTABLE PLACES:
+Among the places to know is The Open Needle, an herbalist's shop. A kettle always murmurs on the stove, and the keeper refills it with a different herb each hour. Some say the pestle was carved from a tree struck by lightning, and that it mashes only what the keeper wishes to heal.
+
+The Early Mare is a stable, and worth a visit. The ostler knows each animal by its footfall alone and calls its name before it comes through the gate. A famous horse-thief is said to have broken in once, found the horses so well kept that he stayed a week to work, and left an apology.
+
+PEOPLE:
+Danvel Orrimar, a man in his mid-forties, is one of those who govern Balestand, as an oligarch. Everyone who deals with him learns that he quotes the sayings of an old teacher no one else remembers. He would like nothing better than to see the great comet that the old almanacs promised. He is the head of the Orrimar family, common folk, and has a 21-year-old son at home.
+
+Maelis Stenmoor has seen 61 winters, and counts among the rulers of Balestand as a patrician. Sooner or later, she intends to go a whole year without owing a favour to anyone. She comes of the Stenmoor family, common folk, and shares her table with her husband and three children. She is, above all, someone who dislikes the smell of fish, though she lives by the water.
+
+Jorel Denholt sits among the rulers of Balestand as a patrician, and is 70 years old. He is one of the Denholt family, common folk. He lives with his wife and two children. Those who meet him notice that he likes to be told the weather by the newest servant and believes it. More than anything, he wants to keep a bargain made with something that lives in the wood.
+
+Casmira Gerrane, aged 69, takes part in the government of Balestand as an oligarch. She keeps her home with a 48-year-old daughter. The Gerrane family are common folk. She dreams of the day she can find out which friends are friends of the office alone. One learns quickly that she sets up the board and never finishes a game.
+
+Galenne Denholt is a woman in her early fifties, and keeps the peace in Balestand as a gate captain. It is hard to miss that she has a way of standing in a doorway that makes it seem narrower. She is the daughter of Jorel Denholt, who heads the Denholt family. She wants to own one outfit that is good enough for any occasion.
+
+Among those who matter here is Brisen Stenmoor, 64, who leads the worship of Balestand as a hermit. Nobody doubts that he carries a small bowl for collecting rain and offers it to the sick. He is looking for a way to give a sermon so short that nobody has time to fall asleep. He is the husband of Maelis Stenmoor, who heads the Stenmoor family.
+
+Halvar Denholt runs The Open Needle as an apothecary. He is a man in his mid-forties. He is the son of Jorel Denholt, who heads the Denholt family. People say that he keeps a hen indoors, calls it "the lodger" and defends its rights. He lives in hope of being able to sell a team of horses to somebody who will love them.
+
+Norvane Delmore, 23, works as a stable master at The Early Mare. What she wants most is to reach a faraway land of which the stories say too much. She is the sort who raises a price and sighs deeply when it is paid. She shares a roof with her sister: the Delmore family, common folk.
+
+TIES:
+Some ties between neighbours are common knowledge. Maelis Stenmoor and Norvane Delmore faced the same charge before the court, and each waited at the door for the other's verdict. Brisen Stenmoor says Galenne Denholt sold a sick horse to a cousin of Brisen Stenmoor, and Galenne Denholt says the horse was sound. Jorel Denholt paid the damages of a tavern brawl that Danvel Orrimar started, and keeps the receipt.
+
+RUMOURS:
+1. A mare at The Early Mare has begun to refuse the saddle of everyone but one old woman who walks in only at dawn.
+2. They say the smith has taken an apprentice who is far too skilled for her age, and that she will not say who taught her.
+3. Casmira Gerrane has begun to hire others to do what she always did herself, so as not to be seen in certain places.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The old woman is the horse's former mistress, who sold it in poverty, and the horse remembers. The old woman comes secretly to ride at dawn. The new master is a hard man and would bar the way if it were known. A purchase by a kind person could end their separation.
+2. She was trained by an armourer of a noble house, who was dismissed, and she fled with her master's tools. The house wants her back. The smith has guessed and has said nothing. If the house sends an agent, the smith must choose.
+3. The places are those where Halvar Denholt goes. Casmira Gerrane pays more for the privilege of staying away than the work is worth. The hirelings are well placed to learn both sides of the feud, and not all of them are loyal.
+
+SECRETS:
+- Danvel Orrimar (oligarch): Took the office through a single vote that was cast dubiously, and knows who cast it.
+- Maelis Stenmoor (patrician): Has been receiving threats for months and says nothing, so as not to look weak.
+- Jorel Denholt (patrician): Has made a promise to an enemy that contradicts every public promise.
+- Casmira Gerrane (oligarch): Believes the community would be better off without her, and has been training a replacement.
+- Galenne Denholt (gate captain): Takes a rebuke meant for a friend and bears it without a word.
+- Brisen Stenmoor (hermit): Gave the wrong answer on purpose to spare a friend an unpleasant duty.
+- Halvar Denholt (apothecary): Uses ancient charms alongside medicine and is ashamed of it, or perhaps of the reverse.
+- Norvane Delmore (stable master): Keeps a cellar full of furniture that belongs to no one, left behind by lodgers who never came back.
+
+FACTIONS AT WORK:
+- The Silver Raven (hidden: a band of criminals), led by Norvane Delmore with Halvar Denholt. It wants to win the poor of one street away from the watch. It works by buying stolen goods at a fraction of their worth and reselling them far away. Influence 3 of 5.
+
+SECRET RELATIONS:
+- Old grudge: The Silver Raven still sings a song about Danvel Orrimar that is not kind.
+- Rivalry: Casmira Gerrane beat Halvar Denholt at the yearly games, and Halvar Denholt demands a rematch every year.
+
+==========================================================================================

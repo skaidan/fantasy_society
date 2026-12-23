@@ -1,0 +1,188 @@
+==========================================================================================
+                                  SETTLEMENT: Raeldguard
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                FORTIFICATION
+  Seed:                11003
+  Content:             11
+  Location:            River Crossing
+  Size:                Massive
+  Age:                 Established
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Resource defense
+  Visitor Flow:        Very Low - Restricted access
+  Condition:           Poor
+  Fortification Type:  Castle
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Population:          Military - Disciplined
+  Leadership:          Military Commander
+  Attitude:            Tense
+  Crime Rate:          Moderate - Some petty crime
+  Wealth:              Excellent - Abundant resources
+
+MILITARY INFORMATION
+------------------------------------------------------------------------------------------
+  Garrison Size:       Huge
+  Soldiers:            506
+  Purpose:             Outpost
+  Morale:              Good
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (2):
+    - Herbalist
+    - Weaponsmith
+
+  Services (5):
+    - Tavern
+    - Armorer
+    - Quartermaster
+    - Healer
+    - Blacksmith
+
+  Worship Places (2):
+    - Chapel
+    - Shrine
+
+  Military Features (7):
+    - Barracks
+    - Armory
+    - Training Grounds
+    - Watchtowers
+    - Walls
+    - Gates
+    - Stables
+
+  Support Features (3):
+    - Supply Store
+    - Infirmary
+    - Kitchen
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Red Flame (Armorer)
+      An anvil older than the building sits in the yard, and children are dared to lift its rusted chain.
+      A well-known thief commissioned a set of picks and tipped the smith with a promise never to steal here, and has kept to it with some ostentation.
+    - Shrine of the Faithful Star (Shrine)
+      A handful of grain is scattered on the ground each dawn, and the birds that eat it do not fly away when people pass.
+      Folk say the shrine was a gift from a god who had lost a wager and who still comes on the anniversary to see if the wager has been repaid.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Marsia Calmar, fort commander (woman, 50 years): rules
+      sings alone on night watches, very quietly, to the stars; wants to play one perfect hand of cards
+    - Valdra Parrimar, siege engineer (woman, 49 years): officer under the command
+      dislikes a feather bed, a soft chair and a long speech; wants to find a rare coin at the bottom of a purse
+    - Brisen Hornbrek, bell ringer (man, 38 years): leads worship
+      lets the candle burn to the stub before opening the doors; wants to get through one winter without a single job going wrong
+    - Irena Parrimar, plate smith (woman, 32 years): runs a place
+      The Red Flame
+      insists on opening every window at the first hint of a quarrel; wants to hear a song from a country she has never visited
+    - Erlan Parrimar, hermit (man, 48 years): runs a place
+      The Shrine of the Faithful Star
+      smiles only with the left side of his mouth; wants to go a whole season without catching a cold
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Calmar (common)
+        Marsia Calmar, 50: head of the family
+        Dorrel Calmar, 75: father
+    - Parrimar (common)
+        Valdra Parrimar, 49: head of the family
+        Erlan Parrimar, 48: husband
+        Fenna Parrimar, 67: mother
+        Irena Parrimar, 32: daughter
+    - Hornbrek (noble)
+        Brisen Hornbrek, 38: head of the family
+        Enora Hornbrek, 36: wife
+        Dalmar Hornbrek, 58: father
+        Garrel Hornbrek, 3: son
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Old Rose (noble house; influence 3 of 5): led by Brisen Hornbrek
+      Aim: close the common paths that cross the house's fields
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Alliance: Brisen Hornbrek - Valdra Parrimar
+    - Old grudge: Irena Parrimar - Marsia Calmar
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Fortification: Raeldguard - Well-founded looming citadel of power
+
+LOCATION: River Crossing
+
+This well-founded castle serves as a remote outpost. Its vast garrison of 506 soldiers maintains order and security led by a military commander. Inside, life runs like that of a well-drilled military community. Day to day, it protects resources.
+
+STRUCTURAL STATUS:
+The fortification is badly worn, its damage easy to see. Currently, morale is strong among the stationed forces.
+
+TACTICAL POSITION:
+It is on uneasy terms with its neighbors. Access is highly restricted: hardly anyone is let in.
+
+ORDER & RESOURCES:
+Minor offenses happen within the ranks. Its resources are abundant.
+
+MILITARY INFRASTRUCTURE:
+Key facilities include the barracks, the armory, the training grounds, the watchtowers, the walls, the gates and the stables for defensive operations, supplemented by the supply store, the infirmary and the kitchen for garrison support.
+
+SERVICES & AMENITIES:
+The garrison relies on its tavern, armorer, quartermaster, healer and blacksmith for essential needs. Trade within the walls is handled by its herbalist and weaponsmith. For spiritual comfort there is an oratory and a sanctuary.
+
+NOTABLE PLACES:
+The Red Flame is a name worth knowing: an armorer's forge. An anvil older than the building sits in the yard, and children are dared to lift its rusted chain. A well-known thief commissioned a set of picks and tipped the smith with a promise never to steal here, and has kept to it with some ostentation.
+
+Nor is the Shrine of the Faithful Star to be forgotten. A handful of grain is scattered on the ground each dawn, and the birds that eat it do not fly away when people pass. Folk say the shrine was a gift from a god who had lost a wager and who still comes on the anniversary to see if the wager has been repaid.
+
+PEOPLE:
+Marsia Calmar is a woman in her early fifties, and is the fort commander who rules Raeldguard. She was born into the Calmar family, common folk, and lives with her father. She is the sort who sings alone on night watches, very quietly, to the stars. She is looking for a way to play one perfect hand of cards.
+
+Valdra Parrimar works as a siege engineer under those who command Raeldguard. She has lived 49 years. It is said of her that she dislikes a feather bed, a soft chair and a long speech. She is the head of the Parrimar family, common folk, and has her husband, her mother and a 32-year-old daughter at home. She is determined to find a rare coin at the bottom of a purse.
+
+Brisen Hornbrek (38) guides the worship of Raeldguard as a bell ringer. He wants to get through one winter without a single job going wrong. The Hornbrek family, of noble stock, is his own, and he has his wife, his father and a 3-year-old son under his roof. It is hard to miss that he lets the candle burn to the stub before opening the doors.
+
+Irena Parrimar spends her days at The Red Flame as a plate smith. She is a woman in her early thirties. She is, above all, someone who insists on opening every window at the first hint of a quarrel. She longs to hear a song from a country she has never visited. She is the daughter of Valdra Parrimar, who heads the Parrimar family.
+
+Erlan Parrimar has seen 48 winters, and keeps the Shrine of the Faithful Star. He would give a great deal to go a whole season without catching a cold. People say that he smiles only with the left side of his mouth. He is the husband of Valdra Parrimar, who heads the Parrimar family.
+
+FACTIONS:
+The Old Rose, a noble house, is headed by Brisen Hornbrek, a bell ringer. Its opinion is asked for more often than it is ignored. These days it is busy trying to close the common paths that cross the house's fields.
+
+Some ties between neighbours are common knowledge. Brisen Hornbrek and Valdra Parrimar brought in a neighbour's last sheaves by moonlight, and the only pay was thanks. Irena Parrimar and Marsia Calmar sat on the same jury, and Marsia Calmar swayed it against the family of Irena Parrimar.
+
+OVERVIEW:
+This castle represents an important military installation, maintaining manageable circumstances.
+
+RUMOURS:
+1. A line of children follows a cart to The Red Flame each week, and each child is given a nail to keep.
+2. The nearest settlements have stopped selling to the fort, and sell instead to a stranger who pays double.
+3. When Brisen Hornbrek is called to answer for something, Valdra Parrimar is always found in the front row.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The nails are tokens in a game run by a cooper who rewards good deeds, and the children trade them for treats. It is harmless, but a rival has started to give out cheaper nails and is stealing the children's goodwill. A fair arrangement would settle it.
+2. The stranger is stockpiling for a force that means to besiege the fort, and has warned the neighbours to stop trading with it. Some are afraid, some are paid. Win them back, or break the stranger's stores before the siege is ready.
+3. Half true. Valdra Parrimar comes to listen, not to defend: she is collecting every word Brisen Hornbrek says so that nobody can twist it later. Brisen Hornbrek is grateful and does not know that Valdra Parrimar writes it all down. If those notes are read by the wrong person, they prove the alliance and a good deal more.
+
+SECRETS:
+- Marsia Calmar (fort commander): Buys things on credit that she does not need, and hides them.
+- Valdra Parrimar (siege engineer): Has never actually fought a battle, and has borrowed the stories of others.
+- Brisen Hornbrek (bell ringer): Has an unreasonable dislike of the colour yellow that began with a single bad summer.
+- Irena Parrimar (plate smith): Puts the worst fruit at the bottom of every basket and the best on top, and has done for twenty years.
+- Erlan Parrimar (hermit): Once lied to the faithful for their own good.
+
+FACTIONS AT WORK:
+- The Old Rose: works by sending gifts at every wedding and every funeral. Influence 3 of 5.
+
+SECRET RELATIONS:
+- Alliance: The Old Rose has named Marsia Calmar a member of honour, with a sash and no dues.
+- Alliance: Erlan Parrimar and Marsia Calmar are the only people who remember how the old festival was done, and they teach it to the young each year.
+
+==========================================================================================

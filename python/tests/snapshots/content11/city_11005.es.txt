@@ -1,0 +1,275 @@
+==========================================================================================
+                                    ENCLAVE: Lornacre
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Ciudad
+  Semilla:                   11005
+  Contenido:                 11
+  Ubicación:                 Llanuras
+  Tamaño:                    Grande
+  Antigüedad:                Vieja
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Mixta - Desarrollo equilibrado
+  Afluencia de visitantes:   Muy alta - Destino de primer orden
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Muy diversa
+  Densidad de población:     Alta - Densidad urbana
+  Liderazgo:                 Monarquía
+  Fuerzas del orden:         Abrumadoras
+  Actitud:                   Antipática
+  Delincuencia:              Alta
+  Riqueza:                   Media
+
+DISTRITOS
+------------------------------------------------------------------------------------------
+    - Barrio noble: población grande, carácter moderado
+    - Barrios bajos: población pequeña, carácter acomodado
+    - Barrio de los templos: población pequeña, carácter acomodado
+    - Barrio popular: población grande, carácter moderado
+    - Plaza del mercado: población pequeña, carácter humilde
+    - Centro administrativo: población mediana, carácter moderado
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (20):
+    - Panadero
+    - Sastre
+    - Artesano del cuero
+    - Calderero
+    - Establos
+    - Librería
+    - Joyero
+    - Herborista
+    - Posada
+    - Taberna
+    - Alfarero
+    - Cantero
+    - Alquimista
+    - Fabricante de armaduras
+    - Herrero
+    - Tejedor
+    - Escriba
+    - Carpintero
+    - Banco
+    - Carnicero
+
+  Servicios (8):
+    - Herrero
+    - Posada
+    - Guías
+    - Gremio de magos
+    - Curanderos
+    - Alquiler de guardias
+    - Corredor de información
+    - Establos
+
+  Lugares de culto (5):
+    - Santuarios
+    - Catedral
+    - Gran templo
+    - Altares
+    - Lugares sagrados
+
+  Lugares emblemáticos (5):
+    - Plazas
+    - Biblioteca
+    - Puertas
+    - Mercado cubierto
+    - Academia
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - El Cepillo Paciente (Sastre)
+      Un montón de virutas junto a la puerta se barre cada noche y, por la mañana, vuelve a estar ahí.
+      Un encargo tardó aquí tanto que la opinión del cliente sobre la pieza cambió dos veces y por fin volvió al principio.
+    - El Casco Terco (Establos)
+      Cada animal lleva una cinta en la crin, y el color indica qué pienso prefiere.
+      Un famoso caballero dejó una noche aquí a su caballo y lo olvidó un año, con una nota pidiendo que no se le dijera.
+    - La Campana Fiel (Posada)
+      Gatos de todos los colores dormitan en las camas de las habitaciones vacías, y quien llega debe pedir permiso con cortesía antes de mover a uno.
+      Se dice que quien duerme en la tercera habitación sueña con el camino que tomará después, aunque luego casi nunca coincide.
+    - El Prisma Callado (Alquimista)
+      Un alto espejo muestra la sala algo distinta de como es: las sillas siempre están mejor colocadas.
+      Un conjuro para hallar objetos perdidos encontró todo lo perdido en el edificio, y el montón aún se está clasificando.
+    - Santuario de las Tres Lámparas (Santuarios)
+      Piedras del tamaño de una mano pintadas con ojos se amontonan en un lado, y quien visita las vuelve boca abajo si se siente observado.
+      Una vez alguien escéptico vino a demostrar que era solo una roca y pasó la noche a su lado; a la mañana siguiente dejó una nota que nunca se ha mostrado.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Sendra Edmoor, princesa (mujer, 31 años): gobierna
+      Barrio de los templos
+      se pone muy recta cuando la insultan y más aún cuando lo merece; quiere tomar una decisión que nadie pueda llamar un arreglo a medias
+    - Lisenne Baldmar, alcaidesa mayor (mujer, 54 años): mantiene el orden
+      Centro administrativo
+      sostiene la taza de un detenido mientras bebe, para demostrar que no tiene nada; quiere llegar al día en que la preocupación por el dinero deje de decidir el humor
+    - Celdra Iselbrek, ermitaña (mujer, 59 años): dirige el culto
+      El Santuario de las Tres Lámparas; Barrio popular
+      tiene un cuenco de sal junto a la puerta y otro de azúcar junto a la cama; quiere compartir una comida con alguien que lleva días sin comer bien
+    - Isaura Tavbrake, guantera (mujer, 51 años): lleva un lugar
+      El Cepillo Paciente; Barrios bajos
+      ofrece asiento y una taza a todo el mundo, para que nadie se vaya sin comprar; quiere vender un estante entero de un mismo artículo en una sola mañana
+    - Enora Baldmar, encargada de las cuadras (mujer, 51 años): lleva un lugar
+      El Casco Terco; Centro administrativo
+      habla de cada artículo como de un viejo amigo a punto de irse; quiere perder el calambre que lo despierta todas las noches
+    - Isarn Calvern, dueño de la posada (hombre, 31 años): lleva un lugar
+      La Campana Fiel; Barrio popular
+      presenta a la gente con un ademán grandioso y se equivoca con la mitad de los nombres; quiere devolver algo que pidió prestado hace mucho
+    - Lorvin Gorsten, destilador (hombre, 70 años): lleva un lugar
+      El Prisma Callado; Barrio de los templos
+      cuenta las historias en el orden equivocado y jura que es el bueno; quiere tejer una manta tan gruesa que detenga una ventisca
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Edmoor (noble) - Barrio de los templos
+        Sendra Edmoor, 31: cabeza de familia
+        no soporta las costumbres ajenas y ha dejado de intentarlo
+    - Baldmar (corriente) - Centro administrativo
+        Lisenne Baldmar, 54: cabeza de familia
+        Enora Baldmar, 51: esposa
+    - Iselbrek (corriente) - Barrio popular
+        Celdra Iselbrek, 59: cabeza de familia
+        Orrin Iselbrek, 63: esposo
+    - Tavbrake (mercantil) - Barrios bajos
+        Isaura Tavbrake, 51: cabeza de familia
+        Stellan Tavbrake, 30: hijo
+    - Calvern (corriente) - Barrio popular
+        Isarn Calvern, 31: cabeza de familia
+        Esmera Calvern, 34: esposa
+    - Gorsten (artesana) - Barrio de los templos
+        Lorvin Gorsten, 70: cabeza de familia
+        perdió a su cónyuge por unas fiebres y no ha querido volver a casarse
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - El Cincel Callado (gremio de gente de oficio; influencia 2 de 5): dirige Isaura Tavbrake
+      Objetivo: impedir que las casas nobles suban el alquiler de los talleres
+    - El Sello Viejo (compañía de mercaderes; influencia 3 de 5): dirige Isarn Calvern
+      Objetivo: ofrecer más que una compañía rival por la lana de toda la comarca
+    - La Fuente Plateada (liga de burgueses; influencia 2 de 5): dirige Lorvin Gorsten
+      Miembros: Sendra Edmoor
+      Objetivo: ganar una carta que permita a la ciudad fijar sus propios peajes
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Deuda: El Sello Viejo > El Cincel Callado
+    - Rivalidad: Celdra Iselbrek - Sendra Edmoor
+    - Rivalidad: La Fuente Plateada - Isaura Tavbrake
+    - Lealtad: Enora Baldmar > Isarn Calvern
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Ciudad: Lornacre
+
+UBICACIÓN: Llanuras
+ANTIGÜEDAD: Vieja
+GOBIERNO: Monarquía
+TAMAÑO: Gran centro urbano
+ESPECIALIDAD: Mixta - Desarrollo equilibrado
+
+Esta gran ciudad se divide en 6 distritos diferenciados:
+
+El Barrio noble, de población numerosa, conserva sus títulos, aunque el dinero es solo moderado.
+
+Los Barrios bajos ofrecen una vida cómoda a quien puede pagarla; tienen una población pequeña.
+
+El Barrio de los templos, de población pequeña, vive para su fe, y la fe lo ha enriquecido.
+
+El Barrio popular alberga hogares corrientes con medios corrientes; su población es numerosa.
+
+La Plaza del mercado, de población pequeña, depende del comercio, que le deja poco beneficio.
+
+El Centro administrativo es donde se despacha el papeleo; la población es mediana.
+
+COMUNIDAD:
+- Afluencia de visitantes: Muy alta - Destino de primer orden
+- Demografía: Muy diversa
+- Densidad de población: Alta - Densidad urbana
+- Fuerzas del orden: Abrumadoras
+- Delincuencia: Alta
+- Riqueza: Media
+- Actitud: Antipática
+
+LUGARES EMBLEMÁTICOS:
+plazas, biblioteca, puertas, mercado cubierto, academia
+
+ESTABLECIMIENTOS:
+Tiendas: panadero, sastre, artesano del cuero, calderero, establos, librería, joyero, herborista, posada, taberna, alfarero, cantero, alquimista, fabricante de armaduras, herrero, tejedor, escriba, carpintero, banco, carnicero
+Servicios: herrero, posada, guías, gremio de magos, curanderos, alquiler de guardias, corredor de información, establos
+Lugares de culto: santuarios, catedral, gran templo, altares, lugares sagrados
+
+LUGARES DESTACADOS:
+El Cepillo Paciente es una sastrería, y merece una visita. Un montón de virutas junto a la puerta se barre cada noche y, por la mañana, vuelve a estar ahí. Un encargo tardó aquí tanto que la opinión del cliente sobre la pieza cambió dos veces y por fin volvió al principio.
+
+Otro nombre conocido es El Casco Terco, un establo. Cada animal lleva una cinta en la crin, y el color indica qué pienso prefiere. Un famoso caballero dejó una noche aquí a su caballo y lo olvidó un año, con una nota pidiendo que no se le dijera.
+
+Cualquier visitante oirá hablar de La Campana Fiel, una posada. Gatos de todos los colores dormitan en las camas de las habitaciones vacías, y quien llega debe pedir permiso con cortesía antes de mover a uno. Se dice que quien duerme en la tercera habitación sueña con el camino que tomará después, aunque luego casi nunca coincide.
+
+Un taller de alquimista lleva el nombre de El Prisma Callado. Un alto espejo muestra la sala algo distinta de como es: las sillas siempre están mejor colocadas. Un conjuro para hallar objetos perdidos encontró todo lo perdido en el edificio, y el montón aún se está clasificando.
+
+El Santuario de las Tres Lámparas es un lugar sagrado. Piedras del tamaño de una mano pintadas con ojos se amontonan en un lado, y quien visita las vuelve boca abajo si se siente observado. Una vez alguien escéptico vino a demostrar que era solo una roca y pasó la noche a su lado; a la mañana siguiente dejó una nota que nunca se ha mostrado.
+
+GENTE:
+Sendra Edmoor ejerce el gobierno de Lornacre como princesa. Es una mujer de treinta y pocos. Su apellido es Edmoor, y los suyos son de sangre noble. No soporta las costumbres ajenas y ha dejado de intentarlo. Su casa está en el Barrio de los templos. Se pone muy recta cuando la insultan y más aún cuando lo merece. Tarde o temprano pretende tomar una decisión que nadie pueda llamar un arreglo a medias.
+
+Lisenne Baldmar, una mujer de unos cincuenta y cinco, mantiene el orden en Lornacre como alcaidesa mayor. Hay algo que conviene saber: sostiene la taza de un detenido mientras bebe, para demostrar que no tiene nada. Vive con su esposa, dentro de la familia Baldmar, gente corriente. Busca la manera de llegar al día en que la preocupación por el dinero deje de decidir el humor.
+
+A los 59 años, Celdra Iselbrek dirige el culto del Santuario de las Tres Lámparas como ermitaña. La familia Iselbrek, gente corriente, es la suya, y bajo su techo en el Barrio popular tiene a su esposo. Tiene la intención de compartir una comida con alguien que lleva días sin comer bien. Es esa clase de persona que tiene un cuenco de sal junto a la puerta y otro de azúcar junto a la cama.
+
+Isaura Tavbrake, de 51 años, es guantera y lleva El Cepillo Paciente. Quiere vender un estante entero de un mismo artículo en una sola mañana. Dicen que ofrece asiento y una taza a todo el mundo, para que nadie se vaya sin comprar. Pertenece a la familia Tavbrake, mercaderes, y mantiene casa con un hijo de 30 años.
+
+Enora Baldmar administra El Casco Terco como encargada de las cuadras. Tiene 51 años. Quien la conoce nota que habla de cada artículo como de un viejo amigo a punto de irse. Lo que más desea es perder el calambre que lo despierta todas las noches. Es la esposa de Lisenne Baldmar, cabeza de la familia Baldmar.
+
+Isarn Calvern (31) pasa sus días en La Campana Fiel como dueño de la posada. Es de los Calvern, gente corriente. Vive con su esposa. Enseguida se aprende que presenta a la gente con un ademán grandioso y se equivoca con la mitad de los nombres. Nada le gustaría más que devolver algo que pidió prestado hace mucho.
+
+Aquí vive Lorvin Gorsten, de 70 años, que tiene a su cargo El Prisma Callado como destilador. Los Gorsten, su familia, son gente de oficio. Perdió a su cónyuge por unas fiebres y no ha querido volver a casarse. Su casa está en el Barrio de los templos. Daría lo que fuera por tejer una manta tan gruesa que detenga una ventisca. Es difícil no darse cuenta de que cuenta las historias en el orden equivocado y jura que es el bueno.
+
+FACCIONES:
+El Cincel Callado responde ante Isaura Tavbrake, guantera. Es un gremio de gente de oficio. Su meta es impedir que las casas nobles suban el alquiler de los talleres. Pocos lo temen, y unos cuantos cuentan con él. El Sello Viejo paga a El Cincel Callado un tributo anual de velas que empezó siendo un pago único.
+
+Al frente de El Sello Viejo, una compañía de mercaderes, está Isarn Calvern, dueño de la posada. A las claras, intenta ofrecer más que una compañía rival por la lana de toda la comarca. Se pide su opinión más a menudo de lo que se la ignora.
+
+Lorvin Gorsten, destilador, dirige La Fuente Plateada, una liga de burgueses. Quiere ganar una carta que permita a la ciudad fijar sus propios peajes. Puede contar con Sendra Edmoor. Se le abren algunas puertas, y otras siguen cerradas. Isaura Tavbrake lleva una lista privada de los errores de La Fuente Plateada.
+
+Hay lazos entre vecinos que todo el mundo conoce. Celdra Iselbrek y Sendra Edmoor estuvieron en bandos opuestos de un juicio, y cada cual cree haberlo ganado. Enora Baldmar nunca habla de Isarn Calvern sin quitarse el sombrero.
+
+RUMORES:
+1. Los clientes de El Cepillo Paciente dicen que el hilo de cada prenda terminada este mes lleva una única puntada roja oculta en una costura.
+2. Un hombre con un libro de cuentas y cara de aburrimiento ha empezado a pedir a los hogares una «parte del quinto», y nadie sabe de qué es el quinto.
+3. Un puesto nocturno vende relojes que marcan cada uno una hora distinta, y cada uno da la hora exacta a quien lo compra.
+4. Lorvin Gorsten estrecha la mano de todo forastero que llega y le hace una pregunta.
+5. Lisenne Baldmar dejó libre a un ladrón conocido, y ahora el ladrón guía a la ronda por los callejones.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. La puntada roja es señal de que la prenda la hizo una obrera bajo coacción, y una mano compasiva pide auxilio. Una trabajadora endeudada está retenida en la trastienda contra su voluntad por un acreedor cruel. La señal puede ser atendida.
+2. Es un antiguo gravamen, olvidado hace siglos, y el hombre lo halló en una vieja carta. Es real, aunque no se aplicaba, y el cobrador es honrado. Una familia poderosa quiere usarlo contra un rival. Quien conozca bien la carta podría defender a los hogares.
+3. Los relojes son la obra de toda la vida de un artesano ermitaño que se ha quedado ciego y le queda poco tiempo. Los vende con pérdida para asegurarse de que encuentren casa. Uno de los relojes guarda un compartimento oculto con un testamento, y un sobrino lo busca.
+4. Lorvin Gorsten dirige La Fuente Plateada, cuyo objetivo es ganar una carta que permita a la ciudad fijar sus propios peajes. Lo intenta comprando influencia en el consejo, favor a favor. Lorvin Gorsten busca a una persona de cierto lugar y no dirá más. La pregunta cambia con cada forastero para no revelar de qué se trata. El forastero que la responda bien es el buscado.
+5. El ladrón paga una deuda, y Lisenne Baldmar trabaja con un fin propio, algo en lo que ayuda lo que sabe el ladrón. El arreglo es ilegal y eficaz. Si hieren al ladrón, culparán a Lisenne Baldmar y la ronda se dividirá.
+
+SECRETOS:
+- Sendra Edmoor (princesa): Dejó que un ser querido creyera ser culpable de una disputa que empezó ella.
+- Lisenne Baldmar (alcaidesa mayor): Jura por los remedios de una herbolaria en público y toma los del curandero en privado.
+- Celdra Iselbrek (ermitaña): Se lleva una parte de cada apuesta de cierta trastienda, y alguien más también.
+- Isaura Tavbrake (guantera): Es dueña secreto de un negocio rival y enfrenta a los dos entre sí.
+- Enora Baldmar (encargada de las cuadras): Alquiló el mismo puesto a dos vendedores, y cobra un poco a los dos.
+- Isarn Calvern (dueño de la posada): Monta una venta clandestina en la trastienda las noches de luna llena.
+- Lorvin Gorsten (destilador): Cultiva la amistad de tres casas rivales, y dice a cada una que las otras dos son aburridas.
+
+FACCIONES EN ACCIÓN:
+- El Cincel Callado: actúa ofreciendo mejor paga a los mejores obreros de una casa rival. Influencia 2 de 5.
+- El Sello Viejo: actúa vendiendo la partida mala como ganga y la buena como favor. Influencia 3 de 5.
+- La Daga Vieja (oculta: una banda criminal), dirigida por Enora Baldmar. Quiere meter a uno de la guardia en su nómina. Actúa ofreciendo una cama a quien huye de la ley. Influencia 3 de 5.
+- La Fuente Plateada: actúa comprando influencia en el consejo, favor a favor. Influencia 2 de 5.
+
+RELACIONES SECRETAS:
+- Alianza: La Daga Vieja y La Fuente Plateada presentaron una queja conjunta por el peaje del camino y consiguieron una audiencia que por separado no habrían tenido.
+- Chantaje: Lisenne Baldmar encontró el plan que Lorvin Gorsten trazó para marcharse con el fondo común, y vende su silencio por meses.
+
+==========================================================================================

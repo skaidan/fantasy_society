@@ -28,6 +28,7 @@ from fantasy_lore.society_census import (
     build_census,
 )
 from fantasy_lore.society_family import MAX_MOTHER_AGE, MIN_PARENT_GAP
+from fantasy_lore.society_prof_more import KEEPER_ALTS
 from fantasy_lore.society_roles import KEEPERS
 
 T = SettlementType
@@ -253,6 +254,12 @@ def test_children_have_no_trade_and_every_adult_has_one():
                 assert m.age >= 65
 
 
+def _names_of(kind):
+    """The professions that may staff a place: the old one and, from content 11, the others."""
+    profs = [KEEPERS[kind], *KEEPER_ALTS.get(kind, ())]
+    return {name for prof in profs for name in (prof.en_m, prof.en_f)}
+
+
 def test_every_shop_service_and_place_of_worship_has_a_worker():
     for s in census_sweep():
         trades = [m.occupation.en for m in people_of(s)]
@@ -260,12 +267,12 @@ def test_every_shop_service_and_place_of_worship_has_a_worker():
         for kind in set(wanted):
             if kind not in KEEPERS:
                 continue
-            prof = KEEPERS[kind]
-            have = sum(t in (prof.en_m, prof.en_f) for t in trades)
+            names = _names_of(kind)
+            have = sum(t in names for t in trades)
             assert have >= 1, (s.seed, kind)
         for p in s.notable_places:
-            prof = KEEPERS[p.kind]
-            assert any(t in (prof.en_m, prof.en_f) for t in trades), (s.seed, p.kind)
+            names = _names_of(p.kind)
+            assert any(t in names for t in trades), (s.seed, p.kind)
 
 
 # -- output -----------------------------------------------------------------------------------

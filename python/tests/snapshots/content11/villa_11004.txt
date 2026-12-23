@@ -1,0 +1,200 @@
+==========================================================================================
+                                 SETTLEMENT: Yorlborough
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                VILLA
+  Seed:                11004
+  Content:             11
+  Location:            Coast
+  Size:                Very Large
+  Age:                 Established
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Mixed - Balanced economy
+  Visitor Flow:        Very Low - Rarely visits
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Mostly Homogeneous
+  Population:          Dense
+  Leadership:          Elected leader
+  Law Enforcement:     Militia
+  Attitude:            Unfriendly
+  Crime Rate:          Very High
+  Wealth:              Average
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (19):
+    - Healer
+    - Tinker
+    - Carpenter
+    - Butcher
+    - Baker
+    - Tavern
+    - Weaver
+    - Inn
+    - Leatherworker
+    - Jeweler
+    - Alchemist
+    - Blacksmith
+    - Armor Smith
+    - Mason
+    - Stables
+    - Bank
+    - Tailor
+    - Scribe
+    - Potter
+
+  Services (3):
+    - Healer
+    - Guides
+    - Stables
+
+  Worship Places (1):
+    - Altar
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Late Wagon (Inn)
+      The hearth is never allowed to be lit twice in a day with the same flame: the innkeeper snuffs and relights it with a fresh taper at noon.
+      Lodging here was once offered as the prize of a riddle contest, and the winner stayed so long that the riddle became a question about when they would leave.
+    - The Faithful Compass (Guides)
+      All departures are announced by a flag on the roof: white for good weather, grey for doubt and red for none at all.
+      A festival party hired the whole lodge to guide them to a ceremony and were so well led that they arrived a year late.
+    - Altar of the Seven Bells (Altar)
+      Visitors touch the stone with two fingers and then their lips, a gesture so old nobody knows its meaning.
+      A rumour holds that a coin left here at midnight is returned, transformed into something that its giver needs more.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Alenne Harravin, mayor (woman, 52 years): rules
+      prefers to do things twice rather than let somebody help once; wants to walk away from a quarrel while she is still right
+    - Virena Halbrek, muster master (woman, 27 years): keeps order
+      keeps a list of insults in her head and checks it each morning; wants to calm a drunk without a blow and see her home
+    - Zelmira Ivanmar, sexton (woman, 60 years): leads worship
+      The Altar of the Seven Bells
+      repeats back what was said, a little improved; wants to bring back one of the faithful who stopped coming
+    - Sigrun Ferrand, steward (woman, 36 years): runs a place
+      The Late Wagon
+      lets a customer win the first haggle, "to be remembered kindly"; wants to learn the price of grain in three places before it changes
+    - Telvira Brismar, pathfinder (woman, 51 years): runs a place
+      The Faithful Compass
+      is followed everywhere by a cat that is not her own; wants to find the clearing that the hunters say moves
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Harravin (common)
+        Alenne Harravin, 52: head of the family
+        Garmina Harravin, 76: mother
+    - Halbrek (craft)
+        Virena Halbrek, 27: head of the family
+        Odelle Halbrek, 7: daughter
+    - Ivanmar (poor)
+        Zelmira Ivanmar, 60: head of the family
+        Salvine Ivanmar, 44: daughter
+    - Ferrand (craft)
+        Sigrun Ferrand, 36: head of the family
+        Isarn Ferrand, 30: husband
+        Kaelin Ferrand, 61: mother
+        Kendric Ferrand, 12: son
+    - Brismar (merchant)
+        Telvira Brismar, 51: head of the family
+        likes the quiet and says so to anyone who offers company
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The White Lamp (religious order; influence 1 of 5): led by Zelmira Ivanmar
+      Aim: raise enough from the faithful to cast a new bell
+    - The White Key (circle of retainers; influence 2 of 5): led by Alenne Harravin
+      Aim: learn who has been leaving the notes under the pillows
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Debt: The White Key > The White Lamp
+    - Rivalry: Sigrun Ferrand - Zelmira Ivanmar
+    - Debt: Alenne Harravin > Virena Halbrek
+    - Alliance: Sigrun Ferrand - Telvira Brismar
+    - Rivalry: Telvira Brismar - Zelmira Ivanmar
+    - Loyalty: Alenne Harravin > Zelmira Ivanmar
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Villa: Yorlborough
+
+LOCATION: Coast
+AGE: Established
+SPECIALTY: Mixed - Balanced economy
+
+This very large villa combines commerce and community. The settlement features both merchant activity and established community structures.
+
+COMMUNITY:
+- Visitor Flow: Very Low - Rarely visits
+- Demographics: Mostly Homogeneous
+- Population Density: Dense
+- Leadership: Elected leader
+- Law Enforcement: Militia
+- Crime Rate: Very High
+- Wealth: Average
+- Attitude: Unfriendly
+
+ESTABLISHMENTS:
+Shops: Healer, Tinker, Carpenter, Butcher, Baker, Tavern, Weaver, Inn, Leatherworker, Jeweler, Alchemist, Blacksmith, Armor Smith, Mason, Stables, Bank, Tailor, Scribe, Potter
+Services: Healer, Guides, Stables
+Worship: Altar
+
+NOTABLE PLACES:
+Not to be missed is The Late Wagon, an inn. The hearth is never allowed to be lit twice in a day with the same flame: the innkeeper snuffs and relights it with a fresh taper at noon. Lodging here was once offered as the prize of a riddle contest, and the winner stayed so long that the riddle became a question about when they would leave.
+
+Another place worth knowing is The Faithful Compass, a guides' lodge. All departures are announced by a flag on the roof: white for good weather, grey for doubt and red for none at all. A festival party hired the whole lodge to guide them to a ceremony and were so well led that they arrived a year late.
+
+Another place of worship is the Altar of the Seven Bells. Visitors touch the stone with two fingers and then their lips, a gesture so old nobody knows its meaning. A rumour holds that a coin left here at midnight is returned, transformed into something that its giver needs more.
+
+PEOPLE:
+Alenne Harravin (52) is the mayor who answers for Yorlborough. She is, above all, someone who prefers to do things twice rather than let somebody help once. The Harravin family, common folk, is her own, and she has her mother under her roof. She lives in hope of being able to walk away from a quarrel while she is still right.
+
+Virena Halbrek has seen 27 winters, and keeps order in Yorlborough as a muster master. It is said of her that she keeps a list of insults in her head and checks it each morning. She has made up her mind to calm a drunk without a blow and see her home. She is one of the Halbrek family, craftsfolk. She lives with a 7-year-old daughter.
+
+It is worth asking after Zelmira Ivanmar, a woman in her early sixties, who leads the worship at the Altar of the Seven Bells as a sexton. She comes from the Ivanmar family, people of little means, and shares a home with a 44-year-old daughter. She would give a great deal to bring back one of the faithful who stopped coming. People say that she repeats back what was said, a little improved.
+
+Sigrun Ferrand is a steward and runs The Late Wagon, and is 36 years old. She keeps her home with her husband, her mother and a 12-year-old son. The Ferrand family are craftsfolk. Those who meet her notice that she lets a customer win the first haggle, "to be remembered kindly". More than anything, she wants to learn the price of grain in three places before it changes.
+
+At 51, Telvira Brismar works as a pathfinder at The Faithful Compass. She would like nothing better than to find the clearing that the hunters say moves. She comes of the Brismar family, merchants. She likes the quiet and says so to anyone who offers company. She is someone who is followed everywhere by a cat that is not her own.
+
+FACTIONS:
+The White Lamp, a religious order, is headed by Zelmira Ivanmar, a sexton. Its aim is to raise enough from the faithful to cast a new bell. It counts for little in the streets. The White Key borrowed the banner of The White Lamp for a procession, and the cloth was lost.
+
+Alenne Harravin, a mayor, leads The White Key, a circle of retainers. Few fear it, and a few rely on it. In the open, it is trying to learn who has been leaving the notes under the pillows.
+
+Some ties between neighbours are common knowledge. Sigrun Ferrand and Zelmira Ivanmar trade insulting verses at every wedding, to the delight of the guests. Alenne Harravin promised Virena Halbrek the first lamb of every spring for three years, and the third spring is coming. Sigrun Ferrand stood witness at Telvira Brismar's wedding, and Telvira Brismar was godparent to the first child of Sigrun Ferrand. Telvira Brismar married the person Zelmira Ivanmar had been courting, and the two have not spoken since. Zelmira Ivanmar trusts Alenne Harravin with the key to the strongbox, and Alenne Harravin has never given cause for regret.
+
+RUMOURS:
+1. A young guide boasts that he knows a way through that no one else does, and a number of travellers have hired him.
+2. A traveller paid for a room at The Late Wagon with a ring that is too fine for the clothes, and has not been seen since.
+3. Whoever offends Sigrun Ferrand finds Telvira Brismar at the door next morning, and the other way round.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The way exists, but it crosses private land, and the owner has begun to set traps. The young man has been lucky so far. The owner is a recluse who will not listen to appeals, but he can be persuaded by a good offer for a right of way.
+2. The ring was taken from a drowned heir and the traveller is an impostor who has fled to avoid being unmasked. The true heir's family is looking for the ring and will pay generously. The impostor's trail leads along the east road.
+3. It is true, and it is a rule between them rather than a feeling: each has sworn to answer for the other's grievances without asking whether they are fair. A clever enemy could stage an offence against one to draw the other into the open.
+
+SECRETS:
+- Alenne Harravin (mayor): Has been quietly selling parts of an inherited house, room by room.
+- Virena Halbrek (muster master): Owes her fame to a rival who deliberately attacked her in public.
+- Zelmira Ivanmar (sexton): Sends a share of every profit to an address in another land, and has never said whose it is.
+- Sigrun Ferrand (steward): Makes a point of being seen to give to the poor and quietly raises the prices the same week.
+- Telvira Brismar (pathfinder): Has money from a source she will not name.
+
+FACTIONS AT WORK:
+- The White Lamp: works by giving alms to the poor and keeping count of them. Influence 1 of 5.
+- The White Rat (hidden: a band of criminals), led by Telvira Brismar with Sigrun Ferrand. It wants to frighten an informer out of the settlement before the trial. It works by faking an accident to ruin a stubborn creditor. Influence 5 of 5.
+- The White Key: works by rationing the household's patience, which is always short. Influence 2 of 5.
+
+SECRET RELATIONS:
+- Old grudge: The White Key and The White Rat fought over a stray herd that was never found.
+- Debt: The White Lamp owes The White Rat the interest on a loan whose original sum was forgiven long ago.
+
+==========================================================================================

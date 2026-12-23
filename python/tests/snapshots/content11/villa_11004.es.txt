@@ -1,0 +1,200 @@
+==========================================================================================
+                                   ENCLAVE: Yorlborough
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Villa
+  Semilla:                   11004
+  Contenido:                 11
+  Ubicación:                 Costa
+  Tamaño:                    Muy grande
+  Antigüedad:                Consolidada
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Mixta - Economía equilibrada
+  Afluencia de visitantes:   Muy baja - Visitas escasas
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Mayormente homogénea
+  Densidad de población:     Densa
+  Liderazgo:                 Líder electo
+  Fuerzas del orden:         Milicia
+  Actitud:                   Antipática
+  Delincuencia:              Muy alta
+  Riqueza:                   Media
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (19):
+    - Curandero
+    - Calderero
+    - Carpintero
+    - Carnicero
+    - Panadero
+    - Taberna
+    - Tejedor
+    - Posada
+    - Artesano del cuero
+    - Joyero
+    - Alquimista
+    - Herrero
+    - Fabricante de armaduras
+    - Cantero
+    - Establos
+    - Banco
+    - Sastre
+    - Escriba
+    - Alfarero
+
+  Servicios (3):
+    - Curandero
+    - Guías
+    - Establos
+
+  Lugares de culto (1):
+    - Altar
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Carreta Tardía (Posada)
+      El hogar nunca se enciende dos veces al día con la misma llama: al mediodía quien lleva la posada la apaga y la vuelve a prender con una candela nueva.
+      Una vez se ofreció alojamiento aquí como premio de un concurso de acertijos, y quien ganó se quedó tanto tiempo que el acertijo pasó a ser cuándo se marcharía.
+    - La Brújula Fiel (Guías)
+      Las salidas se anuncian con una bandera en el tejado: blanca si hace buen tiempo, gris si hay dudas y roja si no hay salida.
+      Un cortejo de fiesta contrató toda la casa para que los guiara a la ceremonia y los guiaron tan bien que llegaron con un año de retraso.
+    - Altar de las Siete Campanas (Altar)
+      Los visitantes tocan la piedra con dos dedos y luego se los llevan a los labios, un gesto tan antiguo que nadie sabe qué significa.
+      Corre el rumor de que una moneda dejada aquí a medianoche se devuelve convertida en algo que quien la dejó necesita más.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Alenne Harravin, alcaldesa (mujer, 52 años): gobierna
+      prefiere hacer las cosas dos veces antes que dejar que alguien ayude una; quiere irse de una pelea mientras aún lleva la razón
+    - Virena Halbrek, jefa de la leva (mujer, 27 años): mantiene el orden
+      guarda una lista de agravios en la cabeza y la repasa cada mañana; quiere calmar a un borracho sin un golpe y acompañarlo a casa
+    - Zelmira Ivanmar, sacristana (mujer, 60 años): dirige el culto
+      El Altar de las Siete Campanas
+      repite lo que le dicen, un poco mejorado; quiere recuperar a un fiel que dejó de venir
+    - Sigrun Ferrand, administradora (mujer, 36 años): lleva un lugar
+      La Carreta Tardía
+      deja que el cliente gane el primer regateo, «para que lo recuerde con cariño»; quiere saber el precio del grano en tres sitios antes de que cambie
+    - Telvira Brismar, exploradora (mujer, 51 años): lleva un lugar
+      La Brújula Fiel
+      la sigue a todas partes un gato que no es suyo; quiere dar con el claro que los cazadores dicen que cambia de sitio
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Harravin (corriente)
+        Alenne Harravin, 52: cabeza de familia
+        Garmina Harravin, 76: madre
+    - Halbrek (artesana)
+        Virena Halbrek, 27: cabeza de familia
+        Odelle Halbrek, 7: hija
+    - Ivanmar (pobre)
+        Zelmira Ivanmar, 60: cabeza de familia
+        Salvine Ivanmar, 44: hija
+    - Ferrand (artesana)
+        Sigrun Ferrand, 36: cabeza de familia
+        Isarn Ferrand, 30: esposo
+        Kaelin Ferrand, 61: madre
+        Kendric Ferrand, 12: hijo
+    - Brismar (mercantil)
+        Telvira Brismar, 51: cabeza de familia
+        aprecia el silencio y se lo dice a quien le ofrece compañía
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Lámpara Blanca (orden religiosa; influencia 1 de 5): dirige Zelmira Ivanmar
+      Objetivo: reunir entre los fieles lo bastante para fundir una campana nueva
+    - La Llave Blanca (círculo de allegados; influencia 2 de 5): dirige Alenne Harravin
+      Objetivo: saber quién deja las notas bajo las almohadas
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Deuda: La Llave Blanca > La Lámpara Blanca
+    - Rivalidad: Sigrun Ferrand - Zelmira Ivanmar
+    - Deuda: Alenne Harravin > Virena Halbrek
+    - Alianza: Sigrun Ferrand - Telvira Brismar
+    - Rivalidad: Telvira Brismar - Zelmira Ivanmar
+    - Lealtad: Alenne Harravin > Zelmira Ivanmar
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Villa: Yorlborough
+
+UBICACIÓN: Costa
+ANTIGÜEDAD: Consolidada
+ESPECIALIDAD: Mixta - Economía equilibrada
+
+Esta villa, de tamaño muy grande, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.
+
+COMUNIDAD:
+- Afluencia de visitantes: Muy baja - Visitas escasas
+- Demografía: Mayormente homogénea
+- Densidad de población: Densa
+- Liderazgo: Líder electo
+- Fuerzas del orden: Milicia
+- Delincuencia: Muy alta
+- Riqueza: Media
+- Actitud: Antipática
+
+ESTABLECIMIENTOS:
+Tiendas: curandero, calderero, carpintero, carnicero, panadero, taberna, tejedor, posada, artesano del cuero, joyero, alquimista, herrero, fabricante de armaduras, cantero, establos, banco, sastre, escriba, alfarero
+Servicios: curandero, guías, establos
+Lugares de culto: altar
+
+LUGARES DESTACADOS:
+No hay que dejar de ver La Carreta Tardía, una posada. El hogar nunca se enciende dos veces al día con la misma llama: al mediodía quien lleva la posada la apaga y la vuelve a prender con una candela nueva. Una vez se ofreció alojamiento aquí como premio de un concurso de acertijos, y quien ganó se quedó tanto tiempo que el acertijo pasó a ser cuándo se marcharía.
+
+Otro lugar que conviene conocer es La Brújula Fiel, una casa de guías. Las salidas se anuncian con una bandera en el tejado: blanca si hace buen tiempo, gris si hay dudas y roja si no hay salida. Un cortejo de fiesta contrató toda la casa para que los guiara a la ceremonia y los guiaron tan bien que llegaron con un año de retraso.
+
+Otro lugar de culto es el Altar de las Siete Campanas. Los visitantes tocan la piedra con dos dedos y luego se los llevan a los labios, un gesto tan antiguo que nadie sabe qué significa. Corre el rumor de que una moneda dejada aquí a medianoche se devuelve convertida en algo que quien la dejó necesita más.
+
+GENTE:
+Alenne Harravin (52) es la alcaldesa que responde de Yorlborough. Es, sobre todo, alguien que prefiere hacer las cosas dos veces antes que dejar que alguien ayude una. La familia Harravin, gente corriente, es la suya, y bajo su techo tiene a su madre. Vive con la esperanza de poder irse de una pelea mientras aún lleva la razón.
+
+Virena Halbrek ha visto pasar 27 inviernos y mantiene el orden en Yorlborough como jefa de la leva. De ella se dice que guarda una lista de agravios en la cabeza y la repasa cada mañana. Ha decidido calmar a un borracho sin un golpe y acompañarlo a casa. Es de los Halbrek, gente de oficio. Vive con una hija de 7 años.
+
+Conviene preguntar por Zelmira Ivanmar, una mujer de sesenta y pocos, que dirige el culto del Altar de las Siete Campanas como sacristana. Es de la familia Ivanmar, gente de pocos recursos, y comparte casa con una hija de 44 años. Daría lo que fuera por recuperar a un fiel que dejó de venir. Dicen que repite lo que le dicen, un poco mejorado.
+
+Sigrun Ferrand tiene 36 años y es administradora y lleva La Carreta Tardía. Su hogar lo comparte con su esposo, su madre y un hijo de 12 años. Los Ferrand son gente de oficio. Quien la conoce nota que deja que el cliente gane el primer regateo, «para que lo recuerde con cariño». Más que nada, quiere saber el precio del grano en tres sitios antes de que cambie.
+
+A los 51 años, Telvira Brismar trabaja como exploradora en La Brújula Fiel. Nada le gustaría más que dar con el claro que los cazadores dicen que cambia de sitio. Viene de la familia Brismar, mercaderes. Aprecia el silencio y se lo dice a quien le ofrece compañía. Es alguien que la sigue a todas partes un gato que no es suyo.
+
+FACCIONES:
+Al frente de La Lámpara Blanca, una orden religiosa, está Zelmira Ivanmar, sacristana. Su meta es reunir entre los fieles lo bastante para fundir una campana nueva. Cuenta poco en las calles. La Llave Blanca pidió prestado el estandarte de La Lámpara Blanca para una procesión, y la tela se perdió.
+
+Alenne Harravin, alcaldesa, dirige La Llave Blanca, un círculo de allegados. Pocos lo temen, y unos cuantos cuentan con él. A las claras, intenta saber quién deja las notas bajo las almohadas.
+
+Hay lazos entre vecinos que todo el mundo conoce. Sigrun Ferrand y Zelmira Ivanmar intercambian versos mordaces en cada boda, para deleite de los invitados. Alenne Harravin prometió a Virena Halbrek el primer cordero de cada primavera durante tres años, y la tercera primavera está al caer. Sigrun Ferrand fue testigo de la boda de Telvira Brismar, y Telvira Brismar fue madrina del primer hijo de Sigrun Ferrand. Telvira Brismar se casó con la persona a quien cortejaba Zelmira Ivanmar, y desde entonces no se hablan. Zelmira Ivanmar confía a Alenne Harravin la llave del arcón, y Alenne Harravin nunca le ha dado motivo para arrepentirse.
+
+RUMORES:
+1. Un joven guía presume de conocer un camino que nadie más conoce, y varios viajeros lo han contratado.
+2. Un viajero pagó una habitación en La Carreta Tardía con un anillo demasiado fino para su ropa, y no se le ha vuelto a ver.
+3. Quien ofende a Sigrun Ferrand encuentra a Telvira Brismar en su puerta a la mañana siguiente, y al revés.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. El camino existe, pero cruza terreno privado, y el dueño ha empezado a poner trampas. El joven ha tenido suerte hasta ahora. El dueño es un solitario que no atiende a súplicas, pero puede dejarse convencer con una buena oferta por un derecho de paso.
+2. El anillo se lo quitó a un heredero ahogado y el viajero es un impostor que ha huido para evitar que lo desenmascaren. La familia del heredero verdadero busca el anillo y pagará con largueza. El rastro del impostor lleva por el camino del este.
+3. Es cierto, y es una regla entre ellos más que un sentimiento: cada cual ha jurado responder por los agravios del otro sin preguntar si son justos. Un enemigo astuto podría fingir una ofensa a uno para sacar al otro a la luz.
+
+SECRETOS:
+- Alenne Harravin (alcaldesa): Vende en silencio partes de una casa heredada, estancia por estancia.
+- Virena Halbrek (jefa de la leva): Debe su fama a un rival que la atacó adrede en público.
+- Zelmira Ivanmar (sacristana): Manda una parte de cada ganancia a una dirección de otra tierra, y nunca ha dicho de quién es.
+- Sigrun Ferrand (administradora): Cuida de que la vean dar a los pobres y sube los precios discretamente la misma semana.
+- Telvira Brismar (exploradora): Tiene dinero de una fuente que no nombra.
+
+FACCIONES EN ACCIÓN:
+- La Lámpara Blanca: actúa dando limosna a los pobres y llevando la cuenta. Influencia 1 de 5.
+- La Rata Blanca (oculta: una banda criminal), dirigida por Telvira Brismar con Sigrun Ferrand. Quiere espantar de aquí a un soplón antes del juicio. Actúa fingiendo un accidente para arruinar a un acreedor terco. Influencia 5 de 5.
+- La Llave Blanca: actúa racionando la paciencia de la casa, que siempre escasea. Influencia 2 de 5.
+
+RELACIONES SECRETAS:
+- Viejo rencor: La Llave Blanca y La Rata Blanca se pelearon por un rebaño perdido que nunca apareció.
+- Deuda: La Lámpara Blanca debe a La Rata Blanca los intereses de un préstamo cuyo capital se perdonó hace mucho.
+
+==========================================================================================

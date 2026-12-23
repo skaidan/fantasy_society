@@ -1,0 +1,167 @@
+==========================================================================================
+                                  SETTLEMENT: Cerrenton
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                VILLAGE
+  Seed:                11001
+  Content:             11
+  Location:            Plains - Agricultural lands
+  Size:                Small
+  Age:                 Old
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Fishing - Aquatic resources
+  Visitor Flow:        Very Low - Remote isolation
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Homogeneous - Single dominant culture
+  Population:          Very Sparse
+  Leadership:          Elected leader
+  Law Enforcement:     Local watch
+  Attitude:            Friendly - Welcoming
+  Crime Rate:          Very Low - Rare crime
+  Wealth:              Impoverished
+
+ADVERSITIES
+------------------------------------------------------------------------------------------
+    - Plague - Disease outbreak (Catastrophic)
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (4):
+    - Scribe
+    - Healer
+    - Leatherworker
+    - Baker
+
+  Services (1):
+    - Herbalist
+
+  Worship Places (2):
+    - Shrine
+    - Temple
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Golden Oven (Baker)
+      A shy dog sits under the counter and receives a heel of bread from every customer who notices.
+      A thief who broke in one night left a note thanking the owners for the pie he found on the table, and a coin to pay for it.
+    - Temple of the Open Door (Temple)
+      A wooden gate within the hall divides the sacred space from the ordinary, and it is only opened on holy days.
+      Once every lamp in the hall went out at the same moment and came back on one by one, in the order in which the congregation had first arrived.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Vilmara Gerrane, reeve (woman, 63 years): rules
+      likes to sit where the draught is worst, "to keep the mind clear"; wants to make the most unpopular rule popular
+    - Galenne Gorsten, watch master (woman, 41 years): keeps order
+      will not drink from a cup that has been left unattended; wants to get a grudging "well done" from the most difficult citizen
+    - Velissa Gerrane, warden (woman, 32 years): leads worship
+      never repeats a prayer twice in the same words, on principle; wants to hold the rite in the open air, as in the old days
+    - Anselm Tarnmoor, master baker (man, 25 years): runs a place
+      The Golden Oven
+      weighs every purchase twice, once for the buyer and once for luck; wants to sell a team of horses to somebody who will love them
+    - Tamrel Rendmar, steward (woman, 68 years): runs a place
+      The Temple of the Open Door
+      touches her forehead to greet people, and expects the same; wants to learn to swim before the next spring floods
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Gerrane (common)
+        Vilmara Gerrane, 63: head of the family
+        Malric Gerrane, 69: husband
+        Ulrica Gerrane, 37: daughter
+        Velissa Gerrane, 32: daughter
+    - Gorsten (common)
+        Galenne Gorsten, 41: head of the family
+        Ralvik Gorsten, 45: husband
+        Varek Gorsten, 25: son
+        Kendric Gorsten, 25: son
+        Darrek Gorsten, 4: son
+    - Tarnmoor (common)
+        Anselm Tarnmoor, 25: head of the family
+        Enrel Tarnmoor, 27: husband
+        Brannic Tarnmoor, 9: son
+    - Rendmar (common)
+        Tamrel Rendmar, 68: head of the family
+        Norvane Rendmar, 87: mother
+
+MODIFIERS
+------------------------------------------------------------------------------------------
+  density: -5
+  adversity: +2
+  wealth: -5
+  crime: +2
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Village: Cerrenton
+
+LOCATION: Plains - Agricultural lands
+AGE: Old
+SPECIALTY: Fishing - Aquatic resources
+
+This small village lives mostly from fishing and the resources of the water.
+The community is uniform, sharing one prevailing culture. The houses lie far apart.
+Most people live in dire want. The villagers are kind and hospitable.
+
+The village has suffered 1 adversity: a catastrophic plague after an outbreak of disease.
+
+COMMUNITY:
+- Visitor Flow: Very Low - Remote isolation
+- Leadership: Elected leader
+- Law Enforcement: Local watch
+- Crime Rate: Very Low - Rare crime
+- Population Wealth: Impoverished
+- Community Attitude: Friendly - Welcoming
+
+ESTABLISHMENTS:
+Shops: Scribe, Healer, Leatherworker, Baker
+Services: Herbalist
+Worship: Shrine, Temple
+
+NOTABLE PLACES:
+Visitors will hear of The Golden Oven, a bakery. A shy dog sits under the counter and receives a heel of bread from every customer who notices. A thief who broke in one night left a note thanking the owners for the pie he found on the table, and a coin to pay for it.
+
+The Temple of the Open Door is a place the faithful know well. A wooden gate within the hall divides the sacred space from the ordinary, and it is only opened on holy days. Once every lamp in the hall went out at the same moment and came back on one by one, in the order in which the congregation had first arrived.
+
+PEOPLE:
+Vilmara Gerrane, 63, holds the rule of Cerrenton as a reeve. There is one thing to know: she likes to sit where the draught is worst, "to keep the mind clear". She belongs to the Gerrane family, common folk, and keeps a household with her husband and two daughters. She wants to make the most unpopular rule popular.
+
+Galenne Gorsten enforces the peace of Cerrenton as a watch master. She has lived 41 years. She dreams of the day she can get a grudging "well done" from the most difficult citizen. She will not drink from a cup that has been left unattended. She was born into the Gorsten family, common folk, and lives with her husband and three sons.
+
+Velissa Gerrane, aged 32, serves the faithful of Cerrenton as a warden. She is the daughter of Vilmara Gerrane, who heads the Gerrane family. It is hard to miss that she never repeats a prayer twice in the same words, on principle. More than anything, she wants to hold the rite in the open air, as in the old days.
+
+Here lives Anselm Tarnmoor, 25, who spends his days at The Golden Oven as a master baker. He leads the Tarnmoor family, common folk, and lives with his husband and a 9-year-old son. He longs to sell a team of horses to somebody who will love them. The first thing you notice is that he weighs every purchase twice, once for the buyer and once for luck.
+
+Tamrel Rendmar has seen 68 winters, and is the steward of the Temple of the Open Door. Everyone who deals with her learns that she touches her forehead to greet people, and expects the same. She is determined to learn to swim before the next spring floods. She is one of the Rendmar family, common folk. She lives with her mother.
+
+TIES:
+Some ties between neighbours are common knowledge. Galenne Gorsten and Vilmara Gerrane stood on opposite sides of a trial, and each believes the verdict was won. Tamrel Rendmar and Vilmara Gerrane bought a field in halves and have never once argued about the boundary.
+
+RUMOURS:
+1. Those who go to pray say that a stranger sits at the back each week and leaves before the end, always with a different name on a different coin.
+2. A traveller says the healer cured her by singing, and that she cannot remember the tune.
+3. People say Tamrel Rendmar never signs anything without hearing Vilmara Gerrane first.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The coins are payments from a debtor to a creditor through the offering-plate, a way of paying without meeting. The two men are estranged brothers who cannot speak. The offering box is their post. A kind hand could bring them together.
+2. The healer used a mild sleeping draught and a lullaby to calm the traveller, whose fever broke in the night. The song is nothing special, but the traveller believes in it, and a story is spreading that may bring many sick people with false hopes.
+3. It is true, and Vilmara Gerrane knows it: she has steered Tamrel Rendmar's decisions for years and Tamrel Rendmar prefers it so. If Vilmara Gerrane leaves or changes sides, Tamrel Rendmar will be lost, and several people are waiting for that day.
+
+SECRETS:
+- Vilmara Gerrane (reeve): Took the office through a single vote that was cast dubiously, and knows who cast it.
+- Galenne Gorsten (watch master): Turned a blind eye to a feud that has since turned violent, and fears the blame.
+- Velissa Gerrane (warden): Maintains that the stars forbid certain marriages, and has arranged the stars to suit a friend.
+- Anselm Tarnmoor (master baker): Runs a false auction in which the highest bidder is always a friend.
+- Tamrel Rendmar (steward): Shares the shrine with an outcast that nobody else will see and says that the person is her cousin.
+
+SECRET RELATIONS:
+- Debt: Galenne Gorsten lent Anselm Tarnmoor a loom for a season and wants back either the loom or the cloth.
+- Blackmail: Tamrel Rendmar will keep quiet about Velissa Gerrane's lapse for as long as she votes as asked.
+
+==========================================================================================

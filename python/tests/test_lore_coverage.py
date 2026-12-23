@@ -23,6 +23,7 @@ from fantasy_lore import (
     faction_lore,
     prose_en,
     prose_es,
+    prose_more,
     society_lore,
 )
 from fantasy_lore import places as places_module
@@ -116,6 +117,15 @@ LIST_CONTEXT = {
 }
 
 
+def _more_phrases(table, label: str, lang: Language) -> tuple[str, ...]:
+    """The phrases that content version 11 adds to a label of one of the tables of the prose."""
+    found = prose_more._TABLES.get(id(table))
+    if found is None:  # a table that only has its old phrases (city, capital, villa)
+        return ()
+    more = prose_more.MORE_EN if lang is Language.EN else prose_more.MORE_ES
+    return more[found[0]].get(label, ())
+
+
 def _has(text: str, needle: str) -> bool:
     return needle.lower() in text.lower()
 
@@ -124,8 +134,10 @@ def _entry_missing(stype: SettlementType, field: str, entry: Entry, lore: str, l
     phrases = (_EN if lang is Language.EN else _ES).get((stype, field))
     if phrases is not None:
         phrase = phrases.get(entry.label)
-        # the phrase of a value the dictionary lacks is a failure too
-        return None if phrase and _has(lore, phrase) else f"phrase {phrase!r} for {entry}"
+        # the phrase of a value the dictionary lacks is a failure too; from content 11 a label
+        # has two more phrases and the lore uses one of the three
+        options = [phrase, *_more_phrases(phrases, entry.label, lang)] if phrase else []
+        return None if any(_has(lore, o) for o in options) else f"phrase {phrase!r} for {entry}"
     if lang is Language.EN:
         return None if _has(lore, str(entry)) else f"{str(entry)!r}"
     forms = {
@@ -140,13 +152,19 @@ def _item_missing(stype: SettlementType, field: str, item: str, lore: str, lang:
     if lang is Language.EN:
         phrases = _EN_ITEMS.get((stype, field))
         needle = phrases[item] if phrases else item
-        return None if _has(lore, needle) else needle
+        options = [needle, *(_more_phrases(phrases, item, lang) if phrases else ())]
+        if field == "support_features" and item == "Chapel":
+            # told once, with the worship places, in whichever of its phrases
+            table = prose_en.FORTIFICATION_WORSHIP_EN
+            options += ["a chapel", *_more_phrases(table, "Chapel", lang)]
+        return None if any(_has(lore, o) for o in options) else needle
     phrases = _ES_ITEMS.get((stype, field))
     if phrases is not None:
-        options = [phrases[item]]
+        options = [phrases[item], *_more_phrases(phrases, item, lang)]
         if field == "support_features" and item == "Chapel":
             # a chapel that is also a place of worship is told once, with the worship places
-            options.append(prose_es.FORTIFICATION_WORSHIP_ES["Chapel"])
+            table = prose_es.FORTIFICATION_WORSHIP_ES
+            options += [table["Chapel"], *_more_phrases(table, "Chapel", lang)]
         return None if any(_has(lore, o) for o in options) else phrases[item]
     return None if _has(lore, translate(item, lang, LIST_CONTEXT.get(field))) else item
 
@@ -296,7 +314,7 @@ def _check(s: Settlement, field: str, value: Any, text: str, lang: Language) -> 
         return [] if _has(text, s.name) else [repr(s.name)]
     if field == "adversities":
         found = prose_en.adversity_phrase_en if lang is Language.EN else prose_es.adversity_phrase
-        return [a for a in value if not _has(text, found(a))]
+        return [a for a in value if not _has(text, found(a, s))]
     if field == "districts":
         return _districts_missing(value, s.notable_places, text, lang)
     if field == "notable_places":

@@ -79,7 +79,7 @@ settlement records the **content version** it was made with, and a seed and its 
 the same settlement, byte for byte, however many options later versions add.
 
 - **Version 1** is exactly the lore of the first release. `CONTENT_VERSION` (in
-  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `10`
+  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `11`
   today. **Version 2** adds many traits, wants and secrets for the people (and for each role: ruler,
   guard, priest, trader, healer, soldier): 446 traits, 332 wants and 350 secrets in the general lists,
   and 25 to 31 more of each in every role list. They live in `society_traits_2.py`,
@@ -151,6 +151,21 @@ the same settlement, byte for byte, however many options later versions add.
   nothing of its means unless it is rich or poor (sentences of `district_lore_10`, drawn only for
   moderate districts), and the list of districts of the report leaves it out; the data keeps the
   field. The draws of versions 1 to 9 are exactly as before.
+  **Version 11** adds professions and more phrases for the labels of the generators' tables. The professions: the weighted
+  pools of the work of a village (`society_work.BY_LOCATION`, the work of each specialty, the
+  crafts, the trades of the merchants, the poor, the nobles and the common folk) get new jobs
+  appended with `added(11, ...)`, each in the location it belongs to (no coast job inland), and
+  the roles that had one profession (the keeper of a smithy, the head of worship, the captain of
+  the guard, the ruler of a form of government) get a list of others in `society_prof_more.py`
+  (the keeper of a smithy may now be a farrier, a nailsmith or a toolsmith). Which one a person
+  has is `society_prof_more.alternative`, a stable hash of the settlement, the slot and the
+  person (`content.stable_pick`, no random stream), the old profession being one of the options;
+  a version below 11 sees no alternative. The label prose: every label of the 26 tables of
+  `prose_en` / `prose_es` (the village, trading post and fortification texts) has its old phrase
+  and two more in `prose_more.py` (one `Label | English || Español` line each); the phrase is the
+  old one before version 11, and from then on one of the three, by a stable hash of the settlement
+  and the table (`prose_more.phrase`), so every label of a table uses the same position in both
+  languages and a Spanish shop that is also a service is still named once.
 - **Where it shows.** `"content": 1` in the JSON, right after `"seed"`; a `Content: 1` row next to
   the seed in the full report, the Markdown and the HTML (`Contenido: 1` in Spanish), so the web
   page shows it too.
@@ -168,8 +183,8 @@ the same settlement, byte for byte, however many options later versions add.
   ```
 
   A version below 1 or above the latest is an error (`ContentVersionError`, a `ValueError`; the
-  command line stops with `argument --content: content version 11 does not exist: choose a number
-  from 1 to 10`). The same version applies to every burg and every tie of a world run.
+  command line stops with `argument --content: content version 12 does not exist: choose a number
+  from 1 to 11`). The same version applies to every burg and every tie of a world run.
 - **Not in the city profile.** The version is the choice of the reader, not a fact about the map,
   so a profile (`city-profile.schema.json`) never carries it and the same profile gives the
   settlement of whichever version is asked for.

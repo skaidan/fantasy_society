@@ -1,0 +1,275 @@
+==========================================================================================
+                                   SETTLEMENT: Lornacre
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CITY
+  Seed:                11005
+  Content:             11
+  Location:            Plains
+  Size:                Large
+  Age:                 Old
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Mixed - Balanced development
+  Visitor Flow:        Very High - Major destination
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Very Diverse
+  Population:          High - Urban density
+  Leadership:          Monarchy
+  Law Enforcement:     Overwhelming
+  Attitude:            Unfriendly
+  Crime Rate:          High
+  Wealth:              Average
+
+DISTRICTS
+------------------------------------------------------------------------------------------
+    - Noble Quarter: Large, Moderate
+    - Slums: Small, Rich
+    - Temple Quarter: Small, Rich
+    - Common District: Large, Moderate
+    - Market Square: Small, Poor
+    - Administrative Center: Medium, Moderate
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (20):
+    - Baker
+    - Tailor
+    - Leatherworker
+    - Tinker
+    - Stables
+    - Library
+    - Jeweler
+    - Herbalist
+    - Inn
+    - Tavern
+    - Potter
+    - Mason
+    - Alchemist
+    - Armor Smith
+    - Blacksmith
+    - Weaver
+    - Scribe
+    - Carpenter
+    - Bank
+    - Butcher
+
+  Services (8):
+    - Blacksmith
+    - Inn
+    - Guides
+    - Mages Guild
+    - Healers
+    - Guard Hire
+    - Information Broker
+    - Stables
+
+  Worship Places (5):
+    - Shrines
+    - Cathedral
+    - Great Temple
+    - Altars
+    - Sacred Sites
+
+  Landmarks (5):
+    - Plazas
+    - Library
+    - Gates
+    - Market Hall
+    - Academy
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Patient Plane (Tailor)
+      A pile of shavings by the door is swept out each night and, by morning, is there again.
+      A commission here once took so long that the customer's whole opinion about the thing changed twice and finally came back to the beginning.
+    - The Stubborn Hoof (Stables)
+      Each animal has a ribbon in its mane, and the colour tells which feed it prefers.
+      A famous knight once stabled a horse here for a night and left it for a year, with a note asking that it not be told.
+    - The Faithful Bell (Inn)
+      Cats of every colour doze on the beds in the empty rooms, and a guest is expected to ask politely before moving one.
+      It is said that anyone who sleeps in the third room dreams of the way they will take next, though they rarely agree on it afterwards.
+    - The Quiet Prism (Alchemist)
+      A tall mirror shows the room slightly differently from how it is: the chairs are always better arranged.
+      A spell to find lost objects found every lost thing in the building, and the heap is still being sorted.
+    - Shrine of the Three Lamps (Shrines)
+      Hand-sized stones painted with eyes are stacked in a pile, and visitors turn them face down if they feel watched.
+      Once, a sceptic came to prove it was only a rock, and spent the night beside it; the next morning the sceptic left a note that has never been shown.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Sendra Edmoor, princess (woman, 31 years): rules
+      Temple Quarter
+      stands very straight when insulted and straighter still when she deserves it; wants to make one decision that nobody can call a compromise
+    - Lisenne Baldmar, high warden (woman, 54 years): keeps order
+      Administrative Center
+      holds a prisoner's cup while she drinks, to prove nothing is wrong with it; wants to reach the day when worry about money no longer decides the mood
+    - Celdra Iselbrek, hermit (woman, 59 years): leads worship
+      The Shrine of the Three Lamps; Common District
+      keeps a bowl of salt at the door and a bowl of sugar by the bed; wants to share a meal with somebody who has not eaten well in days
+    - Isaura Tavbrake, glover (woman, 51 years): runs a place
+      The Patient Plane; Slums
+      offers a seat and a cup to everyone, so that nobody leaves unsold; wants to sell a whole shelf of one thing in a single morning
+    - Enora Baldmar, ostler (woman, 51 years): runs a place
+      The Stubborn Hoof; Administrative Center
+      speaks of every item as if it were an old friend about to leave; wants to lose the cramp that wakes her every night
+    - Isarn Calvern, landlord (man, 31 years): runs a place
+      The Faithful Bell; Common District
+      introduces people to each other with a flourish and gets half the names wrong; wants to return something borrowed long ago
+    - Lorvin Gorsten, distiller (man, 70 years): runs a place
+      The Quiet Prism; Temple Quarter
+      tells a story in the wrong order and swears it is the right one; wants to weave a blanket thick enough to turn back a blizzard
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Edmoor (noble) - Temple Quarter
+        Sendra Edmoor, 31: head of the family
+        cannot abide another person's habits and has stopped trying
+    - Baldmar (common) - Administrative Center
+        Lisenne Baldmar, 54: head of the family
+        Enora Baldmar, 51: wife
+    - Iselbrek (common) - Common District
+        Celdra Iselbrek, 59: head of the family
+        Orrin Iselbrek, 63: husband
+    - Tavbrake (merchant) - Slums
+        Isaura Tavbrake, 51: head of the family
+        Stellan Tavbrake, 30: son
+    - Calvern (common) - Common District
+        Isarn Calvern, 31: head of the family
+        Esmera Calvern, 34: wife
+    - Gorsten (craft) - Temple Quarter
+        Lorvin Gorsten, 70: head of the family
+        lost a spouse to a fever and has never wished to marry again
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Quiet Chisel (guild of craftsfolk; influence 2 of 5): led by Isaura Tavbrake
+      Aim: keep the noble houses from raising the rent on the workshops
+    - The Old Seal (company of merchants; influence 3 of 5): led by Isarn Calvern
+      Aim: outbid a rival company for the wool of the whole district
+    - The Silver Fountain (league of burghers; influence 2 of 5): led by Lorvin Gorsten
+      Members: Sendra Edmoor
+      Aim: win a charter that lets the city set its own tolls
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Debt: The Old Seal > The Quiet Chisel
+    - Rivalry: Celdra Iselbrek - Sendra Edmoor
+    - Rivalry: The Silver Fountain - Isaura Tavbrake
+    - Loyalty: Enora Baldmar > Isarn Calvern
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+City: Lornacre
+
+LOCATION: Plains
+AGE: Old
+GOVERNMENT: Monarchy
+SIZE: Large Urban Center
+SPECIALTY: Mixed - Balanced development
+
+This large city is divided into 6 distinct districts:
+
+The Noble Quarter, with a large population, holds on to its titles, though the money is only moderate.
+
+The Slums offer comfortable living to those who can afford it; they have a small population.
+
+The Temple Quarter, with a small population, lives for its faith, and faith has made it rich.
+
+The Common District houses ordinary households on ordinary means; its population is large.
+
+The Market Square, with a small population, depends on trade, but there is little profit in it.
+
+The Administrative Center is where the paperwork gets done; the population is middling.
+
+COMMUNITY:
+- Visitor Flow: Very High - Major destination
+- Demographics: Very Diverse
+- Population Density: High - Urban density
+- Law Enforcement: Overwhelming
+- Crime Rate: High
+- Wealth: Average
+- Attitude: Unfriendly
+
+MAJOR LANDMARKS:
+Plazas, Library, Gates, Market Hall, Academy
+
+ESTABLISHMENTS:
+Shops: Baker, Tailor, Leatherworker, Tinker, Stables, Library, Jeweler, Herbalist, Inn, Tavern, Potter, Mason, Alchemist, Armor Smith, Blacksmith, Weaver, Scribe, Carpenter, Bank, Butcher
+Services: Blacksmith, Inn, Guides, Mages Guild, Healers, Guard Hire, Information Broker, Stables
+Worship: Shrines, Cathedral, Great Temple, Altars, Sacred Sites
+
+NOTABLE PLACES:
+The Patient Plane is a tailor's shop, and worth a visit. A pile of shavings by the door is swept out each night and, by morning, is there again. A commission here once took so long that the customer's whole opinion about the thing changed twice and finally came back to the beginning.
+
+Then there is The Stubborn Hoof, a stable. Each animal has a ribbon in its mane, and the colour tells which feed it prefers. A famous knight once stabled a horse here for a night and left it for a year, with a note asking that it not be told.
+
+Visitors will hear of The Faithful Bell, an inn. Cats of every colour doze on the beds in the empty rooms, and a guest is expected to ask politely before moving one. It is said that anyone who sleeps in the third room dreams of the way they will take next, though they rarely agree on it afterwards.
+
+An alchemist's workshop goes by the name of The Quiet Prism. A tall mirror shows the room slightly differently from how it is: the chairs are always better arranged. A spell to find lost objects found every lost thing in the building, and the heap is still being sorted.
+
+The Shrine of the Three Lamps is a holy place. Hand-sized stones painted with eyes are stacked in a pile, and visitors turn them face down if they feel watched. Once, a sceptic came to prove it was only a rock, and spent the night beside it; the next morning the sceptic left a note that has never been shown.
+
+PEOPLE:
+Sendra Edmoor holds the rule of Lornacre as a princess. She is a woman in her early thirties. Her family name is Edmoor, and they are of noble stock. She cannot abide another person's habits and has stopped trying. Her home is in the Temple Quarter. She stands very straight when insulted and straighter still when she deserves it. Sooner or later, she intends to make one decision that nobody can call a compromise.
+
+Lisenne Baldmar, a woman in her mid-fifties, keeps order in Lornacre as a high warden. There is one thing to know: she holds a prisoner's cup while she drinks, to prove nothing is wrong with it. She lives with her wife, as part of the Baldmar family, common folk. She is looking for a way to reach the day when worry about money no longer decides the mood.
+
+At 59, Celdra Iselbrek leads the worship at the Shrine of the Three Lamps as a hermit. The Iselbrek family, common folk, is her own, and she has her husband under her roof in the Common District. She means to share a meal with somebody who has not eaten well in days. She is the sort who keeps a bowl of salt at the door and a bowl of sugar by the bed.
+
+Isaura Tavbrake, 51, is a glover and runs The Patient Plane. She wants to sell a whole shelf of one thing in a single morning. People say that she offers a seat and a cup to everyone, so that nobody leaves unsold. She belongs to the Tavbrake family, merchants, and keeps a household with a 30-year-old son.
+
+Enora Baldmar manages The Stubborn Hoof as an ostler. She has lived 51 years. Those who meet her notice that she speaks of every item as if it were an old friend about to leave. What she wants most is to lose the cramp that wakes her every night. She is the wife of Lisenne Baldmar, who heads the Baldmar family.
+
+Isarn Calvern (31) spends his days at The Faithful Bell as a landlord. He is one of the Calvern family, common folk. He lives with his wife. One learns quickly that he introduces people to each other with a flourish and gets half the names wrong. He would like nothing better than to return something borrowed long ago.
+
+Here lives Lorvin Gorsten, 70, who has charge of The Quiet Prism as a distiller. His people, the Gorsten family, are craftsfolk. He lost a spouse to a fever and has never wished to marry again. His home is in the Temple Quarter. He would give a great deal to weave a blanket thick enough to turn back a blizzard. It is hard to miss that he tells a story in the wrong order and swears it is the right one.
+
+FACTIONS:
+The Quiet Chisel answers to Isaura Tavbrake, a glover. It is a guild of craftsfolk. Its aim is to keep the noble houses from raising the rent on the workshops. Few fear it, and a few rely on it. The Old Seal pays The Quiet Chisel a yearly tribute of candles that began as a single payment.
+
+The Old Seal, a company of merchants, is headed by Isarn Calvern, a landlord. In the open, it is trying to outbid a rival company for the wool of the whole district. Its opinion is asked for more often than it is ignored.
+
+Lorvin Gorsten, a distiller, leads The Silver Fountain, a league of burghers. It wants to win a charter that lets the city set its own tolls. It can count on Sendra Edmoor. A few doors open to it, and a few stay shut. Isaura Tavbrake keeps a private list of the mistakes of The Silver Fountain.
+
+Some ties between neighbours are common knowledge. Celdra Iselbrek and Sendra Edmoor stood on opposite sides of a trial, and each believes the verdict was won. Enora Baldmar never speaks of Isarn Calvern without taking off her hat.
+
+RUMOURS:
+1. Customers at The Patient Plane say that the thread of every garment finished this month has a single red stitch hidden in a seam.
+2. A man with a ledger and a bored face has begun asking households for a "portion of the fifth", and nobody knows what it is the fifth of.
+3. A night stall sells clocks that all show a different hour, and each tells the right time to whoever buys it.
+4. Lorvin Gorsten shakes the hand of every stranger who arrives and asks each one a question.
+5. Lisenne Baldmar let a known thief walk free, and the thief now guides the watch through the back lanes.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The red stitch is a sign that the garment was made by a worker under duress, and a sympathetic hand is signalling for help. A debt-bound worker is held in the back room against all will by a cruel creditor. The signal could be answered.
+2. It is an ancient levy, long forgotten, and the man found it in an old charter. It is real, if unenforced, and the collector is honest. A powerful family wishes to use it against a rival. A person who knows the charter well could defend the households.
+3. The clocks are the lifework of a hermit craftsman who has gone blind, and he has little time left. He sells them at a loss to make sure they find homes. One clock holds a hidden compartment with a will, and a nephew is looking for it.
+4. Lorvin Gorsten runs The Silver Fountain, whose aim is to win a charter that lets the city set its own tolls. Its way of going about it is buying influence on the council one favour at a time. Lorvin Gorsten is looking for a person from a certain place and will say no more. The question changes with each stranger, so as not to reveal what it is about. A stranger who answers it right is the one sought.
+5. The thief is paying a debt, and Lisenne Baldmar has a private aim, which the thief's knowledge helps. The arrangement is unlawful and effective. If the thief is hurt, Lisenne Baldmar will be blamed, and the watch will split.
+
+SECRETS:
+- Sendra Edmoor (princess): Let a loved one believe that she was the cause of a quarrel that she started.
+- Lisenne Baldmar (high warden): Swears by a herbalist's remedies in public and takes the healer's in private.
+- Celdra Iselbrek (hermit): Takes a cut from every wager made in a certain back room, and so does somebody else.
+- Isaura Tavbrake (glover): Is the secret owner of a rival business and plays the two against each other.
+- Enora Baldmar (ostler): Rented out the same stall to two vendors, and takes a bit of both.
+- Isarn Calvern (landlord): Runs a hidden sale from the back room on the nights of the full moon.
+- Lorvin Gorsten (distiller): Cultivates the friendship of three rival houses, and tells each the other two are dull.
+
+FACTIONS AT WORK:
+- The Quiet Chisel: works by offering better pay to the best workers of a rival house. Influence 2 of 5.
+- The Old Seal: works by pricing a bad batch as a bargain and a good one as a favour. Influence 3 of 5.
+- The Old Dagger (hidden: a band of criminals), led by Enora Baldmar. It wants to put one of the watch on its payroll. It works by giving a spare bed to anyone running from the law. Influence 3 of 5.
+- The Silver Fountain: works by buying influence on the council one favour at a time. Influence 2 of 5.
+
+SECRET RELATIONS:
+- Alliance: The Old Dagger and The Silver Fountain sent a joint complaint about the road toll and got a hearing they would not have had apart.
+- Blackmail: Lisenne Baldmar found the plan Lorvin Gorsten drew up to leave with the common fund, and sells silence by the month.
+
+==========================================================================================

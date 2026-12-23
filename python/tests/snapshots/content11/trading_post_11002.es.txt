@@ -1,0 +1,195 @@
+==========================================================================================
+                                    ENCLAVE: Balestand
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Puesto comercial
+  Semilla:                   11002
+  Contenido:                 11
+  Ubicación:                 Ciénaga - Aguas estancadas
+  Tamaño:                    Enorme
+  Antigüedad:                Vieja
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Contratistas sin escrúpulos - Mercenarios
+  Afluencia de visitantes:   Aglomeraciones - Visitantes habituales
+  Estado:                    Decente
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Dos razas - 60/40
+  Densidad de población:     Congestionada
+  Liderazgo:                 Oligarquía - Varios gobernantes
+  Fuerzas del orden:         Pequeña guardia local
+  Actitud:                   Neutral - Distante, aunque puede ser agradable
+  Delincuencia:              Media
+  Riqueza:                   Empobrecida
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (15):
+    - Sastre
+    - Fabricante de armaduras
+    - Taberna
+    - Tejedor
+    - Panadero
+    - Carnicero
+    - Herborista
+    - Banco
+    - Joyero
+    - Torre del mago
+    - Artesano del cuero
+    - Herrero
+    - Cantero
+    - Escriba
+    - Alquimista
+
+  Servicios (4):
+    - Prestamista
+    - Guías
+    - Establos
+    - Posada
+
+  Lugares de culto (2):
+    - Santuario
+    - Lugar de culto
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Aguja Abierta (Herborista)
+      Una tetera murmura siempre sobre la estufa, y quien atiende la rellena cada hora con una hierba distinta.
+      Algunos dicen que la mano del mortero se talló de un árbol alcanzado por un rayo, y que solo machaca lo que quien atiende quiere sanar.
+    - La Yegua Temprana (Establos)
+      Quien cuida las cuadras reconoce a cada animal solo por sus pasos y dice su nombre antes de que cruce la puerta.
+      Se dice que una persona famosa por robar caballos entró una vez, los halló tan bien cuidados que se quedó una semana trabajando, y dejó una disculpa.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Danvel Orrimar, oligarca (hombre, 44 años): forma parte del consejo
+      cita los dichos de un antiguo tutor que nadie más recuerda; quiere ver el gran cometa que prometían los viejos calendarios
+    - Maelis Stenmoor, patricia (mujer, 61 años): forma parte del consejo
+      le desagrada el olor del pescado, aunque vive junto al agua; quiere pasar un año entero sin deber un favor a nadie
+    - Jorel Denholt, patricio (hombre, 70 años): forma parte del consejo
+      le gusta que el criado más nuevo le diga el tiempo, y se lo cree; quiere cumplir un trato hecho con algo que vive en el bosque
+    - Casmira Gerrane, oligarca (mujer, 69 años): forma parte del consejo
+      monta el tablero y nunca termina una partida; quiere saber qué amigos lo son solo del cargo
+    - Galenne Denholt, capitana de la puerta (mujer, 52 años): mantiene el orden
+      tiene un modo de plantarse en una puerta que la hace parecer más estrecha; quiere tener un traje lo bastante bueno para cualquier ocasión
+    - Brisen Stenmoor, ermitaño (hombre, 64 años): dirige el culto
+      lleva un cuenco para recoger lluvia y se lo ofrece a los enfermos; quiere dar un sermón tan breve que nadie tenga tiempo de dormirse
+    - Halvar Denholt, boticario (hombre, 46 años): lleva un lugar
+      La Aguja Abierta
+      tiene una gallina en casa, la llama «la huésped» y defiende sus derechos; quiere vender una yunta de caballos a alguien que sepa quererlos
+    - Norvane Delmore, jefa de cuadras (mujer, 23 años): lleva un lugar
+      La Yegua Temprana
+      sube un precio y suspira hondo cuando se paga; quiere llegar a una tierra lejana de la que las historias hablan demasiado
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Orrimar (corriente)
+        Danvel Orrimar, 44: cabeza de familia
+        Isarn Orrimar, 21: hijo
+    - Stenmoor (corriente)
+        Maelis Stenmoor, 61: cabeza de familia
+        Brisen Stenmoor, 64: esposo
+        Hilmar Stenmoor, 30: hijo
+        Yselda Stenmoor, 29: hija
+        Alenne Stenmoor, 16: hija
+    - Denholt (corriente)
+        Jorel Denholt, 70: cabeza de familia
+        Elsbet Denholt, 68: esposa
+        Galenne Denholt, 52: hija
+        Halvar Denholt, 46: hijo
+    - Gerrane (corriente)
+        Casmira Gerrane, 69: cabeza de familia
+        Berit Gerrane, 48: hija
+    - Delmore (corriente)
+        Norvane Delmore, 23: cabeza de familia
+        Sorrel Delmore, 18: hermana
+
+MODIFICADORES
+------------------------------------------------------------------------------------------
+  afluencia de visitantes: +2
+  tamaño: +5
+  delincuencia: -1
+  riqueza: +0
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Puesto comercial: Balestand
+
+UBICACIÓN: Ciénaga - Aguas estancadas
+ANTIGÜEDAD: Vieja
+ESPECIALIDAD: Contratistas sin escrúpulos - Mercenarios
+
+Este puesto comercial, de tamaño enorme, sirve de punto de encuentro a los viajeros, y casi cada día se ven forasteros.
+El asentamiento está limpio y decorado con sobriedad, y sus habitantes son distantes, aunque pueden resultar agradables.
+
+POBLACIÓN Y GOBIERNO:
+- Demografía: Dos razas - 60/40
+- Densidad de población: Congestionada
+- Liderazgo: Oligarquía - Varios gobernantes
+- Fuerzas del orden: Pequeña guardia local
+- Delincuencia: Media
+- Riqueza de la población: Empobrecida
+
+ESTABLECIMIENTOS:
+Tiendas: sastre, fabricante de armaduras, taberna, tejedor, panadero, carnicero, herborista, banco, joyero, torre del mago, artesano del cuero, herrero, cantero, escriba, alquimista
+Servicios: prestamista, guías, establos, posada
+Lugares de culto: santuario, lugar de culto
+
+LUGARES DESTACADOS:
+Entre los lugares que conviene conocer está La Aguja Abierta, una herboristería. Una tetera murmura siempre sobre la estufa, y quien atiende la rellena cada hora con una hierba distinta. Algunos dicen que la mano del mortero se talló de un árbol alcanzado por un rayo, y que solo machaca lo que quien atiende quiere sanar.
+
+La Yegua Temprana es un establo, y merece una visita. Quien cuida las cuadras reconoce a cada animal solo por sus pasos y dice su nombre antes de que cruce la puerta. Se dice que una persona famosa por robar caballos entró una vez, los halló tan bien cuidados que se quedó una semana trabajando, y dejó una disculpa.
+
+GENTE:
+Danvel Orrimar, un hombre de unos cuarenta y cinco, forma parte de quienes gobiernan Balestand como oligarca. Quien trata con él aprende pronto que cita los dichos de un antiguo tutor que nadie más recuerda. Nada le gustaría más que ver el gran cometa que prometían los viejos calendarios. Es cabeza de la familia Orrimar, gente corriente, y tiene a un hijo de 21 años en casa.
+
+Maelis Stenmoor ha visto pasar 61 inviernos y cuenta entre quienes gobiernan Balestand como patricia. Tarde o temprano pretende pasar un año entero sin deber un favor a nadie. Viene de la familia Stenmoor, gente corriente, y comparte su mesa con su esposo y tres hijos. Es, sobre todo, alguien que le desagrada el olor del pescado, aunque vive junto al agua.
+
+Jorel Denholt tiene 70 años y se sienta entre quienes gobiernan Balestand como patricio. Es de los Denholt, gente corriente. Vive con su esposa y dos hijos. Quien lo conoce nota que le gusta que el criado más nuevo le diga el tiempo, y se lo cree. Más que nada, quiere cumplir un trato hecho con algo que vive en el bosque.
+
+Casmira Gerrane, con 69 años, participa en el gobierno de Balestand como oligarca. Su hogar lo comparte con una hija de 48 años. Los Gerrane son gente corriente. Sueña con el día en que pueda saber qué amigos lo son solo del cargo. Enseguida se aprende que monta el tablero y nunca termina una partida.
+
+Galenne Denholt es una mujer de cincuenta y pocos, y guarda la paz en Balestand como capitana de la puerta. Es difícil no darse cuenta de que tiene un modo de plantarse en una puerta que la hace parecer más estrecha. Es la hija de Jorel Denholt, cabeza de la familia Denholt. Quiere tener un traje lo bastante bueno para cualquier ocasión.
+
+Entre quienes cuentan aquí está Brisen Stenmoor, de 64 años, que dirige el culto de Balestand como ermitaño. Nadie duda de que lleva un cuenco para recoger lluvia y se lo ofrece a los enfermos. Busca la manera de dar un sermón tan breve que nadie tenga tiempo de dormirse. Es el esposo de Maelis Stenmoor, cabeza de la familia Stenmoor.
+
+Halvar Denholt lleva La Aguja Abierta como boticario. Es un hombre de unos cuarenta y cinco. Es el hijo de Jorel Denholt, cabeza de la familia Denholt. Dicen que tiene una gallina en casa, la llama «la huésped» y defiende sus derechos. Vive con la esperanza de poder vender una yunta de caballos a alguien que sepa quererlos.
+
+Norvane Delmore, de 23 años, trabaja como jefa de cuadras en La Yegua Temprana. Lo que más desea es llegar a una tierra lejana de la que las historias hablan demasiado. Es esa clase de persona que sube un precio y suspira hondo cuando se paga. Comparte techo con su hermana: la familia Delmore, gente corriente.
+
+LAZOS:
+Hay lazos entre vecinos que todo el mundo conoce. Maelis Stenmoor y Norvane Delmore se enfrentaron al mismo cargo ante el tribunal, y cada cual esperó a la puerta el veredicto de la otra persona. Brisen Stenmoor dice que Galenne Denholt vendió un caballo enfermo a un primo suyo, y Galenne Denholt dice que estaba sano. Jorel Denholt pagó los destrozos de una pelea de taberna que empezó Danvel Orrimar, y conserva el recibo.
+
+RUMORES:
+1. Una yegua en La Yegua Temprana ha empezado a rechazar la silla de todos menos de una anciana que solo viene al alba.
+2. Dicen que el herrero ha tomado una aprendiza demasiado hábil para su edad, y que ella no quiere decir quién la enseñó.
+3. Casmira Gerrane ha empezado a contratar a otros para hacer lo que siempre hacía en persona, y así no dejarse ver en ciertos lugares.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. La anciana es la antigua ama de la yegua, que la vendió por pobreza, y la yegua se acuerda. Viene en secreto a montarla al alba. El nuevo amo de la yegua es un hombre duro. Si se enterase, se lo prohibiría. Una compra de una persona amable podría poner fin a su separación.
+2. La adiestró el armero de una casa noble, que fue despedido, y ella huyó con las herramientas de su maestro. La casa la quiere de vuelta. El herrero lo ha adivinado y no ha dicho nada. Si la casa envía un agente, el herrero tendrá que elegir.
+3. Los lugares son aquellos a los que va Halvar Denholt. Casmira Gerrane paga más por mantenerse alejada de lo que vale el trabajo. Los contratados están bien situados para enterarse de las dos partes de la disputa, y no todos son leales.
+
+SECRETOS:
+- Danvel Orrimar (oligarca): Obtuvo el cargo por un solo voto emitido de manera dudosa, y sabe quién lo emitió.
+- Maelis Stenmoor (patricia): Recibe amenazas desde hace meses y no dice nada para no parecer débil.
+- Jorel Denholt (patricio): Ha hecho una promesa a un enemigo que contradice todas las promesas públicas.
+- Casmira Gerrane (oligarca): Cree que la comunidad estaría mejor sin ella, y ha estado formando a un sustituto.
+- Galenne Denholt (capitana de la puerta): Recibe una reprimenda destinada a un amigo y la soporta sin decir nada.
+- Brisen Stenmoor (ermitaño): Dio la respuesta equivocada a propósito para ahorrar un deber desagradable a un amigo.
+- Halvar Denholt (boticario): Usa viejos conjuros junto con la medicina y se avergüenza de ello, o quizá de lo contrario.
+- Norvane Delmore (jefa de cuadras): Guarda una bodega llena de muebles que no son de nadie, dejados por huéspedes que nunca volvieron.
+
+FACCIONES EN ACCIÓN:
+- El Cuervo Plateado (oculta: una banda criminal), dirigida por Norvane Delmore con Halvar Denholt. Quiere ganarse a los pobres de una calle frente a la guardia. Actúa comprando géneros robados a una fracción de su valor y revendiéndolos lejos. Influencia 3 de 5.
+
+RELACIONES SECRETAS:
+- Viejo rencor: El Cuervo Plateado aún canta una canción sobre Danvel Orrimar que no es amable.
+- Rivalidad: Casmira Gerrane venció a Halvar Denholt en los juegos anuales, y Halvar Denholt exige una revancha cada año.
+
+==========================================================================================

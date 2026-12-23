@@ -15,7 +15,7 @@ import random
 import re
 from dataclasses import dataclass, field
 
-from .content import current, visible
+from .content import current, settlement_key, visible
 from .dice import derived_rng
 from .i18n import LocalizedText
 from .map_rules import NOBLE_ROLES, noble_chance
@@ -43,6 +43,15 @@ from .society_family import (
     sort_members,
 )
 from .society_notables_10 import pick_notables
+from .society_prof_more import (
+    FORTIFICATION_COUNCIL_ALTS,
+    KEEPER_ALTS,
+    LAW_ALTS,
+    LEADERSHIP_ALTS,
+    OFFICER_ALTS,
+    WORSHIP_ALTS,
+    alternative,
+)
 from .society_roles import (
     FAMILY_RULES,
     FORTIFICATION_COUNCIL,
@@ -100,6 +109,8 @@ class Spec:
     heir: bool = False
     forbid_trait: tuple[str, ...] = ()
     forbid_secret: tuple[str, ...] = ()
+    alts: tuple[Prof, ...] = ()  # other professions of the slot, from content version 11
+    slot: str = ""  # what tells this slot from another (the key of the stable pick)
 
 
 def _leadership_specs(s: Settlement, rng: random.Random) -> list[Spec]:
@@ -110,8 +121,22 @@ def _leadership_specs(s: Settlement, rng: random.Random) -> list[Spec]:
         rule = LEADERSHIP[label]
     role = {"ruler": "ruler", "council": "councillor", "informal": "informal_leader"}[rule.kind]
     count = rng.randint(3, 5) if rule.kind == "council" else 1
+    alts = (
+        FORTIFICATION_COUNCIL_ALTS
+        if rule is FORTIFICATION_COUNCIL
+        else LEADERSHIP_ALTS.get(label, ())
+    )
     return [
-        Spec(role, rule.professions, rule.standings, rule.ages, rule.tags) for _ in range(count)
+        Spec(
+            role,
+            rule.professions,
+            rule.standings,
+            rule.ages,
+            rule.tags,
+            alts=alts,
+            slot=f"leader.{label}",
+        )
+        for _ in range(count)
     ]
 
 
@@ -124,7 +149,20 @@ def _law_specs(s: Settlement) -> list[Spec]:
         role = "law"
     if rule is None:
         return []
-    return [Spec(role, rule.professions, rule.standings, rule.ages, rule.tags)]
+    alts = (
+        OFFICER_ALTS if rule is FORTIFICATION_OFFICER else LAW_ALTS.get(s.law_enforcement.label, ())
+    )
+    return [
+        Spec(
+            role,
+            rule.professions,
+            rule.standings,
+            rule.ages,
+            rule.tags,
+            alts=alts,
+            slot=f"law.{role}",
+        )
+    ]
 
 
 def _keeper_spec(place: NotablePlace, index: int, *, role: str = "keeper") -> Spec:
@@ -140,6 +178,8 @@ def _keeper_spec(place: NotablePlace, index: int, *, role: str = "keeper") -> Sp
         together="together" in flags or "children" in flags,
         children="children" in flags,
         worship=place.group == "worship",
+        alts=KEEPER_ALTS.get(place.kind, ()),
+        slot=f"keeper.{place.kind}",
     )
 
 
@@ -204,6 +244,8 @@ def key_specs(
                     WORSHIP_AGES,
                     ("priest",),
                     worship=True,
+                    alts=WORSHIP_ALTS.get(s.worship_places[0], ()),
+                    slot=f"worship.{s.worship_places[0]}",
                 )
             )
     for i, place in enumerate(s.notable_places):
@@ -370,6 +412,9 @@ class _Builder:
     ) -> Person:
         gender = member.gender
         prof = self.rng.choice(visible(spec.professions))
+        if spec.alts:  # content version 11: another profession that fits the slot, no dice
+            where = f"{settlement_key(self.s)}/prof.{spec.slot}/{len(self.people)}"
+            prof = alternative(prof, spec.alts, where)
         person = Person(
             id=slug(member.name),
             name=member.name,

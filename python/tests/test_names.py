@@ -6,7 +6,7 @@ import time
 import pytest
 from support import generate, generate_uncached, profile_of
 
-from fantasy_lore import SettlementType, seed_from_text, tables
+from fantasy_lore import SettlementType, content, seed_from_text, tables
 from fantasy_lore import names as names_module
 from fantasy_lore.city_profile import CityProfile
 from fantasy_lore.dice import derived_rng
@@ -83,9 +83,12 @@ def test_the_name_moves_no_other_field(system, monkeypatch, stype):
         data.pop("lore")
         return data
 
-    real = [fields(s) for s in _generated(stype, range(1, 40))]
-    monkeypatch.setattr("fantasy_lore.generators.base.generate_name", lambda *_: "Fixedname")
-    assert [fields(generate_uncached(stype, seed)) for seed in range(1, 40)] == real
+    # in content version 11 the professions and the label prose are chosen by a stable hash of the
+    # seed and the name, so the name moves them by design: the other versions do not use it
+    with content.using_content(10):
+        real = [fields(s) for s in _generated(stype, range(1, 40))]
+        monkeypatch.setattr("fantasy_lore.generators.base.generate_name", lambda *_: "Fixedname")
+        assert [fields(generate_uncached(stype, seed)) for seed in range(1, 40)] == real
 
 
 def test_the_number_of_the_old_names_is_still_drawn(system):

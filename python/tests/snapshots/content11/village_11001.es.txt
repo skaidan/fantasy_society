@@ -1,0 +1,167 @@
+==========================================================================================
+                                    ENCLAVE: Cerrenton
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Pueblo
+  Semilla:                   11001
+  Contenido:                 11
+  Ubicación:                 Llanuras - Tierras de cultivo
+  Tamaño:                    Pequeño
+  Antigüedad:                Vieja
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Pesca - Recursos acuáticos
+  Afluencia de visitantes:   Muy baja - Aislamiento remoto
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Homogénea - Una única cultura dominante
+  Densidad de población:     Muy dispersa
+  Liderazgo:                 Líder electo
+  Fuerzas del orden:         Vigilancia local
+  Actitud:                   Amistosa - Acogedora
+  Delincuencia:              Muy baja - Delincuencia escasa
+  Riqueza:                   Empobrecida
+
+ADVERSIDADES
+------------------------------------------------------------------------------------------
+    - Peste - Brote de enfermedad (gravedad catastrófica)
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (4):
+    - Escriba
+    - Curandero
+    - Artesano del cuero
+    - Panadero
+
+  Servicios (1):
+    - Herborista
+
+  Lugares de culto (2):
+    - Santuario
+    - Templo
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - El Horno Dorado (Panadero)
+      Un perro tímido se sienta bajo el mostrador y recibe un mendrugo de cada cliente que repara en él.
+      Un ladrón que entró una noche dejó una nota agradeciendo a los dueños el pastel hallado en la mesa, y una moneda para pagarlo.
+    - Templo de la Puerta Abierta (Templo)
+      Una verja de madera dentro de la nave separa el espacio sagrado del corriente, y solo se abre en los días santos.
+      Una vez todas las lámparas de la nave se apagaron a la vez y volvieron a encenderse una a una, en el orden en que llegó por primera vez la congregación.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Vilmara Gerrane, merina (mujer, 63 años): gobierna
+      le gusta sentarse donde más corre el aire, «para mantener clara la mente»; quiere conseguir que la norma más impopular se vuelva popular
+    - Galenne Gorsten, maestra de la ronda (mujer, 41 años): mantiene el orden
+      no bebe de una taza que ha quedado sin vigilancia; quiere recibir un «bien hecho» a regañadientes del ciudadano más difícil
+    - Velissa Gerrane, custodia (mujer, 32 años): dirige el culto
+      nunca repite una oración dos veces con las mismas palabras, por principio; quiere celebrar el rito al aire libre, como en los viejos tiempos
+    - Anselm Tarnmoor, maestro panadero (hombre, 25 años): lleva un lugar
+      El Horno Dorado
+      pesa cada compra dos veces, una para el comprador y otra por la suerte; quiere vender una yunta de caballos a alguien que sepa quererlos
+    - Tamrel Rendmar, mayordoma (mujer, 68 años): lleva un lugar
+      El Templo de la Puerta Abierta
+      se toca la frente para saludar y espera lo mismo; quiere aprender a nadar antes de las próximas riadas de primavera
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Gerrane (corriente)
+        Vilmara Gerrane, 63: cabeza de familia
+        Malric Gerrane, 69: esposo
+        Ulrica Gerrane, 37: hija
+        Velissa Gerrane, 32: hija
+    - Gorsten (corriente)
+        Galenne Gorsten, 41: cabeza de familia
+        Ralvik Gorsten, 45: esposo
+        Varek Gorsten, 25: hijo
+        Kendric Gorsten, 25: hijo
+        Darrek Gorsten, 4: hijo
+    - Tarnmoor (corriente)
+        Anselm Tarnmoor, 25: cabeza de familia
+        Enrel Tarnmoor, 27: esposo
+        Brannic Tarnmoor, 9: hijo
+    - Rendmar (corriente)
+        Tamrel Rendmar, 68: cabeza de familia
+        Norvane Rendmar, 87: madre
+
+MODIFICADORES
+------------------------------------------------------------------------------------------
+  densidad de población: -5
+  adversidades: +2
+  riqueza: -5
+  delincuencia: +2
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Pueblo: Cerrenton
+
+UBICACIÓN: Llanuras - Tierras de cultivo
+ANTIGÜEDAD: Vieja
+ESPECIALIDAD: Pesca - Recursos acuáticos
+
+Este pueblo, de tamaño pequeño, vive sobre todo de la pesca y de los recursos acuáticos.
+La comunidad es uniforme y comparte una sola cultura predominante. Las casas se hallan muy distantes entre sí.
+La mayoría vive en la indigencia. Sus gentes son cordiales y hospitalarias.
+
+El pueblo ha sufrido 1 adversidad: una peste a raíz de un brote de enfermedad de gravedad catastrófica.
+
+COMUNIDAD:
+- Afluencia de visitantes: Muy baja - Aislamiento remoto
+- Liderazgo: Líder electo
+- Fuerzas del orden: Vigilancia local
+- Delincuencia: Muy baja - Delincuencia escasa
+- Riqueza de la población: Empobrecida
+- Actitud de la comunidad: Amistosa - Acogedora
+
+ESTABLECIMIENTOS:
+Tiendas: escriba, curandero, artesano del cuero, panadero
+Servicios: herborista
+Lugares de culto: santuario, templo
+
+LUGARES DESTACADOS:
+Cualquier visitante oirá hablar de El Horno Dorado, una panadería. Un perro tímido se sienta bajo el mostrador y recibe un mendrugo de cada cliente que repara en él. Un ladrón que entró una noche dejó una nota agradeciendo a los dueños el pastel hallado en la mesa, y una moneda para pagarlo.
+
+El Templo de la Puerta Abierta es un lugar que los fieles conocen bien. Una verja de madera dentro de la nave separa el espacio sagrado del corriente, y solo se abre en los días santos. Una vez todas las lámparas de la nave se apagaron a la vez y volvieron a encenderse una a una, en el orden en que llegó por primera vez la congregación.
+
+GENTE:
+Vilmara Gerrane, de 63 años, ejerce el gobierno de Cerrenton como merina. Hay algo que conviene saber: le gusta sentarse donde más corre el aire, «para mantener clara la mente». Pertenece a la familia Gerrane, gente corriente, y mantiene casa con su esposo y dos hijas. Quiere conseguir que la norma más impopular se vuelva popular.
+
+Galenne Gorsten hace respetar la paz de Cerrenton como maestra de la ronda. Tiene 41 años. Sueña con el día en que pueda recibir un «bien hecho» a regañadientes del ciudadano más difícil. No bebe de una taza que ha quedado sin vigilancia. Nació en la familia Gorsten, gente corriente, y vive con su esposo y tres hijos.
+
+Velissa Gerrane, con 32 años, atiende a los fieles de Cerrenton como custodia. Es la hija de Vilmara Gerrane, cabeza de la familia Gerrane. Es difícil no darse cuenta de que nunca repite una oración dos veces con las mismas palabras, por principio. Más que nada, quiere celebrar el rito al aire libre, como en los viejos tiempos.
+
+Aquí vive Anselm Tarnmoor, de 25 años, que pasa sus días en El Horno Dorado como maestro panadero. Encabeza a la familia Tarnmoor, gente corriente, y vive con su esposo y un hijo de 9 años. Anhela vender una yunta de caballos a alguien que sepa quererlos. Lo primero que se nota es que pesa cada compra dos veces, una para el comprador y otra por la suerte.
+
+Tamrel Rendmar ha visto pasar 68 inviernos y es la mayordoma del Templo de la Puerta Abierta. Quien trata con ella aprende pronto que se toca la frente para saludar y espera lo mismo. Se ha propuesto aprender a nadar antes de las próximas riadas de primavera. Es de los Rendmar, gente corriente. Vive con su madre.
+
+LAZOS:
+Hay lazos entre vecinos que todo el mundo conoce. Galenne Gorsten y Vilmara Gerrane estuvieron en bandos opuestos de un juicio, y cada cual cree haberlo ganado. Tamrel Rendmar y Vilmara Gerrane compraron un campo a medias y nunca han discutido por el lindero.
+
+RUMORES:
+1. Los fieles dicen que un forastero se sienta al fondo cada semana y se va antes del final, siempre con un nombre distinto en una moneda distinta.
+2. Una viajera dice que el curandero la curó cantando, y que no recuerda la melodía.
+3. Dicen que Tamrel Rendmar no firma nada sin consultarlo antes con Vilmara Gerrane.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. Las monedas son pagos de un deudor a un acreedor a través del cepillo, una manera de pagar sin encontrarse. Los dos hombres son hermanos enemistados que no pueden hablarse. La caja de ofrendas es su correo. Una mano amable podría reunirlos.
+2. El curandero usó un somnífero suave y una nana para calmar a la viajera, cuya fiebre cedió por la noche. La canción no tiene nada de especial, pero la viajera cree en ella, y se extiende una historia que puede traer a muchos enfermos con falsas esperanzas.
+3. Es cierto, y Vilmara Gerrane lo sabe: lleva años encauzando las decisiones de Tamrel Rendmar, y a Tamrel Rendmar le conviene que sea así. Si Vilmara Gerrane se marchara o cambiase de bando, Tamrel Rendmar se quedaría sin rumbo, y hay quien espera ese día.
+
+SECRETOS:
+- Vilmara Gerrane (merina): Obtuvo el cargo por un solo voto emitido de manera dudosa, y sabe quién lo emitió.
+- Galenne Gorsten (maestra de la ronda): Hizo la vista gorda ante una enemistad que desde entonces se ha vuelto violenta, y teme que la culpen.
+- Velissa Gerrane (custodia): Sostiene que los astros prohíben ciertas bodas, y ha arreglado los astros para favorecer a un amigo.
+- Anselm Tarnmoor (maestro panadero): Organiza una subasta falsa en la que el mejor postor es siempre un amigo.
+- Tamrel Rendmar (mayordoma): Comparte el santuario con un marginado al que nadie quiere ver y dice que es su primo.
+
+RELACIONES SECRETAS:
+- Deuda: Galenne Gorsten prestó un telar a Anselm Tarnmoor por una temporada y quiere recuperar el telar o la tela.
+- Chantaje: Tamrel Rendmar callará el desliz de Velissa Gerrane mientras ella vote como se le pide.
+
+==========================================================================================
