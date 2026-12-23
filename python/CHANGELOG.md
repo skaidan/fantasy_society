@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Added: content version 12, the latest and the new default. The districts: every rich and poor
+  pool of `district_lore.BODIES` and every moderate pool of `district_lore_10` has 12 sentences
+  (`district_lore_12`, appended with `added(12, ...)`). The world and the map: the 60 sentence
+  slots of `world_lore`, `map_lore` and `world_sheet_lore` have their old wording and two more
+  (`world_more`; `world_more.say` picks by a stable hash of the settlement and the slot, no random
+  stream). `content=1` to `content=11` give byte for byte what they gave before.
 - Added: content version 11, the latest and the new default. More professions: new weighted jobs in the pools of `society_work` (by location,
   specialty, crafts, merchants, poor, nobles, common folk and the young) and, in
   `society_prof_more`, other professions for the roles that had one (keepers of shops and places of

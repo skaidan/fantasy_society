@@ -4,13 +4,13 @@ The goldens of version 1 (every other golden of the suite) were written before v
 and are generated with content 1, so that they prove version 1 does not move. Those of
 ``snapshots/content2`` are generated with content 2 and prove that version 2 does not move once
 version 3 exists; those of ``snapshots/content3`` cover what version 3 adds (the people's traits,
-wants and secrets); those of ``snapshots/content4`` cover version 4 (the general rumours); those of ``snapshots/content5`` cover version 5 (the reasons of the relations); those of ``snapshots/content6`` cover version 6 (the goals and methods of the factions); those of ``snapshots/content7`` cover version 7 (why the head of a household lives alone); those of ``snapshots/content8`` cover version 8 (the notable places); those of ``snapshots/content9`` cover version 9 (the frames in the order of each settlement); those of ``snapshots/content10`` cover version 10 (many more factions and kinds, no moderate wealth in the text); those of ``snapshots/content11`` cover version 11 (the professions and the label prose). Rewrite them on purpose with UPDATE_SNAPSHOTS=1, and never the older sets.
+wants and secrets); those of ``snapshots/content4`` cover version 4 (the general rumours); those of ``snapshots/content5`` cover version 5 (the reasons of the relations); those of ``snapshots/content6`` cover version 6 (the goals and methods of the factions); those of ``snapshots/content7`` cover version 7 (why the head of a household lives alone); those of ``snapshots/content8`` cover version 8 (the notable places); those of ``snapshots/content9`` cover version 9 (the frames in the order of each settlement); those of ``snapshots/content10`` cover version 10 (many more factions and kinds, no moderate wealth in the text); those of ``snapshots/content11`` cover version 11 (the professions and the label prose); those of ``snapshots/content12`` cover version 12 (the districts, and the world and map sentences). Rewrite them on purpose with UPDATE_SNAPSHOTS=1, and never the older sets.
 """
 
 from pathlib import Path
 
 import pytest
-from support import SYSTEM, check_golden
+from support import SYSTEM, check_golden, profile_of
 
 from fantasy_lore import SettlementType
 from fantasy_lore.formatting import settlement_full
@@ -27,6 +27,7 @@ GOLDEN_DIR_8 = Path(__file__).parent / "snapshots" / "content8"
 GOLDEN_DIR_9 = Path(__file__).parent / "snapshots" / "content9"
 GOLDEN_DIR_10 = Path(__file__).parent / "snapshots" / "content10"
 GOLDEN_DIR_11 = Path(__file__).parent / "snapshots" / "content11"
+GOLDEN_DIR_12 = Path(__file__).parent / "snapshots" / "content12"
 CASES = [
     (SettlementType.VILLA, 19773),
     (SettlementType.CITY, 85320),
@@ -241,3 +242,31 @@ def test_content_eleven_profession_and_prose_goldens(stype, seed, language):
     check_golden(
         GOLDEN_DIR_11 / f"{stype.value}_{seed}{suffix}.txt", settlement_full(settlement, language)
     )
+
+
+# A city and a capital with the districts of the sample profiles, and a burg with a world: the
+# district paragraphs and the world and map sentences of version 12
+CASES_12 = [
+    ("city_underhill", SettlementType.CITY, 12001, "underhill"),
+    ("capital_greenway_wharf", SettlementType.CAPITAL, 12002, "greenway_wharf"),
+    ("capital_moonlight", SettlementType.CAPITAL, 12003, "moonlight"),
+    ("city_rolled", SettlementType.CITY, 12004, None),
+    ("village_world", SettlementType.VILLAGE, 12005, "world"),
+]
+
+
+@pytest.mark.parametrize("language", list(Language))
+@pytest.mark.parametrize(("name", "stype", "seed", "profile"), CASES_12)
+def test_content_twelve_district_and_world_goldens(name, stype, seed, profile, language):
+    if profile == "world":
+        from test_world import _cases
+
+        from fantasy_lore.city_profile import parse_city_profile
+
+        loaded = parse_city_profile(_cases()["map_and_world"])
+    else:
+        loaded = profile_of(profile) if profile else None
+    settlement = SYSTEM.generate_settlement(stype, seed=seed, profile=loaded, content=12)
+    assert settlement.content == 12
+    suffix = "" if language is Language.EN else ".es"
+    check_golden(GOLDEN_DIR_12 / f"{name}{suffix}.txt", settlement_full(settlement, language))

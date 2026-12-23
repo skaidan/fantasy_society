@@ -364,7 +364,7 @@ script and updates the numbers here):
    old seed. **Done** in content version 9: see "Step 6 results". Many more factions and kinds of faction: content version 10, see "Factions results".
 7. Professions, and the label prose of the fortification, village and other generators.
    **Done** in content version 11: see "Step 7 results".
-8. Districts and the world and map sentences.
+8. Districts and the world and map sentences. **Done** in content version 12: see "Step 8 results".
 9. Ties between towns.
 10. Names, last.
 
@@ -757,6 +757,42 @@ masculine form of the profession:
 Versions 1 to 10 give byte for byte what they gave before (4800 settlements as data and 4176 as the
 full text, in both languages, with and without the players' view, for each version, against
 the branch of version 10).
+
+### Step 8 results (content version 12, the districts and the world and map sentences)
+
+Until version 11 each (flavour, rich) and (flavour, poor) pool of `district_lore.BODIES` had 3
+sentences, each pool of moderate districts of version 10 had 6 (8 for residential, 12 for mixed),
+and every sentence of `world_lore`, `map_lore` and `world_sheet_lore` had one wording (`map_lore`
+rotated the walls and the "besides" a little by the seed). Version 12 changes both.
+
+* **Districts.** 20 rich and poor pools grow from 3 to 12 sentences (+180, in both languages) and
+  the 9 moderate pools of `district_lore_10` that were not yet 12 grow to 12 (+52: 8 pools of 6 and
+  residential of 8); mixed already had 12. They are in `district_lore_12.py`, one
+  `English || Español` line each, appended with `added(12, ...)`. A moderate sentence never names
+  wealth or means; a rich or poor one says it in other words; nothing a map could deny (no river,
+  harbour, walls, market or temple, unless the flavour is that one). The Moderate pools of the first
+  release are not read from version 10 and were not grown. The counting that picks the sentence of a
+  district is unchanged, but from version 12 it starts at a position given by a stable hash of the
+  names of the districts of the settlement and the pool: until then the first district of a kind
+  always read the first sentence of its pool, so a new sentence would only have shown from the
+  fourth district of one kind.
+* **The world and the map.** 60 sentence slots (19 of `world_lore`, 36 of `map_lore`, 5 of
+  `world_sheet_lore`) have their old wording and two more, 120 new wordings in each language, in
+  `world_more.py`. The slots are whole sentences, fragments that the code joins ("It lies in X, and
+  the country around it is Y") and the 24 phrases of the levels of a count of buildings. The wording
+  is a stable hash of the settlement (or of the burg of its world) and of the slot, so a settlement
+  keeps one position for a slot and both languages stay aligned. Skipped because they are data and
+  not a sentence: names, numbers and lists, the heraldry tables, headings and labels,
+  `BUILDING_NAMES`, the words of `name_meaning` (it builds phrases from a table of words, not a
+  sentence) and `world_lore.faction_kind`.
+
+A run of 300 cities and 300 capitals with rolled districts (1347 district paragraphs, numbers
+masked) shows 321 distinct paragraphs in version 11 and 1038 in version 12.
+
+Versions 1 to 11 give byte for byte what they gave before: 4800 settlements as data and 4176 as the
+full text, in both languages, with and without the players' view, for each version, and 864
+settlements with a world (9 world profiles, 4 types, 24 seeds, as the full text in both languages,
+for each version), against the branch of version 11.
 
 ## What was not measured
 

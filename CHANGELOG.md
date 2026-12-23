@@ -19,6 +19,10 @@ Every pull request adds its line here.
 The lore grows in content versions: a new version only adds options, so `--content N` gives an old
 seed the same text forever, and the latest version is the default.
 
+- Content version 12: many more sentences for the districts (12 for every rich, poor and moderate
+  kind of district instead of 3 to 8) and three wordings for each sentence of the world and of the
+  map (the state, the land, the neighbours, the walls, the buildings, the coat of arms...), in
+  English and Spanish (#?).
 - Content version 11: many more professions (the work of a village, the keeper of each shop and
   place of worship, the heads of order and government) and three phrases for every label of the
   village, trading post and fortification texts instead of one, in English and Spanish (#70).

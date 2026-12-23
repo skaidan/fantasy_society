@@ -8,11 +8,13 @@ so they are written only into the game master's copy (``hooks.master_for``) and 
 has them removed (``enclave.settlement_to_dict``). See ``docs/AZGAAR_MAPPINGS.md``.
 """
 
+from .content import settlement_key
 from .heraldry import blazon
 from .i18n import Language, join_en, join_es
 from .models import Settlement
 from .name_meaning import gloss
 from .world_info import ProfileWorld
+from .world_more import say
 from .world_sheet import SheetMarker
 
 # the kinds of marker that Azgaar generates -> (English, Spanish)
@@ -133,44 +135,25 @@ def sheet_sentences(s: Settlement, language: Language) -> list[str]:
     if w is None or w.sheet is None:
         return []
     en = language is Language.EN
+    key = settlement_key(s)
     out: list[str] = []
     blazoned = arms_text(w, language)
     if blazoned:
-        out.append(
-            f"Its coat of arms is blazoned {blazoned}."
-            if en
-            else f"Su escudo se blasona {blazoned}."
-        )
+        out.append(say("world_sheet_lore:sheet_sentences:1", key, language, blazon=blazoned))
     meant = meaning_text(w, language)
     if meant:
         out.append(
-            f'The name {s.name} means "{meant}".'
-            if en
-            else f'El nombre {s.name} significa "{meant}".'
+            say("world_sheet_lore:sheet_sentences:2", key, language, name=s.name, meaning=meant)
         )
     markers = _markers(w, language)
     if markers:
         join = join_en if en else join_es
-        out.append(
-            f"The world map marks {join(markers)} here."
-            if en
-            else f"El mapa del mundo señala aquí {join(markers)}."
-        )
+        out.append(say("world_sheet_lore:sheet_sentences:3", key, language, markers=join(markers)))
     events = _events(w)
     if events:
         listed = "; ".join(f"{name} ({year})" for year, name in events)
-        if en:
-            out.append(
-                f"The chronicle records a battle here: {listed}."
-                if len(events) == 1
-                else f"The chronicle records battles here: {listed}."
-            )
-        else:
-            out.append(
-                f"La crónica recoge una batalla aquí: {listed}."
-                if len(events) == 1
-                else f"La crónica recoge batallas aquí: {listed}."
-            )
+        slot = "world_sheet_lore:sheet_sentences:" + ("4" if len(events) == 1 else "5")
+        out.append(say(slot, key, language, listed=listed))
     return out
 
 

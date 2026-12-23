@@ -15,6 +15,7 @@ by counting what the settlement already used, so no two districts read the same 
 remain and neighbours do not take the same shape.
 """
 
+import hashlib
 import re
 from collections.abc import Sequence
 from dataclasses import dataclass
@@ -22,6 +23,7 @@ from dataclasses import dataclass
 from .city_profile import DISTRICT_TYPES
 from .content import added, current, since, visible
 from .district_lore_10 import MODERATE_10
+from .district_lore_12 import MORE_12
 from .i18n import Language, district_name
 from .models import District
 
@@ -547,6 +549,10 @@ EMPTY_ES = [
 for _flavour, _pairs in MODERATE_10.items():
     BODIES[_flavour, "Moderate"] += [added(10, pair) for pair in _pairs]
 
+# Content version 12 adds sentences to every rich and poor pool and to the moderate ones of version 10
+for _key, _pairs in MORE_12.items():
+    BODIES[_key] += _pairs
+
 EMPTY_WORDS_EN = {"Rich": "wealthy", "Moderate": "modest means", "Poor": "poor"}
 EMPTY_WORDS_ES = {"Rich": "acomodado", "Moderate": "medios modestos", "Poor": "pobre"}
 
@@ -600,6 +606,16 @@ def _wealth(district: District) -> str:
     return district.character if district.character in WEALTHS else "Moderate"
 
 
+def _start(names: str, key: tuple[str, str], size: int) -> int:
+    """Where the sentences of a flavour and wealth start in this settlement: the first one before
+    content version 12 (so the first district of a kind always read the same sentence), and from
+    then on a stable hash of the district names, so the new sentences are read too."""
+    if current() < 12:
+        return 0
+    digest = hashlib.sha256(f"{names}/{key[0]}/{key[1]}".encode()).digest()
+    return int.from_bytes(digest[:8], "big") % size
+
+
 def _is_tail(template: str) -> bool:
     return "{tail}" in template
 
@@ -625,6 +641,7 @@ def plan_districts(districts: list[District]) -> list[Plan]:
     with the position.
     """
     plans = []
+    names = "|".join(d.name for d in districts)
     used: dict[tuple[str, str], set[int]] = {}
     seen: dict[str, int] = {}
     previous_tail: bool | None = None
@@ -635,7 +652,8 @@ def plan_districts(districts: list[District]) -> list[Plan]:
         variants = variants_of(key)
         body = 0
         if not empty:
-            order = [(len(taken) + k) % len(variants) for k in range(len(variants))]
+            start = _start(names, key, len(variants)) + len(taken)
+            order = [(start + k) % len(variants) for k in range(len(variants))]
             fresh = [k for k in order if k not in taken] or order
             body = next((k for k in fresh if _is_tail(variants[k][0]) != previous_tail), fresh[0])
             taken.add(body)

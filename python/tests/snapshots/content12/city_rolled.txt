@@ -1,0 +1,387 @@
+==========================================================================================
+                                  SETTLEMENT: Ambercourt
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CITY
+  Seed:                12004
+  Content:             12
+  Location:            Mountains
+  Size:                Large
+  Age:                 Mature
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Academic Center - Knowledge center
+  Visitor Flow:        Very High - Major destination
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Mixed
+  Population:          High - Urban density
+  Leadership:          Democracy
+  Law Enforcement:     Moderate
+  Attitude:            Friendly
+  Crime Rate:          Low
+  Wealth:              Average
+
+DISTRICTS
+------------------------------------------------------------------------------------------
+    - Slums: Small
+    - Craftsman District: Small, Rich
+    - Market Square: Small, Rich
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (20):
+    - Stables
+    - Potter
+    - Tailor
+    - Weaver
+    - Butcher
+    - Tinker
+    - Library
+    - Alchemist
+    - Armor Smith
+    - Bank
+    - Inn
+    - Blacksmith
+    - Leatherworker
+    - Scribe
+    - Mason
+    - Jeweler
+    - Herbalist
+    - Baker
+    - Carpenter
+    - Tavern
+
+  Services (8):
+    - Guard Hire
+    - Caravan Master
+    - Banking
+    - Stables
+    - Inn
+    - Mages Guild
+    - Information Broker
+    - Blacksmith
+
+  Worship Places (5):
+    - Sacred Sites
+    - Altars
+    - Shrines
+    - Cathedral
+    - Great Temple
+
+  Landmarks (6):
+    - Theater
+    - Grand Temple
+    - Library
+    - Plazas
+    - Gates
+    - Castle/Fortress
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Cold Crucible (Armor Smith)
+      Heat shimmers in the doorway even on cold days, and the doorstep is always dry.
+      A queue of strangers once stretched down the lane for a day because the smith had mended a famous cooking pot; the pot is on display with a ribbon.
+    - The Patient Spindle (Leatherworker)
+      Tools hang on a board in the exact shape of their own outline, so that a missing one leaves a plain gap.
+      A stranger once came to the door and ordered a thing so strange that the maker spent a year working out what it was, and then loved it.
+    - The Clear Quill (Scribe)
+      A small brass bell on the desk is rung whenever a letter is finished, and a dog outside barks in answer.
+      There is a tradition that on the last night of the year the scribe writes a letter to the coming year, and burns it.
+    - The Generous Basket (Baker)
+      A bell must be rung three times to call for service, and the cook insists that fewer than three is a rude whisper.
+      A rival cook once tried to learn the secret of the house's pie by eating one every day for a year, and gave up only when they could not eat another.
+    - Altar of the Open Rain (Altars)
+      Coins of every age are pressed into a crack that has been widened by the years into a smile.
+      A feud between two families was ended when each found the other's offering at the foot of the shrine on the same morning.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Norvane Dellrake, burgomaster (woman, 60 years): rules
+      Slums
+      keeps a list of every public promise and reads it aloud on dull evenings; wants to play a game with strangers and lose with grace
+    - Anessa Holvane, watch lieutenant (woman, 28 years): keeps order
+      Slums
+      will lend anything except her pen; wants to see the moon rise twice in one night
+    - Jovena Hurrimar, keeper of the altar (woman, 30 years): leads worship
+      The Altar of the Open Rain; Craftsman District
+      loses gracefully and wins with an apology; wants to give a stranger the best seat by the fire
+    - Garmina Ovenmoor, plate smith (woman, 50 years): runs a place
+      The Cold Crucible; Craftsman District
+      remembers every price ever paid for anything, and quotes them at the worst times; wants to earn a nickname that is a compliment
+    - Derrin Yorrimar, leatherworker (woman, 29 years): runs a place
+      The Patient Spindle; Craftsman District
+      turns the pillow at midnight to turn the night; wants to be forgiven for something without having to say what it was
+    - Zander Fenmarch, scribe (man, 50 years): runs a place
+      The Clear Quill; Craftsman District
+      nods three times to a magpie and ignores a single one; wants to get a good price for something that was thought worthless
+    - Evanne Pelbrek, oven keeper (woman, 63 years): runs a place
+      The Generous Basket; Craftsman District
+      stands on one leg like a heron when kept waiting; wants to get a day off with the shop still earning
+    - Valdra Corrimar, fixer (woman, 33 years): informal leader
+      Slums
+      keeps a lucky stone in each boot, and walks like it; wants to build a hut deep in the woods where the quiet is complete
+    - Aubrin Mirrimar, public scribe (woman, 37 years): informal leader
+      Market Square
+      wraps every tool in the same worn rag, and knows each by the feel; wants to have a debate with a learned person and hold her own
+    - Brisel Kalbrek, minstrel (woman, 25 years): informal leader
+      Slums
+      never complains aloud, and has a very expressive back; wants to sail a boat for one day without a single splash on the deck
+    - Arvel Merrimoor, street preacher (man, 36 years): informal leader
+      Craftsman District
+      lays a hand on every threshold at the start of each day; wants to catch the biggest fish of the season with a plain line
+    - Armine Dalbrek, master craftsman (woman, 56 years): informal leader
+      Craftsman District
+      rubs the same brass button whenever the talk turns awkward; wants to find a pebble that is always warm
+    - Ingrel Ferrand, herbalist (woman, 51 years): informal leader
+      Craftsman District
+      prefers an honest groan to a false cure; wants to save one patient everybody had given up on
+    - Yselda Bellrake, physician (woman, 50 years): informal leader
+      Craftsman District
+      tiptoes past sleeping animals and noisy geese alike; wants to win a wager and give the winnings away
+    - Lerrin Gorsten, advocate (woman, 50 years): informal leader
+      Market Square
+      harvests a day too early rather than a day too late; wants to offer the first cut of the loaf to whoever is hungriest
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Dellrake (common) - Slums
+        Norvane Dellrake, 60: head of the family
+        Edmar Dellrake, 40: son
+        Mirel Dellrake, 12: granddaughter
+    - Holvane (common) - Slums
+        Anessa Holvane, 28: head of the family
+        Herlan Holvane, 34: husband
+    - Hurrimar (craft) - Craftsman District
+        Jovena Hurrimar, 30: head of the family
+        Galenne Hurrimar, 12: daughter
+        Kolben Hurrimar, 11: son
+    - Ovenmoor (craft) - Craftsman District
+        Garmina Ovenmoor, 50: head of the family
+        Arlo Ovenmoor, 15: son
+        Salmar Ovenmoor, 8: son
+    - Yorrimar (craft) - Craftsman District
+        Derrin Yorrimar, 29: head of the family
+        Ermina Yorrimar, 55: mother
+    - Fenmarch (craft) - Craftsman District
+        Zander Fenmarch, 50: head of the family
+        Vilmara Fenmarch, 44: wife
+        Soren Fenmarch, 12: son
+    - Pelbrek (craft) - Craftsman District
+        Evanne Pelbrek, 63: head of the family
+        Delric Pelbrek, 64: husband
+    - Corrimar (common) - Slums
+        Valdra Corrimar, 33: head of the family
+        Hedric Corrimar, 28: husband
+        Maelis Corrimar, 3: daughter
+    - Mirrimar (craft) - Market Square
+        Aubrin Mirrimar, 37: head of the family
+        Finlo Mirrimar, 42: husband
+        Isaura Mirrimar, 17: daughter
+        Alvar Mirrimar, 6: son
+        Savrin Mirrimar, 3: son
+    - Kalbrek (common) - Slums
+        Brisel Kalbrek, 25: head of the family
+        quarrelled with the whole household and left with one bundle
+    - Merrimoor (common) - Craftsman District
+        Arvel Merrimoor, 36: head of the family
+        Perric Merrimoor, 0: son
+    - Dalbrek (craft) - Craftsman District
+        Armine Dalbrek, 56: head of the family
+        Fenna Dalbrek, 15: daughter
+        Vanrel Dalbrek, 12: daughter
+    - Ferrand (common) - Craftsman District
+        Ingrel Ferrand, 51: head of the family
+        Erlan Ferrand, 47: husband
+    - Bellrake (craft) - Craftsman District
+        Yselda Bellrake, 50: head of the family
+        Avela Bellrake, 50: sister
+    - Gorsten (merchant) - Market Square
+        Lerrin Gorsten, 50: head of the family
+        Kessa Gorsten, 19: daughter
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The White Inkwell (circle of scholars; influence 2 of 5): led by Zander Fenmarch
+      Aim: prove who really wrote a celebrated poem
+    - The Morning Star Company (following of a wandering prophet; influence 3 of 5): led by Arvel Merrimoor
+      Aim: decide who may speak for the prophet when the prophet is silent
+    - The Painters of the Last Wall (circle of artists and musicians; influence 4 of 5): led by Brisel Kalbrek
+      Members: Derrin Yorrimar
+      Aim: settle who is the finest painter of the settlement once and for all
+    - The Philosophers of Soot (circle of alchemists; influence 4 of 5): led by Yselda Bellrake
+      Aim: decipher the cramped writing of a dead master's final pages
+    - The Sisters of the Warm Bowl (religious charity; influence 3 of 5): led by Ingrel Ferrand
+      Members: Jovena Hurrimar
+      Aim: receive the lands of a pious widow, to be worked for the poor
+    - The Old Hammer (guild of craftsfolk; influence 2 of 5): led by Garmina Ovenmoor
+      Members: Derrin Yorrimar, Evanne Pelbrek
+      Aim: pay off the loan that bought the guild's strongroom
+    - The Veiled Council (circle of widows; influence 1 of 5): led by Armine Dalbrek
+      Members: Valdra Corrimar, Lerrin Gorsten, Evanne Pelbrek
+      Aim: keep a register of who has been wed, widowed and left a debt
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Alliance: The Old Hammer - The Philosophers of Soot
+    - Alliance: Armine Dalbrek - Brisel Kalbrek
+    - Debt: Arvel Merrimoor > The White Inkwell
+    - Alliance: Ingrel Ferrand - Jovena Hurrimar
+    - Alliance: Aubrin Mirrimar - Zander Fenmarch
+    - Loyalty: Yselda Bellrake > Norvane Dellrake
+    - Old grudge: The Sisters of the Warm Bowl - Derrin Yorrimar
+    - Alliance: The Morning Star Company - The White Inkwell
+    - Debt: Valdra Corrimar > Garmina Ovenmoor
+    - Alliance: Anessa Holvane - Lerrin Gorsten
+    - Old grudge: Arvel Merrimoor - Lerrin Gorsten
+    - Old grudge: Arvel Merrimoor - Yselda Bellrake
+    - Debt: The Sisters of the Warm Bowl > The White Inkwell
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+City: Ambercourt
+
+LOCATION: Mountains
+AGE: Mature
+GOVERNMENT: Democracy
+SIZE: Large Urban Center
+SPECIALTY: Academic Center - Knowledge center
+
+This large city is divided into 3 distinct districts:
+
+The Slums are a place of cats on rooftops and bread left to cool on sills; their population is small.
+
+The Craftsman District, of small size, turns craft into comfortable wealth.
+
+The Market Square turns a good profit on every cart that arrives; the population is small.
+
+COMMUNITY:
+- Visitor Flow: Very High - Major destination
+- Demographics: Mixed
+- Population Density: High - Urban density
+- Law Enforcement: Moderate
+- Crime Rate: Low
+- Wealth: Average
+- Attitude: Friendly
+
+MAJOR LANDMARKS:
+Theater, Grand Temple, Library, Plazas, Gates, Castle/Fortress
+
+ESTABLISHMENTS:
+Shops: Stables, Potter, Tailor, Weaver, Butcher, Tinker, Library, Alchemist, Armor Smith, Bank, Inn, Blacksmith, Leatherworker, Scribe, Mason, Jeweler, Herbalist, Baker, Carpenter, Tavern
+Services: Guard Hire, Caravan Master, Banking, Stables, Inn, Mages Guild, Information Broker, Blacksmith
+Worship: Sacred Sites, Altars, Shrines, Cathedral, Great Temple
+
+NOTABLE PLACES:
+The Cold Crucible is an armorer's forge, and worth a visit. Heat shimmers in the doorway even on cold days, and the doorstep is always dry. A queue of strangers once stretched down the lane for a day because the smith had mended a famous cooking pot; the pot is on display with a ribbon.
+
+Not to be missed is The Patient Spindle, a leatherworker's workshop. Tools hang on a board in the exact shape of their own outline, so that a missing one leaves a plain gap. A stranger once came to the door and ordered a thing so strange that the maker spent a year working out what it was, and then loved it.
+
+Among the places to know is The Clear Quill, a scribe's office. A small brass bell on the desk is rung whenever a letter is finished, and a dog outside barks in answer. There is a tradition that on the last night of the year the scribe writes a letter to the coming year, and burns it.
+
+Here is The Generous Basket, a bakery. A bell must be rung three times to call for service, and the cook insists that fewer than three is a rude whisper. A rival cook once tried to learn the secret of the house's pie by eating one every day for a year, and gave up only when they could not eat another.
+
+The Altar of the Open Rain is a holy place. Coins of every age are pressed into a crack that has been widened by the years into a smile. A feud between two families was ended when each found the other's offering at the foot of the shrine on the same morning.
+
+PEOPLE:
+Among those who matter here is Norvane Dellrake, 60, who stands at the head of Ambercourt as a burgomaster. She is one of the Dellrake family, common folk. She lives in the Slums with a 40-year-old son and a granddaughter. She would give a great deal to play a game with strangers and lose with grace. It is said of her that she keeps a list of every public promise and reads it aloud on dull evenings.
+
+It is worth asking after Anessa Holvane, a young woman, who is the watch lieutenant, in charge of keeping order in Ambercourt. Those who meet her notice that she will lend anything except her pen. She is the head of the Holvane family, common folk, and has her husband at home. She means to see the moon rise twice in one night.
+
+At 30, Jovena Hurrimar has the Altar of the Open Rain in her care, and leads the worship there. She comes from the Hurrimar family, craftsfolk, and shares a home in the Craftsman District with two children. There is one thing to know: she loses gracefully and wins with an apology. More than anything, she wants to give a stranger the best seat by the fire.
+
+Garmina Ovenmoor is a woman in her early fifties, and is the plate smith of The Cold Crucible. Sooner or later, she intends to earn a nickname that is a compliment. Her people, the Ovenmoor family, are craftsfolk. At home she has two sons. The first thing you notice is that she remembers every price ever paid for anything, and quotes them at the worst times.
+
+Derrin Yorrimar works as a leatherworker at The Patient Spindle, and is 29 years old. People say that she turns the pillow at midnight to turn the night. She would like nothing better than to be forgiven for something without having to say what it was. She comes of the Yorrimar family, craftsfolk, and shares her table in the Craftsman District with her mother.
+
+Zander Fenmarch, aged 50, keeps The Clear Quill as a scribe. He leads the Fenmarch family, craftsfolk, and lives with his wife and a 12-year-old son. He is determined to get a good price for something that was thought worthless. One learns quickly that he nods three times to a magpie and ignores a single one.
+
+Evanne Pelbrek (63) spends her days at The Generous Basket as an oven keeper. She lives in the Craftsman District with her husband, as part of the Pelbrek family, craftsfolk. She is, above all, someone who stands on one leg like a heron when kept waiting. She wants to get a day off with the shop still earning.
+
+Valdra Corrimar, 33, holds no rank in Ambercourt, but as a fixer is heeded all the same. She is looking for a way to build a hut deep in the woods where the quiet is complete. It is hard to miss that she keeps a lucky stone in each boot, and walks like it. She belongs to the Corrimar family, common folk, and keeps a household with her husband and a 3-year-old daughter.
+
+Aubrin Mirrimar holds no office in Ambercourt, though as a public scribe she is often asked for advice. She has lived 37 years. She dreams of the day she can have a debate with a learned person and hold her own. She shares a roof in the Market Square with her husband and three children: the Mirrimar family, craftsfolk. She wraps every tool in the same worn rag, and knows each by the feel.
+
+Brisel Kalbrek has no official say in Ambercourt, but as a minstrel her word carries. She is a young woman. She comes of the Kalbrek family, common folk. She quarrelled with the whole household and left with one bundle. She longs to sail a boat for one day without a single splash on the deck. Nobody doubts that she never complains aloud, and has a very expressive back.
+
+Arvel Merrimoor, a man in his mid-thirties, wears no title in Ambercourt, yet as a street preacher speaks for many. He is someone who lays a hand on every threshold at the start of each day. He keeps his home in the Craftsman District with a newborn son. The Merrimoor family are common folk. He lives in hope of being able to catch the biggest fish of the season with a plain line.
+
+Here lives Armine Dalbrek, 56, who holds no title in Ambercourt, but as a master craftsman is the one people listen to. She was born into the Dalbrek family, craftsfolk, and lives with two daughters. She is the sort who rubs the same brass button whenever the talk turns awkward. She hopes to find a pebble that is always warm.
+
+Ingrel Ferrand has seen 51 winters, and has no office in Ambercourt, yet as a herbalist is the one people turn to. She has made up her mind to save one patient everybody had given up on. She is one of the Ferrand family, common folk. She lives in the Craftsman District with her husband. Everyone who deals with her learns that she prefers an honest groan to a false cure.
+
+Among those who matter here is Yselda Bellrake, 50, who holds no rank in Ambercourt, but as a physician is heeded all the same. It is said of her that she tiptoes past sleeping animals and noisy geese alike. What she wants most is to win a wager and give the winnings away. She is the head of the Bellrake family, craftsfolk, and has her sister at home.
+
+It is worth asking after Lerrin Gorsten, a woman in her early fifties, who holds no office in Ambercourt, though as an advocate she is often asked for advice. She comes from the Gorsten family, merchants, and shares a home in the Market Square with a 19-year-old daughter. She would give a great deal to offer the first cut of the loaf to whoever is hungriest. Those who meet her notice that she harvests a day too early rather than a day too late.
+
+FACTIONS:
+The White Inkwell is a circle of scholars, led by Zander Fenmarch, a scribe. It makes itself heard in a small way. It intends to prove who really wrote a celebrated poem. The White Inkwell gave Arvel Merrimoor seed grain on credit after a blight, due at the next harvest. The Morning Star Company shares its schedule of night guards with The White Inkwell so that every lane has a lantern lit. The Sisters of the Warm Bowl signed over the profits of its yearly feast to The White Inkwell for three years.
+
+The Morning Star Company is a following of a wandering prophet. Its head is Arvel Merrimoor, a street preacher. Its opinion is asked for more often than it is ignored. What it wants is to decide who may speak for the prophet when the prophet is silent.
+
+The Painters of the Last Wall is a circle of artists and musicians, and its leader is Brisel Kalbrek, a minstrel. It has set itself to settle who is the finest painter of the settlement once and for all. Few dare to cross it openly. Its ranks include Derrin Yorrimar.
+
+Yselda Bellrake, a physician, leads The Philosophers of Soot, a circle of alchemists. Its stated purpose is to decipher the cramped writing of a dead master's final pages. Its word reaches well beyond its own door. The Old Hammer and The Philosophers of Soot use the same signal: three knocks mean friends.
+
+The Sisters of the Warm Bowl is a religious charity run by Ingrel Ferrand, a herbalist. It counts Jovena Hurrimar among its members. It wants to receive the lands of a pious widow, to be worked for the poor. It cannot be left out, though it does not take the lead. Derrin Yorrimar once made a joke at the expense of The Sisters of the Warm Bowl, and the joke is still told.
+
+The Old Hammer answers to Garmina Ovenmoor, a plate smith. It is a guild of craftsfolk. It is heard now and then, and seldom obeyed. Its members include Derrin Yorrimar and Evanne Pelbrek. Its declared aim is to pay off the loan that bought the guild's strongroom.
+
+The Veiled Council, a circle of widows, is headed by Armine Dalbrek, a master craftsman. It makes no secret of wanting to keep a register of who has been wed, widowed and left a debt. It counts for little in the streets. Also in its ranks are Valdra Corrimar, Lerrin Gorsten and Evanne Pelbrek.
+
+Some ties between neighbours are common knowledge. Armine Dalbrek and Brisel Kalbrek rebuilt a burned workshop between them, and neither has ever sent the other a bill. Ingrel Ferrand and Jovena Hurrimar go on the same pilgrimage every spring and carry each other's offerings. Aubrin Mirrimar taught Zander Fenmarch the rules of a hard game, and they have played it on every holiday. Yselda Bellrake lets nobody say a word against Norvane Dellrake in her presence. Valdra Corrimar still owes Garmina Ovenmoor the price of a window broken years ago, and the sum has grown. Anessa Holvane and Lerrin Gorsten sat up through a long night of reckoning so that the books would balance, and neither blamed the other. Lerrin Gorsten refused to honour the last wish of Arvel Merrimoor's mother. Yselda Bellrake left Arvel Merrimoor off the guest list of a wedding, and the slight is still remembered.
+
+RUMOURS:
+1. It is said that a stranger deposited a sealed box last month, and that every day somebody comes to ask whether it is still there.
+2. They say a coin left at the Altar of the Open Rain rolls itself to the door at night and out into the lane.
+3. The actors say last night's play had a scene nobody wrote, and the audience wept.
+4. Yselda Bellrake would not hear a word against Norvane Dellrake at the feast, and left the table when it was said.
+5. A debt collector who knocked on Armine Dalbrek's door was turned away by Brisel Kalbrek, who happened to be passing.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The box holds a dowry for a girl who is not yet born, left by a father who is dying. The many askers are interested parties, each hoping to gain. The banker is firm. A guardian for the unborn child needs to be named.
+2. The floor slopes by an inch and the coins roll out. A lame beggar waits in the lane and collects them. The beggar has done so for years, and the visitors are too pleased with the story to correct it. A little tilt-board would fix the story and the floor.
+3. A playwright smuggles a dangerous truth into performances as an unscripted scene: an accusation against a powerful local. The powerful want it stopped and have sent men to find the author. Hide the playwright, or help to silence the play.
+4. The loyalty is real and so is the cost: the one who spoke was the host, and Yselda Bellrake has not been asked back. Yselda Bellrake lets nobody say a word against Norvane Dellrake in her presence. Norvane Dellrake was not even there, and does not know. If told, she will feel obliged to repay it.
+5. Brisel Kalbrek was not passing: she was waiting. They have agreed that an attack on the purse of one is met by both. The collector has gone to tell those who sent him, and they will come back with more patience or with other friends.
+
+SECRETS:
+- Norvane Dellrake (burgomaster): Keeps a book of the debts that others owe the community and has quietly written many of them off.
+- Anessa Holvane (watch lieutenant): Sells advice to criminals about the habits of the watch.
+- Jovena Hurrimar (keeper of the altar): Surprised an apprentice stealing and swore not to tell, and the apprentice has since risen far.
+- Garmina Ovenmoor (plate smith): Changes the labels of rotten wine and sells it in another valley, a month's ride away.
+- Derrin Yorrimar (leatherworker): Bribes the weighmaster at the quay and is bribed in turn by the weighmaster's rival.
+- Zander Fenmarch (scribe): Found the missing heir's ring in a ditch and has told nobody, for the reward would go to a wicked relative.
+- Evanne Pelbrek (oven keeper): Trades in objects once owned by somebody who has died, and has cleaned each one carefully.
+- Valdra Corrimar (fixer): Sold a stranger a horse, a bed and a lie about the road ahead, and has heard the stranger did not arrive.
+- Aubrin Mirrimar (public scribe): Has been digging, a little each night, under the floor of the house, and does not know why.
+- Brisel Kalbrek (minstrel): Knows who really started an old quarrel, and it was not the one who is blamed.
+- Arvel Merrimoor (street preacher): Knows where a cache of stolen goods lies and has told nobody, as it belongs to a friend.
+- Armine Dalbrek (master craftsman): Has quietly arranged for a statue of a stranger to be raised, in the hope that her own will follow.
+- Ingrel Ferrand (herbalist): Uses ancient charms alongside medicine and is ashamed of it, or perhaps of the reverse.
+- Yselda Bellrake (physician): Has an illness of the hands that makes the work harder each year, and teaches an apprentice in haste.
+- Lerrin Gorsten (advocate): Has a wager with a rival over who will go broke first, and is cheating.
+
+FACTIONS AT WORK:
+- The White Inkwell: works by walking visitors through its collection with every wonder behind glass. Influence 2 of 5.
+- The Morning Star Company: works by holding a feast of bread and salt on the last night of the year. Influence 3 of 5.
+- The Painters of the Last Wall: works by carving small figures for sale at every fair. Influence 4 of 5.
+- The Philosophers of Soot: works by meeting only on moonless nights when the neighbours are asleep. Influence 4 of 5.
+- The Sisters of the Warm Bowl: works by passing a bowl from hand to hand until it is full. Influence 3 of 5.
+- The Old Hammer: works by dividing the trade into districts and keeping to them. Influence 2 of 5.
+- The Veiled Council: works by sharing the work of laying out the dead. Influence 1 of 5.
+- The Far Court's Eyes (hidden: a ring of foreign spies), led by Aubrin Mirrimar with Valdra Corrimar. It wants to pay for the information of clerks and servants with small coin. It works by meeting in a different inn each time. Influence 1 of 5.
+
+SECRET RELATIONS:
+- Debt: The Veiled Council promised The White Inkwell a favour in return for a loan, and the day to pay is near.
+- Old grudge: The Morning Star Company still resents a promise that The Sisters of the Warm Bowl broke a generation ago.
+- Alliance: The Far Court's Eyes and The Painters of the Last Wall keep a joint chest to pay for a feast that both claim as their own.
+- Debt: Anessa Holvane redeemed an heirloom that Evanne Pelbrek had pawned, and keeps it on a shelf until Evanne Pelbrek pays.
+- Debt: The Far Court's Eyes paid for Garmina Ovenmoor's training and has been calling on her ever since.
+- Rivalry: Two different people appointed Lerrin Gorsten and Valdra Corrimar to the same post, and neither of the two will yield.
+
+==========================================================================================

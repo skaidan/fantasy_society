@@ -9,9 +9,20 @@ without walls says so, and a capital with no noble estates has no palace in its 
 
 from dataclasses import dataclass
 
-from .i18n import NUMBERS_EN, NUMBERS_ES, Language, join_en, join_es, join_or, translate
+from .content import settlement_key
+from .i18n import (
+    NUMBERS_EN,
+    NUMBERS_ES,
+    Language,
+    join_en,
+    join_es,
+    join_or,
+    translate,
+    upper_first,
+)
 from .models import Settlement, SettlementType
 from .report import Fields, Section, Source
+from .world_more import say
 
 # Count per thousand inhabitants (administrative buildings: per thousand too) at which a kind of
 # building passes from "hardly any" to "a few", from "a few" to "a good many" and from "a good
@@ -74,7 +85,7 @@ def level(kind: str, count: int, population: int) -> int:
     return sum(ratio >= t for t in THRESHOLDS[kind])
 
 
-def positive(kind: str, count: int, population: int, language: Language) -> str:
+def positive(kind: str, count: int, population: int, language: Language, key: str = "") -> str:
     """A noun phrase for a count of one or more."""
     n = NOUNS[kind]
     en = language is Language.EN
@@ -85,7 +96,7 @@ def positive(kind: str, count: int, population: int, language: Language) -> str:
     if count in (2, 3):
         return f"{NUMBERS_EN[count]} {n.en_pl}" if en else f"{NUMBERS_ES[count]} {n.es_pl}"
     lvl = level(kind, count, population)
-    return (PHRASES_EN if en else PHRASES_ES)[kind][lvl]
+    return say(f"map_lore:PHRASES:{kind}:{lvl}", key, language)
 
 
 def negative(kind: str, language: Language) -> str:
@@ -101,26 +112,36 @@ def clause(prefix: str, verb: int, kinds: list[str], s: Settlement, language: La
     """
     assert s.map is not None
     population = _population(s)
-    have = [positive(k, s.map.count(k), population, language) for k in kinds if s.map.count(k)]
+    key = settlement_key(s)
+    have = [positive(k, s.map.count(k), population, language, key) for k in kinds if s.map.count(k)]
     none = [negative(k, language) for k in kinds if not s.map.count(k)]
     if language is Language.EN:
-        has = "has"
-        head = f"{prefix}it {has}" if prefix else f"It {has}"
-        text = f"{head} {join_en(have)}" if have else f"{head} no {join_or(none, language)}"
+        if have:
+            text = say(
+                "map_lore:clause:1", key, language, prefix=prefix, has="", have=join_en(have)
+            )
+        else:
+            text = say(
+                "map_lore:clause:2",
+                key,
+                language,
+                prefix=prefix,
+                has="",
+                none=join_or(none, language),
+            )
         if have and none:
-            text += f", but no {join_or(none, language)}"
-        return text + "."
+            text += say("map_lore:clause:3", key, language, none=join_or(none, language))
+        return upper_first(text) + "."
     has = ("tiene", "cuenta con")[verb]
-    head = f"{prefix}{has}" if prefix else has.capitalize()
-    nope = f"no {has}"
     if have:
-        text = f"{head} {join_es(have)}"
+        text = say("map_lore:clause:1", key, language, prefix=prefix, has=has, have=join_es(have))
         if none:
-            text += f", pero sin {join_or(none, language)}"
+            text += say("map_lore:clause:3", key, language, none=join_or(none, language))
     else:
-        text = f"{prefix}{nope}" if prefix else nope.capitalize()
-        text += f" {join_or(none, language)}"
-    return text + "."
+        text = say(
+            "map_lore:clause:2", key, language, prefix=prefix, has=has, none=join_or(none, language)
+        )
+    return upper_first(text) + "."
 
 
 def _population(s: Settlement) -> int:
@@ -152,19 +173,14 @@ def map_paragraph(s: Settlement, language: Language) -> str:
     # a fortification is no "open place" and its barracks are its guardhouse
     pick = (s.seed or 0) % (2 if fort else 3)
     rule = [k for k in RULE if not (fort and k == "guardhouse")]
-    if language is Language.EN:
-        first = (f"A wall rings {s.name}.", "Walls enclose the settlement.",
-                 "It is a walled place.")[pick] if walls else (
-            "It has no walls.", "No wall encloses the settlement.", "It is an open place, with no walls.")[pick]  # fmt: skip
-        prefix = ("Besides, ", "Beyond that, ")[pick % 2]
-    else:
-        first = (f"Una muralla rodea {s.name}.", "Unas murallas cierran el recinto.",
-                 "Es un lugar amurallado.")[pick] if walls else (
-            "No tiene murallas.", "Ninguna muralla cierra el recinto.", "Es un lugar abierto, sin murallas.")[pick]  # fmt: skip
-        prefix = ("Además, ", "Por lo demás, ")[pick % 2]
+    key = settlement_key(s)
+    first = say(
+        f"map_lore:map_paragraph:{'walled' if walls else 'open'}{pick}", key, language, name=s.name
+    )
+    prefix = say(f"map_lore:map_paragraph:prefix{pick % 2}", key, language) + " "
     if s.map.mapless:
         # no map was read: the walls are a fact of the sheet, the buildings are not known
-        return f"{first} {NO_MAP_SENTENCE[language]}"
+        return f"{first} {say('map_lore:NO_MAP_SENTENCE:1', key, language)}"
     return " ".join(
         [
             first,

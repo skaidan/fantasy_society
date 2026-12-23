@@ -6,10 +6,12 @@ given (it is never translated) and the renderers escape it. A part the world doe
 left out of the sentence. See ``docs/AZGAAR_MAPPINGS.md``.
 """
 
+from .content import settlement_key
 from .i18n import Language, join_en, join_es, upper_first
 from .models import NotablePlace, Settlement
 from .report import Fields, Section
 from .world_info import ProfileWorld, WorldNearby
+from .world_more import say, world_key
 from .world_sheet_lore import sheet_rows, sheet_sentences
 from .world_tables import HOOK_BY_RELATION
 
@@ -103,46 +105,37 @@ def _state_sentence(s: Settlement, w: ProfileWorld, language: Language) -> str:
     if state is None:
         return ""
     full = state.full_name or state.name
-    if language is Language.EN:
-        if w.capital_of_state:
-            return f"{s.name} is the capital of the {full}."
-        return f"{s.name} belongs to the {full}."
-    if w.capital_of_state:
-        return f"{s.name} es la capital del estado de {full}."
-    return f"{s.name} pertenece al estado de {full}."
+    slot = "world_lore:_state_sentence:" + ("1" if w.capital_of_state else "2")
+    return say(slot, settlement_key(s), language, name=s.name, full=full)
 
 
-def _land_sentence(w: ProfileWorld, language: Language) -> str:
+def _land_sentence(w: ProfileWorld, language: Language, key: str | None = None) -> str:
     parts = []
     en = language is Language.EN
+    key = key or world_key(w)
     if w.province is not None:
         full = w.province.full_name or w.province.name
-        parts.append(f"It lies in {full}" if en else f"Se halla en {full}")
+        parts.append(say("world_lore:_land_sentence:1", key, language, full=full))
     biome = biome_name(w, language)
     if biome is not None:
-        parts.append(
-            f"the country around it is {biome}" if en else f"el paisaje de alrededor es de {biome}"
-        )
+        parts.append(say("world_lore:_land_sentence:2", key, language, biome=biome))
     if not parts:
         return ""
     text = ", and ".join(parts) if en else ", y ".join(parts)
     return upper_first(text) + "."
 
 
-def _people_sentence(w: ProfileWorld, language: Language) -> str:
+def _people_sentence(w: ProfileWorld, language: Language, key: str | None = None) -> str:
     en = language is Language.EN
+    key = key or world_key(w)
     parts = []
     if w.culture is not None:
-        parts.append(
-            f"Its people are of the {w.culture} culture"
-            if en
-            else f"Su gente pertenece a la cultura {w.culture}"
-        )
+        parts.append(say("world_lore:_people_sentence:1", key, language, culture=w.culture))
     r = w.religion
     if r is not None:
-        faith = f"the faith here is {r.name}" if en else f"la fe de aquí es {r.name}"
+        faith = say("world_lore:_people_sentence:2", key, language, religion=r.name)
         if r.deity:
-            faith += f", which honours {r.deity}" if en else f", que venera a {r.deity}"
+            faith += say("world_lore:_people_sentence:3", key, language, deity=r.deity)
         parts.append(faith)
     if not parts:
         return ""
@@ -150,28 +143,31 @@ def _people_sentence(w: ProfileWorld, language: Language) -> str:
     return upper_first(text) + "."
 
 
-def relations_clauses(w: ProfileWorld, language: Language) -> str:
+def relations_clauses(w: ProfileWorld, language: Language, key: str | None = None) -> str:
     """What the burg's state is to its neighbours, as one clause ("allied with A and wary of B");
     empty without a state or without a relation worth telling (neutral and unknown are left out)."""
     if w.state is None or not w.neighbours:
         return ""
     en = language is Language.EN
-    table = STATE_EN if en else STATE_ES
     join = join_en if en else join_es
+    key = key or world_key(w)
     clauses = []
     for relation in RELATION_ORDER:
         names = [n.name for n in w.neighbours if n.relation == relation]
         if names:
-            clauses.append(f"{table[relation]} {join(names)}")
+            what = say(f"world_lore:relations_clauses:{relation}", key, language)
+            clauses.append(f"{what} {join(names)}")
     return join(clauses) if clauses else ""
 
 
-def _neighbours_sentence(w: ProfileWorld, language: Language) -> str:
-    clauses = relations_clauses(w, language)
+def _neighbours_sentence(w: ProfileWorld, language: Language, key: str | None = None) -> str:
+    key = key or world_key(w)
+    clauses = relations_clauses(w, language, key)
     if not clauses or w.state is None:
         return ""
-    lead = f"{w.state.name} is" if language is Language.EN else w.state.name
-    return f"{lead} {clauses}."
+    return say(
+        "world_lore:_neighbours_sentence:1", key, language, state=w.state.name, clauses=clauses
+    )
 
 
 def distance_text(value: float, language: Language) -> str:
@@ -194,17 +190,18 @@ def nearby_where(n: WorldNearby, language: Language) -> str:
     return where
 
 
-def _nearby_sentence(w: ProfileWorld, language: Language) -> str:
+def _nearby_sentence(w: ProfileWorld, language: Language, key: str | None = None) -> str:
     near = w.nearby[:LORE_NEARBY]
     if not near:
         return ""
     en = language is Language.EN
     items = [f"{n.name} ({nearby_where(n, language)})" for n in near]
-    if en:
-        lead = "The nearest place is" if len(items) == 1 else "The nearest places are"
-        return f"{lead} {join_en(items)}."
-    lead = "El lugar más cercano es" if len(items) == 1 else "Los lugares más cercanos son"
-    return f"{lead} {join_es(items)}."
+    lead = say(
+        "world_lore:_nearby_sentence:" + ("1" if len(items) == 1 else "2"),
+        key or world_key(w),
+        language,
+    )
+    return f"{lead} {join_en(items) if en else join_es(items)}."
 
 
 def group_word(group: str, language: Language) -> str:
@@ -229,12 +226,13 @@ def world_paragraph(s: Settlement, language: Language) -> str:
     w = s.world
     if w is None:
         return ""
+    key = settlement_key(s)
     parts = [
         _state_sentence(s, w, language),
-        _land_sentence(w, language),
-        _people_sentence(w, language),
-        _neighbours_sentence(w, language),
-        _nearby_sentence(w, language),
+        _land_sentence(w, language, key),
+        _people_sentence(w, language, key),
+        _neighbours_sentence(w, language, key),
+        _nearby_sentence(w, language, key),
         *sheet_sentences(s, language),
     ]
     return " ".join(p for p in parts if p)
@@ -306,16 +304,16 @@ def world_report_section(s: Settlement, language: Language) -> Section | None:
 # -- the faith of the places of worship ----------------------------------------------------------
 
 
-def faith_sentence(w: ProfileWorld, language: Language) -> str:
+def faith_sentence(w: ProfileWorld, language: Language, key: str | None = None) -> str:
     """The sentence a place of worship adds to its story, or empty without a religion."""
     r = w.religion
     if r is None:
         return ""
-    if language is Language.EN:
-        text = f"Its keepers follow {r.name}"
-        return text + (f", which honours {r.deity}." if r.deity else ".")
-    text = f"Sus guardianes siguen {r.name}"
-    return text + (f", que venera a {r.deity}." if r.deity else ".")
+    key = key or world_key(w)
+    text = say("world_lore:faith_sentence:1", key, language, religion=r.name)
+    if r.deity:
+        text += say("world_lore:faith_sentence:2", key, language, deity=r.deity)
+    return text + "."
 
 
 def add_faith(s: Settlement, places: list[NotablePlace]) -> None:
@@ -325,8 +323,8 @@ def add_faith(s: Settlement, places: list[NotablePlace]) -> None:
     for place in places:
         if place.group != "worship":
             continue
-        en = faith_sentence(s.world, Language.EN)
-        es = faith_sentence(s.world, Language.ES)
+        en = faith_sentence(s.world, Language.EN, settlement_key(s))
+        es = faith_sentence(s.world, Language.ES, settlement_key(s))
         place.story = type(place.story)(f"{place.story.en} {en}", f"{place.story.es} {es}")
 
 
