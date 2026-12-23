@@ -367,7 +367,7 @@ script and updates the numbers here):
 8. Districts and the world and map sentences. **Done** in content version 12: see "Step 8 results".
 9. Ties between towns. **Done** in content version 13: see "Step 9 results".
 10. Names, last. **Done** in content version 14: see "Step 10 results".
-11. Faction agreement. **Done** in content version 15: see "Faction agreement (content version 15)".
+11. Faction agreement. **Done** in content versions 15 and 16: see "Faction agreement (content version 15)".
 
 ### Step 2 results (content version 2)
 
@@ -907,7 +907,22 @@ the version 14 text are the same, and only the Spanish words move. The audit rea
 option that names a faction or is said about one and corrected 449: 202 reasons of the relations
 (of 400 that involve a faction), 184 rumours, truths and stakes of hooks and 5 frames, 22 ties
 between towns, 12 goals, 17 methods and 7 openings of the faction paragraph. The strength and goal
-sentences of the paragraph, which follow the kind ("un gremio ... ella"), and the English text are
-left as they are. A text that is correct for every faction has no mark. The marks are explained in
+sentences of the paragraph, which followed the kind ("un gremio ... ella") until version 16, and
+the English text are left as they are in version 15. A text that is correct for every faction has no mark. The marks are explained in
 `docs/python-lore.md`; the table is `agreement_texts_15.py`, and a test checks that each key is an
 existing option that differs from its marked text only by the marks.
+
+Version 16 does the rest. In the faction paragraph the sentences after the opening kept the gender
+and number of the kind ("Los Enemigos de los Bigotes ... No oculta que quiere ...", "Las Tutoras de
+los Herederos ... Es fácil no reparar en él"), and the line of a hidden faction in the lines of the
+game master kept "oculta" and "dirigida" ("Los Hermanos de la Mano Vacía (oculta: ...), dirigida
+por ..."). The rule from version 16 is that every sentence of the paragraph and of its master lines
+whose subject or referent is the faction agrees with the name; a sentence whose subject is the
+kind ("una liga de cazarratas") keeps the kind's agreement within that phrase. The audit read 200
+or more paragraphs of each grammar (`ms`, `fs`, `mp`, `fp`) and corrected 44 texts: 31 strengths,
+9 goal sentences ("Quiere", "Pretende", "No oculta que quiere", ...) and 4 members sentences
+("Cuenta con ...", "Puede contar con ..."), in `agreement_texts_16.py` keyed by the text that
+version 15 gives. Where a sentence reads well either way it has no mark. The checker of
+`tests/test_faction_agreement_16.py` reads the whole rendered paragraph and master lines of
+generated settlements, with every option of the strength, the goal and the members for each
+grammar, and finds no verb, pronoun or participle that disagrees with the name.

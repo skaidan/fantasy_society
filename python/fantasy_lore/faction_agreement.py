@@ -1,4 +1,4 @@
-"""Spanish agreement with the name of a faction (content version 15).
+"""Spanish agreement with the name of a faction (content versions 15 and 16).
 
 A faction has a Spanish gender and number, as a person has a gender, and they come from its
 name: the article that opens it ("El Libro Gris" is masculine singular, "La Puerta Roja"
@@ -14,6 +14,14 @@ were written. From version 15 a text that names a faction, or that says somethin
 read through ``AGREEMENT_15`` (``agreement_texts_15``): the text as it was written is the key and
 the value is the same text with the words that depend on the faction marked. The tables hold no
 new option; no list changes length or order, so no draw moves.
+
+Version 16 finishes the faction paragraph and the lines of the game master. Every sentence of them
+whose subject or referent is the faction agrees with its name too, not with the kind: the strengths
+("Tienen su peso en el lugar"), the goals ("No ocultan que quieren ..."), the members ("Cuentan con
+...") and the pronouns ("Es fácil no reparar en ellas"), and the lines of a hidden faction ("Los
+Hermanos de la Mano Vacía (ocultos: ...), dirigidos por ..."). ``AGREEMENT_16`` (``agreement_texts_16``)
+maps the text that version 15 gives to the marked text of version 16; a sentence that names the kind
+("una liga de cazarratas") keeps the kind's own agreement within that phrase.
 
 The marks of a Spanish text::
 
@@ -35,9 +43,11 @@ import re
 from collections.abc import Mapping
 
 from . import agreement_texts_15 as texts
+from . import agreement_texts_16 as texts16
 from .content import current
 
 AGREEMENT_FROM = 15
+AGREEMENT_FROM_16 = 16
 
 # "ms", "fs", "mp", "fp": gender and number, in the order of the four forms of a mark
 GRAMMARS = ("ms", "fs", "mp", "fp")
@@ -106,6 +116,18 @@ def original(marked: str) -> str:
     return MARK.sub(lambda m: m.group(3).split("|")[int(m.group(2) or 0)], marked)
 
 
+def _chain(*blocks: str) -> dict[str, str]:
+    """The lines ``text => marked text`` of ``agreement_texts_16`` by the text that version 15 gives."""
+    table: dict[str, str] = {}
+    for block in blocks:
+        for line in block.splitlines():
+            line = line.strip()
+            if line and not line.startswith("#"):
+                key, marked = line.split(" => ")
+                table[key] = marked
+    return table
+
+
 def _table(*blocks: str) -> dict[str, str]:
     table: dict[str, str] = {}
     for block in blocks:
@@ -125,14 +147,23 @@ AGREEMENT_15 = _table(
     texts.METHODS_15,
     texts.OPENINGS_15,
 )
+# The sentences of the faction paragraph that follow its opening, from version 16
+AGREEMENT_16 = _chain(texts16.STRENGTHS_16, texts16.GOALS_16, texts16.MEMBERS_16)
 # The frames that open the truth about a faction: a truth is a frame, then a text of AGREEMENT_15
 FRAMES_15 = _table(texts.FRAMES_15)
 
 
 def corrected(text: str) -> str:
-    """The Spanish ``text`` with its agreement marks, from content version 15 (else as it is)."""
+    """The Spanish ``text`` with its agreement marks, from content version 15 (else as it is).
+
+    From version 16 a text that version 15 gives may be corrected again (``AGREEMENT_16``)."""
     if current() < AGREEMENT_FROM:
         return text
+    text = _corrected_15(text)
+    return AGREEMENT_16.get(text, text) if current() >= AGREEMENT_FROM_16 else text
+
+
+def _corrected_15(text: str) -> str:
     found = AGREEMENT_15.get(text)
     if found is not None:
         return found

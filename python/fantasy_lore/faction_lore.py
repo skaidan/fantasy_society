@@ -13,7 +13,7 @@ from collections import Counter
 from collections.abc import Sequence
 
 from .content import added, framed, framed_order, settlement_key, using_content
-from .faction_agreement import grammar, plural, said
+from .faction_agreement import AGREEMENT_FROM_16, GRAMMARS, grammar, plural, said
 from .faction_goals_10 import PHRASES_10
 from .i18n import Language, a_en, join_en, join_es
 from .models import Faction, Person, Relation, Settlement
@@ -361,11 +361,15 @@ def faction_paragraph(
         "goal": faction.goal.get(language) if en else _clause_es(faction.goal.get(language)),
     }
 
+    def agreed_es(template: str) -> str:
+        """A Spanish text read for the name of the faction: its verbs and pronouns agree with it
+        (the opening from content version 15, the rest of the paragraph from version 16)."""
+        with using_content(s.content):
+            return said(template, {"f": grammar(faction.name.es)})
+
     def fill(template: str) -> str:
         if not en:
-            # From content version 15 the verbs of the opening agree with the name
-            with using_content(s.content):
-                template = said(template, {"f": grammar(faction.name.es)})
+            template = agreed_es(template)
         for key, value in slots.items():
             template = template.replace(f"<{key}>", value)
         return template
@@ -375,11 +379,10 @@ def faction_paragraph(
     strengths = (STRENGTH_EN if en else STRENGTH_ES)[level]
     goals = GOAL_EN if en else GOAL_ES
     members = [people[m].name for m in faction.members]
+    strength = _least_used(strengths, index + level, used, f"{key}/factions.strength.{level}")
     told = {
-        "strength": agree(
-            _least_used(strengths, index + level, used, f"{key}/factions.strength.{level}"),
-            _gender(faction),
-        ),
+        # up to version 15 the strength agrees with the kind ("{él|ella}"), from 16 with the name
+        "strength": agree(strength if en else agreed_es(strength), _gender(faction)),
         "goal": fill(framed(goals, index + 1, f"{key}/factions.goal")),
         "members": "",
     }
@@ -392,7 +395,7 @@ def faction_paragraph(
             else (MEMBERS_ONE_ES if one else MEMBERS_ES)
         )
         template = framed(templates, index, f"{key}/factions.members.{'one' if one else 'many'}")
-        told["members"] = template.replace("<list>", joined)
+        told["members"] = (template if en else agreed_es(template)).replace("<list>", joined)
     parts = [fill(framed(openings, index, f"{key}/factions.opening"))]
     order = framed(ORDERS, index + index // 3, f"{key}/factions.order")
     parts += [told[k] for k in order if told[k]]
@@ -471,6 +474,15 @@ def _wants(s: Settlement, faction: Faction) -> str:
     return _agrees(s, faction, "Quiere", "Quieren")
 
 
+def _named(s: Settlement, faction: Faction, old: str, forms: tuple[str, str, str, str]) -> str:
+    """A Spanish word of the lines of the game master that agrees with the name of the faction in
+    gender and number (``forms``: "oculto", "oculta", "ocultos", "ocultas"), from version 16;
+    before, ``old`` is used, which read every hidden faction as feminine."""
+    if s.content < AGREEMENT_FROM_16:
+        return old
+    return forms[GRAMMARS.index(grammar(faction.name.es))]
+
+
 def factions_master(s: Settlement, language: Language) -> str:
     """Every faction as the game master needs it: the hidden ones whole, the public ones with
     the method that the section of the lore does not tell."""
@@ -502,8 +514,10 @@ def factions_master(s: Settlement, language: Language) -> str:
                     f" Influence {f.influence} of 5."
                 )
             else:
+                hidden = _named(s, f, "oculta", ("oculto", "oculta", "ocultos", "ocultas"))
+                led = _named(s, f, "dirigida", ("dirigido", "dirigida", "dirigidos", "dirigidas"))
                 line = (
-                    f"- {f.name.es} (oculta: {kind}), dirigida por {leader}{with_}. {_wants(s, f)} {goal}. {_acts(s, f).capitalize()} {method}."
+                    f"- {f.name.es} ({hidden}: {kind}), {led} por {leader}{with_}. {_wants(s, f)} {goal}. {_acts(s, f).capitalize()} {method}."
                     f" Influencia {f.influence} de 5."
                 )
         lines.append(line)

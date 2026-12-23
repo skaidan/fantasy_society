@@ -1,0 +1,423 @@
+==========================================================================================
+                                  SETTLEMENT: Underhill
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CITY
+  Seed:                15022
+  Content:             16
+  Location:            River
+  Size:                Large
+  Age:                 Young
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Military Center - Strategic garrison
+  Visitor Flow:        Very High - Major destination
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Very Diverse
+  Population:          High - Urban density
+  Leadership:          Mixed
+  Law Enforcement:     Overwhelming
+  Attitude:            Neutral
+  Crime Rate:          Low
+  Wealth:              Poor
+
+DISTRICTS
+------------------------------------------------------------------------------------------
+    - Green Mire: Medium, Rich
+    - Fortress: Small, Rich
+    - Iron Court: Large, Rich
+    - Downkey Water: Large, Rich
+    - Wine Shade: Large
+    - Cherry Fair: Small
+    - Low Pass: Small, Poor
+    - Greyway Road: Medium
+    - West Underhill: Large, Poor
+    - North Docks: Small
+    - Deep Docks: Small
+    - The Forge: Medium
+    - North Docks: Medium, Poor
+    - Noon Docks: Medium, Poor
+    - Blue Bank: Large
+
+MAP
+------------------------------------------------------------------------------------------
+    Walls: yes
+    River: yes
+    Open water: yes
+    Noble estates: 24
+    Merchant houses: 123
+    Craftsman workshops: 557
+    Common houses: 4068
+    Temples: 12
+    Taverns: 15
+    Inns: 14
+    Markets: 18
+    Guardhouses: 18
+    Administrative buildings: 12
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (20):
+    - Jeweler (in Wine Shade)
+    - Blacksmith (in Downkey Water)
+    - Alchemist (in West Underhill)
+    - Potter (in West Underhill)
+    - Carpenter (in West Underhill)
+    - Leatherworker (in Wine Shade)
+    - Library (in North Docks)
+    - Stables (in Iron Court)
+    - Mason (in Wine Shade)
+    - Tailor (in Green Mire)
+    - Butcher (in Wine Shade)
+    - Tinker (in Blue Bank)
+    - Scribe (in Wine Shade)
+    - Herbalist (in Greyway Road)
+    - Armor Smith (in Downkey Water)
+    - Tavern (in Green Mire)
+    - Inn (in The Forge)
+    - Bank (in West Underhill)
+    - Baker (in Iron Court)
+    - Weaver (in Blue Bank)
+
+  Services (8):
+    - Banking (in Blue Bank)
+    - Caravan Master (in The Forge)
+    - Stables (in The Forge)
+    - Inn (in Downkey Water)
+    - Blacksmith (in Wine Shade)
+    - Healers (in Low Pass)
+    - Guard Hire (in West Underhill)
+    - Mages Guild (in Iron Court)
+
+  Worship Places (5):
+    - Cathedral (in Iron Court)
+    - Sacred Sites (in North Docks)
+    - Altars (in The Forge)
+    - Great Temple (in Iron Court)
+    - Shrines (in West Underhill)
+
+  Landmarks (5):
+    - Library
+    - Theater
+    - Grand Temple
+    - Gates
+    - Plazas
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Wandering Star (Alchemist, in West Underhill)
+      Everything is labelled in two languages, one of which is nobody's.
+      An experiment in colour turned one wall a shade that no one can name, and visitors are invited to try.
+    - The Steady Herb (Herbalist, in Greyway Road)
+      A skeleton of a bird hangs from the ceiling, and the keeper uses it to explain where the pain is.
+      The keeper's apprentice once mixed two remedies by mistake and cured a cough that had lasted a decade, and was forbidden to repeat it.
+    - The Faithful Milestone (Caravan Master, in The Forge)
+      A guide will always ask what you plan to eat before agreeing to take you anywhere.
+      A guide hired for a short trip was never paid, kept on anyway and is now senior to everyone, and nobody has the heart to raise it.
+    - The Stubborn Horseshoe (Blacksmith, in Wine Shade)
+      The workbench is scarred with burns, each one with a date scratched beside it.
+      A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.
+    - Cathedral of the Open Seed (Cathedral, in Iron Court)
+      A great bronze bowl hums softly whenever the doors are opened, as though it were greeting the day.
+      A great storm once blew out every lamp but one, and the faithful sat in its light until dawn; that lamp has never been trimmed by anyone but the same pair of hands.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Danessa Dellrake, justice (woman, 68 years): sits on the council
+      Blue Bank
+      orders the hearth in the great hall lit in midsummer, "to remember winter"; wants to learn whom to trust among those who flatter
+    - Calder Collivar, prefect (man, 60 years): sits on the council
+      Green Mire
+      wears a patched cloak with pride and a new one with suspicion; wants to uphold a custom that nobody else recalls
+    - Rodvik Dellrake, justice (man, 51 years): sits on the council
+      Blue Bank
+      is sure that a bell cracked in the night has said something, and puzzles over what; wants to tell the call of every bird from the sound alone
+    - Rikena Rillbrek, marshal of the guard (woman, 43 years): keeps order
+      Low Pass
+      refuses to carry a weapon into any home that has not asked for help; wants to leave the workbench to somebody who loves it as much
+    - Osmara Ordevik, dean (woman, 30 years): leads worship
+      The Cathedral of the Open Seed; North Docks
+      keeps a bowl of salt and a bowl of honey and offers both to every guest; wants to find a bargain so good it makes her suspicious
+    - Brelise Rusmoor, alchemist (woman, 66 years): runs a place
+      The Wandering Star; Iron Court
+      keeps a pin through the lapel of every coat she owns; wants to share the last of the wine with those who are cold
+    - Olrik Ordevik, herbalist (man, 30 years): runs a place
+      The Steady Herb; North Docks
+      takes a pulse with a faraway look, as if listening to a distant drum; wants to learn what lives in the pond that is always still
+    - Halolf Rusmoor, wagon master (man, 61 years): runs a place
+      The Faithful Milestone; Iron Court
+      explains the obvious in great detail and skips the difficult part; wants to be a favourite stop on the road of every traveller
+    - Ulmira Marlane, smith (woman, 46 years): runs a place
+      The Stubborn Horseshoe; Blue Bank
+      plucks at the sleeves of passers-by to be noticed, though everyone has noticed already; wants to wear a ribbon in her hat as a charm for luck
+    - Marden Derivant, carter (man, 32 years): informal leader
+      Blue Bank
+      carries a little sundial and consults it indoors, at night; wants to find a companion for long evenings who does not talk too much
+    - Randel Harnor, herbalist (man, 61 years): informal leader
+      West Underhill
+      grinds herbs in a stone bowl and talks to the pestle; wants to get the fussiest patient to take the medicine without a speech
+    - Arnolf Hulkamp, advocate (man, 61 years): informal leader
+      Downkey Water
+      never takes the same road twice, even to the same place; wants to double the stock in the storehouse in a single year
+    - Dunric Rendorn, street preacher (man, 63 years): informal leader
+      Noon Docks
+      fasts for a day whenever he has been proud of something; wants to make a pilgrimage to a holy place far away and come back changed
+    - Cornelle Hulkamp, foreign trader (woman, 39 years): informal leader
+      Downkey Water
+      turns up with a small gift and a long apology for its size; wants to understand why one prayer was answered and another was not
+    - Torben Holberg, scholar without a chair (man, 42 years): informal leader
+      Low Pass
+      lines up shoes by the door, toes outward, and shames those who do not; wants to hear every bell for ten miles ring at once
+    - Tavo Drester, fixer (man, 45 years): informal leader
+      Greyway Road
+      curses his tools politely; wants to walk the whole length of the beach at low tide
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Dellrake (merchant) - Blue Bank
+        Danessa Dellrake, 68: head of the family
+        Rodvik Dellrake, 51: son
+    - Collivar (merchant) - Green Mire
+        Calder Collivar, 60: head of the family
+        has outlived everyone he ever shared a roof with
+    - Rillbrek (craft) - Low Pass
+        Rikena Rillbrek, 43: head of the family
+        Alenne Rillbrek, 22: daughter
+    - Ordevik (poor) - North Docks
+        Osmara Ordevik, 30: head of the family
+        Olrik Ordevik, 30: husband
+    - Rusmoor (merchant) - Iron Court
+        Brelise Rusmoor, 66: head of the family
+        Halolf Rusmoor, 61: husband
+        Yarmila Rusmoor, 24: daughter
+    - Marlane (common) - Blue Bank
+        Ulmira Marlane, 46: head of the family
+        Rasarra Marlane, 18: daughter
+    - Derivant (poor) - Blue Bank
+        Marden Derivant, 32: head of the family
+        Lemar Derivant, 2: son
+    - Harnor (common) - West Underhill
+        Randel Harnor, 61: head of the family
+        Fressa Harnor, 65: wife
+    - Hulkamp (craft) - Downkey Water
+        Arnolf Hulkamp, 61: head of the family
+        Armine Hulkamp, 62: wife
+        Ferdel Hulkamp, 45: son
+        Cornelle Hulkamp, 39: daughter
+        Lalvan Hulkamp, 33: son
+    - Rendorn (poor) - Noon Docks
+        Dunric Rendorn, 63: head of the family
+        Nikolo Rendorn, 18: son
+        Idelsa Rendorn, 1: granddaughter
+    - Holberg (poor) - Low Pass
+        Torben Holberg, 42: head of the family
+        Isaura Holberg, 21: daughter
+    - Drester (common) - Greyway Road
+        Tavo Drester, 45: head of the family
+        Mirel Drester, 41: wife
+        Gorvan Drester, 4: son
+        Derric Drester, 0: son
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Pupils of the Last Master (school of duellists; influence 3 of 5): led by Ulmira Marlane
+      Aim: make sure that a duel always has two seconds and a witness
+    - Stern's Wardens (company of road wardens; influence 2 of 5): led by Halolf Rusmoor
+      Aim: keep the schedule of the patrols hidden from every stranger
+    - The Teamsters of the Grey Mule (fellowship of carters; influence 3 of 5): led by Marden Derivant
+      Aim: have the horses and oxen blessed at the start of each season
+    - The Whiskered Enemies (league of ratcatchers; influence 2 of 5): led by Torben Holberg
+      Aim: give the apprentices a clean bed and a hot meal after a hard night
+    - The Heirs' Guardians (circle of widows; influence 1 of 5): led by Brelise Rusmoor
+      Members: Randel Harnor
+      Aim: keep the house and the garden that the widow was born in
+    - The Patient Fountain (league of burghers; influence 1 of 5): led by Calder Collivar
+      Members: Danessa Dellrake, Cornelle Hulkamp
+      Aim: have the city's rules written down where everyone can read them
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Alliance: The Pupils of the Last Master - The Whiskered Enemies
+    - Old grudge: The Heirs' Guardians - The Patient Fountain
+    - Alliance: Danessa Dellrake - Rikena Rillbrek
+    - Loyalty: Dunric Rendorn > Ulmira Marlane
+    - Rivalry: Halolf Rusmoor - Osmara Ordevik
+    - Loyalty: Olrik Ordevik > Brelise Rusmoor
+    - Alliance: Marden Derivant - Torben Holberg
+    - Loyalty: Calder Collivar > Arnolf Hulkamp
+    - Rivalry: Rodvik Dellrake - Tavo Drester
+    - Old grudge: Brelise Rusmoor - Marden Derivant
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+City: Underhill
+
+LOCATION: River
+AGE: Young
+GOVERNMENT: Mixed
+SIZE: Large Urban Center
+SPECIALTY: Military Center - Strategic garrison
+
+Walls enclose the settlement. One finds markets in all but a few quarters, merchant houses lining the main streets and workshops at every turn. As for the rest, one finds guardhouses at many corners, a fair number of administrative buildings and quite a few noble estates.
+
+This large city is divided into 15 distinct districts:
+
+Green Mire, with 174 inhabitants, buzzes with every sort of work, and everyone lives well.
+
+Fortress has the best-paid scribes in the land; it has 5 inhabitants.
+
+Iron Court, with 545 inhabitants, wears its wealth in silk, gilt and good horses. You will find the Cathedral of the Open Seed here.
+
+Downkey Water offers a bit of everything, and plenty of coin passes through its streets; 513 people live there.
+
+Wine Shade, with 667 inhabitants, is busy at every hour, with all sorts of people passing. The Stubborn Horseshoe can be found here.
+
+Cherry Fair turns on the price of things and the word of those who set it; it is home to 20 people.
+
+Low Pass, with 133 inhabitants, has shacks beside shops and nothing to spare in either.
+
+Greyway Road is hard to describe in a word; it has 485 inhabitants. The Steady Herb stands here.
+
+West Underhill, with 689 inhabitants, swaps goods and favours because coin is scarce. The district holds The Wandering Star.
+
+North Docks keeps its ledgers and its secrets in the same drawers; 83 people live there.
+
+Deep Docks, with 47 inhabitants, is loud with haggling from morning to dusk.
+
+The Forge swaps tools and tricks of the trade over fences; it is home to 184 people. In this district stands The Faithful Milestone.
+
+A second district called North Docks, with 431 inhabitants, marks its prices low and its debts high.
+
+Noon Docks lays out its wares at dawn and packs most of them away again at dusk; it has 185 inhabitants.
+
+Blue Bank, with 804 inhabitants, is where trades, homes and taverns share a wall.
+
+COMMUNITY:
+- Visitor Flow: Very High - Major destination
+- Demographics: Very Diverse
+- Population Density: High - Urban density
+- Law Enforcement: Overwhelming
+- Crime Rate: Low
+- Wealth: Poor
+- Attitude: Neutral
+
+MAJOR LANDMARKS:
+Library, Theater, Grand Temple, Gates, Plazas
+
+ESTABLISHMENTS:
+Shops: Jeweler, Blacksmith, Alchemist, Potter, Carpenter, Leatherworker, Library, Stables, Mason, Tailor, Butcher, Tinker, Scribe, Herbalist, Armor Smith, Tavern, Inn, Bank, Baker, Weaver
+Services: Banking, Caravan Master, Stables, Inn, Blacksmith, Healers, Guard Hire, Mages Guild
+Worship: Cathedral, Sacred Sites, Altars, Great Temple, Shrines
+
+NOTABLE PLACES:
+Here is The Wandering Star, an alchemist's workshop. It can be found in West Underhill. Everything is labelled in two languages, one of which is nobody's. An experiment in colour turned one wall a shade that no one can name, and visitors are invited to try.
+
+Then there is The Steady Herb, an herbalist's shop. It lies in Greyway Road. A skeleton of a bird hangs from the ceiling, and the keeper uses it to explain where the pain is. The keeper's apprentice once mixed two remedies by mistake and cured a cough that had lasted a decade, and was forbidden to repeat it.
+
+The Faithful Milestone, a caravan master's office, deserves a mention. The Forge is where it stands. A guide will always ask what you plan to eat before agreeing to take you anywhere. A guide hired for a short trip was never paid, kept on anyway and is now senior to everyone, and nobody has the heart to raise it.
+
+Visitors will hear of The Stubborn Horseshoe, a smithy. It stands in Wine Shade. The workbench is scarred with burns, each one with a date scratched beside it. A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.
+
+Then there is the Cathedral of the Open Seed. It is set in Iron Court. A great bronze bowl hums softly whenever the doors are opened, as though it were greeting the day. A great storm once blew out every lamp but one, and the faithful sat in its light until dawn; that lamp has never been trimmed by anyone but the same pair of hands.
+
+PEOPLE:
+Danessa Dellrake sits among the rulers of Underhill as a justice, and is 68 years old. She wants to learn whom to trust among those who flatter. It is said of her that she orders the hearth in the great hall lit in midsummer, "to remember winter". She leads the Dellrake family, merchants, and lives in Blue Bank with a 51-year-old son.
+
+Calder Collivar has a say in how Underhill is governed, as a prefect. He is a man in his early sixties. Everyone who deals with him learns that he wears a patched cloak with pride and a new one with suspicion. He is determined to uphold a custom that nobody else recalls. He is counted among the Collivar family, merchants. He has outlived everyone he ever shared a roof with.
+
+Rodvik Dellrake, 51, has a seat among those who govern Underhill, as a justice. He is the son of Danessa Dellrake, who heads the Dellrake family. He is sure that a bell cracked in the night has said something, and puzzles over what. He means to tell the call of every bird from the sound alone.
+
+Rikena Rillbrek is a woman in her early forties, and answers for the order of Underhill as a marshal of the guard. Those who meet her notice that she refuses to carry a weapon into any home that has not asked for help. She shares a roof with a 22-year-old daughter: the Rillbrek family, craftsfolk. She has made up her mind to leave the workbench to somebody who loves it as much.
+
+Osmara Ordevik has seen 30 winters, and is the dean of the Cathedral of the Open Seed, where she leads the worship. Her people, the Ordevik family, are people of little means. At home in North Docks she has her husband. More than anything, she wants to find a bargain so good it makes her suspicious. One learns quickly that she keeps a bowl of salt and a bowl of honey and offers both to every guest.
+
+Here lives Brelise Rusmoor, 66, who works as an alchemist at The Wandering Star. She hopes to share the last of the wine with those who are cold. It is hard to miss that she keeps a pin through the lapel of every coat she owns. She lives with her husband and a 24-year-old daughter, as part of the Rusmoor family, merchants.
+
+Olrik Ordevik is the herbalist of The Steady Herb. He has lived 30 years. He is the husband of Osmara Ordevik, who heads the Ordevik family. He is, above all, someone who takes a pulse with a faraway look, as if listening to a distant drum. Sooner or later, he intends to learn what lives in the pond that is always still.
+
+Halolf Rusmoor (61) runs The Faithful Milestone as a wagon master. He longs to be a favourite stop on the road of every traveller. He is the husband of Brelise Rusmoor, who heads the Rusmoor family. There is one thing to know: he explains the obvious in great detail and skips the difficult part.
+
+Ulmira Marlane, aged 46, answers for The Stubborn Horseshoe as a smith. She is the sort who plucks at the sleeves of passers-by to be noticed, though everyone has noticed already. She is one of the Marlane family, common folk. She lives in Blue Bank with an 18-year-old daughter. What she wants most is to wear a ribbon in her hat as a charm for luck.
+
+At 32, Marden Derivant has no office in Underhill, yet as a carter is the one people turn to. He would give a great deal to find a companion for long evenings who does not talk too much. He is someone who carries a little sundial and consults it indoors, at night. He is the head of the Derivant family, people of little means, and has a 2-year-old son at home.
+
+Among those who matter here is Randel Harnor, 61, who has no official say in Underhill, but as a herbalist his word carries. Nobody doubts that he grinds herbs in a stone bowl and talks to the pestle. He dreams of the day he can get the fussiest patient to take the medicine without a speech. The Harnor family, common folk, is his own, and he has his wife under his roof in West Underhill.
+
+It is worth asking after Arnolf Hulkamp, a man in his early sixties, who holds no rank in Underhill, but as an advocate is heeded all the same. He belongs to the Hulkamp family, craftsfolk, and keeps a household with his wife and three children. The first thing you notice is that he never takes the same road twice, even to the same place. He is looking for a way to double the stock in the storehouse in a single year.
+
+Dunric Rendorn, a man in his early sixties, wears no title in Underhill, yet as a street preacher speaks for many. People say that he fasts for a day whenever he has been proud of something. He leads the Rendorn family, people of little means, and lives in Noon Docks with an 18-year-old son and a granddaughter. He lives in hope of being able to make a pilgrimage to a holy place far away and come back changed.
+
+Cornelle Hulkamp holds no office in Underhill, though as a foreign trader she is often asked for advice, and is 39 years old. She is the daughter of Arnolf Hulkamp, who heads the Hulkamp family. She would like nothing better than to understand why one prayer was answered and another was not. It is said of her that she turns up with a small gift and a long apology for its size.
+
+Torben Holberg holds no title in Underhill, but as a scholar without a chair is the one people listen to. He is a man in his early forties. He wants to hear every bell for ten miles ring at once. Everyone who deals with him learns that he lines up shoes by the door, toes outward, and shames those who do not. He was born into the Holberg family, people of little means, and lives in Low Pass with a 21-year-old daughter.
+
+Tavo Drester, 45, has no office in Underhill, yet as a fixer is the one people turn to. He shares a roof with his wife and two sons: the Drester family, common folk. He curses his tools politely. He is determined to walk the whole length of the beach at low tide.
+
+FACTIONS:
+The Pupils of the Last Master is a school of duellists run by Ulmira Marlane, a smith. Its people are working to make sure that a duel always has two seconds and a witness. It carries some weight in the settlement. The Pupils of the Last Master and The Whiskered Enemies trade favours in an account that neither keeps entirely clean.
+
+Stern's Wardens, a company of road wardens, takes its lead from Halolf Rusmoor, a wagon master. It hopes to keep the schedule of the patrols hidden from every stranger. It is no great power, but it is not nothing.
+
+The Teamsters of the Grey Mule is a fellowship of carters. At its head is Marden Derivant, a carter. It matters here without ruling here. It has set itself to have the horses and oxen blessed at the start of each season.
+
+The Whiskered Enemies answers to Torben Holberg, a scholar without a chair. It is a league of ratcatchers. Some listen when it speaks, though most do not. It makes no secret of wanting to give the apprentices a clean bed and a hot meal after a hard night.
+
+Brelise Rusmoor, an alchemist, leads The Heirs' Guardians, a circle of widows. It is easy to overlook. It has Randel Harnor among its own. Its stated purpose is to keep the house and the garden that the widow was born in. The Patient Fountain took the seat that The Heirs' Guardians had held by custom at the yearly assembly.
+
+The Patient Fountain is a league of burghers, led by Calder Collivar, a prefect. Among its people are Danessa Dellrake and Cornelle Hulkamp. What it wants is to have the city's rules written down where everyone can read them. Few have heard of it, and fewer take it seriously.
+
+Some ties between neighbours are common knowledge. Danessa Dellrake and Rikena Rillbrek argue on opposite sides at every meeting and share a jug afterwards. Dunric Rendorn has stood at Ulmira Marlane's side through two disasters, and will through the next. Halolf Rusmoor married the person Osmara Ordevik had been courting, and the two have not spoken since. Olrik Ordevik hid Brelise Rusmoor from creditors in a haystack for two nights. Marden Derivant and Torben Holberg have vouched for each other before the merchants of the next valley. Calder Collivar came back after years away only because Arnolf Hulkamp asked. Rodvik Dellrake and Tavo Drester each claim to have first cleared the old path to the high pasture. Marden Derivant repeated in public what Brelise Rusmoor said in grief at a funeral.
+
+RUMOURS:
+1. The guides of The Faithful Milestone have begun to ask every traveller the same question: "Which way did you come?" and write down the answer.
+2. They say that a tiny door at the back of The Wandering Star opens by itself in the early morning and that something small goes in and out.
+3. A curfew bell rings every night, and the citizens say it is not for them but for someone out in the dark who has never stopped.
+4. Danessa Dellrake missed three meetings and then arrived with a speech that everybody thinks was written by somebody else.
+5. Brelise Rusmoor bought the house next to Marden Derivant's, and spends the evenings at a window that faces it.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. They are mapping which roads are watched, because a rival company is planning to take their trade by ambushing travellers on the busiest ones. A guide who is friendly with the rival is selling the notes. Find that guide, or warn the roads' users.
+2. A tame ferret trained by an apprentice runs messages to a nearby house, and the apprentice is in love with someone there. The ferret is quick and well behaved. The messages would embarrass several people. A friendly word could save the apprentice from scandal.
+3. The bell is a signal to patrols to check a certain street, where a woman hides a fugitive in her cellar. She is a widow who owes the fugitive a life debt. The patrols are close. She will accept help moving him if it is quick and quiet.
+4. It was, and the writer is a clever outsider who has taken an interest in Danessa Dellrake's private aim. The speech was good, and the outsider is not working for free. A little digging would find the outsider's real master.
+5. Brelise Rusmoor moved in to be nearer a feud, not to end it. Marden Derivant repeated in public what Brelise Rusmoor said in grief at a funeral. Marden Derivant pretends not to see and has put up a shutter. The shutter is a way of saying that the war goes on. A neighbour who is invited to both suppers might hear a great deal.
+
+SECRETS:
+- Danessa Dellrake (justice): Inherited a debt of honour to a dynasty, and is repaying it with the power of the post.
+- Calder Collivar (prefect): Keeps a tally of favours given on the inside of a cupboard door, and a longer one of favours owed to him.
+- Rodvik Dellrake (justice): Lets a favoured merchant ignore the tolls in return for a share, and has told nobody.
+- Rikena Rillbrek (marshal of the guard): Once locked up the wrong person and has kept the right one's name out of the record, out of shame.
+- Osmara Ordevik (dean): Holds a tool that can open any lock in the place, and should have been destroyed.
+- Brelise Rusmoor (alchemist): Holds a position that is meant to be rotated each year and has arranged to be chosen again.
+- Olrik Ordevik (herbalist): Found a battered helm in the mud, and hid it, because it bears a crest that is still hated.
+- Halolf Rusmoor (wagon master): Has been marking up the cost of freight to customers while a carter secretly gives a rebate.
+- Ulmira Marlane (smith): Has hidden a person from somebody who was looking for them.
+- Marden Derivant (carter): Pays a healer in secret for a medicine against an illness the whole street would pity.
+- Randel Harnor (herbalist): Sets bones badly on purpose for a rival's patients, and then offers to correct them for a fee.
+- Arnolf Hulkamp (advocate): Suffers from an illness that makes the hands shake, and holds a cup only with great care.
+- Dunric Rendorn (street preacher): Has a friend of another faith, and visits, hooded, on the feasts of that faith.
+- Cornelle Hulkamp (foreign trader): Has been selling the same stretch of land to two buyers, who will meet at the next feast.
+- Torben Holberg (scholar without a chair): Rejects every offer of marriage on a different excuse each time, so nobody guesses the real one.
+- Tavo Drester (fixer): Bears a grudge against an official that is the real reason for a very public reform.
+
+FACTIONS AT WORK:
+- The Pupils of the Last Master: works by demonstrating a feint in front of the festival crowd. Influence 3 of 5.
+- Stern's Wardens: works by keeping a ledger of who owes the company for a rescue. Influence 2 of 5.
+- The Teamsters of the Grey Mule: works by wearing a leather cap that marks the fellowship. Influence 3 of 5.
+- The Whiskered Enemies: works by keeping the dogs from fighting each other with a firm voice. Influence 2 of 5.
+- The Heirs' Guardians: works by lending a spare room to a widow in need for a season. Influence 1 of 5.
+- The Patient Fountain: works by making a show of thrift in public and of splendour at home. Influence 1 of 5.
+- The Wayside Informants (hidden: a ring of foreign spies), led by Rikena Rillbrek with Rodvik Dellrake. It wants to learn the price of grain and salt in every town on the road. It works by placing a cheerful widow at the heart of the gossip of the town. Influence 1 of 5.
+
+SECRET RELATIONS:
+- Debt: The Teamsters of the Grey Mule owes Stern's Wardens compensation for a stall that its members wrecked at a fair.
+- Old grudge: The Heirs' Guardians and The Wayside Informants split over the name of the festival and have celebrated it on different days since.
+- Blackmail: Randel Harnor has the proof that Cornelle Hulkamp's accounts do not add up and asks for only a little at a time.
+- Debt: The Wayside Informants still owes The Teamsters of the Grey Mule the cost of a feast it held and could not pay for.
+
+==========================================================================================
