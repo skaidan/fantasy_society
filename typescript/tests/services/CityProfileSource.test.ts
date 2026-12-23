@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import Ajv2020 from 'ajv/dist/2020';
+import { plansFromJson } from '../../src/plans';
 import { City } from '../../src/models/City';
 import { CityJsonParser } from '../../src/parsers/CityJsonParser';
 import {
@@ -35,7 +36,32 @@ describe('profile source', () => {
     expect(withSource.source).toEqual(SOURCE);
     const rest: Partial<typeof withSource> = { ...withSource };
     delete rest.source;
-    expect(serializeCityProfile(rest as typeof withSource)).toBe(plain);
+    // the plan URLs are made from the URL's seed text, so they are the one thing that moves
+    const bare = (profile: typeof withSource) => ({
+      ...profile,
+      districts: profile.districts.map((district) => {
+        const copy = { ...district };
+        delete copy.publicBuildings;
+        return copy;
+      }),
+    });
+    expect(serializeCityProfile(bare(rest as typeof withSource))).toBe(
+      serializeCityProfile(bare(buildCityProfile(city, OPTIONS)))
+    );
+  });
+
+  it('makes the plan URLs from the seed of the URL, as `fantasy-city plans --profile` does', () => {
+    const withSource = buildCityProfile(city, { ...OPTIONS, source: SOURCE });
+    const sidecar = plansFromJson(
+      fs.readFileSync(path.join(DATA, 'samples', 'moonlight.json'), 'utf-8'),
+      { seed: OPTIONS.seed, sourceUrl: SOURCE.url }
+    );
+    const byIndex = new Map(sidecar.recipes.map((r) => [r.index, r.url ?? null]));
+    const listed = withSource.districts.flatMap((d) => d.publicBuildings ?? []);
+    expect(listed.length).toBeGreaterThan(0);
+    for (const b of listed) expect(b.plan).toBe(byIndex.get(b.index));
+    const plain = buildCityProfile(city, OPTIONS).districts.flatMap((d) => d.publicBuildings ?? []);
+    expect(listed.map((b) => b.plan)).not.toEqual(plain.map((b) => b.plan));
   });
 
   it('validates against the schema, and a bad one does not', () => {

@@ -125,18 +125,22 @@ NOTABLE PLACES
     - The Faithful Spine (Library, in Old City)
       A great globe stands in the middle, so worn at the equator that the oceans have been repainted twice.
       A scholar who came for an afternoon is said to have stayed twenty years, and is still thanked in the preface of every new book.
+      Plan: https://watabou.github.io/dwellings/?seed=2008792361&tags=medium,generic&floors=2&plan=FFFF7F0&w=5&h=5
     - The Dry Page (Scribe, in Old City)
       The smell of paste and warm paper is so homely that people ask for a pen before they know whom to write to.
       A letter dictated in rage was held back for three days by the scribe, who then asked if it should still be sent.
+      Plan: https://watabou.github.io/dwellings/?seed=902231061&tags=medium,generic&floors=2&plan=FFF7C0&w=6&h=4
     - The Dusty Mule (Stables, in Silkgate)
       A scruffy goat roams the yard and calms the nervous horses, and is treated with the greatest respect.
       A horseshoe found in the yard is said to bring luck, and one found in the loft to bring a horse.
+      Plan: https://watabou.github.io/dwellings/?seed=918662904&tags=large,basement&floors=3&rooms=tavern&plan=FFFFFFF970E0010&w=10&h=6
     - The Blue Compass (Alchemist, in Silkgate)
       A tall hat hangs on a hook, and every visitor feels an urge to try it on and then thinks better of it.
       The house was founded by a student who failed an examination elsewhere and set out to prove the examiners wrong; the examiners still send letters.
     - Cathedral of the Gentle Rain (Grand Cathedral, in Old City)
       A broom stands in every corner, and anyone who sees dust is expected to use one.
       A dispute over the right order of a hymn was settled by letting a sparrow pick the verse, and the sparrow has since been given a tiny perch.
+      Plan: https://watabou.github.io/one-page-dungeon/?seed=1908619518&tags=small,temple,compact,single-level
 
 PEOPLE
 ------------------------------------------------------------------------------------------

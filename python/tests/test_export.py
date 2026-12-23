@@ -268,6 +268,7 @@ def test_lang_both_markdown_follows_both_languages_in_order():
 # -- HTML --------------------------------------------------------------------------------------
 
 VOID = {"meta", "br", "link", "hr", "img", "input"}
+PLAN_LINK = re.compile(r"https://watabou\.github\.io/(dwellings|one-page-dungeon)/\?[^\s<>\"]*")
 
 
 class Balanced(HTMLParser):
@@ -284,6 +285,9 @@ class Balanced(HTMLParser):
         if tag in ("script", "iframe", "object", "embed", "link", "img"):
             self.problems.append(f"forbidden <{tag}>")
         for key, value in attrs:
+            # a link to a plan is the one reference allowed: it is only opened by a click
+            if tag == "a" and key == "href" and PLAN_LINK.fullmatch(value or ""):
+                continue
             if key in ("src", "href") or (value and "url(" in value):
                 self.problems.append(f"external reference {key}")
         if tag not in VOID:

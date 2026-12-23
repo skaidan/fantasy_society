@@ -376,6 +376,22 @@ Modifier cascade (trading post): age modifies visitor flow; visitor flow modifie
 size and crime; condition modifies wealth; law enforcement and population density
 modify crime.
 
+### Plan links of the notable places
+
+When the city profile lists the public buildings of a district (`publicBuildings`, written by
+`fantasy-city profile`), each notable place that stands in a district gets a building of a type
+that suits it and the link to its plan (`map_plans.py`, phase 12). The types are the public ones of
+the place's rule: temple or shrine, tavern, inn or stables, baker or butcher (the market),
+library or scribe (administrative), guards or quartermaster (guardhouse). The building is the one
+with the lowest SHA-256 of `place:<seed>:<kind>:<English name>:<building index>` among those of
+that type in the district that no other place has taken, so nothing is drawn and nothing else
+of the settlement moves. A place with no matching building gets none. The place gains `building`
+(the index in the map) and `plan` (the URL, or `null` for a market) in the JSON; the text shows
+`Plan: <url>` (`Plano:` in Spanish) after the place, Markdown a `[Plan](url)` item and HTML a link.
+Without the list (older profiles, a dice-rolled map, a world) the output is the same byte for byte.
+It depends on the map and not on the lore options, so it has no content version. Households get no
+building yet: that is a later step.
+
 ### Command line
 
 ```bash

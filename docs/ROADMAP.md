@@ -158,7 +158,7 @@ the story.
   - [x] Library: a stable identity and seed for each building, the Dwellings and One Page Dungeon URLs and their parsers, the plan rules by type, the footprint as a Dwellings bit map (`typescript/src/plans/`)
   - [ ] Entrance toward the street (`entrance`), once its edge encoding is tested in Dwellings
   - [x] Sidecar command: `fantasy-city plans <map> --output FILE`, the recipes of the public buildings (`typescript/src/plans/sidecar.ts`, schema `data/city_profiles/city-plans.schema.json`)
-  - [ ] Profile and lore: an optional index of public buildings per district; each notable place and household gets its building and a "see the plan" link
+  - [x] Profile and lore: an optional `publicBuildings` list per district in the profile, and each notable place gets its building and a "Plan" link (`building` and `plan` in the JSON, a line in the text, a link in Markdown and HTML). Households get no building yet: that is a later step
   - [ ] Web page: click a building and see a card with its type, district and a "See the plan" link that opens Dwellings in a new tab
   - [ ] A flag-gated live check that a handful of recipe URLs still give the same plan
 - [ ] A village map for each small burg of an Azgaar world, made with watabou's Village Generator: a hamlet or a village (by type or a low population) gets a link that opens a village map with a stable seed (from the world and the burg), while towns and cities keep the city generator. Study first, as with Dwellings and gently with watabou's site: its URL parameters (seed, size, river, coast, roads) and whether it exports data that could be read back the way a city map is. Link only until watabou's permission is settled

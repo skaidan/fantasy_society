@@ -117,6 +117,7 @@ NOTABLE PLACES
     - The Dusty Owl (Library, in Fargate)
       A whole shelf is given over to books that have lost their last pages, and visitors are encouraged to write the endings.
       It is said that the founding collection was won at cards, and that the loser still sends a book every year to settle the score.
+      Plan: https://watabou.github.io/dwellings/?seed=649779715&tags=medium,generic&floors=2&plan=FFFFF&w=5&h=4
     - The Clever Loom (Tailor, in Southern Slums)
       A tiny pair of spectacles rests on the bench, said to be for examining the finest work, and no one has seen the maker wear them.
       A tool is said to have been made here that cuts only what it should, and no craftsperson has been able to explain how.
@@ -126,12 +127,14 @@ NOTABLE PLACES
     - The Early Pony (Stables, in Western Moonlight)
       Each animal has a ribbon in its mane, and the colour tells which feed it prefers.
       A pair of draught horses that were always sold together once pined so badly apart that the buyer brought them back with a gift.
+      Plan: https://watabou.github.io/dwellings/?seed=1026382019&tags=large,basement&floors=3&rooms=tavern&plan=FFFF&w=4&h=4
     - The Black Lock (Thieves Den, in Dragonsoul Shade)
       A mirror is set at an angle behind the counter, so that the person serving can see the door without turning.
       The house began as an ordinary shop and grew into something else when the owner got in the habit of listening more than selling.
     - Cathedral of the Patient Rain (Grand Cathedral, in Dragonsoul Shade)
       Behind a curtain stands a large unlit lamp, kept ready for the day when the faithful are all present at once.
       It is told that the founder walked a long way carrying a single stone, and the stone now serves as the threshold.
+      Plan: https://watabou.github.io/one-page-dungeon/?seed=1866345992&tags=small,temple,compact,single-level
 
 PEOPLE
 ------------------------------------------------------------------------------------------

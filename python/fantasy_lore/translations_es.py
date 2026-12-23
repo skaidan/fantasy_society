@@ -488,6 +488,7 @@ CATALOG: dict[str, str] = {
     "ADVERSITIES": "ADVERSIDADES",
     "DISTRICTS": "DISTRITOS",
     "NOTABLE PLACES": "LUGARES DESTACADOS",
+    "Plan": "Plano",
     "MODIFIERS": "MODIFICADORES",
     "NARRATIVE (LORE)": "RELATO (LORE)",
     "Type": "Tipo",

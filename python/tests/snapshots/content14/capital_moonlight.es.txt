@@ -117,6 +117,7 @@ LUGARES DESTACADOS
     - La Lechuza Polvorienta (Librería, en Fargate)
       Un estante entero está dedicado a libros a los que les faltan las últimas páginas, y se anima a los visitantes a escribir los finales.
       Se dice que la colección fundadora se ganó a las cartas, y que quien perdió sigue enviando un libro cada año para saldar la cuenta.
+      Plano: https://watabou.github.io/dwellings/?seed=649779715&tags=medium,generic&floors=2&plan=FFFFF&w=5&h=4
     - El Telar Ingenioso (Sastre, en Southern Slums)
       Un diminuto par de lentes descansa en el banco, y se dice que sirven para examinar la obra más fina, aunque nadie ha visto a quien trabaja ponérselos.
       Se dice que aquí se hizo una herramienta que corta solo lo que debe, y ninguna persona del oficio ha sabido explicar cómo.
@@ -126,12 +127,14 @@ LUGARES DESTACADOS
     - El Poni Temprano (Establos, en Western Moonlight)
       Cada animal lleva una cinta en la crin, y el color indica qué pienso prefiere.
       Una pareja de caballos de tiro que siempre se vendía junta se apenó tanto al separarse que quien los compró los devolvió con un regalo.
+      Plano: https://watabou.github.io/dwellings/?seed=1026382019&tags=large,basement&floors=3&rooms=tavern&plan=FFFF&w=4&h=4
     - La Cerradura Negra (Guarida de ladrones, en Dragonsoul Shade)
       Un espejo está colocado en ángulo tras el mostrador, de modo que quien atiende ve la puerta sin volverse.
       La casa empezó como una tienda corriente y se convirtió en otra cosa cuando quien regenta el local se acostumbró a escuchar más que a vender.
     - Catedral de la Lluvia Paciente (Gran catedral, en Dragonsoul Shade)
       Tras una cortina hay una gran lámpara apagada, preparada para el día en que estén presentes todos a la vez.
       Se cuenta que el fundador caminó mucho cargando una sola piedra, y la piedra sirve ahora de umbral.
+      Plano: https://watabou.github.io/one-page-dungeon/?seed=1866345992&tags=small,temple,compact,single-level
 
 GENTE
 ------------------------------------------------------------------------------------------

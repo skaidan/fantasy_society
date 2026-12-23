@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Added: plan links for the notable places (`map_plans.py`). The profile's optional `publicBuildings`
+  per district (`ProfileDistrict.public_buildings`, validated as the schema does, `models.PublicBuilding`)
+  gives each notable place in a district a building of a matching type, chosen by the SHA-256 of
+  `place:<seed>:<kind>:<English name>` and the building index (no random draw, never the same
+  building for two places). `NotablePlace.building` and `plan` appear in the JSON (absent without a
+  building), the text writes `Plan: <url>` (`Plano:` in Spanish) and Markdown and HTML a link
+  (`report.Item.plan`). Without the list the output is the same byte for byte; the lore goldens of the
+  three sample profiles change on purpose. Households get no building yet.
 - Added: content version 16, the latest and the new default. The rest of the Spanish agreement with
   feminine and plural faction names: `agreement_texts_16` (`AGREEMENT_16` in `faction_agreement`, 44
   texts: 31 strengths, 9 goals and 4 members sentences) is read over the text that version 15 gives,

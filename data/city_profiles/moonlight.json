@@ -36,7 +36,39 @@
         "inn": 1,
         "market": 3,
         "guardhouse": 1
-      }
+      },
+      "publicBuildings": [
+        {
+          "index": 32,
+          "type": "market",
+          "plan": null
+        },
+        {
+          "index": 42,
+          "type": "market",
+          "plan": null
+        },
+        {
+          "index": 43,
+          "type": "temple",
+          "plan": "https://watabou.github.io/one-page-dungeon/?seed=1866345992&tags=small,temple,compact,single-level"
+        },
+        {
+          "index": 82,
+          "type": "guardhouse",
+          "plan": "https://watabou.github.io/dwellings/?seed=1446265555&tags=medium,generic&floors=2&plan=FFFFFF3F7E70&w=9&h=5"
+        },
+        {
+          "index": 98,
+          "type": "market",
+          "plan": null
+        },
+        {
+          "index": 122,
+          "type": "inn",
+          "plan": "https://watabou.github.io/dwellings/?seed=63772976&tags=large,basement&floors=3&rooms=tavern&plan=FFFFFF&w=6&h=4"
+        }
+      ]
     },
     {
       "id": "district_1",
@@ -49,7 +81,14 @@
         "craftsman_workshop": 2,
         "common_house": 12,
         "tavern": 1
-      }
+      },
+      "publicBuildings": [
+        {
+          "index": 176,
+          "type": "tavern",
+          "plan": "https://watabou.github.io/dwellings/?seed=2109752265&tags=medium,basement&floors=2&rooms=tavern&plan=FB7E01&w=6&h=4"
+        }
+      ]
     },
     {
       "id": "district_2",
@@ -65,7 +104,24 @@
         "market": 1,
         "guardhouse": 1,
         "administrative": 1
-      }
+      },
+      "publicBuildings": [
+        {
+          "index": 199,
+          "type": "guardhouse",
+          "plan": "https://watabou.github.io/dwellings/?seed=2024878432&tags=medium,generic&floors=2&plan=FFFFF&w=5&h=4"
+        },
+        {
+          "index": 240,
+          "type": "market",
+          "plan": null
+        },
+        {
+          "index": 246,
+          "type": "administrative",
+          "plan": "https://watabou.github.io/dwellings/?seed=649779715&tags=medium,generic&floors=2&plan=FFFFF&w=5&h=4"
+        }
+      ]
     },
     {
       "id": "district_3",
@@ -79,7 +135,14 @@
         "craftsman_workshop": 15,
         "common_house": 89,
         "tavern": 1
-      }
+      },
+      "publicBuildings": [
+        {
+          "index": 325,
+          "type": "tavern",
+          "plan": "https://watabou.github.io/dwellings/?seed=664007537&tags=medium,basement&floors=2&rooms=tavern&plan=FFF&w=6&h=2"
+        }
+      ]
     },
     {
       "id": "district_4",
@@ -93,7 +156,19 @@
         "common_house": 34,
         "inn": 1,
         "market": 1
-      }
+      },
+      "publicBuildings": [
+        {
+          "index": 397,
+          "type": "inn",
+          "plan": "https://watabou.github.io/dwellings/?seed=631930904&tags=large,basement&floors=3&rooms=tavern&plan=FFFFF7&w=6&h=4"
+        },
+        {
+          "index": 400,
+          "type": "market",
+          "plan": null
+        }
+      ]
     },
     {
       "id": "district_5",
@@ -108,7 +183,24 @@
         "common_house": 76,
         "inn": 2,
         "guardhouse": 1
-      }
+      },
+      "publicBuildings": [
+        {
+          "index": 473,
+          "type": "guardhouse",
+          "plan": "https://watabou.github.io/dwellings/?seed=1524120345&tags=medium,generic&floors=2&plan=FFFFF&w=5&h=4"
+        },
+        {
+          "index": 478,
+          "type": "inn",
+          "plan": "https://watabou.github.io/dwellings/?seed=1440232250&tags=large,basement&floors=3&rooms=tavern&plan=FFFFFFF1&w=6&h=5"
+        },
+        {
+          "index": 505,
+          "type": "inn",
+          "plan": "https://watabou.github.io/dwellings/?seed=1026382019&tags=large,basement&floors=3&rooms=tavern&plan=FFFF&w=4&h=4"
+        }
+      ]
     },
     {
       "id": "district_6",

@@ -364,6 +364,22 @@ is a choice of the reader, not a fact about the map, so the same profile gives t
 whichever version is asked for. The text, Markdown and HTML reports show it as `Content: N`
 (`Contenido: N` in Spanish) in the header, next to the seed.
 
+### Plan links of the notable places
+
+When the city profile has `districts[].publicBuildings` (optional: `index`, `type` and `plan` of
+each public building, see `city-profile.schema.json`), a notable place in a district can carry two
+more optional fields after `district`:
+
+```json
+"district": 3, "building": 397, "plan": "https://watabou.github.io/dwellings/?seed=631930904&tags=large,basement&floors=3&rooms=tavern&plan=FFFFF7&w=6&h=4"
+```
+
+`building` is the index of the place's building in the map's building list and `plan` the URL of
+its plan (Dwellings, or One Page Dungeon for a temple), or `null` when the building's type has no
+plan tool (a market). Both are absent when the profile has no list or no building of a matching
+type is free in the district. `districts[].public_buildings` is read, never exported. Households
+carry no building yet.
+
 ---
 
 ## Related Resources

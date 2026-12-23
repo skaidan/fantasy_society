@@ -72,6 +72,8 @@ def _items(block: Items) -> list[str]:
     for item in block.items:
         if item.details:
             nested = "".join(f"<li>{esc(d)}</li>" for d in item.details)
+            if item.plan is not None:
+                nested += f'<li><a href="{esc(item.plan[1])}">{esc(item.plan[0])}</a></li>'
             out.append(f"<li>{esc(item.text)}<ul>{nested}</ul></li>")
         else:
             out.append(f"<li>{esc(item.text)}</li>")

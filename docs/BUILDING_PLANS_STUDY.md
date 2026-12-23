@@ -346,7 +346,7 @@ Floors: `floors` from the wealth and type (one to three) rather than leave it to
 
 ### 6.3 How the household or business reaches the plan
 
-Today the lore does not know a building. `NotablePlace` and `Household` (Python) carry only `district` (an index), and the profile carries
+(Built for the notable places in step 6 of 6.6; households are still to do.) Today the lore does not know a building. `NotablePlace` and `Household` (Python) carry only `district` (an index), and the profile carries
 **counts per district**, not building ids. The TypeScript `Household` has `buildingId`, but that is not in the profile. Two things are needed:
 
 1. **A concrete building for each place the lore names.** After the lore has placed a notable place in a district
@@ -395,7 +395,7 @@ Steps 1 to 5 are built in `typescript/src/plans/` (see `typescript-cities.md`); 
 3. **Type table (done).** The table of 6.2 as data with tests per building type; plus floors.
 4. **Footprint to bit map (done).** `footprintToPlan(polygon, cellSize)`: oriented bounding rectangle, grid, half-cell rule, hexadecimal encoding, the 11 by 11 limit, entrance edge toward the nearest road. Tests with squares, an L, a rotated rectangle, and the three samples (fit rate at least 97 percent and mean overlap at least 0.85, as measured here).
 5. **Sidecar command (done).** `fantasy-city plans <map> [--profile P] [--only-public] --output FILE`; writes recipes for the public buildings and any index asked for. Schema and a committed small example (our own synthetic one, not a watabou export).
-6. **Profile and lore.** Optional public-building index per district in the profile; Python picks a building for each notable place and household (new key, off if the list is missing). Snapshot tests must still pass.
+6. **Profile and lore (done; households later).** Optional `publicBuildings` per district in the profile (`index`, `type`, `plan`), built by the same code as the `plans` command (`recipeOf`), so the two agree. Python (`map_plans.py`) gives each notable place that stands in a district a building of a matching type, chosen by the SHA-256 of the place's identity (`place:<seed>:<kind>:<English name>`) and the building's index (the lowest wins, no random draw), never the same building for two places; the place gains `building` and `plan` in the JSON and a "Plan:" / "Plano:" line (a link in Markdown and HTML). No list (an older profile, a dice-rolled map, a world): nothing changes. Households get no building yet: that is a later step. The output of the three committed profiles changes on purpose (their profile now carries the list).
 7. **Web page.** Click a building: card with the link; a link in the lore for each named place. Static, no new network call.
 8. **Optional later.** One Page Dungeon JSON by the headless browser for temples, with a live test behind an environment flag like `FANTASY_CITY_LIVE`; a Dwellings JSON path only if the author adds a URL parameter.
 9. **Check.** Before step 7 ships, a live test (flag-gated) opens a handful of recipe URLs and checks the page's console reports the same seed and tags, to catch a generator change.

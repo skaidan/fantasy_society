@@ -42,6 +42,16 @@ class Entry:
 EMPTY = Entry("")
 
 
+@dataclass(frozen=True)
+class PublicBuilding:
+    """A public building of a district, as the city profile lists it: its index in the map's
+    building list, its type and the URL of its plan (None when the type has no plan tool)."""
+
+    index: int
+    type: str
+    plan: str | None
+
+
 @dataclass
 class District:
     """A district of a settlement.
@@ -51,6 +61,8 @@ class District:
     ``id`` (the map's identifier), ``type`` (noble, merchant...) and ``inhabitants``; their
     ``name`` is a proper name from the map and is never translated. ``buildings`` counts the
     buildings of each type inside the district when the profile says so (empty otherwise).
+    ``public_buildings`` is the profile's list of its public buildings, only read to give the
+    notable places a building (it is not part of the exported data).
     """
 
     name: str
@@ -60,6 +72,7 @@ class District:
     type: str | None = None
     inhabitants: int | None = None
     buildings: dict[str, int] = field(default_factory=dict)
+    public_buildings: list[PublicBuilding] = field(default_factory=list)
 
 
 @dataclass(frozen=True)
@@ -136,7 +149,9 @@ class NotablePlace:
     ``kind`` is the canonical entry it comes from ("Tavern") and ``group`` is ``"shop"``,
     ``"service"`` or ``"worship"``. Name, trait and story are written in both languages.
     ``district`` is the index into ``Settlement.districts`` of where it stands (None when the
-    map does not say).
+    map does not say). ``building`` is the index of its building in the map's building list and
+    ``plan`` the URL of that building's plan (None when its type has no plan tool); both are
+    None when the profile lists no building for the place.
     """
 
     kind: str
@@ -145,6 +160,8 @@ class NotablePlace:
     trait: LocalizedText
     story: LocalizedText
     district: int | None = None
+    building: int | None = None
+    plan: str | None = None
 
 
 @dataclass

@@ -110,6 +110,7 @@ output stays exactly as it is today.
 | `services`, `shops` | Inn-like entries only if the map has inns, Tavern only if it has taverns |
 | `location` | River entries need `features.river`, coast entries `features.water`; with water on the map only matching entries are chosen, without it they are excluded. Chosen from the same roll, no extra draw |
 | `districts[].buildings`, `notable_places[].district`, `place_districts` | Where the shops, services and worship places stand, from the counts of each district (see Phase 6, step 2); absent from the JSON when the profile has no per-district counts |
+| `districts[].publicBuildings` (profile), `notable_places[].building` and `plan` | The public buildings of each district (index, type, plan URL) and the building each notable place gets from them (phase 12, step 6); absent when the profile has no list; households get none yet |
 | `map` | The flags and the building counts of the profile, kept as they are (see Phase 6) |
 | `leadership`, `law_enforcement`, `details` (landmarks, government buildings, military features), `society`, `hooks` | Fitted to walls, markets, guardhouses, noble estates, workshops, merchant houses and administrative buildings (see Phase 6) |
 | Everything else | Rolled on the tables, as today |

@@ -126,12 +126,14 @@ LUGARES DESTACADOS
     - La Mula Terca (Establos, en Western Moonlight)
       Un olor fresco a hierba cortada baja del pajar, donde el heno se apila en bloques ordenados.
       Se dice que una persona famosa por robar caballos entró una vez, los halló tan bien cuidados que se quedó una semana trabajando, y dejó una disculpa.
+      Plano: https://watabou.github.io/dwellings/?seed=1440232250&tags=large,basement&floors=3&rooms=tavern&plan=FFFFFFF1&w=6&h=5
     - El Prisma Plateado (Tienda de magia, en Military Ward)
       Por la noche pequeños destellos de colores parpadean tras los postigos, siempre en el mismo orden.
       Alguien con poderes compró una vez el edificio para estar cerca del clima que necesitaba, y lo dejó, como prometió, en mejor estado.
     - Catedral de la Cosecha Suave (Gran catedral, en Dragonsoul Shade)
       Un viejo grabado de la vida de la figura protectora está clavado en la pared, con las esquinas ennegrecidas por los pulgares de incontables lectores.
       Corre el rumor de que un jarrón sellado bajo el suelo guarda las confesiones de todos los que han venido aquí, y que zumba en la noche de luna nueva.
+      Plano: https://watabou.github.io/one-page-dungeon/?seed=1866345992&tags=small,temple,compact,single-level
 
 GENTE
 ------------------------------------------------------------------------------------------

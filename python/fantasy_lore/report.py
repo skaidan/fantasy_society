@@ -35,6 +35,8 @@ class Item:
 
     text: str
     details: tuple[str, ...] = ()
+    # The link to a plan, as (label, URL): the text writes "Plan: URL", the others a link
+    plan: tuple[str, str] | None = None
 
 
 @dataclass(frozen=True)
@@ -141,6 +143,8 @@ def _text_items(block: Items) -> list[str]:
     for item in block.items:
         lines.append(f"    - {item.text}")
         lines.extend(f"{' ' * block.detail_indent}{d}" for d in item.details)
+        if item.plan is not None:
+            lines.append(f"{' ' * block.detail_indent}{item.plan[0]}: {item.plan[1]}")
     if block.heading == "count":
         lines.append("")
     return lines
