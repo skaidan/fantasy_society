@@ -1,0 +1,517 @@
+==========================================================================================
+                                  SETTLEMENT: Moonlight
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CAPITAL
+  Seed:                14002
+  Content:             14
+  Location:            Delta
+  Size:                Huge
+  Age:                 Founded
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Cultural Center - Arts & learning
+  Visitor Flow:        Extreme - International pilgrimage
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Mixed
+  Population:          Extremely High - Dense urban core
+  Leadership:          Royal Republic
+  Law Enforcement:     Professional city watch
+  Attitude:            Cold
+  Crime Rate:          Moderate
+  Wealth:              Extremely Wealthy
+
+REGIONAL INFLUENCE
+------------------------------------------------------------------------------------------
+  Regions Governed:    6
+
+DISTRICTS
+------------------------------------------------------------------------------------------
+    - Dragonsoul Shade: Large
+    - Military Ward: Small, Rich
+    - Fargate: Medium
+    - Cherry Road: Medium
+    - Forest Mile: Medium, Poor
+    - Western Moonlight: Medium
+    - Frosthill Quarter: Small, Poor
+    - Southern Slums: Medium, Poor
+
+MAP
+------------------------------------------------------------------------------------------
+    Walls: yes
+    River: yes
+    Open water: no
+    Noble estates: 14
+    Merchant houses: 13
+    Craftsman workshops: 77
+    Common houses: 502
+    Temples: 1
+    Taverns: 2
+    Inns: 4
+    Markets: 5
+    Guardhouses: 3
+    Administrative buildings: 1
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (22):
+    - Armor Smith (in Southern Slums)
+    - Baker (in Forest Mile)
+    - Bank (in Cherry Road)
+    - Blacksmith (in Frosthill Quarter)
+    - Butcher (in Fargate)
+    - Carpenter (in Dragonsoul Shade)
+    - Herbalist (in Western Moonlight)
+    - Inn (in Western Moonlight)
+    - Jeweler (in Cherry Road)
+    - Leatherworker (in Southern Slums)
+    - Library (in Fargate)
+    - Mason (in Dragonsoul Shade)
+    - Potter (in Cherry Road)
+    - Scribe (in Fargate)
+    - Stables (in Western Moonlight)
+    - Tailor (in Southern Slums)
+    - Tavern (in Cherry Road)
+    - Tinker (in Fargate)
+    - Weaver (in Southern Slums)
+    - Alchemist (in Frosthill Quarter)
+    - Mage Shop (in Military Ward)
+    - Artificer (in Military Ward)
+
+  Services (11):
+    - Grand Inns (in Forest Mile)
+    - Stables (in Western Moonlight)
+    - Master Healers (in Cherry Road)
+    - Banking Houses (in Western Moonlight)
+    - Blacksmiths (in Cherry Road)
+    - Guard Companies (in Fargate)
+    - Information Network
+    - Caravan Master (in Dragonsoul Shade)
+    - Mages Guild (in Western Moonlight)
+    - Thieves Den (in Dragonsoul Shade)
+    - Scholars
+
+  Worship Places (1):
+    - Grand Cathedral (in Dragonsoul Shade)
+
+  Landmarks (8):
+    - Museum
+    - Theater
+    - Gates
+    - Academy
+    - Great Library
+    - Harbor Complex
+    - University
+    - Central Temple
+
+  Government Buildings (1):
+    - Royal Palace
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Dusty Owl (Library, in Fargate)
+      A whole shelf is given over to books that have lost their last pages, and visitors are encouraged to write the endings.
+      It is said that the founding collection was won at cards, and that the loser still sends a book every year to settle the score.
+    - The Clever Loom (Tailor, in Southern Slums)
+      A tiny pair of spectacles rests on the bench, said to be for examining the finest work, and no one has seen the maker wear them.
+      A tool is said to have been made here that cuts only what it should, and no craftsperson has been able to explain how.
+    - The Silver Lantern (Mage Shop, in Military Ward)
+      Whispers can sometimes be heard from the walls, saying numbers, until someone shushes them.
+      The house is rumoured to owe a very old debt to a spirit of the wind, and every autumn a small breeze comes to ask about it.
+    - The Early Pony (Stables, in Western Moonlight)
+      Each animal has a ribbon in its mane, and the colour tells which feed it prefers.
+      A pair of draught horses that were always sold together once pined so badly apart that the buyer brought them back with a gift.
+    - The Black Lock (Thieves Den, in Dragonsoul Shade)
+      A mirror is set at an angle behind the counter, so that the person serving can see the door without turning.
+      The house began as an ordinary shop and grew into something else when the owner got in the habit of listening more than selling.
+    - Cathedral of the Patient Rain (Grand Cathedral, in Dragonsoul Shade)
+      Behind a curtain stands a large unlit lamp, kept ready for the day when the faithful are all present at once.
+      It is told that the founder walked a long way carrying a single stone, and the stone now serves as the threshold.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Lisenne Tarlag, chancellor (woman, 45 years): rules
+      Western Moonlight
+      counts the chairs in a room before a meeting and again after it; wants to share a bench with a stranger and part as friends
+    - Lucenne Ivolan, master of the city watch (woman, 34 years): keeps order
+      Western Moonlight
+      tests every rope, every stair and every bridge before trusting it; wants to leave the gate unlocked for one night, with nothing happening
+    - Gavrina Holdorn, prelate (woman, 51 years): leads worship
+      The Cathedral of the Patient Rain; Frosthill Quarter
+      laughs through the nose and apologises every time; wants to repair the old altar with the original stones
+    - Jaspen Tellmar, cataloguer (man, 33 years): runs a place
+      The Dusty Owl; Frosthill Quarter
+      shakes out the blanket thrice before sleeping and checks the corners; wants to discover why the same joint always fails
+    - Vivrenne Drumlin, tailor (woman, 41 years): runs a place
+      The Clever Loom; Cherry Road
+      claims to be able to tell the day's fortune from the first thing seen at dawn; wants to have a dream about the future that turns out to be true
+    - Petra Mondorn, enchanter (woman, 44 years): runs a place
+      The Silver Lantern; Western Moonlight
+      picks the nuts out of every loaf and lines them up; wants to settle a quarrel between two who each claim to speak for the same god
+    - Zolena Mirrimar, stable master (woman, 36 years): runs a place
+      The Early Pony; Frosthill Quarter
+      never sells to a customer who has not first admired the shop; wants to get through a whole season with no stock going bad
+    - Palvin Valdoren, den keeper (man, 63 years): runs a place
+      The Black Lock; Cherry Road
+      sets every tale a hundred years back, to be safe from correction; wants to get a stranger to say good morning first
+    - Pralda Farnovel, herbalist (woman, 52 years): informal leader
+      Fargate
+      rubs a copper coin on every wart, bruise and bad mood; wants to find out which herb is really in the old remedy that works
+    - Gorvan Merrimoor, advocate (man, 35 years): informal leader
+      Fargate
+      keeps a snake's shed skin in a box and shows it to the doubtful; wants to fence a pasture that has been open to every wanderer for years
+    - Elbrik Tordar, old beggar (man, 60 years): informal leader
+      Southern Slums
+      carries a lark's feather as a charm against the morning; wants to be chosen to light the great bonfire on the longest night
+    - Galena Vendrake, painter (woman, 50 years): informal leader
+      Frosthill Quarter
+      believes that hail is a message, and has deciphered it differently every time; wants to discover what the old locked chest holds
+    - Ennelle Dungard, scion of an old house (woman, 54 years): informal leader
+      Western Moonlight
+      decides where to sit by the draught, the sun and the neighbour, in that order; wants to make up with a friend after a bitter argument over nothing
+    - Prisenne Fracoll, moneychanger (woman, 35 years): informal leader
+      Military Ward
+      promises delivery "before the next full moon" and means the one after; wants to put an end to a feud that older people than she began
+    - Yestra Kasmont, physician (woman, 54 years): informal leader
+      Western Moonlight
+      drinks nettle tea at dawn and sneers at those who prefer sleep; wants to stand up in front of a hall and speak without shaking
+    - Brelise Calderin, carter (woman, 40 years): informal leader
+      Southern Slums
+      speaks of "last year" as if it were a golden age; wants to shake off the habit of apologising for everything
+    - Tavric Harravin, street preacher (man, 56 years): informal leader
+      Western Moonlight
+      bows to the hands of whoever pours the drink, not to the face; wants to visit a place that is only a name in an old song
+    - Ralvenne Tellmar, public scribe (woman, 35 years): informal leader
+      Frosthill Quarter
+      laughs when nervous, and is nervous often; wants to make one truly excellent thing before the end
+    - Hevrella Beskell, old campaigner (woman, 49 years): informal leader
+      Fargate
+      keeps a pebble in a pocket and turns it over during talks; wants to meet the gaze of a very angry person without losing her temper
+    - Vanrel Urgard, sellsword captain (woman, 34 years): informal leader
+      Fargate
+      speaks so quietly that people lean in without noticing; wants to get a good price for a goat that is not very good
+    - Zyrena Fradren, disgraced priest (woman, 43 years): informal leader
+      Fargate
+      has a coat with many pockets, each with its own tiny purpose; wants to retell a tale of the road in a way that makes it sound true
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Tarlag (noble) - Western Moonlight
+        Lisenne Tarlag, 45: head of the family
+        Kelver Tarlag, 42: husband
+    - Ivolan (common) - Western Moonlight
+        Lucenne Ivolan, 34: head of the family
+        Jadrek Ivolan, 32: husband
+        Ulmira Ivolan, 8: daughter
+    - Holdorn (common) - Frosthill Quarter
+        Gavrina Holdorn, 51: head of the family
+        Orrin Holdorn, 49: husband
+        Kendric Holdorn, 31: son
+        Lesbet Holdorn, 8: daughter
+    - Tellmar (common) - Frosthill Quarter
+        Jaspen Tellmar, 33: head of the family
+        Ralvenne Tellmar, 35: wife
+        Kordek Tellmar, 17: son
+    - Drumlin (craft) - Cherry Road
+        Vivrenne Drumlin, 41: head of the family
+        has lived alone since a spouse died
+    - Mondorn (craft) - Western Moonlight
+        Petra Mondorn, 44: head of the family
+        Belmira Mondorn, 67: mother
+    - Mirrimar (craft) - Frosthill Quarter
+        Zolena Mirrimar, 36: head of the family
+        Odilma Mirrimar, 38: sister
+    - Valdoren (common) - Cherry Road
+        Palvin Valdoren, 63: head of the family
+        Dessira Valdoren, 57: wife
+    - Farnovel (craft) - Fargate
+        Pralda Farnovel, 52: head of the family
+        Hasdrik Farnovel, 80: father
+    - Merrimoor (merchant) - Fargate
+        Gorvan Merrimoor, 35: head of the family
+        Ibarr Merrimoor, 58: father
+    - Tordar (poor) - Southern Slums
+        Elbrik Tordar, 60: head of the family
+        Sendra Tordar, 36: daughter
+    - Vendrake (craft) - Frosthill Quarter
+        Galena Vendrake, 50: head of the family
+        Caldra Vendrake, 52: wife
+    - Dungard (noble) - Western Moonlight
+        Ennelle Dungard, 54: head of the family
+        Falise Dungard, 55: sister
+    - Fracoll (merchant) - Military Ward
+        Prisenne Fracoll, 35: head of the family
+        Darrek Fracoll, 33: husband
+        Mordal Fracoll, 17: son
+        Vilmara Fracoll, 16: daughter
+        Dukira Fracoll, 11: daughter
+    - Kasmont (merchant) - Western Moonlight
+        Yestra Kasmont, 54: head of the family
+        Calvor Kasmont, 57: husband
+    - Calderin (poor) - Southern Slums
+        Brelise Calderin, 40: head of the family
+        Kerrin Calderin, 35: husband
+        Gerrin Calderin, 67: father
+        Zander Calderin, 9: son
+    - Harravin (common) - Western Moonlight
+        Tavric Harravin, 56: head of the family
+        never had children, and the house has grown quiet around him
+    - Beskell (common) - Fargate
+        Hevrella Beskell, 49: head of the family
+        left a marriage that nobody here talks about
+    - Urgard (common) - Fargate
+        Vanrel Urgard, 34: head of the family
+        Berit Urgard, 33: wife
+    - Fradren (poor) - Fargate
+        Zyrena Fradren, 43: head of the family
+        Hadrel Fradren, 43: husband
+        Nelvar Fradren, 65: father
+        Sevanna Fradren, 10: daughter
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Silver Shield (circle of the guard; influence 4 of 5): led by Lucenne Ivolan
+      Aim: win an extra month's pay for the watch at midwinter
+    - The Green Flame (religious order; influence 4 of 5): led by Gavrina Holdorn
+      Aim: mend the old quarrel between two families who will not share a pew
+    - The Iron Strongbox (house of moneylenders; influence 3 of 5): led by Prisenne Fracoll
+      Aim: keep the true size of the house's fortune hidden from its neighbours
+    - The Company of the Broken Spear (mercenary company; influence 3 of 5): led by Hevrella Beskell
+      Aim: have the contract written plainly so that no patron can twist it
+    - The Silver Lion (noble house; influence 5 of 5): led by Lisenne Tarlag
+      Aim: return a stolen relic to the church and be thanked in public
+    - The Wise Women of the Lane (circle of midwives and wise women; influence 3 of 5): led by Pralda Farnovel
+      Members: Yestra Kasmont
+      Aim: bless each newborn child with the old words before it leaves the room
+    - The Kind Roofs (brotherhood of pilgrims' hosts; influence 4 of 5): led by Tavric Harravin
+      Aim: raise a fund for the pilgrims who arrive without a coin
+    - The Sword and Vow Society (lodge of wandering knights; influence 2 of 5): led by Ennelle Dungard
+      Members: Vanrel Urgard
+      Aim: build a modest lodge house where wanderers can sleep in safety
+    - The Brothers of the Bowl and Blanket (religious charity; influence 2 of 5): led by Zyrena Fradren
+      Members: Yestra Kasmont
+      Aim: make the town council pay a share of the cost of the poor
+    - The Sisters of the Open Door (circle of widows; influence 2 of 5): led by Jaspen Tellmar
+      Members: Zolena Mirrimar
+      Aim: keep the graves of the circle's dead tidy and in flower
+    - The Black Mirror (party of the court; influence 1 of 5): led by Ralvenne Tellmar
+      Members: Galena Vendrake, Palvin Valdoren
+      Aim: stop an unwelcome treaty before the envoys sign it
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Alliance: The Green Flame - The Kind Roofs
+    - Debt: The Silver Lion > The Company of the Broken Spear
+    - Debt: The Brothers of the Bowl and Blanket > The Wise Women of the Lane
+    - Debt: The Sword and Vow Society > The Sisters of the Open Door
+    - Rivalry: Palvin Valdoren - Vivrenne Drumlin
+    - Alliance: Jaspen Tellmar - Prisenne Fracoll
+    - Alliance: Pralda Farnovel - Zyrena Fradren
+    - Alliance: Brelise Calderin - Hevrella Beskell
+    - Rivalry: Galena Vendrake - Ralvenne Tellmar
+    - Rivalry: Ennelle Dungard - Lisenne Tarlag
+    - Debt: The Iron Strongbox > The Kind Roofs
+    - Rivalry: Palvin Valdoren - Pralda Farnovel
+    - Alliance: The Iron Strongbox - The Silver Lion
+    - Rivalry: Ralvenne Tellmar - Vanrel Urgard
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Capital: Moonlight
+
+LOCATION: Delta
+AGE: Founded
+GOVERNMENT: Royal Republic
+SIZE: Huge Imperial City
+SPECIALTY: Cultural Center - Arts & learning
+REGIONAL INFLUENCE: Governs 6 regions
+
+This enormous capital serves as the administrative and cultural center of a vast realm. The city combines governance infrastructure with grand architecture and extensive commerce.
+
+GOVERNMENT BUILDINGS:
+Royal Palace
+
+MAJOR LANDMARKS:
+Museum, Theater, Gates, Academy, Great Library, Harbor Complex, University, Central Temple
+
+The settlement stands within walls. It holds plenty of markets, a few merchant houses and a good many workshops. Apart from that, it holds three guardhouses, a single administrative building and quite a few noble estates.
+
+DISTRICTS:
+Dragonsoul Shade has a bit of everything, and nobody agrees what it is for; 515 people live there. The district holds The Black Lock. Close by stands the Cathedral of the Patient Rain.
+
+Military Ward, home to 67 people, never runs short of ink, paper or wax. The Silver Lantern sits here.
+
+Fargate is hard to describe in a word; it is home to 290 people. Here one finds The Dusty Owl.
+
+Cherry Road, home to 349 people, is where trades, homes and taverns share a wall.
+
+Forest Mile has a little of everything and not much money; it has 143 inhabitants.
+
+Western Moonlight, home to 308 people, has a crowd at every corner and a story behind every door. The Early Pony is found here.
+
+Frosthill Quarter has a trade on every corner and a coin in no pocket; 60 people live there.
+
+Southern Slums, home to 267 people, counts its blessings on one hand. The Clever Loom is here.
+
+COMMUNITY:
+- Visitor Flow: Extreme - International pilgrimage
+- Demographics: Mixed
+- Population Density: Extremely High - Dense urban core
+- Law Enforcement: Professional city watch
+- Crime Rate: Moderate
+- Wealth: Extremely Wealthy
+- Attitude: Cold
+
+COMMERCE & SERVICES:
+Shops & Traders: Armor Smith, Baker, Bank, Blacksmith, Butcher, Carpenter, Herbalist, Inn, Jeweler, Leatherworker, Library, Mason, Potter, Scribe, Stables, Tailor, Tavern, Tinker, Weaver, Alchemist, Mage Shop, Artificer
+Services: Grand Inns, Stables, Master Healers, Banking Houses, Blacksmiths, Guard Companies, Information Network, Caravan Master, Mages Guild, Thieves Den, Scholars
+Worship Sites: Grand Cathedral
+
+NOTABLE PLACES:
+The Dusty Owl is a library. It is in Fargate. A whole shelf is given over to books that have lost their last pages, and visitors are encouraged to write the endings. It is said that the founding collection was won at cards, and that the loser still sends a book every year to settle the score.
+
+Visitors will hear of The Clever Loom, a tailor's shop. It is set in Southern Slums. A tiny pair of spectacles rests on the bench, said to be for examining the finest work, and no one has seen the maker wear them. A tool is said to have been made here that cuts only what it should, and no craftsperson has been able to explain how.
+
+The Silver Lantern is a mage's shop, and worth a visit. Military Ward is where it stands. Whispers can sometimes be heard from the walls, saying numbers, until someone shushes them. The house is rumoured to owe a very old debt to a spirit of the wind, and every autumn a small breeze comes to ask about it.
+
+A stable goes by the name of The Early Pony. It can be found in Western Moonlight. Each animal has a ribbon in its mane, and the colour tells which feed it prefers. A pair of draught horses that were always sold together once pined so badly apart that the buyer brought them back with a gift.
+
+The Black Lock is a name worth knowing: a thieves' den. Dragonsoul Shade is where it is. A mirror is set at an angle behind the counter, so that the person serving can see the door without turning. The house began as an ordinary shop and grew into something else when the owner got in the habit of listening more than selling.
+
+Visitors will hear of the Cathedral of the Patient Rain. It stands in Dragonsoul Shade. Behind a curtain stands a large unlit lamp, kept ready for the day when the faithful are all present at once. It is told that the founder walked a long way carrying a single stone, and the stone now serves as the threshold.
+
+PEOPLE:
+Lisenne Tarlag, 45, stands at the head of Moonlight as a chancellor. She wants to share a bench with a stranger and part as friends. She lives in Western Moonlight with her husband, as part of the Tarlag family, of noble stock. The first thing you notice is that she counts the chairs in a room before a meeting and again after it.
+
+Lucenne Ivolan watches over the order of Moonlight as a master of the city watch. She has lived 34 years. People say that she tests every rope, every stair and every bridge before trusting it. She longs to leave the gate unlocked for one night, with nothing happening. She belongs to the Ivolan family, common folk, and keeps a household with her husband and an 8-year-old daughter.
+
+Gavrina Holdorn (51) is a prelate who looks after the Cathedral of the Patient Rain and its worship. What she wants most is to repair the old altar with the original stones. She laughs through the nose and apologises every time. Her people, the Holdorn family, are common folk. At home in Frosthill Quarter she has her husband and two children.
+
+At 33, Jaspen Tellmar is the cataloguer of The Dusty Owl. There is one thing to know: he shakes out the blanket thrice before sleeping and checks the corners. The Tellmar family, common folk, is his own, and he has his wife and a 17-year-old son under his roof. He would give a great deal to discover why the same joint always fails.
+
+Here lives Vivrenne Drumlin, 41, who manages The Clever Loom as a tailor. She belongs to the Drumlin family, craftsfolk. She has lived alone since a spouse died. Her home is in Cherry Road. She is looking for a way to have a dream about the future that turns out to be true. Nobody doubts that she claims to be able to tell the day's fortune from the first thing seen at dawn.
+
+Petra Mondorn is a woman in her mid-forties, and works as an enchanter at The Silver Lantern. She lives in hope of being able to settle a quarrel between two who each claim to speak for the same god. She was born into the Mondorn family, craftsfolk, and lives with her mother. She is someone who picks the nuts out of every loaf and lines them up.
+
+Zolena Mirrimar has seen 36 winters, and has charge of The Early Pony as a stable master. More than anything, she wants to get through a whole season with no stock going bad. One learns quickly that she never sells to a customer who has not first admired the shop. She shares a roof in Frosthill Quarter with her sister: the Mirrimar family, craftsfolk.
+
+Palvin Valdoren is in charge of The Black Lock as a den keeper. He is a man in his early sixties. He is the head of the Valdoren family, common folk, and has his wife at home. Those who meet him notice that he sets every tale a hundred years back, to be safe from correction. He would like nothing better than to get a stranger to say good morning first.
+
+Pralda Farnovel, aged 52, holds no office in Moonlight, though as a herbalist she is often asked for advice. Everyone who deals with her learns that she rubs a copper coin on every wart, bruise and bad mood. She keeps her home in Fargate with her father. The Farnovel family are craftsfolk. Sooner or later, she intends to find out which herb is really in the old remedy that works.
+
+Gorvan Merrimoor, a man in his mid-thirties, holds no rank in Moonlight, but as an advocate is heeded all the same. He has made up his mind to fence a pasture that has been open to every wanderer for years. He leads the Merrimoor family, merchants, and lives with his father. It is hard to miss that he keeps a snake's shed skin in a box and shows it to the doubtful.
+
+It is worth asking after Elbrik Tordar, a man in his early sixties, who has no office in Moonlight, yet as an old beggar is the one people turn to. He is, above all, someone who carries a lark's feather as a charm against the morning. He dreams of the day he can be chosen to light the great bonfire on the longest night. He is one of the Tordar family, people of little means. He lives in Southern Slums with a 36-year-old daughter.
+
+Among those who matter here is Galena Vendrake, 50, who has no official say in Moonlight, but as a painter her word carries. She means to discover what the old locked chest holds. She is the sort who believes that hail is a message, and has deciphered it differently every time. She comes from the Vendrake family, craftsfolk, and shares a home with her wife.
+
+Ennelle Dungard holds no title in Moonlight, but as a scion of an old house is the one people listen to, and is 54 years old. It is said of her that she decides where to sit by the draught, the sun and the neighbour, in that order. She lives in Western Moonlight with her sister, as part of the Dungard family, of noble stock. She is determined to make up with a friend after a bitter argument over nothing.
+
+Prisenne Fracoll, 35, wears no title in Moonlight, yet as a moneychanger speaks for many. She belongs to the Fracoll family, merchants, and keeps a household with her husband and three children. She hopes to put an end to a feud that older people than she began. The first thing you notice is that she promises delivery "before the next full moon" and means the one after.
+
+Yestra Kasmont holds no office in Moonlight, though as a physician she is often asked for advice. She has lived 54 years. She wants to stand up in front of a hall and speak without shaking. Her people, the Kasmont family, are merchants. At home in Western Moonlight she has her husband. People say that she drinks nettle tea at dawn and sneers at those who prefer sleep.
+
+Brelise Calderin (40) holds no rank in Moonlight, but as a carter is heeded all the same. She longs to shake off the habit of apologising for everything. She speaks of "last year" as if it were a golden age. The Calderin family, people of little means, is her own, and she has her husband, her father and a 9-year-old son under her roof.
+
+At 56, Tavric Harravin has no office in Moonlight, yet as a street preacher is the one people turn to. He carries the name of the Harravin family, common folk. He never had children, and the house has grown quiet around him. His home is in Western Moonlight. There is one thing to know: he bows to the hands of whoever pours the drink, not to the face. What he wants most is to visit a place that is only a name in an old song.
+
+Here lives Ralvenne Tellmar, 35, who has no official say in Moonlight, but as a public scribe her word carries. Nobody doubts that she laughs when nervous, and is nervous often. She is the wife of Jaspen Tellmar, who heads the Tellmar family. She would give a great deal to make one truly excellent thing before the end.
+
+Hevrella Beskell is a woman in her late forties, and holds no title in Moonlight, but as an old campaigner is the one people listen to. She is looking for a way to meet the gaze of a very angry person without losing her temper. Her people, the Beskell family, are common folk. She left a marriage that nobody here talks about. Her home is in Fargate. She is someone who keeps a pebble in a pocket and turns it over during talks.
+
+Vanrel Urgard has seen 34 winters, and wears no title in Moonlight, yet as a sellsword captain speaks for many. One learns quickly that she speaks so quietly that people lean in without noticing. She lives in hope of being able to get a good price for a goat that is not very good. She is the head of the Urgard family, common folk, and has her wife at home.
+
+Zyrena Fradren holds no office in Moonlight, though as a disgraced priest she is often asked for advice. She is a woman in her early forties. More than anything, she wants to retell a tale of the road in a way that makes it sound true. Those who meet her notice that she has a coat with many pockets, each with its own tiny purpose. She keeps her home in Fargate with her husband, her father and a 10-year-old daughter. The Fradren family are people of little means.
+
+FACTIONS:
+The Silver Shield is a circle of the guard, led by Lucenne Ivolan, a master of the city watch. It is a force to be reckoned with in the settlement. Its aim is to win an extra month's pay for the watch at midwinter.
+
+The Green Flame is a religious order. At its head is Gavrina Holdorn, a prelate. Its people are working to mend the old quarrel between two families who will not share a pew. Its word reaches well beyond its own door. The Green Flame and The Kind Roofs have met under one roof since a single fire took both their halls, and neither has looked for another.
+
+Prisenne Fracoll, a moneychanger, speaks for The Iron Strongbox, a house of moneylenders. Its declared aim is to keep the true size of the house's fortune hidden from its neighbours. It is neither the loudest voice nor the quietest. The Iron Strongbox agreed to send its best cook to every feast of The Kind Roofs until a debt of honour is paid. The Iron Strongbox and The Silver Lion walked behind one banner in the last great procession, and a few of their members still wear both colours.
+
+Hevrella Beskell, an old campaigner, is the head of The Company of the Broken Spear, a mercenary company. It has enough weight to tip a close decision. It intends to have the contract written plainly so that no patron can twist it. The Silver Lion borrowed the banner of The Company of the Broken Spear for a procession, and the cloth was lost.
+
+The Silver Lion is a noble house, and its leader is Lisenne Tarlag, a chancellor. These days it is busy trying to return a stolen relic to the church and be thanked in public. Others here bend to it, or look for ways around its power.
+
+The Wise Women of the Lane, a circle of midwives and wise women, takes its lead from Pralda Farnovel, a herbalist. It carries some weight in the settlement. It wants to bless each newborn child with the old words before it leaves the room. It numbers Yestra Kasmont among its people. The Brothers of the Bowl and Blanket was founded with money from The Wise Women of the Lane that has never been repaid in full.
+
+The Kind Roofs is a brotherhood of pilgrims' hosts. Its head is Tavric Harravin, a street preacher. Its stated purpose is to raise a fund for the pilgrims who arrive without a coin. Little is decided here without hearing it.
+
+The Sword and Vow Society answers to Ennelle Dungard, a scion of an old house. It is a lodge of wandering knights. A few doors open to it, and a few stay shut. Also in its ranks is Vanrel Urgard. It makes no secret of wanting to build a modest lodge house where wanderers can sleep in safety. The Sword and Vow Society signed over the profits of its yearly feast to The Sisters of the Open Door for three years.
+
+The Brothers of the Bowl and Blanket, a religious charity, is headed by Zyrena Fradren, a disgraced priest. It can count on Yestra Kasmont. It makes itself heard in a small way. It hopes to make the town council pay a share of the cost of the poor.
+
+The head of The Sisters of the Open Door, a circle of widows, is Jaspen Tellmar, a cataloguer. It is small, but it is not ignored. For now it is working to keep the graves of the circle's dead tidy and in flower. Its members include Zolena Mirrimar.
+
+The Black Mirror is a party of the court run by Ralvenne Tellmar, a public scribe. In the open, it is trying to stop an unwelcome treaty before the envoys sign it. Also in its ranks are Galena Vendrake and Palvin Valdoren. It hardly counts in the settlement.
+
+Some ties between neighbours are common knowledge. Palvin Valdoren and Vivrenne Drumlin inherited the same farm in halves, and neither Palvin Valdoren nor Vivrenne Drumlin will sell to the other. Jaspen Tellmar and Prisenne Fracoll share out work that neither could carry alone, and each speaks well of the other. Pralda Farnovel and Zyrena Fradren go on the same pilgrimage every spring and carry each other's offerings. Brelise Calderin and Hevrella Beskell have vouched for each other before the merchants of the next valley. Galena Vendrake was chosen over Ralvenne Tellmar to lead the feast, and Ralvenne Tellmar has organised a better one. Ennelle Dungard and Lisenne Tarlag sit on opposite sides of the hall at every gathering, and nobody dares seat them together. Palvin Valdoren and Pralda Farnovel bid for the same plot of land, and the auction ended in a shouting match. Ralvenne Tellmar and Vanrel Urgard were equals until one of them prospered, and they have not been since.
+
+RUMOURS:
+1. A moneylender is said to have forgiven a debt without being asked, and the debtor does not know what to make of it.
+2. A beggar sits at the door of the Cathedral of the Patient Rain and refuses every coin except those with a particular mark, and the regulars have begun to compete to find them.
+3. A mill-wheel that has been still for a generation turned by itself last night, and the miller's old mother wept.
+4. Palvin Valdoren sleeps in The Black Lock now, and has sold the house.
+5. A room of Lisenne Tarlag's house has been closed to the household, and the servants were told to forget it was ever there.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The moneylender is atoning for a sharp practice that he has recently regretted, and the forgiven debtor is the first of several. He will not say so, because it would show weakness. The debtors would like to thank him, and a gesture of friendship would be well received.
+2. The mark is that of an old guild, and the beggar is its last member, who collects the coins to pay a debt of honour to the guild's widow. The beggar is proud. The widow lives nearby and is destitute. Reunite them.
+3. The river rose after a distant dam burst, and the wheel turned for a few hours. The old woman is not sad but grateful, because she was told as a girl that the wheel would turn again when her husband's name was cleared. His name, in fact, is soon to be cleared by a letter.
+4. The house was sold to raise the money to reach a private aim, and nobody has been told. The shop has a bed in the back that smells of damp. A buyer who knew would offer less for the shop too.
+5. The room holds what Lisenne Tarlag needs to carry out a plan: papers, a map, a few things that would be misread. The door is the least of the precautions. A servant who found another way in would learn the whole of it.
+
+SECRETS:
+- Lisenne Tarlag (chancellor): Keeps the cut hair of every person in the house in a box, for a reason that the box knows.
+- Lucenne Ivolan (master of the city watch): Has an informer in the circle around the ruler, who is also on the payroll of somebody else.
+- Gavrina Holdorn (prelate): Cannot be trusted with a secret and has therefore devised a number of fake ones.
+- Jaspen Tellmar (cataloguer): Dreams the news before it happens, and has stopped sharing the endings.
+- Vivrenne Drumlin (tailor): Has underestimated a cargo on purpose to save on a tax, and the cargo is still at the bottom of the river.
+- Petra Mondorn (enchanter): Once drew an exact copy of the coat of arms of a house that has never forgiven her.
+- Zolena Mirrimar (stable master): Once switched two sealed packets by mistake, and the wrong people have been reading the wrong news.
+- Palvin Valdoren (den keeper): Took another's tools by mistake and has kept them out of embarrassment.
+- Pralda Farnovel (herbalist): Has a patient whom she has kept sick for years, because the patient's sponsor pays well to keep the patient comfortable.
+- Gorvan Merrimoor (advocate): Trained a falcon to steal from the lord's larder, and the falcon now steals on its own account.
+- Elbrik Tordar (old beggar): Has promised to speak for a cause and secretly paid another to speak against it, to look fair.
+- Galena Vendrake (painter): Has bought up the debts of half the street and charges a rate that would be illegal anywhere else.
+- Ennelle Dungard (scion of an old house): Quietly takes the blame for a spoiled batch so an anxious beginner will not be dismissed.
+- Prisenne Fracoll (moneychanger): Has been quietly dropping prices to ruin a competitor, financed by an unknown backer.
+- Yestra Kasmont (physician): Refuses to treat a certain person for an old wrong and has said to the house that nobody is available.
+- Brelise Calderin (carter): Protects a notorious neighbour from the sheriff's men, and takes a share of the proceeds.
+- Tavric Harravin (street preacher): Once told a lie in a sermon to stop a feud, and the lie has grown beyond its use.
+- Ralvenne Tellmar (public scribe): Pays a regular fee to a stranger who has never explained what it is for.
+- Hevrella Beskell (old campaigner): Owns a painting of a stranger who looks uncannily like somebody else, and has hung it in the dark.
+- Vanrel Urgard (sellsword captain): Is hiding a deserter in a barn on the edge of the property.
+- Zyrena Fradren (disgraced priest): Once performed a rite for a person who did not belong to the faith, in secret, and has been blessed with dreams since.
+
+FACTIONS AT WORK:
+- The Silver Shield: works by searching carts at the gates without notice. Influence 4 of 5.
+- The Green Flame: works by setting penances that suit the needs of the order. Influence 4 of 5.
+- The Iron Strongbox: works by holding the notes of a debtor's debtors as well. Influence 3 of 5.
+- The Company of the Broken Spear: works by rolling dice to settle an argument before it grows. Influence 3 of 5.
+- The Silver Lion: works by keeping a private list of who owes the house a kindness. Influence 5 of 5.
+- The Wise Women of the Lane: works by leaving a charm of dried flowers under the cradle of the newborn. Influence 3 of 5.
+- The Kind Roofs: works by keeping an extra pot of soup on the fire all night. Influence 4 of 5.
+- The Sword and Vow Society: works by keeping a roll of every knight of the lodge and the deeds each has done. Influence 2 of 5.
+- The Brothers of the Bowl and Blanket: works by visiting every house of the poor once a month. Influence 2 of 5.
+- The Sisters of the Open Door: works by speaking with one voice when the circle has decided. Influence 2 of 5.
+- The Black Mirror: works by arranging the order of precedence so that rivals face each other. Influence 1 of 5.
+
+SECRET RELATIONS:
+- Alliance: The Iron Strongbox and The Silver Shield pay one person between them to argue their cases before the court.
+- Alliance: The Black Mirror and The Sword and Vow Society sit at the same table whenever something is to be shared out.
+- Shared secret: Tavric Harravin and Vanrel Urgard saw a ghost one night, or agreed that they had.
+- Blackmail: The Kind Roofs paid the fine that cleared the name of Zolena Mirrimar and has kept the receipt as a lever.
+- Rivalry: Gorvan Merrimoor and Lucenne Ivolan ran for the same office, and the count was disputed.
+- Debt: Petra Mondorn paid for the burial of somebody dear to Yestra Kasmont, and she has been repaying it ever since.
+- Debt: Elbrik Tordar owes Gavrina Holdorn three bushels of barley, kept on a notched stick of which each holds half.
+- Debt: The Kind Roofs owes The Brothers of the Bowl and Blanket compensation for a stall that its members wrecked at a fair.
+- Old grudge: The Sword and Vow Society lost a lawsuit against The Wise Women of the Lane that its members still call a theft.
+
+==========================================================================================

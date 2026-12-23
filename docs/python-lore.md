@@ -79,7 +79,7 @@ settlement records the **content version** it was made with, and a seed and its 
 the same settlement, byte for byte, however many options later versions add.
 
 - **Version 1** is exactly the lore of the first release. `CONTENT_VERSION` (in
-  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `13`
+  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `14`
   today. **Version 2** adds many traits, wants and secrets for the people (and for each role: ruler,
   guard, priest, trader, healer, soldier): 446 traits, 332 wants and 350 secrets in the general lists,
   and 25 to 31 more of each in every role list. They live in `society_traits_2.py`,
@@ -188,6 +188,15 @@ the same settlement, byte for byte, however many options later versions add.
   ones), appended with `added(13, ...)` at the end of `world_ties_text`, and `world_ties._usable`
   reads every list through `visible`, so a world of an older version draws from the same lists, in
   the same stream of the pair of towns, and gives the same ties.
+  **Version 14** adds given names and surnames (`society_names`): 171 feminine and 171 masculine
+  given names (302 and 298 in all, 600 together) and 400 surnames (600 in all). A name is a plain
+  string and cannot carry `added(...)`, so the new ones are three tuples of their own,
+  `FEMININE_14`, `MASCULINE_14` and `SURNAMES_14`, and `pool_for(old, new, version)` gives the pool
+  a version sees: the old tuple itself below 14 (so every draw of version 13 and below is the one
+  it always was) and the old tuple followed by the new one from 14. `NamePool._pick` in
+  `society_family` draws from that pool, with the same stream and the same rule that a name is
+  not repeated while some remain. A new name follows the rules of the old ones and is at least two
+  letters away from every other given name and surname, old or new (`tests/test_names_14.py`).
 - **Where it shows.** `"content": 1` in the JSON, right after `"seed"`; a `Content: 1` row next to
   the seed in the full report, the Markdown and the HTML (`Contenido: 1` in Spanish), so the web
   page shows it too.
@@ -205,8 +214,8 @@ the same settlement, byte for byte, however many options later versions add.
   ```
 
   A version below 1 or above the latest is an error (`ContentVersionError`, a `ValueError`; the
-  command line stops with `argument --content: content version 14 does not exist: choose a number
-  from 1 to 13`). The same version applies to every burg and every tie of a world run.
+  command line stops with `argument --content: content version 15 does not exist: choose a number
+  from 1 to 14`). The same version applies to every burg and every tie of a world run.
 - **Not in the city profile.** The version is the choice of the reader, not a fact about the map,
   so a profile (`city-profile.schema.json`) never carries it and the same profile gives the
   settlement of whichever version is asked for.

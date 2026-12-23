@@ -47,7 +47,14 @@ def test_the_name_pools_have_the_size_the_design_asks_for():
 
 
 def test_names_are_unique_readable_and_not_from_fiction_or_offensive():
-    pools = (society_names.FEMININE, society_names.MASCULINE, society_names.SURNAMES)
+    pools = (
+        society_names.FEMININE,
+        society_names.MASCULINE,
+        society_names.SURNAMES,
+        society_names.FEMININE_14,
+        society_names.MASCULINE_14,
+        society_names.SURNAMES_14,
+    )
     everything = [n for pool in pools for n in pool]
     assert len(everything) == len(set(everything)), "a name in two pools or twice in one"
     for name in everything:

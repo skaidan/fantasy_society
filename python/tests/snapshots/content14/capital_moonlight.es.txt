@@ -1,0 +1,517 @@
+==========================================================================================
+                                    ENCLAVE: Moonlight
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Capital
+  Semilla:                   14002
+  Contenido:                 14
+  Ubicación:                 Delta
+  Tamaño:                    Enorme
+  Antigüedad:                Recién fundada
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Centro cultural - Artes y saber
+  Afluencia de visitantes:   Extrema - Peregrinación internacional
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Mixta
+  Densidad de población:     Extremadamente alta - Núcleo urbano denso
+  Liderazgo:                 República real
+  Fuerzas del orden:         Vigilancia urbana profesional
+  Actitud:                   Fría
+  Delincuencia:              Moderada
+  Riqueza:                   Extremadamente pudiente
+
+INFLUENCIA REGIONAL
+------------------------------------------------------------------------------------------
+  Regiones gobernadas:       6
+
+DISTRITOS
+------------------------------------------------------------------------------------------
+    - Dragonsoul Shade: población grande
+    - Military Ward: población pequeña, carácter acomodado
+    - Fargate: población mediana
+    - Cherry Road: población mediana
+    - Forest Mile: población mediana, carácter humilde
+    - Western Moonlight: población mediana
+    - Frosthill Quarter: población pequeña, carácter humilde
+    - Southern Slums: población mediana, carácter humilde
+
+MAPA
+------------------------------------------------------------------------------------------
+    Murallas: sí
+    Río: sí
+    Agua abierta: no
+    Casas señoriales: 14
+    Casas mercantiles: 13
+    Talleres de oficio: 77
+    Casas del común: 502
+    Templos: 1
+    Tabernas: 2
+    Posadas: 4
+    Mercados: 5
+    Puestos de guardia: 3
+    Edificios administrativos: 1
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (22):
+    - Fabricante de armaduras (en Southern Slums)
+    - Panadero (en Forest Mile)
+    - Banco (en Cherry Road)
+    - Herrero (en Frosthill Quarter)
+    - Carnicero (en Fargate)
+    - Carpintero (en Dragonsoul Shade)
+    - Herborista (en Western Moonlight)
+    - Posada (en Western Moonlight)
+    - Joyero (en Cherry Road)
+    - Artesano del cuero (en Southern Slums)
+    - Librería (en Fargate)
+    - Cantero (en Dragonsoul Shade)
+    - Alfarero (en Cherry Road)
+    - Escriba (en Fargate)
+    - Establos (en Western Moonlight)
+    - Sastre (en Southern Slums)
+    - Taberna (en Cherry Road)
+    - Calderero (en Fargate)
+    - Tejedor (en Southern Slums)
+    - Alquimista (en Frosthill Quarter)
+    - Tienda de magia (en Military Ward)
+    - Artífice (en Military Ward)
+
+  Servicios (11):
+    - Grandes posadas (en Forest Mile)
+    - Establos (en Western Moonlight)
+    - Maestros curanderos (en Cherry Road)
+    - Casas de banca (en Western Moonlight)
+    - Herreros (en Cherry Road)
+    - Compañías de guardia (en Fargate)
+    - Red de información
+    - Maestro de caravanas (en Dragonsoul Shade)
+    - Gremio de magos (en Western Moonlight)
+    - Guarida de ladrones (en Dragonsoul Shade)
+    - Eruditos
+
+  Lugares de culto (1):
+    - Gran catedral (en Dragonsoul Shade)
+
+  Lugares emblemáticos (8):
+    - Museo
+    - Teatro
+    - Puertas
+    - Academia
+    - Gran biblioteca
+    - Complejo portuario
+    - Universidad
+    - Templo central
+
+  Edificios gubernamentales (1):
+    - Palacio real
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Lechuza Polvorienta (Librería, en Fargate)
+      Un estante entero está dedicado a libros a los que les faltan las últimas páginas, y se anima a los visitantes a escribir los finales.
+      Se dice que la colección fundadora se ganó a las cartas, y que quien perdió sigue enviando un libro cada año para saldar la cuenta.
+    - El Telar Ingenioso (Sastre, en Southern Slums)
+      Un diminuto par de lentes descansa en el banco, y se dice que sirven para examinar la obra más fina, aunque nadie ha visto a quien trabaja ponérselos.
+      Se dice que aquí se hizo una herramienta que corta solo lo que debe, y ninguna persona del oficio ha sabido explicar cómo.
+    - La Linterna Plateada (Tienda de magia, en Military Ward)
+      A veces se oyen en las paredes susurros que dicen números, hasta que alguien los manda callar.
+      Se rumorea que la casa debe una deuda muy antigua a un espíritu del viento, y cada otoño llega una brisa a preguntar por ella.
+    - El Poni Temprano (Establos, en Western Moonlight)
+      Cada animal lleva una cinta en la crin, y el color indica qué pienso prefiere.
+      Una pareja de caballos de tiro que siempre se vendía junta se apenó tanto al separarse que quien los compró los devolvió con un regalo.
+    - La Cerradura Negra (Guarida de ladrones, en Dragonsoul Shade)
+      Un espejo está colocado en ángulo tras el mostrador, de modo que quien atiende ve la puerta sin volverse.
+      La casa empezó como una tienda corriente y se convirtió en otra cosa cuando quien regenta el local se acostumbró a escuchar más que a vender.
+    - Catedral de la Lluvia Paciente (Gran catedral, en Dragonsoul Shade)
+      Tras una cortina hay una gran lámpara apagada, preparada para el día en que estén presentes todos a la vez.
+      Se cuenta que el fundador caminó mucho cargando una sola piedra, y la piedra sirve ahora de umbral.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Lisenne Tarlag, canciller (mujer, 45 años): gobierna
+      Western Moonlight
+      cuenta las sillas de una sala antes de una reunión y otra vez después; quiere compartir un banco con un desconocido y despedirse como amigos
+    - Lucenne Ivolan, maestra de la guardia urbana (mujer, 34 años): mantiene el orden
+      Western Moonlight
+      prueba cada cuerda, cada escalera y cada puente antes de fiarse de ellos; quiere dejar la puerta sin cerrar una noche y que no pase nada
+    - Gavrina Holdorn, prelada (mujer, 51 años): dirige el culto
+      La Catedral de la Lluvia Paciente; Frosthill Quarter
+      se ríe por la nariz y pide perdón cada vez; quiere reparar el viejo altar con las piedras originales
+    - Jaspen Tellmar, catalogador (hombre, 33 años): lleva un lugar
+      La Lechuza Polvorienta; Frosthill Quarter
+      sacude tres veces la manta antes de dormir y revisa las esquinas; quiere descubrir por qué falla siempre la misma junta
+    - Vivrenne Drumlin, sastra (mujer, 41 años): lleva un lugar
+      El Telar Ingenioso; Cherry Road
+      asegura que adivina la suerte del día por lo primero que ve al alba; quiere tener un sueño sobre el futuro que resulte cierto
+    - Petra Mondorn, encantadora (mujer, 44 años): lleva un lugar
+      La Linterna Plateada; Western Moonlight
+      saca las nueces de cada hogaza y las alinea; quiere zanjar la disputa entre dos que dicen hablar en nombre del mismo dios
+    - Zolena Mirrimar, jefa de cuadras (mujer, 36 años): lleva un lugar
+      El Poni Temprano; Frosthill Quarter
+      nunca vende a un cliente que antes no haya admirado la tienda; quiere pasar una temporada entera sin que se estropee nada de lo almacenado
+    - Palvin Valdoren, dueño de la guarida (hombre, 63 años): lleva un lugar
+      La Cerradura Negra; Cherry Road
+      sitúa todo cuento cien años atrás, para evitar que lo corrijan; quiere conseguir que un desconocido salude primero
+    - Pralda Farnovel, herbolaria (mujer, 52 años): líder informal
+      Fargate
+      frota una moneda de cobre en cada verruga, cardenal y mal humor; quiere descubrir qué hierba lleva de verdad el viejo remedio que funciona
+    - Gorvan Merrimoor, abogado (hombre, 35 años): líder informal
+      Fargate
+      guarda en una caja la piel de una serpiente y se la enseña a los escépticos; quiere vallar un pasto abierto a todo el que pasa desde hace años
+    - Elbrik Tordar, viejo mendigo (hombre, 60 años): líder informal
+      Southern Slums
+      lleva una pluma de alondra como amuleto contra la mañana; quiere ser elegido para encender la gran hoguera de la noche más larga
+    - Galena Vendrake, pintora (mujer, 50 años): líder informal
+      Frosthill Quarter
+      cree que el granizo es un mensaje, y lo ha descifrado distinto cada vez; quiere descubrir qué guarda el viejo arcón cerrado con llave
+    - Ennelle Dungard, vástaga de una casa antigua (mujer, 54 años): líder informal
+      Western Moonlight
+      decide dónde sentarse según la corriente, el sol y el vecino, por ese orden; quiere reconciliarse con un amigo tras una amarga discusión por nada
+    - Prisenne Fracoll, cambista (mujer, 35 años): líder informal
+      Military Ward
+      promete la entrega «antes de la próxima luna llena» y se refiere a la siguiente; quiere poner fin a una enemistad que empezaron otros antes que ella
+    - Yestra Kasmont, médica (mujer, 54 años): líder informal
+      Western Moonlight
+      bebe infusión de ortiga al alba y se burla de quienes prefieren dormir; quiere ponerse en pie ante una sala y hablar sin temblar
+    - Brelise Calderin, carretera (mujer, 40 años): líder informal
+      Southern Slums
+      habla del «año pasado» como de una edad de oro; quiere quitarse la costumbre de pedir perdón por todo
+    - Tavric Harravin, predicador callejero (hombre, 56 años): líder informal
+      Western Moonlight
+      hace una reverencia a las manos de quien sirve la bebida, no a la cara; quiere visitar un lugar que solo es un nombre en una canción antigua
+    - Ralvenne Tellmar, escribana pública (mujer, 35 años): líder informal
+      Frosthill Quarter
+      se ríe cuando está nerviosa, y lo está a menudo; quiere hacer una sola cosa verdaderamente excelente antes del final
+    - Hevrella Beskell, vieja veterana (mujer, 49 años): líder informal
+      Fargate
+      lleva un guijarro en el bolsillo y le da vueltas durante las conversaciones; quiere sostener la mirada de alguien muy enfadado sin perder los estribos
+    - Vanrel Urgard, capitana de mercenarios (mujer, 34 años): líder informal
+      Fargate
+      habla tan bajo que los demás se inclinan sin darse cuenta; quiere sacar buen precio por una cabra que no es muy buena
+    - Zyrena Fradren, sacerdotisa caída en desgracia (mujer, 43 años): líder informal
+      Fargate
+      tiene un abrigo con muchos bolsillos, cada uno con su propia finalidad diminuta; quiere volver a contar una historia del camino de modo que parezca cierta
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Tarlag (noble) - Western Moonlight
+        Lisenne Tarlag, 45: cabeza de familia
+        Kelver Tarlag, 42: esposo
+    - Ivolan (corriente) - Western Moonlight
+        Lucenne Ivolan, 34: cabeza de familia
+        Jadrek Ivolan, 32: esposo
+        Ulmira Ivolan, 8: hija
+    - Holdorn (corriente) - Frosthill Quarter
+        Gavrina Holdorn, 51: cabeza de familia
+        Orrin Holdorn, 49: esposo
+        Kendric Holdorn, 31: hijo
+        Lesbet Holdorn, 8: hija
+    - Tellmar (corriente) - Frosthill Quarter
+        Jaspen Tellmar, 33: cabeza de familia
+        Ralvenne Tellmar, 35: esposa
+        Kordek Tellmar, 17: hijo
+    - Drumlin (artesana) - Cherry Road
+        Vivrenne Drumlin, 41: cabeza de familia
+        vive sola desde que enviudó
+    - Mondorn (artesana) - Western Moonlight
+        Petra Mondorn, 44: cabeza de familia
+        Belmira Mondorn, 67: madre
+    - Mirrimar (artesana) - Frosthill Quarter
+        Zolena Mirrimar, 36: cabeza de familia
+        Odilma Mirrimar, 38: hermana
+    - Valdoren (corriente) - Cherry Road
+        Palvin Valdoren, 63: cabeza de familia
+        Dessira Valdoren, 57: esposa
+    - Farnovel (artesana) - Fargate
+        Pralda Farnovel, 52: cabeza de familia
+        Hasdrik Farnovel, 80: padre
+    - Merrimoor (mercantil) - Fargate
+        Gorvan Merrimoor, 35: cabeza de familia
+        Ibarr Merrimoor, 58: padre
+    - Tordar (pobre) - Southern Slums
+        Elbrik Tordar, 60: cabeza de familia
+        Sendra Tordar, 36: hija
+    - Vendrake (artesana) - Frosthill Quarter
+        Galena Vendrake, 50: cabeza de familia
+        Caldra Vendrake, 52: esposa
+    - Dungard (noble) - Western Moonlight
+        Ennelle Dungard, 54: cabeza de familia
+        Falise Dungard, 55: hermana
+    - Fracoll (mercantil) - Military Ward
+        Prisenne Fracoll, 35: cabeza de familia
+        Darrek Fracoll, 33: esposo
+        Mordal Fracoll, 17: hijo
+        Vilmara Fracoll, 16: hija
+        Dukira Fracoll, 11: hija
+    - Kasmont (mercantil) - Western Moonlight
+        Yestra Kasmont, 54: cabeza de familia
+        Calvor Kasmont, 57: esposo
+    - Calderin (pobre) - Southern Slums
+        Brelise Calderin, 40: cabeza de familia
+        Kerrin Calderin, 35: esposo
+        Gerrin Calderin, 67: padre
+        Zander Calderin, 9: hijo
+    - Harravin (corriente) - Western Moonlight
+        Tavric Harravin, 56: cabeza de familia
+        no tuvo hijos, y la casa se ha quedado en silencio a su alrededor
+    - Beskell (corriente) - Fargate
+        Hevrella Beskell, 49: cabeza de familia
+        dejó atrás un matrimonio del que aquí nadie habla
+    - Urgard (corriente) - Fargate
+        Vanrel Urgard, 34: cabeza de familia
+        Berit Urgard, 33: esposa
+    - Fradren (pobre) - Fargate
+        Zyrena Fradren, 43: cabeza de familia
+        Hadrel Fradren, 43: esposo
+        Nelvar Fradren, 65: padre
+        Sevanna Fradren, 10: hija
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - El Escudo Plateado (círculo de la guardia; influencia 4 de 5): dirige Lucenne Ivolan
+      Objetivo: conseguir una paga extra para la guardia en pleno invierno
+    - La Llama Verde (orden religiosa; influencia 4 de 5): dirige Gavrina Holdorn
+      Objetivo: arreglar la vieja riña entre dos familias que no comparten banco
+    - El Arca de Hierro (casa de prestamistas; influencia 3 de 5): dirige Prisenne Fracoll
+      Objetivo: ocultar a los vecinos el verdadero tamaño de la fortuna de la casa
+    - La Compañía de la Lanza Rota (compañía de mercenarios; influencia 3 de 5): dirige Hevrella Beskell
+      Objetivo: hacer que el contrato se escriba con claridad para que ningún patrón lo retuerza
+    - El León Plateado (casa noble; influencia 5 de 5): dirige Lisenne Tarlag
+      Objetivo: devolver una reliquia robada a la iglesia y recibir las gracias en público
+    - Las Sabias de la Calle (círculo de parteras y sabias; influencia 3 de 5): dirige Pralda Farnovel
+      Miembros: Yestra Kasmont
+      Objetivo: bendecir a cada recién nacido con las viejas palabras antes de que salga de la habitación
+    - Los Techos Amables (hermandad de hospederos de peregrinos; influencia 4 de 5): dirige Tavric Harravin
+      Objetivo: reunir un fondo para los peregrinos que llegan sin una moneda
+    - La Sociedad de la Espada y el Voto (logia de caballeros errantes; influencia 2 de 5): dirige Ennelle Dungard
+      Miembros: Vanrel Urgard
+      Objetivo: levantar una sencilla casa de la logia donde los caminantes duerman a salvo
+    - Los Hermanos del Plato y la Manta (hermandad de caridad; influencia 2 de 5): dirige Zyrena Fradren
+      Miembros: Yestra Kasmont
+      Objetivo: lograr que el consejo pague una parte del coste de los pobres
+    - Las Hermanas de la Puerta Abierta (círculo de viudas; influencia 2 de 5): dirige Jaspen Tellmar
+      Miembros: Zolena Mirrimar
+      Objetivo: mantener cuidadas y con flores las tumbas de los muertos del círculo
+    - El Espejo Negro (partido de la corte; influencia 1 de 5): dirige Ralvenne Tellmar
+      Miembros: Galena Vendrake, Palvin Valdoren
+      Objetivo: frenar un tratado inconveniente antes de que lo firmen los enviados
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Alianza: La Llama Verde - Los Techos Amables
+    - Deuda: El León Plateado > La Compañía de la Lanza Rota
+    - Deuda: Los Hermanos del Plato y la Manta > Las Sabias de la Calle
+    - Deuda: La Sociedad de la Espada y el Voto > Las Hermanas de la Puerta Abierta
+    - Rivalidad: Palvin Valdoren - Vivrenne Drumlin
+    - Alianza: Jaspen Tellmar - Prisenne Fracoll
+    - Alianza: Pralda Farnovel - Zyrena Fradren
+    - Alianza: Brelise Calderin - Hevrella Beskell
+    - Rivalidad: Galena Vendrake - Ralvenne Tellmar
+    - Rivalidad: Ennelle Dungard - Lisenne Tarlag
+    - Deuda: El Arca de Hierro > Los Techos Amables
+    - Rivalidad: Palvin Valdoren - Pralda Farnovel
+    - Alianza: El Arca de Hierro - El León Plateado
+    - Rivalidad: Ralvenne Tellmar - Vanrel Urgard
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Capital: Moonlight
+
+UBICACIÓN: Delta
+ANTIGÜEDAD: Recién fundada
+GOBIERNO: República real
+TAMAÑO: Enorme ciudad imperial
+ESPECIALIDAD: Centro cultural - Artes y saber
+INFLUENCIA REGIONAL: Gobierna 6 regiones
+
+Esta enorme capital es el centro administrativo y cultural de un vasto reino. La ciudad combina una infraestructura de gobierno con una arquitectura grandiosa y un extenso comercio.
+
+EDIFICIOS GUBERNAMENTALES:
+palacio real
+
+LUGARES EMBLEMÁTICOS:
+museo, teatro, puertas, academia, gran biblioteca, complejo portuario, universidad, templo central
+
+El lugar se levanta entre murallas. Dispone de mercados en abundancia, unas pocas casas mercantiles y no pocos talleres. Aparte de eso, dispone de tres puestos de guardia, un único edificio administrativo y no pocas casas señoriales.
+
+DISTRITOS:
+Dragonsoul Shade tiene un poco de todo, y nadie se pone de acuerdo en para qué sirve; allí viven 515 personas. El distrito acoge La Cerradura Negra. Cerca se alza la Catedral de la Lluvia Paciente.
+
+Military Ward, donde viven 67 personas, nunca carece de tinta, papel ni lacre. La Linterna Plateada queda aquí.
+
+Fargate es difícil de describir en una palabra; cuenta con 290 habitantes. Aquí se halla La Lechuza Polvorienta.
+
+Cherry Road, donde viven 349 personas, es donde oficios, casas y tabernas comparten pared.
+
+Forest Mile tiene de todo un poco y poco dinero; tiene 143 habitantes.
+
+Western Moonlight, donde viven 308 personas, tiene gente en cada esquina y una historia tras cada puerta. Aquí está El Poni Temprano.
+
+Frosthill Quarter tiene un oficio en cada esquina y una moneda en ningún bolsillo; allí viven 60 personas.
+
+Southern Slums, donde viven 267 personas, cuenta sus alegrías con los dedos de una mano. El Telar Ingenioso está aquí.
+
+COMUNIDAD:
+- Afluencia de visitantes: Extrema - Peregrinación internacional
+- Demografía: Mixta
+- Densidad de población: Extremadamente alta - Núcleo urbano denso
+- Fuerzas del orden: Vigilancia urbana profesional
+- Delincuencia: Moderada
+- Riqueza: Extremadamente pudiente
+- Actitud: Fría
+
+COMERCIO Y SERVICIOS:
+Tiendas y comerciantes: fabricante de armaduras, panadero, banco, herrero, carnicero, carpintero, herborista, posada, joyero, artesano del cuero, librería, cantero, alfarero, escriba, establos, sastre, taberna, calderero, tejedor, alquimista, tienda de magia, artífice
+Servicios: grandes posadas, establos, maestros curanderos, casas de banca, herreros, compañías de guardia, red de información, maestro de caravanas, gremio de magos, guarida de ladrones, eruditos
+Lugares de culto: gran catedral
+
+LUGARES DESTACADOS:
+La Lechuza Polvorienta es una biblioteca. Queda en Fargate. Un estante entero está dedicado a libros a los que les faltan las últimas páginas, y se anima a los visitantes a escribir los finales. Se dice que la colección fundadora se ganó a las cartas, y que quien perdió sigue enviando un libro cada año para saldar la cuenta.
+
+Cualquier visitante oirá hablar de El Telar Ingenioso, una sastrería. Se levanta en Southern Slums. Un diminuto par de lentes descansa en el banco, y se dice que sirven para examinar la obra más fina, aunque nadie ha visto a quien trabaja ponérselos. Se dice que aquí se hizo una herramienta que corta solo lo que debe, y ninguna persona del oficio ha sabido explicar cómo.
+
+La Linterna Plateada es una tienda de magia, y merece una visita. Se alza en Military Ward. A veces se oyen en las paredes susurros que dicen números, hasta que alguien los manda callar. Se rumorea que la casa debe una deuda muy antigua a un espíritu del viento, y cada otoño llega una brisa a preguntar por ella.
+
+Un establo lleva el nombre de El Poni Temprano. Se puede encontrar en Western Moonlight. Cada animal lleva una cinta en la crin, y el color indica qué pienso prefiere. Una pareja de caballos de tiro que siempre se vendía junta se apenó tanto al separarse que quien los compró los devolvió con un regalo.
+
+La Cerradura Negra es un nombre que conviene conocer: una guarida de ladrones. Dragonsoul Shade es donde está. Un espejo está colocado en ángulo tras el mostrador, de modo que quien atiende ve la puerta sin volverse. La casa empezó como una tienda corriente y se convirtió en otra cosa cuando quien regenta el local se acostumbró a escuchar más que a vender.
+
+Cualquier visitante oirá hablar de la Catedral de la Lluvia Paciente. Está en Dragonsoul Shade. Tras una cortina hay una gran lámpara apagada, preparada para el día en que estén presentes todos a la vez. Se cuenta que el fundador caminó mucho cargando una sola piedra, y la piedra sirve ahora de umbral.
+
+GENTE:
+Lisenne Tarlag, de 45 años, está al frente de Moonlight como canciller. Quiere compartir un banco con un desconocido y despedirse como amigos. Vive en Western Moonlight con su esposo, dentro de la familia Tarlag, de sangre noble. Lo primero que se nota es que cuenta las sillas de una sala antes de una reunión y otra vez después.
+
+Lucenne Ivolan vela por el orden de Moonlight como maestra de la guardia urbana. Tiene 34 años. Dicen que prueba cada cuerda, cada escalera y cada puente antes de fiarse de ellos. Anhela dejar la puerta sin cerrar una noche y que no pase nada. Pertenece a la familia Ivolan, gente corriente, y mantiene casa con su esposo y una hija de 8 años.
+
+Gavrina Holdorn (51) es prelada y cuida la Catedral de la Lluvia Paciente y su culto. Lo que más desea es reparar el viejo altar con las piedras originales. Se ríe por la nariz y pide perdón cada vez. Los Holdorn, su familia, son gente corriente. En su casa en Frosthill Quarter tiene a su esposo y dos hijos.
+
+A los 33 años, Jaspen Tellmar es el catalogador de La Lechuza Polvorienta. Hay algo que conviene saber: sacude tres veces la manta antes de dormir y revisa las esquinas. La familia Tellmar, gente corriente, es la suya, y bajo su techo tiene a su esposa y un hijo de 17 años. Daría lo que fuera por descubrir por qué falla siempre la misma junta.
+
+Aquí vive Vivrenne Drumlin, de 41 años, que administra El Telar Ingenioso como sastra. Pertenece a la familia Drumlin, gente de oficio. Vive sola desde que enviudó. Su casa está en Cherry Road. Busca la manera de tener un sueño sobre el futuro que resulte cierto. Nadie duda de que asegura que adivina la suerte del día por lo primero que ve al alba.
+
+Petra Mondorn es una mujer de unos cuarenta y cinco, y trabaja como encantadora en La Linterna Plateada. Vive con la esperanza de poder zanjar la disputa entre dos que dicen hablar en nombre del mismo dios. Nació en la familia Mondorn, gente de oficio, y vive con su madre. Es alguien que saca las nueces de cada hogaza y las alinea.
+
+Zolena Mirrimar ha visto pasar 36 inviernos y tiene a su cargo El Poni Temprano como jefa de cuadras. Más que nada, quiere pasar una temporada entera sin que se estropee nada de lo almacenado. Enseguida se aprende que nunca vende a un cliente que antes no haya admirado la tienda. Comparte techo en Frosthill Quarter con su hermana: la familia Mirrimar, gente de oficio.
+
+Palvin Valdoren está al frente de La Cerradura Negra como dueño de la guarida. Es un hombre de sesenta y pocos. Es cabeza de la familia Valdoren, gente corriente, y tiene a su esposa en casa. Quien lo conoce nota que sitúa todo cuento cien años atrás, para evitar que lo corrijan. Nada le gustaría más que conseguir que un desconocido salude primero.
+
+Pralda Farnovel, con 52 años, no ejerce cargo oficial en Moonlight, aunque, como herbolaria, a menudo le piden consejo. Quien trata con ella aprende pronto que frota una moneda de cobre en cada verruga, cardenal y mal humor. Su hogar en Fargate lo comparte con su padre. Los Farnovel son gente de oficio. Tarde o temprano pretende descubrir qué hierba lleva de verdad el viejo remedio que funciona.
+
+Gorvan Merrimoor, un hombre de unos treinta y cinco, no tiene rango en Moonlight, pero, como abogado, se le hace caso igualmente. Ha decidido vallar un pasto abierto a todo el que pasa desde hace años. Encabeza a la familia Merrimoor, mercaderes, y vive con su padre. Es difícil no darse cuenta de que guarda en una caja la piel de una serpiente y se la enseña a los escépticos.
+
+Conviene preguntar por Elbrik Tordar, un hombre de sesenta y pocos, que no ocupa ningún cargo en Moonlight, pero, como viejo mendigo, es a quien todos acuden. Es, sobre todo, alguien que lleva una pluma de alondra como amuleto contra la mañana. Sueña con el día en que pueda ser elegido para encender la gran hoguera de la noche más larga. Es de los Tordar, gente de pocos recursos. Vive en Southern Slums con una hija de 36 años.
+
+Entre quienes cuentan aquí está Galena Vendrake, de 50 años, que no tiene mando oficial en Moonlight, pero, como pintora, su palabra pesa. Tiene la intención de descubrir qué guarda el viejo arcón cerrado con llave. Es esa clase de persona que cree que el granizo es un mensaje, y lo ha descifrado distinto cada vez. Es de la familia Vendrake, gente de oficio, y comparte casa con su esposa.
+
+Ennelle Dungard tiene 54 años y no tiene cargo en Moonlight, pero, como vástaga de una casa antigua, es a quien todos escuchan. De ella se dice que decide dónde sentarse según la corriente, el sol y el vecino, por ese orden. Vive en Western Moonlight con su hermana, dentro de la familia Dungard, de sangre noble. Se ha propuesto reconciliarse con un amigo tras una amarga discusión por nada.
+
+Prisenne Fracoll, de 35 años, no lleva título en Moonlight, pero, como cambista, habla en nombre de muchos. Pertenece a la familia Fracoll, mercaderes, y mantiene casa con su esposo y tres hijos. Aspira a poner fin a una enemistad que empezaron otros antes que ella. Lo primero que se nota es que promete la entrega «antes de la próxima luna llena» y se refiere a la siguiente.
+
+Yestra Kasmont no ejerce cargo oficial en Moonlight, aunque, como médica, a menudo le piden consejo. Tiene 54 años. Quiere ponerse en pie ante una sala y hablar sin temblar. Los Kasmont, su familia, son mercaderes. En su casa en Western Moonlight tiene a su esposo. Dicen que bebe infusión de ortiga al alba y se burla de quienes prefieren dormir.
+
+Brelise Calderin (40) no tiene rango en Moonlight, pero, como carretera, se le hace caso igualmente. Anhela quitarse la costumbre de pedir perdón por todo. Habla del «año pasado» como de una edad de oro. La familia Calderin, gente de pocos recursos, es la suya, y bajo su techo tiene a su esposo, su padre y un hijo de 9 años.
+
+A los 56 años, Tavric Harravin no ocupa ningún cargo en Moonlight, pero, como predicador callejero, es a quien todos acuden. Lleva el nombre de la familia Harravin, gente corriente. No tuvo hijos, y la casa se ha quedado en silencio a su alrededor. Su casa está en Western Moonlight. Hay algo que conviene saber: hace una reverencia a las manos de quien sirve la bebida, no a la cara. Lo que más desea es visitar un lugar que solo es un nombre en una canción antigua.
+
+Aquí vive Ralvenne Tellmar, de 35 años, que no tiene mando oficial en Moonlight, pero, como escribana pública, su palabra pesa. Nadie duda de que se ríe cuando está nerviosa, y lo está a menudo. Es la esposa de Jaspen Tellmar, cabeza de la familia Tellmar. Daría lo que fuera por hacer una sola cosa verdaderamente excelente antes del final.
+
+Hevrella Beskell es una mujer de cuarenta y tantos, y no tiene cargo en Moonlight, pero, como vieja veterana, es a quien todos escuchan. Busca la manera de sostener la mirada de alguien muy enfadado sin perder los estribos. Los Beskell, su familia, son gente corriente. Dejó atrás un matrimonio del que aquí nadie habla. Su casa está en Fargate. Es alguien que lleva un guijarro en el bolsillo y le da vueltas durante las conversaciones.
+
+Vanrel Urgard ha visto pasar 34 inviernos y no lleva título en Moonlight, pero, como capitana de mercenarios, habla en nombre de muchos. Enseguida se aprende que habla tan bajo que los demás se inclinan sin darse cuenta. Vive con la esperanza de poder sacar buen precio por una cabra que no es muy buena. Es cabeza de la familia Urgard, gente corriente, y tiene a su esposa en casa.
+
+Zyrena Fradren no ejerce cargo oficial en Moonlight, aunque, como sacerdotisa caída en desgracia, a menudo le piden consejo. Es una mujer de cuarenta y pocos. Más que nada, quiere volver a contar una historia del camino de modo que parezca cierta. Quien la conoce nota que tiene un abrigo con muchos bolsillos, cada uno con su propia finalidad diminuta. Su hogar en Fargate lo comparte con su esposo, su padre y una hija de 10 años. Los Fradren son gente de pocos recursos.
+
+FACCIONES:
+El Escudo Plateado es un círculo de la guardia que dirige Lucenne Ivolan, maestra de la guardia urbana. Es una fuerza con la que hay que contar en el lugar. Su meta es conseguir una paga extra para la guardia en pleno invierno.
+
+La Llama Verde es una orden religiosa. A su cabeza está Gavrina Holdorn, prelada. Los suyos trabajan para arreglar la vieja riña entre dos familias que no comparten banco. Su palabra llega bastante más lejos que su puerta. La Llama Verde y Los Techos Amables se reúnen bajo un mismo techo desde que un único incendio se llevó sus dos sedes, y no han buscado otra.
+
+Prisenne Fracoll, cambista, habla en nombre de El Arca de Hierro, una casa de prestamistas. Su objetivo declarado es ocultar a los vecinos el verdadero tamaño de la fortuna de la casa. No es la voz más fuerte ni la más débil. El Arca de Hierro acordó enviar a su mejor cocinero a cada banquete de Los Techos Amables hasta saldar una deuda de honor. El Arca de Hierro y El León Plateado desfilaron tras un mismo estandarte en la última gran procesión, y algunos de sus miembros todavía llevan ambos colores.
+
+Hevrella Beskell, vieja veterana, es quien encabeza La Compañía de la Lanza Rota, una compañía de mercenarios. Pesa lo bastante para inclinar una decisión reñida. Pretende que el contrato se escriba con claridad para que ningún patrón lo retuerza. El León Plateado pidió prestado el estandarte de La Compañía de la Lanza Rota para una procesión, y la tela se perdió.
+
+El León Plateado es una casa noble, y su líder es Lisenne Tarlag, canciller. Estos días se afana en devolver una reliquia robada a la iglesia y recibir las gracias en público. Los demás se pliegan a su voluntad o buscan cómo rodear su poder.
+
+Las Sabias de la Calle, un círculo de parteras y sabias, sigue la guía de Pralda Farnovel, herbolaria. Tiene su peso en el lugar. Quiere bendecir a cada recién nacido con las viejas palabras antes de que salga de la habitación. Cuenta a Yestra Kasmont entre los suyos. Los Hermanos del Plato y la Manta se fundó con dinero de Las Sabias de la Calle que nunca se ha devuelto del todo.
+
+Los Techos Amables es una hermandad de hospederos de peregrinos. Su responsable es Tavric Harravin, predicador callejero. Su propósito declarado es reunir un fondo para los peregrinos que llegan sin una moneda. Aquí se decide poco sin escuchar su opinión.
+
+La Sociedad de la Espada y el Voto responde ante Ennelle Dungard, vástaga de una casa antigua. Es una logia de caballeros errantes. Se le abren algunas puertas, y otras siguen cerradas. También figura en sus filas Vanrel Urgard. No oculta que quiere levantar una sencilla casa de la logia donde los caminantes duerman a salvo. La Sociedad de la Espada y el Voto cedió a Las Hermanas de la Puerta Abierta los beneficios de su fiesta anual durante tres años.
+
+Al frente de Los Hermanos del Plato y la Manta, una hermandad de caridad, está Zyrena Fradren, sacerdotisa caída en desgracia. Puede contar con Yestra Kasmont. Se hace oír, aunque sin alzar mucho la voz. Espera que el consejo pague una parte del coste de los pobres.
+
+La cabeza de Las Hermanas de la Puerta Abierta, un círculo de viudas, es Jaspen Tellmar, catalogador. Es pequeño, pero no pasa inadvertido. Por ahora trabaja para mantener cuidadas y con flores las tumbas de los muertos del círculo. Entre sus miembros está Zolena Mirrimar.
+
+El Espejo Negro es un partido de la corte que lleva Ralvenne Tellmar, escribana pública. A las claras, intenta frenar un tratado inconveniente antes de que lo firmen los enviados. También figuran en sus filas Galena Vendrake y Palvin Valdoren. Apenas cuenta en el lugar.
+
+Hay lazos entre vecinos que todo el mundo conoce. Palvin Valdoren y Vivrenne Drumlin heredaron una misma granja a medias, y ni Palvin Valdoren ni Vivrenne Drumlin quieren venderle su mitad a la otra parte. Jaspen Tellmar y Prisenne Fracoll se reparten un trabajo que sería demasiado para una sola persona, y se elogian mutuamente. Pralda Farnovel y Zyrena Fradren hacen cada primavera la misma peregrinación y se llevan mutuamente las ofrendas. Brelise Calderin y Hevrella Beskell se han avalado mutuamente ante los mercaderes del valle vecino. Eligieron a Galena Vendrake antes que a Ralvenne Tellmar para dirigir la fiesta, y Ralvenne Tellmar ha organizado otra mejor. Ennelle Dungard y Lisenne Tarlag se sientan en lados opuestos del salón en cada reunión, y nadie intenta acercar sus sillas. Palvin Valdoren y Pralda Farnovel pujaron por el mismo solar, y la subasta acabó a gritos. Ralvenne Tellmar y Vanrel Urgard iban a la par hasta que la suerte se inclinó de un lado, y desde entonces compiten.
+
+RUMORES:
+1. Se dice que un prestamista perdonó una deuda sin que se lo pidieran, y el deudor no sabe qué pensar.
+2. Un mendigo se sienta a la puerta de la Catedral de la Lluvia Paciente y rechaza todas las monedas salvo las que llevan cierta marca, y los habituales han empezado a competir por hallarlas.
+3. Una rueda de molino parada desde hace una generación giró sola anoche, y la vieja madre del molinero lloró.
+4. Palvin Valdoren duerme ahora en La Cerradura Negra, y ha vendido la casa.
+5. Han cerrado a la servidumbre una habitación de la casa de Lisenne Tarlag, y les han dicho que olviden que existió.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. El prestamista expía una práctica abusiva de la que se ha arrepentido hace poco, y el deudor perdonado es el primero de varios. No lo dirá, porque mostraría debilidad. A los deudores les gustaría darle las gracias, y un gesto de amistad sería bien recibido.
+2. La marca es de un viejo gremio, y el mendigo es su último miembro, que reúne las monedas para pagar una deuda de honor a la viuda del gremio. Es orgulloso. La viuda vive cerca y está en la miseria. Cabe reunirlos.
+3. El río subió tras reventar un dique lejano, y la rueda giró unas horas. La anciana no está triste sino agradecida, porque de niña le dijeron que la rueda volvería a girar cuando se limpiara el nombre de su marido. Su nombre, en efecto, pronto quedará limpio por una carta.
+4. La casa se vendió para reunir el dinero con que lograr un propósito privado, y nadie lo sabe. El local tiene una cama en la trastienda que huele a humedad. Un comprador que lo supiera ofrecería menos también por el local.
+5. En la habitación está lo que Lisenne Tarlag necesita para llevar a cabo un plan: papeles, un mapa, algunas cosas que se malinterpretarían. La puerta es la menor de las precauciones. Un criado que encontrara otro modo de entrar se enteraría de todo.
+
+SECRETOS:
+- Lisenne Tarlag (canciller): Guarda en una caja el pelo cortado de cada persona de la casa, por un motivo que solo la caja conoce.
+- Lucenne Ivolan (maestra de la guardia urbana): Tiene un informante en el círculo del gobernante, que además cobra de otra persona.
+- Gavrina Holdorn (prelada): No sabe guardar un secreto y por eso ha inventado varios falsos.
+- Jaspen Tellmar (catalogador): Sueña las noticias antes de que ocurran, y ha dejado de compartir los finales.
+- Vivrenne Drumlin (sastra): Ha declarado de menos un cargamento para ahorrar un impuesto, y el cargamento sigue en el fondo del río.
+- Petra Mondorn (encantadora): Dibujó una vez un escudo de armas exacto de una casa que nunca la ha perdonado.
+- Zolena Mirrimar (jefa de cuadras): Cambió una vez dos paquetes sellados por error, y desde entonces las personas equivocadas leen las noticias equivocadas.
+- Palvin Valdoren (dueño de la guarida): Se llevó por error las herramientas de otro y se las ha quedado por vergüenza.
+- Pralda Farnovel (herbolaria): Tiene un paciente al que mantiene enfermo desde hace años, porque el patrocinador del paciente paga bien para que esté cómodo.
+- Gorvan Merrimoor (abogado): Adiestró a un halcón para robar en la despensa del señor, y el halcón ahora roba por su cuenta.
+- Elbrik Tordar (viejo mendigo): Prometió hablar en favor de una causa y pagó en secreto a otro para que hablara en contra, para parecer imparcial.
+- Galena Vendrake (pintora): Ha comprado las deudas de media calle y cobra un interés que sería ilegal en cualquier otra parte.
+- Ennelle Dungard (vástaga de una casa antigua): Asume en silencio la culpa de una hornada echada a perder para que no despidan a un principiante nervioso.
+- Prisenne Fracoll (cambista): Baja los precios en silencio para arruinar a un competidor, financiado por un socio desconocido.
+- Yestra Kasmont (médica): Se niega a tratar a cierta persona por un viejo agravio y ha dicho en su casa que no hay nadie disponible.
+- Brelise Calderin (carretera): Protege a un vecino de mala fama de los hombres del alguacil, y cobra una parte de las ganancias.
+- Tavric Harravin (predicador callejero): Contó una mentira en un sermón para detener una enemistad, y la mentira ha crecido más allá de su utilidad.
+- Ralvenne Tellmar (escribana pública): Paga una cuota regular a un desconocido que nunca ha explicado para qué es.
+- Hevrella Beskell (vieja veterana): Posee un cuadro de un desconocido que se parece misteriosamente a otra persona, y lo ha colgado en la oscuridad.
+- Vanrel Urgard (capitana de mercenarios): Esconde a un desertor en un granero al borde de la propiedad.
+- Zyrena Fradren (sacerdotisa caída en desgracia): Celebró una vez un rito en secreto para una persona que no era de la fe, y desde entonces tiene sueños.
+
+FACCIONES EN ACCIÓN:
+- El Escudo Plateado: actúa registrando carros en las puertas sin avisar. Influencia 4 de 5.
+- La Llama Verde: actúa imponiendo penitencias que convienen a las necesidades de la orden. Influencia 4 de 5.
+- El Arca de Hierro: actúa reteniendo también los pagarés de los deudores de su deudor. Influencia 3 de 5.
+- La Compañía de la Lanza Rota: actúa echando los dados para zanjar una discusión antes de que crezca. Influencia 3 de 5.
+- El León Plateado: actúa llevando una lista privada de quién debe un favor a la casa. Influencia 5 de 5.
+- Las Sabias de la Calle: actúa dejando un amuleto de flores secas bajo la cuna del recién nacido. Influencia 3 de 5.
+- Los Techos Amables: actúa manteniendo al fuego una olla de sopa de más toda la noche. Influencia 4 de 5.
+- La Sociedad de la Espada y el Voto: actúa guardando un registro de cada caballero de la logia y de las hazañas de cada uno. Influencia 2 de 5.
+- Los Hermanos del Plato y la Manta: actúa visitando cada casa de los pobres una vez al mes. Influencia 2 de 5.
+- Las Hermanas de la Puerta Abierta: actúa hablando con una sola voz cuando el círculo ha decidido. Influencia 2 de 5.
+- El Espejo Negro: actúa ordenando las precedencias para que los rivales queden frente a frente. Influencia 1 de 5.
+
+RELACIONES SECRETAS:
+- Alianza: El Arca de Hierro y El Escudo Plateado pagan a una misma persona para que defienda sus pleitos ante el tribunal.
+- Alianza: El Espejo Negro y La Sociedad de la Espada y el Voto se sientan a la misma mesa cuando hay algo que repartir.
+- Secreto compartido: Tavric Harravin y Vanrel Urgard vieron un fantasma una noche, o acordaron haberlo visto.
+- Chantaje: Los Techos Amables pagó la multa que limpió el nombre de Zolena Mirrimar y conserva el recibo como palanca.
+- Rivalidad: Gorvan Merrimoor y Lucenne Ivolan se presentaron al mismo cargo, y el recuento se discutió.
+- Deuda: Petra Mondorn pagó el entierro de alguien querido para Yestra Kasmont, y ella lleva años devolviéndolo.
+- Deuda: Elbrik Tordar debe a Gavrina Holdorn tres fanegas de cebada, anotadas en una vara con muescas de la que cada cual guarda una mitad.
+- Deuda: Los Techos Amables debe una compensación a Los Hermanos del Plato y la Manta por un puesto que sus miembros destrozaron en una feria.
+- Viejo rencor: La Sociedad de la Espada y el Voto perdió un pleito contra Las Sabias de la Calle que sus miembros aún llaman robo.
+
+==========================================================================================
