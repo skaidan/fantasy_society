@@ -180,7 +180,7 @@ Outpost | stands as a remote forward post || se alza como un puesto de avanzada 
 
 [FORTIFICATION_GARRISON]
 Small | modest || escasa
-Small | thin || reducida
+Small | thin || menguada
 Medium | average-sized || de dimensiones medias
 Medium | mid-sized || de tamaño moderado
 Large | sizable || considerable

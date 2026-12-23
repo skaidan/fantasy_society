@@ -56,39 +56,59 @@ NOTABLE PLACES
 
 PEOPLE
 ------------------------------------------------------------------------------------------
-    - Vilmara Gerrane, reeve (woman, 63 years): rules
-      likes to sit where the draught is worst, "to keep the mind clear"; wants to make the most unpopular rule popular
-    - Galenne Gorsten, watch master (woman, 41 years): keeps order
-      will not drink from a cup that has been left unattended; wants to get a grudging "well done" from the most difficult citizen
-    - Velissa Gerrane, warden (woman, 32 years): leads worship
-      never repeats a prayer twice in the same words, on principle; wants to hold the rite in the open air, as in the old days
-    - Anselm Tarnmoor, master baker (man, 25 years): runs a place
+    - Kaspar Hartbrek, reeve (man, 65 years): rules
+      keeps his door open and his thoughts shut; wants to be praised in public and know how to take it
+    - Velissa Hartbrek, watch master (woman, 40 years): keeps order
+      oils a hinge at every door, whoever's it is; wants to become so well known that prices do not need to be named
+    - Zander Falmar, warden (man, 33 years): leads worship
+      has a temper that is cold, which is worse; wants to get a tool made to his own measure by the finest smith
+    - Kelmira Doremar, master baker (woman, 29 years): runs a place
       The Golden Oven
-      weighs every purchase twice, once for the buyer and once for luck; wants to sell a team of horses to somebody who will love them
-    - Tamrel Rendmar, steward (woman, 68 years): runs a place
+      prunes everything severely and wonders why it sulks; wants to lose a bargain gracefully and win the next one
+    - Salvine Falmar, steward (woman, 32 years): runs a place
       The Temple of the Open Door
-      touches her forehead to greet people, and expects the same; wants to learn to swim before the next spring floods
+      kneels easily, to the young and to the old as readily as in prayer; wants to find the last piece of a relic that has been in two halves for years
+    - Delmira Darbrek, younger daughter of a great house (woman, 32 years): informal leader
+      fears fords and trusts only bridges, however rotten; wants to have the first tulips of the year, a week before anyone else
+    - Ingvar Denholt, painter (man, 61 years): informal leader
+      talks in his sleep, and answers when spoken to; wants to see an old friend's face light up at the door
 
 FAMILIES
 ------------------------------------------------------------------------------------------
-    - Gerrane (common)
-        Vilmara Gerrane, 63: head of the family
-        Malric Gerrane, 69: husband
-        Ulrica Gerrane, 37: daughter
-        Velissa Gerrane, 32: daughter
-    - Gorsten (common)
-        Galenne Gorsten, 41: head of the family
-        Ralvik Gorsten, 45: husband
-        Varek Gorsten, 25: son
-        Kendric Gorsten, 25: son
-        Darrek Gorsten, 4: son
-    - Tarnmoor (common)
-        Anselm Tarnmoor, 25: head of the family
-        Enrel Tarnmoor, 27: husband
-        Brannic Tarnmoor, 9: son
-    - Rendmar (common)
-        Tamrel Rendmar, 68: head of the family
-        Norvane Rendmar, 87: mother
+    - Hartbrek (common)
+        Kaspar Hartbrek, 65: head of the family
+        Nessa Hartbrek, 71: wife
+        Velissa Hartbrek, 40: daughter
+        Fabrel Hartbrek, 40: daughter
+        Teodor Hartbrek, 27: son
+    - Falmar (common)
+        Zander Falmar, 33: head of the family
+        Salvine Falmar, 32: wife
+    - Doremar (common)
+        Kelmira Doremar, 29: head of the family
+        Ralvik Doremar, 35: husband
+        Mirel Doremar, 8: daughter
+        Vidal Doremar, 4: son
+        Arlen Doremar, 4: daughter
+    - Darbrek (common)
+        Delmira Darbrek, 32: head of the family
+        Salmar Darbrek, 37: husband
+        Nilda Darbrek, 8: daughter
+        Ilvane Darbrek, 6: daughter
+    - Denholt (common)
+        Ingvar Denholt, 61: head of the family
+        Benna Denholt, 59: wife
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Faithful Hound (circle of the guard; influence 1 of 5): led by Velissa Hartbrek
+      Aim: win an extra month's pay for the watch at midwinter
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Rivalry: The Faithful Hound - Delmira Darbrek
+    - Alliance: Ingvar Denholt - Kelmira Doremar
+    - Old grudge: Delmira Darbrek - Kaspar Hartbrek
 
 MODIFIERS
 ------------------------------------------------------------------------------------------
@@ -130,38 +150,49 @@ Visitors will hear of The Golden Oven, a bakery. A shy dog sits under the counte
 The Temple of the Open Door is a place the faithful know well. A wooden gate within the hall divides the sacred space from the ordinary, and it is only opened on holy days. Once every lamp in the hall went out at the same moment and came back on one by one, in the order in which the congregation had first arrived.
 
 PEOPLE:
-Vilmara Gerrane, 63, holds the rule of Cerrenton as a reeve. There is one thing to know: she likes to sit where the draught is worst, "to keep the mind clear". She belongs to the Gerrane family, common folk, and keeps a household with her husband and two daughters. She wants to make the most unpopular rule popular.
+Kaspar Hartbrek, 65, holds the rule of Cerrenton as a reeve. There is one thing to know: he keeps his door open and his thoughts shut. He belongs to the Hartbrek family, common folk, and keeps a household with his wife and three children. He wants to be praised in public and know how to take it.
 
-Galenne Gorsten enforces the peace of Cerrenton as a watch master. She has lived 41 years. She dreams of the day she can get a grudging "well done" from the most difficult citizen. She will not drink from a cup that has been left unattended. She was born into the Gorsten family, common folk, and lives with her husband and three sons.
+Velissa Hartbrek enforces the peace of Cerrenton as a watch master. She has lived 40 years. She dreams of the day she can become so well known that prices do not need to be named. She oils a hinge at every door, whoever's it is. She is the daughter of Kaspar Hartbrek, who heads the Hartbrek family.
 
-Velissa Gerrane, aged 32, serves the faithful of Cerrenton as a warden. She is the daughter of Vilmara Gerrane, who heads the Gerrane family. It is hard to miss that she never repeats a prayer twice in the same words, on principle. More than anything, she wants to hold the rite in the open air, as in the old days.
+Zander Falmar, aged 33, serves the faithful of Cerrenton as a warden. He keeps his home with his wife. The Falmar family are common folk. It is hard to miss that he has a temper that is cold, which is worse. More than anything, he wants to get a tool made to his own measure by the finest smith.
 
-Here lives Anselm Tarnmoor, 25, who spends his days at The Golden Oven as a master baker. He leads the Tarnmoor family, common folk, and lives with his husband and a 9-year-old son. He longs to sell a team of horses to somebody who will love them. The first thing you notice is that he weighs every purchase twice, once for the buyer and once for luck.
+Here lives Kelmira Doremar, 29, who spends her days at The Golden Oven as a master baker. She leads the Doremar family, common folk, and lives with her husband and three children. She longs to lose a bargain gracefully and win the next one. The first thing you notice is that she prunes everything severely and wonders why it sulks.
 
-Tamrel Rendmar has seen 68 winters, and is the steward of the Temple of the Open Door. Everyone who deals with her learns that she touches her forehead to greet people, and expects the same. She is determined to learn to swim before the next spring floods. She is one of the Rendmar family, common folk. She lives with her mother.
+Salvine Falmar has seen 32 winters, and is the steward of the Temple of the Open Door. Everyone who deals with her learns that she kneels easily, to the young and to the old as readily as in prayer. She is determined to find the last piece of a relic that has been in two halves for years. She is the wife of Zander Falmar, who heads the Falmar family.
 
-TIES:
-Some ties between neighbours are common knowledge. Galenne Gorsten and Vilmara Gerrane stood on opposite sides of a trial, and each believes the verdict was won. Tamrel Rendmar and Vilmara Gerrane bought a field in halves and have never once argued about the boundary.
+It is worth asking after Delmira Darbrek, a woman in her early thirties, who has no office in Cerrenton, yet as a younger daughter of a great house is the one people turn to. One learns quickly that she fears fords and trusts only bridges, however rotten. Her people, the Darbrek family, are common folk. At home she has her husband and two daughters. She would give a great deal to have the first tulips of the year, a week before anyone else.
+
+At 61, Ingvar Denholt has no official say in Cerrenton, but as a painter his word carries. The Denholt family, common folk, is his own, and he has his wife under his roof. People say that he talks in his sleep, and answers when spoken to. He hopes to see an old friend's face light up at the door.
+
+FACTIONS:
+Velissa Hartbrek, a watch master, speaks for The Faithful Hound, a circle of the guard. It is among the smallest voices here. It intends to win an extra month's pay for the watch at midwinter. Delmira Darbrek reported a short measure at a stall of The Faithful Hound, and the fine split its members.
+
+Some ties between neighbours are common knowledge. Ingvar Denholt and Kelmira Doremar each married into a family that hates the other's, and their friendship has survived it. Delmira Darbrek believes that Kaspar Hartbrek took credit for an act of courage that was Delmira Darbrek's.
 
 RUMOURS:
 1. Those who go to pray say that a stranger sits at the back each week and leaves before the end, always with a different name on a different coin.
 2. A traveller says the healer cured her by singing, and that she cannot remember the tune.
-3. People say Tamrel Rendmar never signs anything without hearing Vilmara Gerrane first.
+3. Members of The Faithful Hound were seen at dawn practising a drill that nobody recognised.
 
 FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
 1. The coins are payments from a debtor to a creditor through the offering-plate, a way of paying without meeting. The two men are estranged brothers who cannot speak. The offering box is their post. A kind hand could bring them together.
 2. The healer used a mild sleeping draught and a lullaby to calm the traveller, whose fever broke in the night. The song is nothing special, but the traveller believes in it, and a story is spreading that may bring many sick people with false hopes.
-3. It is true, and Vilmara Gerrane knows it: she has steered Tamrel Rendmar's decisions for years and Tamrel Rendmar prefers it so. If Vilmara Gerrane leaves or changes sides, Tamrel Rendmar will be lost, and several people are waiting for that day.
+3. Under Velissa Hartbrek, The Faithful Hound exists for one thing: to win an extra month's pay for the watch at midwinter. It works by answering to the captain and to nobody else. It is a drill from another army, learned from a deserter, and meant for a danger not yet named. The circle cannot admit it knows the foreign way. A deserter who is found would be a gift or a scandal.
 
 SECRETS:
-- Vilmara Gerrane (reeve): Took the office through a single vote that was cast dubiously, and knows who cast it.
-- Galenne Gorsten (watch master): Turned a blind eye to a feud that has since turned violent, and fears the blame.
-- Velissa Gerrane (warden): Maintains that the stars forbid certain marriages, and has arranged the stars to suit a friend.
-- Anselm Tarnmoor (master baker): Runs a false auction in which the highest bidder is always a friend.
-- Tamrel Rendmar (steward): Shares the shrine with an outcast that nobody else will see and says that the person is her cousin.
+- Kaspar Hartbrek (reeve): Has a secret way out of the hall and has used it to avoid three quarrels and one visit.
+- Velissa Hartbrek (watch master): Uses a trick of the trade that is forbidden by every guild, and is envied for the results.
+- Zander Falmar (warden): Once absolved somebody of a wrong that was never confessed, and regrets it.
+- Kelmira Doremar (master baker): Knows a way in through the rear of the treasury and has used it once.
+- Salvine Falmar (steward): Does an unpaid job in the dark hours and wants no thanks.
+- Delmira Darbrek (younger daughter of a great house): Has a second front door, behind a woodpile, which visitors are never told about.
+- Ingvar Denholt (painter): Has an illness that no one has recognised, and is secretly keeping a record of the symptoms.
+
+FACTIONS AT WORK:
+- The Faithful Hound: works by answering to the captain and to nobody else. Influence 1 of 5.
 
 SECRET RELATIONS:
-- Debt: Galenne Gorsten lent Anselm Tarnmoor a loom for a season and wants back either the loom or the cloth.
-- Blackmail: Tamrel Rendmar will keep quiet about Velissa Gerrane's lapse for as long as she votes as asked.
+- Shared secret: Kaspar Hartbrek and Salvine Falmar keep a hiding place that neither has told anyone about.
+- Blackmail: Velissa Hartbrek knows that Zander Falmar took money from both sides of a lawsuit.
 
 ==========================================================================================

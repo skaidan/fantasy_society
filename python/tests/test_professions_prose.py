@@ -22,6 +22,7 @@ from fantasy_lore import (
 )
 from fantasy_lore.enclave import settlement_to_dict
 from fantasy_lore.i18n import Language
+from fantasy_lore.society_notables_10 import CALLING
 from fantasy_lore.society_roles import Prof
 
 SYSTEM = EnclaveGenerator()
@@ -80,7 +81,8 @@ def test_the_new_professions_show_only_from_version_eleven():
         since: {n for prof in _all_profs() if prof.since == since for n in (prof.en_m, prof.en_f)}
         for since in (1, 11)
     }
-    new = names[11] - names[1]
+    # the well-known residents of version 10 may share a name with a new profession
+    new = names[11] - names[1] - set(CALLING)
     assert len(new) > 150
     old_seen: set[str] = set()
     new_seen: set[str] = set()

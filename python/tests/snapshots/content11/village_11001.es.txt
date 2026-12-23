@@ -56,39 +56,59 @@ LUGARES DESTACADOS
 
 GENTE
 ------------------------------------------------------------------------------------------
-    - Vilmara Gerrane, merina (mujer, 63 años): gobierna
-      le gusta sentarse donde más corre el aire, «para mantener clara la mente»; quiere conseguir que la norma más impopular se vuelva popular
-    - Galenne Gorsten, maestra de la ronda (mujer, 41 años): mantiene el orden
-      no bebe de una taza que ha quedado sin vigilancia; quiere recibir un «bien hecho» a regañadientes del ciudadano más difícil
-    - Velissa Gerrane, custodia (mujer, 32 años): dirige el culto
-      nunca repite una oración dos veces con las mismas palabras, por principio; quiere celebrar el rito al aire libre, como en los viejos tiempos
-    - Anselm Tarnmoor, maestro panadero (hombre, 25 años): lleva un lugar
+    - Kaspar Hartbrek, corregidor (hombre, 65 años): gobierna
+      tiene la puerta abierta y los pensamientos bajo llave; quiere recibir un elogio en público y saber aceptarlo
+    - Velissa Hartbrek, maestra de la ronda (mujer, 40 años): mantiene el orden
+      engrasa las bisagras de cada puerta, sea de quien sea; quiere volverse tan conocida que no haga falta decir los precios
+    - Zander Falmar, custodio (hombre, 33 años): dirige el culto
+      tiene un genio frío, que es peor; quiere conseguir una herramienta hecha a su medida por el mejor herrero
+    - Kelmira Doremar, maestra panadera (mujer, 29 años): lleva un lugar
       El Horno Dorado
-      pesa cada compra dos veces, una para el comprador y otra por la suerte; quiere vender una yunta de caballos a alguien que sepa quererlos
-    - Tamrel Rendmar, mayordoma (mujer, 68 años): lleva un lugar
+      poda todo con severidad y se extraña de que se enfurruñe; quiere perder un trato con elegancia y ganar el siguiente
+    - Salvine Falmar, mayordoma (mujer, 32 años): lleva un lugar
       El Templo de la Puerta Abierta
-      se toca la frente para saludar y espera lo mismo; quiere aprender a nadar antes de las próximas riadas de primavera
+      se arrodilla con facilidad, ante jóvenes y ancianos igual que en la oración; quiere encontrar la pieza que falta de una reliquia partida en dos hace años
+    - Delmira Darbrek, hija menor de una gran casa (mujer, 32 años): líder informal
+      teme los vados y solo se fía de los puentes, por podridos que estén; quiere tener los primeros tulipanes del año una semana antes que nadie
+    - Ingvar Denholt, pintor (hombre, 61 años): líder informal
+      habla en sueños y contesta cuando le hablan; quiere ver cómo se ilumina la cara de un viejo amigo en la puerta
 
 FAMILIAS
 ------------------------------------------------------------------------------------------
-    - Gerrane (corriente)
-        Vilmara Gerrane, 63: cabeza de familia
-        Malric Gerrane, 69: esposo
-        Ulrica Gerrane, 37: hija
-        Velissa Gerrane, 32: hija
-    - Gorsten (corriente)
-        Galenne Gorsten, 41: cabeza de familia
-        Ralvik Gorsten, 45: esposo
-        Varek Gorsten, 25: hijo
-        Kendric Gorsten, 25: hijo
-        Darrek Gorsten, 4: hijo
-    - Tarnmoor (corriente)
-        Anselm Tarnmoor, 25: cabeza de familia
-        Enrel Tarnmoor, 27: esposo
-        Brannic Tarnmoor, 9: hijo
-    - Rendmar (corriente)
-        Tamrel Rendmar, 68: cabeza de familia
-        Norvane Rendmar, 87: madre
+    - Hartbrek (corriente)
+        Kaspar Hartbrek, 65: cabeza de familia
+        Nessa Hartbrek, 71: esposa
+        Velissa Hartbrek, 40: hija
+        Fabrel Hartbrek, 40: hija
+        Teodor Hartbrek, 27: hijo
+    - Falmar (corriente)
+        Zander Falmar, 33: cabeza de familia
+        Salvine Falmar, 32: esposa
+    - Doremar (corriente)
+        Kelmira Doremar, 29: cabeza de familia
+        Ralvik Doremar, 35: esposo
+        Mirel Doremar, 8: hija
+        Vidal Doremar, 4: hijo
+        Arlen Doremar, 4: hija
+    - Darbrek (corriente)
+        Delmira Darbrek, 32: cabeza de familia
+        Salmar Darbrek, 37: esposo
+        Nilda Darbrek, 8: hija
+        Ilvane Darbrek, 6: hija
+    - Denholt (corriente)
+        Ingvar Denholt, 61: cabeza de familia
+        Benna Denholt, 59: esposa
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - El Perro Fiel (círculo de la guardia; influencia 1 de 5): dirige Velissa Hartbrek
+      Objetivo: conseguir una paga extra para la guardia en pleno invierno
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Rivalidad: El Perro Fiel - Delmira Darbrek
+    - Alianza: Ingvar Denholt - Kelmira Doremar
+    - Viejo rencor: Delmira Darbrek - Kaspar Hartbrek
 
 MODIFICADORES
 ------------------------------------------------------------------------------------------
@@ -130,38 +150,49 @@ Cualquier visitante oirá hablar de El Horno Dorado, una panadería. Un perro t�
 El Templo de la Puerta Abierta es un lugar que los fieles conocen bien. Una verja de madera dentro de la nave separa el espacio sagrado del corriente, y solo se abre en los días santos. Una vez todas las lámparas de la nave se apagaron a la vez y volvieron a encenderse una a una, en el orden en que llegó por primera vez la congregación.
 
 GENTE:
-Vilmara Gerrane, de 63 años, ejerce el gobierno de Cerrenton como merina. Hay algo que conviene saber: le gusta sentarse donde más corre el aire, «para mantener clara la mente». Pertenece a la familia Gerrane, gente corriente, y mantiene casa con su esposo y dos hijas. Quiere conseguir que la norma más impopular se vuelva popular.
+Kaspar Hartbrek, de 65 años, ejerce el gobierno de Cerrenton como corregidor. Hay algo que conviene saber: tiene la puerta abierta y los pensamientos bajo llave. Pertenece a la familia Hartbrek, gente corriente, y mantiene casa con su esposa y tres hijos. Quiere recibir un elogio en público y saber aceptarlo.
 
-Galenne Gorsten hace respetar la paz de Cerrenton como maestra de la ronda. Tiene 41 años. Sueña con el día en que pueda recibir un «bien hecho» a regañadientes del ciudadano más difícil. No bebe de una taza que ha quedado sin vigilancia. Nació en la familia Gorsten, gente corriente, y vive con su esposo y tres hijos.
+Velissa Hartbrek hace respetar la paz de Cerrenton como maestra de la ronda. Tiene 40 años. Sueña con el día en que pueda volverse tan conocida que no haga falta decir los precios. Engrasa las bisagras de cada puerta, sea de quien sea. Es la hija de Kaspar Hartbrek, cabeza de la familia Hartbrek.
 
-Velissa Gerrane, con 32 años, atiende a los fieles de Cerrenton como custodia. Es la hija de Vilmara Gerrane, cabeza de la familia Gerrane. Es difícil no darse cuenta de que nunca repite una oración dos veces con las mismas palabras, por principio. Más que nada, quiere celebrar el rito al aire libre, como en los viejos tiempos.
+Zander Falmar, con 33 años, atiende a los fieles de Cerrenton como custodio. Su hogar lo comparte con su esposa. Los Falmar son gente corriente. Es difícil no darse cuenta de que tiene un genio frío, que es peor. Más que nada, quiere conseguir una herramienta hecha a su medida por el mejor herrero.
 
-Aquí vive Anselm Tarnmoor, de 25 años, que pasa sus días en El Horno Dorado como maestro panadero. Encabeza a la familia Tarnmoor, gente corriente, y vive con su esposo y un hijo de 9 años. Anhela vender una yunta de caballos a alguien que sepa quererlos. Lo primero que se nota es que pesa cada compra dos veces, una para el comprador y otra por la suerte.
+Aquí vive Kelmira Doremar, de 29 años, que pasa sus días en El Horno Dorado como maestra panadera. Encabeza a la familia Doremar, gente corriente, y vive con su esposo y tres hijos. Anhela perder un trato con elegancia y ganar el siguiente. Lo primero que se nota es que poda todo con severidad y se extraña de que se enfurruñe.
 
-Tamrel Rendmar ha visto pasar 68 inviernos y es la mayordoma del Templo de la Puerta Abierta. Quien trata con ella aprende pronto que se toca la frente para saludar y espera lo mismo. Se ha propuesto aprender a nadar antes de las próximas riadas de primavera. Es de los Rendmar, gente corriente. Vive con su madre.
+Salvine Falmar ha visto pasar 32 inviernos y es la mayordoma del Templo de la Puerta Abierta. Quien trata con ella aprende pronto que se arrodilla con facilidad, ante jóvenes y ancianos igual que en la oración. Se ha propuesto encontrar la pieza que falta de una reliquia partida en dos hace años. Es la esposa de Zander Falmar, cabeza de la familia Falmar.
 
-LAZOS:
-Hay lazos entre vecinos que todo el mundo conoce. Galenne Gorsten y Vilmara Gerrane estuvieron en bandos opuestos de un juicio, y cada cual cree haberlo ganado. Tamrel Rendmar y Vilmara Gerrane compraron un campo a medias y nunca han discutido por el lindero.
+Conviene preguntar por Delmira Darbrek, una mujer de treinta y pocos, que no ocupa ningún cargo en Cerrenton, pero, como hija menor de una gran casa, es a quien todos acuden. Enseguida se aprende que teme los vados y solo se fía de los puentes, por podridos que estén. Los Darbrek, su familia, son gente corriente. En su casa tiene a su esposo y dos hijas. Daría lo que fuera por tener los primeros tulipanes del año una semana antes que nadie.
+
+A los 61 años, Ingvar Denholt no tiene mando oficial en Cerrenton, pero, como pintor, su palabra pesa. La familia Denholt, gente corriente, es la suya, y bajo su techo tiene a su esposa. Dicen que habla en sueños y contesta cuando le hablan. Aspira a ver cómo se ilumina la cara de un viejo amigo en la puerta.
+
+FACCIONES:
+Velissa Hartbrek, maestra de la ronda, habla en nombre de El Perro Fiel, un círculo de la guardia. Es una de las voces más pequeñas del lugar. Pretende conseguir una paga extra para la guardia en pleno invierno. Delmira Darbrek denunció una medida corta en un puesto de El Perro Fiel, y la multa dividió a sus miembros.
+
+Hay lazos entre vecinos que todo el mundo conoce. Ingvar Denholt y Kelmira Doremar se casaron con miembros de familias enemistadas entre sí, y su amistad ha sobrevivido a ello. Delmira Darbrek cree que Kaspar Hartbrek se atribuyó una hazaña que era de Delmira Darbrek.
 
 RUMORES:
 1. Los fieles dicen que un forastero se sienta al fondo cada semana y se va antes del final, siempre con un nombre distinto en una moneda distinta.
 2. Una viajera dice que el curandero la curó cantando, y que no recuerda la melodía.
-3. Dicen que Tamrel Rendmar no firma nada sin consultarlo antes con Vilmara Gerrane.
+3. Vieron a miembros de El Perro Fiel practicar al amanecer un ejercicio que nadie reconoció.
 
 PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
 1. Las monedas son pagos de un deudor a un acreedor a través del cepillo, una manera de pagar sin encontrarse. Los dos hombres son hermanos enemistados que no pueden hablarse. La caja de ofrendas es su correo. Una mano amable podría reunirlos.
 2. El curandero usó un somnífero suave y una nana para calmar a la viajera, cuya fiebre cedió por la noche. La canción no tiene nada de especial, pero la viajera cree en ella, y se extiende una historia que puede traer a muchos enfermos con falsas esperanzas.
-3. Es cierto, y Vilmara Gerrane lo sabe: lleva años encauzando las decisiones de Tamrel Rendmar, y a Tamrel Rendmar le conviene que sea así. Si Vilmara Gerrane se marchara o cambiase de bando, Tamrel Rendmar se quedaría sin rumbo, y hay quien espera ese día.
+3. Bajo Velissa Hartbrek, El Perro Fiel persigue un fin: conseguir una paga extra para la guardia en pleno invierno. Para ello actúa respondiendo ante el capitán y ante nadie más. Es un ejercicio de otro ejército, aprendido de un desertor, y pensado para un peligro que aún no tiene nombre. El círculo no puede admitir que conoce la forma extranjera. Un desertor hallado sería un regalo o un escándalo.
 
 SECRETOS:
-- Vilmara Gerrane (merina): Obtuvo el cargo por un solo voto emitido de manera dudosa, y sabe quién lo emitió.
-- Galenne Gorsten (maestra de la ronda): Hizo la vista gorda ante una enemistad que desde entonces se ha vuelto violenta, y teme que la culpen.
-- Velissa Gerrane (custodia): Sostiene que los astros prohíben ciertas bodas, y ha arreglado los astros para favorecer a un amigo.
-- Anselm Tarnmoor (maestro panadero): Organiza una subasta falsa en la que el mejor postor es siempre un amigo.
-- Tamrel Rendmar (mayordoma): Comparte el santuario con un marginado al que nadie quiere ver y dice que es su primo.
+- Kaspar Hartbrek (corregidor): Tiene una salida secreta de la sala de gobierno y la ha usado para evitar tres disputas y una visita.
+- Velissa Hartbrek (maestra de la ronda): Usa un truco del oficio prohibido por todos los gremios, y por sus resultados lo envidian.
+- Zander Falmar (custodio): Absolvió una vez a alguien de una falta que nunca se confesó, y se arrepiente.
+- Kelmira Doremar (maestra panadera): Conoce una entrada por la parte trasera de la tesorería y la ha usado una vez.
+- Salvine Falmar (mayordoma): Hace un trabajo sin paga en las horas oscuras y no quiere agradecimientos.
+- Delmira Darbrek (hija menor de una gran casa): Tiene una segunda puerta tras una leñera, de la que nunca se informa a los visitantes.
+- Ingvar Denholt (pintor): Tiene una enfermedad que nadie ha reconocido, y lleva en secreto una cuenta de los síntomas.
+
+FACCIONES EN ACCIÓN:
+- El Perro Fiel: actúa respondiendo ante el capitán y ante nadie más. Influencia 1 de 5.
 
 RELACIONES SECRETAS:
-- Deuda: Galenne Gorsten prestó un telar a Anselm Tarnmoor por una temporada y quiere recuperar el telar o la tela.
-- Chantaje: Tamrel Rendmar callará el desliz de Velissa Gerrane mientras ella vote como se le pide.
+- Secreto compartido: Kaspar Hartbrek y Salvine Falmar comparten un escondite del que ninguno ha hablado con nadie.
+- Chantaje: Velissa Hartbrek sabe que Zander Falmar cobró de ambas partes en un pleito.
 
 ==========================================================================================
