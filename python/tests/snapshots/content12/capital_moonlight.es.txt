@@ -120,18 +120,21 @@ LUGARES DESTACADOS
     - El Caldero Hambriento (Taberna, en Military Ward)
       Quien atiende la taberna toca una campana rajada una vez por cada forastero que entra.
       Cada primera noche del año se deja una olla ante la puerta para quien haya caminado más lejos, y nunca ha vuelto vacía.
+      Plano: https://watabou.github.io/dwellings/?seed=2109752265&tags=medium,basement&floors=2&rooms=tavern&plan=FB7E01&w=6&h=4
     - La Polilla Oculta (Tienda de magia, en Military Ward)
       Estantes con rayos embotellados, cada uno en un tarro con tapón de corcho, zumban débilmente en hilera.
       Se dice que una campana del desván suena solo ante las mentiras dichas a la propia casa, y lleva años sin sonar, lo que preocupa a todos.
     - La Garza Última (Grandes posadas, en Dragonsoul Shade)
       El tejado está cubierto de un musgo tan espeso que anidan gorriones en él, y su parloteo forma parte de cada mañana.
       A veces un farol recorre el pasillo de noche sin que nadie lo lleve, y se advierte a los huéspedes de que no atranquen la puerta ante él.
+      Plano: https://watabou.github.io/dwellings/?seed=63772976&tags=large,basement&floors=3&rooms=tavern&plan=FFFFFF&w=6&h=4
     - La Brasa Sonora (Herreros, en Dragonsoul Shade)
       Una fina capa de limaduras de hierro lo cubre todo, y cada visitante deja en el quicio un leve contorno de su mano color óxido.
       Un desconocido encargó mil clavos, pagó por adelantado y no volvió; los clavos están apilados en el altillo, contados y vueltos a contar.
     - Catedral de la Piedra Olvidada (Gran catedral, en Dragonsoul Shade)
       La manilla de la puerta es un aro en forma de serpiente que se muerde la cola, y está fría incluso en verano.
       Un año seco quienes rezaban oraron una semana sin descanso, y las primeras gotas cayeron en la hora exacta en que se durmió la persona de menos edad.
+      Plano: https://watabou.github.io/one-page-dungeon/?seed=1866345992&tags=small,temple,compact,single-level
 
 GENTE
 ------------------------------------------------------------------------------------------

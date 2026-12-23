@@ -106,6 +106,8 @@ def _items(block: Items) -> list[str]:
     for item in block.items:
         out.append(f"- {escape(item.text)}")
         out.extend(f"  - {escape(detail)}" for detail in item.details)
+        if item.plan is not None:
+            out.append(f"  - [{escape(item.plan[0])}]({item.plan[1]})")
     out.append("")
     return out
 

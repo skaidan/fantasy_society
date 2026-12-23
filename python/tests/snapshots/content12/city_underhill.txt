@@ -120,12 +120,14 @@ NOTABLE PLACES
     - The Long Ladder (Library, in Noon Docks)
       A rolling cart carries tomorrow's returned books through the rooms, and its squeak is the only clock anyone trusts.
       A child once hid in the stacks for two days with a lantern and a loaf, and the keepers say she now knows every shelf by heart.
+      Plan: https://watabou.github.io/dwellings/?seed=1759576551&tags=medium,generic&floors=2&plan=FFFFFF&w=6&h=4
     - The Dusty Boot (Guides, in Blue Bank)
       Tickets are cut from thin slate and kept in a wooden trough, and a broken one is considered a bad omen.
       A noble once offered a fortune for a route nobody had ever walked, and the guides took a month to admit it did not exist.
     - Temple of the Gentle Rain (Great Temple, in North Docks)
       The faithful stand to sing and kneel to listen, a reversal that visitors find charming and then, oddly, sensible.
       A vow made here by two quarrelling families is still read aloud on the same day each year, and neither family remembers the cause of the quarrel.
+      Plan: https://watabou.github.io/one-page-dungeon/?seed=1340255064&tags=small,temple,compact,single-level
 
 PEOPLE
 ------------------------------------------------------------------------------------------

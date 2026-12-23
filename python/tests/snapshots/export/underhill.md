@@ -99,9 +99,11 @@ tags: [settlement, villa]
 - The Faithful Bridle (Stables, in Wine Shade)
   - Every animal is groomed before being fed, and the ostler says that anyone who rushes the order will be refused service.
   - A rider once paid for a month's feed with a sealed box and never came back; the owners have never opened it.
+  - [Plan](https://watabou.github.io/dwellings/?seed=136299276&tags=large,basement&floors=3&rooms=tavern&plan=FFFF3&w=6&h=3)
 - Shrine of the Hidden Star (Shrine, in Green Mire)
   - Nobody speaks aloud within a few paces of it, and even the dogs seem to lower their voices.
   - It is said to mark the spot where a stranger once sat down to rest and was never seen to rise, though no one agrees on which direction he came from.
+  - [Plan](https://watabou.github.io/one-page-dungeon/?seed=2060059374&tags=small,temple,compact,single-level)
 
 ## PEOPLE
 

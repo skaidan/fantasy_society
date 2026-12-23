@@ -265,6 +265,7 @@ def _notable_places_section(v: _View) -> Section | None:
             Item(
                 f"{place.name.get(v.language)} ({kind}{site})",
                 (place.trait.get(v.language), place.story.get(v.language)),
+                plan=(v.t("Plan"), place.plan) if place.plan is not None else None,
             )
         )
     return Section(v.t("NOTABLE PLACES"), (Items(tuple(places)),))

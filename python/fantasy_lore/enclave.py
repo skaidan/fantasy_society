@@ -67,9 +67,14 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
     for district in data["districts"]:
         if not district["buildings"]:
             del district["buildings"]
+        # only read to give the places their building: the plans are on the places
+        del district["public_buildings"]
     for place in data["notable_places"]:
         if place["district"] is None:
             del place["district"]
+        if place["building"] is None:
+            del place["building"]
+            del place["plan"]
     data["settlement_type"] = settlement.settlement_type.value
     return data
 

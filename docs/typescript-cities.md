@@ -112,6 +112,15 @@ rules are in [INTEGRATION_DESIGN.md](INTEGRATION_DESIGN.md); the contract is
 `data/city_profiles/city-profile.schema.json`. `population` is the requested
 total, so the districts can add up to less.
 
+A district also carries `publicBuildings` (optional; left out when it has none): its public
+buildings (temple, tavern, inn, market, guardhouse, administrative) in index order, each as
+`{ index, type, plan }`, where `index` is the building's place in the map's list and `plan` the URL
+that `fantasy-city plans` writes for it (null for a market, which has no plan tool). They are built
+by the same function (`recipeOf` in `plans/sidecar.ts`), so the profile and the sidecar agree; with
+a `source.url` the URLs are made from its seed text, as `plans --profile` does. The Python lore reads
+the list to give each notable place its building. The key is optional, so older profiles still
+validate and load; `profileVersion` stays 1.
+
 How `wealth` is guessed: a district name that says castle, palace, court (wealthy) or slum (poor) decides.
 For every other district `districtWealth.ts` makes a score from the map, relative to the same city:
 the median footprint of its houses against the districts' median (weight 1), its buildings per area
@@ -243,7 +252,7 @@ and the watabou preview link.
 
 ### Building plan links (`plans/`)
 
-Steps 1 to 5 of [BUILDING_PLANS_STUDY.md](BUILDING_PLANS_STUDY.md) section 6.6. Links only: the owner chose not to store plan data. Only the `plans` command uses this (no profile field yet), and nothing here touches the network.
+Steps 1 to 5 of [BUILDING_PLANS_STUDY.md](BUILDING_PLANS_STUDY.md) section 6.6. Links only: the owner chose not to store plan data. The `plans` command and the `publicBuildings` list of the profile use this (step 6), and nothing here touches the network. Households get no building yet (later).
 
 - `buildingId(mapSeed, index)` is `building:<mapSeed>:<index>`; `planSeed(mapSeed, index)` is `1 + fnv1a(id) mod 2147483646`. The type is not part of it.
 - `dwellingsUrl({ seed, tags, floors, rooms, footprint, name })` and `onePageDungeonUrl({ seed, tags, name })` build the links; `parseDwellingsUrl` and `parseOnePageDungeonUrl` read them back and throw `PlanUrlError` for another host, scheme, path, user info, port, repeated parameter or unknown tag. `entrance` is left out (TODO: untested).

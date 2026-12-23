@@ -11,6 +11,7 @@ import { CityJsonParser } from '../parsers/CityJsonParser';
 import type { CityExport } from '../types/city.types';
 import type { BuildingType, DistrictType } from '../types/city-config.types';
 import { errorMessage } from '../utils/errors';
+import { PUBLIC_BUILDING_TYPES, planContext, recipeOf } from '../plans/sidecar';
 import { parseWatabouUrl } from '../watabou/url';
 import { BuildingClassifier } from './BuildingClassifier';
 import { CityAnalyzer } from './CityAnalyzer';
@@ -45,6 +46,17 @@ export const BUILDING_TYPES: readonly BuildingType[] = [
   'other',
 ];
 
+/**
+ * A public building of a district (a type of `PUBLIC_BUILDING_TYPES`): its index in the map's
+ * `buildings` list, its type and the URL of its plan, built by the code of `fantasy-city plans`
+ * so the two agree (null when the type has no plan tool).
+ */
+export interface CityProfilePublicBuilding {
+  index: number;
+  type: BuildingType;
+  plan: string | null;
+}
+
 export interface CityProfileDistrict {
   id: string;
   name: string;
@@ -57,6 +69,11 @@ export interface CityProfileDistrict {
    * count: buildings outside every district are only counted there.
    */
   buildings?: Partial<Record<BuildingType, number>>;
+  /**
+   * The public buildings of the district, by index; left out when it has none. The lore picks the
+   * building of a notable place from here (docs/BUILDING_PLANS_STUDY.md, section 6.3).
+   */
+  publicBuildings?: CityProfilePublicBuilding[];
 }
 
 /** Where a profile's map came from, when it came from a watabou URL. */
@@ -300,6 +317,18 @@ export function buildCityProfile(city: City, options: CityProfileOptions): CityP
     districtEvidence(city, analyzedDistricts, buildings, districtCounts),
     cityCounts
   );
+  const planCtx = planContext(buildings, seed, options.source?.url);
+  const publicByDistrict = new Map<string, CityProfilePublicBuilding[]>();
+  buildings.forEach((building, index) => {
+    if (building.districtId === '' || !PUBLIC_BUILDING_TYPES.includes(building.type)) return;
+    const list = publicByDistrict.get(building.districtId) ?? [];
+    list.push({
+      index,
+      type: building.type,
+      plan: recipeOf(building, index, planCtx).url ?? null,
+    });
+    publicByDistrict.set(building.districtId, list);
+  });
   const districts = analyzedDistricts.map((district, index): CityProfileDistrict => {
     const character = deriveDistrictCharacter(
       district.name,
@@ -323,6 +352,8 @@ export function buildCityProfile(city: City, options: CityProfileOptions): CityP
       }
       if (Object.keys(own).length > 0) entry.buildings = own;
     }
+    const publicBuildings = publicByDistrict.get(district.id);
+    if (publicBuildings) entry.publicBuildings = publicBuildings;
     return entry;
   });
 

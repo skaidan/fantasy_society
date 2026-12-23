@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import Ajv2020 from 'ajv/dist/2020';
 import { City } from '../../src/models/City';
+import { plansFromJson, PUBLIC_BUILDING_TYPES } from '../../src/plans';
 import { CityJsonParser } from '../../src/parsers/CityJsonParser';
 import {
   buildCityProfile,
@@ -12,6 +13,9 @@ import {
 const DATA = path.join(__dirname, '..', '..', '..', 'data');
 const PROFILES = path.join(DATA, 'city_profiles');
 const SEED = 12345;
+const PUBLIC: Record<string, true> = Object.fromEntries(
+  PUBLIC_BUILDING_TYPES.map((t) => [t, true])
+);
 
 /** Samples with the name and population of their committed profile. */
 const SAMPLES = [
@@ -170,5 +174,79 @@ describe('city profile options', () => {
 
   it('trims the name', () => {
     expect(buildCityProfile(city, { name: ' Moon ', population: 100, seed: 1 }).name).toBe('Moon');
+  });
+});
+
+describe.each(SAMPLES)('public buildings of the profile: $file', ({ file, name, population }) => {
+  const profile = buildCityProfile(loadCity(file), { name, population, seed: SEED });
+  const sidecar = plansFromJson(
+    fs.readFileSync(path.join(DATA, 'samples', `${file}.json`), 'utf-8'),
+    {
+      seed: SEED,
+    }
+  );
+  const listed = profile.districts.flatMap((d) => d.publicBuildings ?? []);
+
+  it('lists a building of the sidecar with the same type and URL, never twice', () => {
+    const byIndex = new Map(sidecar.recipes.map((r) => [r.index, r]));
+    expect(new Set(listed.map((b) => b.index)).size).toBe(listed.length);
+    expect(listed.length).toBeGreaterThan(0);
+    for (const building of listed) {
+      const recipe = byIndex.get(building.index);
+      expect(recipe).toBeDefined();
+      expect(building.type).toBe(recipe?.type);
+      expect(building.plan).toBe(recipe?.url ?? null);
+    }
+  });
+
+  it('counts at most the public buildings of the sidecar, and as the districts count them', () => {
+    expect(listed.length).toBeLessThanOrEqual(sidecar.recipes.length);
+    for (const district of profile.districts) {
+      const counts: Record<string, number> = {};
+      for (const b of district.publicBuildings ?? []) counts[b.type] = (counts[b.type] ?? 0) + 1;
+      for (const [type, count] of Object.entries(counts)) {
+        expect((district.buildings as Record<string, number>)[type]).toBe(count);
+      }
+      const indexes = (district.publicBuildings ?? []).map((b) => b.index);
+      expect(indexes).toEqual([...indexes].sort((a, b) => a - b));
+    }
+  });
+
+  it('leaves the key out of a district with no public building', () => {
+    for (const district of profile.districts) {
+      if (district.publicBuildings === undefined) {
+        expect(Object.keys(district.buildings ?? {}).some((t) => t in PUBLIC)).toBe(false);
+      }
+    }
+  });
+});
+
+describe('public buildings in the schema', () => {
+  const profile = buildCityProfile(loadCity('moonlight'), {
+    name: 'M',
+    population: 2000,
+    seed: SEED,
+  });
+  const withList = (publicBuildings: unknown) => ({
+    ...profile,
+    districts: [{ ...profile.districts[0], publicBuildings }],
+  });
+
+  it('accepts a profile without the key (an old profile)', () => {
+    const bare = { ...profile.districts[0] };
+    delete bare.publicBuildings;
+    expect(validate({ ...profile, districts: [bare] })).toBe(true);
+  });
+
+  it('accepts a list, and a null plan', () => {
+    expect(validate(withList([{ index: 3, type: 'market', plan: null }]))).toBe(true);
+  });
+
+  it('rejects an empty list, a bad type, a missing plan or an extra field', () => {
+    expect(validate(withList([]))).toBe(false);
+    expect(validate(withList([{ index: 3, type: 'forge', plan: null }]))).toBe(false);
+    expect(validate(withList([{ index: 3, type: 'market' }]))).toBe(false);
+    expect(validate(withList([{ index: -1, type: 'market', plan: null }]))).toBe(false);
+    expect(validate(withList([{ index: 3, type: 'market', plan: null, x: 1 }]))).toBe(false);
   });
 });

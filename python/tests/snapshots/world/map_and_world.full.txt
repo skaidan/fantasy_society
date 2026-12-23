@@ -133,9 +133,11 @@ NOTABLE PLACES
     - The Patient Colt (Stables, in Green Mire)
       A water trough carved from a single block of stone stands in the yard, and nobody remembers how it got there.
       A rider once paid for a month's feed with a sealed box and never came back; the owners have never opened it.
+      Plan: https://watabou.github.io/dwellings/?seed=1514310183&tags=large,basement&floors=3&rooms=tavern&plan=FFE783&w=8&h=3
     - Altar of the Bright Rain (Altars, in North Docks)
       Small figures of clay, no bigger than a thumb, are left in rows on a ledge, each one a little different.
       Once a year, the people nearby gather here to share a meal, and the first mouthful is always set aside for whoever is absent. Its keepers follow Romian Beliefs, which honours Lepidus, The Teal Antelope.
+      Plan: https://watabou.github.io/one-page-dungeon/?seed=1340255064&tags=small,temple,compact,single-level
 
 PEOPLE
 ------------------------------------------------------------------------------------------

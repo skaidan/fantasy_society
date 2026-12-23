@@ -12,6 +12,7 @@ Every pull request adds its line here.
 
 ### Maps
 
+- Each notable place of the lore gets the building of the map that suits it and a "Plan" link: the city profile has an optional `publicBuildings` list per district (index, type and plan URL, from the same code as `fantasy-city plans`), and the places in the JSON gain `building` and `plan`, with a `Plan:` / `Plano:` line in the text and a link in Markdown and HTML; the building is chosen by a stable hash, never the same for two places, and without the list nothing changes. The three sample profiles and their lore goldens change on purpose; households come later (phase 12, building plans) (#77).
 - `fantasy-city plans` writes a sidecar `<city>.plans.json` with the plan links (Dwellings, One Page Dungeon) of the public buildings of a city map and any building asked for, with a JSON schema and an example; offline, nothing is fetched (phase 12, building plans) (#76).
 - A district's wealth is guessed from the map (size and density of its houses, distance to the centre, inside or outside the walls, noble, merchant and temple buildings), relative to the same city, so far fewer districts are all `moderate` (#68).
 

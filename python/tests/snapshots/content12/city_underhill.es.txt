@@ -120,12 +120,14 @@ LUGARES DESTACADOS
     - La Escalera Larga (Librería, en Noon Docks)
       Un carrito va llevando por las salas los libros devueltos, y su chirrido es el único reloj en que se confía.
       Una niña se escondió una vez entre las estanterías dos días con un farol y una hogaza, y los bibliotecarios dicen que hoy conoce cada estante de memoria.
+      Plano: https://watabou.github.io/dwellings/?seed=1759576551&tags=medium,generic&floors=2&plan=FFFFFF&w=6&h=4
     - La Bota Polvorienta (Guías, en Blue Bank)
       Los pasajes se cortan en pizarra fina y se guardan en un cajón de madera, y uno roto se tiene por mal augurio.
       Alguien de alta cuna ofreció una fortuna por una ruta que nadie había recorrido, y los guías tardaron un mes en reconocer que no existía.
     - Templo de la Lluvia Suave (Gran templo, en North Docks)
       Quienes rezan cantan de pie y escuchan de rodillas, una inversión que a las visitas les parece encantadora y luego, curiosamente, razonable.
       Un voto hecho aquí por dos familias enemistadas se lee todavía en voz alta el mismo día cada año, y ninguna familia recuerda la causa de la disputa.
+      Plano: https://watabou.github.io/one-page-dungeon/?seed=1340255064&tags=small,temple,compact,single-level
 
 GENTE
 ------------------------------------------------------------------------------------------

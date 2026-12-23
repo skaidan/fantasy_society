@@ -133,9 +133,11 @@ LUGARES DESTACADOS
     - El Potro Paciente (Establos, en Green Mire)
       En el patio hay un abrevadero tallado en un solo bloque de piedra, y nadie recuerda cómo llegó allí.
       Un jinete pagó una vez un mes de pienso con una caja sellada y no volvió; los dueños nunca la han abierto.
+      Plano: https://watabou.github.io/dwellings/?seed=1514310183&tags=large,basement&floors=3&rooms=tavern&plan=FFE783&w=8&h=3
     - Altar de la Lluvia Luminosa (Altares, en North Docks)
       Figuritas de barro, no mayores que un pulgar, se dejan en hilera en una repisa, cada una un poco distinta.
       Una vez al año la gente de los alrededores se reúne aquí para compartir una comida, y el primer bocado se aparta siempre para quien falta. Sus guardianes siguen Romian Beliefs, que venera a Lepidus, The Teal Antelope.
+      Plano: https://watabou.github.io/one-page-dungeon/?seed=1340255064&tags=small,temple,compact,single-level
 
 GENTE
 ------------------------------------------------------------------------------------------

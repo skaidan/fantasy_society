@@ -199,6 +199,8 @@ def test_the_counts_do_not_change_the_rest_of_the_settlement():
                     district.pop("buildings", None)
                 for place in data["notable_places"]:
                     place.pop("district", None)
+                    place.pop("building", None)
+                    place.pop("plan", None)
             for key in a:
                 if key in ("lore", "society", "hooks"):
                     continue  # the homes of the keepers can follow their places; the text tells it

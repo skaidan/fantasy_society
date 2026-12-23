@@ -12,6 +12,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
+from .models import PublicBuilding
 from .world_info import ProfileWorld, WorldError, parse_world
 
 PROFILE_VERSION = 1
@@ -44,6 +45,9 @@ DISTRICT_TYPES = (
     "administrative",
 )
 DISTRICT_WEALTH = ("poor", "moderate", "wealthy")
+PUBLIC_BUILDING_TYPES = ("temple", "tavern", "inn", "market", "guardhouse", "administrative")
+# What the schema accepts as the URL of a plan: https, watabou's Dwellings or One Page Dungeon
+PLAN_URL = re.compile(r"https://watabou\.github\.io/(dwellings|one-page-dungeon)/\?[^#\s<>\"]*")
 
 
 class ProfileError(ValueError):
@@ -71,6 +75,8 @@ class ProfileDistrict:
     # Count of each building type inside the district (absent types are 0). Empty when the
     # profile does not carry the per-district counts (older profiles).
     buildings: Mapping[str, int] = field(default_factory=dict)
+    # The public buildings of the district (optional ``publicBuildings``); empty for older profiles
+    public_buildings: tuple[PublicBuilding, ...] = ()
 
     def count(self, building: str) -> int:
         """Number of buildings of a type inside the district."""
@@ -167,6 +173,33 @@ def _choice(value: Any, path: str, options: tuple[str, ...]) -> str:
     return value
 
 
+def _public_buildings(value: Any, where: str) -> tuple[PublicBuilding, ...]:
+    if not isinstance(value, list):
+        raise ProfileError(f"{where}: must be a list")
+    if not value:
+        raise ProfileError(f"{where}: must not be empty (leave it out)")
+    keys = ("index", "type", "plan")
+    found = []
+    for i, item in enumerate(value):
+        here = f"{where}[{i}]"
+        raw = _object(item, here, keys)
+        _no_extra(raw, here, keys)
+        plan = raw["plan"]
+        if plan is not None and not (isinstance(plan, str) and PLAN_URL.fullmatch(plan)):
+            raise ProfileError(
+                f"{here}.plan: must be null or a https://watabou.github.io/dwellings/ or "
+                "one-page-dungeon/ URL (no fragment, spaces, quotes or angle brackets)"
+            )
+        found.append(
+            PublicBuilding(
+                index=_integer(raw["index"], f"{here}.index", 0),
+                type=_choice(raw["type"], f"{here}.type", PUBLIC_BUILDING_TYPES),
+                plan=plan,
+            )
+        )
+    return tuple(found)
+
+
 def _source(value: Any) -> ProfileSource:
     keys = ("url", "generator", "version")
     raw = _object(value, "source", keys)
@@ -214,7 +247,7 @@ def parse_city_profile(data: Any) -> CityProfile:
     if not isinstance(raw_districts, list):
         raise ProfileError("districts: must be a list")
     required = ("id", "name", "type", "wealth", "population")
-    keys = (*required, "buildings")
+    keys = (*required, "buildings", "publicBuildings")
     districts = []
     for i, item in enumerate(raw_districts):
         where = f"districts[{i}]"
@@ -231,6 +264,11 @@ def parse_city_profile(data: Any) -> CityProfile:
                 wealth=_choice(raw["wealth"], f"{where}.wealth", DISTRICT_WEALTH),
                 population=_integer(raw["population"], f"{where}.population", 0),
                 buildings=counts,
+                public_buildings=(
+                    _public_buildings(raw["publicBuildings"], f"{where}.publicBuildings")
+                    if "publicBuildings" in raw
+                    else ()
+                ),
             )
         )
 

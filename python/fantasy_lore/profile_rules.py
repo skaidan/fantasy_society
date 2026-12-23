@@ -105,6 +105,7 @@ def districts_from_profile(profile: CityProfile) -> list[District]:
                 type=d.type,
                 inhabitants=d.population,
                 buildings=dict(d.buildings),
+                public_buildings=list(d.public_buildings),
             )
         )
     return result

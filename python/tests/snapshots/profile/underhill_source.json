@@ -392,7 +392,9 @@
         "en": "A rider once paid for a month's feed with a sealed box and never came back; the owners have never opened it.",
         "es": "Un jinete pagó una vez un mes de pienso con una caja sellada y no volvió; los dueños nunca la han abierto."
       },
-      "district": 4
+      "district": 4,
+      "building": 1417,
+      "plan": "https://watabou.github.io/dwellings/?seed=136299276&tags=large,basement&floors=3&rooms=tavern&plan=FFFF3&w=6&h=3"
     },
     {
       "kind": "Shrine",
@@ -409,7 +411,9 @@
         "en": "It is said to mark the spot where a stranger once sat down to rest and was never seen to rise, though no one agrees on which direction he came from.",
         "es": "Se dice que marca el lugar donde un desconocido se sentó una vez a descansar y no se le vio levantarse, aunque nadie se pone de acuerdo sobre de dónde vino."
       },
-      "district": 0
+      "district": 0,
+      "building": 133,
+      "plan": "https://watabou.github.io/one-page-dungeon/?seed=2060059374&tags=small,temple,compact,single-level"
     }
   ],
   "society": {

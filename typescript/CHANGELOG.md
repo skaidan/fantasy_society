@@ -4,6 +4,7 @@
 
 Added:
 
+- `publicBuildings` in the profile (`CityProfilePublicBuilding`): for each district, its public buildings as `{ index, type, plan }` (the plan URL that `fantasy-city plans` writes, null for a market), built by `planContext` and `recipeOf` (`plans/sidecar.ts`), which the sidecar now uses too. Optional in `city-profile.schema.json` (old profiles still validate; `profileVersion` stays 1); with a `source.url` the URLs use its seed text. The three committed profiles are regenerated (they only gain the list).
 - `fantasy-city plans <map> [--profile P | --seed N] [--only-public] [--building N ...] [--output FILE]` and `plansFromJson`, `serializePlans`, `mapSeedOf`, `PUBLIC_BUILDING_TYPES` (`plans/sidecar.ts`): the sidecar `<city>.plans.json` (`planFormat: 1`) with a recipe (tool, seed, tags, floors, footprint bit map, URL, `toolVersion: null`) for each public building and any index asked for; types with no tool are listed with `plan: null` and a reason. Offline: nothing is fetched. JSON Schema `data/city_profiles/city-plans.schema.json` (also exported as `fantasy-society/city-plans.schema.json`) and the example `data/city_profiles/moonlight.plans.json`.
 
 Changed:

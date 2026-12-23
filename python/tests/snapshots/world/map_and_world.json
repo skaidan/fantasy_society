@@ -463,7 +463,9 @@
         "en": "A rider once paid for a month's feed with a sealed box and never came back; the owners have never opened it.",
         "es": "Un jinete pagó una vez un mes de pienso con una caja sellada y no volvió; los dueños nunca la han abierto."
       },
-      "district": 0
+      "district": 0,
+      "building": 26,
+      "plan": "https://watabou.github.io/dwellings/?seed=1514310183&tags=large,basement&floors=3&rooms=tavern&plan=FFE783&w=8&h=3"
     },
     {
       "kind": "Altars",
@@ -480,7 +482,9 @@
         "en": "Once a year, the people nearby gather here to share a meal, and the first mouthful is always set aside for whoever is absent. Its keepers follow Romian Beliefs, which honours Lepidus, The Teal Antelope.",
         "es": "Una vez al año la gente de los alrededores se reúne aquí para compartir una comida, y el primer bocado se aparta siempre para quien falta. Sus guardianes siguen Romian Beliefs, que venera a Lepidus, The Teal Antelope."
       },
-      "district": 12
+      "district": 12,
+      "building": 3567,
+      "plan": "https://watabou.github.io/one-page-dungeon/?seed=1340255064&tags=small,temple,compact,single-level"
     }
   ],
   "society": {

@@ -120,18 +120,21 @@ NOTABLE PLACES
     - The Hungry Kettle (Tavern, in Military Ward)
       The tavern keeper rings a cracked bell once for every stranger who walks in.
       Every first evening of the year a pot is left outside the door for whoever has walked the farthest, and the pot has never come back empty.
+      Plan: https://watabou.github.io/dwellings/?seed=2109752265&tags=medium,basement&floors=2&rooms=tavern&plan=FB7E01&w=6&h=4
     - The Hidden Moth (Mage Shop, in Military Ward)
       Shelves of bottled lightning, each in a jar with a cork stopper, hum faintly in a row.
       A bell in the attic is said to ring only for lies told to the house itself, and it has not rung in years, which worries everyone.
     - The Last Heron (Grand Inns, in Dragonsoul Shade)
       The roof is covered in moss so thick that sparrows nest in it, and their chatter is part of every morning.
       A lantern sometimes moves along the corridor at night with nobody holding it, and guests are told not to bar their doors against it.
+      Plan: https://watabou.github.io/dwellings/?seed=63772976&tags=large,basement&floors=3&rooms=tavern&plan=FFFFFF&w=6&h=4
     - The Ringing Ember (Blacksmiths, in Dragonsoul Shade)
       A fine layer of iron dust coats everything, and every visitor leaves with a faint rust-coloured outline of their hand on the doorpost.
       An order for a thousand nails was placed by a stranger who paid in advance and never came back; the nails are stacked in the loft, counted and recounted.
     - Cathedral of the Forgotten Stone (Grand Cathedral, in Dragonsoul Shade)
       The door handle is a ring in the shape of a snake biting its own tail, and it is cold even in summer.
       In a dry year the faithful prayed for a week without rest, and the first drops fell in the very hour the youngest of them fell asleep.
+      Plan: https://watabou.github.io/one-page-dungeon/?seed=1866345992&tags=small,temple,compact,single-level
 
 PEOPLE
 ------------------------------------------------------------------------------------------

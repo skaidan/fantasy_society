@@ -15,6 +15,7 @@ from ..hooks import generate_hooks, generate_society_hooks, with_rumours
 from ..i18n import Language, LocalizedText, entry_text, lower_first, translate
 from ..map_lore import map_paragraph
 from ..map_places import keep_households_at_home, place_in_districts
+from ..map_plans import place_buildings
 from ..models import Entry, Settlement, SettlementType
 from ..names import generate_name
 from ..places import HEADING, choose_places, districts_with_places, place_paragraphs
@@ -109,6 +110,8 @@ class SettlementGenerator(ABC):
             frozenset(h.key for h in self.settlement.hooks),
         )
         keep_households_at_home(self.settlement)
+        # With the public buildings of each district, each place gets its building and plan
+        place_buildings(self.settlement)
         # Factions and relations only read the people: step 1 stays as it was
         add_factions(self.settlement)
         # The rumours about the society come last: they read the final people and factions

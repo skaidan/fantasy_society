@@ -9,7 +9,7 @@
 import { City } from '../models/City';
 import { CityJsonParser } from '../parsers/CityJsonParser';
 import { BuildingClassifier } from '../services/BuildingClassifier';
-import type { BuildingType } from '../types/city-config.types';
+import type { Building, BuildingType } from '../types/city-config.types';
 import { parseWatabouUrl } from '../watabou/url';
 import { cellSizeFromAreas, polygonArea, type PlanPoint } from './footprint';
 import { buildingId } from './identity';
@@ -97,6 +97,71 @@ function round(value: number): number {
   return Math.round(value * 1e6) / 1e6;
 }
 
+/** What the recipes of one map share: the seed text of the identities and the cell size. */
+export interface PlanContext {
+  mapSeed: string;
+  /** Rounded, so the recipes can be rebuilt from the file; undefined when no building has an area. */
+  cellSize: number | undefined;
+}
+
+/** The shared context of the classified `buildings` of a map. */
+export function planContext(
+  buildings: readonly Building[],
+  seed: number,
+  sourceUrl?: string
+): PlanContext {
+  const mapSeed = mapSeedOf(seed, sourceUrl);
+  // the rounded size is the one recorded, so the recipes can be rebuilt from the file
+  const exact = cellSizeFromAreas(buildings.map((b) => polygonArea(b.coordinates as PlanPoint[])));
+  return { mapSeed, cellSize: exact === undefined ? undefined : round(exact) };
+}
+
+/** The recipe of the building at `index`. The one place that builds it: sidecar and profile agree. */
+export function recipeOf(building: Building, index: number, context: PlanContext): PlansRecipe {
+  const { mapSeed, cellSize } = context;
+  const id = buildingId(mapSeed, index);
+  const plan = buildingPlan({
+    type: building.type,
+    mapSeed,
+    index,
+    polygon: building.coordinates as PlanPoint[],
+    cellSize,
+    poor: building.condition === 'poor',
+  });
+  if (plan.tool === null) {
+    return { index, id, type: building.type, tool: null, reason: plan.reason, plan: null };
+  }
+  if (plan.tool === 'one-page-dungeon') {
+    return {
+      index,
+      id,
+      type: building.type,
+      tool: plan.tool,
+      seed: plan.recipe.seed,
+      tags: [...(plan.recipe.tags ?? [])],
+      url: plan.url,
+      toolVersion: null,
+    };
+  }
+  const { recipe } = plan;
+  const entry: PlansRecipe = {
+    index,
+    id,
+    type: building.type,
+    tool: plan.tool,
+    seed: recipe.seed,
+    tags: [...(recipe.tags ?? [])],
+    floors: recipe.floors,
+  };
+  if (recipe.rooms) entry.rooms = recipe.rooms;
+  entry.plan = recipe.footprint?.plan ?? null;
+  entry.w = recipe.footprint?.w ?? null;
+  entry.h = recipe.footprint?.h ?? null;
+  entry.url = plan.url;
+  entry.toolVersion = null;
+  return entry;
+}
+
 /** Build the sidecar of the map `text` (a watabou export). Throws ParsingError for a bad map. */
 export function plansFromJson(text: string, options: PlansOptions): PlansSidecar {
   const extra = options.buildings ?? [];
@@ -112,55 +177,13 @@ export function plansFromJson(text: string, options: PlansOptions): PlansSidecar
       );
     }
   }
-  const mapSeed = mapSeedOf(options.seed, options.sourceUrl);
-  // the rounded size is the one recorded, so the recipes can be rebuilt from the file
-  const exact = cellSizeFromAreas(buildings.map((b) => polygonArea(b.coordinates as PlanPoint[])));
-  const cellSize = exact === undefined ? undefined : round(exact);
+  const context = planContext(buildings, options.seed, options.sourceUrl);
+  const { mapSeed, cellSize } = context;
   const wanted = new Set(extra);
   const recipes: PlansRecipe[] = [];
   buildings.forEach((building, index) => {
     if (!PUBLIC_BUILDING_TYPES.includes(building.type) && !wanted.has(index)) return;
-    const id = buildingId(mapSeed, index);
-    const plan = buildingPlan({
-      type: building.type,
-      mapSeed,
-      index,
-      polygon: building.coordinates as PlanPoint[],
-      cellSize,
-      poor: building.condition === 'poor',
-    });
-    if (plan.tool === null) {
-      recipes.push({ index, id, type: building.type, tool: null, reason: plan.reason, plan: null });
-    } else if (plan.tool === 'one-page-dungeon') {
-      recipes.push({
-        index,
-        id,
-        type: building.type,
-        tool: plan.tool,
-        seed: plan.recipe.seed,
-        tags: [...(plan.recipe.tags ?? [])],
-        url: plan.url,
-        toolVersion: null,
-      });
-    } else {
-      const { recipe } = plan;
-      const entry: PlansRecipe = {
-        index,
-        id,
-        type: building.type,
-        tool: plan.tool,
-        seed: recipe.seed,
-        tags: [...(recipe.tags ?? [])],
-        floors: recipe.floors,
-      };
-      if (recipe.rooms) entry.rooms = recipe.rooms;
-      entry.plan = recipe.footprint?.plan ?? null;
-      entry.w = recipe.footprint?.w ?? null;
-      entry.h = recipe.footprint?.h ?? null;
-      entry.url = plan.url;
-      entry.toolVersion = null;
-      recipes.push(entry);
-    }
+    recipes.push(recipeOf(building, index, context));
   });
   const metadata = city.getMetadata() as { generator?: unknown; version?: unknown } | null;
   return {

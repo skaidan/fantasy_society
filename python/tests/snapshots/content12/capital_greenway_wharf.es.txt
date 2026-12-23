@@ -125,18 +125,22 @@ LUGARES DESTACADOS
     - El Lomo Fiel (Librería, en Old City)
       Un gran globo terráqueo ocupa el centro, tan gastado en el ecuador que se han repintado dos veces los océanos.
       Se dice que una persona erudita que vino por una tarde se quedó veinte años, y aún se le da las gracias en el prefacio de cada libro nuevo.
+      Plano: https://watabou.github.io/dwellings/?seed=2008792361&tags=medium,generic&floors=2&plan=FFFF7F0&w=5&h=5
     - La Página Seca (Escriba, en Old City)
       El olor a engrudo y a papel tibio es tan hogareño que la gente pide una pluma antes de saber a quién escribir.
       Quien escribía retuvo tres días una carta dictada con furia y luego preguntó si aún quería enviarla.
+      Plano: https://watabou.github.io/dwellings/?seed=902231061&tags=medium,generic&floors=2&plan=FFF7C0&w=6&h=4
     - La Mula Polvorienta (Establos, en Silkgate)
       Una cabra desaliñada deambula por el patio y calma a los caballos nerviosos, y se la trata con el mayor respeto.
       Se dice que una herradura hallada en el patio trae suerte, y una hallada en el pajar, un caballo.
+      Plano: https://watabou.github.io/dwellings/?seed=918662904&tags=large,basement&floors=3&rooms=tavern&plan=FFFFFFF970E0010&w=10&h=6
     - La Brújula Azul (Alquimista, en Silkgate)
       Un sombrero alto cuelga de un gancho, y todo visitante siente ganas de probárselo y luego lo piensa mejor.
       La casa la fundó un estudiante que suspendió un examen en otro sitio y se propuso demostrar que los examinadores se equivocaban; los examinadores aún escriben cartas.
     - Catedral de la Lluvia Suave (Gran catedral, en Old City)
       En cada rincón hay una escoba, y quien vea polvo debe usarla.
       Una disputa sobre el orden de un himno se zanjó dejando que un gorrión eligiera el verso, y desde entonces el gorrión tiene un pequeño poste.
+      Plano: https://watabou.github.io/one-page-dungeon/?seed=1908619518&tags=small,temple,compact,single-level
 
 GENTE
 ------------------------------------------------------------------------------------------

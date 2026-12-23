@@ -126,12 +126,14 @@ NOTABLE PLACES
     - The Stubborn Mule (Stables, in Western Moonlight)
       A fresh scent of cut grass drifts from the loft, where the hay is stacked in neat blocks.
       A famous horse-thief is said to have broken in once, found the horses so well kept that he stayed a week to work, and left an apology.
+      Plan: https://watabou.github.io/dwellings/?seed=1440232250&tags=large,basement&floors=3&rooms=tavern&plan=FFFFFFF1&w=6&h=5
     - The Silver Prism (Mage Shop, in Military Ward)
       Small flashes of coloured light flicker behind the shutters at night, always in the same order.
       A wizard of some renown once bought the building to be near the weather it required, and left it, as promised, in better condition.
     - Cathedral of the Gentle Harvest (Grand Cathedral, in Dragonsoul Shade)
       An old woodcut of the patron's life is pinned up, and the corners of it are blackened by the thumbs of countless readers.
       A rumour says that a sealed jar under the floor holds the confessions of everyone who ever came here, and that it hums on the night of the new moon.
+      Plan: https://watabou.github.io/one-page-dungeon/?seed=1866345992&tags=small,temple,compact,single-level
 
 PEOPLE
 ------------------------------------------------------------------------------------------
