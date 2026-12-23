@@ -1,0 +1,493 @@
+==========================================================================================
+                                  SETTLEMENT: Moonlight
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CAPITAL
+  Seed:                15007
+  Content:             16
+  Location:            Delta
+  Size:                Huge
+  Age:                 Established
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Political Center - Seat of power
+  Visitor Flow:        Extreme - International pilgrimage
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Mixed
+  Population:          Extremely High - Dense urban core
+  Leadership:          Royal Republic
+  Law Enforcement:     Overwhelming military presence
+  Attitude:            Cold
+  Crime Rate:          Moderate
+  Wealth:              Fabulously Rich
+
+REGIONAL INFLUENCE
+------------------------------------------------------------------------------------------
+  Regions Governed:    6
+
+DISTRICTS
+------------------------------------------------------------------------------------------
+    - Dragonsoul Shade: Large
+    - Military Ward: Small, Rich
+    - Fargate: Medium
+    - Cherry Road: Medium
+    - Forest Mile: Medium, Poor
+    - Western Moonlight: Medium
+    - Frosthill Quarter: Small, Poor
+    - Southern Slums: Medium, Poor
+
+MAP
+------------------------------------------------------------------------------------------
+    Walls: yes
+    River: yes
+    Open water: no
+    Noble estates: 14
+    Merchant houses: 13
+    Craftsman workshops: 77
+    Common houses: 502
+    Temples: 1
+    Taverns: 2
+    Inns: 4
+    Markets: 5
+    Guardhouses: 3
+    Administrative buildings: 1
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (22):
+    - Armor Smith (in Southern Slums)
+    - Baker (in Fargate)
+    - Bank (in Dragonsoul Shade)
+    - Blacksmith (in Dragonsoul Shade)
+    - Butcher (in Dragonsoul Shade)
+    - Carpenter (in Southern Slums)
+    - Herbalist (in Forest Mile)
+    - Inn (in Forest Mile)
+    - Jeweler (in Military Ward)
+    - Leatherworker (in Southern Slums)
+    - Library (in Fargate)
+    - Mason (in Frosthill Quarter)
+    - Potter (in Fargate)
+    - Scribe (in Fargate)
+    - Stables (in Western Moonlight)
+    - Tailor (in Forest Mile)
+    - Tavern (in Cherry Road)
+    - Tinker (in Southern Slums)
+    - Weaver (in Military Ward)
+    - Alchemist (in Dragonsoul Shade)
+    - Mage Shop (in Military Ward)
+    - Artificer (in Fargate)
+
+  Services (11):
+    - Grand Inns (in Forest Mile)
+    - Stables (in Forest Mile)
+    - Master Healers (in Southern Slums)
+    - Banking Houses (in Western Moonlight)
+    - Blacksmiths (in Cherry Road)
+    - Guard Companies (in Dragonsoul Shade)
+    - Information Network
+    - Caravan Master (in Cherry Road)
+    - Mages Guild (in Cherry Road)
+    - Thieves Den (in Southern Slums)
+    - Scholars
+
+  Worship Places (1):
+    - Grand Cathedral (in Dragonsoul Shade)
+
+  Landmarks (8):
+    - Gates
+    - Central Temple
+    - Theater
+    - Museum
+    - Monument District
+    - Grand Palace
+    - Academy
+    - Harbor Complex
+
+  Government Buildings (1):
+    - Royal Palace
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Two Horseshoes (Blacksmith, in Dragonsoul Shade)
+      A bucket of rusty nails stands by the entrance, and anyone may take one for luck.
+      A queue of strangers once stretched down the lane for a day because the smith had mended a famous cooking pot; the pot is on display with a ribbon.
+    - The White Thistle (Herbalist, in Forest Mile)
+      A row of cups with cracked rims waits by the door, and no one is allowed to drink from the same one twice.
+      It is said that the keeper can set a bone with a look, and that the patient feels it knit before a hand is laid on.
+    - The Patient Thread (Jeweler, in Military Ward)
+      Shavings, sawdust and clippings drift across the floor, and the maker steps through them as through leaves.
+      A piece made here was once stolen and returned within a day, since the thief could not bear the flaws that only they could see.
+    - The Stubborn Mule (Stables, in Western Moonlight)
+      A fresh scent of cut grass drifts from the loft, where the hay is stacked in neat blocks.
+      A famous horse-thief is said to have broken in once, found the horses so well kept that he stayed a week to work, and left an apology.
+    - The Silver Prism (Mage Shop, in Military Ward)
+      Small flashes of coloured light flicker behind the shutters at night, always in the same order.
+      A wizard of some renown once bought the building to be near the weather it required, and left it, as promised, in better condition.
+    - Cathedral of the Gentle Harvest (Grand Cathedral, in Dragonsoul Shade)
+      An old woodcut of the patron's life is pinned up, and the corners of it are blackened by the thumbs of countless readers.
+      A rumour says that a sealed jar under the floor holds the confessions of everyone who ever came here, and that it hums on the night of the new moon.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Stellan Bolverin, first magistrate (man, 52 years): rules
+      Fargate
+      never dyes anything and wears the colours of the undyed wool; wants to see the quarrel over the water rights end
+    - Dalmar Cergate, army commander (man, 56 years): keeps order
+      Military Ward
+      knows the price of a good boot, a bad boot and a lost boot, to the copper; wants to dig a cellar that stays cool in the hottest week
+    - Nadrine Farravel, archbishop (woman, 50 years): leads worship
+      The Cathedral of the Gentle Harvest; Cherry Road
+      shares her food with the first hungry person of each day, and fasts if there is none; wants to bring a lapsed believer back, not with argument, but with welcome
+    - Randel Farravel, smith (man, 48 years): runs a place
+      The Two Horseshoes; Cherry Road
+      cannot resist a second helping and has a speech about it ready; wants to be known as the place where one always finds what one needs
+    - Banella Pruholt, herb gatherer (woman, 31 years): runs a place
+      The White Thistle; Dragonsoul Shade
+      whispers to the first snow, the first fruit and the first guest of each year; wants to cure a stubborn wound that three healers could not close
+    - Vorkia Berravel, goldsmith (woman, 27 years): runs a place
+      The Patient Thread; Dragonsoul Shade
+      opens the door before anyone has knocked; wants to stand up to a bully without being hurt
+    - Camrin Dravin, ostler (man, 54 years): runs a place
+      The Stubborn Mule; Military Ward
+      refuses to sell to anyone who is in a hurry; wants to open the shop on the first morning of a new season to a queue
+    - Velmar Kilgard, dealer in arcane reagents (man, 65 years): runs a place
+      The Silver Prism; Military Ward
+      walks round a stone on the road rather than step over it; wants to make a long journey in good company for once
+    - Aldren Velmoor, head of an old family (man, 67 years): informal leader
+      Fargate
+      is always found where the grass is tallest, as if hiding from a battle; wants to be known as somebody whose word is better than a contract
+    - Varisa Kasmont, master craftsman (woman, 51 years): informal leader
+      Forest Mile
+      wonders aloud what the animals are thinking and has ready answers; wants to keep a hedge so thick that no goat can get through it
+    - Jadrek Siltor, physician (man, 40 years): informal leader
+      Western Moonlight
+      wears a knot of grass round a finger, tied by the wise woman of the next valley; wants to help somebody to walk who was told he never would
+    - Yuvella Drerin, foreign trader (woman, 58 years): informal leader
+      Dragonsoul Shade
+      stacks coins, cups or pebbles into neat towers while talking; wants to close a deal over a cup of something warm and no more than a handshake
+    - Dervisa Danovik, trapper (woman, 46 years): informal leader
+      Fargate
+      keeps coins in seven different pockets and finds the right one by touch; wants to carve a set of chess pieces from bone
+    - Calder Gardorn, old beggar (man, 70 years): informal leader
+      Western Moonlight
+      never finishes a sentence if the second half would be unkind; wants to bow, for the first time, to somebody who deserves it
+    - Faren Valbrek, scion of an old house (man, 58 years): informal leader
+      Cherry Road
+      spends the hour after a feast washing the cups of other people; wants to be at a wedding where nothing goes wrong
+    - Tolmar Kilgate, disgraced priest (man, 64 years): informal leader
+      Southern Slums
+      plants a tree for every new name given in the shrine; wants to carry a blessing to the furthest farm and back before dark
+    - Stavira Hendrake, old huntsman (woman, 67 years): informal leader
+      Western Moonlight
+      carries a lark's feather as a charm against the morning; wants to become somebody who is not afraid of the dark
+    - Belaro Norkamp, fixer (man, 39 years): informal leader
+      Fargate
+      brings water to the plants before taking any for himself; wants to stand witness for somebody who is not believed
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Bolverin (merchant) - Fargate
+        Stellan Bolverin, 52: head of the family
+        quarrelled with the whole household and left with one bundle
+    - Cergate (noble) - Military Ward
+        Dalmar Cergate, 56: head of the family
+        Kovela Cergate, 57: sister
+    - Farravel (craft) - Cherry Road
+        Nadrine Farravel, 50: head of the family
+        Randel Farravel, 48: husband
+    - Pruholt (common) - Dragonsoul Shade
+        Banella Pruholt, 31: head of the family
+        Odilma Pruholt, 40: sister
+    - Berravel (craft) - Dragonsoul Shade
+        Vorkia Berravel, 27: head of the family
+        Derric Berravel, 51: father
+    - Dravin (common) - Military Ward
+        Camrin Dravin, 54: head of the family
+        Hevrella Dravin, 59: wife
+    - Kilgard (craft) - Military Ward
+        Velmar Kilgard, 65: head of the family
+        Valdra Kilgard, 56: sister
+    - Velmoor (merchant) - Fargate
+        Aldren Velmoor, 67: head of the family
+        Gerrin Velmoor, 18: son
+        Quenara Velmoor, 0: granddaughter
+    - Kasmont (craft) - Forest Mile
+        Varisa Kasmont, 51: head of the family
+        Karlek Kasmont, 57: husband
+        Lucan Kasmont, 23: son
+    - Siltor (craft) - Western Moonlight
+        Jadrek Siltor, 40: head of the family
+        Lorna Siltor, 39: wife
+        Casmero Siltor, 59: father
+        Selvard Siltor, 0: son
+    - Drerin (merchant) - Dragonsoul Shade
+        Yuvella Drerin, 58: head of the family
+        Nolsia Drerin, 18: daughter
+    - Danovik (common) - Fargate
+        Dervisa Danovik, 46: head of the family
+        Asmira Danovik, 74: mother
+    - Gardorn (poor) - Western Moonlight
+        Calder Gardorn, 70: head of the family
+        Oldrek Gardorn, 73: husband
+        Delvald Gardorn, 49: son
+        Lerrin Gardorn, 43: daughter
+    - Valbrek (noble) - Cherry Road
+        Faren Valbrek, 58: head of the family
+        Velissa Valbrek, 54: wife
+    - Kilgate (poor) - Southern Slums
+        Tolmar Kilgate, 64: head of the family
+        Jovena Kilgate, 64: wife
+        Bartol Kilgate, 42: son
+    - Hendrake (common) - Western Moonlight
+        Stavira Hendrake, 67: head of the family
+        Ibarr Hendrake, 67: husband
+        Gavrina Hendrake, 50: daughter
+        Quentar Hendrake, 38: son
+        Dunric Hendrake, 24: son
+    - Norkamp (poor) - Fargate
+        Belaro Norkamp, 39: head of the family
+        Fendor Norkamp, 67: father
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Reed and Rattle (circle of artists and musicians; influence 4 of 5): led by Vorkia Berravel
+      Aim: compose the hymn for the feast of the settlement's patron
+    - The Teamsters of the Grey Mule (fellowship of carters; influence 4 of 5): led by Camrin Dravin
+      Aim: settle each dispute inside the fellowship before it reaches the watch
+    - The Memory of the Crown (party of the old dynasty's loyalists; influence 3 of 5): led by Faren Valbrek
+      Aim: pay the pensions of the old soldiers whom the new regime has forgotten
+    - The Hands That Catch (circle of midwives and wise women; influence 3 of 5): led by Banella Pruholt
+      Members: Jadrek Siltor
+      Aim: collect small gifts from the rich houses to keep the poor births free
+    - The Old Key (company of merchants; influence 5 of 5): led by Stellan Bolverin
+      Aim: lend to the stallholders at the fair and take their goods as pledge
+    - The Steady Chisel (guild of craftsfolk; influence 3 of 5): led by Velmar Kilgard
+      Members: Varisa Kasmont, Randel Farravel, Jadrek Siltor
+      Aim: keep the guild's feast day from being moved to the lord's calendar
+    - The Guests of the Town (council of foreign residents; influence 2 of 5): led by Yuvella Drerin
+      Members: Dervisa Danovik, Varisa Kasmont
+      Aim: keep the young of the community out of brawls with the locals
+    - The Coffin and Cord Men (brotherhood of gravediggers; influence 2 of 5): led by Belaro Norkamp
+      Members: Tolmar Kilgate, Randel Farravel, Dervisa Danovik
+      Aim: keep the graves of the poor as sacred as those of the great
+    - The White Fist (popular movement; influence 2 of 5): led by Aldren Velmoor
+      Aim: take in the families who lost their homes in the last storm
+    - The Lamp on the Table (party of reformers; influence 1 of 5): led by Stavira Hendrake
+      Members: Tolmar Kilgate
+      Aim: win a voice in the council for the craft and farm families
+    - The Faithful Mirror (party of the court; influence 1 of 5): led by Nadrine Farravel
+      Aim: take over the collection of the realm's taxes in one province
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Alliance: The Coffin and Cord Men - The Memory of the Crown
+    - Alliance: The Hands That Catch - The Steady Chisel
+    - Debt: The Lamp on the Table > The White Fist
+    - Alliance: Aldren Velmoor - Faren Valbrek
+    - Debt: Tolmar Kilgate > The Steady Chisel
+    - Debt: Nadrine Farravel > Dervisa Danovik
+    - Rivalry: Dalmar Cergate - Yuvella Drerin
+    - Debt: Velmar Kilgard > Randel Farravel
+    - Debt: The Guests of the Town > The Memory of the Crown
+    - Old grudge: The Memory of the Crown - The Steady Chisel
+    - Loyalty: Jadrek Siltor > Camrin Dravin
+    - Debt: The Coffin and Cord Men > The Lamp on the Table
+    - Alliance: The Hands That Catch - The Teamsters of the Grey Mule
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Capital: Moonlight
+
+LOCATION: Delta
+AGE: Established
+GOVERNMENT: Royal Republic
+SIZE: Huge Imperial City
+SPECIALTY: Political Center - Seat of power
+REGIONAL INFLUENCE: Governs 6 regions
+
+This enormous capital serves as the administrative and cultural center of a vast realm. The city combines governance infrastructure with grand architecture and extensive commerce.
+
+GOVERNMENT BUILDINGS:
+Royal Palace
+
+MAJOR LANDMARKS:
+Gates, Central Temple, Theater, Museum, Monument District, Grand Palace, Academy, Harbor Complex
+
+The settlement stands within walls. One finds markets in most quarters, a few merchant houses and workshops along many streets. Beyond that, one finds three guardhouses, a single administrative building and quite a few noble estates.
+
+DISTRICTS:
+Dragonsoul Shade has a bit of everything, and nobody agrees what it is for; 515 people live there. The Two Horseshoes is here. Here as well is the Cathedral of the Gentle Harvest.
+
+Military Ward, home to 67 people, never runs short of ink, paper or wax. The district holds The Patient Thread. The same district holds The Silver Prism as well.
+
+Fargate is hard to describe in a word; it is home to 290 people.
+
+Cherry Road, home to 349 people, is where trades, homes and taverns share a wall.
+
+Forest Mile has a little of everything and not much money; it has 143 inhabitants. The White Thistle is found here.
+
+Western Moonlight, home to 308 people, has a crowd at every corner and a story behind every door. The Stubborn Mule stands here.
+
+Frosthill Quarter has a trade on every corner and a coin in no pocket; 60 people live there.
+
+Southern Slums, home to 267 people, counts its blessings on one hand.
+
+COMMUNITY:
+- Visitor Flow: Extreme - International pilgrimage
+- Demographics: Mixed
+- Population Density: Extremely High - Dense urban core
+- Law Enforcement: Overwhelming military presence
+- Crime Rate: Moderate
+- Wealth: Fabulously Rich
+- Attitude: Cold
+
+COMMERCE & SERVICES:
+Shops & Traders: Armor Smith, Baker, Bank, Blacksmith, Butcher, Carpenter, Herbalist, Inn, Jeweler, Leatherworker, Library, Mason, Potter, Scribe, Stables, Tailor, Tavern, Tinker, Weaver, Alchemist, Mage Shop, Artificer
+Services: Grand Inns, Stables, Master Healers, Banking Houses, Blacksmiths, Guard Companies, Information Network, Caravan Master, Mages Guild, Thieves Den, Scholars
+Worship Sites: Grand Cathedral
+
+NOTABLE PLACES:
+Not to be missed is The Two Horseshoes, a smithy. It is in Dragonsoul Shade. A bucket of rusty nails stands by the entrance, and anyone may take one for luck. A queue of strangers once stretched down the lane for a day because the smith had mended a famous cooking pot; the pot is on display with a ribbon.
+
+The White Thistle, an herbalist's shop, deserves a mention. Forest Mile is where it stands. A row of cups with cracked rims waits by the door, and no one is allowed to drink from the same one twice. It is said that the keeper can set a bone with a look, and that the patient feels it knit before a hand is laid on.
+
+Visitors will hear of The Patient Thread, a jeweler's workshop. Military Ward is where it is. Shavings, sawdust and clippings drift across the floor, and the maker steps through them as through leaves. A piece made here was once stolen and returned within a day, since the thief could not bear the flaws that only they could see.
+
+A stable is called The Stubborn Mule. It is to be found in Western Moonlight. A fresh scent of cut grass drifts from the loft, where the hay is stacked in neat blocks. A famous horse-thief is said to have broken in once, found the horses so well kept that he stayed a week to work, and left an apology.
+
+Among the places to know is The Silver Prism, a mage's shop. It is found in Military Ward. Small flashes of coloured light flicker behind the shutters at night, always in the same order. A wizard of some renown once bought the building to be near the weather it required, and left it, as promised, in better condition.
+
+Worshippers know the Cathedral of the Gentle Harvest. It stands in Dragonsoul Shade. An old woodcut of the patron's life is pinned up, and the corners of it are blackened by the thumbs of countless readers. A rumour says that a sealed jar under the floor holds the confessions of everyone who ever came here, and that it hums on the night of the new moon.
+
+PEOPLE:
+Among those who matter here is Stellan Bolverin, 52, who is the first magistrate of Moonlight. It is hard to miss that he never dyes anything and wears the colours of the undyed wool. He lives in hope of being able to see the quarrel over the water rights end. He belongs to the Bolverin family, merchants. He quarrelled with the whole household and left with one bundle. His home is in Fargate.
+
+At 56, Dalmar Cergate keeps the peace in Moonlight as an army commander. He wants to dig a cellar that stays cool in the hottest week. He shares a roof with his sister: the Cergate family, of noble stock. He is the sort who knows the price of a good boot, a bad boot and a lost boot, to the copper.
+
+Nadrine Farravel is an archbishop at the Cathedral of the Gentle Harvest, and leads the worship there. She is a woman in her early fifties. Her people, the Farravel family, are craftsfolk. At home in Cherry Road she has her husband. She has made up her mind to bring a lapsed believer back, not with argument, but with welcome. There is one thing to know: she shares her food with the first hungry person of each day, and fasts if there is none.
+
+Here lives Randel Farravel, 48, who is the smith of The Two Horseshoes. Those who meet him notice that he cannot resist a second helping and has a speech about it ready. He is the husband of Nadrine Farravel, who heads the Farravel family. He would give a great deal to be known as the place where one always finds what one needs.
+
+Banella Pruholt looks after The White Thistle as a herb gatherer. She has lived 31 years. She is determined to cure a stubborn wound that three healers could not close. One learns quickly that she whispers to the first snow, the first fruit and the first guest of each year. The Pruholt family, common folk, is her own, and she has her sister under her roof in Dragonsoul Shade.
+
+Vorkia Berravel is a young woman, and is in charge of The Patient Thread as a goldsmith. Everyone who deals with her learns that she opens the door before anyone has knocked. She is looking for a way to stand up to a bully without being hurt. She is the head of the Berravel family, craftsfolk, and has her father at home.
+
+It is worth asking after Camrin Dravin, a man in his mid-fifties, who spends his days at The Stubborn Mule as an ostler. He was born into the Dravin family, common folk, and lives in Military Ward with his wife. Sooner or later, he intends to open the shop on the first morning of a new season to a queue. He refuses to sell to anyone who is in a hurry.
+
+Velmar Kilgard, 65, works as a dealer in arcane reagents at The Silver Prism. He comes of the Kilgard family, craftsfolk, and shares his table with his sister. The first thing you notice is that he walks round a stone on the road rather than step over it. He dreams of the day he can make a long journey in good company for once.
+
+Aldren Velmoor, an elderly man, holds no office in Moonlight, though as a head of an old family he is often asked for advice. People say that he is always found where the grass is tallest, as if hiding from a battle. He is one of the Velmoor family, merchants. He lives in Fargate with an 18-year-old son and a granddaughter. He hopes to be known as somebody whose word is better than a contract.
+
+Varisa Kasmont has seen 51 winters, and has no official say in Moonlight, but as a master craftsman her word carries. She is, above all, someone who wonders aloud what the animals are thinking and has ready answers. She would like nothing better than to keep a hedge so thick that no goat can get through it. She leads the Kasmont family, craftsfolk, and lives with her husband and a 23-year-old son.
+
+Jadrek Siltor, aged 40, holds no title in Moonlight, but as a physician is the one people listen to. He means to help somebody to walk who was told he never would. He keeps his home in Western Moonlight with his wife, his father and a newborn son. The Siltor family are craftsfolk. He is someone who wears a knot of grass round a finger, tied by the wise woman of the next valley.
+
+Yuvella Drerin (58) has no office in Moonlight, yet as a foreign trader is the one people turn to. She comes from the Drerin family, merchants, and shares a home with an 18-year-old daughter. More than anything, she wants to close a deal over a cup of something warm and no more than a handshake. It is said of her that she stacks coins, cups or pebbles into neat towers while talking.
+
+Dervisa Danovik wears no title in Moonlight, yet as a trapper speaks for many, and is 46 years old. Nobody doubts that she keeps coins in seven different pockets and finds the right one by touch. She lives in Fargate with her mother, as part of the Danovik family, common folk. What she wants most is to carve a set of chess pieces from bone.
+
+Among those who matter here is Calder Gardorn, 70, who holds no rank in Moonlight, but as an old beggar is heeded all the same. He longs to bow, for the first time, to somebody who deserves it. It is hard to miss that he never finishes a sentence if the second half would be unkind. He shares a roof with his husband and two children: the Gardorn family, people of little means.
+
+At 58, Faren Valbrek holds no office in Moonlight, though as a scion of an old house he is often asked for advice. He is the sort who spends the hour after a feast washing the cups of other people. He lives in hope of being able to be at a wedding where nothing goes wrong. His people, the Valbrek family, are of noble stock. At home in Cherry Road he has his wife.
+
+Tolmar Kilgate has no official say in Moonlight, but as a disgraced priest his word carries. He is a man in his mid-sixties. He belongs to the Kilgate family, people of little means, and keeps a household with his wife and a 42-year-old son. He wants to carry a blessing to the furthest farm and back before dark. There is one thing to know: he plants a tree for every new name given in the shrine.
+
+Here lives Stavira Hendrake, 67, who holds no title in Moonlight, but as an old huntsman is the one people listen to. The Hendrake family, common folk, is her own, and she has her husband and three children under her roof in Western Moonlight. Those who meet her notice that she carries a lark's feather as a charm against the morning. She has made up her mind to become somebody who is not afraid of the dark.
+
+Belaro Norkamp has no office in Moonlight, yet as a fixer is the one people turn to. He has lived 39 years. One learns quickly that he brings water to the plants before taking any for himself. He is the head of the Norkamp family, people of little means, and has his father at home. He would give a great deal to stand witness for somebody who is not believed.
+
+FACTIONS:
+Vorkia Berravel, a goldsmith, is the head of The Reed and Rattle, a circle of artists and musicians. Little is decided here without hearing it. It makes no secret of wanting to compose the hymn for the feast of the settlement's patron.
+
+The Teamsters of the Grey Mule is a fellowship of carters. At its head is Camrin Dravin, an ostler. In the open, it is trying to settle each dispute inside the fellowship before it reaches the watch. It is one of the strongest voices in the settlement. The Hands That Catch and The Teamsters of the Grey Mule keep a joint chest to pay for a feast that both claim as their own.
+
+Faren Valbrek, a scion of an old house, leads The Memory of the Crown, a party of the old dynasty's loyalists. It has its share of a say here. Its stated purpose is to pay the pensions of the old soldiers whom the new regime has forgotten. The Coffin and Cord Men and The Memory of the Crown divide the settlement between them and call it order. The Guests of the Town borrowed the banner of The Memory of the Crown for a procession, and the cloth was lost. The Memory of the Crown and The Steady Chisel trace themselves to one founder, and each says the other betrayed that founder's wishes.
+
+The Hands That Catch, a circle of midwives and wise women, takes its lead from Banella Pruholt, a herb gatherer. Its people are working to collect small gifts from the rich houses to keep the poor births free. Anyone who wants to be heard here takes its opinion into account. Jadrek Siltor is among its members. The Hands That Catch and The Steady Chisel have an understanding that neither will recruit from the other's ranks.
+
+The Old Key is a company of merchants run by Stellan Bolverin, a first magistrate. Others here bend to it, or look for ways around its power. For now it is working to lend to the stallholders at the fair and take their goods as pledge.
+
+The Steady Chisel is a guild of craftsfolk, and its leader is Velmar Kilgard, a dealer in arcane reagents. Its opinion is asked for more often than it is ignored. It wants to keep the guild's feast day from being moved to the lord's calendar. Its members include Varisa Kasmont, Randel Farravel and Jadrek Siltor. Tolmar Kilgate owes a favour to The Steady Chisel from a bad winter.
+
+The Guests of the Town is a council of foreign residents, led by Yuvella Drerin, a foreign trader. It has little weight, though some listen to it. It counts Dervisa Danovik and Varisa Kasmont among its members. What it wants is to keep the young of the community out of brawls with the locals.
+
+The Coffin and Cord Men is a brotherhood of gravediggers. Its head is Belaro Norkamp, a fixer. These days it is busy trying to keep the graves of the poor as sacred as those of the great. Among its people are Tolmar Kilgate, Randel Farravel and Dervisa Danovik. Some listen when it speaks, though most do not. The Lamp on the Table paid the costs of the last trial of The Coffin and Cord Men, and the account is still not settled.
+
+The White Fist, a popular movement, is headed by Aldren Velmoor, a head of an old family. Its aim is to take in the families who lost their homes in the last storm. It is heard now and then, and seldom obeyed. The White Fist covered the funeral costs of those The Lamp on the Table lost in a bad year and has not yet asked for repayment.
+
+The Lamp on the Table answers to Stavira Hendrake, an old huntsman. It is a party of reformers. Few outside its own walls give it a thought. Its declared aim is to win a voice in the council for the craft and farm families. Tolmar Kilgate is one of its people.
+
+Nadrine Farravel, an archbishop, speaks for The Faithful Mirror, a party of the court. It intends to take over the collection of the realm's taxes in one province. It barely makes itself felt here.
+
+Some ties between neighbours are common knowledge. Aldren Velmoor and Faren Valbrek have stalls side by side at the fair, and each minds the other's when one is called away. Nadrine Farravel owes Dervisa Danovik a large sum from a venture that went wrong, and both pretend it is small. Dalmar Cergate and Yuvella Drerin have not spoken since an argument over whose turn it was to tend the festival lamp. Randel Farravel cared for the mother of Velmar Kilgard through the final winter of that life, and Velmar Kilgard says no payment could be enough. Jadrek Siltor carries out Camrin Dravin's orders before they are fully given.
+
+RUMOURS:
+1. A saddle left at The Stubborn Mule for mending has been claimed by three people on the same day, each with a different story.
+2. It is said that a monument to a battle names a general who never fought in it, and that the real hero's family has begun to ask for the name to be changed.
+3. Visitors to the Cathedral of the Gentle Harvest have begun to leave their shoes at the door, and somebody has begun to take the best pairs.
+4. Faren Valbrek is always the first to arrive at a funeral and the last to leave, and the families expect it.
+5. Banella Pruholt counts coins at night behind a shuttered window, and always ends one coin short.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The saddle hides a pocket sewn into the lining, with a letter that all three want. The first claimant is the sender, the second a rival, the third a thief. The rightful claimant is a messenger who fell ill and has not come. Deliver the saddle to the right person.
+2. The general's family paid for the monument and for the lie, and the real hero died unrecorded. The truth is documented in a letter held by a retired officer. If it is published, the general's family will be disgraced and the real hero honoured, but a feud will start.
+3. The thief is a boy who sells them to buy bread, and the boy's mother is ill. The boy is not hardened. A kind soul who caught the thief could find some work for the boy, but the congregation wants an example made.
+4. It is a habit of respect that has become a kind of power: every family owes Faren Valbrek a quiet thank-you. Faren Valbrek has plans that nobody knows of and is gathering the thanks as other people gather coins. The day it is called in will be a surprise.
+5. The missing coin is the interest due to Stellan Bolverin, one coin a week, which Banella Pruholt has never missed. Stellan Bolverin vouched for Banella Pruholt when she arrived with nothing, and mentions it now and then. Anybody who leaves a coin on the sill one night will find it gone, and Stellan Bolverin will know that somebody knows.
+
+SECRETS:
+- Stellan Bolverin (first magistrate): Knows precisely which of two friends loves the other and says nothing, to keep both.
+- Dalmar Cergate (army commander): Cast the deciding vote in an election and has never said which way, as both sides think it was theirs.
+- Nadrine Farravel (archbishop): Believes in a different god from the one on the altar, and is not alone in it.
+- Randel Farravel (smith): Sells a "lucky" item from the same box at triple the price, and has done for years.
+- Banella Pruholt (herb gatherer): Has a rare condition that means she feels none of the pain of others, and fakes it.
+- Vorkia Berravel (goldsmith): Sits on a committee that exists only on paper, and draws a stipend for it.
+- Camrin Dravin (ostler): Has an agreement with the local guards: a free meal for a blind eye.
+- Velmar Kilgard (dealer in arcane reagents): Has a hidden hand in the trade who does the real work and is paid in goods, not coin.
+- Aldren Velmoor (head of an old family): Invents a different lover for every wedding he attends, to avoid being matched up.
+- Varisa Kasmont (master craftsman): Wears a false moustache whenever she goes to a certain street.
+- Jadrek Siltor (physician): Takes something small from every house he visits.
+- Yuvella Drerin (foreign trader): Sells goods that were looted from a wreck and says they came from a shipment held up by bad weather.
+- Dervisa Danovik (trapper): Is secretly addicted to a bitter herb that makes the heart race.
+- Calder Gardorn (old beggar): Lets a hated rival take an inheritance for granted, to keep the rival working.
+- Faren Valbrek (scion of an old house): Refuses to let the portrait painter show a certain scar, and has grown to hate every portrait.
+- Tolmar Kilgate (disgraced priest): Has a sacred oath that prevents him from speaking about a crime that was confessed.
+- Stavira Hendrake (old huntsman): Laughs at the same old stories that a dead friend used to tell, and tells them wrong on purpose.
+- Belaro Norkamp (fixer): Gambles with a pair of dice that were a gift from a thief, and has never dared to check them.
+
+FACTIONS AT WORK:
+- The Reed and Rattle: works by writing songs about the lords and the poor alike. Influence 4 of 5.
+- The Brothers of the Empty Hand (hidden: a brotherhood of beggars), led by Calder Gardorn. It wants to open a small stall where the lame can sell cheap trinkets. It works by sharing out a stew made from leftovers begged at kitchens. Influence 4 of 5.
+- The Teamsters of the Grey Mule: works by voting by a show of hands on every hard matter. Influence 4 of 5.
+- The Memory of the Crown: works by teaching the toasts of the cause in the form of harmless drinking songs. Influence 3 of 5.
+- The Hands That Catch: works by meeting every new moon at the oldest member's kitchen table. Influence 3 of 5.
+- The Old Key: works by holding its stock back to make a shortage out of nothing. Influence 5 of 5.
+- The Steady Chisel: works by buying up the debts of the workshops that refuse to join. Influence 3 of 5.
+- The Guests of the Town: works by writing to the homeland by every caravan that leaves. Influence 2 of 5.
+- The Coffin and Cord Men: works by keeping a list of graves that have not been visited in years. Influence 2 of 5.
+- The White Fist: works by walking out of the workshops all on the same morning. Influence 2 of 5.
+- The Lamp on the Table: works by offering to help the council write the very laws it resists. Influence 1 of 5.
+- The Faithful Mirror: works by keeping the sovereign amused and well informed. Influence 1 of 5.
+
+SECRET RELATIONS:
+- Debt: The Guests of the Town must ask The Reed and Rattle for leave before spending more than ten silver pieces, until a loan is repaid.
+- Rivalry: The Brothers of the Empty Hand and The Faithful Mirror tell the settlement opposite stories about the same event.
+- Alliance: The Old Key and The Teamsters of the Grey Mule have met under one roof since a single fire took both their halls, and neither has looked for another.
+- Loyalty: Stavira Hendrake learned a trade from a member of The Steady Chisel and speaks well of all the rest.
+- Blackmail: The Coffin and Cord Men knows that Jadrek Siltor once gave the watch the names of neighbours.
+- Alliance: The Lamp on the Table pays a teacher for the children of Varisa Kasmont's street, and Varisa Kasmont sends it volunteers whenever it asks.
+- Debt: Stellan Bolverin vouched for Banella Pruholt when she arrived with nothing, and mentions it now and then.
+- Debt: Belaro Norkamp lent Calder Gardorn a loom for a season and wants back either the loom or the cloth.
+- Old grudge: Vorkia Berravel let Camrin Dravin face the magistrate without company.
+- Debt: The Lamp on the Table owes The Memory of the Crown compensation for a stall that its members wrecked at a fair.
+- Debt: Randel Farravel owes Yuvella Drerin a cartload of firewood from the winter when his own ran out.
+- Alliance: Dalmar Cergate and Faren Valbrek carried the coffin of a mutual friend on their shoulders, and that day made them almost kin.
+- Rivalry: The Brothers of the Empty Hand and The Memory of the Crown wrote to the same patron, and each asked for the share of the other.
+
+==========================================================================================

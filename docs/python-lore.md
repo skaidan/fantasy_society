@@ -79,7 +79,7 @@ settlement records the **content version** it was made with, and a seed and its 
 the same settlement, byte for byte, however many options later versions add.
 
 - **Version 1** is exactly the lore of the first release. `CONTENT_VERSION` (in
-  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `15`
+  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `16`
   today. **Version 2** adds many traits, wants and secrets for the people (and for each role: ruler,
   guard, priest, trader, healer, soldier): 446 traits, 332 wants and 350 secrets in the general lists,
   and 25 to 31 more of each in every role list. They live in `society_traits_2.py`,
@@ -210,6 +210,16 @@ the same settlement, byte for byte, however many options later versions add.
   `relation_render`, `hook_society`, `society_factions`, `world_ties` and `faction_lore` call it;
   the lines of the game master read the version of the settlement, not the one in use. English and
   versions 1 to 14 are untouched, and no draw moves.
+  **Version 16** finishes the agreement in the faction paragraph and the lines of the game master:
+  every sentence whose subject or referent is the faction agrees with its name, not with its kind.
+  `AGREEMENT_16` (`agreement_texts_16`, 44 texts: 31 strengths, 9 goal sentences and 4 members
+  sentences) maps the text that version 15 gives to a text with the same marks (a text corrected
+  in 15 can be corrected again), read only when the content is 16 or more; the strengths lose their
+  `{él|ella}` marks of the kind and read the name instead ("Tienen su peso en el lugar", "No
+  ocultan que quieren ...", "Es fácil no reparar en ellas"). The line of a hidden faction in the
+  lines of the game master says `(ocultos: ...), dirigidos por ...` for the four grammars. The
+  paragraph and the lines read the version of their settlement (`using_content(s.content)`), never
+  the one in use when they are written. English, versions 1 to 15 and every draw are untouched.
 - **Where it shows.** `"content": 1` in the JSON, right after `"seed"`; a `Content: 1` row next to
   the seed in the full report, the Markdown and the HTML (`Contenido: 1` in Spanish), so the web
   page shows it too.

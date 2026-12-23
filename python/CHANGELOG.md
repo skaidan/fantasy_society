@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Added: content version 16, the latest and the new default. The rest of the Spanish agreement with
+  feminine and plural faction names: `agreement_texts_16` (`AGREEMENT_16` in `faction_agreement`, 44
+  texts: 31 strengths, 9 goals and 4 members sentences) is read over the text that version 15 gives,
+  from version 16, by `corrected`; `faction_paragraph` reads the strength, the goal and the members
+  for the name of the faction, and the lines of the game master say `ocultos/ocultas` and
+  `dirigidos/dirigidas` for it. `content=1` to `content=15` give byte for byte what they gave before.
 - Added: content version 15, the latest and the new default. Spanish agreement with feminine and
   plural faction names: `faction_agreement` (`grammar`, `agreed`, `corrected`, `said`) reads the
   gender and number of a faction from its name and fills the marks `<slot:a|b>`, `<slot:m|f|mp|fp>`,
