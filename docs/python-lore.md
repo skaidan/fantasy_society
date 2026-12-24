@@ -297,7 +297,7 @@ charge, add one line to `heraldry_charges.py` (`key = english ; spanish ; gender
 ### A whole world (`world`)
 
 ```bash
-fantasy-lore world DIR --output OUT [--format html|markdown|json] [--lang en|es]
+fantasy-lore world DIR --output OUT [--format html|markdown|json|obsidian|foundry] [--lang en|es|both]
                    [--state NAME] [--players] [--coherent] [--content N] [--force]
 ```
 
@@ -309,6 +309,10 @@ neighbouring towns gets ties between their people and factions. Modules: `world_
 wordings) and `world_ties_report` (the section). See
 [AZGAAR_MAPPINGS.md](AZGAAR_MAPPINGS.md#ties-with-other-towns). The live world of 637 burgs takes
 about 10 seconds and 51 MiB at most.
+
+`--format obsidian` and `--format foundry` write the whole world (or `--state`) as one vault or one
+journal: see [the export to Obsidian and Foundry VTT](#export-to-obsidian-and-foundry-vtt). `--lang
+both` is only for those two.
 
 The web page needs one burg at a time: `world_run.burg_page(entries, burg_id, state=...)` returns the
 text of the file the run writes for that burg, byte for byte, generating only the burg and the towns
@@ -431,7 +435,32 @@ deleted). With `--lang both` the folder has `en/` and `es/`, each complete.
 - `--players` leaves out the secrets, the truths of the rumours and the hidden factions in both
   (the game master's text is in `<section class="secret">` in Foundry, under "For the game
   master" in Obsidian). The formats are studied in [EXPORT_TOOLS_STUDY.md](EXPORT_TOOLS_STUDY.md);
-  `world` and the web page do not write them yet.
+  the web page does not write them.
+
+A whole world goes through `world`:
+
+```bash
+fantasy-lore world DIR --output vault --format obsidian [--state NAME] [--lang en|es|both] [--players]
+fantasy-lore world DIR --output journal --format foundry
+```
+
+- **obsidian**: `Index.md` (the states, and the towns of each), `<State>/<State>.md` (form of
+  government, relations, its towns by province), and for each town `<State>/<Town>/<Town>.md` with
+  `People/`, `Factions/`, `Places/` under it. Towns with no state go under "Towns with no state".
+  Every link is written with its path from the vault root (`[[Blesia/Ad Ostia/People/Ilmar
+  Tannor|Ilmar Tannor]]`), so two people with the same name in two towns never clash; two towns of
+  one state with the same name get their burg id in the folder (`Riverton (12)`). A town note links
+  to its state, the index, the towns it is tied with (and the person or faction at each end of
+  each tie, `Linked towns`) and its nearby towns; a person or faction in a tie links to the one
+  at the other end (`Ties with other towns`). The paths do not depend on the run: a `--state` run
+  writes the same paths as the whole world, and only links to towns it writes.
+- **foundry**: `index.json` (the folders: world, state, town; and the entries of the index and the
+  states), `burgs/<id>-<slug>.json` (the entries of one town) and `import-macro.js`, a script macro
+  that takes all those files at once. Ids come from the burg id, its seed, the kind and the index,
+  so they are unique in the world.
+- `--players` hides every secret as in a settlement; the ties' text and links are the same.
+  Towns are written one by one, so the world is never all in memory (the module is
+  `world_export`).
 
 ### Library
 

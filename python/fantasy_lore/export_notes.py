@@ -433,3 +433,19 @@ def build_notes(settlement: Settlement, language: Language, *, players: bool = F
     # what is for the game master comes last in every note
     notes = [replace(n, blocks=tuple(sorted(n.blocks, key=lambda b: b.secret))) for n in notes]
     return NoteSet(language, players, tuple(notes))
+
+
+def note_heads(
+    settlement: Settlement, language: Language, *, players: bool = False
+) -> tuple[tuple[str, str, str], ...]:
+    """The ``(key, kind, title)`` of every note ``build_notes`` makes, in its order, without
+    building the text: what a link from another settlement needs to know."""
+    s = settlement
+    public = public_factions(s)
+    hidden = [] if players else [f for f in s.society.factions if not f.public]
+    return (
+        ("settlement", SETTLEMENT, s.name),
+        *((person_key(p), PERSON, p.name) for p in s.society.people),
+        *((faction_key(f), FACTION, f.name.get(language)) for f in (*public, *hidden)),
+        *((place_key(i), PLACE, p.name.get(language)) for i, p in enumerate(s.notable_places)),
+    )

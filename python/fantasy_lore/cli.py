@@ -20,12 +20,13 @@ from .lore_library import LoreLibrary, Place, PlaceType, place_to_dict
 from .models import Settlement, SettlementType
 from .paths import lore_json
 from .society_census import CensusError
+from .world_export import export_world
 from .world_run import RunError, run_world
 
 FORMATS = ("summary", "full", "json", "lore", "markdown", "html")
 # The formats that write a folder (see ``export.TREE_FORMATS``) are not for the web page
 FOLDER_FORMATS = ("obsidian", "foundry")
-WORLD_FORMATS = ("html", "markdown", "json")
+WORLD_FORMATS = ("html", "markdown", "json", *FOLDER_FORMATS)
 LANG_CHOICES = ("en", "es", "both")
 
 
@@ -250,14 +251,17 @@ def build_parser() -> argparse.ArgumentParser:
         choices=WORLD_FORMATS,
         default="html",
         help="html (plain pages, no script), markdown (Obsidian front matter) or json "
-        "(default: html); the index is index.html, index.md or index.json",
+        "(default: html); the index is index.html, index.md or index.json; obsidian (one vault "
+        "of linked notes: a folder per state and town) or foundry (one journal of linked "
+        "entries and an import macro) write a folder tree",
     )
     world.add_argument(
         "--lang",
         "-l",
-        choices=("en", "es"),
+        choices=LANG_CHOICES,
         default="en",
-        help="language of the pages: en or es (default: en); json carries both and ignores it",
+        help="language of the pages: en or es (default: en); json carries both and ignores it; "
+        "obsidian and foundry also take both (en/ and es/)",
     )
     world.add_argument(
         "--state",
@@ -434,6 +438,21 @@ def cmd_generate(args: argparse.Namespace) -> int:
 
 def cmd_world(args: argparse.Namespace) -> int:
     try:
+        if args.format in FOLDER_FORMATS:
+            result = export_world(
+                Path(args.directory),
+                Path(args.output),
+                fmt=args.format,
+                languages=_languages(args.lang),
+                state=args.state,
+                players=args.players,
+                coherent=args.coherent,
+                force=args.force,
+                content=args.content,
+            )
+            return 1 if result.errors else 0
+        if args.lang == "both":
+            raise CliError(f"--lang both is for --format obsidian or foundry, not {args.format}", 2)
         result = run_world(
             Path(args.directory),
             Path(args.output),

@@ -13,6 +13,7 @@ Every pull request adds its line here.
 ### Export to other tools (phase 14)
 
 - `fantasy-lore generate --format obsidian` writes an Obsidian vault (a note for the settlement and one for each person, faction and notable place, joined by `[[wikilinks]]` both ways) and `--format foundry` a Foundry VTT journal (a JSON per entry, a combined `journal.json` and an `import-macro.js` that keeps the ids so the `@UUID` links work), in English and Spanish, with `--players` leaving out every secret; the folder comes from `--output DIR`; the other formats do not change, and [docs/EXPORT_TOOLS_STUDY.md](docs/EXPORT_TOOLS_STUDY.md) records the study (#82)
+- `fantasy-lore world --format obsidian|foundry` writes a whole Azgaar world, or one `--state`, as one vault (an index, a note per state, a folder per town with its people, factions and places) or one journal (folders per state and town, an import macro), with links between the towns that are tied or near and between the people at the two ends of a tie, paths for links so equal names in two towns never clash, `--lang both` and `--players` as in a settlement; the other world formats do not change (#83)
 
 ### More of the web page (phase 13)
 

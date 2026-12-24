@@ -104,10 +104,14 @@ def render_note(
     names: dict[str, str],
     titles: dict[str, str],
     seed: int | None,
+    *,
+    stem: str | None = None,
+    extra: Sequence[str] = (),
 ) -> str:
-    """One note as Markdown with its front matter."""
+    """One note as Markdown with its front matter. ``stem`` is the file name when it is not what
+    ``names`` links to (a whole-world vault links by path); ``extra`` are more front matter lines."""
     lab = LABELS[notes.language]
-    stem = names[note.key]
+    stem = names[note.key] if stem is None else stem
     tags = [*note.tags]
     aliases = [note.title] if note.title != stem else []
     head = ["---", f"name: {yaml_quote(note.title)}", f"type: {yaml_quote(note.kind)}"]
@@ -117,6 +121,7 @@ def render_note(
     head.append("aliases: [" + ", ".join(yaml_quote(a) for a in aliases) + "]")
     if note.secret:
         head.append("gm: true")
+    head += extra
     head.append("---")
     body = ["", f"# {escape(note.title)}", ""]
     secret_open = False

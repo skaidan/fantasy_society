@@ -1,0 +1,298 @@
+=== en/Blesia/Blesia.md
+---
+name: "Blesia"
+type: "state"
+seed: null
+language: "en"
+tags: [state]
+aliases: []
+---
+
+# Blesia
+
+- Index: [[Index]]
+- Form of government: monarchy (Empire)
+- Relations: Friendly toward Flubuz, suspicious of Shas'nek and Vicia, a rival of Runjord and waging war on Rhaesh Mahrisi.
+
+## Condica
+
+- [[Blesia/Ad Ostia/Ad Ostia|Ad Ostia]], Capital, 17,564 people
+
+## Osshishass
+
+- [[Blesia/Zassen/Zassen|Zassen]], Villa, 5,579 people
+=== en/Index.md
+---
+name: "Index"
+type: "world"
+seed: null
+language: "en"
+tags: [world]
+aliases: []
+---
+
+# Index
+
+## States
+
+- [[Blesia/Blesia|Blesia]] (2)
+- [[Launland/Launland|Launland]] (2)
+- [[Shas'nek/Shas'nek|Shas'nek]] (1)
+- [[Thornland/Thornland|Thornland]] (1)
+- [[Vicia/Vicia|Vicia]] (2)
+
+## Blesia
+
+- [[Blesia/Ad Ostia/Ad Ostia|Ad Ostia]], Capital, 17,564 people
+- [[Blesia/Zassen/Zassen|Zassen]], Villa, 5,579 people
+
+## Launland
+
+- [[Launland/Hamon's Tor/Hamon's Tor|Hamon's Tor]], Village, 1,105 people
+- [[Launland/Millminster/Millminster|Millminster]], Capital, 13,751 people
+
+## Shas'nek
+
+- [[Shas'nek/Lal'raz/Lal'raz|Lal'raz]], Capital, 3,903 people
+
+## Thornland
+
+- [[Thornland/Deepdean/Deepdean|Deepdean]], Village, 1,439 people
+
+## Vicia
+
+- [[Vicia/Castrum Decimum/Castrum Decimum|Castrum Decimum]], Fortification, 954 people
+- [[Vicia/Vigdiszar/Vigdiszar|Vigdiszar]], Villa, 4,279 people
+=== en/Launland/Launland.md
+---
+name: "Launland"
+type: "state"
+seed: null
+language: "en"
+tags: [state]
+aliases: []
+---
+
+# Launland
+
+- Index: [[Index]]
+- Form of government: monarchy (Kingdom)
+- Relations: Vying with Rhaesh Titi and the overlord of Jimarhaesh and Oxshire.
+
+## Houndshire
+
+- [[Launland/Hamon's Tor/Hamon's Tor|Hamon's Tor]], Village, 1,105 people
+
+## Millminster
+
+- [[Launland/Millminster/Millminster|Millminster]], Capital, 13,751 people
+=== en/Shas'nek/Shas'nek.md
+---
+name: "Shas'nek"
+type: "state"
+seed: null
+language: "en"
+tags: [state]
+aliases: []
+---
+
+# Shas'nek
+
+- Index: [[Index]]
+- Form of government: theocracy
+- Relations: Wary of Blesia.
+
+## Lal'raz
+
+- [[Shas'nek/Lal'raz/Lal'raz|Lal'raz]], Capital, 3,903 people
+=== en/Thornland/Thornland.md
+---
+name: "Thornland"
+type: "state"
+seed: null
+language: "en"
+tags: [state]
+aliases: []
+---
+
+# Thornland
+
+- Index: [[Index]]
+- Form of government: monarchy (Principality)
+- Relations: On friendly terms with Runjord.
+
+## Edredia
+
+- [[Thornland/Deepdean/Deepdean|Deepdean]], Village, 1,439 people
+=== en/Vicia/Vicia.md
+---
+name: "Vicia"
+type: "state"
+seed: null
+language: "en"
+tags: [state]
+aliases: []
+---
+
+# Vicia
+
+- Index: [[Index]]
+- Form of government: theocracy
+- Relations: Distrustful of Blesia and Runjord.
+
+## Humile Forum
+
+- [[Vicia/Castrum Decimum/Castrum Decimum|Castrum Decimum]], Fortification, 954 people
+
+## Vigdiszar
+
+- [[Vicia/Vigdiszar/Vigdiszar|Vigdiszar]], Villa, 4,279 people
+=== es/Blesia/Blesia.md
+---
+name: "Blesia"
+type: "state"
+seed: null
+language: "es"
+tags: [state]
+aliases: []
+---
+
+# Blesia
+
+- Índice: [[Índice]]
+- Forma de gobierno: monarquía (Empire)
+- Relaciones: Mantiene un trato cordial con Flubuz, no se fía de Shas'nek y Vicia, es rival de Runjord y hace la guerra a Rhaesh Mahrisi.
+
+## Condica
+
+- [[Blesia/Ad Ostia/Ad Ostia|Ad Ostia]], Capital, 17.564 personas
+
+## Osshishass
+
+- [[Blesia/Zassen/Zassen|Zassen]], Villa, 5.579 personas
+=== es/Launland/Launland.md
+---
+name: "Launland"
+type: "state"
+seed: null
+language: "es"
+tags: [state]
+aliases: []
+---
+
+# Launland
+
+- Índice: [[Índice]]
+- Forma de gobierno: monarquía (Kingdom)
+- Relaciones: Compite con Rhaesh Titi y tiene bajo su señorío a Jimarhaesh y Oxshire.
+
+## Houndshire
+
+- [[Launland/Hamon's Tor/Hamon's Tor|Hamon's Tor]], Pueblo, 1.105 personas
+
+## Millminster
+
+- [[Launland/Millminster/Millminster|Millminster]], Capital, 13.751 personas
+=== es/Shas'nek/Shas'nek.md
+---
+name: "Shas'nek"
+type: "state"
+seed: null
+language: "es"
+tags: [state]
+aliases: []
+---
+
+# Shas'nek
+
+- Índice: [[Índice]]
+- Forma de gobierno: teocracia
+- Relaciones: Desconfía de Blesia.
+
+## Lal'raz
+
+- [[Shas'nek/Lal'raz/Lal'raz|Lal'raz]], Capital, 3.903 personas
+=== es/Thornland/Thornland.md
+---
+name: "Thornland"
+type: "state"
+seed: null
+language: "es"
+tags: [state]
+aliases: []
+---
+
+# Thornland
+
+- Índice: [[Índice]]
+- Forma de gobierno: monarquía (Principality)
+- Relaciones: Tiene buenas relaciones con Runjord.
+
+## Edredia
+
+- [[Thornland/Deepdean/Deepdean|Deepdean]], Pueblo, 1.439 personas
+=== es/Vicia/Vicia.md
+---
+name: "Vicia"
+type: "state"
+seed: null
+language: "es"
+tags: [state]
+aliases: []
+---
+
+# Vicia
+
+- Índice: [[Índice]]
+- Forma de gobierno: teocracia
+- Relaciones: Recela de Blesia y Runjord.
+
+## Humile Forum
+
+- [[Vicia/Castrum Decimum/Castrum Decimum|Castrum Decimum]], Fortificación, 954 personas
+
+## Vigdiszar
+
+- [[Vicia/Vigdiszar/Vigdiszar|Vigdiszar]], Villa, 4.279 personas
+=== es/Índice.md
+---
+name: "Índice"
+type: "world"
+seed: null
+language: "es"
+tags: [world]
+aliases: []
+---
+
+# Índice
+
+## Estados
+
+- [[Blesia/Blesia|Blesia]] (2)
+- [[Launland/Launland|Launland]] (2)
+- [[Shas'nek/Shas'nek|Shas'nek]] (1)
+- [[Thornland/Thornland|Thornland]] (1)
+- [[Vicia/Vicia|Vicia]] (2)
+
+## Blesia
+
+- [[Blesia/Ad Ostia/Ad Ostia|Ad Ostia]], Capital, 17.564 personas
+- [[Blesia/Zassen/Zassen|Zassen]], Villa, 5.579 personas
+
+## Launland
+
+- [[Launland/Hamon's Tor/Hamon's Tor|Hamon's Tor]], Pueblo, 1.105 personas
+- [[Launland/Millminster/Millminster|Millminster]], Capital, 13.751 personas
+
+## Shas'nek
+
+- [[Shas'nek/Lal'raz/Lal'raz|Lal'raz]], Capital, 3.903 personas
+
+## Thornland
+
+- [[Thornland/Deepdean/Deepdean|Deepdean]], Pueblo, 1.439 personas
+
+## Vicia
+
+- [[Vicia/Castrum Decimum/Castrum Decimum|Castrum Decimum]], Fortificación, 954 personas
+- [[Vicia/Vigdiszar/Vigdiszar|Vigdiszar]], Villa, 4.279 personas
