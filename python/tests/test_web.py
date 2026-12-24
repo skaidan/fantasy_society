@@ -104,3 +104,55 @@ def test_render_equals_the_real_command(tmp_path):
         check=True,
     )
     assert render(profile, "html", "es", True).encode("utf-8") == run.stdout.replace(b"\r\n", b"\n")
+
+
+def test_the_page_lists_every_content_version_with_a_label_in_both_languages():
+    import json
+
+    from fantasy_lore import CONTENT_VERSION
+    from fantasy_lore.content_labels import LABELS
+    from fantasy_lore.web import content_versions
+
+    listed = json.loads(content_versions())
+    assert listed["latest"] == CONTENT_VERSION
+    assert [v["version"] for v in listed["versions"]] == list(range(1, CONTENT_VERSION + 1))
+    assert sorted(LABELS) == list(range(1, CONTENT_VERSION + 1))
+    for entry in listed["versions"]:
+        assert entry["en"].strip() and entry["es"].strip()
+        assert entry["en"] != entry["es"]
+
+
+@pytest.mark.parametrize("content", [None, 1, 8, 16])
+@pytest.mark.parametrize(("fmt", "players"), [("html", False), ("markdown", True), ("json", False)])
+def test_render_with_a_content_version_is_the_command_line_output(content, fmt, players, capsys):
+    profile = (PROFILES / "underhill.json").read_text(encoding="utf-8")
+    argv = ["generate", "--profile", "-", "--format", fmt, "--lang", "en"]
+    if players:
+        argv.append("--players")
+    if content is not None:
+        argv += ["--content", str(content)]
+    real = sys.stdin
+    sys.stdin = io.TextIOWrapper(io.BytesIO(profile.encode("utf-8")), encoding="utf-8")
+    try:
+        assert main(argv) == 0
+    finally:
+        sys.stdin = real
+    want = capsys.readouterr().out
+    assert render(profile, fmt, "en", players, False, content) == want
+
+
+def test_render_shows_the_content_version_it_was_asked_for():
+    profile = (PROFILES / "underhill.json").read_text(encoding="utf-8")
+    assert '"content": 3' in render(profile, "json", "en", False, False, 3)
+    assert '"content": 16' in render(profile, "json", "en", False, False)
+
+
+@pytest.mark.parametrize("bad", [0, 17, 99, "x"])
+def test_render_refuses_a_content_version_that_does_not_exist_like_the_command(bad, capsys):
+    profile = (PROFILES / "underhill.json").read_text(encoding="utf-8")
+    with pytest.raises(RenderError) as raised:
+        render(profile, "json", "en", False, False, bad)
+    assert main(["generate", "--type", "city", "--seed", "1", "--content", str(bad)]) == 2
+    last = capsys.readouterr().err.strip().splitlines()[-1]
+    assert str(raised.value) == last.split("error: ", 1)[1]
+    assert "content version" in str(raised.value)

@@ -25,7 +25,7 @@ const python =
   process.env.PYTHON ?? (spawnSync('python3', ['--version']).status === 0 ? 'python3' : 'python');
 const profile = readFileSync(join(root, 'data', 'city_profiles', 'underhill.json'), 'utf-8');
 
-function cli(format, lang, players, coherent = false, input = profile) {
+function cli(format, lang, players, coherent = false, input = profile, content = undefined) {
   const args = [
     '-m',
     'fantasy_lore',
@@ -39,6 +39,7 @@ function cli(format, lang, players, coherent = false, input = profile) {
   ];
   if (players) args.push('--players');
   if (coherent) args.push('--coherent');
+  if (content !== undefined) args.push('--content', String(content));
   const run = spawnSync(python, args, {
     cwd: join(root, 'python'),
     input,
@@ -46,7 +47,11 @@ function cli(format, lang, players, coherent = false, input = profile) {
     env: { ...process.env, PYTHONIOENCODING: 'utf-8', PYTHONUTF8: '1' },
     maxBuffer: 64 * 1024 * 1024,
   });
-  if (run.status !== 0) throw new Error(`the command line failed (${run.status}): ${run.stderr}`);
+  if (run.status !== 0) {
+    const failure = new Error(`the command line failed (${run.status}): ${run.stderr}`);
+    failure.stderr = run.stderr;
+    throw failure;
+  }
   // Windows consoles turn \n into \r\n in a pipe; the bytes the command writes to a file are \n
   return run.stdout.replace(/\r\n/g, '\n');
 }
@@ -97,6 +102,55 @@ for (const [format, lang] of [
   const same = got === want && got.includes('watabou.github.io/city-generator/');
   console.log(`${same ? 'ok  ' : 'FAIL'} ${format} ${lang} with source (${got.length} chars)`);
   if (!same) failures++;
+}
+
+// the content version: the bridge gives what `--content N` gives (version 1, one in the middle, the latest)
+const listed = JSON.parse(bridge.content_versions());
+const latest = listed.latest;
+const listOk =
+  latest >= 16 &&
+  listed.versions.length === latest &&
+  listed.versions.every((v, i) => v.version === i + 1 && v.en && v.es);
+console.log(`${listOk ? 'ok  ' : 'FAIL'} the versions listed are 1 to ${latest}, with labels`);
+if (!listOk) failures++;
+for (const content of [1, Math.ceil(latest / 2), latest]) {
+  for (const [format, lang, players] of [
+    ['html', 'en', false],
+    ['markdown', 'es', true],
+    ['json', 'en', false],
+  ]) {
+    const got = bridge.render(profile, format, lang, players, false, content);
+    const want = cli(format, lang, players, false, profile, content);
+    const same = got === want && (format !== 'json' || got.includes(`"content": ${content}`));
+    console.log(
+      `${same ? 'ok  ' : 'FAIL'} content ${content} ${format} ${lang}${players ? ' players' : ''}`
+    );
+    if (!same) failures++;
+  }
+}
+// no content is the latest
+{
+  const same = bridge.render(profile, 'json', 'en', false, false) === cli('json', 'en', false);
+  console.log(`${same ? 'ok  ' : 'FAIL'} no content is the latest (${latest})`);
+  if (!same) failures++;
+}
+// a version that does not exist: the command line's message
+for (const bad of [0, latest + 1]) {
+  let refused = '';
+  try {
+    bridge.render(profile, 'json', 'en', false, false, bad);
+  } catch (error) {
+    refused = String(error.message).trim().split('\n').pop();
+  }
+  let want = '';
+  try {
+    cli('json', 'en', false, false, profile, bad);
+  } catch (error) {
+    want = error.stderr.trim().split('\n').pop().split('error: ').pop();
+  }
+  const ok = refused.endsWith(want) && /does not exist: choose a number from 1 to/.test(want);
+  console.log(`${ok ? 'ok  ' : 'FAIL'} content ${bad} is refused like the command line`);
+  if (!ok) failures++;
 }
 
 // an invalid profile gives the command line's message

@@ -1,6 +1,7 @@
 /** The page: choose a map, generate, read the settlement next to its map. */
 
 import { DEFAULT_POPULATION, DEFAULT_SEED, SAMPLES } from './config';
+import { contentArgument, contentChoices, type ContentVersions } from './contentVersion';
 import { errorMessage } from './lib';
 import { LANGS, t, type Lang, type MessageKey } from './i18n';
 import { buildMapModel } from './mapModel';
@@ -34,6 +35,7 @@ const els = {
   lang: byId<HTMLSelectElement>('lang'),
   players: byId<HTMLInputElement>('players'),
   coherent: byId<HTMLInputElement>('coherent'),
+  content: byId<HTMLSelectElement>('content'),
   form: byId<HTMLFormElement>('form'),
   generate: byId<HTMLButtonElement>('generate'),
   summary: byId<HTMLElement>('summary'),
@@ -70,6 +72,8 @@ let shown: { profile: BuiltProfile; plans?: PlanIndex } | undefined;
 /** The numbers the last report was made with, for the summary line. */
 let lastRun: { name: string; population: number; seed: number } | undefined;
 let renderer: Renderer | undefined;
+/** The content versions Python knows, once it has started. */
+let versions: ContentVersions | undefined;
 /** Bumped by every action so a slow one cannot overwrite a newer one. */
 let ticket = 0;
 
@@ -142,7 +146,27 @@ function applyLanguage(): void {
     node.setAttribute('aria-label', label);
     node.setAttribute('title', label);
   }
+  fillContent();
   updateSummary();
+}
+
+/** The versions in the control, in the page language; the choice stays when the list is rebuilt. */
+function fillContent(): void {
+  const chosen = els.content.value;
+  const latest = versions?.latest;
+  const choices =
+    versions === undefined
+      ? [{ value: 'latest', text: t(lang(), 'contentLatest', { n: '...' }) }]
+      : contentChoices(lang(), versions, t(lang(), 'contentLatest', { n: String(latest) }));
+  els.content.replaceChildren(
+    ...choices.map((choice) => {
+      const option = document.createElement('option');
+      option.value = choice.value;
+      option.textContent = choice.text;
+      return option;
+    })
+  );
+  els.content.value = choices.some((c) => c.value === chosen) ? chosen : 'latest';
 }
 
 function fillSamples(): void {
@@ -303,15 +327,23 @@ function previewMap(quiet = false): void {
   }
 }
 
+/** Python is ready: keep it and offer the content versions it knows. */
+function adopt(loaded: Renderer): void {
+  renderer = loaded;
+  versions = loaded.contentVersions();
+  fillContent();
+}
+
 async function ensureRenderer(): Promise<Renderer> {
   if (renderer !== undefined) return renderer;
   say('loadingPython');
   try {
-    renderer = await loadRenderer();
+    const loaded = await loadRenderer();
+    adopt(loaded);
+    return loaded;
   } catch (error) {
     throw new Error(`${t(lang(), 'pythonFailed')}: ${errorMessage(error)}`);
   }
-  return renderer;
 }
 
 function render(format: Format): string {
@@ -321,7 +353,8 @@ function render(format: Format): string {
     format,
     lang(),
     els.players.checked,
-    els.coherent.checked
+    els.coherent.checked,
+    contentArgument(els.content.value, versions?.latest ?? 1)
   );
 }
 
@@ -431,6 +464,7 @@ function start(): void {
   els.lang.addEventListener('change', refresh);
   els.players.addEventListener('change', refresh);
   els.coherent.addEventListener('change', refresh);
+  els.content.addEventListener('change', refresh);
   // before the first report, the map follows the numbers of the form (the cards show them)
   for (const input of [els.name, els.population, els.seed]) {
     input.addEventListener('change', () => {
@@ -448,6 +482,9 @@ function start(): void {
     const file = event.dataTransfer?.files[0];
     if (file !== undefined) void readFile(file);
   });
+
+  // the list of versions comes from Python: start it now, Generate waits for the same promise
+  loadRenderer().then(adopt, () => undefined);
 
   // a sample is already drawn: the first view is a city, not an empty box
   const first = SAMPLES[0];
