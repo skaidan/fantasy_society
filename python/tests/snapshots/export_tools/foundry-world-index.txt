@@ -1,0 +1,298 @@
+{
+  "folders": [
+    {
+      "_id": "eFdjJxx6UvflyaWQ",
+      "name": "Settlements",
+      "type": "JournalEntry",
+      "folder": null,
+      "sort": 0,
+      "flags": {}
+    },
+    {
+      "_id": "cvMxNG6Nxzl0wXsS",
+      "name": "Blesia",
+      "type": "JournalEntry",
+      "folder": "eFdjJxx6UvflyaWQ",
+      "sort": 0,
+      "flags": {}
+    },
+    {
+      "_id": "jC9UzMFZkCyRMF4w",
+      "name": "Ad Ostia",
+      "type": "JournalEntry",
+      "folder": "cvMxNG6Nxzl0wXsS",
+      "sort": 2,
+      "flags": {}
+    },
+    {
+      "_id": "tyXeQITfAhd55xzy",
+      "name": "Zassen",
+      "type": "JournalEntry",
+      "folder": "cvMxNG6Nxzl0wXsS",
+      "sort": 16,
+      "flags": {}
+    },
+    {
+      "_id": "UMwRhKygBgwjUNhC",
+      "name": "Launland",
+      "type": "JournalEntry",
+      "folder": "eFdjJxx6UvflyaWQ",
+      "sort": 1,
+      "flags": {}
+    },
+    {
+      "_id": "XDzD4Wo3BVnhB3bL",
+      "name": "Hamon's Tor",
+      "type": "JournalEntry",
+      "folder": "UMwRhKygBgwjUNhC",
+      "sort": 20,
+      "flags": {}
+    },
+    {
+      "_id": "feS3HJXtlSuRKFo1",
+      "name": "Millminster",
+      "type": "JournalEntry",
+      "folder": "UMwRhKygBgwjUNhC",
+      "sort": 3,
+      "flags": {}
+    },
+    {
+      "_id": "2J5sMiw6dolASo3Z",
+      "name": "Shas'nek",
+      "type": "JournalEntry",
+      "folder": "eFdjJxx6UvflyaWQ",
+      "sort": 2,
+      "flags": {}
+    },
+    {
+      "_id": "3cL30zNhdHSYHBV3",
+      "name": "Lal'raz",
+      "type": "JournalEntry",
+      "folder": "2J5sMiw6dolASo3Z",
+      "sort": 1,
+      "flags": {}
+    },
+    {
+      "_id": "yfFx1K5tPl4qWywl",
+      "name": "Thornland",
+      "type": "JournalEntry",
+      "folder": "eFdjJxx6UvflyaWQ",
+      "sort": 3,
+      "flags": {}
+    },
+    {
+      "_id": "ykiXQV4Cun2dtgZx",
+      "name": "Deepdean",
+      "type": "JournalEntry",
+      "folder": "yfFx1K5tPl4qWywl",
+      "sort": 30,
+      "flags": {}
+    },
+    {
+      "_id": "kHYQDVJk8IOjHMVB",
+      "name": "Vicia",
+      "type": "JournalEntry",
+      "folder": "eFdjJxx6UvflyaWQ",
+      "sort": 4,
+      "flags": {}
+    },
+    {
+      "_id": "Hg6JgDYdfdGlsT3L",
+      "name": "Castrum Decimum",
+      "type": "JournalEntry",
+      "folder": "kHYQDVJk8IOjHMVB",
+      "sort": 94,
+      "flags": {}
+    },
+    {
+      "_id": "gGmalEvXW5b2tM6q",
+      "name": "Vigdiszar",
+      "type": "JournalEntry",
+      "folder": "kHYQDVJk8IOjHMVB",
+      "sort": 69,
+      "flags": {}
+    }
+  ],
+  "entries": [
+    {
+      "_id": "MqXXgcntkse0Do59",
+      "name": "Index",
+      "pages": [
+        {
+          "_id": "DnyXDTi6Cbqj4D68",
+          "name": "Index",
+          "type": "text",
+          "title": {
+            "show": false,
+            "level": 1
+          },
+          "text": {
+            "format": 1,
+            "content": "<h2>States</h2><ul><li>@UUID[JournalEntry.Ju2ibBPpaP1TJs3B]{Blesia} (2)</li><li>@UUID[JournalEntry.F0bGPj2elHxRZJhD]{Launland} (2)</li><li>@UUID[JournalEntry.wo3bYB5K6wDkQyzG]{Shas'nek} (1)</li><li>@UUID[JournalEntry.BJDVMSlzvH5vSN8P]{Thornland} (1)</li><li>@UUID[JournalEntry.R1SP87427Tgg3hB5]{Vicia} (2)</li></ul><h2>Blesia</h2><ul><li>@UUID[JournalEntry.rtI4FpmiuEoErFkM]{Ad Ostia}, Capital, 17,564 people</li><li>@UUID[JournalEntry.L5v4q8BNamWp9v66]{Zassen}, Villa, 5,579 people</li></ul><h2>Launland</h2><ul><li>@UUID[JournalEntry.VITuDyhTu3BLd5PK]{Hamon's Tor}, Village, 1,105 people</li><li>@UUID[JournalEntry.kHK50SxH7bR3yOh3]{Millminster}, Capital, 13,751 people</li></ul><h2>Shas'nek</h2><ul><li>@UUID[JournalEntry.2zri7vpcaDg4rznt]{Lal'raz}, Capital, 3,903 people</li></ul><h2>Thornland</h2><ul><li>@UUID[JournalEntry.wCLSoipBXA4oKEMf]{Deepdean}, Village, 1,439 people</li></ul><h2>Vicia</h2><ul><li>@UUID[JournalEntry.gbZSdHaa3o4Zw9Kk]{Castrum Decimum}, Fortification, 954 people</li><li>@UUID[JournalEntry.nxZbHcXhsnNLxdiD]{Vigdiszar}, Villa, 4,279 people</li></ul>"
+          },
+          "sort": 0,
+          "ownership": {
+            "default": -1
+          },
+          "flags": {}
+        }
+      ],
+      "folder": "eFdjJxx6UvflyaWQ",
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "Ju2ibBPpaP1TJs3B",
+      "name": "Blesia",
+      "pages": [
+        {
+          "_id": "ZK2hF7Koj0sVtLXq",
+          "name": "Blesia",
+          "type": "text",
+          "title": {
+            "show": false,
+            "level": 1
+          },
+          "text": {
+            "format": 1,
+            "content": "<ul><li>Index: @UUID[JournalEntry.MqXXgcntkse0Do59]{Index}</li><li>Form of government: monarchy (Empire)</li><li>Relations: Friendly toward Flubuz, suspicious of Shas'nek and Vicia, a rival of Runjord and waging war on Rhaesh Mahrisi.</li></ul><h2>Condica</h2><ul><li>@UUID[JournalEntry.rtI4FpmiuEoErFkM]{Ad Ostia}, Capital, 17,564 people</li></ul><h2>Osshishass</h2><ul><li>@UUID[JournalEntry.L5v4q8BNamWp9v66]{Zassen}, Villa, 5,579 people</li></ul>"
+          },
+          "sort": 0,
+          "ownership": {
+            "default": -1
+          },
+          "flags": {}
+        }
+      ],
+      "folder": "cvMxNG6Nxzl0wXsS",
+      "sort": 200000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "F0bGPj2elHxRZJhD",
+      "name": "Launland",
+      "pages": [
+        {
+          "_id": "ATYUaK1K4KrnU35o",
+          "name": "Launland",
+          "type": "text",
+          "title": {
+            "show": false,
+            "level": 1
+          },
+          "text": {
+            "format": 1,
+            "content": "<ul><li>Index: @UUID[JournalEntry.MqXXgcntkse0Do59]{Index}</li><li>Form of government: monarchy (Kingdom)</li><li>Relations: Vying with Rhaesh Titi and the overlord of Jimarhaesh and Oxshire.</li></ul><h2>Houndshire</h2><ul><li>@UUID[JournalEntry.VITuDyhTu3BLd5PK]{Hamon's Tor}, Village, 1,105 people</li></ul><h2>Millminster</h2><ul><li>@UUID[JournalEntry.kHK50SxH7bR3yOh3]{Millminster}, Capital, 13,751 people</li></ul>"
+          },
+          "sort": 0,
+          "ownership": {
+            "default": -1
+          },
+          "flags": {}
+        }
+      ],
+      "folder": "UMwRhKygBgwjUNhC",
+      "sort": 300000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "wo3bYB5K6wDkQyzG",
+      "name": "Shas'nek",
+      "pages": [
+        {
+          "_id": "mO4j7LxKoFjP3Ggr",
+          "name": "Shas'nek",
+          "type": "text",
+          "title": {
+            "show": false,
+            "level": 1
+          },
+          "text": {
+            "format": 1,
+            "content": "<ul><li>Index: @UUID[JournalEntry.MqXXgcntkse0Do59]{Index}</li><li>Form of government: theocracy</li><li>Relations: Wary of Blesia.</li></ul><h2>Lal'raz</h2><ul><li>@UUID[JournalEntry.2zri7vpcaDg4rznt]{Lal'raz}, Capital, 3,903 people</li></ul>"
+          },
+          "sort": 0,
+          "ownership": {
+            "default": -1
+          },
+          "flags": {}
+        }
+      ],
+      "folder": "2J5sMiw6dolASo3Z",
+      "sort": 400000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "BJDVMSlzvH5vSN8P",
+      "name": "Thornland",
+      "pages": [
+        {
+          "_id": "uZy0yxR9RgD5xDs6",
+          "name": "Thornland",
+          "type": "text",
+          "title": {
+            "show": false,
+            "level": 1
+          },
+          "text": {
+            "format": 1,
+            "content": "<ul><li>Index: @UUID[JournalEntry.MqXXgcntkse0Do59]{Index}</li><li>Form of government: monarchy (Principality)</li><li>Relations: On friendly terms with Runjord.</li></ul><h2>Edredia</h2><ul><li>@UUID[JournalEntry.wCLSoipBXA4oKEMf]{Deepdean}, Village, 1,439 people</li></ul>"
+          },
+          "sort": 0,
+          "ownership": {
+            "default": -1
+          },
+          "flags": {}
+        }
+      ],
+      "folder": "yfFx1K5tPl4qWywl",
+      "sort": 500000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "R1SP87427Tgg3hB5",
+      "name": "Vicia",
+      "pages": [
+        {
+          "_id": "I3zRuOsF8WzzNUFU",
+          "name": "Vicia",
+          "type": "text",
+          "title": {
+            "show": false,
+            "level": 1
+          },
+          "text": {
+            "format": 1,
+            "content": "<ul><li>Index: @UUID[JournalEntry.MqXXgcntkse0Do59]{Index}</li><li>Form of government: theocracy</li><li>Relations: Distrustful of Blesia and Runjord.</li></ul><h2>Humile Forum</h2><ul><li>@UUID[JournalEntry.gbZSdHaa3o4Zw9Kk]{Castrum Decimum}, Fortification, 954 people</li></ul><h2>Vigdiszar</h2><ul><li>@UUID[JournalEntry.nxZbHcXhsnNLxdiD]{Vigdiszar}, Villa, 4,279 people</li></ul>"
+          },
+          "sort": 0,
+          "ownership": {
+            "default": -1
+          },
+          "flags": {}
+        }
+      ],
+      "folder": "kHYQDVJk8IOjHMVB",
+      "sort": 600000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    }
+  ]
+}

@@ -71,11 +71,30 @@ checked against the running programs. See "What is not verified".
 `DIR` must be new or empty unless `--force`; nothing is deleted. The notes come from the same
 report data as Markdown and HTML, so they follow `--content`; the other formats are untouched.
 
+## A whole world
+
+`fantasy-lore world DIR --output OUT --format obsidian|foundry [--state NAME] [--lang en|es|both]
+[--players]` writes one vault or one journal for the world. Decisions:
+
+- Obsidian layout: `Index.md`, `<State>/<State>.md`, `<State>/<Town>/<Town>.md` and
+  `People|Factions|Places` under the town. The state is the folder because a world is read by
+  state first; a town without a state goes under "Towns with no state".
+- Equal names: every link is the path from the vault root, `[[State/Town/People/Name|Name]]`, which
+  Obsidian resolves exactly, so two "Mara Holt" in two towns are two different notes with no
+  suffix. File names stay unique inside a town (`Name (2)`); two towns of a state with one name
+  are told apart by the burg id in the folder (`Town (12)`). The folders come from every profile
+  of the folder, not from the run, so `--state` gives the same paths as the whole world.
+- Ties: a town note lists the towns it is tied with and, where the tie names a person or a faction,
+  that one and the one at the other end; both people link to each other. Nearby towns (the ones in
+  the run) are links too.
+- Foundry: folders world, state and town (nested), `index.json` (folders, world and state entries),
+  one `burgs/<stem>.json` per town and a macro that takes the files together. Ids hash the burg id,
+  its seed, the kind and the index, so they are unique across the world and the two languages.
+- Towns are generated twice and written one by one, as `world` does; the notes of the world are
+  never all in memory.
+
 ## Left out
 
-- `fantasy-lore world` (one vault for a world): not cheap. A vault of many burgs needs unique
-  names across burgs, links between the nearby ones and a decision about the ties; left for a
-  later step.
 - The web page: an Obsidian vault is many files and would need a zip writer; the page keeps the
   Markdown and HTML downloads.
 - Districts have no note of their own (they are lines of the settlement and the person notes).

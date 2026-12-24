@@ -170,7 +170,7 @@ the story.
 
 ## Phase 14 — Export to other tools
 
-- [x] Export for virtual tabletops and note apps: a Foundry VTT journal (one entry for the settlement, one for each person, faction and notable place) and Obsidian notes with one note per person and links between them. Study the formats first; the Markdown export of phase 7 is the starting point. Done: `fantasy-lore generate --format obsidian|foundry --output DIR` (a vault of linked notes; a journal of entries with a macro that keeps the ids), studied in [EXPORT_TOOLS_STUDY.md](EXPORT_TOOLS_STUDY.md). Left for later: the same for a whole world (`fantasy-lore world`) and the downloads on the web page
+- [x] Export for virtual tabletops and note apps: a Foundry VTT journal (one entry for the settlement, one for each person, faction and notable place) and Obsidian notes with one note per person and links between them. Study the formats first; the Markdown export of phase 7 is the starting point. Done: `fantasy-lore generate --format obsidian|foundry --output DIR` (a vault of linked notes; a journal of entries with a macro that keeps the ids), studied in [EXPORT_TOOLS_STUDY.md](EXPORT_TOOLS_STUDY.md). Whole world done: `fantasy-lore world --format obsidian|foundry` (one vault or journal, with links between tied and nearby towns). Left for later: the downloads on the web page
 
 ## Waiting on the owner
 
