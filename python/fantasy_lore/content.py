@@ -28,7 +28,7 @@ from contextlib import contextmanager
 from contextvars import ContextVar
 from typing import Any, TypeVar
 
-CONTENT_VERSION = 16  # the latest version; version 1 is exactly the content of the first release
+CONTENT_VERSION = 17  # the latest version; version 1 is exactly the content of the first release
 
 T = TypeVar("T")
 

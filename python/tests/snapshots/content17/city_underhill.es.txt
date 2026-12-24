@@ -1,0 +1,442 @@
+==========================================================================================
+                                    ENCLAVE: Underhill
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Ciudad
+  Semilla:                   17003
+  Contenido:                 17
+  Ubicación:                 Río
+  Tamaño:                    Grande
+  Antigüedad:                Vieja
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Mixta - Desarrollo equilibrado
+  Afluencia de visitantes:   Muy alta - Destino de primer orden
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Homogénea
+  Densidad de población:     Alta - Densidad urbana
+  Liderazgo:                 Democracia
+  Fuerzas del orden:         Abrumadoras
+  Actitud:                   Amistosa
+  Delincuencia:              Baja
+  Riqueza:                   Pobre
+
+DISTRITOS
+------------------------------------------------------------------------------------------
+    - Green Mire: población mediana, carácter acomodado
+    - Fortress: población pequeña, carácter acomodado
+    - Iron Court: población grande, carácter acomodado
+    - Downkey Water: población grande, carácter acomodado
+    - Wine Shade: población grande
+    - Cherry Fair: población pequeña
+    - Low Pass: población pequeña, carácter humilde
+    - Greyway Road: población mediana
+    - West Underhill: población grande, carácter humilde
+    - North Docks: población pequeña
+    - Deep Docks: población pequeña
+    - The Forge: población mediana
+    - North Docks: población mediana, carácter humilde
+    - Noon Docks: población mediana, carácter humilde
+    - Blue Bank: población grande
+
+MAPA
+------------------------------------------------------------------------------------------
+    Murallas: sí
+    Río: sí
+    Agua abierta: sí
+    Casas señoriales: 24
+    Casas mercantiles: 123
+    Talleres de oficio: 557
+    Casas del común: 4068
+    Templos: 12
+    Tabernas: 15
+    Posadas: 14
+    Mercados: 18
+    Puestos de guardia: 18
+    Edificios administrativos: 12
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (20):
+    - Herborista (en Blue Bank)
+    - Panadero (en Wine Shade)
+    - Escriba (en North Docks)
+    - Posada (en Wine Shade)
+    - Herrero (en Downkey Water)
+    - Taberna (en Wine Shade)
+    - Artesano del cuero (en North Docks)
+    - Calderero (en The Forge)
+    - Carpintero (en Iron Court)
+    - Sastre (en Blue Bank)
+    - Alquimista (en Cherry Fair)
+    - Librería (en The Forge)
+    - Cantero (en Downkey Water)
+    - Alfarero (en North Docks)
+    - Tejedor (en North Docks)
+    - Carnicero (en North Docks)
+    - Establos (en Wine Shade)
+    - Banco (en West Underhill)
+    - Joyero (en Wine Shade)
+    - Fabricante de armaduras (en North Docks)
+
+  Servicios (8):
+    - Servicios bancarios (en Iron Court)
+    - Guías (en North Docks)
+    - Gremio de magos (en Blue Bank)
+    - Establos (en Wine Shade)
+    - Posada (en Noon Docks)
+    - Curanderos (en Blue Bank)
+    - Herrero (en Wine Shade)
+    - Corredor de información (en Wine Shade)
+
+  Lugares de culto (5):
+    - Santuarios (en Iron Court)
+    - Gran templo (en North Docks)
+    - Lugares sagrados (en North Docks)
+    - Altares (en West Underhill)
+    - Catedral (en North Docks)
+
+  Lugares emblemáticos (5):
+    - Monumentos
+    - Plazas
+    - Gran templo
+    - Academia
+    - Puertas
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Pluma Paciente (Escriba, en North Docks)
+      Una pluma flota en un tarro de tinta, y no se ha hundido en todos los años que lleva ahí.
+      Una carta fue robada del escritorio una noche y devuelta a la siguiente, con una coma corregida.
+      Plano: https://watabou.github.io/dwellings/?seed=1678220205&tags=medium,generic&floors=2&plan=FFFFF&w=5&h=4
+    - El Caldero Plateado (Alquimista, en Cherry Fair)
+      Un gran astrolabio de latón ocupa una mesa entera, y cada mediodía lo gira una mano que nadie ve.
+      Corre el rumor de que el retrato del vestíbulo es de alguien que aún no ha nacido.
+    - La Lechuza Larga (Librería, en The Forge)
+      Se prestan marcapáginas de seda de colores, y los que no se devuelven aparecen, dicen, dentro de otros libros.
+      La colección empezó con un baúl de libros abandonado por un viajero, y el primer bibliotecario los leyó todos antes de decidir qué hacer.
+      Plano: https://watabou.github.io/dwellings/?seed=1321567610&tags=medium,generic&floors=2&plan=FFF7&w=5&h=3
+    - El Dedal Orgulloso (Cantero, en Downkey Water)
+      Virutas, serrín y recortes se arremolinan por el suelo, y quien trabaja pasa entre ellos como entre hojas secas.
+      Se dice que un fantasma corrige errores por la noche y deja las piezas algo mejores que como las dejó quien trabaja, y nadie lo ha sorprendido.
+    - Catedral de la Cosecha Fiel (Catedral, en North Docks)
+      Las velas se encienden en filas, una por cada persona a la que la comunidad ha prometido recordar, y las filas se alargan cada año.
+      Una campana fundida aquí sonó tan fuerte que se rajó en el primer toque; la grieta se conservó, y la extraña nota plana se considera una bendición.
+      Plano: https://watabou.github.io/one-page-dungeon/?seed=1577554491&tags=small,temple,compact,single-level
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Nerval Gribrand, magistrado principal (hombre, 37 años): gobierna
+      Wine Shade
+      se sienta en un rincón de cualquier reunión y pronto lo rodean; quiere beber una copa de vino que sepa igual que en una tarde lejana
+    - Emric Fenmere, mariscal de la guardia (hombre, 45 años): mantiene el orden
+      Cherry Fair
+      adora un rumor sobre lugares lejanos y no cree ninguno de los cercanos; quiere volver a casa con toda la ronda tras una mala noche
+    - Davor Jorrimar, ermitaño (hombre, 47 años): dirige el culto
+      Greyway Road
+      se ofende en nombre de otros, y a gritos; quiere encontrar cada día una hora tranquila que no sea de nadie más
+    - Ulvus Kilkell, copista (hombre, 28 años): lleva un lugar
+      La Pluma Paciente; Downkey Water
+      trabaja con la lengua entre los dientes y gruñe si le molestan; quiere dejar una moneda para el siguiente viajero en un lugar donde la encuentre
+    - Aurelo Irkell, destilador (hombre, 69 años): lleva un lugar
+      El Caldero Plateado; Greyway Road
+      se equivoca siempre con el día del mes, y nadie se ha atrevido a corregirlo; quiere ser echado de menos un solo día por alguien que nunca lo dice
+    - Marvus Mirdar, catalogador (hombre, 69 años): lleva un lugar
+      La Lechuza Larga; North Docks
+      viste un abrigo demasiado grueso para la estación; quiere sembrar un campo en un solo día con ayuda de todos los vecinos
+    - Garvard Lislund, maestro de obras (hombre, 31 años): lleva un lugar
+      El Dedal Orgulloso; North Docks
+      no soporta la lana mojada, y se pasa el invierno helado y de mal humor; quiere ver llegar un carro justo el día prometido
+    - Yavrek Danovik, obispo (hombre, 46 años): lleva un lugar
+      La Catedral de la Cosecha Fiel; The Forge
+      habla bajo y espera que se le oiga desde el fondo; quiere librarse de una pesadilla que vuelve cada año
+    - Anselm Talkell, abogado (hombre, 54 años): líder informal
+      Blue Bank
+      se estira como un gato al levantarse y suelta el mismo sonido hondo; quiere ver crecer una modesta inversión hasta convertirse en un negocio de verdad
+    - Ardeva Calvald, médica (mujer, 42 años): líder informal
+      The Forge
+      calienta una piedra junto a la estufa para meterla junto a cualquier enfermo que tirita; quiere averiguar qué hace tan difíciles de mover las piedras del viejo muro
+    - Sarvan Calvern, viejo mendigo (hombre, 66 años): líder informal
+      Blue Bank
+      da un rodeo para evitar un cruce que nunca ha hecho daño a nadie; quiere hacer un viaje largo en buena compañía por una vez
+    - Moldrina Cressand, comerciante extranjera (mujer, 45 años): líder informal
+      Blue Bank
+      deja las puertas entornadas para que la casa respire, hasta en las semanas más frías; quiere vaciar los estantes de todo lo comprado con prisas
+    - Sigrun Dorness, juglaresa (mujer, 31 años): líder informal
+      North Docks
+      predice la primera helada por la piel de las cebollas, y se equivoca, a gritos; quiere hacer un ramo que cuente toda una historia
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Gribrand (corriente) - Wine Shade
+        Nerval Gribrand, 37: cabeza de familia
+        Salvine Gribrand, 38: esposa
+        Ibrella Gribrand, 54: madre
+        Mirel Gribrand, 21: hija
+    - Fenmere (corriente) - Cherry Fair
+        Emric Fenmere, 45: cabeza de familia
+        Senna Fenmere, 42: esposa
+    - Jorrimar (corriente) - Greyway Road
+        Davor Jorrimar, 47: cabeza de familia
+        Kordelle Jorrimar, 42: esposa
+        Vanrel Jorrimar, 66: madre
+        Berrin Jorrimar, 4: hijo
+    - Kilkell (artesana) - Downkey Water
+        Ulvus Kilkell, 28: cabeza de familia
+        Fandrik Kilkell, 28: hermano
+    - Irkell (mercantil) - Greyway Road
+        Aurelo Irkell, 69: cabeza de familia
+        Felisenne Irkell, 74: esposa
+        Faren Irkell, 53: hijo
+        Durbal Irkell, 45: hijo
+        Delvan Irkell, 40: hijo
+    - Mirdar (artesana) - North Docks
+        Marvus Mirdar, 69: cabeza de familia
+        Fressa Mirdar, 20: hija
+    - Lislund (artesana) - North Docks
+        Garvard Lislund, 31: cabeza de familia
+        Madrenne Lislund, 26: esposa
+        Delvald Lislund, 6: hijo
+        Eravel Lislund, 4: hijo
+    - Danovik (corriente) - The Forge
+        Yavrek Danovik, 46: cabeza de familia
+        Corvenna Danovik, 54: hermana
+    - Talkell (mercantil) - Blue Bank
+        Anselm Talkell, 54: cabeza de familia
+        Rendisa Talkell, 24: hija
+        Oldrek Talkell, 7: nieto
+    - Calvald (artesana) - The Forge
+        Ardeva Calvald, 42: cabeza de familia
+        Sarnela Calvald, 67: madre
+    - Calvern (pobre) - Blue Bank
+        Sarvan Calvern, 66: cabeza de familia
+        Ingvar Calvern, 68: esposo
+        Norvisa Calvern, 37: hija
+        Hanela Calvern, 12: hija
+    - Cressand (artesana) - Blue Bank
+        Moldrina Cressand, 45: cabeza de familia
+        Basko Cressand, 47: esposo
+        Rurik Cressand, 17: hijo
+        Marden Cressand, 15: hijo
+        Quedran Cressand, 15: hijo
+    - Dorness (pobre) - North Docks
+        Sigrun Dorness, 31: cabeza de familia
+        Helmina Dorness, 41: hermana
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - La Puerta Roja (orden religiosa; influencia 2 de 5): dirige Davor Jorrimar
+      Objetivo: recuperar un libro que se perdió en la generación pasada
+    - El Muro Callado (círculo de la guardia; influencia 3 de 5): dirige Emric Fenmere
+      Objetivo: conseguir una paga extra para la guardia en pleno invierno
+    - La Moneda Fiel (compañía de mercaderes; influencia 4 de 5): dirige Garvard Lislund
+      Objetivo: dictar una norma que exija un testigo en toda venta de cierta cuantía
+    - La Compañía del Baúl y la Trompeta (compañía de comediantes; influencia 2 de 5): dirige Sigrun Dorness
+      Objetivo: ganar un contrato para actuar en la boda de una familia rica
+    - El Amparo de los Fieles (hermandad de caridad; influencia 3 de 5): dirige Ardeva Calvald
+      Miembros: Yavrek Danovik
+      Objetivo: recitar los nombres de los pobres muertos en la fiesta de las ánimas
+    - Las Manos Sucias (pandilla de jóvenes de la calle; influencia 1 de 5): dirige Sarvan Calvern
+      Miembros: Marvus Mirdar
+      Objetivo: averiguar qué quiere de verdad a cambio de sus regalos el patrón mayor
+    - Los que Deben (liga de deudores; influencia 1 de 5): dirige Ulvus Kilkell
+      Miembros: Yavrek Danovik, Marvus Mirdar, Moldrina Cressand
+      Objetivo: dar a los hijos de los endeudados la oportunidad de aprender un buen oficio
+    - La Voz Prudente (partido de reformistas; influencia 1 de 5): dirige Anselm Talkell
+      Miembros: Moldrina Cressand
+      Objetivo: abrir una caja de ahorros donde los pobres guarden algo a salvo
+    - El Puente Negro (liga de burgueses; influencia 4 de 5): dirige Nerval Gribrand
+      Miembros: Aurelo Irkell
+      Objetivo: impedir que los forasteros abran tiendas sin permiso
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Alianza: La Voz Prudente - La Puerta Roja
+    - Deuda: El Puente Negro > La Moneda Fiel
+    - Viejo rencor: Las Manos Sucias - La Compañía del Baúl y la Trompeta
+    - Deuda: La Voz Prudente > Los que Deben
+    - Lealtad: Marvus Mirdar > Sigrun Dorness
+    - Deuda: Davor Jorrimar > La Compañía del Baúl y la Trompeta
+    - Alianza: Moldrina Cressand - Ulvus Kilkell
+    - Deuda: Anselm Talkell > Las Manos Sucias
+    - Deuda: Aurelo Irkell > Nerval Gribrand
+    - Viejo rencor: La Compañía del Baúl y la Trompeta - Emric Fenmere
+    - Viejo rencor: Los que Deben - La Puerta Roja
+    - Deuda: La Voz Prudente > El Amparo de los Fieles
+    - Deuda: Las Manos Sucias > Los que Deben
+    - Alianza: Garvard Lislund - Yavrek Danovik
+    - Deuda: Aurelo Irkell > Sarvan Calvern
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Ciudad: Underhill
+
+UBICACIÓN: Río
+ANTIGÜEDAD: Vieja
+GOBIERNO: Democracia
+TAMAÑO: Gran centro urbano
+ESPECIALIDAD: Mixta - Desarrollo equilibrado
+
+Se levanta tras unas murallas. Tiene mercados en abundancia, casas mercantiles a lo largo de las calles principales y talleres a puñados. Por añadidura, tiene no pocos puestos de guardia, edificios administrativos en muchos barrios y no pocas casas señoriales.
+
+Esta gran ciudad se divide en 15 distritos diferenciados:
+
+Green Mire, de 174 habitantes, bulle de todo tipo de trabajo, y todos viven bien.
+
+Fortress tiene a los escribas mejor pagados de la comarca; tiene 5 habitantes.
+
+Iron Court, de 545 habitantes, luce su riqueza en sedas, dorados y buenos caballos.
+
+Downkey Water ofrece de todo un poco, y por sus calles pasa mucha moneda; allí viven 513 personas. El distrito acoge El Dedal Orgulloso.
+
+Wine Shade, de 667 habitantes, bulle a cualquier hora, con gente de toda clase de paso.
+
+Cherry Fair gira en torno al precio de las cosas y a la palabra de quienes lo fijan; cuenta con 20 habitantes. El Caldero Plateado se halla aquí.
+
+Low Pass, de 133 habitantes, tiene chamizos junto a tiendas, y en ninguno sobra nada.
+
+Greyway Road es difícil de describir en una palabra; tiene 485 habitantes.
+
+West Underhill, de 689 habitantes, intercambia géneros y favores porque la moneda escasea.
+
+North Docks guarda sus libros de cuentas y sus secretos en los mismos cajones; allí viven 83 personas.
+
+Deep Docks, de 47 habitantes, resuena de regateos de la mañana al anochecer.
+
+The Forge intercambia herramientas y trucos del oficio por encima de las vallas; cuenta con 184 habitantes. Aquí se encuentra La Lechuza Larga.
+
+Otro distrito llamado North Docks, de 431 habitantes, pone los precios bajos y las deudas altas. Aquí está La Pluma Paciente. Aquí está también la Catedral de la Cosecha Fiel.
+
+Noon Docks saca su género al alba y casi todo vuelve a guardarse al anochecer; tiene 185 habitantes.
+
+Blue Bank, de 804 habitantes, es donde oficios, casas y tabernas comparten pared.
+
+COMUNIDAD:
+- Afluencia de visitantes: Muy alta - Destino de primer orden
+- Demografía: Homogénea
+- Densidad de población: Alta - Densidad urbana
+- Fuerzas del orden: Abrumadoras
+- Delincuencia: Baja
+- Riqueza: Pobre
+- Actitud: Amistosa
+
+LUGARES EMBLEMÁTICOS:
+monumentos, plazas, gran templo, academia, puertas
+
+ESTABLECIMIENTOS:
+Tiendas: herborista, panadero, escriba, posada, herrero, taberna, artesano del cuero, calderero, carpintero, sastre, alquimista, librería, cantero, alfarero, tejedor, carnicero, establos, banco, joyero, fabricante de armaduras
+Servicios: servicios bancarios, guías, gremio de magos, establos, posada, curanderos, herrero, corredor de información
+Lugares de culto: santuarios, gran templo, lugares sagrados, altares, catedral
+
+LUGARES DESTACADOS:
+La Pluma Paciente, un despacho de escriba, merece una mención. Se alza en North Docks. Una pluma flota en un tarro de tinta, y no se ha hundido en todos los años que lleva ahí. Una carta fue robada del escritorio una noche y devuelta a la siguiente, con una coma corregida.
+
+Otro nombre conocido es El Caldero Plateado, un taller de alquimista. Está en Cherry Fair. Un gran astrolabio de latón ocupa una mesa entera, y cada mediodía lo gira una mano que nadie ve. Corre el rumor de que el retrato del vestíbulo es de alguien que aún no ha nacido.
+
+La Lechuza Larga es una biblioteca, y merece una visita. Queda en The Forge. Se prestan marcapáginas de seda de colores, y los que no se devuelven aparecen, dicen, dentro de otros libros. La colección empezó con un baúl de libros abandonado por un viajero, y el primer bibliotecario los leyó todos antes de decidir qué hacer.
+
+Un taller de cantería lleva el nombre de El Dedal Orgulloso. Su sitio está en Downkey Water. Virutas, serrín y recortes se arremolinan por el suelo, y quien trabaja pasa entre ellos como entre hojas secas. Se dice que un fantasma corrige errores por la noche y deja las piezas algo mejores que como las dejó quien trabaja, y nadie lo ha sorprendido.
+
+La Catedral de la Cosecha Fiel merece una visita. Se halla en North Docks. Las velas se encienden en filas, una por cada persona a la que la comunidad ha prometido recordar, y las filas se alargan cada año. Una campana fundida aquí sonó tan fuerte que se rajó en el primer toque; la grieta se conservó, y la extraña nota plana se considera una bendición.
+
+GENTE:
+Nerval Gribrand ha visto pasar 37 inviernos y es el magistrado principal que responde de Underhill. Ha decidido beber una copa de vino que sepa igual que en una tarde lejana. Dicen que se sienta en un rincón de cualquier reunión y pronto lo rodean. Es de los Gribrand, gente corriente. Vive en Wine Shade con su esposa, su madre y una hija de 21 años.
+
+Entre quienes cuentan aquí está Emric Fenmere, de 45 años, que vela por el orden de Underhill como mariscal de la guardia. Tarde o temprano pretende volver a casa con toda la ronda tras una mala noche. Los Fenmere, su familia, son gente corriente. En su casa tiene a su esposa. Es alguien que adora un rumor sobre lugares lejanos y no cree ninguno de los cercanos.
+
+Davor Jorrimar, un hombre de cuarenta y tantos, guía el culto de Underhill como ermitaño. Quien lo conoce nota que se ofende en nombre de otros, y a gritos. Vive con la esperanza de poder encontrar cada día una hora tranquila que no sea de nadie más. Comparte techo en Greyway Road con su esposa, su madre y un hijo de 4 años: la familia Jorrimar, gente corriente.
+
+Ulvus Kilkell, de 28 años, trabaja como copista en La Pluma Paciente. Nació en la familia Kilkell, gente de oficio, y vive con su hermano. Lo que más desea es dejar una moneda para el siguiente viajero en un lugar donde la encuentre. Es, sobre todo, alguien que trabaja con la lengua entre los dientes y gruñe si le molestan.
+
+A los 69 años, Aurelo Irkell es el destilador de El Caldero Plateado. Es difícil no darse cuenta de que se equivoca siempre con el día del mes, y nadie se ha atrevido a corregirlo. Pertenece a la familia Irkell, mercaderes, y mantiene casa en Greyway Road con su esposa y tres hijos. Daría lo que fuera por ser echado de menos un solo día por alguien que nunca lo dice.
+
+Marvus Mirdar mantiene La Lechuza Larga como catalogador. Es un hombre ya mayor. Anhela sembrar un campo en un solo día con ayuda de todos los vecinos. Nadie duda de que viste un abrigo demasiado grueso para la estación. Vive con una hija de 20 años, dentro de la familia Mirdar, gente de oficio.
+
+Garvard Lislund tiene 31 años y pasa sus días en El Dedal Orgulloso como maestro de obras. Lo primero que se nota es que no soporta la lana mojada, y se pasa el invierno helado y de mal humor. Busca la manera de ver llegar un carro justo el día prometido. Su hogar en North Docks lo comparte con su esposa y dos hijos. Los Lislund son gente de oficio.
+
+Conviene preguntar por Yavrek Danovik, un hombre de unos cuarenta y cinco, que responde de la Catedral de la Cosecha Fiel como obispo. Viene de la familia Danovik, gente corriente, y comparte su mesa con su hermana. Quien trata con él aprende pronto que habla bajo y espera que se le oiga desde el fondo. Más que nada, quiere librarse de una pesadilla que vuelve cada año.
+
+Aquí vive Anselm Talkell, de 54 años, que no lleva título en Underhill, pero, como abogado, habla en nombre de muchos. Encabeza a la familia Talkell, mercaderes, y vive en Blue Bank con una hija de 24 años y un nieto. Sueña con el día en que pueda ver crecer una modesta inversión hasta convertirse en un negocio de verdad. Es esa clase de persona que se estira como un gato al levantarse y suelta el mismo sonido hondo.
+
+Ardeva Calvald es una mujer de cuarenta y pocos, y no tiene cargo en Underhill, pero, como médica, es a quien todos escuchan. Se ha propuesto averiguar qué hace tan difíciles de mover las piedras del viejo muro. De ella se dice que calienta una piedra junto a la estufa para meterla junto a cualquier enfermo que tirita. La familia Calvald, gente de oficio, es la suya, y bajo su techo tiene a su madre.
+
+Sarvan Calvern, con 66 años, no tiene rango en Underhill, pero, como viejo mendigo, se le hace caso igualmente. Nada le gustaría más que hacer un viaje largo en buena compañía por una vez. Es cabeza de la familia Calvern, gente de pocos recursos, y tiene a su esposo y dos hijas en casa en Blue Bank. Enseguida se aprende que da un rodeo para evitar un cruce que nunca ha hecho daño a nadie.
+
+Moldrina Cressand no tiene mando oficial en Underhill, pero, como comerciante extranjera, su palabra pesa. Tiene 45 años. Deja las puertas entornadas para que la casa respire, hasta en las semanas más frías. Tiene la intención de vaciar los estantes de todo lo comprado con prisas. Es de la familia Cressand, gente de oficio, y comparte casa con su esposo y tres hijos.
+
+Sigrun Dorness (31) no ocupa ningún cargo en Underhill, pero, como juglaresa, es a quien todos acuden. Es de los Dorness, gente de pocos recursos. Vive en North Docks con su hermana. Aspira a hacer un ramo que cuente toda una historia. Hay algo que conviene saber: predice la primera helada por la piel de las cebollas, y se equivoca, a gritos.
+
+FACCIONES:
+La Puerta Roja es una orden religiosa, y su líder es Davor Jorrimar, ermitaño. Los suyos trabajan para recuperar un libro que se perdió en la generación pasada. Es pequeña, pero no pasa inadvertida. La Voz Prudente y La Puerta Roja han guardado la paz de una misma calle durante una generación, cada cual en su acera. Los que Deben y La Puerta Roja se separaron por el nombre de la fiesta, y desde entonces la celebran en días distintos.
+
+El Muro Callado es un círculo de la guardia. A su cabeza está Emric Fenmere, mariscal de la guardia. No oculta que quiere conseguir una paga extra para la guardia en pleno invierno. No es la voz más fuerte ni la más débil.
+
+Al frente de La Moneda Fiel, una compañía de mercaderes, está Garvard Lislund, maestro de obras. Por ahora trabaja para dictar una norma que exija un testigo en toda venta de cierta cuantía. Se la escucha en casi todas las calles. El Puente Negro aún debe a La Moneda Fiel el coste de un banquete que dio sin poder pagarlo.
+
+La Compañía del Baúl y la Trompeta es una compañía de comediantes. Su responsable es Sigrun Dorness, juglaresa. Se hace oír, aunque sin alzar mucho la voz. Se ha propuesto ganar un contrato para actuar en la boda de una familia rica. Las Manos Sucias y La Compañía del Baúl y la Trompeta remontan su origen a una misma persona fundadora, y cada cual dice que la otra parte traicionó su voluntad. Davor Jorrimar prometió a La Compañía del Baúl y la Trompeta una parte del próximo buen año, y todavía no ha tenido ninguno. Emric Fenmere dejó su puesto sin vigilancia la noche en que robaron una de las salas de La Compañía del Baúl y la Trompeta.
+
+La cabeza de El Amparo de los Fieles, una hermandad de caridad, es Ardeva Calvald, médica. Tiene su peso en el lugar. Su meta es recitar los nombres de los pobres muertos en la fiesta de las ánimas. Cuenta a Yavrek Danovik entre los suyos. La Voz Prudente prometió un favor a El Amparo de los Fieles a cambio de un préstamo, y se acerca la fecha de pagarlo.
+
+Sarvan Calvern, viejo mendigo, habla en nombre de Las Manos Sucias, una pandilla de jóvenes de la calle. Tienen entre los suyos a Marvus Mirdar. Estos días se afanan en averiguar qué quiere de verdad a cambio de sus regalos el patrón mayor. Apenas cuentan en el lugar. Las Manos Sucias pagaron la formación de Anselm Talkell, y desde entonces le piden cosas. Las Manos Sucias perdieron un pleito contra Los que Deben y pagan la indemnización en plazos anuales.
+
+Los que Deben son una liga de deudores que dirige Ulvus Kilkell, copista. A las claras, intentan dar a los hijos de los endeudados la oportunidad de aprender un buen oficio. Apenas se hacen notar en el lugar. Yavrek Danovik, Marvus Mirdar y Moldrina Cressand están entre sus miembros. La Voz Prudente debe una compensación a Los que Deben por un puesto que sus miembros destrozaron en una feria.
+
+La Voz Prudente es un partido de reformistas que lleva Anselm Talkell, abogado. Es fácil no reparar en ella. Moldrina Cressand está entre sus miembros. Lo que busca es abrir una caja de ahorros donde los pobres guarden algo a salvo.
+
+Nerval Gribrand, magistrado principal, es quien encabeza El Puente Negro, una liga de burgueses. Entre los suyos está Aurelo Irkell. Su palabra llega bastante más lejos que su puerta. Su objetivo declarado es impedir que los forasteros abran tiendas sin permiso.
+
+Hay lazos entre vecinos que todo el mundo conoce. Sigrun Dorness sacó a Marvus Mirdar de un granero en llamas, y Marvus Mirdar lo agradece con cada pequeño gesto. Moldrina Cressand y Ulvus Kilkell recogieron a la luz de la luna las últimas gavillas de un vecino, y el único pago fueron las gracias. Aurelo Irkell paga a Nerval Gribrand una hogaza a la semana por el uso de un horno, y ya debe un mes de hogazas. Garvard Lislund y Yavrek Danovik reconstruyeron a medias un taller quemado, y ni Garvard Lislund ni Yavrek Danovik han pasado nunca la cuenta a la otra persona. Aurelo Irkell rompió el arado de Sarvan Calvern y prometió reponerlo, pero aún no lo ha hecho.
+
+RUMORES:
+1. Un gran encargo para una boda se canceló en El Dedal Orgulloso con una nota que decía solo «La novia ha cambiado».
+2. Dicen que un libro del estante más alto de La Lechuza Larga lo ha pedido un forastero distinto cada mes durante diez años, y ninguno lo ha leído entero.
+3. La gente dice que las papeletas de la última votación las contó una sola persona, en una sala cerrada, y el contador se ha comprado una casa nueva.
+4. Vieron a un niño de La Compañía del Baúl y la Trompeta en el tejado de la posada, haciendo malabares, y toda la calle contuvo el aliento.
+5. Descolgaron de noche la campana más antigua de La Puerta Roja, y los hermanos dicen que estaba rajada.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. El novio ha tomado a otra novia a toda prisa tras un escándalo, y la familia de la primera novia no pagará lo ya hecho. El taller ha perdido dinero. La primera novia, una mujer decente, pagaría una parte ella misma. Cabe ayudar a saldar la deuda, o gestionar un nuevo encargo de boda.
+2. El libro es un pretexto: cada forastero es un agente enviado a comprobar que el libro sigue allí, porque esconde un testamento breve tras la encuadernación. El testamento nombra a un heredero al que una gran familia pagaría por mantener en el olvido.
+3. El contador heredó la casa, y es honrado. Pero la sala estaba cerrada porque debía estar presente una segunda persona que no acudió, y el resultado no se ha comprobado. El margen fue tan estrecho que un recuento podría cambiar el resultado.
+4. Sigrun Dorness habla en nombre de La Compañía del Baúl y la Trompeta, que quiere ganar un contrato para actuar en la boda de una familia rica. Lo intenta pagando a los viejos actores una parte de las obras nuevas. El niño ha oído que la compañía se disolverá y que los niños irán con parientes si no paga sus deudas. Sube porque quiere huir. Una palabra amable de un adulto podría mantenerlo en el suelo.
+5. Davor Jorrimar dirige La Puerta Roja, cuyo objetivo es recuperar un libro que se perdió en la generación pasada. Lo intenta escuchando confesiones y recordándolas. No estaba rajada: dentro había algo escondido, y la orden lo trasladó antes de que nadie preguntara. La campana yace ahora en un sótano bajo un paño. Quien suba a la torre encontrará un armazón vacío y una cuerda demasiado nueva.
+
+SECRETOS:
+- Nerval Gribrand (magistrado principal): Fue el último en ver con vida a un amigo, y no dice a nadie lo que se dijo.
+- Emric Fenmere (mariscal de la guardia): En ciertas noches lo sigue el sonido de unos cascos sin caballo.
+- Davor Jorrimar (ermitaño): Prometió una obra maestra a un mecenas y en su lugar fabrica copias por docenas.
+- Ulvus Kilkell (copista): Se empeña en comprar las mercancías del único comerciante al que desprecian, y paga de más.
+- Aurelo Irkell (destilador): Ha enseñado al perro a no ladrar a cierto visitante, y dice que el perro es tímido.
+- Marvus Mirdar (catalogador): Paga una cuota regular a un desconocido que nunca ha explicado para qué es.
+- Garvard Lislund (maestro de obras): Cubre todos los espejos de la casa en el aniversario de un suceso que no nombra.
+- Yavrek Danovik (obispo): Fue otra persona en otro lugar, un aspirante a un reino pequeño cuyos rivales tienen buena memoria.
+- Anselm Talkell (abogado): Ha prometido un obsequio a un gran salón y lo aplaza desde hace años.
+- Ardeva Calvald (médica): Cobra de un rico mecenas por callar lo que aqueja a cierta persona.
+- Sarvan Calvern (viejo mendigo): Padece una debilidad repentina de las piernas y tiene un taburete escondido en cada habitación.
+- Moldrina Cressand (comerciante extranjera): Guarda una lista de todos los que alguna vez la han insultado, y es paciente.
+- Sigrun Dorness (juglaresa): Toma un trago de cada barril antes de que llegue a su comprador, y lo rellena con agua.
+
+FACCIONES EN ACCIÓN:
+- La Puerta Roja: actúa escuchando confesiones y recordándolas. Influencia 2 de 5.
+- El Muro Callado: actúa revisando las pesas de los carros de cualquiera que le moleste. Influencia 3 de 5.
+- La Moneda Fiel: actúa adelantando cargamentos para inundar a los clientes de un rival. Influencia 4 de 5.
+- La Compañía del Baúl y la Trompeta: actúa pagando a los viejos actores una parte de las obras nuevas. Influencia 2 de 5.
+- El Amparo de los Fieles: actúa recogiendo las sobras de las mesas ricas tras cada boda. Influencia 3 de 5.
+- Las Manos Sucias: actúan abriendo una puerta secreta en el fondo de un cobertizo vacío. Influencia 1 de 5.
+- Los que Deben: actúan logrando que un sacerdote honrado bendiga cada nuevo acuerdo entre deudor y prestamista. Influencia 1 de 5.
+- La Voz Prudente: actúa componiendo canciones sobre los corruptos que los niños cantan en las calles. Influencia 1 de 5.
+- El Puente Negro: actúa pagando sus diezmos a la iglesia con todo el ruido posible. Influencia 4 de 5.
+
+RELACIONES SECRETAS:
+- Deuda: El Amparo de los Fieles ofreció a El Muro Callado voto en su consejo como precio de un préstamo, y ese voto nunca se ha contado.
+- Rivalidad: Ardeva Calvald dice que Garvard Lislund vendió un caballo enfermo a un primo suyo, y Garvard Lislund dice que estaba sano.
+- Deuda: Sarvan Calvern debe a Yavrek Danovik el precio de una vaca que murió cuando Sarvan Calvern la tenía a su cargo.
+- Alianza: El Puente Negro y La Compañía del Baúl y la Trompeta entrenan a sus reclutas en el mismo campo, y en los días de fiesta sus reclutas forman un solo equipo.
+- Rivalidad: Ardeva Calvald cree que Nerval Gribrand se atribuyó un trabajo que no era suyo.
+
+==========================================================================================

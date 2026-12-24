@@ -10,7 +10,9 @@ import pytest
 from support import PROFILES, generate, generate_uncached, profile_of
 
 from fantasy_lore import EnclaveGenerator, SettlementType
-from fantasy_lore.faction_goals import KINDS as FACTION_KINDS
+from fantasy_lore import faction_agreement as fa
+from fantasy_lore.content import since
+from fantasy_lore.faction_goals import ALL_KINDS as FACTION_KINDS
 from fantasy_lore.hook_society import Ctx, fill, neutral_key, slots_for
 from fantasy_lore.hook_society_catalog import TEMPLATES
 from fantasy_lore.hooks import CATALOG, SOCIETY_HOOK_COUNT, generate_society_hooks, lore_text
@@ -24,6 +26,7 @@ T = SettlementType
 SEEDS = range(1, 201)
 ROLES = ("ruler", "councillor", "informal_leader", "law", "officer", "worship", "keeper")
 BY_NEUTRAL = {neutral_key(t.key): t for t in TEMPLATES}
+BY_KEY = {t.key: t for t in TEMPLATES}
 SYSTEM = EnclaveGenerator()
 
 
@@ -77,13 +80,21 @@ def test_every_template_is_reachable_and_renders_in_both_languages():
                     slots = slots_for(ctx, subject, language)
                     for pair in (variant.rumour, variant.truth):
                         text = pair[0 if language is Language.EN else 1]
-                        # every gender combination of the people and of the faction
+                        # every gender combination of the people and of the faction, and (from
+                        # content version 17, whose texts carry their marks) of its name
+                        readings = [text]
+                        if since(variant) >= 17:
+                            readings = [fa.agreed(text, {"f": g}) for g in fa.GRAMMARS]
                         for ga, gb, gf in itertools.product("fm", repeat=3):
-                            out = fill(text, slots, ga, gb, gf, language)
-                            assert not re.search(r"[<>{}\[\]|]|\(\(|\)\)", out), (template.key, out)
-                            if language is Language.ES:
-                                assert not re.search(r"\b(de|a) el\b", out), out
-                                assert not re.search(r"\bdel (La|Las|El|Los)\b", out), out
+                            for read in readings:
+                                out = fill(read, slots, ga, gb, gf, language)
+                                assert not re.search(r"[<>{}\[\]|]|\(\(|\)\)", out), (
+                                    template.key,
+                                    out,
+                                )
+                                if language is Language.ES:
+                                    assert not re.search(r"\b(de|a) el\b", out), out
+                                    assert not re.search(r"\bdel (La|Las|El|Los)\b", out), out
     assert set(found) == {t.key for t in TEMPLATES}, {t.key for t in TEMPLATES} - set(found)
 
 
@@ -277,7 +288,11 @@ def test_frequency_of_templates_is_even_enough():
     for t, sd in cases():
         for h in society_hooks(generate(t, sd)):
             counts[BY_NEUTRAL[h.key].key] += 1
-    assert len(counts) >= len(TEMPLATES) - 14
+    old = [t for t in TEMPLATES if since(t) < 17]
+    assert len([k for k in counts if since(BY_KEY[k]) < 17]) >= len(old) - 14
+    # the templates of the newer kinds of faction (version 17) are rarer: most of them still come up
+    new = [t for t in TEMPLATES if since(t) >= 17]
+    assert len([k for k in counts if since(BY_KEY[k]) >= 17]) >= len(new) // 2
     assert max(counts.values()) < 0.2 * sum(counts.values())
 
 

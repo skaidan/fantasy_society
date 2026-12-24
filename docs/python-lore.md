@@ -79,7 +79,7 @@ settlement records the **content version** it was made with, and a seed and its 
 the same settlement, byte for byte, however many options later versions add.
 
 - **Version 1** is exactly the lore of the first release. `CONTENT_VERSION` (in
-  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `16`
+  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `17`
   today. **Version 2** adds many traits, wants and secrets for the people (and for each role: ruler,
   guard, priest, trader, healer, soldier): 446 traits, 332 wants and 350 secrets in the general lists,
   and 25 to 31 more of each in every role list. They live in `society_traits_2.py`,
@@ -220,6 +220,17 @@ the same settlement, byte for byte, however many options later versions add.
   lines of the game master says `(ocultos: ...), dirigidos por ...` for the four grammars. The
   paragraph and the lines read the version of their settlement (`using_content(s.content)`), never
   the one in use when they are written. English, versions 1 to 15 and every draw are untouched.
+  **Version 17** gives the 36 kinds of faction that version 10 added rumours of their own kind.
+  Until version 16 the rumour catalogue had texts for the 14 first kinds only, and a faction of a
+  newer kind (`society_factions_10`) could be named only by the general rumours (a faction and the
+  ruler, a faction and the place a member keeps). `hook_society_new` (five files,
+  `hook_society_new_a` to `_e`) holds 186 rumours for a public faction (6 for each of the 31 kinds
+  that can be public) and 58 for a hidden one (6 for each of the 5 kinds that are always hidden and
+  4 for each of the 7 that may be either), in the format of `hook_society_fac_4`; the catalogue
+  builds them into templates of version 17 of at most three texts each, after every older template.
+  The Spanish texts carry `faction_agreement` marks directly (a text of version 17 is not in the
+  tables of 15 and 16, so they read it as written) and agree with the name of the faction. No
+  older option, draw or text moves.
 - **Where it shows.** `"content": 1` in the JSON, right after `"seed"`; a `Content: 1` row next to
   the seed in the full report, the Markdown and the HTML (`Contenido: 1` in Spanish), so the web
   page shows it too.

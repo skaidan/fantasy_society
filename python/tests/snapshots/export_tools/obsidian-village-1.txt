@@ -14,7 +14,7 @@ aliases: []
 
 - Type: VILLAGE
 - Seed: 1
-- Content: 16
+- Content: 17
 - Location: Desert - Arid lands
 - Size: Large
 - Age: Recent
@@ -506,7 +506,7 @@ aliases: []
 
 - Tipo: Pueblo
 - Semilla: 1
-- Contenido: 16
+- Contenido: 17
 - Ubicación: Desierto - Tierras áridas
 - Tamaño: Grande
 - Antigüedad: Reciente

@@ -926,3 +926,16 @@ version 15 gives. Where a sentence reads well either way it has no mark. The che
 `tests/test_faction_agreement_16.py` reads the whole rendered paragraph and master lines of
 generated settlements, with every option of the strength, the goal and the members for each
 grammar, and finds no verb, pronoun or participle that disagrees with the name.
+
+### Rumours of the newer kinds of faction (content version 17)
+
+Content version 10 added 36 kinds of faction, but the rumours about factions (`hook_society_factions`
+and `hook_society_fac_4`) were written for the 14 first kinds: a faction of a newer kind was found by
+no template of its own kind, and only the general rumours (a faction and the ruler, a faction and
+the place that a member keeps) could name it. Version 17 adds 244 rumours of their own kind in the
+format of version 4 (rumour, rumour in Spanish, stake, stake in Spanish): 186 for a public faction
+(6 for each of the 31 kinds that can be public) and 58 for a hidden one (6 for each of the 5 kinds that
+are always hidden and 4 for each of the 7 that may be either), built into 86 templates with the
+topics of the kinds that touch a field of the settlement. Each is a hook a game master can run: a
+concrete sign, the truth behind it and a way in. The Spanish agrees with the name of the faction
+through the marks of `faction_agreement`.

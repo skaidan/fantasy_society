@@ -1,0 +1,442 @@
+==========================================================================================
+                                  SETTLEMENT: Underhill
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CITY
+  Seed:                17003
+  Content:             17
+  Location:            River
+  Size:                Large
+  Age:                 Old
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Mixed - Balanced development
+  Visitor Flow:        Very High - Major destination
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Homogeneous
+  Population:          High - Urban density
+  Leadership:          Democracy
+  Law Enforcement:     Overwhelming
+  Attitude:            Friendly
+  Crime Rate:          Low
+  Wealth:              Poor
+
+DISTRICTS
+------------------------------------------------------------------------------------------
+    - Green Mire: Medium, Rich
+    - Fortress: Small, Rich
+    - Iron Court: Large, Rich
+    - Downkey Water: Large, Rich
+    - Wine Shade: Large
+    - Cherry Fair: Small
+    - Low Pass: Small, Poor
+    - Greyway Road: Medium
+    - West Underhill: Large, Poor
+    - North Docks: Small
+    - Deep Docks: Small
+    - The Forge: Medium
+    - North Docks: Medium, Poor
+    - Noon Docks: Medium, Poor
+    - Blue Bank: Large
+
+MAP
+------------------------------------------------------------------------------------------
+    Walls: yes
+    River: yes
+    Open water: yes
+    Noble estates: 24
+    Merchant houses: 123
+    Craftsman workshops: 557
+    Common houses: 4068
+    Temples: 12
+    Taverns: 15
+    Inns: 14
+    Markets: 18
+    Guardhouses: 18
+    Administrative buildings: 12
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (20):
+    - Herbalist (in Blue Bank)
+    - Baker (in Wine Shade)
+    - Scribe (in North Docks)
+    - Inn (in Wine Shade)
+    - Blacksmith (in Downkey Water)
+    - Tavern (in Wine Shade)
+    - Leatherworker (in North Docks)
+    - Tinker (in The Forge)
+    - Carpenter (in Iron Court)
+    - Tailor (in Blue Bank)
+    - Alchemist (in Cherry Fair)
+    - Library (in The Forge)
+    - Mason (in Downkey Water)
+    - Potter (in North Docks)
+    - Weaver (in North Docks)
+    - Butcher (in North Docks)
+    - Stables (in Wine Shade)
+    - Bank (in West Underhill)
+    - Jeweler (in Wine Shade)
+    - Armor Smith (in North Docks)
+
+  Services (8):
+    - Banking (in Iron Court)
+    - Guides (in North Docks)
+    - Mages Guild (in Blue Bank)
+    - Stables (in Wine Shade)
+    - Inn (in Noon Docks)
+    - Healers (in Blue Bank)
+    - Blacksmith (in Wine Shade)
+    - Information Broker (in Wine Shade)
+
+  Worship Places (5):
+    - Shrines (in Iron Court)
+    - Great Temple (in North Docks)
+    - Sacred Sites (in North Docks)
+    - Altars (in West Underhill)
+    - Cathedral (in North Docks)
+
+  Landmarks (5):
+    - Monuments
+    - Plazas
+    - Grand Temple
+    - Academy
+    - Gates
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Patient Quill (Scribe, in North Docks)
+      A single feather floats in a jar of ink, and it has not sunk in all the years it has been there.
+      A letter was stolen from the desk one night and returned the next, with a corrected comma.
+      Plan: https://watabou.github.io/dwellings/?seed=1678220205&tags=medium,generic&floors=2&plan=FFFFF&w=5&h=4
+    - The Silver Cauldron (Alchemist, in Cherry Fair)
+      A grand brass astrolabe takes up an entire table, and it is turned each noon by a hand that nobody sees.
+      Rumour has it that the portrait in the hall is of someone who has not yet been born.
+    - The Long Owl (Library, in The Forge)
+      Bookmarks of coloured silk are lent out freely, and those that are not returned are said to turn up inside other books.
+      The collection began with a single trunk of books abandoned by a traveller, and the first keeper read them all before deciding what to do.
+      Plan: https://watabou.github.io/dwellings/?seed=1321567610&tags=medium,generic&floors=2&plan=FFF7&w=5&h=3
+    - The Proud Thimble (Mason, in Downkey Water)
+      Shavings, sawdust and clippings drift across the floor, and the maker steps through them as through leaves.
+      A ghost is said to correct mistakes at night, leaving the pieces slightly better than the maker left them, and no one has ever caught it at it.
+    - Cathedral of the Faithful Harvest (Cathedral, in North Docks)
+      Candles are lit in rows, one for each person the congregation has promised to remember, and the rows grow longer each year.
+      A bell cast here was so loud that it cracked at its first ringing; the crack was kept, and the odd flat note is considered a blessing.
+      Plan: https://watabou.github.io/one-page-dungeon/?seed=1577554491&tags=small,temple,compact,single-level
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Nerval Gribrand, chief magistrate (man, 37 years): rules
+      Wine Shade
+      sits in the corner of any gathering and is soon surrounded; wants to have one cup of wine that tastes exactly as it did on a long-ago evening
+    - Emric Fenmere, marshal of the guard (man, 45 years): keeps order
+      Cherry Fair
+      adores a rumour about far-off places and believes none about near ones; wants to bring home every member of the patrol after a bad night
+    - Davor Jorrimar, hermit (man, 47 years): leads worship
+      Greyway Road
+      takes offence on behalf of other people, loudly; wants to find a quiet hour each day that belongs to nobody else
+    - Ulvus Kilkell, copyist (man, 28 years): runs a place
+      The Patient Quill; Downkey Water
+      works with the tongue between the teeth and growls when disturbed; wants to leave a coin for the next traveller in a place where it will be found
+    - Aurelo Irkell, distiller (man, 69 years): runs a place
+      The Silver Cauldron; Greyway Road
+      always gets the day of the month wrong, and nobody has dared to correct it; wants to be missed for a day by somebody who never says so
+    - Marvus Mirdar, cataloguer (man, 69 years): runs a place
+      The Long Owl; North Docks
+      wears a coat far too warm for the season; wants to sow a field in one day with help from every neighbour
+    - Garvard Lislund, master builder (man, 31 years): runs a place
+      The Proud Thimble; North Docks
+      cannot abide wet wool, and is cold and cross all winter; wants to see a cart arrive on the very day it was promised
+    - Yavrek Danovik, bishop (man, 46 years): runs a place
+      The Cathedral of the Faithful Harvest; The Forge
+      speaks softly and expects to be heard at the back; wants to be rid of a nightmare that comes every year
+    - Anselm Talkell, advocate (man, 54 years): informal leader
+      Blue Bank
+      stretches like a cat on rising and emits the same low sound; wants to see a modest investment grow into a real business
+    - Ardeva Calvald, physician (woman, 42 years): informal leader
+      The Forge
+      warms a stone by the stove to tuck beside any patient who shivers; wants to find out what makes the stones of the old wall so hard to move
+    - Sarvan Calvern, old beggar (man, 66 years): informal leader
+      Blue Bank
+      takes the long way round to avoid a crossing that has never done any harm; wants to make a long journey in good company for once
+    - Moldrina Cressand, foreign trader (woman, 45 years): informal leader
+      Blue Bank
+      leaves doors ajar so the house can breathe, in the coldest weeks; wants to rid the shelves of everything bought in a hurry
+    - Sigrun Dorness, minstrel (woman, 31 years): informal leader
+      North Docks
+      predicts the first frost by the onion skins, and is wrong, loudly; wants to make a bouquet that tells a whole story
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Gribrand (common) - Wine Shade
+        Nerval Gribrand, 37: head of the family
+        Salvine Gribrand, 38: wife
+        Ibrella Gribrand, 54: mother
+        Mirel Gribrand, 21: daughter
+    - Fenmere (common) - Cherry Fair
+        Emric Fenmere, 45: head of the family
+        Senna Fenmere, 42: wife
+    - Jorrimar (common) - Greyway Road
+        Davor Jorrimar, 47: head of the family
+        Kordelle Jorrimar, 42: wife
+        Vanrel Jorrimar, 66: mother
+        Berrin Jorrimar, 4: son
+    - Kilkell (craft) - Downkey Water
+        Ulvus Kilkell, 28: head of the family
+        Fandrik Kilkell, 28: brother
+    - Irkell (merchant) - Greyway Road
+        Aurelo Irkell, 69: head of the family
+        Felisenne Irkell, 74: wife
+        Faren Irkell, 53: son
+        Durbal Irkell, 45: son
+        Delvan Irkell, 40: son
+    - Mirdar (craft) - North Docks
+        Marvus Mirdar, 69: head of the family
+        Fressa Mirdar, 20: daughter
+    - Lislund (craft) - North Docks
+        Garvard Lislund, 31: head of the family
+        Madrenne Lislund, 26: wife
+        Delvald Lislund, 6: son
+        Eravel Lislund, 4: son
+    - Danovik (common) - The Forge
+        Yavrek Danovik, 46: head of the family
+        Corvenna Danovik, 54: sister
+    - Talkell (merchant) - Blue Bank
+        Anselm Talkell, 54: head of the family
+        Rendisa Talkell, 24: daughter
+        Oldrek Talkell, 7: grandson
+    - Calvald (craft) - The Forge
+        Ardeva Calvald, 42: head of the family
+        Sarnela Calvald, 67: mother
+    - Calvern (poor) - Blue Bank
+        Sarvan Calvern, 66: head of the family
+        Ingvar Calvern, 68: husband
+        Norvisa Calvern, 37: daughter
+        Hanela Calvern, 12: daughter
+    - Cressand (craft) - Blue Bank
+        Moldrina Cressand, 45: head of the family
+        Basko Cressand, 47: husband
+        Rurik Cressand, 17: son
+        Marden Cressand, 15: son
+        Quedran Cressand, 15: son
+    - Dorness (poor) - North Docks
+        Sigrun Dorness, 31: head of the family
+        Helmina Dorness, 41: sister
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Red Door (religious order; influence 2 of 5): led by Davor Jorrimar
+      Aim: recover a book that went missing in the last generation
+    - The Quiet Wall (circle of the guard; influence 3 of 5): led by Emric Fenmere
+      Aim: win an extra month's pay for the watch at midwinter
+    - The Faithful Coin (company of merchants; influence 4 of 5): led by Garvard Lislund
+      Aim: write a rule that every sale above a certain sum needs a witness
+    - The Trunk and Trumpet Company (company of players; influence 2 of 5): led by Sigrun Dorness
+      Aim: win a contract to play at the wedding of a rich family
+    - The Shelter of the Faithful (religious charity; influence 3 of 5): led by Ardeva Calvald
+      Members: Yavrek Danovik
+      Aim: recite the names of the dead poor on the feast of all souls
+    - The Dirty Hands (gang of street youths; influence 1 of 5): led by Sarvan Calvern
+      Members: Marvus Mirdar
+      Aim: learn what the older patron really wants in return for the gifts
+    - The Ones Who Owe (league of debtors; influence 1 of 5): led by Ulvus Kilkell
+      Members: Yavrek Danovik, Marvus Mirdar, Moldrina Cressand
+      Aim: give the children of the indebted a chance to learn a good trade
+    - The Moderate Voice (party of reformers; influence 1 of 5): led by Anselm Talkell
+      Members: Moldrina Cressand
+      Aim: open a savings box where the poor can keep a little safe
+    - The Black Bridge (league of burghers; influence 4 of 5): led by Nerval Gribrand
+      Members: Aurelo Irkell
+      Aim: keep strangers from setting up shops without leave
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Alliance: The Moderate Voice - The Red Door
+    - Debt: The Black Bridge > The Faithful Coin
+    - Old grudge: The Dirty Hands - The Trunk and Trumpet Company
+    - Debt: The Moderate Voice > The Ones Who Owe
+    - Loyalty: Marvus Mirdar > Sigrun Dorness
+    - Debt: Davor Jorrimar > The Trunk and Trumpet Company
+    - Alliance: Moldrina Cressand - Ulvus Kilkell
+    - Debt: Anselm Talkell > The Dirty Hands
+    - Debt: Aurelo Irkell > Nerval Gribrand
+    - Old grudge: The Trunk and Trumpet Company - Emric Fenmere
+    - Old grudge: The Ones Who Owe - The Red Door
+    - Debt: The Moderate Voice > The Shelter of the Faithful
+    - Debt: The Dirty Hands > The Ones Who Owe
+    - Alliance: Garvard Lislund - Yavrek Danovik
+    - Debt: Aurelo Irkell > Sarvan Calvern
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+City: Underhill
+
+LOCATION: River
+AGE: Old
+GOVERNMENT: Democracy
+SIZE: Large Urban Center
+SPECIALTY: Mixed - Balanced development
+
+It stands behind walls. It has plenty of markets, merchant houses along the main streets and workshops thick on the ground. On top of that, it has a good many guardhouses, administrative buildings in many quarters and quite a few noble estates.
+
+This large city is divided into 15 distinct districts:
+
+Green Mire, with 174 inhabitants, buzzes with every sort of work, and everyone lives well.
+
+Fortress has the best-paid scribes in the land; it has 5 inhabitants.
+
+Iron Court, with 545 inhabitants, wears its wealth in silk, gilt and good horses.
+
+Downkey Water offers a bit of everything, and plenty of coin passes through its streets; 513 people live there. The district holds The Proud Thimble.
+
+Wine Shade, with 667 inhabitants, is busy at every hour, with all sorts of people passing.
+
+Cherry Fair turns on the price of things and the word of those who set it; it is home to 20 people. The Silver Cauldron can be found here.
+
+Low Pass, with 133 inhabitants, has shacks beside shops and nothing to spare in either.
+
+Greyway Road is hard to describe in a word; it has 485 inhabitants.
+
+West Underhill, with 689 inhabitants, swaps goods and favours because coin is scarce.
+
+North Docks keeps its ledgers and its secrets in the same drawers; 83 people live there.
+
+Deep Docks, with 47 inhabitants, is loud with haggling from morning to dusk.
+
+The Forge swaps tools and tricks of the trade over fences; it is home to 184 people. Here stands The Long Owl.
+
+A second district called North Docks, with 431 inhabitants, marks its prices low and its debts high. The Patient Quill is found here. The Cathedral of the Faithful Harvest is here too.
+
+Noon Docks lays out its wares at dawn and packs most of them away again at dusk; it has 185 inhabitants.
+
+Blue Bank, with 804 inhabitants, is where trades, homes and taverns share a wall.
+
+COMMUNITY:
+- Visitor Flow: Very High - Major destination
+- Demographics: Homogeneous
+- Population Density: High - Urban density
+- Law Enforcement: Overwhelming
+- Crime Rate: Low
+- Wealth: Poor
+- Attitude: Friendly
+
+MAJOR LANDMARKS:
+Monuments, Plazas, Grand Temple, Academy, Gates
+
+ESTABLISHMENTS:
+Shops: Herbalist, Baker, Scribe, Inn, Blacksmith, Tavern, Leatherworker, Tinker, Carpenter, Tailor, Alchemist, Library, Mason, Potter, Weaver, Butcher, Stables, Bank, Jeweler, Armor Smith
+Services: Banking, Guides, Mages Guild, Stables, Inn, Healers, Blacksmith, Information Broker
+Worship: Shrines, Great Temple, Sacred Sites, Altars, Cathedral
+
+NOTABLE PLACES:
+The Patient Quill, a scribe's office, deserves a mention. North Docks is where it stands. A single feather floats in a jar of ink, and it has not sunk in all the years it has been there. A letter was stolen from the desk one night and returned the next, with a corrected comma.
+
+Then there is The Silver Cauldron, an alchemist's workshop. It stands in Cherry Fair. A grand brass astrolabe takes up an entire table, and it is turned each noon by a hand that nobody sees. Rumour has it that the portrait in the hall is of someone who has not yet been born.
+
+The Long Owl is a library, and worth a visit. It is in The Forge. Bookmarks of coloured silk are lent out freely, and those that are not returned are said to turn up inside other books. The collection began with a single trunk of books abandoned by a traveller, and the first keeper read them all before deciding what to do.
+
+A mason's yard goes by the name of The Proud Thimble. Its place is in Downkey Water. Shavings, sawdust and clippings drift across the floor, and the maker steps through them as through leaves. A ghost is said to correct mistakes at night, leaving the pieces slightly better than the maker left them, and no one has ever caught it at it.
+
+The Cathedral of the Faithful Harvest is worth a visit. It is found in North Docks. Candles are lit in rows, one for each person the congregation has promised to remember, and the rows grow longer each year. A bell cast here was so loud that it cracked at its first ringing; the crack was kept, and the odd flat note is considered a blessing.
+
+PEOPLE:
+Nerval Gribrand has seen 37 winters, and is the chief magistrate who answers for Underhill. He has made up his mind to have one cup of wine that tastes exactly as it did on a long-ago evening. People say that he sits in the corner of any gathering and is soon surrounded. He is one of the Gribrand family, common folk. He lives in Wine Shade with his wife, his mother and a 21-year-old daughter.
+
+Among those who matter here is Emric Fenmere, 45, who watches over the order of Underhill as a marshal of the guard. Sooner or later, he intends to bring home every member of the patrol after a bad night. His people, the Fenmere family, are common folk. At home he has his wife. He is someone who adores a rumour about far-off places and believes none about near ones.
+
+Davor Jorrimar, a man in his late forties, guides the worship of Underhill as a hermit. Those who meet him notice that he takes offence on behalf of other people, loudly. He lives in hope of being able to find a quiet hour each day that belongs to nobody else. He shares a roof in Greyway Road with his wife, his mother and a 4-year-old son: the Jorrimar family, common folk.
+
+Ulvus Kilkell, 28, works as a copyist at The Patient Quill. He was born into the Kilkell family, craftsfolk, and lives with his brother. What he wants most is to leave a coin for the next traveller in a place where it will be found. He is, above all, someone who works with the tongue between the teeth and growls when disturbed.
+
+At 69, Aurelo Irkell is the distiller of The Silver Cauldron. It is hard to miss that he always gets the day of the month wrong, and nobody has dared to correct it. He belongs to the Irkell family, merchants, and keeps a household in Greyway Road with his wife and three sons. He would give a great deal to be missed for a day by somebody who never says so.
+
+Marvus Mirdar keeps The Long Owl as a cataloguer. He is an elderly man. He longs to sow a field in one day with help from every neighbour. Nobody doubts that he wears a coat far too warm for the season. He lives with a 20-year-old daughter, as part of the Mirdar family, craftsfolk.
+
+Garvard Lislund spends his days at The Proud Thimble as a master builder, and is 31 years old. The first thing you notice is that he cannot abide wet wool, and is cold and cross all winter. He is looking for a way to see a cart arrive on the very day it was promised. He keeps his home in North Docks with his wife and two sons. The Lislund family are craftsfolk.
+
+It is worth asking after Yavrek Danovik, a man in his mid-forties, who answers for the Cathedral of the Faithful Harvest as a bishop. He comes of the Danovik family, common folk, and shares his table with his sister. Everyone who deals with him learns that he speaks softly and expects to be heard at the back. More than anything, he wants to be rid of a nightmare that comes every year.
+
+Here lives Anselm Talkell, 54, who wears no title in Underhill, yet as an advocate speaks for many. He leads the Talkell family, merchants, and lives in Blue Bank with a 24-year-old daughter and a grandson. He dreams of the day he can see a modest investment grow into a real business. He is the sort who stretches like a cat on rising and emits the same low sound.
+
+Ardeva Calvald is a woman in her early forties, and holds no title in Underhill, but as a physician is the one people listen to. She is determined to find out what makes the stones of the old wall so hard to move. It is said of her that she warms a stone by the stove to tuck beside any patient who shivers. The Calvald family, craftsfolk, is her own, and she has her mother under her roof.
+
+Sarvan Calvern, aged 66, holds no rank in Underhill, but as an old beggar is heeded all the same. He would like nothing better than to make a long journey in good company for once. He is the head of the Calvern family, people of little means, and has his husband and two daughters at home in Blue Bank. One learns quickly that he takes the long way round to avoid a crossing that has never done any harm.
+
+Moldrina Cressand has no official say in Underhill, but as a foreign trader her word carries. She has lived 45 years. She leaves doors ajar so the house can breathe, in the coldest weeks. She means to rid the shelves of everything bought in a hurry. She comes from the Cressand family, craftsfolk, and shares a home with her husband and three sons.
+
+Sigrun Dorness (31) has no office in Underhill, yet as a minstrel is the one people turn to. She is one of the Dorness family, people of little means. She lives in North Docks with her sister. She hopes to make a bouquet that tells a whole story. There is one thing to know: she predicts the first frost by the onion skins, and is wrong, loudly.
+
+FACTIONS:
+The Red Door is a religious order, and its leader is Davor Jorrimar, a hermit. Its people are working to recover a book that went missing in the last generation. It is small, but it is not ignored. The Moderate Voice and The Red Door have kept the peace of a single street for a generation, each on its own side of it. The Ones Who Owe and The Red Door split over the name of the festival and have celebrated it on different days since.
+
+The Quiet Wall is a circle of the guard. At its head is Emric Fenmere, a marshal of the guard. It makes no secret of wanting to win an extra month's pay for the watch at midwinter. It is neither the loudest voice nor the quietest.
+
+The Faithful Coin, a company of merchants, is headed by Garvard Lislund, a master builder. For now it is working to write a rule that every sale above a certain sum needs a witness. It is listened to in most of the streets. The Black Bridge still owes The Faithful Coin the cost of a feast it held and could not pay for.
+
+The Trunk and Trumpet Company is a company of players. Its head is Sigrun Dorness, a minstrel. It makes itself heard in a small way. It has set itself to win a contract to play at the wedding of a rich family. The Dirty Hands and The Trunk and Trumpet Company trace themselves to one founder, and each says the other betrayed that founder's wishes. Davor Jorrimar promised The Trunk and Trumpet Company a share of the next good year and has not yet had one. Emric Fenmere left a post unwatched on the night one of the halls of The Trunk and Trumpet Company was robbed.
+
+The head of The Shelter of the Faithful, a religious charity, is Ardeva Calvald, a physician. It carries some weight in the settlement. Its aim is to recite the names of the dead poor on the feast of all souls. It numbers Yavrek Danovik among its people. The Moderate Voice promised The Shelter of the Faithful a favour in return for a loan, and the day to pay is near.
+
+Sarvan Calvern, an old beggar, speaks for The Dirty Hands, a gang of street youths. It has Marvus Mirdar among its own. These days it is busy trying to learn what the older patron really wants in return for the gifts. It hardly counts in the settlement. The Dirty Hands paid for Anselm Talkell's training and has been calling on him ever since. The Dirty Hands lost a lawsuit to The Ones Who Owe and pays the damages in yearly portions.
+
+The Ones Who Owe is a league of debtors, led by Ulvus Kilkell, a copyist. In the open, it is trying to give the children of the indebted a chance to learn a good trade. It barely makes itself felt here. Yavrek Danovik, Marvus Mirdar and Moldrina Cressand are among its members. The Moderate Voice owes The Ones Who Owe compensation for a stall that its members wrecked at a fair.
+
+The Moderate Voice is a party of reformers run by Anselm Talkell, an advocate. It is easy to overlook. Moldrina Cressand is among its members. What it wants is to open a savings box where the poor can keep a little safe.
+
+Nerval Gribrand, a chief magistrate, is the head of The Black Bridge, a league of burghers. Aurelo Irkell is one of its people. Its word reaches well beyond its own door. Its declared aim is to keep strangers from setting up shops without leave.
+
+Some ties between neighbours are common knowledge. Sigrun Dorness pulled Marvus Mirdar out of a burning barn, and Marvus Mirdar shows thanks in every small thing. Moldrina Cressand and Ulvus Kilkell brought in a neighbour's last sheaves by moonlight, and the only pay was thanks. Aurelo Irkell pays Nerval Gribrand a loaf a week for the use of an oven and is a month behind. Garvard Lislund and Yavrek Danovik rebuilt a burned workshop between them, and neither has ever sent the other a bill. Aurelo Irkell broke Sarvan Calvern's plough and promised to replace it, but has not yet done so.
+
+RUMOURS:
+1. A large order for a wedding was cancelled at The Proud Thimble with a note that said only "The bride has changed".
+2. They say a book on the highest shelf of The Long Owl has been requested by a different stranger every month for ten years, and none has ever read it through.
+3. People say the ballots of the last vote were counted by one person, in a locked room, and the counter has since bought a new house.
+4. A child of The Trunk and Trumpet Company was seen on the roof of the inn, juggling, and the whole street held its breath.
+5. The oldest bell of The Red Door was taken down in the night, and the brothers say it was cracked.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The groom has taken a different bride in a hurry after a scandal, and the first bride's family will not pay for the work already done. The workshop is out of pocket. The first bride, a decent woman, would pay a share herself. Help to settle the debt, or arrange a new wedding order.
+2. The book is a pretext: each stranger is an agent sent to check that the book is still there, because it hides a short will behind the binding. The will names an heir whom a great family would pay to keep forgotten.
+3. The counter inherited the house, and is honest. But the room was locked because a second person was supposed to be present and failed to turn up, and the result has not been checked. The margin was thin enough for a recount to change the outcome.
+4. Sigrun Dorness speaks for The Trunk and Trumpet Company, which wants to win a contract to play at the wedding of a rich family. It tries to do so by paying the old players a share of the new plays. The boy has overheard that the troupe will break up and its children be sent to relatives if it fails to pay its debts. He climbs because he wants to run. A kind word from an adult might keep him on the ground.
+5. Davor Jorrimar runs The Red Door, whose aim is to recover a book that went missing in the last generation. Its way of going about it is hearing confessions and remembering them. It was not cracked: something was hidden inside it, and the order moved it before anybody could ask. The bell now lies in a cellar under a cloth. Whoever climbs the tower finds an empty frame and a rope that is too new.
+
+SECRETS:
+- Nerval Gribrand (chief magistrate): Was the last to see a friend alive, and tells nobody what was said.
+- Emric Fenmere (marshal of the guard): Is followed on certain nights by the sound of hooves with no horse.
+- Davor Jorrimar (hermit): Promised a masterpiece to a patron and has been turning out copies by the dozen instead.
+- Ulvus Kilkell (copyist): Makes a point of buying the wares of the one trader who is despised, and overpays.
+- Aurelo Irkell (distiller): Has trained the dog never to bark at one particular visitor, and says that the dog is simply shy.
+- Marvus Mirdar (cataloguer): Pays a regular fee to a stranger who has never explained what it is for.
+- Garvard Lislund (master builder): Covers every mirror in the house on the anniversary of an event he does not name.
+- Yavrek Danovik (bishop): Was somebody else in another place, the claimant to a small realm whose rivals have long memories.
+- Anselm Talkell (advocate): Has promised a gift to a great hall and has been putting it off for years.
+- Ardeva Calvald (physician): Is paid by a wealthy patron to keep silent about what ails a certain person.
+- Sarvan Calvern (old beggar): Is prone to a sudden weakness of the legs and has a hidden stool in every room.
+- Moldrina Cressand (foreign trader): Keeps a list of everybody who has ever insulted her, and is patient.
+- Sigrun Dorness (minstrel): Takes a drop from every cask before it goes to its buyer, and tops it up with water.
+
+FACTIONS AT WORK:
+- The Red Door: works by hearing confessions and remembering them. Influence 2 of 5.
+- The Quiet Wall: works by checking the weights on the carts of anybody who annoys it. Influence 3 of 5.
+- The Faithful Coin: works by rushing cargoes in early to flood a rival's customers. Influence 4 of 5.
+- The Trunk and Trumpet Company: works by paying the old players a share of the new plays. Influence 2 of 5.
+- The Shelter of the Faithful: works by gathering the leftovers of the rich tables after every wedding. Influence 3 of 5.
+- The Dirty Hands: works by building a secret door into the back of an empty shed. Influence 1 of 5.
+- The Ones Who Owe: works by getting an honest priest to bless each new agreement between debtor and lender. Influence 1 of 5.
+- The Moderate Voice: works by writing songs about the corrupt that children sing in the streets. Influence 1 of 5.
+- The Black Bridge: works by settling its dues to the church as loudly as it can. Influence 4 of 5.
+
+SECRET RELATIONS:
+- Debt: The Shelter of the Faithful offered The Quiet Wall a vote at its council as the price of a loan, and the vote has never been counted.
+- Rivalry: Ardeva Calvald says Garvard Lislund sold a sick horse to a cousin of Ardeva Calvald, and Garvard Lislund says the horse was sound.
+- Debt: Sarvan Calvern owes Yavrek Danovik the price of a cow that died while Sarvan Calvern had it in keeping.
+- Alliance: The Black Bridge and The Trunk and Trumpet Company drill their recruits on the same field, and on feast days the recruits form a single team.
+- Rivalry: Ardeva Calvald thinks Nerval Gribrand took the credit for work that was not his.
+
+==========================================================================================
