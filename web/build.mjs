@@ -72,6 +72,12 @@ for (const family of FAMILIES) {
     join(dist, 'fonts', `OFL-${family}.txt`)
   );
 }
+// the userscript that hands watabou's export to the page (installed by the user, never by the page)
+mkdirSync(join(dist, 'userscript'), { recursive: true });
+cpSync(
+  join(here, 'userscript', 'fantasy-society-bridge.user.js'),
+  join(dist, 'userscript', 'fantasy-society-bridge.user.js')
+);
 for (const name of SAMPLES) {
   cpSync(join(root, 'data', 'samples', `${name}.json`), join(dist, 'samples', `${name}.json`));
 }
