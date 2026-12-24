@@ -5,6 +5,7 @@ import { errorMessage } from './lib';
 import { LANGS, t, type Lang, type MessageKey } from './i18n';
 import { buildMapModel } from './mapModel';
 import { createMapPane } from './mapPane';
+import { placesOfLore, planIndexOf, type PlanIndex } from './planCard';
 import {
   buildProfile,
   readWatabouUrl,
@@ -65,7 +66,7 @@ let source: { text: string; label: string; fromFile: boolean } | undefined;
 /** The last profile, kept so a change of language or players does not rebuild it. */
 let built: BuiltProfile | undefined;
 /** What is drawn on the map (a preview of the chosen map, or the generated one). */
-let shown: { profile: BuiltProfile } | undefined;
+let shown: { profile: BuiltProfile; plans?: PlanIndex } | undefined;
 /** The numbers the last report was made with, for the summary line. */
 let lastRun: { name: string; population: number; seed: number } | undefined;
 let renderer: Renderer | undefined;
@@ -275,9 +276,17 @@ function profileOptions(): Parameters<typeof buildProfile>[1] {
 function drawShown(): void {
   if (shown === undefined) return;
   const { raw, profile } = shown.profile;
-  const model = buildMapModel(raw, profile.districts);
+  // the buildings are classified once per profile, with the profile's own seed
+  if (shown.plans === undefined) {
+    try {
+      shown.plans = planIndexOf(raw, profile);
+    } catch {
+      // a map whose buildings cannot be read still draws; it just has no cards
+    }
+  }
+  const model = buildMapModel(raw, profile.districts, shown.plans?.buildings);
   if (model.empty) mapPane.message(t(lang(), 'noMap'), 'noMap');
-  else mapPane.show(model, lang(), profile.name);
+  else mapPane.show(model, lang(), profile.name, shown.plans);
 }
 
 /** Draw the chosen map at once: drawing needs no Python, only the profile's district names. */
@@ -321,6 +330,7 @@ function showReport(): void {
   // the page's stylesheet goes into the copy shown here; the downloads stay as the command writes them
   els.report.srcdoc = styleReport(render('html'));
   els.report.hidden = false;
+  mapPane.setPlaces(placesOfLore(render('json')));
   for (const button of Object.values(els.downloads)) button.disabled = false;
 }
 

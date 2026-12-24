@@ -33,7 +33,7 @@ const EN = {
   printHint: 'To print the report, download the HTML and print it from your browser.',
   mapHeading: 'Map',
   mapHelp:
-    'Drag to move the map, use the wheel or pinch to zoom. With the keyboard: arrow keys to move, plus and minus to zoom, 0 to fit.',
+    'Drag to move the map, use the wheel or pinch to zoom. With the keyboard: arrow keys to move, plus and minus to zoom, 0 to fit. Click a building to see its type and a link to its plan; Escape closes the card.',
   zoomIn: 'Zoom in',
   zoomOut: 'Zoom out',
   zoomFit: 'Fit the whole map',
@@ -41,6 +41,14 @@ const EN = {
   closeCard: 'Close',
   districtType: 'Type',
   districtWealth: 'Wealth',
+  buildingKind: 'Building',
+  buildingDistrict: 'District',
+  buildingPlaces: 'In the lore',
+  seePlan: 'See the plan',
+  noPlan: 'No plan',
+  noDistrict: 'Outside the districts',
+  planCredit:
+    "Plans are drawn by watabou's generators. The link opens watabou's site in a new tab; nothing is sent from this page.",
   reportHeading: 'Settlement',
   mapTitle: 'Map of {name} with its districts',
   reportTitle: 'Report of the settlement',
@@ -89,7 +97,7 @@ const ES: Record<MessageKey, string> = {
   printHint: 'Para imprimir el informe, descarga el HTML e imprímelo desde tu navegador.',
   mapHeading: 'Mapa',
   mapHelp:
-    'Arrastra para mover el mapa; usa la rueda o pellizca para acercar. Con el teclado: flechas para mover, más y menos para acercar, 0 para ver todo.',
+    'Arrastra para mover el mapa; usa la rueda o pellizca para acercar. Con el teclado: flechas para mover, más y menos para acercar, 0 para ver todo. Pulsa un edificio para ver su tipo y un enlace a su plano; Escape cierra la ficha.',
   zoomIn: 'Acercar',
   zoomOut: 'Alejar',
   zoomFit: 'Ver todo el mapa',
@@ -97,6 +105,14 @@ const ES: Record<MessageKey, string> = {
   closeCard: 'Cerrar',
   districtType: 'Tipo',
   districtWealth: 'Riqueza',
+  buildingKind: 'Edificio',
+  buildingDistrict: 'Distrito',
+  buildingPlaces: 'En el relato',
+  seePlan: 'Ver el plano',
+  noPlan: 'Sin plano',
+  noDistrict: 'Fuera de los distritos',
+  planCredit:
+    'Los planos los dibujan los generadores de watabou. El enlace abre su sitio en una pestaña nueva; esta página no envía nada.',
   reportHeading: 'Asentamiento',
   mapTitle: 'Mapa de {name} con sus distritos',
   reportTitle: 'Informe del asentamiento',
@@ -119,6 +135,31 @@ export const MESSAGES: Record<Lang, Record<MessageKey, string>> = { en: EN, es: 
 /** A page label in a language; `{name}` style placeholders are filled from `values`. */
 export function t(lang: Lang, key: MessageKey, values: Record<string, string> = {}): string {
   return MESSAGES[lang][key].replace(/\{(\w+)\}/g, (match, name: string) => values[name] ?? match);
+}
+
+/** Building types of the map, in the two languages. */
+const BUILDING_WORDS: Record<string, [string, string]> = {
+  noble_estate: ['noble estate', 'casa noble'],
+  merchant_house: ["merchant's house", 'casa de mercader'],
+  craftsman_workshop: ['craftsman workshop', 'taller de artesano'],
+  common_house: ['common house', 'casa corriente'],
+  tenement: ['tenement', 'casa de vecindad'],
+  temple: ['temple', 'templo'],
+  tavern: ['tavern', 'taberna'],
+  inn: ['inn', 'posada'],
+  market: ['market', 'mercado'],
+  guardhouse: ['guardhouse', 'puesto de guardia'],
+  administrative: ['administrative building', 'edificio administrativo'],
+  warehouse: ['warehouse', 'almacén'],
+  mill: ['mill', 'molino'],
+  forge: ['forge', 'forja'],
+  other: ['other building', 'otro edificio'],
+};
+
+/** A building type in the page language; an unknown type stays as it is. */
+export function buildingWord(lang: Lang, type: string): string {
+  const pair = BUILDING_WORDS[type];
+  return pair === undefined ? type : pair[lang === 'en' ? 0 : 1];
 }
 
 /** Wealth and type words for the hover text, the two languages. */

@@ -56,6 +56,16 @@ interpreter) and compares it with what the zipped package prints in Pyodide.
 - `src/main.ts` is the page. `src/pipeline.ts` parses the export and builds the city profile
   with the TypeScript library in `../typescript/src` (it is imported, not copied).
   The tests check the profiles are the committed ones, byte for byte.
+- Click a building to see its card (`src/planCard.ts`, no DOM): type, district, the notable place
+  of the lore that stands there, and a "See the plan" link. The buildings are classified in the page
+  with the profile's seed (the same classifier as `fantasy-city profile`), so a building's index is
+  the one in `fantasy-city plans` and in the lore's `building`, and the URL is made by `recipeOf`,
+  the same code as the sidecar and the profile: the three agree. The link opens watabou's
+  Dwellings (or One Page Dungeon for a temple) in a new tab only when you click it
+  (`rel="noopener noreferrer"`); the page fetches nothing from watabou. A market, or a type with no
+  tool, says why on the card. Escape or the close button closes the card; the buildings that
+  the lore names are reachable with Tab, the rest by pointer. The card carries a credit line for
+  watabou's generators.
 - `src/mapModel.ts` turns the export into plain data (paths, labels, a fitted view box) and has
   no DOM; `src/svgView.ts` draws it with `createElementNS` and `textContent`. Text from the file
   is never parsed as markup.

@@ -98,6 +98,15 @@ export function drawMap(model: MapModel, lang: Lang, cityName: string): SVGSVGEl
   }
   svg.append(districts);
 
+  // above the districts, so a click on a roof reaches the building and not the district under it
+  const hits = el('g', { class: 'building-hits' });
+  for (const hit of model.buildingHits) {
+    hits.append(
+      el('path', { d: hit.d, class: 'building-hit', 'data-building': String(hit.index) })
+    );
+  }
+  svg.append(hits);
+
   const labels = el('g', { class: 'labels' });
   for (const district of model.districts) {
     if (district.label === null) continue;

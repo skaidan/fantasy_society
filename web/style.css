@@ -451,6 +451,18 @@ body:not([data-state='start']) .layout {
   color: var(--ink);
 }
 
+.building-card .plan-line {
+  margin: 0.55rem 0 0;
+}
+
+.building-card .plan-line a {
+  font-weight: 700;
+}
+
+.building-card .plan-credit {
+  margin: 0.4rem 0 0;
+}
+
 /* the drawing */
 .layer-earth path {
   fill: var(--land);
@@ -567,6 +579,25 @@ body:not([data-state='start']) .layout {
   stroke-opacity: 1;
   stroke-width: 3;
   stroke-dasharray: none;
+}
+
+.building-hit {
+  fill: transparent;
+  stroke: none;
+  cursor: pointer;
+  outline: none;
+}
+.building-hit:hover {
+  fill: var(--madder);
+  fill-opacity: 0.35;
+}
+.building-hit.selected,
+.building-hit:focus-visible {
+  fill: var(--madder);
+  fill-opacity: 0.5;
+  stroke: var(--madder);
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
 }
 
 .district-label {
