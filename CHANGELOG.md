@@ -113,7 +113,7 @@ seed the same text forever, and the latest version is the default.
 
 ### Code quality
 
-- Tests: the biggest Python tests are split by settlement type, seed part, profile or template so that `pytest -n auto` spreads them (every case still checked; 6843 tests become 8115), and CI runs them with `--dist worksteal`: the full suite takes 7 min 40 s instead of 14 min on a 16-core machine (#?)
+- Tests: the biggest Python tests are split by settlement type, seed part, profile or template so that `pytest -n auto` spreads them (every case still checked; 6843 tests become 8115), and CI runs them with `--dist worksteal`: the full suite takes 7 min 40 s instead of 14 min on a 16-core machine (#88)
 - Tests: shared helpers and a settlement cache, lint once in CI, parallel pytest (#47).
 - Python: one structure for the lore of every settlement type (#46).
 - The CI package check reads the packaged lore file (#43).
