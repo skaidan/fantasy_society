@@ -10,6 +10,7 @@ the schema ``data/city_profiles/city-profile.schema.json``; the tests check both
 from dataclasses import dataclass
 from typing import Any
 
+from ._validate import boolean_of, integer_of, object_of, text_of
 from .world_sheet import SheetError, WorldSheet, parse_sheet
 
 # The longest text of any field of the block (the schema says the same)
@@ -119,27 +120,11 @@ class WorldError(ValueError):
 
 
 def _object(value: Any, path: str, required: tuple[str, ...], allowed: tuple[str, ...]) -> dict:
-    if not isinstance(value, dict):
-        raise WorldError(f"{path}: must be an object")
-    for key in required:
-        if key not in value:
-            raise WorldError(f"{path}.{key}: missing")
-    for key in value:
-        if key not in allowed:
-            raise WorldError(f"{path}.{key}: unknown field")
-    return value
+    return object_of(WorldError, value, path, required, allowed)
 
 
 def _text(value: Any, path: str) -> str:
-    if not isinstance(value, str):
-        raise WorldError(f"{path}: must be a string")
-    if not value:
-        raise WorldError(f"{path}: must not be empty")
-    if len(value) > MAX_TEXT:
-        raise WorldError(f"{path}: must be at most {MAX_TEXT} characters")
-    if any(ord(c) < 32 or ord(c) == 127 for c in value):
-        raise WorldError(f"{path}: must not contain control characters")
-    return value
+    return text_of(WorldError, value, path, limit=MAX_TEXT, controls=True)
 
 
 def _optional_text(data: dict, key: str, path: str) -> str | None:
@@ -147,9 +132,7 @@ def _optional_text(data: dict, key: str, path: str) -> str | None:
 
 
 def _flag(value: Any, path: str) -> bool:
-    if not isinstance(value, bool):
-        raise WorldError(f"{path}: must be true or false")
-    return value
+    return boolean_of(WorldError, value, path)
 
 
 def _optional_flag(data: dict, key: str, path: str) -> bool | None:
@@ -157,27 +140,17 @@ def _optional_flag(data: dict, key: str, path: str) -> bool | None:
 
 
 def _height(value: Any, path: str) -> int:
-    if isinstance(value, bool) or not isinstance(value, (int, float)):
-        raise WorldError(f"{path}: must be an integer")
-    if isinstance(value, float):
-        if not value.is_integer():
-            raise WorldError(f"{path}: must be an integer")
-        value = int(value)
-    if not 0 <= value <= 100:
+    number = integer_of(WorldError, value, path)
+    if not 0 <= number <= 100:
         raise WorldError(f"{path}: must be between 0 and 100")
-    return value
+    return number
 
 
 def _burg_id(value: Any, path: str) -> int:
-    if isinstance(value, bool) or not isinstance(value, (int, float)):
-        raise WorldError(f"{path}: must be an integer")
-    if isinstance(value, float):
-        if not value.is_integer():
-            raise WorldError(f"{path}: must be an integer")
-        value = int(value)
-    if value < 1:
+    number = integer_of(WorldError, value, path)
+    if number < 1:
         raise WorldError(f"{path}: must be at least 1")
-    return value
+    return number
 
 
 def _nearby(value: Any) -> tuple[WorldNearby, ...]:

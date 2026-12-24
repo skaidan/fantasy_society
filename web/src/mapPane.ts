@@ -390,60 +390,52 @@ export function createMapPane(stage: HTMLElement): MapPane {
     refreshCard();
   });
 
+  /** Enter or Space: opens the building under the focus, or the district; false when there is none. */
+  const activate = (target: EventTarget | null): boolean => {
+    const building = buildingIndexOf(target);
+    if (building !== null && target instanceof Element && target.hasAttribute('tabindex')) {
+      selectBuilding(building, true);
+      return true;
+    }
+    const index = indexOf(target);
+    if (index === null) return false;
+    select(index);
+    return true;
+  };
+
+  const escape = (): void => {
+    if (
+      escapeAction({ building: selectedBuilding !== null, district: selected !== null }) ===
+      'close-building'
+    ) {
+      closeBuilding();
+    } else {
+      selected = null;
+      refreshCard();
+    }
+  };
+
+  const keyActions = new Map<string, () => void>([
+    ['Escape', escape],
+    ['+', () => zoomBy(ZOOM_STEP)],
+    ['=', () => zoomBy(ZOOM_STEP)],
+    ['-', () => zoomBy(1 / ZOOM_STEP)],
+    ['_', () => zoomBy(1 / ZOOM_STEP)],
+    ['0', fit],
+    ['ArrowLeft', () => move(-PAN_STEP, 0)],
+    ['ArrowRight', () => move(PAN_STEP, 0)],
+    ['ArrowUp', () => move(0, -PAN_STEP)],
+    ['ArrowDown', () => move(0, PAN_STEP)],
+  ]);
+
   stage.addEventListener('keydown', (event) => {
     if (svg === undefined || event.altKey || event.ctrlKey || event.metaKey) return;
-    const index = indexOf(event.target);
-    const building = buildingIndexOf(event.target);
-    switch (event.key) {
-      case 'Enter':
-      case ' ':
-        if (
-          building !== null &&
-          event.target instanceof Element &&
-          event.target.hasAttribute('tabindex')
-        ) {
-          selectBuilding(building, true);
-          break;
-        }
-        if (index === null) return;
-        select(index);
-        break;
-      case 'Escape':
-        if (
-          escapeAction({ building: selectedBuilding !== null, district: selected !== null }) ===
-          'close-building'
-        ) {
-          closeBuilding();
-        } else {
-          selected = null;
-          refreshCard();
-        }
-        break;
-      case '+':
-      case '=':
-        zoomBy(ZOOM_STEP);
-        break;
-      case '-':
-      case '_':
-        zoomBy(1 / ZOOM_STEP);
-        break;
-      case '0':
-        fit();
-        break;
-      case 'ArrowLeft':
-        move(-PAN_STEP, 0);
-        break;
-      case 'ArrowRight':
-        move(PAN_STEP, 0);
-        break;
-      case 'ArrowUp':
-        move(0, -PAN_STEP);
-        break;
-      case 'ArrowDown':
-        move(0, PAN_STEP);
-        break;
-      default:
-        return;
+    if (event.key === 'Enter' || event.key === ' ') {
+      if (!activate(event.target)) return;
+    } else {
+      const action = keyActions.get(event.key);
+      if (action === undefined) return;
+      action();
     }
     event.preventDefault();
   });

@@ -9,16 +9,13 @@
  */
 
 import { calculatePolygonCenter, isPointInPolygon, isPolygonRing } from '../utils/geometry';
+import { isRecord } from '../utils/shape';
 import type { City } from '../models/City';
 import type { District, Building, BuildingType } from '../types/city-config.types';
 
 /** Center of a polygon; [0, 0] for an empty one. */
 function centerOf(coordinates: Array<[number, number]>): [number, number] {
   return calculatePolygonCenter(coordinates) ?? [0, 0];
-}
-
-function isRecord(value: unknown): value is Record<string, unknown> {
-  return typeof value === 'object' && value !== null && !Array.isArray(value);
 }
 
 interface DistrictGeometry {

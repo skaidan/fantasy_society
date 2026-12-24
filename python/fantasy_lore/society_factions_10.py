@@ -8,6 +8,7 @@ the type, never a description, and they claim nothing the map could deny.
 """
 
 import random
+from collections.abc import Callable
 from dataclasses import dataclass, field
 
 from .map_rules import lacks
@@ -51,6 +52,80 @@ MAGE_STOCK = frozenset({"Alchemist", "Mage Shop", "Mage's Tower", "Mages Guild",
 SMALL = (T.VILLAGE, T.TRADING_POST, T.FORTIFICATION, T.VILLA)
 
 
+@dataclass(frozen=True)
+class _Facts:
+    """What a predicate may read: the settlement and the numbers derived from it."""
+
+    s: Settlement
+    stock: set[str]
+    rank: int
+    crime: int
+    tier: int
+    noble: bool
+
+    @property
+    def kind_type(self) -> SettlementType:
+        return self.s.settlement_type
+
+    @property
+    def worship(self) -> bool:
+        return bool(self.s.worship_places)
+
+    @property
+    def specialty(self) -> str:
+        return self.s.specialty.label
+
+    @property
+    def law(self) -> bool:
+        return self.s.law_enforcement.label not in ("", "None")
+
+
+# One predicate per kind, on the facts of the settlement
+ELIGIBLE: dict[str, Callable[[_Facts], bool]] = {
+    "smugglers": lambda f: f.crime >= 1 and (f.rank >= 1 or f.crime >= 3),
+    "mercenaries": lambda f: bool(f.stock & GUARD_STOCK) or f.rank >= 3,
+    "cult": lambda f: f.rank >= 1,
+    "rival_house": lambda f: f.noble and f.rank >= 2,
+    "artists": lambda f: "Artist" in f.stock or f.rank >= 3 or f.specialty in SCHOLAR_SPECIALTIES,
+    "beggars": lambda f: f.tier <= 1 or f.crime >= 2 or f.rank >= 3,
+    "heretics": lambda f: f.worship and f.rank >= 1,
+    "healers": lambda f: bool(f.stock & HEALER_STOCK),
+    "gamblers": lambda f: f.crime >= 1 and (bool(f.stock & DRINK_STOCK) or f.rank >= 3),
+    "moneylenders": lambda f: (
+        not lacks(f.s, "merchant_house")
+        and (bool(f.stock & MONEY_STOCK) or f.specialty in MONEY_SPECIALTIES or f.rank >= 3)
+    ),
+    "charity": lambda f: f.worship,
+    "reformers": lambda f: f.rank >= 2,
+    "foreigners": lambda f: f.kind_type is T.TRADING_POST or f.rank >= 3,
+    "hunters": lambda f: f.kind_type in SMALL,
+    "spies": lambda f: f.rank >= 1,
+    "forbidden": lambda f: (
+        bool(f.stock & SCHOLAR_STOCK) or f.specialty in SCHOLAR_SPECIALTIES or f.rank >= 3
+    ),
+    "monster_hunters": lambda f: f.rank <= 3,
+    "wardens": lambda f: f.kind_type is T.TRADING_POST or bool(f.stock & ROAD_STOCK),
+    "carters": lambda f: f.kind_type is T.TRADING_POST or bool(f.stock & ROAD_STOCK) or f.rank >= 3,
+    "brewers": lambda f: bool(f.stock & FOOD_STOCK),
+    "widows": lambda f: f.rank >= 1,
+    "duellists": lambda f: f.rank >= 2 and (f.noble or bool(f.stock & GUARD_STOCK) or f.rank >= 3),
+    "troupe": lambda f: f.rank >= 2 or "Artist" in f.stock,
+    "pilgrims": lambda f: f.worship and f.rank >= 1,
+    "ratcatchers": lambda f: f.rank >= 1,
+    "gravediggers": lambda f: f.worship or f.rank >= 2,
+    "alchemists": lambda f: bool(f.stock & MAGE_STOCK) or f.specialty in SCHOLAR_SPECIALTIES,
+    "youth_gang": lambda f: f.rank >= 2 or f.crime >= 2,
+    "debtors": lambda f: f.tier <= 1 or f.crime >= 2 or f.rank >= 3,
+    "loyalists": lambda f: f.rank >= 2,
+    "followers": lambda f: f.worship and f.rank >= 1,
+    "relic_dealers": lambda f: f.worship and f.rank >= 2,
+    "knights": lambda f: f.noble or f.kind_type is T.FORTIFICATION,
+    "midwives": lambda f: bool(f.stock & HEALER_STOCK) or f.rank >= 2,
+    "watchmen": lambda f: f.law and f.rank >= 1,
+    "letterwriters": lambda f: bool(f.stock & {"Scribe", "Library"}) or f.rank >= 3,
+}
+
+
 def eligible(
     kind: str, s: Settlement, stock: set[str], rank: int, crime: int, tier: int, noble: bool
 ) -> bool:
@@ -59,90 +134,8 @@ def eligible(
     ``rank`` is the size of the type (0 village to 4 capital), ``crime`` its crime level (0 to 4),
     ``tier`` the wealth tier and ``noble`` whether a noble faction would be eligible.
     """
-    kind_type = s.settlement_type
-    if kind == "smugglers":
-        return crime >= 1 and (rank >= 1 or crime >= 3)
-    if kind == "mercenaries":
-        return bool(stock & GUARD_STOCK) or rank >= 3
-    if kind == "cult":
-        return rank >= 1
-    if kind == "rival_house":
-        return noble and rank >= 2
-    if kind == "artists":
-        return "Artist" in stock or rank >= 3 or s.specialty.label in SCHOLAR_SPECIALTIES
-    if kind == "beggars":
-        return tier <= 1 or crime >= 2 or rank >= 3
-    if kind == "heretics":
-        return bool(s.worship_places) and rank >= 1
-    if kind == "healers":
-        return bool(stock & HEALER_STOCK)
-    if kind == "gamblers":
-        return crime >= 1 and (bool(stock & DRINK_STOCK) or rank >= 3)
-    if kind == "moneylenders":
-        return not lacks(s, "merchant_house") and (
-            bool(stock & MONEY_STOCK) or s.specialty.label in MONEY_SPECIALTIES or rank >= 3
-        )
-    if kind == "charity":
-        return bool(s.worship_places)
-    if kind == "reformers":
-        return rank >= 2
-    if kind == "foreigners":
-        return kind_type is T.TRADING_POST or rank >= 3
-    if kind == "hunters":
-        return kind_type in SMALL
-    if kind == "spies":
-        return rank >= 1
-    if kind == "forbidden":
-        return bool(stock & SCHOLAR_STOCK) or s.specialty.label in SCHOLAR_SPECIALTIES or rank >= 3
-    return _eligible_more(kind, s, stock, rank, crime, tier, noble)
-
-
-def _eligible_more(
-    kind: str, s: Settlement, stock: set[str], rank: int, crime: int, tier: int, noble: bool
-) -> bool:
-    kind_type = s.settlement_type
-    law = s.law_enforcement.label not in ("", "None")
-    if kind == "monster_hunters":
-        return rank <= 3
-    if kind == "wardens":
-        return kind_type is T.TRADING_POST or bool(stock & ROAD_STOCK)
-    if kind == "carters":
-        return kind_type is T.TRADING_POST or bool(stock & ROAD_STOCK) or rank >= 3
-    if kind == "brewers":
-        return bool(stock & FOOD_STOCK)
-    if kind == "widows":
-        return rank >= 1
-    if kind == "duellists":
-        return rank >= 2 and (noble or bool(stock & GUARD_STOCK) or rank >= 3)
-    if kind == "troupe":
-        return rank >= 2 or "Artist" in stock
-    if kind == "pilgrims":
-        return bool(s.worship_places) and rank >= 1
-    if kind == "ratcatchers":
-        return rank >= 1
-    if kind == "gravediggers":
-        return bool(s.worship_places) or rank >= 2
-    if kind == "alchemists":
-        return bool(stock & MAGE_STOCK) or s.specialty.label in SCHOLAR_SPECIALTIES
-    if kind == "youth_gang":
-        return rank >= 2 or crime >= 2
-    if kind == "debtors":
-        return tier <= 1 or crime >= 2 or rank >= 3
-    if kind == "loyalists":
-        return rank >= 2
-    if kind == "followers":
-        return bool(s.worship_places) and rank >= 1
-    if kind == "relic_dealers":
-        return bool(s.worship_places) and rank >= 2
-    if kind == "knights":
-        return noble or kind_type is T.FORTIFICATION
-    if kind == "midwives":
-        return bool(stock & HEALER_STOCK) or rank >= 2
-    if kind == "watchmen":
-        return law and rank >= 1
-    if kind == "letterwriters":
-        return bool(stock & {"Scribe", "Library"}) or rank >= 3
-    return False
+    predicate = ELIGIBLE.get(kind)
+    return predicate(_Facts(s, stock, rank, crime, tier, noble)) if predicate else False
 
 
 @dataclass(frozen=True)

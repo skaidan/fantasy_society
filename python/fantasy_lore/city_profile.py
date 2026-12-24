@@ -12,6 +12,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
+from ._validate import boolean_of, integer_of, object_of, text_of
 from .models import PublicBuilding
 from .world_info import ProfileWorld, WorldError, parse_world
 
@@ -124,14 +125,7 @@ class CityProfile:
 
 
 def _object(value: Any, path: str, required: tuple[str, ...]) -> dict[str, Any]:
-    if not isinstance(value, dict):
-        if not path:
-            raise ProfileError("the profile must be a JSON object")
-        raise ProfileError(f"{path}: must be an object")
-    for key in required:
-        if key not in value:
-            raise ProfileError(f"{path}.{key}: missing" if path else f"{key}: missing")
-    return value
+    return object_of(ProfileError, value, path, required, root="the profile must be a JSON object")
 
 
 def _no_extra(data: dict[str, Any], path: str, allowed: tuple[str, ...]) -> None:
@@ -141,30 +135,18 @@ def _no_extra(data: dict[str, Any], path: str, allowed: tuple[str, ...]) -> None
 
 
 def _integer(value: Any, path: str, minimum: int | None) -> int:
-    # bool is a subclass of int in Python but not an integer in JSON
-    if isinstance(value, bool) or not isinstance(value, (int, float)):
-        raise ProfileError(f"{path}: must be an integer")
-    if isinstance(value, float):
-        if not value.is_integer():  # JSON Schema accepts 5.0 as an integer
-            raise ProfileError(f"{path}: must be an integer")
-        value = int(value)
-    if minimum is not None and value < minimum:
+    number = integer_of(ProfileError, value, path)
+    if minimum is not None and number < minimum:
         raise ProfileError(f"{path}: must be at least {minimum}")
-    return value
+    return number
 
 
 def _text(value: Any, path: str) -> str:
-    if not isinstance(value, str):
-        raise ProfileError(f"{path}: must be a string")
-    if not value:
-        raise ProfileError(f"{path}: must not be empty")
-    return value
+    return text_of(ProfileError, value, path)
 
 
 def _boolean(value: Any, path: str) -> bool:
-    if not isinstance(value, bool):
-        raise ProfileError(f"{path}: must be true or false")
-    return value
+    return boolean_of(ProfileError, value, path)
 
 
 def _choice(value: Any, path: str, options: tuple[str, ...]) -> str:

@@ -6,7 +6,7 @@
  * a feature that is missing or odd is skipped, never a crash.
  */
 
-import { isPointInPolygon, isPosition, type Position } from './lib';
+import { isPointInPolygon, isPosition, isRecord, ringArea, type Position } from './lib';
 
 /** What the page knows about a district besides its outline (from the city profile). */
 export interface DistrictInfo {
@@ -90,10 +90,6 @@ interface Bounds {
   minY: number;
   maxX: number;
   maxY: number;
-}
-
-function isRecord(value: unknown): value is Record<string, unknown> {
-  return typeof value === 'object' && value !== null && !Array.isArray(value);
 }
 
 function isRing(value: unknown): value is Position[] {
@@ -202,17 +198,6 @@ export function ringCentroid(ring: Position[]): Position {
     return [ring.reduce((s, p) => s + p[0], 0) / n, ring.reduce((s, p) => s + p[1], 0) / n];
   }
   return [cx / (3 * area), cy / (3 * area)];
-}
-
-/** Area of a ring (always positive). */
-export function ringArea(ring: Position[]): number {
-  let area = 0;
-  for (let i = 0; i < ring.length; i++) {
-    const [x0, y0] = ring[i];
-    const [x1, y1] = ring[(i + 1) % ring.length];
-    area += x0 * y1 - x1 * y0;
-  }
-  return Math.abs(area) / 2;
 }
 
 function distanceToSegment(point: Position, a: Position, b: Position): number {

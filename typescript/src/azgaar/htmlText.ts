@@ -129,13 +129,35 @@ function tagEnd(html: string, lt: number): number {
   return -1;
 }
 
-/**
- * The plain text of an Azgaar note, at most `max` characters (see the top of this file), or
- * `undefined` when nothing readable is left.
- */
-export function htmlToText(html: string | undefined, max: number): string | undefined {
-  if (typeof html !== 'string' || html === '') return undefined;
-  const input = html.length > MAX_INPUT ? html.slice(0, MAX_INPUT) : html;
+/** What the markup at `lt` (a `<`) adds to the text and where reading goes on; `undefined` when the rest of the note is dropped. */
+function readMarkup(input: string, lt: number): { add: string; next: number } | undefined {
+  if (input.startsWith('<!--', lt)) {
+    const end = input.indexOf('-->', lt + 4);
+    return end < 0 ? undefined : { add: '', next: end + 3 };
+  }
+  const tag = tagName(input, lt);
+  if (tag === undefined) {
+    if (/^<[!?]/.test(input.slice(lt, lt + 2))) {
+      // a doctype, a CDATA or an instruction: up to the next `>`
+      const end = input.indexOf('>', lt);
+      return end < 0 ? undefined : { add: '', next: end + 1 };
+    }
+    return { add: '<', next: lt + 1 }; // `a < b`: a plain character
+  }
+  const close = tagEnd(input, lt);
+  if (close < 0) return undefined; // a tag that never ends: the rest is part of it
+  if (RAW_TAGS.has(tag.name) && !tag.closing) {
+    const ender = new RegExp(`</${tag.name}\\s*>`, 'gi');
+    ender.lastIndex = close + 1;
+    const end = ender.exec(input);
+    return end === null ? undefined : { add: '', next: end.index + end[0].length };
+  }
+  const add = BLOCK_TAGS.has(tag.name) ? '\n' : CELL_TAGS.has(tag.name) ? ' ' : '';
+  return { add, next: close + 1 };
+}
+
+/** The text of the markup, before white space and length are dealt with. */
+function rawText(input: string): string {
   let out = '';
   let i = 0;
   while (i < input.length) {
@@ -145,51 +167,36 @@ export function htmlToText(html: string | undefined, max: number): string | unde
       break;
     }
     out += decodeEntities(input.slice(i, lt));
-    if (input.startsWith('<!--', lt)) {
-      const end = input.indexOf('-->', lt + 4);
-      if (end < 0) break;
-      i = end + 3;
-      continue;
-    }
-    const tag = tagName(input, lt);
-    if (tag === undefined) {
-      if (/^<[!?]/.test(input.slice(lt, lt + 2))) {
-        // a doctype, a CDATA or an instruction: up to the next `>`
-        const end = input.indexOf('>', lt);
-        if (end < 0) break;
-        i = end + 1;
-        continue;
-      }
-      out += '<'; // `a < b`: a plain character
-      i = lt + 1;
-      continue;
-    }
-    const close = tagEnd(input, lt);
-    if (close < 0) break; // a tag that never ends: the rest is part of it
-    if (RAW_TAGS.has(tag.name) && !tag.closing) {
-      const ender = new RegExp(`</${tag.name}\\s*>`, 'gi');
-      ender.lastIndex = close + 1;
-      const end = ender.exec(input);
-      if (end === null) break;
-      i = end.index + end[0].length;
-      continue;
-    }
-    if (BLOCK_TAGS.has(tag.name)) out += '\n';
-    else if (CELL_TAGS.has(tag.name)) out += ' ';
-    i = close + 1;
+    const markup = readMarkup(input, lt);
+    if (markup === undefined) break;
+    out += markup.add;
+    i = markup.next;
   }
+  return out;
+}
 
-  const lines = out
-    .replace(UNWANTED, '')
-    .split('\n')
-    .map((line) => line.replace(/\s+/g, ' ').trim())
-    .filter((line) => line !== '');
-  const text = lines.join('\n');
-  if (text === '') return undefined;
+/** `text` cut at `max` characters at a word end, with an ellipsis. */
+function cutText(text: string, max: number): string {
   const chars = Array.from(text);
   if (chars.length <= max) return text;
   const cut = chars.slice(0, max - 1).join('');
   const lastSpace = Math.max(cut.lastIndexOf(' '), cut.lastIndexOf('\n'));
   const kept = lastSpace > max * 0.6 ? cut.slice(0, lastSpace) : cut;
   return `${kept.trimEnd()}…`;
+}
+
+/**
+ * The plain text of an Azgaar note, at most `max` characters (see the top of this file), or
+ * `undefined` when nothing readable is left.
+ */
+export function htmlToText(html: string | undefined, max: number): string | undefined {
+  if (typeof html !== 'string' || html === '') return undefined;
+  const input = html.length > MAX_INPUT ? html.slice(0, MAX_INPUT) : html;
+  const lines = rawText(input)
+    .replace(UNWANTED, '')
+    .split('\n')
+    .map((line) => line.replace(/\s+/g, ' ').trim())
+    .filter((line) => line !== '');
+  const text = lines.join('\n');
+  return text === '' ? undefined : cutText(text, max);
 }

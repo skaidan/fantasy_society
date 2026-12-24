@@ -161,11 +161,19 @@ class _Builder:
 
     # the whole
     def build(self) -> list[_Rel]:
-        rng = self.rng
         factions = list(self.factions.values())
         people = list(self.people.values())
+        self._bind_factions(factions, people)
+        self._bind_gang_and_order(factions, people)
+        self._bind_people(factions, people)
+        self._add_extra(factions, people)
+        self.secrecy()
+        return self.rels
+
+    def _bind_factions(self, factions: list[Faction], people: list[Person]) -> None:
+        """Every faction has a bond with another faction, or with who rules."""
+        rng = self.rng
         leading = [p for p in people if p.role in ("ruler", "councillor", "informal_leader")]
-        # every faction has a bond with another faction, or with who rules
         for f in factions:
             if self.involved(f.id, FACTION):
                 continue
@@ -186,7 +194,10 @@ class _Builder:
             for p in rng.sample(candidates, len(candidates)):
                 if self.link_faction_person(f, p):
                     break
-        # the head of the guard and the head of a hidden gang know each other
+
+    def _bind_gang_and_order(self, factions: list[Faction], people: list[Person]) -> None:
+        """The head of the guard and the head of a hidden gang know each other."""
+        rng = self.rng
         gangs = [f for f in factions if f.kind == "criminal" and not f.public]
         order = [p for p in people if p.role in ("law", "officer")]
         if gangs and order and rng.random() < 0.45:
@@ -199,7 +210,10 @@ class _Builder:
                 ]
                 if kinds:
                     self.add(_Rel(boss.id, PERSON, order[0].id, PERSON, rng.choice(kinds), "pp"))
-        # every key character has a bond with somebody outside the family, when anybody is
+
+    def _bind_people(self, factions: list[Faction], people: list[Person]) -> None:
+        """Every key character has a bond with somebody outside the family, when anybody is."""
+        rng = self.rng
         for p in rng.sample(people, len(people)):
             if self.covered(p.id):
                 continue
@@ -216,7 +230,10 @@ class _Builder:
             for q in rng.sample(lonely or partners, len(lonely or partners)):
                 if self.link_people(p, q):
                     break
-        # a few more, within the cap
+
+    def _add_extra(self, factions: list[Faction], people: list[Person]) -> None:
+        """A few more, within the cap."""
+        rng = self.rng
         extra = rng.randint(0, max(1, len(factions)))
         for _ in range(extra * 3):
             if len(self.rels) >= self.cap or extra <= 0:
@@ -227,8 +244,6 @@ class _Builder:
             elif len(people) > 1:
                 a, b = rng.sample(people, 2)
                 extra -= int(self.link_people(a, b))
-        self.secrecy()
-        return self.rels
 
     def secrecy(self) -> None:
         """Between a quarter and a half of the relations are secret."""

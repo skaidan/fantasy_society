@@ -7,26 +7,11 @@
 import type { City } from '../models/City';
 import type { Building, District } from '../types/city-config.types';
 import { calculatePolygonCenter, isPointInPolygon, isPolygonRing } from '../utils/geometry';
+import { isRecord, ringArea } from '../utils/shape';
 import type { BuildingCounts } from './districtCharacter';
 import { median, type DistrictEvidence } from './districtWealth';
 
 type Ring = Array<[number, number]>;
-
-/** Shoelace area of a ring; 0 for fewer than 3 points. */
-function ringArea(ring: Ring): number {
-  if (ring.length < 3) return 0;
-  let area = 0;
-  for (let i = 0; i < ring.length; i++) {
-    const [x1, y1] = ring[i];
-    const [x2, y2] = ring[(i + 1) % ring.length];
-    area += (x1 * y2 - x2 * y1) / 2;
-  }
-  return Math.abs(area);
-}
-
-function isRecord(value: unknown): value is Record<string, unknown> {
-  return typeof value === 'object' && value !== null && !Array.isArray(value);
-}
 
 /** The outer rings of the polygons in a feature (a GeometryCollection of polygons, or a MultiPolygon). */
 function outerRings(feature: unknown): Ring[] {

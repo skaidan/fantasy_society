@@ -48,21 +48,8 @@ function numeric(value: string): number | undefined {
   return Number.isFinite(number) ? number : undefined;
 }
 
-/**
- * Check that a text is a watabou city-generator URL and read its parameters.
- *
- * @throws WatabouUrlError for anything else: another host, `http:`, `javascript:`, user info
- * (`https://watabou.github.io@evil.com/`), another path, a parameter given twice.
- */
-export function parseWatabouUrl(text: string): ParsedWatabouUrl {
-  const raw = typeof text === 'string' ? text.trim() : '';
-  if (raw === '') throw new WatabouUrlError('the URL is empty');
-  let url: URL;
-  try {
-    url = new URL(raw);
-  } catch {
-    throw new WatabouUrlError(`not a URL: ${raw}`);
-  }
+/** Only `https://watabou.github.io/city-generator/` passes; any other URL says why not. */
+function checkOrigin(url: URL): void {
   if (url.protocol !== 'https:') {
     throw new WatabouUrlError(
       `the URL must start with ${WATABOU_ORIGIN}${WATABOU_PATH} (https only)`
@@ -81,7 +68,10 @@ export function parseWatabouUrl(text: string): ParsedWatabouUrl {
       `only ${WATABOU_ORIGIN}${WATABOU_PATH} is accepted, not the path ${url.pathname}`
     );
   }
+}
 
+/** The parameters in the order given; one that appears twice is refused. */
+function queryEntries(url: URL): Array<[string, string]> {
   const entries: Array<[string, string]> = [];
   const seen = new Set<string>();
   for (const [key, value] of url.searchParams) {
@@ -89,25 +79,50 @@ export function parseWatabouUrl(text: string): ParsedWatabouUrl {
     seen.add(key);
     entries.push([key, value]);
   }
+  return entries;
+}
+
+/** Read one parameter into `params` (`name`, `population`, `size`, `seed` or any other). */
+function readParam(params: WatabouParams, key: string, value: string): void {
+  if (key === 'name') {
+    params.name = value;
+  } else if (key === 'population' || key === 'size') {
+    const number = numeric(value);
+    if (number === undefined)
+      throw new WatabouUrlError(`"${key}" must be a number, got "${value}"`);
+    params[key] = number;
+  } else if (key === 'seed') {
+    params.seedText = value;
+    if (INTEGER.test(value) && Number.isSafeInteger(Number(value))) params.seed = Number(value);
+  } else {
+    params.others[key] = numeric(value) ?? value;
+  }
+}
+
+/**
+ * Check that a text is a watabou city-generator URL and read its parameters.
+ *
+ * @throws WatabouUrlError for anything else: another host, `http:`, `javascript:`, user info
+ * (`https://watabou.github.io@evil.com/`), another path, a parameter given twice.
+ */
+export function parseWatabouUrl(text: string): ParsedWatabouUrl {
+  const raw = typeof text === 'string' ? text.trim() : '';
+  if (raw === '') throw new WatabouUrlError('the URL is empty');
+  let url: URL;
+  try {
+    url = new URL(raw);
+  } catch {
+    throw new WatabouUrlError(`not a URL: ${raw}`);
+  }
+  checkOrigin(url);
+  const entries = queryEntries(url);
 
   const params: WatabouParams = { others: {} };
   const kept: Array<[string, string]> = [];
   for (const [key, value] of entries) {
     if (key === 'export') continue; // ours to set, never part of the map
     kept.push([key, value]);
-    if (key === 'name') {
-      params.name = value;
-    } else if (key === 'population' || key === 'size') {
-      const number = numeric(value);
-      if (number === undefined)
-        throw new WatabouUrlError(`"${key}" must be a number, got "${value}"`);
-      params[key] = number;
-    } else if (key === 'seed') {
-      params.seedText = value;
-      if (INTEGER.test(value) && Number.isSafeInteger(Number(value))) params.seed = Number(value);
-    } else {
-      params.others[key] = numeric(value) ?? value;
-    }
+    readParam(params, key, value);
   }
   return { url: buildUrl(kept), params };
 }

@@ -30,34 +30,11 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
     """
     data = asdict(settlement)
     if players:
-        for hook in data["hooks"]:
-            del hook["truth"]
-        for person in data["society"]["people"]:
-            del person["secret"]
-        _hide_factions(data["society"])
-        for tie in data["ties"]:
-            tie.pop("secret")
-    if data["map"] is None:
-        del data["map"]
-    else:
-        if data["map"]["source"] is None:
-            del data["map"]["source"]
-        if not data["map"]["mapless"]:
-            del data["map"]["mapless"]
+        _hide_secrets(data)
+    _tidy_map(data)
     del data["world_set"]
-    if data["world"] is None:
-        del data["world"]
-    else:
-        data["world"] = _without_none(data["world"])
-        if not data["world"]["nearby"]:
-            del data["world"]["nearby"]
-        _tidy_sheet(data["world"], players)
-    if not data["ties"]:
-        del data["ties"]
-    else:
-        for tie in data["ties"]:
-            if "secret" in tie and not tie["secret"]["en"]:
-                del tie["secret"]
+    _tidy_world(data, players)
+    _tidy_ties(data)
     if not data["coherent"]:
         del data["coherent"]
     if not data["society"]["census"]:
@@ -77,6 +54,46 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
             del place["plan"]
     data["settlement_type"] = settlement.settlement_type.value
     return data
+
+
+def _hide_secrets(data: dict[str, Any]) -> None:
+    """The players' copy: no truth of a rumour, no secret of a person, faction or tie."""
+    for hook in data["hooks"]:
+        del hook["truth"]
+    for person in data["society"]["people"]:
+        del person["secret"]
+    _hide_factions(data["society"])
+    for tie in data["ties"]:
+        tie.pop("secret")
+
+
+def _tidy_map(data: dict[str, Any]) -> None:
+    if data["map"] is None:
+        del data["map"]
+        return
+    if data["map"]["source"] is None:
+        del data["map"]["source"]
+    if not data["map"]["mapless"]:
+        del data["map"]["mapless"]
+
+
+def _tidy_world(data: dict[str, Any], players: bool) -> None:
+    if data["world"] is None:
+        del data["world"]
+        return
+    data["world"] = _without_none(data["world"])
+    if not data["world"]["nearby"]:
+        del data["world"]["nearby"]
+    _tidy_sheet(data["world"], players)
+
+
+def _tidy_ties(data: dict[str, Any]) -> None:
+    if not data["ties"]:
+        del data["ties"]
+        return
+    for tie in data["ties"]:
+        if "secret" in tie and not tie["secret"]["en"]:
+            del tie["secret"]
 
 
 def _without_none(value: Any) -> Any:
