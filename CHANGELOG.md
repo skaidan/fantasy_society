@@ -12,7 +12,7 @@ Every pull request adds its line here.
 
 ### More of the web page (phase 13)
 
-- The web page chooses the content version: a "Lore version" / "Versión del relato" select with the latest by default and every version from 1 to the latest, each with a short label (`python/fantasy_lore/content_labels.py`), sent through the bridge as `--content N` for every output; the smoke test compares content 1, 8 and the latest with the command line (#?)
+- The web page chooses the content version: a "Lore version" / "Versión del relato" select with the latest by default and every version from 1 to the latest, each with a short label (`python/fantasy_lore/content_labels.py`), sent through the bridge as `--content N` for every output; the smoke test compares content 1, 8 and the latest with the command line (#80)
 
 ### Maps
 
