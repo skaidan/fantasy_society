@@ -214,6 +214,7 @@ and the watabou preview link.
   none of those) or `none` (a group with no preview, such as a fort). A user `burg.link` (http or
   https) wins. Against a live world of 637 burgs, the Full JSON gives the 621 links Azgaar wrote
   byte for byte (296 city, 325 village; 16 burgs have none).
+- Village maps: `villageUrl` and `parseVillageUrl` (`watabou/village.ts`) build and read the Village Generator link; `wantsVillageMap` (`links.ts`) says which burgs get it: a `village` or `hamlet` group, a group with the village preview, or a group the user made with the city preview and at most 1000 people (`VILLAGE_MAX_PEOPLE`, the line between a village and a villa in the lore). `capital`, `city` and `town` keep the city link. Links only, nothing is fetched; see [VILLAGE_MAPS_STUDY.md](VILLAGE_MAPS_STUDY.md).
 - A burg's seed is the map seed plus its id padded to four digits (13 digits), or the burg's
   `MFCG` seed when set. People are `population * populationRate * urbanization`.
 - `worldProfiles(world, { fetch, launcher, select, onProfile, onProgress })`. With `--fetch`, a

@@ -9,6 +9,7 @@
  */
 
 import { parseWatabouUrl, WatabouUrlError } from '../watabou/url';
+import { VILLAGE_URL, villageUrl } from '../watabou/village';
 import type { BurgLink, LinkKind, WorldSettings } from './types';
 
 /** What a link needs from the cell of the burg. Absent parts are unknown, never guessed. */
@@ -36,6 +37,8 @@ export interface LinkBurg {
   id: number;
   name: string;
   cell: number;
+  /** The burg's group (`village`, `hamlet`, `town`...), as the file spells it. */
+  group?: string;
   /** Azgaar's population points. */
   population: number;
   port: boolean;
@@ -56,7 +59,7 @@ export interface LinkBurg {
 }
 
 const CITY = 'https://watabou.github.io/city-generator/';
-const VILLAGE = 'https://watabou.github.io/village-generator/';
+const VILLAGE = VILLAGE_URL;
 const DWELLINGS = 'https://watabou.github.io/dwellings/';
 
 const rn = (value: number, digits = 0): number => {
@@ -233,16 +236,16 @@ function villageLink(
       ? 'snow'
       : 'default';
 
-  const url = search(VILLAGE, {
-    pop: pop.toString(),
+  const url = villageUrl({
+    pop,
     name: burg.name || '',
-    seed: mapSeed + String(burg.id).padStart(4, '0'),
-    width: width.toString(),
-    height: rn(width / 2.05).toString(),
+    seed: burgSeed(mapSeed, burg.id),
+    width,
+    height: rn(width / 2.05),
     style,
-    tags: tags.join(','),
+    tags,
   });
-  return { kind: 'village', url: url.toString(), origin: 'generated', exact: true };
+  return { kind: 'village', url, origin: 'generated', exact: true };
 }
 
 function dwellingLink(burg: LinkBurg, mapSeed: string, settings: WorldSettings): BurgLink {
@@ -279,6 +282,30 @@ function userKind(text: string): LinkKind {
   return 'custom';
 }
 
+/** Most people a burg can have and still get a village map when its group does not settle it. */
+export const VILLAGE_MAX_PEOPLE = 1000;
+
+const normalGroup = (group: string | undefined): string =>
+  (group ?? '').toLowerCase().replace(/[\s_-]+/g, '');
+const VILLAGE_GROUPS = new Set(['village', 'hamlet']);
+const CITY_GROUPS = new Set(['capital', 'city', 'town']);
+
+/**
+ * Whether a burg gets a village map (docs/VILLAGE_MAPS_STUDY.md, section 5).
+ *
+ * The group speaks first: `village` and `hamlet` always do, `capital`, `city` and `town` never.
+ * For any other group (one the user made) the group's own preview speaks: a village preview does,
+ * a city preview does when the burg has at most `VILLAGE_MAX_PEOPLE` people (the line between a
+ * village and a villa of `type_for_population`, in the lore). No preview means no map at all.
+ */
+export function wantsVillageMap(burg: LinkBurg, settings: WorldSettings): boolean {
+  const group = normalGroup(burg.group);
+  if (VILLAGE_GROUPS.has(group)) return true;
+  if (CITY_GROUPS.has(group)) return false;
+  if (burg.preview === 'watabou-village') return true;
+  return burg.preview === 'watabou-city' && peopleOf(burg, settings) <= VILLAGE_MAX_PEOPLE;
+}
+
 /** The link of a burg: the user's own, or the one Azgaar's app writes for its group. */
 export function buildLink(
   burg: LinkBurg,
@@ -297,6 +324,12 @@ export function buildLink(
       exact: false,
       reason: "the burg's group is not in the map settings",
     };
+  }
+  if (wantsVillageMap(burg, settings)) {
+    const link = villageLink(burg, mapSeed, settings, cells);
+    return burg.preview === 'watabou-village' || link.url === undefined
+      ? link
+      : { ...link, exact: false, reason: 'a village map by the rule of small burgs' };
   }
   switch (burg.preview) {
     case 'watabou-city':
