@@ -11,7 +11,7 @@ from .city_profile import ProfileError, load_city_profile, read_city_profile
 from .content import ContentVersionError, check_content, latest
 from .dice import seed_from_text
 from .enclave import EnclaveGenerator
-from .export import settlement_markdown, settlements_html
+from .export import TREE_FORMATS, settlement_markdown, settlement_tree, settlements_html, write_tree
 from .formatting import settlement_full, settlement_summary
 from .hooks import lore_text
 from .i18n import Language, both_languages
@@ -23,6 +23,8 @@ from .society_census import CensusError
 from .world_run import RunError, run_world
 
 FORMATS = ("summary", "full", "json", "lore", "markdown", "html")
+# The formats that write a folder (see ``export.TREE_FORMATS``) are not for the web page
+FOLDER_FORMATS = ("obsidian", "foundry")
 WORLD_FORMATS = ("html", "markdown", "json")
 LANG_CHOICES = ("en", "es", "both")
 
@@ -136,9 +138,11 @@ def build_parser() -> argparse.ArgumentParser:
     gen.add_argument(
         "--format",
         "-f",
-        choices=FORMATS,
+        choices=(*FORMATS, *FOLDER_FORMATS),
         help="output format (default: full for one settlement, summary for several); markdown "
-        "(Obsidian front matter) and html (one printable page) have the content of full",
+        "(Obsidian front matter) and html (one printable page) have the content of full; "
+        "obsidian (a vault of linked notes) and foundry (a Foundry VTT journal) write a folder: "
+        "give it with --output (one settlement)",
     )
     gen.add_argument(
         "--players",
@@ -164,7 +168,19 @@ def build_parser() -> argparse.ArgumentParser:
         type=_content_version,
         help=_CONTENT_HELP.format(latest=latest()),
     )
-    gen.add_argument("--output", "-o", metavar="FILE", help="write the output to FILE (UTF-8)")
+    gen.add_argument(
+        "--output",
+        "-o",
+        metavar="FILE",
+        help="write the output to FILE (UTF-8); for obsidian and foundry, the folder to write to "
+        "(new or empty)",
+    )
+    gen.add_argument(
+        "--force",
+        action="store_true",
+        help="obsidian and foundry: write into an output folder that is not empty (nothing in "
+        "it is deleted)",
+    )
     _add_lang_option(gen, "; json always carries both languages and ignores --lang")
     gen.set_defaults(func=cmd_generate)
 
@@ -367,6 +383,22 @@ def cmd_generate(args: argparse.Namespace) -> int:
             )
     except CensusError as exc:
         raise CliError(f"--census: {exc}", 2) from exc
+
+    if fmt in TREE_FORMATS:
+        if len(settlements) != 1:
+            raise CliError(f"--format {fmt} writes one settlement (leave out --count)", 2)
+        if not args.output:
+            raise CliError(f"--format {fmt} writes a folder: give it with --output DIR", 2)
+        try:
+            write_tree(
+                Path(args.output),
+                settlement_tree(settlements[0], fmt, _languages(args.lang), players=args.players),
+                force=args.force,
+            )
+        except (ValueError, OSError) as exc:
+            raise CliError(str(exc), 2) from exc
+        print(f"{fmt} export written to {args.output}", file=sys.stderr)
+        return 0
 
     if fmt == "json":
         # JSON always carries both languages: --lang does not apply to it
