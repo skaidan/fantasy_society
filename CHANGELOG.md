@@ -12,7 +12,7 @@ Every pull request adds its line here.
 
 ### Export to other tools (phase 14)
 
-- `fantasy-lore generate --format obsidian` writes an Obsidian vault (a note for the settlement and one for each person, faction and notable place, joined by `[[wikilinks]]` both ways) and `--format foundry` a Foundry VTT journal (a JSON per entry, a combined `journal.json` and an `import-macro.js` that keeps the ids so the `@UUID` links work), in English and Spanish, with `--players` leaving out every secret; the folder comes from `--output DIR`; the other formats do not change, and [docs/EXPORT_TOOLS_STUDY.md](docs/EXPORT_TOOLS_STUDY.md) records the study (#?)
+- `fantasy-lore generate --format obsidian` writes an Obsidian vault (a note for the settlement and one for each person, faction and notable place, joined by `[[wikilinks]]` both ways) and `--format foundry` a Foundry VTT journal (a JSON per entry, a combined `journal.json` and an `import-macro.js` that keeps the ids so the `@UUID` links work), in English and Spanish, with `--players` leaving out every secret; the folder comes from `--output DIR`; the other formats do not change, and [docs/EXPORT_TOOLS_STUDY.md](docs/EXPORT_TOOLS_STUDY.md) records the study (#82)
 
 ### More of the web page (phase 13)
 
