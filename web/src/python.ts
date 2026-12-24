@@ -13,6 +13,8 @@ interface PyodideApi {
     content_versions(): string;
     load_world(filesJson: string): number;
     render_world(...args: unknown[]): string;
+    export_files(...args: unknown[]): string;
+    export_world_files(...args: unknown[]): string;
   };
 }
 
@@ -48,7 +50,35 @@ export interface Renderer {
     content?: number,
     state?: string
   ): string;
+  /**
+   * The files `fantasy-lore generate --profile - --format obsidian|foundry --output DIR` writes
+   * (`fantasy_lore.web.export_files`), as `{path: text}`; `lang` may be `both`.
+   */
+  exportFiles(
+    profileJson: string,
+    format: TreeFormat,
+    lang: string,
+    players: boolean,
+    coherent: boolean,
+    content?: number
+  ): Record<string, string>;
+  /**
+   * The notes of a burg of the loaded world as one settlement (`export_world_files`): its ties
+   * with other towns are text, not links.
+   */
+  exportWorldFiles(
+    burgId: number,
+    format: TreeFormat,
+    lang: string,
+    players: boolean,
+    coherent: boolean,
+    content?: number,
+    state?: string
+  ): Record<string, string>;
 }
+
+/** The two folder formats: an Obsidian vault and a Foundry VTT journal. */
+export type TreeFormat = 'obsidian' | 'foundry';
 
 /** Python's error text reduced to the message the command line would print. */
 export function pythonMessage(error: unknown): string {
@@ -56,6 +86,10 @@ export function pythonMessage(error: unknown): string {
   const lines = text.split('\n').filter((line) => line.trim() !== '');
   const last = lines[lines.length - 1] ?? text;
   return last.replace(/^[\w.]*(Error|Exception):\s*/, '');
+}
+
+function parseFiles(json: string): Record<string, string> {
+  return JSON.parse(json) as Record<string, string>;
 }
 
 let loading: Promise<Renderer> | undefined;
@@ -92,5 +126,11 @@ async function start(): Promise<Renderer> {
     loadWorld: (filesJson) => bridge.load_world(filesJson),
     renderWorld: (burgId, format, lang, players, coherent, content, state) =>
       bridge.render_world(burgId, format, lang, players, coherent, content, state),
+    exportFiles: (profileJson, format, lang, players, coherent, content) =>
+      parseFiles(bridge.export_files(profileJson, format, lang, players, coherent, content)),
+    exportWorldFiles: (burgId, format, lang, players, coherent, content, state) =>
+      parseFiles(
+        bridge.export_world_files(burgId, format, lang, players, coherent, content, state)
+      ),
   };
 }

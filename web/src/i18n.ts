@@ -33,6 +33,8 @@ const EN = {
   markdown: 'Markdown',
   html: 'HTML',
   json: 'JSON',
+  obsidian: 'Obsidian vault (.zip)',
+  foundry: 'Foundry VTT journal (.zip)',
   printHint: 'To print the report, download the HTML and print it from your browser.',
   mapHeading: 'Map',
   mapHelp:
@@ -136,6 +138,8 @@ const ES: Record<MessageKey, string> = {
   markdown: 'Markdown',
   html: 'HTML',
   json: 'JSON',
+  obsidian: 'Bóveda de Obsidian (.zip)',
+  foundry: 'Diario de Foundry VTT (.zip)',
   printHint: 'Para imprimir el informe, descarga el HTML e imprímelo desde tu navegador.',
   mapHeading: 'Mapa',
   mapHelp:

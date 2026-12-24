@@ -14,12 +14,14 @@ import json
 import sys
 from pathlib import Path
 
-from .city_profile import CityProfile, ProfileError, parse_city_profile
+from .city_profile import CityProfile, ProfileError, parse_city_profile, read_city_profile
 from .cli import main
-from .content import ContentVersionError, latest
+from .content import ContentVersionError, check_content, latest
 from .content_labels import LABELS
+from .enclave import EnclaveGenerator
+from .export import settlement_tree
 from .i18n import Language
-from .world_run import Entry, RunError, burg_page, make_entries
+from .world_run import Entry, RunError, burg_page, burg_settlement, make_entries
 
 
 class RenderError(ValueError):
@@ -81,6 +83,48 @@ def render(
             message = message.splitlines()[-1].split("error: ", 1)[1]
         raise RenderError(message.removeprefix("Error: ") or f"exit status {status}")
     return stdout.getvalue()
+
+
+def _languages(lang: str) -> list[Language]:
+    if lang == "both":
+        return list(Language)
+    try:
+        return [Language(lang)]
+    except ValueError:
+        raise RenderError(f"unknown language '{lang}'") from None
+
+
+def _files_json(files: dict[str, str]) -> str:
+    return json.dumps(files, ensure_ascii=False)
+
+
+def export_files(
+    profile_json: str,
+    fmt: str,
+    lang: str,
+    players: bool = False,
+    coherent: bool = False,
+    content: int | str | None = None,
+) -> str:
+    """The files of ``fantasy-lore generate --profile - --format obsidian|foundry --output DIR``,
+    as JSON ``{relative path: text}`` (what ``export.settlement_tree`` gives, which the command
+    writes; the page makes the zip). ``lang`` is ``en``, ``es`` or ``both``.
+    Raises ``RenderError`` with the command's message when it fails.
+    """
+    if fmt not in ("obsidian", "foundry"):
+        raise RenderError(f"unknown format '{fmt}'")
+    languages = _languages(lang)
+    try:
+        profile = read_city_profile(profile_json, "the profile")
+        number = check_content(None if content is None else int(content))
+        settlement = EnclaveGenerator().generate_settlement(
+            profile=profile, coherent=coherent, content=number
+        )
+    except (ProfileError, ContentVersionError) as exc:
+        raise RenderError(
+            f"invalid city profile: {exc}" if isinstance(exc, ProfileError) else str(exc)
+        ) from exc
+    return _files_json(settlement_tree(settlement, fmt, languages, players=players))
 
 
 # -- an Azgaar world: the profiles ``fantasy-city world --profiles`` writes, read in the page ----
@@ -149,3 +193,38 @@ def render_world(
         )
     except (RunError, ContentVersionError) as exc:
         raise RenderError(str(exc)) from exc
+
+
+def export_world_files(
+    burg_id: int,
+    fmt: str,
+    lang: str,
+    players: bool = False,
+    coherent: bool = False,
+    content: int | str | None = None,
+    state: str | None = None,
+) -> str:
+    """The notes of one burg of the loaded world, as JSON ``{relative path: text}``.
+
+    The burg alone, as ``generate --format obsidian|foundry`` writes a settlement: its notes link
+    to one another, and its ties with other towns (made as in the world run, so the same ones) are
+    lines of text, not links, because the other towns are not in the folder. ``state`` is the
+    command's ``--state``. Raises ``RenderError`` with the command's message when it fails.
+    """
+    if not _world:
+        raise RenderError("no world is loaded")
+    if fmt not in ("obsidian", "foundry"):
+        raise RenderError(f"unknown format '{fmt}'")
+    languages = _languages(lang)
+    try:
+        settlement, _ = burg_settlement(
+            _world,
+            burg_id,
+            language=languages[0],
+            state=state,
+            coherent=coherent,
+            content=None if content is None else int(content),
+        )
+    except (RunError, ContentVersionError) as exc:
+        raise RenderError(str(exc)) from exc
+    return _files_json(settlement_tree(settlement, fmt, languages, players=players))
