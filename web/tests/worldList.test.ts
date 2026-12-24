@@ -77,8 +77,8 @@ describe('the map link of a burg', () => {
     expect(village?.url).toMatch(/^https:\/\/watabou\.github\.io\/village-generator\//);
   });
 
-  it('is none for a fort', () => {
-    expect(mapLinkOf(burg(94))).toBeUndefined();
+  it('is a village link for a fort, a group Azgaar gives no map, by its people', () => {
+    expect(mapLinkOf(burg(94))?.kind).toBe('village');
   });
 
   it('refuses an address that is not https, or not watabou for the links the library writes', () => {

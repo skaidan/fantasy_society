@@ -106,7 +106,7 @@ export type MapLink = {
 /**
  * The link of a burg's map for the page to open in a new tab: only an `https` address, and for
  * the ones the library writes only watabou's own host. `undefined` when the burg has none (a
- * fort, a file that lacks what the link needs) or the address is not one the page opens.
+ * group that is not in the map's settings, a file that lacks what the link needs) or the address is not one the page opens.
  */
 export function mapLinkOf(burg: WorldBurg): MapLink | undefined {
   const { kind, url } = burg.link;

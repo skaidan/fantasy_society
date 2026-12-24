@@ -107,7 +107,7 @@ A burg gets a village map, after the burg's own link (`burg.link`) which always 
 3. its group is none of those three, the preview is `watabou-city` and the burg has at most **1000 people**.
 
 A `capital`, `city` or `town` keeps the city generator whatever its people (a town with 300 people is still a town).
-A group with no preview (a fort, a monastery, a trading post in Azgaar's defaults) keeps no link: a village map of a fortress is wrong.
+A group with no preview (a fort, a monastery, a caravanserai, a trading post in Azgaar's defaults) gets no map in Azgaar itself, not even in its app. Owner's decision: it gets one by its people, the same line as rule 3: a village map with at most 1000 people, a city map above. Such a link is never `exact` and its reason says why ("the burg's group has no watabou preview in Azgaar: a village map by its population").
 The line of 1000 people is the one `type_for_population` (`python/fantasy_lore/enclave.py`) uses between a village and a villa, so the map
 and the lore agree on what a small burg is. The people are `population` points times `populationRate` times `urbanization`,
 as for the city link. Rule 3 only matters for groups the user made: in Azgaar's default groups rules 1 and 2 give exactly what

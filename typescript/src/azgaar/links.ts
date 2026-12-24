@@ -30,13 +30,37 @@ export interface LinkCells {
   temperature(cell: number): number | undefined;
   /** Number of cells of a feature (an island of one cell...). */
   featureCells(feature: number): number | undefined;
+  /**
+   * The cells next to a burg are not stored (a `.map`), but the map's grid is: `gridAt` reads the
+   * grid at a position of the map, so a link can be made, approximately. Absent when the file
+   * has the cells (their own data is used) or has no grid.
+   */
+  approximate?: boolean;
+  gridAt?(x: number, y: number, reach: number): GridSpot | undefined;
 }
+
+/** What the grid of the map says at a position (`LinkCells.gridAt`). */
+export interface GridSpot {
+  /** Mean yearly temperature of the grid cell at the position. */
+  temperature?: number;
+  /** Position of the grid water cell (height under 20) nearest to the position, in the first ring of cells around the burg's cell that has water, up to the reach asked. */
+  water?: [number, number];
+}
+
+/** The reason an approximate link carries. */
+export const APPROXIMATE_REASON =
+  "approximate: a .map does not store the cells next to the burg, so the sea side and the water are taken from the map's grid; the Full JSON gives the exact link";
+/** The reason of a link made for a group that has no preview. */
+const NO_PREVIEW_REASON = "the burg's group has no watabou preview in Azgaar";
 
 /** What the rules read of a burg. */
 export interface LinkBurg {
   id: number;
   name: string;
   cell: number;
+  /** Position of the burg on the map (used by approximate links). */
+  x?: number;
+  y?: number;
   /** The burg's group (`village`, `hamlet`, `town`...), as the file spells it. */
   group?: string;
   /** Azgaar's population points. */
@@ -113,6 +137,42 @@ function peopleOf(burg: LinkBurg, settings: WorldSettings): number {
   return rn(burg.population * settings.populationRate * settings.urbanization);
 }
 
+/** Whether a link can be made from the cells: their geometry, or the map's grid. */
+const hasGeometry = (cells: LinkCells): boolean => cells.hasGeometry || cells.approximate === true;
+
+/** Rings of grid cells searched for the water of a port (the 8 neighbours are ring 1). */
+const PORT_REACH = 3;
+
+/** The grid at the burg, for approximate links. */
+function spotOf(burg: LinkBurg, cells: LinkCells): GridSpot | undefined {
+  if (!cells.approximate || burg.x === undefined || burg.y === undefined) return undefined;
+  // the grid is coarser than the cells of the map, so the water of a port may be some cells away
+  return cells.gridAt?.(burg.x, burg.y, burg.port ? PORT_REACH : 1);
+}
+
+/** Water next to the burg: where it is, as `[from, to]` positions, or `null` when there is none. */
+function seaside(
+  burg: LinkBurg,
+  cells: LinkCells,
+  spot: GridSpot | undefined
+): { from: [number, number]; to: [number, number] } | null | undefined {
+  if (cells.approximate) {
+    if (spot === undefined || burg.x === undefined || burg.y === undefined) return undefined;
+    return spot.water === undefined ? null : { from: [burg.x, burg.y], to: spot.water };
+  }
+  const haven = cells.haven(burg.cell);
+  if (!haven) return null;
+  const from = cells.point(burg.cell);
+  const to = cells.point(haven);
+  return from === undefined || to === undefined ? undefined : { from, to };
+}
+
+/** The link with a reason it is not exact, and the older reason after it. */
+function inexact(link: BurgLink, reason: string): BurgLink {
+  if (link.url === undefined) return link;
+  return { ...link, exact: false, reason: link.reason ? `${reason}; ${link.reason}` : reason };
+}
+
 function missing(kind: LinkKind, reason: string): BurgLink {
   return { kind, origin: 'generated', exact: false, reason };
 }
@@ -128,7 +188,8 @@ function cityLink(
   }
   const biome = cells.biome(burg.cell);
   if (biome === undefined) return missing('city', 'the burg has no cell in the file');
-  if (burg.port && !cells.hasGeometry) {
+  const spot = spotOf(burg, cells);
+  if (burg.port && !hasGeometry(cells)) {
     return missing(
       'city',
       'a port needs the neighbouring water of its cell (coast and sea), which this file does not store; use the Full JSON'
@@ -136,15 +197,14 @@ function cityLink(
   }
 
   const river = Number(Boolean(cells.river(burg.cell)));
-  const haven = cells.haven(burg.cell);
-  const coast = Number(Boolean(burg.port && haven));
+  const water = burg.port ? seaside(burg, cells, spot) : null;
+  if (water === undefined) {
+    return missing('city', 'the water next to the burg has no position in the file');
+  }
+  const coast = Number(water !== null);
   let sea: number | null = null;
-  if (coast) {
-    const from = cells.point(burg.cell);
-    const to = cells.point(haven);
-    if (from === undefined || to === undefined) {
-      return missing('city', 'the water next to the burg has no position in the file');
-    }
+  if (water !== null) {
+    const { from, to } = water;
     const deg = (Math.atan2(to[1] - from[1], to[0] - from[0]) * 180) / Math.PI;
     sea = deg <= 0 ? rn(normalize(Math.abs(deg), 0, 180), 2) : rn(2 - normalize(deg, 0, 180), 2);
   }
@@ -171,6 +231,15 @@ function cityLink(
     style: 'natural',
   });
   if (sea) url.searchParams.append('sea', sea.toString());
+  if (cells.approximate && burg.port) {
+    return {
+      kind: 'city',
+      url: url.toString(),
+      origin: 'generated',
+      exact: false,
+      reason: APPROXIMATE_REASON,
+    };
+  }
   return { kind: 'city', url: url.toString(), origin: 'generated', exact: true };
 }
 
@@ -180,7 +249,7 @@ function villageLink(
   settings: WorldSettings,
   cells: LinkCells | undefined
 ): BurgLink {
-  if (cells === undefined || !cells.hasGeometry) {
+  if (cells === undefined || !hasGeometry(cells)) {
     return missing(
       'village',
       'a village link needs the neighbouring water and the temperature of its cell, which this file does not have; use the Full JSON'
@@ -188,18 +257,23 @@ function villageLink(
   }
   const cell = burg.cell;
   const biome = cells.biome(cell);
-  const temp = cells.temperature(cell);
+  const spot = spotOf(burg, cells);
+  const temp = cells.approximate ? spot?.temperature : cells.temperature(cell);
   if (biome === undefined || temp === undefined) {
     return missing('village', 'the burg has no cell in the file');
   }
   const pop = peopleOf(burg, settings);
   const river = cells.river(cell);
-  const haven = cells.haven(cell);
+  const water = seaside(burg, cells, spot);
+  if (water === undefined) {
+    return missing('village', 'the water next to the burg has no position in the file');
+  }
+  const haven = water !== null;
   const tags: string[] = [];
 
   if (river && haven) tags.push('estuary');
   else if (haven && burg.feature !== undefined && cells.featureCells(burg.feature) === 1) {
-    tags.push('island,district');
+    tags.push('island', 'district');
   } else if (burg.port && haven) tags.push('coast');
   else if (cells.confluence(cell)) tags.push('confluence');
   else if (river) tags.push('river');
@@ -246,6 +320,9 @@ function villageLink(
     style,
     tags,
   });
+  if (cells.approximate) {
+    return { kind: 'village', url, origin: 'generated', exact: false, reason: APPROXIMATE_REASON };
+  }
   return { kind: 'village', url, origin: 'generated', exact: true };
 }
 
@@ -297,15 +374,24 @@ const CITY_GROUPS = new Set(['capital', 'city', 'town']);
  * The group speaks first: `village` and `hamlet` always do, `capital`, `city` and `town` never.
  * For any other group (one the user made) the group's own preview speaks: a village preview does,
  * a city preview does when the burg has at most `VILLAGE_MAX_PEOPLE` people (the line between a
- * village and a villa of `type_for_population`, in the lore). No preview means no map at all.
+ * village and a villa of `type_for_population`, in the lore). A group with no preview (a fort, a
+ * monastery, a trading post) is decided the same way, by its people: Azgaar gives it no map, so
+ * the link is ours and never exact. Only a dwelling preview keeps its own generator.
  */
 export function wantsVillageMap(burg: LinkBurg, settings: WorldSettings): boolean {
   const group = normalGroup(burg.group);
   if (VILLAGE_GROUPS.has(group)) return true;
   if (CITY_GROUPS.has(group)) return false;
   if (burg.preview === 'watabou-village') return true;
-  return burg.preview === 'watabou-city' && peopleOf(burg, settings) <= VILLAGE_MAX_PEOPLE;
+  if (burg.preview === 'watabou-dwelling') return false;
+  return peopleOf(burg, settings) <= VILLAGE_MAX_PEOPLE;
 }
+
+/** Whether the group has no preview that settles the map. */
+const hasNoPreview = (burg: LinkBurg): boolean =>
+  burg.preview !== 'watabou-city' &&
+  burg.preview !== 'watabou-village' &&
+  burg.preview !== 'watabou-dwelling';
 
 /** The link of a burg: the user's own, or the one Azgaar's app writes for its group. */
 export function buildLink(
@@ -328,9 +414,17 @@ export function buildLink(
   }
   if (wantsVillageMap(burg, settings)) {
     const link = villageLink(burg, mapSeed, settings, cells);
-    return burg.preview === 'watabou-village' || link.url === undefined
-      ? link
-      : { ...link, exact: false, reason: 'a village map by the rule of small burgs' };
+    if (burg.preview === 'watabou-village' || link.url === undefined) return link;
+    if (hasNoPreview(burg) && !VILLAGE_GROUPS.has(normalGroup(burg.group))) {
+      return inexact(link, `${NO_PREVIEW_REASON}: a village map by its population`);
+    }
+    return inexact(link, 'a village map by the rule of small burgs');
+  }
+  if (hasNoPreview(burg) && !CITY_GROUPS.has(normalGroup(burg.group))) {
+    return inexact(
+      cityLink(burg, mapSeed, settings, cells),
+      `${NO_PREVIEW_REASON}: a city map by its population`
+    );
   }
   switch (burg.preview) {
     case 'watabou-city':
@@ -340,11 +434,6 @@ export function buildLink(
     case 'watabou-dwelling':
       return dwellingLink(burg, mapSeed, settings);
     default:
-      return {
-        kind: 'none',
-        origin: 'none',
-        exact: false,
-        reason: "the burg's group has no preview",
-      };
+      return inexact(cityLink(burg, mapSeed, settings, cells), NO_PREVIEW_REASON);
   }
 }

@@ -303,7 +303,9 @@ Note: religion and biome are **not** in the burg; they are read from `pack.cells
 **group** (`options.map.burgs.groups[].preview`): `watabou-city`, `watabou-village` or none. In the
 default groups: `capital`, `city` and `town` use the city generator, `village` and `hamlet` use the
 village generator, and `fort`, `monastery`, `caravanserai`, `trading_post` have **no preview at all**
-(`getDefaultGroups`, `:458-540`). A `burg.link` (user-set) wins over all of it.
+(`getDefaultGroups`, `:458-540`). A `burg.link` (user-set) wins over all of it. Our readers give such a group a link anyway, by its people (a village map up to 1000 people, a city map above), marked not exact (docs/VILLAGE_MAPS_STUDY.md, section 5).
+
+A `.map` does not store the cells next to a burg (the water, the temperature), which a port's city link and a village link need. The readers then take them from the grid the `.map` does store (records 6, 7 and 11: points, heights, temperatures): the grid cell under the burg (`findGridCell`) gives the temperature, and the grid water cell (height under 20) nearest to the burg among the 8 neighbours (a port looks up to 3 rings out, as the grid is coarser than the map) gives the sea side. The link is then marked `exact: false` with a reason. A `.map` with no grid points keeps no link for a port or a village.
 
 In the live world: **296 of 637 burgs (46%)** have a city-generator link, 325 (51%) have a village-generator link,
 and 16 (3%) have none.
