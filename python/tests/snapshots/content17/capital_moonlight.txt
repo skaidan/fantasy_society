@@ -1,0 +1,489 @@
+==========================================================================================
+                                  SETTLEMENT: Moonlight
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CAPITAL
+  Seed:                17000
+  Content:             17
+  Location:            Confluence
+  Size:                Huge
+  Age:                 Ancient
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Military Capital - Defense focus
+  Visitor Flow:        Extreme - International pilgrimage
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Very Mixed
+  Population:          Extremely High - Dense urban core
+  Leadership:          Absolute Monarchy
+  Law Enforcement:     Elite guard
+  Attitude:            Welcoming
+  Crime Rate:          Very High
+  Wealth:              Very Wealthy
+
+REGIONAL INFLUENCE
+------------------------------------------------------------------------------------------
+  Regions Governed:    4
+
+DISTRICTS
+------------------------------------------------------------------------------------------
+    - Dragonsoul Shade: Large
+    - Military Ward: Small, Rich
+    - Fargate: Medium
+    - Cherry Road: Medium
+    - Forest Mile: Medium, Poor
+    - Western Moonlight: Medium
+    - Frosthill Quarter: Small, Poor
+    - Southern Slums: Medium, Poor
+
+MAP
+------------------------------------------------------------------------------------------
+    Walls: yes
+    River: yes
+    Open water: no
+    Noble estates: 14
+    Merchant houses: 13
+    Craftsman workshops: 77
+    Common houses: 502
+    Temples: 1
+    Taverns: 2
+    Inns: 4
+    Markets: 5
+    Guardhouses: 3
+    Administrative buildings: 1
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (22):
+    - Armor Smith (in Dragonsoul Shade)
+    - Baker (in Forest Mile)
+    - Bank (in Cherry Road)
+    - Blacksmith (in Dragonsoul Shade)
+    - Butcher (in Fargate)
+    - Carpenter (in Dragonsoul Shade)
+    - Herbalist (in Cherry Road)
+    - Inn (in Forest Mile)
+    - Jeweler (in Forest Mile)
+    - Leatherworker (in Southern Slums)
+    - Library (in Fargate)
+    - Mason (in Dragonsoul Shade)
+    - Potter (in Western Moonlight)
+    - Scribe (in Fargate)
+    - Stables (in Dragonsoul Shade)
+    - Tailor (in Western Moonlight)
+    - Tavern (in Cherry Road)
+    - Tinker (in Southern Slums)
+    - Weaver (in Western Moonlight)
+    - Alchemist (in Western Moonlight)
+    - Mage Shop (in Military Ward)
+    - Artificer (in Cherry Road)
+
+  Services (11):
+    - Grand Inns (in Forest Mile)
+    - Stables (in Western Moonlight)
+    - Master Healers (in Frosthill Quarter)
+    - Banking Houses (in Western Moonlight)
+    - Blacksmiths (in Military Ward)
+    - Guard Companies (in Western Moonlight)
+    - Information Network
+    - Caravan Master (in Fargate)
+    - Mages Guild (in Military Ward)
+    - Thieves Den (in Forest Mile)
+    - Scholars
+
+  Worship Places (1):
+    - Grand Cathedral (in Dragonsoul Shade)
+
+  Landmarks (8):
+    - Monument District
+    - Great Library
+    - Harbor Complex
+    - Academy
+    - Central Temple
+    - Museum
+    - Theater
+    - Grand Palace
+
+  Government Buildings (1):
+    - Royal Palace
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Blue Inkwell (Scribe, in Fargate)
+      Candles of different heights stand along the desk, and each is lit for a different kind of message.
+      A masked client once paid in advance for twelve letters and never came back for any of them.
+      Plan: https://watabou.github.io/dwellings/?seed=649779715&tags=medium,generic&floors=2&plan=FFFFF&w=5&h=4
+    - The Proud Shuttle (Tailor, in Western Moonlight)
+      The workshop is filled with a low humming, and the maker admits to singing to the work whenever the work goes badly.
+      A whole season's output was once destroyed by damp, and the following season's work was so good that the damp was officially thanked.
+    - The White Needle (Master Healers, in Frosthill Quarter)
+      A garden of nettles grows by the back door, and the keeper cooks with them and offers the soup to anyone who stays.
+      The first keeper here learned the trade from a patient who turned out to be a better physician than anyone had suspected.
+    - The Patient Anvil (Blacksmiths, in Military Ward)
+      Candle ends stuck on a ledge light the dark corners, because the smith distrusts anything brighter than the fire.
+      Mixed into the steel of the oldest anvil is, according to rumour, a lock of hair from the founder, which is why it always rings in tune.
+    - The Restless Comet (Mages Guild, in Military Ward)
+      A rule is posted that no spell may be cast on the premises that cannot be undone before supper.
+      Tradition holds that the house was built overnight by a spirit that wanted a good view of the stars.
+    - Cathedral of the Open Lantern (Grand Cathedral, in Dragonsoul Shade)
+      A drum is beaten very slowly during the hour of prayer, one stroke for each person present.
+      A festival of lanterns here began as a mistake, when a lamp-lighter lit all the lamps at once, and the glow was so beautiful that it was repeated.
+      Plan: https://watabou.github.io/one-page-dungeon/?seed=1866345992&tags=small,temple,compact,single-level
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Lander Denholt, prince (man, 42 years): rules
+      Fargate
+      has a chair in the room that nobody else may sit in; wants to understand why one prayer was answered and another was not
+    - Lovrek Irgate, lieutenant of the elite guard (man, 45 years): keeps order
+      Cherry Road
+      walks the same lane both ways, to see it as a thief would; wants to lay down a heavy memory beside a still pool
+    - Gaudrena Kertor, canon (woman, 44 years): leads worship
+      The Cathedral of the Open Lantern; Frosthill Quarter
+      cooks too much and presses the rest on whoever is near; wants to make the house so cosy that visitors forget to leave
+    - Nilda Sardovel, scribe (woman, 48 years): runs a place
+      The Blue Inkwell; Dragonsoul Shade
+      makes up a tune for each new person met, and hums it on their next visit; wants to see something in the mist that does not look back
+    - Mavrik Kelvaran, clothier (man, 66 years): runs a place
+      The Proud Shuttle; Cherry Road
+      claps once when a bargain is struck, as if swatting a fly; wants to look at an old wound without wincing
+    - Melchor Lorrik, chief physician (man, 31 years): runs a place
+      The White Needle; Frosthill Quarter
+      carries bandages in every pocket, even in the best coat; wants to get a straight answer from somebody who always evades
+    - Savrin Kelmoor, nailsmith (man, 58 years): runs a place
+      The Patient Anvil; Southern Slums
+      keeps the accounts in a book full of little drawn animals instead of figures; wants to sell the very last of an old stock that nobody wanted
+    - Vumarra Holdorn, guildmaster of the mages (woman, 57 years): runs a place
+      The Restless Comet; Western Moonlight
+      keeps a hen indoors, calls it "the lodger" and defends its rights; wants to find the perfect spot for an evening of stars and cold meat
+    - Madrenne Dormarch, wealthy merchant (woman, 61 years): informal leader
+      Cherry Road
+      speaks of the moon as a lady and apologises when it is behind clouds; wants to take one long rest somewhere warm
+    - Molvan Hurrimar, moneychanger (man, 65 years): informal leader
+      Dragonsoul Shade
+      shakes every customer's hand with a different grip, to see who notices; wants to be a favourite stop on the road of every traveller
+    - Ferrisse Hulvald, sellsword captain (woman, 37 years): informal leader
+      Frosthill Quarter
+      turns the pillow at midnight to turn the night; wants to grow old beside a friend who does not mind the grey
+    - Ondira Merrimoor, trapper (woman, 45 years): informal leader
+      Fargate
+      introduces every old story with the words "this will amuse you"; wants to see two old friends reconciled
+    - Stelva Marlane, carter (woman, 49 years): informal leader
+      Cherry Road
+      leaves one small flaw in everything made, "so as not to offend the gods"; wants to go through a whole season without once asking for anything in prayer
+    - Nadelle Monmark, old beggar (woman, 53 years): informal leader
+      Dragonsoul Shade
+      never finishes a sentence if the second half would be unkind; wants to ride a horse across the whole valley without once using the whip
+    - Lasara Aldermir, scion of an old house (woman, 60 years): informal leader
+      Military Ward
+      greets each person by a nickname she gave them years ago; wants to catch up with a caravan that left without her
+    - Hobrin Morvane, street preacher (man, 41 years): informal leader
+      Cherry Road
+      praises everything so warmly that the praise is worth nothing; wants to float down the river to the place where it meets the sea
+    - Larkin Marvald, painter (man, 60 years): informal leader
+      Fargate
+      hoards bottle stoppers, bone buttons and odd gloves; wants to get a fair price for a whole season's work
+    - Felmar Kelvaran, advocate (man, 41 years): informal leader
+      Cherry Road
+      carries a little sundial and consults it indoors, at night; wants to get the best price of the year for what he makes
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Denholt (noble) - Fargate
+        Lander Denholt, 42: head of the family
+        Maelis Denholt, 48: wife
+        Cornelle Denholt, 6: daughter
+    - Irgate (noble) - Cherry Road
+        Lovrek Irgate, 45: head of the family
+        is away so often that the house stands shut half the year
+    - Kertor (common) - Frosthill Quarter
+        Gaudrena Kertor, 44: head of the family
+        Amoric Kertor, 18: son
+    - Sardovel (craft) - Dragonsoul Shade
+        Nilda Sardovel, 48: head of the family
+        Jadira Sardovel, 14: daughter
+    - Kelvaran (craft) - Cherry Road
+        Mavrik Kelvaran, 66: head of the family
+        Felmar Kelvaran, 41: son
+    - Lorrik (craft) - Frosthill Quarter
+        Melchor Lorrik, 31: head of the family
+        Kaspar Lorrik, 11: son
+        Brelise Lorrik, 4: daughter
+    - Kelmoor (common) - Southern Slums
+        Savrin Kelmoor, 58: head of the family
+        Tadeo Kelmoor, 85: father
+    - Holdorn (craft) - Western Moonlight
+        Vumarra Holdorn, 57: head of the family
+        Hanela Holdorn, 22: daughter
+    - Dormarch (merchant) - Cherry Road
+        Madrenne Dormarch, 61: head of the family
+        Orlek Dormarch, 57: husband
+        Ferrisa Dormarch, 28: daughter
+        Abrelle Dormarch, 22: daughter
+        Gundela Dormarch, 18: daughter
+    - Hurrimar (craft) - Dragonsoul Shade
+        Molvan Hurrimar, 65: head of the family
+        cannot abide another person's habits and has stopped trying
+    - Hulvald (common) - Frosthill Quarter
+        Ferrisse Hulvald, 37: head of the family
+        Aldmund Hulvald, 46: brother
+    - Merrimoor (poor) - Fargate
+        Ondira Merrimoor, 45: head of the family
+        Adomin Merrimoor, 50: husband
+        Brenna Merrimoor, 23: daughter
+        Neresse Merrimoor, 15: daughter
+    - Marlane (common) - Cherry Road
+        Stelva Marlane, 49: head of the family
+        Senna Marlane, 73: mother
+    - Monmark (poor) - Dragonsoul Shade
+        Nadelle Monmark, 53: head of the family
+        Fevelle Monmark, 83: mother
+    - Aldermir (noble) - Military Ward
+        Lasara Aldermir, 60: head of the family
+        Kalmero Aldermir, 58: husband
+        Pondrine Aldermir, 84: mother
+        Abrisse Aldermir, 17: daughter
+    - Morvane (poor) - Cherry Road
+        Hobrin Morvane, 41: head of the family
+        sent the household away when trouble came and never called it back
+    - Marvald (craft) - Fargate
+        Larkin Marvald, 60: head of the family
+        Mordela Marvald, 68: sister
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Lords of the Tailgate (fellowship of carters; influence 3 of 5): led by Stelva Marlane
+      Aim: make every driver keep the team rested and fed
+    - The White Horn (circle of the guard; influence 4 of 5): led by Lovrek Irgate
+      Aim: make the priests agree not to shelter people the watch is seeking
+    - The Broken Staff (brotherhood of beggars; influence 4 of 5): led by Nadelle Monmark
+      Aim: feed the hungry children of the street every evening
+    - The Faithful Coin (company of merchants; influence 3 of 5): led by Mavrik Kelvaran
+      Members: Madrenne Dormarch
+      Aim: take on the sons and daughters of the tradesmen it has ruined
+    - The Staff and Scrip Society (brotherhood of pilgrims' hosts; influence 3 of 5): led by Gaudrena Kertor
+      Aim: teach the new hosts the rules of the brotherhood
+    - The Free Speakers of the Stage (company of players; influence 2 of 5): led by Larkin Marvald
+      Aim: sell copies of the best play to other companies on the road
+    - The Heirs of the Old Recipe (circle of alchemists; influence 2 of 5): led by Melchor Lorrik
+      Members: Vumarra Holdorn, Nilda Sardovel
+      Aim: claim the old kiln on the outskirts and turn it into a great furnace
+    - The Green Lion (noble house; influence 4 of 5): led by Lander Denholt
+      Aim: bring the best apprentices into the house's service
+    - The Circle of the Faded Rose (circle of widows; influence 1 of 5): led by Hobrin Morvane
+      Members: Ferrisse Hulvald, Madrenne Dormarch
+      Aim: save a small plot to grow herbs and vegetables for the poor
+    - The Day of Accounts (party of reformers; influence 1 of 5): led by Ondira Merrimoor
+      Members: Molvan Hurrimar, Felmar Kelvaran
+      Aim: end the old rights that let one family hold the best fields forever
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Old grudge: The Green Lion - The Lords of the Tailgate
+    - Old grudge: The Circle of the Faded Rose - The White Horn
+    - Debt: The Broken Staff > The Day of Accounts
+    - Debt: The Faithful Coin > The Staff and Scrip Society
+    - Rivalry: Madrenne Dormarch - Ondira Merrimoor
+    - Alliance: Melchor Lorrik - Nilda Sardovel
+    - Rivalry: Larkin Marvald - Nadelle Monmark
+    - Loyalty: Felmar Kelvaran > Lasara Aldermir
+    - Rivalry: The Faithful Coin - Gaudrena Kertor
+    - Alliance: Hobrin Morvane - Mavrik Kelvaran
+    - Alliance: The Broken Staff - Ferrisse Hulvald
+    - Rivalry: Molvan Hurrimar - Stelva Marlane
+    - Alliance: Melchor Lorrik - Ondira Merrimoor
+    - Debt: Melchor Lorrik > Nadelle Monmark
+    - Loyalty: Nadelle Monmark > Molvan Hurrimar
+    - Debt: Gaudrena Kertor > Nilda Sardovel
+    - Alliance: The Circle of the Faded Rose - The Day of Accounts
+    - Alliance: Ondira Merrimoor - Vumarra Holdorn
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Capital: Moonlight
+
+LOCATION: Confluence
+AGE: Ancient
+GOVERNMENT: Absolute Monarchy
+SIZE: Huge Imperial City
+SPECIALTY: Military Capital - Defense focus
+REGIONAL INFLUENCE: Governs 4 regions
+
+This enormous capital serves as the administrative and cultural center of a vast realm. The city combines governance infrastructure with grand architecture and extensive commerce.
+
+GOVERNMENT BUILDINGS:
+Royal Palace
+
+MAJOR LANDMARKS:
+Monument District, Great Library, Harbor Complex, Academy, Central Temple, Museum, Theater, Grand Palace
+
+It stands behind walls. It holds plenty of markets, a few merchant houses and workshops in most streets. On top of that, it holds three guardhouses, a single administrative building and a good many noble estates.
+
+DISTRICTS:
+Dragonsoul Shade has a bit of everything, and nobody agrees what it is for; 515 people live there. You will find the Cathedral of the Open Lantern here.
+
+Military Ward, home to 67 people, never runs short of ink, paper or wax. Here you will come upon The Patient Anvil. Close by stands The Restless Comet.
+
+Fargate is hard to describe in a word; it is home to 290 people. The Blue Inkwell is found here.
+
+Cherry Road, home to 349 people, is where trades, homes and taverns share a wall.
+
+Forest Mile has a little of everything and not much money; it has 143 inhabitants.
+
+Western Moonlight, home to 308 people, has a crowd at every corner and a story behind every door. The district holds The Proud Shuttle.
+
+Frosthill Quarter has a trade on every corner and a coin in no pocket; 60 people live there. The White Needle is here.
+
+Southern Slums, home to 267 people, counts its blessings on one hand.
+
+COMMUNITY:
+- Visitor Flow: Extreme - International pilgrimage
+- Demographics: Very Mixed
+- Population Density: Extremely High - Dense urban core
+- Law Enforcement: Elite guard
+- Crime Rate: Very High
+- Wealth: Very Wealthy
+- Attitude: Welcoming
+
+COMMERCE & SERVICES:
+Shops & Traders: Armor Smith, Baker, Bank, Blacksmith, Butcher, Carpenter, Herbalist, Inn, Jeweler, Leatherworker, Library, Mason, Potter, Scribe, Stables, Tailor, Tavern, Tinker, Weaver, Alchemist, Mage Shop, Artificer
+Services: Grand Inns, Stables, Master Healers, Banking Houses, Blacksmiths, Guard Companies, Information Network, Caravan Master, Mages Guild, Thieves Den, Scholars
+Worship Sites: Grand Cathedral
+
+NOTABLE PLACES:
+The Blue Inkwell, a scribe's office, deserves a mention. It is to be found in Fargate. Candles of different heights stand along the desk, and each is lit for a different kind of message. A masked client once paid in advance for twelve letters and never came back for any of them.
+
+A tailor's shop goes by the name of The Proud Shuttle. Its place is in Western Moonlight. The workshop is filled with a low humming, and the maker admits to singing to the work whenever the work goes badly. A whole season's output was once destroyed by damp, and the following season's work was so good that the damp was officially thanked.
+
+A house of master healers is called The White Needle. It is set in Frosthill Quarter. A garden of nettles grows by the back door, and the keeper cooks with them and offers the soup to anyone who stays. The first keeper here learned the trade from a patient who turned out to be a better physician than anyone had suspected.
+
+Nor should The Patient Anvil, a smithy, be forgotten. It lies in Military Ward. Candle ends stuck on a ledge light the dark corners, because the smith distrusts anything brighter than the fire. Mixed into the steel of the oldest anvil is, according to rumour, a lock of hair from the founder, which is why it always rings in tune.
+
+The Restless Comet is a mages' guildhall. It can be found in Military Ward. A rule is posted that no spell may be cast on the premises that cannot be undone before supper. Tradition holds that the house was built overnight by a spirit that wanted a good view of the stars.
+
+The Cathedral of the Open Lantern is a holy place. It is in Dragonsoul Shade. A drum is beaten very slowly during the hour of prayer, one stroke for each person present. A festival of lanterns here began as a mistake, when a lamp-lighter lit all the lamps at once, and the glow was so beautiful that it was repeated.
+
+PEOPLE:
+Lander Denholt, aged 42, governs Moonlight as a prince. The first thing you notice is that he has a chair in the room that nobody else may sit in. He is the head of the Denholt family, of noble stock, and has his wife and a 6-year-old daughter at home in Fargate. He longs to understand why one prayer was answered and another was not.
+
+Lovrek Irgate, 45, keeps order in Moonlight as a lieutenant of the elite guard. His family name is Irgate, and they are of noble stock. He is away so often that the house stands shut half the year. He is looking for a way to lay down a heavy memory beside a still pool. There is one thing to know: he walks the same lane both ways, to see it as a thief would.
+
+Among those who matter here is Gaudrena Kertor, 44, who is a canon who looks after the Cathedral of the Open Lantern and its worship. She is, above all, someone who cooks too much and presses the rest on whoever is near. More than anything, she wants to make the house so cosy that visitors forget to leave. She keeps her home in Frosthill Quarter with an 18-year-old son. The Kertor family are common folk.
+
+It is worth asking after Nilda Sardovel, a woman in her late forties, who is in charge of The Blue Inkwell as a scribe. She would give a great deal to see something in the mist that does not look back. People say that she makes up a tune for each new person met, and hums it on their next visit. She lives with a 14-year-old daughter, as part of the Sardovel family, craftsfolk.
+
+Mavrik Kelvaran answers for The Proud Shuttle as a clothier. He has lived 66 years. He hopes to look at an old wound without wincing. He comes of the Kelvaran family, craftsfolk, and shares his table in Cherry Road with a 41-year-old son. Everyone who deals with him learns that he claps once when a bargain is struck, as if swatting a fly.
+
+At 31, Melchor Lorrik works as a chief physician at The White Needle. It is hard to miss that he carries bandages in every pocket, even in the best coat. He belongs to the Lorrik family, craftsfolk, and keeps a household with two children. He is determined to get a straight answer from somebody who always evades.
+
+Savrin Kelmoor is a man in his late fifties, and spends his days at The Patient Anvil as a nailsmith. Nobody doubts that he keeps the accounts in a book full of little drawn animals instead of figures. Sooner or later, he intends to sell the very last of an old stock that nobody wanted. He comes from the Kelmoor family, common folk, and shares a home in Southern Slums with his father.
+
+Vumarra Holdorn manages The Restless Comet as a guildmaster of the mages, and is 57 years old. Her people, the Holdorn family, are craftsfolk. At home she has a 22-year-old daughter. She is the sort who keeps a hen indoors, calls it "the lodger" and defends its rights. She means to find the perfect spot for an evening of stars and cold meat.
+
+Madrenne Dormarch has seen 61 winters, and has no official say in Moonlight, but as a wealthy merchant her word carries. She has made up her mind to take one long rest somewhere warm. Those who meet her notice that she speaks of the moon as a lady and apologises when it is behind clouds. She is one of the Dormarch family, merchants. She lives in Cherry Road with her husband and three daughters.
+
+Molvan Hurrimar, an elderly man, wears no title in Moonlight, yet as a moneychanger speaks for many. He shakes every customer's hand with a different grip, to see who notices. He carries the name of the Hurrimar family, craftsfolk. He cannot abide another person's habits and has stopped trying. He would like nothing better than to be a favourite stop on the road of every traveller.
+
+Ferrisse Hulvald (37) holds no title in Moonlight, but as a sellsword captain is the one people listen to. The Hulvald family, common folk, is her own, and she has her brother under her roof in Frosthill Quarter. She lives in hope of being able to grow old beside a friend who does not mind the grey. One learns quickly that she turns the pillow at midnight to turn the night.
+
+Ondira Merrimoor holds no rank in Moonlight, but as a trapper is heeded all the same. She is a woman in her mid-forties. She is someone who introduces every old story with the words "this will amuse you". She wants to see two old friends reconciled. She shares a roof with her husband and two daughters: the Merrimoor family, people of little means.
+
+Here lives Stelva Marlane, 49, who holds no office in Moonlight, though as a carter she is often asked for advice. What she wants most is to go through a whole season without once asking for anything in prayer. It is said of her that she leaves one small flaw in everything made, "so as not to offend the gods". She is the head of the Marlane family, common folk, and has her mother at home in Cherry Road.
+
+Nadelle Monmark, aged 53, has no office in Moonlight, yet as an old beggar is the one people turn to. She dreams of the day she can ride a horse across the whole valley without once using the whip. She was born into the Monmark family, people of little means, and lives with her mother. The first thing you notice is that she never finishes a sentence if the second half would be unkind.
+
+Lasara Aldermir, 60, has no official say in Moonlight, but as a scion of an old house her word carries. There is one thing to know: she greets each person by a nickname she gave them years ago. She keeps her home in Military Ward with her husband, her mother and a 17-year-old daughter. The Aldermir family are of noble stock. She longs to catch up with a caravan that left without her.
+
+Among those who matter here is Hobrin Morvane, 41, who wears no title in Moonlight, yet as a street preacher speaks for many. He is, above all, someone who praises everything so warmly that the praise is worth nothing. He is looking for a way to float down the river to the place where it meets the sea. He belongs to the Morvane family, people of little means. He sent the household away when trouble came and never called it back.
+
+It is worth asking after Larkin Marvald, a man in his early sixties, who holds no title in Moonlight, but as a painter is the one people listen to. He comes of the Marvald family, craftsfolk, and shares his table in Fargate with his sister. People say that he hoards bottle stoppers, bone buttons and odd gloves. More than anything, he wants to get a fair price for a whole season's work.
+
+Felmar Kelvaran holds no rank in Moonlight, but as an advocate is heeded all the same. He has lived 41 years. He would give a great deal to get the best price of the year for what he makes. Everyone who deals with him learns that he carries a little sundial and consults it indoors, at night. He is the son of Mavrik Kelvaran, who heads the Kelvaran family.
+
+FACTIONS:
+The Lords of the Tailgate is a fellowship of carters, led by Stelva Marlane, a carter. It has set itself to make every driver keep the team rested and fed. It matters here without ruling here. The Lords of the Tailgate took the seat that The Green Lion had held by custom at the yearly assembly.
+
+The White Horn is a circle of the guard, and its leader is Lovrek Irgate, a lieutenant of the elite guard. Many wait to learn what it thinks before they act. It wants to make the priests agree not to shelter people the watch is seeking. The Circle of the Faded Rose blames The White Horn for the fire that destroyed its hall, though nothing was proved.
+
+The head of The Broken Staff, a brotherhood of beggars, is Nadelle Monmark, an old beggar. These days it is busy trying to feed the hungry children of the street every evening. It is hard to carry a point against it. The Broken Staff holds its meeting place on terms that The Day of Accounts set. Ferrisse Hulvald speaks for The Broken Staff whenever it must be heard in council.
+
+The Faithful Coin is a company of merchants run by Mavrik Kelvaran, a clothier. It has Madrenne Dormarch among its own. Anyone who wants to be heard here takes its opinion into account. In the open, it is trying to take on the sons and daughters of the tradesmen it has ruined. The Faithful Coin promised The Staff and Scrip Society a share of any inheritance it receives, and a will has just been read. The Faithful Coin and Gaudrena Kertor run each other down in the same taverns, on alternate nights.
+
+The Staff and Scrip Society is a brotherhood of pilgrims' hosts. At its head is Gaudrena Kertor, a canon. It is neither the loudest voice nor the quietest. What it wants is to teach the new hosts the rules of the brotherhood.
+
+The Free Speakers of the Stage answers to Larkin Marvald, a painter. It is a company of players. Its declared aim is to sell copies of the best play to other companies on the road. Few fear it, and a few rely on it.
+
+The Heirs of the Old Recipe, a circle of alchemists, takes its lead from Melchor Lorrik, a chief physician. For now it is working to claim the old kiln on the outskirts and turn it into a great furnace. Vumarra Holdorn and Nilda Sardovel are among its members. A few doors open to it, and a few stay shut.
+
+Lander Denholt, a prince, speaks for The Green Lion, a noble house. It hopes to bring the best apprentices into the house's service. It is a force to be reckoned with in the settlement.
+
+The Circle of the Faded Rose is a circle of widows. Its head is Hobrin Morvane, a street preacher. Also in its ranks are Ferrisse Hulvald and Madrenne Dormarch. It barely makes itself felt here. Its stated purpose is to save a small plot to grow herbs and vegetables for the poor. The Circle of the Faded Rose and The Day of Accounts walked behind one banner in the last great procession, and a few of their members still wear both colours.
+
+Ondira Merrimoor, a trapper, is the head of The Day of Accounts, a party of reformers. Its aim is to end the old rights that let one family hold the best fields forever. Few have heard of it, and fewer take it seriously. Its ranks include Molvan Hurrimar and Felmar Kelvaran.
+
+Some ties between neighbours are common knowledge. Madrenne Dormarch and Ondira Merrimoor bid for the same plot of land, and the auction ended in a shouting match. Melchor Lorrik and Nilda Sardovel want the same things for the settlement and have learned to ask for them together. Larkin Marvald thinks Nadelle Monmark took the credit for work that was not her. Lasara Aldermir taught Felmar Kelvaran his craft, and Felmar Kelvaran still calls Lasara Aldermir teacher. Hobrin Morvane and Mavrik Kelvaran sat up through a long night of reckoning so that the books would balance, and neither blamed the other. Molvan Hurrimar married the person Stelva Marlane had been courting, and the two have not spoken since. When fire took Ondira Merrimoor's stock, Melchor Lorrik opened a storeroom and asked for nothing. Melchor Lorrik sold a field that was half Nadelle Monmark's and owes Nadelle Monmark the difference. Nadelle Monmark introduces herself everywhere as one of Molvan Hurrimar's people. Gaudrena Kertor owes Nilda Sardovel for the labour of rebuilding a garden wall that the cart of Gaudrena Kertor knocked down. Ondira Merrimoor taught Vumarra Holdorn the rules of a hard game, and they have played it on every holiday.
+
+RUMOURS:
+1. Visitors say a stuffed owl at The Restless Comet blinks at those who tell lies, and that two merchants have walked out after meeting its eye.
+2. They say a horseshoe at The Patient Anvil has been hung above the door upside down, and a customer who set it right found it upside down again by morning.
+3. They say that a plan to raise a new monument has split the leading families, and that the sculptor has received threats.
+4. Madrenne Dormarch burned something in the yard last week, and the smoke smelled of old paper.
+5. Windows of the workshop of The Heirs of the Old Recipe were boarded up from inside, and strange tapping was heard at night.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The owl has a hidden thread that someone pulls to make it blink, and the puller sits behind a curtain and judges honesty by instinct. The puller is a shrewd observer and takes a fee from those who want an honest partner. The trade is useful but a few people resent it.
+2. It is a sign for a ring of horse thieves: the upturned shoe means a good horse is available to take. The sign is placed by a stable-hand who is paid for it. Turn the shoe and watch who comes to turn it back.
+3. The dispute is over whom the monument should honour, and the sculptor wants only to be left to work. The threats come from a hothead and are empty. The sculptor would welcome an escort and a neutral committee to decide. The funds are ample.
+4. It was proof of what Madrenne Dormarch and Nilda Sardovel share. Madrenne Dormarch knows what Nilda Sardovel knows, and the other way round, and they greet each other very politely. There was a second copy, and Nilda Sardovel has it. Find it first and you hold them both; tell either and the other will hear before nightfall.
+5. The Heirs of the Old Recipe, led by Melchor Lorrik, wants to claim the old kiln on the outskirts and turn it into a great furnace, and it goes about it by collecting ash, soot and slag from every smith and baker in town. The circle has begun to keep something alive in the dark, and it does not like to be seen. The thing is small and delicate and eats a rare salt. A shortage of the salt would be the end of the experiment, and perhaps of the thing.
+
+SECRETS:
+- Lander Denholt (prince): Has been told that the illness of the lungs will progress, and has not told anyone.
+- Lovrek Irgate (lieutenant of the elite guard): Pretends to dislike a person whom he actually admires.
+- Gaudrena Kertor (canon): Sold a prized possession to save a stranger from ruin, and said it was lost.
+- Nilda Sardovel (scribe): Once switched two sealed packets by mistake, and the wrong people have been reading the wrong news.
+- Mavrik Kelvaran (clothier): Can tell lies so well that he does not remember which is the truth, and often asks a friend.
+- Melchor Lorrik (chief physician): Gambles more than he admits and loses more than he gambles.
+- Savrin Kelmoor (nailsmith): Bribes the weighmaster at the quay and is bribed in turn by the weighmaster's rival.
+- Vumarra Holdorn (guildmaster of the mages): Takes a pinch from every offering plate and replaces it with a button of the same weight.
+- Madrenne Dormarch (wealthy merchant): Has underestimated a cargo on purpose to save on a tax, and the cargo is still at the bottom of the river.
+- Molvan Hurrimar (moneychanger): Keeps a stock of weapons in the back room for whichever side asks first.
+- Ferrisse Hulvald (sellsword captain): Unearthed a coffin while ploughing and reburied it in the night without looking inside.
+- Ondira Merrimoor (trapper): Holds the deed to a place that nobody thinks exists any more.
+- Stelva Marlane (carter): Owns the deed to a plot of land beneath the sacred ground of another faith, and has not told them.
+- Nadelle Monmark (old beggar): Refuses to sit with a certain guest, for an oath that dates back to before either was born.
+- Lasara Aldermir (scion of an old house): Rehearses a modest refusal of an honour that has not been offered.
+- Hobrin Morvane (street preacher): Once performed a rite for a person who did not belong to the faith, in secret, and has been blessed with dreams since.
+- Larkin Marvald (painter): Has forbidden the retelling of a story in which he comes out poorly.
+- Felmar Kelvaran (advocate): Can dowse for lost coins and has found a neighbour's, and has kept the knowledge to himself.
+
+FACTIONS AT WORK:
+- The Lords of the Tailgate: works by bringing a lantern to guide the tail cart at night. Influence 3 of 5.
+- The White Horn: works by learning the habits of every house on its round. Influence 4 of 5.
+- The Broken Staff: works by sleeping in turns so that one always watches the others. Influence 4 of 5.
+- The Faithful Coin: works by cornering the supply of a single thing that everyone needs. Influence 3 of 5.
+- The Staff and Scrip Society: works by pouring a cup of wine for the one who finished the walk. Influence 3 of 5.
+- The Return Society (hidden: a party of the old dynasty's loyalists), led by Lasara Aldermir with Ferrisse Hulvald. It wants to gather the old folk who remember the golden age to tell it to the young. It works by swearing every newcomer on a worn sword that belonged to the old line. Influence 2 of 5.
+- The Free Speakers of the Stage: works by making fun of the great with a funny hat and a wooden crown. Influence 2 of 5.
+- The Heirs of the Old Recipe: works by collecting ash, soot and slag from every smith and baker in town. Influence 2 of 5.
+- The Green Lion: works by sending fine gifts to those who will soon need a favour. Influence 4 of 5.
+- The Old Moth (hidden: a band of criminals), led by Savrin Kelmoor with Vumarra Holdorn and Nilda Sardovel. It wants to steal the keys of a counting-house and copy them. It works by drawing up debts in names that cannot be traced. Influence 5 of 5.
+- The Circle of the Faded Rose: works by making the family look through the accounts in front of the circle. Influence 1 of 5.
+- The Day of Accounts: works by collecting stories of unfair judgements and reading them out. Influence 1 of 5.
+
+SECRET RELATIONS:
+- Alliance: The Heirs of the Old Recipe and The Return Society share a patron and keep each other informed of what that patron says.
+- Debt: The Old Moth lost a lawsuit to The Free Speakers of the Stage and pays the damages in yearly portions.
+- Blackmail: Savrin Kelmoor overheard Lovrek Irgate rehearsing the story that he later told the magistrate.
+- Alliance: Vumarra Holdorn carved the sign of The Circle of the Faded Rose that hangs over its door.
+- Loyalty: Lander Denholt keeps the oath he swore to The Return Society on a night of lamps, though it was never written down.
+- Shared secret: Madrenne Dormarch knows what Nilda Sardovel knows, and the other way round, and they greet each other very politely.
+- Alliance: Molvan Hurrimar and Savrin Kelmoor brought in a neighbour's last sheaves by moonlight, and the only pay was thanks.
+- Debt: The Day of Accounts pays The Lords of the Tailgate a share every year and calls it a gift.
+
+==========================================================================================
