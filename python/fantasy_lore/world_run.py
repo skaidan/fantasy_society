@@ -34,6 +34,7 @@ from .i18n import Language, translate
 from .models import Settlement
 from .world_pages import (
     INDEX_STEM,
+    Link,
     Record,
     file_name,
     group_records,
@@ -333,25 +334,22 @@ def run_world(
     return result
 
 
-def burg_page(
+def burg_settlement(
     entries: list[Entry],
     burg_id: int,
     *,
-    fmt: str = "html",
     language: Language = Language.EN,
     state: str | None = None,
-    players: bool = False,
     coherent: bool = False,
     content: int | None = None,
-) -> str:
-    """The text of the page that ``run_world`` writes for one burg, without running the world.
+) -> tuple[Settlement, list[Link]]:
+    """The settlement of one burg, with its ties, and the links to its nearby burgs.
 
     Only the burg and the towns it has ties with are generated, so a world of hundreds of burgs
     costs a handful of settlements. The plan is made from every entry and the ties and the links to
-    nearby burgs are those of the towns of the run (the ``state`` when it is given), so the page is
-    the one the whole run writes, byte for byte. Raises ``RunError`` for a burg that is not in
-    the run or a state that has no burg, and ``ContentVersionError`` for a version that does not
-    exist.
+    nearby burgs are those of the towns of the run (the ``state`` when it is given). Raises
+    ``RunError`` for a burg that is not in the run or a state that has no burg, and
+    ``ContentVersionError`` for a version that does not exist.
     """
     content = check_content(content)
     chosen = [e for e in entries if state is None or in_state(e, state)]
@@ -377,7 +375,25 @@ def burg_page(
     settlement = generate(generator, entry, coherent, content)
     with using_content(content):
         settlement.ties = ties_of(towns[entry.id], towns, plan)
-    links = nearby_links(records, settlement.world, language)
+    return settlement, nearby_links(records, settlement.world, language)
+
+
+def burg_page(
+    entries: list[Entry],
+    burg_id: int,
+    *,
+    fmt: str = "html",
+    language: Language = Language.EN,
+    state: str | None = None,
+    players: bool = False,
+    coherent: bool = False,
+    content: int | None = None,
+) -> str:
+    """The text of the page that ``run_world`` writes for one burg, without running the world
+    (see ``burg_settlement``), byte for byte."""
+    settlement, links = burg_settlement(
+        entries, burg_id, language=language, state=state, coherent=coherent, content=content
+    )
     return render_page(settlement, fmt, language, players, links)
 
 

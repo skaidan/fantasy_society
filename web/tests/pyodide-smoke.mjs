@@ -3,7 +3,7 @@
 import { spawnSync } from 'node:child_process';
 import { mkdtempSync, readdirSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { dirname, join } from 'node:path';
+import { dirname, join, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadPyodide } from 'pyodide';
 
@@ -260,6 +260,67 @@ try {
 } catch (error) {
   const ok = /1-x.json: profileVersion: missing/.test(String(error.message));
   console.log(`${ok ? 'ok  ' : 'FAIL'} an invalid world profile is refused`);
+  if (!ok) failures++;
+}
+
+// the Obsidian and Foundry downloads: the files the command writes into a folder, by path
+function cliTree(format, lang, players) {
+  const out = mkdtempSync(join(tmpdir(), 'fantasy-tree-'));
+  try {
+    const args = ['-m', 'fantasy_lore', 'generate', '--profile', '-', '--format', format];
+    args.push('--lang', lang, '--output', join(out, 'tree'));
+    if (players) args.push('--players');
+    const run = spawnSync(python, args, {
+      cwd: join(root, 'python'),
+      input: profile,
+      encoding: 'utf-8',
+      env: { ...process.env, PYTHONIOENCODING: 'utf-8', PYTHONUTF8: '1' },
+      maxBuffer: 64 * 1024 * 1024,
+    });
+    if (run.status !== 0) throw new Error(`the command line failed (${run.status}): ${run.stderr}`);
+    const files = {};
+    const walk = (dir) => {
+      for (const entry of readdirSync(dir, { withFileTypes: true })) {
+        const path = join(dir, entry.name);
+        if (entry.isDirectory()) walk(path);
+        else
+          files[relative(join(out, 'tree'), path).split(sep).join('/')] = readFileSync(
+            path,
+            'utf-8'
+          );
+      }
+    };
+    walk(join(out, 'tree'));
+    return files;
+  } finally {
+    rmSync(out, { recursive: true, force: true });
+  }
+}
+for (const [format, lang, players] of [
+  ['obsidian', 'es', false],
+  ['obsidian', 'both', true],
+  ['foundry', 'en', false],
+  ['foundry', 'both', false],
+]) {
+  const got = JSON.parse(bridge.export_files(profile, format, lang, players, false));
+  const want = cliTree(format, lang, players);
+  const names = Object.keys(want).sort();
+  const same =
+    JSON.stringify(Object.keys(got).sort()) === JSON.stringify(names) &&
+    names.every((name) => got[name] === want[name]) &&
+    names.length > 3;
+  console.log(
+    `${same ? 'ok  ' : 'FAIL'} ${format} ${lang}${players ? ' players' : ''} export: ${names.length} files, bytes equal`
+  );
+  if (!same) failures++;
+}
+// the world: one burg as a settlement export
+for (const format of ['obsidian', 'foundry']) {
+  const got = JSON.parse(bridge.export_world_files(3, format, 'en', false, false));
+  const ok = Object.keys(got).length > 3 && Object.values(got).every((text) => text.length > 0);
+  console.log(
+    `${ok ? 'ok  ' : 'FAIL'} world burg 3 ${format} export (${Object.keys(got).length} files)`
+  );
   if (!ok) failures++;
 }
 

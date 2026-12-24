@@ -93,10 +93,20 @@ report data as Markdown and HTML, so they follow `--content`; the other formats 
 - Towns are generated twice and written one by one, as `world` does; the notes of the world are
   never all in memory.
 
+## The web page
+
+The page offers "Obsidian vault (.zip)" and "Foundry VTT journal (.zip)" beside the other downloads.
+`web.export_files` returns the files of `settlement_tree` as JSON and `web/src/zip.ts` (a store-only
+zip writer, deterministic, no dependency) zips them, so the zip holds exactly the files
+`generate --format obsidian|foundry --output DIR` writes for the same options (the smoke test compares
+every file). For a burg of an Azgaar world the choice is (a): the burg alone as a settlement export
+(`web.export_world_files`, from `world_run.burg_settlement`), its ties with other towns as plain text.
+Reason: option (b), the burg with its tie partners path-qualified, needs the world export's two passes
+on a subset plus a state note and an index that would link to towns not in the zip; (a) reuses
+`settlement_tree` and cannot leave a link dangling. The whole world stays with `world --format`.
+
 ## Left out
 
-- The web page: an Obsidian vault is many files and would need a zip writer; the page keeps the
-  Markdown and HTML downloads.
 - Districts have no note of their own (they are lines of the settlement and the person notes).
 - Foundry: no actors, scenes or compendium packs.
 

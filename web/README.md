@@ -4,6 +4,9 @@ A static page. Choose a watabou city export (or one of the three samples), set t
 population, seed and language, press Generate, and read the settlement next to its map.
 The Markdown, HTML and JSON downloads are the bytes that
 `fantasy-city profile ... | fantasy-lore generate --profile - --format X --lang L` writes.
+Two more downloads, "Obsidian vault (.zip)" and "Foundry VTT journal (.zip)", are zips of the
+files that `generate --format obsidian|foundry --output DIR` writes for the same options (see
+"Obsidian and Foundry downloads").
 
 Online at https://skaidan.github.io/fantasy_society/. The workflow
 `.github/workflows/pages.yml` builds this folder and publishes `dist/` on GitHub Pages each
@@ -53,6 +56,22 @@ most) are generated (`world_run.burg_page`), so a burg of a world of 637 takes a
 settlement. The page shows a copy without the links to the other files (there is no folder), while
 the downloads are the bytes the command writes. The seed, name and population of a burg are the
 world's: the fields of a city are hidden.
+
+## Obsidian and Foundry downloads
+
+`fantasy_lore.web.export_files` returns what `export.settlement_tree` gives (the files the command
+writes into its folder) as JSON `{path: text}`; `src/zip.ts` zips them in the browser: a store-only
+writer (no compression, no dependency) with CRC-32, UTF-8 names (flag bit 11) and the time fixed at
+1980-01-01, so the same files always give the same zip. The files are saved as `<name>-obsidian.zip`
+and `<name>-foundry.zip` (for a burg, `<its file name>-obsidian.zip`). The page's language is `en` or
+`es`; `both` (`en/` and `es/` folders) is for the command line and the bridge.
+
+**A burg of a world** is exported alone, as a settlement (`export_world_files`, option (a) of the
+study): its notes link to one another and its ties with other towns are lines of text, made as in the
+world run, not links, because the other towns are not in the zip. Exporting the burg with its tie
+partners path-qualified, as `world --format obsidian` does, would mean running that command's two
+passes on a subset and writing a state and an index that are not in the zip; the single-burg zip needs
+no link that could dangle. For the whole world, use `fantasy-lore world --format obsidian|foundry`.
 
 ## Privacy
 

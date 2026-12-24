@@ -14,8 +14,9 @@ import {
   type BuiltProfile,
   type UrlReading,
 } from './pipeline';
-import { loadRenderer, pythonMessage, type Renderer } from './python';
+import { loadRenderer, pythonMessage, type Renderer, type TreeFormat } from './python';
 import { styleReport, worldReportView } from './reportStyle';
+import { zipFiles } from './zip';
 import { loadWorldBytes, WorldFileError, type WorldFileProblem, type WorldStep } from './worldFile';
 import {
   burgItems,
@@ -77,6 +78,8 @@ const els = {
     markdown: byId<HTMLButtonElement>('dl-markdown'),
     html: byId<HTMLButtonElement>('dl-html'),
     json: byId<HTMLButtonElement>('dl-json'),
+    obsidian: byId<HTMLButtonElement>('dl-obsidian'),
+    foundry: byId<HTMLButtonElement>('dl-foundry'),
   },
 };
 
@@ -484,19 +487,58 @@ function refresh(): void {
   }
 }
 
-function download(format: Format): void {
+/** The name a download is saved under, without its ending (a burg of a world: its file's name). */
+function downloadStem(): string {
+  if (mode === 'world' && worldRun !== undefined) return worldRun.stem;
+  const slug = (built?.profile.name ?? 'settlement').replace(/[^\p{L}\p{N}]+/gu, '-');
+  return slug.replace(/^-|-$/g, '') || 'settlement';
+}
+
+/** The files of an Obsidian vault or a Foundry journal for what the page shows, as a zip. */
+function treeZip(format: TreeFormat): Uint8Array<ArrayBuffer> {
+  if (renderer === undefined) throw new Error('nothing generated yet');
+  const content = contentArgument(els.content.value, versions?.latest ?? 1);
+  if (mode === 'world') {
+    if (worldRun === undefined) throw new Error('nothing generated yet');
+    const state = els.worldScope.checked ? chosenState() : undefined;
+    return zipFiles(
+      renderer.exportWorldFiles(
+        worldRun.burgId,
+        format,
+        lang(),
+        els.players.checked,
+        els.coherent.checked,
+        content,
+        state?.name
+      )
+    );
+  }
+  if (built === undefined) throw new Error('nothing generated yet');
+  return zipFiles(
+    renderer.exportFiles(
+      built.profileJson,
+      format,
+      lang(),
+      els.players.checked,
+      els.coherent.checked,
+      content
+    )
+  );
+}
+
+function download(format: Format | TreeFormat): void {
   clearError();
   try {
-    const text = render(format);
-    const url = URL.createObjectURL(new Blob([text], { type: MIME[format] }));
+    const isTree = format === 'obsidian' || format === 'foundry';
+    const blob = isTree
+      ? new Blob([treeZip(format)], { type: 'application/zip' })
+      : new Blob([render(format)], { type: MIME[format] });
+    const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url;
-    const slug = (built?.profile.name ?? 'settlement').replace(/[^\p{L}\p{N}]+/gu, '-');
-    // a burg of a world is saved under the name the command gives its file
-    link.download =
-      mode === 'world' && worldRun !== undefined
-        ? `${worldRun.stem}.${EXTENSIONS[format]}`
-        : `${slug.replace(/^-|-$/g, '') || 'settlement'}.${EXTENSIONS[format]}`;
+    link.download = isTree
+      ? `${downloadStem()}-${format}.zip`
+      : `${downloadStem()}.${EXTENSIONS[format]}`;
     document.body.append(link);
     link.click();
     link.remove();
@@ -844,6 +886,9 @@ function start(): void {
     });
   }
   for (const format of Object.keys(EXTENSIONS) as Format[]) {
+    els.downloads[format].addEventListener('click', () => download(format));
+  }
+  for (const format of ['obsidian', 'foundry'] as const) {
     els.downloads[format].addEventListener('click', () => download(format));
   }
 
