@@ -1,5 +1,6 @@
 /** Python in the page: Pyodide runs the `fantasy_lore` package, which is read from a zip. */
 
+import { parseContentVersions, type ContentVersions } from './contentVersion';
 import { errorMessage } from './lib';
 import { PACKAGE_DIR, PACKAGE_ZIP, PYODIDE_BASE_URL } from './config';
 
@@ -7,7 +8,10 @@ import { PACKAGE_DIR, PACKAGE_ZIP, PYODIDE_BASE_URL } from './config';
 interface PyodideApi {
   unpackArchive(data: ArrayBuffer, format: string, options?: { extractDir?: string }): void;
   runPython(code: string): unknown;
-  pyimport(name: string): { render(...args: unknown[]): string };
+  pyimport(name: string): {
+    render(...args: unknown[]): string;
+    content_versions(): string;
+  };
 }
 
 interface PyodideModule {
@@ -21,8 +25,12 @@ export interface Renderer {
     format: string,
     lang: string,
     players: boolean,
-    coherent: boolean
+    coherent: boolean,
+    /** `--content N`; `undefined` is the command's default, the latest version. */
+    content?: number
   ): string;
+  /** The content versions and what each added (`fantasy_lore.web.content_versions`). */
+  contentVersions(): ContentVersions;
 }
 
 /** Python's error text reduced to the message the command line would print. */
@@ -61,7 +69,8 @@ async function start(): Promise<Renderer> {
   );
   const bridge = pyodide.pyimport('fantasy_lore.web');
   return {
-    render: (profileJson, format, lang, players, coherent) =>
-      bridge.render(profileJson, format, lang, players, coherent),
+    render: (profileJson, format, lang, players, coherent, content) =>
+      bridge.render(profileJson, format, lang, players, coherent, content),
+    contentVersions: () => parseContentVersions(bridge.content_versions()),
   };
 }

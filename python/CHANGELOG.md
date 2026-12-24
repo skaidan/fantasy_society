@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added: `content_labels.LABELS`, a short label in English and Spanish for each content version (a test requires one for every version from 1 to `CONTENT_VERSION`), and in `fantasy_lore.web` `content_versions()` (the latest and the labels, as JSON) and a `content` argument of `render` (the command's `--content N`; an invalid version is refused with the command's message).
 - Added: plan links for the notable places (`map_plans.py`). The profile's optional `publicBuildings`
   per district (`ProfileDistrict.public_buildings`, validated as the schema does, `models.PublicBuilding`)
   gives each notable place in a district a building of a matching type, chosen by the SHA-256 of

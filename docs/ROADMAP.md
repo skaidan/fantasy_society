@@ -165,7 +165,7 @@ the story.
 
 ## Phase 13 — More of the web page
 
-- [ ] Choose the content version on the page (the latest by default, version 1 for the first lore), as `--content N` does in the command line
+- [x] Choose the content version on the page (the latest by default, version 1 for the first lore), as `--content N` does in the command line. Done: a "Lore version" select (the latest, then 1 to the latest, each with a short label from `python/fantasy_lore/content_labels.py`), sent through the bridge as `--content N`
 - [ ] Azgaar worlds on the page: load a world export, pick a burg (or a state) and see its lore with the world around it, as `fantasy-city world` and `fantasy-lore world` do from the command line
 
 ## Phase 14 — Export to other tools

@@ -10,6 +10,10 @@ Every pull request adds its line here.
 
 ## Unreleased
 
+### More of the web page (phase 13)
+
+- The web page chooses the content version: a "Lore version" / "Versión del relato" select with the latest by default and every version from 1 to the latest, each with a short label (`python/fantasy_lore/content_labels.py`), sent through the bridge as `--content N` for every output; the smoke test compares content 1, 8 and the latest with the command line (#80)
+
 ### Maps
 
 - A village map link for the small burgs of an Azgaar world: `villageUrl` and `parseVillageUrl` (`typescript/src/watabou/village.ts`) build and read watabou Village Generator links (seed, tags, width, height, name, pop, style; any other host refused), and a burg of a `village` or `hamlet` group, or of a group the user made with at most 1000 people, gets that link in `fantasy-city world` while towns and cities keep the city link, and Azgaar's `snow` style is written as the generator's `cold`; links only, nothing is fetched, no output of the default worlds changes, and [docs/VILLAGE_MAPS_STUDY.md](docs/VILLAGE_MAPS_STUDY.md) records the study (phase 12, village maps) (#79).
