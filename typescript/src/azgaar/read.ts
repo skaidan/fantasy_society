@@ -666,6 +666,7 @@ function linkOfBurg(
     id: burg.id,
     name: burg.name,
     cell: burg.cell,
+    ...(group !== undefined && { group }),
     population: burg.population,
     port: burg.port,
     citadel: burg.citadel,

@@ -364,7 +364,7 @@ We also took one real link, added `&export=json` and fetched it with headless Ed
   thresholds, height = width / 2.05), `style` (`default`, `sand`, `snow`) and `tags`
   (a comma list: `estuary`, `island,district`, `coast`, `confluence`, `river`, `pond`, `highway`,
   `dead end`, `isolated`, `uncultivated`, `farmland`, `no orchards`, `no square`, `palisade`, `sparse`,
-  `dense`). It is a different page, and **our parser refuses it** (host path `/village-generator/`).
+  `dense`). It is a different page, and `parseWatabouUrl` refuses it; `parseVillageUrl` reads it (docs/VILLAGE_MAPS_STUDY.md).
   We tried the same URL with `export=json`: no download came within 60 s, so there is probably no JSON
   export there (unverified; it could use another option).
 - **Dwellings** (`:759-783`): `https://watabou.github.io/dwellings/` with `pop`, `name` (empty), `seed`,

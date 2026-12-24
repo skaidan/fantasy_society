@@ -11,6 +11,7 @@ import {
   type WorldBurg,
 } from '../../src/azgaar';
 import { parseWatabouUrl } from '../../src/watabou/url';
+import { parseVillageUrl } from '../../src/watabou/village';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 type Json = any;
@@ -417,14 +418,14 @@ describe('readWorld: links the user set, and groups', () => {
   it('writes a dwellings link for a group that asks for one', () => {
     const world = edit((d) => {
       const group = d.settings.options.map.burgs.groups.find(
-        (g: { name: string }) => g.name === 'village'
+        (g: { name: string }) => g.name === 'fort'
       );
       group.preview = 'watabou-dwelling';
     });
-    const { url, kind } = burg(world, 20).link;
+    const { url, kind } = burg(world, 94).link;
     expect(kind).toBe('dwelling');
     expect(url).toMatch(
-      /^https:\/\/watabou\.github\.io\/dwellings\/\?pop=\d+&name=&seed=1234567890020&tags=/
+      /^https:\/\/watabou\.github\.io\/dwellings\/\?pop=\d+&name=&seed=1234567890094&tags=/
     );
   });
 
@@ -499,5 +500,81 @@ const LIVE = process.env.FANTASY_CITY_AZGAAR_DIR;
     expect(b.burgs.filter((x) => x.link.kind === 'city' && x.link.url !== undefined)).toHaveLength(
       223
     );
+  });
+});
+
+describe('readWorld: village maps of small burgs', () => {
+  function edit(change: (data: Json) => void): World {
+    const data = JSON.parse(FULL.toString('utf-8'));
+    change(data);
+    return readWorld(JSON.stringify(data));
+  }
+  const addGroup = (d: Json, name: string, preview: string | null): void =>
+    d.settings.options.map.burgs.groups.push({ name, active: true, order: 9, preview });
+
+  it('gives a village link to the villages and a city link to the towns and cities', () => {
+    for (const b of full.burgs) {
+      if (b.group === 'village') expect(b.link.kind).toBe('village');
+      if (b.group === 'capital' || b.group === 'city' || b.group === 'town') {
+        expect(b.link.kind).toBe('city');
+      }
+    }
+    expect(full.burgs.filter((b) => b.link.kind === 'village').map((b) => b.id)).toEqual([20, 30]);
+  });
+
+  it('reads a village link back with the village parser, seed from the world and the burg', () => {
+    for (const b of full.burgs.filter((x) => x.link.kind === 'village')) {
+      const params = parseVillageUrl(b.link.url as string);
+      expect(params.seed).toBe(`123456789${String(b.id).padStart(4, '0')}`);
+      expect(params.name).toBe(b.name);
+      expect(params.pop).toBe(b.people);
+    }
+  });
+
+  it('gives the same village link on every read', () => {
+    const again = readWorld(FULL);
+    expect(again.burgs.map((b) => b.link.url)).toEqual(full.burgs.map((b) => b.link.url));
+  });
+
+  it("writes Azgaar's snow as the village generator's cold style", () => {
+    const world = edit((d) => {
+      const cellOf = d.pack.burgs.find((b: Json) => b.i === 20).cell;
+      const cell = d.pack.cells.find((c: Json) => c.i === cellOf);
+      cell.biome = 9;
+    });
+    expect(parseVillageUrl(burg(world, 20).link.url as string).style).toBe('cold');
+    expect(burg(world, 20).link.url).not.toMatch(/style=snow/);
+  });
+
+  it('makes a village map of a hamlet whose group has the city preview', () => {
+    const world = edit((d) => {
+      addGroup(d, 'hamlet', 'watabou-city');
+      d.pack.burgs[1].group = 'hamlet';
+    });
+    expect(burg(world, 1).link.kind).toBe('village');
+  });
+
+  it('draws the line for a group the user made at 1000 people', () => {
+    const at = (population: number) =>
+      edit((d) => {
+        addGroup(d, 'outpost', 'watabou-city');
+        d.pack.burgs[1].group = 'outpost';
+        d.pack.burgs[1].population = population;
+      });
+    const small = burg(at(1), 1).link;
+    expect(burg(at(1), 1).people).toBe(1000);
+    expect(small.kind).toBe('village');
+    expect(small.exact).toBe(false);
+    expect(small.reason).toMatch(/small burgs/);
+    expect(burg(at(1.001), 1).people).toBe(1001);
+    expect(burg(at(1.001), 1).link.kind).toBe('city');
+  });
+
+  it('leaves a town of few people on the city generator, and a group with no preview alone', () => {
+    const world = edit((d) => {
+      d.pack.burgs[1].population = 0.05;
+    });
+    expect(burg(world, 1).link.kind).toBe('city');
+    expect(burg(full, 94).link.kind).toBe('none');
   });
 });
