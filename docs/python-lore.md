@@ -410,6 +410,29 @@ fantasy-lore --data-dir /path/to/data lore stats   # use <data dir>/enclave_lore
 
 `lore build` no longer exists: the JSON is the source, not a build output.
 
+### Export to Obsidian and Foundry VTT
+
+```bash
+fantasy-lore generate --type city --seed 42 --format obsidian --output vault [--lang en|es|both] [--players] [--content N] [--force]
+fantasy-lore generate --type city --seed 42 --format foundry --output journal
+```
+
+One settlement, written to a folder (`DIR` must be new or empty, or use `--force`; nothing is
+deleted). With `--lang both` the folder has `en/` and `es/`, each complete.
+
+- **obsidian**: a vault. The settlement note at the root; `People/`, `Factions/`, `Places/`
+  (`Gente/`, `Facciones/`, `Lugares/`) with a note each, joined by `[[wikilinks]]` both ways
+  (person to faction, faction to members, person to bonds, place to who runs it). Front
+  matter has name, type, seed, language, tags and aliases.
+- **foundry**: `entries/NN-kind-name.json` (one journal entry each), `journal.json` (the folder
+  and every entry) and `import-macro.js`. Create a Script macro with that text, run it and pick
+  `journal.json`: the entries keep their ids, so the `@UUID` links between them work. Importing
+  one JSON with "Import Data" gives the text but may lose the links.
+- `--players` leaves out the secrets, the truths of the rumours and the hidden factions in both
+  (the game master's text is in `<section class="secret">` in Foundry, under "For the game
+  master" in Obsidian). The formats are studied in [EXPORT_TOOLS_STUDY.md](EXPORT_TOOLS_STUDY.md);
+  `world` and the web page do not write them yet.
+
 ### Library
 
 ```python

@@ -10,6 +10,10 @@ Every pull request adds its line here.
 
 ## Unreleased
 
+### Export to other tools (phase 14)
+
+- `fantasy-lore generate --format obsidian` writes an Obsidian vault (a note for the settlement and one for each person, faction and notable place, joined by `[[wikilinks]]` both ways) and `--format foundry` a Foundry VTT journal (a JSON per entry, a combined `journal.json` and an `import-macro.js` that keeps the ids so the `@UUID` links work), in English and Spanish, with `--players` leaving out every secret; the folder comes from `--output DIR`; the other formats do not change, and [docs/EXPORT_TOOLS_STUDY.md](docs/EXPORT_TOOLS_STUDY.md) records the study (#?)
+
 ### More of the web page (phase 13)
 
 - The web page reads Azgaar worlds: an "An Azgaar world" / "Un mundo de Azgaar" mode loads a `.map`, a Full or Minimal JSON export or a gzip of them in the browser (no upload), lists the burgs by state with a state filter and a search, and shows the lore of the chosen burg with the world around it, as `fantasy-lore world` writes it (ties with neighbouring towns, nearby burgs, `--state`), byte for byte, with the language, format, players, coherent and lore-version options and a link that opens the burg's city or village map on watabou in a new tab; only the burg and its tie partners are generated (`world_run.burg_page`, `fantasy_lore.web.load_world` and `render_world`), and a file that is not an Azgaar export is refused in both languages (#81)

@@ -1,0 +1,984 @@
+=== en/Cindercot.md
+---
+name: "Cindercot"
+type: "settlement"
+seed: 1
+language: "en"
+tags: [settlement, village]
+aliases: []
+---
+
+# Cindercot
+
+## BASIC INFORMATION
+
+- Type: VILLAGE
+- Seed: 1
+- Content: 16
+- Location: Desert - Arid lands
+- Size: Large
+- Age: Recent
+
+## STEP 1: BASIC DETAILS
+
+- Specialty: Mining - Extracting minerals
+- Visitor Flow: Moderate - Some travelers
+
+## STEP 2: COMMUNITY CHARACTERISTICS
+
+- Demographics: Diverse - Many different backgrounds
+- Population: Sparse
+- Leadership: Hereditary elder
+- Law Enforcement: None
+- Attitude: Neutral - Tolerant
+- Crime Rate: High - Common crime
+- Wealth: Impoverished
+
+## STEP 3: ESTABLISHMENTS
+
+Shops:
+
+- Tinker
+- Baker
+- Scribe
+- Leatherworker
+- Healer
+- Tailor
+- Weaver
+- Carpenter
+- Mason
+- Alchemist
+- Potter
+
+Services:
+
+- Stable
+
+Worship Places:
+
+- Altar
+
+## MODIFIERS
+
+- density: -5
+- adversity: -4
+- crime: -2
+
+## NARRATIVE (LORE)
+
+Village: Cindercot
+
+LOCATION: Desert - Arid lands\
+AGE: Recent\
+SPECIALTY: Mining - Extracting minerals
+
+This large village depends chiefly on mining and the working of its ore.\
+The community is diverse, with people of many different backgrounds. Houses are somewhat spread out.\
+Most people are destitute. The villagers are impartial and accept outsiders.
+
+COMMUNITY:
+
+- Visitor Flow: Moderate - Some travelers
+- Leadership: Hereditary elder
+- Law Enforcement: None
+- Crime Rate: High - Common crime
+- Population Wealth: Impoverished
+- Community Attitude: Neutral - Tolerant
+
+ESTABLISHMENTS:\
+Shops: Tinker, Baker, Scribe, Leatherworker, Healer, Tailor, Weaver, Carpenter, Mason, Alchemist, Potter\
+Services: Stable\
+Worship: Altar
+
+NOTABLE PLACES:\
+A healer's house goes by the name of The Open Sprig. A small scale for weighing powders sits under a glass bell, and the keeper's hand never trembles over it. Some say the pestle was carved from a tree struck by lightning, and that it mashes only what the keeper wishes to heal.
+
+Among the places to know is The Patient Horseshoe, a stable. A fresh scent of cut grass drifts from the loft, where the hay is stacked in neat blocks. A stable cat is said to have lived through nine ostlers and expects the tenth to obey.
+
+PEOPLE:\
+Felisenne Jedmond, aged 62, holds the rule of Cindercot as a matriarch. Sooner or later, she intends to be thanked for a decision that was made reluctantly. It is hard to miss that she sleeps in a different room every night of the week, "for the sake of the house". She was born into the Jedmond family, common folk, and lives with a 41-year-old son and a grandson.
+
+It is worth asking after Fenna Selbrek, a woman in her early thirties, who serves the faithful of Cindercot as an altar warden. She belongs to the Selbrek family, common folk, and keeps a household with her wife and a 1-year-old son. She would like nothing better than to keep a bed of herbs that smells of the whole summer. It is said of her that she keeps a vigil on the first night of every season and denies it.
+
+Jorlin Yenkamp (35) manages The Open Sprig as a bonesetter. He is someone who makes room on the bench for anyone, then complains of the crowding. He longs to find a bonesetter's secret that has been kept for generations. He shares a roof with his father: the Yenkamp family, common folk.
+
+Sildan Isenvald spends his days at The Patient Horseshoe as a horse trader, and is 34 years old. He hopes to be given a coin by a stranger that always comes back to the pocket. He lives with his wife, his father and a 1-year-old son, as part of the Isenvald family, people of little means. There is one thing to know: he dusts the goods with a feather and the customers with a smile.
+
+Orlan Hellbrek is a man in his late fifties, and has no official say in Cindercot, but as a wealthy merchant his word carries. Those who meet him notice that he never travels without a bit of home soil in a pouch. He leads the Hellbrek family, common folk, and lives with his brother. He dreams of the day he can find the courage to ask for what he deserves.
+
+FACTIONS:\
+The Golden Compass answers to Jorlin Yenkamp, a bonesetter. It is a circle of scholars. It counts for little in the streets. What it wants is to keep the site of its work from being sold. The Golden Compass promised The White Bell a favour in return for a loan, and the day to pay is near. The Golden Compass accuses The Silver Ox of cheating and The Silver Ox accuses The Golden Compass of lying; both are partly right. The Golden Compass refused to admit Fenna Selbrek, who now teaches the same craft to other people.
+
+The White Bell is a religious order, led by Fenna Selbrek, an altar warden. It wants to bring pilgrims to the shrine with a promise of healing. Its weight in the settlement is slight. The White Bell copied the craft of The Silver Ox and sold it cheaper.
+
+The Silver Ox is a league of farmers. Its head is Orlan Hellbrek, a wealthy merchant. Few fear it, and a few rely on it. Its stated purpose is to give each young couple a plot of their own to farm. It can count on Felisenne Jedmond and Sildan Isenvald.
+
+Some ties between neighbours are common knowledge. Sildan Isenvald kept guard all night before the door of Orlan Hellbrek when threats were made. Jorlin Yenkamp hid Orlan Hellbrek's family during a night of riot, and the door of Orlan Hellbrek's house has been open to Jorlin Yenkamp ever since.
+
+RUMOURS:\
+1. They say a child gang has been working the lanes for a season, and the clever ones have their own seal.\
+2. Everyone saw the cooper's apprentice walk out of the workshop with a barrel on his back and never walk back in.\
+3. The White Bell has begun to feed the hungry at its door and asks nothing in return.
+
+## People
+
+- [[Felisenne Jedmond]], matriarch
+- [[Fenna Selbrek]], altar warden
+- [[Jorlin Yenkamp]], bonesetter
+- [[Sildan Isenvald]], horse trader
+- [[Orlan Hellbrek]], wealthy merchant
+
+## Factions
+
+- [[The Golden Compass]]
+- [[The White Bell]]
+- [[The Silver Ox]]
+
+## Notable places
+
+- [[The Open Sprig]]
+- [[The Patient Horseshoe]]
+
+## For the game master
+
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them)
+
+1\. The children are taught and fed by a former burglar who is too old to climb and shares the proceeds fairly. They steal only from the unkind. The ringleader is a girl of twelve with remarkable judgement. Someone could offer her better work before a cruel recruiter finds her.\
+2. The barrel was empty and he left it by the road; the lad was recruited by a smuggling crew that promised him a share. He regrets it already. The cooper says nothing because the barrels he makes are what the crew uses. Everyone around is in some measure complicit.\
+3. Under Fenna Selbrek, The White Bell exists for one thing: to bring pilgrims to the shrine with a promise of healing. It works by guarding the burial customs that bring it fees and respect. Not yet. It is building a debt of gratitude that it will call in when it needs the street. A rival temple will try to do better, and the poor will go where the bread is best.
+
+SECRETS:
+
+- Felisenne Jedmond (matriarch): Has taken credit for the work of a rival who is now being blamed for failing.
+- Fenna Selbrek (altar warden): Knows the true name of a spirit of the stream and uses it for small favours.
+- Jorlin Yenkamp (bonesetter): Promised something to a dying stranger and has not kept the promise.
+- Sildan Isenvald (horse trader): Buys back items at a fraction of the price from people in need, and sells them at a profit.
+- Orlan Hellbrek (wealthy merchant): Buys stolen goods and sells them to the victim's neighbour.
+
+FACTIONS AT WORK:
+
+- The Golden Compass: works by measuring everything and trusting only its own measurements. Influence 1 of 5.
+- The White Bell: works by guarding the burial customs that bring it fees and respect. Influence 1 of 5.
+- The Silver Ox: works by exchanging recipes, remedies and rumours at every meeting. Influence 2 of 5.
+
+SECRET RELATIONS:
+
+- Rivalry: The Golden Compass asked the court to remove Felisenne Jedmond from the post, and the court refused.
+- Blackmail: Sildan Isenvald saw Jorlin Yenkamp cheat at dice in a game that mattered, and keeps quiet only while Jorlin Yenkamp pays.
+- Shared secret: A wedding was called off at the last hour, and only Fenna Selbrek and Jorlin Yenkamp know why.
+=== en/Factions/The Golden Compass.md
+---
+name: "The Golden Compass"
+type: "faction"
+seed: 1
+language: "en"
+tags: [faction]
+aliases: []
+---
+
+# The Golden Compass
+
+- Settlement: [[Cindercot]]
+- Kind: circle of scholars
+- Influence: 1 of 5
+- Leader: [[Jorlin Yenkamp]]
+
+The Golden Compass answers to Jorlin Yenkamp, a bonesetter. It is a circle of scholars. It counts for little in the streets. What it wants is to keep the site of its work from being sold. The Golden Compass promised The White Bell a favour in return for a loan, and the day to pay is near. The Golden Compass accuses The Silver Ox of cheating and The Silver Ox accuses The Golden Compass of lying; both are partly right. The Golden Compass refused to admit Fenna Selbrek, who now teaches the same craft to other people.
+
+## Bonds
+
+- Debt: [[The White Bell]]. The Golden Compass promised The White Bell a favour in return for a loan, and the day to pay is near.
+- Rivalry: [[The Silver Ox]]. The Golden Compass accuses The Silver Ox of cheating and The Silver Ox accuses The Golden Compass of lying; both are partly right.
+- Rivalry: [[Fenna Selbrek]]. The Golden Compass refused to admit Fenna Selbrek, who now teaches the same craft to other people.
+=== en/Factions/The Silver Ox.md
+---
+name: "The Silver Ox"
+type: "faction"
+seed: 1
+language: "en"
+tags: [faction]
+aliases: []
+---
+
+# The Silver Ox
+
+- Settlement: [[Cindercot]]
+- Kind: league of farmers
+- Influence: 2 of 5
+- Leader: [[Orlan Hellbrek]]
+
+The Silver Ox is a league of farmers. Its head is Orlan Hellbrek, a wealthy merchant. Few fear it, and a few rely on it. Its stated purpose is to give each young couple a plot of their own to farm. It can count on Felisenne Jedmond and Sildan Isenvald.
+
+## Members
+
+- [[Felisenne Jedmond]]
+- [[Sildan Isenvald]]
+
+## Bonds
+
+- Rivalry: [[The Golden Compass]]. The Golden Compass accuses The Silver Ox of cheating and The Silver Ox accuses The Golden Compass of lying; both are partly right.
+- Old grudge: [[The White Bell]]. The White Bell copied the craft of The Silver Ox and sold it cheaper.
+=== en/Factions/The White Bell.md
+---
+name: "The White Bell"
+type: "faction"
+seed: 1
+language: "en"
+tags: [faction]
+aliases: []
+---
+
+# The White Bell
+
+- Settlement: [[Cindercot]]
+- Kind: religious order
+- Influence: 1 of 5
+- Leader: [[Fenna Selbrek]]
+
+The White Bell is a religious order, led by Fenna Selbrek, an altar warden. It wants to bring pilgrims to the shrine with a promise of healing. Its weight in the settlement is slight. The White Bell copied the craft of The Silver Ox and sold it cheaper.
+
+## Bonds
+
+- Debt: [[The Golden Compass]]. The Golden Compass promised The White Bell a favour in return for a loan, and the day to pay is near.
+- Old grudge: [[The Silver Ox]]. The White Bell copied the craft of The Silver Ox and sold it cheaper.
+=== en/People/Felisenne Jedmond.md
+---
+name: "Felisenne Jedmond"
+type: "person"
+seed: 1
+language: "en"
+tags: [person, ruler]
+aliases: []
+---
+
+# Felisenne Jedmond
+
+- Settlement: [[Cindercot]]
+- Profession: matriarch
+- Role: rules
+- Age: 62 years (woman)
+- Family: Jedmond (common)
+
+Felisenne Jedmond, aged 62, holds the rule of Cindercot as a matriarch. Sooner or later, she intends to be thanked for a decision that was made reluctantly. It is hard to miss that she sleeps in a different room every night of the week, "for the sake of the house". She was born into the Jedmond family, common folk, and lives with a 41-year-old son and a grandson.
+
+## Relatives
+
+- Ubrik Jedmond, son
+- Verran Jedmond, grandson
+
+## Belongs to
+
+- [[The Silver Ox]]
+
+## For the game master
+
+### Secret
+
+Has taken credit for the work of a rival who is now being blamed for failing.
+
+### Secret bonds
+
+- Rivalry: [[The Golden Compass]]. The Golden Compass asked the court to remove Felisenne Jedmond from the post, and the court refused.
+=== en/People/Fenna Selbrek.md
+---
+name: "Fenna Selbrek"
+type: "person"
+seed: 1
+language: "en"
+tags: [person, worship]
+aliases: []
+---
+
+# Fenna Selbrek
+
+- Settlement: [[Cindercot]]
+- Profession: altar warden
+- Role: leads worship
+- Age: 33 years (woman)
+- Family: Selbrek (common)
+
+It is worth asking after Fenna Selbrek, a woman in her early thirties, who serves the faithful of Cindercot as an altar warden. She belongs to the Selbrek family, common folk, and keeps a household with her wife and a 1-year-old son. She would like nothing better than to keep a bed of herbs that smells of the whole summer. It is said of her that she keeps a vigil on the first night of every season and denies it.
+
+## Relatives
+
+- Ermina Selbrek, wife
+- Arvel Selbrek, son
+
+## Belongs to
+
+- [[The White Bell]] (leader)
+
+## Bonds
+
+- Rivalry: [[The Golden Compass]]. The Golden Compass refused to admit Fenna Selbrek, who now teaches the same craft to other people.
+
+## For the game master
+
+### Secret
+
+Knows the true name of a spirit of the stream and uses it for small favours.
+
+### Secret bonds
+
+- Shared secret: [[Jorlin Yenkamp]]. A wedding was called off at the last hour, and only Fenna Selbrek and Jorlin Yenkamp know why.
+=== en/People/Jorlin Yenkamp.md
+---
+name: "Jorlin Yenkamp"
+type: "person"
+seed: 1
+language: "en"
+tags: [person, keeper]
+aliases: []
+---
+
+# Jorlin Yenkamp
+
+- Settlement: [[Cindercot]]
+- Profession: bonesetter
+- Role: runs a place
+- Age: 35 years (man)
+- Place: [[The Open Sprig]]
+- Family: Yenkamp (common)
+
+Jorlin Yenkamp (35) manages The Open Sprig as a bonesetter. He is someone who makes room on the bench for anyone, then complains of the crowding. He longs to find a bonesetter's secret that has been kept for generations. He shares a roof with his father: the Yenkamp family, common folk.
+
+## Relatives
+
+- Mekar Yenkamp, father
+
+## Belongs to
+
+- [[The Golden Compass]] (leader)
+
+## Bonds
+
+- Alliance: [[Orlan Hellbrek]]. Jorlin Yenkamp hid Orlan Hellbrek's family during a night of riot, and the door of Orlan Hellbrek's house has been open to Jorlin Yenkamp ever since.
+
+## For the game master
+
+### Secret
+
+Promised something to a dying stranger and has not kept the promise.
+
+### Secret bonds
+
+- Blackmail: [[Sildan Isenvald]]. Sildan Isenvald saw Jorlin Yenkamp cheat at dice in a game that mattered, and keeps quiet only while Jorlin Yenkamp pays.
+- Shared secret: [[Fenna Selbrek]]. A wedding was called off at the last hour, and only Fenna Selbrek and Jorlin Yenkamp know why.
+=== en/People/Orlan Hellbrek.md
+---
+name: "Orlan Hellbrek"
+type: "person"
+seed: 1
+language: "en"
+tags: [person, informal_leader]
+aliases: []
+---
+
+# Orlan Hellbrek
+
+- Settlement: [[Cindercot]]
+- Profession: wealthy merchant
+- Role: informal leader
+- Age: 59 years (man)
+- Family: Hellbrek (common)
+
+Orlan Hellbrek is a man in his late fifties, and has no official say in Cindercot, but as a wealthy merchant his word carries. Those who meet him notice that he never travels without a bit of home soil in a pouch. He leads the Hellbrek family, common folk, and lives with his brother. He dreams of the day he can find the courage to ask for what he deserves.
+
+## Relatives
+
+- Zander Hellbrek, brother
+
+## Belongs to
+
+- [[The Silver Ox]] (leader)
+
+## Bonds
+
+- Loyalty: [[Sildan Isenvald]]. Sildan Isenvald kept guard all night before the door of Orlan Hellbrek when threats were made.
+- Alliance: [[Jorlin Yenkamp]]. Jorlin Yenkamp hid Orlan Hellbrek's family during a night of riot, and the door of Orlan Hellbrek's house has been open to Jorlin Yenkamp ever since.
+
+## For the game master
+
+### Secret
+
+Buys stolen goods and sells them to the victim's neighbour.
+=== en/People/Sildan Isenvald.md
+---
+name: "Sildan Isenvald"
+type: "person"
+seed: 1
+language: "en"
+tags: [person, keeper]
+aliases: []
+---
+
+# Sildan Isenvald
+
+- Settlement: [[Cindercot]]
+- Profession: horse trader
+- Role: runs a place
+- Age: 34 years (man)
+- Place: [[The Patient Horseshoe]]
+- Family: Isenvald (poor)
+
+Sildan Isenvald spends his days at The Patient Horseshoe as a horse trader, and is 34 years old. He hopes to be given a coin by a stranger that always comes back to the pocket. He lives with his wife, his father and a 1-year-old son, as part of the Isenvald family, people of little means. There is one thing to know: he dusts the goods with a feather and the customers with a smile.
+
+## Relatives
+
+- Salvine Isenvald, wife
+- Borlus Isenvald, father
+- Kordek Isenvald, son
+
+## Belongs to
+
+- [[The Silver Ox]]
+
+## Bonds
+
+- Loyalty: [[Orlan Hellbrek]]. Sildan Isenvald kept guard all night before the door of Orlan Hellbrek when threats were made.
+
+## For the game master
+
+### Secret
+
+Buys back items at a fraction of the price from people in need, and sells them at a profit.
+
+### Secret bonds
+
+- Blackmail: [[Jorlin Yenkamp]]. Sildan Isenvald saw Jorlin Yenkamp cheat at dice in a game that mattered, and keeps quiet only while Jorlin Yenkamp pays.
+=== en/Places/The Open Sprig.md
+---
+name: "The Open Sprig"
+type: "place"
+seed: 1
+language: "en"
+tags: [place, shop]
+aliases: []
+---
+
+# The Open Sprig
+
+- Settlement: [[Cindercot]]
+- Kind: Healer
+
+A small scale for weighing powders sits under a glass bell, and the keeper's hand never trembles over it.
+
+Some say the pestle was carved from a tree struck by lightning, and that it mashes only what the keeper wishes to heal.
+
+## Run by
+
+- [[Jorlin Yenkamp]], bonesetter
+=== en/Places/The Patient Horseshoe.md
+---
+name: "The Patient Horseshoe"
+type: "place"
+seed: 1
+language: "en"
+tags: [place, service]
+aliases: []
+---
+
+# The Patient Horseshoe
+
+- Settlement: [[Cindercot]]
+- Kind: Stable
+
+A fresh scent of cut grass drifts from the loft, where the hay is stacked in neat blocks.
+
+A stable cat is said to have lived through nine ostlers and expects the tenth to obey.
+
+## Run by
+
+- [[Sildan Isenvald]], horse trader
+=== es/Cindercot.md
+---
+name: "Cindercot"
+type: "settlement"
+seed: 1
+language: "es"
+tags: [settlement, village]
+aliases: []
+---
+
+# Cindercot
+
+## INFORMACIÓN BÁSICA
+
+- Tipo: Pueblo
+- Semilla: 1
+- Contenido: 16
+- Ubicación: Desierto - Tierras áridas
+- Tamaño: Grande
+- Antigüedad: Reciente
+
+## PASO 1: DATOS BÁSICOS
+
+- Especialidad: Minería - Extracción de minerales
+- Afluencia de visitantes: Moderada - Algunos viajeros
+
+## PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+
+- Demografía: Diversa - Orígenes muy variados
+- Densidad de población: Dispersa
+- Liderazgo: Anciano hereditario
+- Fuerzas del orden: Ninguna
+- Actitud: Neutral - Tolerante
+- Delincuencia: Alta - Delincuencia común
+- Riqueza: Empobrecida
+
+## PASO 3: LUGARES DE INTERÉS
+
+Tiendas:
+
+- Calderero
+- Panadero
+- Escriba
+- Artesano del cuero
+- Curandero
+- Sastre
+- Tejedor
+- Carpintero
+- Cantero
+- Alquimista
+- Alfarero
+
+Servicios:
+
+- Establo
+
+Lugares de culto:
+
+- Altar
+
+## MODIFICADORES
+
+- densidad de población: -5
+- adversidades: -4
+- delincuencia: -2
+
+## RELATO (LORE)
+
+Pueblo: Cindercot
+
+UBICACIÓN: Desierto - Tierras áridas\
+ANTIGÜEDAD: Reciente\
+ESPECIALIDAD: Minería - Extracción de minerales
+
+Este pueblo, de tamaño grande, depende sobre todo de la explotación minera y del mineral.\
+La comunidad es diversa, con gentes de orígenes muy distintos. Las casas quedan algo separadas entre sí.\
+La mayoría pasa verdaderas penurias. Sus gentes no toman partido y admiten a los forasteros.
+
+COMUNIDAD:
+
+- Afluencia de visitantes: Moderada - Algunos viajeros
+- Liderazgo: Anciano hereditario
+- Fuerzas del orden: Ninguna
+- Delincuencia: Alta - Delincuencia común
+- Riqueza de la población: Empobrecida
+- Actitud de la comunidad: Neutral - Tolerante
+
+ESTABLECIMIENTOS:\
+Tiendas: calderero, panadero, escriba, artesano del cuero, curandero, sastre, tejedor, carpintero, cantero, alquimista, alfarero\
+Servicios: establo\
+Lugares de culto: altar
+
+LUGARES DESTACADOS:\
+Una casa de curandero lleva el nombre de La Ramita Abierta. Una pequeña balanza para pesar polvos reposa bajo una campana de cristal, y la mano de quien atiende nunca tiembla sobre ella. Algunos dicen que la mano del mortero se talló de un árbol alcanzado por un rayo, y que solo machaca lo que quien atiende quiere sanar.
+
+Entre los lugares que conviene conocer está La Herradura Paciente, un establo. Un olor fresco a hierba cortada baja del pajar, donde el heno se apila en bloques ordenados. Se dice que un gato de cuadra ha sobrevivido a nueve personas al cargo y espera que la décima le obedezca.
+
+GENTE:\
+Felisenne Jedmond, con 62 años, ejerce el gobierno de Cindercot como matriarca. Tarde o temprano pretende recibir las gracias por una decisión tomada a regañadientes. Es difícil no darse cuenta de que duerme en una habitación distinta cada noche de la semana, «por el bien de la casa». Nació en la familia Jedmond, gente corriente, y vive con un hijo de 41 años y un nieto.
+
+Conviene preguntar por Fenna Selbrek, una mujer de treinta y pocos, que atiende a los fieles de Cindercot como custodia del altar. Pertenece a la familia Selbrek, gente corriente, y mantiene casa con su esposa y un hijo de 1 año. Nada le gustaría más que cuidar un bancal de hierbas que huela a todo el verano. De ella se dice que vela la primera noche de cada estación y lo niega.
+
+Jorlin Yenkamp (35) administra La Ramita Abierta como componedor de huesos. Es alguien que hace sitio en el banco a cualquiera, y luego se queja del apretujón. Anhela descubrir el secreto de un componedor de huesos guardado durante generaciones. Comparte techo con su padre: la familia Yenkamp, gente corriente.
+
+Sildan Isenvald tiene 34 años y pasa sus días en La Herradura Paciente como tratante de caballos. Aspira a recibir de un forastero una moneda que siempre vuelve al bolsillo. Vive con su esposa, su padre y un hijo de 1 año, dentro de la familia Isenvald, gente de pocos recursos. Hay algo que conviene saber: quita el polvo al género con una pluma y a los clientes con una sonrisa.
+
+Orlan Hellbrek es un hombre de cincuenta y tantos, y no tiene mando oficial en Cindercot, pero, como rico mercader, su palabra pesa. Quien lo conoce nota que nunca viaja sin un puñado de tierra de su tierra en una bolsita. Encabeza a la familia Hellbrek, gente corriente, y vive con su hermano. Sueña con el día en que pueda reunir valor para pedir lo que merece.
+
+FACCIONES:\
+El Compás Dorado responde ante Jorlin Yenkamp, componedor de huesos. Es un círculo de estudiosos. Cuenta poco en las calles. Lo que busca es evitar que se venda el lugar donde trabaja. El Compás Dorado prometió un favor a La Campana Blanca a cambio de un préstamo, y se acerca la fecha de pagarlo. El Compás Dorado acusa a El Buey Plateado de hacer trampas y El Buey Plateado acusa a El Compás Dorado de mentir; las dos partes tienen algo de razón. El Compás Dorado se negó a admitir a Fenna Selbrek, que ahora enseña el mismo oficio a otras personas.
+
+La Campana Blanca es una orden religiosa que dirige Fenna Selbrek, custodia del altar. Quiere atraer peregrinos al santuario con la promesa de una curación. Su peso en el lugar es escaso. La Campana Blanca copió el oficio de El Buey Plateado y lo vendió más barato.
+
+El Buey Plateado es una liga de campesinos. Su responsable es Orlan Hellbrek, rico mercader. Pocos lo temen, y unos cuantos cuentan con él. Su propósito declarado es dar a cada pareja joven una parcela propia que labrar. Puede contar con Felisenne Jedmond y Sildan Isenvald.
+
+Hay lazos entre vecinos que todo el mundo conoce. Sildan Isenvald montó guardia toda una noche ante la puerta de Orlan Hellbrek cuando llegaron las amenazas. Jorlin Yenkamp escondió a la familia de Orlan Hellbrek durante una noche de disturbios, y desde entonces la puerta de Orlan Hellbrek está siempre abierta para Jorlin Yenkamp.
+
+RUMORES:\
+1. Dicen que una pandilla de críos opera en las callejas desde hace una temporada, y los más listos tienen su propio sello.\
+2. Todos vieron al aprendiz del tonelero salir del taller con un barril a cuestas y no volver a entrar.\
+3. La Campana Blanca ha empezado a dar de comer a los hambrientos en su puerta y no pide nada a cambio.
+
+## Gente
+
+- [[Felisenne Jedmond]], matriarca
+- [[Fenna Selbrek]], custodia del altar
+- [[Jorlin Yenkamp]], componedor de huesos
+- [[Sildan Isenvald]], tratante de caballos
+- [[Orlan Hellbrek]], rico mercader
+
+## Facciones
+
+- [[El Compás Dorado]]
+- [[La Campana Blanca]]
+- [[El Buey Plateado]]
+
+## Lugares destacados
+
+- [[La Ramita Abierta]]
+- [[La Herradura Paciente]]
+
+## Para el máster
+
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une)
+
+1\. A los niños los enseña y alimenta un antiguo ladrón demasiado viejo para trepar, que reparte el botín con justicia. Solo roban a los desabridos. La cabecilla es una niña de doce años con un criterio notable. Alguien podría ofrecerle mejor trabajo antes de que la encuentre un reclutador cruel.\
+2. El barril estaba vacío y el chico lo dejó junto al camino; lo reclutó una banda de contrabandistas que le prometió una parte. Ya se arrepiente. El tonelero calla porque los barriles que hace son los que usa la banda. Todos en torno son en alguna medida cómplices.\
+3. Bajo Fenna Selbrek, La Campana Blanca persigue un fin: atraer peregrinos al santuario con la promesa de una curación. Para ello actúa velando por las costumbres funerarias que le dan ingresos y respeto. Todavía no. Está acumulando una deuda de gratitud que reclamará cuando necesite a la calle. Un templo rival tratará de superarla, y los pobres irán donde el pan sea mejor.
+
+SECRETOS:
+
+- Felisenne Jedmond (matriarca): Se ha atribuido el trabajo de un rival al que ahora se culpa de fracasar.
+- Fenna Selbrek (custodia del altar): Sabe el verdadero nombre de un espíritu del arroyo y lo usa para pequeños favores.
+- Jorlin Yenkamp (componedor de huesos): Prometió algo a un desconocido moribundo y no lo ha cumplido.
+- Sildan Isenvald (tratante de caballos): Recompra objetos por una fracción del precio a quien lo necesita y los vende con beneficio.
+- Orlan Hellbrek (rico mercader): Compra bienes robados y los vende al vecino de la víctima.
+
+FACCIONES EN ACCIÓN:
+
+- El Compás Dorado: actúa midiéndolo todo y fiándose solo de sus propias medidas. Influencia 1 de 5.
+- La Campana Blanca: actúa velando por las costumbres funerarias que le dan ingresos y respeto. Influencia 1 de 5.
+- El Buey Plateado: actúa intercambiando recetas, remedios y rumores en cada reunión. Influencia 2 de 5.
+
+RELACIONES SECRETAS:
+
+- Rivalidad: El Compás Dorado pidió al tribunal que apartara a Felisenne Jedmond de su cargo, y el tribunal se negó.
+- Chantaje: Sildan Isenvald vio a Jorlin Yenkamp hacer trampa a los dados en una partida importante, y calla solo mientras Jorlin Yenkamp pague.
+- Secreto compartido: Una boda se canceló en el último momento, y solo Fenna Selbrek y Jorlin Yenkamp saben por qué.
+=== es/Facciones/El Buey Plateado.md
+---
+name: "El Buey Plateado"
+type: "faction"
+seed: 1
+language: "es"
+tags: [faction]
+aliases: []
+---
+
+# El Buey Plateado
+
+- Asentamiento: [[Cindercot]]
+- Tipo: liga de campesinos
+- Influencia: 2 de 5
+- Líder: [[Orlan Hellbrek]]
+
+El Buey Plateado es una liga de campesinos. Su responsable es Orlan Hellbrek, rico mercader. Pocos lo temen, y unos cuantos cuentan con él. Su propósito declarado es dar a cada pareja joven una parcela propia que labrar. Puede contar con Felisenne Jedmond y Sildan Isenvald.
+
+## Miembros
+
+- [[Felisenne Jedmond]]
+- [[Sildan Isenvald]]
+
+## Vínculos
+
+- Rivalidad: [[El Compás Dorado]]. El Compás Dorado acusa a El Buey Plateado de hacer trampas y El Buey Plateado acusa a El Compás Dorado de mentir; las dos partes tienen algo de razón.
+- Viejo rencor: [[La Campana Blanca]]. La Campana Blanca copió el oficio de El Buey Plateado y lo vendió más barato.
+=== es/Facciones/El Compás Dorado.md
+---
+name: "El Compás Dorado"
+type: "faction"
+seed: 1
+language: "es"
+tags: [faction]
+aliases: []
+---
+
+# El Compás Dorado
+
+- Asentamiento: [[Cindercot]]
+- Tipo: círculo de estudiosos
+- Influencia: 1 de 5
+- Líder: [[Jorlin Yenkamp]]
+
+El Compás Dorado responde ante Jorlin Yenkamp, componedor de huesos. Es un círculo de estudiosos. Cuenta poco en las calles. Lo que busca es evitar que se venda el lugar donde trabaja. El Compás Dorado prometió un favor a La Campana Blanca a cambio de un préstamo, y se acerca la fecha de pagarlo. El Compás Dorado acusa a El Buey Plateado de hacer trampas y El Buey Plateado acusa a El Compás Dorado de mentir; las dos partes tienen algo de razón. El Compás Dorado se negó a admitir a Fenna Selbrek, que ahora enseña el mismo oficio a otras personas.
+
+## Vínculos
+
+- Deuda: [[La Campana Blanca]]. El Compás Dorado prometió un favor a La Campana Blanca a cambio de un préstamo, y se acerca la fecha de pagarlo.
+- Rivalidad: [[El Buey Plateado]]. El Compás Dorado acusa a El Buey Plateado de hacer trampas y El Buey Plateado acusa a El Compás Dorado de mentir; las dos partes tienen algo de razón.
+- Rivalidad: [[Fenna Selbrek]]. El Compás Dorado se negó a admitir a Fenna Selbrek, que ahora enseña el mismo oficio a otras personas.
+=== es/Facciones/La Campana Blanca.md
+---
+name: "La Campana Blanca"
+type: "faction"
+seed: 1
+language: "es"
+tags: [faction]
+aliases: []
+---
+
+# La Campana Blanca
+
+- Asentamiento: [[Cindercot]]
+- Tipo: orden religiosa
+- Influencia: 1 de 5
+- Líder: [[Fenna Selbrek]]
+
+La Campana Blanca es una orden religiosa que dirige Fenna Selbrek, custodia del altar. Quiere atraer peregrinos al santuario con la promesa de una curación. Su peso en el lugar es escaso. La Campana Blanca copió el oficio de El Buey Plateado y lo vendió más barato.
+
+## Vínculos
+
+- Deuda: [[El Compás Dorado]]. El Compás Dorado prometió un favor a La Campana Blanca a cambio de un préstamo, y se acerca la fecha de pagarlo.
+- Viejo rencor: [[El Buey Plateado]]. La Campana Blanca copió el oficio de El Buey Plateado y lo vendió más barato.
+=== es/Gente/Felisenne Jedmond.md
+---
+name: "Felisenne Jedmond"
+type: "person"
+seed: 1
+language: "es"
+tags: [person, ruler]
+aliases: []
+---
+
+# Felisenne Jedmond
+
+- Asentamiento: [[Cindercot]]
+- Profesión: matriarca
+- Cargo: gobierna
+- Edad: 62 años (mujer)
+- Familia: Jedmond (corriente)
+
+Felisenne Jedmond, con 62 años, ejerce el gobierno de Cindercot como matriarca. Tarde o temprano pretende recibir las gracias por una decisión tomada a regañadientes. Es difícil no darse cuenta de que duerme en una habitación distinta cada noche de la semana, «por el bien de la casa». Nació en la familia Jedmond, gente corriente, y vive con un hijo de 41 años y un nieto.
+
+## Parientes
+
+- Ubrik Jedmond, hijo
+- Verran Jedmond, nieto
+
+## Pertenece a
+
+- [[El Buey Plateado]]
+
+## Para el máster
+
+### Secreto
+
+Se ha atribuido el trabajo de un rival al que ahora se culpa de fracasar.
+
+### Vínculos secretos
+
+- Rivalidad: [[El Compás Dorado]]. El Compás Dorado pidió al tribunal que apartara a Felisenne Jedmond de su cargo, y el tribunal se negó.
+=== es/Gente/Fenna Selbrek.md
+---
+name: "Fenna Selbrek"
+type: "person"
+seed: 1
+language: "es"
+tags: [person, worship]
+aliases: []
+---
+
+# Fenna Selbrek
+
+- Asentamiento: [[Cindercot]]
+- Profesión: custodia del altar
+- Cargo: dirige el culto
+- Edad: 33 años (mujer)
+- Familia: Selbrek (corriente)
+
+Conviene preguntar por Fenna Selbrek, una mujer de treinta y pocos, que atiende a los fieles de Cindercot como custodia del altar. Pertenece a la familia Selbrek, gente corriente, y mantiene casa con su esposa y un hijo de 1 año. Nada le gustaría más que cuidar un bancal de hierbas que huela a todo el verano. De ella se dice que vela la primera noche de cada estación y lo niega.
+
+## Parientes
+
+- Ermina Selbrek, esposa
+- Arvel Selbrek, hijo
+
+## Pertenece a
+
+- [[La Campana Blanca]] (líder)
+
+## Vínculos
+
+- Rivalidad: [[El Compás Dorado]]. El Compás Dorado se negó a admitir a Fenna Selbrek, que ahora enseña el mismo oficio a otras personas.
+
+## Para el máster
+
+### Secreto
+
+Sabe el verdadero nombre de un espíritu del arroyo y lo usa para pequeños favores.
+
+### Vínculos secretos
+
+- Secreto compartido: [[Jorlin Yenkamp]]. Una boda se canceló en el último momento, y solo Fenna Selbrek y Jorlin Yenkamp saben por qué.
+=== es/Gente/Jorlin Yenkamp.md
+---
+name: "Jorlin Yenkamp"
+type: "person"
+seed: 1
+language: "es"
+tags: [person, keeper]
+aliases: []
+---
+
+# Jorlin Yenkamp
+
+- Asentamiento: [[Cindercot]]
+- Profesión: componedor de huesos
+- Cargo: lleva un lugar
+- Edad: 35 años (hombre)
+- Lugar: [[La Ramita Abierta]]
+- Familia: Yenkamp (corriente)
+
+Jorlin Yenkamp (35) administra La Ramita Abierta como componedor de huesos. Es alguien que hace sitio en el banco a cualquiera, y luego se queja del apretujón. Anhela descubrir el secreto de un componedor de huesos guardado durante generaciones. Comparte techo con su padre: la familia Yenkamp, gente corriente.
+
+## Parientes
+
+- Mekar Yenkamp, padre
+
+## Pertenece a
+
+- [[El Compás Dorado]] (líder)
+
+## Vínculos
+
+- Alianza: [[Orlan Hellbrek]]. Jorlin Yenkamp escondió a la familia de Orlan Hellbrek durante una noche de disturbios, y desde entonces la puerta de Orlan Hellbrek está siempre abierta para Jorlin Yenkamp.
+
+## Para el máster
+
+### Secreto
+
+Prometió algo a un desconocido moribundo y no lo ha cumplido.
+
+### Vínculos secretos
+
+- Chantaje: [[Sildan Isenvald]]. Sildan Isenvald vio a Jorlin Yenkamp hacer trampa a los dados en una partida importante, y calla solo mientras Jorlin Yenkamp pague.
+- Secreto compartido: [[Fenna Selbrek]]. Una boda se canceló en el último momento, y solo Fenna Selbrek y Jorlin Yenkamp saben por qué.
+=== es/Gente/Orlan Hellbrek.md
+---
+name: "Orlan Hellbrek"
+type: "person"
+seed: 1
+language: "es"
+tags: [person, informal_leader]
+aliases: []
+---
+
+# Orlan Hellbrek
+
+- Asentamiento: [[Cindercot]]
+- Profesión: rico mercader
+- Cargo: líder informal
+- Edad: 59 años (hombre)
+- Familia: Hellbrek (corriente)
+
+Orlan Hellbrek es un hombre de cincuenta y tantos, y no tiene mando oficial en Cindercot, pero, como rico mercader, su palabra pesa. Quien lo conoce nota que nunca viaja sin un puñado de tierra de su tierra en una bolsita. Encabeza a la familia Hellbrek, gente corriente, y vive con su hermano. Sueña con el día en que pueda reunir valor para pedir lo que merece.
+
+## Parientes
+
+- Zander Hellbrek, hermano
+
+## Pertenece a
+
+- [[El Buey Plateado]] (líder)
+
+## Vínculos
+
+- Lealtad: [[Sildan Isenvald]]. Sildan Isenvald montó guardia toda una noche ante la puerta de Orlan Hellbrek cuando llegaron las amenazas.
+- Alianza: [[Jorlin Yenkamp]]. Jorlin Yenkamp escondió a la familia de Orlan Hellbrek durante una noche de disturbios, y desde entonces la puerta de Orlan Hellbrek está siempre abierta para Jorlin Yenkamp.
+
+## Para el máster
+
+### Secreto
+
+Compra bienes robados y los vende al vecino de la víctima.
+=== es/Gente/Sildan Isenvald.md
+---
+name: "Sildan Isenvald"
+type: "person"
+seed: 1
+language: "es"
+tags: [person, keeper]
+aliases: []
+---
+
+# Sildan Isenvald
+
+- Asentamiento: [[Cindercot]]
+- Profesión: tratante de caballos
+- Cargo: lleva un lugar
+- Edad: 34 años (hombre)
+- Lugar: [[La Herradura Paciente]]
+- Familia: Isenvald (pobre)
+
+Sildan Isenvald tiene 34 años y pasa sus días en La Herradura Paciente como tratante de caballos. Aspira a recibir de un forastero una moneda que siempre vuelve al bolsillo. Vive con su esposa, su padre y un hijo de 1 año, dentro de la familia Isenvald, gente de pocos recursos. Hay algo que conviene saber: quita el polvo al género con una pluma y a los clientes con una sonrisa.
+
+## Parientes
+
+- Salvine Isenvald, esposa
+- Borlus Isenvald, padre
+- Kordek Isenvald, hijo
+
+## Pertenece a
+
+- [[El Buey Plateado]]
+
+## Vínculos
+
+- Lealtad: [[Orlan Hellbrek]]. Sildan Isenvald montó guardia toda una noche ante la puerta de Orlan Hellbrek cuando llegaron las amenazas.
+
+## Para el máster
+
+### Secreto
+
+Recompra objetos por una fracción del precio a quien lo necesita y los vende con beneficio.
+
+### Vínculos secretos
+
+- Chantaje: [[Jorlin Yenkamp]]. Sildan Isenvald vio a Jorlin Yenkamp hacer trampa a los dados en una partida importante, y calla solo mientras Jorlin Yenkamp pague.
+=== es/Lugares/La Herradura Paciente.md
+---
+name: "La Herradura Paciente"
+type: "place"
+seed: 1
+language: "es"
+tags: [place, service]
+aliases: []
+---
+
+# La Herradura Paciente
+
+- Asentamiento: [[Cindercot]]
+- Tipo: Establo
+
+Un olor fresco a hierba cortada baja del pajar, donde el heno se apila en bloques ordenados.
+
+Se dice que un gato de cuadra ha sobrevivido a nueve personas al cargo y espera que la décima le obedezca.
+
+## Lo lleva
+
+- [[Sildan Isenvald]], tratante de caballos
+=== es/Lugares/La Ramita Abierta.md
+---
+name: "La Ramita Abierta"
+type: "place"
+seed: 1
+language: "es"
+tags: [place, shop]
+aliases: []
+---
+
+# La Ramita Abierta
+
+- Asentamiento: [[Cindercot]]
+- Tipo: Curandero
+
+Una pequeña balanza para pesar polvos reposa bajo una campana de cristal, y la mano de quien atiende nunca tiembla sobre ella.
+
+Algunos dicen que la mano del mortero se talló de un árbol alcanzado por un rayo, y que solo machaca lo que quien atiende quiere sanar.
+
+## Lo lleva
+
+- [[Jorlin Yenkamp]], componedor de huesos
