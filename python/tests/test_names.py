@@ -4,7 +4,7 @@ import re
 import time
 
 import pytest
-from support import generate, generate_uncached, profile_of
+from support import SYSTEM, generate, generate_uncached, profile_of
 
 from fantasy_lore import SettlementType, content, seed_from_text, tables
 from fantasy_lore import names as names_module
@@ -54,11 +54,17 @@ def _generated(stype: SettlementType, seeds: range = SEEDS) -> list:
 # -- determinism and independence ------------------------------------------------------------
 
 
+@pytest.mark.parametrize("part", range(4))  # the seeds are dealt in four, to spread the work
 @pytest.mark.parametrize("stype", list(SettlementType))
-def test_name_is_a_function_of_type_and_seed(stype):
-    first = [s.name for s in _generated(stype)]
-    assert first == [generate_uncached(stype, seed).name for seed in SEEDS]
-    assert len(set(first)) > 150  # and it varies with the seed
+def test_name_is_a_function_of_type_and_seed(stype, part):
+    seeds = SEEDS[part::4]
+    first = [s.name for s in _generated(stype, seeds)]
+    assert first == [generate_uncached(stype, seed).name for seed in seeds]
+
+
+@pytest.mark.parametrize("stype", list(SettlementType))
+def test_name_varies_with_the_seed(stype):
+    assert len({s.name for s in _generated(stype)}) > 150
 
 
 def test_name_matches_the_final_location(system):
@@ -321,9 +327,32 @@ def test_the_parts_are_not_cognates_that_need_translation():
 # -- variety ----------------------------------------------------------------------------------
 
 
+class _NameIsFinal(Exception):
+    """Raised by the stand-in of ``choose_places``, the first step after the name is final."""
+
+
+def _names_only(monkeypatch, stype, seeds):
+    """The names of the settlements of ``seeds``, with the generation stopped as soon as the name
+    is final (nothing after it changes it): the same names, a lot sooner."""
+
+    def stop(settlement):
+        raise _NameIsFinal(settlement.name)
+
+    names = []
+    with monkeypatch.context() as patch:
+        patch.setattr("fantasy_lore.generators.base.choose_places", stop)
+        for seed in seeds:
+            with pytest.raises(_NameIsFinal) as stopped:
+                SYSTEM.generate_settlement(stype, seed=seed)
+            names.append(stopped.value.args[0])
+    return names
+
+
 @pytest.mark.parametrize("stype", list(SettlementType))
-def test_names_rarely_collide(system, stype):
-    names = [s.name for s in _generated(stype, range(1, 1001))]
+def test_names_rarely_collide(system, monkeypatch, stype):
+    names = _names_only(monkeypatch, stype, range(1, 1001))
+    # the stopped generation gives the names of the whole one
+    assert names[:20] == [s.name for s in _generated(stype, range(1, 21))]
     collisions = 1 - len(set(names)) / len(names)
     # the roots are few on purpose: a name that sounds well matters more than a unique one
     assert collisions < 0.25, collisions

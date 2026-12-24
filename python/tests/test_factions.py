@@ -44,13 +44,12 @@ def all_cases():
     return [(t, sd) for t in T for sd in SEEDS]
 
 
-def test_counts_per_type():
-    seen = {t: Counter() for t in T}
-    for t, sd in all_cases():
-        seen[t][len(generate_9(t, sd).society.factions)] += 1
-    for t, (low, high) in RANGES.items():
-        assert set(seen[t]) <= set(range(low, high + 1)), (t, seen[t])
-        assert len(seen[t]) >= 1
+@pytest.mark.parametrize("t", list(T), ids=lambda t: t.name)
+def test_counts_per_type(t):
+    low, high = RANGES[t]
+    seen = Counter(len(generate_9(t, sd).society.factions) for sd in SEEDS)
+    assert set(seen) <= set(range(low, high + 1)), (t, seen)
+    assert len(seen) >= 1
 
 
 def test_determinism():
@@ -60,10 +59,14 @@ def test_determinism():
         assert lore_text(a, Language.EN) == lore_text(b, Language.EN)
 
 
-def test_nothing_else_moves(monkeypatch):
+PARTS = 4  # the seeds of the "nothing else moves" test are dealt in four, to spread the work
+
+
+@pytest.mark.parametrize("part", range(PARTS))
+@pytest.mark.parametrize("t", list(T), ids=lambda t: t.name)
+def test_nothing_else_moves(monkeypatch, t, part):
     """The stream of the factions is its own: with no factions every other field is the same."""
-    with_ = {(t, sd): generate(t, sd) for t, sd in all_cases()}
-    profiled = {(n, t, 3): generate(t, 3, profile_of(n)) for n in PROFILES for t in (T.CITY,)}
+    with_ = {(t, sd): generate(t, sd) for sd in SEEDS[part::PARTS]}
     monkeypatch.setattr("fantasy_lore.generators.base.add_factions", lambda s: None)
     for (t, sd), s in with_.items():
         plain = generate_uncached(t, sd)
@@ -81,17 +84,23 @@ def test_nothing_else_moves(monkeypatch):
             text = s.lore.get(language).split(rumours)[0]
             stripped = text.replace(f"{section}\n\n", "", 1) if section else text
             assert plain.lore.get(language).split(rumours)[0] == stripped, (t, sd, language)
-    for (n, t, sd), s in profiled.items():
-        plain = generate_uncached(t, sd, profile_of(n))
-        assert plain.society.people == s.society.people
-        assert plain.society.families == s.society.families
-        for f in s.__dataclass_fields__:
-            if f not in ("society", "lore", "hooks"):
-                assert getattr(plain, f) == getattr(s, f), (n, f)
 
 
-def test_references_resolve():
-    for t, sd in all_cases():
+@pytest.mark.parametrize("n", PROFILES)
+def test_nothing_else_moves_with_a_profile(monkeypatch, n):
+    s = generate(T.CITY, 3, profile_of(n))
+    monkeypatch.setattr("fantasy_lore.generators.base.add_factions", lambda s: None)
+    plain = generate_uncached(T.CITY, 3, profile_of(n))
+    assert plain.society.people == s.society.people
+    assert plain.society.families == s.society.families
+    for f in s.__dataclass_fields__:
+        if f not in ("society", "lore", "hooks"):
+            assert getattr(plain, f) == getattr(s, f), (n, f)
+
+
+@pytest.mark.parametrize("t", list(T), ids=lambda t: t.name)
+def test_references_resolve(t):
+    for sd in SEEDS:
         so = generate(t, sd).society
         people = {p.id for p in so.people}
         fams = {f.id for f in so.families}
@@ -156,11 +165,20 @@ def test_crime_labels_cover_the_tables():
         assert levels == sorted(levels) and levels[0] == 0 and levels[-1] == 4
 
 
+@pytest.mark.parametrize("t", list(T), ids=lambda t: t.name)
+def test_every_kind_drawn_is_a_known_one(t):
+    for sd in SEEDS:
+        assert {f.kind for f in generate_9(t, sd).society.factions} <= set(KINDS)
+
+
 def test_every_kind_is_reachable():
     reached = set()
-    for t, sd in all_cases():
-        reached |= {f.kind for f in generate_9(t, sd).society.factions}
-    assert reached == set(KINDS)
+    for sd in SEEDS:
+        for t in T:
+            reached |= {f.kind for f in generate_9(t, sd).society.factions}
+        if reached >= set(KINDS):
+            break  # every kind has been drawn: the other seeds cannot undo it
+    assert reached >= set(KINDS)
 
 
 def test_criminal_groups_follow_the_crime_rate():
@@ -410,14 +428,20 @@ def test_spanish_agreement_marks_resolved():
     assert agree("{a|b}", "f") == "b"
 
 
-def test_public_factions_state_only_presentable_goals():
+@pytest.mark.parametrize("t", list(T), ids=lambda t: t.name)
+def test_public_factions_state_only_presentable_goals(t):
     from fantasy_lore.faction_goals import PRIVATE
 
-    for t, sd in all_cases():
+    for sd in SEEDS:
         for f in generate(t, sd).society.factions:
             if f.public:
                 private = {GOALS[f.kind][i][1] for i in PRIVATE.get(f.kind, ())}
                 assert f.goal.en not in private, (t, sd, f.goal.en)
+
+
+def test_every_private_goal_is_an_index_of_its_kind_and_enough_are_left():
+    from fantasy_lore.faction_goals import PRIVATE
+
     for kind, indexes in PRIVATE.items():
         assert all(0 <= i < len(GOALS[kind]) for i in indexes)
         assert len(GOALS[kind]) - len(indexes) >= 5

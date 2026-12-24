@@ -161,18 +161,20 @@ def test_spanish_catalog_has_no_obvious_english_leftovers() -> None:
 # -- generated settlements -----------------------------------------------------
 
 
-def _generate_all() -> list[Settlement]:
-    return [generate(stype, seed) for stype in SettlementType for seed in SEEDS]
+@pytest.fixture(scope="module", params=list(SettlementType), ids=lambda t: t.name)
+def settlements(request: pytest.FixtureRequest) -> list[Settlement]:
+    """The settlements of one type: the tests that use them run once for each type."""
+    return [generate(request.param, seed) for seed in SEEDS]
 
 
-@pytest.fixture(scope="module")
-def settlements() -> list[Settlement]:
-    return _generate_all()
-
-
-def test_no_missing_translation_in_generated_output(caplog: pytest.LogCaptureFixture) -> None:
+@pytest.mark.parametrize("part", range(3))  # the seeds are dealt in three, to spread the work
+@pytest.mark.parametrize("stype", list(SettlementType), ids=lambda t: t.name)
+def test_no_missing_translation_in_generated_output(
+    caplog: pytest.LogCaptureFixture, stype: SettlementType, part: int
+) -> None:
     with caplog.at_level(logging.WARNING):
-        for s in _generate_all():
+        for seed in SEEDS[part::3]:
+            s = generate(stype, seed)
             settlement_full(s, Language.ES)
             settlement_summary(s, Language.ES)
     missing = [r.getMessage() for r in caplog.records if "missing translation" in r.getMessage()]
@@ -258,10 +260,14 @@ def test_both_languages_carry_the_same_facts(settlements: list[Settlement]) -> N
                 assert translate(district.name, Language.ES, "district") in es
 
 
-def test_spanish_lore_is_written_with_accents_and_enye(settlements: list[Settlement]) -> None:
-    text = "\n".join(s.lore.es for s in settlements)
-    for char in "ÓÜÑñáéíóú":
-        assert char in text
+def test_spanish_lore_is_written_with_accents_and_enye() -> None:
+    missing = set("ÓÜÑñáéíóú")
+    for seed in SEEDS:
+        for stype in SettlementType:
+            missing -= set(generate(stype, seed).lore.es)
+            if not missing:
+                return  # every character has been seen: no need for the other settlements
+    assert not missing
 
 
 def test_generated_names_are_the_same_in_both_languages(system: EnclaveGenerator) -> None:
@@ -317,7 +323,11 @@ def test_json_carries_both_languages(system: EnclaveGenerator) -> None:
 
 
 def test_spanish_report_is_complete(settlements: list[Settlement]) -> None:
-    for s in settlements[:: len(SEEDS) // 3]:
+    # every hundredth settlement of the list of all the types (the types, in order, one after
+    # the other), here the ones that belong to this type
+    offset = list(SettlementType).index(settlements[0].settlement_type) * len(SEEDS)
+    step = len(SEEDS) // 3
+    for s in settlements[(-offset) % step :: step]:
         english, spanish = settlement_full(s), settlement_full(s, Language.ES)
         assert english.count("\n") + 1 == spanish.count("\n") + 1
         assert _numbers(english.split("NARRATIVE")[0]) == _numbers(spanish.split("RELATO")[0])

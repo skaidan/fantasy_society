@@ -425,22 +425,34 @@ def test_the_society_is_in_the_json_with_the_documented_fields():
 # -- the rumours that a key character could contradict ---------------------------------------
 
 
-def test_with_a_family_that_rules_the_ruler_has_an_adult_heir_and_is_not_young():
+def _family_rules(s):
+    return any(h.key == "leader_family" for h in s.hooks)
+
+
+@pytest.mark.parametrize("part", range(3))  # the seeds 1..399, dealt in three to spread the work
+@pytest.mark.parametrize("stype", list(T))
+def test_with_a_family_that_rules_the_ruler_has_an_adult_heir_and_is_not_young(stype, part):
+    for seed in range(1, 400)[part::3]:
+        s = gen(stype, seed)
+        if not _family_rules(s):
+            continue
+        ruler = next(p for p in s.society.people if p.role in ("ruler", "councillor"))
+        family = next(f for f in s.society.families if f.id == ruler.family)
+        assert ruler.age >= 40
+        assert (
+            any(m.kinship == "child" and m.age >= 18 for m in family.members)
+            or len(family.members) > 1
+        )
+
+
+def test_a_family_that_rules_is_found_in_at_least_three_settlements():
     seen = 0
     for stype in T:
         for seed in range(1, 400):
-            s = gen(stype, seed)
-            if not any(h.key == "leader_family" for h in s.hooks):
-                continue
-            seen += 1
-            ruler = next(p for p in s.society.people if p.role in ("ruler", "councillor"))
-            family = next(f for f in s.society.families if f.id == ruler.family)
-            assert ruler.age >= 40
-            assert (
-                any(m.kinship == "child" and m.age >= 18 for m in family.members)
-                or len(family.members) > 1
-            )
-    assert seen >= 3
+            seen += _family_rules(gen(stype, seed))
+            if seen >= 3:
+                return
+    raise AssertionError(seen)
 
 
 def test_a_reading_role_never_has_the_illiterate_secret():
@@ -455,16 +467,27 @@ def test_a_reading_role_never_has_the_illiterate_secret():
     assert seen > 1000
 
 
-def test_a_ruler_nobody_sees_has_no_public_habits():
+def _nobody_sees_the_ruler(s):
+    return any(h.key == "leader_crown" for h in s.hooks)
+
+
+@pytest.mark.parametrize("stype", list(T))
+def test_a_ruler_nobody_sees_has_no_public_habits(stype):
+    for seed in range(1, 400):
+        s = gen(stype, seed)
+        if not _nobody_sees_the_ruler(s):
+            continue
+        for p in s.society.people:
+            if p.role == "ruler":
+                assert "receives petitioners standing" not in p.trait.en
+                assert "goes out alone at dawn" not in p.trait.en
+
+
+def test_a_ruler_nobody_sees_is_found_in_at_least_three_settlements():
     seen = 0
     for stype in T:
         for seed in range(1, 400):
-            s = gen(stype, seed)
-            if not any(h.key == "leader_crown" for h in s.hooks):
-                continue
-            seen += 1
-            for p in s.society.people:
-                if p.role == "ruler":
-                    assert "receives petitioners standing" not in p.trait.en
-                    assert "goes out alone at dawn" not in p.trait.en
-    assert seen >= 3
+            seen += _nobody_sees_the_ruler(gen(stype, seed))
+            if seen >= 3:
+                return
+    raise AssertionError(seen)

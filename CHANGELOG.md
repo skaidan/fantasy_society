@@ -113,6 +113,7 @@ seed the same text forever, and the latest version is the default.
 
 ### Code quality
 
+- Tests: the biggest Python tests are split by settlement type, seed part, profile or template so that `pytest -n auto` spreads them (no test over about 20 s, every case still checked) (#?).
 - Tests: shared helpers and a settlement cache, lint once in CI, parallel pytest (#47).
 - Python: one structure for the lore of every settlement type (#46).
 - The CI package check reads the packaged lore file (#43).

@@ -219,24 +219,31 @@ def _blank(text: str) -> dict[str, str]:
     return {name[1:-1]: "X" for name in SLOT.findall(text)}
 
 
-def test_the_sentences_of_the_world_and_the_map_fill_every_slot_in_both_languages():
+def _world_cases() -> list[str]:
+    from test_world import _cases
+
+    return list(_cases())
+
+
+@pytest.mark.parametrize(
+    "stype",
+    [SettlementType.CAPITAL, SettlementType.CITY, SettlementType.FORTIFICATION],
+    ids=lambda t: t.name,
+)
+@pytest.mark.parametrize("case", _world_cases())
+def test_the_sentences_of_the_world_and_the_map_fill_every_slot_in_both_languages(case, stype):
     from test_world import _cases
 
     from fantasy_lore.city_profile import parse_city_profile
     from fantasy_lore.formatting import settlement_full
 
-    cases = [parse_city_profile(data) for data in _cases().values()]
-    kinds = [SettlementType.CAPITAL, SettlementType.CITY, SettlementType.FORTIFICATION]
-    for profile in cases:
-        for seed in range(1, 16):
-            for stype in kinds:
-                settlement = SYSTEM.generate_settlement(
-                    stype, seed=seed, profile=profile, content=12
-                )
-                for language in (EN, ES):
-                    text = settlement_full(settlement, language)
-                    assert not LEFT_OVER.search(text), (seed, language)
-                    assert "  " not in settlement.lore.en and "  " not in settlement.lore.es
+    profile = parse_city_profile(_cases()[case])
+    for seed in range(1, 16):
+        settlement = SYSTEM.generate_settlement(stype, seed=seed, profile=profile, content=12)
+        for language in (EN, ES):
+            text = settlement_full(settlement, language)
+            assert not LEFT_OVER.search(text), (seed, language)
+            assert "  " not in settlement.lore.en and "  " not in settlement.lore.es
 
 
 def test_the_world_and_map_text_of_version_twelve_differs_from_version_eleven():

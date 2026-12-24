@@ -92,10 +92,11 @@ def test_the_census_is_deterministic():
     )
 
 
-def test_the_census_only_adds():
+@pytest.mark.parametrize("which", range(3))  # no profile, then the two tiny ones
+def test_the_census_only_adds(which):
     """Every other field, the key characters, factions, relations and rumours are as they were."""
     profiles = [None, tiny_profile(30, 0, 80, 120), tiny_profile(200, 5, 40)]
-    for profile in profiles:
+    for profile in profiles[which : which + 1]:
         for seed in SEEDS:
             a, b = village(seed, profile), village(seed, profile, census=False)
             assert a.society.census and not b.society.census

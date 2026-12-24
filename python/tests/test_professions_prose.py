@@ -76,30 +76,43 @@ def test_version_eleven_changes_what_version_ten_gives(kind):
     assert differing == 5
 
 
-def test_the_new_professions_show_only_from_version_eleven():
+def _new_professions() -> set[str]:
     names = {
         since: {n for prof in _all_profs() if prof.since == since for n in (prof.en_m, prof.en_f)}
         for since in (1, 11)
     }
     # the well-known residents of version 10 may share a name with a new profession
-    new = names[11] - names[1] - set(CALLING)
-    assert len(new) > 150
-    old_seen: set[str] = set()
-    new_seen: set[str] = set()
+    return names[11] - names[1] - set(CALLING)
+
+
+def test_there_are_many_new_professions():
+    assert len(_new_professions()) > 150
+
+
+def _people_of(kind, seed, content):
+    return _people(
+        SYSTEM.generate_settlement(
+            kind, seed=seed, content=content, census=kind is SettlementType.VILLAGE
+        )
+    )
+
+
+@pytest.mark.parametrize("kind", list(SettlementType), ids=lambda t: t.name)
+def test_version_ten_shows_none_of_the_new_professions(kind):
+    new = _new_professions()
+    for seed in range(1, 40):
+        assert not _people_of(kind, seed, 10) & new
+
+
+def test_version_eleven_shows_the_new_professions():
+    new = _new_professions()
+    seen: set[str] = set()
     for seed in range(1, 40):
         for kind in SettlementType:
-            old_seen |= _people(
-                SYSTEM.generate_settlement(
-                    kind, seed=seed, content=10, census=kind is SettlementType.VILLAGE
-                )
-            )
-            new_seen |= _people(
-                SYSTEM.generate_settlement(
-                    kind, seed=seed, content=11, census=kind is SettlementType.VILLAGE
-                )
-            )
-    assert not old_seen & new
-    assert len(new_seen & new) > 60
+            seen |= _people_of(kind, seed, 11) & new
+        if len(seen) > 60:
+            return  # enough of them: the rest of the seeds cannot show fewer
+    assert len(seen) > 60
 
 
 def test_the_choice_of_a_profession_draws_no_dice():

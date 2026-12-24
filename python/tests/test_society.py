@@ -49,15 +49,17 @@ def test_the_same_seed_gives_the_same_society(stype):
         assert generate_uncached(stype, seed).society == generate_uncached(stype, seed).society
 
 
+@pytest.mark.parametrize("part", range(2))  # the seeds 1..200, every other one in each part
 @pytest.mark.parametrize("stype", list(T))
 @pytest.mark.parametrize("name", [None, *PROFILES])
-def test_no_other_field_depends_on_the_society(stype, name, monkeypatch):
+def test_no_other_field_depends_on_the_society(stype, name, part, monkeypatch):
     """Everything but the society (and the lore, which tells it) is as it was without it."""
     profile = profile_of(name) if name else None
-    with_society = [gen(stype, seed, profile) for seed in range(1, 201)]
+    seeds = range(1, 201)[part::2]
+    with_society = [gen(stype, seed, profile) for seed in seeds]
     empty = lambda *args, **kwargs: Society()  # noqa: E731
     monkeypatch.setattr("fantasy_lore.generators.base.build_society", empty)
-    without = [generate_uncached(stype, seed, profile) for seed in range(1, 201)]
+    without = [generate_uncached(stype, seed, profile) for seed in seeds]
     assert all(s.society.people for s in with_society)
     assert not any(s.society.people for s in without)
     for a, b in zip(with_society, without, strict=True):

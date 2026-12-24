@@ -292,7 +292,8 @@ def _in_a_world(s: Settlement) -> Settlement:
 def _available_settlements(template: HookTemplate) -> list[Settlement]:
     found = []
     for stype in sorted(template.types, key=lambda t: t.value):
-        for s in _sweep(stype, range(1, 400)):
+        # one at a time: the first one that fits is enough, no need to generate the rest
+        for s in (generate(stype, seed) for seed in range(1, 400)):
             if template.key.startswith("world_"):
                 s = _in_a_world(s)
             if template.matched_sources(s) is not None:
@@ -304,20 +305,20 @@ def _available_settlements(template: HookTemplate) -> list[Settlement]:
     return found
 
 
-def test_every_hook_is_reachable():
-    for template in CATALOG:
-        samples = _available_settlements(template)
-        assert samples, f"{template.key} is never available"
-        reached = False
-        for s in samples:
-            for seed in range(400):
-                moved = dataclasses.replace(s, seed=seed)
-                if any(h.key == template.key for h in generate_hooks(moved)):
-                    reached = True
-                    break
-            if reached:
+@pytest.mark.parametrize("template", CATALOG, ids=lambda t: t.key)
+def test_every_hook_is_reachable(template):
+    samples = _available_settlements(template)
+    assert samples, f"{template.key} is never available"
+    reached = False
+    for s in samples:
+        for seed in range(400):
+            moved = dataclasses.replace(s, seed=seed)
+            if any(h.key == template.key for h in generate_hooks(moved)):
+                reached = True
                 break
-        assert reached, template.key
+        if reached:
+            break
+    assert reached, template.key
 
 
 def test_every_variant_renders_in_both_languages():
@@ -386,23 +387,23 @@ def test_the_district_hooks_name_rolled_districts_with_their_article():
 # -- the profile, the dice and the lore ---------------------------------------------------------
 
 
-def test_with_a_profile_the_hooks_follow_the_final_lists():
-    for name in PROFILES:
-        profile = _profile(name)
-        for stype in SettlementType:
-            for seed in range(1, 41):
-                s = generate(stype, seed, profile)
-                keys = {h.key for h in s.hooks}
-                if "place_inn" in keys:
-                    assert INN_LIKE & set(s.services + s.shops)
-                if "place_tavern" in keys:
-                    assert "Tavern" in s.services + s.shops
-                if "place_worship" in keys:
-                    assert s.worship_places
-                if "loc_coast" in keys:
-                    assert s.location.label in WATER_LOCATIONS
-                if "loc_river" in keys:
-                    assert s.location.label in RIVER_LOCATIONS
+@pytest.mark.parametrize("stype", list(SettlementType), ids=lambda t: t.name)
+@pytest.mark.parametrize("name", PROFILES)
+def test_with_a_profile_the_hooks_follow_the_final_lists(name, stype):
+    profile = _profile(name)
+    for seed in range(1, 41):
+        s = generate(stype, seed, profile)
+        keys = {h.key for h in s.hooks}
+        if "place_inn" in keys:
+            assert INN_LIKE & set(s.services + s.shops)
+        if "place_tavern" in keys:
+            assert "Tavern" in s.services + s.shops
+        if "place_worship" in keys:
+            assert s.worship_places
+        if "loc_coast" in keys:
+            assert s.location.label in WATER_LOCATIONS
+        if "loc_river" in keys:
+            assert s.location.label in RIVER_LOCATIONS
 
 
 def test_the_hooks_move_no_other_field(monkeypatch):
