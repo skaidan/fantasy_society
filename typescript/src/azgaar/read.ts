@@ -277,13 +277,17 @@ function numberList(text: string | undefined): number[] | undefined {
 /** Cells of a `.map`: the pack arrays it stores. Not the geometry: Azgaar rebuilds that on load. */
 const WATER_BELOW = 20;
 
-/**
- * The grid of a `.map` (records 6, 7 and 11): its points, heights and temperatures. Absent in
- * older saves, which keep no points.
- */
-function mapGrid(
-  records: string[]
-): ((x: number, y: number, reach: number) => GridSpot | undefined) | undefined {
+/** The grid of a `.map`: its points, heights and temperatures, checked to fit together. */
+interface MapGrid {
+  spacing: number;
+  cellsX: number;
+  cellsY: number;
+  points: unknown[];
+  heights: number[];
+  temps: number[];
+}
+
+function readMapGrid(records: string[]): MapGrid | undefined {
   const general = parseJson(records[6] ?? '');
   const heights = numberList(records[7]);
   const temps = numberList(records[11]);
@@ -306,39 +310,61 @@ function mapGrid(
   ) {
     return undefined;
   }
-  const pointOf = (index: number): [number, number] | undefined => {
-    const p = points[index];
-    return Array.isArray(p) && typeof p[0] === 'number' && typeof p[1] === 'number'
-      ? [p[0], p[1]]
-      : undefined;
-  };
+  return { spacing, cellsX, cellsY, points, heights, temps };
+}
+
+/** The water cell (height under 20) of the square ring around `(row, col)` nearest to `(x, y)`. */
+function waterInRing(
+  grid: MapGrid,
+  x: number,
+  y: number,
+  row: number,
+  col: number,
+  ring: number
+): [number, number] | undefined {
+  const { cellsX, cellsY, points, heights } = grid;
+  let best = Infinity;
+  let water: [number, number] | undefined;
+  for (let r = row - ring; r <= row + ring; r++) {
+    for (let c = col - ring; c <= col + ring; c++) {
+      if (Math.max(Math.abs(r - row), Math.abs(c - col)) !== ring) continue;
+      if (r < 0 || c < 0 || r >= cellsY || c >= cellsX) continue;
+      const index = r * cellsX + c;
+      const h = heights[index];
+      const p = points[index];
+      if (h === undefined || !(h < WATER_BELOW)) continue;
+      if (!Array.isArray(p) || typeof p[0] !== 'number' || typeof p[1] !== 'number') continue;
+      const d = (p[0] - x) ** 2 + (p[1] - y) ** 2;
+      if (d < best) {
+        best = d;
+        water = [p[0], p[1]];
+      }
+    }
+  }
+  return water;
+}
+
+/**
+ * The grid of a `.map` (records 6, 7 and 11): its points, heights and temperatures. Absent in
+ * older saves, which keep no points.
+ */
+function mapGrid(
+  records: string[]
+): ((x: number, y: number, reach: number) => GridSpot | undefined) | undefined {
+  const grid = readMapGrid(records);
+  if (grid === undefined) return undefined;
+  const { spacing, cellsX, cellsY, temps } = grid;
   return (x, y, reach) => {
     // Azgaar's `findGridCell`
     const col = Math.floor(Math.min(x / spacing, cellsX - 1));
     const row = Math.floor(Math.min(y / spacing, cellsY - 1));
     if (!(col >= 0 && row >= 0)) return undefined;
-    const here = row * cellsX + col;
     const spot: GridSpot = {};
-    const temperature = temps[here];
+    const temperature = temps[row * cellsX + col];
     if (temperature !== undefined && Number.isFinite(temperature)) spot.temperature = temperature;
     // the nearest water of the first ring (square, around the cell) that has any, up to `reach`
     for (let ring = 1; ring <= reach && spot.water === undefined; ring++) {
-      let best = Infinity;
-      for (let r = row - ring; r <= row + ring; r++) {
-        for (let c = col - ring; c <= col + ring; c++) {
-          if (Math.max(Math.abs(r - row), Math.abs(c - col)) !== ring) continue;
-          if (r < 0 || c < 0 || r >= cellsY || c >= cellsX) continue;
-          const index = r * cellsX + c;
-          const h = heights[index];
-          const p = pointOf(index);
-          if (h === undefined || !(h < WATER_BELOW) || p === undefined) continue;
-          const d = (p[0] - x) ** 2 + (p[1] - y) ** 2;
-          if (d < best) {
-            best = d;
-            spot.water = p;
-          }
-        }
-      }
+      spot.water = waterInRing(grid, x, y, row, col, ring);
     }
     return spot;
   };
@@ -694,6 +720,26 @@ function addCellFacts(
   cells: NonNullable<Raw['cells']>,
   lookups: BurgLookups
 ): void {
+  addCellPlace(burg, cell, cells, lookups);
+  const coast = cells.isCoast(cell);
+  if (coast !== undefined) burg.coast = coast;
+  const haven = cells.haven(cell);
+  if (haven > 0) burg.haven = haven;
+  const island = cells.isIsland(cell);
+  if (island !== undefined) burg.island = island;
+  const height = cells.height(cell);
+  if (height !== undefined) burg.height = height;
+  const temperature = cells.temperature(cell);
+  if (temperature !== undefined) burg.temperature = temperature;
+}
+
+/** The province, religion, biome and river of the cell of a burg. */
+function addCellPlace(
+  burg: WorldBurg,
+  cell: number,
+  cells: NonNullable<Raw['cells']>,
+  lookups: BurgLookups
+): void {
   const { provinceById, religionById, biomeById, riverById } = lookups;
   const provinceId = cells.province(cell);
   if (provinceId !== undefined && provinceId > 0 && provinceById.has(provinceId)) {
@@ -712,16 +758,6 @@ function addCellFacts(
       ...(str(river, 'name') !== undefined && { name: str(river, 'name') }),
     };
   }
-  const coast = cells.isCoast(cell);
-  if (coast !== undefined) burg.coast = coast;
-  const haven = cells.haven(cell);
-  if (haven > 0) burg.haven = haven;
-  const island = cells.isIsland(cell);
-  if (island !== undefined) burg.island = island;
-  const height = cells.height(cell);
-  if (height !== undefined) burg.height = height;
-  const temperature = cells.temperature(cell);
-  if (temperature !== undefined) burg.temperature = temperature;
 }
 
 /** The link of a burg to its watabou city map. */
@@ -756,19 +792,15 @@ function linkOfBurg(
   return buildLink(linkBurg, raw.seed, raw.settings, raw.cells);
 }
 
-/** One burg of the export, with the world around it. */
-function readBurg(item: Record<string, unknown>, id: number, raw: Raw, lookups: BurgLookups) {
-  const { stateById, cultureById } = lookups;
-  const { cells, settings } = raw;
-  const cell = num(item, 'cell') ?? -1;
+/** The burg as its own fields give it, before the world around it is looked up. */
+function burgOf(item: Record<string, unknown>, id: number, raw: Raw, mfcgText?: string): WorldBurg {
+  const { settings } = raw;
   const population = Math.max(num(item, 'population') ?? 0, 0);
   const group = str(item, 'group');
-  const mfcgText = mfcgTextOf(item);
-
-  const burg: WorldBurg = {
+  return {
     id,
     name: str(item, 'name') ?? '',
-    cell,
+    cell: num(item, 'cell') ?? -1,
     x: num(item, 'x') ?? 0,
     y: num(item, 'y') ?? 0,
     ...(group !== undefined && { group }),
@@ -786,13 +818,20 @@ function readBurg(item: Record<string, unknown>, id: number, raw: Raw, lookups: 
     tags: strings(item, 'tags'),
     link: { kind: 'none', origin: 'none', exact: false },
   };
+}
+
+/** One burg of the export, with the world around it. */
+function readBurg(item: Record<string, unknown>, id: number, raw: Raw, lookups: BurgLookups) {
+  const { stateById, cultureById } = lookups;
+  const mfcgText = mfcgTextOf(item);
+  const burg = burgOf(item, id, raw, mfcgText);
 
   const stateId = num(item, 'state');
   if (stateId !== undefined && stateById.has(stateId)) burg.state = stateById.get(stateId);
   const cultureId = num(item, 'culture');
   if (cultureId !== undefined && cultureById.has(cultureId))
     burg.culture = cultureById.get(cultureId);
-  if (cells !== undefined && cell >= 0) addCellFacts(burg, cell, cells, lookups);
+  if (raw.cells !== undefined && burg.cell >= 0) addCellFacts(burg, burg.cell, raw.cells, lookups);
 
   const coa = own(item, 'coa');
   if (coa !== undefined) burg.coa = clean(coa);

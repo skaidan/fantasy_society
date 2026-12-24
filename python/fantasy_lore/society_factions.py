@@ -204,63 +204,103 @@ def _infos(s: Settlement) -> dict[str, _Info]:
 LEADERS = ("ruler", "councillor", "informal_leader")
 
 
-def fit(kind: str, info: _Info, s: Settlement) -> int:
-    """How well a person fits to lead a faction of ``kind`` (0 when not at all)."""
+def _fit_guild(info: _Info, s: Settlement) -> int:
+    role, pf = info.person.role, info.place_family
+    keeper = role == "keeper"
+    if role in ("ruler", "law", "officer", "worship"):
+        return 0
+    if keeper and pf in ("smith", "craft"):
+        return 5
+    if keeper and pf in ("food", "stores", "healer"):
+        return 3
+    return 2 if info.standing == "craft" else 0
+
+
+def _fit_merchants(info: _Info, s: Settlement) -> int:
     role, pf, standing = info.person.role, info.place_family, info.standing
     keeper = role == "keeper"
+    if keeper and pf == "bank":
+        return 6
+    if keeper and pf in ("travel", "stores", "craft", "food"):
+        return 4 if standing in ("merchant", "noble") else 3
+    if keeper and pf in ("inn", "tavern", "stables"):
+        return 2
+    return 2 if standing == "merchant" and role in LEADERS else 0
+
+
+def _fit_noble(info: _Info, s: Settlement) -> int:
+    role = info.person.role
+    if info.standing == "noble":
+        return {"ruler": 6, "councillor": 5}.get(role, 3)
+    if role == "ruler" and s.leadership.label in NOBLE_RULERS:
+        return 4
+    return 0
+
+
+def _fit_temple(info: _Info, s: Settlement) -> int:
+    return 6 if info.person.role == "worship" else 0
+
+
+def _fit_criminal(info: _Info, s: Settlement) -> int:
+    role = info.person.role
+    if s.leadership.label == UNDERWORLD:
+        return 9 if role == "ruler" else 0
+    if role != "keeper":
+        return 0
+    base = {"intrigue": 6, "tavern": 4, "inn": 3, "stables": 3, "travel": 3, "food": 2}
+    return base.get(info.place_family, 1) + (1 if info.standing in ("poor", "common") else 0)
+
+
+def _fit_guard(info: _Info, s: Settlement) -> int:
+    role = info.person.role
+    if role in ("law", "officer"):
+        return 6
+    if role == "keeper" and info.place_family == "guards":
+        return 5
+    if s.settlement_type is T.FORTIFICATION and role in ("ruler", "councillor"):
+        return 3
+    return 0
+
+
+def _fit_scholars(info: _Info, s: Settlement) -> int:
+    keeper = info.person.role == "keeper"
+    pf = info.place_family
+    if keeper and pf in ("mage", "library", "scribe"):
+        return 5
+    return 2 if keeper and pf in ("healer", "temple") else 0
+
+
+def _fit_popular(info: _Info, s: Settlement) -> int:
+    role = info.person.role
+    if role == "informal_leader":
+        return 6
+    if role in ("ruler", "law", "officer", "worship"):
+        return 0
+    if info.standing in ("poor", "common"):
+        return 3
+    return 1 if role == "keeper" else 0
+
+
+# The eight original kinds, one function each
+BASE_FIT = {
+    "guild": _fit_guild,
+    "merchants": _fit_merchants,
+    "noble": _fit_noble,
+    "temple": _fit_temple,
+    "criminal": _fit_criminal,
+    "guard": _fit_guard,
+    "scholars": _fit_scholars,
+    "popular": _fit_popular,
+}
+
+
+def fit(kind: str, info: _Info, s: Settlement) -> int:
+    """How well a person fits to lead a faction of ``kind`` (0 when not at all)."""
+    role = info.person.role
     if kind in NEW_KINDS:
-        return fit_10(kind, role, pf, standing, info.person.profession.en)
-    if kind == "guild":
-        if role in ("ruler", "law", "officer", "worship"):
-            return 0
-        if keeper and pf in ("smith", "craft"):
-            return 5
-        if keeper and pf in ("food", "stores", "healer"):
-            return 3
-        return 2 if standing == "craft" else 0
-    if kind == "merchants":
-        if keeper and pf == "bank":
-            return 6
-        if keeper and pf in ("travel", "stores", "craft", "food"):
-            return 4 if standing in ("merchant", "noble") else 3
-        if keeper and pf in ("inn", "tavern", "stables"):
-            return 2
-        return 2 if standing == "merchant" and role in LEADERS else 0
-    if kind == "noble":
-        if standing == "noble":
-            return {"ruler": 6, "councillor": 5}.get(role, 3)
-        if role == "ruler" and s.leadership.label in NOBLE_RULERS:
-            return 4
-        return 0
-    if kind == "temple":
-        return 6 if role == "worship" else 0
-    if kind == "criminal":
-        if s.leadership.label == UNDERWORLD:
-            return 9 if role == "ruler" else 0
-        if not keeper:
-            return 0
-        base = {"intrigue": 6, "tavern": 4, "inn": 3, "stables": 3, "travel": 3, "food": 2}
-        return base.get(pf, 1) + (1 if standing in ("poor", "common") else 0)
-    if kind == "guard":
-        if role in ("law", "officer"):
-            return 6
-        if keeper and pf == "guards":
-            return 5
-        if s.settlement_type is T.FORTIFICATION and role in ("ruler", "councillor"):
-            return 3
-        return 0
-    if kind == "scholars":
-        if keeper and pf in ("mage", "library", "scribe"):
-            return 5
-        return 2 if keeper and pf in ("healer", "temple") else 0
-    if kind == "popular":
-        if role == "informal_leader":
-            return 6
-        if role in ("ruler", "law", "officer", "worship"):
-            return 0
-        if standing in ("poor", "common"):
-            return 3
-        return 1 if keeper else 0
+        return fit_10(kind, role, info.place_family, info.standing, info.person.profession.en)
+    if kind in BASE_FIT:
+        return BASE_FIT[kind](info, s)
     # the kinds typical of a type take almost anybody: the minimum can always be filled
     if role in ("law", "officer") and kind != "veterans":
         return 0

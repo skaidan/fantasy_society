@@ -177,24 +177,35 @@ function missing(kind: LinkKind, reason: string): BurgLink {
   return { kind, origin: 'generated', exact: false, reason };
 }
 
+/** The direction of the water from the burg, as the City Generator's `sea` parameter. */
+function seaAngle({ from, to }: { from: [number, number]; to: [number, number] }): number {
+  const deg = (Math.atan2(to[1] - from[1], to[0] - from[0]) * 180) / Math.PI;
+  return deg <= 0 ? rn(normalize(Math.abs(deg), 0, 180), 2) : rn(2 - normalize(deg, 0, 180), 2);
+}
+
+const NO_CELLS_REASON = 'the file has no cell data (river, biome and routes of the cell)';
+
+/** Why a city link cannot be made from these cells, or `undefined` when it can. */
+function cityLacking(burg: LinkBurg, cells: LinkCells): string | undefined {
+  if (!cells.hasCells) return NO_CELLS_REASON;
+  if (cells.biome(burg.cell) === undefined) return 'the burg has no cell in the file';
+  if (burg.port && !hasGeometry(cells)) {
+    return 'a port needs the neighbouring water of its cell (coast and sea), which this file does not store; use the Full JSON';
+  }
+  return undefined;
+}
+
 function cityLink(
   burg: LinkBurg,
   mapSeed: string,
   settings: WorldSettings,
   cells: LinkCells | undefined
 ): BurgLink {
-  if (cells === undefined || !cells.hasCells) {
-    return missing('city', 'the file has no cell data (river, biome and routes of the cell)');
-  }
-  const biome = cells.biome(burg.cell);
-  if (biome === undefined) return missing('city', 'the burg has no cell in the file');
+  if (cells === undefined) return missing('city', NO_CELLS_REASON);
+  const lacking = cityLacking(burg, cells);
+  if (lacking !== undefined) return missing('city', lacking);
+  const biome = cells.biome(burg.cell) as number;
   const spot = spotOf(burg, cells);
-  if (burg.port && !hasGeometry(cells)) {
-    return missing(
-      'city',
-      'a port needs the neighbouring water of its cell (coast and sea), which this file does not store; use the Full JSON'
-    );
-  }
 
   const river = Number(Boolean(cells.river(burg.cell)));
   const water = burg.port ? seaside(burg, cells, spot) : null;
@@ -202,12 +213,7 @@ function cityLink(
     return missing('city', 'the water next to the burg has no position in the file');
   }
   const coast = Number(water !== null);
-  let sea: number | null = null;
-  if (water !== null) {
-    const { from, to } = water;
-    const deg = (Math.atan2(to[1] - from[1], to[0] - from[0]) * 180) / Math.PI;
-    sea = deg <= 0 ? rn(normalize(Math.abs(deg), 0, 180), 2) : rn(2 - normalize(deg, 0, 180), 2);
-  }
+  const sea = water === null ? null : seaAngle(water);
   const arable = cells.river(burg.cell) ? [1, 2, 3, 4, 5, 6, 7, 8] : [5, 6, 7, 8];
   const citadel = Number(burg.citadel);
   const plaza = Number(burg.plaza);
@@ -243,6 +249,70 @@ function cityLink(
   return { kind: 'city', url: url.toString(), origin: 'generated', exact: true };
 }
 
+/** What the tags of a village read of its cell. */
+interface VillageFacts {
+  biome: number;
+  temp: number;
+  pop: number;
+  river: number;
+  /** There is water next to the burg. */
+  haven: boolean;
+}
+
+/** The tag of the place of the village: the first that fits (estuary, island, coast...). */
+function placeTag(burg: LinkBurg, cells: LinkCells, f: VillageFacts): string[] {
+  const cell = burg.cell;
+  if (f.river && f.haven) return ['estuary'];
+  if (f.haven && burg.feature !== undefined && cells.featureCells(burg.feature) === 1) {
+    return ['island', 'district'];
+  }
+  if (burg.port && f.haven) return ['coast'];
+  if (cells.confluence(cell)) return ['confluence'];
+  if (f.river) return ['river'];
+  if (f.pop < 200 && each(4)(cell)) return ['pond'];
+  return [];
+}
+
+/** The tags of the land of the village: fields and orchards. */
+function landTags(cell: number, f: VillageFacts): string[] {
+  const tags: string[] = [];
+  const arable = f.river ? [1, 2, 3, 4, 5, 6, 7, 8] : [5, 6, 7, 8];
+  if (!arable.includes(f.biome)) tags.push('uncultivated');
+  else if (each(6)(cell)) tags.push('farmland');
+  if (f.temp <= 0 || f.temp > 28 || (f.temp > 25 && each(3)(cell))) tags.push('no orchards');
+  return tags;
+}
+
+/** The tags of a village (`createWatabouVillageLinks`), in the order Azgaar writes them. */
+function villageTags(burg: LinkBurg, cells: LinkCells, f: VillageFacts): string[] {
+  const rate = connectivityRate(cells, burg.cell);
+  const tags = placeTag(burg, cells, f);
+  tags.push(rate > 1 ? 'highway' : rate === 1 ? 'dead end' : 'isolated');
+  tags.push(...landTags(burg.cell, f));
+  if (!burg.plaza) tags.push('no square');
+  if (burg.walls) tags.push('palisade');
+  if (f.pop < 100) tags.push('sparse');
+  else if (f.pop > 300) tags.push('dense');
+  return tags;
+}
+
+/** The width of the map of a village: from 400 up to 1600 as its people grow. */
+const WIDTHS: [number, number][] = [
+  [1500, 1600],
+  [1000, 1400],
+  [500, 1000],
+  [200, 800],
+  [100, 600],
+];
+
+const villageWidth = (pop: number): number => WIDTHS.find(([over]) => pop > over)?.[1] ?? 400;
+
+// Azgaar writes 'snow', a preset the Village Generator does not have: its cold preset is 'cold'
+function villageStyle(biome: number, temp: number): string {
+  if ([1, 2].includes(biome)) return 'sand';
+  return temp <= 5 || [9, 10, 11].includes(biome) ? 'cold' : 'default';
+}
+
 function villageLink(
   burg: LinkBurg,
   mapSeed: string,
@@ -268,48 +338,9 @@ function villageLink(
   if (water === undefined) {
     return missing('village', 'the water next to the burg has no position in the file');
   }
-  const haven = water !== null;
-  const tags: string[] = [];
-
-  if (river && haven) tags.push('estuary');
-  else if (haven && burg.feature !== undefined && cells.featureCells(burg.feature) === 1) {
-    tags.push('island', 'district');
-  } else if (burg.port && haven) tags.push('coast');
-  else if (cells.confluence(cell)) tags.push('confluence');
-  else if (river) tags.push('river');
-  else if (pop < 200 && each(4)(cell)) tags.push('pond');
-
-  const rate = connectivityRate(cells, cell);
-  tags.push(rate > 1 ? 'highway' : rate === 1 ? 'dead end' : 'isolated');
-
-  const arable = river ? [1, 2, 3, 4, 5, 6, 7, 8] : [5, 6, 7, 8];
-  if (!arable.includes(biome)) tags.push('uncultivated');
-  else if (each(6)(cell)) tags.push('farmland');
-
-  if (temp <= 0 || temp > 28 || (temp > 25 && each(3)(cell))) tags.push('no orchards');
-  if (!burg.plaza) tags.push('no square');
-  if (burg.walls) tags.push('palisade');
-  if (pop < 100) tags.push('sparse');
-  else if (pop > 300) tags.push('dense');
-
-  const width =
-    pop > 1500
-      ? 1600
-      : pop > 1000
-        ? 1400
-        : pop > 500
-          ? 1000
-          : pop > 200
-            ? 800
-            : pop > 100
-              ? 600
-              : 400;
-  // Azgaar writes 'snow', a preset the Village Generator does not have: its cold preset is 'cold'
-  const style = [1, 2].includes(biome)
-    ? 'sand'
-    : temp <= 5 || [9, 10, 11].includes(biome)
-      ? 'cold'
-      : 'default';
+  const tags = villageTags(burg, cells, { biome, temp, pop, river, haven: water !== null });
+  const width = villageWidth(pop);
+  const style = villageStyle(biome, temp);
 
   const url = villageUrl({
     pop,

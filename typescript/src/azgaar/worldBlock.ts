@@ -10,7 +10,7 @@ import type { CityProfileWorld, WorldRelation } from '../services/CityProfile';
 import { nearbyBurgs } from './nearby';
 import { sheetOf } from './sheet';
 import { cleanText } from './text';
-import type { World, WorldBurg } from './types';
+import type { World, WorldBurg, WorldState } from './types';
 
 /** The most neighbouring states of the block (the schema says the same). */
 const MAX_NEIGHBOURS = 12;
@@ -43,6 +43,50 @@ function texts<K extends string>(
 }
 
 /**
+ * A named part of the burg (state, province, culture, religion) with the text fields asked for,
+ * or `undefined` when it says nothing: the neutral lands, the default culture and no province
+ * (id 0) and a name that is empty once cleaned.
+ */
+function namedPart<K extends string>(
+  item: ({ id: number; name: string } & Partial<Record<K, string | undefined>>) | undefined,
+  keys: readonly K[]
+): ({ name: string } & Partial<Record<K, string>>) | undefined {
+  const name = cleanText(item?.name);
+  if (item === undefined || item.id <= 0 || name === undefined) return undefined;
+  return { name, ...texts(item, keys) };
+}
+
+/** The states that border this one and have a relation the schema knows, at most 12. */
+function neighboursOf(world: World, state: WorldState): CityProfileWorld['neighbours'] {
+  const neighbours: CityProfileWorld['neighbours'] = [];
+  for (const id of state.neighbors) {
+    const other = world.states.find((s) => s.id === id);
+    const name = cleanText(other?.name);
+    const relation = state.diplomacy[id];
+    if (other === undefined || other.id <= 0 || name === undefined) continue;
+    if (relation === undefined || !RELATIONS.includes(relation)) continue;
+    if (neighbours.length >= MAX_NEIGHBOURS) break;
+    neighbours.push({ name, relation: relation as WorldRelation });
+  }
+  return neighbours;
+}
+
+/** The facts of the cell of the burg that the export carries. */
+function landFacts(world: World, burg: WorldBurg): Partial<CityProfileWorld> {
+  const block: Partial<CityProfileWorld> = {};
+  const biome = cleanText(burg.biome);
+  if (biome !== undefined) block.biome = biome;
+  if (burg.height !== undefined && Number.isFinite(burg.height)) {
+    block.height = Math.min(100, Math.max(0, Math.round(burg.height)));
+  }
+  block.port = burg.port;
+  if (burg.coast !== undefined) block.coast = burg.coast;
+  if (world.hasCells) block.river = burg.river !== undefined;
+  if (burg.island !== undefined) block.island = burg.island;
+  return block;
+}
+
+/**
  * The world block of a burg. The keys are in a fixed order, so the same world always writes the
  * same file; a field the export does not carry is left out.
  */
@@ -55,52 +99,17 @@ export function worldBlock(world: World, burg: WorldBurg): CityProfileWorld {
   const group = cleanText(burg.group);
   if (group !== undefined) block.group = group;
 
-  // Neutral lands (state 0), the default culture (0) and no province (0) say nothing
-  const state = burg.state !== undefined && burg.state.id > 0 ? burg.state : undefined;
-  const stateName = cleanText(state?.name);
-  const neighbours: CityProfileWorld['neighbours'] = [];
-  if (state !== undefined && stateName !== undefined) {
-    block.state = {
-      name: stateName,
-      ...texts(state, ['fullName', 'form', 'formName'] as const),
-    };
-    for (const id of state.neighbors) {
-      const other = world.states.find((s) => s.id === id);
-      const name = cleanText(other?.name);
-      const relation = state.diplomacy[id];
-      if (other === undefined || other.id <= 0 || name === undefined) continue;
-      if (relation === undefined || !RELATIONS.includes(relation)) continue;
-      if (neighbours.length >= MAX_NEIGHBOURS) break;
-      neighbours.push({ name, relation: relation as WorldRelation });
-    }
-  }
-
-  const provinceName = cleanText(burg.province?.name);
-  if (burg.province !== undefined && burg.province.id > 0 && provinceName !== undefined) {
-    block.province = { name: provinceName, ...texts(burg.province, ['fullName'] as const) };
-  }
-  const cultureName = cleanText(burg.culture?.name);
-  if (burg.culture !== undefined && burg.culture.id > 0 && cultureName !== undefined) {
-    block.culture = { name: cultureName };
-  }
-  const religionName = cleanText(burg.religion?.name);
-  if (burg.religion !== undefined && burg.religion.id > 0 && religionName !== undefined) {
-    block.religion = {
-      name: religionName,
-      ...texts(burg.religion, ['type', 'form', 'deity'] as const),
-    };
-  }
-  const biome = cleanText(burg.biome);
-  if (biome !== undefined) block.biome = biome;
-  if (burg.height !== undefined && Number.isFinite(burg.height)) {
-    block.height = Math.min(100, Math.max(0, Math.round(burg.height)));
-  }
-  block.port = burg.port;
-  if (burg.coast !== undefined) block.coast = burg.coast;
-  if (world.hasCells) block.river = burg.river !== undefined;
-  if (burg.island !== undefined) block.island = burg.island;
+  const state = namedPart(burg.state, ['fullName', 'form', 'formName'] as const);
+  if (state !== undefined) block.state = state;
+  const province = namedPart(burg.province, ['fullName'] as const);
+  if (province !== undefined) block.province = province;
+  const culture = namedPart(burg.culture, [] as const);
+  if (culture !== undefined) block.culture = culture;
+  const religion = namedPart(burg.religion, ['type', 'form', 'deity'] as const);
+  if (religion !== undefined) block.religion = religion;
+  Object.assign(block, landFacts(world, burg));
   block.capitalOfState = burg.capital;
-  block.neighbours = neighbours;
+  block.neighbours = state !== undefined && burg.state ? neighboursOf(world, burg.state) : [];
   const nearby = nearbyBurgs(world, burg);
   if (nearby.length > 0) block.nearby = nearby;
   const sheet = sheetOf(world, burg);

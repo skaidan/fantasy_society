@@ -7,7 +7,7 @@ import sys
 from collections.abc import Callable
 from pathlib import Path
 
-from .city_profile import ProfileError, load_city_profile, read_city_profile
+from .city_profile import CityProfile, ProfileError, load_city_profile, read_city_profile
 from .content import ContentVersionError, check_content, latest
 from .dice import seed_from_text
 from .enclave import EnclaveGenerator
@@ -336,7 +336,7 @@ def _read_stdin() -> str:
         raise ProfileError(f"the profile on standard input is not UTF-8: {exc}") from exc
 
 
-def cmd_generate(args: argparse.Namespace) -> int:
+def _check_generate_args(args: argparse.Namespace) -> None:
     if args.count < 1:
         raise CliError("--count must be at least 1", 2)
     if args.name and args.count > 1:
@@ -345,27 +345,29 @@ def cmd_generate(args: argparse.Namespace) -> int:
     if args.profile and args.count > 1:
         raise CliError("--profile can only be used with a single settlement", 2)
 
-    stype = parse_settlement_type(args.type) if args.type else None
-    if stype is None and args.census and not args.profile:
-        stype = SettlementType.VILLAGE  # only villages have a census
-    seed = seed_from_text(args.seed_text) if args.seed_text is not None else args.seed
-    fmt = args.format or ("full" if args.count == 1 else "summary")
 
-    profile = None
-    if args.profile:
-        try:
-            if args.profile == "-":
-                # a pipe from `fantasy-city profile`: the map to the lore in one command line
-                profile = read_city_profile(_read_stdin(), "the profile on standard input")
-            else:
-                profile = load_city_profile(args.profile)
-        except ProfileError as exc:
-            raise CliError(f"invalid city profile: {exc}") from exc
+def _generate_profile(spec: str | None) -> CityProfile | None:
+    if not spec:
+        return None
+    try:
+        if spec == "-":
+            # a pipe from `fantasy-city profile`: the map to the lore in one command line
+            return read_city_profile(_read_stdin(), "the profile on standard input")
+        return load_city_profile(spec)
+    except ProfileError as exc:
+        raise CliError(f"invalid city profile: {exc}") from exc
 
-    generator = EnclaveGenerator()
+
+def _generate_settlements(
+    args: argparse.Namespace,
+    generator: EnclaveGenerator,
+    stype: SettlementType | None,
+    seed: int | None,
+    profile: CityProfile | None,
+) -> list[Settlement]:
     try:
         if args.count == 1:
-            settlements = [
+            return [
                 generator.generate_settlement(
                     stype,
                     name=args.name,
@@ -376,56 +378,79 @@ def cmd_generate(args: argparse.Namespace) -> int:
                     content=args.content,
                 )
             ]
-        else:
-            settlements = generator.generate_multiple(
-                args.count,
-                stype,
-                seed=seed,
-                census=args.census,
-                coherent=args.coherent,
-                content=args.content,
-            )
+        return generator.generate_multiple(
+            args.count,
+            stype,
+            seed=seed,
+            census=args.census,
+            coherent=args.coherent,
+            content=args.content,
+        )
     except CensusError as exc:
         raise CliError(f"--census: {exc}", 2) from exc
 
-    if fmt in TREE_FORMATS:
-        if len(settlements) != 1:
-            raise CliError(f"--format {fmt} writes one settlement (leave out --count)", 2)
-        if not args.output:
-            raise CliError(f"--format {fmt} writes a folder: give it with --output DIR", 2)
-        try:
-            write_tree(
-                Path(args.output),
-                settlement_tree(settlements[0], fmt, _languages(args.lang), players=args.players),
-                force=args.force,
-            )
-        except (ValueError, OSError) as exc:
-            raise CliError(str(exc), 2) from exc
-        print(f"{fmt} export written to {args.output}", file=sys.stderr)
-        return 0
 
+def _write_settlement_tree(
+    args: argparse.Namespace, settlements: list[Settlement], fmt: str
+) -> int:
+    if len(settlements) != 1:
+        raise CliError(f"--format {fmt} writes one settlement (leave out --count)", 2)
+    if not args.output:
+        raise CliError(f"--format {fmt} writes a folder: give it with --output DIR", 2)
+    try:
+        write_tree(
+            Path(args.output),
+            settlement_tree(settlements[0], fmt, _languages(args.lang), players=args.players),
+            force=args.force,
+        )
+    except (ValueError, OSError) as exc:
+        raise CliError(str(exc), 2) from exc
+    print(f"{fmt} export written to {args.output}", file=sys.stderr)
+    return 0
+
+
+def _settlements_text(
+    args: argparse.Namespace, settlements: list[Settlement], generator: EnclaveGenerator, fmt: str
+) -> str:
     if fmt == "json":
         # JSON always carries both languages: --lang does not apply to it
-        text = _settlements_to_json(settlements, generator, args.players)
-    elif fmt == "lore" and len(settlements) > 1:
-        text = "\n\n".join(
+        return _settlements_to_json(settlements, generator, args.players)
+    if fmt == "lore" and len(settlements) > 1:
+        return "\n\n".join(
             f"# {s.name}\n{_render(s, fmt, args.lang, args.players)}" for s in settlements
         )
-    elif fmt == "markdown":
+    if fmt == "markdown":
         # one settlement: front matter first; several: each under its own heading, none
-        text = "\n".join(
+        return "\n".join(
             settlement_markdown(
                 s, _languages(args.lang), players=args.players, front_matter=len(settlements) == 1
             )
             for s in settlements
         ).rstrip("\n")
-    elif fmt == "html":
-        text = settlements_html(settlements, _languages(args.lang), players=args.players).rstrip(
+    if fmt == "html":
+        return settlements_html(settlements, _languages(args.lang), players=args.players).rstrip(
             "\n"
         )
-    else:
-        text = "\n\n".join(_render(s, fmt, args.lang, args.players) for s in settlements)
+    return "\n\n".join(_render(s, fmt, args.lang, args.players) for s in settlements)
 
+
+def cmd_generate(args: argparse.Namespace) -> int:
+    _check_generate_args(args)
+
+    stype = parse_settlement_type(args.type) if args.type else None
+    if stype is None and args.census and not args.profile:
+        stype = SettlementType.VILLAGE  # only villages have a census
+    seed = seed_from_text(args.seed_text) if args.seed_text is not None else args.seed
+    fmt = args.format or ("full" if args.count == 1 else "summary")
+
+    profile = _generate_profile(args.profile)
+    generator = EnclaveGenerator()
+    settlements = _generate_settlements(args, generator, stype, seed, profile)
+
+    if fmt in TREE_FORMATS:
+        return _write_settlement_tree(args, settlements, fmt)
+
+    text = _settlements_text(args, settlements, generator, fmt)
     if args.output:
         Path(args.output).write_text(text + "\n", encoding="utf-8")
     else:

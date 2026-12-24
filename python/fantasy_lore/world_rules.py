@@ -95,39 +95,46 @@ def _mountain(world: ProfileWorld) -> bool:
     return world.height is not None and world.height >= MOUNTAIN_HEIGHT
 
 
+def _capital_location(world: ProfileWorld, terrain: str | None) -> str:
+    if _water(world):
+        return "Coastal Harbor"
+    if world.river is True:
+        return "River Crossing"
+    if world.island is True:
+        return "Island"
+    if _mountain(world):
+        return "Mountain Pass"
+    return "Great Plains" if terrain == "Plains" else "Central Valley"
+
+
+def _fortification_location(world: ProfileWorld, terrain: str | None) -> str:
+    if _water(world):
+        return "Coastal Defense"
+    if world.river is True:
+        return "River Crossing"
+    if terrain in FORTIFICATION_BY_TERRAIN:
+        return FORTIFICATION_BY_TERRAIN[terrain]
+    if _mountain(world):
+        return "Mountain Pass"
+    if world.island is True:
+        return "Island Fortress"
+    return "Plains Fort"
+
+
 def world_location(kind: SettlementType, world: ProfileWorld) -> str | None:
     """The label of the location table 3 gives, or ``None`` when the export says nothing."""
     if not _knows_the_land(world):
         return None
-    water, river, mountain = _water(world), world.river is True, _mountain(world)
     terrain = _terrain(world)
     if kind is T.CAPITAL:
-        if water:
-            return "Coastal Harbor"
-        if river:
-            return "River Crossing"
-        if world.island is True:
-            return "Island"
-        if mountain:
-            return "Mountain Pass"
-        return "Great Plains" if terrain == "Plains" else "Central Valley"
+        return _capital_location(world, terrain)
     if kind is T.FORTIFICATION:
-        if water:
-            return "Coastal Defense"
-        if river:
-            return "River Crossing"
-        if terrain in FORTIFICATION_BY_TERRAIN:
-            return FORTIFICATION_BY_TERRAIN[terrain]
-        if mountain:
-            return "Mountain Pass"
-        if world.island is True:
-            return "Island Fortress"
-        return "Plains Fort"
-    if water:
+        return _fortification_location(world, terrain)
+    if _water(world):
         return "Coast"
-    if river:
+    if world.river is True:
         return "River"
-    if mountain:
+    if _mountain(world):
         return "Mountains"
     if terrain is None:
         return None

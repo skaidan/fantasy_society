@@ -11,6 +11,8 @@ import re
 from dataclasses import dataclass
 from typing import Any
 
+from ._validate import integer_of, object_of, text_of
+
 MAX_TEXT = 120
 MAX_NOTE = 1500
 MAX_MARKER_NOTE = 400
@@ -113,15 +115,7 @@ class SheetError(ValueError):
 
 
 def _object(value: Any, path: str, required: tuple[str, ...], allowed: tuple[str, ...]) -> dict:
-    if not isinstance(value, dict):
-        raise SheetError(f"{path}: must be an object")
-    for key in required:
-        if key not in value:
-            raise SheetError(f"{path}.{key}: missing")
-    for key in value:
-        if key not in allowed:
-            raise SheetError(f"{path}.{key}: unknown field")
-    return value
+    return object_of(SheetError, value, path, required, allowed)
 
 
 def _term(value: Any, path: str) -> str:
@@ -135,16 +129,7 @@ def _optional_term(data: dict, key: str, path: str) -> str | None:
 
 
 def _text(value: Any, path: str, limit: int, *, multiline: bool = False) -> str:
-    if not isinstance(value, str):
-        raise SheetError(f"{path}: must be a string")
-    if not value:
-        raise SheetError(f"{path}: must not be empty")
-    if len(value) > limit:
-        raise SheetError(f"{path}: must be at most {limit} characters")
-    for c in value:
-        if (ord(c) < 32 and not (multiline and c == "\n")) or ord(c) == 127:
-            raise SheetError(f"{path}: must not contain control characters")
-    return value
+    return text_of(SheetError, value, path, limit=limit, controls=True, multiline=multiline)
 
 
 def _list(value: Any, path: str, limit: int) -> list:
@@ -165,15 +150,10 @@ def _part(value: Any, path: str) -> ArmsPart:
 
 
 def _int(value: Any, path: str, low: int, high: int) -> int:
-    if isinstance(value, bool) or not isinstance(value, (int, float)):
-        raise SheetError(f"{path}: must be an integer")
-    if isinstance(value, float):
-        if not value.is_integer():
-            raise SheetError(f"{path}: must be an integer")
-        value = int(value)
-    if not low <= value <= high:
+    number = integer_of(SheetError, value, path)
+    if not low <= number <= high:
         raise SheetError(f"{path}: must be between {low} and {high}")
-    return value
+    return number
 
 
 def _arms(value: Any) -> Arms:

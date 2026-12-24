@@ -116,6 +116,79 @@ export function maplessProfile(burg: WorldBurg, world?: World): CityProfile {
   return profile;
 }
 
+/** How many fetches failed in a row, and whether the rest are given up. */
+interface FetchState {
+  failures: number;
+  giveUp: boolean;
+}
+
+function maplessResult(world: World, burg: WorldBurg, note?: string): BurgProfile {
+  const result: BurgProfile = { burg, profile: maplessProfile(burg, world), mode: 'mapless' };
+  if (note !== undefined) result.note = note;
+  return result;
+}
+
+/** The profile of a burg from its watabou map; a fetch that fails gives a map-less one. */
+async function fetchProfile(
+  world: World,
+  burg: WorldBurg,
+  fetchMap: MapFetcher,
+  url: string,
+  options: WorldProfileOptions,
+  state: FetchState
+): Promise<BurgProfile> {
+  try {
+    const { json, source } = await fetchMap(url);
+    const { profile } = profileFromJson(json, {
+      name: profileName(burg),
+      population: profilePopulation(burg),
+      seed: burgProfileSeed(burg),
+      source,
+      world: worldBlock(world, burg),
+    });
+    state.failures = 0;
+    return { burg, profile, mode: 'fetched' };
+  } catch (error) {
+    const message = errorMessage(error);
+    state.failures++;
+    if (state.failures >= MAX_FAILURES_IN_A_ROW) {
+      state.giveUp = true;
+      options.onProgress?.(
+        `${MAX_FAILURES_IN_A_ROW} fetches failed in a row; the rest are map-less`
+      );
+    }
+    return maplessResult(world, burg, `the watabou map could not be fetched (${message})`);
+  }
+}
+
+/** The profile of one burg: fetched when it can be, else map-less with the reason. */
+async function burgProfile(
+  world: World,
+  burg: WorldBurg,
+  label: string,
+  options: WorldProfileOptions,
+  state: FetchState
+): Promise<BurgProfile> {
+  const { fetchMap } = options;
+  const { link } = burg;
+  const fetchable = link.kind === 'city' && link.url !== undefined && link.exact;
+  const mapless = (note?: string): BurgProfile => maplessResult(world, burg, note);
+
+  if (fetchMap !== undefined && fetchable && !state.giveUp) {
+    options.onProgress?.(`${label}: fetching ${link.url}`);
+    return fetchProfile(world, burg, fetchMap, link.url as string, options, state);
+  }
+  if (fetchMap !== undefined && !fetchable) {
+    options.onProgress?.(`${label}: no exact city link, map-less`);
+    return mapless(link.reason ?? `no city map (${link.kind})`);
+  }
+  if (fetchMap !== undefined && state.giveUp) {
+    return mapless('the watabou fetch was given up after repeated failures');
+  }
+  options.onProgress?.(`${label}: map-less`);
+  return mapless();
+}
+
 /** Profiles of the burgs of a world, one at a time. Never throws for a fetch that fails. */
 export async function worldProfiles(
   world: World,
@@ -123,64 +196,11 @@ export async function worldProfiles(
 ): Promise<BurgProfile[]> {
   const burgs = world.burgs.filter((burg) => options.select?.(burg) ?? true);
   const results: BurgProfile[] = [];
-  const { fetchMap } = options;
-  let failures = 0;
-  let giveUp = false;
+  const state: FetchState = { failures: 0, giveUp: false };
 
   for (const [index, burg] of burgs.entries()) {
     const label = `${index + 1}/${burgs.length} ${burg.id} ${profileName(burg)}`;
-    let result: BurgProfile | undefined;
-    const { link } = burg;
-    const fetchable = link.kind === 'city' && link.url !== undefined && link.exact;
-
-    if (fetchMap !== undefined && fetchable && !giveUp) {
-      options.onProgress?.(`${label}: fetching ${link.url}`);
-      try {
-        const { json, source } = await fetchMap(link.url as string);
-        const { profile } = profileFromJson(json, {
-          name: profileName(burg),
-          population: profilePopulation(burg),
-          seed: burgProfileSeed(burg),
-          source,
-          world: worldBlock(world, burg),
-        });
-        result = { burg, profile, mode: 'fetched' };
-        failures = 0;
-      } catch (error) {
-        const message = errorMessage(error);
-        failures++;
-        if (failures >= MAX_FAILURES_IN_A_ROW) {
-          giveUp = true;
-          options.onProgress?.(
-            `${MAX_FAILURES_IN_A_ROW} fetches failed in a row; the rest are map-less`
-          );
-        }
-        result = {
-          burg,
-          profile: maplessProfile(burg, world),
-          mode: 'mapless',
-          note: `the watabou map could not be fetched (${message})`,
-        };
-      }
-    } else if (fetchMap !== undefined && !fetchable) {
-      options.onProgress?.(`${label}: no exact city link, map-less`);
-      result = {
-        burg,
-        profile: maplessProfile(burg, world),
-        mode: 'mapless',
-        note: link.reason ?? `no city map (${link.kind})`,
-      };
-    } else if (fetchMap !== undefined && giveUp) {
-      result = {
-        burg,
-        profile: maplessProfile(burg, world),
-        mode: 'mapless',
-        note: 'the watabou fetch was given up after repeated failures',
-      };
-    } else {
-      options.onProgress?.(`${label}: map-less`);
-      result = { burg, profile: maplessProfile(burg, world), mode: 'mapless' };
-    }
+    const result = await burgProfile(world, burg, label, options, state);
     results.push(result);
     await options.onProfile?.(result, index, burgs.length);
   }

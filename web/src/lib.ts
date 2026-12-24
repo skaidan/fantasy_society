@@ -22,6 +22,8 @@ export {
   serializeCityProfile,
   worldProfiles,
 } from '../../typescript/src';
+// two helpers the library keeps to itself: the page reads them by their file
+export { isRecord, ringArea } from '../../typescript/src/utils/shape';
 export type {
   Building,
   CityProfile,
