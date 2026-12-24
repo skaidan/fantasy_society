@@ -230,10 +230,11 @@ function villageLink(
             : pop > 100
               ? 600
               : 400;
+  // Azgaar writes 'snow', a preset the Village Generator does not have: its cold preset is 'cold'
   const style = [1, 2].includes(biome)
     ? 'sand'
     : temp <= 5 || [9, 10, 11].includes(biome)
-      ? 'snow'
+      ? 'cold'
       : 'default';
 
   const url = villageUrl({

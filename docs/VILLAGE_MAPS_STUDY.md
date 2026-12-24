@@ -48,7 +48,7 @@ All read in `Blueprint.fromURL` and `Main` [source]. The URL state class reads `
 | `width`, `height` | Whole numbers, default 500 each | confirmed [source] | yes |
 | `name` | Text shown as the title | confirmed [source] | yes |
 | `pop` | Whole number kept in the blueprint (`pop`); what it changes on screen was not seen [inferred: title or label] | read, effect unseen | yes (Azgaar writes it) |
-| `style` | A style preset by name. The script lists the presets `default`, `sand`, `cold`, `night`, `bw`, `minimal` [source] | confirmed; `snow` (which Azgaar writes) is **not** in that list | yes, as Azgaar writes it (see section 6) |
+| `style` | A style preset by name. The script lists the presets `default`, `sand`, `cold`, `night`, `bw`, `minimal` [source] | confirmed; `snow` (which Azgaar writes) is **not** in that list | yes; Azgaar's `snow` is written as `cold` (see section 6) |
 | `trees` | A seed for the trees, default the village seed | confirmed [source] | no: nothing of a burg maps to it |
 | `roads` | A seed for the road variation (`varSeed`), **not** a flag | confirmed [source] | no |
 | `marked` | Comma list of building numbers to mark | confirmed [source] | no |
@@ -94,7 +94,7 @@ writes its own village link for a group whose preview is `watabou-village` (AZGA
 | plaza | tag `no square` when it has none | confirmed tag |
 | walls | tag `palisade` | confirmed tag |
 | `people` under 100 or over 300 | tag `sparse` or `dense` | confirmed tags |
-| biome, temperature | `style` `default`, `sand` or `snow` | `snow` unconfirmed |
+| biome, temperature | `style` `default`, `sand` or `cold` | Azgaar writes `snow`; we write `cold` |
 | citadel, temple | no parameter | the Village Generator has no citadel and no temple; they are left out |
 | shanty | no parameter | left out |
 
@@ -117,8 +117,8 @@ A village map made by rule 3 carries `exact: false` and a reason (Azgaar's app w
 
 ## 6. Open points
 
-- `style=snow`: Azgaar writes it, the page's script has no `snow` preset (it has `cold`). It is kept as Azgaar writes it so
-  the links stay byte for byte Azgaar's; if the page ignores it, the village is drawn in the default style. To check by hand.
+- `style=snow`: Azgaar writes it, but the page's script has no `snow` preset (it has `cold`). The owner decided that Azgaar's
+  `snow` means `cold`, so our links write `style=cold` where Azgaar writes `style=snow`; they differ from Azgaar's only there.
 - `pop`: its effect on the page was not seen.
 - Large seeds: 13 digits go through floating point in the page's random generator; the same seed still gives the same
   village, but two seeds may collide. Not tested.

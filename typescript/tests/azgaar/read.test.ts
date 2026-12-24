@@ -536,6 +536,16 @@ describe('readWorld: village maps of small burgs', () => {
     expect(again.burgs.map((b) => b.link.url)).toEqual(full.burgs.map((b) => b.link.url));
   });
 
+  it("writes Azgaar's snow as the village generator's cold style", () => {
+    const world = edit((d) => {
+      const cellOf = d.pack.burgs.find((b: Json) => b.i === 20).cell;
+      const cell = d.pack.cells.find((c: Json) => c.i === cellOf);
+      cell.biome = 9;
+    });
+    expect(parseVillageUrl(burg(world, 20).link.url as string).style).toBe('cold');
+    expect(burg(world, 20).link.url).not.toMatch(/style=snow/);
+  });
+
   it('makes a village map of a hamlet whose group has the city preview', () => {
     const world = edit((d) => {
       addGroup(d, 'hamlet', 'watabou-city');
