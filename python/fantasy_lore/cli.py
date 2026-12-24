@@ -22,7 +22,9 @@ from .paths import lore_json
 from .society_census import CensusError
 from .world_run import RunError, run_world
 
-FORMATS = ("summary", "full", "json", "lore", "markdown", "html", "obsidian", "foundry")
+FORMATS = ("summary", "full", "json", "lore", "markdown", "html")
+# The formats that write a folder (see ``export.TREE_FORMATS``) are not for the web page
+FOLDER_FORMATS = ("obsidian", "foundry")
 WORLD_FORMATS = ("html", "markdown", "json")
 LANG_CHOICES = ("en", "es", "both")
 
@@ -136,7 +138,7 @@ def build_parser() -> argparse.ArgumentParser:
     gen.add_argument(
         "--format",
         "-f",
-        choices=FORMATS,
+        choices=(*FORMATS, *FOLDER_FORMATS),
         help="output format (default: full for one settlement, summary for several); markdown "
         "(Obsidian front matter) and html (one printable page) have the content of full; "
         "obsidian (a vault of linked notes) and foundry (a Foundry VTT journal) write a folder: "
