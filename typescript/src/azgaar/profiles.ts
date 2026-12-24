@@ -59,6 +59,26 @@ export function burgProfileSeed(burg: WorldBurg): number {
   return fnv1a(burg.seed);
 }
 
+/** An ASCII slug of a name, at most 40 characters; `burg` when nothing is left. */
+export function nameSlug(name: string): string {
+  const text = name
+    .normalize('NFKD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, 40);
+  return text === '' ? 'burg' : text;
+}
+
+/**
+ * The file name (without `.json`) of a burg's profile in `world --profiles DIR`: its id and the
+ * slug of its name. `fantasy-lore world` uses it for the links between the pages.
+ */
+export function profileStem(burg: WorldBurg, profile: CityProfile): string {
+  return `${burg.id}-${nameSlug(profile.name)}`;
+}
+
 function profileName(burg: WorldBurg): string {
   const name = burg.name.trim();
   return name === '' ? `Burg ${burg.id}` : name;

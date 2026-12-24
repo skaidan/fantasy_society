@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added: `world_run.burg_page`, the page that `fantasy-lore world` writes for one burg without running the world (the plan is made from every profile; only the burg and the towns it has ties with are generated; `state` is the command's `--state`), byte for byte the file of the run, and `world_run.make_entries`, the part of `load_entries` that turns profiles that were read into entries (`plan_of` and `record_of` are shared with `run_world`, whose output does not change). In `fantasy_lore.web`, `load_world` (the profile files of a world as JSON) and `render_world` (`burg_id`, format, language, players, coherent, content, state), which the web page uses for Azgaar worlds.
 - Added: `content_labels.LABELS`, a short label in English and Spanish for each content version (a test requires one for every version from 1 to `CONTENT_VERSION`), and in `fantasy_lore.web` `content_versions()` (the latest and the labels, as JSON) and a `content` argument of `render` (the command's `--content N`; an invalid version is refused with the command's message).
 - Added: plan links for the notable places (`map_plans.py`). The profile's optional `publicBuildings`
   per district (`ProfileDistrict.public_buildings`, validated as the schema does, `models.PublicBuilding`)

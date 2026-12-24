@@ -88,6 +88,18 @@ ul{padding-left:1.3rem}
  * report would be replaced by the browser's error page. */
 export const REPORT_BASE = '<base target="_blank">';
 
+/**
+ * The page of a burg of a world, for showing in the page: `fantasy-lore world` writes it as a file
+ * of a folder, with a link back to the index and links to the nearby burgs' files. Here there is
+ * no folder, so those links would open nothing: the back link goes and the others stay as text.
+ * The download is never changed.
+ */
+export function worldReportView(html: string): string {
+  return html
+    .replace(/<nav class="top">[\s\S]*?<\/nav>\n?/, '')
+    .replace(/<a href="(?![a-z][a-z0-9+.-]*:|\/|#)[^"]*">([\s\S]*?)<\/a>/gi, '$1');
+}
+
 /** The report's HTML with the page's stylesheet and link target at the end of its `<head>`. */
 export function styleReport(html: string): string {
   const style = `${REPORT_BASE}<style>${REPORT_STYLE}</style>`;

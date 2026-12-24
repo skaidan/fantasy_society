@@ -22,7 +22,7 @@ nothing in it is deleted (a file of the same name is overwritten, a link or a fo
 import re
 import sys
 import unicodedata
-from collections.abc import Callable
+from collections.abc import Callable, Iterable
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -45,7 +45,7 @@ from .world_pages import (
     markdown_page,
     nearby_links,
 )
-from .world_ties import PlanEntry, Town, make_plan, make_town, ties_of
+from .world_ties import Plan, PlanEntry, Town, make_plan, make_town, ties_of
 
 FORMATS = ("html", "markdown", "json")
 # The shape of a safe file name: the burg's id, then ASCII words joined by hyphens
@@ -123,16 +123,29 @@ def load_entries(folder: Path, say: Callable[[str], None]) -> tuple[list[Entry],
     )
     if not files:
         raise RunError(f"no profile (*.json) in {folder}", 2)
+    loaded: list[tuple[Path, CityProfile | ProfileError]] = []
+    for path in files:
+        try:
+            loaded.append((path, load_city_profile(path)))
+        except ProfileError as exc:
+            loaded.append((path, exc))
+    return make_entries(loaded, say)
+
+
+def make_entries(
+    loaded: Iterable[tuple[Path, CityProfile | ProfileError]], say: Callable[[str], None]
+) -> tuple[list[Entry], int]:
+    """The entries of profiles that were read (``Path`` is the file name each came from, which
+    gives the stem of its page); one that did not read, or whose burg id repeats, is reported and
+    left out. Returns the entries and the number of problems."""
     entries: list[Entry] = []
     seen: dict[int, Path] = {}
     taken: set[str] = {INDEX_STEM}
     problems = 0
     spare = 1_000_000_000
-    for path in files:
-        try:
-            profile = load_city_profile(path)
-        except ProfileError as exc:
-            say(f"Error: {path.name}: {exc}")
+    for path, profile in loaded:
+        if isinstance(profile, ProfileError):
+            say(f"Error: {path.name}: {profile}")
             problems += 1
             continue
         burg_id = burg_id_of(profile, path, spare)
@@ -202,6 +215,33 @@ def _progress(say: Callable[[str], None], label: str, number: int, total: int) -
         say(f"{label}: {number}/{total}")
 
 
+def plan_of(entries: list[Entry]) -> Plan:
+    """The plan of the ties, made from the profiles of every entry."""
+    return make_plan(
+        [
+            PlanEntry(
+                e.id,
+                e.profile.seed,
+                tuple(n.id for n in e.profile.world.nearby) if e.profile.world else (),
+            )
+            for e in entries
+        ]
+    )
+
+
+def record_of(entry: Entry, settlement: Settlement, language: Language) -> Record:
+    """What the index and the nearby links say of a generated settlement."""
+    return Record(
+        entry.id,
+        entry.stem,
+        settlement.name,
+        settlement.settlement_type.value,
+        type_word(settlement, language),
+        entry.profile.population,
+        settlement.world,
+    )
+
+
 def run_world(
     folder: Path,
     out: Path,
@@ -235,16 +275,7 @@ def run_world(
     prepare_output(out, force)
 
     # The plan reads the profiles alone, all of them: the same pairs whatever the run selects
-    plan = make_plan(
-        [
-            PlanEntry(
-                e.id,
-                e.profile.seed,
-                tuple(n.id for n in e.profile.world.nearby) if e.profile.world else (),
-            )
-            for e in entries
-        ]
-    )
+    plan = plan_of(entries)
     result = Result(errors=problems)
     generator = EnclaveGenerator()
 
@@ -261,15 +292,7 @@ def run_world(
             result.skipped += 1
             continue
         towns[entry.id] = make_town(settlement, entry.id, plan)
-        records[entry.id] = Record(
-            entry.id,
-            entry.stem,
-            settlement.name,
-            settlement.settlement_type.value,
-            type_word(settlement, language),
-            entry.profile.population,
-            settlement.world,
-        )
+        records[entry.id] = record_of(entry, settlement, language)
 
     # Pass 2: the ties, and each page written as soon as it is done
     done: list[Record] = []
@@ -308,6 +331,54 @@ def run_world(
         + (f"; {result.skipped} skipped" if result.skipped else "")
     )
     return result
+
+
+def burg_page(
+    entries: list[Entry],
+    burg_id: int,
+    *,
+    fmt: str = "html",
+    language: Language = Language.EN,
+    state: str | None = None,
+    players: bool = False,
+    coherent: bool = False,
+    content: int | None = None,
+) -> str:
+    """The text of the page that ``run_world`` writes for one burg, without running the world.
+
+    Only the burg and the towns it has ties with are generated, so a world of hundreds of burgs
+    costs a handful of settlements. The plan is made from every entry and the ties and the links to
+    nearby burgs are those of the towns of the run (the ``state`` when it is given), so the page is
+    the one the whole run writes, byte for byte. Raises ``RunError`` for a burg that is not in
+    the run or a state that has no burg, and ``ContentVersionError`` for a version that does not
+    exist.
+    """
+    content = check_content(content)
+    chosen = [e for e in entries if state is None or in_state(e, state)]
+    if state is not None and not chosen:
+        known = ", ".join(state_names(entries)) or "none"
+        raise RunError(f"no burg of a state named '{state}' (the states are: {known})", 2)
+    entry = next((e for e in chosen if e.id == burg_id), None)
+    if entry is None:
+        where = f" of the state '{state}'" if state is not None else ""
+        raise RunError(f"no burg {burg_id}{where} in the world", 2)
+    plan = plan_of(entries)
+    generator = EnclaveGenerator()
+    by_id = {e.id: e for e in chosen}
+    needed = [entry] + [by_id[i] for i in plan.partners.get(entry.id, ()) if i in by_id]
+    towns: dict[int, Town] = {}
+    for other in needed:
+        towns[other.id] = make_town(generate(generator, other, coherent, content), other.id, plan)
+    # A link says the stem and the name of a nearby burg, and a settlement is named as its profile
+    records = {
+        e.id: Record(e.id, e.stem, e.profile.name, "", "", e.profile.population, e.profile.world)
+        for e in chosen
+    }
+    settlement = generate(generator, entry, coherent, content)
+    with using_content(content):
+        settlement.ties = ties_of(towns[entry.id], towns, plan)
+    links = nearby_links(records, settlement.world, language)
+    return render_page(settlement, fmt, language, players, links)
 
 
 def type_word(settlement: Settlement, language: Language) -> str:

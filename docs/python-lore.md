@@ -310,6 +310,11 @@ wordings) and `world_ties_report` (the section). See
 [AZGAAR_MAPPINGS.md](AZGAAR_MAPPINGS.md#ties-with-other-towns). The live world of 637 burgs takes
 about 10 seconds and 51 MiB at most.
 
+The web page needs one burg at a time: `world_run.burg_page(entries, burg_id, state=...)` returns the
+text of the file the run writes for that burg, byte for byte, generating only the burg and the towns
+it has ties with (the plan is made from every profile, as in a run). `fantasy_lore.web.load_world`
+and `render_world` are its bridge ([web/README.md](../web/README.md#an-azgaar-world)).
+
 ### Adding or fixing a translation
 
 1. `fantasy_lore/translations_es.py` holds `CATALOG`, a dictionary from the English string to

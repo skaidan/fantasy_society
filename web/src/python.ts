@@ -11,6 +11,8 @@ interface PyodideApi {
   pyimport(name: string): {
     render(...args: unknown[]): string;
     content_versions(): string;
+    load_world(filesJson: string): number;
+    render_world(...args: unknown[]): string;
   };
 }
 
@@ -31,6 +33,21 @@ export interface Renderer {
   ): string;
   /** The content versions and what each added (`fantasy_lore.web.content_versions`). */
   contentVersions(): ContentVersions;
+  /** Keep the profile files of a world (`fantasy_lore.web.load_world`); how many were read. */
+  loadWorld(filesJson: string): number;
+  /**
+   * The page that `fantasy-lore world DIR --output OUT [--state S]` writes for a burg of the
+   * loaded world, with its ties and its nearby burgs.
+   */
+  renderWorld(
+    burgId: number,
+    format: string,
+    lang: string,
+    players: boolean,
+    coherent: boolean,
+    content?: number,
+    state?: string
+  ): string;
 }
 
 /** Python's error text reduced to the message the command line would print. */
@@ -72,5 +89,8 @@ async function start(): Promise<Renderer> {
     render: (profileJson, format, lang, players, coherent, content) =>
       bridge.render(profileJson, format, lang, players, coherent, content),
     contentVersions: () => parseContentVersions(bridge.content_versions()),
+    loadWorld: (filesJson) => bridge.load_world(filesJson),
+    renderWorld: (burgId, format, lang, players, coherent, content, state) =>
+      bridge.render_world(burgId, format, lang, players, coherent, content, state),
   };
 }

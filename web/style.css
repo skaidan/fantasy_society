@@ -721,6 +721,7 @@ input[type='checkbox'] {
 
 input[type='text'],
 input[type='number'],
+input[type='search'],
 select {
   width: 100%;
   min-height: 2.5rem;
@@ -760,6 +761,48 @@ input[type='file']::file-selector-button {
   font-size: 0.95rem;
   color: var(--muted);
   overflow-wrap: anywhere;
+}
+
+/* ---- an Azgaar world: the file, the list of burgs ---- */
+
+.mode {
+  margin-bottom: 1rem;
+}
+
+body[data-mode='world'] .city-only {
+  display: none;
+}
+
+select[size] {
+  padding: 0.2rem;
+}
+
+select[size] option,
+select[size] optgroup {
+  padding: 0.2rem 0.4rem;
+}
+
+.picker {
+  display: grid;
+  gap: 0.7rem;
+  margin-top: 1rem;
+}
+
+.notes {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+#world-status:empty {
+  display: none;
+}
+
+.world-link {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.9rem;
+  margin: 0.6rem 0 0;
 }
 
 #url-status:empty {
@@ -1068,6 +1111,7 @@ body.busy .loading {
   .chip span,
   input[type='text'],
   input[type='number'],
+  input[type='search'],
   select {
     min-height: 2.75rem;
   }

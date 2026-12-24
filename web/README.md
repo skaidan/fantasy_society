@@ -21,6 +21,39 @@ is in the field, the profile built in the page carries `source` with that URL, s
 shows a "Source" line. A map from a sample has no `source`. The URL needs a `size` parameter, as
 copied from the generator, for the page to export.
 
+## An Azgaar world
+
+Choose "An Azgaar world" / "Un mundo de Azgaar" above the form to read a world of Azgaar's
+Fantasy Map Generator instead of a city map:
+
+1. Choose the file (or drop it on the page). The file types are the ones `fantasy-city world`
+   reads, detected from the content: the `.map` save and the Full JSON export (the most
+   detail: religion, biome, river, height and the exact map links), the Minimal JSON export
+   (works, with no cell data), and a gzip of any of them (opened in the page with the browser's
+   `DecompressionStream`, since the library gunzips with Node's zlib). A file that is not an
+   Azgaar export, one over 64 MiB (also after unpacking) or one with no burgs is refused with a
+   message in the page language; a large file shows what it is doing (reading, then "Preparing
+   the burgs: 300 of 637").
+2. Pick a burg: the list is grouped by state; the state select and the search box (name, kind
+   such as city or village, state, or an id; accents and case ignored) narrow it. The list shows
+   at most 400 burgs at a time. The check box "Only this state's world" is the command's
+   `--state`: the ties and the nearby burgs then stay inside the state.
+3. Press "Generate the lore". The language, players' copy, coherent and lore version options
+   work as for a city. The map pane says that a burg of a world has no map in the page, and
+   beside the lore a link opens its map on watabou in a new tab (a city link for a city, a village
+   link for a village, none for a fort). Nothing is fetched from watabou or Azgaar.
+
+The page makes the profile of every burg with the same code as `fantasy-city world --profiles DIR`
+(`readWorld`, `worldProfiles`, map-less: no map is fetched) and hands them to
+`fantasy_lore.web.load_world`. `fantasy_lore.web.render_world` then gives the page that
+`fantasy-lore world DIR --output OUT [--state S]` writes for the burg, with its ties and its
+nearby burgs, byte for byte (the smoke test compares them). It does not run the whole world: the plan
+of the ties is made from every profile, and only the burg and the towns it has ties with (four at
+most) are generated (`world_run.burg_page`), so a burg of a world of 637 takes about as long as one
+settlement. The page shows a copy without the links to the other files (there is no folder), while
+the downloads are the bytes the command writes. The seed, name and population of a burg are the
+world's: the fields of a city are hidden.
+
 ## Privacy
 
 Nothing is uploaded. The map is read in the browser, the profile is built in the browser and
@@ -41,7 +74,7 @@ The page needs `http://`, not `file://`, to load its files.
 ## Checks
 
 ```bash
-npm test               # jest: map geometry, zoom maths, page labels, report style, the profile pipeline
+npm test               # jest: map geometry, zoom maths, page labels, report style, the profile pipeline, world files and the burg list
 npm run typecheck
 npm run lint
 npm run format:check
@@ -75,6 +108,9 @@ interpreter) and compares it with what the zipped package prints in Pyodide.
   browser), unpacks the zip and calls `fantasy_lore.web.render`. That function runs the
   `generate --profile -` command itself, so its output and its error messages are the command
   line's.
+- `src/worldFile.ts` (no DOM) reads an Azgaar file and makes the profile files; `src/worldList.ts`
+  (no DOM) groups, filters and searches the burgs and checks the burg's map link (https, and
+  watabou's host for the links the library writes). `src/main.ts` holds the mode and the pickers.
 - The "Coherent settlement" checkbox is the command's `--coherent` (see
   [Coherence rules](../docs/python-lore.md#coherence-rules-phase-8)); the bridge passes it on.
 - Changing the language or the players' copy renders again from the same profile and seed: the

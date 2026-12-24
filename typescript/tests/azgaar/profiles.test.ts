@@ -3,7 +3,13 @@ import os from 'os';
 import path from 'path';
 import Ajv2020 from 'ajv/dist/2020';
 import { cleanText, readWorld, worldBlock, type World } from '../../src/azgaar';
-import { burgProfileSeed, maplessProfile, worldProfiles } from '../../src/azgaar/profiles';
+import {
+  burgProfileSeed,
+  maplessProfile,
+  nameSlug,
+  profileStem,
+  worldProfiles,
+} from '../../src/azgaar/profiles';
 import { runCli } from '../../src/cli';
 import { withSheet } from './sheetWorld';
 import { serializeCityProfile } from '../../src/services/CityProfile';
@@ -509,5 +515,18 @@ describe('the profiles the Python tests read', () => {
     expect(serializeCityProfile(profile)).toBe(fs.readFileSync(file, 'utf-8'));
     expect(profile.world?.sheet?.notes).toHaveLength(4);
     expect(validate(profile)).toBe(true);
+  });
+});
+
+describe('profileStem', () => {
+  it('is the file name that `world --profiles` writes: the id and the slug of the name', () => {
+    const burg = world.burgs[0]!;
+    expect(profileStem(burg, maplessProfile(burg, world))).toBe(
+      `${burg.id}-${nameSlug(burg.name)}`
+    );
+    expect(nameSlug("Hamon's Tor")).toBe('hamon-s-tor');
+    expect(nameSlug('Ñandú Ça')).toBe('nandu-ca');
+    expect(nameSlug('***')).toBe('burg');
+    expect(nameSlug('a'.repeat(60))).toHaveLength(40);
   });
 });

@@ -1,6 +1,12 @@
 import { readFileSync } from 'fs';
 import { join } from 'path';
-import { REPORT_BASE, REPORT_COLORS, REPORT_STYLE, styleReport } from '../src/reportStyle';
+import {
+  REPORT_BASE,
+  REPORT_COLORS,
+  REPORT_STYLE,
+  styleReport,
+  worldReportView,
+} from '../src/reportStyle';
 
 const css = readFileSync(join(__dirname, '..', 'style.css'), 'utf-8');
 
@@ -49,5 +55,28 @@ describe('report style', () => {
     for (const [, file] of REPORT_STYLE.matchAll(/url\((fonts\/[\w-]+\.woff2)\)/g)) {
       expect(css).toContain(`url('${file}')`);
     }
+  });
+});
+
+describe('the page of a burg of a world, for the page', () => {
+  const page = [
+    '<body>',
+    '<nav class="top"><a href="index.html">Back to the index</a></nav>',
+    '<article>Lore <a href="https://watabou.github.io/x?a=1">outside</a> <a href="#top">up</a></article>',
+    '<nav class="nearby"><h2>Nearby</h2><ul><li><a href="2-ad-ostia.html">Ad Ostia</a> (5 km north)</li></ul></nav>',
+    '</body>',
+  ].join('\n');
+
+  it('drops the link to the index and turns the links to other files into text', () => {
+    const view = worldReportView(page);
+    expect(view).not.toContain('index.html');
+    expect(view).not.toContain('2-ad-ostia.html');
+    expect(view).toContain('<li>Ad Ostia (5 km north)</li>');
+  });
+
+  it('keeps the links that go somewhere', () => {
+    const view = worldReportView(page);
+    expect(view).toContain('<a href="https://watabou.github.io/x?a=1">outside</a>');
+    expect(view).toContain('<a href="#top">up</a>');
   });
 });

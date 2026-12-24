@@ -1,7 +1,8 @@
 // Loads dist/fantasy_lore.zip in Pyodide (Node) and checks the bridge prints what the real
 // command line prints. Run `npm run build` first. PYTHON picks the interpreter (default python3/python).
 import { spawnSync } from 'node:child_process';
-import { readFileSync } from 'node:fs';
+import { mkdtempSync, readdirSync, readFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadPyodide } from 'pyodide';
@@ -150,6 +151,115 @@ for (const bad of [0, latest + 1]) {
   }
   const ok = refused.endsWith(want) && /does not exist: choose a number from 1 to/.test(want);
   console.log(`${ok ? 'ok  ' : 'FAIL'} content ${bad} is refused like the command line`);
+  if (!ok) failures++;
+}
+
+// an Azgaar world: the page of one burg is the file `fantasy-lore world` writes for it
+// (the profiles are the ones `fantasy-city world --profiles` wrote for the small fixture world)
+const WORLD_DIR = join(root, 'python', 'tests', 'data', 'whole');
+const worldFiles = readdirSync(WORLD_DIR)
+  .filter((name) => name.endsWith('.json'))
+  .sort()
+  .map((name) => ({
+    name,
+    profile: JSON.parse(readFileSync(join(WORLD_DIR, name), 'utf-8')),
+  }));
+const loaded = bridge.load_world(JSON.stringify(worldFiles));
+console.log(`${loaded === 8 ? 'ok  ' : 'FAIL'} the world has ${loaded} burgs loaded`);
+if (loaded !== 8) failures++;
+
+/** The files `fantasy-lore world` writes, by burg id. */
+function cliWorld(format, lang, { players = false, coherent = false, content, state } = {}) {
+  const out = mkdtempSync(join(tmpdir(), 'fantasy-world-'));
+  try {
+    const args = ['-m', 'fantasy_lore', 'world', WORLD_DIR, '--output', join(out, 'run')];
+    args.push('--format', format, '--lang', lang);
+    if (players) args.push('--players');
+    if (coherent) args.push('--coherent');
+    if (content !== undefined) args.push('--content', String(content));
+    if (state !== undefined) args.push('--state', state);
+    const run = spawnSync(python, args, {
+      cwd: join(root, 'python'),
+      encoding: 'utf-8',
+      env: { ...process.env, PYTHONIOENCODING: 'utf-8', PYTHONUTF8: '1' },
+      maxBuffer: 64 * 1024 * 1024,
+    });
+    if (run.status !== 0)
+      throw new Error(`fantasy-lore world failed (${run.status}): ${run.stderr}`);
+    const pages = {};
+    for (const name of readdirSync(join(out, 'run'))) {
+      const id = /^(\d+)-/.exec(name)?.[1];
+      if (id !== undefined) pages[Number(id)] = readFileSync(join(out, 'run', name), 'utf-8');
+    }
+    return pages;
+  } finally {
+    rmSync(out, { recursive: true, force: true });
+  }
+}
+
+// a city (3, Millminster) and a village (20, Hamon's Tor), two formats, both languages
+for (const [format, lang, options] of [
+  ['html', 'en', {}],
+  ['html', 'es', { players: true }],
+  ['markdown', 'es', {}],
+  ['markdown', 'en', { coherent: true }],
+  ['json', 'en', {}],
+  ['json', 'es', { content: 1 }],
+  ['html', 'en', { state: 'Launland' }],
+]) {
+  const pages = cliWorld(format, lang, options);
+  for (const id of [3, 20]) {
+    const got = bridge.render_world(
+      id,
+      format,
+      lang,
+      options.players ?? false,
+      options.coherent ?? false,
+      options.content,
+      options.state
+    );
+    const same = got === pages[id] && got.length > 500;
+    const label = Object.entries(options)
+      .map(([key, value]) => (value === true ? key : `${key} ${value}`))
+      .join(' ');
+    console.log(
+      `${same ? 'ok  ' : 'FAIL'} world burg ${id} ${format} ${lang} ${label} (${got.length} chars)`
+    );
+    if (!same) failures++;
+  }
+}
+// the city has ties and nearby burgs, as the whole run gives
+{
+  const got = bridge.render_world(3, 'json', 'en');
+  const ok =
+    JSON.parse(got).ties?.length > 0 &&
+    bridge.render_world(3, 'html', 'en').includes('class="nearby"');
+  console.log(`${ok ? 'ok  ' : 'FAIL'} a burg of a world has ties and nearby burgs`);
+  if (!ok) failures++;
+}
+// a burg that is not in the world, and a state that has none: the command's messages
+for (const [id, state, pattern] of [
+  [999, undefined, /no burg 999 in the world/],
+  [3, 'Nowhere', /no burg of a state named 'Nowhere'/],
+]) {
+  let message = '';
+  try {
+    bridge.render_world(id, 'html', 'en', false, false, undefined, state);
+  } catch (error) {
+    message = String(error.message);
+  }
+  const ok = pattern.test(message);
+  console.log(`${ok ? 'ok  ' : 'FAIL'} world refusal: ${message.trim().split('\n').pop()}`);
+  if (!ok) failures++;
+}
+// a profile that is not valid is not loaded
+try {
+  bridge.load_world(JSON.stringify([{ name: '1-x.json', profile: {} }]));
+  console.log('FAIL an invalid world profile was accepted');
+  failures++;
+} catch (error) {
+  const ok = /1-x.json: profileVersion: missing/.test(String(error.message));
+  console.log(`${ok ? 'ok  ' : 'FAIL'} an invalid world profile is refused`);
   if (!ok) failures++;
 }
 
