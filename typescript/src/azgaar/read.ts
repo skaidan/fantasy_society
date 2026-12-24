@@ -11,7 +11,7 @@
  * error. A file that is not an Azgaar export is refused with a clear message.
  */
 
-import { buildLink, type LinkBurg, type LinkCells } from './links';
+import { buildLink, type GridSpot, type LinkBurg, type LinkCells } from './links';
 import { burgSeed } from './links';
 import { clean, flag, isObject, list, num, numbers, own, parseJson, str, strings } from './safe';
 import {
@@ -275,7 +275,76 @@ function numberList(text: string | undefined): number[] | undefined {
 }
 
 /** Cells of a `.map`: the pack arrays it stores. Not the geometry: Azgaar rebuilds that on load. */
-function mapCells(records: string[], routes: unknown[]): RawCells | undefined {
+const WATER_BELOW = 20;
+
+/**
+ * The grid of a `.map` (records 6, 7 and 11): its points, heights and temperatures. Absent in
+ * older saves, which keep no points.
+ */
+function mapGrid(
+  records: string[]
+): ((x: number, y: number, reach: number) => GridSpot | undefined) | undefined {
+  const general = parseJson(records[6] ?? '');
+  const heights = numberList(records[7]);
+  const temps = numberList(records[11]);
+  const spacing = num(general, 'spacing');
+  const cellsX = num(general, 'cellsX');
+  const cellsY = num(general, 'cellsY');
+  const points = list(general, 'points');
+  if (
+    heights === undefined ||
+    temps === undefined ||
+    spacing === undefined ||
+    cellsX === undefined ||
+    cellsY === undefined ||
+    spacing <= 0 ||
+    cellsX < 1 ||
+    cellsY < 1 ||
+    points.length !== cellsX * cellsY ||
+    heights.length !== points.length ||
+    temps.length !== points.length
+  ) {
+    return undefined;
+  }
+  const pointOf = (index: number): [number, number] | undefined => {
+    const p = points[index];
+    return Array.isArray(p) && typeof p[0] === 'number' && typeof p[1] === 'number'
+      ? [p[0], p[1]]
+      : undefined;
+  };
+  return (x, y, reach) => {
+    // Azgaar's `findGridCell`
+    const col = Math.floor(Math.min(x / spacing, cellsX - 1));
+    const row = Math.floor(Math.min(y / spacing, cellsY - 1));
+    if (!(col >= 0 && row >= 0)) return undefined;
+    const here = row * cellsX + col;
+    const spot: GridSpot = {};
+    const temperature = temps[here];
+    if (temperature !== undefined && Number.isFinite(temperature)) spot.temperature = temperature;
+    // the nearest water of the first ring (square, around the cell) that has any, up to `reach`
+    for (let ring = 1; ring <= reach && spot.water === undefined; ring++) {
+      let best = Infinity;
+      for (let r = row - ring; r <= row + ring; r++) {
+        for (let c = col - ring; c <= col + ring; c++) {
+          if (Math.max(Math.abs(r - row), Math.abs(c - col)) !== ring) continue;
+          if (r < 0 || c < 0 || r >= cellsY || c >= cellsX) continue;
+          const index = r * cellsX + c;
+          const h = heights[index];
+          const p = pointOf(index);
+          if (h === undefined || !(h < WATER_BELOW) || p === undefined) continue;
+          const d = (p[0] - x) ** 2 + (p[1] - y) ** 2;
+          if (d < best) {
+            best = d;
+            spot.water = p;
+          }
+        }
+      }
+    }
+    return spot;
+  };
+}
+
+function mapCells(records: string[], routes: unknown[], features: unknown[]): RawCells | undefined {
   const biome = numberList(records[16]);
   if (biome === undefined) return undefined;
   const conf = numberList(records[18]);
@@ -284,9 +353,11 @@ function mapCells(records: string[], routes: unknown[]): RawCells | undefined {
   const province = numberList(records[27]);
   const cellRoutes = parseJson(records[36] ?? '');
   const groupOf = routeGroups(routes);
+  const grid = mapGrid(records);
   return {
     hasCells: true,
     hasGeometry: false,
+    ...(grid !== undefined && { approximate: true, gridAt: grid }),
     river: (cell) => river?.[cell] ?? 0,
     biome: (cell) => biome[cell],
     routes: (cell) => {
@@ -298,7 +369,7 @@ function mapCells(records: string[], routes: unknown[]): RawCells | undefined {
     haven: () => 0,
     point: () => undefined,
     temperature: () => undefined,
-    featureCells: () => undefined,
+    featureCells: featureSizes(features),
     religion: (cell) => religion?.[cell],
     province: (cell) => province?.[cell],
     isCoast: () => undefined,
@@ -388,7 +459,7 @@ function rawFromMap(records: string[]): Raw {
     events: json(56),
     routes,
     legacyNotes: json(4),
-    cells: mapCells(records, routes),
+    cells: mapCells(records, routes, json(12)),
   };
 }
 
@@ -666,6 +737,8 @@ function linkOfBurg(
     id: burg.id,
     name: burg.name,
     cell: burg.cell,
+    x: burg.x,
+    y: burg.y,
     ...(group !== undefined && { group }),
     population: burg.population,
     port: burg.port,
@@ -766,7 +839,9 @@ function buildWorld(raw: Raw): World {
     );
   } else if (!raw.cells.hasGeometry) {
     warnings.push(
-      'a .map does not store the geometry of the cells: no height, temperature or coast of the burgs, and no exact watabou link for a port or a village; the Full JSON has them'
+      raw.cells.approximate
+        ? "a .map does not store the cells next to the burgs: no height, temperature or coast of the burgs, and the watabou link of a port or a village is approximate (the sea side and the water come from the map's grid); the Full JSON has them exact"
+        : 'this .map keeps no grid points: no height, temperature or coast of the burgs, and no watabou link for a port or a village; the Full JSON has them'
     );
   }
   const legacy = legacyNoteTexts(raw.legacyNotes);

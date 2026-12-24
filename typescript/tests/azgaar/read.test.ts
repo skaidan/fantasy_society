@@ -140,10 +140,16 @@ describe('readWorld: links', () => {
       20: 'village',
       30: 'village',
       69: 'city',
-      94: 'none',
+      94: 'village',
     });
-    expect(burg(full, 94).link.url).toBeUndefined();
-    expect(burg(full, 94).link.reason).toMatch(/no preview/);
+  });
+
+  it('gives a group with no preview a map by its people, never as exact', () => {
+    const fort = burg(full, 94).link;
+    expect(fort.kind).toBe('village');
+    expect(fort.url).toBeDefined();
+    expect(fort.exact).toBe(false);
+    expect(fort.reason).toMatch(/no watabou preview in Azgaar: a village map by its population/);
   });
 
   it('gives city links that parseWatabouUrl accepts', () => {
@@ -202,7 +208,7 @@ describe('readWorld: the .map save', () => {
     expect(map.mapName).toBe('Matia');
     expect(map.hasCells).toBe(true);
     expect(map.hasGeometry).toBe(false);
-    expect(map.warnings.join(' ')).toMatch(/does not store the geometry/);
+    expect(map.warnings.join(' ')).toMatch(/does not store the cells next to the burgs/);
   });
 
   it('agrees with the Full JSON on everything the .map stores', () => {
@@ -227,21 +233,36 @@ describe('readWorld: the .map save', () => {
     expect(strip(map)).toEqual(strip(full));
   });
 
-  it('gives the exact link where the burg is not a port or a village, and says why not elsewhere', () => {
-    for (const id of [2, 3, 69]) {
-      const b = burg(map, id);
-      if (b.port) {
-        expect(b.link.url).toBeUndefined();
-      } else {
-        expect(b.link.url).toBe(EXPECTED[String(id)]);
-      }
+  it('gives every burg a link, approximate where the cells next to it are not stored', () => {
+    for (const b of map.burgs) expect(b.link.url).toBeDefined();
+    for (const id of [3, 69]) {
+      expect(burg(map, id).link.url).toBe(EXPECTED[String(id)]);
+      expect(burg(map, id).link.exact).toBe(true);
     }
-    expect(burg(map, 3).link.url).toBe(EXPECTED['3']);
-    expect(burg(map, 69).link.url).toBe(EXPECTED['69']);
-    expect(burg(map, 1).link.url).toBeUndefined();
-    expect(burg(map, 1).link.reason).toMatch(/port needs/);
-    expect(burg(map, 20).link.url).toBeUndefined();
-    expect(burg(map, 20).link.reason).toMatch(/village link needs/);
+    // ports and villages: the sea side and the temperature come from the grid of the map
+    for (const id of [1, 2, 16, 20, 30]) {
+      const { link } = burg(map, id);
+      // the sea side is taken from the burg's own position, not its cell's centre: it may differ
+      const strip = (url?: string) => (url ?? '').replace(/&sea=[\d.]+$/, '');
+      expect(strip(link.url)).toBe(strip(EXPECTED[String(id)]));
+      expect(link.exact).toBe(false);
+      expect(link.origin).toBe('generated');
+      expect(link.reason).toMatch(/^approximate: a \.map does not store the cells/);
+    }
+    expect(burg(map, 1).link.url).toContain('coast=1');
+    expect(burg(map, 1).link.url).toContain('sea=');
+  });
+
+  it('keeps the old reasons when the .map has no grid points', () => {
+    const records = MAP.toString('utf-8').split('\r\n');
+    records[6] = '';
+    const old = readWorld(records.join('\r\n'));
+    expect(old.warnings.join(' ')).toMatch(/keeps no grid points/);
+    expect(burg(old, 1).link.url).toBeUndefined();
+    expect(burg(old, 1).link.reason).toMatch(/port needs/);
+    expect(burg(old, 20).link.url).toBeUndefined();
+    expect(burg(old, 20).link.reason).toMatch(/village link needs/);
+    expect(burg(old, 3).link.url).toBe(EXPECTED['3']);
   });
 
   it('reads the base64 and the gzip forms like the plain one', () => {
@@ -519,7 +540,9 @@ describe('readWorld: village maps of small burgs', () => {
         expect(b.link.kind).toBe('city');
       }
     }
-    expect(full.burgs.filter((b) => b.link.kind === 'village').map((b) => b.id)).toEqual([20, 30]);
+    expect(full.burgs.filter((b) => b.link.kind === 'village').map((b) => b.id)).toEqual([
+      20, 30, 94,
+    ]);
   });
 
   it('reads a village link back with the village parser, seed from the world and the burg', () => {
@@ -570,11 +593,20 @@ describe('readWorld: village maps of small burgs', () => {
     expect(burg(at(1.001), 1).link.kind).toBe('city');
   });
 
-  it('leaves a town of few people on the city generator, and a group with no preview alone', () => {
+  it('leaves a town of few people on the city generator, and sends a group with no preview by its people', () => {
     const world = edit((d) => {
       d.pack.burgs[1].population = 0.05;
     });
     expect(burg(world, 1).link.kind).toBe('city');
-    expect(burg(full, 94).link.kind).toBe('none');
+    expect(burg(full, 94).link.kind).toBe('village');
+    const big = edit((d) => {
+      d.pack.burgs[8].population = 400; // the fort, now more than 1000 people
+    });
+    const fort = burg(big, 94);
+    expect(fort.people).toBeGreaterThan(1000);
+    expect(fort.link.kind).toBe('city');
+    expect(fort.link.exact).toBe(false);
+    expect(fort.link.reason).toMatch(/no watabou preview in Azgaar: a city map by its population/);
+    expect(fort.link.url).toBeDefined();
   });
 });

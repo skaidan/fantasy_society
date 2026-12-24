@@ -118,7 +118,7 @@ describe('worldProfiles', () => {
     const village = results.find((r) => r.burg.id === 20)!;
     expect(village.mode).toBe('mapless');
     expect(village.note).toBeDefined();
-    expect(results.find((r) => r.burg.id === 94)!.note).toMatch(/no preview/);
+    expect(results.find((r) => r.burg.id === 94)!.note).toMatch(/no watabou preview/);
     expect(lines.length).toBeGreaterThan(0);
   });
 
@@ -160,7 +160,7 @@ describe('fantasy-city world', () => {
     const { code, out } = await run(['world', FILE]);
     expect(code).toBe(0);
     const summary = JSON.parse(out);
-    expect(summary.counts).toEqual({ burgs: 8, links: { city: 5, village: 2, none: 1 } });
+    expect(summary.counts).toEqual({ burgs: 8, links: { city: 5, village: 3 } });
     expect(summary.burgs[0].state.name).toBe("Shas'nek");
   });
 
