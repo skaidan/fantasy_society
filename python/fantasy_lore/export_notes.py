@@ -57,7 +57,7 @@ LABELS = {
         "profession": "Profesión", "role": "Cargo", "age": "Edad", "family": "Familia",
         "district": "Distrito", "place": "Lugar", "leader": "Líder", "members": "Miembros",
         "influence": "Influencia", "kind": "Tipo", "goal": "Objetivo", "bonds": "Vínculos",
-        "secret": "Secreto", "owner": "Lo lleva", "plan": "Plano", "settlement": "Asentamiento",
+        "secret": "Secreto", "owner": "A cargo", "plan": "Plano", "settlement": "Asentamiento",
         "belongs": "Pertenece a", "relatives": "Parientes", "secret_bonds": "Vínculos secretos", "hidden_tag": "oculta",
         "of5": "{n} de 5", "years": "años", "woman": "mujer", "man": "hombre", "trait": "Rasgo",
         "wants": "Quiere", "story": "Historia", "stands": "En",

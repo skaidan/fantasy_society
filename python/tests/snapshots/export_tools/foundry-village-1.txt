@@ -990,7 +990,7 @@ input.click();
       },
       "text": {
         "format": 1,
-        "content": "<ul><li>Asentamiento: @UUID[JournalEntry.9IiaLpFcWU44mhts]{Cindercot}</li><li>Tipo: Curandero</li></ul><p>Una pequeña balanza para pesar polvos reposa bajo una campana de cristal, y la mano de quien atiende nunca tiembla sobre ella.</p><p>Algunos dicen que la mano del mortero se talló de un árbol alcanzado por un rayo, y que solo machaca lo que quien atiende quiere sanar.</p><h2>Lo lleva</h2><ul><li>@UUID[JournalEntry.8VwCKXf9cNzWcoLd]{Jorlin Yenkamp}, componedor de huesos</li></ul>"
+        "content": "<ul><li>Asentamiento: @UUID[JournalEntry.9IiaLpFcWU44mhts]{Cindercot}</li><li>Tipo: Curandero</li></ul><p>Una pequeña balanza para pesar polvos reposa bajo una campana de cristal, y la mano de quien atiende nunca tiembla sobre ella.</p><p>Algunos dicen que la mano del mortero se talló de un árbol alcanzado por un rayo, y que solo machaca lo que quien atiende quiere sanar.</p><h2>A cargo</h2><ul><li>@UUID[JournalEntry.8VwCKXf9cNzWcoLd]{Jorlin Yenkamp}, componedor de huesos</li></ul>"
       },
       "sort": 0,
       "ownership": {
@@ -1021,7 +1021,7 @@ input.click();
       },
       "text": {
         "format": 1,
-        "content": "<ul><li>Asentamiento: @UUID[JournalEntry.9IiaLpFcWU44mhts]{Cindercot}</li><li>Tipo: Establo</li></ul><p>Un olor fresco a hierba cortada baja del pajar, donde el heno se apila en bloques ordenados.</p><p>Se dice que un gato de cuadra ha sobrevivido a nueve personas al cargo y espera que la décima le obedezca.</p><h2>Lo lleva</h2><ul><li>@UUID[JournalEntry.JiIjYDXJVmtnqPey]{Sildan Isenvald}, tratante de caballos</li></ul>"
+        "content": "<ul><li>Asentamiento: @UUID[JournalEntry.9IiaLpFcWU44mhts]{Cindercot}</li><li>Tipo: Establo</li></ul><p>Un olor fresco a hierba cortada baja del pajar, donde el heno se apila en bloques ordenados.</p><p>Se dice que un gato de cuadra ha sobrevivido a nueve personas al cargo y espera que la décima le obedezca.</p><h2>A cargo</h2><ul><li>@UUID[JournalEntry.JiIjYDXJVmtnqPey]{Sildan Isenvald}, tratante de caballos</li></ul>"
       },
       "sort": 0,
       "ownership": {
@@ -1346,7 +1346,7 @@ input.click();
           },
           "text": {
             "format": 1,
-            "content": "<ul><li>Asentamiento: @UUID[JournalEntry.9IiaLpFcWU44mhts]{Cindercot}</li><li>Tipo: Curandero</li></ul><p>Una pequeña balanza para pesar polvos reposa bajo una campana de cristal, y la mano de quien atiende nunca tiembla sobre ella.</p><p>Algunos dicen que la mano del mortero se talló de un árbol alcanzado por un rayo, y que solo machaca lo que quien atiende quiere sanar.</p><h2>Lo lleva</h2><ul><li>@UUID[JournalEntry.8VwCKXf9cNzWcoLd]{Jorlin Yenkamp}, componedor de huesos</li></ul>"
+            "content": "<ul><li>Asentamiento: @UUID[JournalEntry.9IiaLpFcWU44mhts]{Cindercot}</li><li>Tipo: Curandero</li></ul><p>Una pequeña balanza para pesar polvos reposa bajo una campana de cristal, y la mano de quien atiende nunca tiembla sobre ella.</p><p>Algunos dicen que la mano del mortero se talló de un árbol alcanzado por un rayo, y que solo machaca lo que quien atiende quiere sanar.</p><h2>A cargo</h2><ul><li>@UUID[JournalEntry.8VwCKXf9cNzWcoLd]{Jorlin Yenkamp}, componedor de huesos</li></ul>"
           },
           "sort": 0,
           "ownership": {
@@ -1376,7 +1376,7 @@ input.click();
           },
           "text": {
             "format": 1,
-            "content": "<ul><li>Asentamiento: @UUID[JournalEntry.9IiaLpFcWU44mhts]{Cindercot}</li><li>Tipo: Establo</li></ul><p>Un olor fresco a hierba cortada baja del pajar, donde el heno se apila en bloques ordenados.</p><p>Se dice que un gato de cuadra ha sobrevivido a nueve personas al cargo y espera que la décima le obedezca.</p><h2>Lo lleva</h2><ul><li>@UUID[JournalEntry.JiIjYDXJVmtnqPey]{Sildan Isenvald}, tratante de caballos</li></ul>"
+            "content": "<ul><li>Asentamiento: @UUID[JournalEntry.9IiaLpFcWU44mhts]{Cindercot}</li><li>Tipo: Establo</li></ul><p>Un olor fresco a hierba cortada baja del pajar, donde el heno se apila en bloques ordenados.</p><p>Se dice que un gato de cuadra ha sobrevivido a nueve personas al cargo y espera que la décima le obedezca.</p><h2>A cargo</h2><ul><li>@UUID[JournalEntry.JiIjYDXJVmtnqPey]{Sildan Isenvald}, tratante de caballos</li></ul>"
           },
           "sort": 0,
           "ownership": {
