@@ -2,7 +2,7 @@
 
 import { DEFAULT_POPULATION, DEFAULT_SEED, SAMPLES } from './config';
 import { contentArgument, contentChoices, type ContentVersions } from './contentVersion';
-import { errorMessage } from './lib';
+import { errorMessage, nameSlug, type World } from './lib';
 import { LANGS, t, type Lang, type MessageKey } from './i18n';
 import { buildMapModel } from './mapModel';
 import { createMapPane } from './mapPane';
@@ -15,7 +15,18 @@ import {
   type UrlReading,
 } from './pipeline';
 import { loadRenderer, pythonMessage, type Renderer } from './python';
-import { styleReport } from './reportStyle';
+import { styleReport, worldReportView } from './reportStyle';
+import { loadWorldBytes, WorldFileError, type WorldFileProblem, type WorldStep } from './worldFile';
+import {
+  burgItems,
+  filterBurgs,
+  groupByState,
+  mapLinkOf,
+  NO_STATE,
+  stateItems,
+  type BurgItem,
+  type StateItem,
+} from './worldList';
 
 function byId<T extends HTMLElement>(id: string): T {
   const node = document.getElementById(id);
@@ -36,6 +47,22 @@ const els = {
   players: byId<HTMLInputElement>('players'),
   coherent: byId<HTMLInputElement>('coherent'),
   content: byId<HTMLSelectElement>('content'),
+  modes: document.querySelectorAll<HTMLInputElement>('input[name="mode"]'),
+  citySource: byId<HTMLElement>('city-source'),
+  worldSource: byId<HTMLElement>('world-source'),
+  worldFile: byId<HTMLInputElement>('world-file'),
+  worldStatus: byId<HTMLElement>('world-status'),
+  worldNotes: byId<HTMLElement>('world-notes'),
+  worldPicker: byId<HTMLElement>('world-picker'),
+  worldState: byId<HTMLSelectElement>('world-state'),
+  worldSearch: byId<HTMLInputElement>('world-search'),
+  worldBurg: byId<HTMLSelectElement>('world-burg'),
+  worldCount: byId<HTMLElement>('world-count'),
+  worldScopeRow: byId<HTMLElement>('world-scope-row'),
+  worldScope: byId<HTMLInputElement>('world-scope'),
+  worldLinkRow: byId<HTMLElement>('world-link-row'),
+  worldMapLink: byId<HTMLAnchorElement>('world-map-link'),
+  worldLinkNote: byId<HTMLElement>('world-link-note'),
   form: byId<HTMLFormElement>('form'),
   generate: byId<HTMLButtonElement>('generate'),
   summary: byId<HTMLElement>('summary'),
@@ -69,13 +96,30 @@ let source: { text: string; label: string; fromFile: boolean } | undefined;
 let built: BuiltProfile | undefined;
 /** What is drawn on the map (a preview of the chosen map, or the generated one). */
 let shown: { profile: BuiltProfile; plans?: PlanIndex } | undefined;
-/** The numbers the last report was made with, for the summary line. */
-let lastRun: { name: string; population: number; seed: number } | undefined;
+/** The numbers the last report was made with, for the summary line (`extra`: a burg's kind and state). */
+let lastRun: { name: string; population: number; seed?: number; extra?: string[] } | undefined;
 let renderer: Renderer | undefined;
 /** The content versions Python knows, once it has started. */
 let versions: ContentVersions | undefined;
 /** Bumped by every action so a slow one cannot overwrite a newer one. */
 let ticket = 0;
+
+/** What the page reads: a watabou city map, or a burg of an Azgaar world. */
+let mode: 'city' | 'world' = 'city';
+/** The world of the chosen file, its burgs and states, and whether Python has its profiles. */
+let loadedWorld:
+  | { world: World; filesJson: string; burgs: BurgItem[]; states: StateItem[]; inPython: boolean }
+  | undefined;
+/** What the world line says (a step, the summary or a refusal), so it can be said again in another language. */
+type WorldLine =
+  | { kind: 'step'; step: WorldStep }
+  | { kind: 'loaded' }
+  | { kind: 'problem'; problem: WorldFileProblem; detail: string };
+let worldLine: WorldLine | undefined;
+/** The burg of the last world report. */
+let worldRun: { burgId: number; stem: string } | undefined;
+/** The most burgs the list shows at once; a search narrows it. */
+const MAX_LISTED = 400;
 
 function lang(): Lang {
   return els.lang.value === 'es' ? 'es' : 'en';
@@ -121,8 +165,9 @@ function updateSummary(): void {
   const name = document.createElement('strong');
   name.textContent = lastRun.name;
   const facts = [
+    ...(lastRun.extra ?? []).filter((text) => text !== ''),
     `${t(current, 'population')} ${lastRun.population}`,
-    `${t(current, 'seed')} ${lastRun.seed}`,
+    ...(lastRun.seed === undefined ? [] : [`${t(current, 'seed')} ${lastRun.seed}`]),
     els.lang.selectedOptions[0]?.textContent ?? current,
   ].map((text) => {
     const span = document.createElement('span');
@@ -147,6 +192,9 @@ function applyLanguage(): void {
     node.setAttribute('title', label);
   }
   fillContent();
+  fillWorldPicker();
+  sayWorld(worldLine);
+  if (worldRun !== undefined && mode === 'world') showWorldLink();
   updateSummary();
 }
 
@@ -347,6 +395,7 @@ async function ensureRenderer(): Promise<Renderer> {
 }
 
 function render(format: Format): string {
+  if (mode === 'world') return renderWorld(format);
   if (renderer === undefined || built === undefined) throw new Error('nothing generated yet');
   return renderer.render(
     built.profileJson,
@@ -412,6 +461,18 @@ async function generate(): Promise<void> {
 function refresh(): void {
   applyLanguage();
   readUrlFieldMessage();
+  if (mode === 'world') {
+    showWorldMapNote();
+    if (worldRun === undefined || renderer === undefined) return;
+    ticket++;
+    clearError();
+    try {
+      showWorldReport();
+    } catch (error) {
+      fail(pythonMessage(error));
+    }
+    return;
+  }
   drawShown();
   if (built === undefined || renderer === undefined) return;
   ticket++;
@@ -431,7 +492,11 @@ function download(format: Format): void {
     const link = document.createElement('a');
     link.href = url;
     const slug = (built?.profile.name ?? 'settlement').replace(/[^\p{L}\p{N}]+/gu, '-');
-    link.download = `${slug.replace(/^-|-$/g, '') || 'settlement'}.${EXTENSIONS[format]}`;
+    // a burg of a world is saved under the name the command gives its file
+    link.download =
+      mode === 'world' && worldRun !== undefined
+        ? `${worldRun.stem}.${EXTENSIONS[format]}`
+        : `${slug.replace(/^-|-$/g, '') || 'settlement'}.${EXTENSIONS[format]}`;
     document.body.append(link);
     link.click();
     link.remove();
@@ -441,17 +506,324 @@ function download(format: Format): void {
   }
 }
 
+// ---- an Azgaar world ----
+
+const PROBLEM_KEY: Record<WorldFileProblem, MessageKey> = {
+  tooBig: 'worldTooBig',
+  notAzgaar: 'worldNotAzgaar',
+  noBurgs: 'worldNoBurgs',
+  unreadable: 'worldUnreadable',
+};
+
+/** Say the world line (what the file reading is doing, what it found, or why it was refused). */
+function sayWorld(line: WorldLine | undefined): void {
+  worldLine = line;
+  const current = lang();
+  els.worldStatus.classList.toggle('error', line?.kind === 'problem');
+  if (line === undefined) {
+    els.worldStatus.textContent = '';
+  } else if (line.kind === 'problem') {
+    const detail = line.problem === 'unreadable' ? `: ${line.detail}` : '';
+    els.worldStatus.textContent = `${t(current, 'errorPrefix')}: ${t(current, PROBLEM_KEY[line.problem])}${detail}`;
+  } else if (line.kind === 'loaded' && loadedWorld !== undefined) {
+    els.worldStatus.textContent = t(current, 'worldLoaded', {
+      name: loadedWorld.world.mapName || t(current, 'modeWorld'),
+      burgs: String(loadedWorld.burgs.length),
+      states: String(loadedWorld.states.length),
+    });
+  } else if (line.kind === 'step') {
+    const { step } = line;
+    els.worldStatus.textContent =
+      step.step === 'reading'
+        ? t(current, 'worldReading')
+        : step.step === 'parsing'
+          ? t(current, 'worldParsing')
+          : t(current, 'worldPreparing', { done: String(step.done), total: String(step.total) });
+  }
+}
+
+/** A frame is painted: the page can show a message before the work that blocks it starts. */
+function frame(): Promise<void> {
+  return new Promise((resolve) => {
+    requestAnimationFrame(() => setTimeout(resolve, 0));
+  });
+}
+
+function stateLabel(state: StateItem | undefined): string {
+  return state === undefined ? t(lang(), 'worldAllStates') : `${state.name} (${state.burgs})`;
+}
+
+/** The chosen state of the filter: its id, or `undefined` for every state. */
+function chosenStateId(): number | undefined {
+  const value = els.worldState.value;
+  return value === '' ? undefined : Number(value);
+}
+
+function chosenState(): StateItem | undefined {
+  const id = chosenStateId();
+  return id === undefined ? undefined : loadedWorld?.states.find((state) => state.id === id);
+}
+
+function chosenBurgId(): number | undefined {
+  const value = els.worldBurg.value;
+  return value === '' ? undefined : Number(value);
+}
+
+/** The states in the filter, in the page language; the choice stays when the list is rebuilt. */
+function fillWorldStates(): void {
+  if (loadedWorld === undefined) return;
+  const chosen = els.worldState.value;
+  const options = [{ value: '', text: stateLabel(undefined) }];
+  for (const state of loadedWorld.states) {
+    options.push({ value: String(state.id), text: stateLabel(state) });
+  }
+  if (loadedWorld.burgs.some((burg) => burg.stateId === NO_STATE)) {
+    options.push({ value: String(NO_STATE), text: t(lang(), 'worldNoState') });
+  }
+  els.worldState.replaceChildren(
+    ...options.map((entry) => {
+      const option = document.createElement('option');
+      option.value = entry.value;
+      option.textContent = entry.text;
+      return option;
+    })
+  );
+  els.worldState.value = options.some((entry) => entry.value === chosen) ? chosen : '';
+}
+
+/** The list of burgs under their states, for the filter and the search; the choice stays if it can. */
+function fillWorldBurgs(): void {
+  if (loadedWorld === undefined) return;
+  const chosen = els.worldBurg.value;
+  const found = filterBurgs(loadedWorld.burgs, {
+    ...(chosenStateId() !== undefined ? { stateId: chosenStateId() as number } : {}),
+    query: els.worldSearch.value,
+  });
+  let room = MAX_LISTED;
+  const groups: HTMLElement[] = [];
+  for (const group of groupByState(found)) {
+    if (room <= 0) break;
+    const node = document.createElement('optgroup');
+    node.label = group.stateName ?? t(lang(), 'worldNoState');
+    for (const burg of group.burgs.slice(0, room)) {
+      const option = document.createElement('option');
+      option.value = String(burg.id);
+      option.textContent = burg.group === '' ? burg.name : `${burg.name} (${burg.group})`;
+      node.append(option);
+    }
+    room -= group.burgs.length;
+    groups.push(node);
+  }
+  els.worldBurg.replaceChildren(...groups);
+  els.worldBurg.value = chosen;
+  const shown = Math.min(found.length, MAX_LISTED);
+  els.worldCount.textContent = t(lang(), found.length > shown ? 'worldCountCapped' : 'worldCount', {
+    shown: String(shown),
+    total: String(found.length),
+  });
+  // the scope of the run can be one state's world only when a state is chosen
+  els.worldScopeRow.hidden = chosenState() === undefined;
+}
+
+function fillWorldPicker(): void {
+  fillWorldStates();
+  fillWorldBurgs();
+}
+
+/** The map pane of a world has no map: it says where the burg's map is. */
+function showWorldMapNote(): void {
+  mapPane.message(t(lang(), 'worldMapNote'), 'worldMapNote');
+}
+
+function setMode(next: 'city' | 'world'): void {
+  mode = next;
+  document.body.dataset.mode = next;
+  els.citySource.hidden = next !== 'city';
+  els.worldSource.hidden = next !== 'world';
+  for (const input of els.modes) input.checked = input.value === next;
+  ticket++;
+  clearError();
+  say(null);
+  setState('start');
+  for (const button of Object.values(els.downloads)) button.disabled = true;
+  els.worldLinkRow.hidden = true;
+  // the other mode's report is gone with the pane
+  built = undefined;
+  worldRun = undefined;
+  lastRun = undefined;
+  if (next === 'world') {
+    showWorldMapNote();
+  } else if (shown !== undefined) {
+    drawShown();
+  } else {
+    mapPane.message(t(lang(), 'placeholderMap'), 'placeholderMap');
+  }
+}
+
+async function readWorldFile(file: File): Promise<void> {
+  const mine = ++ticket;
+  clearError();
+  loadedWorld = undefined;
+  worldRun = undefined;
+  els.worldPicker.hidden = true;
+  els.worldNotes.hidden = true;
+  setState('start');
+  sayWorld({ kind: 'step', step: { step: 'reading' } });
+  await frame();
+  try {
+    const bytes = new Uint8Array(await file.arrayBuffer());
+    if (mine !== ticket) return;
+    const { world, filesJson } = await loadWorldBytes(bytes, async (step) => {
+      if (mine !== ticket) return;
+      sayWorld({ kind: 'step', step });
+      await frame();
+    });
+    if (mine !== ticket) return;
+    const burgs = burgItems(world);
+    loadedWorld = { world, filesJson, burgs, states: stateItems(burgs), inPython: false };
+    els.worldNotes.replaceChildren(
+      ...world.warnings.map((warning) => {
+        const item = document.createElement('li');
+        item.textContent = warning;
+        return item;
+      })
+    );
+    els.worldNotes.hidden = world.warnings.length === 0;
+    els.worldState.value = '';
+    els.worldSearch.value = '';
+    els.worldBurg.replaceChildren();
+    fillWorldPicker();
+    els.worldPicker.hidden = false;
+    sayWorld({ kind: 'loaded' });
+    // Python can start now, while the person looks for a burg
+    void ensureRenderer().then(
+      () => say(null),
+      () => undefined
+    );
+  } catch (error) {
+    if (mine !== ticket) return;
+    if (error instanceof WorldFileError)
+      sayWorld({ kind: 'problem', problem: error.problem, detail: error.detail });
+    else sayWorld({ kind: 'problem', problem: 'unreadable', detail: errorMessage(error) });
+  }
+}
+
+/** The page of the chosen burg, as `fantasy-lore world` writes it (the state when the scope asks). */
+function renderWorld(format: Format): string {
+  if (renderer === undefined || worldRun === undefined) throw new Error('nothing generated yet');
+  const state = els.worldScope.checked ? chosenState() : undefined;
+  return renderer.renderWorld(
+    worldRun.burgId,
+    format,
+    lang(),
+    els.players.checked,
+    els.coherent.checked,
+    contentArgument(els.content.value, versions?.latest ?? 1),
+    state?.name
+  );
+}
+
+/** The link of the burg's map beside its lore: a new tab, nothing fetched. */
+function showWorldLink(): void {
+  const burg = loadedWorld?.world.burgs.find((entry) => entry.id === worldRun?.burgId);
+  const link = burg === undefined ? undefined : mapLinkOf(burg);
+  els.worldLinkRow.hidden = false;
+  if (link === undefined) {
+    els.worldMapLink.hidden = true;
+    els.worldMapLink.removeAttribute('href');
+    els.worldLinkNote.textContent = t(lang(), 'worldNoLink');
+    return;
+  }
+  const key = {
+    city: 'worldOpenCity',
+    village: 'worldOpenVillage',
+    dwelling: 'worldOpenDwelling',
+    custom: 'worldOpenCustom',
+  } as const;
+  els.worldMapLink.href = link.url;
+  els.worldMapLink.textContent = t(lang(), key[link.kind]);
+  els.worldMapLink.hidden = false;
+  els.worldLinkNote.textContent = t(lang(), 'worldLinkHint');
+}
+
+function showWorldReport(): void {
+  els.report.srcdoc = styleReport(worldReportView(renderWorld('html')));
+  els.report.hidden = false;
+  showWorldMapNote();
+  showWorldLink();
+  for (const button of Object.values(els.downloads)) button.disabled = false;
+}
+
+async function generateWorld(): Promise<void> {
+  const mine = ++ticket;
+  clearError();
+  if (loadedWorld === undefined) {
+    fail(t(lang(), 'worldNoWorld'));
+    return;
+  }
+  const burgId = chosenBurgId();
+  const item = loadedWorld.burgs.find((entry) => entry.id === burgId);
+  if (burgId === undefined || item === undefined) {
+    fail(t(lang(), 'worldNoBurgChosen'));
+    return;
+  }
+  const wasDone = document.body.dataset.state === 'done';
+  els.generate.disabled = true;
+  document.body.classList.add('busy');
+  try {
+    say('working');
+    lastRun = {
+      name: item.name,
+      population: item.people,
+      extra: [item.group, item.stateName ?? ''],
+    };
+    setEditing(false);
+    setState(wasDone ? 'done' : 'busy');
+    updateSummary();
+    const python = await ensureRenderer();
+    if (mine !== ticket) return;
+    if (!loadedWorld.inPython) {
+      python.loadWorld(loadedWorld.filesJson);
+      loadedWorld.inPython = true;
+    }
+    worldRun = { burgId, stem: `${burgId}-${nameSlug(item.name)}` };
+    showWorldReport();
+    setState('done');
+    say('ready');
+  } catch (error) {
+    if (mine !== ticket) return;
+    setState(wasDone ? 'done' : 'start');
+    if (wasDone) setEditing(true);
+    fail(pythonMessage(error));
+  } finally {
+    els.generate.disabled = false;
+    document.body.classList.remove('busy');
+  }
+}
+
 function start(): void {
   fillSamples();
   els.lang.value = (navigator.language || 'en').toLowerCase().startsWith('es') ? 'es' : 'en';
   if (!LANGS.includes(lang())) els.lang.value = 'en';
   applyLanguage();
   setState('start');
+  setMode('city');
 
   els.form.addEventListener('submit', (event) => {
     event.preventDefault();
-    void generate();
+    void (mode === 'world' ? generateWorld() : generate());
   });
+  for (const input of els.modes) {
+    input.addEventListener('change', () => {
+      if (input.checked) setMode(input.value === 'world' ? 'world' : 'city');
+    });
+  }
+  els.worldFile.addEventListener('change', () => {
+    const file = els.worldFile.files?.[0];
+    if (file !== undefined) void readWorldFile(file);
+  });
+  els.worldState.addEventListener('change', fillWorldBurgs);
+  els.worldSearch.addEventListener('input', fillWorldBurgs);
   els.edit.addEventListener('click', () => {
     setEditing(!isEditing());
     if (isEditing()) els.name.focus();
@@ -480,7 +852,8 @@ function start(): void {
   window.addEventListener('drop', (event) => {
     event.preventDefault();
     const file = event.dataTransfer?.files[0];
-    if (file !== undefined) void readFile(file);
+    if (file === undefined) return;
+    void (mode === 'world' ? readWorldFile(file) : readFile(file));
   });
 
   // the list of versions comes from Python: start it now, Generate waits for the same promise

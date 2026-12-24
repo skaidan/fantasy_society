@@ -244,7 +244,7 @@ and the watabou preview link.
   [AZGAAR_MAPPINGS.md](AZGAAR_MAPPINGS.md#the-nearest-burgs-worldnearby).
 - `--state ID|NAME` keeps one state's burgs (alone or with `--burg`); an unknown one is a usage
   error. The profiles can then be turned into pages by `fantasy-lore world`.
-- Files are `<id>-<slug>.json` in `--profiles DIR`.
+- Files are `<id>-<slug>.json` in `--profiles DIR` (`profileStem(burg, profile)`; `nameSlug` is the slug). The web page makes the same profiles in the browser, without a fetch, and lists the burgs of a world to pick one.
 - Limits: 64 MiB before and after gunzip (a gzip bomb stops at the limit), 20,000 burgs, no
   `eval`, keys such as `__proto__` are dropped. A note is turned into plain text (`htmlToText`) and nothing renders it.
 - Tests: `tests/azgaar/` with small trimmed fixtures (`tests/azgaar/fixtures/README.md`). With

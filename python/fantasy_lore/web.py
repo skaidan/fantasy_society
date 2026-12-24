@@ -12,10 +12,14 @@ import contextlib
 import io
 import json
 import sys
+from pathlib import Path
 
+from .city_profile import CityProfile, ProfileError, parse_city_profile
 from .cli import main
-from .content import latest
+from .content import ContentVersionError, latest
 from .content_labels import LABELS
+from .i18n import Language
+from .world_run import Entry, RunError, burg_page, make_entries
 
 
 class RenderError(ValueError):
@@ -77,3 +81,71 @@ def render(
             message = message.splitlines()[-1].split("error: ", 1)[1]
         raise RenderError(message.removeprefix("Error: ") or f"exit status {status}")
     return stdout.getvalue()
+
+
+# -- an Azgaar world: the profiles ``fantasy-city world --profiles`` writes, read in the page ----
+
+_world: list[Entry] = []
+
+
+def load_world(files_json: str) -> int:
+    """Keep the profiles of a world for ``render_world`` and return how many were read.
+
+    ``files_json`` is a JSON list of ``{"name": "12-some-town.json", "profile": {...}}``: the file
+    name that ``fantasy-city world --profiles`` writes for each burg (the page names are made from
+    it, as ``fantasy-lore world`` makes them) and the profile it holds. A profile that is not valid
+    or repeats a burg is left out, as the command leaves it out; if none is valid the call is
+    refused with the first reason.
+    """
+    global _world
+    problems: list[str] = []
+    loaded: list[tuple[Path, CityProfile | ProfileError]] = []
+    for item in json.loads(files_json):
+        try:
+            loaded.append((Path(item["name"]), parse_city_profile(item["profile"])))
+        except ProfileError as exc:
+            loaded.append((Path(item["name"]), exc))
+    entries, _ = make_entries(loaded, problems.append)
+    if not entries:
+        raise RenderError(problems[0].removeprefix("Error: ") if problems else "no profile")
+    _world = entries
+    return len(entries)
+
+
+def render_world(
+    burg_id: int,
+    fmt: str,
+    lang: str,
+    players: bool = False,
+    coherent: bool = False,
+    content: int | str | None = None,
+    state: str | None = None,
+) -> str:
+    """The page of one burg of the loaded world, as ``fantasy-lore world`` writes it.
+
+    The same text as the file the command writes for that burg, with its ties and its nearby
+    burgs, and ``state`` is the command's ``--state``. Only the burg and the towns it has ties
+    with are generated (``world_run.burg_page``), so it takes about as long as one settlement.
+    Raises ``RenderError`` with the command's message when it fails.
+    """
+    if not _world:
+        raise RenderError("no world is loaded")
+    if fmt not in ("html", "markdown", "json"):
+        raise RenderError(f"unknown format '{fmt}'")
+    try:
+        language = Language(lang)
+    except ValueError:
+        raise RenderError(f"unknown language '{lang}'") from None
+    try:
+        return burg_page(
+            _world,
+            burg_id,
+            fmt=fmt,
+            language=language,
+            state=state,
+            players=players,
+            coherent=coherent,
+            content=None if content is None else int(content),
+        )
+    except (RunError, ContentVersionError) as exc:
+        raise RenderError(str(exc)) from exc

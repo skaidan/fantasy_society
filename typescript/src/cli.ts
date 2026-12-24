@@ -31,7 +31,7 @@ import {
   type World,
   type WorldBurg,
 } from './azgaar';
-import { worldProfiles, type MapFetcher } from './azgaar/profiles';
+import { profileStem, worldProfiles, type MapFetcher } from './azgaar/profiles';
 import path from 'path';
 import { plansFromJson, PlansOptionsError, serializePlans } from './plans';
 
@@ -338,17 +338,6 @@ function profileCommand(args: string[], io: CliIo, deps: CliDeps): number | Prom
   return isUrl ? runProfileUrl(args, io, deps) : runProfile(args, io);
 }
 
-function slug(name: string): string {
-  const text = name
-    .normalize('NFKD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-+|-+$/g, '')
-    .slice(0, 40);
-  return text === '' ? 'burg' : text;
-}
-
 function selectBurg(world: World, wanted: string): (burg: WorldBurg) => boolean {
   const isId = /^\d+$/.test(wanted);
   const matches = (burg: WorldBurg): boolean =>
@@ -432,7 +421,7 @@ async function writeWorldProfiles(
     onProgress: (line) => io.stderr(`${line}\n`),
     onProfile: (result) => {
       if (writeError !== undefined) return;
-      const file = path.join(dir, `${result.burg.id}-${slug(result.profile.name)}.json`);
+      const file = path.join(dir, `${profileStem(result.burg, result.profile)}.json`);
       try {
         fs.writeFileSync(file, serializeCityProfile(result.profile), 'utf-8');
       } catch (error) {

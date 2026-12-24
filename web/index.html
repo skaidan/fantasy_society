@@ -97,7 +97,62 @@
         <form id="form" class="controls" autocomplete="off">
           <p class="lede" data-i18n="intro"></p>
 
-          <fieldset class="ways">
+          <fieldset class="mode">
+            <legend class="sr-only" data-i18n="modeLegend"></legend>
+            <div class="chips">
+              <label class="chip">
+                <input type="radio" name="mode" value="city" checked />
+                <span data-i18n="modeCity"></span>
+              </label>
+              <label class="chip">
+                <input type="radio" name="mode" value="world" />
+                <span data-i18n="modeWorld"></span>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset id="world-source" class="ways" hidden>
+            <legend data-i18n="worldLegend"></legend>
+            <div class="field">
+              <label for="world-file" data-i18n="worldFile"></label>
+              <input
+                id="world-file"
+                type="file"
+                accept=".map,.json,.gz,.gzip,application/json,application/gzip"
+                aria-describedby="world-hint"
+              />
+              <span id="world-hint" class="hint" data-i18n="worldFileHint"></span>
+              <p id="world-status" class="hint" role="status"></p>
+              <ul id="world-notes" class="hint notes" hidden></ul>
+            </div>
+            <div id="world-picker" class="picker" hidden>
+              <div class="field">
+                <label for="world-state" data-i18n="worldState"></label>
+                <select id="world-state"></select>
+              </div>
+              <div class="field">
+                <label for="world-search" data-i18n="worldSearch"></label>
+                <input
+                  id="world-search"
+                  type="search"
+                  spellcheck="false"
+                  aria-describedby="world-search-hint"
+                />
+                <span id="world-search-hint" class="hint" data-i18n="worldSearchHint"></span>
+              </div>
+              <div class="field">
+                <label for="world-burg" data-i18n="worldBurg"></label>
+                <select id="world-burg" size="9" aria-describedby="world-count"></select>
+                <span id="world-count" class="hint" role="status"></span>
+              </div>
+              <div class="field-check" id="world-scope-row" hidden>
+                <input id="world-scope" type="checkbox" />
+                <label for="world-scope" data-i18n="worldScope"></label>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset id="city-source" class="ways">
             <legend data-i18n="sourceLegend"></legend>
             <div class="field">
               <label for="file" data-i18n="file"></label>
@@ -127,15 +182,15 @@
 
           <fieldset class="settings">
             <legend data-i18n="settingsLegend"></legend>
-            <div class="field wide">
+            <div class="field wide city-only">
               <label for="name" data-i18n="name"></label>
               <input id="name" type="text" required />
             </div>
-            <div class="field">
+            <div class="field city-only">
               <label for="population" data-i18n="population"></label>
               <input id="population" type="number" min="1" step="1" required />
             </div>
-            <div class="field">
+            <div class="field city-only">
               <label for="seed" data-i18n="seed"></label>
               <input id="seed" type="number" step="1" required />
             </div>
@@ -183,6 +238,15 @@
               <button id="dl-json" type="button" class="quiet" disabled data-i18n="json"></button>
             </div>
             <p class="hint" data-i18n="printHint"></p>
+            <p id="world-link-row" class="world-link" hidden>
+              <a
+                id="world-map-link"
+                class="button quiet"
+                target="_blank"
+                rel="noopener noreferrer"
+              ></a>
+              <span id="world-link-note" class="hint"></span>
+            </p>
           </header>
           <div class="report-body">
             <div class="loading">

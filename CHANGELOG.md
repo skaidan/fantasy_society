@@ -12,6 +12,7 @@ Every pull request adds its line here.
 
 ### More of the web page (phase 13)
 
+- The web page reads Azgaar worlds: an "An Azgaar world" / "Un mundo de Azgaar" mode loads a `.map`, a Full or Minimal JSON export or a gzip of them in the browser (no upload), lists the burgs by state with a state filter and a search, and shows the lore of the chosen burg with the world around it, as `fantasy-lore world` writes it (ties with neighbouring towns, nearby burgs, `--state`), byte for byte, with the language, format, players, coherent and lore-version options and a link that opens the burg's city or village map on watabou in a new tab; only the burg and its tie partners are generated (`world_run.burg_page`, `fantasy_lore.web.load_world` and `render_world`), and a file that is not an Azgaar export is refused in both languages (#81)
 - The web page chooses the content version: a "Lore version" / "Versión del relato" select with the latest by default and every version from 1 to the latest, each with a short label (`python/fantasy_lore/content_labels.py`), sent through the bridge as `--content N` for every output; the smoke test compares content 1, 8 and the latest with the command line (#80)
 
 ### Maps

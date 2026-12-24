@@ -166,7 +166,7 @@ the story.
 ## Phase 13 — More of the web page
 
 - [x] Choose the content version on the page (the latest by default, version 1 for the first lore), as `--content N` does in the command line. Done: a "Lore version" select (the latest, then 1 to the latest, each with a short label from `python/fantasy_lore/content_labels.py`), sent through the bridge as `--content N`
-- [ ] Azgaar worlds on the page: load a world export, pick a burg (or a state) and see its lore with the world around it, as `fantasy-city world` and `fantasy-lore world` do from the command line
+- [x] Azgaar worlds on the page: load a world export, pick a burg (or a state) and see its lore with the world around it, as `fantasy-city world` and `fantasy-lore world` do from the command line. Done: an "An Azgaar world" mode that reads the `.map`, the Full or Minimal JSON or a gzip of them in the browser, lists the burgs by state with a search, and shows the burg's page of `fantasy-lore world` (ties, nearby burgs, `--state`) through the bridge, one burg at a time, with a link to its city or village map on watabou
 
 ## Phase 14 — Export to other tools
 
