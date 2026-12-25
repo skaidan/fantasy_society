@@ -12,7 +12,7 @@ Every pull request adds its line here.
 
 ### Keeping up with watabou and Azgaar (phase 26)
 
-- A weekly CI job (`.github/workflows/sources.yml`) checks the latest Azgaar release (GitHub API) and watabou's devlog feed against `data/tested_sources.json` and opens or updates an `upstream-versions` issue when either is newer; `scripts/check_sources.py` does the work, with tests (#?)
+- A weekly CI job (`.github/workflows/sources.yml`) checks the latest Azgaar release (GitHub API) and watabou's devlog feed against `data/tested_sources.json` and opens or updates an `upstream-versions` issue when either is newer; `scripts/check_sources.py` does the work, with tests (#97)
 
 ### Export to other tools (phase 14)
 
