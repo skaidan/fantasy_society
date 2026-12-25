@@ -10,7 +10,11 @@ const CELLS_Y = 61;
 const at = (col: number, row: number): number => row * CELLS_X + col;
 
 /** The fixture map with a grid of dry land and the water cells given (index to point). */
-function withWater(water: Record<number, [number, number]>, keepPoints = true): World {
+function withWater(
+  water: Record<number, [number, number]>,
+  keepPoints = true,
+  features?: Record<number, number>
+): World {
   const records = [...MAP];
   const grid = JSON.parse(records[6]);
   const heights = new Array<number>(CELLS_X * CELLS_Y).fill(40);
@@ -20,6 +24,11 @@ function withWater(water: Record<number, [number, number]>, keepPoints = true): 
   }
   records[6] = keepPoints ? JSON.stringify(grid) : '';
   records[7] = heights.join(',');
+  if (features !== undefined) {
+    const ids = new Array<number>(CELLS_X * CELLS_Y).fill(0);
+    for (const [index, id] of Object.entries(features)) ids[Number(index)] = id;
+    records[9] = ids.join(',');
+  }
   return readWorld(records.join('\r\n'));
 }
 const burg = (world: World, id: number): WorldBurg => {
@@ -70,11 +79,32 @@ describe('the water next to a port of a .map', () => {
   });
 
   it('looks further for a port than for a village (the grid is coarser than the map)', () => {
-    const far = { [at(PORT.col, PORT.row - 3)]: [PORT.x, PORT.y - 30] as [number, number] };
+    const far = { [at(PORT.col, PORT.row - 6)]: [PORT.x, PORT.y - 60] as [number, number] };
     expect(param(burg(withWater(far), 1).link.url, 'coast')).toBe('1');
-    const none = withWater({ [at(PORT.col, PORT.row - 4)]: [PORT.x, PORT.y - 40] });
+    const none = withWater({ [at(PORT.col, PORT.row - 9)]: [PORT.x, PORT.y - 90] });
     expect(param(burg(none, 1).link.url, 'coast')).toBe('0');
     expect(burg(none, 1).link.url).toBeDefined();
+  });
+
+  it('takes the water of the feature the port names, not a nearer water of another one', () => {
+    // burg 1 is a port of feature 1: a lake (feature 2) is next to it, the sea (feature 1) is 5 rings north
+    const lake = at(PORT.col - 1, PORT.row);
+    const sea = at(PORT.col, PORT.row - 5);
+    const world = withWater({ [lake]: [PORT.x - 10, PORT.y], [sea]: [PORT.x, PORT.y - 50] }, true, {
+      [lake]: 2,
+      [sea]: 1,
+    });
+    expect(param(burg(world, 1).link.url, 'sea')).toBe('0.5');
+    // the same grid with no feature ids keeps the nearest water
+    const plain = withWater({ [lake]: [PORT.x - 10, PORT.y], [sea]: [PORT.x, PORT.y - 50] });
+    expect(param(burg(plain, 1).link.url, 'sea')).toBe('1');
+  });
+
+  it('falls back to any water when no cell has the feature of the port', () => {
+    const water = at(PORT.col, PORT.row - 2);
+    const world = withWater({ [water]: [PORT.x, PORT.y - 20] }, true, { [water]: 7 });
+    expect(param(burg(world, 1).link.url, 'coast')).toBe('1');
+    expect(burg(world, 1).link.exact).toBe(false);
   });
 });
 

@@ -36,7 +36,7 @@ export interface LinkCells {
    * has the cells (their own data is used) or has no grid.
    */
   approximate?: boolean;
-  gridAt?(x: number, y: number, reach: number): GridSpot | undefined;
+  gridAt?(x: number, y: number, reach: number, feature?: number): GridSpot | undefined;
 }
 
 /** What the grid of the map says at a position (`LinkCells.gridAt`). */
@@ -66,6 +66,8 @@ export interface LinkBurg {
   /** Azgaar's population points. */
   population: number;
   port: boolean;
+  /** The feature id of the water a port trades on (`burg.port`, a number in Azgaar). */
+  portFeature?: number;
   citadel: boolean;
   walls: boolean;
   plaza: boolean;
@@ -140,14 +142,15 @@ function peopleOf(burg: LinkBurg, settings: WorldSettings): number {
 /** Whether a link can be made from the cells: their geometry, or the map's grid. */
 const hasGeometry = (cells: LinkCells): boolean => cells.hasGeometry || cells.approximate === true;
 
-/** Rings of grid cells searched for the water of a port (the 8 neighbours are ring 1). */
-const PORT_REACH = 3;
+/** Rings of grid cells searched for the water of a port (the 8 neighbours are ring 1); a safe cap. */
+const PORT_REACH = 8;
 
 /** The grid at the burg, for approximate links. */
 function spotOf(burg: LinkBurg, cells: LinkCells): GridSpot | undefined {
   if (!cells.approximate || burg.x === undefined || burg.y === undefined) return undefined;
-  // the grid is coarser than the cells of the map, so the water of a port may be some cells away
-  return cells.gridAt?.(burg.x, burg.y, burg.port ? PORT_REACH : 1);
+  // the grid is coarser than the cells of the map, so the water of a port may be some cells away;
+  // `burg.port` is the feature of that water, so the grid water of that feature comes first
+  return cells.gridAt?.(burg.x, burg.y, burg.port ? PORT_REACH : 1, burg.portFeature);
 }
 
 /** Water next to the burg: where it is, as `[from, to]` positions, or `null` when there is none. */
