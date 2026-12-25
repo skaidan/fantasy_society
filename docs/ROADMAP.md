@@ -174,6 +174,18 @@ the story.
 - [x] Export for virtual tabletops and note apps: a Foundry VTT journal (one entry for the settlement, one for each person, faction and notable place) and Obsidian notes with one note per person and links between them. Study the formats first; the Markdown export of phase 7 is the starting point. Done: `fantasy-lore generate --format obsidian|foundry --output DIR` (a vault of linked notes; a journal of entries with a macro that keeps the ids), studied in [EXPORT_TOOLS_STUDY.md](EXPORT_TOOLS_STUDY.md). Whole world done: `fantasy-lore world --format obsidian|foundry` (one vault or journal, with links between tied and nearby towns). Left for later: the downloads on the web page
 - [x] Bring a watabou map into the web page without saving and choosing the file: an optional userscript posts the JSON export from watabou's tab back to the page ([docs/WATABOU_BRIDGE_STUDY.md](WATABOU_BRIDGE_STUDY.md)); the city generator only, checked in Edge
 
+## Phase 15 — Depth and polish
+
+The open items above wait on the owner or on watabou, so this phase adds new work.
+
+- [x] A shareable link on the web page: the choice (bundled map, seed, name, population, lore version, language, players, coherent, watabou URL, world burg) in the address hash, a "Copy link" button, the last choice kept in the browser, and a print layout (`@media print` and a "Print" button) that pages the report with its map
+- [ ] Festivals and customs (content version 18): two to four yearly festivals per settlement (name, season, what happens, who leads it, a hook) and one to three local customs, chosen by type, climate, specialty, religion and factions
+- [ ] Districts in the Obsidian vault and the Foundry journal: a note per district with its places, people and factions, linked both ways
+- [ ] The Python tests split over several CI jobs, so a pull request waits minutes instead of a quarter of an hour
+- [ ] Ports of a `.map` with no grid water within three rings (15 of 159 in a real world): search further, so every port gets its sea side
+- [ ] Village maps through the bridge: study, gently, whether the Village Generator exports data the page could read, as the city generator does
+- [ ] Local legends tied to the notable places (a later content version): what happened there, what people say, what is true
+
 ## Waiting on the owner
 
 Things only the owner of the repository can do or decide:
