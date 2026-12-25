@@ -4,6 +4,7 @@ from typing import Any
 
 from .census_lore import census_report_section
 from .faction_lore import faction_report_sections
+from .festivals import festivals_report_section
 from .hooks import master_for
 from .i18n import Language, district_name, entry_text, translate, translate_adversity
 from .map_lore import map_report_section
@@ -321,6 +322,7 @@ def settlement_report(
     sections += faction_report_sections(s, language)
     for section in (
         ties_report_section(s, language, players=players),
+        festivals_report_section(s, language),
         census_report_section(s, language),
         _modifiers_section(v),
         _lore_section(v, players),

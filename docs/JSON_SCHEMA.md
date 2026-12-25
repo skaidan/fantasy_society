@@ -364,6 +364,35 @@ is a choice of the reader, not a fact about the map, so the same profile gives t
 whichever version is asked for. The text, Markdown and HTML reports show it as `Content: N`
 (`Contenido: N` in Spanish) in the header, next to the seed.
 
+### Festivals and customs (content version 18)
+
+From content version 18 the settlement has two more lists after `ties` (they are absent in versions 1 to
+17, and `customs` is never empty from 18):
+
+```json
+"festivals": [
+  {
+    "key": "lantern_night",
+    "name": {"en": "The Night of Lanterns", "es": "La Noche de los Faroles"},
+    "season": "autumn",
+    "text": {"en": "At dusk every household ...", "es": "Al caer la tarde ..."},
+    "leader": {"en": "The Faithful Lamp", "es": "La Lámpara Fiel"},
+    "leader_kind": "faction",
+    "leader_id": "faction-id",
+    "hook": {"en": "This year the lamp oil is short ...", "es": "Este año el aceite ..."},
+    "hook_secret": false
+  }
+],
+"customs": [{"key": "salt_greeting", "text": {"en": "Neighbours greet each other ...", "es": "Los vecinos ..."}}]
+```
+
+`season` is `spring`, `summer`, `autumn` or `winter`: the calendar of an Azgaar world is not part of the
+data the lore reads, so a festival never has a month. The festivals come in the order of the year.
+`leader`, `leader_kind` (`person` or `faction`) and `leader_id` (the id of a person or of a public
+faction) are present only when someone leads the festival, and `hook` and `hook_secret` only when the
+festival has a hook. A hook with `"hook_secret": true` reveals a secret: it is for the game master and
+`--players` leaves it (and `hook_secret`) out of the JSON, as it does the truths of the rumours.
+
 ### Plan links of the notable places
 
 When the city profile has `districts[].publicBuildings` (optional: `index`, `type` and `plan` of

@@ -6,7 +6,7 @@ import re
 from collections import Counter
 
 import pytest
-from support import generate, generate_uncached, profile_of
+from support import generate, generate_uncached, hide_festival_secrets, profile_of
 
 from fantasy_lore import EnclaveGenerator, SettlementType, tables
 from fantasy_lore import hooks as hooks_module
@@ -432,7 +432,7 @@ def test_the_hooks_move_no_other_field(monkeypatch):
         da, db = settlement_to_dict(a), settlement_to_dict(b)
         assert da["hooks"] and not db["hooks"]
         # the people are told what the rumours say (a ruling family has an heir): they may differ
-        for key in ("hooks", "lore", "society"):
+        for key in ("hooks", "lore", "society", "festivals", "customs"):
             da.pop(key)
             db.pop(key)
         assert da == db
@@ -523,6 +523,7 @@ def test_the_players_json_is_the_full_json_without_the_truths(stype):
     for person in full["society"]["people"]:
         del person["secret"]
     _hide_factions(full["society"])
+    hide_festival_secrets(full)
     assert players == full
     assert "truth" not in system.export_to_json(s, players=True)
     assert '"secret"' not in system.export_to_json(s, players=True)

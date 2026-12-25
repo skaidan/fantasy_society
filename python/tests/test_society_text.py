@@ -5,6 +5,7 @@ import re
 
 import pytest
 from support import generate as gen
+from support import hide_festival_secrets
 
 from fantasy_lore import SettlementType, society_names
 from fantasy_lore.cli import main
@@ -391,6 +392,7 @@ def test_the_json_players_copy_is_the_full_json_without_the_secrets():
     for hook in full["hooks"]:
         del hook["truth"]
     _hide_factions(full["society"])
+    hide_festival_secrets(full)
     assert players == full
     json.dumps(players)
 

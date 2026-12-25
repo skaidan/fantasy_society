@@ -1,0 +1,208 @@
+==========================================================================================
+                                   ENCLAVE: Warrinhorn
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Pueblo
+  Semilla:                   18007
+  Contenido:                 18
+  Ubicación:                 Montañas - Minería o pastoreo
+  Tamaño:                    Muy grande
+  Antigüedad:                Longeva
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Pesca - Recursos acuáticos
+  Afluencia de visitantes:   Baja - Rara vez recibe visitas
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Demografía:                Diversa - Orígenes muy variados
+  Densidad de población:     Densa
+  Liderazgo:                 Líder electo
+  Fuerzas del orden:         Milicia
+  Actitud:                   Amistosa - Acogedora
+  Delincuencia:              Alta - Delincuencia común
+  Riqueza:                   Próspera
+
+ADVERSIDADES
+------------------------------------------------------------------------------------------
+    - Peste - Brote de enfermedad (gravedad leve)
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (6):
+    - Alquimista
+    - Herrero
+    - Sastre
+    - Calderero
+    - Artesano del cuero
+    - Tejedor
+
+  Servicios (2):
+    - Curandero
+    - Molinero
+
+  Lugares de culto (2):
+    - Altar
+    - Santuario
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - El Martillo Rojo (Herrero)
+      El aire huele a hierro candente y a pelo quemado, porque los cascos de los caballos se recortan en la puerta.
+      Una deuda de una herradura ha pasado por una cadena de clientes a lo largo de los años, cada uno empeñado en pagar a la persona siguiente.
+    - El Cepillo Afilado (Sastre)
+      Un taburete descolorido espera junto al banco, y en el taller es costumbre que nadie se siente en él.
+      Lo primero que se hizo aquí fue una disculpa, en forma de pequeña caja tallada, para un vecino que nunca la abrió.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Zaldek Drerund, burgomaestre (hombre, 45 años): gobierna
+      rompe un largo silencio con la única pregunta que nadie esperaba; quiere encontrar un uso para la sala vacía que todos ignoran
+    - Jevran Drerund, jefe de la leva (hombre, 44 años): mantiene el orden
+      se niega a entrar con un arma en una casa que no ha pedido ayuda; quiere dar a un recluta novato el valor que nadie le dio a él
+    - Basko Juldorn, guardián del altar (hombre, 51 años): dirige el culto
+      pregunta al tiempo por el camino antes de cada viaje, en voz alta; quiere pasar una noche de vigilia sin oír más que el viento
+    - Ferrisa Falberg, herradora (mujer, 62 años): lleva un lugar
+      El Martillo Rojo
+      conoce la debilidad de cada cliente y es amable con ella, casi siempre; quiere aprender a decir que no a un mal trato sin sermón
+    - Olrik Skarmoor, sastre (hombre, 34 años): lleva un lugar
+      El Cepillo Afilado
+      guarda un taburete para el único cliente que siempre va de pie; quiere reunir el valor de llamar a una puerta cerrada desde hace años
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Drerund (corriente)
+        Zaldek Drerund, 45: cabeza de familia
+        Jevran Drerund, 44: esposo
+        Kamrisa Drerund, 13: hija
+    - Juldorn (corriente)
+        Basko Juldorn, 51: cabeza de familia
+        Rendisa Juldorn, 56: esposa
+        Maelis Juldorn, 69: madre
+        Corvela Juldorn, 25: hija
+    - Falberg (artesana)
+        Ferrisa Falberg, 62: cabeza de familia
+        Berit Falberg, 44: hija
+    - Skarmoor (artesana)
+        Olrik Skarmoor, 34: cabeza de familia
+        Rodvik Skarmoor, 36: esposo
+        Lindrava Skarmoor, 13: hija
+        Nessa Skarmoor, 13: hija
+        Lasara Skarmoor, 2: hija
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - El Granero Gris (liga de campesinos; influencia 5 de 5): dirige Zaldek Drerund
+      Miembros: Olrik Skarmoor
+      Objetivo: saber por qué se perdió la cosecha en un campo y no en el de al lado
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Rivalidad: El Granero Gris - Jevran Drerund
+    - Viejo rencor: Ferrisa Falberg - Zaldek Drerund
+    - Deuda: Olrik Skarmoor > Basko Juldorn
+
+FIESTAS Y COSTUMBRES
+------------------------------------------------------------------------------------------
+  Fiestas (2):
+    - El Día de las Cometas (otoño)
+      En un día de viento la colina sobre Warrinhorn se llena de cometas de todos los colores, cada una con un deseo escrito en la cola. Cuando amaina el viento se sueltan las más altas, y a quien encuentra una después se le considera obligado a intentar cumplir lo que dice.
+      Este año el viento es caprichoso y una ráfaga podría llevar una cometa al jardín amurallado del señor.
+    - El Encendido de la Gran Fragua (otoño)
+      Los herreros de Warrinhorn sacan la fragua más vieja, la limpian y la reavivan con un carbón del primer fuego del año. Golpean el yunque al compás de una rima, y a cada niño se le permite dar un martillazo a un clavo candente.
+
+  Costumbres (2):
+    - Las puertas del pueblo no se cierran de día, y junto a ellas se pone un poste con un cuenco de agua para los viajeros. Quien bebe de él se considera huésped hasta la puesta de sol siguiente.
+    - El primer pez de cada captura se devuelve al agua, con una palabra de gracias, y el segundo se regala a la casa necesitada más cercana. Lo que venga después es de la barca.
+
+MODIFICADORES
+------------------------------------------------------------------------------------------
+  densidad de población: -1
+  adversidades: +0
+  riqueza: -1
+  delincuencia: +0
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Pueblo: Warrinhorn
+
+UBICACIÓN: Montañas - Minería o pastoreo
+ANTIGÜEDAD: Longeva
+ESPECIALIDAD: Pesca - Recursos acuáticos
+
+Este pueblo, de tamaño muy grande, depende sobre todo de lo que dan las aguas y de la pesca.
+La comunidad es diversa y reúne orígenes muy variados. Las viviendas se levantan muy pegadas.
+La mayoría vive con holgura. Sus gentes son alegres y reciben bien a los huéspedes.
+
+El pueblo ha sufrido 1 adversidad: una peste originada por una epidemia de gravedad leve.
+
+COMUNIDAD:
+- Afluencia de visitantes: Baja - Rara vez recibe visitas
+- Liderazgo: Líder electo
+- Fuerzas del orden: Milicia
+- Delincuencia: Alta - Delincuencia común
+- Riqueza de la población: Próspera
+- Actitud de la comunidad: Amistosa - Acogedora
+
+ESTABLECIMIENTOS:
+Tiendas: alquimista, herrero, sastre, calderero, artesano del cuero, tejedor
+Servicios: curandero, molinero
+Lugares de culto: altar, santuario
+
+LUGARES DESTACADOS:
+Cualquier visitante oirá hablar de El Martillo Rojo, una herrería. El aire huele a hierro candente y a pelo quemado, porque los cascos de los caballos se recortan en la puerta. Una deuda de una herradura ha pasado por una cadena de clientes a lo largo de los años, cada uno empeñado en pagar a la persona siguiente.
+
+El Cepillo Afilado, una sastrería, merece una mención. Un taburete descolorido espera junto al banco, y en el taller es costumbre que nadie se siente en él. Lo primero que se hizo aquí fue una disculpa, en forma de pequeña caja tallada, para un vecino que nunca la abrió.
+
+GENTE:
+Entre quienes cuentan aquí está Zaldek Drerund, de 45 años, que es el burgomaestre de Warrinhorn. Tiene la intención de encontrar un uso para la sala vacía que todos ignoran. Quien lo conoce nota que rompe un largo silencio con la única pregunta que nadie esperaba. Comparte techo con su esposo y una hija de 13 años: la familia Drerund, gente corriente.
+
+Conviene preguntar por Jevran Drerund, un hombre de unos cuarenta y cinco, que vela por el orden de Warrinhorn como jefe de la leva. Es el esposo de Zaldek Drerund, cabeza de la familia Drerund. Nadie duda de que se niega a entrar con un arma en una casa que no ha pedido ayuda. Tarde o temprano pretende dar a un recluta novato el valor que nadie le dio a él.
+
+A los 51 años, Basko Juldorn se ocupa del culto de Warrinhorn como guardián del altar. Es de los Juldorn, gente corriente. Vive con su esposa, su madre y una hija de 25 años. Quiere pasar una noche de vigilia sin oír más que el viento. Es, sobre todo, alguien que pregunta al tiempo por el camino antes de cada viaje, en voz alta.
+
+Ferrisa Falberg tiene 62 años y responde de El Martillo Rojo como herradora. Es difícil no darse cuenta de que conoce la debilidad de cada cliente y es amable con ella, casi siempre. Busca la manera de aprender a decir que no a un mal trato sin sermón. Es de la familia Falberg, gente de oficio, y comparte casa con una hija de 44 años.
+
+Olrik Skarmoor, con 34 años, lleva El Cepillo Afilado como sastre. De él se dice que guarda un taburete para el único cliente que siempre va de pie. Vive con su esposo y tres hijas, dentro de la familia Skarmoor, gente de oficio. Daría lo que fuera por reunir el valor de llamar a una puerta cerrada desde hace años.
+
+FACCIONES:
+Al frente de El Granero Gris, una liga de campesinos, está Zaldek Drerund, burgomaestre. Los demás se pliegan a su voluntad o buscan cómo rodear su poder. No oculta que quiere saber por qué se perdió la cosecha en un campo y no en el de al lado. Entre los suyos está Olrik Skarmoor. El Granero Gris dice que la fiesta es suya, y Jevran Drerund lleva diez años organizándola.
+
+Hay lazos entre vecinos que todo el mundo conoce. Ferrisa Falberg y Zaldek Drerund discutieron dónde enterrar a un abuelo común, y la tumba no recibe visitas de ninguna de las dos ramas. Olrik Skarmoor debe a Basko Juldorn un día de trabajo por cada día que Basko Juldorn cubrió un puesto durante una enfermedad.
+
+FIESTAS Y COSTUMBRES:
+El Día de las Cometas (otoño): En un día de viento la colina sobre Warrinhorn se llena de cometas de todos los colores, cada una con un deseo escrito en la cola. Cuando amaina el viento se sueltan las más altas, y a quien encuentra una después se le considera obligado a intentar cumplir lo que dice. Este año el viento es caprichoso y una ráfaga podría llevar una cometa al jardín amurallado del señor.
+
+El Encendido de la Gran Fragua (otoño): Los herreros de Warrinhorn sacan la fragua más vieja, la limpian y la reavivan con un carbón del primer fuego del año. Golpean el yunque al compás de una rima, y a cada niño se le permite dar un martillazo a un clavo candente.
+
+Costumbres:
+- Las puertas del pueblo no se cierran de día, y junto a ellas se pone un poste con un cuenco de agua para los viajeros. Quien bebe de él se considera huésped hasta la puesta de sol siguiente.
+- El primer pez de cada captura se devuelve al agua, con una palabra de gracias, y el segundo se regala a la casa necesitada más cercana. Lo que venga después es de la barca.
+
+RUMORES:
+1. Dicen que el aprendiz del mago ha sido visto llorando en la escalera, y que la semana pasada llegó una carta con sello negro.
+2. Un panadero dice que cada hogaza que sube en una noche de niebla sale con una melodía marcada en la corteza, y las notas son siempre las mismas.
+3. Ferrisa Falberg y Zaldek Drerund se sientan en los extremos opuestos de todos los bancos, y el asiento del medio nunca se ocupa.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+1. La carta anuncia la muerte del mentor del aprendiz en una escuela lejana, y el aprendiz está desolado. El mago es hosco y no sabe cómo consolarlo. Una palabra amable de un forastero podría significar mucho. El aprendiz tiene un talento notable.
+2. El dibujo es un código de campana que un campanero sordo grabó en la piedra del horno hace años, y deletrea un nombre. Lo despidieron injustamente y quiere que alguien lea el nombre en voz alta, en público. El nombre es de quien se benefició del despido y aún conserva su cargo.
+3. Es un ritual más antiguo que la causa de la disputa. Ferrisa Falberg y Zaldek Drerund discutieron dónde enterrar a un abuelo común, y la tumba no recibe visitas de ninguna de las dos ramas. Cada bando tiene una historia sobre el asiento, y la historia es falsa en los dos. Quien se siente en el medio será observado por todos, y aprenderá bastante.
+
+SECRETOS:
+- Zaldek Drerund (burgomaestre): Miente tan bien que no recuerda cuál es la verdad, y a menudo se lo pregunta a un amigo.
+- Jevran Drerund (jefe de la leva): Tiene una deuda con un jugador que quiere un pequeño favor a cambio.
+- Basko Juldorn (guardián del altar): Guarda una versión antigua y prohibida del rito y la celebra a solas.
+- Ferrisa Falberg (herradora): Colecciona monedas antiguas de un reino desaparecido y dice que no valen nada, para que nadie ofrezca comprarlas.
+- Olrik Skarmoor (sastre): Tiene un trato con la guardia: una comida gratis a cambio de hacer la vista gorda.
+
+FACCIONES EN ACCIÓN:
+- El Granero Gris: actúa reuniéndose junto al fuego para oír a los mayores recordar otros años. Influencia 5 de 5.
+
+RELACIONES SECRETAS:
+- Deuda: Zaldek Drerund respondió por Basko Juldorn cuando llegó sin nada, y se lo recuerda de vez en cuando.
+
+==========================================================================================

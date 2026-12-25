@@ -15,6 +15,7 @@ import hashlib
 from .content import since, visible
 from .dice import derived_rng
 from .faction_lore import master_blocks
+from .festivals import HOOKS_NOTE, festivals_master
 from .hook_diplomacy import DIPLOMACY
 from .hook_general import GENERAL
 from .hook_notable import NOTABLE
@@ -235,21 +236,30 @@ SECRETS_NOTE = {
 
 
 def master_section(
-    hooks: list[Hook], language: Language, secrets: str = "", world_notes: str = ""
+    hooks: list[Hook],
+    language: Language,
+    secrets: str = "",
+    world_notes: str = "",
+    festival_hooks: str = "",
 ) -> str:
     """The truths for the game master, numbered like the rumours, then ``secrets`` (the
-    people's, already under their own subheading) and ``world_notes`` (what the world's author
-    wrote, with its own heading); empty without any."""
-    if not hooks and not secrets and not world_notes:
+    people's, already under their own subheading), ``festival_hooks`` (what may go wrong at the
+    festivals, from content version 18) and ``world_notes`` (what the world's author wrote, with
+    its own heading); empty without any."""
+    if not hooks and not secrets and not world_notes and not festival_hooks:
         return ""
     notes = [MASTER_NOTE[language]] if hooks else []
     if secrets:
         notes.append(SECRETS_NOTE[language])
+    if festival_hooks:
+        notes.append(HOOKS_NOTE[language])
     if world_notes:
         notes.append(NOTES_NOTE[language])
     body = [_numbered([h.truth.get(language) for h in hooks])] if hooks else []
     if secrets:
         body.append(secrets)
+    if festival_hooks:
+        body.append(festival_hooks)
     if world_notes:
         body.append(world_notes)
     return f"{MASTER_HEADING[language]} ({'; '.join(notes)}):\n" + "\n\n".join(body)
@@ -271,7 +281,9 @@ def master_for(settlement: Settlement, language: Language) -> str:
         blocks = master_blocks(settlement, language)
         secrets = f"{secrets}\n\n{blocks}" if blocks else secrets
     notes = world_notes_block(settlement, language)
-    return master_section(settlement.hooks, language, secrets, notes)
+    return master_section(
+        settlement.hooks, language, secrets, notes, festivals_master(settlement, language)
+    )
 
 
 def lore_text(settlement: Settlement, language: Language, *, players: bool = False) -> str:

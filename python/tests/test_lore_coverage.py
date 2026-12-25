@@ -324,6 +324,14 @@ def _check(s: Settlement, field: str, value: Any, text: str, lang: Language) -> 
     if field == "map":
         paragraph = map_paragraph(s, lang)
         return [] if value is None or paragraph in text else [paragraph]
+    if field == "festivals":
+        lost = [f.name.get(lang) for f in value if not _has(text, f.name.get(lang))]
+        lost += [f.text.get(lang) for f in value if not _has(text, f.text.get(lang))]
+        return lost + [
+            f.hook.get(lang) for f in value if f.hook and not _has(text, f.hook.get(lang))
+        ]
+    if field == "customs":
+        return [c.text.get(lang) for c in value if not _has(text, c.text.get(lang))]
     if field == "society":
         return _society_missing(s, text, lang)
     if isinstance(value, Entry):

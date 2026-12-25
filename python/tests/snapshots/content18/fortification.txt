@@ -1,0 +1,228 @@
+==========================================================================================
+                                  SETTLEMENT: Perrinfast
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                FORTIFICATION
+  Seed:                18011
+  Content:             18
+  Location:            Desert Stronghold
+  Size:                Small
+  Age:                 Established
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Strategic garrison
+  Visitor Flow:        Low - Limited visitors
+  Condition:           Good
+  Fortification Type:  Fortress
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Population:          Military - Disciplined
+  Leadership:          Elder/Leader
+  Attitude:            Neutral
+  Crime Rate:          Moderate - Some petty crime
+  Wealth:              Poor - Basic supplies only
+
+MILITARY INFORMATION
+------------------------------------------------------------------------------------------
+  Garrison Size:       Large
+  Soldiers:            276
+  Purpose:             Trade Control
+  Morale:              Good
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (1):
+    - Blacksmith
+
+  Services (5):
+    - Tavern
+    - Armorer
+    - Healer
+    - Quartermaster
+    - Blacksmith
+
+  Worship Places (2):
+    - Chapel
+    - Shrine
+
+  Military Features (7):
+    - Barracks
+    - Armory
+    - Training Grounds
+    - Watchtowers
+    - Walls
+    - Gates
+    - Stables
+
+  Support Features (4):
+    - Supply Store
+    - Chapel
+    - Kitchen
+    - Command Center
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Hungry Goat (Tavern)
+      Wind, hail and thunder are all announced by the shutters, each with its own rattle.
+      A message was left in a bottle on the bar by someone who never came back to drink it, and the house still keeps the bottle sealed.
+    - The Red Flame (Armorer)
+      A fine layer of iron dust coats everything, and every visitor leaves with a faint rust-coloured outline of their hand on the doorpost.
+      Two people at odds in the kitchen brought their knives to be sharpened on the same morning and have not spoken since; both knives are now too sharp to use.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Imbar Dellrake, old campaigner (man, 52 years): rules
+      eats the crust first, the middle last, and the best part never; wants to say what he truly thinks to somebody who will not like it
+    - Jorund Penmond, garrison officer (man, 33 years): officer under the command
+      sleeps in the workshop on the busiest nights and denies it; wants to retire with a pension and a roof of his own
+    - Ingvar Rendmar, lay reader (man, 72 years): leads worship
+      sets one more place at table than there are people, and nobody asks; wants to help a doubter find peace, not certainty
+    - Varisa Collivar, wine seller (woman, 60 years): runs a place
+      The Hungry Goat
+      gives credit to anyone who asks and then forgets who it was; wants to find the buyer for a very odd thing that has sat on the shelf for years
+    - Nirdan Jultor, armorer (man, 54 years): runs a place
+      The Red Flame
+      names the stalls on either side "the Rival" and "the Other Rival"; wants to find a dream that is worth remembering
+    - Yvanne Bramvik, physician (woman, 52 years): informal leader
+      presses an ear to a chest with such seriousness that the patient holds her breath; wants to find out which herb is really in the old remedy that works
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Dellrake (common)
+        Imbar Dellrake, 52: head of the family
+        Belaro Dellrake, 22: son
+        Gorella Dellrake, 4: granddaughter
+    - Penmond (craft)
+        Jorund Penmond, 33: head of the family
+        Sirika Penmond, 29: wife
+    - Rendmar (common)
+        Ingvar Rendmar, 72: head of the family
+        Felisenne Rendmar, 78: wife
+    - Collivar (common)
+        Varisa Collivar, 60: head of the family
+        Navrel Collivar, 22: son
+    - Jultor (craft)
+        Nirdan Jultor, 54: head of the family
+        is saving to bring someone here and lives alone until then
+    - Bramvik (craft)
+        Yvanne Bramvik, 52: head of the family
+        Zinna Bramvik, 82: mother
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Kindly Stewards (religious charity; influence 2 of 5): led by Yvanne Bramvik
+      Members: Ingvar Rendmar
+      Aim: agree with the other brotherhoods on who helps whom
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Old grudge: Ingvar Rendmar - Varisa Collivar
+    - Loyalty: Ingvar Rendmar > Nirdan Jultor
+    - Loyalty: Yvanne Bramvik > Nirdan Jultor
+
+FESTIVALS AND CUSTOMS
+------------------------------------------------------------------------------------------
+  Festivals (2):
+    - The Tapping of the First Barrel (spring)
+      The brewers of Perrinfast roll the first barrel of the new brew into the square on a decorated cart, and the oldest of them taps it with a wooden mallet. Every cup is filled once without charge, and the foam is judged by the crowd.
+    - The Feast of Aunt Bramble (winter)
+      The faithful of Perrinfast gather in the great hall of the temple for a long procession of banners and incense in honour of Aunt Bramble. The temple's keepers give out blessed bread, and the sick are brought to the door to be touched with sacred oil.
+      Ingvar Rendmar (lay reader) takes charge of it every year.
+
+  Customs (2):
+    - When two households quarrel, each carries a stone to the foot of the old wall. The pile is left until the dispute is over, and whoever first takes a stone away has settled the matter in the other's favour.
+    - The givers of a gift are never named by The Kindly Stewards, and a person who boasts of having given is quietly left off the list of those asked. Gifts are left in a basket with the lid closed.
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Fortification: Perrinfast - Well-founded humble stronghold
+
+LOCATION: Desert Stronghold
+
+This well-founded fortress oversees and tightly regulates regional commerce. Its sizable garrison of 276 soldiers maintains order and security under the command of an elder or leader. Life inside is that of a disciplined military community. At heart, it is a strategic garrison.
+
+STRUCTURAL STATUS:
+The fortification is kept in good order and easy to defend. Currently, spirits are firm among the stationed forces.
+
+TACTICAL POSITION:
+It maintains neutral relations with the surrounding settlements. Few visitors come, and they are strictly controlled.
+
+ORDER & RESOURCES:
+A little petty crime occurs among the troops. Provisions are basic and there is little left over.
+
+MILITARY INFRASTRUCTURE:
+Key facilities include the barracks, the armory, the training grounds, the watchtowers, the walls, the gates and the stables for defensive operations, supplemented by the supply store, the kitchen and the command center for garrison support.
+
+SERVICES & AMENITIES:
+The garrison relies on its tavern, armorer, healer, quartermaster and blacksmith for essential needs. For spiritual comfort there is a chapel and a shrine.
+
+NOTABLE PLACES:
+The Hungry Goat is a tavern, and worth a visit. Wind, hail and thunder are all announced by the shutters, each with its own rattle. A message was left in a bottle on the bar by someone who never came back to drink it, and the house still keeps the bottle sealed.
+
+Here is The Red Flame, an armorer's forge. A fine layer of iron dust coats everything, and every visitor leaves with a faint rust-coloured outline of their hand on the doorpost. Two people at odds in the kitchen brought their knives to be sharpened on the same morning and have not spoken since; both knives are now too sharp to use.
+
+PEOPLE:
+It is worth asking after Imbar Dellrake, a man in his early fifties, who is the old campaigner of Perrinfast. The Dellrake family, common folk, is his own, and he has a 22-year-old son and a granddaughter under his roof. He lives in hope of being able to say what he truly thinks to somebody who will not like it. Everyone who deals with him learns that he eats the crust first, the middle last, and the best part never.
+
+Jorund Penmond, 33, serves as a garrison officer and answers to those who command Perrinfast. It is said of him that he sleeps in the workshop on the busiest nights and denies it. He comes of the Penmond family, craftsfolk, and shares his table with his wife. He means to retire with a pension and a roof of his own.
+
+Ingvar Rendmar has seen 72 winters, and guides the worship of Perrinfast as a lay reader. He keeps his home with his wife. The Rendmar family are common folk. People say that he sets one more place at table than there are people, and nobody asks. More than anything, he wants to help a doubter find peace, not certainty.
+
+Varisa Collivar is a woman in her early sixties, and keeps The Hungry Goat as a wine seller. She is looking for a way to find the buyer for a very odd thing that has sat on the shelf for years. She is, above all, someone who gives credit to anyone who asks and then forgets who it was. Her people, the Collivar family, are common folk. At home she has a 22-year-old son.
+
+Nirdan Jultor, a man in his mid-fifties, looks after The Red Flame as an armorer. He longs to find a dream that is worth remembering. He comes of the Jultor family, craftsfolk. He is saving to bring someone here and lives alone until then. He is someone who names the stalls on either side "the Rival" and "the Other Rival".
+
+Yvanne Bramvik holds no rank in Perrinfast, but as a physician is heeded all the same. She is a woman in her early fifties. She belongs to the Bramvik family, craftsfolk, and keeps a household with her mother. She dreams of the day she can find out which herb is really in the old remedy that works. Nobody doubts that she presses an ear to a chest with such seriousness that the patient holds her breath.
+
+FACTIONS:
+Yvanne Bramvik, a physician, speaks for The Kindly Stewards, a religious charity. In the open, it is trying to agree with the other brotherhoods on who helps whom. It is small, but it is not ignored. Its members include Ingvar Rendmar.
+
+Some ties between neighbours are common knowledge. Varisa Collivar sold something that had belonged to the one who taught Ingvar Rendmar, and he has kept count of the years. Nirdan Jultor spoke at the burial of Ingvar Rendmar's father, and Ingvar Rendmar remembers every word. Yvanne Bramvik was once Nirdan Jultor's apprentice and still stands when Nirdan Jultor enters a room.
+
+FESTIVALS AND CUSTOMS:
+The Tapping of the First Barrel (spring): The brewers of Perrinfast roll the first barrel of the new brew into the square on a decorated cart, and the oldest of them taps it with a wooden mallet. Every cup is filled once without charge, and the foam is judged by the crowd.
+
+The Feast of Aunt Bramble (winter): The faithful of Perrinfast gather in the great hall of the temple for a long procession of banners and incense in honour of Aunt Bramble. The temple's keepers give out blessed bread, and the sick are brought to the door to be touched with sacred oil. Ingvar Rendmar (lay reader) takes charge of it every year.
+
+Customs:
+- When two households quarrel, each carries a stone to the foot of the old wall. The pile is left until the dispute is over, and whoever first takes a stone away has settled the matter in the other's favour.
+- The givers of a gift are never named by The Kindly Stewards, and a person who boasts of having given is quietly left off the list of those asked. Gifts are left in a basket with the lid closed.
+
+OVERVIEW:
+This fortress represents an important military installation, maintaining manageable circumstances.
+
+RUMOURS:
+1. A girl sings in a corner of The Hungry Goat each evening, and the verses change to mention whoever has just walked in.
+2. A whistle three notes long is heard before every theft, and the thieves seem to hear it as a warning.
+3. When a quarrel breaks out in the street, people send for Yvanne Bramvik before they send for anyone with a title.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year):
+1. The singer is a pickpocket's lookout, and the verses are signals telling the partners who is carrying a full purse. The partners work the crowd while the room is listening. The singer is young and likes the singing more than the thieving. Catch the partners, or help the singer leave.
+2. A retired thief now repents and whistles to warn the victims of the burglars he trained, who do not know he does it. The apprentices are growing bolder and will soon work out who betrays them. He needs protection and a place to go.
+3. Yvanne Bramvik holds no office and has never wanted one, but she wants to find out which herb is really in the old remedy that works, and the goodwill of the street is the lever. Those who fall out with Yvanne Bramvik find doors closed without anybody saying why.
+
+SECRETS:
+- Imbar Dellrake (old campaigner): Gives a share of every fish, loaf or bolt of cloth to the first person who asks.
+- Jorund Penmond (garrison officer): Kept a sword that should have been surrendered and keeps it, oiled, under the floor.
+- Ingvar Rendmar (lay reader): Shields a quarrelsome person from the consequences of a quarrel, and is mocked for it.
+- Varisa Collivar (wine seller): Owes her first stock to a theft that nobody has ever linked to her.
+- Nirdan Jultor (armorer): Keeps the love letters of a famous person, bought from a servant, and reads them aloud when alone.
+- Yvanne Bramvik (physician): Has a rare condition that means she feels none of the pain of others, and fakes it.
+
+FACTIONS AT WORK:
+- The Marked Cards (hidden: a gambling ring), led by Varisa Collivar. It wants to find a backer rich enough to cover the biggest wager of the year. It works by dropping a hint about a loser's debt in the right ear. Influence 3 of 5.
+- The Kindly Stewards: works by ringing a small bell at the hour the soup is served. Influence 2 of 5.
+
+SECRET RELATIONS:
+- Old grudge: The Kindly Stewards and The Marked Cards split over the name of the festival and have celebrated it on different days since.
+- Alliance: Yvanne Bramvik knows every member of The Marked Cards by name and greets each one in the street.
+- Shared secret: Imbar Dellrake and Jorund Penmond saw a ghost one night, or agreed that they had.
+
+FESTIVAL HOOKS:
+- The Tapping of the First Barrel: This year the barrel is not what the label says, and someone has swapped it for a cheaper one.
+
+==========================================================================================

@@ -3,6 +3,25 @@
 ## Unreleased
 
 - Added: `fantasy_lore.web.start_world_export`, `step_world_export` and `cancel_world_export`, which make the vault or the journal of the loaded world (or of one `state`) a few steps at a time and return each step's files as JSON `{path: text}`, equal to what `fantasy-lore world --format obsidian|foundry` writes; `world_export.world_steps` is that command's run as an iterator of `Step(phase, number, total)` that sends the files of each step to a function, and `export_world` takes all its steps and writes them to disk, with the same output as before (#95).
+- Added: content version 18, the latest and the new default. Festivals and customs, a new section of
+  the lore ("Festivals and customs" / "Fiestas y costumbres"): from version 18 every settlement keeps
+  2 to 4 yearly festivals (2 for a hamlet-sized village and for a fort, 3 or 4 for a city, 4 for a
+  capital), each with a name, a season, what happens, who leads it (a person, a public faction or the
+  ruler, by name, when one fits) and sometimes a hook that may go wrong this year, and 1 to 3 local
+  customs. `festival_kinds` reads the catalogue, one kind a line (`festival_kinds_a` to `_d`: 97
+  festival kinds; `custom_kinds_a` to `_c`: 149 customs; 49 patrons), each with its seasons and the
+  conditions that fit it (terrain and climate, what the place lives from, type, faith, government, a
+  public faction of a kind, a person with a role, a notable place of a family); `festivals` reads the
+  settlement (`environment`), chooses on a random stream of its own (`derived_rng(seed, "festivals")`,
+  after the society and the rumours are final, so no older draw moves) and writes the section of the
+  lore, the report section (`festivals_report_section`, so Markdown, HTML, Obsidian and Foundry have
+  it) and the game master's hooks. `Settlement.festivals` and `customs` (`models.Festival`,
+  `Custom`) are in the JSON from version 18 only. A hook that reveals a secret is only in the game
+  master's part ("FESTIVAL HOOKS") and in no players' copy. The Spanish texts carry the marks of
+  `faction_agreement` (slot `f`, the faction; `n`, the festival) and read the gender and number of
+  the Spanish name. The calendar of an Azgaar world is not part of what the lore reads, so a
+  festival has a season, not a month. `content=1` to `content=17` give byte for byte what they gave
+  before.
 - Added: content version 17, the latest and the new default. Rumours of their own kind for the 36
   kinds of faction of content version 10: `hook_society_new` (`hook_society_new_a` to `_e`, 186
   rumours for a public faction and 58 for a hidden one, in the format of `hook_society_fac_4`) is

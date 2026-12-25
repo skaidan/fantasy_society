@@ -1,0 +1,208 @@
+==========================================================================================
+                                  SETTLEMENT: Warrinhorn
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                VILLAGE
+  Seed:                18007
+  Content:             18
+  Location:            Mountains - Mining or herding
+  Size:                Very Large
+  Age:                 Long-lived
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Fishing - Aquatic resources
+  Visitor Flow:        Low - Rarely visited
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Diverse - Many different backgrounds
+  Population:          Dense
+  Leadership:          Elected leader
+  Law Enforcement:     Militia
+  Attitude:            Friendly - Welcoming
+  Crime Rate:          High - Common crime
+  Wealth:              Prosperous
+
+ADVERSITIES
+------------------------------------------------------------------------------------------
+    - Plague - Disease outbreak (Minor)
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (6):
+    - Alchemist
+    - Blacksmith
+    - Tailor
+    - Tinker
+    - Leatherworker
+    - Weaver
+
+  Services (2):
+    - Healer
+    - Miller
+
+  Worship Places (2):
+    - Altar
+    - Shrine
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Red Hammer (Blacksmith)
+      The air smells of hot iron and burnt hair, because horse hooves are trimmed at the door.
+      A debt of one horseshoe has been passed down the years by a line of customers, each insisting on paying the next.
+    - The Sharp Plane (Tailor)
+      A faded stool stands by the bench, and in the shop it is a tradition that nobody sits on it.
+      The first thing ever made here was an apology, in the form of a small carved box, to a neighbour who never opened it.
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Zaldek Drerund, burgomaster (man, 45 years): rules
+      breaks a long silence with the one question nobody expected; wants to find a use for the empty hall that everybody ignores
+    - Jevran Drerund, muster master (man, 44 years): keeps order
+      refuses to carry a weapon into any home that has not asked for help; wants to give a green recruit the courage that nobody gave him
+    - Basko Juldorn, keeper of the altar (man, 51 years): leads worship
+      asks the way of the weather before every trip, aloud; wants to spend a night in vigil with nothing to hear but the wind
+    - Ferrisa Falberg, farrier (woman, 62 years): runs a place
+      The Red Hammer
+      knows the weakness of every customer and is kind about it, mostly; wants to learn to say no to a bad deal without a speech
+    - Olrik Skarmoor, tailor (man, 34 years): runs a place
+      The Sharp Plane
+      keeps a stool for the one customer who is always on his feet; wants to find the courage to knock on a door that has been closed for years
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Drerund (common)
+        Zaldek Drerund, 45: head of the family
+        Jevran Drerund, 44: husband
+        Kamrisa Drerund, 13: daughter
+    - Juldorn (common)
+        Basko Juldorn, 51: head of the family
+        Rendisa Juldorn, 56: wife
+        Maelis Juldorn, 69: mother
+        Corvela Juldorn, 25: daughter
+    - Falberg (craft)
+        Ferrisa Falberg, 62: head of the family
+        Berit Falberg, 44: daughter
+    - Skarmoor (craft)
+        Olrik Skarmoor, 34: head of the family
+        Rodvik Skarmoor, 36: husband
+        Lindrava Skarmoor, 13: daughter
+        Nessa Skarmoor, 13: daughter
+        Lasara Skarmoor, 2: daughter
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Grey Barn (league of farmers; influence 5 of 5): led by Zaldek Drerund
+      Members: Olrik Skarmoor
+      Aim: learn why the crop failed in one field and not in the next
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Rivalry: The Grey Barn - Jevran Drerund
+    - Old grudge: Ferrisa Falberg - Zaldek Drerund
+    - Debt: Olrik Skarmoor > Basko Juldorn
+
+FESTIVALS AND CUSTOMS
+------------------------------------------------------------------------------------------
+  Festivals (2):
+    - The Day of Kites (autumn)
+      On a windy day the hill above Warrinhorn fills with kites of every colour, each carrying a written wish on its tail. When the wind drops the highest kites are let go, and whoever finds one afterwards is bound to try to grant what it says.
+      This year the wind is fickle and a gust could carry a kite into the lord's walled garden.
+    - The Lighting of the Great Forge (autumn)
+      The smiths of Warrinhorn bring out the oldest forge, wash it and relight it from a coal carried from the first fire of the year. They strike the anvil to the beat of a rhyme, and every child is allowed one stroke on a hot nail.
+
+  Customs (2):
+    - The village gates are never closed during the day, and a post is set beside them with a bowl of water for travellers. Anyone who drinks from it is considered a guest until the next sunset.
+    - The first fish of any catch is thrown back, with a word of thanks, and the second is given to the nearest household in need. Whatever comes next belongs to the boat.
+
+MODIFIERS
+------------------------------------------------------------------------------------------
+  density: -1
+  adversity: +0
+  wealth: -1
+  crime: +0
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+Village: Warrinhorn
+
+LOCATION: Mountains - Mining or herding
+AGE: Long-lived
+SPECIALTY: Fishing - Aquatic resources
+
+This very large village depends chiefly on the catch from its waters.
+The community is diverse and brings together many different backgrounds. Homes are built close together.
+Most people live comfortably. The villagers are cheerful and glad to receive guests.
+
+The village has suffered 1 adversity: a minor plague once disease broke out.
+
+COMMUNITY:
+- Visitor Flow: Low - Rarely visited
+- Leadership: Elected leader
+- Law Enforcement: Militia
+- Crime Rate: High - Common crime
+- Population Wealth: Prosperous
+- Community Attitude: Friendly - Welcoming
+
+ESTABLISHMENTS:
+Shops: Alchemist, Blacksmith, Tailor, Tinker, Leatherworker, Weaver
+Services: Healer, Miller
+Worship: Altar, Shrine
+
+NOTABLE PLACES:
+Visitors will hear of The Red Hammer, a smithy. The air smells of hot iron and burnt hair, because horse hooves are trimmed at the door. A debt of one horseshoe has been passed down the years by a line of customers, each insisting on paying the next.
+
+The Sharp Plane, a tailor's shop, deserves a mention. A faded stool stands by the bench, and in the shop it is a tradition that nobody sits on it. The first thing ever made here was an apology, in the form of a small carved box, to a neighbour who never opened it.
+
+PEOPLE:
+Among those who matter here is Zaldek Drerund, 45, who is the burgomaster of Warrinhorn. He means to find a use for the empty hall that everybody ignores. Those who meet him notice that he breaks a long silence with the one question nobody expected. He shares a roof with his husband and a 13-year-old daughter: the Drerund family, common folk.
+
+It is worth asking after Jevran Drerund, a man in his mid-forties, who watches over the order of Warrinhorn as a muster master. He is the husband of Zaldek Drerund, who heads the Drerund family. Nobody doubts that he refuses to carry a weapon into any home that has not asked for help. Sooner or later, he intends to give a green recruit the courage that nobody gave him.
+
+At 51, Basko Juldorn looks after the worship of Warrinhorn as a keeper of the altar. He is one of the Juldorn family, common folk. He lives with his wife, his mother and a 25-year-old daughter. He wants to spend a night in vigil with nothing to hear but the wind. He is, above all, someone who asks the way of the weather before every trip, aloud.
+
+Ferrisa Falberg answers for The Red Hammer as a farrier, and is 62 years old. It is hard to miss that she knows the weakness of every customer and is kind about it, mostly. She is looking for a way to learn to say no to a bad deal without a speech. She comes from the Falberg family, craftsfolk, and shares a home with a 44-year-old daughter.
+
+Olrik Skarmoor, aged 34, runs The Sharp Plane as a tailor. It is said of him that he keeps a stool for the one customer who is always on his feet. He lives with his husband and three daughters, as part of the Skarmoor family, craftsfolk. He would give a great deal to find the courage to knock on a door that has been closed for years.
+
+FACTIONS:
+The Grey Barn, a league of farmers, is headed by Zaldek Drerund, a burgomaster. Others here bend to it, or look for ways around its power. It makes no secret of wanting to learn why the crop failed in one field and not in the next. Olrik Skarmoor is one of its people. The Grey Barn says the festival is its own, and Jevran Drerund has been running it for ten years.
+
+Some ties between neighbours are common knowledge. Ferrisa Falberg and Zaldek Drerund quarrelled over where to bury a shared grandparent, and the grave gets no visit from either branch. Olrik Skarmoor owes Basko Juldorn a day's work for every day that Basko Juldorn covered a post during an illness.
+
+FESTIVALS AND CUSTOMS:
+The Day of Kites (autumn): On a windy day the hill above Warrinhorn fills with kites of every colour, each carrying a written wish on its tail. When the wind drops the highest kites are let go, and whoever finds one afterwards is bound to try to grant what it says. This year the wind is fickle and a gust could carry a kite into the lord's walled garden.
+
+The Lighting of the Great Forge (autumn): The smiths of Warrinhorn bring out the oldest forge, wash it and relight it from a coal carried from the first fire of the year. They strike the anvil to the beat of a rhyme, and every child is allowed one stroke on a hot nail.
+
+Customs:
+- The village gates are never closed during the day, and a post is set beside them with a bowl of water for travellers. Anyone who drinks from it is considered a guest until the next sunset.
+- The first fish of any catch is thrown back, with a word of thanks, and the second is given to the nearest household in need. Whatever comes next belongs to the boat.
+
+RUMOURS:
+1. They say the mage's apprentice has been seen weeping on the stairs, and that a letter bearing a black seal arrived last week.
+2. A baker says that every loaf that rises on a night of fog comes out with a tune pressed into the crust, and the notes are the same each time.
+3. Ferrisa Falberg and Zaldek Drerund sit at opposite ends of every bench, and the middle seat is never taken.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The letter announces the death of the apprentice's mentor in a distant school, and the apprentice is bereft. The mage is gruff and does not know how to comfort him. A kind word from a stranger could mean a lot. The apprentice has a remarkable talent.
+2. The pattern is a bell code that a deaf bellringer set into the baker's oven stone years ago, and it spells a name. The ringer was dismissed unjustly and wants someone to read the name aloud in public. The name belongs to a person who profited from the dismissal and is still in office.
+3. It is a ritual older than the quarrel's cause. Ferrisa Falberg and Zaldek Drerund quarrelled over where to bury a shared grandparent, and the grave gets no visit from either branch. Each side has a story about the seat, and the story is wrong on both sides. Whoever sits in the middle will be looked at by everybody, and learn a good deal.
+
+SECRETS:
+- Zaldek Drerund (burgomaster): Can tell lies so well that he does not remember which is the truth, and often asks a friend.
+- Jevran Drerund (muster master): Has a debt to a gambler who wants a small favour in return.
+- Basko Juldorn (keeper of the altar): Keeps an old, forbidden version of the rite and performs it when alone.
+- Ferrisa Falberg (farrier): Collects old coins of a vanished realm and says they are worthless, so nobody will offer to buy them.
+- Olrik Skarmoor (tailor): Has an agreement with the local guards: a free meal for a blind eye.
+
+FACTIONS AT WORK:
+- The Grey Barn: works by meeting by the fire to hear the oldest recall former years. Influence 5 of 5.
+
+SECRET RELATIONS:
+- Debt: Zaldek Drerund vouched for Basko Juldorn when he arrived with nothing, and mentions it now and then.
+
+==========================================================================================

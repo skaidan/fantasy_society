@@ -339,6 +339,37 @@ class Tie:
     factions: list[str] = field(default_factory=list)
 
 
+@dataclass
+class Festival:
+    """A yearly festival of the settlement (content version 18 and later).
+
+    ``key`` is the catalogue entry it was made from; ``season`` is ``spring``, ``summer``,
+    ``autumn`` or ``winter`` (a calendar of months is not part of the world the lore reads).
+    ``text`` is what happens. ``leader`` is who leads it, by name, when one fits: ``leader_kind``
+    is ``person`` or ``faction`` and ``leader_id`` the id of that person or public faction (all
+    three are empty when the whole settlement keeps it). ``hook`` is a thing that may go wrong
+    this year, empty when there is none; a ``hook_secret`` hook is for the game master only.
+    """
+
+    key: str
+    name: LocalizedText
+    season: str
+    text: LocalizedText
+    leader: LocalizedText = field(default_factory=LocalizedText)
+    leader_kind: str = ""
+    leader_id: str = ""
+    hook: LocalizedText = field(default_factory=LocalizedText)
+    hook_secret: bool = False
+
+
+@dataclass
+class Custom:
+    """A small local custom: a greeting, a taboo, a way of settling quarrels (content version 18)."""
+
+    key: str
+    text: LocalizedText
+
+
 Details = VillageDetails | CityDetails | CapitalDetails | FortificationDetails
 
 
@@ -403,6 +434,10 @@ class Settlement:
 
     # Ties with neighbouring settlements: only a whole-world run adds them (see ``world_ties``)
     ties: list[Tie] = field(default_factory=list)
+
+    # Yearly festivals and everyday customs: only content version 18 and later make them
+    festivals: list[Festival] = field(default_factory=list)
+    customs: list[Custom] = field(default_factory=list)
 
     # Type-specific section (None for trading posts and villas)
     details: Details | None = None
