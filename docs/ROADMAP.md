@@ -317,6 +317,24 @@ that grows with the content versions, as the rest of the lore does.
 - [ ] Simple portraits for people and banners for factions, drawn as SVG from their traits
 - [ ] The notable places as pins on the city map of the page, and a small overview of the whole world with its burgs
 
+## Phase 26 — Keeping up with watabou and Azgaar
+
+Both tools keep changing. Checked on 2026-12-25:
+
+- **Azgaar's Fantasy Map Generator** releases about once a week: v1.157.0 on 2026-11-09 and v1.163.1 on 2026-12-21, with 1.163.2 already in files people save. The changes touch what we read: the 1.163 climate rework, Köppen classes in the Full JSON, a rework of goods, migrations of biomes and the loading code. We test against 1.162.0.
+- **watabou's City Generator** publishes its updates in its devlog on itch.io (`watabou.itch.io/medieval-fantasy-city-generator/devlog`, with an RSS feed). Releases come a few times a year: 0.11.0 to 0.11.4 in 2024, then 0.12.0-preview on 2026-11-13, 0.12.0-preview-2 on 2026-12-03 and **0.12.0 on 2026-12-18**. Our schema and the three bundled profiles come from 0.11.5. The same devlog announces the Village Generator and Dwellings updates ("Three generators have been updated", 2025-02-03). Those tools have no feed of their own.
+
+The items:
+
+- [ ] City Generator 0.12.0: export a few maps, compare their JSON with our reader and schema (`values`, districts, buildings, the fields `CityAnalyzer` reads), fix what changed, and regenerate the bundled profiles if their maps must follow; the same URL may now give a different map, so say it in the docs and keep `source.version` in every profile
+- [ ] A warning when a map comes from a generator version we have not tested (the city, village and dwellings `version` field), in the page and in the command line, as the Azgaar reader already does for its version
+- [ ] A table of tested versions in the docs (Azgaar 1.162.0, City Generator 0.11.5, Village Generator 1.6.10, Dwellings, One Page Dungeon 1.2.7), updated with every check
+- [ ] Azgaar 1.163: read a fresh 1.163 export of every kind (`.map`, Minimal and Full JSON), check the record order of the `.map` and the burg fields, compare `createWatabouCityLinks` and the other link code with ours, and make 1.163 the tested version (with phase 17)
+- [ ] An upgrade checklist (`docs/UPGRADING_SOURCES.md`) and a script that lists, through the GitHub API, what changed between two Azgaar tags in the files we depend on (loading and saving, burgs, links, exports)
+- [ ] A weekly job in CI, read-only and light: the latest Azgaar release from the GitHub API and the newest post of watabou's devlog feed (one request a week); when either is newer than the tested version, it opens or updates an issue. The devlog part waits for the owner's OK, as anything automated near watabou does
+- [ ] Use what the new versions bring: Azgaar's Köppen climate per cell for weather and festivals, its goods for trade, and whatever 0.12.0 adds to the city map
+- [ ] Fixtures per format version: a small synthetic file for every format change we support, so an old file keeps reading after a new version lands
+
 ## Waiting on the owner
 
 Things only the owner of the repository can do or decide:
