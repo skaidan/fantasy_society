@@ -467,39 +467,48 @@ def rendered(kind: str, version: int) -> set[str]:
     }
 
 
-def test_each_content_version_draws_only_the_texts_it_has_and_content_three_the_new_ones():
+@pytest.mark.parametrize("part", range(3))  # the seeds are dealt in three, to spread the work
+@pytest.mark.parametrize("version", [1, 2])
+@pytest.mark.parametrize("stype", list(SettlementType), ids=lambda t: t.name)
+def test_each_content_version_draws_only_the_texts_it_has(stype, version, part):
+    one, two = ({k: rendered(k, v) for k in POOLS} for v in (1, 2))
+    allowed = one if version == 1 else {k: one[k] | two[k] for k in POOLS}
+    for seed in range(1, 120)[part::3]:
+        people = SYSTEM.generate_settlement(stype, seed=seed, content=version).society.people
+        for person in people:
+            for kind, field in FIELDS.items():
+                assert getattr(person, field).en in allowed[kind], (version, stype, seed, kind)
+
+
+def test_content_three_draws_the_new_texts():
     shown = Counter()
-    one, two, three = ({k: rendered(k, v) for k in POOLS} for v in (1, 2, 3))
-    old, mid = one, {k: one[k] | two[k] for k in POOLS}
-    for stype in SettlementType:
-        for seed in range(1, 120):
-            for version, allowed in ((1, old), (2, mid)):
-                people = SYSTEM.generate_settlement(
-                    stype, seed=seed, content=version
-                ).society.people
-                for person in people:
-                    for kind, field in FIELDS.items():
-                        assert getattr(person, field).en in allowed[kind], (
-                            version,
-                            stype,
-                            seed,
-                            kind,
-                        )
+    three = {k: rendered(k, 3) for k in POOLS}
+    for seed in range(1, 120):
+        for stype in SettlementType:
             for person in gen(stype, seed).society.people:
                 for kind, field in FIELDS.items():
                     shown[kind] += getattr(person, field).en in three[kind]
+        if len(shown) == len(FIELDS) and all(count > 400 for count in shown.values()):
+            return  # every kind has enough: more settlements cannot lower the counts
     assert all(count > 400 for count in shown.values()), shown
 
 
-def test_a_reading_role_never_has_the_illiterate_secret():
+@pytest.mark.parametrize("stype", list(SettlementType), ids=lambda t: t.name)
+def test_a_reading_role_never_has_the_illiterate_secret(stype):
+    for seed in range(1, 80):
+        for person in gen(stype, seed).society.people:
+            if person.role in ("ruler", "councillor", "law", "officer", "worship"):
+                assert ILLITERATE not in person.secret.en
+
+
+def test_there_are_more_than_five_hundred_people_to_check():
     seen = 0
-    for stype in SettlementType:
-        for seed in range(1, 80):
-            for person in gen(stype, seed).society.people:
-                seen += 1
-                if person.role in ("ruler", "councillor", "law", "officer", "worship"):
-                    assert ILLITERATE not in person.secret.en
-    assert seen > 500
+    for seed in range(1, 80):
+        for stype in SettlementType:
+            seen += len(gen(stype, seed).society.people)
+        if seen > 500:
+            return
+    raise AssertionError(seen)
 
 
 def test_nobody_in_a_settlement_shares_a_text_with_somebody_else():

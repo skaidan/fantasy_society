@@ -64,16 +64,36 @@ def test_the_texts_are_complete_and_distinct():
             assert v.rumour[0].rstrip().endswith(".") and v.rumour[1].rstrip().endswith(".")
 
 
-def test_every_template_is_reachable_and_renders_in_both_languages():
-    found: dict[str, int] = Counter()
-    for t_, sd in cases():
+CHUNKS = 8  # the rendering test is split by type and by eighth of the seeds, to spread it
+
+
+def seed_chunk(chunk: int) -> range:
+    step = len(SEEDS) // CHUNKS
+    return SEEDS[chunk * step : (chunk + 1) * step]
+
+
+def test_every_template_is_reachable():
+    # seed by seed over every type, and stop at the first case that completes the set
+    missing = {t.key for t in TEMPLATES}
+    for sd in SEEDS:
+        for t_ in T:
+            ctx = Ctx(generate(t_, sd))
+            missing -= {template.key for template in TEMPLATES if template.find(ctx)}
+        if not missing:
+            break
+    assert not missing, missing
+
+
+@pytest.mark.parametrize("chunk", range(CHUNKS))
+@pytest.mark.parametrize("t_", list(T), ids=lambda t: t.name)
+def test_every_template_renders_in_both_languages(t_, chunk):
+    for sd in seed_chunk(chunk):
         s = generate(t_, sd)
         ctx = Ctx(s)
         for template in TEMPLATES:
             subjects = template.find(ctx)
             if not subjects:
                 continue
-            found[template.key] += 1
             subject = subjects[0]
             for variant in template.variants:
                 for language in LANGUAGES:
@@ -95,14 +115,14 @@ def test_every_template_is_reachable_and_renders_in_both_languages():
                                 if language is Language.ES:
                                     assert not re.search(r"\b(de|a) el\b", out), out
                                     assert not re.search(r"\bdel (La|Las|El|Los)\b", out), out
-    assert set(found) == {t.key for t in TEMPLATES}, {t.key for t in TEMPLATES} - set(found)
 
 
 # -- selection -----------------------------------------------------------------------------------
 
 
-def test_every_settlement_gets_its_count():
-    for t, sd in cases():
+@pytest.mark.parametrize("t", list(T), ids=lambda t: t.name)
+def test_every_settlement_gets_its_count(t):
+    for sd in SEEDS:
         s = generate(t, sd)
         assert len(society_hooks(s)) == SOCIETY_HOOK_COUNT[t], (t, sd)
         assert SOCIETY_HOOK_COUNT[t] == (2 if t in (T.CITY, T.CAPITAL) else 1)
@@ -119,9 +139,10 @@ def test_determinism_and_a_stream_of_their_own():
         assert generate_society_hooks(a, existing) == society_hooks(a)
 
 
-def test_existing_hooks_and_every_other_field_stay_identical(monkeypatch):
-    with_ = {(t, sd): generate(t, sd) for t, sd in cases()}
-    profiled = {(n, t): generate(t, 3, profile_of(n)) for n in PROFILES for t in T}
+@pytest.mark.parametrize("chunk", range(CHUNKS))
+@pytest.mark.parametrize("t", list(T), ids=lambda t: t.name)
+def test_existing_hooks_and_every_other_field_stay_identical(monkeypatch, t, chunk):
+    with_ = {(t, sd): generate(t, sd) for sd in seed_chunk(chunk)}
     monkeypatch.setattr("fantasy_lore.generators.base.generate_society_hooks", lambda s, e: [])
     for (t, sd), s in with_.items():
         plain = generate_uncached(t, sd)
@@ -134,17 +155,24 @@ def test_existing_hooks_and_every_other_field_stay_identical(monkeypatch):
             assert (
                 plain.lore.get(language).split(heading)[0] == s.lore.get(language).split(heading)[0]
             )
-    for (n, t), s in profiled.items():
-        plain = generate_uncached(t, 3, profile_of(n))
-        assert [h for h in s.hooks if h.sources != ["society"]] == plain.hooks
-        for f in dataclasses.fields(Settlement):
-            if f.name not in ("hooks", "lore"):
-                assert getattr(plain, f.name) == getattr(s, f.name), (n, t, f.name)
 
 
-def test_two_rumours_share_nothing_and_clear_the_existing_ones():
+@pytest.mark.parametrize("t", list(T), ids=lambda t: t.name)
+@pytest.mark.parametrize("n", PROFILES)
+def test_existing_hooks_and_every_other_field_stay_identical_with_a_profile(monkeypatch, n, t):
+    s = generate(t, 3, profile_of(n))
+    monkeypatch.setattr("fantasy_lore.generators.base.generate_society_hooks", lambda s, e: [])
+    plain = generate_uncached(t, 3, profile_of(n))
+    assert [h for h in s.hooks if h.sources != ["society"]] == plain.hooks
+    for f in dataclasses.fields(Settlement):
+        if f.name not in ("hooks", "lore"):
+            assert getattr(plain, f.name) == getattr(s, f.name), (n, t, f.name)
+
+
+@pytest.mark.parametrize("t", list(T), ids=lambda t: t.name)
+def test_two_rumours_share_nothing_and_clear_the_existing_ones(t):
     by_key = {t.key: t for t in CATALOG}
-    for t, sd in cases():
+    for sd in SEEDS:
         s = generate(t, sd)
         ctx = Ctx(s)
         mine = society_hooks(s)

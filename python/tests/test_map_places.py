@@ -94,41 +94,50 @@ def placed(s):
     return out
 
 
+@pytest.mark.parametrize("stype", list(SettlementType), ids=lambda t: t.name)
 @pytest.mark.parametrize("name", PROFILES)
-def test_placing_invariants(name):
+def test_placing_invariants(name, stype):
+    profile = profile_of(name)
+    for seed in SEEDS:
+        s = gen(stype, seed, profile)
+        assert has_counts(s)
+        for _group, kind, index in placed(s):
+            district = s.districts[index]
+            rule = rule_for(kind)
+            assert rule is not None
+            # in a district with a matching building or, failing that, a matching type
+            assert fits(kind, district), (stype, seed, kind, district.name)
+            matching = any(district.buildings.get(b, 0) for b in rule.buildings)
+            assert matching or district.type in rule.types
+            if not matching:
+                # a type only counts when no district has the building
+                assert not any(
+                    d.inhabitants != 0 or rule.empty_ok
+                    for d in s.districts
+                    if any(d.buildings.get(b, 0) for b in rule.buildings)
+                )
+            # nobody lives there: only a temple or a shrine
+            if district.inhabitants == 0:
+                assert family_of(kind) in ("temple", "shrine"), (kind, district.name)
+        # a notable place and the same entry in the lists agree
+        for place in s.notable_places:
+            site = s.place_districts.get(GROUP_KEYS[place.group], {})
+            assert site.get(place.kind) == place.district
+        # whatever the districts say is something the map has
+        for district in s.districts:
+            assert set(district.buildings) <= set(s.map.buildings)
+
+
+@pytest.mark.parametrize("name", PROFILES)
+def test_there_are_more_than_a_thousand_places_to_check(name):
     profile = profile_of(name)
     total = 0
     for stype in SettlementType:
         for seed in SEEDS:
-            s = gen(stype, seed, profile)
-            assert has_counts(s)
-            for _group, kind, index in placed(s):
-                district = s.districts[index]
-                rule = rule_for(kind)
-                assert rule is not None
-                # in a district with a matching building or, failing that, a matching type
-                assert fits(kind, district), (stype, seed, kind, district.name)
-                matching = any(district.buildings.get(b, 0) for b in rule.buildings)
-                assert matching or district.type in rule.types
-                if not matching:
-                    # a type only counts when no district has the building
-                    assert not any(
-                        d.inhabitants != 0 or rule.empty_ok
-                        for d in s.districts
-                        if any(d.buildings.get(b, 0) for b in rule.buildings)
-                    )
-                # nobody lives there: only a temple or a shrine
-                if district.inhabitants == 0:
-                    assert family_of(kind) in ("temple", "shrine"), (kind, district.name)
-                total += 1
-            # a notable place and the same entry in the lists agree
-            for place in s.notable_places:
-                site = s.place_districts.get(GROUP_KEYS[place.group], {})
-                assert site.get(place.kind) == place.district
-            # whatever the districts say is something the map has
-            for district in s.districts:
-                assert set(district.buildings) <= set(s.map.buildings)
-    assert total > 1000
+            total += len(placed(gen(stype, seed, profile)))
+            if total > 1000:
+                return
+    raise AssertionError(total)
 
 
 @pytest.mark.parametrize("name", PROFILES)
@@ -161,19 +170,19 @@ def test_a_place_goes_where_the_building_is(name):
     assert {"Tavern", "Inn", "Temple"} <= seen
 
 
-def test_nothing_is_placed_without_the_counts():
-    for name in PROFILES:
-        profile = without_counts(name)
-        for stype in SettlementType:
-            for seed in range(1, 25):
-                s = gen(stype, seed, profile)
-                assert not has_counts(s)
-                assert s.place_districts == {}
-                assert all(p.district is None for p in s.notable_places)
-                data = settlement_to_dict(s)
-                assert "place_districts" not in data
-                assert all("buildings" not in d for d in data["districts"])
-                assert all("district" not in p for p in data["notable_places"])
+@pytest.mark.parametrize("stype", list(SettlementType), ids=lambda t: t.name)
+@pytest.mark.parametrize("name", PROFILES)
+def test_nothing_is_placed_without_the_counts(name, stype):
+    profile = without_counts(name)
+    for seed in range(1, 25):
+        s = gen(stype, seed, profile)
+        assert not has_counts(s)
+        assert s.place_districts == {}
+        assert all(p.district is None for p in s.notable_places)
+        data = settlement_to_dict(s)
+        assert "place_districts" not in data
+        assert all("buildings" not in d for d in data["districts"])
+        assert all("district" not in p for p in data["notable_places"])
 
 
 def test_nothing_is_placed_without_a_profile():

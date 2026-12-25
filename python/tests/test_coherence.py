@@ -115,37 +115,58 @@ def _swept(stype, seed, profile=None):
     return make(stype, seed, profile, coherent=True)
 
 
+PARTS = range(5)  # the long sweeps are dealt in five (every fifth seed), to spread the work
+
+
+@pytest.mark.parametrize("part", PARTS)
 @pytest.mark.parametrize("stype", list(T))
-def test_every_rule_holds_without_a_profile(stype):
-    for seed in range(1, 1001):
+def test_every_rule_holds_without_a_profile(stype, part):
+    for seed in range(1, 1001)[part :: len(PARTS)]:
         s = _swept(stype, seed)
         assert violations(s) == [], (stype, seed)
 
 
+@pytest.mark.parametrize("part", PARTS)
 @pytest.mark.parametrize("name", REAL)
 @pytest.mark.parametrize("stype", list(T))
-def test_every_rule_holds_with_a_profile(stype, name):
-    for seed in range(1, 1001):
+def test_every_rule_holds_with_a_profile(stype, name, part):
+    for seed in range(1, 1001)[part :: len(PARTS)]:
         s = _swept(stype, seed, profile_of(name))
         assert violations(s) == [], (stype, name, seed)
 
 
+@pytest.mark.parametrize("stype", list(T), ids=lambda t: t.name)
 @pytest.mark.parametrize("name", list(SCENARIOS))
-def test_every_rule_holds_with_the_map_scenarios(name):
-    for stype in T:
-        for seed in range(1, 61):
-            s = generate(stype, seed, profile_of(name), coherent=True)
-            assert violations(s) == [], (stype, name, seed)
+def test_every_rule_holds_with_the_map_scenarios(name, stype):
+    for seed in range(1, 61):
+        s = generate(stype, seed, profile_of(name), coherent=True)
+        assert violations(s) == [], (stype, name, seed)
+
+
+WORSHIP_RULES = {"theocracy_needs_worship", "religious_needs_worship"}
+
+
+def _fired_without_a_temple(stype, seed):
+    base = generate(stype, seed, profile_of("nothing"))
+    assert base.worship_places == []
+    return set(apply_coherence(copy.deepcopy(base)))
+
+
+@pytest.mark.parametrize("part", range(3))
+@pytest.mark.parametrize("stype", [T.VILLA, T.CITY, T.CAPITAL])
+def test_the_rules_run_when_the_map_has_no_temple(stype, part):
+    for seed in range(1, 301)[part::3]:
+        assert _fired_without_a_temple(stype, seed) <= {rule.id for rule in RULES}
 
 
 def test_the_rules_that_need_worship_fire_when_the_map_has_no_temple():
     fired = set()
-    for stype in (T.VILLA, T.CITY, T.CAPITAL):
-        for seed in range(1, 301):
-            base = generate(stype, seed, profile_of("nothing"))
-            assert base.worship_places == []
-            fired |= set(apply_coherence(copy.deepcopy(base)))
-    assert {"theocracy_needs_worship", "religious_needs_worship"} <= fired
+    for seed in range(1, 301):
+        for stype in (T.VILLA, T.CITY, T.CAPITAL):
+            fired |= _fired_without_a_temple(stype, seed)
+        if fired >= WORSHIP_RULES:
+            return  # both fired: the rest of the seeds cannot change it
+    assert fired >= WORSHIP_RULES
 
 
 def test_a_second_pass_changes_nothing():
@@ -319,36 +340,37 @@ def test_untouched_fields_are_identical_to_the_default(stype, name):
             assert a[key] == b[key], (stype, name, seed, key)
 
 
+@pytest.mark.parametrize("part", range(2))  # the seeds 1..80, every other one in each part
+@pytest.mark.parametrize("stype", list(T), ids=lambda t: t.name)
 @pytest.mark.parametrize("name", [*REAL, "no_guardhouse", "no_noble_estate", "nothing", "no_walls"])
-def test_the_map_wins(name):
+def test_the_map_wins(name, stype, part):
     """Coherence never moves what the map fixed, and every map rule still holds."""
-    for stype in T:
-        for seed in range(1, 81):
-            plain = generate(stype, seed, profile_of(name))
-            s = generate(stype, seed, profile_of(name), coherent=True)
-            assert (s.location, s.worship_places, s.districts, s.map, s.name) == (
-                plain.location,
-                plain.worship_places,
-                plain.districts,
-                plain.map,
-                plain.name,
-            )
-            # lists only shrink, so what the map removed stays removed
-            assert set(s.shops) <= set(plain.shops)
-            assert set(s.services) <= set(plain.services)
-            assert s.map is not None
-            if not s.map.count("noble_estate"):
-                assert s.leadership.label not in NOBLE_GOVERNMENTS
-            if stype in LAW_TABLES:
-                if s.map.count("guardhouse"):
-                    assert s.law_enforcement.label != NO_LAW
-                else:
-                    assert s.law_enforcement.label not in STRONGEST_LAW[stype]
-            details, plain_details = s.details, plain.details
-            if details is not None and hasattr(details, "landmarks"):
-                assert set(details.landmarks) <= set(plain_details.landmarks)
-            if not s.map.features.get("walls", False) and details is not None:
-                assert "Gates" not in getattr(details, "landmarks", [])
+    for seed in range(1, 81)[part::2]:
+        plain = generate(stype, seed, profile_of(name))
+        s = generate(stype, seed, profile_of(name), coherent=True)
+        assert (s.location, s.worship_places, s.districts, s.map, s.name) == (
+            plain.location,
+            plain.worship_places,
+            plain.districts,
+            plain.map,
+            plain.name,
+        )
+        # lists only shrink, so what the map removed stays removed
+        assert set(s.shops) <= set(plain.shops)
+        assert set(s.services) <= set(plain.services)
+        assert s.map is not None
+        if not s.map.count("noble_estate"):
+            assert s.leadership.label not in NOBLE_GOVERNMENTS
+        if stype in LAW_TABLES:
+            if s.map.count("guardhouse"):
+                assert s.law_enforcement.label != NO_LAW
+            else:
+                assert s.law_enforcement.label not in STRONGEST_LAW[stype]
+        details, plain_details = s.details, plain.details
+        if details is not None and hasattr(details, "landmarks"):
+            assert set(details.landmarks) <= set(plain_details.landmarks)
+        if not s.map.features.get("walls", False) and details is not None:
+            assert "Gates" not in getattr(details, "landmarks", [])
 
 
 def test_the_law_and_leadership_tables_still_have_an_entry_for_every_rule():

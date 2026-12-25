@@ -35,19 +35,19 @@ def test_there_are_fifteen_to_twenty_place_hooks_covering_the_main_families():
     assert {t.key for t in NOTABLE} <= {t.key for t in CATALOG}
 
 
-def test_a_place_hook_needs_a_place_of_its_family():
-    for stype in SettlementType:
-        for seed in SEEDS:
-            s = generate(stype, seed)
-            present = {family_of(p.kind) for p in s.notable_places}
-            for template in NOTABLE:
-                available = template.matched_sources(s) is not None
-                assert available == (template.place_family in present)
-            for hook in s.hooks:
-                if hook.key.startswith("np_"):
-                    template = next(t for t in NOTABLE if t.key == hook.key)
-                    assert template.place_family in present
-                    assert hook.sources == ["notable_places"]
+@pytest.mark.parametrize("stype", list(SettlementType), ids=lambda t: t.name)
+def test_a_place_hook_needs_a_place_of_its_family(stype):
+    for seed in SEEDS:
+        s = generate(stype, seed)
+        present = {family_of(p.kind) for p in s.notable_places}
+        for template in NOTABLE:
+            available = template.matched_sources(s) is not None
+            assert available == (template.place_family in present)
+        for hook in s.hooks:
+            if hook.key.startswith("np_"):
+                template = next(t for t in NOTABLE if t.key == hook.key)
+                assert template.place_family in present
+                assert hook.sources == ["notable_places"]
 
 
 def test_the_limit_of_place_hooks_per_settlement():
@@ -61,31 +61,32 @@ def test_the_limit_of_place_hooks_per_settlement():
             assert len(families) == len(set(families))
 
 
-def test_most_settlements_with_a_covered_place_get_a_place_hook():
-    for stype in SettlementType:
-        covered = got = 0
-        for seed in range(1, 121):
-            s = generate(stype, seed)
-            if any(family_of(p.kind) in FAMILIES for p in s.notable_places):
-                covered += 1
-                got += any(h.key.startswith("np_") for h in s.hooks)
-        assert covered and got * 2 >= covered, stype
+@pytest.mark.parametrize("stype", list(SettlementType), ids=lambda t: t.name)
+def test_most_settlements_with_a_covered_place_get_a_place_hook(stype):
+    covered = got = 0
+    for seed in range(1, 121):
+        s = generate(stype, seed)
+        if any(family_of(p.kind) in FAMILIES for p in s.notable_places):
+            covered += 1
+            got += any(h.key.startswith("np_") for h in s.hooks)
+    assert covered and got * 2 >= covered, stype
 
 
-def test_a_generic_hook_never_comes_with_a_hook_about_the_same_kind_of_place():
+def test_the_generic_hooks_are_the_four_known_ones():
     generic = {t.key: set(t.families) for t in CATALOG if t.families and not t.place_family}
     assert set(generic) == {"place_inn", "place_tavern", "place_healer", "place_worship"}
-    for stype in SettlementType:
-        for seed in range(1, 201):
-            s = generate(stype, seed)
-            kinds = [
-                next(t for t in CATALOG if t.key == h.key)
-                for h in s.hooks
-                if h.sources != ["society"]
-            ]
-            for i, a in enumerate(kinds):
-                for b in kinds[i + 1 :]:
-                    assert not set(a.families) & set(b.families), (stype, seed, a.key, b.key)
+
+
+@pytest.mark.parametrize("stype", list(SettlementType), ids=lambda t: t.name)
+def test_a_generic_hook_never_comes_with_a_hook_about_the_same_kind_of_place(stype):
+    for seed in range(1, 201):
+        s = generate(stype, seed)
+        kinds = [
+            next(t for t in CATALOG if t.key == h.key) for h in s.hooks if h.sources != ["society"]
+        ]
+        for i, a in enumerate(kinds):
+            for b in kinds[i + 1 :]:
+                assert not set(a.families) & set(b.families), (stype, seed, a.key, b.key)
 
 
 # -- the forms of the name ---------------------------------------------------------------------
@@ -160,16 +161,16 @@ def test_every_hook_renders_with_every_prefix_and_with_plural_titles(template):
                 assert es in variant.rumour[1].format(**slots[Language.ES])
 
 
-def test_the_name_of_the_place_is_in_the_rumour_in_both_languages():
-    for stype in SettlementType:
-        for seed in SEEDS:
-            s = generate(stype, seed)
-            for hook in s.hooks:
-                if hook.key.startswith("np_"):
-                    template = next(t for t in NOTABLE if t.key == hook.key)
-                    place = place_of(s, template.place_family)
-                    assert place.name.en in hook.rumour.en
-                    assert place.name.es in hook.rumour.es
+@pytest.mark.parametrize("stype", list(SettlementType), ids=lambda t: t.name)
+def test_the_name_of_the_place_is_in_the_rumour_in_both_languages(stype):
+    for seed in SEEDS:
+        s = generate(stype, seed)
+        for hook in s.hooks:
+            if hook.key.startswith("np_"):
+                template = next(t for t in NOTABLE if t.key == hook.key)
+                place = place_of(s, template.place_family)
+                assert place.name.en in hook.rumour.en
+                assert place.name.es in hook.rumour.es
 
 
 # -- wording -----------------------------------------------------------------------------------

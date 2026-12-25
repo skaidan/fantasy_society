@@ -80,14 +80,18 @@ def gen(stype, name, seed):
     return generate(stype, seed, profile_of(name))
 
 
-def sweep(names):
-    for stype in T:
+def sweep(names, stypes=T):
+    for stype in stypes:
         for name in names:
             for seed in SEEDS:
                 yield gen(stype, name, seed)
 
 
 ALL = [*REAL, *SCENARIOS]
+# the sweeps over every type and profile are split by type and by profile, so that the workers
+# share them
+BY_TYPE = pytest.mark.parametrize("stype", list(T), ids=lambda t: t.name)
+BY_PROFILE = pytest.mark.parametrize("name", ALL)
 
 
 # -- the labels exist --------------------------------------------------------------------------
@@ -161,8 +165,10 @@ def test_without_a_profile_there_is_no_map():
         assert "MAP" not in settlement_full(s, Language.EN).split("\n")
 
 
-def test_walls():
-    for s in sweep(ALL):
+@BY_PROFILE
+@BY_TYPE
+def test_walls(stype, name):
+    for s in sweep([name], [stype]):
         d = s.details
         landmarks = getattr(d, "landmarks", [])
         if not walls_of(s):
@@ -173,8 +179,10 @@ def test_walls():
             assert "Walls" in d.military_features, s.seed
 
 
-def test_markets():
-    for s in sweep(ALL):
+@BY_PROFILE
+@BY_TYPE
+def test_markets(stype, name):
+    for s in sweep([name], [stype]):
         if s.map.count("market"):
             continue
         assert not set(getattr(s.details, "landmarks", [])) & MARKET_LANDMARKS
@@ -198,8 +206,10 @@ def test_a_rolled_market_square_becomes_another_district_without_a_market():
     assert found
 
 
-def test_guardhouses():
-    for s in sweep(ALL):
+@BY_PROFILE
+@BY_TYPE
+def test_guardhouses(stype, name):
+    for s in sweep([name], [stype]):
         table = LAW_TABLES.get(s.settlement_type)
         if table is None:
             continue
@@ -211,8 +221,10 @@ def test_guardhouses():
         assert law in {e.label for e in _flat(table)}
 
 
-def test_noble_estates():
-    for s in sweep(ALL):
+@BY_PROFILE
+@BY_TYPE
+def test_noble_estates(stype, name):
+    for s in sweep([name], [stype]):
         if s.map.count("noble_estate"):
             continue
         where = (s.settlement_type, s.seed)
@@ -235,11 +247,15 @@ def test_with_noble_estates_a_noble_family_is_possible_beyond_the_ruler():
                 families[p.family].standing == "noble"
             ):
                 seen += 1
+        if seen:
+            break  # one is enough: the test only asks that it can happen
     assert seen > 0
 
 
-def test_guilds_and_companies_need_the_buildings():
-    for s in sweep(ALL):
+@BY_PROFILE
+@BY_TYPE
+def test_guilds_and_companies_need_the_buildings(stype, name):
+    for s in sweep([name], [stype]):
         kinds = {f.kind for f in s.society.factions}
         if not s.map.count("craftsman_workshop"):
             assert "guild" not in kinds, (s.settlement_type, s.seed)
@@ -247,16 +263,16 @@ def test_guilds_and_companies_need_the_buildings():
             assert "merchants" not in kinds, (s.settlement_type, s.seed)
 
 
-def test_a_capital_has_no_more_government_buildings_than_the_map():
-    for name in ALL:
-        for seed in SEEDS:
-            s = gen(T.CAPITAL, name, seed)
-            free = generate(T.CAPITAL, seed)
-            have = s.details.government_buildings
-            assert len(have) <= s.map.count("administrative")
-            assert have == [b for b in free.details.government_buildings if b in have], (
-                "order and names are those of the table"
-            )
+@BY_PROFILE
+def test_a_capital_has_no_more_government_buildings_than_the_map(name):
+    for seed in SEEDS:
+        s = gen(T.CAPITAL, name, seed)
+        free = generate(T.CAPITAL, seed)
+        have = s.details.government_buildings
+        assert len(have) <= s.map.count("administrative")
+        assert have == [b for b in free.details.government_buildings if b in have], (
+            "order and names are those of the table"
+        )
 
 
 def test_a_city_with_the_things_it_has_keeps_its_landmarks():
@@ -269,9 +285,10 @@ def test_a_city_with_the_things_it_has_keeps_its_landmarks():
 # -- the texts do not state what the map denies ------------------------------------------------
 
 
-def test_no_text_claims_what_the_map_denies():
-    names = ["no_market", "no_walls", "nothing", "no_market_no_districts"]
-    for s in sweep(names):
+@pytest.mark.parametrize("name", ["no_market", "no_walls", "nothing", "no_market_no_districts"])
+@BY_TYPE
+def test_no_text_claims_what_the_map_denies(stype, name):
+    for s in sweep([name], [stype]):
         for h in s.hooks:
             assert allowed(s, h.rumour.en, h.truth.en), (s.settlement_type, s.seed, h.key)
         for f in s.society.factions:

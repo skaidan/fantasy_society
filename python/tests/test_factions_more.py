@@ -104,8 +104,10 @@ def test_versions_before_ten_have_the_old_counts_and_kinds(nine):
 
 def test_every_new_kind_is_drawn_somewhere(ten):
     seen = {f.kind for s in ten for f in s.society.factions}
-    extra = _settlements(10, range(41, 161))
-    seen |= {f.kind for s in extra for f in s.society.factions}
+    for seed in range(41, 161):  # the next seeds, one at a time, until every new kind is seen
+        if set(NEW_KINDS) <= seen:
+            break
+        seen |= {f.kind for s in _settlements(10, [seed]) for f in s.society.factions}
     assert set(NEW_KINDS) <= seen, set(NEW_KINDS) - seen
 
 
