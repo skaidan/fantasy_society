@@ -189,6 +189,8 @@ the other tags are not in the file either; they are only in the link.
   "Export as > JSON" in a tab that the page opened and named (the same checks as the city: window name, allowlist, exact
   origin, size cap), to draw the village map in the page. That is half-manual but needs no code beyond the match line, a
   village reader for the map pane, and a test of the dispatch path.
+- **Owner's decision (2026-12-25): no userscript for the village page.** The half-manual way above is not wanted.
+  Village maps stay links; only an `export` parameter from watabou would reopen the question.
 
 ### 7.5 Loads of watabou pages in this study
 

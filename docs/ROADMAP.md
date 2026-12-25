@@ -183,7 +183,7 @@ The open items above wait on the owner or on watabou, so this phase adds new wor
 - [ ] Districts in the Obsidian vault and the Foundry journal: a note per district with its places, people and factions, linked both ways
 - [ ] The Python tests split over several CI jobs, so a pull request waits minutes instead of a quarter of an hour
 - [ ] Ports of a `.map` with no grid water within three rings (15 of 159 in a real world): search further, so every port gets its sea side
-- [ ] Village maps through the bridge: study, gently, whether the Village Generator exports data the page could read, as the city generator does
+- [x] Village maps through the bridge: study, gently, whether the Village Generator exports data the page could read, as the city generator does. Done: [docs/VILLAGE_MAPS_STUDY.md](VILLAGE_MAPS_STUDY.md) section 7: the Village Generator has no `export` parameter (its JSON is only in a menu drawn inside the canvas) and its GeoJSON holds untyped buildings, trees, roads and fields; the owner decided against a userscript for it, so village maps stay links
 - [ ] Local legends tied to the notable places (a later content version): what happened there, what people say, what is true
 
 ## Waiting on the owner
