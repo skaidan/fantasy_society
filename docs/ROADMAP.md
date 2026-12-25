@@ -254,6 +254,36 @@ Each item is a content version of its own, so older versions keep giving the sam
 - [ ] Handouts for the players: a wanted poster, a letter, a notice, a broadsheet page, ready to print
 - [ ] System-neutral difficulty tags for dangers and people; study stat blocks under an open licence before adding any
 
+### Adventure seeds and how they combine
+
+An adventure is put together from parts, so a few hundred options of each give millions of different
+adventures, every one tied to the settlement's own people, places and factions. Each part is a pool
+that grows with the content versions, as the rest of the lore does.
+
+- [ ] An adventure engine: premise × who is behind it × what they want × where it happens × who asks for help × the complication × the twist × the stakes × the reward × the clock, each drawn so that it fits the settlement (a fishing village gets no court intrigue, a capital no lost sheep), with a target of at least a million distinct adventures per settlement type and a test that counts them
+- [ ] Premises, at least 40 kinds, each with its own scenes:
+  - mystery: a murder, a disappearance, a theft from a locked room, a poisoning, a forged will, a body that is not who it seems
+  - heist and recovery: steal back a relic, rob the tax chest, swap a forgery for the real thing, rescue a hostage from a house
+  - hunt: a beast in the fields, a killer in the alleys, a smuggler's boat, a deserter, an escaped prisoner
+  - escort and delivery: a witness to the trial, a dowry, a sick child to the healer, a secret letter, a caravan through bad country
+  - defence: a siege, a raid at dawn, a flood, a fire, a riot, a plague quarter to hold
+  - intrigue: an election, a succession, a marriage alliance, a guild vote, a coup, a strike, a trial to win or to lose
+  - the uncanny: a haunting, a curse, a cult's rite, a vanishing street, a well that answers, a portrait that ages
+  - social: a feast to save, a wedding to stop, a duel to prevent, a feud to end, a debt to collect, a funeral that goes wrong
+  - festival trouble: one of the settlement's own festivals (content version 18) and the thing that goes wrong this year
+- [ ] Who is behind it, with a motive and a method: a faction (its goal and its methods from the lore), a person (from their wants and secrets), a family, an outsider, a creature, or nobody (an accident, a misunderstanding)
+- [ ] Complications, at least 60: a rival party, the law on the wrong side, a storm, a festival day, a betrayal by the patron, a hostage, a deadline moved up, a witness who lies, a friend who is involved
+- [ ] Twists, at least 60: the victim staged it, the patron is the culprit, two factions want the same thing for different reasons, the monster is protecting something, the thief was returning it, the rumour was true all along
+- [ ] Who asks the players for help, and why them: hired, accused, stranded, heirs, old debts, a favour owed, chosen by an omen, in the wrong place at the wrong time
+- [ ] Places for each scene, from the settlement: its notable places and their buildings (with their floor plans), its districts, the land around (phase 22), with the people found there
+- [ ] Rewards that are not only coin: a favour from a faction, a title, a house, a map, a secret, a debt forgiven, a place at the table, an enemy made
+- [ ] Clocks and consequences: what happens if the players do nothing, step by step, and how the settlement changes after each ending (feeding time passing, phase 16)
+- [ ] Tone and size as options: light, grim or comic; one scene, one session or a short arc of three adventures linked by the same people
+- [ ] Adventures between towns of a world: a feud between two burgs, a messenger who never arrived, a trade war, a border dispute, a pilgrimage, built from Azgaar's ties and routes
+- [ ] Random tables to print: the same pools as d6, d12, d20 and d100 tables, per settlement, so a game master can roll at the table instead of generating
+- [ ] Reroll one part of an adventure (only the twist, only the culprit) and keep the rest, on the page and in the command line
+- [ ] An adventure of the day on the web page: one seed a day, the same for everyone, with a link to share it
+
 ## Phase 22 — Beyond the walls
 
 - [ ] A dungeon for each danger nearby: a One Page Dungeon link with a stable seed and tags that fit the site
