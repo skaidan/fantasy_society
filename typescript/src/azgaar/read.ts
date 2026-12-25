@@ -285,6 +285,8 @@ interface MapGrid {
   points: unknown[];
   heights: number[];
   temps: number[];
+  /** Feature id of each grid cell (record 9), when the save has it and it fits. */
+  features?: number[];
 }
 
 function readMapGrid(records: string[]): MapGrid | undefined {
@@ -310,7 +312,16 @@ function readMapGrid(records: string[]): MapGrid | undefined {
   ) {
     return undefined;
   }
-  return { spacing, cellsX, cellsY, points, heights, temps };
+  const features = numberList(records[9]);
+  return {
+    spacing,
+    cellsX,
+    cellsY,
+    points,
+    heights,
+    temps,
+    ...(features?.length === points.length && { features }),
+  };
 }
 
 /** The water cell (height under 20) of the square ring around `(row, col)` nearest to `(x, y)`. */
@@ -320,9 +331,10 @@ function waterInRing(
   y: number,
   row: number,
   col: number,
-  ring: number
+  ring: number,
+  feature?: number
 ): [number, number] | undefined {
-  const { cellsX, cellsY, points, heights } = grid;
+  const { cellsX, cellsY, points, heights, features } = grid;
   let best = Infinity;
   let water: [number, number] | undefined;
   for (let r = row - ring; r <= row + ring; r++) {
@@ -333,6 +345,7 @@ function waterInRing(
       const h = heights[index];
       const p = points[index];
       if (h === undefined || !(h < WATER_BELOW)) continue;
+      if (feature !== undefined && features?.[index] !== feature) continue;
       if (!Array.isArray(p) || typeof p[0] !== 'number' || typeof p[1] !== 'number') continue;
       const d = (p[0] - x) ** 2 + (p[1] - y) ** 2;
       if (d < best) {
@@ -350,11 +363,11 @@ function waterInRing(
  */
 function mapGrid(
   records: string[]
-): ((x: number, y: number, reach: number) => GridSpot | undefined) | undefined {
+): ((x: number, y: number, reach: number, feature?: number) => GridSpot | undefined) | undefined {
   const grid = readMapGrid(records);
   if (grid === undefined) return undefined;
   const { spacing, cellsX, cellsY, temps } = grid;
-  return (x, y, reach) => {
+  return (x, y, reach, feature) => {
     // Azgaar's `findGridCell`
     const col = Math.floor(Math.min(x / spacing, cellsX - 1));
     const row = Math.floor(Math.min(y / spacing, cellsY - 1));
@@ -362,9 +375,14 @@ function mapGrid(
     const spot: GridSpot = {};
     const temperature = temps[row * cellsX + col];
     if (temperature !== undefined && Number.isFinite(temperature)) spot.temperature = temperature;
-    // the nearest water of the first ring (square, around the cell) that has any, up to `reach`
-    for (let ring = 1; ring <= reach && spot.water === undefined; ring++) {
-      spot.water = waterInRing(grid, x, y, row, col, ring);
+    // the nearest water of the first ring (square, around the cell) that has any, up to `reach`;
+    // a port names the feature of its water, so that water first, then any water
+    const wanted =
+      feature !== undefined && grid.features !== undefined ? [feature, undefined] : [undefined];
+    for (const water of wanted) {
+      for (let ring = 1; ring <= reach && spot.water === undefined; ring++) {
+        spot.water = waterInRing(grid, x, y, row, col, ring, water);
+      }
     }
     return spot;
   };
@@ -778,6 +796,8 @@ function linkOfBurg(
     ...(group !== undefined && { group }),
     population: burg.population,
     port: burg.port,
+    ...(num(item, 'port') !== undefined &&
+      num(item, 'port')! > 0 && { portFeature: num(item, 'port') }),
     citadel: burg.citadel,
     walls: burg.walls,
     plaza: burg.plaza,
