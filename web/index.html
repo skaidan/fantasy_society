@@ -237,6 +237,31 @@
         </form>
         <p id="error" class="error" role="alert" hidden></p>
 
+        <div class="share">
+          <div class="share-buttons">
+            <button id="copy-link" type="button" class="quiet" data-i18n="copyLink"></button>
+            <button id="print" type="button" class="quiet" data-i18n="print"></button>
+            <button
+              id="reset-link"
+              type="button"
+              class="link-button"
+              data-i18n="resetLink"
+            ></button>
+          </div>
+          <input
+            id="share-link"
+            type="text"
+            class="share-link"
+            readonly
+            spellcheck="false"
+            data-i18n-label="shareLinkLabel"
+            hidden
+          />
+          <p id="share-status" class="hint" role="status"></p>
+          <p id="share-note" class="hint" role="status" hidden></p>
+          <p class="hint" data-i18n="shareHint"></p>
+        </div>
+
         <section id="report-pane" class="report-pane" aria-labelledby="report-heading" hidden>
           <header class="report-head">
             <h2 id="report-heading" data-i18n="reportHeading"></h2>

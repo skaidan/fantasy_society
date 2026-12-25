@@ -1161,3 +1161,167 @@ body.busy .loading {
     height: 2.75rem;
   }
 }
+
+/* ---- share and print ---- */
+
+.share {
+  display: grid;
+  gap: 0.4rem;
+  padding: 0.65rem 1.25rem;
+  border-top: 1px solid var(--rule);
+}
+
+.share-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.8rem;
+}
+
+.share .hint {
+  margin: 0;
+  font-size: 0.88rem;
+}
+
+.share .hint:empty,
+.share .hint[hidden] {
+  display: none;
+}
+
+.share-link {
+  display: block;
+  width: 100%;
+  font: inherit;
+}
+
+.share-link[hidden] {
+  display: none;
+}
+
+.link-button {
+  padding: 0.2rem 0.3rem;
+  font: inherit;
+  color: var(--head);
+  background: none;
+  border: 0;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* The page prints as a sheet: the map, then the report. main.ts fills #print-sheet just before
+   printing (the report lives in an iframe, which a browser cuts at the box instead of paging). */
+#print-sheet {
+  display: none;
+}
+
+@media print {
+  @page {
+    margin: 14mm;
+  }
+
+  :root {
+    color-scheme: light;
+  }
+
+  /* the light colours, whatever the page shows: the map reads them from here */
+  #print-sheet {
+    --sheet: #fbfcf8;
+    --land: #dfe5d2;
+    --ink: #16252b;
+    --muted: #4a5c63;
+    --head: #1f5566;
+    --madder: #a8324a;
+    --rule: #c5cfbc;
+    --sea: #1f5566;
+    --on-sea: #f4f8f3;
+    --on-sea-muted: #cfe1e2;
+    --on-madder: #ffffff;
+    --line: #8d9c92;
+    --field-bg: #ffffff;
+    --error-bg: #fbe6e6;
+    --error-fg: #7d1a2e;
+    --water: #8db6c0;
+    --shore: #3f7787;
+    --fields: #d2d9bb;
+    --green: #bdd1a1;
+    --roof: #c99d94;
+    --roof-line: #7e4f4c;
+    --road: #fbfcf8;
+    --road-edge: #a9b29f;
+    --wall: #16252b;
+    --halo: #e9eedd;
+    --tone-0: #c9a23c;
+    --tone-1: #4f9288;
+    --tone-2: #8d6fa3;
+    --tone-3: #7f9d4c;
+    --tone-4: #5a86b8;
+    --tone-5: #d38c4a;
+    --tint: 0.3;
+  }
+
+  html,
+  body {
+    height: auto !important;
+    overflow: visible !important;
+    color: #000 !important;
+    background: #fff !important;
+  }
+
+  body > :not(#print-sheet) {
+    display: none !important;
+  }
+
+  #print-sheet {
+    display: block !important;
+  }
+
+  #print-sheet .print-map {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 0 1rem;
+    break-inside: avoid;
+    page-break-inside: avoid;
+    border: 1px solid #777;
+  }
+
+  #print-sheet .print-report {
+    font-size: 11.5pt;
+    line-height: 1.4;
+  }
+
+  #print-sheet .print-report,
+  #print-sheet .print-report * {
+    color: #000 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+
+  #print-sheet .print-report a {
+    text-decoration: none !important;
+  }
+
+  #print-sheet .print-report a[href]::after {
+    content: none !important;
+  }
+
+  #print-sheet .print-report h1,
+  #print-sheet .print-report h2,
+  #print-sheet .print-report h3,
+  #print-sheet .print-report h4 {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  #print-sheet .print-report p,
+  #print-sheet .print-report li,
+  #print-sheet .print-report dl {
+    orphans: 3;
+    widows: 3;
+  }
+
+  #print-sheet .print-report section.master {
+    break-inside: avoid;
+    border-left: 3px solid #000 !important;
+  }
+}

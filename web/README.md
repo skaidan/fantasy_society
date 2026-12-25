@@ -83,6 +83,51 @@ partners path-qualified, as `world --format obsidian` does, would mean running t
 passes on a subset and writing a state and an index that are not in the zip; the single-burg zip needs
 no link that could dangle. For the whole world, use `fantasy-lore world --format obsidian|foundry`.
 
+## Share and print
+
+**A link.** The page writes its choice into the address hash (`#...`), never the query, so nothing
+reaches a server. `src/share.ts` encodes and decodes it (pure, tested). Keys, in this order, each
+only when it matters:
+
+| key | value |
+| --- | --- |
+| `mode` | `world` (an Azgaar world; a city is the default and is not written) |
+| `sample` | the id of a bundled map: `underhill`, `moonlight`, `greenway_wharf` |
+| `seed`, `pop`, `name` | whole numbers and a short text (`pop` and `name` only when they are not the sample's own) |
+| `lore` | the lore version, from 1 (the latest is the default and is not written) |
+| `lang` | `en` or `es` |
+| `players`, `coherent` | `1` when on |
+| `url` | the watabou URL, when it was entered and the parser accepts it |
+| `burg`, `state` | a world: the burg's id and the name of the state its list is narrowed to |
+
+Example: `#sample=moonlight&seed=77&lore=18&lang=es&players=1`.
+
+Opening a link restores the form. A link to a bundled map (`sample=`) also generates the same
+settlement at once. A link without `sample` (the map was a file or a URL) fills the form and says
+that the map file is missing: a file from your computer cannot travel in a link, and neither can a
+world file. A world link selects the state and the burg once the same world file is chosen again.
+Values are parsed strictly (whole numbers only, `lang` and the flags exactly, a watabou URL only if
+`parseWatabouUrl` accepts it, a text at most 80 characters with no control character); an unknown
+key, a repeated key or an invalid value is ignored and the default stays. A value only sets a form
+field, never markup: no code of the page writes HTML from it (a test reads the sources for that).
+A lore version waits until Python has said which versions exist, and falls back to the latest if
+there is none such.
+
+The hash is replaced as the form changes (`history.replaceState`: the history is not filled).
+"Copy link" uses the Clipboard API; if the browser refuses, the link is shown in a field, selected,
+with a message to press Ctrl+C. The same text is kept in `localStorage` (settings only, never a map
+or a world) and restored when the page opens without a hash; a link wins over it. "Reset" clears
+it, empties the hash and reloads the page.
+
+**Print.** "Print" calls `window.print()` (so does Ctrl+P). Just before the browser prints
+(`beforeprint`), `src/printSheet.ts` parses the report's `srcdoc` (parsing runs nothing), takes out
+scripts, frames and event attributes, and puts it in `#print-sheet` after a copy of the map's SVG
+(city mode); `afterprint` removes it. `@media print` in `style.css` shows only that sheet: no
+controls, buttons, file inputs, cards or compass; the colours are the light ones whatever the page
+shows; the text is black on white at 11.5 pt; links show no address and no underline; a heading
+never ends a page; a map is as wide as the page and not taller than 55% of it. What the page shows is what
+prints: with the players' view on, the players' version.
+
 ## Privacy
 
 Nothing is uploaded. The map is read in the browser, the profile is built in the browser and
@@ -151,12 +196,12 @@ interpreter) and compares it with what the zipped package prints in Pyodide.
   (`fantasy_lore.web.content_versions`, labels in `python/fantasy_lore/content_labels.py`, which a
   test keeps in step with `CONTENT_VERSION`), so the page starts Python when it opens to fill the
   list. A change renders again from the same profile and seed, as the coherent option does. The page
-  does not remember its options between visits, and the version is not remembered either. The report
+  keeps its last choice, the version included (see "Share and print"). The report
   and the downloads say the version (`Content: 1` next to the seed, `"content": 1` in the JSON). See
   [The content version](../docs/python-lore.md#the-content-version).
 - The report is shown in `<iframe sandbox srcdoc>` with an empty `sandbox`: no scripts and no
-  same origin. A sandboxed frame cannot be printed from the page, so to print the report
-  download the HTML and print it from the browser.
+  same origin. A browser prints an iframe at the size of its box, so the page prints the report
+  from a copy it makes for the occasion (see "Share and print").
 
 ## The design
 
