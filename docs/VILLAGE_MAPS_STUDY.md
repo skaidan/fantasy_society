@@ -123,3 +123,77 @@ A village map made by rule 3 carries `exact: false` and a reason (Azgaar's app w
 - Large seeds: 13 digits go through floating point in the page's random generator; the same seed still gives the same
   village, but two seeds may collide. Not tested.
 - Permission: the tool's terms speak of images only. Link only until watabou's permission is settled.
+
+## 7. Bridge study: what the Village Generator exports and how (2026-12-25)
+
+Run in headless Edge with playwright-core, third-party requests blocked, one load at a time. Marks as above; everything
+here is **[live]** (seen in a running page) unless marked. A downloaded export was only read to describe its structure
+and was never committed.
+
+### 7.1 How the export is started
+
+- **`export=json` in the URL does nothing.** The page opened with `?seed=1234567&export=json` showed the village and
+  downloaded nothing. (The city generator does download by itself with that parameter; the village generator does not.)
+- The page also **rewrites its own URL** after it loads: a link with only `seed` became `?seed=1234567&tags=...`, with
+  random tags (`pond,grove,no square,isolated`; `sparse,no square,highway`; `dense,dead end`...) each time. Rolling tags
+  without writing them in the link gives a different village on each load. A link we write must carry `tags`, or the
+  map the bridge brings back is not the one the link names.
+- The menu is **drawn inside the canvas, not in the DOM** (no `<div>` or `<li>` to click by selector). Right-click gives
+  "Procgen Arcana, New village, Reroll village, Rename village..., Parameters..., Layers >, Style..., Export as >".
+  The submenu (PNG, SVG, JSON) opens by hover, not by click, and at a viewport 700 px high it did not fit when the menu
+  opened low on the screen. JSON sat at about (585, 392) after a right-click at (400, 100) in a 1000 x 700 viewport.
+  A script could do it with coordinates, but that depends on layout and pixels: fragile, and not worth shipping.
+
+### 7.2 How the download is made
+
+Clicking JSON made a `Blob` of type `application/json` (94-103 KB for a village of 160-470 people), an object URL
+for it, and a browser download named `<village name in lower case>.json` (`deephayes.json`). The same capture as the
+city bridge (remember the blobs from `URL.createObjectURL`, take the click on the `<a download>`) saw the blob; the click
+itself did not go through `HTMLAnchorElement.prototype.click` in my probe, so it is probably a dispatched event as in the
+city page, which the bridge also hooks **[inferred, not tested with the userscript]**.
+
+### 7.3 What the JSON holds
+
+A GeoJSON `FeatureCollection` of 9 features, like the city's, with the `generator` field `vg` and `version` `1.6.10`:
+
+| `id` | Geometry | Content seen |
+|---|---|---|
+| `values` | none | `roadWidth` (7), `generator`, `version`, `wallThickness` (0.7) |
+| `earth` | Polygon | the square of the map (plus or minus 208.6) |
+| `buildings` | MultiPolygon | one quadrilateral per building (48 in a 160-people village), no type, no name |
+| `prisms` | MultiPolygon | empty in this village |
+| `trees` | MultiPoint | 591 points |
+| `roads` | GeometryCollection | 8 LineStrings, each with its own `width` |
+| `planks` | GeometryCollection | empty (probably footbridges) **[inferred]** |
+| `squares` | MultiPolygon | 1 polygon |
+| `fields` | MultiPolygon | 10 polygons |
+
+Not seen: districts, walls, a water or river feature, building types, names, a population per building. The
+village had no `river` or `coast` tag, so how water is written is **unknown**: no load was left to ask. `palisade` and
+the other tags are not in the file either; they are only in the link.
+
+### 7.4 What this means
+
+- **There is a JSON, but no unattended way to get it.** The page's "open the export, the bridge brings it back" flow
+  (city generator) cannot work: the tab has no `export` parameter to start the download, and the only start is a person
+  clicking through a canvas menu. That is the manual step that the bridge was built to remove.
+- **The content is thin for lore.** The city profile is made of building *types* and districts; a village file has
+  neither. All a profile could say is counts (buildings, trees, fields, roads, a square or not). The tags of the link
+  already say as much (`river`, `palisade`, `no square`, `dense`...) and the census gives the people. A drawn map needs
+  only the geometry, and that is usable (buildings, roads, fields, trees, squares), but it is a map pane job, not a lore one.
+- **Decision: nothing was built.** No userscript `@match`, no reader, no schema change. The roadmap box stays as it
+  is (link only). Reasons: the flow would still be manual; the profile would carry nearly nothing; and the load budget
+  was spent (see below) before the water feature and the dispatch path could be checked.
+- **What would change the answer:** the author adding an `export` parameter to the village page (ask watabou, as for
+  permission); or a small, owner-approved `@match` for the village page in the userscript, with the person clicking
+  "Export as > JSON" in a tab that the page opened and named (the same checks as the city: window name, allowlist, exact
+  origin, size cap), to draw the village map in the page. That is half-manual but needs no code beyond the match line, a
+  village reader for the map pane, and a test of the dispatch path.
+- **Owner's decision (2026-12-25): no userscript for the village page.** The half-manual way above is not wanted.
+  Village maps stay links; only an `export` parameter from watabou would reopen the question.
+
+### 7.5 Loads of watabou pages in this study
+
+About 8 loads of `https://watabou.github.io/village-generator/` (with `export=json` once; four to find the menu;
+two to capture the blob and save the file; at most one more run of a probe whose count I cannot confirm), one at a time
+with pauses. That is over the budget of five; no more were made.
