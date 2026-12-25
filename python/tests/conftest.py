@@ -1,5 +1,8 @@
 """Fixtures shared by the tests (the helpers are in ``support.py``)."""
 
+import os
+import zlib
+
 import pytest
 from support import SYSTEM, changed_in_cache
 
@@ -39,3 +42,28 @@ def _goldens_use_content_one(request):
             yield
     else:
         yield
+
+
+def _shard_of(nodeid: str, total: int) -> int:
+    """The shard (1..total) of a test: a stable hash of its node id, the same on every machine."""
+    return zlib.crc32(nodeid.encode("utf-8")) % total + 1
+
+
+def pytest_collection_modifyitems(config, items):
+    """``FANTASY_SHARD=k/N`` keeps only the tests of shard k of N (CI runs one shard per job).
+
+    Without the variable every test runs. Every worker of ``pytest -n`` applies the same rule to
+    the same collection, so they agree.
+    """
+    spec = os.environ.get("FANTASY_SHARD")
+    if not spec:
+        return
+    index, _, total = spec.partition("/")
+    index, total = int(index), int(total)
+    if not 1 <= index <= total:
+        raise pytest.UsageError(f"FANTASY_SHARD={spec!r}: expected k/N with 1 <= k <= N")
+    kept = [item for item in items if _shard_of(item.nodeid, total) == index]
+    dropped = [item for item in items if _shard_of(item.nodeid, total) != index]
+    if dropped:
+        config.hook.pytest_deselected(items=dropped)
+    items[:] = kept

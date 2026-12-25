@@ -31,7 +31,8 @@ python scripts/check_python_package.py python/dist/*.whl python/dist/*.tar.gz
 node scripts/check_npm_package.mjs
 ```
 
-The CI job `packages` does the same on every pull request.
+The CI job `packages` does the same on every pull request. (The Python tests run there in four shards,
+see `scripts/check_test_shards.py`; the checks `python (3.10)` and `python (3.13)` are green when all four are.)
 
 ## Release
 
