@@ -231,3 +231,55 @@ def test_goldens(vault, journal):
     check_golden(GOLDEN_DIR / "obsidian-world-index.txt", text)
     data = json.loads(journal["en/index.json"])
     check_golden(GOLDEN_DIR / "foundry-world-index.txt", json.dumps(data, indent=2) + "\n")
+
+
+def _mapped_world(tmp_path: Path) -> Path:
+    """A folder with one burg that has a map (so districts) and one that has none."""
+    folder = tmp_path / "mapped"
+    folder.mkdir()
+    (folder / "2-ad-ostia.json").write_text(
+        (DATA / "2-ad-ostia.json").read_text(encoding="utf-8"), encoding="utf-8"
+    )
+    base = json.loads((DATA / "3-millminster.json").read_text(encoding="utf-8"))
+    mapped = json.loads(
+        (DATA.parents[2].parent / "data" / "city_profiles" / "underhill.json").read_text("utf-8")
+    )
+    mapped["world"] = {**base["world"], "nearby": []}
+    (folder / "3-millminster.json").write_text(json.dumps(mapped), encoding="utf-8")
+    return folder
+
+
+def test_districts_get_notes_in_the_world_vault(tmp_path):
+    folder = _mapped_world(tmp_path)
+    files = run_folder(folder, tmp_path / "v", "obsidian", (EN, ES))
+    for lang, name in (("en", "Districts"), ("es", "Distritos")):
+        mine = [p for p in files if f"/{name}/" in p and p.startswith(f"{lang}/")]
+        assert mine and all("/Ad Ostia/" not in p for p in mine)  # none for the mapless burg
+        assert not any(p.startswith(f"{lang}/") and p.endswith(f"/{name}") for p in files)
+        notes = {p[len(lang) + 1 : -3] for p in files if p.startswith(f"{lang}/")}
+        for p in mine:
+            assert all(t in notes for t in WIKILINK.findall(files[p])), p
+        town = next(
+            p for p in files if p.startswith(f"{lang}/") and p.endswith("/Underhill/Underhill.md")
+        )
+        linked = {x for x in WIKILINK.findall(files[town]) if f"/{name}/" in x}
+        assert linked == {p[len(lang) + 1 : -3] for p in mine}
+    journal = run_folder(folder, tmp_path / "f", "foundry", (EN,))
+    entries = []
+    for path, text in journal.items():
+        if path.startswith("burgs/") or path == "index.json":
+            entries += json.loads(text)["entries"]
+    ids = {e["_id"] for e in entries}
+    assert len(ids) == len(entries)
+    for e in entries:
+        for target in UUID.findall(e["pages"][0]["text"]["content"]):
+            assert target in ids
+
+
+def run_folder(folder: Path, out: Path, fmt: str, languages=(EN,)) -> dict[str, str]:
+    export_world(folder, out, fmt=fmt, languages=languages, say=quiet)
+    return {
+        p.relative_to(out).as_posix(): p.read_text(encoding="utf-8")
+        for p in sorted(out.rglob("*"))
+        if p.is_file()
+    }

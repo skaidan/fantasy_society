@@ -1,4 +1,4 @@
-"""An Obsidian vault: one Markdown note for the settlement and one for each person, faction and
+"""An Obsidian vault: one Markdown note for the settlement and one for each district, person, faction and
 notable place, joined by ``[[wikilinks]]`` (the format is described in docs/EXPORT_TOOLS_STUDY.md).
 
 ``obsidian_files`` returns the vault as ``{relative path: text}``; nothing is written here. Every
@@ -12,6 +12,7 @@ from collections.abc import Sequence
 
 from .export_markdown import escape, yaml_quote
 from .export_notes import (
+    DISTRICT,
     FACTION,
     LABELS,
     PERSON,
@@ -31,10 +32,16 @@ from .models import Settlement
 # Characters that a note name cannot hold or that break a link (and the "%%" comment mark)
 _FORBIDDEN = re.compile(r'[*"\\/<>:|?#^\[\]]|%%')
 FOLDERS = {
-    Language.EN: {PERSON: "People", FACTION: "Factions", PLACE: "Places"},
-    Language.ES: {PERSON: "Gente", FACTION: "Facciones", PLACE: "Lugares"},
+    Language.EN: {PERSON: "People", FACTION: "Factions", PLACE: "Places", DISTRICT: "Districts"},
+    Language.ES: {PERSON: "Gente", FACTION: "Facciones", PLACE: "Lugares", DISTRICT: "Distritos"},
 }
-TAG_KIND = {SETTLEMENT: "settlement", PERSON: "person", FACTION: "faction", PLACE: "place"}
+TAG_KIND = {
+    SETTLEMENT: "settlement",
+    PERSON: "person",
+    FACTION: "faction",
+    PLACE: "place",
+    DISTRICT: "district",
+}
 
 
 def file_stem(title: str, fallback: str) -> str:

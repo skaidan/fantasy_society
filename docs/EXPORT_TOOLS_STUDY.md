@@ -41,8 +41,11 @@ checked against the running programs. See "What is not verified".
   the id the entry already has (not the one in the file), so the links between entries would
   point nowhere; the macro keeps every id and needs no module. Without the links, the one-file
   import still gives the text.
-- One entry per settlement, person, public faction and notable place; the game master's copy
-  also has one entry per hidden faction. Entries sit in one folder named after the settlement.
+- One entry per settlement, district, person, public faction and notable place; the game
+  master's copy also has one entry per hidden faction. Entries sit in one folder named after the
+  settlement; the districts are in a "Districts" / "Distritos" folder inside it, which
+  `journal.json` lists under `folders` (only when there are districts) and the macro creates
+  right after the first one. In a whole-world journal the districts sit in the folder of their burg.
 - Ownership: the game master's copy is `default: 0` (nobody but the game master sees it), the
   players' copy `default: 2` (observer).
 - Both languages: `en/` and `es/` folders, each complete, with different ids.
@@ -56,9 +59,20 @@ checked against the running programs. See "What is not verified".
 - File names cannot hold `* " \ / < > : | ? # ^ [ ]` (and `%%` breaks links): each is
   replaced by a space; a name that came out different keeps the real title as an alias. File names
   are unique in the vault ignoring case (`Name (2)`), so a link by name never clashes.
-- Layout: the settlement note at the root; `People/`, `Factions/`, `Places/` (`Gente/`,
-  `Facciones/`, `Lugares/` in Spanish). With both languages, `en/` and `es/` are two vaults.
-- Links: settlement to every note and back; person to faction (leader, member), to the place
+- Layout: the settlement note at the root; `Districts/`, `People/`, `Factions/`, `Places/`
+  (`Distritos/`, `Gente/`, `Facciones/`, `Lugares/` in Spanish). `Districts/` exists only when the
+  settlement has districts. With both languages, `en/` and `es/` are two vaults.
+- A district note holds its kind and wealth (as the lore tells them: no wealth for a moderate
+  district from content version 10), its size (with the inhabitants when the profile gives
+  them), its paragraph, the count of each building type when the profile gives them, and
+  lists of its notable places (those whose `district` is it), its people (those who live there
+  or run a place that stands there) and its factions. The model has no seat for a faction, so a
+  faction is tied to a district only through its leader and members: it is listed where one of
+  them lives or works, and its own note lists those districts under "Present in". Nothing else
+  is inferred. Hidden factions appear in a district only in the game master's copy, under "For
+  the game master".
+- Links: settlement to every note (the districts included) and back; person and place to their
+  district and back; person to faction (leader, member), to the place
   they run, to relatives who are key characters and to the people and factions of their bonds;
   faction to leader, members and bonds; place to the people who run it. The parts for the game
   master (secret, hidden factions, secret bonds, the truths of the rumours) sit under

@@ -1,5 +1,5 @@
-"""A Foundry VTT journal: one journal entry (one text page) for the settlement and for each person,
-faction and notable place, joined by ``@UUID[JournalEntry.<id>]{label}`` links.
+"""A Foundry VTT journal: one journal entry (one text page) for the settlement and for each district,
+person, faction and notable place, joined by ``@UUID[JournalEntry.<id>]{label}`` links.
 
 ``foundry_files`` returns ``{relative path: text}``: one JSON per entry (for "Import Data" on a
 journal entry), ``journal.json`` (the folder and every entry, for the macro) and
@@ -18,7 +18,7 @@ import unicodedata
 from collections.abc import Sequence
 from typing import Any
 
-from .export_notes import LABELS, SETTLEMENT, Line, Note, NoteSet, Ref, Url, build_notes
+from .export_notes import DISTRICT, LABELS, SETTLEMENT, Line, Note, NoteSet, Ref, Url, build_notes
 from .i18n import Language
 from .models import Settlement
 
@@ -39,6 +39,7 @@ input.accept = ".json";
 input.addEventListener("change", async () => {
   const data = JSON.parse(await input.files[0].text());
   await Folder.create(data.folder, { keepId: true });
+  for (const folder of data.folders ?? []) await Folder.create(folder, { keepId: true });
   await JournalEntry.createDocuments(data.entries, { keepId: true });
   ui.notifications.info(`Imported ${data.entries.length} journal entries.`);
 });
@@ -183,8 +184,25 @@ def journal_files(notes: NoteSet, settlement: Settlement, prefix: str = "") -> d
         page_ids[note.key] = make_id(seed, note.kind + "-page", index, language, settlement.name)
     folder_id = make_id(seed, "folder", 0, language, settlement.name)
     titles = {n.key: n.title for n in notes.notes}
+    # the districts have a folder of their own inside the settlement's (none without districts)
+    sub_id = make_id(seed, "folder", 1, language, settlement.name)
+    subfolders: list[dict[str, Any]] = []
+    if any(n.kind == DISTRICT for n in notes.notes):
+        name = LABELS[language]["districts"]
+        subfolders = [
+            {"_id": sub_id, "name": name, "type": "JournalEntry", "folder": folder_id}
+            | {"sort": 0, "flags": {}}
+        ]
     entries = [
-        _entry(n, notes, ids, page_ids, titles, folder_id, (i + 1) * 100000)
+        _entry(
+            n,
+            notes,
+            ids,
+            page_ids,
+            titles,
+            sub_id if n.kind == DISTRICT else folder_id,
+            (i + 1) * 100000,
+        )
         for i, n in enumerate(notes.notes)
     ]
     folder: dict[str, Any] = {
@@ -195,7 +213,10 @@ def journal_files(notes: NoteSet, settlement: Settlement, prefix: str = "") -> d
         "sort": 0,
         "flags": {},
     }
-    files = {f"{prefix}journal.json": _json({"folder": folder, "entries": entries})}
+    data: dict[str, Any] = {"folder": folder}
+    if subfolders:
+        data["folders"] = subfolders
+    files = {f"{prefix}journal.json": _json({**data, "entries": entries})}
     used: set[str] = set()
     for number, (note, entry) in enumerate(zip(notes.notes, entries, strict=True), 1):
         stem = _FILE.sub("-", _ascii(note.title).lower()).strip("-")[:40].strip("-") or note.kind
