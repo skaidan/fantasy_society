@@ -29,7 +29,7 @@ A festival line is ``key ## seasons ## need ## avoid ## lead ## flags ## texts``
 Tokens: the tags of ``festivals.environment`` (terrain, climate, specialty, type, faith,
 government), ``fac:<kind>`` and ``role:<role>``, and ``place:<family>`` (a notable place of the
 family, see ``places.ENTRIES``). Marks inside the texts: ``<town>``, ``<patron>``, ``<patron_de>``
-(Spanish), ``<place>``, ``<place_de>``, ``<place_en>``, ``<place_a>``, ``<fac>``, ``<fac_de>``,
+(Spanish), ``<place>``, ``<place_de>``, ``<place_en>``, ``<place_a>``, ``<fac>``, ``<fac_de>``, ``<fac_a>``,
 ``<deity>``; and the marks of ``faction_agreement`` with the slot ``f`` (the faction of the text)
 or ``n`` (the festival itself, by the gender and number of its Spanish name).
 """

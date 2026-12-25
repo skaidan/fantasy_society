@@ -297,6 +297,17 @@ def _de(es: str) -> str:
     return "de " + es
 
 
+def _with_article(preposition: str, name: str) -> str:
+    """Spanish "de" or "a" before a name that starts with its article: "del Tintero Verde",
+    "de las Máscaras", "al Tintero Verde", "a las Máscaras". A name without an article is kept."""
+    article, _, rest = name.partition(" ")
+    if article.lower() == "el":
+        return f"{'del' if preposition == 'de' else 'al'} {rest}"
+    if article.lower() in ("la", "las", "los"):
+        return f"{preposition} {article.lower()} {rest}"
+    return f"{preposition} {name}"
+
+
 def _first(tokens: tuple[tuple[str, ...], ...], prefix: str, env: Environment) -> str | None:
     """The first token of the conditions with this prefix that is true of the settlement."""
     for group in tokens:
@@ -347,7 +358,8 @@ def slots_for(
     if fac is not None:
         name = stable_pick(env.factions[fac], f"{key}/faction").name.get(language)
         slots["fac"] = name
-        slots["fac_de"] = f"of {name}" if en else f"de {name}"
+        slots["fac_de"] = f"of {name}" if en else _with_article("de", name)
+        slots["fac_a"] = f"to {name}" if en else _with_article("a", name)
     return slots
 
 
@@ -385,8 +397,8 @@ The people follow the lead of <who> on that day. || Ese día la gente sigue lo q
 LEAD_FACTION = added_pairs(
     FROM,
     """
-It is organised by <fac>. || Corre a cargo de <fac>.
-The running of it is in the hands of <fac>. || Al frente de los actos está <fac>.
+It is organised by <fac>. || Corre a cargo <fac_de>.
+The running of it is in the hands of <fac>. || Al frente de los actos <f:está|están> <fac>.
 It falls to <fac> to see that nothing is missing. || <fac> <f:se encarga|se encargan> de que no falte nada.
 On the day, the last word belongs to the members of <fac>. || Ese día <f:manda|mandan> <fac>.
 It opens with a ceremony of <fac>. || <fac> <f:abre|abren> los actos con su ceremonia propia.
@@ -550,7 +562,13 @@ def _leader_sentence(s: Settlement, f: Festival, index: int, language: Language)
     en = language is Language.EN
     key = f"{settlement_key(s)}/festivals.lead.{f.leader_kind}"
     who = f.leader.get(language)
-    slots = {"who": who, "fac": who, "town": s.name}
+    slots = {
+        "who": who,
+        "fac": who,
+        "fac_de": f"of {who}" if language is Language.EN else _with_article("de", who),
+        "fac_a": f"to {who}" if language is Language.EN else _with_article("a", who),
+        "town": s.name,
+    }
     grammars = {"n": grammar(f.name.es)}
     if f.leader_kind == "faction":
         faction = next(x for x in s.society.factions if x.id == f.leader_id)

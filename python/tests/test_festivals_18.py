@@ -145,11 +145,21 @@ def test_each_custom_kind_reads_well_in_both_languages(kind):
     uses = set(re.findall(r"<([a-z_]+)>", en + es))
     if uses & {"place", "place_de", "place_en", "place_a"}:
         assert any(t.startswith("place:") for t in needs), kind.key
-    if uses & {"fac", "fac_de"}:
+    if uses & {"fac", "fac_de", "fac_a"}:
         assert any(t.startswith("fac:") for t in needs), kind.key
     if "deity" in uses:
         assert "deity" in needs, kind.key
-    assert uses <= {"town", "place", "place_de", "place_en", "place_a", "fac", "fac_de", "deity"}
+    assert uses <= {
+        "town",
+        "place",
+        "place_de",
+        "place_en",
+        "place_a",
+        "fac",
+        "fac_de",
+        "fac_a",
+        "deity",
+    }
 
 
 def test_no_two_kinds_share_a_text_or_a_name():
@@ -171,7 +181,7 @@ def test_the_patrons_and_the_leader_sentences_agree_in_both_languages():
     for pool in (fest.LEAD_PERSON, fest.LEAD_FACTION, fest.LEAD_RULER):
         assert len(pool) >= 4 and len({p[0] for p in pool}) == len(pool)
     assert all("<who>" in en and "<who>" in es for en, es in fest.LEAD_PERSON)
-    assert all("<fac>" in en and "<fac>" in es for en, es in fest.LEAD_FACTION)
+    assert all("<fac>" in en and re.search("<fac(_de)?>", es) for en, es in fest.LEAD_FACTION)
     assert all("<who>" in en and "<who>" in es for en, es in fest.LEAD_RULER)
     assert not any("<f:" in en for en, _ in (*fest.LEAD_FACTION, *fest.LEAD_RULER))
 
@@ -470,7 +480,8 @@ def test_every_spanish_leader_and_custom_agrees_with_every_gender_and_number(gra
     ):
         for _en, es in fest.LEAD_FACTION:
             marked = agreed(
-                es.replace("<fac>", name), {"f": grammar(name), "n": grammar(festival_name)}
+                es.replace("<fac_de>", fest._with_article("de", name)).replace("<fac>", name),
+                {"f": grammar(name), "n": grammar(festival_name)},
             )
             assert not LEFT_OVER.search(marked), es
             forms = re.findall(r"<f:([^<>]*)>", es)
@@ -499,12 +510,15 @@ def test_a_renamed_faction_changes_the_verbs_of_the_leader_sentence():
                 faction.name = LocalizedText(faction.name.en, name)
                 s.festivals[i].leader = LocalizedText(faction.name.en, name)
                 sentence = fest._leader_sentence(s, s.festivals[i], i, ES)
-                assert name in sentence and not LEFT_OVER.search(sentence)
+                bare = (
+                    name.split(" ", 1)[1] if name.split()[0] in ("El", "La", "Las", "Los") else name
+                )
+                assert bare in sentence and not LEFT_OVER.search(sentence)
                 seen[grammar_key] += 1
                 if grammar_key.endswith("p"):
-                    assert not re.search(r"\b(?:manda|abre|fija|se encarga)\b", sentence)
+                    assert not re.search(r"\b(?:manda|abre|fija|se encarga|está)\b", sentence)
                 else:
-                    assert not re.search(r"\b(?:mandan|abren|fijan|se encargan)\b", sentence)
+                    assert not re.search(r"\b(?:mandan|abren|fijan|se encargan|están)\b", sentence)
         if sum(seen.values()) > 40:
             break
     assert set(seen) == set(FACTION_NAMES)
@@ -795,3 +809,69 @@ def test_every_kind_renders_for_an_environment_that_fits_it_without_marks(name):
         for language in (EN, ES):
             text = custom.text.get(language)
             assert text and not LEFT_OVER.search(text) and text[0].isupper(), kind_c.key
+
+
+@pytest.mark.parametrize(
+    ("name", "of", "to"),
+    [
+        ("El Tintero Verde", "del Tintero Verde", "al Tintero Verde"),
+        (
+            "Las Máscaras y los Cascabeles",
+            "de las Máscaras y los Cascabeles",
+            "a las Máscaras y los Cascabeles",
+        ),
+        (
+            "Los Mayordomos Compasivos",
+            "de los Mayordomos Compasivos",
+            "a los Mayordomos Compasivos",
+        ),
+        (
+            "La Cofradía del Buen Peso",
+            "de la Cofradía del Buen Peso",
+            "a la Cofradía del Buen Peso",
+        ),
+        ("Doble o Nada", "de Doble o Nada", "a Doble o Nada"),
+    ],
+)
+def test_a_faction_named_with_an_article_contracts_after_de_and_a(name, of, to):
+    assert fest._with_article("de", name) == of
+    assert fest._with_article("a", name) == to
+
+
+@pytest.mark.parametrize(
+    "name", ["El Tintero Verde", "Las Máscaras", "Los Mayordomos", "La Cofradía"]
+)
+def test_no_spanish_text_puts_the_article_of_a_faction_after_de_or_a(name):
+    s = generate(T.CITY, 3)
+    article = re.compile(r"\b(?:de|a) (?:El|La|Las|Los) ")
+    contracted = {
+        "El Tintero Verde": ("del Tintero", "al Tintero"),
+        "Las Máscaras": ("de las Máscaras", "a las Máscaras"),
+    }
+    seen = set()
+    for kinds, make in (
+        (
+            fest.FESTIVALS,
+            lambda kind, env: fest._festival(s, env, kind, kind.seasons[0], True, set(), "k"),
+        ),
+        (fest.CUSTOMS, lambda kind, env: fest._custom(s, env, kind, "k")),
+    ):
+        for kind in kinds:
+            env = _environment_for(kind)
+            for faction_list in env.factions.values():
+                faction_list[0].name = LocalizedText("The Test Hounds", name)
+            for place_list in env.places.values():  # the places have their own slots
+                place_list[0].name = LocalizedText("Test Place", "Lugar de Prueba")
+            item = make(kind, env)
+            texts = (
+                [item.text.es, item.leader.es]
+                if hasattr(item, "leader") and item.leader
+                else [item.text.es]
+            )
+            if getattr(item, "hook", None):
+                texts.append(item.hook.es)
+            for text in texts:
+                assert not article.search(text), (kind.key, text)
+                seen.update(w for w in contracted.get(name, ()) if w in text)
+    if name in contracted:
+        assert seen, name
