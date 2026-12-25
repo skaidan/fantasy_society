@@ -19,7 +19,17 @@ The "watabou URL" field takes the address of a map at
 `fantasy-city`, so the same messages when it is not) the name, population and seed of the form
 are taken from it, and a button opens the address with `export=json` in a new tab
 (`rel="noopener noreferrer"`): watabou's own page downloads the JSON export, and you choose that
-file in the page. The page never fetches watabou itself. When a map file is used while a valid URL
+file in the page. The page never fetches watabou itself.
+
+For one click and no file to choose there is an optional **userscript**,
+[`userscript/fantasy-society-bridge.user.js`](userscript/fantasy-society-bridge.user.js) (copied to
+the built site; Tampermonkey or Violentmonkey offer to install it from the page's link). With it
+installed, a second button, "Fetch the JSON automatically", opens the export in a tab named
+`fantasy-society-bridge|<origin of the page>` and the script, which acts only in a tab with that
+name, posts the JSON to this page, which feeds it through the same path as a chosen file. Without
+the script the button times out after 60 s with a message; the manual way is unchanged. How it
+works and what it checks: [docs/WATABOU_BRIDGE_STUDY.md](../docs/WATABOU_BRIDGE_STUDY.md).
+`node tests/bridge-e2e.mjs` runs it end to end in a headless browser (3 loads of watabou). When a map file is used while a valid URL
 is in the field, the profile built in the page carries `source` with that URL, so the report
 shows a "Source" line. A map from a sample has no `source`. The URL needs a `size` parameter, as
 copied from the generator, for the page to export.

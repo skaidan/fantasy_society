@@ -5,6 +5,7 @@ import { contentArgument, contentChoices, type ContentVersions } from './content
 import { errorMessage, nameSlug, type World } from './lib';
 import { LANGS, t, type Lang, type MessageKey } from './i18n';
 import { buildMapModel } from './mapModel';
+import { startBridge, type BridgeMessage } from './bridge';
 import { createMapPane } from './mapPane';
 import { placesOfLore, planIndexOf, type PlanIndex } from './planCard';
 import {
@@ -44,6 +45,9 @@ const els = {
   url: byId<HTMLInputElement>('watabou-url'),
   urlStatus: byId<HTMLElement>('url-status'),
   open: byId<HTMLAnchorElement>('open-watabou'),
+  bridge: byId<HTMLElement>('bridge'),
+  fetchWatabou: byId<HTMLButtonElement>('fetch-watabou'),
+  bridgeStatus: byId<HTMLElement>('bridge-status'),
   lang: byId<HTMLSelectElement>('lang'),
   players: byId<HTMLInputElement>('players'),
   coherent: byId<HTMLInputElement>('coherent'),
@@ -288,6 +292,8 @@ function readUrlField(): void {
   const text = els.url.value.trim();
   urlReading = undefined;
   els.open.hidden = true;
+  els.bridge.hidden = true;
+  stopBridge();
   els.open.removeAttribute('href');
   els.open.setAttribute('aria-disabled', 'true');
   if (text === '') {
@@ -303,9 +309,17 @@ function readUrlField(): void {
   els.urlStatus.textContent = t(lang(), 'urlOk');
   els.open.href = reading.exportUrl;
   els.open.hidden = false;
+  els.bridge.hidden = false;
   els.open.setAttribute('aria-disabled', 'false');
   fillFromUrl(reading);
   if (document.body.dataset.state === 'start') previewMap();
+}
+
+/** The text of a watabou export, from a file or from the bridge: the one way into the page. */
+function useMapText(text: string, fileName: string): void {
+  checkSample('');
+  els.file.value = '';
+  setSource(text, baseName(fileName), DEFAULT_POPULATION, true);
 }
 
 async function readFile(file: File): Promise<void> {
@@ -315,6 +329,43 @@ async function readFile(file: File): Promise<void> {
   } catch (error) {
     fail(`${t(lang(), 'readFailed')}: ${errorMessage(error)}`);
   }
+}
+
+let stopWaiting: (() => void) | undefined;
+
+function stopBridge(): void {
+  stopWaiting?.();
+  stopWaiting = undefined;
+  els.bridgeStatus.textContent = '';
+}
+
+/** Open the export URL in a tab the userscript recognises and wait for the JSON it sends. */
+function fetchFromWatabou(): void {
+  if (urlReading === undefined) return;
+  stopBridge();
+  els.bridgeStatus.textContent = t(lang(), 'bridgeWaiting');
+  stopWaiting = startBridge(
+    urlReading.exportUrl,
+    {
+      origin: window.location.origin,
+      open: (url, name) => window.open(url, name),
+      addListener: (listener) => window.addEventListener('message', listener),
+      removeListener: (listener) => window.removeEventListener('message', listener),
+      setTimer: (callback, ms) => window.setTimeout(callback, ms),
+      clearTimer: (timer) => window.clearTimeout(timer as number),
+    },
+    {
+      onMessage: (message: BridgeMessage) => {
+        stopWaiting = undefined;
+        els.bridgeStatus.textContent = t(lang(), 'bridgeReceived');
+        useMapText(message.text, message.name === '' ? els.name.value : message.name);
+      },
+      onTimeout: () => {
+        stopWaiting = undefined;
+        els.bridgeStatus.textContent = t(lang(), 'bridgeTimeout');
+      },
+    }
+  );
 }
 
 async function loadSample(id: string): Promise<void> {
@@ -875,6 +926,7 @@ function start(): void {
     if (file !== undefined) void readFile(file);
   });
   els.url.addEventListener('input', readUrlField);
+  els.fetchWatabou.addEventListener('click', fetchFromWatabou);
   els.lang.addEventListener('change', refresh);
   els.players.addEventListener('change', refresh);
   els.coherent.addEventListener('change', refresh);

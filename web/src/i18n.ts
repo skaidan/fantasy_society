@@ -17,6 +17,14 @@ const EN = {
     'Paste the address of a map from watabou.github.io/city-generator: its name, population and seed fill the form. Then open it in watabou, download the JSON and choose that file above. Nothing is sent from this page.',
   urlOk: 'Valid URL: name, population and seed taken from it.',
   openWatabou: 'Open in watabou and download the JSON',
+  fetchWatabou: 'Fetch the JSON automatically (needs the userscript)',
+  installUserscript: 'Install the userscript',
+  bridgeHint:
+    'With the userscript installed (Tampermonkey or Violentmonkey), a click opens watabou in a new tab and the JSON comes back to this page by itself: no file to choose. The script acts only in that tab and sends the file only to this page.',
+  bridgeWaiting: 'Waiting for watabou...',
+  bridgeReceived: 'Received the map from watabou.',
+  bridgeTimeout:
+    'No answer from watabou: is the userscript installed and enabled? (Also check that the pop-up was not blocked.)',
   settingsLegend: 'The settlement',
   name: 'Name',
   population: 'Population',
@@ -122,6 +130,14 @@ const ES: Record<MessageKey, string> = {
     'Pega la dirección de un mapa de watabou.github.io/city-generator: su nombre, población y semilla rellenan el formulario. Luego ábrela en watabou, descarga el JSON y elige ese archivo arriba. Esta página no envía nada.',
   urlOk: 'URL válida: nombre, población y semilla tomados de ella.',
   openWatabou: 'Abrir en watabou y descargar el JSON',
+  fetchWatabou: 'Traer el JSON automáticamente (requiere el userscript)',
+  installUserscript: 'Instalar el userscript',
+  bridgeHint:
+    'Con el userscript instalado (Tampermonkey o Violentmonkey), un clic abre watabou en una pestaña nueva y el JSON vuelve a esta página solo: sin elegir ningún archivo. El script actúa solo en esa pestaña y envía el archivo solo a esta página.',
+  bridgeWaiting: 'Esperando a watabou...',
+  bridgeReceived: 'Mapa recibido de watabou.',
+  bridgeTimeout:
+    'Sin respuesta de watabou: ¿está instalado y activado el userscript? (Comprueba también que no se bloqueó la ventana emergente.)',
   settingsLegend: 'El asentamiento',
   name: 'Nombre',
   population: 'Población',

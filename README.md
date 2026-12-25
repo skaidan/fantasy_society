@@ -79,6 +79,23 @@ A static page that takes a watabou map and shows it next to its settlement, with
 HTML and JSON downloads. Python runs in the browser (Pyodide) and the map never leaves it.
 See [web/README.md](web/README.md).
 
+### Getting a watabou map without downloading it by hand
+
+watabou has no API: its page makes the JSON export in the browser and saves it as a file. A page on
+another site cannot read that file, so there are two ways to skip the "save, then choose the file"
+step:
+
+- **On the web page**, an optional userscript (Tampermonkey or Violentmonkey):
+  [`web/userscript/fantasy-society-bridge.user.js`](web/userscript/fantasy-society-bridge.user.js).
+  With it installed, "Fetch the JSON automatically" opens the map on watabou in a new tab and the JSON
+  comes back to the page by itself. The script acts only in a tab the page opened and sends the file
+  only to the page. Without it, the manual way works as before.
+- **From the command line**, `fantasy-city fetch URL --output city.json` (or `fantasy-city world FILE
+  --profiles DIR --fetch` for every city of an Azgaar world) opens the page in a headless Edge or
+  Chrome. This needs the optional package `playwright-core`.
+
+How the userscript works and what is fragile: [docs/WATABOU_BRIDGE_STUDY.md](docs/WATABOU_BRIDGE_STUDY.md).
+
 ## From a watabou URL to a report
 
 ```bash
