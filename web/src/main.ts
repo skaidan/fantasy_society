@@ -17,6 +17,17 @@ import {
 } from './pipeline';
 import { loadRenderer, pythonMessage, type Renderer, type TreeFormat } from './python';
 import { styleReport, worldReportView } from './reportStyle';
+import { buildPrintSheet, removePrintSheet } from './printSheet';
+import {
+  clearStored,
+  copyText,
+  decodeSettings,
+  encodeSettings,
+  hasSettings,
+  loadStored,
+  saveStored,
+  type ShareSettings,
+} from './share';
 import { zipFiles } from './zip';
 import { loadWorldBytes, WorldFileError, type WorldFileProblem, type WorldStep } from './worldFile';
 import {
@@ -69,6 +80,12 @@ const els = {
   worldMapLink: byId<HTMLAnchorElement>('world-map-link'),
   worldLinkNote: byId<HTMLElement>('world-link-note'),
   form: byId<HTMLFormElement>('form'),
+  copyLink: byId<HTMLButtonElement>('copy-link'),
+  print: byId<HTMLButtonElement>('print'),
+  resetLink: byId<HTMLButtonElement>('reset-link'),
+  shareLink: byId<HTMLInputElement>('share-link'),
+  shareStatus: byId<HTMLElement>('share-status'),
+  shareNote: byId<HTMLElement>('share-note'),
   generate: byId<HTMLButtonElement>('generate'),
   summary: byId<HTMLElement>('summary'),
   summaryText: byId<HTMLElement>('summary-text'),
@@ -108,6 +125,8 @@ let lastRun: { name: string; population: number; seed?: number; extra?: string[]
 let renderer: Renderer | undefined;
 /** The content versions Python knows, once it has started. */
 let versions: ContentVersions | undefined;
+/** The lore version a link asked for, until the versions are known. */
+let pendingContent: string | undefined;
 /** Bumped by every action so a slow one cannot overwrite a newer one. */
 let ticket = 0;
 
@@ -207,7 +226,8 @@ function applyLanguage(): void {
 
 /** The versions in the control, in the page language; the choice stays when the list is rebuilt. */
 function fillContent(): void {
-  const chosen = els.content.value;
+  // a lore version from a link waits here until Python has said which versions exist
+  const chosen = pendingContent ?? els.content.value;
   const latest = versions?.latest;
   const choices =
     versions === undefined
@@ -222,6 +242,7 @@ function fillContent(): void {
     })
   );
   els.content.value = choices.some((c) => c.value === chosen) ? chosen : 'latest';
+  if (versions !== undefined) pendingContent = undefined;
 }
 
 function fillSamples(): void {
@@ -265,6 +286,7 @@ function setSource(text: string, label: string, population: number, fromFile: bo
   say(null);
   if (fromFile) fillFromUrl(readWatabouUrl(els.url.value));
   previewMap();
+  syncShare();
 }
 
 /** The last valid reading of the URL field, if the field holds a valid URL. */
@@ -786,6 +808,7 @@ async function readWorldFile(file: File): Promise<void> {
     els.worldSearch.value = '';
     els.worldBurg.replaceChildren();
     fillWorldPicker();
+    applyPendingBurg();
     els.worldPicker.hidden = false;
     sayWorld({ kind: 'loaded' });
     // Python can start now, while the person looks for a burg
@@ -894,6 +917,186 @@ async function generateWorld(): Promise<void> {
   }
 }
 
+// ---- the shareable link, the kept choice, printing ----
+
+const SAMPLE_IDS: readonly string[] = SAMPLES.map((sample) => sample.id);
+const shareContext = { samples: SAMPLE_IDS };
+
+/** True while the page restores a link or the kept choice: nothing is written meanwhile. */
+let restoring = true;
+/** The burg and state of a world link, until the person has chosen the world file. */
+let pendingBurg: { burg?: number; state?: string } | undefined;
+
+function checkedSample(): string | undefined {
+  return els.samples.querySelector<HTMLInputElement>('input:checked')?.value;
+}
+
+/** What the page shows now, as the settings a link carries (never a map or a world file). */
+function currentSettings(): ShareSettings {
+  const out: ShareSettings = { lang: lang() };
+  if (els.players.checked) out.players = true;
+  if (els.coherent.checked) out.coherent = true;
+  const lore = pendingContent ?? els.content.value;
+  if (/^\d+$/.test(lore)) out.lore = Number(lore);
+  if (mode === 'world') {
+    out.mode = 'world';
+    const burg = chosenBurgId();
+    if (burg !== undefined) out.burg = burg;
+    const state = chosenState();
+    if (state !== undefined) out.state = state.name;
+    return out;
+  }
+  const sample = SAMPLES.find((entry) => entry.id === checkedSample());
+  if (sample !== undefined) out.sample = sample.id;
+  const seed = integerOf(els.seed);
+  if (Number.isSafeInteger(seed)) out.seed = seed;
+  const name = els.name.value.trim();
+  if (name !== '' && name !== sample?.label) out.name = name;
+  const population = integerOf(els.population);
+  if (Number.isSafeInteger(population) && population >= 1 && population !== sample?.population) {
+    out.population = population;
+  }
+  if (urlReading !== undefined) out.url = urlReading.parsed.url;
+  return out;
+}
+
+/** Write the choice into the hash (replacing the history entry) and keep it in the browser. */
+function syncShare(): void {
+  if (restoring) return;
+  const settings = currentSettings();
+  const text = encodeSettings(settings);
+  history.replaceState(
+    null,
+    '',
+    `${location.pathname}${location.search}${text === '' ? '' : `#${text}`}`
+  );
+  saveStored(storage(), settings);
+}
+
+function storage(): Storage | undefined {
+  try {
+    return window.localStorage;
+  } catch {
+    return undefined;
+  }
+}
+
+function saidShare(key: MessageKey | null): void {
+  els.shareStatus.textContent = key === null ? '' : t(lang(), key);
+}
+
+/** Show the link in a field, selected, so that Ctrl+C copies it. */
+function selectLink(text: string): boolean {
+  els.shareLink.hidden = false;
+  els.shareLink.value = text;
+  els.shareLink.focus();
+  els.shareLink.select();
+  try {
+    document.execCommand('copy');
+  } catch {
+    // the selection is what counts
+  }
+  return true;
+}
+
+async function copyLink(): Promise<void> {
+  syncShare();
+  const writeText = navigator.clipboard?.writeText.bind(navigator.clipboard);
+  const result = await copyText(location.href, {
+    ...(writeText === undefined ? {} : { writeText }),
+    select: selectLink,
+  });
+  if (result === 'copied') els.shareLink.hidden = true;
+  saidShare(
+    result === 'copied' ? 'shareCopied' : result === 'selected' ? 'shareSelected' : 'shareFailed'
+  );
+}
+
+function resetChoices(): void {
+  clearStored(storage());
+  history.replaceState(null, '', `${location.pathname}${location.search}`);
+  location.reload();
+}
+
+/** A world link names a burg and a state; the world file is the person's, so they wait for it. */
+function applyPendingBurg(): void {
+  const wanted = pendingBurg;
+  pendingBurg = undefined;
+  if (wanted === undefined || loadedWorld === undefined) return;
+  const state = loadedWorld.states.find((entry) => entry.name === wanted.state);
+  if (state !== undefined) els.worldState.value = String(state.id);
+  fillWorldBurgs();
+  if (wanted.burg !== undefined && loadedWorld.burgs.some((burg) => burg.id === wanted.burg)) {
+    els.worldBurg.value = String(wanted.burg);
+  }
+  syncShare();
+}
+
+/** Put the settings of a link (or the kept choice) into the form. The map-dependent ones come later. */
+function applySettings(settings: ShareSettings): void {
+  if (settings.lang !== undefined) els.lang.value = settings.lang;
+  els.players.checked = settings.players === true;
+  els.coherent.checked = settings.coherent === true;
+  if (settings.lore !== undefined) pendingContent = String(settings.lore);
+  applyLanguage();
+}
+
+/** The city part of a link, once the map it names is loaded: the numbers, the name, the URL. */
+function applyCitySettings(settings: ShareSettings): void {
+  if (settings.url !== undefined) {
+    els.url.value = settings.url;
+    readUrlField();
+  }
+  if (settings.name !== undefined) els.name.value = settings.name;
+  if (settings.population !== undefined) els.population.value = String(settings.population);
+  if (settings.seed !== undefined) els.seed.value = String(settings.seed);
+  previewMap(true);
+}
+
+function shareNote(key: MessageKey | null): void {
+  els.shareNote.hidden = key === null;
+  els.shareNote.textContent = key === null ? '' : t(lang(), key);
+}
+
+/** Open the page the way the link (or, with none, the last choice) says. */
+async function restoreChoices(): Promise<void> {
+  const fromLink = decodeSettings(location.hash, shareContext);
+  const linked = hasSettings(fromLink);
+  const settings = linked ? fromLink : loadStored(storage(), shareContext);
+  if (hasSettings(settings)) applySettings(settings);
+  if (settings.mode === 'world') {
+    pendingBurg = {
+      ...(settings.burg !== undefined ? { burg: settings.burg } : {}),
+      ...(settings.state !== undefined ? { state: settings.state } : {}),
+    };
+    setMode('world');
+    shareNote('shareNeedWorld');
+    return;
+  }
+  // a sample is already drawn: the first view is a city, not an empty box
+  const first = settings.sample ?? SAMPLES[0]?.id;
+  if (first !== undefined) await loadSample(first);
+  if (!hasSettings(settings)) return;
+  applyCitySettings(settings);
+  // a link to a bundled map makes the same settlement at once; any other link has no map
+  if (linked && settings.sample !== undefined) {
+    restoring = false;
+    await generate();
+  } else if (settings.sample === undefined) {
+    shareNote('shareNeedMap');
+  }
+}
+
+/** Print: the report is put on the sheet just before the browser prints (see printSheet.ts). */
+function listenToPrint(): void {
+  window.addEventListener('beforeprint', () => {
+    const done = document.body.dataset.state === 'done';
+    buildPrintSheet(els.map, done ? els.report.srcdoc : '', mode === 'city');
+  });
+  window.addEventListener('afterprint', removePrintSheet);
+  els.print.addEventListener('click', () => window.print());
+}
+
 function start(): void {
   fillSamples();
   els.lang.value = (navigator.language || 'en').toLowerCase().startsWith('es') ? 'es' : 'en';
@@ -956,9 +1159,15 @@ function start(): void {
   // the list of versions comes from Python: start it now, Generate waits for the same promise
   loadRenderer().then(adopt, () => undefined);
 
-  // a sample is already drawn: the first view is a city, not an empty box
-  const first = SAMPLES[0];
-  if (first !== undefined) void loadSample(first.id);
+  // the link and the kept choice: write them once the page has read them
+  els.form.addEventListener('input', syncShare);
+  els.form.addEventListener('change', syncShare);
+  els.copyLink.addEventListener('click', () => void copyLink());
+  els.resetLink.addEventListener('click', resetChoices);
+  listenToPrint();
+  void restoreChoices().finally(() => {
+    restoring = false;
+  });
 }
 
 start();
