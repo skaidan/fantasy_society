@@ -242,6 +242,51 @@ Each item is a content version of its own, so older versions keep giving the sam
 - [ ] The content modules grouped by version in a subpackage, instead of 140 flat modules
 - [ ] Python 3.14 in the CI matrix; dependency updates and code scanning turned on
 
+## Phase 21 — At the table
+
+- [ ] A one-shot from a settlement: one hook grown into three to five scenes, with the people and places involved, a twist and a reward
+- [ ] This week in town: a short sheet of what happens in the next days (an arrival, a quarrel, a rumour that turns out true), for session prep
+- [ ] A passer-by on demand (`fantasy-lore npc`): one more person who fits the settlement, its people and its factions, without changing the rest
+- [ ] Shop stock: what each shop has today, at what price, and one odd item
+- [ ] A night at the tavern: who is there tonight, what they talk about, the game being played and what could start a fight
+- [ ] Faction clocks: a track for each faction's goal, which time passing moves on
+- [ ] Quest chains: a faction's goal turned into a run of three jobs, each one leading to the next
+- [ ] Handouts for the players: a wanted poster, a letter, a notice, a broadsheet page, ready to print
+- [ ] System-neutral difficulty tags for dangers and people; study stat blocks under an open licence before adding any
+
+## Phase 22 — Beyond the walls
+
+- [ ] A dungeon for each danger nearby: a One Page Dungeon link with a stable seed and tags that fit the site
+- [ ] The land around: a ring of sites, roads and travel encounters within a day's walk, by biome
+- [ ] Inns and waystations on the roads between towns of a world
+- [ ] Ships in port: names, captains, cargo and where each is bound; caravans arriving and leaving a trading town
+- [ ] Nomad camps as a settlement type of their own
+- [ ] Ruins: a dead settlement drawn from the same tables, told in the past tense, with what is left to find
+- [ ] Deeper forts, monasteries and caravanserais: the rules, routines and people that only they have
+
+## Phase 23 — Language and culture
+
+- [ ] A third language for the lore (French or Portuguese): study the cost first (dictionaries, agreement, tests)
+- [ ] Names with a voice: people and places of one culture built from one small set of sounds, so they sound alike
+- [ ] Sayings, songs and proverbs of the settlement, from its trade, its faith and its history
+- [ ] Coats of arms for families and factions, drawn as SVG, as burgs already get from Azgaar
+- [ ] The world's calendar: festivals on Azgaar's own months and days when the world has them
+
+## Phase 24 — Your own content
+
+- [ ] Content packs: a YAML or JSON file of your own rumours, festivals, names or shops, loaded with `--pack`, kept apart from the content versions so older seeds never change
+- [ ] Your own tables from a CSV (names, shops, dishes), checked and loaded like a pack
+- [ ] Templates for the Markdown and HTML output, so a game master can change the layout without code
+- [ ] A translator's guide and the page's texts in a file of their own, so a new language can be added by a contributor
+
+## Phase 25 — Pictures
+
+- [ ] A map of our own for a settlement with no watabou map: a simple plan of streets, districts and the notable places, drawn as SVG
+- [ ] A graph of who knows whom: people, families and factions and their ties, in the page and as a Mermaid diagram in Obsidian
+- [ ] A history timeline, drawn from the settlement's and the world's events
+- [ ] Simple portraits for people and banners for factions, drawn as SVG from their traits
+- [ ] The notable places as pins on the city map of the page, and a small overview of the whole world with its burgs
+
 ## Waiting on the owner
 
 Things only the owner of the repository can do or decide:
