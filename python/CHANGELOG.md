@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added: `fantasy_lore.web.start_world_export`, `step_world_export` and `cancel_world_export`, which make the vault or the journal of the loaded world (or of one `state`) a few steps at a time and return each step's files as JSON `{path: text}`, equal to what `fantasy-lore world --format obsidian|foundry` writes; `world_export.world_steps` is that command's run as an iterator of `Step(phase, number, total)` that sends the files of each step to a function, and `export_world` takes all its steps and writes them to disk, with the same output as before (#?).
 - Added: content version 17, the latest and the new default. Rumours of their own kind for the 36
   kinds of faction of content version 10: `hook_society_new` (`hook_society_new_a` to `_e`, 186
   rumours for a public faction and 58 for a hidden one, in the format of `hook_society_fac_4`) is

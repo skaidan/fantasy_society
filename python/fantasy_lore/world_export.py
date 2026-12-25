@@ -27,10 +27,10 @@ names a person or a faction, that person links to the one at the other end.
 """
 
 import sys
-from collections.abc import Callable, Mapping, Sequence
+from collections.abc import Callable, Iterator, Mapping, Sequence
 from dataclasses import dataclass, replace
 from pathlib import Path
-from typing import Any
+from typing import Any, NamedTuple
 
 from .content import check_content, using_content
 from .enclave import EnclaveGenerator
@@ -361,14 +361,14 @@ class Writer:
 
     def __init__(
         self,
-        out: Path,
+        sink: Callable[[dict[str, str]], None],
         language: Language,
         languages: Sequence[Language],
         layout: Layout,
         players: bool,
     ) -> None:
         self.players = players
-        self.out = out
+        self.sink = sink
         self.language = language
         self.layout = layout
         self.prefix = f"{language.value}/" if len(languages) > 1 else ""
@@ -376,7 +376,7 @@ class Writer:
         self.entry_of: dict[int, Entry] = {}
 
     def write(self, files: dict[str, str]) -> None:
-        write_tree(self.out, files, force=True)
+        self.sink(files)
 
 
 class ObsidianWriter(Writer):
@@ -527,36 +527,59 @@ class FoundryWriter(Writer):
 # -- the run -------------------------------------------------------------------------------------------
 
 
-def export_world(
-    folder: Path,
-    out: Path,
+class Step(NamedTuple):
+    """One unit of work of a run: the ``phase`` ("generating" or "writing"), the number of the town
+    just done and how many there are in the phase (the last step, the index, is ``index``, 1 of 1)."""
+
+    phase: str
+    number: int
+    total: int
+
+
+def world_steps(
+    entries: Sequence[Entry],
+    result: Result,
+    sink: Callable[[dict[str, str]], None],
     *,
     fmt: str = "obsidian",
     languages: Sequence[Language] = (Language.EN,),
     state: str | None = None,
     players: bool = False,
     coherent: bool = False,
-    force: bool = False,
     content: int | None = None,
-    say: Callable[[str], None] | None = None,
-) -> Result:
-    """Write the vault or the journal of a folder of profiles (or of one of its states) to ``out``."""
+    say: Callable[[str], None],
+) -> Iterator[Step]:
+    """The run of ``export_world`` in steps, one per town and pass and one for the index: the
+    files of each step go to ``sink`` and ``result`` is filled as it goes. The content version and
+    the state are checked when this is called, the rest as the steps are taken, so a page can take
+    a few steps at a time and stay alive between them."""
     content = check_content(content)
-    say = say or (lambda line: print(line, file=sys.stderr))
-    entries, problems = load_entries(folder, say)
     chosen = [e for e in entries if state is None or in_state(e, state)]
     if state is not None and not chosen:
-        known = ", ".join(state_names(entries)) or "none"
+        known = ", ".join(state_names(list(entries))) or "none"
         raise RunError(f"no burg of a state named '{state}' (the states are: {known})", 2)
-    prepare_output(out, force)
-    plan = plan_of(entries)
-    result = Result(errors=problems)
+    return _steps(entries, chosen, result, sink, fmt, languages, players, coherent, content, say)
+
+
+def _steps(
+    entries: Sequence[Entry],
+    chosen: list[Entry],
+    result: Result,
+    sink: Callable[[dict[str, str]], None],
+    fmt: str,
+    languages: Sequence[Language],
+    players: bool,
+    coherent: bool,
+    content: int,
+    say: Callable[[str], None],
+) -> Iterator[Step]:
+    plan = plan_of(list(entries))
     generator = EnclaveGenerator()
     writers: dict[Language, ObsidianWriter | FoundryWriter] = {}
     for language in languages:
         cls = ObsidianWriter if fmt == "obsidian" else FoundryWriter
         writer: ObsidianWriter | FoundryWriter = cls(
-            out, language, languages, Layout(entries, language), players
+            sink, language, languages, Layout(entries, language), players
         )
         writer.entry_of = {e.id: e for e in entries}
         writers[language] = writer
@@ -577,11 +600,13 @@ def export_world(
             say(f"Error: {entry.source.name}: {exc}")
             result.errors += 1
             result.skipped += 1
+            yield Step("generating", number, len(chosen))
             continue
         towns[entry.id] = make_town(settlement, entry.id, plan)
         for lang in languages:
             writers[lang].heads[entry.id] = heads[lang]
             records[lang][entry.id] = record_of(entry, settlement, lang)
+        yield Step("generating", number, len(chosen))
 
     done: list[int] = []
     todo = [e for e in chosen if e.id in towns]
@@ -610,10 +635,12 @@ def export_world(
             say(f"Error: {entry.source.name}: {exc}")
             result.errors += 1
             result.skipped += 1
+            yield Step("writing", number, len(todo))
             continue
         result.written += 1
         result.ties += len(settlement.ties)
         done.append(entry.id)
+        yield Step("writing", number, len(todo))
 
     if done:
         for lang in languages:
@@ -626,6 +653,41 @@ def export_world(
             else:
                 assert isinstance(writer, FoundryWriter)
                 writer.write(writer.index_files(index, recs))
+        yield Step("index", 1, 1)
+
+
+def export_world(
+    folder: Path,
+    out: Path,
+    *,
+    fmt: str = "obsidian",
+    languages: Sequence[Language] = (Language.EN,),
+    state: str | None = None,
+    players: bool = False,
+    coherent: bool = False,
+    force: bool = False,
+    content: int | None = None,
+    say: Callable[[str], None] | None = None,
+) -> Result:
+    """Write the vault or the journal of a folder of profiles (or of one of its states) to ``out``."""
+    content = check_content(content)
+    say = say or (lambda line: print(line, file=sys.stderr))
+    entries, problems = load_entries(folder, say)
+    steps = world_steps(
+        entries,
+        result := Result(errors=problems),
+        lambda files: write_tree(out, files, force=True),
+        fmt=fmt,
+        languages=languages,
+        state=state,
+        players=players,
+        coherent=coherent,
+        content=content,
+        say=say,
+    )
+    prepare_output(out, force)
+    for _ in steps:
+        pass
     say(
         f"{result.written} settlements written to {out} with {result.ties} ties"
         + (f"; {result.skipped} skipped" if result.skipped else "")

@@ -81,7 +81,31 @@ study): its notes link to one another and its ties with other towns are lines of
 world run, not links, because the other towns are not in the zip. Exporting the burg with its tie
 partners path-qualified, as `world --format obsidian` does, would mean running that command's two
 passes on a subset and writing a state and an index that are not in the zip; the single-burg zip needs
-no link that could dangle. For the whole world, use `fantasy-lore world --format obsidian|foundry`.
+no link that could dangle.
+
+**The whole world, or one state**, has its own two buttons in the world picker, "World as an Obsidian
+vault (.zip)" and "World as a Foundry VTT journal (.zip)" (and their Spanish names). With "All states"
+chosen they hold every burg; with a state chosen, that state only (the line above the buttons says
+which, and burgs with no state cannot be downloaded alone). The zip holds exactly the files that
+`fantasy-lore world DIR --output OUT --format obsidian|foundry [--state S] [--players]` writes for the
+same world, byte for byte (the page's language is `en` or `es`, so no `en/` and `es/` folders; the
+Python test uses `--lang both` too). It is the command's own code: `world_export.world_steps` is the
+command's run cut into steps (one per burg in each of its two passes, and one for the index), and
+`export_world` just takes them all and writes to disk.
+
+The page cannot run Python in a worker, so it takes the steps itself (`src/worldExport.ts`,
+`fantasy_lore.web.start_world_export`, `step_world_export`, `cancel_world_export`): steps are taken
+until 40 ms have passed, then the event loop gets a turn, so the page stays alive, shows "Generating
+the burgs: 12 / 458" and "Writing the notes: 12 / 458", and the Cancel button stops the run (nothing is
+downloaded). The files of each step are handed over at once and go into the zip (`ZipBuilder` in
+`src/zip.ts`, which keeps each file's bytes once and gives the parts to a `Blob` without joining
+them), so Python never holds the whole world and the page holds it once.
+
+Measured on the 458-burg world of the owner (one state of it is a fraction): CPython 3.13 makes the
+Obsidian vault in 41 s (8 241 files, 16 M characters, `--lang both` the same time) and the Foundry
+journal in 42 s (21 M characters); Pyodide (Node) makes the vault in 65 s (about 1.6 times slower),
+and no step takes more than 0.18 s, which is how long the page may stay still. A whole world takes
+about a minute in the browser, so the page shows its progress and can be cancelled.
 
 ## Share and print
 
@@ -182,6 +206,8 @@ interpreter) and compares it with what the zipped package prints in Pyodide.
   browser), unpacks the zip and calls `fantasy_lore.web.render`. That function runs the
   `generate --profile -` command itself, so its output and its error messages are the command
   line's.
+- `src/worldExport.ts` (no DOM) takes the steps of a whole-world download, with the progress, the
+  turns for the page and the cancel as hooks (tested with a fake engine).
 - `src/worldFile.ts` (no DOM) reads an Azgaar file and makes the profile files; `src/worldList.ts`
   (no DOM) groups, filters and searches the burgs and checks the burg's map link (https, and
   watabou's host for the links the library writes). `src/main.ts` holds the mode and the pickers.

@@ -114,6 +114,21 @@ const EN = {
   worldCount: '{shown} of {total} burgs',
   worldCountCapped: '{shown} of {total} burgs; type to narrow the list',
   worldScope: "Only this state's world: ties and nearby burgs stay inside the state",
+  worldExportLabel: 'Download the whole world',
+  worldExportObsidian: 'World as an Obsidian vault (.zip)',
+  worldExportFoundry: 'World as a Foundry VTT journal (.zip)',
+  worldExportAll: 'All {burgs} burgs of the world, linked to one another.',
+  worldExportState:
+    'Only the state {state} ({burgs} burgs). Choose "All states" above for the whole world.',
+  worldExportGenerating: 'Generating the burgs: {done} / {total}',
+  worldExportWriting: 'Writing the notes: {done} / {total}',
+  worldExportIndex: 'Writing the index...',
+  worldExportCancel: 'Cancel',
+  worldExportNoState:
+    'The burgs with no state cannot be downloaded on their own: choose a state or "All states".',
+  worldExportCancelled: 'Cancelled: nothing was downloaded.',
+  worldExportDone: 'Done: {files} files in the zip.',
+  worldExportSkipped: 'Done: {files} files in the zip; {skipped} burgs could not be made.',
   worldNoWorld: 'Choose a world file first.',
   worldNoBurgChosen: 'Choose a burg first.',
   worldMapNote:
@@ -240,6 +255,21 @@ const ES: Record<MessageKey, string> = {
   worldCountCapped: '{shown} de {total} burgos; escribe para acotar la lista',
   worldScope:
     'Solo el mundo de este estado: los lazos y los burgos cercanos quedan dentro del estado',
+  worldExportLabel: 'Descargar el mundo entero',
+  worldExportObsidian: 'Mundo como bóveda de Obsidian (.zip)',
+  worldExportFoundry: 'Mundo como diario de Foundry VTT (.zip)',
+  worldExportAll: 'Los {burgs} burgos del mundo, enlazados entre sí.',
+  worldExportState:
+    'Solo el estado {state} ({burgs} burgos). Elige "Todos los estados" arriba para el mundo entero.',
+  worldExportGenerating: 'Generando los burgos: {done} / {total}',
+  worldExportWriting: 'Escribiendo las notas: {done} / {total}',
+  worldExportIndex: 'Escribiendo el índice...',
+  worldExportCancel: 'Cancelar',
+  worldExportNoState:
+    'Los burgos sin estado no se pueden descargar solos: elige un estado o "Todos los estados".',
+  worldExportCancelled: 'Cancelado: no se descargó nada.',
+  worldExportDone: 'Hecho: {files} archivos en el zip.',
+  worldExportSkipped: 'Hecho: {files} archivos en el zip; {skipped} burgos no se pudieron hacer.',
   worldNoWorld: 'Elige primero un archivo de mundo.',
   worldNoBurgChosen: 'Elige primero un burgo.',
   worldMapNote:

@@ -29,6 +29,7 @@ import {
   type ShareSettings,
 } from './share';
 import { zipFiles } from './zip';
+import { exportWholeWorld, type WorldStep as ExportStep } from './worldExport';
 import { loadWorldBytes, WorldFileError, type WorldFileProblem, type WorldStep } from './worldFile';
 import {
   burgItems,
@@ -76,6 +77,13 @@ const els = {
   worldCount: byId<HTMLElement>('world-count'),
   worldScopeRow: byId<HTMLElement>('world-scope-row'),
   worldScope: byId<HTMLInputElement>('world-scope'),
+  worldExportScope: byId<HTMLElement>('world-export-scope'),
+  worldExportStatus: byId<HTMLElement>('world-export-status'),
+  worldDl: {
+    obsidian: byId<HTMLButtonElement>('world-dl-obsidian'),
+    foundry: byId<HTMLButtonElement>('world-dl-foundry'),
+    cancel: byId<HTMLButtonElement>('world-dl-cancel'),
+  },
   worldLinkRow: byId<HTMLElement>('world-link-row'),
   worldMapLink: byId<HTMLAnchorElement>('world-map-link'),
   worldLinkNote: byId<HTMLElement>('world-link-note'),
@@ -599,6 +607,18 @@ function treeZip(format: TreeFormat): Uint8Array<ArrayBuffer> {
   );
 }
 
+/** Offer a file to be saved. */
+function saveBlob(blob: Blob, name: string): void {
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = name;
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 10_000);
+}
+
 function download(format: Format | TreeFormat): void {
   clearError();
   try {
@@ -606,16 +626,10 @@ function download(format: Format | TreeFormat): void {
     const blob = isTree
       ? new Blob([treeZip(format)], { type: 'application/zip' })
       : new Blob([render(format)], { type: MIME[format] });
-    const url = URL.createObjectURL(blob);
-    const link = document.createElement('a');
-    link.href = url;
-    link.download = isTree
-      ? `${downloadStem()}-${format}.zip`
-      : `${downloadStem()}.${EXTENSIONS[format]}`;
-    document.body.append(link);
-    link.click();
-    link.remove();
-    setTimeout(() => URL.revokeObjectURL(url), 10_000);
+    saveBlob(
+      blob,
+      isTree ? `${downloadStem()}-${format}.zip` : `${downloadStem()}.${EXTENSIONS[format]}`
+    );
   } catch (error) {
     fail(pythonMessage(error));
   }
@@ -738,6 +752,99 @@ function fillWorldBurgs(): void {
   });
   // the scope of the run can be one state's world only when a state is chosen
   els.worldScopeRow.hidden = chosenState() === undefined;
+  showWorldExport();
+}
+
+/** The world download in progress: `cancelled` is set by the Cancel button. */
+let worldExporting: { cancelled: boolean } | undefined;
+
+/** What the whole-world downloads will hold (the chosen state or every burg), and their buttons. */
+function showWorldExport(): void {
+  if (loadedWorld === undefined) return;
+  const current = lang();
+  const state = chosenState();
+  const noState = chosenStateId() === NO_STATE;
+  els.worldDl.obsidian.textContent = t(current, 'worldExportObsidian');
+  els.worldDl.foundry.textContent = t(current, 'worldExportFoundry');
+  els.worldExportScope.textContent = noState
+    ? t(current, 'worldExportNoState')
+    : state === undefined
+      ? t(current, 'worldExportAll', { burgs: String(loadedWorld.burgs.length) })
+      : t(current, 'worldExportState', { state: state.name, burgs: String(state.burgs) });
+  const idle = worldExporting === undefined;
+  els.worldDl.obsidian.disabled = !idle || noState;
+  els.worldDl.foundry.disabled = !idle || noState;
+  els.worldDl.cancel.hidden = idle;
+}
+
+function sayWorldExport(step: ExportStep): void {
+  const current = lang();
+  els.worldExportStatus.textContent =
+    step.phase === 'index'
+      ? t(current, 'worldExportIndex')
+      : t(current, step.phase === 'generating' ? 'worldExportGenerating' : 'worldExportWriting', {
+          done: String(step.number),
+          total: String(step.total),
+        });
+}
+
+/** Download the whole world (or the chosen state) as a vault or a journal, in steps. */
+async function downloadWholeWorld(format: TreeFormat): Promise<void> {
+  if (loadedWorld === undefined || worldExporting !== undefined) return;
+  const world = loadedWorld;
+  const run = { cancelled: false };
+  worldExporting = run;
+  clearError();
+  els.worldExportStatus.textContent = '';
+  showWorldExport();
+  try {
+    const python = await ensureRenderer();
+    if (!world.inPython) {
+      python.loadWorld(world.filesJson);
+      world.inPython = true;
+    }
+    const state = chosenState();
+    const result = await exportWholeWorld(
+      python.worldExport,
+      {
+        format,
+        lang: lang(),
+        players: els.players.checked,
+        coherent: els.coherent.checked,
+        content: contentArgument(els.content.value, versions?.latest ?? 1),
+        state: state?.name,
+      },
+      {
+        onProgress: sayWorldExport,
+        yieldNow: () => new Promise((resolve) => setTimeout(resolve, 0)),
+        now: () => performance.now(),
+        cancelled: () => run.cancelled,
+      }
+    );
+    if (result.status === 'cancelled') {
+      els.worldExportStatus.textContent = t(lang(), 'worldExportCancelled');
+      return;
+    }
+    const stem = nameSlug(world.world.mapName || 'world');
+    const scope = state === undefined ? '' : `-${nameSlug(state.name)}`;
+    saveBlob(
+      new Blob(result.zip.parts(), { type: 'application/zip' }),
+      `${stem}${scope}-${format}.zip`
+    );
+    els.worldExportStatus.textContent =
+      result.skipped > 0
+        ? t(lang(), 'worldExportSkipped', {
+            files: String(result.zip.count),
+            skipped: String(result.skipped),
+          })
+        : t(lang(), 'worldExportDone', { files: String(result.zip.count) });
+  } catch (error) {
+    els.worldExportStatus.textContent = '';
+    fail(pythonMessage(error));
+  } finally {
+    worldExporting = undefined;
+    showWorldExport();
+  }
 }
 
 function fillWorldPicker(): void {
@@ -778,6 +885,7 @@ function setMode(next: 'city' | 'world'): void {
 async function readWorldFile(file: File): Promise<void> {
   const mine = ++ticket;
   clearError();
+  if (worldExporting !== undefined) worldExporting.cancelled = true; // it was the old world's
   loadedWorld = undefined;
   worldRun = undefined;
   els.worldPicker.hidden = true;
@@ -1145,7 +1253,11 @@ function start(): void {
   }
   for (const format of ['obsidian', 'foundry'] as const) {
     els.downloads[format].addEventListener('click', () => download(format));
+    els.worldDl[format].addEventListener('click', () => void downloadWholeWorld(format));
   }
+  els.worldDl.cancel.addEventListener('click', () => {
+    if (worldExporting !== undefined) worldExporting.cancelled = true;
+  });
 
   // drag and drop anywhere on the page
   window.addEventListener('dragover', (event) => event.preventDefault());
