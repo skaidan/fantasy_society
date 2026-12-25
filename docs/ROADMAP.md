@@ -328,10 +328,10 @@ The items:
 
 - [ ] City Generator 0.12.0: export a few maps, compare their JSON with our reader and schema (`values`, districts, buildings, the fields `CityAnalyzer` reads), fix what changed, and regenerate the bundled profiles if their maps must follow; the same URL may now give a different map, so say it in the docs and keep `source.version` in every profile
 - [ ] A warning when a map comes from a generator version we have not tested (the city, village and dwellings `version` field), in the page and in the command line, as the Azgaar reader already does for its version
-- [ ] A table of tested versions in the docs (Azgaar 1.162.0, City Generator 0.11.5, Village Generator 1.6.10, Dwellings, One Page Dungeon 1.2.7), updated with every check
+- [ ] A table of tested versions in the docs (the data is in `data/tested_sources.json` already; Azgaar 1.162.0, City Generator 0.11.5, Village Generator 1.6.10, Dwellings, One Page Dungeon 1.2.7), updated with every check
 - [ ] Azgaar 1.163: read a fresh 1.163 export of every kind (`.map`, Minimal and Full JSON), check the record order of the `.map` and the burg fields, compare `createWatabouCityLinks` and the other link code with ours, and make 1.163 the tested version (with phase 17)
 - [ ] An upgrade checklist (`docs/UPGRADING_SOURCES.md`) and a script that lists, through the GitHub API, what changed between two Azgaar tags in the files we depend on (loading and saving, burgs, links, exports)
-- [ ] A weekly job in CI, read-only and light: the latest Azgaar release from the GitHub API and the newest post of watabou's devlog feed (one request a week); when either is newer than the tested version, it opens or updates an issue. The devlog part waits for the owner's OK, as anything automated near watabou does
+- [x] A weekly job in CI, read-only and light (`.github/workflows/sources.yml`, `scripts/check_sources.py`): the latest Azgaar release from the GitHub API and the newest post of watabou's devlog feed (one request a week); when either is newer than the tested version (`data/tested_sources.json`), it opens or updates an issue labelled `upstream-versions`. The owner approved the request on 2026-12-25; what to do when it opens is in [UPGRADING_SOURCES.md](UPGRADING_SOURCES.md)
 - [ ] Use what the new versions bring: Azgaar's Köppen climate per cell for weather and festivals, its goods for trade, and whatever 0.12.0 adds to the city map
 - [ ] Fixtures per format version: a small synthetic file for every format change we support, so an old file keeps reading after a new version lands
 

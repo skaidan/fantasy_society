@@ -1,0 +1,25 @@
+{
+  "_note": "The generator versions this project was checked against, and the newest watabou devlog post seen. scripts/check_sources.py reads it every week (.github/workflows/sources.yml). Update it when a check is done: see docs/UPGRADING_SOURCES.md.",
+  "azgaar": {
+    "name": "Azgaar's Fantasy Map Generator",
+    "tested": "1.162.0",
+    "same_as": "TESTED_AZGAAR_VERSION in typescript/src/azgaar/types.ts"
+  },
+  "city_generator": { "name": "Medieval Fantasy City Generator", "tested": "0.11.5" },
+  "village_generator": { "name": "Village Generator", "tested": "1.6.10" },
+  "one_page_dungeon": { "name": "One Page Dungeon", "tested": "1.2.7" },
+  "dwellings": {
+    "name": "Dwellings",
+    "tested": "1.4.2",
+    "note": "The number inside Dwellings.js; the itch.io page lists 1.4.1 (docs/BUILDING_PLANS_STUDY.md)"
+  },
+  "devlog": {
+    "feed": "https://watabou.itch.io/medieval-fantasy-city-generator/devlog.rss",
+    "last_seen": {
+      "title": "0.12.0 is released",
+      "date": "2026-12-18",
+      "pubDate": "Fri, 18 Dec 2026 GMT"
+    },
+    "known_untested": "City Generator 0.12.0 (the post is seen, the version is not tested; phase 26 of docs/ROADMAP.md tracks it)"
+  }
+}

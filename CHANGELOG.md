@@ -10,6 +10,10 @@ Every pull request adds its line here.
 
 ## Unreleased
 
+### Keeping up with watabou and Azgaar (phase 26)
+
+- A weekly CI job (`.github/workflows/sources.yml`) checks the latest Azgaar release (GitHub API) and watabou's devlog feed against `data/tested_sources.json` and opens or updates an `upstream-versions` issue when either is newer; `scripts/check_sources.py` does the work, with tests (#?)
+
 ### Export to other tools (phase 14)
 
 - The roadmap gains phases 16 to 26 (phase 26 keeps up with watabou and Azgaar: City Generator 0.12.0 came out on 2026-12-18, Azgaar releases weekly; phases 21 to 25: play at the table, with an adventure engine whose parts combine into millions of adventures per settlement type, beyond the walls, language and culture, your own content, pictures) and, from phase 16 to 20: deeper lore (prices, trade, food, laws, history, people at a glance, a notice board, dangers around, weather, religion, encounters, time passing), more of the world (Azgaar's history, travel times, provinces, economy, culture names), a faster and friendlier web page (a worker, offline use, rerolling one part, editing, comparing), more tools and formats (a Foundry module, more note tools, PDF, a local service, a container) and project health (property tests, coverage, timings, a gallery, a Spanish style guide, a version diff) (#94)
