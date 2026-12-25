@@ -12,6 +12,8 @@ Every pull request adds its line here.
 
 ### Export to other tools (phase 14)
 
+- The roadmap gains phases 16 to 20: deeper lore (prices, trade, food, laws, history, people at a glance, a notice board, dangers around, weather, religion, encounters, time passing), more of the world (Azgaar's history, travel times, provinces, economy, culture names), a faster and friendlier web page (a worker, offline use, rerolling one part, editing, comparing), more tools and formats (a Foundry module, more note tools, PDF, a local service, a container) and project health (property tests, coverage, timings, a gallery, a Spanish style guide, a version diff) (#?)
+
 - docs: the village generator study (`docs/VILLAGE_MAPS_STUDY.md`, section 7) records what its JSON export holds (GeoJSON of buildings, roads, fields, trees, squares) and why the bridge cannot fetch it: `export=json` does nothing and the export is a canvas menu, so nothing was built (#93)
 - CI: the Python tests run in four shards per Python version (a stable hash of each test id, `FANTASY_SHARD=k/N` read by `python/tests/conftest.py`), so a pull request waits for a quarter of the suite instead of all of it; `scripts/check_test_shards.py` proves the shards are the full collection with no test twice, and the check names `python (3.10)` and `python (3.13)` stay (#92)
 - Every port of an Azgaar `.map` finds its sea side: a port looks up to 8 rings of the map's grid for water (it was 3, and 14 of 159 ports of a real map found none, so their link had `coast=0` and no `sea`), taking first the water of the feature the burg names in `burg.port` (record 9 holds the feature of each grid cell), then any water; the links stay not exact and the Full JSON does not change (#91)

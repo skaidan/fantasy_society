@@ -181,10 +181,66 @@ The open items above wait on the owner or on watabou, so this phase adds new wor
 - [x] A shareable link on the web page: the choice (bundled map, seed, name, population, lore version, language, players, coherent, watabou URL, world burg) in the address hash, a "Copy link" button, the last choice kept in the browser, and a print layout (`@media print` and a "Print" button) that pages the report with its map
 - [ ] Festivals and customs (content version 18): two to four yearly festivals per settlement (name, season, what happens, who leads it, a hook) and one to three local customs, chosen by type, climate, specialty, religion and factions
 - [ ] Districts in the Obsidian vault and the Foundry journal: a note per district with its places, people and factions, linked both ways
-- [ ] The Python tests split over several CI jobs, so a pull request waits minutes instead of a quarter of an hour
-- [ ] Ports of a `.map` with no grid water within three rings (15 of 159 in a real world): search further, so every port gets its sea side
+- [x] The Python tests split over several CI jobs, so a pull request waits minutes instead of a quarter of an hour. Done: four shards per Python version by a stable hash of each test id, a job that proves every test runs exactly once, and the old check names kept as aggregates (4 to 7 min a shard, from 12 to 22 min)
+- [x] Ports of a `.map` with no grid water within three rings (15 of 159 in a real world): search further, so every port gets its sea side. Done: `burg.port` is the feature id of the port's water, so a port looks for the nearest grid cell of that water, up to 8 rings (0 of 159 without a coast)
 - [x] Village maps through the bridge: study, gently, whether the Village Generator exports data the page could read, as the city generator does. Done: [docs/VILLAGE_MAPS_STUDY.md](VILLAGE_MAPS_STUDY.md) section 7: the Village Generator has no `export` parameter (its JSON is only in a menu drawn inside the canvas) and its GeoJSON holds untyped buildings, trees, roads and fields; the owner decided against a userscript for it, so village maps stay links
 - [ ] Local legends tied to the notable places (a later content version): what happened there, what people say, what is true
+
+## Phase 16 — Deeper lore
+
+Each item is a content version of its own, so older versions keep giving the same settlements.
+
+- [ ] Prices and market days: what a meal, a bed, a horse, a sword or a healer costs here, moved by the settlement's wealth, specialty and trade, in the world's own currency when Azgaar names one; which days the market is held
+- [ ] What the settlement makes, buys and sells: its trade goods, where they go and where they come from (in a world, the neighbouring towns and the routes between them)
+- [ ] Food and drink: the dishes and drinks of its inns and taverns, from the biome, the culture and the specialty; a house speciality for each tavern
+- [ ] Laws and punishments: what is forbidden here, how a crime is judged and by whom, the usual fines and sentences, from the government, the law enforcement and the crime rate
+- [ ] A short history: when and why the settlement was founded, three to five events since, and how its people remember them (in a world, from Azgaar's own wars, rebellions and vassalages)
+- [ ] People at a glance: a look, a voice and a habit for every named person, so a game master can play them on the spot
+- [ ] A notice board: jobs, bounties and requests posted in the settlement, made from its hooks, its factions and its dangers, with a reward in the local currency
+- [ ] Dangers and places around it: lairs, ruins, shrines and haunted spots within a day's travel, from the biome and, in a world, from Azgaar's markers (volcanoes, ruins, dungeons...)
+- [ ] Weather through the year: what each season brings here (storms, floods, snow, droughts), from the biome and the temperature, and what people do about it
+- [ ] Religion in depth: the faith's tenets, its holy days (tied to the festivals), its clergy and how the temple and the people get along
+- [ ] Encounter tables: what can be met in the streets by day and by night, and on the roads around, by district wealth, crime and biome
+- [ ] Time passes: the same settlement a season or a year later, with births, deaths, marriages, faction gains and losses and the hooks that played out, from the same seed
+
+## Phase 17 — More of the world
+
+- [ ] Azgaar's history in the lore: the wars, rebellions, conquests and vassalages of the file, told in the states and the burgs they touched
+- [ ] Travel between burgs: days on foot, on horse and by ship along Azgaar's routes, in the burg's page and in the world index
+- [ ] Provinces as regions: a short page per province (its towns, its governor, its mood)
+- [ ] Azgaar's economy (1.163): treasury, taxes and production per burg, used for the burg's wealth and its trade
+- [ ] People's names from the burg's culture: Azgaar's name bases for the culture of each burg, so a town of one culture sounds like it
+- [ ] Check the readers against Azgaar 1.163 and make it the tested version, so a 1.163 file no longer warns
+
+## Phase 18 — The web page, faster and friendlier
+
+- [ ] Python in a Web Worker, so generating a settlement or a world never freezes the page
+- [ ] Offline use: the page and Python cached by a service worker, so it opens without a connection after the first visit
+- [ ] Reroll one part: keep the settlement and draw only its factions, its rumours or its festivals again
+- [ ] Edit the lore: rename a person or a place, or rewrite a line, kept in the browser and carried into the downloads
+- [ ] Two settlements side by side, to compare seeds or lore versions
+- [ ] Search in the report, and keyboard shortcuts for the common actions
+- [ ] An accessibility pass (screen readers, contrast, focus order, the map pane by keyboard) and a phone layout check
+
+## Phase 19 — More tools and formats
+
+- [ ] A Foundry VTT module (a package Foundry installs) instead of an import macro
+- [ ] More note and campaign tools: a Notion or LegendKeeper friendly Markdown, and a World Anvil import file, from the same notes as Obsidian
+- [ ] A PDF straight from the command line (`--format pdf`), from the print layout
+- [ ] A local web service (`fantasy-lore serve`): the page's features over HTTP on `localhost`, for other tools to call
+- [ ] A container image with both command lines, for people who do not want to install Python and Node
+
+## Phase 20 — Project health
+
+- [ ] Property-based tests (Hypothesis) for the generators: any seed and any profile give a valid settlement in both languages
+- [ ] Test coverage measured in CI, with a floor that may only go up
+- [ ] Generation time per settlement type measured in CI, so a slow change is noticed
+- [ ] A documentation site with a gallery: one sample of every settlement type, in both languages and every format
+- [ ] A Spanish style guide (`docs/STYLE_ES.md`) and a check of every Spanish text against it (articles before faction names, agreement, accents, capitals)
+- [ ] `fantasy-lore diff`: what changes for a seed between two content versions, to review a new version quickly
+- [ ] A guide for adding content (a rumour, a festival, a faction kind) without breaking older versions
+- [ ] The content modules grouped by version in a subpackage, instead of 140 flat modules
+- [ ] Python 3.14 in the CI matrix; dependency updates and code scanning turned on
 
 ## Waiting on the owner
 
