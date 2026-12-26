@@ -349,6 +349,7 @@ input.accept = ".json";
 input.addEventListener("change", async () => {
   const data = JSON.parse(await input.files[0].text());
   await Folder.create(data.folder, { keepId: true });
+  for (const folder of data.folders ?? []) await Folder.create(folder, { keepId: true });
   await JournalEntry.createDocuments(data.entries, { keepId: true });
   ui.notifications.info(`Imported ${data.entries.length} journal entries.`);
 });
@@ -1047,6 +1048,7 @@ input.accept = ".json";
 input.addEventListener("change", async () => {
   const data = JSON.parse(await input.files[0].text());
   await Folder.create(data.folder, { keepId: true });
+  for (const folder of data.folders ?? []) await Folder.create(folder, { keepId: true });
   await JournalEntry.createDocuments(data.entries, { keepId: true });
   ui.notifications.info(`Imported ${data.entries.length} journal entries.`);
 });

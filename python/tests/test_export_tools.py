@@ -109,10 +109,12 @@ def test_foundry_json_ids_and_links(case, language):
     entries = journal["entries"]
     ids = [e["_id"] for e in entries]
     page_ids = [p["_id"] for e in entries for p in e["pages"]]
-    every = [journal["folder"]["_id"], *ids, *page_ids]
+    folders = [journal["folder"], *journal.get("folders", [])]
+    every = [*(f["_id"] for f in folders), *ids, *page_ids]
     assert len(set(every)) == len(every)
     assert all(len(i) == ID_LENGTH and set(i) <= set(ALPHABET) for i in every)
-    assert {e["folder"] for e in entries} == {journal["folder"]["_id"]}
+    assert {e["folder"] for e in entries} <= {f["_id"] for f in folders}
+    assert all(f["folder"] == journal["folder"]["_id"] for f in journal.get("folders", []))
     one_each = [json.loads(v) for k, v in files.items() if k.startswith("entries/")]
     assert one_each == entries
     for e in entries:
@@ -121,7 +123,13 @@ def test_foundry_json_ids_and_links(case, language):
         for target in UUID.findall(page["text"]["content"]):
             assert target in ids
     assert entries[0]["name"] == s.name
-    kinds = len(s.society.people) + len(public_factions(s)) + len(s.notable_places) + 1
+    kinds = (
+        len(s.society.people)
+        + len(public_factions(s))
+        + len(s.notable_places)
+        + len(s.districts)
+        + 1
+    )
     hidden = len(s.society.factions) - len(public_factions(s))
     assert len(entries) == kinds + hidden
     assert "import-macro.js" in files and "keepId" in files["import-macro.js"]
@@ -222,3 +230,99 @@ def test_goldens():
         files = settlement_tree(s, fmt, [EN, ES])
         text = "".join(f"=== {name}\n{files[name]}" for name in sorted(files))
         check_golden(GOLDEN_DIR / f"{fmt}-village-1.txt", text)
+
+
+# -- districts: a note each, linked both ways ------------------------------------------------------
+
+
+def district_files(s, language=EN, players=False):
+    folder = "Districts/" if language is EN else "Distritos/"
+    files = settlement_tree(s, "obsidian", [language], players=players)
+    return files, {p: v for p, v in files.items() if p.startswith(folder)}
+
+
+@pytest.mark.parametrize("case", CASES[:3], ids=str)
+@pytest.mark.parametrize("language", [EN, ES])
+def test_obsidian_a_note_per_district_linked_both_ways(case, language):
+    s = make(case)
+    files, notes = district_files(s, language)
+    assert len(notes) == len(s.districts) > 0
+    index = files[s.name + ".md"]
+    for path, text in notes.items():
+        assert f"[[{Path(path).stem}" in index
+        assert f"[[{s.name}]]" in text
+    stems = {Path(p).stem for p in files}
+    for text in files.values():
+        assert all(t in stems for t in WIKILINK.findall(text))
+    # each place and person of a district is listed in it, and links back to it
+    for i, d in enumerate(s.districts):
+        from fantasy_lore.i18n import district_name
+
+        stem = file_stem(district_name(d, language), "district")
+        note = next(v for k, v in notes.items() if Path(k).stem.startswith(stem))
+        for place in (p for p in s.notable_places if p.district == i):
+            name = place.name.get(language)
+            assert f"[[{name}" in note
+            assert f"[[{stem}" in files[f"{'Places' if language is EN else 'Lugares'}/{name}.md"]
+        for person in (p for p in s.society.people if p.district == i):
+            assert f"[[{person.name}" in note
+
+
+def test_obsidian_district_note_says_what_the_model_says():
+    s = make(CASES[1])
+    files, notes = district_files(s, EN)
+    _, notes_es = district_files(s, ES)
+    text = next(iter(notes.values()))
+    assert "Buildings (" in text and "Kind:" in text and "Population:" in text
+    assert "Edificios (" in next(iter(notes_es.values()))
+    # a faction is on a district's note only when its leader or a member lives or works there
+    from fantasy_lore.export_notes import faction_districts
+
+    blob = "\n".join(notes.values())
+    for f in public_factions(s):
+        if faction_districts(s, f):
+            assert f"[[{f.name.en}" in blob
+            assert (
+                f"[[{s.districts[faction_districts(s, f)[0]].name}"
+                in files[f"Factions/{file_stem(f.name.en, 'x')}.md"]
+            )
+
+
+@pytest.mark.parametrize("fmt", ["obsidian", "foundry"])
+def test_districts_players_copy_has_no_hidden_faction(fmt):
+    s = make(CASES[0])
+    hidden = [f for f in s.society.factions if not f.public]
+    assert hidden
+    players = settlement_tree(s, fmt, [EN], players=True)
+    blob = "\n".join(players.values())
+    for f in hidden:
+        assert f.name.en not in blob
+    full = "\n".join(settlement_tree(s, fmt, [EN]).values())
+    assert any(f.name.en in full for f in hidden)
+
+
+def test_no_district_notes_without_districts():
+    s = make(CASES[3])
+    assert not s.districts
+    files = settlement_tree(s, "obsidian", [EN])
+    assert not any(p.startswith(("Districts/", "Distritos/")) for p in files)
+    journal = json.loads(settlement_tree(s, "foundry", [EN])["journal.json"])
+    assert "folders" not in journal
+
+
+@pytest.mark.parametrize("language", [EN, ES])
+def test_foundry_districts_have_their_folder_and_links(language):
+    s = make(CASES[1])
+    files, journal = foundry(s, language)
+    (folder,) = journal["folders"]
+    assert folder["name"] == ("Districts" if language is EN else "Distritos")
+    inside = [e for e in journal["entries"] if e["folder"] == folder["_id"]]
+    assert len(inside) == len(s.districts)
+    ids = {e["_id"] for e in journal["entries"]}
+    for e in inside:
+        content = e["pages"][0]["text"]["content"]
+        assert UUID.findall(content) and all(t in ids for t in UUID.findall(content))
+        assert journal["entries"][0]["_id"] in UUID.findall(content)
+    settlement = journal["entries"][0]["pages"][0]["text"]["content"]
+    assert all(e["_id"] in settlement for e in inside)
+    assert "data.folders" in files["import-macro.js"]

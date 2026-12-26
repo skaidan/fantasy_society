@@ -1,6 +1,6 @@
 """A settlement as a set of linked notes: the one content that the Obsidian and Foundry exports write.
 
-``build_notes`` makes one ``Note`` for the settlement and one for each person, public faction and
+``build_notes`` makes one ``Note`` for the settlement and one for each district, person, public faction and
 notable place (and, for the game master's copy, each hidden faction). A note is a list of blocks;
 a line of a block is a list of parts, each a plain string, a ``Ref`` to another note (by key) or
 a ``Url``. Nothing here draws dice or writes a format: the text comes from the report and the
@@ -11,6 +11,8 @@ copy cannot leak them.
 from collections import Counter
 from dataclasses import dataclass, replace
 
+from .content import settlement_key, using_content
+from .district_lore import KIND_EN, KIND_ES, flavour_of
 from .faction_lore import FULL_HEADING as FACTION_HEADING
 from .faction_lore import (
     KIND_LABEL,
@@ -22,7 +24,9 @@ from .faction_lore import (
 )
 from .formatting import settlement_report
 from .i18n import Language, district_name, translate
+from .map_lore import NOUNS, Noun
 from .models import Faction, Person, Relation, Settlement
+from .places import districts_with_places
 from .report import Fields, Items, Lore, Source, lore_groups, master_parts
 from .society_lore import (
     FULL_HEADING as PEOPLE_HEADING,
@@ -38,6 +42,7 @@ SETTLEMENT = "settlement"
 PERSON = "person"
 FACTION = "faction"
 PLACE = "place"
+DISTRICT = "district"
 
 LABELS = {
     Language.EN: {
@@ -50,6 +55,8 @@ LABELS = {
         "belongs": "Belongs to", "relatives": "Relatives", "secret_bonds": "Secret bonds", "hidden_tag": "hidden",
         "of5": "{n} of 5", "years": "years", "woman": "woman", "man": "man", "trait": "Trait",
         "wants": "Wants", "story": "Story", "stands": "Stands in",
+        "districts": "Districts", "character": "Character", "population": "Population",
+        "buildings": "Buildings", "present": "Present in", "inhabitants": "inhabitants",
     },
     Language.ES: {
         "people": "Gente", "factions": "Facciones", "places": "Lugares destacados",
@@ -61,6 +68,8 @@ LABELS = {
         "belongs": "Pertenece a", "relatives": "Parientes", "secret_bonds": "Vínculos secretos", "hidden_tag": "oculta",
         "of5": "{n} de 5", "years": "años", "woman": "mujer", "man": "hombre", "trait": "Rasgo",
         "wants": "Quiere", "story": "Historia", "stands": "En",
+        "districts": "Distritos", "character": "Carácter", "population": "Población",
+        "buildings": "Edificios", "present": "Presente en", "inhabitants": "habitantes",
     },
 }  # fmt: skip
 
@@ -118,7 +127,7 @@ class Note:
 class NoteSet:
     language: Language
     players: bool
-    notes: tuple[Note, ...]  # the settlement first, then people, factions, places
+    notes: tuple[Note, ...]  # the settlement first, then districts, people, factions, places
 
     def by_key(self) -> dict[str, Note]:
         return {n.key: n for n in self.notes}
@@ -149,6 +158,31 @@ def faction_key(faction: Faction) -> str:
 
 def place_key(index: int) -> str:
     return f"place:{index}"
+
+
+def district_key(index: int) -> str:
+    return f"district:{index}"
+
+
+def person_districts(s: Settlement, p: Person) -> list[int]:
+    """The districts the model ties a person to: where they live and where the place they run
+    stands (when the two differ both are told)."""
+    found = [] if p.district is None else [p.district]
+    if p.place is not None:
+        there = s.notable_places[p.place].district
+        if there is not None and there not in found:
+            found.append(there)
+    return found
+
+
+def faction_districts(s: Settlement, faction: Faction) -> list[int]:
+    """The districts where the leader or a member of a faction lives or works, in order."""
+    people = {p.id: p for p in s.society.people}
+    found: list[int] = []
+    for ident in (faction.leader, *faction.members):
+        if ident in people:
+            found += [d for d in person_districts(s, people[ident]) if d not in found]
+    return sorted(found)
 
 
 def _end(s: Settlement, kind: str, ident: str) -> Part:
@@ -197,8 +231,8 @@ def _person_note(
     ]
     if p.place is not None:
         facts.append(_fact(lab["place"], Ref(place_key(p.place))))
-    if p.district is not None:
-        facts.append(_fact(lab["district"], district_name(s.districts[p.district], language)))
+    for d in person_districts(s, p):
+        facts.append(_fact(lab["district"], Ref(district_key(d))))
     family = next(f for f in s.society.families if f.id == p.family)
     kin = [
         text_line(
@@ -269,6 +303,7 @@ def _faction_note(
         _fact(lab["leader"], Ref(person_key_of(faction.leader))),
     ]
     members = [text_line(Ref(person_key_of(m))) for m in faction.members if m in people]
+    where = [text_line(Ref(district_key(d))) for d in faction_districts(s, faction)]
     if faction.public:
         blocks = [
             Block("", tuple(facts)),
@@ -276,6 +311,8 @@ def _faction_note(
         ]
         if members:
             blocks.append(Block(lab["members"], tuple(members)))
+        if where:
+            blocks.append(Block(lab["present"], tuple(where)))
         bonds = _bonds(s, known, (faction.id, "faction"), language)
         if bonds:
             blocks.append(Block(lab["bonds"], tuple(bonds)))
@@ -285,6 +322,8 @@ def _faction_note(
     blocks = [Block("", tuple(facts), True)]
     if members:
         blocks.append(Block(lab["members"], tuple(members), True))
+    if where:
+        blocks.append(Block(lab["present"], tuple(where), True))
     secret = _bonds(
         s, [r for r in s.society.relations if not r.known], (faction.id, "faction"), language
     )
@@ -299,7 +338,7 @@ def _place_note(s: Settlement, index: int, language: Language) -> Note:
     kind = translate(place.kind, language, place.group)
     facts = [_fact(lab["kind"], kind)]
     if place.district is not None:
-        facts.append(_fact(lab["district"], district_name(s.districts[place.district], language)))
+        facts.append(_fact(lab["district"], Ref(district_key(place.district))))
     owners = [
         text_line(Ref(person_key(p)), f", {p.profession.get(language)}")
         for p in s.society.people
@@ -326,6 +365,91 @@ def _place_note(s: Settlement, index: int, language: Language) -> Note:
     )
 
 
+# The building types of a city profile that map_lore has no noun for
+MORE_NOUNS = {
+    "common_house": Noun(
+        "common house", "common houses", "casa corriente", "casas corrientes", True
+    ),
+    "tenement": Noun("tenement", "tenements", "vecindad", "vecindades", True),
+    "temple": Noun("temple", "temples", "templo", "templos", False),
+    "tavern": Noun("tavern", "taverns", "taberna", "tabernas", True),
+    "inn": Noun("inn", "inns", "posada", "posadas", True),
+    "warehouse": Noun("warehouse", "warehouses", "almacén", "almacenes", False),
+    "mill": Noun("mill", "mills", "molino", "molinos", False),
+    "forge": Noun("forge", "forges", "fragua", "fraguas", True),
+    "other": Noun("other building", "other buildings", "otro edificio", "otros edificios", False),
+}
+
+
+def _building_line(key: str, count: int, language: Language) -> Line:
+    noun = NOUNS.get(key) or MORE_NOUNS.get(key)
+    if noun is None:
+        name = key.replace("_", " ")
+    elif language is Language.EN:
+        name = noun.en if count == 1 else noun.en_pl
+    else:
+        name = noun.es if count == 1 else noun.es_pl
+    return text_line(f"{name}: {count}")
+
+
+def _district_note(
+    s: Settlement, index: int, language: Language, players: bool, paragraph: str
+) -> Note:
+    """What the model says of a district: its kind, wealth and size, its paragraph, the places
+    that stand in it, the people who live or work there and the factions whose leader or members
+    do (a faction is never tied to a district by anything else)."""
+    d = s.districts[index]
+    lab = LABELS[language]
+    kinds = KIND_EN if language is Language.EN else KIND_ES
+    facts = [_fact(lab["kind"], kinds[flavour_of(d)][1])]
+    if not (s.content >= 10 and d.character == "Moderate"):
+        facts.append(
+            _fact(lab["character"], translate(d.character, language, "district_character"))
+        )
+    size = translate(d.population, language, "district_population")
+    if d.inhabitants is not None:
+        size += f" ({d.inhabitants} {lab['inhabitants']})"
+    facts.append(_fact(lab["population"], size))
+    blocks = [Block("", tuple(facts)), _paras(paragraph)]
+    counts = [_building_line(k, n, language) for k, n in d.buildings.items() if n]
+    if counts:
+        total = sum(d.buildings.values())
+        blocks.append(Block(f"{lab['buildings']} ({total})", tuple(counts)))
+    places = [
+        text_line(Ref(place_key(i)), f", {translate(p.kind, language, p.group)}")
+        for i, p in enumerate(s.notable_places)
+        if p.district == index
+    ]
+    if places:
+        blocks.append(Block(lab["places"], tuple(places)))
+    people = [
+        text_line(Ref(person_key(p)), f", {p.profession.get(language)}")
+        for p in s.society.people
+        if index in person_districts(s, p)
+    ]
+    if people:
+        blocks.append(Block(lab["people"], tuple(people)))
+    factions = [f for f in s.society.factions if index in faction_districts(s, f)]
+    shown = [text_line(Ref(faction_key(f))) for f in factions if f.public]
+    if shown:
+        blocks.append(Block(lab["factions"], tuple(shown)))
+    secret = [text_line(Ref(faction_key(f))) for f in factions if not f.public]
+    if secret and not players:
+        blocks.append(Block(lab["hidden"], tuple(secret), True))
+    return Note(
+        district_key(index),
+        DISTRICT,
+        district_name(d, language),
+        tuple(blocks),
+        ("district", flavour_of(d)),
+    )
+
+
+def _district_paragraphs(s: Settlement, language: Language) -> list[str]:
+    with using_content(s.content):
+        return districts_with_places(s.districts, language, s.notable_places, settlement_key(s))
+
+
 def _report_blocks(s: Settlement, language: Language, players: bool) -> list[Block]:
     """The sections of the report that are not told in a note of their own."""
     report = settlement_report(s, language, players=players)
@@ -333,6 +457,7 @@ def _report_blocks(s: Settlement, language: Language, players: bool) -> list[Blo
         *PEOPLE_HEADING[language],
         translate("NOTABLE PLACES", language),
         *_faction_headings(language),
+        translate("DISTRICTS", language),  # told by the notes of the districts
     }
     blocks: list[Block] = []
     for section in report.sections:
@@ -406,6 +531,13 @@ def build_notes(settlement: Settlement, language: Language, *, players: bool = F
                 tuple(text_line(Ref(place_key(i))) for i in range(len(s.notable_places))),
             )
         )
+    if s.districts:
+        index_blocks.append(
+            Block(
+                lab["districts"],
+                tuple(text_line(Ref(district_key(i))) for i in range(len(s.districts))),
+            )
+        )
     if hidden:
         index_blocks.append(
             Block(lab["hidden"], tuple(text_line(Ref(faction_key(f))) for f in hidden), True)
@@ -420,6 +552,11 @@ def build_notes(settlement: Settlement, language: Language, *, players: bool = F
             ("settlement", report.kind),
         )
     )
+    if s.districts:
+        paragraphs = _district_paragraphs(s, language)
+        notes += [
+            _district_note(s, i, language, players, paragraphs[i]) for i in range(len(s.districts))
+        ]
     notes += [_person_note(s, i, language, players, known) for i in range(len(people))]
     used: Counter[str] = Counter()
     notes += [_faction_note(s, f, i, language, known, used) for i, f in enumerate(public)]
@@ -445,6 +582,10 @@ def note_heads(
     hidden = [] if players else [f for f in s.society.factions if not f.public]
     return (
         ("settlement", SETTLEMENT, s.name),
+        *(
+            (district_key(i), DISTRICT, district_name(d, language))
+            for i, d in enumerate(s.districts)
+        ),
         *((person_key(p), PERSON, p.name) for p in s.society.people),
         *((faction_key(f), FACTION, f.name.get(language)) for f in (*public, *hidden)),
         *((place_key(i), PLACE, p.name.get(language)) for i, p in enumerate(s.notable_places)),

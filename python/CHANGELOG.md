@@ -22,6 +22,7 @@
   the Spanish name. The calendar of an Azgaar world is not part of what the lore reads, so a
   festival has a season, not a month. `content=1` to `content=17` give byte for byte what they gave
   before.
+- Added: a note per district in the Obsidian vault (`Districts/` or `Distritos/`) and the Foundry journal (a "Districts" folder inside the settlement's, listed in `journal.json` under `folders`; the macro creates it), also in the whole-world exports. It holds the kind, wealth, size, building counts and paragraph of the district and links to its places, people and factions (a faction through where its leader and members live or work, since the model has no seat), and the settlement, person, place and faction notes link back; no district notes for a settlement without districts. Content texts are untouched. (#98)
 - Added: content version 17, the latest and the new default. Rumours of their own kind for the 36
   kinds of faction of content version 10: `hook_society_new` (`hook_society_new_a` to `_e`, 186
   rumours for a public faction and 58 for a hidden one, in the format of `hook_society_fac_4`) is
