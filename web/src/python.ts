@@ -2,6 +2,7 @@
 
 import { parseContentVersions, type ContentVersions } from './contentVersion';
 import { errorMessage } from './lib';
+import type { WorldExportEngine, WorldStep } from './worldExport';
 import { PACKAGE_DIR, PACKAGE_ZIP, PYODIDE_BASE_URL } from './config';
 
 /** The part of Pyodide that the page uses. */
@@ -15,6 +16,9 @@ interface PyodideApi {
     render_world(...args: unknown[]): string;
     export_files(...args: unknown[]): string;
     export_world_files(...args: unknown[]): string;
+    start_world_export(...args: unknown[]): void;
+    step_world_export(count: number): string;
+    cancel_world_export(): void;
   };
 }
 
@@ -75,6 +79,11 @@ export interface Renderer {
     content?: number,
     state?: string
   ): Record<string, string>;
+  /**
+   * A whole world, or one state, as a vault or a journal, in steps
+   * (`fantasy_lore.web.start_world_export` and its steps; the world must be loaded).
+   */
+  worldExport: WorldExportEngine;
 }
 
 /** The two folder formats: an Obsidian vault and a Foundry VTT journal. */
@@ -132,5 +141,11 @@ async function start(): Promise<Renderer> {
       parseFiles(
         bridge.export_world_files(burgId, format, lang, players, coherent, content, state)
       ),
+    worldExport: {
+      start: (format, lang, players, coherent, content, state) =>
+        bridge.start_world_export(format, lang, players, coherent, content, state),
+      step: (count) => JSON.parse(bridge.step_world_export(count)) as WorldStep,
+      cancel: () => bridge.cancel_world_export(),
+    },
   };
 }

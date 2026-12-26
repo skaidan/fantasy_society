@@ -149,6 +149,22 @@
                 <input id="world-scope" type="checkbox" />
                 <label for="world-scope" data-i18n="worldScope"></label>
               </div>
+              <div class="field" id="world-export">
+                <span id="world-export-label" data-i18n="worldExportLabel"></span>
+                <p id="world-export-scope" class="hint"></p>
+                <div class="downloads" role="group" aria-labelledby="world-export-label">
+                  <button id="world-dl-obsidian" type="button" class="quiet" disabled></button>
+                  <button id="world-dl-foundry" type="button" class="quiet" disabled></button>
+                  <button
+                    id="world-dl-cancel"
+                    type="button"
+                    class="quiet"
+                    hidden
+                    data-i18n="worldExportCancel"
+                  ></button>
+                </div>
+                <p id="world-export-status" class="hint" role="status"></p>
+              </div>
             </div>
           </fieldset>
 

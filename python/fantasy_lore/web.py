@@ -12,6 +12,7 @@ import contextlib
 import io
 import json
 import sys
+from collections.abc import Iterator
 from pathlib import Path
 
 from .city_profile import CityProfile, ProfileError, parse_city_profile, read_city_profile
@@ -21,7 +22,8 @@ from .content_labels import LABELS
 from .enclave import EnclaveGenerator
 from .export import settlement_tree
 from .i18n import Language
-from .world_run import Entry, RunError, burg_page, burg_settlement, make_entries
+from .world_export import Step, world_steps
+from .world_run import Entry, Result, RunError, burg_page, burg_settlement, make_entries
 
 
 class RenderError(ValueError):
@@ -228,3 +230,105 @@ def export_world_files(
     except (RunError, ContentVersionError) as exc:
         raise RenderError(str(exc)) from exc
     return _files_json(settlement_tree(settlement, fmt, languages, players=players))
+
+
+# -- a whole world, or one state, as one vault or one journal, in steps ----------------------------
+
+
+class _Job:
+    """A whole-world export that is taken a few steps at a time, so the page stays alive."""
+
+    def __init__(self, steps: Iterator[Step], result: Result, files: dict[str, str]) -> None:
+        self.steps = steps
+        self.result = result
+        self.files = files
+        self.messages: list[str] = []
+        self.last = Step("generating", 0, 0)
+
+
+_job: _Job | None = None
+
+
+def start_world_export(
+    fmt: str,
+    lang: str,
+    players: bool = False,
+    coherent: bool = False,
+    content: int | str | None = None,
+    state: str | None = None,
+) -> None:
+    """Begin the export of the loaded world, as ``fantasy-lore world DIR --format F`` does.
+
+    ``fmt`` is ``obsidian`` or ``foundry``, ``lang`` is ``en``, ``es`` or ``both`` and ``state`` is
+    the command's ``--state``. Take it with ``step_world_export`` until it says it is finished;
+    ``cancel_world_export`` drops it. Raises ``RenderError`` with the command's message.
+    """
+    global _job
+    _job = None
+    if not _world:
+        raise RenderError("no world is loaded")
+    if fmt not in ("obsidian", "foundry"):
+        raise RenderError(f"unknown format '{fmt}'")
+    languages = _languages(lang)
+    job = _Job(iter(()), Result(), {})
+    try:
+        job.steps = world_steps(
+            _world,
+            job.result,
+            job.files.update,
+            fmt=fmt,
+            languages=languages,
+            state=state,
+            players=players,
+            coherent=coherent,
+            content=None if content is None else int(content),
+            say=lambda line: job.messages.append(line) if line.startswith("Error:") else None,
+        )
+    except (RunError, ContentVersionError) as exc:
+        raise RenderError(str(exc)) from exc
+    _job = job
+
+
+def step_world_export(count: int = 1) -> str:
+    """Take up to ``count`` steps of the export; JSON ``{"files", "phase", "number", "total",
+    "finished", "written", "skipped", "messages"}``. The ``files`` are only those the steps made,
+    ``{relative path: text}``, so the page need not hold the whole world twice."""
+    job = _job
+    if job is None:
+        raise RenderError("no export is running")
+    finished = False
+    try:
+        for _ in range(max(1, count)):
+            step = next(job.steps, None)
+            if step is None:
+                finished = True
+                break
+            job.last = step
+    except RunError as exc:
+        cancel_world_export()
+        raise RenderError(str(exc)) from exc
+    files = dict(job.files)
+    job.files.clear()
+    messages = list(job.messages)
+    job.messages.clear()
+    if finished:
+        cancel_world_export()
+    return json.dumps(
+        {
+            "files": files,
+            "phase": job.last.phase,
+            "number": job.last.number,
+            "total": job.last.total,
+            "finished": finished,
+            "written": job.result.written,
+            "skipped": job.result.skipped,
+            "messages": messages,
+        },
+        ensure_ascii=False,
+    )
+
+
+def cancel_world_export() -> None:
+    """Drop the export that is running, if any."""
+    global _job
+    _job = None
