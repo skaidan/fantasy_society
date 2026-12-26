@@ -268,9 +268,9 @@ Los Siete Yunques, un taller de armero, merece una mención. No se acepta ningú
 
 La Silla Paciente es un establo. Cada cuadra tiene una tablilla con nombre, y los nombres son los de los caballos y también los de los inquilinos anteriores. La cuadra más antigua se mantiene vacía a propósito, y a los visitantes se les dice que está reservada para un animal que aún no ha llegado.
 
-Cualquier visitante oirá hablar de La Linterna Curiosa, una tienda de magia. Las preguntas se responden con otra pregunta, y quien dirige la casa lleva la cuenta de cuántas fueron realmente útiles. El letrero sobre la puerta ha cambiado de texto tres veces sin que nadie lo repintara, y los dueños aseguran que no les importa.
+Cualquier visitante oirá hablar de la Linterna Curiosa, una tienda de magia. Las preguntas se responden con otra pregunta, y quien dirige la casa lleva la cuenta de cuántas fueron realmente útiles. El letrero sobre la puerta ha cambiado de texto tres veces sin que nadie lo repintara, y los dueños aseguran que no les importa.
 
-Una gran posada lleva el nombre de La Almohada Verde. El desayuno se sirve en una sola mesa larga, y sentarse en cualquier sitio que no sea la cabecera se considera una descortesía. La familia de quien lleva la posada mantiene el mismo libro de cuentas desde hace cuatro generaciones, y en él cada nombre de huésped va seguido de una sola palabra que lo describe.
+Una gran posada lleva el nombre de la Almohada Verde. El desayuno se sirve en una sola mesa larga, y sentarse en cualquier sitio que no sea la cabecera se considera una descortesía. La familia de quien lleva la posada mantiene el mismo libro de cuentas desde hace cuatro generaciones, y en él cada nombre de huésped va seguido de una sola palabra que lo describe.
 
 Otro nombre conocido es El Ábaco Dorado, una casa de banca. Cada empleado lleva guantes de algodón, y el libro de cuentas nunca se toca con las manos desnudas. La regla de no conceder préstamos en lunes viene de un error que el fundador nunca logró olvidar.
 
@@ -283,13 +283,13 @@ Alvira Trebmar, una mujer de cuarenta y tantos, es la general de la guarnición,
 
 Benna Varravin tiene 70 años y dirige el culto de Lal'raz como prelada. Lo primero que se nota es que habla bajo y espera que se le oiga desde el fondo. Nació en la familia Varravin, gente de oficio, y vive con su esposo. Se ha propuesto recuperar a un fiel que dejó de venir.
 
-A los 32 años, Herrin Colvane es la armera de Los Siete Yunques. Es de la familia Colvane, gente de oficio, y comparte casa con su esposo y dos hijos. Es alguien que conoce el precio de todo y la utilidad de muy poco. Quiere ganarse la confianza del cliente más duro de la región.
+A los 32 años, Herrin Colvane es la armera de los Siete Yunques. Es de la familia Colvane, gente de oficio, y comparte casa con su esposo y dos hijos. Es alguien que conoce el precio de todo y la utilidad de muy poco. Quiere ganarse la confianza del cliente más duro de la región.
 
 Aurelo Kendmoor lleva La Silla Paciente como encargado de las cuadras. Es un hombre de unos cincuenta y cinco. Quien lo conoce nota que viste siempre del mismo gris y presume de los remiendos. Los Kendmoor, su familia, son gente corriente. En su casa tiene a su esposa y dos hijos. Lo que más desea es saldar el último resto de un crédito muy antiguo.
 
-Korvan Colvane, de 35 años, está al frente de La Linterna Curiosa como mago. Aparece con barro en las botas en cualquier estación. Aspira a levantar algo que le sobreviva. Es el esposo de Herrin Colvane, cabeza de la familia Colvane.
+Korvan Colvane, de 35 años, está al frente de la Linterna Curiosa como mago. Aparece con barro en las botas en cualquier estación. Aspira a levantar algo que le sobreviva. Es el esposo de Herrin Colvane, cabeza de la familia Colvane.
 
-Brevin Norrimar, una mujer de unos cuarenta y cinco, es la posadera de La Almohada Verde. Lo primero que se nota es que lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras. Es de la familia Norrimar, gente corriente, y comparte casa con su hermano. Daría lo que fuera por ver crecer el negocio más allá de una sola casa.
+Brevin Norrimar, una mujer de unos cuarenta y cinco, es la posadera de la Almohada Verde. Lo primero que se nota es que lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras. Es de la familia Norrimar, gente corriente, y comparte casa con su hermano. Daría lo que fuera por ver crecer el negocio más allá de una sola casa.
 
 Radmar Fendmoor tiene 56 años y lleva El Ábaco Dorado como banquero. Es alguien que sopesa cada moneda en la palma antes de guardarla. Se ha propuesto cerrar la única cuenta que lleva años abierta. Los Fendmoor, su familia, son mercaderes. En su casa tiene a su esposa y un hijo de 31 años.
 
@@ -300,9 +300,9 @@ La Espada Vieja es una casa noble que dirige Alvira Trebmar, general de la guarn
 
 Korvan Colvane, mago, dirige El Yunque Callado, un gremio de gente de oficio. Por ahora trabaja para que el día del patrón del gremio sea fiesta para todos. Cuenta con Herrin Colvane entre sus miembros. Es una de las voces más fuertes del lugar.
 
-Al frente de El Libro Gris, una compañía de mercaderes, está Radmar Fendmoor, banquero. Entre los suyos está Aurelo Kendmoor. Quiere conseguir el contrato de abastecer el lugar durante el invierno. Quien quiere hacerse oír aquí suele tener en cuenta su opinión. El Cisne Firme se quedó un contrato que El Libro Gris llevaba un año intentando ganar.
+Al frente del Libro Gris, una compañía de mercaderes, está Radmar Fendmoor, banquero. Entre los suyos está Aurelo Kendmoor. Quiere conseguir el contrato de abastecer el lugar durante el invierno. Quien quiere hacerse oír aquí suele tener en cuenta su opinión. El Cisne Firme se quedó un contrato que El Libro Gris llevaba un año intentando ganar.
 
-El Cisne Firme es un partido de la corte que dirige Malric Nelbrake, sumo sacerdote. Pocos se atreven a plantarle cara. Su objetivo declarado es descubrir quién escribe las cartas anónimas. Cuenta con Herrin Colvane entre sus miembros. El Cisne Firme paga cada año una parte a La Fuente Callada y lo llama regalo.
+El Cisne Firme es un partido de la corte que dirige Malric Nelbrake, sumo sacerdote. Pocos se atreven a plantarle cara. Su objetivo declarado es descubrir quién escribe las cartas anónimas. Cuenta con Herrin Colvane entre sus miembros. El Cisne Firme paga cada año una parte a la Fuente Callada y lo llama regalo.
 
 Brevin Norrimar, posadera, dirige La Fuente Callada, una liga de burgueses. Por ahora trabaja para pagar el nuevo empedrado de las calles principales antes de las lluvias. Entre los suyos está Benna Varravin. Se la oye de vez en cuando y pocas veces se la obedece.
 
@@ -313,6 +313,6 @@ RUMORES:
 2. Entre las ofrendas que se dejan en el Altar de la Lluvia Humilde aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido.
 3. Los sacerdotes han suspendido el canto vespertino del gran templo sin dar explicación alguna.
 4. Herrin Colvane ha recibido ofertas de fuera y las rechaza una tras otra por no dejar a Brevin Norrimar.
-5. Cada tarde se ve a miembros de El Yunque Callado en La Linterna Curiosa, haga el tiempo que haga.
+5. Cada tarde se ve a miembros del Yunque Callado en La Linterna Curiosa, haga el tiempo que haga.
 
 ==========================================================================================

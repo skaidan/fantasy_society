@@ -242,9 +242,9 @@ Servicios: grandes posadas, establos, maestros curanderos, casas de banca, herre
 Lugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas
 
 LUGARES DESTACADOS:
-Cualquier visitante oirá hablar de El Cucharón Justo, una panadería. A cada cliente se le da a probar algo antes de preguntarle qué quiere. Se cuenta que una enemistad entre dos familias se resolvió con un único cesto de pan caliente llevado de una puerta a otra.
+Cualquier visitante oirá hablar del Cucharón Justo, una panadería. A cada cliente se le da a probar algo antes de preguntarle qué quiere. Se cuenta que una enemistad entre dos familias se resolvió con un único cesto de pan caliente llevado de una puerta a otra.
 
-Una biblioteca lleva el nombre de El Estante Largo. Un mapa dibujado a mano de los estantes cuelga junto a la puerta, y la mitad está tachada y vuelta a dibujar. El libro más antiguo se lee en voz alta una noche del año, y asistir se considera un deber más que un placer.
+Una biblioteca lleva el nombre del Estante Largo. Un mapa dibujado a mano de los estantes cuelga junto a la puerta, y la mitad está tachada y vuelta a dibujar. El libro más antiguo se lee en voz alta una noche del año, y asistir se considera un deber más que un placer.
 
 Otro nombre conocido es La Aguja Ingeniosa, un taller de cantería. Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó. Un rival intentó una vez llevarse al aprendiz de quien lleva el taller, y el aprendiz declinó alegando que las herramientas del rival estaban mal ordenadas.
 
@@ -261,30 +261,30 @@ Soren Belcast, un hombre de treinta y tantos, es el mariscal del ejército, a ca
 
 Silvane Brindel tiene 55 años y dirige el culto de Vandrelenor como prelada. Lo primero que se nota es que se arrodilla con facilidad, ante jóvenes y ancianos igual que en la oración. Nació en la familia Brindel, gente de oficio, y vive con su esposo y dos hijos. Se ha propuesto recuperar la confianza de alguien a quien falló.
 
-A los 59 años, Enora Hildrake es la panadera de El Cucharón Justo. Es de la familia Hildrake, gente de oficio. Vive sola desde que los hijos se hicieron mayores y se marcharon. Es alguien que ofrece asiento y una taza a todo el mundo, para que nadie se vaya sin comprar. Quiere dar algo a quien de verdad lo necesita y asegurarse de que se use.
+A los 59 años, Enora Hildrake es la panadera del Cucharón Justo. Es de la familia Hildrake, gente de oficio. Vive sola desde que los hijos se hicieron mayores y se marcharon. Es alguien que ofrece asiento y una taza a todo el mundo, para que nadie se vaya sin comprar. Quiere dar algo a quien de verdad lo necesita y asegurarse de que se use.
 
 Otmar Rusmoor lleva El Estante Largo como bibliotecario. Es un hombre de unos cuarenta y cinco. Quien lo conoce nota que reconsidera una decisión en voz alta y con todo detalle cuando ya se ha cumplido. Los Rusmoor, su familia, son gente de oficio. En su casa tiene a su esposo y tres hijos. Lo que más desea es estar en una boda en la que no salga nada mal.
 
-Garmina Fenmarch, de 54 años, está al frente de La Aguja Ingeniosa como albañil. Se niega a que la cuenten y se escabulle cuando la gente se pone en fila. Aspira a encontrar un lugar tranquilo para rezar que nadie más conozca. Nació en la familia Fenmarch, gente de oficio, y vive con su hermana.
+Garmina Fenmarch, de 54 años, está al frente de la Aguja Ingeniosa como albañil. Se niega a que la cuenten y se escabulle cuando la gente se pone en fila. Aspira a encontrar un lugar tranquilo para rezar que nadie más conozca. Nació en la familia Fenmarch, gente de oficio, y vive con su hermana.
 
-Ilmara Kellard, una mujer de cincuenta y tantos, es la herrera de La Llama Paciente. Lo primero que se nota es que conoce la debilidad de cada cliente y es amable con ella, casi siempre. Es de la familia Kellard, gente de oficio, y comparte casa con un hijo de 19 años. Daría lo que fuera por zanjar la disputa entre dos que dicen hablar en nombre del mismo dios.
+Ilmara Kellard, una mujer de cincuenta y tantos, es la herrera de la Llama Paciente. Lo primero que se nota es que conoce la debilidad de cada cliente y es amable con ella, casi siempre. Es de la familia Kellard, gente de oficio, y comparte casa con un hijo de 19 años. Daría lo que fuera por zanjar la disputa entre dos que dicen hablar en nombre del mismo dios.
 
 Halvar Hellbrek tiene 31 años y lleva La Brújula Temprana como maestro de caravanas. Es alguien que nunca regatea el primer día de la semana, por una vieja promesa. Se ha propuesto ser reconocido por alguien de los viejos tiempos sin sentir vergüenza. Los Hellbrek, su familia, son mercaderes. En su casa tiene a su esposa.
 
 A los 45 años, Herlan Ostmar se ocupa del Santuario de la Piedra Suave. Nació en la familia Ostmar, gente de pocos recursos, y vive con su esposa. Quien lo conoce nota que bendice las manos de cada visitante antes de estrecharlas. Quiere aprender a reírse de sus propios sermones.
 
 FACCIONES:
-El Pergamino Paciente es un círculo de estudiosos que dirige Otmar Rusmoor, bibliotecario. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es recuperar los apuntes de un maestro que murió sin herederos. Una vez hubo un fuego donde se reúne El Cisne Fiel, y vieron salir de allí a alguien de El Pergamino Paciente.
+El Pergamino Paciente es un círculo de estudiosos que dirige Otmar Rusmoor, bibliotecario. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es recuperar los apuntes de un maestro que murió sin herederos. Una vez hubo un fuego donde se reúne El Cisne Fiel, y vieron salir de allí a alguien del Pergamino Paciente.
 
 Silvane Brindel, prelada, dirige La Campana Plateada, una orden religiosa. Por ahora trabaja para abrir una casa para enfermos y ancianos antes del invierno. Tiene su peso en el lugar. El Roble Callado ocupa su lugar de reunión en las condiciones que fijó La Campana Plateada.
 
-Al frente de El Roble Callado, una casa noble, está Soren Belcast, mariscal del ejército. Quiere cerrar los caminos comunes que cruzan las tierras de la casa. Se la escucha en casi todas las calles. El Roble Callado prometió un favor a El Libro Firme a cambio de un préstamo, y se acerca la fecha de pagarlo.
+Al frente del Roble Callado, una casa noble, está Soren Belcast, mariscal del ejército. Quiere cerrar los caminos comunes que cruzan las tierras de la casa. Se la escucha en casi todas las calles. El Roble Callado prometió un favor al Libro Firme a cambio de un préstamo, y se acerca la fecha de pagarlo.
 
 El Libro Firme es una compañía de mercaderes que dirige Enora Hildrake, panadera. No es la voz más fuerte ni la más débil. Su objetivo declarado es conseguir el contrato de abastecer el lugar durante el invierno. Cuenta con Halvar Hellbrek entre sus miembros. El Yunque Viejo sigue guardando rencor por una promesa que El Libro Firme rompió hace una generación.
 
 Garmina Fenmarch, albañil, dirige El Yunque Viejo, un gremio de gente de oficio. Por ahora trabaja para lograr una norma que reserve a los socios el tomar aprendices. Entre los suyos está Ilmara Kellard. Se le oye de vez en cuando y pocas veces se le obedece.
 
-Al frente de El Cisne Fiel, un partido de la corte, está Lander Larrimer, rey. Cuenta con Herlan Ostmar y Halvar Hellbrek entre sus miembros. Quiere hacerse con el cobro de los impuestos de una provincia. Todo el mundo tiene que contar con él tarde o temprano.
+Al frente del Cisne Fiel, un partido de la corte, está Lander Larrimer, rey. Cuenta con Herlan Ostmar y Halvar Hellbrek entre sus miembros. Quiere hacerse con el cobro de los impuestos de una provincia. Todo el mundo tiene que contar con él tarde o temprano.
 
 Hay lazos entre vecinos que todo el mundo conoce. Garmina Fenmarch dio una primera oportunidad a Otmar Rusmoor cuando nadie más quiso, y él se lo agradece con lealtad. Halvar Hellbrek y Herlan Ostmar iban a la par hasta que la suerte se inclinó de un lado, y desde entonces compiten.
 
@@ -324,8 +324,8 @@ FACCIONES EN ACCIÓN:
 RELACIONES SECRETAS:
 - Viejo rencor: Culparon a Halvar Hellbrek de un incendio que Silvane Brindel pudo evitar.
 - Lealtad: Enora Hildrake mentiría a cualquiera por Ilmara Kellard, y ya lo ha hecho.
-- Viejo rencor: Herlan Ostmar hizo una vez una broma a costa de El Pergamino Paciente, y la broma todavía se cuenta.
+- Viejo rencor: Herlan Ostmar hizo una vez una broma a costa del Pergamino Paciente, y la broma todavía se cuenta.
 - Chantaje: Soren Belcast tiene la prueba de que las cuentas de Lander Larrimer no cuadran, y solo le pide un poco cada vez.
-- Deuda: El Cisne Fiel pidió mucho dinero prestado a El Yunque Viejo en un mal año y aún sigue pagando.
+- Deuda: El Cisne Fiel pidió mucho dinero prestado al Yunque Viejo en un mal año y aún sigue pagando.
 
 ==========================================================================================

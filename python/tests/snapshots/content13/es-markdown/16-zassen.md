@@ -216,7 +216,7 @@ Servicios: servicios bancarios\
 Lugares de culto: altar, lugar sagrado
 
 LUGARES DESTACADOS:\
-Cualquier visitante oirá hablar de El Sello Cuidadoso, un banco. Los clientes más antiguos tienen su silla propia con una placa, y nadie más se sienta en ella. El fundador empezó con una sola bolsa y fama de devolver más de lo prestado, y el primer libro de cuentas sigue abierto sobre el mostrador.
+Cualquier visitante oirá hablar del Sello Cuidadoso, un banco. Los clientes más antiguos tienen su silla propia con una placa, y nadie más se sienta en ella. El fundador empezó con una sola bolsa y fama de devolver más de lo prestado, y el primer libro de cuentas sigue abierto sobre el mostrador.
 
 Un taller de calderero se llama El Huso Paciente. Los recortes de tela, cuero, madera y metal se guardan en cestos separados, y parece que nada se tira nunca. Se dice que la persona más dotada que se inició en el taller se fue al cabo de un día porque ya no había nada que aprender, y no se ha sabido más.
 
@@ -233,7 +233,7 @@ Aquí vive Enrel Zandrake, de 42 años, que es el capitán de la guardia, a carg
 
 A los 48 años, Hedra Zandrake cuida Las Nueve Estrellas, donde dirige el culto. Es la esposa de Enrel Zandrake, cabeza de la familia Zandrake. Sueña con el día en que pueda recorrer el santuario en silencio al amanecer sin que nadie pida nada. Quien la conoce nota que tiene una risa que empieza como un hipo y termina como una canción.
 
-Zinna Ingmoor es la cambista de El Sello Cuidadoso. Es una mujer de cuarenta y pocos. Su apellido es Ingmoor, y los suyos son mercaderes. Vive sola porque ronca como un fuelle y lo sabe. Pule las hebillas hasta que brillan como soles diminutos. Tiene la intención de tener un día libre y que la tienda siga ganando.
+Zinna Ingmoor es la cambista del Sello Cuidadoso. Es una mujer de cuarenta y pocos. Su apellido es Ingmoor, y los suyos son mercaderes. Vive sola porque ronca como un fuelle y lo sabe. Pule las hebillas hasta que brillan como soles diminutos. Tiene la intención de tener un día libre y que la tienda siga ganando.
 
 Benna Ronmoor (30) lleva El Huso Paciente como afiladora. Lo que más desea es tomar una copa tranquila con un viejo enemigo sin decir nada hiriente. Es la hija de Irena Ronmoor, cabeza de la familia Ronmoor. Lo primero que se nota es que acepta todas las invitaciones y no acude a ninguna.
 
@@ -244,13 +244,13 @@ Aldis Merrimoor es una mujer ya mayor, y no tiene rango en Zassen, pero, como vi
 Perrine Fendmoor tiene 56 años y no lleva título en Zassen, pero, como sacerdotisa caída en desgracia, habla en nombre de muchos. Comparte techo con su esposo y una hija de 21 años: la familia Fendmoor, gente de pocos recursos. Nadie duda de que bendice animales, herramientas y barcos con la misma gravedad. Busca la manera de recuperar a un fiel que dejó de venir.
 
 FACCIONES:\
-La Compañía de los Harapos de Colores es una compañía de comediantes. A su cabeza está Benna Ronmoor, afiladora. Se la oye de vez en cuando y pocas veces se la obedece. Quiere reclamar un campo en el borde del lugar para las obras de verano. El Círculo del Amanecer prometió un favor a La Compañía de los Harapos de Colores a cambio de un préstamo, y se acerca la fecha de pagarlo. Zinna Ingmoor pasó una semana en el calabozo antes que decir dónde estaba un miembro de La Compañía de los Harapos de Colores. La Compañía de los Harapos de Colores y Las Hermanas de la Puerta Abierta aún se disputan a quién pertenece una bandera.
+La Compañía de los Harapos de Colores es una compañía de comediantes. A su cabeza está Benna Ronmoor, afiladora. Se la oye de vez en cuando y pocas veces se la obedece. Quiere reclamar un campo en el borde del lugar para las obras de verano. El Círculo del Amanecer prometió un favor a la Compañía de los Harapos de Colores a cambio de un préstamo, y se acerca la fecha de pagarlo. Zinna Ingmoor pasó una semana en el calabozo antes que decir dónde estaba un miembro de la Compañía de los Harapos de Colores. La Compañía de los Harapos de Colores y Las Hermanas de la Puerta Abierta aún se disputan a quién pertenece una bandera.
 
 El Círculo del Amanecer es un partido de reformistas que dirige Perrine Fendmoor, sacerdotisa caída en desgracia. Puede contar con Irena Ronmoor, Garmina Arbrek y Zinna Ingmoor. Los suyos trabajan para sustituir la vieja costumbre de juzgar por favor con reglas escritas. No se le puede dejar fuera, aunque no lleve la voz cantante.
 
-Las Hermanas de la Puerta Abierta responde ante Aldis Merrimoor, vieja mendiga. Es un círculo de viudas. Cuenta a Irena Ronmoor y Garmina Arbrek entre los suyos. Pocos fuera de sus puertas piensan en él. Lo que busca es recuperar la franja de campo que la familia perdió con una muerte. Las Hermanas de la Puerta Abierta paga cada año una parte a La Despensa Firme y lo llama regalo.
+Las Hermanas de la Puerta Abierta responde ante Aldis Merrimoor, vieja mendiga. Es un círculo de viudas. Cuenta a Irena Ronmoor y Garmina Arbrek entre los suyos. Pocos fuera de sus puertas piensan en él. Lo que busca es recuperar la franja de campo que la familia perdió con una muerte. Las Hermanas de la Puerta Abierta paga cada año una parte a la Despensa Firme y lo llama regalo.
 
-La cabeza de La Despensa Firme, un círculo de allegados, es Sabrel Arbrek, oligarca. Espera que se honre al santo de la casa en su día. Se pide su opinión más a menudo de lo que se la ignora. También figuran en sus filas Hedra Zandrake y Zinna Ingmoor.
+La cabeza de la Despensa Firme, un círculo de allegados, es Sabrel Arbrek, oligarca. Espera que se honre al santo de la casa en su día. Se pide su opinión más a menudo de lo que se la ignora. También figuran en sus filas Hedra Zandrake y Zinna Ingmoor.
 
 Hay lazos entre vecinos que todo el mundo conoce. Hedra Zandrake y Sabrel Arbrek intercambian esquejes cada primavera y juran que sus huertos saben igual. Enrel Zandrake mentiría a cualquiera por Benna Ronmoor, y ya lo ha hecho. Danessa Seldrake trabaja con Irena Ronmoor desde hace veinte años y nunca ha tomado un día libre sin pedirle permiso. Benna Ronmoor y Danessa Seldrake se formaron con el mismo maestro, y cada cual dice haber sacado más provecho.
 

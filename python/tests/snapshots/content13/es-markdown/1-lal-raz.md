@@ -374,9 +374,9 @@ Ludvik Eldrin, con 32 años, se ocupa del culto de Lal'raz como canónigo. Es al
 
 Isarn Lanbrek ha visto pasar 56 inviernos y lleva Los Siete Yunques como fabricante de cotas de malla. Hay algo que conviene saber: pule cada mañana los mismos tres géneros y nunca los vende. Aspira a tener existencias para la fiesta y que no sobre nada después. Pertenece a la familia Lanbrek, gente de oficio, y mantiene casa con su esposa y una hija de 26 años.
 
-Aquí vive Adrel Iselbrek, de 57 años, que es la domadora de caballos de La Silla Paciente. Nació en la familia Iselbrek, gente corriente, y vive con su esposo. Lo que más desea es hacer mil preguntas en un solo día. Enseguida se aprende que afila el mismo cuchillo cada tarde, hasta preocupar.
+Aquí vive Adrel Iselbrek, de 57 años, que es la domadora de caballos de la Silla Paciente. Nació en la familia Iselbrek, gente corriente, y vive con su esposo. Lo que más desea es hacer mil preguntas en un solo día. Enseguida se aprende que afila el mismo cuchillo cada tarde, hasta preocupar.
 
-Tarvin Irrimar es un hombre de treinta y pocos, y responde de La Polilla Oculta como encantador. Anhela decir a un amigo lo mucho que significa, sin rodeos. Dicen que lleva la cuenta de todas las discusiones, y no ha perdido ninguna. Se cuenta entre los Irrimar, mercaderes. Volvió tras años fuera y ya no quedaba nadie en casa.
+Tarvin Irrimar es un hombre de treinta y pocos, y responde de la Polilla Oculta como encantador. Anhela decir a un amigo lo mucho que significa, sin rodeos. Dicen que lleva la cuenta de todas las discusiones, y no ha perdido ninguna. Se cuenta entre los Irrimar, mercaderes. Volvió tras años fuera y ya no quedaba nadie en casa.
 
 Elmar Corbel, un hombre de cincuenta y pocos, trabaja como posadero en Las Nueve Llaves. Quien trata con él aprende pronto que reserva la mejor habitación para unas visitas que nunca llegan. La familia Corbel, gente de oficio, es la suya, y bajo su techo tiene a su esposa. Busca la manera de lograr que su casa sea conocida como el sitio donde siempre se encuentra lo que se necesita.
 
@@ -413,9 +413,9 @@ Los Peregrinos Cansados del Camino es una hermandad de mendigos. A su cabeza est
 
 La Orden del Trono Vacío, un partido de leales a la antigua dinastía, sigue la guía de Mirkal Ebbrake, vástago de una casa antigua. Su meta es reunir un fondo secreto para sostener al heredero legítimo cuando llegue el día. Pocos se atreven a plantarle cara.
 
-El Yunque Paciente responde ante Isarn Lanbrek, fabricante de cotas de malla. Es un gremio de gente de oficio. Elmar Corbel e Isendra Salvane están entre sus miembros. Se pide su opinión más a menudo de lo que se la ignora. Su objetivo declarado es comprar materias primas al por mayor para que cada socio pague menos. Derrin Valbrek firmó un pagaré a El Yunque Paciente que vence en la próxima feria.
+El Yunque Paciente responde ante Isarn Lanbrek, fabricante de cotas de malla. Es un gremio de gente de oficio. Elmar Corbel e Isendra Salvane están entre sus miembros. Se pide su opinión más a menudo de lo que se la ignora. Su objetivo declarado es comprar materias primas al por mayor para que cada socio pague menos. Derrin Valbrek firmó un pagaré al Yunque Paciente que vence en la próxima feria.
 
-La cabeza de El Libro Paciente, una compañía de mercaderes, es Salvine Hammerin, factora de la casa. Es una de las voces más fuertes del lugar. Cuenta a Adrel Iselbrek y Derrin Valbrek entre los suyos. A las claras, intenta descifrar las listas de precios que los mercaderes extranjeros envían en clave.
+La cabeza del Libro Paciente, una compañía de mercaderes, es Salvine Hammerin, factora de la casa. Es una de las voces más fuertes del lugar. Cuenta a Adrel Iselbrek y Derrin Valbrek entre los suyos. A las claras, intenta descifrar las listas de precios que los mercaderes extranjeros envían en clave.
 
 Los Forasteros Asentados es un consejo de residentes extranjeros que lleva Naldo Dalbrek, cambista. Se le abren algunas puertas, y otras siguen cerradas. Quiere averiguar quién entre los vecinos desea que la comunidad se marche. Entre sus miembros están Derrin Valbrek y Elmar Corbel. Los Forasteros Asentados querría ver a Merric Iselbrek fuera de su puesto.
 
@@ -483,7 +483,7 @@ RELACIONES SECRETAS:
 
 - Alianza: La Orden del Trono Vacío y Los Forasteros Asentados fundaron una escuela entre las dos partes, y cada cual sigue eligiendo a uno de sus maestros.
 - Viejo rencor: Los Hermanos de la Tierra Fría y La Sociedad del Hogar Barrido se pelearon por un rebaño perdido que nunca apareció.
-- Alianza: Los Ojos bajo el Suelo salió como garante de El Libro Paciente ante quienes mandan, y El Libro Paciente nunca le ha dado motivos para lamentarlo.
+- Alianza: Los Ojos bajo el Suelo salió como garante del Libro Paciente ante quienes mandan, y El Libro Paciente nunca le ha dado motivos para lamentarlo.
 - Chantaje: Viktor Ronmoor sabe lo que hizo Isendra Salvane una noche de hace años y se lo recuerda cada vez que necesita un favor.
 - Chantaje: Lerrin Cerrimar guarda una carta de Delmira Lorbrek en que promete una sentencia a cambio de un pago.
 - Viejo rencor: Salvine Hammerin nunca devolvió la visita que Kaelin Lorbrek le hizo cuando se quemó la casa de Salvine Hammerin.

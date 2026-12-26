@@ -211,7 +211,7 @@ Servicios: curanderos, establos, gremio de magos, posada, herrero, alquiler de g
 Lugares de culto: catedral, lugares sagrados, santuarios, altares, gran templo
 
 LUGARES DESTACADOS:
-Una herboristería lleva el nombre de La Amapola Paciente. Los pacientes esperan en un banco grabado con los nombres de los males que la casa ha curado, y algunos están tachados. Un médico itinerante que se burlaba de las hierbas se quedó una semana, se fue con la tos curada, y desde entonces escribe cartas de disculpa.
+Una herboristería lleva el nombre de la Amapola Paciente. Los pacientes esperan en un banco grabado con los nombres de los males que la casa ha curado, y algunos están tachados. Un médico itinerante que se burlaba de las hierbas se quedó una semana, se fue con la tos curada, y desde entonces escribe cartas de disculpa.
 
 Otro nombre conocido es El Fuelle Silencioso, un taller de armero. Cada hoja sale de la forja con una marca diminuta escondida junto a la empuñadura, y quien lleva la forja no quiere decir qué significa. La forja se encendió con un carbón traído del antiguo taller del fundador, y los dueños juran que desde entonces nunca se ha apagado del todo.
 
@@ -228,13 +228,13 @@ Varek Stenmoor, un hombre de cuarenta y pocos, es el alguacil, a cargo del orden
 
 Anselm Vorlane tiene 64 años y dirige el culto del Templo de las Nueve Piedras como sacerdote principal. Lo primero que se nota es que rodea una piedra del camino antes que pasar por encima. Nació en la familia Vorlane, gente de oficio. Vive solo, y el trabajo le ocupa todo el tiempo. Su casa está en el Barrio de los templos. Se ha propuesto recorrer el santuario en silencio al amanecer sin que nadie pida nada.
 
-A los 56 años, Garmina Olmoor es la herbolaria de La Amapola Paciente. Es de la familia Olmoor, gente corriente, y comparte casa con su esposo y tres hijos. Es alguien que da dos palmadas en el hombro al paciente al final, y nunca una tercera. Quiere dar con el manantial de donde viene una famosa agua curativa.
+A los 56 años, Garmina Olmoor es la herbolaria de la Amapola Paciente. Es de la familia Olmoor, gente corriente, y comparte casa con su esposo y tres hijos. Es alguien que da dos palmadas en el hombro al paciente al final, y nunca una tercera. Quiere dar con el manantial de donde viene una famosa agua curativa.
 
 Olrik Harravin lleva El Fuelle Silencioso como armero. Es un hombre de cuarenta y tantos. Quien lo conoce nota que habla de la mercancía como de viejos amigos que han de encontrar buena casa. Los Harravin, su familia, son gente corriente. En su casa en el Puerto tiene a su esposo. Lo que más desea es ser parada favorita en el camino de todo viajero.
 
-Adrel Keldrake, de 39 años, está al frente de El Cepillo Fino como carpintera. Nunca regatea el primer día de la semana, por una vieja promesa. Aspira a vencer en tozudez a un vecino en una disputa por una valla. Nació en la familia Keldrake, gente corriente, y vive con su esposo y tres hijos.
+Adrel Keldrake, de 39 años, está al frente del Cepillo Fino como carpintera. Nunca regatea el primer día de la semana, por una vieja promesa. Aspira a vencer en tozudez a un vecino en una disputa por una valla. Nació en la familia Keldrake, gente corriente, y vive con su esposo y tres hijos.
 
-Sarnia Ivanmar, una mujer de unos treinta y cinco, es la corredora de información de El Gato Callado. Lo primero que se nota es que deja la puerta entornada un palmo para que entre la suerte. Es de la familia Ivanmar, gente de pocos recursos, y comparte casa en el Barrio popular con su esposo y dos hijos. Daría lo que fuera por recorrer una vez entero el antiguo camino de las procesiones, descalza.
+Sarnia Ivanmar, una mujer de unos treinta y cinco, es la corredora de información del Gato Callado. Lo primero que se nota es que deja la puerta entornada un palmo para que entre la suerte. Es de la familia Ivanmar, gente de pocos recursos, y comparte casa en el Barrio popular con su esposo y dos hijos. Daría lo que fuera por recorrer una vez entero el antiguo camino de las procesiones, descalza.
 
 FACCIONES:
 La Torre Callada es una casa noble que dirige Lucan Sundrake, rey. Hoy por hoy, ninguna voz del lugar suena más fuerte que la suya. Su objetivo declarado es que vuelva a reconocerse la antigua exención de impuestos de la casa.
@@ -247,7 +247,7 @@ RUMORES:
 1. Han visto enterrar tarros de noche, lejos de cualquier huerto, a quien se ocupa de curar.
 2. Cada semana se enciende una vela en el Templo de las Nueve Piedras por una persona que nadie de la congregación ha oído nombrar jamás, y nunca la enciende la misma mano.
 3. Todos pagan una «cuota de puerta» a un hombre al que nadie ha visto la cara, y a quien se niega le aparecen las cerraduras rellenas de cera.
-4. A un jinete con los colores de La Torre Callada no lo dejaron pasar de la puerta en una casa vecina.
+4. A un jinete con los colores de la Torre Callada no lo dejaron pasar de la puerta en una casa vecina.
 5. La gente vigila a las familias Keldrake y Harravin: cuando una tiene un invitado, la otra lo sabe en menos de una hora.
 
 PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):

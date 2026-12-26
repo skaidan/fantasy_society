@@ -27,7 +27,7 @@ from dataclasses import dataclass
 from .content import visible
 from .dice import derived_rng
 from .faction_agreement import grammar, said
-from .i18n import Language, LocalizedText, euphony_es
+from .i18n import Language, LocalizedText, euphony_es, with_article_es
 from .models import Faction, Family, Person, Settlement, Tie
 from .relation_render import allows
 from .society import ILLITERATE, agree
@@ -505,10 +505,10 @@ def _fill(
     values = {
         "me": me_name,
         "you": you_name,
-        "me_de": f"of {me_name}" if en else f"de {me_name}",
-        "you_de": f"of {you_name}" if en else f"de {you_name}",
-        "me_a": f"to {me_name}" if en else f"a {me_name}",
-        "you_a": f"to {you_name}" if en else f"a {you_name}",
+        "me_de": f"of {me_name}" if en else with_article_es("de", me_name),
+        "you_de": f"of {you_name}" if en else with_article_es("de", you_name),
+        "me_a": f"to {me_name}" if en else with_article_es("a", me_name),
+        "you_a": f"to {you_name}" if en else with_article_es("a", you_name),
         "town": theirs.name,
         "here": mine.name,
         "mystate": _state(mine),

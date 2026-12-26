@@ -8,7 +8,7 @@ builds the bonds between people and factions); neither imports the other for the
 import re
 
 from .faction_agreement import grammar, said
-from .i18n import LocalizedText, euphony_es
+from .i18n import LocalizedText, euphony_es, with_article_es
 from .models import Faction, Person
 from .relation_reasons import REASONS
 from .society import agree
@@ -17,12 +17,17 @@ from .society import agree
 def _forms(name: LocalizedText) -> dict[str, dict[str, str]]:
     """The forms of a faction's name inside a sentence, in each language.
 
-    Like the names of the notable places, a title is never contracted or lowered: "de El
-    Libro Gris", "to The Grey Ledger".
+    In Spanish the article of the name contracts and is lowered after "de" and "a": "del
+    Libro Gris", "al Libro Gris", "de las Máscaras". English keeps the name: "of The Grey Ledger".
     """
     return {
         "en": {"": name.en, "_l": name.en, "_de": f"of {name.en}", "_a": f"to {name.en}"},
-        "es": {"": name.es, "_l": name.es, "_de": f"de {name.es}", "_a": f"a {name.es}"},
+        "es": {
+            "": name.es,
+            "_l": name.es,
+            "_de": with_article_es("de", name.es),
+            "_a": with_article_es("a", name.es),
+        },
     }
 
 

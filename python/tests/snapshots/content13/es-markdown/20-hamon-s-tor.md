@@ -173,7 +173,7 @@ Lugares de culto: templo, santuario
 LUGARES DESTACADOS:\
 El Cucharón Generoso es una panadería. Todo el local huele a canela, pimienta y piedra mojada, y el primer estornudo de un forastero es una forma de bienvenida. Se dice que la masa fermentada es más vieja que el horno más antiguo, y la han alimentado en toda clase de apuros.
 
-Una herrería lleva el nombre de La Herradura Silenciosa. Del martillo mayor sale un zumbido leve cuando nadie lo toca, y quien forja no lo deja en el taller por la noche. Quien forja copió una vez un viejo cuchillo oxidado que trajo un cliente y por error devolvió el original; el cliente se fue con el óxido, sin saber nada.
+Una herrería lleva el nombre de la Herradura Silenciosa. Del martillo mayor sale un zumbido leve cuando nadie lo toca, y quien forja no lo deja en el taller por la noche. Quien forja copió una vez un viejo cuchillo oxidado que trajo un cliente y por error devolvió el original; el cliente se fue con el óxido, sin saber nada.
 
 GENTE:\
 Olrik Edmoor no ocupa ningún cargo en Hamon's Tor, pero, como viejo pastor, es a quien todos acuden. Tiene 69 años. Es, sobre todo, alguien que asegura que una pizca de sal en el bolsillo ahuyenta a las brujas, y lleva un puñado. Daría lo que fuera por descubrir el dibujo de las estrellas antes del próximo eclipse. Encabeza a la familia Edmoor, gente corriente, y vive con su esposa.
@@ -214,7 +214,7 @@ FACCIONES EN ACCIÓN:
 
 RELACIONES SECRETAS:
 
-- Deuda: Olrik Edmoor debe a El Cuervo Paciente el precio de un caballo que le sacó de un apuro.
+- Deuda: Olrik Edmoor debe al Cuervo Paciente el precio de un caballo que le sacó de un apuro.
 
 ## Poblaciones cercanas de este mundo
 

@@ -258,7 +258,7 @@ Servicios: grandes posadas, establos, maestros curanderos, casas de banca, herre
 Lugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas
 
 LUGARES DESTACADOS:
-Una carnicería lleva el nombre de La Cesta Cálida. Una pequeña campana de hierro anuncia lo recién hecho, y una campana rival, en algún lugar cercano, siempre responde un instante después. La apuesta de una niña de que comería más que quien lleva el negocio dio lugar a un concurso que se cuenta cada año, y esa persona nunca ha admitido el resultado.
+Una carnicería lleva el nombre de la Cesta Cálida. Una pequeña campana de hierro anuncia lo recién hecho, y una campana rival, en algún lugar cercano, siempre responde un instante después. La apuesta de una niña de que comería más que quien lleva el negocio dio lugar a un concurso que se cuenta cada año, y esa persona nunca ha admitido el resultado.
 
 Otro nombre conocido es El Mazo Ingenioso, un taller de cuero. Quien lleva el taller trabaja con la puerta abierta y habla a la obra como si pudiera responder. Un rival intentó una vez llevarse al aprendiz de quien lleva el taller, y el aprendiz declinó alegando que las herramientas del rival estaban mal ordenadas.
 
@@ -266,7 +266,7 @@ La Página Paciente, un despacho de escriba, merece una mención. Un tarro de pl
 
 La Aguja Firme es una casa de maestros curanderos. Una balanza de latón sobre el mostrador pesa todo, hasta el té de quien atiende la casa, hasta el último grano. La casa guarda un pequeño trozo de tierra donde no se planta nada, porque quien la fundó decía que todo huerto necesita un bancal que descanse.
 
-Cualquier visitante oirá hablar de Las Nueve Herraduras, una herrería. Una herradura clavada sobre la puerta está lisa de desgaste, porque todo el que entra la toca. El abuelo de quien lleva la forja forjó una vez una campana para un salón que nunca pagó, y se la quedó; todavía suena bajo las vigas cuando el viento es propicio.
+Cualquier visitante oirá hablar de las Nueve Herraduras, una herrería. Una herradura clavada sobre la puerta está lisa de desgaste, porque todo el que entra la toca. El abuelo de quien lleva la forja forjó una vez una campana para un salón que nunca pagó, y se la quedó; todavía suena bajo las vigas cuando el viento es propicio.
 
 El Santuario de las Siete Velas es un lugar que los fieles conocen bien. Un pequeño cuenco de agua siempre está lleno, y nunca se ha visto a nadie llenarlo. Una enemistad entre dos familias terminó cuando cada una encontró la ofrenda de la otra a los pies del santuario la misma mañana.
 
@@ -285,24 +285,24 @@ Orlan Lanvik, de 35 años, es el capitán de la guardia de élite, a cargo del o
 
 Keldan Selmoor, un hombre de cuarenta y pocos, dirige el culto de Thranmere como prelado. Lo primero que se nota es que dice «ya te lo dije» con voz dulce, que es peor. Es de la familia Selmoor, gente corriente, y comparte casa con su esposa, su padre y un hijo de 11 años. Daría lo que fuera por mantener encendida la lámpara del santuario durante un invierno de tormentas.
 
-Orsela Sernmar tiene 40 años y es la carnicera de La Cesta Cálida. Es alguien que pule cada mañana los mismos tres géneros y nunca los vende. Se ha propuesto mantener la calma cuando un enjambre de avispas se posa en la mesa. Los Sernmar, su familia, son gente de oficio. En su casa tiene a su hermano.
+Orsela Sernmar tiene 40 años y es la carnicera de la Cesta Cálida. Es alguien que pule cada mañana los mismos tres géneros y nunca los vende. Se ha propuesto mantener la calma cuando un enjambre de avispas se posa en la mesa. Los Sernmar, su familia, son gente de oficio. En su casa tiene a su hermano.
 
 A los 61 años, Aubrin Yelmar lleva El Mazo Ingenioso como talabartera. Nació en la familia Yelmar, gente de oficio, y vive con un hijo de 27 años. Quien la conoce nota que lleva una capa grande de tela encerada en los días sin nubes. Quiere tener fama por un único producto que sea el mejor de su clase.
 
-Berrin Ravenel está al frente de La Página Paciente como escriba. Es un hombre de treinta y tantos. Se ríe en el momento equivocado y luego explica cuál era el bueno. Lo que más desea es tener un puesto en la feria ante el que haga cola la gente. Es de la familia Ravenel, gente de oficio, y comparte casa con su padre.
+Berrin Ravenel está al frente de la Página Paciente como escriba. Es un hombre de treinta y tantos. Se ríe en el momento equivocado y luego explica cuál era el bueno. Lo que más desea es tener un puesto en la feria ante el que haga cola la gente. Es de la familia Ravenel, gente de oficio, y comparte casa con su padre.
 
-Delric Trebmar, de 33 años, es el maestro curandero de La Aguja Firme. Los Trebmar, su familia, son gente de oficio. En su casa tiene a su esposa. Lo primero que se nota es que hace una reverencia algo demasiado honda ante todos, y se toma por burla. Aspira a ver un arcoíris tocar el suelo, aunque sea una vez.
+Delric Trebmar, de 33 años, es el maestro curandero de la Aguja Firme. Los Trebmar, su familia, son gente de oficio. En su casa tiene a su esposa. Lo primero que se nota es que hace una reverencia algo demasiado honda ante todos, y se toma por burla. Aspira a ver un arcoíris tocar el suelo, aunque sea una vez.
 
 Maelis Skarmoor, una mujer joven, lleva Las Nueve Herraduras como herrera. Es alguien que salta por encima de las grietas del suelo y también de las sombras. Nació en la familia Skarmoor, gente corriente. Llegó sola y no tiene aquí a nadie de su sangre. Daría lo que fuera por conseguir una herramienta hecha a su medida por el mejor herrero.
 
 Aurelo Elmarin tiene 40 años y se ocupa del Santuario de las Siete Velas. Es de la familia Elmarin, gente corriente, y comparte casa con un hijo de 23 años. Quien lo conoce nota que ayuna la víspera de cada fiesta y come prodigiosamente el día mismo. Se ha propuesto comprar un campo sin vistas de ninguna clase, solo por tenerlo.
 
 FACCIONES:
-El Cuerno Firme es un círculo de la guardia que dirige Orlan Lanvik, capitán de la guardia de élite. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es que se honre cada año a los caídos de la guardia. El Cuerno Firme envió el pésame a La Lechuza Blanca tras una pérdida, y La Lechuza Blanca contestó con una factura. El Cetro Negro alquila su sede a El Cuerno Firme y lleva dos trimestres de retraso.
+El Cuerno Firme es un círculo de la guardia que dirige Orlan Lanvik, capitán de la guardia de élite. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es que se honre cada año a los caídos de la guardia. El Cuerno Firme envió el pésame a la Lechuza Blanca tras una pérdida, y La Lechuza Blanca contestó con una factura. El Cetro Negro alquila su sede al Cuerno Firme y lleva dos trimestres de retraso.
 
 Aubrin Yelmar, talabartera, dirige La Llave Firme, una compañía de mercaderes. Por ahora trabaja para acordar un cambio único para la moneda extranjera e imponerlo. Cuenta con Orsela Sernmar entre sus miembros. Es una de las voces más fuertes del lugar. La Llave Firme y La Lechuza Blanca pagan a una misma persona para que defienda sus pleitos ante el tribunal.
 
-Al frente de La Lechuza Blanca, un círculo de estudiosos, está Berrin Ravenel, escriba. Quiere copiar un libro antes de que su dueño se lo lleve. Quien quiere hacerse oír aquí suele tener en cuenta su opinión. La Lechuza Blanca se negó a prestar su estandarte para el entierro de un fundador de El Cetro Negro.
+Al frente de la Lechuza Blanca, un círculo de estudiosos, está Berrin Ravenel, escriba. Quiere copiar un libro antes de que su dueño se lo lleve. Quien quiere hacerse oír aquí suele tener en cuenta su opinión. La Lechuza Blanca se negó a prestar su estandarte para el entierro de un fundador del Cetro Negro.
 
 El Cetro Negro es un partido de la corte que dirige Hedric Yenbrek, cabeza de casa noble. No es la voz más fuerte ni la más débil. Su objetivo declarado es que su candidato sea nombrado para el cargo más alto antes de que acabe el año. Cuenta con Faren Ildermar, Adrel Morvane y Fiora Nelbrake entre sus miembros.
 

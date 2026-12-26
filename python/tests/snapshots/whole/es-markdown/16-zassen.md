@@ -203,9 +203,9 @@ Lugares de culto: altar, lugar sagrado
 LUGARES DESTACADOS:\
 El Sello Cuidadoso es un banco. Un único taburete se coloca ante el mostrador, y es la manera discreta de quien lleva el banco de decir a los deudores que se sienten. El fundador empezó con una sola bolsa y fama de devolver más de lo prestado, y el primer libro de cuentas sigue abierto sobre el mostrador.
 
-Cualquier visitante oirá hablar de El Huso Paciente, un taller de calderero. Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió. Se dice que una pieza hecha aquí y perdida hace mucho aparece en distintos lugares, y cada vez su dueño jura que la compró nueva.
+Cualquier visitante oirá hablar del Huso Paciente, un taller de calderero. Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió. Se dice que una pieza hecha aquí y perdida hace mucho aparece en distintos lugares, y cada vez su dueño jura que la compró nueva.
 
-Un lugar sagrado lleva el nombre de Las Nueve Estrellas. Figuritas de barro, no mayores que un pulgar, se dejan en hilera en una repisa, cada una un poco distinta. Una línea de marcas antiguas rascadas en su base la leen los guardianes como un calendario, aunque nadie ha encontrado un año que coincida. Sus guardianes siguen Serpents Spirits.
+Un lugar sagrado lleva el nombre de las Nueve Estrellas. Figuritas de barro, no mayores que un pulgar, se dejan en hilera en una repisa, cada una un poco distinta. Una línea de marcas antiguas rascadas en su base la leen los guardianes como un calendario, aunque nadie ha encontrado un año que coincida. Sus guardianes siguen Serpents Spirits.
 
 GENTE:\
 Elvane Dervane, de 51 años, forma parte de quienes gobiernan Zassen como oligarca. Quien la conoce nota que nunca se le ve sin tinta en algún dedo. Aspira a ver su nombre grabado en algo que dure. Es de la familia Dervane, gente de oficio, y comparte casa con su esposo y dos hijas.
@@ -216,9 +216,9 @@ Ronan Dervane tiene 46 años y comparte el gobierno de Zassen como oligarca. Lo 
 
 A los 39 años, Fressa Venbrek es la capitana de la guardia, a cargo del orden en Zassen. Es de la familia Venbrek, gente corriente, y comparte casa con su padre. Es alguien que anuda y desanuda un trozo de cordel mientras los demás hablan. Quiere ver cómo un aprendiz llega a maestro.
 
-Renelle Vorlane dirige el culto de Las Nueve Estrellas. Es una mujer de sesenta y pocos. Quien la conoce nota que bendice cosas que nadie ha pedido, como las botas o el pan. Los Vorlane, su familia, son gente de pocos recursos. En su casa tiene a su hermana. Lo que más desea es enseñar lo que sabe a alguien que quiera escuchar.
+Renelle Vorlane dirige el culto de las Nueve Estrellas. Es una mujer de sesenta y pocos. Quien la conoce nota que bendice cosas que nadie ha pedido, como las botas o el pan. Los Vorlane, su familia, son gente de pocos recursos. En su casa tiene a su hermana. Lo que más desea es enseñar lo que sabe a alguien que quiera escuchar.
 
-Garmina Ostmar, de 67 años, es la banquera de El Sello Cuidadoso. Sopesa cada moneda en la palma antes de guardarla. Aspira a cerrar la única cuenta que lleva años abierta. Nació en la familia Ostmar, gente de oficio, y vive con una hija de 46 años.
+Garmina Ostmar, de 67 años, es la banquera del Sello Cuidadoso. Sopesa cada moneda en la palma antes de guardarla. Aspira a cerrar la única cuenta que lleva años abierta. Nació en la familia Ostmar, gente de oficio, y vive con una hija de 46 años.
 
 Nessa Sernmar, una mujer ya mayor, lleva El Huso Paciente como calderera. Lo primero que se nota es que lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras. Es de la familia Sernmar, mercaderes, y comparte casa con dos hijas. Daría lo que fuera por saldar el último resto de un crédito muy antiguo.
 
@@ -227,7 +227,7 @@ La Llama Gris es una orden religiosa de Serpents Spirits que dirige Renelle Vorl
 
 Garmina Ostmar, banquera, dirige La Antorcha Dorada, un movimiento popular. Por ahora trabaja para bajar el precio del pan antes del invierno. Cuenta con Nessa Sernmar entre sus miembros. Pocos fuera de sus puertas piensan en él. La Antorcha Dorada firmó con La Mesa Firme un papel que ahora desearía haber leído.
 
-Al frente de La Mesa Firme, un círculo de allegados, está Elvane Dervane, oligarca. Entre los suyos están Tirsa Brenmoor, Ronan Dervane y Nessa Sernmar. Quiere que vuelvan a pagarse a tiempo los salarios de la casa. Quien quiere hacerse oír aquí suele tener en cuenta su opinión.
+Al frente de la Mesa Firme, un círculo de allegados, está Elvane Dervane, oligarca. Entre los suyos están Tirsa Brenmoor, Ronan Dervane y Nessa Sernmar. Quiere que vuelvan a pagarse a tiempo los salarios de la casa. Quien quiere hacerse oír aquí suele tener en cuenta su opinión.
 
 Hay lazos entre vecinos que todo el mundo conoce. Tirsa Brenmoor perdió una apuesta con Fressa Venbrek y va pagando un poco cada mes. Ronan Dervane habló contra Renelle Vorlane en una reunión importante, y ella tiene anotada la fecha. Garmina Ostmar cree que Nessa Sernmar debería haberse ido del lugar hace tiempo, y el sentimiento es mutuo. Elvane Dervane sigue debiendo a Fressa Venbrek el precio de un cristal roto hace años, y la suma ha crecido.
 
@@ -260,8 +260,8 @@ FACCIONES EN ACCIÓN:
 
 RELACIONES SECRETAS:
 
-- Deuda: La Mesa Firme pagó los entierros de los miembros de La Llama Gris muertos en un mal año y aún no ha pedido que se lo devuelvan.
-- Rivalidad: La Antorcha Dorada acusa a La Llama Gris de hacer trampas y La Llama Gris acusa a La Antorcha Dorada de mentir; las dos partes tienen algo de razón.
+- Deuda: La Mesa Firme pagó los entierros de los miembros de la Llama Gris muertos en un mal año y aún no ha pedido que se lo devuelvan.
+- Rivalidad: La Antorcha Dorada acusa a la Llama Gris de hacer trampas y La Llama Gris acusa a la Antorcha Dorada de mentir; las dos partes tienen algo de razón.
 - Rivalidad: La Llama Gris querría ver a Nessa Sernmar fuera de su puesto.
 
 ## Poblaciones cercanas de este mundo

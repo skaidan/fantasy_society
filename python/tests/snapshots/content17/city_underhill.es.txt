@@ -340,7 +340,7 @@ Otro nombre conocido es El Caldero Plateado, un taller de alquimista. Está en C
 
 La Lechuza Larga es una biblioteca, y merece una visita. Queda en The Forge. Se prestan marcapáginas de seda de colores, y los que no se devuelven aparecen, dicen, dentro de otros libros. La colección empezó con un baúl de libros abandonado por un viajero, y el primer bibliotecario los leyó todos antes de decidir qué hacer.
 
-Un taller de cantería lleva el nombre de El Dedal Orgulloso. Su sitio está en Downkey Water. Virutas, serrín y recortes se arremolinan por el suelo, y quien trabaja pasa entre ellos como entre hojas secas. Se dice que un fantasma corrige errores por la noche y deja las piezas algo mejores que como las dejó quien trabaja, y nadie lo ha sorprendido.
+Un taller de cantería lleva el nombre del Dedal Orgulloso. Su sitio está en Downkey Water. Virutas, serrín y recortes se arremolinan por el suelo, y quien trabaja pasa entre ellos como entre hojas secas. Se dice que un fantasma corrige errores por la noche y deja las piezas algo mejores que como las dejó quien trabaja, y nadie lo ha sorprendido.
 
 La Catedral de la Cosecha Fiel merece una visita. Se halla en North Docks. Las velas se encienden en filas, una por cada persona a la que la comunidad ha prometido recordar, y las filas se alargan cada año. Una campana fundida aquí sonó tan fuerte que se rajó en el primer toque; la grieta se conservó, y la extraña nota plana se considera una bendición.
 
@@ -353,7 +353,7 @@ Davor Jorrimar, un hombre de cuarenta y tantos, guía el culto de Underhill como
 
 Ulvus Kilkell, de 28 años, trabaja como copista en La Pluma Paciente. Nació en la familia Kilkell, gente de oficio, y vive con su hermano. Lo que más desea es dejar una moneda para el siguiente viajero en un lugar donde la encuentre. Es, sobre todo, alguien que trabaja con la lengua entre los dientes y gruñe si le molestan.
 
-A los 69 años, Aurelo Irkell es el destilador de El Caldero Plateado. Es difícil no darse cuenta de que se equivoca siempre con el día del mes, y nadie se ha atrevido a corregirlo. Pertenece a la familia Irkell, mercaderes, y mantiene casa en Greyway Road con su esposa y tres hijos. Daría lo que fuera por ser echado de menos un solo día por alguien que nunca lo dice.
+A los 69 años, Aurelo Irkell es el destilador del Caldero Plateado. Es difícil no darse cuenta de que se equivoca siempre con el día del mes, y nadie se ha atrevido a corregirlo. Pertenece a la familia Irkell, mercaderes, y mantiene casa en Greyway Road con su esposa y tres hijos. Daría lo que fuera por ser echado de menos un solo día por alguien que nunca lo dice.
 
 Marvus Mirdar mantiene La Lechuza Larga como catalogador. Es un hombre ya mayor. Anhela sembrar un campo en un solo día con ayuda de todos los vecinos. Nadie duda de que viste un abrigo demasiado grueso para la estación. Vive con una hija de 20 años, dentro de la familia Mirdar, gente de oficio.
 
@@ -376,15 +376,15 @@ La Puerta Roja es una orden religiosa, y su líder es Davor Jorrimar, ermitaño.
 
 El Muro Callado es un círculo de la guardia. A su cabeza está Emric Fenmere, mariscal de la guardia. No oculta que quiere conseguir una paga extra para la guardia en pleno invierno. No es la voz más fuerte ni la más débil.
 
-Al frente de La Moneda Fiel, una compañía de mercaderes, está Garvard Lislund, maestro de obras. Por ahora trabaja para dictar una norma que exija un testigo en toda venta de cierta cuantía. Se la escucha en casi todas las calles. El Puente Negro aún debe a La Moneda Fiel el coste de un banquete que dio sin poder pagarlo.
+Al frente de la Moneda Fiel, una compañía de mercaderes, está Garvard Lislund, maestro de obras. Por ahora trabaja para dictar una norma que exija un testigo en toda venta de cierta cuantía. Se la escucha en casi todas las calles. El Puente Negro aún debe a la Moneda Fiel el coste de un banquete que dio sin poder pagarlo.
 
-La Compañía del Baúl y la Trompeta es una compañía de comediantes. Su responsable es Sigrun Dorness, juglaresa. Se hace oír, aunque sin alzar mucho la voz. Se ha propuesto ganar un contrato para actuar en la boda de una familia rica. Las Manos Sucias y La Compañía del Baúl y la Trompeta remontan su origen a una misma persona fundadora, y cada cual dice que la otra parte traicionó su voluntad. Davor Jorrimar prometió a La Compañía del Baúl y la Trompeta una parte del próximo buen año, y todavía no ha tenido ninguno. Emric Fenmere dejó su puesto sin vigilancia la noche en que robaron una de las salas de La Compañía del Baúl y la Trompeta.
+La Compañía del Baúl y la Trompeta es una compañía de comediantes. Su responsable es Sigrun Dorness, juglaresa. Se hace oír, aunque sin alzar mucho la voz. Se ha propuesto ganar un contrato para actuar en la boda de una familia rica. Las Manos Sucias y La Compañía del Baúl y la Trompeta remontan su origen a una misma persona fundadora, y cada cual dice que la otra parte traicionó su voluntad. Davor Jorrimar prometió a la Compañía del Baúl y la Trompeta una parte del próximo buen año, y todavía no ha tenido ninguno. Emric Fenmere dejó su puesto sin vigilancia la noche en que robaron una de las salas de la Compañía del Baúl y la Trompeta.
 
-La cabeza de El Amparo de los Fieles, una hermandad de caridad, es Ardeva Calvald, médica. Tiene su peso en el lugar. Su meta es recitar los nombres de los pobres muertos en la fiesta de las ánimas. Cuenta a Yavrek Danovik entre los suyos. La Voz Prudente prometió un favor a El Amparo de los Fieles a cambio de un préstamo, y se acerca la fecha de pagarlo.
+La cabeza del Amparo de los Fieles, una hermandad de caridad, es Ardeva Calvald, médica. Tiene su peso en el lugar. Su meta es recitar los nombres de los pobres muertos en la fiesta de las ánimas. Cuenta a Yavrek Danovik entre los suyos. La Voz Prudente prometió un favor al Amparo de los Fieles a cambio de un préstamo, y se acerca la fecha de pagarlo.
 
-Sarvan Calvern, viejo mendigo, habla en nombre de Las Manos Sucias, una pandilla de jóvenes de la calle. Tienen entre los suyos a Marvus Mirdar. Estos días se afanan en averiguar qué quiere de verdad a cambio de sus regalos el patrón mayor. Apenas cuentan en el lugar. Las Manos Sucias pagaron la formación de Anselm Talkell, y desde entonces le piden cosas. Las Manos Sucias perdieron un pleito contra Los que Deben y pagan la indemnización en plazos anuales.
+Sarvan Calvern, viejo mendigo, habla en nombre de las Manos Sucias, una pandilla de jóvenes de la calle. Tienen entre los suyos a Marvus Mirdar. Estos días se afanan en averiguar qué quiere de verdad a cambio de sus regalos el patrón mayor. Apenas cuentan en el lugar. Las Manos Sucias pagaron la formación de Anselm Talkell, y desde entonces le piden cosas. Las Manos Sucias perdieron un pleito contra Los que Deben y pagan la indemnización en plazos anuales.
 
-Los que Deben son una liga de deudores que dirige Ulvus Kilkell, copista. A las claras, intentan dar a los hijos de los endeudados la oportunidad de aprender un buen oficio. Apenas se hacen notar en el lugar. Yavrek Danovik, Marvus Mirdar y Moldrina Cressand están entre sus miembros. La Voz Prudente debe una compensación a Los que Deben por un puesto que sus miembros destrozaron en una feria.
+Los que Deben son una liga de deudores que dirige Ulvus Kilkell, copista. A las claras, intentan dar a los hijos de los endeudados la oportunidad de aprender un buen oficio. Apenas se hacen notar en el lugar. Yavrek Danovik, Marvus Mirdar y Moldrina Cressand están entre sus miembros. La Voz Prudente debe una compensación a los que Deben por un puesto que sus miembros destrozaron en una feria.
 
 La Voz Prudente es un partido de reformistas que lleva Anselm Talkell, abogado. Es fácil no reparar en ella. Moldrina Cressand está entre sus miembros. Lo que busca es abrir una caja de ahorros donde los pobres guarden algo a salvo.
 
@@ -394,16 +394,16 @@ Hay lazos entre vecinos que todo el mundo conoce. Sigrun Dorness sacó a Marvus 
 
 RUMORES:
 1. Un gran encargo para una boda se canceló en El Dedal Orgulloso con una nota que decía solo «La novia ha cambiado».
-2. Dicen que un libro del estante más alto de La Lechuza Larga lo ha pedido un forastero distinto cada mes durante diez años, y ninguno lo ha leído entero.
+2. Dicen que un libro del estante más alto de la Lechuza Larga lo ha pedido un forastero distinto cada mes durante diez años, y ninguno lo ha leído entero.
 3. La gente dice que las papeletas de la última votación las contó una sola persona, en una sala cerrada, y el contador se ha comprado una casa nueva.
-4. Vieron a un niño de La Compañía del Baúl y la Trompeta en el tejado de la posada, haciendo malabares, y toda la calle contuvo el aliento.
-5. Descolgaron de noche la campana más antigua de La Puerta Roja, y los hermanos dicen que estaba rajada.
+4. Vieron a un niño de la Compañía del Baúl y la Trompeta en el tejado de la posada, haciendo malabares, y toda la calle contuvo el aliento.
+5. Descolgaron de noche la campana más antigua de la Puerta Roja, y los hermanos dicen que estaba rajada.
 
 PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
 1. El novio ha tomado a otra novia a toda prisa tras un escándalo, y la familia de la primera novia no pagará lo ya hecho. El taller ha perdido dinero. La primera novia, una mujer decente, pagaría una parte ella misma. Cabe ayudar a saldar la deuda, o gestionar un nuevo encargo de boda.
 2. El libro es un pretexto: cada forastero es un agente enviado a comprobar que el libro sigue allí, porque esconde un testamento breve tras la encuadernación. El testamento nombra a un heredero al que una gran familia pagaría por mantener en el olvido.
 3. El contador heredó la casa, y es honrado. Pero la sala estaba cerrada porque debía estar presente una segunda persona que no acudió, y el resultado no se ha comprobado. El margen fue tan estrecho que un recuento podría cambiar el resultado.
-4. Sigrun Dorness habla en nombre de La Compañía del Baúl y la Trompeta, que quiere ganar un contrato para actuar en la boda de una familia rica. Lo intenta pagando a los viejos actores una parte de las obras nuevas. El niño ha oído que la compañía se disolverá y que los niños irán con parientes si no paga sus deudas. Sube porque quiere huir. Una palabra amable de un adulto podría mantenerlo en el suelo.
+4. Sigrun Dorness habla en nombre de la Compañía del Baúl y la Trompeta, que quiere ganar un contrato para actuar en la boda de una familia rica. Lo intenta pagando a los viejos actores una parte de las obras nuevas. El niño ha oído que la compañía se disolverá y que los niños irán con parientes si no paga sus deudas. Sube porque quiere huir. Una palabra amable de un adulto podría mantenerlo en el suelo.
 5. Davor Jorrimar dirige La Puerta Roja, cuyo objetivo es recuperar un libro que se perdió en la generación pasada. Lo intenta escuchando confesiones y recordándolas. No estaba rajada: dentro había algo escondido, y la orden lo trasladó antes de que nadie preguntara. La campana yace ahora en un sótano bajo un paño. Quien suba a la torre encontrará un armazón vacío y una cuerda demasiado nueva.
 
 SECRETOS:
@@ -433,7 +433,7 @@ FACCIONES EN ACCIÓN:
 - El Puente Negro: actúa pagando sus diezmos a la iglesia con todo el ruido posible. Influencia 4 de 5.
 
 RELACIONES SECRETAS:
-- Deuda: El Amparo de los Fieles ofreció a El Muro Callado voto en su consejo como precio de un préstamo, y ese voto nunca se ha contado.
+- Deuda: El Amparo de los Fieles ofreció al Muro Callado voto en su consejo como precio de un préstamo, y ese voto nunca se ha contado.
 - Rivalidad: Ardeva Calvald dice que Garvard Lislund vendió un caballo enfermo a un primo suyo, y Garvard Lislund dice que estaba sano.
 - Deuda: Sarvan Calvern debe a Yavrek Danovik el precio de una vaca que murió cuando Sarvan Calvern la tenía a su cargo.
 - Alianza: El Puente Negro y La Compañía del Baúl y la Trompeta entrenan a sus reclutas en el mismo campo, y en los días de fiesta sus reclutas forman un solo equipo.

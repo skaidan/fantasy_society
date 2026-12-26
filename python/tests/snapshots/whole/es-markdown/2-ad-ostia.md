@@ -295,7 +295,7 @@ Servicios: grandes posadas, establos, maestros curanderos, casas de banca, herre
 Lugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas
 
 LUGARES DESTACADOS:\
-Una panadería lleva el nombre de El Cucharón Cálido. Una pequeña campana de hierro anuncia lo recién hecho, y una campana rival, en algún lugar cercano, siempre responde un instante después. Un viajero pagó una vez con un puñado de semillas desconocidas, y lo que creció de ellas aún da sabor a uno de los platos de la casa.
+Una panadería lleva el nombre del Cucharón Cálido. Una pequeña campana de hierro anuncia lo recién hecho, y una campana rival, en algún lugar cercano, siempre responde un instante después. Un viajero pagó una vez con un puñado de semillas desconocidas, y lo que creció de ellas aún da sabor a uno de los platos de la casa.
 
 Otro nombre conocido es El Telar Firme, una sastrería. Quien lleva el taller trabaja con la puerta abierta y habla a la obra como si pudiera responder. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.
 
@@ -303,7 +303,7 @@ El Ciervo Borracho, una taberna, merece una mención. La cerveza llega en jarras
 
 La Yegua Polvorienta es un establo. Quien cuida las cuadras reconoce a cada animal solo por sus pasos y dice su nombre antes de que cruce la puerta. Un jinete pagó una vez un mes de pienso con una caja sellada y no volvió; los dueños nunca la han abierto.
 
-Cualquier visitante oirá hablar de La Brasa Roja, una herrería. En el patio hay un yunque más viejo que el edificio, y a los niños los retan a levantar su cadena oxidada. Un desconocido dejó una espada sin acabar sobre el yunque y prometió volver; quien lleva la forja la ha engrasado cada temporada desde entonces y se niega a tocar el filo.
+Cualquier visitante oirá hablar de la Brasa Roja, una herrería. En el patio hay un yunque más viejo que el edificio, y a los niños los retan a levantar su cadena oxidada. Un desconocido dejó una espada sin acabar sobre el yunque y prometió volver; quien lleva la forja la ha engrasado cada temporada desde entonces y se niega a tocar el filo.
 
 El Altar de la Piedra Olvidada es un lugar que los fieles conocen bien. Cada mañana aparecen flores frescas, y todos están seguros de que las deja otro. Un hombre que la movió tres veces encontró la piedra de nuevo en su sitio cada primavera, y acabó levantando una cerca a su alrededor. Sus guardianes siguen Romian Beliefs, que venera a Lepidus, The Teal Antelope.
 
@@ -314,26 +314,26 @@ Teodor Yelmar, un hombre de unos cincuenta y cinco, es el general de la guarnici
 
 Barrel Brannel tiene 39 años y dirige el culto de Ad Ostia como prelado. Lo primero que se nota es que silba por un hueco entre los dientes. Nació en la familia Brannel, gente corriente, y vive con su esposa y tres hijos. Se ha propuesto ser escuchado por alguien que no cree.
 
-A los 58 años, Rurik Prestmar es el panadero de El Cucharón Cálido. Es de la familia Prestmar, gente corriente, y comparte casa con su esposa. Es alguien que anuda y desanuda un trozo de cordel mientras los demás hablan. Quiere cerrar un trato que nadie más pudiera igualar.
+A los 58 años, Rurik Prestmar es el panadero del Cucharón Cálido. Es de la familia Prestmar, gente corriente, y comparte casa con su esposa. Es alguien que anuda y desanuda un trozo de cordel mientras los demás hablan. Quiere cerrar un trato que nadie más pudiera igualar.
 
 Edrina Elmarin lleva El Telar Firme como sastra. Es una mujer de cuarenta y tantos. Quien la conoce nota que conoce el precio de todo y la utilidad de muy poco. Los Elmarin, su familia, son gente de oficio. En su casa tiene a su esposo y dos hijos. Lo que más desea es devolver un favor que le hizo un desconocido.
 
-Jorund Tarnmoor, de 48 años, está al frente de El Ciervo Borracho como tabernero. Sopesa cada moneda en la palma antes de guardarla. Aspira a saldar el último resto de un crédito muy antiguo. Nació en la familia Tarnmoor, gente corriente, y vive con su esposa y dos hijos.
+Jorund Tarnmoor, de 48 años, está al frente del Ciervo Borracho como tabernero. Sopesa cada moneda en la palma antes de guardarla. Aspira a saldar el último resto de un crédito muy antiguo. Nació en la familia Tarnmoor, gente corriente, y vive con su esposa y dos hijos.
 
-Tamrel Armoor, una mujer de treinta y pocos, es la encargada de las cuadras de La Yegua Polvorienta. Lo primero que se nota es que dice un precio y mira hacia otro lado, como si le diera apuro. Es de la familia Armoor, gente corriente, y comparte casa con su esposo y dos hijos. Daría lo que fuera por cerrar la única cuenta que lleva años abierta.
+Tamrel Armoor, una mujer de treinta y pocos, es la encargada de las cuadras de la Yegua Polvorienta. Lo primero que se nota es que dice un precio y mira hacia otro lado, como si le diera apuro. Es de la familia Armoor, gente corriente, y comparte casa con su esposo y dos hijos. Daría lo que fuera por cerrar la única cuenta que lleva años abierta.
 
 Lorna Varravin tiene 36 años y lleva La Brasa Roja como herrera. Es alguien que habla de sí en tercera persona cuando se enfada. Se ha propuesto enmendar un error que nadie más recuerda. Los Varravin, su familia, son gente corriente. En su casa tiene a su esposo y un hijo de 14 años.
 
 A los 32 años, Asmira Durvale se ocupa del Altar de la Piedra Olvidada. Nació en la familia Durvale, gente de pocos recursos, y vive con su esposo, su madre y un hijo de 13 años. Quien la conoce nota que alinea los papeles de la mesa antes de empezar a hablar. Quiere conocer a alguien que haya leído todos los libros que tiene.
 
 FACCIONES:\
-La Corona Callada es una casa noble que dirige Amris Lundmar, emperatriz. Hoy por hoy, ninguna voz del lugar suena más fuerte que la suya. Su objetivo declarado es encontrar los papeles que prueban un viejo derecho. La Voz Paciente debe favores a La Corona Callada de cuando era débil, y La Corona Callada tiene buena memoria.
+La Corona Callada es una casa noble que dirige Amris Lundmar, emperatriz. Hoy por hoy, ninguna voz del lugar suena más fuerte que la suya. Su objetivo declarado es encontrar los papeles que prueban un viejo derecho. La Voz Paciente debe favores a la Corona Callada de cuando era débil, y La Corona Callada tiene buena memoria.
 
-Edrina Elmarin, sastra, dirige El Telar Paciente, un gremio de gente de oficio. Por ahora trabaja para que el día del patrón del gremio sea fiesta para todos. Tiene su peso en el lugar. La Llave Vieja presta su fuerza a El Telar Paciente en el mercado, y a cambio El Telar Paciente le presta su nombre. El Espejo Viejo y El Telar Paciente aún se disputan a quién pertenece una bandera.
+Edrina Elmarin, sastra, dirige El Telar Paciente, un gremio de gente de oficio. Por ahora trabaja para que el día del patrón del gremio sea fiesta para todos. Tiene su peso en el lugar. La Llave Vieja presta su fuerza al Telar Paciente en el mercado, y a cambio El Telar Paciente le presta su nombre. El Espejo Viejo y El Telar Paciente aún se disputan a quién pertenece una bandera.
 
-Al frente de La Llave Vieja, una compañía de mercaderes, está Rurik Prestmar, panadero. Quiere acordar un cambio único para la moneda extranjera e imponerlo. Se la escucha en casi todas las calles.
+Al frente de la Llave Vieja, una compañía de mercaderes, está Rurik Prestmar, panadero. Quiere acordar un cambio único para la moneda extranjera e imponerlo. Se la escucha en casi todas las calles.
 
-La Voz Paciente es un movimiento popular que dirige Jorund Tarnmoor, tabernero. No es la voz más fuerte ni la más débil. Su objetivo declarado es que se anulen las multas injustas del año pasado. Cuenta con Lorna Varravin entre sus miembros. El Espejo Viejo prometió un favor a La Voz Paciente a cambio de un préstamo, y se acerca la fecha de pagarlo.
+La Voz Paciente es un movimiento popular que dirige Jorund Tarnmoor, tabernero. No es la voz más fuerte ni la más débil. Su objetivo declarado es que se anulen las multas injustas del año pasado. Cuenta con Lorna Varravin entre sus miembros. El Espejo Viejo prometió un favor a la Voz Paciente a cambio de un préstamo, y se acerca la fecha de pagarlo.
 
 Asmira Durvale, guardiana del altar, dirige El Espejo Viejo, un partido de la corte. Por ahora trabaja para recibir las tierras de una familia caída en desgracia. Entre los suyos está Barrel Brannel. Aquí se decide poco sin escuchar su opinión.
 

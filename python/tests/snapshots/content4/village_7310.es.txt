@@ -133,7 +133,7 @@ Servicios: establo
 Lugares de culto: santuario, templo
 
 LUGARES DESTACADOS:
-Cualquier visitante oirá hablar de El Mazo Paciente, un taller de tejedor. Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió. Se dice que un viejo banco del rincón lo talló la abuela de quien lleva el taller, y nadie se ha atrevido nunca a apoyarse en él.
+Cualquier visitante oirá hablar del Mazo Paciente, un taller de tejedor. Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió. Se dice que un viejo banco del rincón lo talló la abuela de quien lleva el taller, y nadie se ha atrevido nunca a apoyarse en él.
 
 El Santuario de la Puerta Suave es un lugar que los fieles conocen bien. Una tela desvaída, atada cada año a su alrededor, forma una gruesa banda del color de las estaciones. La gente deja mensajes para los muertos doblados en cuadraditos y metidos en una grieta, y la grieta nunca parece llenarse.
 
@@ -144,7 +144,7 @@ Hadrel Fenmarch, un hombre de unos treinta y cinco, es el sargento de la ronda, 
 
 Corbin Corvane tiene 68 años y dirige el culto del Santuario de la Puerta Suave. Lo primero que se nota es que pide lluvia a los dioses en una semana seca y tiempo seco en una húmeda, y así siempre lo oyen. Nació en la familia Corvane, gente de pocos recursos, y vive con un hijo de 22 años. Se ha propuesto ver a todo el rebaño bajar sano y salvo del pasto de verano.
 
-A los 61 años, Renelle Sarnmoor es la tejedora de El Mazo Paciente. Es de la familia Sarnmoor, gente corriente, y comparte casa con su esposo y tres hijos. Es alguien que solo teme la oscuridad cuando hay un silencio absoluto. Quiere tomarse un largo descanso del oficio sin sentirse culpable.
+A los 61 años, Renelle Sarnmoor es la tejedora del Mazo Paciente. Es de la familia Sarnmoor, gente corriente, y comparte casa con su esposo y tres hijos. Es alguien que solo teme la oscuridad cuando hay un silencio absoluto. Quiere tomarse un largo descanso del oficio sin sentirse culpable.
 
 FACCIONES:
 El Arado Plateado es una liga de campesinos que dirige Yarina Keldrake, anciana de linaje. Su peso en el lugar es escaso. Su objetivo declarado es pactar un precio justo para la próxima cosecha antes de que lleguen los compradores.
@@ -171,6 +171,6 @@ FACCIONES EN ACCIÓN:
 - El Arado Plateado: actúa enviando a los jóvenes a las ferias a aprender los precios. Influencia 1 de 5.
 
 RELACIONES SECRETAS:
-- Viejo rencor: Hadrel Fenmarch declaró hace mucho contra un miembro de El Arado Plateado.
+- Viejo rencor: Hadrel Fenmarch declaró hace mucho contra un miembro del Arado Plateado.
 
 ==========================================================================================

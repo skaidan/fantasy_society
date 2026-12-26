@@ -151,7 +151,7 @@ Servicios: posada, guías, prestamista
 Lugares de culto: santuario, altar
 
 LUGARES DESTACADOS:
-Un taller de alquimista lleva el nombre de El Cristal Errante. En el aire flota un leve olor a azúcar quemado, y las velas arden con un color ligeramente distinto cada hora. La casa la fundó un estudiante que suspendió un examen en otro sitio y se propuso demostrar que los examinadores se equivocaban; los examinadores aún escriben cartas.
+Un taller de alquimista lleva el nombre del Cristal Errante. En el aire flota un leve olor a azúcar quemado, y las velas arden con un color ligeramente distinto cada hora. La casa la fundó un estudiante que suspendió un examen en otro sitio y se propuso demostrar que los examinadores se equivocaban; los examinadores aún escriben cartas.
 
 Otro nombre conocido es La Llave Paciente, una casa de préstamos. Una balanza preside el mostrador, y a los visitantes se les pesa en moneda solo tras haberlos pesado con la mirada. Un deudor saldó una vez un préstamo con un libro raro en lugar de moneda, y el libro permanece desde entonces en la cámara, sin leer.
 
@@ -170,12 +170,12 @@ Hedra Hartbrek, de 55 años, es la capitana de la guardia, a cargo del orden en 
 
 Branko Dalbrek, un hombre ya mayor, dirige el culto de Holvfair como guardián del santuario. Lo primero que se nota es que se niega a que lo traten por su título y responde a cualquier otra cosa. Es el esposo de Zinna Dalbrek, cabeza de la familia Dalbrek. Daría lo que fuera por volver a un lugar tras una larga ausencia y ser bien recibido.
 
-Teodor Halmoor tiene 32 años y es el alquimista de El Cristal Errante. Es alguien que se vuelve hacia una campana lejana y se queda así hasta que cesa. Se ha propuesto evitar que lo que ha levantado caiga en malas manos. Es el hijo de Kirsel Halmoor, cabeza de la familia Halmoor.
+Teodor Halmoor tiene 32 años y es el alquimista del Cristal Errante. Es alguien que se vuelve hacia una campana lejana y se queda así hasta que cesa. Se ha propuesto evitar que lo que ha levantado caiga en malas manos. Es el hijo de Kirsel Halmoor, cabeza de la familia Halmoor.
 
 A los 58 años, Jorel Ulmoor lleva La Llave Paciente como prestamista. Nació en la familia Ulmoor, gente corriente, y vive con su madre. Quien lo conoce nota que no puede mirar hacia abajo desde una altura sin agarrarse a algo. Quiere ponerse en pie ante una sala y hablar sin temblar.
 
 FACCIONES:
-El Libro Paciente es una compañía de mercaderes que dirige Jorel Ulmoor, prestamista. Su peso en el lugar es escaso. Su objetivo declarado es conseguir el contrato de abastecer el lugar durante el invierno. El Libro Paciente pagó los entierros de los miembros de La Brújula Firme muertos en un mal año y aún no ha pedido que se lo devuelvan. Teodor Halmoor y El Libro Paciente tienen un rival en común, y con eso basta.
+El Libro Paciente es una compañía de mercaderes que dirige Jorel Ulmoor, prestamista. Su peso en el lugar es escaso. Su objetivo declarado es conseguir el contrato de abastecer el lugar durante el invierno. El Libro Paciente pagó los entierros de los miembros de la Brújula Firme muertos en un mal año y aún no ha pedido que se lo devuelvan. Teodor Halmoor y El Libro Paciente tienen un rival en común, y con eso basta.
 
 Amris Brannel, oligarca, dirige La Brújula Firme, una hermandad de caravaneros. Por ahora trabaja para reservar los mejores pozos para quienes recorren las rutas más antiguas. Cuenta con Faren Hartbrek y Teodor Halmoor entre sus miembros. Tiene su peso en el lugar.
 
@@ -184,7 +184,7 @@ Hay lazos entre vecinos que todo el mundo conoce. Kirsel Halmoor vendió algo qu
 RUMORES:
 1. Se dice que un prestamista perdonó una deuda sin que se lo pidieran, y el deudor no sabe qué pensar.
 2. Los pagarés librados en La Llave Paciente los compra un forastero con descuento, y los tenedores dicen que no hace preguntas.
-3. Han sustituido las balanzas de El Libro Paciente por otras nuevas que nadie puede tocar.
+3. Han sustituido las balanzas del Libro Paciente por otras nuevas que nadie puede tocar.
 
 PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
 1. El prestamista expía una práctica abusiva de la que se ha arrepentido hace poco, y el deudor perdonado es el primero de varios. No lo dirá, porque mostraría debilidad. A los deudores les gustaría darle las gracias, y un gesto de amistad sería bien recibido.

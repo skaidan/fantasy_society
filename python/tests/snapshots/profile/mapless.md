@@ -373,9 +373,9 @@ Servicios: ninguno\
 Lugares de culto: lugar sagrado
 
 LUGARES DESTACADOS:\
-Cualquier visitante oirá hablar de La Chispa Terca, una herrería. Una herradura clavada sobre la puerta está lisa de desgaste, porque todo el que entra la toca. La regla de la familia dice que ninguna herramienta se vende nueva: cada martillo se presta un año antes, para saber si la mano se ajusta al mango.
+Cualquier visitante oirá hablar de la Chispa Terca, una herrería. Una herradura clavada sobre la puerta está lisa de desgaste, porque todo el que entra la toca. La regla de la familia dice que ninguna herramienta se vende nueva: cada martillo se presta un año antes, para saber si la mano se ajusta al mango.
 
-Una casa de curandero lleva el nombre de Las Siete Hierbas. Junto a la estufa siempre hay un catre preparado, con ropa blanca limpia que nunca ha sido usada. La aprendiz de quien atiende la casa mezcló una vez dos remedios por error y curó una tos que duraba una década, y se le prohibió repetirlo.
+Una casa de curandero lleva el nombre de las Siete Hierbas. Junto a la estufa siempre hay un catre preparado, con ropa blanca limpia que nunca ha sido usada. La aprendiz de quien atiende la casa mezcló una vez dos remedios por error y curó una tos que duraba una década, y se le prohibió repetirlo.
 
 Otro nombre conocido es La Puerta Suave, un lugar sagrado. Una tela desvaída, atada cada año a su alrededor, forma una gruesa banda del color de las estaciones. Los viajeros creen que una moneda dejada aquí los trae de vuelta sanos, y cada año se vacía una bolsita para pagar el mantenimiento del lugar.
 
@@ -384,9 +384,9 @@ Arlen Cellarin, de 35 años, es la alcaldesa de Ad Traiectum. Quien la conoce no
 
 Jaspen Galbrake, un hombre de cuarenta y tantos, es el capitán de la milicia, a cargo del orden en Ad Traiectum. Los Galbrake, su familia, son gente de oficio. En su casa tiene a su esposa. Comprueba dos veces el pomo de cada puerta de camino a casa. Daría lo que fuera por pasar un año entero sin deber un favor a nadie.
 
-Lavenne Embrel tiene 73 años y dirige el culto de La Puerta Suave. Lo primero que se nota es que deja siempre una silla vacía en la mesa y no dice para quién. Nació en la familia Embrel, gente corriente, y vive con su esposo, su madre y una hija de 56 años. Se ha propuesto recuperar a un fiel que dejó de venir.
+Lavenne Embrel tiene 73 años y dirige el culto de la Puerta Suave. Lo primero que se nota es que deja siempre una silla vacía en la mesa y no dice para quién. Nació en la familia Embrel, gente corriente, y vive con su esposo, su madre y una hija de 56 años. Se ha propuesto recuperar a un fiel que dejó de venir.
 
-A los 47 años, Harlan Dunbrek es el herrero de La Chispa Terca. Es de la familia Dunbrek, gente de oficio, y comparte casa con su esposo. Es alguien que deja una moneda en cada alféizar por el que pasa. Quiere ganarse la confianza del cliente más duro de la región.
+A los 47 años, Harlan Dunbrek es el herrero de la Chispa Terca. Es de la familia Dunbrek, gente de oficio, y comparte casa con su esposo. Es alguien que deja una moneda en cada alféizar por el que pasa. Quiere ganarse la confianza del cliente más duro de la región.
 
 Ilmar Pellmoor lleva Las Siete Hierbas como curandero. Es un hombre joven. Quien lo conoce nota que lleva una libretita encima y no se la enseña a nadie. Los Pellmoor, su familia, son gente corriente. En su casa tiene a su padre. Lo que más desea es tener un caballo de los buenos.
 
@@ -422,4 +422,4 @@ FACCIONES EN ACCIÓN:
 RELACIONES SECRETAS:
 
 - Alianza: La Vela Fiel y La Sombra Blanca se necesitan para sacar adelante algo frente a quienes dicen que no.
-- Viejo rencor: Lavenne Embrel se negó a unirse a La Sombra Blanca cuando se lo pidieron, y lo avergonzaron por ello.
+- Viejo rencor: Lavenne Embrel se negó a unirse a la Sombra Blanca cuando se lo pidieron, y lo avergonzaron por ello.

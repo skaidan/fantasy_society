@@ -26,7 +26,7 @@ from fantasy_lore.export import settlement_markdown, settlement_tree, settlement
 from fantasy_lore.faction_agreement import agreed, grammar
 from fantasy_lore.formatting import settlement_full, settlement_report
 from fantasy_lore.hooks import lore_text
-from fantasy_lore.i18n import Language, LocalizedText
+from fantasy_lore.i18n import Language, LocalizedText, with_article_es
 
 T = SettlementType
 EN, ES = Language.EN, Language.ES
@@ -480,7 +480,7 @@ def test_every_spanish_leader_and_custom_agrees_with_every_gender_and_number(gra
     ):
         for _en, es in fest.LEAD_FACTION:
             marked = agreed(
-                es.replace("<fac_de>", fest._with_article("de", name)).replace("<fac>", name),
+                es.replace("<fac_de>", with_article_es("de", name)).replace("<fac>", name),
                 {"f": grammar(name), "n": grammar(festival_name)},
             )
             assert not LEFT_OVER.search(marked), es
@@ -834,8 +834,8 @@ def test_every_kind_renders_for_an_environment_that_fits_it_without_marks(name):
     ],
 )
 def test_a_faction_named_with_an_article_contracts_after_de_and_a(name, of, to):
-    assert fest._with_article("de", name) == of
-    assert fest._with_article("a", name) == to
+    assert with_article_es("de", name) == of
+    assert with_article_es("a", name) == to
 
 
 @pytest.mark.parametrize(

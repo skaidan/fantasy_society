@@ -225,7 +225,7 @@ Brenna Ardane no tiene mando oficial en Castrum Decimum, pero, como pintora, su 
 FACCIONES:\
 Las Hermanas de la Silla de Parir es un círculo de parteras y sabias que lleva Varek Ardane, campanero. Se ha propuesto resistir a los médicos que quieren todos los partos bajo sus órdenes. Es una de las voces que cuentan.
 
-Al frente de La Sociedad de la Vela y el Anillo, un círculo de viudas, está Vilmara Belcast, arnesera. Halvar Belcast y Brenna Ardane están entre sus miembros. Tiene su parte de voz en el lugar. A las claras, intenta enseñar un oficio a las muchachas para que nunca dependan de un marido.
+Al frente de la Sociedad de la Vela y el Anillo, un círculo de viudas, está Vilmara Belcast, arnesera. Halvar Belcast y Brenna Ardane están entre sus miembros. Tiene su parte de voz en el lugar. A las claras, intenta enseñar un oficio a las muchachas para que nunca dependan de un marido.
 
 Hay lazos entre vecinos que todo el mundo conoce. Helmer Abrimar trabaja con Varek Ardane desde hace veinte años y nunca ha tomado un día libre sin pedirle permiso. Tamrel Ostmar dejó a Halvar Belcast fuera de la lista de invitados de una boda, y el desaire aún se recuerda. Falmor Meldrake y Vilmara Belcast crían líneas rivales de perros, y los cachorros nunca se encuentran. Derric Larrimer y Falmor Meldrake pujaron por el mismo solar, y la subasta acabó a gritos. Tamrel Ostmar corrió el rumor de que el pan de Helmer Abrimar pesaba poco, y la panadería no se recuperó.
 
@@ -263,9 +263,9 @@ FACCIONES EN ACCIÓN:
 
 RELACIONES SECRETAS:
 
-- Deuda: Las Hermanas de la Silla de Parir ofreció a Los Fieles del Pozo Hondo voto en su consejo como precio de un préstamo, y ese voto nunca se ha contado.
-- Deuda: La Sociedad de la Vela y el Anillo prometió un favor a Los Agentes del Santo Perdido a cambio de un préstamo, y se acerca la fecha de pagarlo.
-- Rivalidad: Derric Larrimer negó en público un favor a Los Fieles del Pozo Hondo, y no lo ha olvidado.
+- Deuda: Las Hermanas de la Silla de Parir ofreció a los Fieles del Pozo Hondo voto en su consejo como precio de un préstamo, y ese voto nunca se ha contado.
+- Deuda: La Sociedad de la Vela y el Anillo prometió un favor a los Agentes del Santo Perdido a cambio de un préstamo, y se acerca la fecha de pagarlo.
+- Rivalidad: Derric Larrimer negó en público un favor a los Fieles del Pozo Hondo, y no lo ha olvidado.
 - Secreto compartido: Brenna Ardane y Vilmara Belcast vendieron dos veces la misma reliquia y se repartieron la ganancia.
 
 ## Poblaciones cercanas de este mundo

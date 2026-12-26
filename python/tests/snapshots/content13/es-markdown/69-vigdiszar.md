@@ -177,7 +177,7 @@ tags: [settlement, villa]
 
 - En los días de fiesta Elsbet Zandrake y Larkin Dornik encienden una vela a la misma hora, una en Vigdiszar y otra en Ad Ostia, y no se lo cuentan a nadie.
   - Para el máster: Un oficial ha ofrecido a Larkin Dornik un perdón, un puesto o una pensión si logra convencer a Elsbet Zandrake de que pase al otro lado.
-- El Cincel Blanco vende su mejor paño a El Cepillo Paciente, de Deepdean, a buen precio, y El Cepillo Paciente vende los tintes para igualarlo.
+- El Cincel Blanco vende su mejor paño al Cepillo Paciente, de Deepdean, a buen precio, y El Cepillo Paciente vende los tintes para igualarlo.
 - Lorvin Quarrel y Brenna Ardane, de Castrum Decimum, no se conocen en persona. Empezaron escribiéndose por un encargo mal enviado y son amigos de verdad.
 
 ## RELATO (LORE)
@@ -226,7 +226,7 @@ Aldis Stenmoor, una mujer de unos cuarenta y cinco, dirige el culto de Vigdiszar
 
 Entre quienes cuentan aquí está Ilmar Tarravin, de 67 años, que lleva La Cerradura Paciente como llevador de cuentas. Viene de la familia Tarravin, mercaderes. Vive solo porque ronca como un fuelle y lo sabe. Dicen que no toca un espejo roto, ni siquiera para llevárselo. Aspira a ver crecer el negocio más allá de una sola casa.
 
-Derrin Caldrake ha visto pasar 44 inviernos y se ocupa de La Rueda Polvorienta como rastreadora. Quiere terminar una obra tan bien que nadie se atreva a retocarla. Su apellido es Caldrake, y los suyos son gente de oficio. Aprecia el silencio y se lo dice a quien le ofrece compañía. Lo primero que se nota es que acapara cabos de vela y los funde en velas nuevas que huelen a todo.
+Derrin Caldrake ha visto pasar 44 inviernos y se ocupa de la Rueda Polvorienta como rastreadora. Quiere terminar una obra tan bien que nadie se atreva a retocarla. Su apellido es Caldrake, y los suyos son gente de oficio. Aprecia el silencio y se lo dice a quien le ofrece compañía. Lo primero que se nota es que acapara cabos de vela y los funde en velas nuevas que huelen a todo.
 
 Orlan Zandrake (37) está al frente del Templo de la Lámpara Suave como mayordomo. Hay algo que conviene saber: gira un cuarto de vuelta los vasos sagrados cada tarde, «para que descansen». Sueña con el día en que pueda ayunar una temporada sin que lo alaben por ello. Es el esposo de Elsbet Zandrake, cabeza de la familia Zandrake.
 
@@ -244,7 +244,7 @@ El Cincel Blanco responde ante Derrin Caldrake, rastreadora. Es un gremio de gen
 Hay lazos entre vecinos que todo el mundo conoce. Elsbet Zandrake trabaja con Derrin Caldrake desde hace veinte años y nunca ha tomado un día libre sin pedirle permiso. Lorvin Quarrel ha llevado el estandarte de Marelle Tessimar en tres procesiones. Aldis Stenmoor y Orlan Zandrake reclaman el mismo turno en el escenario de la fiesta, y el programa no puede empezar hasta que una de las dos personas ceda. Elsbet Zandrake e Ilmar Tarravin llevan años cerrando tratos con un apretón de manos. Ilmar Tarravin enseñó su oficio a Marelle Tessimar, y Marelle Tessimar todavía llama maestro a Ilmar Tarravin.
 
 RUMORES:\
-1\. Los guías de La Rueda Polvorienta han empezado a preguntar a cada viajero lo mismo: «¿Por dónde viniste?» y a anotar la respuesta.\
+1\. Los guías de la Rueda Polvorienta han empezado a preguntar a cada viajero lo mismo: «¿Por dónde viniste?» y a anotar la respuesta.\
 2\. Dicen que hay en la torre una campana que nunca se ha tañido, y que en la última noche del año se oye de todos modos.\
 3\. Una carta dirigida a la vez a las familias Zandrake y Tarravin fue entregada en la casa equivocada.
 
@@ -275,7 +275,7 @@ FACCIONES EN ACCIÓN:
 
 RELACIONES SECRETAS:
 
-- Viejo rencor: Las Manos que Reciben se negó a prestar su estandarte para el entierro de un fundador de El Doble Fondo.
+- Viejo rencor: Las Manos que Reciben se negó a prestar su estandarte para el entierro de un fundador del Doble Fondo.
 - Alianza: La Máscara Dorada y El Cincel Blanco entrenan a sus reclutas en el mismo campo, y en los días de fiesta sus reclutas forman un solo equipo.
 - Chantaje: Quenna Kasmoor sabe que Sarnia Lundmar juró en falso ante el tribunal sobre un lindero.
 

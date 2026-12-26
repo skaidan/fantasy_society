@@ -210,7 +210,7 @@ La Lámpara Larga, una biblioteca, merece una mención. Los estantes suben hasta
 
 Las Nueve Linternas es una taberna. Cada silla tiene las patas de un largo distinto, y los habituales saben cuál elegir. La cerveza de la casa sigue una receta que la primera dueña juraba haber comprado a un desconocido a cambio de una promesa que nunca explicó.
 
-Cualquier visitante oirá hablar de El Dedal Fino, un taller de cantería. Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió. Un fuego destruyó una vez las existencias del taller, y a la mañana siguiente los vecinos llegaron cada uno con una cosa para que quien lleva el taller empezara de nuevo.
+Cualquier visitante oirá hablar del Dedal Fino, un taller de cantería. Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió. Un fuego destruyó una vez las existencias del taller, y a la mañana siguiente los vecinos llegaron cada uno con una cosa para que quien lleva el taller empezara de nuevo.
 
 El Santuario de la Vela Abierta es un lugar que los fieles conocen bien. Una tela desvaída, atada cada año a su alrededor, forma una gruesa banda del color de las estaciones. Una vez al año la gente de los alrededores se reúne aquí para compartir una comida, y el primer bocado se aparta siempre para quien falta.
 
@@ -223,11 +223,11 @@ Brenna Aldermir, una mujer de cuarenta y pocos, es la capitana de la ronda, a ca
 
 Jorund Aldermir tiene 37 años y dirige el culto del Santuario de la Vela Abierta. Lo primero que se nota es que nunca acepta un regalo sin dar algo pequeño a cambio. Es el esposo de Brenna Aldermir, cabeza de la familia Aldermir. Se ha propuesto hacer las paces con algo que se dijo junto a un lecho de muerte.
 
-A los 33 años, Petra Dunmar es la bibliotecaria de La Lámpara Larga. Es de la familia Dunmar, gente de oficio, y comparte casa con su esposo. Es alguien que frota siempre el mismo botón de latón cuando la conversación se pone incómoda. Quiere pasar un día entero sin que nadie la moleste.
+A los 33 años, Petra Dunmar es la bibliotecaria de la Lámpara Larga. Es de la familia Dunmar, gente de oficio, y comparte casa con su esposo. Es alguien que frota siempre el mismo botón de latón cuando la conversación se pone incómoda. Quiere pasar un día entero sin que nadie la moleste.
 
 Lorna Nordrake lleva Las Nueve Linternas como tabernera. Es una mujer de cincuenta y pocos. Quien la conoce nota que nunca dice que no, solo «a ese precio, no». Los Nordrake, su familia, son gente de oficio. En su casa en el Distrito mercantil tiene a su esposo. Lo que más desea es cerrar la única cuenta que lleva años abierta.
 
-Telvira Zandrake, de 53 años, está al frente de El Dedal Fino como albañil. Dice un precio y mira hacia otro lado, como si le diera apuro. Aspira a ganarse la confianza del cliente más duro de la región. Nació en la familia Zandrake, mercaderes. Vive sola, y el trabajo le ocupa todo el tiempo.
+Telvira Zandrake, de 53 años, está al frente del Dedal Fino como albañil. Dice un precio y mira hacia otro lado, como si le diera apuro. Aspira a ganarse la confianza del cliente más duro de la región. Nació en la familia Zandrake, mercaderes. Vive sola, y el trabajo le ocupa todo el tiempo.
 
 Jorel Seldrake, un hombre ya mayor, es el prelado de la Catedral de la Cosecha Suave. Lo primero que se nota es que nunca se le ve sin tinta en algún dedo. Es de la familia Seldrake, gente corriente, y comparte casa en el Barrio popular con un hijo de 43 años. Daría lo que fuera por responder a una duda que ha sobrevivido a todas las oraciones.
 
@@ -236,7 +236,7 @@ La Estrella Callada es una orden religiosa que dirige Jorund Aldermir, guardián
 
 Telvira Zandrake, albañil, dirige El Yunque Firme, un gremio de gente de oficio. Por ahora trabaja para obligar a los mercaderes a pagar el precio de siempre por la obra acabada. Cuenta con Petra Dunmar entre sus miembros. Es una de las voces más fuertes del lugar. La Veleta Roja y El Yunque Firme se intercambian favores en una cuenta que ninguno lleva del todo limpia.
 
-Al frente de La Veleta Roja, una liga de burgueses, está Lorna Nordrake, tabernera. Entre los suyos está Marek Tarravin. Quiere evitar que se acorten las viejas fiestas de la ciudad. Quien quiere hacerse oír aquí suele tener en cuenta su opinión.
+Al frente de la Veleta Roja, una liga de burgueses, está Lorna Nordrake, tabernera. Entre los suyos está Marek Tarravin. Quiere evitar que se acorten las viejas fiestas de la ciudad. Quien quiere hacerse oír aquí suele tener en cuenta su opinión.
 
 Hay lazos entre vecinos que todo el mundo conoce. Lorna Nordrake y Petra Dunmar llevan años discutiendo por una pared medianera, y ninguno cede un palmo. Jorund Aldermir salió en defensa de Telvira Zandrake cuando nadie más lo hacía, y ella ha devuelto el favor más de una vez. Marek Tarravin cree que Brenna Aldermir es la única persona que ve lo que necesita el lugar.
 
@@ -244,7 +244,7 @@ RUMORES:
 1. Un encargo rechazado en El Dedal Fino por las prisas lo han aceptado otros tres talleres de aquí, y ninguno logra entregarlo.
 2. Entre las ofrendas que se dejan en el Santuario de la Vela Abierta aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido.
 3. Una estantería de la biblioteca amanece reordenada cada noche, y los bibliotecarios juran que no la han tocado.
-4. Una petición con cien firmas de La Veleta Roja se ha perdido de camino al consejo.
+4. Una petición con cien firmas de la Veleta Roja se ha perdido de camino al consejo.
 5. Dicen que La Estrella Callada espera a que Marek Tarravin cometa un error.
 
 PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):

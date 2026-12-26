@@ -21,7 +21,7 @@ Servicios: guías, establos
 Lugares de culto: lugar de culto, templo
 
 LUGARES DESTACADOS:
-Una casa de guías lleva el nombre de El Mojón Temprano. Una campana cuelga junto a la puerta y se toca una vez en cada partida, a cualquier hora. Se guarda un registro de cada viaje, y la última página de cada entrada lleva una sola palabra elegida por el viajero al volver.
+Una casa de guías lleva el nombre del Mojón Temprano. Una campana cuelga junto a la puerta y se toca una vez en cada partida, a cualquier hora. Se guarda un registro de cada viaje, y la última página de cada entrada lleva una sola palabra elegida por el viajero al volver.
 
 Otro nombre conocido es La Semilla Luminosa, un lugar de culto. Una sola vela arde en un nicho, protegida del viento por una caperuza de barro ennegrecida de hollín. Los viajeros creen que una moneda dejada aquí los trae de vuelta sanos, y cada año se vacía una bolsita para pagar el mantenimiento del lugar.
 
@@ -30,9 +30,9 @@ Teodor Iselbrek, de 42 años, es el señor de Quellweald. Quien lo conoce nota q
 
 Sabrel Edmoor, una mujer de unos treinta y cinco, es la mariscal de la guardia, a cargo del orden en Quellweald. Los Edmoor, su familia, son gente corriente. En su casa tiene a su esposo y tres hijas. Se come una cebolla como si fuera una manzana, delante de todos. Daría lo que fuera por atrapar a quien siempre se escurre.
 
-Verran Edmoor tiene 37 años y dirige el culto de La Semilla Luminosa como guardián del lugar de culto. Lo primero que se nota es que tiene una cicatriz en la palma y cada vez cuenta una historia distinta. Es el esposo de Sabrel Edmoor, cabeza de la familia Edmoor. Se ha propuesto oír, por una vez, una opinión sincera sobre su trabajo.
+Verran Edmoor tiene 37 años y dirige el culto de la Semilla Luminosa como guardián del lugar de culto. Lo primero que se nota es que tiene una cicatriz en la palma y cada vez cuenta una historia distinta. Es el esposo de Sabrel Edmoor, cabeza de la familia Edmoor. Se ha propuesto oír, por una vez, una opinión sincera sobre su trabajo.
 
-A los 31 años, Tirsa Malvane es la guía de El Mojón Temprano. Es de la familia Malvane, gente corriente, y comparte casa con su hermano. Es alguien que recuerda cada nombre tras oírlo una vez y lo repite demasiado. Quiere tener un caballo de los buenos.
+A los 31 años, Tirsa Malvane es la guía del Mojón Temprano. Es de la familia Malvane, gente corriente, y comparte casa con su hermano. Es alguien que recuerda cada nombre tras oírlo una vez y lo repite demasiado. Quiere tener un caballo de los buenos.
 
 FACCIONES:
 La Lámpara Blanca es una orden religiosa que dirige Verran Edmoor, guardián del lugar de culto. Su peso en el lugar es escaso. Su objetivo declarado es abrir una casa para enfermos y ancianos antes del invierno.
@@ -62,4 +62,4 @@ FACCIONES EN ACCIÓN:
 - El Hito Callado: actúa prestando una rueda de repuesto a quien lo recuerde después. Influencia 2 de 5.
 
 RELACIONES SECRETAS:
-- Deuda: La Lámpara Blanca pagó los entierros de los miembros de El Hito Callado muertos en un mal año y aún no ha pedido que se lo devuelvan.
+- Deuda: La Lámpara Blanca pagó los entierros de los miembros del Hito Callado muertos en un mal año y aún no ha pedido que se lo devuelvan.

@@ -31,10 +31,19 @@ LANGUAGES = tuple(Language)
 
 @dataclass(frozen=True)
 class LocalizedText:
-    """The same text in English and in Spanish."""
+    """The same text in English and in Spanish.
+
+    The Spanish text is kept contracted (see ``contract_es``): whatever builds it, a name that
+    starts with its article never follows "de" or "a" as "de El Club".
+    """
 
     en: str = ""
     es: str = ""
+
+    def __post_init__(self) -> None:
+        fixed = contract_es(self.es)
+        if fixed != self.es:
+            object.__setattr__(self, "es", fixed)
 
     def get(self, language: Language) -> str:
         return self.en if language is Language.EN else self.es
@@ -49,6 +58,11 @@ class LocalizedList:
 
     en: list[str] = field(default_factory=list)
     es: list[str] = field(default_factory=list)
+
+    def __post_init__(self) -> None:
+        fixed = [contract_es(item) for item in self.es]
+        if fixed != self.es:
+            object.__setattr__(self, "es", fixed)
 
     def get(self, language: Language) -> list[str]:
         return self.en if language is Language.EN else self.es
@@ -182,6 +196,38 @@ def article_es(
     """
     word = _ARTICLES_ES[(definite, plural, "f" if gender == "f" else "m")]
     return word.capitalize() if capital else word
+
+
+def with_article_es(preposition: str, name: str) -> str:
+    """Spanish "de" or "a" before a name that starts with its article: "del Tintero Verde",
+    "de las Máscaras", "al Tintero Verde", "a las Máscaras". A name without an article is kept.
+
+    Only the first word is tested ("Elmira Vieja" has no article), and the article is lowered.
+    """
+    article, _, rest = name.partition(" ")
+    if article.lower() == "el":
+        return f"{'del' if preposition == 'de' else 'al'} {rest}"
+    if article.lower() in ("la", "las", "los"):
+        return f"{preposition} {article.lower()} {rest}"
+    return f"{preposition} {name}"
+
+
+_UNCONTRACTED = re.compile(r"\b([Dd]e|[Aa]) (El|La|Los|Las) (?=\S)")
+
+
+def contract_es(text: str) -> str:
+    """Spanish text where "de" or "a" is followed by a capital article of a name: "de El Club"
+    becomes "del Club", "a Las Máscaras" becomes "a las Máscaras".
+
+    For the hand-written sentences that put a name after a plain "de" or "a". The marks of the
+    texts (``<fac_de>`` and the like) already come contracted from ``with_article_es``.
+    """
+
+    def fix(m: re.Match[str]) -> str:
+        fixed = with_article_es(m.group(1).lower(), f"{m.group(2)} x")[:-1]
+        return fixed[0].upper() + fixed[1:] if m.group(1)[0].isupper() else fixed
+
+    return _UNCONTRACTED.sub(fix, text)
 
 
 def _needs_e(word: str) -> bool:

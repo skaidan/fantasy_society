@@ -211,9 +211,9 @@ El Hilo Firme, una joyería, merece una mención. Trabajos a medias cubren los b
 
 La Cabra Torcida es una taberna. Quien atiende la taberna recibe a los forasteros con una pregunta en vez de una bebida y anota la respuesta en una pizarra. Un bardo que bebió aquí durante una temporada dejó una canción sin acabar, y quien añade un verso bebe gratis esa noche.
 
-Cualquier visitante oirá hablar de La Vela Cuidadosa, un despacho de escriba. Las cartas se leen en voz alta a quien no sabe leer, y quien lleva el despacho nunca repite lo dicho una vez cerrada la puerta. Se dice que un estante guarda copias de cartas nunca entregadas, y que quien lleva el despacho las conserva por terquedad más que por esperanza.
+Cualquier visitante oirá hablar de la Vela Cuidadosa, un despacho de escriba. Las cartas se leen en voz alta a quien no sabe leer, y quien lleva el despacho nunca repite lo dicho una vez cerrada la puerta. Se dice que un estante guarda copias de cartas nunca entregadas, y que quien lleva el despacho las conserva por terquedad más que por esperanza.
 
-Un establo lleva el nombre de La Herradura Segura. El aire huele a heno y a cuero tibio, y quien cuida las cuadras canturrea una melodía distinta a cada animal. El primer mozo ganó el lugar en una apuesta domando una mula que nadie más lograba montar.
+Un establo lleva el nombre de la Herradura Segura. El aire huele a heno y a cuero tibio, y quien cuida las cuadras canturrea una melodía distinta a cada animal. El primer mozo ganó el lugar en una apuesta domando una mula que nadie más lograba montar.
 
 Otro lugar conocido es la Catedral del Velo Fiel. El suelo está gastado en dos surcos poco profundos por donde generaciones han caminado hasta el mismo punto. Un desconocido regaló una vez al templo un libro pesado en una lengua que nadie lee, y cada oficiante prueba por turnos a adivinar qué dice.
 
@@ -224,13 +224,13 @@ Lisenne Ronmoor, una mujer de cuarenta y pocos, es la capitana de la guardia urb
 
 Liora Lorbrek tiene 68 años y dirige el culto de Durnways como guardiana de los lugares sagrados. Lo primero que se nota es que se inclina ante el sol al salir y ante la luna al ponerse, y no se avergüenza de ninguno. Nació en la familia Lorbrek, gente de oficio, y vive en el Barrio de artesanos con su padre. Se ha propuesto salir de un banquete con el corazón lleno y la bolsa ligera.
 
-A los 61 años, Sabrel Tarravin es la joyera de El Hilo Firme. Es de la familia Tarravin, mercaderes, y comparte casa con un hijo de 41 años. Es alguien que deja una moneda en cada alféizar por el que pasa. Quiere ver salir la luna roja sobre las colinas.
+A los 61 años, Sabrel Tarravin es la joyera del Hilo Firme. Es de la familia Tarravin, mercaderes, y comparte casa con un hijo de 41 años. Es alguien que deja una moneda en cada alféizar por el que pasa. Quiere ver salir la luna roja sobre las colinas.
 
 Cedrin Arbrek lleva La Cabra Torcida como tabernero. Es un hombre de sesenta y pocos. Quien lo conoce nota que coloca el género de otra manera cada mañana, «para que no se duerma». Los Arbrek, su familia, son gente de oficio. En su casa en la Plaza del mercado tiene a su esposa. Lo que más desea es hacer revisar la balanza y que la encuentren perfecta.
 
-Aldis Arbrek, de 66 años, está al frente de La Vela Cuidadosa como escriba. Alaba su tierra en los demás sitios y los demás sitios en la suya. Aspira a dar con el claro que los cazadores dicen que cambia de sitio. Es la esposa de Cedrin Arbrek, cabeza de la familia Arbrek.
+Aldis Arbrek, de 66 años, está al frente de la Vela Cuidadosa como escriba. Alaba su tierra en los demás sitios y los demás sitios en la suya. Aspira a dar con el claro que los cazadores dicen que cambia de sitio. Es la esposa de Cedrin Arbrek, cabeza de la familia Arbrek.
 
-Orlan Granmere, un hombre de treinta y pocos, es el encargado de las cuadras de La Herradura Segura. Lo primero que se nota es que ofrece el primer sorbo de cada manantial nuevo a la tierra. Es de la familia Granmere, gente corriente, y comparte casa en el Puerto con su hermana. Daría lo que fuera por rechazar una oferta que ofende al género y que se respete.
+Orlan Granmere, un hombre de treinta y pocos, es el encargado de las cuadras de la Herradura Segura. Lo primero que se nota es que ofrece el primer sorbo de cada manantial nuevo a la tierra. Es de la familia Granmere, gente corriente, y comparte casa en el Puerto con su hermana. Daría lo que fuera por rechazar una oferta que ofende al género y que se respete.
 
 Belmar Selmoor tiene 47 años y lleva la Catedral del Velo Fiel como prelado. Es alguien que sostiene que toda oración es oída y que algunas simplemente no son contestadas. Se ha propuesto saber qué piden de verdad los fieles cuando creen que nadie escucha. Los Selmoor, su familia, son gente corriente. En su casa tiene a su esposa, su madre y un hijo de 7 años.
 
@@ -243,7 +243,7 @@ Hay lazos entre vecinos que todo el mundo conoce. Aldis Arbrek y Belmar Selmoor 
 
 RUMORES:
 1. Un mendigo se sienta a la puerta de la Catedral del Velo Fiel y rechaza todas las monedas salvo las que llevan cierta marca, y los habituales han empezado a competir por hallarlas.
-2. Se dice que la tinta de La Vela Cuidadosa empieza a desvanecerse de la noche a la mañana, y los clientes que hicieron redactar allí contratos están angustiados.
+2. Se dice que la tinta de la Vela Cuidadosa empieza a desvanecerse de la noche a la mañana, y los clientes que hicieron redactar allí contratos están angustiados.
 3. Dicen que un huésped duerme en las cuadras en vez de en una cama, y paga igualmente la mejor habitación.
 4. Un forastero lleva un mes alojado en casa de Sarnia Fenvik, y Sarnia Fenvik lo llama primo.
 5. Encontraron a un perro que había ladrado a un visitante alimentado con la mejor carne de la semana.
@@ -271,7 +271,7 @@ FACCIONES EN ACCIÓN:
 - La Veleta Callada: actúa presentando cada mes la misma petición con las mismas palabras. Influencia 5 de 5.
 
 RELACIONES SECRETAS:
-- Deuda: El Zorro Plateado prometió un favor a La Linterna Blanca a cambio de un préstamo, y se acerca la fecha de pagarlo.
+- Deuda: El Zorro Plateado prometió un favor a la Linterna Blanca a cambio de un préstamo, y se acerca la fecha de pagarlo.
 - Alianza: La Linterna Blanca apoya a Cedrin Arbrek en cada votación, y él no olvida de quién es esa voz.
 - Viejo rencor: Lisenne Ronmoor y Orlan Granmere tuvieron un negocio en común, y no se habla de cómo acabó.
 - Alianza: Sarnia Fenvik y El Zorro Plateado tienen un rival en común, y con eso basta.

@@ -16,6 +16,7 @@ Every pull request adds its line here.
 
 ### Export to other tools (phase 14)
 
+- Fixed: Spanish text no longer says "de El Club", "a El Club" or "de Las Máscaras" before a name that starts with its article: it now reads "del Club", "al Club" and "de las Máscaras", in every content version, for factions, places and towns alike; the goldens changed on purpose (#99)
 - The roadmap gains phases 16 to 26 (phase 26 keeps up with watabou and Azgaar: City Generator 0.12.0 came out on 2026-12-18, Azgaar releases weekly; phases 21 to 25: play at the table, with an adventure engine whose parts combine into millions of adventures per settlement type, beyond the walls, language and culture, your own content, pictures) and, from phase 16 to 20: deeper lore (prices, trade, food, laws, history, people at a glance, a notice board, dangers around, weather, religion, encounters, time passing), more of the world (Azgaar's history, travel times, provinces, economy, culture names), a faster and friendlier web page (a worker, offline use, rerolling one part, editing, comparing), more tools and formats (a Foundry module, more note tools, PDF, a local service, a container) and project health (property tests, coverage, timings, a gallery, a Spanish style guide, a version diff) (#94)
 
 - Obsidian vault and Foundry journal: a note per district (kind, wealth, size, buildings, paragraph; its places, people and factions) linked both ways with the settlement, people, places and factions, also in the whole-world exports (`python/CHANGELOG.md`) (#98)

@@ -288,9 +288,9 @@ El Cincel Fino, una alfarería, merece una mención. Una pared de muestras se ma
 
 Las Siete Jarras es una taberna. Quien atiende la taberna recibe a los forasteros con una pregunta en vez de una bebida y anota la respuesta en una pizarra. Una disputa por un guiso acabó una vez con los dos bandos compartiendo la olla, y la receta no ha cambiado desde entonces.
 
-Cualquier visitante oirá hablar de La Moneda Plateada, una casa de banca. Una balanza preside el mostrador, y a los visitantes se les pesa en moneda solo tras haberlos pesado con la mirada. Un deudor saldó una vez un préstamo con un libro raro en lugar de moneda, y el libro permanece desde entonces en la cámara, sin leer.
+Cualquier visitante oirá hablar de la Moneda Plateada, una casa de banca. Una balanza preside el mostrador, y a los visitantes se les pesa en moneda solo tras haberlos pesado con la mirada. Un deudor saldó una vez un préstamo con un libro raro en lugar de moneda, y el libro permanece desde entonces en la cámara, sin leer.
 
-Una compañía de guardias lleva el nombre de La Linterna Severa. Cada contratado lleva una pequeña ficha de madera con un número, y quien dirige la compañía reconoce cada ficha por el peso. Un duelo entre dos miembros se resolvió aquí dejando que cada uno custodiara la puerta del otro una noche, y la costumbre de intercambiar puestos permanece.
+Una compañía de guardias lleva el nombre de la Linterna Severa. Cada contratado lleva una pequeña ficha de madera con un número, y quien dirige la compañía reconoce cada ficha por el peso. Un duelo entre dos miembros se resolvió aquí dejando que cada uno custodiara la puerta del otro una noche, y la costumbre de intercambiar puestos permanece.
 
 Otro nombre conocido es La Polilla Gris, una guarida de ladrones. Una sola vela arde en la ventana de una sala que por lo demás se mantiene a oscuras, y no se espera que los visitantes pregunten por ella. Se dice que un mapa clavado en la pared del fondo muestra dónde está escondido cada secreto de la casa, aunque la mitad es deliberadamente falsa.
 
@@ -303,22 +303,22 @@ Olrina Oakhalvane, una mujer de cincuenta y pocos, es la comandante de la guardi
 
 Amelin Skelmar tiene 46 años y dirige el culto de la Catedral de la Semilla Olvidada como prelada. Lo primero que se nota es que habla bajo y espera que se le oiga desde el fondo. Nació en la familia Skelmar, gente corriente, y vive con su esposa, su madre y un hijo de 18 años. Se ha propuesto ser escuchado por alguien que no cree.
 
-A los 58 años, Ilmar Sundrake es el alfarero de El Cincel Fino. Es de la familia Sundrake, gente de oficio, y comparte casa con una hija de 26 años. Es alguien que lleva atado a una bota un cascabel diminuto para que nadie se sobresalte. Quiere demostrar que un viejo rival estaba equivocado.
+A los 58 años, Ilmar Sundrake es el alfarero del Cincel Fino. Es de la familia Sundrake, gente de oficio, y comparte casa con una hija de 26 años. Es alguien que lleva atado a una bota un cascabel diminuto para que nadie se sobresalte. Quiere demostrar que un viejo rival estaba equivocado.
 
 Ronan Redbrake lleva Las Siete Jarras como tabernero. Es un hombre de treinta y pocos. Quien lo conoce nota que nunca termina una frase que hable del futuro. Los Redbrake, su familia, son gente de oficio. En su casa tiene a un hijo de 1 año. Lo que más desea es ganarse la confianza del cliente más duro de la región.
 
-Ulrica Darbrek, de 35 años, está al frente de La Moneda Plateada como banquera. Tiene una carcajada que se oye desde muy lejos. Aspira a ver crecer el negocio más allá de una sola casa. Nació en la familia Darbrek, mercaderes. Vive sola, y el trabajo le ocupa todo el tiempo.
+Ulrica Darbrek, de 35 años, está al frente de la Moneda Plateada como banquera. Tiene una carcajada que se oye desde muy lejos. Aspira a ver crecer el negocio más allá de una sola casa. Nació en la familia Darbrek, mercaderes. Vive sola, y el trabajo le ocupa todo el tiempo.
 
-Hedra Carvane, una mujer de cuarenta y tantos, es la capitana de compañía de La Linterna Severa. Lo primero que se nota es que habla con una mano siempre cerca del cinto. Es de la familia Carvane, gente de pocos recursos, y comparte casa con su madre. Daría lo que fuera por atrapar a quien siempre se escurre.
+Hedra Carvane, una mujer de cuarenta y tantos, es la capitana de compañía de la Linterna Severa. Lo primero que se nota es que habla con una mano siempre cerca del cinto. Es de la familia Carvane, gente de pocos recursos, y comparte casa con su madre. Daría lo que fuera por atrapar a quien siempre se escurre.
 
 Odmar Hartbrek tiene 37 años y lleva La Polilla Gris como dueño de la guarida. Es alguien que rechaza la primera taza que le ofrecen y acepta siempre la segunda. Se ha propuesto recuperar la confianza de alguien a quien falló. Los Hartbrek, su familia, son gente de pocos recursos. En su casa tiene a su esposa.
 
 FACCIONES:\
-La Campana Fiel es una orden religiosa de Faith of the God of Time que dirige Amelin Skelmar, prelada. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es cobrar los diezmos atrasados desde hace tres años. La Campana Fiel y El Cisne Plateado se sientan a la misma mesa cuando hay algo que repartir. Ilmar Sundrake ha rechazado todas las ofertas de los rivales de La Campana Fiel.
+La Campana Fiel es una orden religiosa de Faith of the God of Time que dirige Amelin Skelmar, prelada. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es cobrar los diezmos atrasados desde hace tres años. La Campana Fiel y El Cisne Plateado se sientan a la misma mesa cuando hay algo que repartir. Ilmar Sundrake ha rechazado todas las ofertas de los rivales de la Campana Fiel.
 
-Ronan Redbrake, tabernero, dirige El Cepillo Rojo, un gremio de gente de oficio. Por ahora trabaja para lograr una norma que reserve a los socios el tomar aprendices. Cuenta con Ilmar Sundrake entre sus miembros. Es una de las voces más fuertes del lugar. El Cepillo Rojo firmó con La Moneda Blanca un papel que ahora desearía haber leído. El Cisne Plateado pagó los entierros de los miembros de El Cepillo Rojo muertos en un mal año y aún no ha pedido que se lo devuelvan.
+Ronan Redbrake, tabernero, dirige El Cepillo Rojo, un gremio de gente de oficio. Por ahora trabaja para lograr una norma que reserve a los socios el tomar aprendices. Cuenta con Ilmar Sundrake entre sus miembros. Es una de las voces más fuertes del lugar. El Cepillo Rojo firmó con La Moneda Blanca un papel que ahora desearía haber leído. El Cisne Plateado pagó los entierros de los miembros del Cepillo Rojo muertos en un mal año y aún no ha pedido que se lo devuelvan.
 
-Al frente de El Perro Verde, un círculo de la guardia, está Hedra Carvane, capitana de compañía. Quiere dar con quien ha estado forzando las cerraduras de los almacenes. Quien quiere hacerse oír aquí suele tener en cuenta su opinión.
+Al frente del Perro Verde, un círculo de la guardia, está Hedra Carvane, capitana de compañía. Quiere dar con quien ha estado forzando las cerraduras de los almacenes. Quien quiere hacerse oír aquí suele tener en cuenta su opinión.
 
 La Moneda Blanca es una compañía de mercaderes que dirige Ulrica Darbrek, banquera. No es la voz más fuerte ni la más débil. Su objetivo declarado es comprar los almacenes que están vacíos. Cuenta con Ilmar Sundrake entre sus miembros.
 
@@ -330,7 +330,7 @@ RUMORES:\
 1\. Los escribientes dicen que las cuentas de la tesorería cuadran hasta la última moneda, y eso es justo lo que les inquieta.\
 2\. Cada semana se enciende una vela en la Catedral de la Semilla Olvidada por una persona que nadie de la congregación ha oído nombrar jamás, y nunca la enciende la misma mano.\
 3\. Las monedas que se gastan estos días en Las Siete Jarras no las acuñó ninguna ceca de la región, y no dejan de aparecer en otras manos.\
-4\. Más gente de la habitual sale llorando de los oficios de La Campana Fiel, y nadie dice qué se predicó.\
+4\. Más gente de la habitual sale llorando de los oficios de la Campana Fiel, y nadie dice qué se predicó.\
 5\. La gente vigila a las familias Carvane y Hartbrek: cuando una tiene un invitado, la otra lo sabe en menos de una hora.
 
 ### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
@@ -362,7 +362,7 @@ FACCIONES EN ACCIÓN:
 
 RELACIONES SECRETAS:
 
-- Deuda: El Cisne Plateado abasteció a crédito a El Perro Verde durante un invierno duro.
+- Deuda: El Cisne Plateado abasteció a crédito al Perro Verde durante un invierno duro.
 - Chantaje: Amelin Skelmar sabe quién es en realidad Hedra Carvane, y ella paga para que siga siendo así.
 - Chantaje: Olrina Oakhalvane pagaría muy caro por una carta de su puño y letra que Ronan Redbrake guarda bajo llave.
 

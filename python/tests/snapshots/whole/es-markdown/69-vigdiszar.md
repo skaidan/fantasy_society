@@ -202,7 +202,7 @@ Nessa Valmoor, una mujer de treinta y pocos, es la capitana de la guardia, a car
 
 Merrin Roslane tiene 34 años y dirige el culto de Vigdiszar como guardiana del santuario. Lo primero que se nota es que habla bajo y espera que se le oiga desde el fondo. Nació en la familia Roslane, gente de oficio, y vive con su esposo, su padre y una hija de 17 años. Se ha propuesto ser escuchado por alguien que no cree.
 
-A los 42 años, Ottilie Brekmor es la banquera de La Cerradura Paciente. Es de la familia Brekmor, mercaderes, y comparte casa con un hijo de 26 años. Es alguien que afila una navajita mientras escucha y jamás la usa. Quiere ver crecer el negocio más allá de una sola casa.
+A los 42 años, Ottilie Brekmor es la banquera de la Cerradura Paciente. Es de la familia Brekmor, mercaderes, y comparte casa con un hijo de 26 años. Es alguien que afila una navajita mientras escucha y jamás la usa. Quiere ver crecer el negocio más allá de una sola casa.
 
 Derrin Bramvik lleva La Rueda Polvorienta como guía. Es una mujer de unos cuarenta y cinco. Quien la conoce nota que va con un perro pegado a los talones al que nadie ha oído ladrar. Los Bramvik, su familia, son gente de oficio. Llegó sola y no tiene aquí a nadie de su sangre. Lo que más desea es dejar el recuerdo de una buena obra.
 
@@ -241,7 +241,7 @@ FACCIONES EN ACCIÓN:
 RELACIONES SECRETAS:
 
 - Viejo rencor: La Llave Vieja y El Cuervo Firme se separaron hace mucho, y cada parte lo cuenta de otra manera.
-- Rivalidad: Ottilie Brekmor negó en público un favor a El Cuervo Firme, y no lo ha olvidado.
+- Rivalidad: Ottilie Brekmor negó en público un favor al Cuervo Firme, y no lo ha olvidado.
 
 ## Poblaciones cercanas de este mundo
 

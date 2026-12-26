@@ -362,9 +362,9 @@ La Lanzadera Paciente es una carpintería. Se halla en Southern Slums. Un coro d
 
 Entre los lugares que conviene conocer está El Caldero Hambriento, una taberna. Puede verse en Military Ward. Quien atiende la taberna toca una campana rajada una vez por cada forastero que entra. Cada primera noche del año se deja una olla ante la puerta para quien haya caminado más lejos, y nunca ha vuelto vacía.
 
-Una tienda de magia lleva el nombre de La Polilla Oculta. Su sitio está en Military Ward. Estantes con rayos embotellados, cada uno en un tarro con tapón de corcho, zumban débilmente en hilera. Se dice que una campana del desván suena solo ante las mentiras dichas a la propia casa, y lleva años sin sonar, lo que preocupa a todos.
+Una tienda de magia lleva el nombre de la Polilla Oculta. Su sitio está en Military Ward. Estantes con rayos embotellados, cada uno en un tarro con tapón de corcho, zumban débilmente en hilera. Se dice que una campana del desván suena solo ante las mentiras dichas a la propia casa, y lleva años sin sonar, lo que preocupa a todos.
 
-Cualquier visitante oirá hablar de La Garza Última, una gran posada. Se levanta en Dragonsoul Shade. El tejado está cubierto de un musgo tan espeso que anidan gorriones en él, y su parloteo forma parte de cada mañana. A veces un farol recorre el pasillo de noche sin que nadie lo lleve, y se advierte a los huéspedes de que no atranquen la puerta ante él.
+Cualquier visitante oirá hablar de la Garza Última, una gran posada. Se levanta en Dragonsoul Shade. El tejado está cubierto de un musgo tan espeso que anidan gorriones en él, y su parloteo forma parte de cada mañana. A veces un farol recorre el pasillo de noche sin que nadie lo lleve, y se advierte a los huéspedes de que no atranquen la puerta ante él.
 
 Tampoco hay que olvidar La Brasa Sonora, una herrería. Está en Dragonsoul Shade. Una fina capa de limaduras de hierro lo cubre todo, y cada visitante deja en el quicio un leve contorno de su mano color óxido. Un desconocido encargó mil clavos, pagó por adelantado y no volvió; los clavos están apilados en el altillo, contados y vueltos a contar.
 
@@ -381,7 +381,7 @@ Brandel Dalbrek tiene a su cargo La Lanzadera Paciente como ensamblador. Es un h
 
 Herlan Urdmoor tiene 62 años y mantiene El Caldero Hambriento como tabernero. Anhela encontrar a alguien con quien compartir las tardes tranquilas. Su apellido es Urdmoor, y los suyos son gente corriente. Estuvo prometido con alguien que se marchó, y desde entonces no ha buscado a nadie. Su casa está en Dragonsoul Shade. Prueba el aire antes de una tormenta y dice a todos a qué sabe.
 
-Hilmar Elmoor, con 58 años, es el mago de La Polilla Oculta. Quiere ver dictar una sentencia justa en una disputa de lindes. Quien trata con él aprende pronto que barre el suelo con la mirada antes de entrar en cualquier sala. Es de los Elmoor, mercaderes. Vive con un hijo de 37 años.
+Hilmar Elmoor, con 58 años, es el mago de la Polilla Oculta. Quiere ver dictar una sentencia justa en una disputa de lindes. Quien trata con él aprende pronto que barre el suelo con la mirada antes de entrar en cualquier sala. Es de los Elmoor, mercaderes. Vive con un hijo de 37 años.
 
 Aquí vive Teodor Jarvane, de 55 años, que es administrador y lleva La Garza Última. Lo primero que se nota es que cuenta a los recién llegados la mentira más alta de la región y observa si se la creen. Ha decidido ver fracasar a un viejo rival, con toda cortesía. La familia Jarvane, gente de oficio, es la suya, y bajo su techo en Frosthill Quarter tiene a su madre.
 
@@ -410,17 +410,17 @@ Lavenne Brismar tiene 44 años y no tiene cargo en Moonlight, pero, como carrete
 FACCIONES:
 La Orden del Eje Roto es una cofradía de carreteros. Su responsable es Lavenne Brismar, carretera. Se ha propuesto fijar un límite de lo que puede llevar una carreta. Su palabra llega bastante más lejos que su puerta.
 
-La cabeza de Los Hermanos de la Séptima Hora, una hermandad de vigilantes, es Kelver Volfmar, coronel de la guarnición. Se la escucha en casi todas las calles. Estos días se afana en proteger al único testigo que vio el crimen y ahora teme por su familia. Los fundadores de Los Hermanos de la Séptima Hora y de La Lezna Roja se pelearon por una campana, y nunca se colgó.
+La cabeza de los Hermanos de la Séptima Hora, una hermandad de vigilantes, es Kelver Volfmar, coronel de la guarnición. Se la escucha en casi todas las calles. Estos días se afana en proteger al único testigo que vio el crimen y ahora teme por su familia. Los fundadores de los Hermanos de la Séptima Hora y de la Lezna Roja se pelearon por una campana, y nunca se colgó.
 
-La Lente Gris es un círculo de estudiosos que dirige Hilmar Elmoor, mago. A las claras, intenta introducir un sistema único de pesas que se enseñe en todas las escuelas. No se le puede dejar fuera, aunque no lleve la voz cantante. La Hermandad de la Página Manchada no ha perdonado a La Lente Gris la condena de uno de sus miembros, que pudo haber suavizado. La Lente Gris pidió a sus miembros que no compren nada a Teodor Jarvane, y algunos aun así compran de noche. La Lente Gris enseña a sus jóvenes que El Adoquín Paciente le hizo trampa, y El Adoquín Paciente enseña lo mismo sobre La Lente Gris.
+La Lente Gris es un círculo de estudiosos que dirige Hilmar Elmoor, mago. A las claras, intenta introducir un sistema único de pesas que se enseñe en todas las escuelas. No se le puede dejar fuera, aunque no lleve la voz cantante. La Hermandad de la Página Manchada no ha perdonado a la Lente Gris la condena de uno de sus miembros, que pudo haber suavizado. La Lente Gris pidió a sus miembros que no compren nada a Teodor Jarvane, y algunos aun así compran de noche. La Lente Gris enseña a sus jóvenes que El Adoquín Paciente le hizo trampa, y El Adoquín Paciente enseña lo mismo sobre La Lente Gris.
 
 La Hermandad de la Página Manchada es una cofradía de escribanos públicos. A su cabeza está Serafel Vendrake, escribana pública. Tiene su peso en el lugar. Pretende ganar un sitio fijo en la plaza para sus pupitres. Cuenta con Brisel Calvern entre sus miembros. La Hermandad de la Página Manchada compró herramientas nuevas para Brandel Dalbrek tras un incendio, y Brandel Dalbrek se las va pagando con cada encargo.
 
-Al frente de El Descanso del Peregrino, una hermandad de hospederos de peregrinos, está Herlan Urdmoor, tabernero. Se la oye de vez en cuando y pocas veces se la obedece. Puede contar con Aurelo Karravin. Su objetivo declarado es dar cama y comida a todo peregrino que recorre el camino santo.
+Al frente del Descanso del Peregrino, una hermandad de hospederos de peregrinos, está Herlan Urdmoor, tabernero. Se la oye de vez en cuando y pocas veces se la obedece. Puede contar con Aurelo Karravin. Su objetivo declarado es dar cama y comida a todo peregrino que recorre el camino santo.
 
 Teodor Jarvane, administrador, dirige La Lezna Roja, un gremio de gente de oficio. Harlan Nordrake está entre sus miembros. Quiere evitar que los jóvenes maestros se marchen a pueblos más ricos. Algunos escuchan cuando habla, aunque la mayoría no.
 
-Brandel Dalbrek, ensamblador, habla en nombre de La Moneda Roja, una compañía de mercaderes. Su meta es dar a los pobres en los días santos para que el templo hable bien del negocio. Puede contar con Lucenne Trebmar y Brisel Calvern. Es pequeña, pero no pasa inadvertida. El Adoquín Paciente y La Moneda Roja discrepan sobre cuál de las dos partes rompió una tregua que duró diez años.
+Brandel Dalbrek, ensamblador, habla en nombre de la Moneda Roja, una compañía de mercaderes. Su meta es dar a los pobres en los días santos para que el templo hable bien del negocio. Puede contar con Lucenne Trebmar y Brisel Calvern. Es pequeña, pero no pasa inadvertida. El Adoquín Paciente y La Moneda Roja discrepan sobre cuál de las dos partes rompió una tregua que duró diez años.
 
 La Banda de Nell la Roja es una pandilla de jóvenes de la calle que lleva Orlan Ivanmar, viejo mendigo. Su propósito declarado es mantener un puesto de vigía en el tejado más alto desde donde se ve toda la calle. Es fácil no reparar en ella. También figura en sus filas Harlan Nordrake.
 
@@ -480,11 +480,11 @@ FACCIONES EN ACCIÓN:
 - El Adoquín Paciente: actúa prestando a los artesanos a un interés soportable y nada más. Influencia 1 de 5.
 
 RELACIONES SECRETAS:
-- Deuda: La Banda de Nell la Roja tomó prestados a tres de los mejores miembros de La Orden del Eje Roto durante una temporada y no ha pagado sus jornales.
-- Viejo rencor: Los Maestros sin Nombre no ha perdonado a El Abanico Viejo una noche en que se quedó sin ayuda ante el problema.
+- Deuda: La Banda de Nell la Roja tomó prestados a tres de los mejores miembros de la Orden del Eje Roto durante una temporada y no ha pagado sus jornales.
+- Viejo rencor: Los Maestros sin Nombre no ha perdonado al Abanico Viejo una noche en que se quedó sin ayuda ante el problema.
 - Alianza: La Rata Vieja y El Descanso del Peregrino unieron fuerzas para ganar un contrato demasiado grande para cualquiera de los dos grupos, y nunca han dicho quién aportó más.
 - Alianza: Los Hermanos de la Séptima Hora y Los Cascos Amortiguados se guardan mutuamente las mercancías, secas y a salvo, cuando los caminos están malos.
-- Rivalidad: Lavenne Brismar denunció una medida corta en un puesto de La Rata Vieja, y la multa dividió a sus miembros.
+- Rivalidad: Lavenne Brismar denunció una medida corta en un puesto de la Rata Vieja, y la multa dividió a sus miembros.
 - Viejo rencor: Herlan Urdmoor todavía cruza la calle para no encontrarse con Korvan Doremar, veinte años después.
 
 ==========================================================================================

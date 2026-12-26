@@ -14,7 +14,7 @@ from fantasy_lore.faction_goals import GOALS, KINDS, METHODS
 from fantasy_lore.faction_names import NAMES
 from fantasy_lore.festivals import festivals_section
 from fantasy_lore.hooks import lore_text
-from fantasy_lore.i18n import Language, LocalizedText
+from fantasy_lore.i18n import Language, LocalizedText, contract_es
 from fantasy_lore.models import Entry, Faction, Person, Settlement
 from fantasy_lore.relation_reasons import ALWAYS_SECRET, PAIRS, REASONS
 from fantasy_lore.relation_render import render_reason
@@ -63,6 +63,11 @@ def test_determinism():
 PARTS = 4  # the seeds of the "nothing else moves" test are dealt in four, to spread the work
 
 
+def _es(text, language):
+    """The lore is kept contracted ("del Club"), so a section built on its own is too."""
+    return contract_es(text) if language is Language.ES else text
+
+
 @pytest.mark.parametrize("part", range(PARTS))
 @pytest.mark.parametrize("t", list(T), ids=lambda t: t.name)
 def test_nothing_else_moves(monkeypatch, t, part):
@@ -81,14 +86,14 @@ def test_nothing_else_moves(monkeypatch, t, part):
             elif f not in ("society", "lore", "festivals", "customs"):
                 assert getattr(plain, f) == getattr(s, f), (t, sd, f)
         for language, rumours in ((Language.EN, "RUMOURS"), (Language.ES, "RUMORES")):
-            section = faction_lore.factions_section(s, language)
+            section = _es(faction_lore.factions_section(s, language), language)
             text = s.lore.get(language).split(rumours)[0]
             stripped = text.replace(f"{section}\n\n", "", 1) if section else text
             # the festivals name the factions that lead them, so they are told apart
-            told = festivals_section(s, language)
+            told = _es(festivals_section(s, language), language)
             stripped = stripped.replace(f"{told}\n\n", "", 1) if told else stripped
             plain_text = plain.lore.get(language).split(rumours)[0]
-            told = festivals_section(plain, language)
+            told = _es(festivals_section(plain, language), language)
             plain_text = plain_text.replace(f"{told}\n\n", "", 1) if told else plain_text
             assert plain_text == stripped, (t, sd, language)
 
@@ -415,7 +420,7 @@ def test_section_follows_people_and_precedes_rumours(language):
     for t, sd in all_cases()[::9]:
         s = generate(t, sd)
         text = s.lore.get(language)
-        section = faction_lore.factions_section(s, language)
+        section = _es(faction_lore.factions_section(s, language), language)
         if not section:
             continue
         assert section in text

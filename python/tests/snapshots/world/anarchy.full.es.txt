@@ -281,7 +281,7 @@ Servicios: grandes posadas, establos, maestros curanderos, casas de banca, herre
 Lugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas
 
 LUGARES DESTACADOS:
-Una panadería lleva el nombre de El Cucharón Cálido. Una pequeña campana de hierro anuncia lo recién hecho, y una campana rival, en algún lugar cercano, siempre responde un instante después. Un viajero pagó una vez con un puñado de semillas desconocidas, y lo que creció de ellas aún da sabor a uno de los platos de la casa.
+Una panadería lleva el nombre del Cucharón Cálido. Una pequeña campana de hierro anuncia lo recién hecho, y una campana rival, en algún lugar cercano, siempre responde un instante después. Un viajero pagó una vez con un puñado de semillas desconocidas, y lo que creció de ellas aún da sabor a uno de los platos de la casa.
 
 Otro nombre conocido es El Telar Firme, una sastrería. Quien lleva el taller trabaja con la puerta abierta y habla a la obra como si pudiera responder. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.
 
@@ -289,7 +289,7 @@ El Ciervo Borracho, una taberna, merece una mención. La cerveza llega en jarras
 
 La Yegua Polvorienta es un establo. Quien cuida las cuadras reconoce a cada animal solo por sus pasos y dice su nombre antes de que cruce la puerta. Un jinete pagó una vez un mes de pienso con una caja sellada y no volvió; los dueños nunca la han abierto.
 
-Cualquier visitante oirá hablar de La Brasa Roja, una herrería. En el patio hay un yunque más viejo que el edificio, y a los niños los retan a levantar su cadena oxidada. Un desconocido dejó una espada sin acabar sobre el yunque y prometió volver; quien lleva la forja la ha engrasado cada temporada desde entonces y se niega a tocar el filo.
+Cualquier visitante oirá hablar de la Brasa Roja, una herrería. En el patio hay un yunque más viejo que el edificio, y a los niños los retan a levantar su cadena oxidada. Un desconocido dejó una espada sin acabar sobre el yunque y prometió volver; quien lleva la forja la ha engrasado cada temporada desde entonces y se niega a tocar el filo.
 
 El Altar de la Piedra Olvidada es un lugar que los fieles conocen bien. Cada mañana aparecen flores frescas, y todos están seguros de que las deja otro. Un hombre que la movió tres veces encontró la piedra de nuevo en su sitio cada primavera, y acabó levantando una cerca a su alrededor. Sus guardianes siguen Romian Beliefs, que venera a Lepidus, The Teal Antelope.
 
@@ -304,13 +304,13 @@ A los 55 años, Rurik Prestmar es el general de la guarnición, a cargo del orde
 
 Edrina Elmarin dirige el culto de Ad Ostia como prelada. Es una mujer de cincuenta y pocos. Quien la conoce nota que se detiene al final de cada oración como si esperara una respuesta. Los Elmarin, su familia, son gente corriente. En su casa tiene a su esposo y dos hijos. Lo que más desea es devolver un favor que le hizo un desconocido.
 
-Jorund Tarnmoor, de 46 años, es el panadero de El Cucharón Cálido. Sopesa cada moneda en la palma antes de guardarla. Aspira a cerrar la única cuenta que lleva años abierta. Nació en la familia Tarnmoor, gente corriente, y vive con su esposa y dos hijos.
+Jorund Tarnmoor, de 46 años, es el panadero del Cucharón Cálido. Sopesa cada moneda en la palma antes de guardarla. Aspira a cerrar la única cuenta que lleva años abierta. Nació en la familia Tarnmoor, gente corriente, y vive con su esposa y dos hijos.
 
 Tarsa Armoor, una mujer de treinta y pocos, lleva El Telar Firme como sastra. Lo primero que se nota es que dice un precio y mira hacia otro lado, como si le diera apuro. Es de la familia Armoor, gente corriente, y comparte casa con su esposo y dos hijos. Daría lo que fuera por ganarse la confianza del cliente más duro de la región.
 
-Marsia Lorbrek tiene 49 años y está al frente de El Ciervo Borracho como tabernera. Es alguien que cuenta las monedas dos veces y no apunta nada. Se ha propuesto levantar algo que le sobreviva. Los Lorbrek, su familia, son gente de oficio. En su casa tiene a su esposa y dos hijas.
+Marsia Lorbrek tiene 49 años y está al frente del Ciervo Borracho como tabernera. Es alguien que cuenta las monedas dos veces y no apunta nada. Se ha propuesto levantar algo que le sobreviva. Los Lorbrek, su familia, son gente de oficio. En su casa tiene a su esposa y dos hijas.
 
-A los 37 años, Orlan Kerrmoor es el encargado de las cuadras de La Yegua Polvorienta. Nació en la familia Kerrmoor, gente corriente, y vive con su padre. Quien lo conoce nota que suelta refranes que nadie ha oído antes y jura que son antiguos. Quiere ver crecer el negocio más allá de una sola casa.
+A los 37 años, Orlan Kerrmoor es el encargado de las cuadras de la Yegua Polvorienta. Nació en la familia Kerrmoor, gente corriente, y vive con su padre. Quien lo conoce nota que suelta refranes que nadie ha oído antes y jura que son antiguos. Quiere ver crecer el negocio más allá de una sola casa.
 
 Roderic Malvane lleva La Brasa Roja como herrero. Es un hombre de treinta y tantos. Conoce el precio de todo y la utilidad de muy poco. Lo que más desea es enmendar un error que nadie más recuerda. Es de la familia Malvane, gente de oficio, y comparte casa con su esposa y un hijo de 10 años.
 
@@ -321,13 +321,13 @@ El Libro Firme es una orden religiosa de Romian Beliefs que dirige Edrina Elmari
 
 Rurik Prestmar, general de la guarnición, dirige El Perro Firme, un círculo de la guardia. Por ahora trabaja para acabar con los robos que empezaron esta temporada. Es una de las voces más fuertes del lugar. La Antorcha Vieja y El Perro Firme se reparten el lugar y lo llaman orden.
 
-Al frente de La Carreta Vieja, una compañía de mercaderes, está Jorund Tarnmoor, panadero. Entre los suyos está Marsia Lorbrek. Quiere que bajen los peajes para sus caravanas. Se la escucha en casi todas las calles. El Cetro Fiel pidió mucho dinero prestado a La Carreta Vieja en un mal año y aún sigue pagando. Orlan Kerrmoor libró de una multa a un miembro de La Carreta Vieja y nunca cobró por ello.
+Al frente de la Carreta Vieja, una compañía de mercaderes, está Jorund Tarnmoor, panadero. Entre los suyos está Marsia Lorbrek. Quiere que bajen los peajes para sus caravanas. Se la escucha en casi todas las calles. El Cetro Fiel pidió mucho dinero prestado a la Carreta Vieja en un mal año y aún sigue pagando. Orlan Kerrmoor libró de una multa a un miembro de la Carreta Vieja y nunca cobró por ello.
 
 El Cincel Rojo es un gremio de gente de oficio que dirige Tarsa Armoor, sastra. No es la voz más fuerte ni la más débil. Su objetivo declarado es conseguir un puesto donde se dictan las normas del lugar.
 
 Orlan Kerrmoor, encargado de las cuadras, dirige La Antorcha Vieja, un movimiento popular. Por ahora trabaja para elegir a uno de los suyos para hablar en nombre de los pobres. Entre los suyos están Amris Lundmar y Marsia Lorbrek. Pesa lo bastante para inclinar una decisión reñida. La Antorcha Vieja y Rurik Prestmar compiten por ser el primer recurso de la gente.
 
-Al frente de El Cetro Fiel, un partido de la corte, está Nilda Hornbrek, guardiana del altar. Cuenta con Amris Lundmar y Soren Salvane entre sus miembros. Quiere recibir las tierras de una familia caída en desgracia. Pocos lo temen, y unos cuantos cuentan con él.
+Al frente del Cetro Fiel, un partido de la corte, está Nilda Hornbrek, guardiana del altar. Cuenta con Amris Lundmar y Soren Salvane entre sus miembros. Quiere recibir las tierras de una familia caída en desgracia. Pocos lo temen, y unos cuantos cuentan con él.
 
 Hay lazos entre vecinos que todo el mundo conoce. Marsia Lorbrek pagó el entierro de alguien querido para Barrel Brannel, y él lleva años devolviéndolo. Jorund Tarnmoor cree que Tarsa Armoor se atribuyó un trabajo que no era suyo.
 
@@ -367,7 +367,7 @@ FACCIONES EN ACCIÓN:
 - El Cetro Fiel: actúa manteniendo al soberano entretenido y bien informado. Influencia 2 de 5.
 
 RELACIONES SECRETAS:
-- Deuda: El Perro Firme pagó los entierros de los miembros de El Libro Firme muertos en un mal año y aún no ha pedido que se lo devuelvan.
+- Deuda: El Perro Firme pagó los entierros de los miembros del Libro Firme muertos en un mal año y aún no ha pedido que se lo devuelvan.
 - Rivalidad: Ni La Antorcha Vieja ni El Cincel Rojo dudan de que el otro bando habrá desaparecido en un año.
 - Chantaje: La Carreta Vieja conoce una vieja deuda de Soren Salvane que lo avergonzaría ante todo el lugar.
 - Rivalidad: Edrina Elmarin y Nilda Hornbrek llevan años discutiendo por una pared medianera, y ninguno cede un palmo.

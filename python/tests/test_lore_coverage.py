@@ -29,7 +29,7 @@ from fantasy_lore import (
 from fantasy_lore import places as places_module
 from fantasy_lore.content import settlement_key
 from fantasy_lore.hooks import lore_text
-from fantasy_lore.i18n import Language, district_name, entry_text, translate
+from fantasy_lore.i18n import Language, contract_es, district_name, entry_text, translate
 from fantasy_lore.map_lore import map_paragraph
 from fantasy_lore.models import Entry, Settlement
 
@@ -191,6 +191,11 @@ def missing_facts(s: Settlement) -> list[str]:
     return problems
 
 
+def _told(paragraph: str, lang: Language) -> str:
+    """A paragraph as the lore keeps it: the Spanish one contracted ("del Club")."""
+    return contract_es(paragraph) if lang is Language.ES else paragraph
+
+
 def _districts_missing(districts, places, text: str, lang: Language) -> list[str]:
     """Name, type flavour, wealth and inhabitants (or size) of every district, in order."""
     en = lang is Language.EN
@@ -203,7 +208,7 @@ def _districts_missing(districts, places, text: str, lang: Language) -> list[str
     for i, (d, plan) in enumerate(
         zip(districts, district_lore.plan_districts(districts), strict=True)
     ):
-        paragraph = district_lore.district_paragraph(d, plan, lang)
+        paragraph = _told(district_lore.district_paragraph(d, plan, lang), lang)
         where = text.find(paragraph, position)
         if where < 0:
             missing.append(f"{d.name}: its paragraph, in order")
@@ -256,7 +261,9 @@ def _places_missing(places, districts, text: str, lang: Language, key: str) -> l
     missing = []
     position = 0
     for place, paragraph in zip(
-        places, places_module.place_paragraphs(places, lang, districts, key), strict=True
+        places,
+        (_told(p, lang) for p in places_module.place_paragraphs(places, lang, districts, key)),
+        strict=True,
     ):
         where = text.find(paragraph, position)
         if where < 0:
@@ -264,7 +271,9 @@ def _places_missing(places, districts, text: str, lang: Language, key: str) -> l
             continue
         position = where + len(paragraph)
         for part in ("name", "trait", "story"):
-            if getattr(place, part).get(lang) not in paragraph:
+            if _told(getattr(place, part).get(lang), lang) not in paragraph and not (
+                part == "name" and getattr(place, part).get(lang).partition(" ")[2] in paragraph
+            ):
                 missing.append(f"{place.kind}: {part}")
         if place.kind not in places_module.PREFIXES:
             kind = places_module.ENTRIES[place.kind][1 if lang is Language.EN else 2]
@@ -278,7 +287,7 @@ def _society_missing(s: Settlement, text: str, lang: Language) -> list[str]:
     missing = []
     position = 0
     for i, person in enumerate(s.society.people):
-        paragraph = society_lore.person_paragraph(s, i, lang)
+        paragraph = _told(society_lore.person_paragraph(s, i, lang), lang)
         where = text.find(paragraph, position)
         if where < 0:
             missing.append(f"{person.id}: its paragraph, in order")
@@ -296,7 +305,7 @@ def _factions_missing(s: Settlement, text: str, lang: Language) -> list[str]:
     position = 0
     used: Counter[str] = Counter()
     for i, faction in enumerate(faction_lore.public_factions(s)):
-        paragraph = faction_lore.faction_paragraph(s, faction, i, lang, used)
+        paragraph = _told(faction_lore.faction_paragraph(s, faction, i, lang, used), lang)
         where = text.find(paragraph, position)
         if where < 0:
             missing.append(f"{faction.id}: its paragraph, in order")
@@ -322,7 +331,7 @@ def _check(s: Settlement, field: str, value: Any, text: str, lang: Language) -> 
     if field == "hooks":
         return _hooks_missing(value, text, lang)
     if field == "map":
-        paragraph = map_paragraph(s, lang)
+        paragraph = _told(map_paragraph(s, lang), lang)
         return [] if value is None or paragraph in text else [paragraph]
     if field == "festivals":
         lost = [f.name.get(lang) for f in value if not _has(text, f.name.get(lang))]

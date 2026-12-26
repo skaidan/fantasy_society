@@ -185,7 +185,7 @@ Servicios: herrero, posada\
 Lugares de culto: templo, altar
 
 LUGARES DESTACADOS:\
-Una herrería lleva el nombre de La Cadena Sonora. En el patio hay un yunque más viejo que el edificio, y a los niños los retan a levantar su cadena oxidada. Un desconocido dejó una espada sin acabar sobre el yunque y prometió volver; quien lleva la forja la ha engrasado cada temporada desde entonces y se niega a tocar el filo.
+Una herrería lleva el nombre de la Cadena Sonora. En el patio hay un yunque más viejo que el edificio, y a los niños los retan a levantar su cadena oxidada. Un desconocido dejó una espada sin acabar sobre el yunque y prometió volver; quien lleva la forja la ha engrasado cada temporada desde entonces y se niega a tocar el filo.
 
 Otro nombre conocido es El Telar Afilado, una alfarería. Las herramientas cuelgan de un tablero con el contorno dibujado de cada una, de modo que si falta alguna queda un hueco evidente. Lo primero que se hizo aquí fue una disculpa, en forma de pequeña caja tallada, para un vecino que nunca la abrió.
 
@@ -196,7 +196,7 @@ Melvina Kendmoor, una mujer de treinta y tantos, es la sargento de la ronda, a c
 
 Evrin Merbrek tiene 31 años y dirige el culto de Deepdean como sacerdote. Lo primero que se nota es que entrecierra los ojos ante todo el mundo, como si fuera letra pequeña. Nació en la familia Merbrek, gente corriente, y vive con su esposa y tres hijos. Se ha propuesto encontrar a quien merezca tomar el relevo.
 
-A los 24 años, Orlan Karravin es el herrero de La Cadena Sonora. Es de la familia Karravin, gente corriente, y comparte casa con su esposa y tres hijos. Es alguien que dice un precio y mira hacia otro lado, como si le diera apuro. Quiere cerrar un trato que nadie más pudiera igualar.
+A los 24 años, Orlan Karravin es el herrero de la Cadena Sonora. Es de la familia Karravin, gente corriente, y comparte casa con su esposa y tres hijos. Es alguien que dice un precio y mira hacia otro lado, como si le diera apuro. Quiere cerrar un trato que nadie más pudiera igualar.
 
 Merrin Merbrek lleva El Telar Afilado como alfarera. Es una mujer joven. Quien la conoce nota que regala una pizca de sal con cada trato, para dar suerte. Es la esposa de Evrin Merbrek, cabeza de la familia Merbrek. Lo que más desea es descansar una larga temporada en un lugar cálido.
 
@@ -206,7 +206,7 @@ El Cincel Plateado es un gremio de gente de oficio que dirige Orlan Karravin, he
 Hay lazos entre vecinos que todo el mundo conoce. Merrin Merbrek y Orlan Karravin llevan años discutiendo por una pared medianera, y ninguno cede un palmo.
 
 RUMORES:\
-1\. Un clavo torcido de La Cadena Sonora está clavado en la puerta de tres casas de aquí, y nadie dice quién lo puso.\
+1\. Un clavo torcido de la Cadena Sonora está clavado en la puerta de tres casas de aquí, y nadie dice quién lo puso.\
 2\. Algunos de los primeros pobladores se marchan de noche, y se llevan las puertas.\
 3\. Quienes frecuentan El Telar Afilado dicen que Merrin Merbrek ha empezado a cerrar temprano, sin dar motivo.
 

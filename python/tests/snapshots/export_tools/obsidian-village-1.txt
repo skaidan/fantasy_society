@@ -627,7 +627,7 @@ Servicios: establo\
 Lugares de culto: altar
 
 LUGARES DESTACADOS:\
-Una casa de curandero lleva el nombre de La Ramita Abierta. Una pequeña balanza para pesar polvos reposa bajo una campana de cristal, y la mano de quien atiende nunca tiembla sobre ella. Algunos dicen que la mano del mortero se talló de un árbol alcanzado por un rayo, y que solo machaca lo que quien atiende quiere sanar.
+Una casa de curandero lleva el nombre de la Ramita Abierta. Una pequeña balanza para pesar polvos reposa bajo una campana de cristal, y la mano de quien atiende nunca tiembla sobre ella. Algunos dicen que la mano del mortero se talló de un árbol alcanzado por un rayo, y que solo machaca lo que quien atiende quiere sanar.
 
 Entre los lugares que conviene conocer está La Herradura Paciente, un establo. Un olor fresco a hierba cortada baja del pajar, donde el heno se apila en bloques ordenados. Se dice que un gato de cuadra ha sobrevivido a nueve personas al cargo y espera que la décima le obedezca.
 
@@ -643,9 +643,9 @@ Sildan Isenvald tiene 34 años y pasa sus días en La Herradura Paciente como tr
 Orlan Hellbrek es un hombre de cincuenta y tantos, y no tiene mando oficial en Cindercot, pero, como rico mercader, su palabra pesa. Quien lo conoce nota que nunca viaja sin un puñado de tierra de su tierra en una bolsita. Encabeza a la familia Hellbrek, gente corriente, y vive con su hermano. Sueña con el día en que pueda reunir valor para pedir lo que merece.
 
 FACCIONES:\
-El Compás Dorado responde ante Jorlin Yenkamp, componedor de huesos. Es un círculo de estudiosos. Cuenta poco en las calles. Lo que busca es evitar que se venda el lugar donde trabaja. El Compás Dorado prometió un favor a La Campana Blanca a cambio de un préstamo, y se acerca la fecha de pagarlo. El Compás Dorado acusa a El Buey Plateado de hacer trampas y El Buey Plateado acusa a El Compás Dorado de mentir; las dos partes tienen algo de razón. El Compás Dorado se negó a admitir a Fenna Selbrek, que ahora enseña el mismo oficio a otras personas.
+El Compás Dorado responde ante Jorlin Yenkamp, componedor de huesos. Es un círculo de estudiosos. Cuenta poco en las calles. Lo que busca es evitar que se venda el lugar donde trabaja. El Compás Dorado prometió un favor a la Campana Blanca a cambio de un préstamo, y se acerca la fecha de pagarlo. El Compás Dorado acusa al Buey Plateado de hacer trampas y El Buey Plateado acusa al Compás Dorado de mentir; las dos partes tienen algo de razón. El Compás Dorado se negó a admitir a Fenna Selbrek, que ahora enseña el mismo oficio a otras personas.
 
-La Campana Blanca es una orden religiosa que dirige Fenna Selbrek, custodia del altar. Quiere atraer peregrinos al santuario con la promesa de una curación. Su peso en el lugar es escaso. La Campana Blanca copió el oficio de El Buey Plateado y lo vendió más barato.
+La Campana Blanca es una orden religiosa que dirige Fenna Selbrek, custodia del altar. Quiere atraer peregrinos al santuario con la promesa de una curación. Su peso en el lugar es escaso. La Campana Blanca copió el oficio del Buey Plateado y lo vendió más barato.
 
 El Buey Plateado es una liga de campesinos. Su responsable es Orlan Hellbrek, rico mercader. Pocos lo temen, y unos cuantos cuentan con él. Su propósito declarado es dar a cada pareja joven una parcela propia que labrar. Puede contar con Felisenne Jedmond y Sildan Isenvald.
 
@@ -742,8 +742,8 @@ El Buey Plateado es una liga de campesinos. Su responsable es Orlan Hellbrek, ri
 
 ## Vínculos
 
-- Rivalidad: [[El Compás Dorado]]. El Compás Dorado acusa a El Buey Plateado de hacer trampas y El Buey Plateado acusa a El Compás Dorado de mentir; las dos partes tienen algo de razón.
-- Viejo rencor: [[La Campana Blanca]]. La Campana Blanca copió el oficio de El Buey Plateado y lo vendió más barato.
+- Rivalidad: [[El Compás Dorado]]. El Compás Dorado acusa al Buey Plateado de hacer trampas y El Buey Plateado acusa al Compás Dorado de mentir; las dos partes tienen algo de razón.
+- Viejo rencor: [[La Campana Blanca]]. La Campana Blanca copió el oficio del Buey Plateado y lo vendió más barato.
 === es/Facciones/El Compás Dorado.md
 ---
 name: "El Compás Dorado"
@@ -761,12 +761,12 @@ aliases: []
 - Influencia: 1 de 5
 - Líder: [[Jorlin Yenkamp]]
 
-El Compás Dorado responde ante Jorlin Yenkamp, componedor de huesos. Es un círculo de estudiosos. Cuenta poco en las calles. Lo que busca es evitar que se venda el lugar donde trabaja. El Compás Dorado prometió un favor a La Campana Blanca a cambio de un préstamo, y se acerca la fecha de pagarlo. El Compás Dorado acusa a El Buey Plateado de hacer trampas y El Buey Plateado acusa a El Compás Dorado de mentir; las dos partes tienen algo de razón. El Compás Dorado se negó a admitir a Fenna Selbrek, que ahora enseña el mismo oficio a otras personas.
+El Compás Dorado responde ante Jorlin Yenkamp, componedor de huesos. Es un círculo de estudiosos. Cuenta poco en las calles. Lo que busca es evitar que se venda el lugar donde trabaja. El Compás Dorado prometió un favor a la Campana Blanca a cambio de un préstamo, y se acerca la fecha de pagarlo. El Compás Dorado acusa al Buey Plateado de hacer trampas y El Buey Plateado acusa al Compás Dorado de mentir; las dos partes tienen algo de razón. El Compás Dorado se negó a admitir a Fenna Selbrek, que ahora enseña el mismo oficio a otras personas.
 
 ## Vínculos
 
-- Deuda: [[La Campana Blanca]]. El Compás Dorado prometió un favor a La Campana Blanca a cambio de un préstamo, y se acerca la fecha de pagarlo.
-- Rivalidad: [[El Buey Plateado]]. El Compás Dorado acusa a El Buey Plateado de hacer trampas y El Buey Plateado acusa a El Compás Dorado de mentir; las dos partes tienen algo de razón.
+- Deuda: [[La Campana Blanca]]. El Compás Dorado prometió un favor a la Campana Blanca a cambio de un préstamo, y se acerca la fecha de pagarlo.
+- Rivalidad: [[El Buey Plateado]]. El Compás Dorado acusa al Buey Plateado de hacer trampas y El Buey Plateado acusa al Compás Dorado de mentir; las dos partes tienen algo de razón.
 - Rivalidad: [[Fenna Selbrek]]. El Compás Dorado se negó a admitir a Fenna Selbrek, que ahora enseña el mismo oficio a otras personas.
 === es/Facciones/La Campana Blanca.md
 ---
@@ -785,12 +785,12 @@ aliases: []
 - Influencia: 1 de 5
 - Líder: [[Fenna Selbrek]]
 
-La Campana Blanca es una orden religiosa que dirige Fenna Selbrek, custodia del altar. Quiere atraer peregrinos al santuario con la promesa de una curación. Su peso en el lugar es escaso. La Campana Blanca copió el oficio de El Buey Plateado y lo vendió más barato.
+La Campana Blanca es una orden religiosa que dirige Fenna Selbrek, custodia del altar. Quiere atraer peregrinos al santuario con la promesa de una curación. Su peso en el lugar es escaso. La Campana Blanca copió el oficio del Buey Plateado y lo vendió más barato.
 
 ## Vínculos
 
-- Deuda: [[El Compás Dorado]]. El Compás Dorado prometió un favor a La Campana Blanca a cambio de un préstamo, y se acerca la fecha de pagarlo.
-- Viejo rencor: [[El Buey Plateado]]. La Campana Blanca copió el oficio de El Buey Plateado y lo vendió más barato.
+- Deuda: [[El Compás Dorado]]. El Compás Dorado prometió un favor a la Campana Blanca a cambio de un préstamo, y se acerca la fecha de pagarlo.
+- Viejo rencor: [[El Buey Plateado]]. La Campana Blanca copió el oficio del Buey Plateado y lo vendió más barato.
 === es/Gente/Felisenne Jedmond.md
 ---
 name: "Felisenne Jedmond"

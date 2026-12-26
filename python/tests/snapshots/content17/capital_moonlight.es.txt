@@ -358,7 +358,7 @@ Lugares de culto: gran catedral
 LUGARES DESTACADOS:
 El Tintero Azul, un despacho de escriba, merece una mención. Puede verse en Fargate. A lo largo del pupitre hay velas de diferentes alturas, y cada una se enciende para una clase de mensaje. Una persona enmascarada pagó por adelantado doce cartas y no volvió a por ninguna.
 
-Una sastrería lleva el nombre de La Lanzadera Orgullosa. Su sitio está en Western Moonlight. El taller está lleno de un zumbido grave, y quien trabaja admite que le canta a la pieza cuando algo sale mal. La producción de toda una temporada se echó a perder una vez por la humedad, y el trabajo de la siguiente fue tan bueno que se dieron oficialmente las gracias a la humedad.
+Una sastrería lleva el nombre de la Lanzadera Orgullosa. Su sitio está en Western Moonlight. El taller está lleno de un zumbido grave, y quien trabaja admite que le canta a la pieza cuando algo sale mal. La producción de toda una temporada se echó a perder una vez por la humedad, y el trabajo de la siguiente fue tan bueno que se dieron oficialmente las gracias a la humedad.
 
 Una casa de maestros curanderos se llama La Aguja Blanca. Se levanta en Frosthill Quarter. Un jardín de ortigas crece junto a la puerta trasera, y quien atiende cocina con ellas y ofrece la sopa a quien se quede. La primera encargada de aquí aprendió el oficio de una paciente que resultó ser mejor médica de lo que nadie sospechaba.
 
@@ -375,9 +375,9 @@ Lovrek Irgate, de 45 años, mantiene el orden en Moonlight como teniente de la g
 
 Entre quienes cuentan aquí está Gaudrena Kertor, de 44 años, que es canonesa y cuida la Catedral de la Linterna Abierta y su culto. Es, sobre todo, alguien que cocina de más y le planta el resto a quien tiene cerca. Más que nada, quiere hacer la casa tan acogedora que las visitas se olviden de marcharse. Su hogar en Frosthill Quarter lo comparte con un hijo de 18 años. Los Kertor son gente corriente.
 
-Conviene preguntar por Nilda Sardovel, una mujer de cuarenta y tantos, que está al frente de El Tintero Azul como escriba. Daría lo que fuera por ver algo en la niebla que no devuelva la mirada. Dicen que compone una tonadilla para cada persona nueva y la tararea en su próxima visita. Vive con una hija de 14 años, dentro de la familia Sardovel, gente de oficio.
+Conviene preguntar por Nilda Sardovel, una mujer de cuarenta y tantos, que está al frente del Tintero Azul como escriba. Daría lo que fuera por ver algo en la niebla que no devuelva la mirada. Dicen que compone una tonadilla para cada persona nueva y la tararea en su próxima visita. Vive con una hija de 14 años, dentro de la familia Sardovel, gente de oficio.
 
-Mavrik Kelvaran responde de La Lanzadera Orgullosa como pañero. Tiene 66 años. Aspira a mirar una vieja herida sin hacer una mueca. Viene de la familia Kelvaran, gente de oficio, y comparte su mesa en Cherry Road con un hijo de 41 años. Quien trata con él aprende pronto que da una palmada cuando se cierra un trato, como quien espanta una mosca.
+Mavrik Kelvaran responde de la Lanzadera Orgullosa como pañero. Tiene 66 años. Aspira a mirar una vieja herida sin hacer una mueca. Viene de la familia Kelvaran, gente de oficio, y comparte su mesa en Cherry Road con un hijo de 41 años. Quien trata con él aprende pronto que da una palmada cuando se cierra un trato, como quien espanta una mosca.
 
 A los 31 años, Melchor Lorrik trabaja como médico jefe en La Aguja Blanca. Es difícil no darse cuenta de que lleva vendas en todos los bolsillos, incluso en el mejor abrigo. Pertenece a la familia Lorrik, gente de oficio, y mantiene casa con dos hijos. Se ha propuesto obtener una respuesta clara de alguien que siempre da evasivas.
 
@@ -408,11 +408,11 @@ Felmar Kelvaran no tiene rango en Moonlight, pero, como abogado, se le hace caso
 FACCIONES:
 Los Señores del Portón Trasero son una cofradía de carreteros que dirige Stelva Marlane, carretera. Se han propuesto obligar a cada conductor a mantener su yunta descansada y alimentada. Importan en el lugar sin llegar a mandar. Los Señores del Portón Trasero ocuparon el asiento que por costumbre tenía El León Verde en la asamblea anual.
 
-El Cuerno Blanco es un círculo de la guardia, y su líder es Lovrek Irgate, teniente de la guardia de élite. Muchos esperan a saber qué opina antes de actuar. Quiere que los sacerdotes acepten no dar asilo a quienes busca la guardia. El Círculo de la Rosa Marchita culpa a El Cuerno Blanco del incendio que destruyó su sede, aunque nada se probó.
+El Cuerno Blanco es un círculo de la guardia, y su líder es Lovrek Irgate, teniente de la guardia de élite. Muchos esperan a saber qué opina antes de actuar. Quiere que los sacerdotes acepten no dar asilo a quienes busca la guardia. El Círculo de la Rosa Marchita culpa al Cuerno Blanco del incendio que destruyó su sede, aunque nada se probó.
 
-La cabeza de El Báculo Roto, una hermandad de mendigos, es Nadelle Monmark, vieja mendiga. Estos días se afana en dar de comer cada tarde a los niños hambrientos de la calle. Es difícil sacar adelante algo en su contra. El Báculo Roto ocupa su lugar de reunión en las condiciones que fijó El Día de las Cuentas. Ferrisse Hulvald habla en nombre de El Báculo Roto cuando hay que hacerse oír en el consejo.
+La cabeza del Báculo Roto, una hermandad de mendigos, es Nadelle Monmark, vieja mendiga. Estos días se afana en dar de comer cada tarde a los niños hambrientos de la calle. Es difícil sacar adelante algo en su contra. El Báculo Roto ocupa su lugar de reunión en las condiciones que fijó El Día de las Cuentas. Ferrisse Hulvald habla en nombre del Báculo Roto cuando hay que hacerse oír en el consejo.
 
-La Moneda Fiel es una compañía de mercaderes que lleva Mavrik Kelvaran, pañero. Tiene entre los suyos a Madrenne Dormarch. Quien quiere hacerse oír aquí suele tener en cuenta su opinión. A las claras, intenta contratar a los hijos de los artesanos que ha arruinado. La Moneda Fiel prometió a La Sociedad del Bastón y el Zurrón una parte de cualquier herencia que reciba, y acaba de leerse un testamento. La Moneda Fiel y Gaudrena Kertor se desprestigian mutuamente en las mismas tabernas, en noches alternas.
+La Moneda Fiel es una compañía de mercaderes que lleva Mavrik Kelvaran, pañero. Tiene entre los suyos a Madrenne Dormarch. Quien quiere hacerse oír aquí suele tener en cuenta su opinión. A las claras, intenta contratar a los hijos de los artesanos que ha arruinado. La Moneda Fiel prometió a la Sociedad del Bastón y el Zurrón una parte de cualquier herencia que reciba, y acaba de leerse un testamento. La Moneda Fiel y Gaudrena Kertor se desprestigian mutuamente en las mismas tabernas, en noches alternas.
 
 La Sociedad del Bastón y el Zurrón es una hermandad de hospederos de peregrinos. A su cabeza está Gaudrena Kertor, canonesa. No es la voz más fuerte ni la más débil. Lo que busca es enseñar las reglas de la hermandad a los nuevos anfitriones.
 
@@ -420,7 +420,7 @@ Los Libres Hablantes del Escenario responden ante Larkin Marvald, pintor. Son un
 
 Los Herederos de la Vieja Receta, un círculo de alquimistas, siguen la guía de Melchor Lorrik, médico jefe. Por ahora trabajan para reclamar el viejo horno de las afueras y convertirlo en un gran fogón. Vumarra Holdorn y Nilda Sardovel están entre sus miembros. Se les abren algunas puertas, y otras siguen cerradas.
 
-Lander Denholt, príncipe, habla en nombre de El León Verde, una casa noble. Espera llevar a los mejores aprendices al servicio de la casa. Es una fuerza con la que hay que contar en el lugar.
+Lander Denholt, príncipe, habla en nombre del León Verde, una casa noble. Espera llevar a los mejores aprendices al servicio de la casa. Es una fuerza con la que hay que contar en el lugar.
 
 El Círculo de la Rosa Marchita es un círculo de viudas. Su responsable es Hobrin Morvane, predicador callejero. También figuran en sus filas Ferrisse Hulvald y Madrenne Dormarch. Apenas se hace notar en el lugar. Su propósito declarado es reservar un pequeño huerto para cultivar hierbas y verduras para los pobres. El Círculo de la Rosa Marchita y El Día de las Cuentas desfilaron tras un mismo estandarte en la última gran procesión, y algunos de sus miembros todavía llevan ambos colores.
 
@@ -433,7 +433,7 @@ RUMORES:
 2. Dicen que una herradura en El Yunque Paciente está colgada boca abajo sobre la puerta, y un cliente que la puso bien la halló de nuevo del revés por la mañana.
 3. Dicen que un plan para erigir un monumento nuevo ha dividido a las familias principales, y que el escultor ha recibido amenazas.
 4. Madrenne Dormarch quemó algo en el patio la semana pasada, y el humo olía a papel viejo.
-5. Tapiaron por dentro las ventanas del taller de Los Herederos de la Vieja Receta, y por la noche se oyó un extraño golpeteo.
+5. Tapiaron por dentro las ventanas del taller de los Herederos de la Vieja Receta, y por la noche se oyó un extraño golpeteo.
 
 PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
 1. El búho tiene un hilo oculto que alguien tira para hacerlo parpadear, y quien tira se sienta tras una cortina y juzga la honradez por instinto. Es un observador astuto y cobra una tarifa a quienes buscan un socio honrado. Su oficio es útil pero a unos cuantos les molesta.
@@ -480,10 +480,10 @@ RELACIONES SECRETAS:
 - Alianza: Los Herederos de la Vieja Receta y La Sociedad del Retorno comparten un mismo mecenas y se cuentan lo que dice.
 - Deuda: La Polilla Vieja perdió un pleito contra Los Libres Hablantes del Escenario y paga la indemnización en plazos anuales.
 - Chantaje: Savrin Kelmoor oyó a Lovrek Irgate ensayar la historia que luego contó al magistrado.
-- Alianza: Vumarra Holdorn talló el rótulo de El Círculo de la Rosa Marchita que cuelga sobre su puerta.
-- Lealtad: Lander Denholt cumple el juramento que hizo a La Sociedad del Retorno en una noche de lámparas, aunque nunca se puso por escrito.
+- Alianza: Vumarra Holdorn talló el rótulo del Círculo de la Rosa Marchita que cuelga sobre su puerta.
+- Lealtad: Lander Denholt cumple el juramento que hizo a la Sociedad del Retorno en una noche de lámparas, aunque nunca se puso por escrito.
 - Secreto compartido: Madrenne Dormarch sabe lo que sabe Nilda Sardovel, y al revés, y se saludan con mucha educación.
 - Alianza: Molvan Hurrimar y Savrin Kelmoor recogieron a la luz de la luna las últimas gavillas de un vecino, y el único pago fueron las gracias.
-- Deuda: El Día de las Cuentas paga cada año una parte a Los Señores del Portón Trasero y lo llama regalo.
+- Deuda: El Día de las Cuentas paga cada año una parte a los Señores del Portón Trasero y lo llama regalo.
 
 ==========================================================================================

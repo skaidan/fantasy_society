@@ -365,7 +365,7 @@ Una taberna se llama Las Siete Jarras. La única ventana es redonda y no tiene c
 
 Otro lugar que conviene conocer es El Cofre Paciente, una casa de banca. Nadie alza la voz, y el sonido más fuerte es el rasgueo de las plumas. Una moneda que siempre cae de canto se exhibe en una vitrina, y se dice que quien la tuvo era de una cautela extraordinaria.
 
-Una compañía de guardias lleva el nombre de El Estandarte Vigilante. Sobre el mostrador cuelga un cartel sencillo: «guardamos lo que se nos dice que guardemos, y nada más». Se cuenta una historia extraña de un guardia que contestó a una llamada a medianoche y nunca ha dicho quién era.
+Una compañía de guardias lleva el nombre del Estandarte Vigilante. Sobre el mostrador cuelga un cartel sencillo: «guardamos lo que se nos dice que guardemos, y nada más». Se cuenta una historia extraña de un guardia que contestó a una llamada a medianoche y nunca ha dicho quién era.
 
 El Susurro Callado es una guarida de ladrones, y merece una visita. Se pide a los clientes que dejen el sombrero, y se les devuelve cambiado, lo cual los anfitriones consideran una cortesía. Alguien que intentó robar el lugar encontró todos los cajones abiertos y todos los objetos de valor ya desaparecidos, y se fue bastante confuso.
 
@@ -380,7 +380,7 @@ A los 64 años, Lerrin Lundmar es prelada de la Catedral de la Lluvia Fiel y dir
 
 Ilmar Sundrake ha visto pasar 58 inviernos y es ladrillero y lleva El Cincel Fino. Nada le gustaría más que saber qué dicen de él los vecinos cuando no está delante. Nadie duda de que rechaza cada honor tres veces, por cortesía, y la cuarta lo acepta como una deuda. Es de la familia Sundrake, gente corriente, y comparte casa con una hija de 26 años.
 
-Rilan Skarmoor, con 31 años, es el dueño de la cervecería de Las Siete Jarras. Anhela encontrar un proveedor cuyo género sea siempre tan bueno como la muestra. Viene de la familia Skarmoor, gente de oficio, y comparte su mesa con un hijo de 1 año. Dicen que no vende nada en un día de ayuno, por mucho que se lo pidan.
+Rilan Skarmoor, con 31 años, es el dueño de la cervecería de las Siete Jarras. Anhela encontrar un proveedor cuyo género sea siempre tan bueno como la muestra. Viene de la familia Skarmoor, gente de oficio, y comparte su mesa con un hijo de 1 año. Dicen que no vende nada en un día de ayuno, por mucho que se lo pidan.
 
 Ulrica Darbrek, una mujer de unos treinta y cinco, lleva El Cofre Paciente como cambista. Hay algo que conviene saber: lleva en la cabeza un calendario de lo que se come en cada estación y se lo cuenta a cualquiera. Ha decidido lograr que su casa sea conocida como el sitio donde siempre se encuentra lo que se necesita. Se cuenta entre los Darbrek, mercaderes. Dejó atrás un matrimonio del que aquí nadie habla.
 
@@ -411,25 +411,25 @@ Jarrina Tarravin, con 65 años, no lleva título en Millminster, pero, como cabe
 Evanne Valbrek, una mujer de unos treinta y cinco, no tiene cargo en Millminster, pero, como trampera, es a quien todos escuchan. Hay algo que conviene saber: parte el pan en trozos iguales antes de comerse ninguno. Anhela mantener un seto tan espeso que no lo cruce ni una cabra. La familia Valbrek, gente corriente, es la suya, y bajo su techo tiene a su esposo y dos hijos.
 
 FACCIONES:\
-La cabeza de La Llama Callada, una orden religiosa de Faith of the God of Time, es Lerrin Lundmar, prelada. Es una de las voces más fuertes del lugar. A las claras, intenta devolver al culto a las familias que dejaron de venir.
+La cabeza de la Llama Callada, una orden religiosa de Faith of the God of Time, es Lerrin Lundmar, prelada. Es una de las voces más fuertes del lugar. A las claras, intenta devolver al culto a las familias que dejaron de venir.
 
-La Cofradía del Cuenco Rajado es una hermandad de mendigos que dirige Fressa Eldrin, vieja mendiga. Aquí se decide poco sin escuchar su opinión. Pretende ganar el derecho a dormir bajo los arcos del viejo salón. La Cofradía del Cuenco Rajado y El Círculo del Primer Llanto discrepan sobre cuál de las dos partes rompió una tregua que duró diez años. Jarrina Tarravin intercede ante la guardia por los miembros de La Cofradía del Cuenco Rajado cada vez que los detienen.
+La Cofradía del Cuenco Rajado es una hermandad de mendigos que dirige Fressa Eldrin, vieja mendiga. Aquí se decide poco sin escuchar su opinión. Pretende ganar el derecho a dormir bajo los arcos del viejo salón. La Cofradía del Cuenco Rajado y El Círculo del Primer Llanto discrepan sobre cuál de las dos partes rompió una tregua que duró diez años. Jarrina Tarravin intercede ante la guardia por los miembros de la Cofradía del Cuenco Rajado cada vez que los detienen.
 
 Los Jinetes Nocturnos del Camino Vecinal es una compañía de guardacaminos. Su responsable es Marvela Gorvane, carretera. Espera averiguar quién es de verdad el viajero de la capa gris. Su palabra llega bastante más lejos que su puerta.
 
-Faren Gorvane, escribano público, dirige La Hermandad del Tintero, una cofradía de escribanos públicos. Se ha propuesto guardar el contenido de cada carta en secreto, incluso del señor del lugar. Tiene su peso en el lugar. La Hermandad del Tintero entrega a La Llave Callada una parte de cada cuota que cobra, para devolver el préstamo con que nació. Savrin Malvane construyó una casa sobre las tumbas de los fundadores de La Hermandad del Tintero.
+Faren Gorvane, escribano público, dirige La Hermandad del Tintero, una cofradía de escribanos públicos. Se ha propuesto guardar el contenido de cada carta en secreto, incluso del señor del lugar. Tiene su peso en el lugar. La Hermandad del Tintero entrega a la Llave Callada una parte de cada cuota que cobra, para devolver el préstamo con que nació. Savrin Malvane construyó una casa sobre las tumbas de los fundadores de la Hermandad del Tintero.
 
 Jarrina Tarravin, cabeza de una familia antigua, es quien encabeza El Círculo del Primer Llanto, un círculo de parteras y sabias. Cuenta con Benric Kerrmoor entre sus miembros. Tiene su parte de voz en el lugar. No oculta que quiere alquilar una casa cerca del templo donde las madres necesitadas descansen una semana. El Círculo del Primer Llanto envía a sus miembros más jóvenes a aprender con La Llave Callada, y La Llave Callada envía a los suyos a aprender con El Círculo del Primer Llanto.
 
-Lemar Rillbrek, estudioso sin cátedra, habla en nombre de La Orden del Tercer Fuego, un círculo de alquimistas. Se hace oír, aunque sin alzar mucho la voz. Benric Kerrmoor está entre sus miembros. Su propósito declarado es curar la tos que lleva tres inviernos afectando a los callejones más pobres.
+Lemar Rillbrek, estudioso sin cátedra, habla en nombre de la Orden del Tercer Fuego, un círculo de alquimistas. Se hace oír, aunque sin alzar mucho la voz. Benric Kerrmoor está entre sus miembros. Su propósito declarado es curar la tos que lleva tres inviernos afectando a los callejones más pobres.
 
 La Llave Callada es una compañía de mercaderes. A su cabeza está Ulrica Darbrek, cambista. Estos días se afana en que los prestamistas acepten sus pagarés. Pocos la temen, y unos cuantos cuentan con ella. Ilmar Sundrake y Rurik Dammar están entre sus miembros.
 
 La Compañía de la Caza Menor, una liga de cazarratas, sigue la guía de Sarnia Roslane, capitana de mercenarios. Lo que busca es rezar cada noche por una casa limpia y sana. Cuenta con Evanne Valbrek, Ilmar Sundrake y Savrin Malvane entre sus miembros. No es un gran poder, pero tampoco es nada.
 
-Al frente de La Pluma Callada, un partido de la corte, está Brenna Brindel, reina constitucional. Puede contar con Rurik Dammar. Por ahora trabaja para averiguar qué ministro vende secretos a la corona vecina. Tiene la última palabra en casi todo lo que importa. La Hermandad de las Botas Embarradas salió como garante de La Pluma Callada ante quienes mandan, y La Pluma Callada nunca le ha dado motivos para lamentarlo.
+Al frente de la Pluma Callada, un partido de la corte, está Brenna Brindel, reina constitucional. Puede contar con Rurik Dammar. Por ahora trabaja para averiguar qué ministro vende secretos a la corona vecina. Tiene la última palabra en casi todo lo que importa. La Hermandad de las Botas Embarradas salió como garante de la Pluma Callada ante quienes mandan, y La Pluma Callada nunca le ha dado motivos para lamentarlo.
 
-La Hermandad de las Botas Embarradas responde ante Helmina Cerrimar, pagadora de la compañía. Es una hermandad de sepultureros. Su voz es débil, y pocos se vuelven a oírla. Entre sus filas se cuentan Kaelin Esterin, Fabrel Tornmoor y Evanne Valbrek. Su objetivo declarado es disponer las tumbas en filas ordenadas para aprovechar bien el terreno. La familia de Lemar Rillbrek paga intereses a La Hermandad de las Botas Embarradas desde hace dos generaciones, y nadie recuerda la suma prestada.
+La Hermandad de las Botas Embarradas responde ante Helmina Cerrimar, pagadora de la compañía. Es una hermandad de sepultureros. Su voz es débil, y pocos se vuelven a oírla. Entre sus filas se cuentan Kaelin Esterin, Fabrel Tornmoor y Evanne Valbrek. Su objetivo declarado es disponer las tumbas en filas ordenadas para aprovechar bien el terreno. La familia de Lemar Rillbrek paga intereses a la Hermandad de las Botas Embarradas desde hace dos generaciones, y nadie recuerda la suma prestada.
 
 Hay lazos entre vecinos que todo el mundo conoce. Fressa Eldrin y Lerrin Lundmar compraron un campo a medias y nunca han discutido por el lindero. Helmina Cerrimar y Sarnia Roslane cantan la misma voz en el coro, y cada cual cree que la otra persona desafina. Brenna Brindel y Rilan Skarmoor tuvieron un negocio en común, y no se habla de cómo acabó. Fabrel Tornmoor y Faren Gorvane caminaron tres días para recuperar un carro robado y volvieron con el carro y con un respeto duradero. Teodor Tornmoor bailó con la pareja de Marvela Gorvane en la fiesta de la cosecha, y el compromiso se acabó esa noche. Faren Gorvane cree que Sarnia Roslane se atribuyó una hazaña que era de Faren Gorvane. Fabrel Tornmoor fue testigo de la boda de Savrin Malvane, y Savrin Malvane fue padrino del primer hijo de Fabrel Tornmoor. El perro de Ulrica Darbrek mordió a Fressa Eldrin, y a Fressa Eldrin le dijeron que fue culpa suya.
 
@@ -438,7 +438,7 @@ RUMORES:\
 2\. Cada semana se enciende una vela en la Catedral de la Lluvia Fiel por una persona que nadie de la congregación ha oído nombrar jamás, y nunca la enciende la misma mano.\
 3\. Un cliente en El Cofre Paciente pagó por completo una deuda que se daba por perdida, y un encargado le dio las gracias ante todos, y luego huyó.\
 4\. Vieron a Ulrica Darbrek pagar la deuda de un desconocido y ponerse malo mientras lo hacía.\
-5\. Un funcionario de la corte pidió los registros de La Pluma Callada y le dijeron que los estaban copiando.
+5\. Un funcionario de la corte pidió los registros de la Pluma Callada y le dijeron que los estaban copiando.
 
 ### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
 
@@ -486,14 +486,14 @@ FACCIONES EN ACCIÓN:
 
 RELACIONES SECRETAS:
 
-- Deuda: Los Jugadores de la Mesa del Fondo debe una compensación a La Llama Callada por un puesto que sus miembros destrozaron en una feria.
-- Alianza: Los miembros de Los Jinetes Nocturnos del Camino Vecinal y de La Pluma Callada se han casado tanto entre sí que pocos sabrían decir a cuál pertenecen.
-- Deuda: La Hermandad de las Botas Embarradas acordó enviar a su mejor cocinero a cada banquete de La Orden del Tercer Fuego hasta saldar una deuda de honor.
-- Deuda: Los Jugadores de la Mesa del Fondo se fundó con dinero de La Compañía de la Caza Menor que nunca se ha devuelto del todo.
+- Deuda: Los Jugadores de la Mesa del Fondo debe una compensación a la Llama Callada por un puesto que sus miembros destrozaron en una feria.
+- Alianza: Los miembros de los Jinetes Nocturnos del Camino Vecinal y de la Pluma Callada se han casado tanto entre sí que pocos sabrían decir a cuál pertenecen.
+- Deuda: La Hermandad de las Botas Embarradas acordó enviar a su mejor cocinero a cada banquete de la Orden del Tercer Fuego hasta saldar una deuda de honor.
+- Deuda: Los Jugadores de la Mesa del Fondo se fundó con dinero de la Compañía de la Caza Menor que nunca se ha devuelto del todo.
 - Secreto compartido: Una de las historias de los ancianos sobre la fundación es falsa, y Kaelin Esterin y Rurik Dammar podrían decir cuál.
 - Chantaje: Evanne Valbrek tiene la prueba de que las cuentas de Ulrica Darbrek no cuadran, y solo le pide un poco cada vez.
 - Viejo rencor: Benric Kerrmoor dijo en el consejo que Los Jugadores de la Mesa del Fondo nunca había hecho falta.
-- Rivalidad: Ilmar Sundrake forma parte del tribunal que multó a El Círculo del Primer Llanto el año pasado.
+- Rivalidad: Ilmar Sundrake forma parte del tribunal que multó al Círculo del Primer Llanto el año pasado.
 - Deuda: Brenna Brindel debe a Rurik Dammar un carro de leña de aquel invierno en que se le acabó la suya.
 
 ## Poblaciones cercanas de este mundo

@@ -271,19 +271,19 @@ def test_a_reason_agrees_with_feminine_and_plural_factions():
     lanzas, puerta = faction(FACTIONS["fp"], "a"), faction(FACTIONS["fs"], "b")
     libro = faction(FACTIONS["ms"], "c")
     assert _reason("debt", "ff", text, lanzas, puerta, 15) == (
-        "Las Lanzas Libres aún deben a La Puerta Roja el coste de un banquete que dieron "
+        "Las Lanzas Libres aún deben a la Puerta Roja el coste de un banquete que dieron "
         "sin poder pagarlo."
     )
     assert _reason("debt", "ff", text, puerta, lanzas, 15) == (
-        "La Puerta Roja aún debe a Las Lanzas Libres el coste de un banquete que dio "
+        "La Puerta Roja aún debe a las Lanzas Libres el coste de un banquete que dio "
         "sin poder pagarlo."
     )
     assert _reason("debt", "ff", text, libro, puerta, 15) == (
-        "El Libro Gris aún debe a La Puerta Roja el coste de un banquete que dio sin poder pagarlo."
+        "El Libro Gris aún debe a la Puerta Roja el coste de un banquete que dio sin poder pagarlo."
     )
     # versions up to 14 read every faction as masculine and singular
     assert _reason("debt", "ff", text, lanzas, puerta, 14) == (
-        "Las Lanzas Libres aún debe a La Puerta Roja el coste de un banquete que dio "
+        "Las Lanzas Libres aún debe a la Puerta Roja el coste de un banquete que dio "
         "sin poder pagarlo."
     )
 

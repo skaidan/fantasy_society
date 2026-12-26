@@ -229,9 +229,9 @@ Servicios: grandes posadas, establos, maestros curanderos, casas de banca, herre
 Lugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas
 
 LUGARES DESTACADOS:
-Cualquier visitante oirá hablar de La Despensa Justa, una panadería. Una pizarra enumera los productos del día con una letra que tiembla cada vez que quien lleva el negocio está de buen humor. Una vez se encargó un banquete para cien invitados con un solo día de aviso, y los dueños aún lo tratan como la mejor semana de su vida laboral.
+Cualquier visitante oirá hablar de la Despensa Justa, una panadería. Una pizarra enumera los productos del día con una letra que tiembla cada vez que quien lleva el negocio está de buen humor. Una vez se encargó un banquete para cien invitados con un solo día de aviso, y los dueños aún lo tratan como la mejor semana de su vida laboral.
 
-Una alfarería lleva el nombre de El Hilo Cuidadoso. Quien lleva el taller trabaja con la puerta abierta y habla a la obra como si pudiera responder. Se dice que una pieza hecha aquí y perdida hace mucho aparece en distintos lugares, y cada vez su dueño jura que la compró nueva.
+Una alfarería lleva el nombre del Hilo Cuidadoso. Quien lleva el taller trabaja con la puerta abierta y habla a la obra como si pudiera responder. Se dice que una pieza hecha aquí y perdida hace mucho aparece en distintos lugares, y cada vez su dueño jura que la compró nueva.
 
 Otro nombre conocido es Los Dos Cuervos, una taberna. Quien atiende la taberna recibe a los forasteros con una pregunta en vez de una bebida y anota la respuesta en una pizarra. Una deuda de una pieza de plata ha pasado de dueño a dueño durante generaciones, y el libro que la anota es lo mejor guardado de la casa.
 
@@ -248,13 +248,13 @@ Brannic Talbrek, un hombre de treinta y pocos, es el comandante de la guardia ur
 
 Ronan Radbrake tiene 66 años y dirige el culto del Templo de las Tres Estrellas como sacerdote principal. Lo primero que se nota es que suelta refranes que nadie ha oído antes y jura que son antiguos. Nació en la familia Radbrake, gente corriente, y vive con su esposa y un hijo de 23 años. Se ha propuesto dar con alguien que se marchó sin decir por qué.
 
-A los 37 años, Jorund Redbrake es el panadero de La Despensa Justa. Es de la familia Redbrake, gente corriente, y comparte casa con su esposa y una hija de 18 años. Es alguien que dice un precio y mira hacia otro lado, como si le diera apuro. Quiere ver crecer el negocio más allá de una sola casa.
+A los 37 años, Jorund Redbrake es el panadero de la Despensa Justa. Es de la familia Redbrake, gente corriente, y comparte casa con su esposa y una hija de 18 años. Es alguien que dice un precio y mira hacia otro lado, como si le diera apuro. Quiere ver crecer el negocio más allá de una sola casa.
 
 Radmar Dunmar lleva El Hilo Cuidadoso como alfarero. Es un hombre ya mayor. Quien lo conoce nota que nunca termina una frase que hable del futuro. Los Dunmar, su familia, son gente corriente. Vive solo desde que los hijos se hicieron mayores y se marcharon. Lo que más desea es cerrar un trato que nadie más pudiera igualar.
 
-Hedric Valbrek, de 48 años, está al frente de Los Dos Cuervos como tabernero. Huele cada taza antes de beber y luego se la toma entera. Aspira a saldar una vieja deuda antes del invierno. Nació en la familia Valbrek, gente de oficio. Nunca se casó y vive solo.
+Hedric Valbrek, de 48 años, está al frente de los Dos Cuervos como tabernero. Huele cada taza antes de beber y luego se la toma entera. Aspira a saldar una vieja deuda antes del invierno. Nació en la familia Valbrek, gente de oficio. Nunca se casó y vive solo.
 
-Telvira Edmoor, una mujer de unos cincuenta y cinco, es la maestra de caravanas de La Carreta Fiel. Lo primero que se nota es que regala una pizca de sal con cada trato, para dar suerte. Es de la familia Edmoor, gente de oficio. Llegó sola y no tiene aquí a nadie de su sangre. Daría lo que fuera por saber qué fue de alguien con quien compartió camino.
+Telvira Edmoor, una mujer de unos cincuenta y cinco, es la maestra de caravanas de la Carreta Fiel. Lo primero que se nota es que regala una pizca de sal con cada trato, para dar suerte. Es de la familia Edmoor, gente de oficio. Llegó sola y no tiene aquí a nadie de su sangre. Daría lo que fuera por saber qué fue de alguien con quien compartió camino.
 
 Arvel Hendrake tiene 36 años y lleva La Brújula Curiosa como maestro del gremio de magos. Es alguien que lleva una libretita encima y no se la enseña a nadie. Se ha propuesto hacer las paces con un vecino antes de que sea tarde. Los Hendrake, su familia, son mercaderes. En su casa tiene a su esposa.
 
@@ -263,7 +263,7 @@ El Pergamino Paciente es un círculo de estudiosos que dirige Arvel Hendrake, ma
 
 Delric Prestmar, primer magistrado, dirige El Estandarte Viejo, una casa noble. Por ahora trabaja para que se honre al fundador de la casa con una fiesta. Todo el mundo tiene que contar con ella tarde o temprano. El Estandarte Viejo sigue guardando rencor por una promesa que El Sello Blanco rompió hace una generación.
 
-Al frente de El Sello Blanco, una compañía de mercaderes, está Hedric Valbrek, tabernero. Quiere que bajen los peajes para sus caravanas. Se la escucha en casi todas las calles.
+Al frente del Sello Blanco, una compañía de mercaderes, está Hedric Valbrek, tabernero. Quiere que bajen los peajes para sus caravanas. Se la escucha en casi todas las calles.
 
 El Cepillo Plateado es un gremio de gente de oficio que dirige Jorund Redbrake, panadero. No es la voz más fuerte ni la más débil. Su objetivo declarado es impedir que los forasteros vendan género barato en el mercado. La Pluma Dorada y El Cepillo Plateado se sientan a la misma mesa cuando hay algo que repartir.
 
@@ -275,7 +275,7 @@ RUMORES:
 1. Los fieles dicen que el cepillo del lugar de culto está siempre vacío a la mañana siguiente de una gran asistencia.
 2. Los estibadores dicen que la semana pasada atracó un barco con todos los cajones vacíos, y que al capitán le pagaron la carga entera.
 3. Un encargo rechazado en El Hilo Cuidadoso por las prisas lo han aceptado otros tres talleres de aquí, y ninguno logra entregarlo.
-4. A un jinete con los colores de El Estandarte Viejo no lo dejaron pasar de la puerta en una casa vecina.
+4. A un jinete con los colores del Estandarte Viejo no lo dejaron pasar de la puerta en una casa vecina.
 5. Hedric Valbrek y Jorund Redbrake son siempre los primeros en llegar cuando hay visita en la otra casa, y los últimos en irse.
 
 PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
@@ -304,7 +304,7 @@ FACCIONES EN ACCIÓN:
 - La Pluma Dorada: actúa recibiendo a los enviados extranjeros antes que los demás. Influencia 2 de 5.
 
 RELACIONES SECRETAS:
-- Deuda: La Daga Negra debe favores a El Pergamino Paciente de cuando era débil, y El Pergamino Paciente tiene buena memoria.
+- Deuda: La Daga Negra debe favores al Pergamino Paciente de cuando era débil, y El Pergamino Paciente tiene buena memoria.
 - Chantaje: Telvira Edmoor sabe lo que hizo Brannic Talbrek una noche de hace años y se lo recuerda cada vez que necesita un favor.
 - Chantaje: Radmar Dunmar tiene la prueba de que las cuentas de Telvira Edmoor no cuadran, y solo le pide un poco cada vez.
 

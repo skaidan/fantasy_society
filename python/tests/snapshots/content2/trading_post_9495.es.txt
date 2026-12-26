@@ -144,7 +144,7 @@ Lugares de culto: templo
 LUGARES DESTACADOS:
 La Aguja Fina es un taller de tejedor. El taller huele a virutas, cera y un ligero aroma a tostada quemada que nadie sabe explicar. Un rival intentó una vez llevarse al aprendiz de quien lleva el taller, y el aprendiz declinó alegando que las herramientas del rival estaban mal ordenadas.
 
-Cualquier visitante oirá hablar de La Linterna Leal, una compañía de espadas de alquiler. Una hilera de capas de un mismo color cuelga junto a la puerta, y los contratados solo las cambian cuando la tela se gasta. Se dice que la primera capitana llevó la misma bolsita gastada durante treinta años, y nadie sabe qué contenía, porque se enterró con ella.
+Cualquier visitante oirá hablar de la Linterna Leal, una compañía de espadas de alquiler. Una hilera de capas de un mismo color cuelga junto a la puerta, y los contratados solo las cambian cuando la tela se gasta. Se dice que la primera capitana llevó la misma bolsita gastada durante treinta años, y nadie sabe qué contenía, porque se enterró con ella.
 
 GENTE:
 Malric Embrel, de 40 años, es el alcalde de Tyrhalt. Quien lo conoce nota que sujeta la puerta a todo el mundo y luego se queja de la corriente. Aspira a terminar de pagar el coste de la última obra. Es de la familia Embrel, gente corriente, y comparte casa con una hija de 14 años.
@@ -153,7 +153,7 @@ Quillan Irrimar, un hombre de treinta y pocos, es el capitán de la guardia, a c
 
 Evrin Nelbrake tiene 41 años y dirige el culto de Tyrhalt como sacerdote. Lo primero que se nota es que se detiene al final de cada oración como si esperara una respuesta. Nació en la familia Nelbrake, gente corriente, y vive con un hijo de 25 años. Se ha propuesto responder a la pregunta de un pecador sin dar un sermón.
 
-A los 30 años, Lucan Norrimar es el tejedor de La Aguja Fina. Es de la familia Norrimar, gente corriente, y comparte casa con su esposa y tres hijos. Es alguien que muerde cada moneda que le ofrecen y se disculpa con la moneda. Quiere ver fracasar a un viejo rival, con toda cortesía.
+A los 30 años, Lucan Norrimar es el tejedor de la Aguja Fina. Es de la familia Norrimar, gente corriente, y comparte casa con su esposa y tres hijos. Es alguien que muerde cada moneda que le ofrecen y se disculpa con la moneda. Quiere ver fracasar a un viejo rival, con toda cortesía.
 
 Tadeo Calmar lleva La Linterna Leal como capitán de compañía. Es un hombre de cincuenta y pocos. Quien lo conoce nota que huele el pan antes de partirlo, como si pudiera traer noticias. Los Calmar, su familia, son gente corriente. En su casa tiene a su esposa. Lo que más desea es aprender a distinguir una coartada verdadera de una buena.
 
@@ -183,6 +183,6 @@ FACCIONES EN ACCIÓN:
 - La Brújula Plateada: actúa compartiendo las noticias del camino antes de que nadie más las sepa. Influencia 1 de 5.
 
 RELACIONES SECRETAS:
-- Deuda: Lucan Norrimar firmó un pagaré a La Brújula Plateada que vence en la próxima feria.
+- Deuda: Lucan Norrimar firmó un pagaré a la Brújula Plateada que vence en la próxima feria.
 
 ==========================================================================================
