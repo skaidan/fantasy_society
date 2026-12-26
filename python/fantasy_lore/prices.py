@@ -328,7 +328,7 @@ def drivers_of(item: Item, p: Place) -> list[Driver]:
         found += p.imports
     if item.risky and p.risk != 1.0:
         found.append(
-            (p.risk, "crime makes the road dangerous", "el crimen hace peligroso el camino")
+            (p.risk, "crime makes travel dangerous", "el crimen hace peligrosos los viajes")
         )
     if item.group in ("lodging", "services") and "capital_state" in p.tags:
         found.append(
