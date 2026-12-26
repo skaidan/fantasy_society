@@ -739,7 +739,13 @@
           "hollow"
         ]
       }
-    }
+    },
+    "culture_type": "Generic",
+    "people": 1439,
+    "features": [],
+    "temperature": 10,
+    "product": 2.93,
+    "treasury": 0.33
   },
   "ties": [
     {

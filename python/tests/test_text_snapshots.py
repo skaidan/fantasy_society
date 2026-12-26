@@ -89,6 +89,7 @@ def _vars_dump(settlement: Settlement) -> str:
     data.pop("festivals", None)  # the festivals and customs (content 18): their own tests
     data.pop("customs", None)
     data.pop("legends", None)  # the local legends (content 19): their own tests
+    data.pop("prices", None)  # the prices and market days (content 20): their own tests
     data.pop("coherent", None)  # the coherence option (phase 8) is off here: no change in the data
     data.pop("content", None)  # the content version (phase 11): its line is in the full text
     details = data.pop("details", None)

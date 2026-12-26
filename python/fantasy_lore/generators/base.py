@@ -23,6 +23,8 @@ from ..map_plans import place_buildings
 from ..models import Entry, Settlement, SettlementType
 from ..names import generate_name
 from ..places import HEADING, choose_places, districts_with_places, place_paragraphs
+from ..prices import FROM as PRICES_FROM
+from ..prices import build_prices
 from ..profile_rules import apply_profile
 from ..society import build_society
 from ..society_census import build_census
@@ -130,6 +132,9 @@ class SettlementGenerator(ABC):
         # From content version 19 every notable place has a legend, chosen by its slot alone
         if self.settlement.content >= LEGENDS_FROM:
             self.settlement.legends = build_legends(self.settlement)
+        # From content version 20 the prices and the market days read the finished settlement
+        if self.settlement.content >= PRICES_FROM:
+            self.settlement.prices = build_prices(self.settlement)
         lore = LocalizedText(en=self._lore_en(), es=self._lore_es())
         self.settlement.lore = with_rumours(lore, self.settlement.hooks)
 

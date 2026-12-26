@@ -22,6 +22,10 @@ MAX_NEARBY = 5
 DIRECTIONS = ("N", "NE", "E", "SE", "S", "SW", "W", "NW")
 ROUTES = ("road", "trail", "sea")
 
+# The buildings of a burg that the world block tells, and the economy figures it may carry
+FEATURES = ("walls", "citadel", "plaza", "temple", "shanty")
+ECONOMY_KEYS = ("product", "treasury", "salesTax")
+
 # What Azgaar says between two states (the diplomacy table), as the profile carries it
 RELATIONS = (
     "Ally",
@@ -113,6 +117,17 @@ class ProfileWorld:
     nearby: tuple[WorldNearby, ...] = ()
     # The burg's own sheet (arms, meaning of the name, notes, markers, events), when it has one
     sheet: WorldSheet | None = None
+    # What the prices read (docs/PRICES_AND_MARKETS.md): the culture's type (Naval, Nomadic...),
+    # the name of the map's money, the people, the buildings (``FEATURES``), the temperature of the
+    # cell in degrees Celsius and the economy figures of Azgaar 1.163 (``ECONOMY_KEYS``)
+    culture_type: str | None = None
+    currency: str | None = None
+    people: int | None = None
+    features: tuple[str, ...] = ()
+    temperature: int | None = None
+    product: float | None = None
+    treasury: float | None = None
+    sales_tax: float | None = None
 
 
 class WorldError(ValueError):
@@ -194,18 +209,43 @@ def _nearby(value: Any) -> tuple[WorldNearby, ...]:
     return tuple(found)
 
 
+def _features(value: Any) -> tuple[str, ...]:
+    if not isinstance(value, list):
+        raise WorldError("world.features: must be a list")
+    for i, item in enumerate(value):
+        if not isinstance(item, str) or item not in FEATURES:
+            raise WorldError(f"world.features[{i}]: must be one of {', '.join(FEATURES)}")
+    if len(set(value)) != len(value):
+        raise WorldError("world.features: items must be different")
+    return tuple(value)
+
+
+def _economy(value: Any) -> dict[str, float]:
+    raw = _object(value, "world.economy", (), ECONOMY_KEYS)
+    if not raw:
+        raise WorldError("world.economy: at least one field")
+    found: dict[str, float] = {}
+    for key, item in raw.items():
+        if isinstance(item, bool) or not isinstance(item, (int, float)) or item != item:
+            raise WorldError(f"world.economy.{key}: must be a number")
+        if key == "salesTax" and not 0 <= item <= 1:
+            raise WorldError("world.economy.salesTax: must be between 0 and 1")
+        found[key] = float(item)
+    return found
+
+
 def parse_world(value: Any) -> ProfileWorld:
     """Validate a decoded ``world`` block and return it; raises ``WorldError``."""
     keys = (
         "generator", "version", "group", "state", "province", "culture", "religion", "biome",
         "height", "port", "coast", "river", "island", "capitalOfState", "neighbours", "sheet",
-        "id", "nearby",
+        "id", "nearby", "currency", "people", "features", "temperature", "economy",
     )  # fmt: skip
     root = _object(value, "world", ("generator", "version", "port", "capitalOfState"), keys)
     if root["generator"] != "azgaar":
         raise WorldError("world.generator: must be azgaar")
 
-    state = province = culture = religion = None
+    state = province = culture = religion = culture_type = None
     if "state" in root:
         raw = _object(
             root["state"], "world.state", ("name",), ("name", "fullName", "form", "formName")
@@ -223,8 +263,9 @@ def parse_world(value: Any) -> ProfileWorld:
             _optional_text(raw, "fullName", "world.province"),
         )
     if "culture" in root:
-        raw = _object(root["culture"], "world.culture", ("name",), ("name",))
+        raw = _object(root["culture"], "world.culture", ("name",), ("name", "type"))
         culture = _text(raw["name"], "world.culture.name")
+        culture_type = _optional_text(raw, "type", "world.culture")
     if "religion" in root:
         raw = _object(
             root["religion"], "world.religion", ("name",), ("name", "type", "form", "deity")
@@ -261,6 +302,19 @@ def parse_world(value: Any) -> ProfileWorld:
         except SheetError as error:
             raise WorldError(str(error)) from None
 
+    features = _features(root.get("features", []))
+    economy = _economy(root["economy"]) if "economy" in root else {}
+    people = None
+    if "people" in root:
+        people = integer_of(WorldError, root["people"], "world.people")
+        if people < 1:
+            raise WorldError("world.people: must be at least 1")
+    temperature = None
+    if "temperature" in root:
+        temperature = integer_of(WorldError, root["temperature"], "world.temperature")
+        if not -100 <= temperature <= 100:
+            raise WorldError("world.temperature: must be between -100 and 100")
+
     return ProfileWorld(
         generator="azgaar",
         version=_text(root["version"], "world.version"),
@@ -280,4 +334,12 @@ def parse_world(value: Any) -> ProfileWorld:
         id=burg_id,
         nearby=nearby,
         sheet=sheet,
+        culture_type=culture_type,
+        currency=_optional_text(root, "currency", "world"),
+        people=people,
+        features=features,
+        temperature=temperature,
+        product=economy.get("product"),
+        treasury=economy.get("treasury"),
+        sales_tax=economy.get("salesTax"),
     )

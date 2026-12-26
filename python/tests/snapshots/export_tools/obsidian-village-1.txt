@@ -14,7 +14,7 @@ aliases: []
 
 - Type: VILLAGE
 - Seed: 1
-- Content: 19
+- Content: 20
 - Location: Desert - Arid lands
 - Size: Large
 - Age: Recent
@@ -72,6 +72,62 @@ Festivals:
 Customs:
 
 - At the hottest hour of the day the place falls silent and everything stops, including the arguments, which are picked up again at dusk. A person who works at noon is thought either foolish or in debt.
+
+## PRICES AND MARKET
+
+- Coins: 1 gold = 10 silver = 100 copper
+
+Food and drink:
+
+- A loaf of bread: 2 copper
+- A basket of fresh fish: 7 copper (dear: the water is far away)
+- A plain meal: 7 copper (dear: food is hard to come by)
+- A good meal: 3 silver
+- A mug of ale: 5 copper (dear: barley is scarce)
+- A bottle of wine: 2 silver
+- A bottle of fine wine: 5 gold and 5 silver
+- A waterskin of clean water: 3 copper (dear: water is life in the desert)
+
+Lodging:
+
+- A bed in the common room: 7 copper (cheap: the people are poor)
+- A private room: 3 silver and 5 copper (cheap: the people are poor)
+- A night's stabling for a horse: 7 copper (cheap: there are stables and horse-dealers)
+- A hot bath: 5 copper
+
+Travel:
+
+- A riding horse: 43 gold (cheap: horses are bred and sold here)
+- A mule: 4 gold and 6 silver (cheap: the mines use many mules)
+- A cart: 16 gold
+
+Arms and gear:
+
+- A dagger: 1 gold and 6 silver (cheap: iron is close)
+- A sword: 11 gold and 5 silver (cheap: iron is close)
+- A bow: 22 gold
+- A shield: 11 gold
+- A shirt of mail: 39 gold (cheap: iron is close)
+- Fifty feet of rope: 9 silver
+- A lantern: 2 gold and 4 silver (cheap: the people are poor)
+- A bundle of firewood: 5 copper (dear: trees are scarce)
+
+Services:
+
+- A visit from a healer: 5 silver and 5 copper (cheap: healers are many)
+- A letter written by a scribe: 11 copper (cheap: scribes are many)
+- A guide for a day: 1 gold and 2 silver
+- A messenger to the next town: 4 silver and 5 copper (cheap: the people are poor)
+- A lawyer for one case: 2 gold (cheap: it is a small place with little demand)
+- A hired hand for a day: 2 silver
+- A hired sword for a day: 2 gold and 6 silver (cheap: the people are poor)
+
+Made here:
+
+- A sack of ore: 7 silver (cheap: it is made here)
+- Market days: On the third day of every week
+- Where: In the village square
+- Sold most: Ore, iron and tools; water, dates and caravan goods
 
 ## MODIFIERS
 
@@ -198,8 +254,8 @@ FESTIVAL HOOKS:
 
 LEGEND TRUTHS:
 
-- The Open Sprig: The tale was made up to keep children away from a real danger nearby: an old shaft, a rotten floor or a bad well. The danger is still there.
-- The Patient Horseshoe: Something real remains of it, and it is small. Whoever spends a full week at the Patient Horseshoe starts to lose little things: keys first, then names, then the way home.
+- The Open Sprig: The ruler of Cindercot encourages the tale because it keeps people away from the Open Sprig after dark, which suits a private arrangement.
+- The Patient Horseshoe: The tale was made up to keep children away from a real danger nearby: an old shaft, a rotten floor or a bad well. The danger is still there.
 === en/Factions/The Golden Compass.md
 ---
 name: "The Golden Compass"
@@ -505,15 +561,15 @@ Some say the pestle was carved from a tree struck by lightning, and that it mash
 
 ## Legend
 
-In the year the wells ran dry, a band of travelling players still found water and handed it out from the doorway of the Open Sprig. A tall mirror hangs inside the Open Sprig and shows the room as it was on a night long ago. It has been covered with a cloth ever since. Whoever ruled Cindercot then forbade the tale to be sung in the market, and that is why it is sung there so often.
+A sandstorm buried half the houses of Cindercot in a single night. The door of the Open Sprig was the only one that could still be opened next morning, and a pedlar woman passing through opened it. A single herb grows in a crack by the step of the Open Sprig and has never been seen anywhere else. The healers will not say what it cures. Every child born that year was given the same name, and Cindercot still has so many people called by it that they are told apart by their trades.
 
-Told today: Sweethearts tie a ribbon to the railing beside the Open Sprig, and a knot made there is thought to hold longer than any promise.
+Told today: The story is told to strangers on their first evening in Cindercot, so that nobody can say afterwards that they were not warned.
 
 ## For the game master
 
 ### The truth of the legend
 
-The tale was made up to keep children away from a real danger nearby: an old shaft, a rotten floor or a bad well. The danger is still there.
+The ruler of Cindercot encourages the tale because it keeps people away from the Open Sprig after dark, which suits a private arrangement.
 === en/Places/The Patient Horseshoe.md
 ---
 name: "The Patient Horseshoe"
@@ -539,15 +595,15 @@ A stable cat is said to have lived through nine ostlers and expects the tenth to
 
 ## Legend
 
-On a wager, the first lord of Cindercot promised to spend a whole night in the Patient Horseshoe with a single candle. By morning the candle was still burning and the door was barred from inside, but whoever had stayed left no trace. In the last stall of the Patient Horseshoe no animal will stand. The straw there is always fresh, and the oats vanish. Every child born that year was given the same name, and Cindercot still has so many people called by it that they are told apart by their trades.
+At the door of the Patient Horseshoe, a great-grandmother of Felisenne Jedmond swore an oath before witnesses and broke it before sunrise. The witnesses were never quite the same afterwards. Hundreds of horseshoes are nailed to the wall of the Patient Horseshoe, and every one of them is from a right front hoof. Peace was made at last by marrying two families who had never spoken, at a wedding that nobody remembers being invited to.
 
-Told today: 'As quiet as the Patient Horseshoe at midnight' is what people say of anyone who is up to something.
+Told today: Children dare each other to touch the door of the Patient Horseshoe at dusk, and the bravest wait until the first star is out.
 
 ## For the game master
 
 ### The truth of the legend
 
-Something real remains of it, and it is small. Whoever spends a full week at the Patient Horseshoe starts to lose little things: keys first, then names, then the way home.
+The tale was made up to keep children away from a real danger nearby: an old shaft, a rotten floor or a bad well. The danger is still there.
 === es/Cindercot.md
 ---
 name: "Cindercot"
@@ -564,7 +620,7 @@ aliases: []
 
 - Tipo: Pueblo
 - Semilla: 1
-- Contenido: 19
+- Contenido: 20
 - Ubicación: Desierto - Tierras áridas
 - Tamaño: Grande
 - Antigüedad: Reciente
@@ -622,6 +678,62 @@ Fiestas:
 Costumbres:
 
 - A la hora más calurosa del día el lugar enmudece y todo se detiene, incluidas las discusiones, que se retoman al atardecer. Al que trabaja a mediodía se le tiene por tonto o por endeudado.
+
+## PRECIOS Y MERCADO
+
+- Monedas: 1 moneda de oro = 10 monedas de plata = 100 monedas de cobre
+
+Comida y bebida:
+
+- Una hogaza de pan: 2 monedas de cobre
+- Una cesta de pescado fresco: 7 monedas de cobre (precio alto: el agua está lejos)
+- Una comida sencilla: 7 monedas de cobre (precio alto: la comida escasea)
+- Una buena comida: 3 monedas de plata
+- Una jarra de cerveza: 5 monedas de cobre (precio alto: la cebada escasea)
+- Una botella de vino: 2 monedas de plata
+- Una botella de vino fino: 5 monedas de oro y 5 de plata
+- Un odre de agua limpia: 3 monedas de cobre (precio alto: en el desierto el agua es vida)
+
+Alojamiento:
+
+- Una cama en la sala común: 7 monedas de cobre (precio bajo: la gente es pobre)
+- Una habitación privada: 3 monedas de plata y 5 de cobre (precio bajo: la gente es pobre)
+- Una noche de cuadra para un caballo: 7 monedas de cobre (precio bajo: hay cuadras y tratantes de caballos)
+- Un baño caliente: 5 monedas de cobre
+
+Viaje:
+
+- Un caballo de montar: 43 monedas de oro (precio bajo: aquí se crían y venden caballos)
+- Una mula: 4 monedas de oro y 6 de plata (precio bajo: las minas usan muchas mulas)
+- Un carro: 16 monedas de oro
+
+Armas y equipo:
+
+- Una daga: 1 moneda de oro y 6 de plata (precio bajo: el hierro está cerca)
+- Una espada: 11 monedas de oro y 5 de plata (precio bajo: el hierro está cerca)
+- Un arco: 22 monedas de oro
+- Un escudo: 11 monedas de oro
+- Una cota de malla: 39 monedas de oro (precio bajo: el hierro está cerca)
+- Quince metros de cuerda: 9 monedas de plata
+- Una linterna: 2 monedas de oro y 4 de plata (precio bajo: la gente es pobre)
+- Un haz de leña: 5 monedas de cobre (precio alto: los árboles escasean)
+
+Servicios:
+
+- La visita de un curandero: 5 monedas de plata y 5 de cobre (precio bajo: los curanderos son muchos)
+- Una carta escrita por un escriba: 11 monedas de cobre (precio bajo: los escribas son muchos)
+- Un guía por un día: 1 moneda de oro y 2 de plata
+- Un mensajero hasta el pueblo vecino: 4 monedas de plata y 5 de cobre (precio bajo: la gente es pobre)
+- Un abogado para un caso: 2 monedas de oro (precio bajo: es un lugar pequeño y con poca demanda)
+- Un jornalero por un día: 2 monedas de plata
+- Un mercenario por un día: 2 monedas de oro y 6 de plata (precio bajo: la gente es pobre)
+
+Hecho aquí:
+
+- Un saco de mineral: 7 monedas de plata (precio bajo: se hace aquí)
+- Días de mercado: El tercer día de cada semana
+- Dónde: En la plaza del pueblo
+- Lo que más se vende: Mineral, hierro y herramientas; agua, dátiles y mercancías de caravana
 
 ## MODIFICADORES
 
@@ -748,8 +860,8 @@ GANCHOS DE LAS FIESTAS:
 
 VERDAD DE LAS LEYENDAS:
 
-- La Ramita Abierta: El cuento se inventó para alejar a los niños de un peligro real cercano: un pozo viejo, un suelo podrido o un mal aljibe. El peligro sigue ahí.
-- La Herradura Paciente: Algo real queda de todo aquello, y es pequeño. Quien pasa una semana entera en la Herradura Paciente empieza a perder cosas menudas: primero las llaves, luego los nombres, luego el camino de vuelta.
+- La Ramita Abierta: Quien gobierna Cindercot fomenta el cuento porque mantiene a la gente lejos de la Ramita Abierta después del anochecer, lo que le conviene para un asunto privado.
+- La Herradura Paciente: El cuento se inventó para alejar a los niños de un peligro real cercano: un pozo viejo, un suelo podrido o un mal aljibe. El peligro sigue ahí.
 === es/Facciones/El Buey Plateado.md
 ---
 name: "El Buey Plateado"
@@ -1055,15 +1167,15 @@ Se dice que un gato de cuadra ha sobrevivido a nueve personas al cargo y espera 
 
 ## Leyenda
 
-Por una apuesta, el primer señor de Cindercot prometió pasar una noche entera en la Herradura Paciente con una sola vela. Por la mañana la vela seguía encendida y la puerta estaba atrancada por dentro, pero quien se había quedado no dejó rastro. En la última cuadra de la Herradura Paciente no se queda ningún animal. La paja de allí está siempre fresca, y la avena desaparece. A todos los niños nacidos aquel año se les puso el mismo nombre, y en Cindercot hay todavía tanta gente que lo lleva que se distingue a unos de otros por su oficio.
+A la puerta de la Herradura Paciente, una bisabuela de Felisenne Jedmond juró un voto ante testigos y lo rompió antes del amanecer. Los testigos ya no volvieron a ser los mismos. Cientos de herraduras están clavadas en el muro de la Herradura Paciente, y todas son del casco delantero derecho. Al fin se hizo la paz casando a dos familias que nunca se habían hablado, en una boda a la que nadie recuerda haber sido invitado.
 
-Hoy se dice: «Más callado que la Herradura Paciente a medianoche» se aplica a quien trama algo.
+Hoy se dice: Los niños se retan a tocar la puerta de la Herradura Paciente al anochecer, y los más valientes esperan a que salga la primera estrella.
 
 ## Para el máster
 
 ### La verdad de la leyenda
 
-Algo real queda de todo aquello, y es pequeño. Quien pasa una semana entera en la Herradura Paciente empieza a perder cosas menudas: primero las llaves, luego los nombres, luego el camino de vuelta.
+El cuento se inventó para alejar a los niños de un peligro real cercano: un pozo viejo, un suelo podrido o un mal aljibe. El peligro sigue ahí.
 === es/Lugares/La Ramita Abierta.md
 ---
 name: "La Ramita Abierta"
@@ -1089,12 +1201,12 @@ Algunos dicen que la mano del mortero se talló de un árbol alcanzado por un ra
 
 ## Leyenda
 
-El año en que se secaron los pozos, un grupo de cómicos ambulantes aún encontraba agua y la repartía desde la puerta de la Ramita Abierta. Un espejo alto cuelga dentro de la Ramita Abierta y muestra la sala tal como era una noche lejana. Desde entonces lo cubre un paño. Quien gobernaba Cindercot entonces prohibió que se cantase el cuento en el mercado, y por eso se canta allí tan a menudo.
+Una tormenta de arena enterró la mitad de las casas de Cindercot en una sola noche. La puerta de la Ramita Abierta fue la única que aún pudo abrirse a la mañana siguiente, y una buhonera de paso la abrió. Una sola hierba crece en una grieta junto al escalón de la Ramita Abierta y nunca se ha visto en ningún otro lugar. Los curanderos no dicen para qué sirve. A todos los niños nacidos aquel año se les puso el mismo nombre, y en Cindercot hay todavía tanta gente que lo lleva que se distingue a unos de otros por su oficio.
 
-Hoy se dice: Los enamorados atan una cinta a la barandilla junto a la Ramita Abierta, y se cree que un nudo hecho allí aguanta más que cualquier promesa.
+Hoy se dice: La historia se cuenta a los forasteros la primera tarde que pasan en Cindercot, para que luego nadie pueda decir que no se le avisó.
 
 ## Para el máster
 
 ### La verdad de la leyenda
 
-El cuento se inventó para alejar a los niños de un peligro real cercano: un pozo viejo, un suelo podrido o un mal aljibe. El peligro sigue ahí.
+Quien gobierna Cindercot fomenta el cuento porque mantiene a la gente lejos de la Ramita Abierta después del anochecer, lo que le conviene para un asunto privado.

@@ -1,0 +1,44 @@
+Dornford (village, seed 20017)
+
+Coins: 1 gold = 10 silver = 100 copper
+Food and drink:
+  A loaf of bread: 2 copper
+  A basket of fresh fish: 4 copper (cheap: the river is full of fish)
+  A plain meal: 4 copper (cheap: the herds are local)
+  A good meal: 3 silver
+  A mug of ale: 4 copper
+  A bottle of wine: 19 copper
+  A bottle of fine wine: 5 gold and 5 silver
+  A waterskin of clean water: 1 copper (cheap: a clean river runs by)
+Lodging:
+  A bed in the common room: 9 copper
+  A private room: 4 silver and 5 copper
+  A night's stabling for a horse: 6 copper (cheap: there are stables and horse-dealers)
+  A hot bath: 3 copper (cheap: water is plentiful)
+Travel:
+  A riding horse: 52 gold (cheap: horses are bred and sold here)
+  A mule: 5 gold and 5 silver (cheap: the herds are local)
+  A cart: 14 gold and 5 silver
+  A day's passage by boat: 2 silver
+Arms and gear:
+  A dagger: 1 gold and 9 silver
+  A sword: 14 gold and 5 silver
+  A bow: 19 gold and 5 silver
+  A shield: 9 gold and 5 silver
+  A shirt of mail: 48 gold
+  Fifty feet of rope: 9 silver and 5 copper
+  A lantern: 2 gold and 9 silver
+  A bundle of firewood: 4 copper
+Services:
+  A visit from a healer: 6 silver and 5 copper (cheap: healers are many)
+  A letter written by a scribe: 13 copper (cheap: scribes are many)
+  A guide for a day: 1 gold
+  A messenger to the next town: 5 silver
+  A lawyer for one case: 1 gold and 9 silver (cheap: the courts are open to all)
+  A hired hand for a day: 13 copper (cheap: herdsmen are many)
+  A hired sword for a day: 3 gold and 1 silver
+Made here:
+  A bale of wool: 5 silver and 5 copper (cheap: it is made here)
+Market days: On the third day of every week
+Where: In the village square
+Sold most: Livestock, wool and hides; fish and goods from upriver

@@ -520,7 +520,8 @@
         "name": "Runjord",
         "relation": "Suspicion"
       }
-    ]
+    ],
+    "features": []
   },
   "details": {
     "fortification_type": {

@@ -1,0 +1,45 @@
+Orrinenor (capital, seed 20003)
+
+Coins: 1 gold = 10 silver = 100 copper
+Food and drink:
+  A loaf of bread: 3 copper (dear: the place is rich)
+  A basket of fresh fish: 6 copper
+  A plain meal: 9 copper (dear: the place is rich)
+  A good meal: 7 silver (dear: the place is rich)
+  A mug of ale: 6 copper (dear: the place is rich)
+  A bottle of wine: 3 silver (dear: the place is rich)
+  A bottle of fine wine: 8 gold (dear: the place is rich)
+  A waterskin of clean water: 2 copper
+Lodging:
+  A bed in the common room: 2 silver and 5 copper (dear: the place is rich)
+  A private room: 1 gold and 2 silver (dear: the place is rich)
+  A night's stabling for a horse: 13 copper (dear: the place is rich)
+  A hot bath: 6 copper (dear: the place is rich)
+Travel:
+  A riding horse: 83 gold
+  A mule: 12 gold and 5 silver (dear: the place is rich)
+  A cart: 23 gold (dear: the place is rich)
+  A day's passage by boat: 3 silver (dear: the place is rich)
+Arms and gear:
+  A dagger: 2 gold and 9 silver (dear: the place is rich)
+  A sword: 22 gold (dear: the place is rich)
+  A bow: 29 gold (dear: the place is rich)
+  A shield: 14 gold and 5 silver (dear: the place is rich)
+  A shirt of mail: 73 gold (dear: the place is rich)
+  Fifty feet of rope: 1 gold and 2 silver (dear: the place is rich)
+  A lantern: 4 gold and 4 silver (dear: the place is rich)
+  A bundle of firewood: 5 copper (dear: the place is rich)
+Services:
+  A visit from a healer: 1 gold and 3 silver (dear: the place is rich)
+  A letter written by a scribe: 2 silver and 5 copper (dear: the place is rich)
+  A guide for a day: 1 gold and 3 silver (dear: the place is rich)
+  A messenger to the next town: 8 silver and 5 copper (dear: the place is rich)
+  A lawyer for one case: 6 gold (dear: the place is rich)
+  A hired hand for a day: 4 silver (dear: the great houses take every pair of hands)
+  A hired sword for a day: 3 gold and 8 silver (dear: the place is rich)
+Made here:
+  A tailored coat: 10 gold and 5 silver (dear: the place is rich)
+Market days: Every day, from first light until dusk; the big market is on the seventh day of the week
+Where: In the main square
+Sold most: Fine cloth and luxuries; fish and goods from upriver
+Great fair: A great fair is held once a year, in autumn

@@ -27,7 +27,8 @@
       "fullName": "Houndshire County"
     },
     "culture": {
-      "name": "Kentian"
+      "name": "Kentian",
+      "type": "Nomadic"
     },
     "religion": {
       "name": "Redwald Deities",
@@ -42,6 +43,12 @@
     "river": false,
     "island": true,
     "capitalOfState": false,
+    "people": 1105,
+    "temperature": 7,
+    "economy": {
+      "product": 1.28,
+      "treasury": 0
+    },
     "neighbours": [
       {
         "name": "Jimarhaesh",

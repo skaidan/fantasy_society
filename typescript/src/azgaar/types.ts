@@ -25,6 +25,12 @@ export interface WorldSettings {
    * `unit`s. Absent when the file does not say; no distance is then given.
    */
   distance?: { unit: string; scale: number };
+  /**
+   * The name of the map's money (`moneyUnit`, `uncia` by default in the app): one unit is a gold
+   * coin of a troy ounce. Absent when the file does not say (the app only writes it from a later
+   * version than the one the fixtures were made with).
+   */
+  money?: string;
 }
 
 /** A road, a trail or a sea route, as the cells it passes through (`pack.routes`). */
@@ -51,6 +57,8 @@ export interface WorldState {
   /** Relation of this state to each other state, by state id ("x" for itself). */
   diplomacy: string[];
   provinces: number[];
+  /** The sales tax the state levies (`economy.salesTax`, 0-1), when the file has the economy. */
+  salesTax?: number;
   /** The user's note: HTML, raw and untouched. Nothing here renders it. */
   note?: string;
 }
@@ -157,6 +165,10 @@ export interface WorldBurg {
   plaza: boolean;
   shanty: boolean;
   temple: boolean;
+  /** Gross product of the burg's last economy run (`product`), when the file has the economy. */
+  product?: number;
+  /** Cash of the burg (`treasury`), when the file has the economy. */
+  treasury?: number;
   /** The seed of its watabou maps: the map seed and the burg id as 4 digits. */
   seed: string;
   state?: WorldState;

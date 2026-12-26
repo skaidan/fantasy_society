@@ -178,8 +178,12 @@ function readSettings(top: unknown, optionsMap: unknown): WorldSettings {
   const population = own(own(optionsMap, 'units'), 'population');
   const urbanization = own(population, 'urbanization');
   const distance = readDistance(top, optionsMap);
+  const money = (str(top, 'moneyUnit') ?? str(own(own(optionsMap, 'units'), 'money'), 'unit'))
+    ?.replace(/\s+/g, ' ')
+    .trim();
   return {
     ...(distance !== undefined && { distance }),
+    ...(money !== undefined && money !== '' && { money }),
     populationRate: positive(
       num(top, 'populationRate') ?? num(population, 'scale'),
       DEFAULT_SETTINGS.populationRate
@@ -523,6 +527,9 @@ function states(items: unknown[]): WorldState[] {
       ...(str(s, 'type') !== undefined && { type: str(s, 'type') }),
       ...(num(s, 'capital') !== undefined && { capital: num(s, 'capital') }),
       ...(num(s, 'culture') !== undefined && { culture: num(s, 'culture') }),
+      ...(num(own(s, 'economy'), 'salesTax') !== undefined && {
+        salesTax: num(own(s, 'economy'), 'salesTax'),
+      }),
       ...(str(s, 'note') !== undefined && { note: str(s, 'note') }),
       neighbors: numbers(s, 'neighbors'),
       diplomacy: strings(s, 'diplomacy'),
@@ -834,6 +841,8 @@ function burgOf(item: Record<string, unknown>, id: number, raw: Raw, mfcgText?: 
     plaza: flag(item, 'plaza'),
     shanty: flag(item, 'shanty'),
     temple: flag(item, 'temple'),
+    ...(num(item, 'product') !== undefined && { product: num(item, 'product') }),
+    ...(num(item, 'treasury') !== undefined && { treasury: num(item, 'treasury') }),
     seed: burgSeed(raw.seed, id, mfcgText),
     tags: strings(item, 'tags'),
     link: { kind: 'none', origin: 'none', exact: false },

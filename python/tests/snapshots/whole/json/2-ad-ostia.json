@@ -1177,7 +1177,17 @@
           "mouth"
         ]
       }
-    }
+    },
+    "culture_type": "Generic",
+    "people": 17564,
+    "features": [
+      "walls",
+      "citadel",
+      "plaza"
+    ],
+    "temperature": 6,
+    "product": 178.97,
+    "treasury": 154.61
   },
   "ties": [
     {

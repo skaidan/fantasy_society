@@ -1,0 +1,46 @@
+Svarshore (villa, seed 20003)
+
+Coins: 1 gold = 10 silver = 100 copper
+Food and drink:
+  A loaf of bread: 2 copper
+  A basket of fresh fish: 5 copper (cheap: the sea is at the door)
+  A plain meal: 5 copper (cheap: the farms are close)
+  A good meal: 4 silver (dear: the place is rich)
+  A mug of ale: 3 copper (cheap: barley grows close by)
+  A bottle of wine: 3 silver (dear: the place is rich)
+  A bottle of fine wine: 9 gold (dear: the place is rich)
+  A waterskin of clean water: 2 copper
+Lodging:
+  A bed in the common room: 13 copper (dear: the place is rich)
+  A private room: 6 silver and 5 copper (dear: the place is rich)
+  A night's stabling for a horse: 9 copper
+  A hot bath: 6 copper (dear: the place is rich)
+Travel:
+  A riding horse: 68 gold
+  A mule: 13 gold and 5 silver (dear: few mules are bred near the sea)
+  A cart: 19 gold (dear: the place is rich)
+  A day's passage by boat: 2 silver and 5 copper (dear: the place is rich)
+Arms and gear:
+  A dagger: 2 gold and 7 silver (dear: the place is rich)
+  A sword: 20 gold (dear: the place is rich)
+  A bow: 27 gold (dear: the place is rich)
+  A shield: 13 gold and 5 silver (dear: the place is rich)
+  A shirt of mail: 68 gold (dear: the place is rich)
+  Fifty feet of rope: 1 gold and 2 silver (dear: the place is rich)
+  A lantern: 4 gold and 1 silver (dear: the place is rich)
+  A bundle of firewood: 5 copper
+Services:
+  A visit from a healer: 9 silver and 5 copper
+  A letter written by a scribe: 19 copper
+  A guide for a day: 1 gold and 3 silver (dear: the place is rich)
+  A messenger to the next town: 6 silver and 5 copper (dear: the place is rich)
+  A lawyer for one case: 4 gold and 3 silver (dear: the place is rich)
+  A hired hand for a day: 17 copper (cheap: farm hands are many)
+  A hired sword for a day: 5 gold (dear: few fighters live here)
+Made here:
+  A sack of grain: 5 silver (cheap: it is made here)
+  A sack of salt: 4 silver (cheap: it is made here)
+Market days: On the fifth day of every week
+Where: In the main square
+Sold most: Grain, vegetables and cheese; fish and salt
+Great fair: A great fair is held every year with The Day of True Measures (spring)

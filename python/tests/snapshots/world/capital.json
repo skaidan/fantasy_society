@@ -982,7 +982,8 @@
         "name": "Blesia",
         "relation": "Suspicion"
       }
-    ]
+    ],
+    "features": []
   },
   "details": {
     "regions_influenced": 3,

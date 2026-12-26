@@ -86,6 +86,28 @@ function landFacts(world: World, burg: WorldBurg): Partial<CityProfileWorld> {
   return block;
 }
 
+const FEATURES = ['walls', 'citadel', 'plaza', 'temple', 'shanty'] as const;
+
+/** What the prices of the lore read: the money, the size, the buildings and the economy. */
+function tradeFacts(world: World, burg: WorldBurg): Partial<CityProfileWorld> {
+  const block: Partial<CityProfileWorld> = {};
+  const currency = cleanText(world.settings.money);
+  if (currency !== undefined) block.currency = currency;
+  if (Number.isFinite(burg.people) && burg.people > 0) block.people = Math.round(burg.people);
+  const features = FEATURES.filter((feature) => burg[feature]);
+  if (features.length > 0) block.features = [...features];
+  if (burg.temperature !== undefined && Number.isFinite(burg.temperature)) {
+    block.temperature = Math.round(burg.temperature);
+  }
+  const economy: NonNullable<CityProfileWorld['economy']> = {};
+  const finite = (n: number | undefined): n is number => n !== undefined && Number.isFinite(n);
+  if (finite(burg.product)) economy.product = burg.product;
+  if (finite(burg.treasury)) economy.treasury = burg.treasury;
+  if (finite(burg.state?.salesTax)) economy.salesTax = burg.state.salesTax;
+  if (Object.keys(economy).length > 0) block.economy = economy;
+  return block;
+}
+
 /**
  * The world block of a burg. The keys are in a fixed order, so the same world always writes the
  * same file; a field the export does not carry is left out.
@@ -103,12 +125,13 @@ export function worldBlock(world: World, burg: WorldBurg): CityProfileWorld {
   if (state !== undefined) block.state = state;
   const province = namedPart(burg.province, ['fullName'] as const);
   if (province !== undefined) block.province = province;
-  const culture = namedPart(burg.culture, [] as const);
+  const culture = namedPart(burg.culture, ['type'] as const);
   if (culture !== undefined) block.culture = culture;
   const religion = namedPart(burg.religion, ['type', 'form', 'deity'] as const);
   if (religion !== undefined) block.religion = religion;
   Object.assign(block, landFacts(world, burg));
   block.capitalOfState = burg.capital;
+  Object.assign(block, tradeFacts(world, burg));
   block.neighbours = state !== undefined && burg.state ? neighboursOf(world, burg.state) : [];
   const nearby = nearbyBurgs(world, burg);
   if (nearby.length > 0) block.nearby = nearby;

@@ -17,6 +17,7 @@ from .models import (
     Settlement,
     VillageDetails,
 )
+from .prices import prices_report_section
 from .report import (
     PAD,
     Block,
@@ -325,6 +326,7 @@ def settlement_report(
         ties_report_section(s, language, players=players),
         festivals_report_section(s, language),
         legends_report_section(s, language),
+        prices_report_section(s, language),
         census_report_section(s, language),
         _modifiers_section(v),
         _lore_section(v, players),

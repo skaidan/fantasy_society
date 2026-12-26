@@ -1,0 +1,45 @@
+Orrinenor (capital, seed 20003)
+
+Monedas: 1 moneda de oro = 10 monedas de plata = 100 monedas de cobre
+Comida y bebida:
+  Una hogaza de pan: 3 monedas de cobre (precio alto: el lugar es rico)
+  Una cesta de pescado fresco: 6 monedas de cobre
+  Una comida sencilla: 9 monedas de cobre (precio alto: el lugar es rico)
+  Una buena comida: 7 monedas de plata (precio alto: el lugar es rico)
+  Una jarra de cerveza: 6 monedas de cobre (precio alto: el lugar es rico)
+  Una botella de vino: 3 monedas de plata (precio alto: el lugar es rico)
+  Una botella de vino fino: 8 monedas de oro (precio alto: el lugar es rico)
+  Un odre de agua limpia: 2 monedas de cobre
+Alojamiento:
+  Una cama en la sala común: 2 monedas de plata y 5 de cobre (precio alto: el lugar es rico)
+  Una habitación privada: 1 moneda de oro y 2 de plata (precio alto: el lugar es rico)
+  Una noche de cuadra para un caballo: 13 monedas de cobre (precio alto: el lugar es rico)
+  Un baño caliente: 6 monedas de cobre (precio alto: el lugar es rico)
+Viaje:
+  Un caballo de montar: 83 monedas de oro
+  Una mula: 12 monedas de oro y 5 de plata (precio alto: el lugar es rico)
+  Un carro: 23 monedas de oro (precio alto: el lugar es rico)
+  Un día de pasaje en barco: 3 monedas de plata (precio alto: el lugar es rico)
+Armas y equipo:
+  Una daga: 2 monedas de oro y 9 de plata (precio alto: el lugar es rico)
+  Una espada: 22 monedas de oro (precio alto: el lugar es rico)
+  Un arco: 29 monedas de oro (precio alto: el lugar es rico)
+  Un escudo: 14 monedas de oro y 5 de plata (precio alto: el lugar es rico)
+  Una cota de malla: 73 monedas de oro (precio alto: el lugar es rico)
+  Quince metros de cuerda: 1 moneda de oro y 2 de plata (precio alto: el lugar es rico)
+  Una linterna: 4 monedas de oro y 4 de plata (precio alto: el lugar es rico)
+  Un haz de leña: 5 monedas de cobre (precio alto: el lugar es rico)
+Servicios:
+  La visita de un curandero: 1 moneda de oro y 3 de plata (precio alto: el lugar es rico)
+  Una carta escrita por un escriba: 2 monedas de plata y 5 de cobre (precio alto: el lugar es rico)
+  Un guía por un día: 1 moneda de oro y 3 de plata (precio alto: el lugar es rico)
+  Un mensajero hasta el pueblo vecino: 8 monedas de plata y 5 de cobre (precio alto: el lugar es rico)
+  Un abogado para un caso: 6 monedas de oro (precio alto: el lugar es rico)
+  Un jornalero por un día: 4 monedas de plata (precio alto: las casas grandes se llevan todos los brazos)
+  Un mercenario por un día: 3 monedas de oro y 8 de plata (precio alto: el lugar es rico)
+Hecho aquí:
+  Un abrigo a medida: 10 monedas de oro y 5 de plata (precio alto: el lugar es rico)
+Días de mercado: Todos los días, desde el alba hasta el anochecer; el mercado grande es el séptimo día de la semana
+Dónde: En la plaza mayor
+Lo que más se vende: Telas finas y lujos; pescado y mercancías de río arriba
+Gran feria: Una vez al año, en otoño, se celebra una gran feria

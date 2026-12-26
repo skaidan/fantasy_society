@@ -418,6 +418,34 @@ present only when the legend wanders: it is the name of another burg of the same
 same story is told too (a whole-world run only). `truth` is for the game master: `--players` leaves
 out `truth` and `skeleton` (the last piece says what the truth is).
 
+### Prices and market days (content version 20)
+
+From content version 20 the settlement has one more key, `prices` (absent in versions 1 to 19):
+
+```json
+"prices": {
+  "currency": {"source": "map", "coins": [
+    {"kind": "gold", "copper": 100, "name": {"en": "crown", "es": "corona"}, "plural": {"en": "crowns", "es": "coronas"}, "gender": "f"},
+    {"kind": "silver", "copper": 10, ...}, {"kind": "copper", "copper": 1, ...}]},
+  "items": [
+    {"key": "horse", "group": "travel", "name": {"en": "a riding horse", "es": "un caballo de montar"},
+     "copper": 6000, "shown": {"en": "60 crowns", "es": "60 coronas"},
+     "why": {"en": "cheap: horses are bred and sold here", "es": "precio bajo: aquí se crían y venden caballos"}, "mood": "cheap"}
+  ],
+  "market": {"rule": "weekly", "when": {"en": "On the third day of every week", "es": "El tercer día de cada semana"},
+             "where": {...}, "sells": {...}, "fair": {...}, "fair_festival": "market_great"}
+}
+```
+
+`currency.source` is `map` (the world names its money: it is the gold coin), `state` (the three coins of
+the burg's state) or `neutral` (plain gold, silver and copper); `coins` are gold, silver and copper
+with what each is worth in copper (100, 10, 1), their words and the Spanish `gender`. Each item has
+its group (`food`, `lodging`, `travel`, `gear`, `services`, `local`), its price in `copper`, the price
+as it is shown (`shown`, at most two kinds of coin) and, only when the price is cheap or dear here, `why`
+and `mood` (`cheap` or `dear`). `market.rule` is `daily`, `weekly`, `monthly` or `none`; `where`,
+`sells` and `fair` are absent when empty, and `fair_festival` is the key of the festival the great fair
+is tied to. Nothing of it is secret: a players' copy has it all. See [PRICES_AND_MARKETS.md](PRICES_AND_MARKETS.md).
+
 ### Plan links of the notable places
 
 When the city profile has `districts[].publicBuildings` (optional: `index`, `type` and `plan` of

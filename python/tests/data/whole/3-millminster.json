@@ -29,7 +29,8 @@
       "fullName": "Millminster County"
     },
     "culture": {
-      "name": "Kentian"
+      "name": "Kentian",
+      "type": "Nomadic"
     },
     "religion": {
       "name": "Faith of the God of Time",
@@ -44,6 +45,17 @@
     "river": true,
     "island": true,
     "capitalOfState": true,
+    "people": 13751,
+    "features": [
+      "walls",
+      "citadel",
+      "plaza"
+    ],
+    "temperature": 8,
+    "economy": {
+      "product": 28.41,
+      "treasury": 16.73
+    },
     "neighbours": [
       {
         "name": "Jimarhaesh",

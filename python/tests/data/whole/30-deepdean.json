@@ -27,7 +27,8 @@
       "fullName": "Edredia County"
     },
     "culture": {
-      "name": "Angshire"
+      "name": "Angshire",
+      "type": "Generic"
     },
     "religion": {
       "name": "Angshire Spirits",
@@ -41,6 +42,12 @@
     "river": false,
     "island": false,
     "capitalOfState": false,
+    "people": 1439,
+    "temperature": 10,
+    "economy": {
+      "product": 2.93,
+      "treasury": 0.33
+    },
     "neighbours": [
       {
         "name": "Runjord",

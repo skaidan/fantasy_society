@@ -1,0 +1,46 @@
+Svarshore (villa, seed 20003)
+
+Monedas: 1 moneda de oro = 10 monedas de plata = 100 monedas de cobre
+Comida y bebida:
+  Una hogaza de pan: 2 monedas de cobre
+  Una cesta de pescado fresco: 5 monedas de cobre (precio bajo: el mar está a la puerta)
+  Una comida sencilla: 5 monedas de cobre (precio bajo: las granjas están cerca)
+  Una buena comida: 4 monedas de plata (precio alto: el lugar es rico)
+  Una jarra de cerveza: 3 monedas de cobre (precio bajo: la cebada crece cerca)
+  Una botella de vino: 3 monedas de plata (precio alto: el lugar es rico)
+  Una botella de vino fino: 9 monedas de oro (precio alto: el lugar es rico)
+  Un odre de agua limpia: 2 monedas de cobre
+Alojamiento:
+  Una cama en la sala común: 13 monedas de cobre (precio alto: el lugar es rico)
+  Una habitación privada: 6 monedas de plata y 5 de cobre (precio alto: el lugar es rico)
+  Una noche de cuadra para un caballo: 9 monedas de cobre
+  Un baño caliente: 6 monedas de cobre (precio alto: el lugar es rico)
+Viaje:
+  Un caballo de montar: 68 monedas de oro
+  Una mula: 13 monedas de oro y 5 de plata (precio alto: cerca del mar se crían pocas mulas)
+  Un carro: 19 monedas de oro (precio alto: el lugar es rico)
+  Un día de pasaje en barco: 2 monedas de plata y 5 de cobre (precio alto: el lugar es rico)
+Armas y equipo:
+  Una daga: 2 monedas de oro y 7 de plata (precio alto: el lugar es rico)
+  Una espada: 20 monedas de oro (precio alto: el lugar es rico)
+  Un arco: 27 monedas de oro (precio alto: el lugar es rico)
+  Un escudo: 13 monedas de oro y 5 de plata (precio alto: el lugar es rico)
+  Una cota de malla: 68 monedas de oro (precio alto: el lugar es rico)
+  Quince metros de cuerda: 1 moneda de oro y 2 de plata (precio alto: el lugar es rico)
+  Una linterna: 4 monedas de oro y 1 de plata (precio alto: el lugar es rico)
+  Un haz de leña: 5 monedas de cobre
+Servicios:
+  La visita de un curandero: 9 monedas de plata y 5 de cobre
+  Una carta escrita por un escriba: 19 monedas de cobre
+  Un guía por un día: 1 moneda de oro y 3 de plata (precio alto: el lugar es rico)
+  Un mensajero hasta el pueblo vecino: 6 monedas de plata y 5 de cobre (precio alto: el lugar es rico)
+  Un abogado para un caso: 4 monedas de oro y 3 de plata (precio alto: el lugar es rico)
+  Un jornalero por un día: 17 monedas de cobre (precio bajo: los jornaleros son muchos)
+  Un mercenario por un día: 5 monedas de oro (precio alto: aquí viven pocos guerreros)
+Hecho aquí:
+  Un saco de grano: 5 monedas de plata (precio bajo: se hace aquí)
+  Un saco de sal: 4 monedas de plata (precio bajo: se hace aquí)
+Días de mercado: El quinto día de cada semana
+Dónde: En la plaza mayor
+Lo que más se vende: Grano, verduras y queso; pescado y sal
+Gran feria: Cada año se celebra una gran feria durante «El Día de las Medidas Justas» (primavera)

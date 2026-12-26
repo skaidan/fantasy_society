@@ -810,7 +810,13 @@
           "bay"
         ]
       }
-    }
+    },
+    "culture_type": "Nomadic",
+    "people": 5579,
+    "features": [],
+    "temperature": 3,
+    "product": 10.49,
+    "treasury": 2.62
   },
   "ties": [
     {
