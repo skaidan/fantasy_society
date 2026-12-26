@@ -1,0 +1,43 @@
+name: sources
+
+# Once a week: is there a newer Azgaar release or a new post in watabou's devlog than the versions
+# this project was tested with (data/tested_sources.json)? Two read-only requests, nothing else.
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Look for new versions
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/check_sources.py --report "$RUNNER_TEMP/report.md" --title "$RUNNER_TEMP/title.txt"
+      - name: Open or update the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="$(cat "$RUNNER_TEMP/title.txt")"
+          if [ -z "$title" ]; then
+            echo "Nothing is newer than the tested versions."
+            exit 0
+          fi
+          gh label create upstream-versions --force \
+            --description "A generator we read has a newer version" --color 0E8A16
+          number="$(gh issue list --label upstream-versions --state open --json number --jq '.[0].number // empty')"
+          if [ -n "$number" ]; then
+            gh issue edit "$number" --title "$title" --body-file "$RUNNER_TEMP/report.md"
+          else
+            gh issue create --label upstream-versions --title "$title" --body-file "$RUNNER_TEMP/report.md"
+          fi
