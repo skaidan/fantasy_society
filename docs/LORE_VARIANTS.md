@@ -85,6 +85,7 @@ runs, which is what the filters leave (median, and the range).
 | People paragraph frames | `society_lore.OPENINGS_EN` 5, `TRAIT_EN` 4, `WANT_EN` 5, `HOME_EN` 3, `ALONE_EN` 3, and the sentences inside `_pred` | 3 to 5 each | none | the whole list | 6.6 people | counted (person number, hard-coded `% 5`, `% 4`) |
 | Faction paragraph frames | `faction_lore.OPENINGS_EN` 3, `GOAL_EN` 3, `ORDERS` 4, five strengths of 4 | 3 to 4 | influence | the whole list | 2.7 | counted (faction number) |
 | Ties between towns | `world_ties_text.WORDINGS`, `SECRETS`, `COLOURS` | 3 for each of 17 kinds; 1 to 3 secrets for 11; 3 for each of 3 moods (15, 8 to 11 and 13 from version 13) | kind; some need both states | 3 | 3.7 per burg in a world | `ties:<pair>` stream |
+| Festivals and customs (version 18) | `festival_kinds_a` to `_d`, `custom_kinds_a` to `_c`, `festivals.PATRONS`, `LEAD_*` | 97 festivals (2 or 3 sentences, a season list, a hook), 149 customs, 49 patrons, 6 + 6 + 4 leader sentences | type, terrain and climate, specialty, faith, government, public factions, people, notable places | tens of kinds | 2 to 4 festivals and 1 to 3 customs | `festivals` stream; weighted choice, patron and leader by stable hash |
 | Settlement names | `names` (169 stems, 14 neutral words, 18 themes with 6 to 10 prefixes and 5 to 8 suffixes, 3 to 5 patterns by type) | 1700 to 2500 names for one type and location | type and location; a seam that reads badly is refused | | 1 | `names:<type>` |
 | World, map and label prose | `prose_en`, `world_lore`, `map_lore`, `world_sheet_lore`, `name_meaning`, `heraldry*` | one phrase for each label or building count | the dice results and the map | | many | by label: no choice at all |
 | Dice tables | `tables.py` | 70 tables, 367 entries (4 to 10 each; the die is written in the generator, not in the table) | type | | about 15 rolls | dice |
@@ -939,3 +940,28 @@ are always hidden and 4 for each of the 7 that may be either), built into 86 tem
 topics of the kinds that touch a field of the settlement. Each is a hook a game master can run: a
 concrete sign, the truth behind it and a way in. The Spanish agrees with the name of the faction
 through the marks of `faction_agreement`.
+
+### Festivals and customs (content version 18)
+
+Until version 17 a settlement had no festival, feast day or custom of its own. Version 18 adds a section
+that every settlement has: 2 to 4 yearly festivals and 1 to 3 local customs. The pools are written one
+kind a line, so each can be read and checked (`festival_kinds.py` has the format):
+
+| Pool | Size | What a kind holds |
+|---|---:|---|
+| Festivals (`festival_kinds_a` to `_d`) | 97 | key, seasons, conditions, who may lead it, English and Spanish name, text (2 or 3 sentences), hook (public or for the game master) |
+| Customs (`custom_kinds_a` to `_c`) | 149 | key, conditions, English and Spanish text (a greeting, a taboo, a way to settle a quarrel, a superstition about a place) |
+| Patrons (`festivals.PATRONS`) | 49 | the name of a patron that a festival may bear (the deity of the world when it is a holy day and the world has one) |
+| Who leads it (`festivals.LEAD_*`) | 6 + 6 + 4 | a person, a public faction, or the ruler of the settlement |
+
+The 97 festivals cover the turning year (lanterns, swallows, embers, the last sheaf, the long vigil,
+open doors, names of the dead, masks), the land and the water (boats, tides, floods, reeds, woods,
+flocks, snow, caravans, the stars, the dark of an underground place, crossroads), what a place lives
+from (the plough, the shearing, the ore, the patron of a guild, true measures, a muster, the dead of a
+war, petitions, a disputation) and the factions that exist in it (healers, midwives, scribes,
+alchemists, ratcatchers, the poor, debtors, gamblers, foreigners, loyalists, carters, duellists...).
+Conditions are written with tokens (`coast`, `mine`, `fort`, `fac:guild`, `role:worship`,
+`place:library`...), so there is no snow festival in a desert, no fishing custom inland and no
+festival of a guild in a place without one. A hamlet and a fort keep two festivals, a capital four.
+Every text is original, in English and in Spanish; the Spanish agrees with the gender and number of
+the name of the festival and with the faction that leads it or that a custom names.

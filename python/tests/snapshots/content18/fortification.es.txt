@@ -1,0 +1,228 @@
+==========================================================================================
+                                   ENCLAVE: Perrinfast
+==========================================================================================
+
+INFORMACIÓN BÁSICA
+------------------------------------------------------------------------------------------
+  Tipo:                      Fortificación
+  Semilla:                   18011
+  Contenido:                 18
+  Ubicación:                 Bastión del desierto
+  Tamaño:                    Pequeño
+  Antigüedad:                Consolidada
+
+PASO 1: DATOS BÁSICOS
+------------------------------------------------------------------------------------------
+  Especialidad:              Guarnición estratégica
+  Afluencia de visitantes:   Baja - Visitantes limitados
+  Estado:                    Bueno
+  Tipo de fortificación:     Fortaleza
+
+PASO 2: CARACTERÍSTICAS DE LA COMUNIDAD
+------------------------------------------------------------------------------------------
+  Densidad de población:     Militar - Disciplinada
+  Liderazgo:                 Anciano o líder
+  Actitud:                   Neutral
+  Delincuencia:              Moderada - Algo de delincuencia menor
+  Riqueza:                   Pobre - Solo suministros básicos
+
+INFORMACIÓN MILITAR
+------------------------------------------------------------------------------------------
+  Tamaño de la guarnición:   Grande
+  Soldados:                  276
+  Propósito:                 Control comercial
+  Moral:                     Buena
+
+PASO 3: LUGARES DE INTERÉS
+------------------------------------------------------------------------------------------
+  Tiendas (1):
+    - Herrero
+
+  Servicios (5):
+    - Taberna
+    - Armero
+    - Curandero
+    - Intendente
+    - Herrero
+
+  Lugares de culto (2):
+    - Capilla
+    - Santuario
+
+  Instalaciones militares (7):
+    - Cuarteles
+    - Armería
+    - Campos de entrenamiento
+    - Atalayas
+    - Murallas
+    - Puertas
+    - Establos
+
+  Instalaciones de apoyo (4):
+    - Almacén de suministros
+    - Capilla
+    - Cocina
+    - Centro de mando
+
+LUGARES DESTACADOS
+------------------------------------------------------------------------------------------
+    - La Cabra Hambrienta (Taberna)
+      El viento, el granizo y el trueno los anuncian los postigos, cada uno con su propio traqueteo.
+      Alguien dejó un mensaje en una botella sobre la barra y no volvió a recogerlo; la casa aún conserva la botella sellada.
+    - La Llama Roja (Armero)
+      Una fina capa de limaduras de hierro lo cubre todo, y cada visitante deja en el quicio un leve contorno de su mano color óxido.
+      Dos personas enfrentadas en los fogones llevaron sus cuchillos a afilar la misma mañana y no se han hablado desde entonces; ambos cuchillos están ya demasiado afilados para usarse.
+
+GENTE
+------------------------------------------------------------------------------------------
+    - Imbar Dellrake, viejo veterano (hombre, 52 años): gobierna
+      come primero la corteza, la miga al final, y lo mejor nunca; quiere decir lo que piensa de verdad a alguien a quien no le va a gustar
+    - Jorund Penmond, oficial de la guarnición (hombre, 33 años): oficial a las órdenes del mando
+      duerme en el taller las noches de más trabajo y lo niega; quiere retirarse con una paga y un techo propio
+    - Ingvar Rendmar, lector (hombre, 72 años): dirige el culto
+      pone un cubierto de más en la mesa y nadie pregunta; quiere ayudar a quien duda a encontrar paz, no certeza
+    - Varisa Collivar, vinatera (mujer, 60 años): lleva un lugar
+      La Cabra Hambrienta
+      fía a quien se lo pide y luego olvida quién era; quiere dar con el comprador de una cosa muy rara que lleva años en el estante
+    - Nirdan Jultor, armero (hombre, 54 años): lleva un lugar
+      La Llama Roja
+      llama a los puestos de los lados «el Rival» y «el Otro Rival»; quiere tener un sueño que valga la pena recordar
+    - Yvanne Bramvik, médica (mujer, 52 años): líder informal
+      pone la oreja en un pecho con tanta seriedad que el paciente contiene el aliento; quiere descubrir qué hierba lleva de verdad el viejo remedio que funciona
+
+FAMILIAS
+------------------------------------------------------------------------------------------
+    - Dellrake (corriente)
+        Imbar Dellrake, 52: cabeza de familia
+        Belaro Dellrake, 22: hijo
+        Gorella Dellrake, 4: nieta
+    - Penmond (artesana)
+        Jorund Penmond, 33: cabeza de familia
+        Sirika Penmond, 29: esposa
+    - Rendmar (corriente)
+        Ingvar Rendmar, 72: cabeza de familia
+        Felisenne Rendmar, 78: esposa
+    - Collivar (corriente)
+        Varisa Collivar, 60: cabeza de familia
+        Navrel Collivar, 22: hijo
+    - Jultor (artesana)
+        Nirdan Jultor, 54: cabeza de familia
+        ahorra para traer aquí a alguien y vive solo mientras tanto
+    - Bramvik (artesana)
+        Yvanne Bramvik, 52: cabeza de familia
+        Zinna Bramvik, 82: madre
+
+FACCIONES
+------------------------------------------------------------------------------------------
+    - Los Mayordomos Compasivos (hermandad de caridad; influencia 2 de 5): dirige Yvanne Bramvik
+      Miembros: Ingvar Rendmar
+      Objetivo: acordar con las demás hermandades quién ayuda a quién
+
+VÍNCULOS CONOCIDOS
+------------------------------------------------------------------------------------------
+    - Viejo rencor: Ingvar Rendmar - Varisa Collivar
+    - Lealtad: Ingvar Rendmar > Nirdan Jultor
+    - Lealtad: Yvanne Bramvik > Nirdan Jultor
+
+FIESTAS Y COSTUMBRES
+------------------------------------------------------------------------------------------
+  Fiestas (2):
+    - El Espiche del Primer Barril (primavera)
+      Los cerveceros de Perrinfast sacan a la plaza, en un carro adornado, el primer barril de la nueva cerveza, y el más viejo de ellos lo espicha con un mazo de madera. Cada jarra se llena una vez sin cobrar, y la multitud juzga la espuma.
+    - La Fiesta de la Tía Zarza (invierno)
+      Los fieles de Perrinfast se reúnen en la gran sala del templo para una larga procesión de estandartes e incienso en honor de la Tía Zarza. Los guardianes del templo reparten pan bendecido, y a los enfermos se les lleva a la puerta para tocarlos con óleo sagrado.
+      Cada año se ocupa de todo Ingvar Rendmar (lector).
+
+  Costumbres (2):
+    - Cuando dos casas se pelean, cada una lleva una piedra al pie del muro viejo. El montón se deja hasta que acaba la disputa, y quien primero retira una piedra da el asunto por zanjado a favor del otro.
+    - Los Mayordomos Compasivos no nombran nunca a quienes dan un donativo, y a quien presume de haber dado se le deja discretamente fuera de la lista de los solicitados. Los donativos se dejan en una cesta con la tapa cerrada.
+
+RELATO (LORE)
+------------------------------------------------------------------------------------------
+Fortificación: Perrinfast - Humilde puesto defensivo de larga existencia
+
+UBICACIÓN: Bastión del desierto
+
+Esta fortificación, de tipo fortaleza y de larga existencia, supervisa y regula con rigor el comercio de la zona. Su guarnición, considerable y compuesta por 276 soldados, vela por el orden y la seguridad bajo el mando de un anciano o líder. La vida en su interior es la de una comunidad militar disciplinada. En el fondo, es una guarnición estratégica.
+
+ESTADO ESTRUCTURAL:
+La fortificación está en buen estado y se puede defender. Actualmente, la moral de las tropas acuarteladas es alta.
+
+POSICIÓN TÁCTICA:
+Mantiene relaciones neutrales con los asentamientos cercanos. Llegan pocos visitantes y se los controla con rigor.
+
+ORDEN Y RECURSOS:
+Entre la tropa hay algunos delitos menores. Las provisiones son básicas y queda poco de sobra.
+
+INFRAESTRUCTURA MILITAR:
+Entre sus instalaciones clave figuran los dormitorios de la tropa, el arsenal, los patios de instrucción, las torres de vigilancia, los muros, los portones y las caballerizas, pensadas para las operaciones defensivas, además del depósito de suministros, las cocinas y el puesto de mando como apoyo a la guarnición.
+
+SERVICIOS Y COMODIDADES:
+La guarnición cubre sus necesidades básicas con el mesón, el maestro armero, el curandero de la tropa, el despensero y el forjador de hierro. Para el consuelo espiritual de la tropa hay una capilla y un santuario.
+
+LUGARES DESTACADOS:
+La Cabra Hambrienta es una taberna, y merece una visita. El viento, el granizo y el trueno los anuncian los postigos, cada uno con su propio traqueteo. Alguien dejó un mensaje en una botella sobre la barra y no volvió a recogerlo; la casa aún conserva la botella sellada.
+
+Aquí está La Llama Roja, un taller de armero. Una fina capa de limaduras de hierro lo cubre todo, y cada visitante deja en el quicio un leve contorno de su mano color óxido. Dos personas enfrentadas en los fogones llevaron sus cuchillos a afilar la misma mañana y no se han hablado desde entonces; ambos cuchillos están ya demasiado afilados para usarse.
+
+GENTE:
+Conviene preguntar por Imbar Dellrake, un hombre de cincuenta y pocos, que es el viejo veterano de Perrinfast. La familia Dellrake, gente corriente, es la suya, y bajo su techo tiene a un hijo de 22 años y una nieta. Vive con la esperanza de poder decir lo que piensa de verdad a alguien a quien no le va a gustar. Quien trata con él aprende pronto que come primero la corteza, la miga al final, y lo mejor nunca.
+
+Jorund Penmond, de 33 años, sirve como oficial de la guarnición a las órdenes de quienes mandan en Perrinfast. De él se dice que duerme en el taller las noches de más trabajo y lo niega. Viene de la familia Penmond, gente de oficio, y comparte su mesa con su esposa. Tiene la intención de retirarse con una paga y un techo propio.
+
+Ingvar Rendmar ha visto pasar 72 inviernos y guía el culto de Perrinfast como lector. Su hogar lo comparte con su esposa. Los Rendmar son gente corriente. Dicen que pone un cubierto de más en la mesa y nadie pregunta. Más que nada, quiere ayudar a quien duda a encontrar paz, no certeza.
+
+Varisa Collivar es una mujer de sesenta y pocos, y mantiene La Cabra Hambrienta como vinatera. Busca la manera de dar con el comprador de una cosa muy rara que lleva años en el estante. Es, sobre todo, alguien que fía a quien se lo pide y luego olvida quién era. Los Collivar, su familia, son gente corriente. En su casa tiene a un hijo de 22 años.
+
+Nirdan Jultor, un hombre de unos cincuenta y cinco, se ocupa de La Llama Roja como armero. Anhela tener un sueño que valga la pena recordar. Viene de la familia Jultor, gente de oficio. Ahorra para traer aquí a alguien y vive solo mientras tanto. Es alguien que llama a los puestos de los lados «el Rival» y «el Otro Rival».
+
+Yvanne Bramvik no tiene rango en Perrinfast, pero, como médica, se le hace caso igualmente. Es una mujer de cincuenta y pocos. Pertenece a la familia Bramvik, gente de oficio, y mantiene casa con su madre. Sueña con el día en que pueda descubrir qué hierba lleva de verdad el viejo remedio que funciona. Nadie duda de que pone la oreja en un pecho con tanta seriedad que el paciente contiene el aliento.
+
+FACCIONES:
+Yvanne Bramvik, médica, habla en nombre de Los Mayordomos Compasivos, una hermandad de caridad. A las claras, intentan acordar con las demás hermandades quién ayuda a quién. Son pequeños, pero no pasan inadvertidos. Entre sus miembros está Ingvar Rendmar.
+
+Hay lazos entre vecinos que todo el mundo conoce. Varisa Collivar vendió algo que había sido de quien enseñó a Ingvar Rendmar, y él lleva la cuenta de los años. Nirdan Jultor habló en el entierro del padre de Ingvar Rendmar, e Ingvar Rendmar recuerda cada palabra. Yvanne Bramvik fue aprendiz de Nirdan Jultor y todavía se pone en pie cuando Nirdan Jultor entra en una sala.
+
+FIESTAS Y COSTUMBRES:
+El Espiche del Primer Barril (primavera): Los cerveceros de Perrinfast sacan a la plaza, en un carro adornado, el primer barril de la nueva cerveza, y el más viejo de ellos lo espicha con un mazo de madera. Cada jarra se llena una vez sin cobrar, y la multitud juzga la espuma.
+
+La Fiesta de la Tía Zarza (invierno): Los fieles de Perrinfast se reúnen en la gran sala del templo para una larga procesión de estandartes e incienso en honor de la Tía Zarza. Los guardianes del templo reparten pan bendecido, y a los enfermos se les lleva a la puerta para tocarlos con óleo sagrado. Cada año se ocupa de todo Ingvar Rendmar (lector).
+
+Costumbres:
+- Cuando dos casas se pelean, cada una lleva una piedra al pie del muro viejo. El montón se deja hasta que acaba la disputa, y quien primero retira una piedra da el asunto por zanjado a favor del otro.
+- Los Mayordomos Compasivos no nombran nunca a quienes dan un donativo, y a quien presume de haber dado se le deja discretamente fuera de la lista de los solicitados. Los donativos se dejan en una cesta con la tapa cerrada.
+
+RESUMEN:
+En resumen, esta fortificación de tipo fortaleza es una instalación militar importante que sobrelleva circunstancias manejables.
+
+RUMORES:
+1. Una muchacha canta cada tarde en un rincón de La Cabra Hambrienta, y los versos cambian para mencionar a quien acaba de entrar.
+2. Un silbido de tres notas se oye antes de cada robo, y los ladrones parecen oírlo como un aviso.
+3. Cuando estalla una disputa en la calle, mandan llamar a Yvanne Bramvik antes que a nadie con título.
+
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año):
+1. Es la vigía de un carterista, y los versos son señales que dicen a sus socios quién lleva la bolsa llena. Los socios trabajan entre la gente mientras la sala escucha. Es joven y le gusta más cantar que robar. Cabe atrapar a sus socios, o ayudarla a marcharse.
+2. Un ladrón retirado, arrepentido, silba para avisar a las víctimas de los ladrones que él mismo adiestró, y que no saben que lo hace. Los aprendices se vuelven más atrevidos y pronto sabrán quién los traiciona. Necesita protección y un lugar adonde ir.
+3. Yvanne Bramvik no ocupa cargo alguno ni lo ha querido, pero quiere descubrir qué hierba lleva de verdad el viejo remedio que funciona, y la buena voluntad de la calle es su palanca. A quienes se enemistan con Yvanne Bramvik se les cierran las puertas sin que nadie diga por qué.
+
+SECRETOS:
+- Imbar Dellrake (viejo veterano): Da una parte de cada pescado, hogaza o pieza de tela a la primera persona que se la pide.
+- Jorund Penmond (oficial de la guarnición): Se quedó una espada que debió entregar y la guarda, engrasada, bajo el suelo.
+- Ingvar Rendmar (lector): Protege a una persona pendenciera de las consecuencias de sus riñas, y se burlan de ello.
+- Varisa Collivar (vinatera): Debe su primer género a un robo que nadie ha relacionado con ella.
+- Nirdan Jultor (armero): Guarda las cartas de amor de una persona famosa, compradas a un criado, y las lee en voz alta a solas.
+- Yvanne Bramvik (médica): Padece una rara condición que le impide sentir el dolor ajeno, y lo finge.
+
+FACCIONES EN ACCIÓN:
+- Las Cartas Marcadas (ocultas: un círculo de apostadores), dirigidas por Varisa Collivar. Quieren encontrar a un mecenas lo bastante rico para cubrir la mayor apuesta del año. Actúan soltando una indirecta sobre la deuda de un perdedor en el oído oportuno. Influencia 3 de 5.
+- Los Mayordomos Compasivos: actúan tocando una campanilla a la hora en que se sirve la sopa. Influencia 2 de 5.
+
+RELACIONES SECRETAS:
+- Viejo rencor: Los Mayordomos Compasivos y Las Cartas Marcadas se separaron por el nombre de la fiesta, y desde entonces la celebran en días distintos.
+- Alianza: Yvanne Bramvik conoce por su nombre a cada miembro de Las Cartas Marcadas y saluda a cada cual por la calle.
+- Secreto compartido: Imbar Dellrake y Jorund Penmond vieron un fantasma una noche, o acordaron haberlo visto.
+
+GANCHOS DE LAS FIESTAS:
+- El Espiche del Primer Barril: Este año el barril no es lo que dice la etiqueta, y alguien lo ha cambiado por uno más barato.
+
+==========================================================================================

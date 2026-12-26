@@ -35,6 +35,7 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
     del data["world_set"]
     _tidy_world(data, players)
     _tidy_ties(data)
+    _tidy_traditions(data, players)
     if not data["coherent"]:
         del data["coherent"]
     if not data["society"]["census"]:
@@ -94,6 +95,22 @@ def _tidy_ties(data: dict[str, Any]) -> None:
     for tie in data["ties"]:
         if "secret" in tie and not tie["secret"]["en"]:
             del tie["secret"]
+
+
+def _tidy_traditions(data: dict[str, Any], players: bool) -> None:
+    """The festivals and customs exist only from content version 18: older versions have neither
+    key. A festival without a hook has none of its hook fields; the players' copy leaves out the
+    hooks that reveal a secret."""
+    for key in ("festivals", "customs"):
+        if not data[key]:
+            del data[key]
+    for festival in data.get("festivals", []):
+        if not festival["leader_kind"]:
+            for field in ("leader", "leader_kind", "leader_id"):
+                del festival[field]
+        if not festival["hook"]["en"] or (players and festival["hook_secret"]):
+            del festival["hook"]
+            del festival["hook_secret"]
 
 
 def _without_none(value: Any) -> Any:

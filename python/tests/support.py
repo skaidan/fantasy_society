@@ -184,3 +184,11 @@ def check_goldens(directory: Path, outputs: dict[str, str]) -> None:
     """``check_golden`` for each file name of ``outputs`` in ``directory``."""
     for name, text in outputs.items():
         check_golden(directory / name, text, message=name)
+
+
+def hide_festival_secrets(data):
+    """The festivals of a full JSON as the players have them: a secret hook is left out."""
+    for festival in data.get("festivals", []):
+        if festival.get("hook_secret"):
+            del festival["hook"]
+            del festival["hook_secret"]

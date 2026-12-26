@@ -73,7 +73,7 @@ def test_no_other_field_depends_on_the_society(stype, name, part, monkeypatch):
                     dataclasses.replace(p, district=None, building=None, plan=None) for p in places
                 ]
                 assert strip(a.notable_places) == strip(b.notable_places), (stype, a.seed)
-            elif f.name not in ("society", "lore", "place_districts"):
+            elif f.name not in ("society", "lore", "place_districts", "festivals", "customs"):
                 assert getattr(a, f.name) == getattr(b, f.name), (stype, a.seed, f.name)
 
 

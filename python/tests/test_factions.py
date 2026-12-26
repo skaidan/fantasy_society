@@ -12,6 +12,7 @@ from fantasy_lore import EnclaveGenerator, SettlementType, faction_lore, tables
 from fantasy_lore import society_factions as sf
 from fantasy_lore.faction_goals import GOALS, KINDS, METHODS
 from fantasy_lore.faction_names import NAMES
+from fantasy_lore.festivals import festivals_section
 from fantasy_lore.hooks import lore_text
 from fantasy_lore.i18n import Language, LocalizedText
 from fantasy_lore.models import Entry, Faction, Person, Settlement
@@ -77,13 +78,19 @@ def test_nothing_else_moves(monkeypatch, t, part):
             if f == "hooks":
                 old = [h for h in s.hooks if h.sources != ["society"]]
                 assert old == [h for h in plain.hooks if h.sources != ["society"]]
-            elif f not in ("society", "lore"):
+            elif f not in ("society", "lore", "festivals", "customs"):
                 assert getattr(plain, f) == getattr(s, f), (t, sd, f)
         for language, rumours in ((Language.EN, "RUMOURS"), (Language.ES, "RUMORES")):
             section = faction_lore.factions_section(s, language)
             text = s.lore.get(language).split(rumours)[0]
             stripped = text.replace(f"{section}\n\n", "", 1) if section else text
-            assert plain.lore.get(language).split(rumours)[0] == stripped, (t, sd, language)
+            # the festivals name the factions that lead them, so they are told apart
+            told = festivals_section(s, language)
+            stripped = stripped.replace(f"{told}\n\n", "", 1) if told else stripped
+            plain_text = plain.lore.get(language).split(rumours)[0]
+            told = festivals_section(plain, language)
+            plain_text = plain_text.replace(f"{told}\n\n", "", 1) if told else plain_text
+            assert plain_text == stripped, (t, sd, language)
 
 
 @pytest.mark.parametrize("n", PROFILES)
@@ -94,7 +101,7 @@ def test_nothing_else_moves_with_a_profile(monkeypatch, n):
     assert plain.society.people == s.society.people
     assert plain.society.families == s.society.families
     for f in s.__dataclass_fields__:
-        if f not in ("society", "lore", "hooks"):
+        if f not in ("society", "lore", "hooks", "festivals", "customs"):
             assert getattr(plain, f) == getattr(s, f), (n, f)
 
 

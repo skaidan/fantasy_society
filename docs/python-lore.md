@@ -79,7 +79,7 @@ settlement records the **content version** it was made with, and a seed and its 
 the same settlement, byte for byte, however many options later versions add.
 
 - **Version 1** is exactly the lore of the first release. `CONTENT_VERSION` (in
-  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `17`
+  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `18`
   today. **Version 2** adds many traits, wants and secrets for the people (and for each role: ruler,
   guard, priest, trader, healer, soldier): 446 traits, 332 wants and 350 secrets in the general lists,
   and 25 to 31 more of each in every role list. They live in `society_traits_2.py`,
@@ -231,6 +231,30 @@ the same settlement, byte for byte, however many options later versions add.
   The Spanish texts carry `faction_agreement` marks directly (a text of version 17 is not in the
   tables of 15 and 16, so they read it as written) and agree with the name of the faction. No
   older option, draw or text moves.
+  **Version 18** adds a section to the lore: festivals and customs. Until version 17 a settlement had
+  no festival of its own (a few rumours mentioned a feast in passing). From version 18 every one
+  keeps 2 to 4 yearly festivals and 1 to 3 local customs (`festivals.py`). The catalogue is text,
+  one kind a line (`festival_kinds.py` says the format): 97 festivals (`festival_kinds_a` to `_d`),
+  149 customs (`custom_kinds_a` to `_c`), 49 patrons and 16 sentences that say who leads a festival.
+  A kind lists the seasons it may fall in and the conditions that fit it: terrain and climate
+  (from the location, or from the biome and the water of an Azgaar world), what the place lives
+  from (the specialty), its type, its faith (a place of worship, a sacred grove, the deity of the
+  world), its government, a public faction of a kind, a person with a role, a notable place of a
+  family. The choice is made after the society and the rumours are final, on the stream
+  `derived_rng(seed, "festivals")`: a hamlet and a fort get 2 festivals, a village or a trading
+  post 2 or 3, a villa 3, a city 3 or 4 and a capital 4; the kinds that fit are drawn by weight
+  (a kind with a condition weighs three times a universal one), never two of one theme, with
+  distinct seasons when the kinds allow it. Who leads a festival is a public faction of a kind
+  that the festival names, or the person who has the role (the ruler, the priest, the sergeant...),
+  never a hidden faction. Names are built from parts (the town, a patron, the world's deity); the
+  Spanish name carries its gender and number, which the leader sentence and the faction marks read
+  (`faction_agreement`, slot `n` for the festival, `f` for the faction). A world's calendar is
+  not among the data the lore reads, so a festival has a season, never a month. Each festival may
+  carry a hook, a thing that may go wrong this year: one that only says what people worry about
+  is public, and one that reveals a secret is written in the game master's part ("FESTIVAL
+  HOOKS") and in the JSON of no players' copy. The section is in the lore, in the report (so in the
+  text, Markdown, HTML and the settlement note of Obsidian and Foundry) and in the JSON as
+  `festivals` and `customs`, which versions 1 to 17 never have. No older option, draw or text moves.
 - **Where it shows.** `"content": 1` in the JSON, right after `"seed"`; a `Content: 1` row next to
   the seed in the full report, the Markdown and the HTML (`Contenido: 1` in Spanish), so the web
   page shows it too.

@@ -57,20 +57,20 @@ def _the_version_is_restored():
 # -- the API -------------------------------------------------------------------------------------
 
 
-def test_the_latest_version_is_seventeen_and_version_one_is_still_the_first_release():
-    assert content.CONTENT_VERSION == 17
+def test_the_latest_version_is_eighteen_and_version_one_is_still_the_first_release():
+    assert content.CONTENT_VERSION == 18
     settlement = EnclaveGenerator().generate_settlement(SettlementType.CITY, seed=3)
-    assert settlement.content == 17
-    assert settlement_to_dict(settlement)["content"] == 17
+    assert settlement.content == 18
+    assert settlement_to_dict(settlement)["content"] == 18
     old = EnclaveGenerator().generate_settlement(SettlementType.CITY, seed=3, content=1)
     assert old.content == 1 and settlement_to_dict(old)["content"] == 1
 
 
-@pytest.mark.parametrize("bad", [0, -1, 18, 99])
+@pytest.mark.parametrize("bad", [0, -1, 19, 99])
 def test_a_version_that_does_not_exist_is_an_error_with_a_clear_message(bad):
     with pytest.raises(content.ContentVersionError, match=f"content version {bad} does not exist"):
         EnclaveGenerator().generate_settlement(SettlementType.VILLAGE, seed=1, content=bad)
-    with pytest.raises(ValueError, match="choose a number from 1 to 17"):
+    with pytest.raises(ValueError, match="choose a number from 1 to 18"):
         EnclaveGenerator().generate_multiple(2, seed=1, content=bad)
 
 
@@ -87,7 +87,7 @@ def test_the_default_is_the_latest_and_a_block_chooses_a_version():
         with content.using_content(None):  # no change
             assert content.current() == 1
     assert content.current() == content.latest()
-    with pytest.raises(content.ContentVersionError), content.using_content(18):
+    with pytest.raises(content.ContentVersionError), content.using_content(19):
         pass
 
 
@@ -183,7 +183,7 @@ def test_cli_content_option(capsys):
 
 
 @pytest.mark.parametrize("command", [["generate"], ["world", str(WHOLE), "-o", "unused"]])
-@pytest.mark.parametrize("bad", ["0", "18", "-3", "one", "1.5"])
+@pytest.mark.parametrize("bad", ["0", "19", "-3", "one", "1.5"])
 def test_cli_rejects_a_version_that_does_not_exist(capsys, command, bad):
     assert main([*command, "--content", bad]) == 2
     error = capsys.readouterr().err
@@ -200,7 +200,7 @@ def test_cli_world_accepts_content(tmp_path, capsys):
 
 def test_run_world_rejects_a_version_that_does_not_exist(tmp_path):
     with pytest.raises(content.ContentVersionError):
-        run_world(WHOLE, tmp_path / "w", content=18, say=lambda _line: None)
+        run_world(WHOLE, tmp_path / "w", content=19, say=lambda _line: None)
     assert not (tmp_path / "w").exists()
 
 
@@ -579,6 +579,8 @@ def test_every_pool_lists_its_versions_in_order_and_starts_in_version_one(slots)
         if re.match(r"faction_goals\.(GOALS|METHODS)\[(\w+)\]", slot.name):
             kind = slot.name.split("[")[1].rstrip("]")
             start = 10 if kind in NEW_KINDS else 1  # a kind of version 10 has no older option
+        if slot.name.startswith("festivals."):
+            start = 18  # the section of version 18 has no option of an older version
         assert versions[0] == start, slot.name
         assert max(versions) <= content.CONTENT_VERSION, slot.name
 

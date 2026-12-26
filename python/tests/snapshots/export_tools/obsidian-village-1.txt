@@ -14,7 +14,7 @@ aliases: []
 
 - Type: VILLAGE
 - Seed: 1
-- Content: 17
+- Content: 18
 - Location: Desert - Arid lands
 - Size: Large
 - Age: Recent
@@ -57,6 +57,21 @@ Services:
 Worship Places:
 
 - Altar
+
+## FESTIVALS AND CUSTOMS
+
+Festivals:
+
+- The Day of Sweet Water (summer)
+  - Before the heat of the day the main well of Cindercot is opened, and every cup in the place is filled free of charge for the sake of Grandmother Ash. Disputes over water rights are brought to the rim of the well and settled there before sunset.
+  - Felisenne Jedmond (matriarch) is expected to attend as ruler of Cindercot.
+- The Day of the Lost Lamps (autumn)
+  - A lamp is left burning at the pithead for every miner who has not come up. Families sit beside them in silence for an hour, and then the whole of Cindercot shares the evening meal, with an empty place laid for each of the lost.
+  - The people follow the lead of Fenna Selbrek (altar warden) on that day.
+
+Customs:
+
+- At the hottest hour of the day the place falls silent and everything stops, including the arguments, which are picked up again at dusk. A person who works at noon is thought either foolish or in debt.
 
 ## MODIFIERS
 
@@ -115,6 +130,15 @@ The Silver Ox is a league of farmers. Its head is Orlan Hellbrek, a wealthy merc
 
 Some ties between neighbours are common knowledge. Sildan Isenvald kept guard all night before the door of Orlan Hellbrek when threats were made. Jorlin Yenkamp hid Orlan Hellbrek's family during a night of riot, and the door of Orlan Hellbrek's house has been open to Jorlin Yenkamp ever since.
 
+FESTIVALS AND CUSTOMS:\
+The Day of Sweet Water (summer): Before the heat of the day the main well of Cindercot is opened, and every cup in the place is filled free of charge for the sake of Grandmother Ash. Disputes over water rights are brought to the rim of the well and settled there before sunset. Felisenne Jedmond (matriarch) is expected to attend as ruler of Cindercot.
+
+The Day of the Lost Lamps (autumn): A lamp is left burning at the pithead for every miner who has not come up. Families sit beside them in silence for an hour, and then the whole of Cindercot shares the evening meal, with an empty place laid for each of the lost. The people follow the lead of Fenna Selbrek (altar warden) on that day.
+
+Customs:
+
+- At the hottest hour of the day the place falls silent and everything stops, including the arguments, which are picked up again at dusk. A person who works at noon is thought either foolish or in debt.
+
 RUMOURS:\
 1. They say a child gang has been working the lanes for a season, and the clever ones have their own seal.\
 2. Everyone saw the cooper's apprentice walk out of the workshop with a barrel on his back and never walk back in.\
@@ -141,7 +165,7 @@ RUMOURS:\
 
 ## For the game master
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them)
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year)
 
 1\. The children are taught and fed by a former burglar who is too old to climb and shares the proceeds fairly. They steal only from the unkind. The ringleader is a girl of twelve with remarkable judgement. Someone could offer her better work before a cruel recruiter finds her.\
 2. The barrel was empty and he left it by the road; the lad was recruited by a smuggling crew that promised him a share. He regrets it already. The cooper says nothing because the barrels he makes are what the crew uses. Everyone around is in some measure complicit.\
@@ -166,6 +190,11 @@ SECRET RELATIONS:
 - Rivalry: The Golden Compass asked the court to remove Felisenne Jedmond from the post, and the court refused.
 - Blackmail: Sildan Isenvald saw Jorlin Yenkamp cheat at dice in a game that mattered, and keeps quiet only while Jorlin Yenkamp pays.
 - Shared secret: A wedding was called off at the last hour, and only Fenna Selbrek and Jorlin Yenkamp know why.
+
+FESTIVAL HOOKS:
+
+- The Day of Sweet Water: This year the well has gone slightly salt, and the keepers are hiding the fact.
+- The Day of the Lost Lamps: This year there is talk that the last collapse was no accident, and a widow means to say so aloud.
 === en/Factions/The Golden Compass.md
 ---
 name: "The Golden Compass"
@@ -506,7 +535,7 @@ aliases: []
 
 - Tipo: Pueblo
 - Semilla: 1
-- Contenido: 17
+- Contenido: 18
 - Ubicación: Desierto - Tierras áridas
 - Tamaño: Grande
 - Antigüedad: Reciente
@@ -549,6 +578,21 @@ Servicios:
 Lugares de culto:
 
 - Altar
+
+## FIESTAS Y COSTUMBRES
+
+Fiestas:
+
+- El Día del Agua Dulce (verano)
+  - Antes del calor del día se abre el pozo principal de Cindercot, y todas las jarras del lugar se llenan gratis por amor a la Abuela Ceniza. Las disputas por derechos de agua se llevan al brocal del pozo y se resuelven allí antes de la puesta de sol.
+  - Se espera que asista Felisenne Jedmond (matriarca), que gobierna Cindercot.
+- El Día de las Lámparas Perdidas (otoño)
+  - Se deja encendida una lámpara a la boca del pozo por cada minero que no ha vuelto a subir. Las familias se sientan junto a ellas en silencio durante una hora, y luego todo Cindercot comparte la cena, con un sitio vacío puesto por cada uno de los perdidos.
+  - Ese día la gente sigue lo que dispone Fenna Selbrek (custodia del altar).
+
+Costumbres:
+
+- A la hora más calurosa del día el lugar enmudece y todo se detiene, incluidas las discusiones, que se retoman al atardecer. Al que trabaja a mediodía se le tiene por tonto o por endeudado.
 
 ## MODIFICADORES
 
@@ -607,6 +651,15 @@ El Buey Plateado es una liga de campesinos. Su responsable es Orlan Hellbrek, ri
 
 Hay lazos entre vecinos que todo el mundo conoce. Sildan Isenvald montó guardia toda una noche ante la puerta de Orlan Hellbrek cuando llegaron las amenazas. Jorlin Yenkamp escondió a la familia de Orlan Hellbrek durante una noche de disturbios, y desde entonces la puerta de Orlan Hellbrek está siempre abierta para Jorlin Yenkamp.
 
+FIESTAS Y COSTUMBRES:\
+El Día del Agua Dulce (verano): Antes del calor del día se abre el pozo principal de Cindercot, y todas las jarras del lugar se llenan gratis por amor a la Abuela Ceniza. Las disputas por derechos de agua se llevan al brocal del pozo y se resuelven allí antes de la puesta de sol. Se espera que asista Felisenne Jedmond (matriarca), que gobierna Cindercot.
+
+El Día de las Lámparas Perdidas (otoño): Se deja encendida una lámpara a la boca del pozo por cada minero que no ha vuelto a subir. Las familias se sientan junto a ellas en silencio durante una hora, y luego todo Cindercot comparte la cena, con un sitio vacío puesto por cada uno de los perdidos. Ese día la gente sigue lo que dispone Fenna Selbrek (custodia del altar).
+
+Costumbres:
+
+- A la hora más calurosa del día el lugar enmudece y todo se detiene, incluidas las discusiones, que se retoman al atardecer. Al que trabaja a mediodía se le tiene por tonto o por endeudado.
+
 RUMORES:\
 1. Dicen que una pandilla de críos opera en las callejas desde hace una temporada, y los más listos tienen su propio sello.\
 2. Todos vieron al aprendiz del tonelero salir del taller con un barril a cuestas y no volver a entrar.\
@@ -633,7 +686,7 @@ RUMORES:\
 
 ## Para el máster
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une)
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año)
 
 1\. A los niños los enseña y alimenta un antiguo ladrón demasiado viejo para trepar, que reparte el botín con justicia. Solo roban a los desabridos. La cabecilla es una niña de doce años con un criterio notable. Alguien podría ofrecerle mejor trabajo antes de que la encuentre un reclutador cruel.\
 2. El barril estaba vacío y el chico lo dejó junto al camino; lo reclutó una banda de contrabandistas que le prometió una parte. Ya se arrepiente. El tonelero calla porque los barriles que hace son los que usa la banda. Todos en torno son en alguna medida cómplices.\
@@ -658,6 +711,11 @@ RELACIONES SECRETAS:
 - Rivalidad: El Compás Dorado pidió al tribunal que apartara a Felisenne Jedmond de su cargo, y el tribunal se negó.
 - Chantaje: Sildan Isenvald vio a Jorlin Yenkamp hacer trampa a los dados en una partida importante, y calla solo mientras Jorlin Yenkamp pague.
 - Secreto compartido: Una boda se canceló en el último momento, y solo Fenna Selbrek y Jorlin Yenkamp saben por qué.
+
+GANCHOS DE LAS FIESTAS:
+
+- El Día del Agua Dulce: Este año el pozo se ha vuelto un poco salobre, y sus guardianes lo ocultan.
+- El Día de las Lámparas Perdidas: Este año se dice que el último derrumbe no fue un accidente y una viuda piensa decirlo en voz alta.
 === es/Facciones/El Buey Plateado.md
 ---
 name: "El Buey Plateado"

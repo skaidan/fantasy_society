@@ -35,7 +35,11 @@ TOKEN = re.compile(r"[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+")
 SHARED_WORDS = {
     # cognates of the professions and the label prose of content version 11
     "magnate", "clan", "cantor", "preceptor", "factor", "inventor", "canon", "formidable",
-    "cordial",
+    "cordial", "laurel", "note", "total",
+    # the invented names of the patrons of the festivals, the same in both languages
+    "tamsin", "orrel",
+    # Spanish verb forms that read as English words
+    "ignore", "lame",
     "a", "altar", "animal", "base", "capital", "central", "control", "criminal", "cultural",
     "delta", "dice", "error", "etc", "extra", "formal", "funeral", "habitual", "hay", "imperial",
     "local", "lore", "multicultural", "natural", "neutral", "no", "noble", "normal", "original",

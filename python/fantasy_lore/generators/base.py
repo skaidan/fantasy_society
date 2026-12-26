@@ -11,6 +11,8 @@ from ..coherence import apply_coherence
 from ..content import current, settlement_key
 from ..dice import DiceRoller
 from ..faction_lore import factions_section
+from ..festivals import FROM as FESTIVALS_FROM
+from ..festivals import build_traditions, festivals_section
 from ..hooks import generate_hooks, generate_society_hooks, with_rumours
 from ..i18n import Language, LocalizedText, entry_text, lower_first, translate
 from ..map_lore import map_paragraph
@@ -119,6 +121,10 @@ class SettlementGenerator(ABC):
         # The census only adds to the society: it reads the final people and draws on its own
         if census:
             self.settlement.society.census = build_census(self.settlement)
+        # From content version 18 the festivals and customs read the final society and places
+        # and draw on a stream of their own
+        if self.settlement.content >= FESTIVALS_FROM:
+            self.settlement.festivals, self.settlement.customs = build_traditions(self.settlement)
         lore = LocalizedText(en=self._lore_en(), es=self._lore_es())
         self.settlement.lore = with_rumours(lore, self.settlement.hooks)
 
@@ -265,6 +271,7 @@ class SettlementGenerator(ABC):
             self._places_section(language),
             people_section(self.settlement, language),
             factions_section(self.settlement, language),
+            festivals_section(self.settlement, language),
             census_section(self.settlement, language),
         ]
         return "\n\n".join(part for part in parts if part)

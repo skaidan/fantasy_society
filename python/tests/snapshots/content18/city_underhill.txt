@@ -1,0 +1,451 @@
+==========================================================================================
+                                  SETTLEMENT: Underhill
+==========================================================================================
+
+BASIC INFORMATION
+------------------------------------------------------------------------------------------
+  Type:                CITY
+  Seed:                18003
+  Content:             18
+  Location:            River
+  Size:                Large
+  Age:                 Old
+
+STEP 1: BASIC DETAILS
+------------------------------------------------------------------------------------------
+  Specialty:           Religious Capital - Spiritual focus
+  Visitor Flow:        Very High - Major destination
+
+STEP 2: COMMUNITY CHARACTERISTICS
+------------------------------------------------------------------------------------------
+  Demographics:        Mixed
+  Population:          High - Urban density
+  Leadership:          Autocracy
+  Law Enforcement:     Strong
+  Attitude:            Friendly
+  Crime Rate:          High
+  Wealth:              Very Wealthy
+
+DISTRICTS
+------------------------------------------------------------------------------------------
+    - Green Mire: Medium, Rich
+    - Fortress: Small, Rich
+    - Iron Court: Large, Rich
+    - Downkey Water: Large, Rich
+    - Wine Shade: Large
+    - Cherry Fair: Small
+    - Low Pass: Small, Poor
+    - Greyway Road: Medium
+    - West Underhill: Large, Poor
+    - North Docks: Small
+    - Deep Docks: Small
+    - The Forge: Medium
+    - North Docks: Medium, Poor
+    - Noon Docks: Medium, Poor
+    - Blue Bank: Large
+
+MAP
+------------------------------------------------------------------------------------------
+    Walls: yes
+    River: yes
+    Open water: yes
+    Noble estates: 24
+    Merchant houses: 123
+    Craftsman workshops: 557
+    Common houses: 4068
+    Temples: 12
+    Taverns: 15
+    Inns: 14
+    Markets: 18
+    Guardhouses: 18
+    Administrative buildings: 12
+
+STEP 3: ESTABLISHMENTS
+------------------------------------------------------------------------------------------
+  Shops (20):
+    - Mason (in Wine Shade)
+    - Carpenter (in Greyway Road)
+    - Library (in Noon Docks)
+    - Potter (in North Docks)
+    - Leatherworker (in Downkey Water)
+    - Stables (in Downkey Water)
+    - Butcher (in Iron Court)
+    - Herbalist (in West Underhill)
+    - Tailor (in Blue Bank)
+    - Tavern (in West Underhill)
+    - Bank (in Blue Bank)
+    - Weaver (in Iron Court)
+    - Scribe (in Noon Docks)
+    - Inn (in Wine Shade)
+    - Tinker (in Noon Docks)
+    - Blacksmith (in Blue Bank)
+    - Baker (in Iron Court)
+    - Jeweler (in Green Mire)
+    - Alchemist (in Low Pass)
+    - Armor Smith (in Greyway Road)
+
+  Services (8):
+    - Caravan Master (in Iron Court)
+    - Guard Hire (in Wine Shade)
+    - Blacksmith (in Blue Bank)
+    - Inn (in Noon Docks)
+    - Banking (in Blue Bank)
+    - Mages Guild (in Fortress)
+    - Stables (in Wine Shade)
+    - Healers (in West Underhill)
+
+  Worship Places (5):
+    - Altars (in Downkey Water)
+    - Cathedral (in Downkey Water)
+    - Sacred Sites (in Iron Court)
+    - Shrines (in Iron Court)
+    - Great Temple (in Iron Court)
+
+  Landmarks (3):
+    - Market Hall
+    - Bridges
+    - Theater
+
+NOTABLE PLACES
+------------------------------------------------------------------------------------------
+    - The Patient Mallet (Weaver, in Iron Court)
+      Dozens of identical boxes are stacked in a corner, and the maker explains that each holds one failed attempt at the same thing.
+      A rival once tried to hire away the maker's apprentice, and the apprentice declined on the grounds that the rival's tools were arranged badly.
+    - The Warm Larder (Baker, in Iron Court)
+      A goose wanders in and out of the shop, and no one has ever persuaded it to stay out.
+      A spice merchant once promised that a single pinch of a rare seasoning would change the house forever, and the jar is still unopened.
+    - The Dusty Milestone (Caravan Master, in Iron Court)
+      A great map of rubbed leather covers one wall, with pins of many colours and a few holes where pins have been lost.
+      The guides here never promise a safe journey, only an interesting one, after a customer once sued over the difference.
+    - The Silver Vault (Banking, in Blue Bank)
+      A rule is posted that forbids coughing during a transaction, and it is strictly enforced.
+      The rule that interest must be stated in plain words came about when a customer read the contract aloud in a theatre voice.
+    - Temple of the Quiet Rain (Great Temple, in Iron Court)
+      Behind a curtain stands a large unlit lamp, kept ready for the day when the faithful are all present at once.
+      Behind the altar is a small door that has not been opened in living memory; the priest says it leads to a very ordinary cupboard, and the faithful do not believe it.
+      Plan: https://watabou.github.io/one-page-dungeon/?seed=378986691&tags=small,temple,compact,single-level
+
+PEOPLE
+------------------------------------------------------------------------------------------
+    - Lisdar Zillag, warlord (man, 55 years): rules
+      Downkey Water
+      comments on the weather as if it had been done to him personally; wants to be spoken of well by a person who has every reason to hate him
+    - Parlon Zillag, warden of the gates (man, 30 years): keeps order
+      Downkey Water
+      counts the doors of every street, as a habit that has saved a life; wants to see a pupil do something he could never do
+    - Dorvenne Marskoven, sexton (woman, 37 years): leads worship
+      Greyway Road
+      is gentle with sinners and sharp with the pious; wants to hold the wedding of two shy people without a single hitch
+    - Lalvan Rendavel, wool comber (man, 40 years): runs a place
+      The Patient Mallet; North Docks
+      tastes whatever is on offer at a feast and finishes none of it; wants to find a dress or coat in the very colour of the dawn
+    - Oreta Gorkell, baker (woman, 44 years): runs a place
+      The Warm Larder; Wine Shade
+      picks the spot the smoke will never reach, and the smoke follows her; wants to turn a pastime into something that pays
+    - Lekard Iselbrek, caravan master (man, 63 years): runs a place
+      The Dusty Milestone; North Docks
+      wakes at the same hour each night and sits by the window until dawn; wants to be able to afford a very good cloak
+    - Merric Borgard, money changer (man, 52 years): runs a place
+      The Silver Vault; Blue Bank
+      can name the origin of any cloth, spice or timber with a sniff; wants to find the thing that every house will want this winter
+    - Delmira Velmoor, sacristan (woman, 62 years): runs a place
+      The Temple of the Quiet Rain; Downkey Water
+      wears sandals in every season, and complains in all of them; wants to make a pie that is gone before it is cool
+    - Dukira Iselbrek, advocate (woman, 33 years): informal leader
+      North Docks
+      shows off a coin said to be the first she ever earned; wants to keep no tally and remember every kindness anyway
+    - Borik Baldmar, master craftsman (man, 56 years): informal leader
+      Wine Shade
+      shakes out a cloth before using it, always three times; wants to learn what the wind says in the chimney on a winter night
+    - Isendra Zelvanik, herbalist (woman, 42 years): informal leader
+      Blue Bank
+      rolls a coin across the knuckles without ever dropping it; wants to dive into the cold deep pool to the bottom
+    - Belmar Darbrek, disgraced priest (man, 56 years): informal leader
+      The Forge
+      praises the work of others by criticising it thoroughly, then fixing it; wants to pick the first ripe pear, the one on the highest branch
+    - Gorlen Nildoran, scion of an old house (man, 50 years): informal leader
+      Wine Shade
+      sings the weather: low notes for rain, high for sun; wants to give up a point of pride that is costing more than it is worth
+    - Isvard Falmar, physician (man, 45 years): informal leader
+      Downkey Water
+      speaks very slowly to those he does not trust and very fast to those he does; wants to see the flood-time chills pass without a single loss
+    - Delvald Kaskamp, public scribe (man, 47 years): informal leader
+      Noon Docks
+      makes room on the bench for anyone, then complains of the crowding; wants to see a fair judgement given in a dispute over a boundary
+
+FAMILIES
+------------------------------------------------------------------------------------------
+    - Zillag (merchant) - Downkey Water
+        Lisdar Zillag, 55: head of the family
+        Parlon Zillag, 30: son
+    - Marskoven (noble) - Greyway Road
+        Dorvenne Marskoven, 37: head of the family
+        came back after years away to find nobody left at home
+    - Rendavel (merchant) - North Docks
+        Lalvan Rendavel, 40: head of the family
+        Serafel Rendavel, 45: wife
+    - Gorkell (craft) - Wine Shade
+        Oreta Gorkell, 44: head of the family
+        Ostrina Gorkell, 26: daughter
+    - Iselbrek (merchant) - North Docks
+        Lekard Iselbrek, 63: head of the family
+        Dukira Iselbrek, 33: daughter
+        Madrenne Iselbrek, 22: daughter
+    - Borgard (noble) - Blue Bank
+        Merric Borgard, 52: head of the family
+        Dessa Borgard, 51: wife
+    - Velmoor (common) - Downkey Water
+        Delmira Velmoor, 62: head of the family
+        Vumarra Velmoor, 84: mother
+    - Baldmar (craft) - Wine Shade
+        Borik Baldmar, 56: head of the family
+        Tarsa Baldmar, 73: mother
+    - Zelvanik (craft) - Blue Bank
+        Isendra Zelvanik, 42: head of the family
+        Bartol Zelvanik, 24: son
+    - Darbrek (common) - The Forge
+        Belmar Darbrek, 56: head of the family
+        Oleva Darbrek, 58: wife
+        Sigrun Darbrek, 31: daughter
+        Odrisa Darbrek, 24: daughter
+        Marden Darbrek, 17: son
+    - Nildoran (noble) - Wine Shade
+        Gorlen Nildoran, 50: head of the family
+        Amoric Nildoran, 49: husband
+        Lasara Nildoran, 15: daughter
+    - Falmar (merchant) - Downkey Water
+        Isvard Falmar, 45: head of the family
+        Dalmin Falmar, 65: father
+    - Kaskamp (common) - Noon Docks
+        Delvald Kaskamp, 47: head of the family
+        is all that is left of a household the fever took
+
+FACTIONS
+------------------------------------------------------------------------------------------
+    - The Honest Blade Club (lodge of wandering knights; influence 4 of 5): led by Gorlen Nildoran
+      Aim: follow the trail of a lost companion across the farthest hills
+    - The Good Weight Fellowship (fellowship of bakers and brewers; influence 3 of 5): led by Oreta Gorkell
+      Aim: bake the sacred loaves for the feast days of the temple
+    - The Masks and Bells (company of players; influence 5 of 5): led by Lalvan Rendavel
+      Aim: sell copies of the best play to other companies on the road
+    - The Patient Lantern (circle of the guard; influence 3 of 5): led by Parlon Zillag
+      Aim: take over the old warehouse for use as a lock-up
+    - The Brothers of the Borrowed Voice (fellowship of public scribes; influence 2 of 5): led by Dukira Iselbrek
+      Aim: write a letter to the dead that is read aloud at the graveside
+    - The Sisters of the Cool Cloth (order of healers and herbalists; influence 1 of 5): led by Isvard Falmar
+      Members: Isendra Zelvanik, Dorvenne Marskoven
+      Aim: settle who among the members may prescribe strong drugs
+
+KNOWN BONDS
+------------------------------------------------------------------------------------------
+    - Alliance: The Masks and Bells - The Patient Lantern
+    - Alliance: Gorlen Nildoran - Lekard Iselbrek
+    - Rivalry: Delmira Velmoor - Delvald Kaskamp
+    - Alliance: The Good Weight Fellowship - Isendra Zelvanik
+    - Alliance: Dukira Iselbrek - Lisdar Zillag
+    - Alliance: Lalvan Rendavel - Merric Borgard
+    - Old grudge: Borik Baldmar - Isvard Falmar
+    - Alliance: Dorvenne Marskoven - Parlon Zillag
+    - Alliance: The Good Weight Fellowship - The Patient Lantern
+
+FESTIVALS AND CUSTOMS
+------------------------------------------------------------------------------------------
+  Festivals (3):
+    - The Day of All the Bells (spring)
+      From dawn to dusk every bell in Underhill is rung in turn, from the great temple bell to the smallest cowbell, in honour of the Lady of the Ninth Bell. The ringers are fed by the neighbours, and children are lifted to pull a rope once.
+      It is led by Dorvenne Marskoven (sexton).
+      This year the great bell has a crack that nobody wants to mention, and its note is flat.
+    - The Day of the Apprentices (summer)
+      For one day the apprentices of Underhill give the orders, and the masters carry the tools and fetch the water. The orders are mostly foolish and wonderfully generous, and the day ends with a feast the apprentices have cooked themselves.
+      This year a master has refused to lend his tools, and the apprentices are in a sulk.
+    - The Night of Long Tales (winter)
+      Every hearth in Underhill hosts a teller, and the tales go on until the candle is a stub. Visitors walk from house to house to hear the best ones, and the teller whose tale makes the room forget its tea is given the seat by the fire.
+      It is organised by The Masks and Bells.
+      This year a stranger has promised a tale nobody has heard, and people are not sure they want to hear it.
+
+  Customs (3):
+    - Boats are never renamed, and a boat that has been given a bad name is burnt and replaced rather than repainted. A child's first word is traditionally the name of the boat it was born next to.
+    - The first sip of each new brew of The Good Weight Fellowship is spilled on the threshold of the oldest house on the street. If the house's owner complains, the sip is doubled.
+    - The doorkeeper of The Silver Vault rings every coin that is brought to it on a bell-stone, and the sound is said to tell its history. A coin that rings flat is returned with a polite regret.
+
+NARRATIVE (LORE)
+------------------------------------------------------------------------------------------
+City: Underhill
+
+LOCATION: River
+AGE: Old
+GOVERNMENT: Autocracy
+SIZE: Large Urban Center
+SPECIALTY: Religious Capital - Spiritual focus
+
+A wall girdles Underhill. It has markets in most quarters, merchant houses along the main streets and workshops on every side. Besides, it has a good many guardhouses, administrative buildings in many quarters and quite a few noble estates.
+
+This large city is divided into 15 distinct districts:
+
+Green Mire, with 174 inhabitants, buzzes with every sort of work, and everyone lives well.
+
+Fortress has the best-paid scribes in the land; it has 5 inhabitants.
+
+Iron Court, with 545 inhabitants, wears its wealth in silk, gilt and good horses. The Patient Mallet is here. The Warm Larder is also found here. In the same district stands The Dusty Milestone. Here as well is the Temple of the Quiet Rain.
+
+Downkey Water offers a bit of everything, and plenty of coin passes through its streets; 513 people live there.
+
+Wine Shade, with 667 inhabitants, is busy at every hour, with all sorts of people passing.
+
+Cherry Fair turns on the price of things and the word of those who set it; it is home to 20 people.
+
+Low Pass, with 133 inhabitants, has shacks beside shops and nothing to spare in either.
+
+Greyway Road is hard to describe in a word; it has 485 inhabitants.
+
+West Underhill, with 689 inhabitants, swaps goods and favours because coin is scarce.
+
+North Docks keeps its ledgers and its secrets in the same drawers; 83 people live there.
+
+Deep Docks, with 47 inhabitants, is loud with haggling from morning to dusk.
+
+The Forge swaps tools and tricks of the trade over fences; it is home to 184 people.
+
+A second district called North Docks, with 431 inhabitants, marks its prices low and its debts high.
+
+Noon Docks lays out its wares at dawn and packs most of them away again at dusk; it has 185 inhabitants.
+
+Blue Bank, with 804 inhabitants, is where trades, homes and taverns share a wall. The Silver Vault stands here.
+
+COMMUNITY:
+- Visitor Flow: Very High - Major destination
+- Demographics: Mixed
+- Population Density: High - Urban density
+- Law Enforcement: Strong
+- Crime Rate: High
+- Wealth: Very Wealthy
+- Attitude: Friendly
+
+MAJOR LANDMARKS:
+Market Hall, Bridges, Theater
+
+ESTABLISHMENTS:
+Shops: Mason, Carpenter, Library, Potter, Leatherworker, Stables, Butcher, Herbalist, Tailor, Tavern, Bank, Weaver, Scribe, Inn, Tinker, Blacksmith, Baker, Jeweler, Alchemist, Armor Smith
+Services: Caravan Master, Guard Hire, Blacksmith, Inn, Banking, Mages Guild, Stables, Healers
+Worship: Altars, Cathedral, Sacred Sites, Shrines, Great Temple
+
+NOTABLE PLACES:
+The Patient Mallet is a name worth knowing: a weaver's workshop. It is to be found in Iron Court. Dozens of identical boxes are stacked in a corner, and the maker explains that each holds one failed attempt at the same thing. A rival once tried to hire away the maker's apprentice, and the apprentice declined on the grounds that the rival's tools were arranged badly.
+
+The Warm Larder, a bakery, deserves a mention. It is found in Iron Court. A goose wanders in and out of the shop, and no one has ever persuaded it to stay out. A spice merchant once promised that a single pinch of a rare seasoning would change the house forever, and the jar is still unopened.
+
+The Dusty Milestone is a caravan master's office, and worth a visit. It stands in Iron Court. A great map of rubbed leather covers one wall, with pins of many colours and a few holes where pins have been lost. The guides here never promise a safe journey, only an interesting one, after a customer once sued over the difference.
+
+Not to be missed is The Silver Vault, a banking house. It is set in Blue Bank. A rule is posted that forbids coughing during a transaction, and it is strictly enforced. The rule that interest must be stated in plain words came about when a customer read the contract aloud in a theatre voice.
+
+The Temple of the Quiet Rain is a place of worship. It is in Iron Court. Behind a curtain stands a large unlit lamp, kept ready for the day when the faithful are all present at once. Behind the altar is a small door that has not been opened in living memory; the priest says it leads to a very ordinary cupboard, and the faithful do not believe it.
+
+PEOPLE:
+Lisdar Zillag is the warlord who rules Underhill, and is 55 years old. More than anything, he wants to be spoken of well by a person who has every reason to hate him. He was born into the Zillag family, merchants, and lives in Downkey Water with a 30-year-old son. The first thing you notice is that he comments on the weather as if it had been done to him personally.
+
+Here lives Parlon Zillag, 30, who keeps the peace in Underhill as a warden of the gates. He is, above all, someone who counts the doors of every street, as a habit that has saved a life. He is the son of Lisdar Zillag, who heads the Zillag family. He would give a great deal to see a pupil do something he could never do.
+
+Dorvenne Marskoven is a sexton who leads the worship of Underhill. She has lived 37 years. Everyone who deals with her learns that she is gentle with sinners and sharp with the pious. She lives in hope of being able to hold the wedding of two shy people without a single hitch. She is counted among the Marskoven family, of noble stock. She came back after years away to find nobody left at home. Her home is in Greyway Road.
+
+Lalvan Rendavel is a man in his early forties, and spends his days at The Patient Mallet as a wool comber. The Rendavel family, merchants, is his own, and he has his wife under his roof. It is hard to miss that he tastes whatever is on offer at a feast and finishes none of it. He is looking for a way to find a dress or coat in the very colour of the dawn.
+
+Among those who matter here is Oreta Gorkell, 44, who works as a baker at The Warm Larder. She is determined to turn a pastime into something that pays. She is the sort who picks the spot the smoke will never reach, and the smoke follows her. She is one of the Gorkell family, craftsfolk. She lives in Wine Shade with a 26-year-old daughter.
+
+Lekard Iselbrek, a man in his early sixties, is in charge of The Dusty Milestone as a caravan master. He has made up his mind to be able to afford a very good cloak. He comes from the Iselbrek family, merchants, and shares a home with two daughters. He wakes at the same hour each night and sits by the window until dawn.
+
+Merric Borgard, aged 52, manages The Silver Vault as a money changer. There is one thing to know: he can name the origin of any cloth, spice or timber with a sniff. What he wants most is to find the thing that every house will want this winter. He leads the Borgard family, of noble stock, and lives in Blue Bank with his wife.
+
+Delmira Velmoor, 62, looks after the Temple of the Quiet Rain as a sacristan. She belongs to the Velmoor family, common folk, and keeps a household with her mother. Sooner or later, she intends to make a pie that is gone before it is cool. She is someone who wears sandals in every season, and complains in all of them.
+
+It is worth asking after Dukira Iselbrek, a woman in her early thirties, who holds no office in Underhill, though as an advocate she is often asked for advice. She is the daughter of Lekard Iselbrek, who heads the Iselbrek family. Those who meet her notice that she shows off a coin said to be the first she ever earned. She means to keep no tally and remember every kindness anyway.
+
+Borik Baldmar (56) has no office in Underhill, yet as a master craftsman is the one people turn to. He would like nothing better than to learn what the wind says in the chimney on a winter night. His people, the Baldmar family, are craftsfolk. At home he has his mother. Nobody doubts that he shakes out a cloth before using it, always three times.
+
+Isendra Zelvanik has seen 42 winters, and holds no title in Underhill, but as a herbalist is the one people listen to. People say that she rolls a coin across the knuckles without ever dropping it. She is the head of the Zelvanik family, craftsfolk, and has a 24-year-old son at home in Blue Bank. She dreams of the day she can dive into the cold deep pool to the bottom.
+
+Belmar Darbrek holds no rank in Underhill, but as a disgraced priest is heeded all the same. He is a man in his mid-fifties. It is said of him that he praises the work of others by criticising it thoroughly, then fixing it. He wants to pick the first ripe pear, the one on the highest branch. He comes of the Darbrek family, common folk, and shares his table with his wife and three children.
+
+At 50, Gorlen Nildoran has no official say in Underhill, but as a scion of an old house his word carries. He was born into the Nildoran family, of noble stock, and lives in Wine Shade with his husband and a 15-year-old daughter. One learns quickly that he sings the weather: low notes for rain, high for sun. He longs to give up a point of pride that is costing more than it is worth.
+
+Isvard Falmar wears no title in Underhill, yet as a physician speaks for many, and is 45 years old. He hopes to see the flood-time chills pass without a single loss. The first thing you notice is that he speaks very slowly to those he does not trust and very fast to those he does. He lives with his father, as part of the Falmar family, merchants.
+
+Here lives Delvald Kaskamp, 47, who holds no office in Underhill, though as a public scribe he is often asked for advice. More than anything, he wants to see a fair judgement given in a dispute over a boundary. He was born into the Kaskamp family, common folk. He is all that is left of a household the fever took. His home is in Noon Docks. He is, above all, someone who makes room on the bench for anyone, then complains of the crowding.
+
+FACTIONS:
+The Honest Blade Club is a lodge of wandering knights. Its head is Gorlen Nildoran, a scion of an old house. It hopes to follow the trail of a lost companion across the farthest hills. It is a force to be reckoned with in the settlement.
+
+The head of The Good Weight Fellowship, a fellowship of bakers and brewers, is Oreta Gorkell, a baker. Its opinion is asked for more often than it is ignored. Its people are working to bake the sacred loaves for the feast days of the temple. Isendra Zelvanik pleads with the guard for the members of The Good Weight Fellowship whenever they are held. The Good Weight Fellowship and The Patient Lantern speak well of each other to strangers, and the strangers have noticed.
+
+The Masks and Bells, a company of players, takes its lead from Lalvan Rendavel, a wool comber. Its declared aim is to sell copies of the best play to other companies on the road. It holds more sway here than anyone else. The Masks and Bells and The Patient Lantern have never needed a written pact: a word at the door was enough.
+
+The Patient Lantern is a circle of the guard. At its head is Parlon Zillag, a warden of the gates. It is one of the voices that count. It wants to take over the old warehouse for use as a lock-up.
+
+The Brothers of the Borrowed Voice is a fellowship of public scribes run by Dukira Iselbrek, an advocate. A few doors open to it, and a few stay shut. For now it is working to write a letter to the dead that is read aloud at the graveside.
+
+The Sisters of the Cool Cloth is an order of healers and herbalists, led by Isvard Falmar, a physician. It has set itself to settle who among the members may prescribe strong drugs. It has Isendra Zelvanik and Dorvenne Marskoven among its own. It barely makes itself felt here.
+
+Some ties between neighbours are common knowledge. Gorlen Nildoran and Lekard Iselbrek split the cost of a rented cart that was lost, and called it the price of a friendship. Delmira Velmoor and Delvald Kaskamp keep rival stalls, and each swears that the other waters the wine. Dukira Iselbrek and Lisdar Zillag grew up on neighbouring streets and still settle their affairs over the same table. Lalvan Rendavel and Merric Borgard want the same things for the settlement and have learned to ask for them together. Borik Baldmar and Isvard Falmar fell out over a borrowed book that never came back. Dorvenne Marskoven sheltered Parlon Zillag from a storm on a bad road, and they dine at the same table on that date each year.
+
+FESTIVALS AND CUSTOMS:
+The Day of All the Bells (spring): From dawn to dusk every bell in Underhill is rung in turn, from the great temple bell to the smallest cowbell, in honour of the Lady of the Ninth Bell. The ringers are fed by the neighbours, and children are lifted to pull a rope once. It is led by Dorvenne Marskoven (sexton). This year the great bell has a crack that nobody wants to mention, and its note is flat.
+
+The Day of the Apprentices (summer): For one day the apprentices of Underhill give the orders, and the masters carry the tools and fetch the water. The orders are mostly foolish and wonderfully generous, and the day ends with a feast the apprentices have cooked themselves. This year a master has refused to lend his tools, and the apprentices are in a sulk.
+
+The Night of Long Tales (winter): Every hearth in Underhill hosts a teller, and the tales go on until the candle is a stub. Visitors walk from house to house to hear the best ones, and the teller whose tale makes the room forget its tea is given the seat by the fire. It is organised by The Masks and Bells. This year a stranger has promised a tale nobody has heard, and people are not sure they want to hear it.
+
+Customs:
+- Boats are never renamed, and a boat that has been given a bad name is burnt and replaced rather than repainted. A child's first word is traditionally the name of the boat it was born next to.
+- The first sip of each new brew of The Good Weight Fellowship is spilled on the threshold of the oldest house on the street. If the house's owner complains, the sip is doubled.
+- The doorkeeper of The Silver Vault rings every coin that is brought to it on a bell-stone, and the sound is said to tell its history. A coin that rings flat is returned with a polite regret.
+
+RUMOURS:
+1. It is said that the old stone cross has a hollow in its base, and that a pledge was sealed inside it long ago.
+2. Drivers say the same red-painted wagon has left The Dusty Milestone on the first day of every month for a year, always empty, and never comes back.
+3. They say lights appear under the bridge at midnight, and that those who look down see a ring of figures gathered round a fire.
+4. The old drum of The Patient Lantern has been taken to be mended, and nobody is allowed to touch it.
+5. People whisper that a certain cellar sings at night.
+
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+1. The pledge is a paper in which neighbouring settlements agreed to share the water of a river. The terms were forgotten, and now the upstream neighbour is taking more than its share. If the paper is found and read aloud, the matter can be settled.
+2. Each wagon is a different one, repainted. They carry a single passenger hidden under the boards: debtors who are being smuggled out by someone who hates the creditors. Only a little is asked for the passage. Join the scheme, or tell the creditors.
+3. The figures are homeless people sheltering from the cold, and the fire is hidden to avoid being moved on. Among them is a former officer of rank who has lost everything and keeps order. A few coins and a blanket would be gratefully received.
+4. Under Parlon Zillag, The Patient Lantern exists for one thing: to take over the old warehouse for use as a lock-up. It works by spreading word of its successes and burying its failures. The mending is an excuse to take the skin off and look inside, where something is hidden. Find what, and you hold the secret of the circle. The drummer knows and is afraid.
+5. Delmira Velmoor leads The Quiet Dagger with a single aim: to learn the habits of the richest house in the settlement. It works by keeping the favour of the people nobody else helps. It initiates new members there with a chant and an oath. The song can be heard from the street, and the neighbours are too frightened to complain. Break the oath of a member and the member talks.
+
+SECRETS:
+- Lisdar Zillag (warlord): Quietly thinks the neighbouring leader is the better ruler, and has been quietly copying the neighbour's laws.
+- Parlon Zillag (warden of the gates): Trains a neighbour's dog to bark at a particular visitor, because the visitor is a thief.
+- Dorvenne Marskoven (sexton): Keeps a hidden store of the offerings in case a lean year comes, and nobody knows that it is there.
+- Lalvan Rendavel (wool comber): Bribes the weighmaster at the quay and is bribed in turn by the weighmaster's rival.
+- Oreta Gorkell (baker): Once sold a map to a treasure that does not exist, and the buyers are still looking.
+- Lekard Iselbrek (caravan master): Has bought up the debts of the customers who owe him for goods, to keep them close.
+- Merric Borgard (money changer): Set a fire by accident years ago, and a neighbour was blamed for it.
+- Delmira Velmoor (sacristan): Brings medicine to a house that has refused help, and leaves before it is opened.
+- Dukira Iselbrek (advocate): Dines weekly with the enemies of the one who pays her wages, and calls it listening.
+- Borik Baldmar (master craftsman): Uses poor stuff and hides it under a very good finish.
+- Isendra Zelvanik (herbalist): Sleepwalks and wakes in strange places, so locks the door from outside before bed.
+- Belmar Darbrek (disgraced priest): Has not slept properly in a year, and writes down the dreams that come instead.
+- Gorlen Nildoran (scion of an old house): Pulled a drowning rival out of the mill-race and has never mentioned it, for fear of being thanked.
+- Isvard Falmar (physician): Uses ancient charms alongside medicine and is ashamed of it, or perhaps of the reverse.
+- Delvald Kaskamp (public scribe): Pretends to dislike a person whom he actually admires.
+
+FACTIONS AT WORK:
+- The Star-Gazing Few (hidden: a circle of forbidden lore), led by Delvald Kaskamp. It wants to pay for rare books from a travelling dealer who asks no questions. It works by giving false names for the books in every inventory. Influence 4 of 5.
+- The Honest Blade Club: works by raising a cup to every companion who is absent at the evening meal. Influence 4 of 5.
+- The Good Weight Fellowship: works by inviting the children to knead a small loaf of their own. Influence 3 of 5.
+- The Masks and Bells: works by shouting the old lines of a play across the street for fun. Influence 5 of 5.
+- The Patient Lantern: works by spreading word of its successes and burying its failures. Influence 3 of 5.
+- The Brothers of the Borrowed Voice: works by hiding a copy of a dangerous letter in the hollow of an old book. Influence 2 of 5.
+- The Hidden Ledger (hidden: a ring of smugglers), led by Lekard Iselbrek. It wants to steal a rival's secret route and sell it to the guards. It works by wrapping hooves in rags so that the road stays silent. Influence 2 of 5.
+- The Sisters of the Cool Cloth: works by sending the oldest member to speak to a worried family. Influence 1 of 5.
+- The Quiet Dagger (hidden: a band of criminals), led by Delmira Velmoor with Merric Borgard. It wants to learn the habits of the richest house in the settlement. It works by keeping the favour of the people nobody else helps. Influence 1 of 5.
+
+SECRET RELATIONS:
+- Alliance: The Brothers of the Borrowed Voice shares its schedule of night guards with The Star-Gazing Few so that every lane has a lantern lit.
+- Old grudge: The founders of The Honest Blade Club and The Sisters of the Cool Cloth fell out, and the quarrel has outlived them.
+- Old grudge: The Hidden Ledger burned the banner of The Good Weight Fellowship during a riot.
+- Debt: The Masks and Bells must send The Quiet Dagger a dozen strong hands at each harvest until an old loan is paid.
+- Alliance: Belmar Darbrek kept Oreta Gorkell's animals alive while Oreta Gorkell lay in bed with fever, and Oreta Gorkell mended Belmar Darbrek's roof the spring after.
+- Blackmail: Dukira Iselbrek holds proof that Delmira Velmoor's claim to her land is false.
+
+==========================================================================================

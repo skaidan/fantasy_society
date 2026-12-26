@@ -43,7 +43,16 @@ T = SettlementType
 
 # Fields a rule can change; the rest of the settlement is built from them or does not depend on them
 RULE_FIELDS = {"shops", "services", "specialty", "leadership", "law_enforcement", "details"}
-DERIVED = {"notable_places", "hooks", "society", "lore", "place_districts", "coherent"}
+DERIVED = {
+    "notable_places",
+    "hooks",
+    "society",
+    "lore",
+    "place_districts",
+    "coherent",
+    "festivals",
+    "customs",
+}
 
 
 def labels(table):

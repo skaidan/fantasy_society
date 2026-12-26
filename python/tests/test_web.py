@@ -122,7 +122,7 @@ def test_the_page_lists_every_content_version_with_a_label_in_both_languages():
         assert entry["en"] != entry["es"]
 
 
-@pytest.mark.parametrize("content", [None, 1, 8, 17])
+@pytest.mark.parametrize("content", [None, 1, 8, 18])
 @pytest.mark.parametrize(("fmt", "players"), [("html", False), ("markdown", True), ("json", False)])
 def test_render_with_a_content_version_is_the_command_line_output(content, fmt, players, capsys):
     profile = (PROFILES / "underhill.json").read_text(encoding="utf-8")
@@ -144,10 +144,10 @@ def test_render_with_a_content_version_is_the_command_line_output(content, fmt, 
 def test_render_shows_the_content_version_it_was_asked_for():
     profile = (PROFILES / "underhill.json").read_text(encoding="utf-8")
     assert '"content": 3' in render(profile, "json", "en", False, False, 3)
-    assert '"content": 17' in render(profile, "json", "en", False, False)
+    assert '"content": 18' in render(profile, "json", "en", False, False)
 
 
-@pytest.mark.parametrize("bad", [0, 18, 99, "x"])
+@pytest.mark.parametrize("bad", [0, 19, 99, "x"])
 def test_render_refuses_a_content_version_that_does_not_exist_like_the_command(bad, capsys):
     profile = (PROFILES / "underhill.json").read_text(encoding="utf-8")
     with pytest.raises(RenderError) as raised:
