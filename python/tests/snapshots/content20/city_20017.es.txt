@@ -1,0 +1,45 @@
+Bronzebeck (city, seed 20017)
+
+Monedas: 1 moneda de oro = 10 monedas de plata = 100 monedas de cobre
+Comida y bebida:
+  Una hogaza de pan: 2 monedas de cobre
+  Una cesta de pescado fresco: 5 monedas de cobre (precio bajo: el río está lleno de peces)
+  Una comida sencilla: 7 monedas de cobre
+  Una buena comida: 3 monedas de plata y 5 de cobre
+  Una jarra de cerveza: 4 monedas de cobre
+  Una botella de vino: 2 monedas de plata
+  Una botella de vino fino: 6 monedas de oro y 5 de plata
+  Un odre de agua limpia: 2 monedas de cobre
+Alojamiento:
+  Una cama en la sala común: 11 monedas de cobre
+  Una habitación privada: 5 monedas de plata y 5 de cobre
+  Una noche de cuadra para un caballo: 8 monedas de cobre (precio bajo: hay cuadras y tratantes de caballos)
+  Un baño caliente: 4 monedas de cobre (precio bajo: el agua abunda)
+Viaje:
+  Un caballo de montar: 56 monedas de oro (precio bajo: aquí se crían y venden caballos)
+  Una mula: 8 monedas de oro y 5 de plata
+  Un carro: 15 monedas de oro y 5 de plata
+  Un día de pasaje en barco: 2 monedas de plata y 5 de cobre (precio alto: el crimen hace peligrosos los viajes)
+Armas y equipo:
+  Una daga: 2 monedas de oro
+  Una espada: 15 monedas de oro
+  Un arco: 20 monedas de oro
+  Un escudo: 10 monedas de oro
+  Una cota de malla: 50 monedas de oro
+  Quince metros de cuerda: 1 moneda de oro
+  Una linterna: 3 monedas de oro
+  Un haz de leña: 4 monedas de cobre
+Servicios:
+  La visita de un curandero: 8 monedas de plata y 5 de cobre (precio bajo: los curanderos son muchos)
+  Una carta escrita por un escriba: 17 monedas de cobre (precio bajo: los escribas son muchos)
+  Un guía por un día: 9 monedas de plata y 5 de cobre
+  Un mensajero hasta el pueblo vecino: 6 monedas de plata y 5 de cobre (precio alto: es un lugar grande y la demanda es alta)
+  Un abogado para un caso: 3 monedas de oro y 4 de plata (precio alto: es un lugar grande y la demanda es alta)
+  Un jornalero por un día: 2 monedas de plata y 5 de cobre (precio alto: es un lugar grande y la demanda es alta)
+  Un mercenario por un día: 2 monedas de oro y 9 de plata
+Hecho aquí:
+  Una vela para el altar: 1 moneda de cobre (precio bajo: se hace aquí)
+Días de mercado: Todos los días, desde el alba hasta el anochecer; el mercado grande es el tercer día de la semana
+Dónde: En el distrito llamado Plaza del mercado
+Lo que más se vende: Velas, reliquias y comida para peregrinos; pescado y mercancías de río arriba
+Gran feria: Una vez al año, en primavera, se celebra una gran feria

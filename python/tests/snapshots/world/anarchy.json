@@ -1198,7 +1198,8 @@
         "name": "Vicia",
         "relation": "Suspicion"
       }
-    ]
+    ],
+    "features": []
   },
   "details": {
     "regions_influenced": 6,

@@ -1,0 +1,44 @@
+Myrwatch (fortification, seed 20003)
+
+Monedas: 1 moneda de oro = 10 monedas de plata = 100 monedas de cobre
+Comida y bebida:
+  Una hogaza de pan: 3 monedas de cobre (precio alto: los campos de montaña son pequeños)
+  Una cesta de pescado fresco: 8 monedas de cobre (precio alto: el mar está lejos)
+  Una comida sencilla: 6 monedas de cobre
+  Una buena comida: 2 monedas de plata y 5 de cobre
+  Una jarra de cerveza: 4 monedas de cobre
+  Una botella de vino: 2 monedas de plata y 5 de cobre (precio alto: el vino viene de lejos)
+  Una botella de vino fino: 7 monedas de oro y 5 de plata (precio alto: el vino viene de lejos)
+  Un odre de agua limpia: 2 monedas de cobre
+Alojamiento:
+  Una cama en la sala común: 9 monedas de cobre
+  Una habitación privada: 4 monedas de plata y 5 de cobre
+  Una noche de cuadra para un caballo: 12 monedas de cobre (precio alto: el forraje escasea)
+  Un baño caliente: 5 monedas de cobre
+Viaje:
+  Un caballo de montar: 92 monedas de oro (precio alto: los caminos son duros para los caballos)
+  Una mula: 5 monedas de oro (precio bajo: en las colinas se usan mulas)
+  Un carro: 18 monedas de oro y 5 de plata (precio alto: los caminos son malos para los carros)
+Armas y equipo:
+  Una daga: 1 moneda de oro y 4 de plata (precio bajo: los herreros y soldados son muchos)
+  Una espada: 10 monedas de oro y 5 de plata (precio bajo: los herreros y soldados son muchos)
+  Un arco: 19 monedas de oro y 5 de plata
+  Un escudo: 7 monedas de oro (precio bajo: los herreros y soldados son muchos)
+  Una cota de malla: 35 monedas de oro (precio bajo: los herreros y soldados son muchos)
+  Quince metros de cuerda: 1 moneda de oro
+  Una linterna: 2 monedas de oro y 9 de plata
+  Un haz de leña: 4 monedas de cobre
+Servicios:
+  La visita de un curandero: 6 monedas de plata y 5 de cobre (precio bajo: los curanderos son muchos)
+  Una carta escrita por un escriba: 2 monedas de plata y 5 de cobre (precio alto: aquí pocos saben escribir)
+  Un guía por un día: 1 moneda de oro y 2 de plata (precio alto: los caminos cuesta encontrarlos)
+  Un mensajero hasta el pueblo vecino: 6 monedas de plata (precio alto: los caminos son largos y empinados)
+  Un abogado para un caso: 2 monedas de oro y 6 de plata
+  Un jornalero por un día: 19 monedas de cobre
+  Un mercenario por un día: 2 monedas de oro (precio bajo: los soldados son muchos)
+Hecho aquí:
+  Un haz de flechas: 6 monedas de plata y 5 de cobre (precio bajo: se hace aquí)
+  Un saco de mineral: 1 moneda de oro y 1 de plata
+Días de mercado: El primer día de cada semana
+Dónde: En el patio principal
+Lo que más se vende: Armas, cotas de malla y caballos; piedra, mineral y lana

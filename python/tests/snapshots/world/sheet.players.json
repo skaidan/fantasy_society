@@ -928,7 +928,16 @@
           "name": "Battle of the Ford"
         }
       ]
-    }
+    },
+    "culture_type": "Nomadic",
+    "people": 3903,
+    "features": [
+      "walls",
+      "citadel"
+    ],
+    "temperature": 4,
+    "product": 61.89,
+    "treasury": 19.74
   },
   "details": {
     "regions_influenced": 3,

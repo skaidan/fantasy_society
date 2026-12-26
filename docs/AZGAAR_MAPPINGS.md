@@ -30,6 +30,12 @@ Optional, `profileVersion` stays 1. `fantasy-city world --profiles` writes it fo
 | `biome` | Azgaar's name of the biome | the file has no cells |
 | `height` | the cell's height, 0 to 100 (land from 20) | the file has no geometry (a `.map`, a Minimal JSON) |
 | `port`, `capitalOfState` | flags of the burg | never |
+| `currency` | the name of the map's money (`moneyUnit`; in a `.map`, `options.map.units.money.unit`); one unit is a gold coin of a troy ounce | the file does not carry it |
+| `people` | the burg's people (population points times the map's rate and urbanization) | the burg has none |
+| `features` | the buildings the burg has: `walls`, `citadel`, `plaza` (a market centre), `temple`, `shanty` | the burg has none |
+| `temperature` | mean yearly temperature of the cell, rounded, in Celsius | the file has no grid or cells |
+| `economy` | `product` and `treasury` of the burg and `salesTax` of its state (Azgaar 1.163 and the later economy), only those the file has | the file has none |
+| `culture.type` | Azgaar's culture type (Generic, Naval, Nomadic, Highland, Lake, River, Hunting) | the culture has none |
 | `coast` | the cell touches water | the file has no geometry |
 | `river` | the cell has a river | the file has no cells |
 | `island` | the cell is on an island, an isle or a lake island (not the continent) | the file has no map features (a `.map`, a Minimal JSON) |

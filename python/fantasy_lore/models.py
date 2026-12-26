@@ -389,6 +389,68 @@ class Legend:
     also: str = ""
 
 
+@dataclass
+class Coin:
+    """One coin of the local money (content version 20 and later).
+
+    ``kind`` is ``gold``, ``silver`` or ``copper``; ``copper`` is what it is worth in copper
+    (100, 10, 1). ``name`` and ``plural`` are the words after a number ("crown", "crowns");
+    ``gender`` is the Spanish gender of ``name`` (``f`` or ``m``).
+    """
+
+    kind: str
+    copper: int
+    name: LocalizedText
+    plural: LocalizedText
+    gender: str = "m"
+
+
+@dataclass
+class Currency:
+    """The money a settlement counts in: ``source`` says where it comes from (``map``: the world's
+    own unit is the gold coin, ``state``: the three coins of the state, ``neutral``: plain gold,
+    silver and copper)."""
+
+    source: str
+    coins: list[Coin] = field(default_factory=list)
+
+
+@dataclass
+class Price:
+    """What one thing costs here: ``copper`` is the price in the internal unit, ``shown`` the
+    price in coins, ``why`` the reason it is cheap or dear here (empty when it is about usual)."""
+
+    key: str
+    group: str
+    name: LocalizedText
+    copper: int
+    shown: LocalizedText
+    why: LocalizedText = field(default_factory=LocalizedText)
+    mood: str = ""
+
+
+@dataclass
+class Market:
+    """When and where the market is held (``rule``: ``daily``, ``weekly``, ``monthly`` or
+    ``none``), what is sold most and the yearly great fair, tied to a festival when one fits."""
+
+    rule: str
+    when: LocalizedText
+    where: LocalizedText
+    sells: LocalizedText
+    fair: LocalizedText = field(default_factory=LocalizedText)
+    fair_festival: str = ""
+
+
+@dataclass
+class Prices:
+    """The prices and the market of a settlement (content version 20 and later)."""
+
+    currency: Currency
+    items: list[Price]
+    market: Market
+
+
 Details = VillageDetails | CityDetails | CapitalDetails | FortificationDetails
 
 
@@ -460,6 +522,9 @@ class Settlement:
 
     # A local legend for each notable place: only content version 19 and later make them
     legends: list[Legend] = field(default_factory=list)
+
+    # What things cost and when the market is held: only content version 20 and later make it
+    prices: Prices | None = None
 
     # Type-specific section (None for trading posts and villas)
     details: Details | None = None

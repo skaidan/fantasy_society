@@ -27,7 +27,8 @@
       "fullName": "Humile Forum Parish"
     },
     "culture": {
-      "name": "Romian"
+      "name": "Romian",
+      "type": "Generic"
     },
     "religion": {
       "name": "Colonese Religion",
@@ -42,6 +43,15 @@
     "river": false,
     "island": false,
     "capitalOfState": false,
+    "people": 954,
+    "features": [
+      "citadel"
+    ],
+    "temperature": 7,
+    "economy": {
+      "product": 2.19,
+      "treasury": 0.67
+    },
     "neighbours": [
       {
         "name": "Blesia",

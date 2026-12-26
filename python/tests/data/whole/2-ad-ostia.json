@@ -29,7 +29,8 @@
       "fullName": "Condica County"
     },
     "culture": {
-      "name": "Romian"
+      "name": "Romian",
+      "type": "Generic"
     },
     "religion": {
       "name": "Romian Beliefs",
@@ -44,6 +45,17 @@
     "river": true,
     "island": false,
     "capitalOfState": true,
+    "people": 17564,
+    "features": [
+      "walls",
+      "citadel",
+      "plaza"
+    ],
+    "temperature": 6,
+    "economy": {
+      "product": 178.97,
+      "treasury": 154.61
+    },
     "neighbours": [
       {
         "name": "Flubuz",

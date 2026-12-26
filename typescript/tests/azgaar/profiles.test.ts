@@ -268,7 +268,7 @@ describe('the world block', () => {
         formName: 'Theocracy',
       },
       province: { name: "Lal'raz", fullName: "Lal'raz Parish" },
-      culture: { name: "Aj'Snaga" },
+      culture: { name: "Aj'Snaga", type: 'Nomadic' },
       religion: {
         name: "Lal'raz Faith",
         type: 'Organized',
@@ -282,6 +282,10 @@ describe('the world block', () => {
       river: false,
       island: false,
       capitalOfState: true,
+      people: 3903,
+      features: ['walls', 'citadel'],
+      temperature: 4,
+      economy: { product: 61.89, treasury: 19.74 },
       neighbours: [{ name: 'Blesia', relation: 'Suspicion' }],
       nearby: [
         {
@@ -356,10 +360,50 @@ describe('the world block', () => {
       'river',
       'island',
       'capitalOfState',
+      'people',
+      'features',
+      'temperature',
+      'economy',
       'neighbours',
       'nearby',
       'sheet',
     ]);
+  });
+
+  it('tells what the prices read: the money, the sales tax and the buildings of the burg', () => {
+    const raw = data();
+    raw.settings.moneyUnit = '  florin\u0001 ';
+    raw.pack.states[1].economy = { salesTax: 0.08 };
+    const w = readWorld(JSON.stringify(raw));
+    expect(w.settings.money).toContain('florin');
+    const block = worldBlock(w, burg2(w, 1));
+    expect(block.currency).toBe('florin');
+    expect(block.economy).toEqual({ product: 61.89, treasury: 19.74, salesTax: 0.08 });
+    expect(block.features).toEqual(['walls', 'citadel']);
+    expect(Object.keys(block).indexOf('currency')).toBe(
+      Object.keys(block).indexOf('capitalOfState') + 1
+    );
+    expect(validate(maplessProfile(burg2(w, 1), w))).toBe(true);
+    // the money of a .map is in the options of the map
+    expect(worldBlock(map, map.burgs[0]).currency).toBeUndefined();
+    const mapText = fs.readFileSync(path.join(FIXTURES, 'world.map'), 'utf-8');
+    const withMoney = mapText.replace('"units":{', '"units":{"money":{"unit":"crown"},');
+    const saved = readWorld(withMoney);
+    expect(saved.settings.money).toBe('crown');
+    expect(worldBlock(saved, saved.burgs[0]).currency).toBe('crown');
+  });
+
+  it('leaves out the money and the economy a file does not carry', () => {
+    const none = worldBlock(minimal, minimal.burgs[0]);
+    expect(none).not.toHaveProperty('currency');
+    expect(none).not.toHaveProperty('temperature');
+    const raw = data();
+    for (const b of raw.pack.burgs.slice(1)) {
+      delete b.product;
+      delete b.treasury;
+    }
+    const w = readWorld(JSON.stringify(raw));
+    expect(worldBlock(w, burg2(w, 1))).not.toHaveProperty('economy');
   });
 
   it('knows the island of a burg that is on one', () => {
@@ -481,6 +525,11 @@ describe('the profiles the Python tests read', () => {
       // nor the id and the nearby burgs, which came with the whole-world run (see below)
       delete profile.world?.id;
       delete profile.world?.nearby;
+      // nor what the prices read (the people, the buildings, the temperature, the economy...)
+      for (const key of ['currency', 'people', 'features', 'temperature', 'economy'] as const) {
+        delete profile.world?.[key];
+      }
+      if (profile.world?.culture !== undefined) delete profile.world.culture.type;
       expect(serializeCityProfile(profile)).toBe(committed);
     }
   });

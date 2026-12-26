@@ -298,6 +298,15 @@
               "not": {
                 "pattern": "[\\u0000-\\u001f\\u007f]"
               }
+            },
+            "type": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120,
+              "not": {
+                "pattern": "[\\u0000-\\u001f\\u007f]"
+              },
+              "description": "Azgaar's culture type: Generic, Naval, Nomadic, Highland, Lake, River, Hunting."
             }
           }
         },
@@ -374,6 +383,59 @@
         },
         "capitalOfState": {
           "type": "boolean"
+        },
+        "currency": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "not": {
+            "pattern": "[\\u0000-\\u001f\\u007f]"
+          },
+          "description": "Optional. The name of the map's money (Azgaar's moneyUnit): one unit is a gold coin of a troy ounce."
+        },
+        "people": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Optional. The people of the burg (population points times the map's rate and urbanization)."
+        },
+        "features": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "walls",
+              "citadel",
+              "plaza",
+              "temple",
+              "shanty"
+            ]
+          },
+          "description": "Optional. The buildings the burg has: walls, a citadel, a market centre (plaza), a temple, a shanty town."
+        },
+        "temperature": {
+          "type": "integer",
+          "minimum": -100,
+          "maximum": 100,
+          "description": "Optional. Mean yearly temperature of the burg's cell in degrees Celsius."
+        },
+        "economy": {
+          "type": "object",
+          "additionalProperties": false,
+          "minProperties": 1,
+          "description": "Optional. The economy fields of Azgaar 1.163 and later, when the file has them: gross product and cash of the burg and the sales tax of its state (0 to 1).",
+          "properties": {
+            "product": {
+              "type": "number"
+            },
+            "treasury": {
+              "type": "number"
+            },
+            "salesTax": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          }
         },
         "neighbours": {
           "type": "array",

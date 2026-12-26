@@ -178,7 +178,7 @@ export interface CityProfileWorld {
   group?: string;
   state?: { name: string; fullName?: string; form?: string; formName?: string };
   province?: { name: string; fullName?: string };
-  culture?: { name: string };
+  culture?: { name: string; type?: string };
   religion?: { name: string; type?: string; form?: string; deity?: string };
   biome?: string;
   /** Azgaar's height of the cell, 0-100 (land from 20). */
@@ -191,6 +191,16 @@ export interface CityProfileWorld {
   /** Only when the export has the features of the map. */
   island?: boolean;
   capitalOfState: boolean;
+  /** The name of the map's money: one unit is a gold coin of a troy ounce. */
+  currency?: string;
+  /** The people of the burg (population points times the map's rate). */
+  people?: number;
+  /** The buildings the burg has: walls, a citadel, a market centre, a temple, a shanty town. */
+  features?: ('walls' | 'citadel' | 'plaza' | 'temple' | 'shanty')[];
+  /** Mean yearly temperature of the burg's cell in degrees Celsius, rounded. */
+  temperature?: number;
+  /** The economy fields of Azgaar 1.163 and later, when the file has them. */
+  economy?: { product?: number; treasury?: number; salesTax?: number };
   neighbours: { name: string; relation: WorldRelation }[];
   /** At most 5: the nearest burgs, nearest first. */
   nearby?: CityProfileNearby[];

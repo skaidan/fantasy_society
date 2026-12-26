@@ -37,6 +37,7 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
     _tidy_ties(data)
     _tidy_traditions(data, players)
     _tidy_legends(data, players)
+    _tidy_prices(data)
     if not data["coherent"]:
         del data["coherent"]
     if not data["society"]["census"]:
@@ -127,6 +128,24 @@ def _tidy_legends(data: dict[str, Any], players: bool) -> None:
         if players:
             del legend["truth"]
             del legend["skeleton"]
+
+
+def _tidy_prices(data: dict[str, Any]) -> None:
+    """The prices exist only from content version 20: older versions have no key. A price that is
+    about usual has no reason and no mood; a market with nothing to say of a field leaves it out."""
+    if data["prices"] is None:
+        del data["prices"]
+        return
+    for item in data["prices"]["items"]:
+        if not item["why"]["en"]:
+            del item["why"]
+            del item["mood"]
+    market = data["prices"]["market"]
+    for key in ("where", "sells", "fair"):
+        if not market[key]["en"]:
+            del market[key]
+    if not market["fair_festival"]:
+        del market["fair_festival"]
 
 
 def _without_none(value: Any) -> Any:

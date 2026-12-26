@@ -1009,7 +1009,17 @@
           "city"
         ]
       }
-    }
+    },
+    "culture_type": "Nomadic",
+    "people": 13751,
+    "features": [
+      "walls",
+      "citadel",
+      "plaza"
+    ],
+    "temperature": 8,
+    "product": 28.41,
+    "treasury": 16.73
   },
   "ties": [
     {

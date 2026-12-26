@@ -53,6 +53,7 @@ DERIVED = {
     "festivals",
     "customs",
     "legends",
+    "prices",
 }
 
 

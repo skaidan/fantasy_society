@@ -27,7 +27,8 @@
       "fullName": "Osshishass County"
     },
     "culture": {
-      "name": "Aj'Snaga"
+      "name": "Aj'Snaga",
+      "type": "Nomadic"
     },
     "religion": {
       "name": "Serpents Spirits",
@@ -41,6 +42,12 @@
     "river": false,
     "island": false,
     "capitalOfState": false,
+    "people": 5579,
+    "temperature": 3,
+    "economy": {
+      "product": 10.49,
+      "treasury": 2.62
+    },
     "neighbours": [
       {
         "name": "Flubuz",

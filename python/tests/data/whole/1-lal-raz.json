@@ -27,7 +27,8 @@
       "fullName": "Lal'raz Parish"
     },
     "culture": {
-      "name": "Aj'Snaga"
+      "name": "Aj'Snaga",
+      "type": "Nomadic"
     },
     "religion": {
       "name": "Lal'raz Faith",
@@ -42,6 +43,16 @@
     "river": false,
     "island": false,
     "capitalOfState": true,
+    "people": 3903,
+    "features": [
+      "walls",
+      "citadel"
+    ],
+    "temperature": 4,
+    "economy": {
+      "product": 61.89,
+      "treasury": 19.74
+    },
     "neighbours": [
       {
         "name": "Blesia",

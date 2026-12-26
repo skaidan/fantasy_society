@@ -921,7 +921,13 @@
           }
         ]
       }
-    }
+    },
+    "culture_type": "Nomadic",
+    "people": 4279,
+    "features": [],
+    "temperature": 8,
+    "product": 9.59,
+    "treasury": 3.11
   },
   "ties": [
     {

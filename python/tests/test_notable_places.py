@@ -61,7 +61,16 @@ def test_no_other_field_depends_on_the_places(stype, monkeypatch):
         f.name
         for f in dataclasses.fields(Settlement)
         if f.name
-        not in ("notable_places", "society", "lore", "hooks", "festivals", "customs", "legends")
+        not in (
+            "notable_places",
+            "society",
+            "lore",
+            "hooks",
+            "festivals",
+            "customs",
+            "legends",
+            "prices",
+        )
     ]
     for name in fields:
         assert getattr(with_places, name) == getattr(without, name), name

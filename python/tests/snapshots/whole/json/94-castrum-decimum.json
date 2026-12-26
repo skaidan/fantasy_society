@@ -582,7 +582,15 @@
           }
         ]
       }
-    }
+    },
+    "culture_type": "Generic",
+    "people": 954,
+    "features": [
+      "citadel"
+    ],
+    "temperature": 7,
+    "product": 2.19,
+    "treasury": 0.67
   },
   "ties": [
     {

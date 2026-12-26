@@ -27,7 +27,8 @@
       "fullName": "Vigdiszar Parish"
     },
     "culture": {
-      "name": "Durinn"
+      "name": "Durinn",
+      "type": "Nomadic"
     },
     "religion": {
       "name": "Colonese Religion",
@@ -42,6 +43,12 @@
     "river": false,
     "island": false,
     "capitalOfState": false,
+    "people": 4279,
+    "temperature": 8,
+    "economy": {
+      "product": 9.59,
+      "treasury": 3.11
+    },
     "neighbours": [
       {
         "name": "Blesia",

@@ -27,4 +27,5 @@ LABELS: dict[int, tuple[str, str]] = {
     17: ("rumours about the newer factions", "rumores de las facciones nuevas"),
     18: ("festivals and customs", "fiestas y costumbres"),
     19: ("local legends", "leyendas locales"),
+    20: ("prices and market days", "precios y días de mercado"),
 }

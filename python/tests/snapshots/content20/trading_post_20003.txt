@@ -1,0 +1,46 @@
+Perrinhalt (trading_post, seed 20003)
+
+Coins: 1 gold = 10 silver = 100 copper
+Food and drink:
+  A loaf of bread: 2 copper
+  A basket of fresh fish: 4 copper (cheap: the sea is at the door)
+  A plain meal: 4 copper (cheap: the cooks are many and compete)
+  A good meal: 2 silver (cheap: the cooks are many and compete)
+  A mug of ale: 3 copper (cheap: the brewers are many)
+  A bottle of wine: 2 silver
+  A bottle of fine wine: 6 gold
+  A waterskin of clean water: 2 copper
+Lodging:
+  A bed in the common room: 8 copper (cheap: the inns are many)
+  A private room: 4 silver (cheap: the inns are many)
+  A night's stabling for a horse: 8 copper (cheap: there are stables and horse-dealers)
+  A hot bath: 5 copper
+Travel:
+  A riding horse: 53 gold (cheap: horses are bred and sold here)
+  A mule: 10 gold and 5 silver (dear: few mules are bred near the sea)
+  A cart: 14 gold and 5 silver
+  A day's passage by boat: 2 silver
+Arms and gear:
+  A dagger: 2 gold
+  A sword: 14 gold and 5 silver
+  A bow: 19 gold and 5 silver
+  A shield: 9 gold and 5 silver
+  A shirt of mail: 49 gold
+  Fifty feet of rope: 9 silver and 5 copper
+  A lantern: 2 gold and 9 silver
+  A bundle of firewood: 4 copper
+Services:
+  A visit from a healer: 1 gold
+  A letter written by a scribe: 3 silver (dear: few can write here)
+  A guide for a day: 7 silver and 5 copper (cheap: guides are many)
+  A messenger to the next town: 4 silver (cheap: the roads meet here)
+  A lawyer for one case: 3 gold and 1 silver
+  A hired hand for a day: 2 silver
+  A hired sword for a day: 3 gold and 1 silver
+Made here:
+  A barrel of ale: 2 gold and 8 silver (cheap: it is made here)
+  A barrel of ale: 2 gold and 8 silver (cheap: it is made here)
+Market days: On the seventh day of every week
+Where: In the yard beside the road
+Sold most: Bread, ale and cooked food; goods from far away
+Great fair: A great fair is held every year with The Return of the Caravans (autumn)
