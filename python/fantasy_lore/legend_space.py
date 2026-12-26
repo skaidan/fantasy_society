@@ -7,7 +7,9 @@ pieces, the conditions and the texts are in ``legends``.
 
 ``Permutation`` is a Feistel network on the numbers of the space with cycle walking: a bijection
 of ``range(size)`` onto itself, so two different inputs never give the same output, whatever the
-key. The key changes the bijection (a world, or a settlement standing alone, has its own). No
+key. The network works on pairs of numbers below ``n = ceil(sqrt(size))`` (a round adds a keyed
+hash of one half to the other, modulo ``n``), so the walk leaves the range almost never (the pairs
+number ``n * n``, within a few parts in a hundred thousand of ``size``) and a call costs six mixes. The key changes the bijection (a world, or a settlement standing alone, has its own). No
 state is kept: the permutation is a pure function of the key and the size.
 
 The slot of a legend is a small number that is unique in its world (the burg and the place).
@@ -22,9 +24,9 @@ from __future__ import annotations
 
 from collections.abc import Sequence
 from functools import lru_cache
-from math import prod
+from math import isqrt, prod
 
-LANES = 1 << 16  # the number of slots that can be told apart: slots are numbers below this
+LANES = 1 << 20  # the number of slots that can be told apart (a world of 174,762 burgs of 6 places)
 _MASK64 = (1 << 64) - 1
 ROUNDS = 6
 
@@ -44,17 +46,15 @@ class Permutation:
         if size < 2:
             raise ValueError("a permutation needs at least two numbers")
         self.size = size
-        bits = (size - 1).bit_length()
-        bits += bits % 2  # two halves of the same width
-        self.half = bits // 2
-        self.mask = (1 << self.half) - 1
+        self.n = isqrt(size - 1) + 1  # the smallest n with n * n >= size
         self.keys = tuple(_mix(key, i) for i in range(ROUNDS))
 
     def _round(self, value: int) -> int:
-        left, right = value >> self.half, value & self.mask
+        n = self.n
+        left, right = divmod(value, n)
         for k in self.keys:
-            left, right = right, left ^ (_mix(right, k) & self.mask)
-        return (left << self.half) | right
+            left, right = right, (left + _mix(right, k)) % n
+        return left * n + right
 
     def __call__(self, number: int) -> int:
         if not 0 <= number < self.size:

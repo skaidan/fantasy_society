@@ -83,7 +83,8 @@ hard winter in a desert, no sea serpent away from the coast, and no landslide in
 ## How big it is
 
 The number of skeletons is the product of the sizes of the six tables. It counts every combination,
-before conditions and before names; a given place fits about 13 % of them (4 % at worst).
+before conditions and before names; a given place fits about 2 % of them (0.2 % at worst, for a
+sacred grove in a trading post with nothing else known about it, which is still some 10 million).
 
 ```
 skeletons = origins x actors x objects x outcomes x sayings x truths
@@ -91,13 +92,39 @@ skeletons = origins x actors x objects x outcomes x sayings x truths
 
 |  | Origins | Actors | Objects | Outcomes | Sayings | Truths | Skeletons |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Content version 19, this release (first batch) | 30 | 20 | 27 | 18 | 22 | 13 | 83,397,600 |
-| Target at full volume | 50 | 30 | 60 | 30 | 40 | 25 | 2,700,000,000 |
+| Content version 19, this release | 56 | 33 | 60 | 30 | 45 | 35 | 5,239,080,000 |
+| Minimum of the design (full volume) | 50 | 30 | 60 | 30 | 40 | 25 | 2,700,000,000 |
 
 The count of the first line is computed by a test (`test_the_number_of_combinations_is_computed_from_the_tables`)
-from the real tables, not written by hand; `legends.combinations()` gives it. The target is the
-roadmap item "Local legends, more pieces": 50 origins, 30 actors, 60 objects, 30 outcomes, 40
-sayings and 25 truths. The names (a person, a faction, a place, a deity) multiply it again.
+from the real tables, not written by hand; `legends.combinations()` gives it, and a test fails if
+any table holds fewer pieces than `legends.TARGETS` (the minimum of the second line, the volume
+the design promised). The extra pieces over the minimum are the ones that tie to the kinds of
+faction, to a role, to the faith and to the lands. The names (a person, a faction, a place, a
+deity) multiply the count again.
+
+Every table mixes the tones: eerie (a lamp that is never lit, a figure at the door), tragic (a
+child, a drowned ship), comic (a goat is blamed, a calendar is a day out), romantic (a wedding
+where nobody is with whom they should be), heroic, shameful and mundane (an accounting error that
+lasts thirty winters). Some truths are hooks the game master can play now: a living witness, a
+letter on the road, a debt whose heirs are asking questions, a tunnel used at every new moon.
+
+## Where a piece fits
+
+The pieces are written to cover, and the tests check it (see "Coverage" below):
+
+* every kind of notable place (the 18 families: smith, tavern, inn, temple, shrine, sacred grove,
+  bank, healer, library, scribe, mage, craft, food, guards, intrigue, stores, stables, travel),
+  with pieces of their own (the horseshoes of a smithy, the oven of a bakery, the globe of a mage's
+  shop, the horn of a guard post, the mark on the door of a den of thieves);
+* every type of settlement: hamlet, village, trading post, town (villa), city, capital and
+  fortification;
+* every terrain and climate the lore knows: coast, island, port, river, forest, mountain, plains,
+  swamp, underground, valley, tundra, desert, snow, crossroads and border;
+* the settings of faith and government: an Azgaar deity, a sacred grove, a theocracy, a monarchy, a
+  republic or a council, and a settlement with no worship place at all;
+* the factions: a piece may need a public or a hidden faction of a given kind (`fac:smugglers`,
+  `fac:scholars`, `fac:healers`, `fac:watchmen`...), and a role (`role:law`, `role:worship`,
+  `role:ruler`).
 
 ## How repetition is kept low
 
@@ -109,32 +136,41 @@ agree.
 
 * A skeleton is a number from 0 to `skeletons - 1` (the position of each piece, in a mixed radix).
 * A **slot** is a small number that is unique in its world: `burg id * 6 + index of the place`,
-  modulo 65,536 (a settlement has at most 6 notable places). A settlement standing alone uses the
-  index of the place only, with its own key (its seed and its name).
+  modulo 1,048,576 (2^20; a settlement has at most 6 notable places). A settlement standing alone
+  uses the index of the place only, with its own key (its seed and its name).
 * The key of a world is the id and the seed of its lowest burg, so a run of one state, a run of the
   whole world and the page of one burg are one world.
 * `legend_space.Permutation` is a seeded bijection of the whole space (a Feistel network with cycle
-  walking). A bijection never sends two numbers to the same one, whatever the key.
-* The **lane** of a slot `k` is the set of skeletons `P(k + 65,536 * t)` for `t = 0, 1, 2 ...`, where
-  `P` is the permutation. The numbers `k + 65,536 * t` are all different, and `P` is a bijection, so
+  walking). A bijection never sends two numbers to the same one, whatever the key. The network
+  works on pairs of numbers below `n = ceil(sqrt(size))` (a round adds a keyed hash of one half to
+  the other modulo `n`), so the pairs number `n * n`, within a few parts in a hundred thousand of
+  the size, the cycle walk almost never leaves the range, and one skeleton costs six hashes.
+* The **lane** of a slot `k` is the set of skeletons `P(k + 1,048,576 * t)` for `t = 0, 1, 2 ...`, where
+  `P` is the permutation. The numbers `k + 1,048,576 * t` are all different, and `P` is a bijection, so
   **the lanes of two different slots never meet**. Two legends of one world can never get the same
   skeleton, whatever their places and settlements are, and nothing has to be remembered or computed
   in world order.
 * Inside its lane the slot draws, on a stream of its own, the first skeleton whose six pieces all fit
-  its place; if the draws find none it reads the whole lane (about 1,270 skeletons at this size) for
-  the best one. The skeleton may also avoid the pieces that the other legends of the same settlement
+  its place (48 draws; a place fits about one skeleton in fifty, so most places find one at once);
+  if the draws find none it reads the whole lane (about 5,000 skeletons at this size, holding on
+  average 10 that fit the poorest place) for the best one. The fit of each piece to the place is
+  worked out once for the place, not for every draw. The skeleton may also avoid the pieces that the other legends of the same settlement
   already use, so the legends of one place seldom share even a piece.
 
-The guarantee holds for worlds of up to 10,922 burgs. A bigger one would reuse slots, and with them
-the chance of a repeat; Azgaar makes far fewer burgs.
+The guarantee holds for worlds with burg ids up to 174,762 (`1,048,576 / 6`; a test checks that
+ids up to 100,000 never share a slot). A bigger id would reuse a slot, and with it the chance of a
+repeat; Azgaar makes far fewer burgs. The lanes were 65,536 wide in the first batch (ids up to
+10,922); widening them to 2^20 left every lane about 5,000 skeletons long.
 
 ### Across worlds and settlements
 
 Every world and every settlement standing alone has its own permutation. The skeleton of one
-legend is a random one of the roughly 11 million that fit its place, so two unrelated legends meet
-about once in ten million times. The test with 10,000 settlements (33,320 legends) found 36
-legends (0.108 %) that share a skeleton with another settlement, and none inside a settlement. The test asserts
-under 1 %. The share falls as the tables grow: at full volume it is about 30 times lower.
+legend is a random one of the roughly 100 million that fit its place (10 million at worst), so two
+unrelated legends meet about once in a hundred million times. The test with 10,000 settlements
+(33,320 legends) found 2 legends (0.006 %) that share a skeleton with another settlement, and none
+inside a settlement; the first batch of 83 million skeletons found 36 (0.108 %). The test asserts
+under 0.1 %. The fixture world (and a synthetic world of 120 burgs, with 720 legends) have no two
+legends with the same skeleton except the wandering ones, which are the 3 % cap below.
 
 ### Wandering legends
 
@@ -149,6 +185,29 @@ the world; a world of fewer than 34 burgs has none. A settlement standing alone 
 
 The choice reads the profiles alone (the ids, the states and the nearby burgs), so the page of one
 burg, the run of one state and the run of the whole world agree.
+
+## Coverage
+
+`test_legends_19.py` checks that nothing is left thin. For a place it works out the share of the
+skeletons whose six pieces all fit (a seeded sample of 3,000 skeletons for each case) and asserts that
+it is at least **0.15 %**, which is about 5 million skeletons. The floor is that high because the
+lane of a slot holds about 5,000 skeletons: at 0.15 % the lane holds seven that fit on average, and
+the lane with none (one in a thousand) falls back to the skeleton with the fewest pieces that do
+not fit, which the other tests would catch. The cases:
+
+* every family of place (18, and so every one of the 61 kinds of place, which belong to a family)
+  with each group it can come from, in every type of settlement (hamlet, village, trading post,
+  town, city, capital, fortification), knowing nothing more of the settlement: the poorest case;
+* every land of the lore (25 locations and 13 biomes) in every type of settlement, for a tavern, a
+  sacred grove and a smithy;
+* every setting of faith (a deity, a grove, a theocracy, none) with every government;
+* every one of the 50 kinds of faction, public and hidden, in a place.
+
+Measured: the poorest family in the poorest type is the sacred grove (0.2 %, about 10 million);
+every other family fits at least 0.54 %; the smith, the mage, the stores and the inn fit about 1 %.
+The Spanish is checked for every piece with a masculine, a feminine and two plural places, and every
+faction and actor in the four genders and numbers: no mark is left, no "de El", no verb of the wrong
+number straight after the place, and no "se dice" in a saying (it follows "Hoy se dice:").
 
 ## Where it shows
 

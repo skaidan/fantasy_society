@@ -259,8 +259,8 @@ the same settlement, byte for byte, however many options later versions add.
   and the guarantee of low repetition are in [LOCAL_LEGENDS.md](LOCAL_LEGENDS.md)). A legend is a
   skeleton of six independent pieces (origin, actor, object, outcome, saying, truth), each a line of
   `legend_pieces_a` to `_c` with its conditions (the kind of place, the terrain, the faith, the
-  factions, a deity, and in an Azgaar world the wars of the burg); the first batch has 30 origins,
-  20 actors, 27 objects, 18 outcomes, 22 sayings and 13 truths, 83 million skeletons. The skeleton
+  factions, a deity, and in an Azgaar world the wars of the burg); it has 56 origins,
+  33 actors, 60 objects, 30 outcomes, 45 sayings and 35 truths, 5.2 billion skeletons. The skeleton
   of a legend is a pure function of the key of its world and of its slot (the burg and the index of
   the place), through a seeded bijection (`legend_space`): no two legends of a world share a
   skeleton, except the wandering ones (at most 3 % of the burgs of a whole-world run, which say
