@@ -192,3 +192,6 @@ def hide_festival_secrets(data):
         if festival.get("hook_secret"):
             del festival["hook"]
             del festival["hook_secret"]
+    for legend in data.get("legends", []):  # the truth and the skeleton are the game master's
+        del legend["truth"]
+        del legend["skeleton"]

@@ -24,6 +24,8 @@ from .faction_lore import (
 )
 from .formatting import settlement_report
 from .i18n import Language, district_name, translate
+from .legends import HEADING as LEGENDS_HEADING
+from .legends import SAYS, legend_of, legend_story
 from .map_lore import NOUNS, Noun
 from .models import Faction, Person, Relation, Settlement
 from .places import districts_with_places
@@ -57,6 +59,7 @@ LABELS = {
         "wants": "Wants", "story": "Story", "stands": "Stands in",
         "districts": "Districts", "character": "Character", "population": "Population",
         "buildings": "Buildings", "present": "Present in", "inhabitants": "inhabitants",
+        "legend": "Legend", "legend_truth": "The truth of the legend",
     },
     Language.ES: {
         "people": "Gente", "factions": "Facciones", "places": "Lugares destacados",
@@ -70,6 +73,7 @@ LABELS = {
         "wants": "Quiere", "story": "Historia", "stands": "En",
         "districts": "Distritos", "character": "Carácter", "population": "Población",
         "buildings": "Edificios", "present": "Presente en", "inhabitants": "habitantes",
+        "legend": "Leyenda", "legend_truth": "La verdad de la leyenda",
     },
 }  # fmt: skip
 
@@ -332,7 +336,7 @@ def _faction_note(
     return Note(faction_key(faction), FACTION, title, tuple(blocks), ("faction", "secret"), True)
 
 
-def _place_note(s: Settlement, index: int, language: Language) -> Note:
+def _place_note(s: Settlement, index: int, language: Language, players: bool) -> Note:
     place = s.notable_places[index]
     lab = LABELS[language]
     kind = translate(place.kind, language, place.group)
@@ -360,6 +364,26 @@ def _place_note(s: Settlement, index: int, language: Language) -> Note:
         blocks.append(
             Block("", (text_line(Url(translate("Plan", language), place.plan), bullet=False),))
         )
+    legend = legend_of(s, index)
+    if legend is not None:
+        said = f"{SAYS[language]} {legend.saying.get(language)}"
+        blocks.append(
+            Block(
+                lab["legend"],
+                (
+                    text_line(legend_story(legend, language), bullet=False),
+                    text_line(said, bullet=False),
+                ),
+            )
+        )
+        if not players:
+            blocks.append(
+                Block(
+                    lab["legend_truth"],
+                    (text_line(legend.truth.get(language), bullet=False),),
+                    True,
+                )
+            )
     return Note(
         place_key(index), PLACE, place.name.get(language), tuple(blocks), ("place", place.group)
     )
@@ -456,6 +480,7 @@ def _report_blocks(s: Settlement, language: Language, players: bool) -> list[Blo
     own = {
         *PEOPLE_HEADING[language],
         translate("NOTABLE PLACES", language),
+        LEGENDS_HEADING[language],  # the local legends: told by the notes of the places
         *_faction_headings(language),
         translate("DISTRICTS", language),  # told by the notes of the districts
     }
@@ -561,7 +586,7 @@ def build_notes(settlement: Settlement, language: Language, *, players: bool = F
     used: Counter[str] = Counter()
     notes += [_faction_note(s, f, i, language, known, used) for i, f in enumerate(public)]
     notes += [_faction_note(s, f, 0, language, known, used) for f in hidden]
-    notes += [_place_note(s, i, language) for i in range(len(s.notable_places))]
+    notes += [_place_note(s, i, language, players) for i in range(len(s.notable_places))]
     back = _fact(lab["settlement"], Ref("settlement"))
     notes = [notes[0]] + [
         replace(n, blocks=(replace(n.blocks[0], lines=(back, *n.blocks[0].lines)), *n.blocks[1:]))

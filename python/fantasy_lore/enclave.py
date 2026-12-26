@@ -36,6 +36,7 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
     _tidy_world(data, players)
     _tidy_ties(data)
     _tidy_traditions(data, players)
+    _tidy_legends(data, players)
     if not data["coherent"]:
         del data["coherent"]
     if not data["society"]["census"]:
@@ -111,6 +112,21 @@ def _tidy_traditions(data: dict[str, Any], players: bool) -> None:
         if not festival["hook"]["en"] or (players and festival["hook_secret"]):
             del festival["hook"]
             del festival["hook_secret"]
+
+
+def _tidy_legends(data: dict[str, Any], players: bool) -> None:
+    """The legends exist only from content version 19: older versions have no key. A legend that
+    wanders says where else it is told, the others have no ``also``; the players' copy leaves
+    out the truth and the skeleton (its last piece says what the truth is)."""
+    if not data["legends"]:
+        del data["legends"]
+        return
+    for legend in data["legends"]:
+        if not legend["also"]:
+            del legend["also"]
+        if players:
+            del legend["truth"]
+            del legend["skeleton"]
 
 
 def _without_none(value: Any) -> Any:

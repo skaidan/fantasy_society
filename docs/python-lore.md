@@ -79,7 +79,7 @@ settlement records the **content version** it was made with, and a seed and its 
 the same settlement, byte for byte, however many options later versions add.
 
 - **Version 1** is exactly the lore of the first release. `CONTENT_VERSION` (in
-  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `18`
+  `fantasy_lore/content.py`, also `fantasy_lore.CONTENT_VERSION`) is the latest version and is `19`
   today. **Version 2** adds many traits, wants and secrets for the people (and for each role: ruler,
   guard, priest, trader, healer, soldier): 446 traits, 332 wants and 350 secrets in the general lists,
   and 25 to 31 more of each in every role list. They live in `society_traits_2.py`,
@@ -255,6 +255,20 @@ the same settlement, byte for byte, however many options later versions add.
   HOOKS") and in the JSON of no players' copy. The section is in the lore, in the report (so in the
   text, Markdown, HTML and the settlement note of Obsidian and Foundry) and in the JSON as
   `festivals` and `customs`, which versions 1 to 17 never have. No older option, draw or text moves.
+  **Version 19** adds a local legend to every notable place (`legends.py`; the design, the formula
+  and the guarantee of low repetition are in [LOCAL_LEGENDS.md](LOCAL_LEGENDS.md)). A legend is a
+  skeleton of six independent pieces (origin, actor, object, outcome, saying, truth), each a line of
+  `legend_pieces_a` to `_c` with its conditions (the kind of place, the terrain, the faith, the
+  factions, a deity, and in an Azgaar world the wars of the burg); the first batch has 30 origins,
+  20 actors, 27 objects, 18 outcomes, 22 sayings and 13 truths, 83 million skeletons. The skeleton
+  of a legend is a pure function of the key of its world and of its slot (the burg and the index of
+  the place), through a seeded bijection (`legend_space`): no two legends of a world share a
+  skeleton, except the wandering ones (at most 3 % of the burgs of a whole-world run, which say
+  where else the story is told). No random stream is used and no older draw moves. The legends are
+  in the report (a section, and the truths in the game master's part), in the JSON as `legends`
+  (which versions 1 to 18 never have) and in the notes of the places of the Obsidian and Foundry
+  exports; they are not part of the narrative lore, because a whole-world run may make a legend a
+  wandering one after the lore is written.
 - **Where it shows.** `"content": 1` in the JSON, right after `"seed"`; a `Content: 1` row next to
   the seed in the full report, the Markdown and the HTML (`Contenido: 1` in Spanish), so the web
   page shows it too.

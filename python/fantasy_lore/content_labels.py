@@ -26,4 +26,5 @@ LABELS: dict[int, tuple[str, str]] = {
     16: ("agreement in faction paragraphs", "concordancia en los párrafos de facciones"),
     17: ("rumours about the newer factions", "rumores de las facciones nuevas"),
     18: ("festivals and customs", "fiestas y costumbres"),
+    19: ("local legends", "leyendas locales"),
 }

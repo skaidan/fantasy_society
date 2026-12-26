@@ -86,6 +86,7 @@ runs, which is what the filters leave (median, and the range).
 | Faction paragraph frames | `faction_lore.OPENINGS_EN` 3, `GOAL_EN` 3, `ORDERS` 4, five strengths of 4 | 3 to 4 | influence | the whole list | 2.7 | counted (faction number) |
 | Ties between towns | `world_ties_text.WORDINGS`, `SECRETS`, `COLOURS` | 3 for each of 17 kinds; 1 to 3 secrets for 11; 3 for each of 3 moods (15, 8 to 11 and 13 from version 13) | kind; some need both states | 3 | 3.7 per burg in a world | `ties:<pair>` stream |
 | Festivals and customs (version 18) | `festival_kinds_a` to `_d`, `custom_kinds_a` to `_c`, `festivals.PATRONS`, `LEAD_*` | 97 festivals (2 or 3 sentences, a season list, a hook), 149 customs, 49 patrons, 6 + 6 + 4 leader sentences | type, terrain and climate, specialty, faith, government, public factions, people, notable places | tens of kinds | 2 to 4 festivals and 1 to 3 customs | `festivals` stream; weighted choice, patron and leader by stable hash |
+| Local legends (version 19) | `legend_pieces_a` to `_c` | 30 origins, 20 actors, 27 objects, 18 outcomes, 22 sayings, 13 truths (1 to 3 sentences each) | kind of place, terrain and climate, faith, factions, ruler, wars of the burg, the other pieces | about 13 % of the 83 million skeletons fit a place | one for each notable place | slot of the burg and the place, through a bijection of the space (no stream) |
 | Settlement names | `names` (169 stems, 14 neutral words, 18 themes with 6 to 10 prefixes and 5 to 8 suffixes, 3 to 5 patterns by type) | 1700 to 2500 names for one type and location | type and location; a seam that reads badly is refused | | 1 | `names:<type>` |
 | World, map and label prose | `prose_en`, `world_lore`, `map_lore`, `world_sheet_lore`, `name_meaning`, `heraldry*` | one phrase for each label or building count | the dice results and the map | | many | by label: no choice at all |
 | Dice tables | `tables.py` | 70 tables, 367 entries (4 to 10 each; the die is written in the generator, not in the table) | type | | about 15 rolls | dice |
@@ -965,3 +966,21 @@ Conditions are written with tokens (`coast`, `mine`, `fort`, `fac:guild`, `role:
 festival of a guild in a place without one. A hamlet and a fort keep two festivals, a capital four.
 Every text is original, in English and in Spanish; the Spanish agrees with the gender and number of
 the name of the festival and with the faction that leads it or that a custom names.
+
+### Local legends (content version 19)
+
+Until version 18 a notable place had a trait and a story of its own but no legend. Version 19 gives each
+one a legend built from six independent pieces (see [LOCAL_LEGENDS.md](LOCAL_LEGENDS.md) for the design):
+
+| Table | Size | What a piece holds |
+|---|---:|---|
+| Origins (`legend_pieces_a`) | 30 | what happened: a theft, a miracle, a betrayal, a flood, a plague, a pact, a founding, a curse... |
+| Actors (`legend_pieces_a`) | 20 | who did it: an ancestor of a named person, a public or a hidden faction, the deity, a stranger, a creature of the biome |
+| Objects (`legend_pieces_b`) | 27 | what remains: a bell, a well, a sword, an anvil, a grave, a mirror, a key... |
+| Outcomes (`legend_pieces_b`) | 18 | how it ended |
+| Sayings (`legend_pieces_c`) | 22 | what people say now: a superstition, a custom, a warning, a proverb, a song |
+| Truths (`legend_pieces_c`) | 13 | what is really so, for the game master: a fraud, half true, still going on, a hook |
+
+These multiply into 83,397,600 skeletons (the product of the sizes), of which about 13 % fit a given
+place, so two legends rarely meet; the target at full volume is 2.7 billion. Every text is original, in
+English and in Spanish, and the Spanish agrees with the gender and number of the actor and of the place.

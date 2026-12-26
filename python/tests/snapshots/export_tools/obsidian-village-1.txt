@@ -14,7 +14,7 @@ aliases: []
 
 - Type: VILLAGE
 - Seed: 1
-- Content: 18
+- Content: 19
 - Location: Desert - Arid lands
 - Size: Large
 - Age: Recent
@@ -165,7 +165,7 @@ RUMOURS:\
 
 ## For the game master
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year)
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends)
 
 1\. The children are taught and fed by a former burglar who is too old to climb and shares the proceeds fairly. They steal only from the unkind. The ringleader is a girl of twelve with remarkable judgement. Someone could offer her better work before a cruel recruiter finds her.\
 2. The barrel was empty and he left it by the road; the lad was recruited by a smuggling crew that promised him a share. He regrets it already. The cooper says nothing because the barrels he makes are what the crew uses. Everyone around is in some measure complicit.\
@@ -195,6 +195,11 @@ FESTIVAL HOOKS:
 
 - The Day of Sweet Water: This year the well has gone slightly salt, and the keepers are hiding the fact.
 - The Day of the Lost Lamps: This year there is talk that the last collapse was no accident, and a widow means to say so aloud.
+
+LEGEND TRUTHS:
+
+- The Open Sprig: There really is something under the Open Sprig: a sealed cellar older than the building. The legend was kept alive to explain the noises and to stop anyone from digging.
+- The Patient Horseshoe: The whole tale is an invention. The grandfather of Felisenne Jedmond made it up to raise the price of the Patient Horseshoe when he sold it, and the family has never corrected it.
 === en/Factions/The Golden Compass.md
 ---
 name: "The Golden Compass"
@@ -497,6 +502,18 @@ Some say the pestle was carved from a tree struck by lightning, and that it mash
 ## Run by
 
 - [[Jorlin Yenkamp]], bonesetter
+
+## Legend
+
+One bitter winter, when the stores of Cindercot were nearly empty, three brothers from beyond the hills stood in the Open Sprig and asked for help. By morning the larders were full, and nobody could say how. In the yard behind the Open Sprig there is a well that nobody draws from after dark; the water is said to remember. Within a generation nobody remembered what had really happened, only that something had, which suited everyone.
+
+Told today: The story is told to strangers on their first evening in Cindercot, so that nobody can say afterwards that they were not warned.
+
+## For the game master
+
+### The truth of the legend
+
+There really is something under the Open Sprig: a sealed cellar older than the building. The legend was kept alive to explain the noises and to stop anyone from digging.
 === en/Places/The Patient Horseshoe.md
 ---
 name: "The Patient Horseshoe"
@@ -519,6 +536,18 @@ A stable cat is said to have lived through nine ostlers and expects the tenth to
 ## Run by
 
 - [[Sildan Isenvald]], horse trader
+
+## Legend
+
+A fire began in the Patient Horseshoe one dry night and burned until dawn. Some swear that the Silver Ox started it, and others that the very same hands put it out; the tellers have never agreed. Anyone who calls out inside the Patient Horseshoe is answered a moment later by a voice that is not their own, and which says something different. Nothing has been built on the land beside the Patient Horseshoe since, and the weeds there grow in a ring.
+
+Told today: 'To owe the Patient Horseshoe a favour' is how people say that somebody will end up paying back far more than they borrowed.
+
+## For the game master
+
+### The truth of the legend
+
+The whole tale is an invention. The grandfather of Felisenne Jedmond made it up to raise the price of the Patient Horseshoe when he sold it, and the family has never corrected it.
 === es/Cindercot.md
 ---
 name: "Cindercot"
@@ -535,7 +564,7 @@ aliases: []
 
 - Tipo: Pueblo
 - Semilla: 1
-- Contenido: 18
+- Contenido: 19
 - Ubicación: Desierto - Tierras áridas
 - Tamaño: Grande
 - Antigüedad: Reciente
@@ -686,7 +715,7 @@ RUMORES:\
 
 ## Para el máster
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año)
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales)
 
 1\. A los niños los enseña y alimenta un antiguo ladrón demasiado viejo para trepar, que reparte el botín con justicia. Solo roban a los desabridos. La cabecilla es una niña de doce años con un criterio notable. Alguien podría ofrecerle mejor trabajo antes de que la encuentre un reclutador cruel.\
 2. El barril estaba vacío y el chico lo dejó junto al camino; lo reclutó una banda de contrabandistas que le prometió una parte. Ya se arrepiente. El tonelero calla porque los barriles que hace son los que usa la banda. Todos en torno son en alguna medida cómplices.\
@@ -716,6 +745,11 @@ GANCHOS DE LAS FIESTAS:
 
 - El Día del Agua Dulce: Este año el pozo se ha vuelto un poco salobre, y sus guardianes lo ocultan.
 - El Día de las Lámparas Perdidas: Este año se dice que el último derrumbe no fue un accidente y una viuda piensa decirlo en voz alta.
+
+VERDAD DE LAS LEYENDAS:
+
+- La Ramita Abierta: De verdad hay algo bajo la Ramita Abierta: una bodega sellada más antigua que el edificio. La leyenda se mantuvo viva para explicar los ruidos y para que nadie cavara.
+- La Herradura Paciente: El cuento entero es un invento. El abuelo de Felisenne Jedmond lo ideó para subir el precio de la Herradura Paciente cuando lo vendió, y la familia nunca lo ha desmentido.
 === es/Facciones/El Buey Plateado.md
 ---
 name: "El Buey Plateado"
@@ -1018,6 +1052,18 @@ Se dice que un gato de cuadra ha sobrevivido a nueve personas al cargo y espera 
 ## A cargo
 
 - [[Sildan Isenvald]], tratante de caballos
+
+## Leyenda
+
+Una noche seca empezó un incendio en la Herradura Paciente y ardió hasta el amanecer. Unos aseguran que lo provocó el Buey Plateado, y otros que esas mismas manos lo apagaron; los narradores nunca se han puesto de acuerdo. A quien llama a voces dentro de la Herradura Paciente, le responde un momento después una voz que no es la suya y que dice algo distinto. Desde entonces no se ha construido nada en el terreno junto a la Herradura Paciente, y la maleza crece allí en círculo.
+
+Hoy se dice: «Deberle un favor a la Herradura Paciente» es como se dice que alguien acabará pagando mucho más de lo que pidió.
+
+## Para el máster
+
+### La verdad de la leyenda
+
+El cuento entero es un invento. El abuelo de Felisenne Jedmond lo ideó para subir el precio de la Herradura Paciente cuando lo vendió, y la familia nunca lo ha desmentido.
 === es/Lugares/La Ramita Abierta.md
 ---
 name: "La Ramita Abierta"
@@ -1040,3 +1086,15 @@ Algunos dicen que la mano del mortero se talló de un árbol alcanzado por un ra
 ## A cargo
 
 - [[Jorlin Yenkamp]], componedor de huesos
+
+## Leyenda
+
+Un invierno cruel, cuando las despensas de Cindercot estaban casi vacías, tres hermanos de más allá de las colinas se plantaron en la Ramita Abierta y pidieron ayuda. A la mañana siguiente las despensas estaban llenas, y nadie supo decir cómo. En el patio trasero de la Ramita Abierta hay un pozo del que nadie saca agua después de anochecer; dicen que el agua recuerda. En una generación nadie recordaba qué había pasado de verdad, solo que algo había pasado, lo que convenía a todos.
+
+Hoy se dice: La historia se cuenta a los forasteros la primera tarde que pasan en Cindercot, para que luego nadie pueda decir que no se le avisó.
+
+## Para el máster
+
+### La verdad de la leyenda
+
+De verdad hay algo bajo la Ramita Abierta: una bodega sellada más antigua que el edificio. La leyenda se mantuvo viva para explicar los ruidos y para que nadie cavara.

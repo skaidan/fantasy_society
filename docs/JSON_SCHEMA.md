@@ -393,6 +393,31 @@ faction) are present only when someone leads the festival, and `hook` and `hook_
 festival has a hook. A hook with `"hook_secret": true` reveals a secret: it is for the game master and
 `--players` leaves it (and `hook_secret`) out of the JSON, as it does the truths of the rumours.
 
+### Local legends (content version 19)
+
+From content version 19 the settlement has one more list after `customs`, one legend for each notable
+place (it is absent in versions 1 to 18):
+
+```json
+"legends": [
+  {
+    "place": 0,
+    "skeleton": ["flood", "stranger_cloak", "yard_well", "agreed_silence", "no_back_turned", "half_true"],
+    "text": {"en": "One spring the water rose ...", "es": "Una primavera el agua subió ..."},
+    "saying": {"en": "Nobody turns their back on ...", "es": "Nadie da la espalda ..."},
+    "truth": {"en": "It is half true: ...", "es": "Es medio verdad: ..."},
+    "also": "Hamon's Tor"
+  }
+]
+```
+
+`place` is the index into `notable_places`. `skeleton` is the keys of the six pieces the legend was
+built from: origin, actor, object, outcome, saying and truth (see [LOCAL_LEGENDS.md](LOCAL_LEGENDS.md)).
+`text` is what happened, `saying` what people say now and `truth` what is really so. `also` is
+present only when the legend wanders: it is the name of another burg of the same world where the
+same story is told too (a whole-world run only). `truth` is for the game master: `--players` leaves
+out `truth` and `skeleton` (the last piece says what the truth is).
+
 ### Plan links of the notable places
 
 When the city profile has `districts[].publicBuildings` (optional: `index`, `type` and `plan` of

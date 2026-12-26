@@ -7,6 +7,7 @@ from .faction_lore import faction_report_sections
 from .festivals import festivals_report_section
 from .hooks import master_for
 from .i18n import Language, district_name, entry_text, translate, translate_adversity
+from .legends import legends_report_section
 from .map_lore import map_report_section
 from .map_places import GROUP_KEYS
 from .models import (
@@ -323,6 +324,7 @@ def settlement_report(
     for section in (
         ties_report_section(s, language, players=players),
         festivals_report_section(s, language),
+        legends_report_section(s, language),
         census_report_section(s, language),
         _modifiers_section(v),
         _lore_section(v, players),
