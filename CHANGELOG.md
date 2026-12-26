@@ -12,7 +12,7 @@ Every pull request adds its line here.
 
 ### Web page
 
-- Fixed: in world mode, Generate did nothing after the page was reopened (the hidden city fields were empty and the browser refused the form); they are now disabled in world mode (#?)
+- Fixed: in world mode, Generate did nothing after the page was reopened (the hidden city fields were empty and the browser refused the form); they are now disabled in world mode (#103)
 
 ### Keeping up with watabou and Azgaar (phase 26)
 
