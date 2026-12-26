@@ -372,13 +372,13 @@ Mirkal Roslane guía el culto de Ad Ostia como prelado. Tiene 42 años. Su hogar
 
 Marek Zandrake, con 37 años, administra El Cucharón Cálido como maestro panadero. Es difícil no darse cuenta de que tarda mucho en divertirse y más en dejar de hacerlo. Es de la familia Zandrake, gente de oficio, y comparte casa con su esposa. Lo que más desea es perdonar la deuda de un cliente sin decírselo a nadie.
 
-Larkin Dornik, un hombre de treinta y tantos, responde de La Lanzadera Firme como sombrerero. Se ha propuesto olvidar una cara que aparece al borde de cada multitud. Encabeza a la familia Dornik, gente de oficio, y vive con su esposa. Enseguida se aprende que presta oído a todos y la mano solo a quien la pide.
+Larkin Dornik, un hombre de treinta y tantos, responde de la Lanzadera Firme como sombrerero. Se ha propuesto olvidar una cara que aparece al borde de cada multitud. Encabeza a la familia Dornik, gente de oficio, y vive con su esposa. Enseguida se aprende que presta oído a todos y la mano solo a quien la pide.
 
 Erlan Norbrek, de 61 años, es vinatero y lleva La Lechuza Borracha. Ha decidido jugar a las argollas con un forastero y hacer un amigo. Hay algo que conviene saber: aplaza un pequeño favor un día, y luego hace uno mayor. Nació en la familia Norbrek, gente corriente. Llegó solo y no tiene aquí a nadie de su sangre.
 
 Jaspen Tarnmoor lleva El Casco Polvoriento como domador de caballos. Es un hombre de unos cuarenta y cinco. Pertenece a la familia Tarnmoor, gente de oficio, y mantiene casa con su esposa y dos hijos. Es alguien que llama a los puestos de los lados «el Rival» y «el Otro Rival». Sueña con el día en que pueda cazar copos de nieve en una manga oscura y contar sus formas.
 
-Belmira Nelbrake tiene 50 años y se ocupa de El Crisol Paciente como forjadora de herramientas. Es, sobre todo, alguien que pesa cada compra dos veces, una para el comprador y otra por la suerte. Vive con la esperanza de poder averiguar qué hay en el fondo del pozo viejo. Viene de la familia Nelbrake, gente corriente, y comparte su mesa con su esposo.
+Belmira Nelbrake tiene 50 años y se ocupa del Crisol Paciente como forjadora de herramientas. Es, sobre todo, alguien que pesa cada compra dos veces, una para el comprador y otra por la suerte. Vive con la esperanza de poder averiguar qué hay en el fondo del pozo viejo. Viene de la familia Nelbrake, gente corriente, y comparte su mesa con su esposo.
 
 Aquí vive Tirsa Tarnmoor, de 38 años, que tiene a su cargo el Altar de la Linterna Suave. Empieza cada año con el propósito de callar y lo rompe antes de mediodía. Es la esposa de Jaspen Tarnmoor, cabeza de la familia Tarnmoor. Daría lo que fuera por ser creída por alguien que lleva años sin creer en nada.
 
@@ -401,17 +401,17 @@ Velissa Quillmar, con 50 años, no tiene rango en Ad Ostia, pero, como cabeza de
 Brandel Nelbrake, un hombre de unos cuarenta y cinco, no tiene mando oficial en Ad Ostia, pero, como capitán de mercenarios, su palabra pesa. Enseguida se aprende que toca hierro cada vez que se menciona a las hadas. Es el esposo de Belmira Nelbrake, cabeza de la familia Nelbrake. Lo que más desea es dar con un compañero de una vieja campaña al que se creía perdido.
 
 FACCIONES:\
-Al frente de Los Ojos del Empedrado, una hermandad de mendigos, está Tirsa Tarnmoor, custodia de los altares. Su propósito declarado es saber qué dicen los ricos de los pobres cuando creen que nadie escucha. Tiene su peso en el lugar. Los Filósofos de la Ceniza paga cada año una parte a Los Ojos del Empedrado y lo llama regalo.
+Al frente de los Ojos del Empedrado, una hermandad de mendigos, está Tirsa Tarnmoor, custodia de los altares. Su propósito declarado es saber qué dicen los ricos de los pobres cuando creen que nadie escucha. Tiene su peso en el lugar. Los Filósofos de la Ceniza paga cada año una parte a los Ojos del Empedrado y lo llama regalo.
 
 Los Filósofos de la Ceniza, un círculo de alquimistas, sigue la guía de Sorrel Tornmoor, escribana pública. Muchos esperan a saber qué opina antes de actuar. Su meta es vender un remedio de confianza en cada casa y no quedarse nunca sin clientes. Los Filósofos de la Ceniza y El Tambor Blanco se sientan a la misma mesa cuando hay algo que repartir.
 
-La cabeza de El Voto de los Caminos, un séquito de un profeta errante, es Keldan Kalbrek, sacerdote caído en desgracia. Su palabra llega bastante más lejos que su puerta. Su objetivo declarado es preparar a los fieles para la señal que según el profeta aparecerá pronto.
+La cabeza del Voto de los Caminos, un séquito de un profeta errante, es Keldan Kalbrek, sacerdote caído en desgracia. Su palabra llega bastante más lejos que su puerta. Su objetivo declarado es preparar a los fieles para la señal que según el profeta aparecerá pronto.
 
-Belmira Nelbrake, forjadora de herramientas, habla en nombre de Los Mercenarios de la Estación Seca, una compañía de mercenarios. Es difícil sacar adelante algo en su contra. Pretende ocultar a los enemigos la verdadera fuerza de la compañía. La Casa del Jabalí Callado tomó prestados a tres de los mejores miembros de Los Mercenarios de la Estación Seca durante una temporada y no ha pagado sus jornales.
+Belmira Nelbrake, forjadora de herramientas, habla en nombre de los Mercenarios de la Estación Seca, una compañía de mercenarios. Es difícil sacar adelante algo en su contra. Pretende ocultar a los enemigos la verdadera fuerza de la compañía. La Casa del Jabalí Callado tomó prestados a tres de los mejores miembros de los Mercenarios de la Estación Seca durante una temporada y no ha pagado sus jornales.
 
-La Hermandad de la Vieja Levadura es una cofradía de panaderos y cerveceros que dirige Marek Zandrake, maestro panadero. Los suyos trabajan para hornear las hogazas sagradas para los días de fiesta del templo. No se le puede dejar fuera, aunque no lleve la voz cantante. También figura en sus filas Erlan Norbrek. El Telar Dorado pidió prestado el estandarte de La Hermandad de la Vieja Levadura para una procesión, y la tela se perdió.
+La Hermandad de la Vieja Levadura es una cofradía de panaderos y cerveceros que dirige Marek Zandrake, maestro panadero. Los suyos trabajan para hornear las hogazas sagradas para los días de fiesta del templo. No se le puede dejar fuera, aunque no lleve la voz cantante. También figura en sus filas Erlan Norbrek. El Telar Dorado pidió prestado el estandarte de la Hermandad de la Vieja Levadura para una procesión, y la tela se perdió.
 
-La Espada Roja es una casa noble que lleva Valdra Dalmoor, reina suprema. A las claras, intenta fijar el lindero con la finca vecina antes de la labranza de primavera. Su palabra es casi ley aquí. La Espada Roja prometió un favor a El Tambor Blanco a cambio de un préstamo, y se acerca la fecha de pagarlo.
+La Espada Roja es una casa noble que lleva Valdra Dalmoor, reina suprema. A las claras, intenta fijar el lindero con la finca vecina antes de la labranza de primavera. Su palabra es casi ley aquí. La Espada Roja prometió un favor al Tambor Blanco a cambio de un préstamo, y se acerca la fecha de pagarlo.
 
 El Telar Dorado es un gremio de gente de oficio. A su cabeza está Larkin Dornik, sombrerero. Tiene entre los suyos a Velissa Quillmar. Se pide su opinión más a menudo de lo que se la ignora. Estos días se afana en evitar que los jóvenes maestros se marchen a pueblos más ricos.
 
@@ -424,7 +424,7 @@ El Tambor Blanco es un movimiento popular, y su líder es Brandel Nelbrake, capi
 Hay lazos entre vecinos que todo el mundo conoce. Fabrel Elbrake y Mirkal Roslane llevaron al hombro el féretro de un amigo común, y aquel día casi se hicieron parientes. Halbren Eldrin se niega a comprar a quien haya engañado a Quilla Marlane. El perro de Jaspen Tarnmoor mordió a Belmira Nelbrake, y a Belmira Nelbrake le dijeron que fue culpa suya. Elsbet Ovenmoor y Lurina Hallmar veneran al mismo dios del hogar y encienden su lámpara la misma noche cada año. Erlan Norbrek y Roderic Varravin tienen huertos a ambos lados de un seto y compiten por la primera fruta madura de cada año. Velissa Quillmar se rio cuando Quilla Marlane olvidó la letra de una canción en una fiesta, y la risa se contagió.
 
 RUMORES:\
-1\. Una mano invisible ha empezado a dejar las cuentas de los pobres, pagadas y selladas, en el mostrador de El Cucharón Cálido, y el personal no sabe quién es.\
+1\. Una mano invisible ha empezado a dejar las cuentas de los pobres, pagadas y selladas, en el mostrador del Cucharón Cálido, y el personal no sabe quién es.\
 2\. Dicen que la melodía que se toca en La Lechuza Borracha las noches de fiesta es una nana, y que todo viejo veterano que la oye debe salir de la sala.\
 3\. Se dice que la corte ha empezado a vender títulos, baratos, y que varios de los nuevos nobles nunca han salido del lugar donde nacieron.\
 4\. Han pedido a alguien imparcial que juzgue entre Erlan Norbrek y Roderic Varravin, y ya se ha excusado tres veces.\
@@ -478,7 +478,7 @@ RELACIONES SECRETAS:
 
 - Alianza: La Carta de los Ciudadanos y Los Ojos del Empedrado discuten cada año sobre quién organizará la fiesta que comparten, y a la fiesta acuden las dos partes.
 - Alianza: La Polilla Vieja y El Voto de los Caminos redactaron una sola petición, y cada cual firmó primero en su copia.
-- Alianza: Los Barones Descalzos presta su fuerza a La Espada Roja en el mercado, y a cambio La Espada Roja le presta su nombre.
+- Alianza: Los Barones Descalzos presta su fuerza a la Espada Roja en el mercado, y a cambio La Espada Roja le presta su nombre.
 - Deuda: Sorrel Tornmoor pagó la multa que libró a Brandel Nelbrake del cepo, y Brandel Nelbrake la va saldando semana a semana.
 - Deuda: Marek Zandrake prestó un telar a Tirsa Tarnmoor por una temporada y quiere recuperar el telar o la tela.
 - Chantaje: Velissa Quillmar callará el desliz de Larkin Dornik mientras él vote como se le pide.

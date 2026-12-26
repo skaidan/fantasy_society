@@ -263,9 +263,9 @@ El Cepillo Paciente es una sastrería, y merece una visita. Un montón de viruta
 
 Otro nombre conocido es El Casco Terco, un establo. Cada animal lleva una cinta en la crin, y el color indica qué pienso prefiere. Un famoso caballero dejó una noche aquí a su caballo y lo olvidó un año, con una nota pidiendo que no se le dijera.
 
-Cualquier visitante oirá hablar de La Campana Fiel, una posada. Gatos de todos los colores dormitan en las camas de las habitaciones vacías, y quien llega debe pedir permiso con cortesía antes de mover a uno. Se dice que quien duerme en la tercera habitación sueña con el camino que tomará después, aunque luego casi nunca coincide.
+Cualquier visitante oirá hablar de la Campana Fiel, una posada. Gatos de todos los colores dormitan en las camas de las habitaciones vacías, y quien llega debe pedir permiso con cortesía antes de mover a uno. Se dice que quien duerme en la tercera habitación sueña con el camino que tomará después, aunque luego casi nunca coincide.
 
-Un taller de alquimista lleva el nombre de El Prisma Callado. Un alto espejo muestra la sala algo distinta de como es: las sillas siempre están mejor colocadas. Un conjuro para hallar objetos perdidos encontró todo lo perdido en el edificio, y el montón aún se está clasificando.
+Un taller de alquimista lleva el nombre del Prisma Callado. Un alto espejo muestra la sala algo distinta de como es: las sillas siempre están mejor colocadas. Un conjuro para hallar objetos perdidos encontró todo lo perdido en el edificio, y el montón aún se está clasificando.
 
 El Santuario de las Tres Lámparas es un lugar sagrado. Piedras del tamaño de una mano pintadas con ojos se amontonan en un lado, y quien visita las vuelve boca abajo si se siente observado. Una vez alguien escéptico vino a demostrar que era solo una roca y pasó la noche a su lado; a la mañana siguiente dejó una nota que nunca se ha mostrado.
 
@@ -301,7 +301,7 @@ Calder Marlane no tiene rango en Lornacre, pero, como cabeza de una familia anti
 FACCIONES:
 La Llama Plateada responde ante Lorcan Arbrek, ermitaño. Es una orden religiosa. Su meta es decidir si son verdaderas las visiones de una joven novicia. Pocos la temen, y unos cuantos cuentan con ella. La Patrulla del Alba de lo Salvaje y La Llama Plateada se sientan a la misma mesa cuando hay algo que repartir.
 
-Al frente de La Logia de la Armadura Dorada, una logia de caballeros errantes, está Fressa Cerrimar, vástaga de una casa antigua. A las claras, intenta defender a los aldeanos de la bestia que lleva tres inviernos llevándose ovejas. Se la oye de vez en cuando y pocas veces se la obedece. El León Fiel y La Logia de la Armadura Dorada entrenan a sus reclutas en el mismo campo, y en los días de fiesta sus reclutas forman un solo equipo.
+Al frente de la Logia de la Armadura Dorada, una logia de caballeros errantes, está Fressa Cerrimar, vástaga de una casa antigua. A las claras, intenta defender a los aldeanos de la bestia que lleva tres inviernos llevándose ovejas. Se la oye de vez en cuando y pocas veces se la obedece. El León Fiel y La Logia de la Armadura Dorada entrenan a sus reclutas en el mismo campo, y en los días de fiesta sus reclutas forman un solo equipo.
 
 Calder Marlane, cabeza de una familia antigua, dirige Los Fieles del León, un partido de leales a la antigua dinastía. Quiere que los sacerdotes vuelvan a bendecir la estirpe legítima en ceremonias públicas. Pocos han oído hablar de él, y menos aún lo toman en serio.
 
@@ -314,7 +314,7 @@ La Patrulla del Alba de lo Salvaje es una compañía de cazadores de monstruos. 
 Hay lazos entre vecinos que todo el mundo conoce. Edrina Brenmoor y Sarnia Halbrek intercambian esquejes cada primavera y juran que sus huertos saben igual. Rolan Cerrimar escribió el verso con que todo el lugar canta aún la mala suerte de Fenna Durvale. Isarn Jarvane trabaja con Lorcan Arbrek desde hace veinte años y nunca ha tomado un día libre sin pedirle permiso. Amrik Armoor perdió una apuesta con Elsbet Baldmar y va pagando un poco cada mes. Fressa Cerrimar e Isarn Jarvane jugaron de niños en la misma calle, y todavía se llaman por los motes de entonces.
 
 RUMORES:
-1. Los clientes de El Cepillo Paciente dicen que el hilo de cada prenda terminada este mes lleva una única puntada roja oculta en una costura.
+1. Los clientes del Cepillo Paciente dicen que el hilo de cada prenda terminada este mes lleva una única puntada roja oculta en una costura.
 2. Un hombre con un libro de cuentas y cara de aburrimiento ha empezado a pedir a los hogares una «parte del quinto», y nadie sabe de qué es el quinto.
 3. Un puesto nocturno vende relojes que marcan cada uno una hora distinta, y cada uno da la hora exacta a quien lo compra.
 4. Dicen que El Cincel Callado no olvida nunca un agravio y que guarda un libro de nombres.
@@ -357,7 +357,7 @@ RELACIONES SECRETAS:
 - Alianza: El Cincel Callado y Los Buscadores del Sello Roto se reúnen bajo un mismo techo desde que un único incendio se llevó sus dos sedes, y no han buscado otra.
 - Viejo rencor: Los Fieles del León y El Carro sin Marca rompieron por discrepar sobre jurar lealtad al nuevo gobernante.
 - Alianza: Calder Marlane dio cobijo a Leona Bolverin durante una tormenta en un mal camino, y cada año se sientan a cenar a la misma mesa ese día.
-- Alianza: Fressa Cerrimar fue de las primeras personas en unirse a El Carro sin Marca y sigue siendo la primera en llegar a sus reuniones.
+- Alianza: Fressa Cerrimar fue de las primeras personas en unirse al Carro sin Marca y sigue siendo la primera en llegar a sus reuniones.
 - Alianza: El Carro sin Marca pagó la multa cuando sorprendieron a Alenne Redbrake en la calle pasado el toque de queda llevando sus mensajes.
 - Alianza: Orrin Jarvane y Salvine Trebmar acordaron hace tiempo no pujar entre sí en las subastas, y lo han cumplido siempre.
 - Alianza: El Cincel Callado comparte con La Llama Plateada sus turnos de vigilancia nocturna para que cada callejón tenga una linterna encendida.

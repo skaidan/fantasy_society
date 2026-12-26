@@ -378,11 +378,11 @@ Lugares de culto: gran catedral
 LUGARES DESTACADOS:
 La Lechuza Polvorienta es una biblioteca. Queda en Fargate. Un estante entero está dedicado a libros a los que les faltan las últimas páginas, y se anima a los visitantes a escribir los finales. Se dice que la colección fundadora se ganó a las cartas, y que quien perdió sigue enviando un libro cada año para saldar la cuenta.
 
-Cualquier visitante oirá hablar de El Telar Ingenioso, una sastrería. Se levanta en Southern Slums. Un diminuto par de lentes descansa en el banco, y se dice que sirven para examinar la obra más fina, aunque nadie ha visto a quien trabaja ponérselos. Se dice que aquí se hizo una herramienta que corta solo lo que debe, y ninguna persona del oficio ha sabido explicar cómo.
+Cualquier visitante oirá hablar del Telar Ingenioso, una sastrería. Se levanta en Southern Slums. Un diminuto par de lentes descansa en el banco, y se dice que sirven para examinar la obra más fina, aunque nadie ha visto a quien trabaja ponérselos. Se dice que aquí se hizo una herramienta que corta solo lo que debe, y ninguna persona del oficio ha sabido explicar cómo.
 
 La Linterna Plateada es una tienda de magia, y merece una visita. Se alza en Military Ward. A veces se oyen en las paredes susurros que dicen números, hasta que alguien los manda callar. Se rumorea que la casa debe una deuda muy antigua a un espíritu del viento, y cada otoño llega una brisa a preguntar por ella.
 
-Un establo lleva el nombre de El Poni Temprano. Se puede encontrar en Western Moonlight. Cada animal lleva una cinta en la crin, y el color indica qué pienso prefiere. Una pareja de caballos de tiro que siempre se vendía junta se apenó tanto al separarse que quien los compró los devolvió con un regalo.
+Un establo lleva el nombre del Poni Temprano. Se puede encontrar en Western Moonlight. Cada animal lleva una cinta en la crin, y el color indica qué pienso prefiere. Una pareja de caballos de tiro que siempre se vendía junta se apenó tanto al separarse que quien los compró los devolvió con un regalo.
 
 La Cerradura Negra es un nombre que conviene conocer: una guarida de ladrones. Dragonsoul Shade es donde está. Un espejo está colocado en ángulo tras el mostrador, de modo que quien atiende ve la puerta sin volverse. La casa empezó como una tienda corriente y se convirtió en otra cosa cuando quien regenta el local se acostumbró a escuchar más que a vender.
 
@@ -395,7 +395,7 @@ Lucenne Ivolan vela por el orden de Moonlight como maestra de la guardia urbana.
 
 Gavrina Holdorn (51) es prelada y cuida la Catedral de la Lluvia Paciente y su culto. Lo que más desea es reparar el viejo altar con las piedras originales. Se ríe por la nariz y pide perdón cada vez. Los Holdorn, su familia, son gente corriente. En su casa en Frosthill Quarter tiene a su esposo y dos hijos.
 
-A los 33 años, Jaspen Tellmar es el catalogador de La Lechuza Polvorienta. Hay algo que conviene saber: sacude tres veces la manta antes de dormir y revisa las esquinas. La familia Tellmar, gente corriente, es la suya, y bajo su techo tiene a su esposa y un hijo de 17 años. Daría lo que fuera por descubrir por qué falla siempre la misma junta.
+A los 33 años, Jaspen Tellmar es el catalogador de la Lechuza Polvorienta. Hay algo que conviene saber: sacude tres veces la manta antes de dormir y revisa las esquinas. La familia Tellmar, gente corriente, es la suya, y bajo su techo tiene a su esposa y un hijo de 17 años. Daría lo que fuera por descubrir por qué falla siempre la misma junta.
 
 Aquí vive Vivrenne Drumlin, de 41 años, que administra El Telar Ingenioso como sastra. Pertenece a la familia Drumlin, gente de oficio. Vive sola desde que enviudó. Su casa está en Cherry Road. Busca la manera de tener un sueño sobre el futuro que resulte cierto. Nadie duda de que asegura que adivina la suerte del día por lo primero que ve al alba.
 
@@ -403,7 +403,7 @@ Petra Mondorn es una mujer de unos cuarenta y cinco, y trabaja como encantadora 
 
 Zolena Mirrimar ha visto pasar 36 inviernos y tiene a su cargo El Poni Temprano como jefa de cuadras. Más que nada, quiere pasar una temporada entera sin que se estropee nada de lo almacenado. Enseguida se aprende que nunca vende a un cliente que antes no haya admirado la tienda. Comparte techo en Frosthill Quarter con su hermana: la familia Mirrimar, gente de oficio.
 
-Palvin Valdoren está al frente de La Cerradura Negra como dueño de la guarida. Es un hombre de sesenta y pocos. Es cabeza de la familia Valdoren, gente corriente, y tiene a su esposa en casa. Quien lo conoce nota que sitúa todo cuento cien años atrás, para evitar que lo corrijan. Nada le gustaría más que conseguir que un desconocido salude primero.
+Palvin Valdoren está al frente de la Cerradura Negra como dueño de la guarida. Es un hombre de sesenta y pocos. Es cabeza de la familia Valdoren, gente corriente, y tiene a su esposa en casa. Quien lo conoce nota que sitúa todo cuento cien años atrás, para evitar que lo corrijan. Nada le gustaría más que conseguir que un desconocido salude primero.
 
 Pralda Farnovel, con 52 años, no ejerce cargo oficial en Moonlight, aunque, como herbolaria, a menudo le piden consejo. Quien trata con ella aprende pronto que frota una moneda de cobre en cada verruga, cardenal y mal humor. Su hogar en Fargate lo comparte con su padre. Los Farnovel son gente de oficio. Tarde o temprano pretende descubrir qué hierba lleva de verdad el viejo remedio que funciona.
 
@@ -436,21 +436,21 @@ El Escudo Plateado es un círculo de la guardia que dirige Lucenne Ivolan, maest
 
 La Llama Verde es una orden religiosa. A su cabeza está Gavrina Holdorn, prelada. Los suyos trabajan para arreglar la vieja riña entre dos familias que no comparten banco. Su palabra llega bastante más lejos que su puerta. La Llama Verde y Los Techos Amables se reúnen bajo un mismo techo desde que un único incendio se llevó sus dos sedes, y no han buscado otra.
 
-Prisenne Fracoll, cambista, habla en nombre de El Arca de Hierro, una casa de prestamistas. Su objetivo declarado es ocultar a los vecinos el verdadero tamaño de la fortuna de la casa. No es la voz más fuerte ni la más débil. El Arca de Hierro acordó enviar a su mejor cocinero a cada banquete de Los Techos Amables hasta saldar una deuda de honor. El Arca de Hierro y El León Plateado desfilaron tras un mismo estandarte en la última gran procesión, y algunos de sus miembros todavía llevan ambos colores.
+Prisenne Fracoll, cambista, habla en nombre del Arca de Hierro, una casa de prestamistas. Su objetivo declarado es ocultar a los vecinos el verdadero tamaño de la fortuna de la casa. No es la voz más fuerte ni la más débil. El Arca de Hierro acordó enviar a su mejor cocinero a cada banquete de los Techos Amables hasta saldar una deuda de honor. El Arca de Hierro y El León Plateado desfilaron tras un mismo estandarte en la última gran procesión, y algunos de sus miembros todavía llevan ambos colores.
 
-Hevrella Beskell, vieja veterana, es quien encabeza La Compañía de la Lanza Rota, una compañía de mercenarios. Pesa lo bastante para inclinar una decisión reñida. Pretende que el contrato se escriba con claridad para que ningún patrón lo retuerza. El León Plateado pidió prestado el estandarte de La Compañía de la Lanza Rota para una procesión, y la tela se perdió.
+Hevrella Beskell, vieja veterana, es quien encabeza La Compañía de la Lanza Rota, una compañía de mercenarios. Pesa lo bastante para inclinar una decisión reñida. Pretende que el contrato se escriba con claridad para que ningún patrón lo retuerza. El León Plateado pidió prestado el estandarte de la Compañía de la Lanza Rota para una procesión, y la tela se perdió.
 
 El León Plateado es una casa noble, y su líder es Lisenne Tarlag, canciller. Estos días se afana en devolver una reliquia robada a la iglesia y recibir las gracias en público. Los demás se pliegan a su voluntad o buscan cómo rodear su poder.
 
-Las Sabias de la Calle, un círculo de parteras y sabias, sigue la guía de Pralda Farnovel, herbolaria. Tiene su peso en el lugar. Quiere bendecir a cada recién nacido con las viejas palabras antes de que salga de la habitación. Cuenta a Yestra Kasmont entre los suyos. Los Hermanos del Plato y la Manta se fundó con dinero de Las Sabias de la Calle que nunca se ha devuelto del todo.
+Las Sabias de la Calle, un círculo de parteras y sabias, sigue la guía de Pralda Farnovel, herbolaria. Tiene su peso en el lugar. Quiere bendecir a cada recién nacido con las viejas palabras antes de que salga de la habitación. Cuenta a Yestra Kasmont entre los suyos. Los Hermanos del Plato y la Manta se fundó con dinero de las Sabias de la Calle que nunca se ha devuelto del todo.
 
 Los Techos Amables es una hermandad de hospederos de peregrinos. Su responsable es Tavric Harravin, predicador callejero. Su propósito declarado es reunir un fondo para los peregrinos que llegan sin una moneda. Aquí se decide poco sin escuchar su opinión.
 
-La Sociedad de la Espada y el Voto responde ante Ennelle Dungard, vástaga de una casa antigua. Es una logia de caballeros errantes. Se le abren algunas puertas, y otras siguen cerradas. También figura en sus filas Vanrel Urgard. No oculta que quiere levantar una sencilla casa de la logia donde los caminantes duerman a salvo. La Sociedad de la Espada y el Voto cedió a Las Hermanas de la Puerta Abierta los beneficios de su fiesta anual durante tres años.
+La Sociedad de la Espada y el Voto responde ante Ennelle Dungard, vástaga de una casa antigua. Es una logia de caballeros errantes. Se le abren algunas puertas, y otras siguen cerradas. También figura en sus filas Vanrel Urgard. No oculta que quiere levantar una sencilla casa de la logia donde los caminantes duerman a salvo. La Sociedad de la Espada y el Voto cedió a las Hermanas de la Puerta Abierta los beneficios de su fiesta anual durante tres años.
 
-Al frente de Los Hermanos del Plato y la Manta, una hermandad de caridad, está Zyrena Fradren, sacerdotisa caída en desgracia. Puede contar con Yestra Kasmont. Se hace oír, aunque sin alzar mucho la voz. Espera que el consejo pague una parte del coste de los pobres.
+Al frente de los Hermanos del Plato y la Manta, una hermandad de caridad, está Zyrena Fradren, sacerdotisa caída en desgracia. Puede contar con Yestra Kasmont. Se hace oír, aunque sin alzar mucho la voz. Espera que el consejo pague una parte del coste de los pobres.
 
-La cabeza de Las Hermanas de la Puerta Abierta, un círculo de viudas, es Jaspen Tellmar, catalogador. Es pequeño, pero no pasa inadvertido. Por ahora trabaja para mantener cuidadas y con flores las tumbas de los muertos del círculo. Entre sus miembros está Zolena Mirrimar.
+La cabeza de las Hermanas de la Puerta Abierta, un círculo de viudas, es Jaspen Tellmar, catalogador. Es pequeño, pero no pasa inadvertido. Por ahora trabaja para mantener cuidadas y con flores las tumbas de los muertos del círculo. Entre sus miembros está Zolena Mirrimar.
 
 El Espejo Negro es un partido de la corte que lleva Ralvenne Tellmar, escribana pública. A las claras, intenta frenar un tratado inconveniente antes de que lo firmen los enviados. También figuran en sus filas Gaudrena Vendrake y Palvin Valdoren. Apenas cuenta en el lugar.
 
@@ -514,7 +514,7 @@ RELACIONES SECRETAS:
 - Rivalidad: Gorvan Merrimoor y Lucenne Ivolan se presentaron al mismo cargo, y el recuento se discutió.
 - Deuda: Petra Mondorn pagó el entierro de alguien querido para Yestra Kasmont, y ella lleva años devolviéndolo.
 - Deuda: Elbrik Tordar debe a Gavrina Holdorn tres fanegas de cebada, anotadas en una vara con muescas de la que cada cual guarda una mitad.
-- Deuda: Los Techos Amables debe una compensación a Los Hermanos del Plato y la Manta por un puesto que sus miembros destrozaron en una feria.
+- Deuda: Los Techos Amables debe una compensación a los Hermanos del Plato y la Manta por un puesto que sus miembros destrozaron en una feria.
 - Viejo rencor: La Sociedad de la Espada y el Voto perdió un pleito contra Las Sabias de la Calle que sus miembros aún llaman robo.
 
 ==========================================================================================

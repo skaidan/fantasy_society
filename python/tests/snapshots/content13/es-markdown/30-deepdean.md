@@ -155,7 +155,7 @@ tags: [settlement, village]
 ## LAZOS CON OTRAS POBLACIONES
 
 - Danvel Hendrake dice que Ferran Dunmar, un sobrino que vive en Lal'raz, tiene la barbilla y el genio de la familia; Ferran Dunmar dice lo mismo de Danvel Hendrake.
-- El Cepillo Paciente vende su mejor paño a El Cincel Blanco, de Vigdiszar, a buen precio, y El Cincel Blanco vende los tintes para igualarlo.
+- El Cepillo Paciente vende su mejor paño al Cincel Blanco, de Vigdiszar, a buen precio, y El Cincel Blanco vende los tintes para igualarlo.
 - Savrin Helmark se ha sentado más de una vez a la misma mesa que Halvar Belcast, de Castrum Decimum, y cada uno sabe lo que el otro no cederá.
   - Para el máster: Una decisión conjunta de los dos lugares es falsa: se usó el sello de uno de ellos sin que su portador lo supiera.
 
@@ -201,7 +201,7 @@ Lugares de culto: templo, altar
 LUGARES DESTACADOS:\
 Una herrería se llama La Cadena Sonora. Los precios se escriben con tiza en la cara del yunque, y las cifras suben cuando quien forja está de mal humor. Se dice que un cuchillo hecho aquí corta limpiamente cualquier cosa salvo una promesa, y muchos lo han intentado.
 
-Una alfarería lleva el nombre de El Telar Afilado. Un banco está pulido como un espejo por años de codos, y quien trabaja solo usa uno de sus extremos. A quien trabaja le ofrecieron una vez una fortuna por el secreto de cierto acabado, y lo regaló con el argumento de que nadie lo lograría.
+Una alfarería lleva el nombre del Telar Afilado. Un banco está pulido como un espejo por años de codos, y quien trabaja solo usa uno de sus extremos. A quien trabaja le ofrecieron una vez una fortuna por el secreto de cierto acabado, y lo regaló con el argumento de que nadie lo lograría.
 
 GENTE:\
 Danvel Hendrake, un hombre ya mayor, es el anciano del clan que gobierna Deepdean. Ha decidido dejar una norma que la gente siga sin saber por qué. Quien lo conoce nota que se recoloca una gorra que ya estaba derecha. Pertenece a la familia Hendrake, gente corriente, y mantiene casa con su hermana.
@@ -212,7 +212,7 @@ Entre quienes cuentan aquí está Edmar Rendmar, de 54 años, que se ocupa del c
 
 Zinna Eldrin tiene a su cargo La Cadena Sonora como herrera. Tiene 41 años. Sueña con el día en que pueda tener un amigo que se ría de sus peores chistes. Nació en la familia Eldrin, gente corriente, y vive con su esposo y un hijo de 18 años. Dicen que se empeña en cargar con lo ajeno y lo deja caer.
 
-Derric Eldrin ha visto pasar 42 inviernos y responde de El Telar Afilado como vidriador. Es el esposo de Zinna Eldrin, cabeza de la familia Eldrin. Nadie duda de que echa una pizca de sal en cada fuego nuevo. Quiere ganar una carrera a pie después de ser el más lento durante años.
+Derric Eldrin ha visto pasar 42 inviernos y responde del Telar Afilado como vidriador. Es el esposo de Zinna Eldrin, cabeza de la familia Eldrin. Nadie duda de que echa una pizca de sal en cada fuego nuevo. Quiere ganar una carrera a pie después de ser el más lento durante años.
 
 A los 46 años, Savrin Helmark no ejerce cargo oficial en Deepdean, aunque, como rico mercader, a menudo le piden consejo. Anhela saldar el último resto de un crédito muy antiguo. Hay algo que conviene saber: se equivoca siempre con el día del mes, y nadie se ha atrevido a corregirlo. Es de la familia Helmark, gente corriente, y comparte casa con una hija de 30 años.
 
@@ -221,7 +221,7 @@ Arlo Edmoor, de 52 años, no ocupa ningún cargo en Deepdean, pero, como tramper
 FACCIONES:\
 La Torre Plateada es una casa noble, y su líder es Danvel Hendrake, anciano del clan. No oculta que quiere pagar la dote que la casa prometió y no puede costear. Importa en el lugar sin llegar a mandar.
 
-El Cepillo Paciente es un gremio de gente de oficio. A su cabeza está Derric Eldrin, vidriador. Espera costear una vela que arda todo el invierno por cada socio fallecido. También figura en sus filas Zinna Eldrin. Es fácil no reparar en él. El Cepillo Paciente paga a un maestro para los niños de la calle de Amrik Valmoor, y Amrik Valmoor le manda voluntarios cuando los pide. Danvel Hendrake aprendió un oficio de un miembro de El Cepillo Paciente y habla bien de todos los demás. El Cepillo Paciente defendió a Edmar Rendmar una vez ante todo el lugar, y él no lo ha olvidado.
+El Cepillo Paciente es un gremio de gente de oficio. A su cabeza está Derric Eldrin, vidriador. Espera costear una vela que arda todo el invierno por cada socio fallecido. También figura en sus filas Zinna Eldrin. Es fácil no reparar en él. El Cepillo Paciente paga a un maestro para los niños de la calle de Amrik Valmoor, y Amrik Valmoor le manda voluntarios cuando los pide. Danvel Hendrake aprendió un oficio de un miembro del Cepillo Paciente y habla bien de todos los demás. El Cepillo Paciente defendió a Edmar Rendmar una vez ante todo el lugar, y él no lo ha olvidado.
 
 Hay lazos entre vecinos que todo el mundo conoce. Zinna Eldrin ha llevado el estandarte de Arlo Edmoor en tres procesiones. Arlo Edmoor contrató a un abogado para defender a Derric Eldrin, y Derric Eldrin aún no ha pagado los honorarios.
 

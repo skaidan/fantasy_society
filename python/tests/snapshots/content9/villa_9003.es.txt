@@ -179,12 +179,12 @@ Conviene preguntar por Benric Albrane, un hombre de treinta y pocos, que dirige 
 
 Calder Dalbrek es un hombre joven, y trabaja como joyero en El Dedal Afilado. Tiene la intención de vaciar los estantes de todo lo comprado con prisas. Es alguien que pregunta el nombre del comprador en cada venta y lo olvida a la siguiente. Encabeza a la familia Dalbrek, gente de oficio, y vive con su padre.
 
-Talbor Eldrin, de 29 años, se ocupa de El Clavo Honrado como herrero. Enseguida se aprende que da una palmada cuando se cierra un trato, como quien espanta una mosca. Viene de la familia Eldrin, gente corriente, y comparte su mesa con su esposa. Se ha propuesto perdonar la deuda de un cliente sin decírselo a nadie.
+Talbor Eldrin, de 29 años, se ocupa del Clavo Honrado como herrero. Enseguida se aprende que da una palmada cuando se cierra un trato, como quien espanta una mosca. Viene de la familia Eldrin, gente corriente, y comparte su mesa con su esposa. Se ha propuesto perdonar la deuda de un cliente sin decírselo a nadie.
 
 Delric Dalbrek, un hombre de unos cuarenta y cinco, es quien cuida La Linterna Suave. Es el padre de Calder Dalbrek, cabeza de la familia Dalbrek. Sueña con el día en que pueda remendar el viejo paño del altar con el mismo dibujo. Es esa clase de persona que oye mejor las confesiones mientras desgrana alubias.
 
 FACCIONES:
-Alvar Gorvane, capitán de la guardia, dirige El Cuerno Callado, un círculo de la guardia. Su propósito declarado es conseguir botas, capas y faroles nuevos para los vigilantes de noche. Pocos lo temen, y unos cuantos cuentan con él. Talbor Eldrin ganó un pleito que costó a El Cuerno Callado la cuarta parte de sus tierras. Calder Dalbrek se quedó con la llave de una sala que El Cuerno Callado dice que le correspondía.
+Alvar Gorvane, capitán de la guardia, dirige El Cuerno Callado, un círculo de la guardia. Su propósito declarado es conseguir botas, capas y faroles nuevos para los vigilantes de noche. Pocos lo temen, y unos cuantos cuentan con él. Talbor Eldrin ganó un pleito que costó al Cuerno Callado la cuarta parte de sus tierras. Calder Dalbrek se quedó con la llave de una sala que El Cuerno Callado dice que le correspondía.
 
 Hay lazos entre vecinos que todo el mundo conoce. Delric Dalbrek salió en defensa de Sigrun Jarvane cuando nadie más lo hacía, y ella ha devuelto el favor más de una vez. Elvane Venbrek siguió a Zander Sandrake hasta aquí desde un lugar lejano, dejando atrás su casa. Alvar Gorvane y Delric Dalbrek comparten un banco al fondo del templo y un silencio que nadie interrumpe.
 
@@ -215,7 +215,7 @@ FACCIONES EN ACCIÓN:
 
 RELACIONES SECRETAS:
 - Rivalidad: Ni El Cuerno Callado ni El Zorro Plateado dudan de que el otro bando habrá desaparecido en un año.
-- Deuda: Benric Albrane debe a El Zorro Plateado tres meses de alquiler de un taller que pertenece a El Zorro Plateado.
+- Deuda: Benric Albrane debe al Zorro Plateado tres meses de alquiler de un taller que pertenece al Zorro Plateado.
 - Chantaje: El Zorro Plateado tiene la única copia de un contrato que Liora Halmoor firmó con otro nombre.
 - Secreto compartido: Alvar Gorvane y Liora Halmoor presenciaron un duelo que oficialmente nunca tuvo lugar.
 

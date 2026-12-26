@@ -31,7 +31,7 @@ from .dice import derived_rng
 from .faction_agreement import agreed, grammar
 from .festival_kinds import SEASONS, CustomKind, FestivalKind, parse_customs, parse_festivals
 from .hook_notable import place_slots
-from .i18n import LANGUAGES, Language, LocalizedText, euphony_es, upper_first
+from .i18n import LANGUAGES, Language, LocalizedText, euphony_es, upper_first, with_article_es
 from .models import Custom, Faction, Festival, NotablePlace, Person, Settlement, SettlementType
 from .places import family_of
 from .report import Item, Items, Section
@@ -297,17 +297,6 @@ def _de(es: str) -> str:
     return "de " + es
 
 
-def _with_article(preposition: str, name: str) -> str:
-    """Spanish "de" or "a" before a name that starts with its article: "del Tintero Verde",
-    "de las Máscaras", "al Tintero Verde", "a las Máscaras". A name without an article is kept."""
-    article, _, rest = name.partition(" ")
-    if article.lower() == "el":
-        return f"{'del' if preposition == 'de' else 'al'} {rest}"
-    if article.lower() in ("la", "las", "los"):
-        return f"{preposition} {article.lower()} {rest}"
-    return f"{preposition} {name}"
-
-
 def _first(tokens: tuple[tuple[str, ...], ...], prefix: str, env: Environment) -> str | None:
     """The first token of the conditions with this prefix that is true of the settlement."""
     for group in tokens:
@@ -358,8 +347,8 @@ def slots_for(
     if fac is not None:
         name = stable_pick(env.factions[fac], f"{key}/faction").name.get(language)
         slots["fac"] = name
-        slots["fac_de"] = f"of {name}" if en else _with_article("de", name)
-        slots["fac_a"] = f"to {name}" if en else _with_article("a", name)
+        slots["fac_de"] = f"of {name}" if en else with_article_es("de", name)
+        slots["fac_a"] = f"to {name}" if en else with_article_es("a", name)
     return slots
 
 
@@ -565,8 +554,8 @@ def _leader_sentence(s: Settlement, f: Festival, index: int, language: Language)
     slots = {
         "who": who,
         "fac": who,
-        "fac_de": f"of {who}" if language is Language.EN else _with_article("de", who),
-        "fac_a": f"to {who}" if language is Language.EN else _with_article("a", who),
+        "fac_de": f"of {who}" if language is Language.EN else with_article_es("de", who),
+        "fac_a": f"to {who}" if language is Language.EN else with_article_es("a", who),
         "town": s.name,
     }
     grammars = {"n": grammar(f.name.es)}

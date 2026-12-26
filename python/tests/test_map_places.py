@@ -15,7 +15,7 @@ from fantasy_lore.city_profile import (
 )
 from fantasy_lore.content import settlement_key
 from fantasy_lore.enclave import settlement_to_dict
-from fantasy_lore.i18n import Language
+from fantasy_lore.i18n import Language, contract_es
 from fantasy_lore.map_places import (
     FAMILY_RULES,
     GROUP_KEYS,
@@ -265,7 +265,7 @@ def test_the_lore_tells_where_each_place_stands(language):
         text = s.lore.get(language)
         paragraphs = place_paragraphs(s.notable_places, language, s.districts, settlement_key(s))
         for place, paragraph in zip(s.notable_places, paragraphs, strict=True):
-            assert paragraph in text
+            assert (contract_es(paragraph) if language is Language.ES else paragraph) in text
             if place.district is None:
                 assert paragraph == place_paragraphs([place], language)[0] or True
                 continue

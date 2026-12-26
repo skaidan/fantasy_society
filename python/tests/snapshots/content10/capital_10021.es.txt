@@ -396,21 +396,21 @@ Amelin Caldrake no tiene cargo en Erdora, pero, como juglaresa, es a quien todos
 A los 69 años, Elmar Norbrek no lleva título en Erdora, pero, como herbolario, habla en nombre de muchos. Es esa clase de persona que receta un paseo antes que cualquier medicina. Busca la manera de dar con la dosis justa de un remedio que siempre se ha calculado a ojo. Es cabeza de la familia Norbrek, gente corriente, y tiene a su esposa y dos hijas en casa.
 
 FACCIONES:
-Ralvik Marlane, capitán general de la guardia, habla en nombre de La Ronda Fiel, una hermandad de vigilantes. Espera mantener las afueras a salvo en las horas oscuras de la feria semanal. Importa en el lugar sin llegar a mandar. Cada año, en el día de su fundación, La Ronda Fiel envía una hogaza a Las Capas Remendadas y Las Capas Remendadas envía un queso a La Ronda Fiel.
+Ralvik Marlane, capitán general de la guardia, habla en nombre de la Ronda Fiel, una hermandad de vigilantes. Espera mantener las afueras a salvo en las horas oscuras de la feria semanal. Importa en el lugar sin llegar a mandar. Cada año, en el día de su fundación, La Ronda Fiel envía una hogaza a las Capas Remendadas y Las Capas Remendadas envía un queso a la Ronda Fiel.
 
-Al frente de La Cofradía del Último Barril, una cofradía de carreteros, está Esben Dammar, carretero. Su meta es trazar un mapa de los atajos por las tierras que solo conocen los carreteros. Su palabra llega bastante más lejos que su puerta. La Cofradía del Último Barril y La Ventana Abierta han acordado no meterse en los asuntos del otro, y el acuerdo se mantiene.
+Al frente de la Cofradía del Último Barril, una cofradía de carreteros, está Esben Dammar, carretero. Su meta es trazar un mapa de los atajos por las tierras que solo conocen los carreteros. Su palabra llega bastante más lejos que su puerta. La Cofradía del Último Barril y La Ventana Abierta han acordado no meterse en los asuntos del otro, y el acuerdo se mantiene.
 
-Las Capas Remendadas es una hermandad de mendigos. A su cabeza está Rurik Aspendrake, viejo mendigo. Es difícil sacar adelante algo en su contra. Su objetivo declarado es avergonzar a los ricos para que den más en las fiestas de los pobres. Las Capas Remendadas abasteció a crédito a La Orden del Manto Remendado durante un invierno duro. Las Capas Remendadas y La Voz de Más Allá presentaron una queja conjunta por el peaje del camino y consiguieron una audiencia que por separado no habrían tenido.
+Las Capas Remendadas es una hermandad de mendigos. A su cabeza está Rurik Aspendrake, viejo mendigo. Es difícil sacar adelante algo en su contra. Su objetivo declarado es avergonzar a los ricos para que den más en las fiestas de los pobres. Las Capas Remendadas abasteció a crédito a la Orden del Manto Remendado durante un invierno duro. Las Capas Remendadas y La Voz de Más Allá presentaron una queja conjunta por el peaje del camino y consiguieron una audiencia que por separado no habrían tenido.
 
 El Marco Dorado responde ante Senna Granmere, talabartera. Es un círculo de artistas y músicos. Es una fuerza con la que hay que contar en el lugar. Puede contar con Amelin Caldrake. No oculta que quiere llevar música a las calles cada día de fiesta.
 
-Los Cuervos de Acero es una compañía de mercenarios que dirige Ulric Valmoor, capitán de mercenarios. A las claras, intenta ganar un lugar para la compañía en la fiesta de la cosecha. Entre los suyos está Savrin Pellmoor. Pesa lo bastante para inclinar una decisión reñida. La Rosa Fiel vendió a Los Cuervos de Acero toda su producción de un año y solo ha entregado la mitad. Kelmira Carrabel cuida de los miembros enfermos de Los Cuervos de Acero, y Los Cuervos de Acero le mantiene llena la despensa a cambio.
+Los Cuervos de Acero es una compañía de mercenarios que dirige Ulric Valmoor, capitán de mercenarios. A las claras, intenta ganar un lugar para la compañía en la fiesta de la cosecha. Entre los suyos está Savrin Pellmoor. Pesa lo bastante para inclinar una decisión reñida. La Rosa Fiel vendió a los Cuervos de Acero toda su producción de un año y solo ha entregado la mitad. Kelmira Carrabel cuida de los miembros enfermos de los Cuervos de Acero, y Los Cuervos de Acero le mantiene llena la despensa a cambio.
 
 El Libro Rojo, una compañía de mercaderes, sigue la guía de Calder Brannel, banquero. Se ha propuesto cobrar de una vez las deudas de sus tres peores clientes. Tiene algo de influencia, lo bastante para hacerse notar. Tiene entre los suyos a Tarvin Elmoor.
 
 Eldric Balkor, vástago de una casa antigua, dirige La Rosa Fiel, una casa noble. Algunos escuchan cuando habla, aunque la mayoría no. Pretende devolver una reliquia robada a la iglesia y recibir las gracias en público. También figura en sus filas Gorvan Quarrel.
 
-La cabeza de La Orden del Manto Remendado, una hermandad de caridad, es Tadeo Dornik, guardián del santuario. Entre sus miembros están Tarvin Elmoor y Gorvan Quarrel. Su voz es débil, y pocos se vuelven a oírla. Por ahora trabaja para conservar un campo en las afueras para enterrar a los pobres.
+La cabeza de la Orden del Manto Remendado, una hermandad de caridad, es Tadeo Dornik, guardián del santuario. Entre sus miembros están Tarvin Elmoor y Gorvan Quarrel. Su voz es débil, y pocos se vuelven a oírla. Por ahora trabaja para conservar un campo en las afueras para enterrar a los pobres.
 
 Arlen Garrimar, comerciante extranjera, es quien encabeza La Voz de Más Allá, un consejo de residentes extranjeros. Apenas se hace notar en el lugar. Elmar Norbrek, Evrin Mirrimar y Asmira Ronmoor están entre sus miembros. Estos días se afana en cobrar las deudas que los comerciantes locales tienen con la comunidad.
 
@@ -474,9 +474,9 @@ FACCIONES EN ACCIÓN:
 - El Espejo Paciente: actúa prestando dinero a los cortesanos a los que seguro van a destituir. Influencia 5 de 5.
 
 RELACIONES SECRETAS:
-- Deuda: La Ronda Fiel adeuda a El Libro Rojo el grano de una mala cosecha, que debe pagarse en especie.
-- Viejo rencor: En la fundación de La Llama Humilde se dejó fuera a El Espejo Paciente, y cada aniversario reabre la herida.
-- Alianza: El Marco Dorado salió como garante de La Sociedad del Retrato Descolorido ante quienes mandan, y La Sociedad del Retrato Descolorido nunca le ha dado motivos para lamentarlo.
+- Deuda: La Ronda Fiel adeuda al Libro Rojo el grano de una mala cosecha, que debe pagarse en especie.
+- Viejo rencor: En la fundación de la Llama Humilde se dejó fuera al Espejo Paciente, y cada aniversario reabre la herida.
+- Alianza: El Marco Dorado salió como garante de la Sociedad del Retrato Descolorido ante quienes mandan, y La Sociedad del Retrato Descolorido nunca le ha dado motivos para lamentarlo.
 - Rivalidad: Amelin Caldrake y Ralvik Marlane tienen puestos rivales, y cada cual jura que la otra persona aguó el vino.
 - Lealtad: Calder Brannel lleva muchos años del lado de Rolan Hartbrek y no concibe estar en otro.
 - Deuda: Tarvin Elmoor está en deuda de honor con Soren Yorrimar por una mentira que él dijo una vez en su favor.

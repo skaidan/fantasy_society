@@ -9,8 +9,8 @@ and story of the family already says.
 Slots (see ``place_slots``): English has ``{place}``; Spanish has ``{place}``, ``{of_place}``,
 ``{in_place}`` and ``{to_place}``. A name that opens with its kind ("Altar of the Soft Gate")
 takes the article: "the Altar of the Soft Gate", "el Altar de la Puerta Suave", "del Altar...",
-"de la Catedral...". The other names are titles and stay as written: "The Blue Cauldron",
-"de El Caldero Azul", "en La Jarra Afortunada". No slot opens a sentence, and the name is never
+"de la Catedral...". The other names are titles and keep their words, but "de" and "a" contract with their article: "The Blue Cauldron",
+"del Caldero Azul", "en La Jarra Afortunada". No slot opens a sentence, and the name is never
 the subject of a verb or an adjective, so the number and gender of a title never matter.
 """
 
@@ -18,7 +18,7 @@ from random import Random
 
 from .hook_more_notable import extend
 from .hook_types import ALL, HookTemplate, Slots, hook, say
-from .i18n import Language
+from .i18n import Language, with_article_es
 from .models import NotablePlace, Settlement
 from .places import PREFIXES, _articles_es, family_of
 
@@ -47,9 +47,9 @@ def place_slots(place: NotablePlace) -> Slots:
         Language.EN: {"place": en},
         Language.ES: {
             "place": es,
-            "of_place": f"de {es}",
+            "of_place": with_article_es("de", es),
             "in_place": f"en {es}",
-            "to_place": f"a {es}",
+            "to_place": with_article_es("a", es),
         },
     }
 

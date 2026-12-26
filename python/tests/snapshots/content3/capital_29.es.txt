@@ -235,9 +235,9 @@ Servicios: grandes posadas, establos, maestros curanderos, casas de banca, herre
 Lugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas
 
 LUGARES DESTACADOS:
-Cualquier visitante oirá hablar de La Gavilla Temprana, una panadería. Una pizarra enumera los productos del día con una letra que tiembla cada vez que quien lleva el negocio está de buen humor. Una vez se encargó un banquete para cien invitados con un solo día de aviso, y los dueños aún lo tratan como la mejor semana de su vida laboral.
+Cualquier visitante oirá hablar de la Gavilla Temprana, una panadería. Una pizarra enumera los productos del día con una letra que tiembla cada vez que quien lleva el negocio está de buen humor. Una vez se encargó un banquete para cien invitados con un solo día de aviso, y los dueños aún lo tratan como la mejor semana de su vida laboral.
 
-Una herrería lleva el nombre de El Clavo Rojo. En el patio hay un yunque más viejo que el edificio, y a los niños los retan a levantar su cadena oxidada. Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.
+Una herrería lleva el nombre del Clavo Rojo. En el patio hay un yunque más viejo que el edificio, y a los niños los retan a levantar su cadena oxidada. Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.
 
 Otro nombre conocido es Las Nueve Agujas, una herboristería. Los pacientes esperan en un banco grabado con los nombres de los males que la casa ha curado, y algunos están tachados. Una niña llegó casi sin aliento y se recuperó aquí; todavía envía un regalo cada año, siempre una ramita de algo verde.
 
@@ -254,13 +254,13 @@ Renvar Jorrimar, un hombre de cuarenta y tantos, es el capitán de la guardia de
 
 Torben Sernmar tiene 39 años y dirige el culto de Odrinonia como prelado. Lo primero que se nota es que guarda una olla de agua con miel para quien llega llorando. Es el esposo de Ilvane Sernmar, cabeza de la familia Sernmar. Se ha propuesto hacerse amigo de una zorra salvaje que visita el corral al anochecer.
 
-A los 55 años, Orlan Selmoor es el panadero de La Gavilla Temprana. Es de la familia Selmoor, gente de oficio, y comparte casa con su esposa y tres hijos. Es alguien que salda cada deuda la misma mañana en que vence, antes de desayunar. Quiere obtener perdón por algo sin tener que decir qué fue.
+A los 55 años, Orlan Selmoor es el panadero de la Gavilla Temprana. Es de la familia Selmoor, gente de oficio, y comparte casa con su esposa y tres hijos. Es alguien que salda cada deuda la misma mañana en que vence, antes de desayunar. Quiere obtener perdón por algo sin tener que decir qué fue.
 
 Lorna Velmoor lleva El Clavo Rojo como herrera. Es una mujer de unos cincuenta y cinco. Quien la conoce nota que no soporta la lana mojada, y se pasa el invierno helado y de mal humor. Los Velmoor, su familia, son gente de oficio. En su casa tiene a su esposo. Lo que más desea es aprender cómo interpretan las nubes los pueblos de la montaña.
 
-Marsia Selmoor, de 49 años, está al frente de Las Nueve Agujas como herbolaria. Mantiene abiertas las ventanas en cualquier clima, para desesperación de los pacientes. Aspira a curar una herida terca que tres curanderos no lograron cerrar. Es la esposa de Orlan Selmoor, cabeza de la familia Selmoor.
+Marsia Selmoor, de 49 años, está al frente de las Nueve Agujas como herbolaria. Mantiene abiertas las ventanas en cualquier clima, para desesperación de los pacientes. Aspira a curar una herida terca que tres curanderos no lograron cerrar. Es la esposa de Orlan Selmoor, cabeza de la familia Selmoor.
 
-Fenna Corrimar, una mujer de cincuenta y tantos, es la banquera de La Bolsa Firme. Lo primero que se nota es que habla muy despacio a quien no le inspira confianza y muy deprisa a quien sí. Es de la familia Corrimar, gente de oficio, y comparte casa con su esposo. Daría lo que fuera por ser la persona a la que acuden los demás cuando están tristes.
+Fenna Corrimar, una mujer de cincuenta y tantos, es la banquera de la Bolsa Firme. Lo primero que se nota es que habla muy despacio a quien no le inspira confianza y muy deprisa a quien sí. Es de la familia Corrimar, gente de oficio, y comparte casa con su esposo. Daría lo que fuera por ser la persona a la que acuden los demás cuando están tristes.
 
 Silvane Quarrel tiene 54 años y lleva El Lobo Vigilante como capitana de compañía. Es alguien que da la vuelta a la almohada a medianoche para dar la vuelta a la noche. Se ha propuesto dar con la palabra justa para un amigo que necesita oírla. Los Quarrel, su familia, son gente de oficio. En su casa tiene a su esposo, su padre y un hijo de 9 años.
 
@@ -269,11 +269,11 @@ A los 58 años, Ingrel Bramvik se ocupa del Santuario de la Lluvia Olvidada. Nac
 FACCIONES:
 La Puerta Vieja es una orden religiosa que dirige Torben Sernmar, prelado. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es abrir una casa para enfermos y ancianos antes del invierno. La Puerta Vieja y La Bolsa Callada no colaboran desde una discusión por un testamento.
 
-Renvar Jorrimar, capitán de la guardia de élite, dirige El Portón Fiel, un círculo de la guardia. Por ahora trabaja para dar con quien ha estado forzando las cerraduras de los almacenes. Cuenta con Silvane Quarrel entre sus miembros. Es una de las voces más fuertes del lugar. El Portón Fiel y La Bolsa Callada se sientan a la misma mesa cuando hay algo que repartir. El Portón Fiel pidió mucho dinero prestado a El León Fiel en un mal año y aún sigue pagando.
+Renvar Jorrimar, capitán de la guardia de élite, dirige El Portón Fiel, un círculo de la guardia. Por ahora trabaja para dar con quien ha estado forzando las cerraduras de los almacenes. Cuenta con Silvane Quarrel entre sus miembros. Es una de las voces más fuertes del lugar. El Portón Fiel y La Bolsa Callada se sientan a la misma mesa cuando hay algo que repartir. El Portón Fiel pidió mucho dinero prestado al León Fiel en un mal año y aún sigue pagando.
 
-Al frente de La Bolsa Callada, una compañía de mercaderes, está Orlan Selmoor, panadero. Entre los suyos está Fenna Corrimar. Quiere conseguir el contrato de abastecer el lugar durante el invierno. Quien quiere hacerse oír aquí suele tener en cuenta su opinión.
+Al frente de la Bolsa Callada, una compañía de mercaderes, está Orlan Selmoor, panadero. Entre los suyos está Fenna Corrimar. Quiere conseguir el contrato de abastecer el lugar durante el invierno. Quien quiere hacerse oír aquí suele tener en cuenta su opinión.
 
-El León Fiel es una casa noble que dirige Ilvane Sernmar, emperatriz. Nada importante se decide aquí contra su voluntad. Su objetivo declarado es llevar a los mejores aprendices al servicio de la casa. El Cisne Viejo debe favores a El León Fiel de cuando era débil, y El León Fiel tiene buena memoria.
+El León Fiel es una casa noble que dirige Ilvane Sernmar, emperatriz. Nada importante se decide aquí contra su voluntad. Su objetivo declarado es llevar a los mejores aprendices al servicio de la casa. El Cisne Viejo debe favores al León Fiel de cuando era débil, y El León Fiel tiene buena memoria.
 
 Marsia Selmoor, herbolaria, dirige El Cisne Viejo, un partido de la corte. Por ahora trabaja para hacerse con el cobro de los impuestos de una provincia. Entre los suyos está Lorna Velmoor. Se le oye de vez en cuando y pocas veces se le obedece.
 
@@ -282,8 +282,8 @@ Hay lazos entre vecinos que todo el mundo conoce. Orlan Selmoor y Torben Sernmar
 RUMORES:
 1. Cada día llegan mensajeros de las regiones lejanas, y todos hacen la misma pregunta: ¿quién da realmente las órdenes ahora?
 2. Alguien salda las deudas ajenas en plena noche, siempre hasta el último céntimo y sin decir una palabra.
-3. Un clavo torcido de El Clavo Rojo está clavado en la puerta de tres casas de aquí, y nadie dice quién lo puso.
-4. Los carreteros dicen que los almacenes de La Bolsa Callada están más llenos de lo que explica la cosecha.
+3. Un clavo torcido del Clavo Rojo está clavado en la puerta de tres casas de aquí, y nadie dice quién lo puso.
+4. Los carreteros dicen que los almacenes de la Bolsa Callada están más llenos de lo que explica la cosecha.
 5. Renvar Jorrimar salió en defensa de alguien a quien nadie esperaba que defendiera, y no quiso explicar por qué.
 
 PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
@@ -313,7 +313,7 @@ FACCIONES EN ACCIÓN:
 - El Cisne Viejo: actúa concediendo pensiones que hay que volver a ganar cada año. Influencia 2 de 5.
 
 RELACIONES SECRETAS:
-- Deuda: La Rata Paciente pagó los entierros de los miembros de La Puerta Vieja muertos en un mal año y aún no ha pedido que se lo devuelvan.
+- Deuda: La Rata Paciente pagó los entierros de los miembros de la Puerta Vieja muertos en un mal año y aún no ha pedido que se lo devuelvan.
 - Lealtad: Marsia Selmoor dio una primera oportunidad a Renvar Jorrimar cuando nadie más quiso, y él se lo agradece con lealtad.
 - Rivalidad: Cada año Ingrel Bramvik y Lorna Velmoor compiten por poner la mejor mesa en la misma fiesta.
 - Deuda: Marsia Selmoor prestó un caballo y un carro a Torben Sernmar el peor día del año, y el favor sigue sin saldarse.

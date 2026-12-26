@@ -11,7 +11,7 @@ import re
 from .content import FRAMED_FROM, added, current, framed, visible
 from .dice import derived_rng
 from .district_lore import ROLLED, district_paragraphs
-from .i18n import Language, LocalizedText, district_name, upper_first
+from .i18n import Language, LocalizedText, district_name, upper_first, with_article_es
 from .models import District, NotablePlace, Settlement, SettlementType
 from .places_names import NAMES
 from .places_text import STORIES, TRAITS
@@ -309,10 +309,10 @@ def place_ref(
     place: NotablePlace, language: Language, *, start: bool = False, of: bool = False
 ) -> str:
     """The name of a place inside a sentence: temples and shrines take their article, the
-    others are titles ("The Drunken Stag", "El Caldero Azul") and stay as they are.
+    others are titles ("The Drunken Stag", "El Caldero Azul") and keep their words.
 
-    With ``of`` the Spanish form follows "de": "del Altar de la Puerta Suave", but "de El
-    Caldero Azul" (a title is never contracted). English ignores it ("of the Altar", "of The").
+    With ``of`` the Spanish form follows "de": "del Altar de la Puerta Suave", but "del
+    Caldero Azul" (a title contracts too). English ignores it ("of the Altar", "of The").
     """
     name = place.name.get(language)
     es = language is Language.ES
@@ -321,7 +321,7 @@ def place_ref(
         article = "the" if not es else articles["del" if of else "el"]
         name = f"{article} {name}"
     elif of:
-        name = f"de {name}" if es else name
+        name = with_article_es("de", name) if es else name
     return upper_first(name) if start else name
 
 

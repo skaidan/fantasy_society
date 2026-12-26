@@ -25,7 +25,7 @@ from .faction_agreement import grammar, said
 from .faction_lore import _clause_es, _gender
 from .hook_notable import place_slots
 from .hook_types import ALL, Variant
-from .i18n import LANGUAGES, Language, LocalizedText, euphony_es
+from .i18n import LANGUAGES, Language, LocalizedText, euphony_es, with_article_es
 from .models import Faction, Hook, Person, Relation, Settlement
 
 ADULT = 18
@@ -229,8 +229,8 @@ def slots_for(c: Ctx, subject: Subject, language: Language) -> dict[str, str]:
     for tag, fid in zip("fg", subject.factions, strict=False):
         name = c.factions[fid].name.get(language)
         out[tag] = name
-        out[f"{tag}_de"] = f"of {name}" if en else f"de {name}"
-        out[f"{tag}_a"] = f"to {name}" if en else f"a {name}"
+        out[f"{tag}_de"] = f"of {name}" if en else with_article_es("de", name)
+        out[f"{tag}_a"] = f"to {name}" if en else with_article_es("a", name)
     if subject.factions:
         f = c.factions[subject.factions[0]]
         goal = f.goal.get(language)

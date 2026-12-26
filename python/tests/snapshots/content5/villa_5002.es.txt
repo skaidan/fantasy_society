@@ -145,9 +145,9 @@ Servicios: establos, curandero, servicios bancarios
 Lugares de culto: lugar sagrado, altar
 
 LUGARES DESTACADOS:
-Cualquier visitante oirá hablar de La Chispa Terca, una herrería. El martillo cae con un ritmo lento e irregular que los vecinos aseguran que es una melodía. La regla de la familia dice que ninguna herramienta se vende nueva: cada martillo se presta un año antes, para saber si la mano se ajusta al mango.
+Cualquier visitante oirá hablar de la Chispa Terca, una herrería. El martillo cae con un ritmo lento e irregular que los vecinos aseguran que es una melodía. La regla de la familia dice que ninguna herramienta se vende nueva: cada martillo se presta un año antes, para saber si la mano se ajusta al mango.
 
-Una alfarería lleva el nombre de El Telar Afilado. Sobre el banco hay un estante de piezas rechazadas, guardadas como recordatorio, y cada una es mejor que la mayoría de lo que se vende en otras partes. Un rival intentó una vez llevarse al aprendiz de quien lleva el taller, y el aprendiz declinó alegando que las herramientas del rival estaban mal ordenadas.
+Una alfarería lleva el nombre del Telar Afilado. Sobre el banco hay un estante de piezas rechazadas, guardadas como recordatorio, y cada una es mejor que la mayoría de lo que se vende en otras partes. Un rival intentó una vez llevarse al aprendiz de quien lleva el taller, y el aprendiz declinó alegando que las herramientas del rival estaban mal ordenadas.
 
 Otro lugar conocido es el Altar de la Estrella Humilde. Los visitantes tocan la piedra con dos dedos y luego se los llevan a los labios, un gesto tan antiguo que nadie sabe qué significa. Su primera guardiana fue una niña que decía que una voz le había pedido que lo cuidara; lo atendió durante sesenta años y nunca dio explicaciones.
 
@@ -158,7 +158,7 @@ Velissa Corrimar, una mujer de unos treinta y cinco, es la capitana de la guardi
 
 Garmina Corrimar tiene 32 años y dirige el culto del Altar de la Estrella Humilde. Lo primero que se nota es que hace la colada el mismo día de la semana desde hace décadas y se ofende si otro la hace. Es la esposa de Velissa Corrimar, cabeza de la familia Corrimar. Se ha propuesto ver volver doblada una ofrenda, como prometían los antiguos.
 
-A los 60 años, Halvar Merbrek es el herrero de La Chispa Terca. Es de la familia Merbrek, gente corriente, y comparte casa con su hermana. Es alguien que lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras. Quiere tener junto al fuego una silla en la que nadie más pueda sentarse.
+A los 60 años, Halvar Merbrek es el herrero de la Chispa Terca. Es de la familia Merbrek, gente corriente, y comparte casa con su hermana. Es alguien que lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras. Quiere tener junto al fuego una silla en la que nadie más pueda sentarse.
 
 Lucenne Merbrek lleva El Telar Afilado como alfarera. Es una mujer de cincuenta y pocos. Quien la conoce nota que se acuesta con las gallinas y se queja de quienes no. Es la hermana de Halvar Merbrek, cabeza de la familia Merbrek. Lo que más desea es tener un día libre y que la tienda siga ganando.
 
@@ -167,7 +167,7 @@ La Campana Vieja es una orden religiosa que dirige Garmina Corrimar, guardiana d
 
 Velissa Corrimar, capitana de la guardia, dirige La Linterna Blanca, un círculo de la guardia. Por ahora trabaja para mantener a los forasteros armados fuera del mercado. Pocos lo temen, y unos cuantos cuentan con él. La Mesa Gris y La Linterna Blanca no se hablan desde un juicio en que cada cual culpó a la otra parte.
 
-Al frente de La Mesa Gris, un círculo de allegados, está Danvel Iselbrek, señor. Entre los suyos está Halvar Merbrek. Quiere evitar que despidan a un mayordomo apreciado. Quien quiere hacerse oír aquí suele tener en cuenta su opinión.
+Al frente de la Mesa Gris, un círculo de allegados, está Danvel Iselbrek, señor. Entre los suyos está Halvar Merbrek. Quiere evitar que despidan a un mayordomo apreciado. Quien quiere hacerse oír aquí suele tener en cuenta su opinión.
 
 Hay lazos entre vecinos que todo el mundo conoce. Danvel Iselbrek y Halvar Merbrek compartieron un invierno muy duro y desde entonces se respaldan. Garmina Corrimar y Lucenne Merbrek son las únicas personas que recuerdan cómo se hacía la fiesta antigua, y cada año se la enseñan a los jóvenes. Danvel Iselbrek cree que Lucenne Merbrek es la única persona que ve lo que necesita el lugar. Garmina Corrimar y Halvar Merbrek juntaron sus ahorros para comprar un buey, y el buey ha sobrevivido a dos disputas.
 
@@ -194,8 +194,8 @@ FACCIONES EN ACCIÓN:
 - La Mesa Gris: actúa guardando las llaves de estancias que los demás olvidan. Influencia 3 de 5.
 
 RELACIONES SECRETAS:
-- Deuda: La Campana Vieja paga cada año una parte a La Linterna Blanca y lo llama regalo.
+- Deuda: La Campana Vieja paga cada año una parte a la Linterna Blanca y lo llama regalo.
 - Chantaje: La Mesa Gris puede demostrar que la fortuna de Velissa Corrimar empezó con un carro robado.
-- Deuda: La Mesa Gris acordó enviar a su mejor cocinero a cada banquete de La Campana Vieja hasta saldar una deuda de honor.
+- Deuda: La Mesa Gris acordó enviar a su mejor cocinero a cada banquete de la Campana Vieja hasta saldar una deuda de honor.
 
 ==========================================================================================

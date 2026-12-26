@@ -150,9 +150,9 @@ SERVICIOS Y COMODIDADES:
 La guarnición cubre sus necesidades básicas con el armero, el herrero, el curandero, el intendente y la taberna. El comercio dentro de sus muros corre a cargo del forjador de armas. Para el consuelo espiritual de la tropa hay una capilla y un santuario.
 
 LUGARES DESTACADOS:
-Cualquier visitante oirá hablar de La Llama Roja, un taller de armero. Quien lleva la forja cobra el hierro por peso y las reparaciones por silencio, y hace descuento a quien no se queja. Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.
+Cualquier visitante oirá hablar de la Llama Roja, un taller de armero. Quien lleva la forja cobra el hierro por peso y las reparaciones por silencio, y hace descuento a quien no se queja. Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.
 
-Una casa de curandero lleva el nombre de La Paloma Serena. Quien atiende la casa se lava las dos manos en un cuenco de vinagre antes de pronunciar una sola palabra. La aprendiz de quien atiende la casa mezcló una vez dos remedios por error y curó una tos que duraba una década, y se le prohibió repetirlo.
+Una casa de curandero lleva el nombre de la Paloma Serena. Quien atiende la casa se lava las dos manos en un cuenco de vinagre antes de pronunciar una sola palabra. La aprendiz de quien atiende la casa mezcló una vez dos remedios por error y curó una tos que duraba una década, y se le prohibió repetirlo.
 
 GENTE:
 Alenne Ardane, de 53 años, forma parte de quienes gobiernan Skarnward como oficial. Quien la conoce nota que habla de sí en tercera persona cuando se enfada. Aspira a lograr que le crean a la primera. Es de la familia Ardane, gente corriente, y comparte casa con su padre.
@@ -165,14 +165,14 @@ A los 54 años, Aldis Radbrake sirve como oficial de la guarnición a las órden
 
 Nadrine Malvane dirige el culto de Skarnward como capellana. Es una mujer de treinta y pocos. Quien la conoce nota que tiene una cicatriz en la palma y cada vez cuenta una historia distinta. Los Malvane, su familia, son gente corriente. En su casa tiene a su esposo y tres hijos. Lo que más desea es ver reconciliarse a dos viejos amigos.
 
-Leofric Talbrek, de 30 años, es el armero de La Llama Roja. Nunca dice que no, solo «a ese precio, no». Aspira a saldar el último resto de un crédito muy antiguo. Es el esposo de Zander Talbrek, cabeza de la familia Talbrek.
+Leofric Talbrek, de 30 años, es el armero de la Llama Roja. Nunca dice que no, solo «a ese precio, no». Aspira a saldar el último resto de un crédito muy antiguo. Es el esposo de Zander Talbrek, cabeza de la familia Talbrek.
 
 Talbor Malvane, un hombre de treinta y tantos, lleva La Paloma Serena como curandero. Lo primero que se nota es que responde a todo con una historia que acaba hablando de otra cosa. Es el esposo de Nadrine Malvane, cabeza de la familia Malvane. Daría lo que fuera por conseguir una hierba rara que crece muy lejos.
 
 FACCIONES:
-La Lezna Callada es un gremio de gente de oficio que dirige Leofric Talbrek, armero. Pesa lo bastante para inclinar una decisión reñida. Su objetivo declarado es lograr una norma que reserve a los socios el tomar aprendices. Entre los suyos está Talbor Malvane. Nadrine Malvane firmó un pagaré a La Lezna Callada que vence en la próxima feria. Alenne Ardane es amiga de La Lezna Callada desde antes de que tuviera nombre.
+La Lezna Callada es un gremio de gente de oficio que dirige Leofric Talbrek, armero. Pesa lo bastante para inclinar una decisión reñida. Su objetivo declarado es lograr una norma que reserve a los socios el tomar aprendices. Entre los suyos está Talbor Malvane. Nadrine Malvane firmó un pagaré a la Lezna Callada que vence en la próxima feria. Alenne Ardane es amiga de la Lezna Callada desde antes de que tuviera nombre.
 
-Zander Talbrek, oficial, dirige El Brasero Rojo, una cofradía de veteranos. Por ahora trabaja para recuperar el cofre de la paga que desapareció en el camino. Cuenta con Roderic Radbrake entre sus miembros. Es una de las voces más fuertes del lugar. Leofric Talbrek se negó a unirse a El Brasero Rojo cuando se lo pidieron, y lo avergonzaron por ello.
+Zander Talbrek, oficial, dirige El Brasero Rojo, una cofradía de veteranos. Por ahora trabaja para recuperar el cofre de la paga que desapareció en el camino. Cuenta con Roderic Radbrake entre sus miembros. Es una de las voces más fuertes del lugar. Leofric Talbrek se negó a unirse al Brasero Rojo cuando se lo pidieron, y lo avergonzaron por ello.
 
 Hay lazos entre vecinos que todo el mundo conoce. Cuando pasaron por alto a Aldis Radbrake y a Talbor Malvane para el mismo puesto, se juraron que no volvería a ocurrir. Zander Talbrek pidió prestado a Roderic Radbrake el dinero para empezar y aún no ha acabado de devolverlo.
 
@@ -203,7 +203,7 @@ FACCIONES EN ACCIÓN:
 - El Brasero Rojo: actúa poniendo a los suyos en todos los servicios que importan. Influencia 4 de 5.
 
 RELACIONES SECRETAS:
-- Alianza: La Lezna Callada presta su fuerza a El Brasero Rojo en el mercado, y a cambio El Brasero Rojo le presta su nombre.
+- Alianza: La Lezna Callada presta su fuerza al Brasero Rojo en el mercado, y a cambio El Brasero Rojo le presta su nombre.
 - Lealtad: Roderic Radbrake lleva muchos años del lado de Talbor Malvane y no concibe estar en otro.
 
 ==========================================================================================

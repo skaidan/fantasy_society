@@ -9,7 +9,7 @@ from fantasy_lore import SettlementType
 from fantasy_lore.content import since
 from fantasy_lore.hook_notable import NOTABLE, place_of, place_slots
 from fantasy_lore.hooks import CATALOG, PLACE_LIMIT, generate_hooks
-from fantasy_lore.i18n import Language, LocalizedText
+from fantasy_lore.i18n import Language, LocalizedText, with_article_es
 from fantasy_lore.models import NotablePlace
 from fantasy_lore.places import ENTRIES, PREFIXES, _name_pair, family_of
 
@@ -103,6 +103,14 @@ def _every_place():
             yield kind, en, es
 
 
+def _named(name, text):
+    """Whether a Spanish text names the place: its article may be lowered or contracted."""
+    article, _, rest = name.partition(" ")
+    if article in ("El", "La", "Los", "Las"):
+        return rest in text
+    return name in text
+
+
 def test_the_forms_of_the_name_follow_the_kind_in_both_languages():
     for kind, en, es in _every_place():
         slots = place_slots(_place(kind, en, es))
@@ -118,9 +126,9 @@ def test_the_forms_of_the_name_follow_the_kind_in_both_languages():
             assert slots[Language.EN]["place"] == f"the {en}"
         else:
             assert forms["place"] == es
-            assert forms["of_place"] == f"de {es}"
+            assert forms["of_place"] == with_article_es("de", es)
             assert forms["in_place"] == f"en {es}"
-            assert forms["to_place"] == f"a {es}"
+            assert forms["to_place"] == with_article_es("a", es)
             assert slots[Language.EN]["place"] == en
 
 
@@ -135,7 +143,7 @@ def test_prefixed_names_take_the_article_and_titles_stay_as_written():
     temple = place_slots(_place("Temple", *_name_pair("Temple", 0)))
     assert temple[Language.ES]["of_place"].startswith("del Templo de ")
     title = place_slots(_place("Tavern", "The Blue Cauldron", "El Caldero Azul"))
-    assert title[Language.ES]["of_place"] == "de El Caldero Azul"
+    assert title[Language.ES]["of_place"] == "del Caldero Azul"
     assert title[Language.ES]["in_place"] == "en El Caldero Azul"
     assert title[Language.EN]["place"] == "The Blue Cauldron"
 
@@ -158,7 +166,7 @@ def test_every_hook_renders_with_every_prefix_and_with_plural_titles(template):
                     ):
                         assert "{" not in text and "}" not in text
                 assert en in variant.rumour[0].format(**slots[Language.EN])
-                assert es in variant.rumour[1].format(**slots[Language.ES])
+                assert _named(es, variant.rumour[1].format(**slots[Language.ES]))
 
 
 @pytest.mark.parametrize("stype", list(SettlementType), ids=lambda t: t.name)
@@ -170,7 +178,7 @@ def test_the_name_of_the_place_is_in_the_rumour_in_both_languages(stype):
                 template = next(t for t in NOTABLE if t.key == hook.key)
                 place = place_of(s, template.place_family)
                 assert place.name.en in hook.rumour.en
-                assert place.name.es in hook.rumour.es
+                assert _named(place.name.es, hook.rumour.es)
 
 
 # -- wording -----------------------------------------------------------------------------------

@@ -146,7 +146,7 @@ Servicios: herrero, curandero
 Lugares de culto: santuario
 
 LUGARES DESTACADOS:
-Cualquier visitante oirá hablar de Las Nueve Cabras, una taberna. Fuera cuelga un farol de cristal verde cuya luz enfermiza es, juran los habituales, totalmente a propósito. Una disputa por un guiso acabó una vez con los dos bandos compartiendo la olla, y la receta no ha cambiado desde entonces.
+Cualquier visitante oirá hablar de las Nueve Cabras, una taberna. Fuera cuelga un farol de cristal verde cuya luz enfermiza es, juran los habituales, totalmente a propósito. Una disputa por un guiso acabó una vez con los dos bandos compartiendo la olla, y la receta no ha cambiado desde entonces.
 
 No hay que dejar de ver Las Siete Herraduras, una herrería. Cada hoja sale de la forja con una marca diminuta escondida junto a la empuñadura, y quien lleva la forja no quiere decir qué significa. Alguien que cantaba pidió una espada que sonara al blandirla; quien forja ahuecó la empuñadura, y todavía zumba con un aire propio.
 
@@ -159,9 +159,9 @@ Amelin Morvane tiene 41 años y vela por el orden de Hrothacre como sargento de 
 
 Entre quienes cuentan aquí está Korvan Ulmoor, de 38 años, que tiene el Santuario de la Piedra Oculta a su cuidado y dirige allí el culto. Se ha propuesto hacer las paces con algo que se dijo junto a un lecho de muerte. Es el esposo de Kirsel Ulmoor, cabeza de la familia Ulmoor. Dicen que deja que la vela se consuma hasta el cabo antes de abrir las puertas.
 
-Marsia Belcast (29) es la tabernera de Las Nueve Cabras. Lo que más desea es plantar un árbol para la sombra de otro. Enseguida se aprende que inclina la balanza con el pulgar y luego retira el pulgar con ostentación. Los Belcast, su familia, son gente de oficio. En su casa tiene a su esposo y dos hijos.
+Marsia Belcast (29) es la tabernera de las Nueve Cabras. Lo que más desea es plantar un árbol para la sombra de otro. Enseguida se aprende que inclina la balanza con el pulgar y luego retira el pulgar con ostentación. Los Belcast, su familia, son gente de oficio. En su casa tiene a su esposo y dos hijos.
 
-Conviene preguntar por Delric Jorrimar, un hombre de cincuenta y pocos, que responde de Las Siete Herraduras como herrero. Es esa clase de persona que pule todo el día la misma estantería, lo necesite o no. Viene de la familia Jorrimar, gente de oficio, y comparte su mesa con un hijo de 34 años. Anhela probar un plato de cada clase de comida que ofrecen los caminos de los mercaderes.
+Conviene preguntar por Delric Jorrimar, un hombre de cincuenta y pocos, que responde de las Siete Herraduras como herrero. Es esa clase de persona que pule todo el día la misma estantería, lo necesite o no. Viene de la familia Jorrimar, gente de oficio, y comparte su mesa con un hijo de 34 años. Anhela probar un plato de cada clase de comida que ofrecen los caminos de los mercaderes.
 
 Bartol Carvane, de 44 años, no ocupa ningún cargo en Hrothacre, pero, como capitán de mercenarios, es a quien todos acuden. Vive con su madre, dentro de la familia Carvane, gente de pocos recursos. Lo primero que se nota es que es más feliz con niebla, y está hosco bajo un sol brillante. Nada le gustaría más que ganar el concurso de tiro al mejor arquero de otra compañía.
 
@@ -202,9 +202,9 @@ FACCIONES EN ACCIÓN:
 - El Pozo Verde: actúa compartiendo la noticia de cada venta, buena o mala, en menos de una hora. Influencia 1 de 5.
 
 RELACIONES SECRETAS:
-- Deuda: La Mesa de los Vigilantes sostiene que la plata entregada a El Pozo Verde fue un préstamo, y tiene testigos.
+- Deuda: La Mesa de los Vigilantes sostiene que la plata entregada al Pozo Verde fue un préstamo, y tiene testigos.
 - Viejo rencor: El Cuervo Dorado y La Orden del Mortero y la Mano no se sientan a la misma mesa desde que una boda entre sus familias acabó a golpes.
-- Deuda: Amelin Morvane debe a El Cuervo Dorado cuarenta monedas de plata y la promesa de asistir a su próxima reunión.
+- Deuda: Amelin Morvane debe al Cuervo Dorado cuarenta monedas de plata y la promesa de asistir a su próxima reunión.
 - Viejo rencor: El Cuervo Dorado y La Mesa de los Vigilantes se separaron hace mucho, y cada parte lo cuenta de otra manera.
 
 ==========================================================================================

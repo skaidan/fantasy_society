@@ -5,7 +5,7 @@ by the town of the first role of the tie, the second by the town of the second r
 tie says the same twice). The marks are:
 
 ``<me>``, ``<you>``      the person or faction of this town and of the other one
-``<me_de>``, ``<you_de>``, ``<you_a>``  the same after "of" / "to" ("de El Libro Gris", "a La Moneda")
+``<me_de>``, ``<you_de>``, ``<you_a>``  the same after "of" / "to" ("del Libro Gris", "a la Moneda")
 ``<town>``, ``<here>``   the other settlement and this one
 ``<mystate>``            the state of this town and of the other one (``<yourstate>``)
 ``<myleader>``           the leader of a faction (``<yourleader>`` for the other one)

@@ -218,7 +218,7 @@ Servicios: maestro de caravanas, gremio de magos, corredor de información, guí
 Lugares de culto: santuarios, altares, catedral, lugares sagrados, gran templo
 
 LUGARES DESTACADOS:
-Un banco lleva el nombre de El Libro Firme. Las monedas se cuentan en voz alta con voz monótona, y se espera que todos en la sala cuenten en silencio. Aquí se coló una vez un pagaré falso con tanta habilidad que quien lleva el banco lo enmarcó, y un cartel a su lado dice «mejor que los nuestros».
+Un banco lleva el nombre del Libro Firme. Las monedas se cuentan en voz alta con voz monótona, y se espera que todos en la sala cuenten en silencio. Aquí se coló una vez un pagaré falso con tanta habilidad que quien lleva el banco lo enmarcó, y un cartel a su lado dice «mejor que los nuestros».
 
 Otro nombre conocido es La Gavilla Justa, una carnicería. El suelo se espolvorea con harina o serrín según el día de la semana, y los clientes aprenden a interpretarlo. Se dice que el primer dueño empezó con un horno prestado y un único saco de harina, y el saco cuelga de la pared como trofeo.
 
@@ -235,13 +235,13 @@ Lander Oakhalvane, un hombre de cuarenta y pocos, es el mariscal de la guardia, 
 
 Osmund Rovane tiene 56 años y dirige el culto de Trellcourt como guardián de los santuarios. Lo primero que se nota es que sabe el nombre de cada flor silvestre de la colina, e inventa los que ignora. Nació en la familia Rovane, gente corriente, y vive en el Barrio de artesanos con un hijo de 20 años y un nieto. Se ha propuesto responder a una duda que ha sobrevivido a todas las oraciones.
 
-A los 42 años, Casmira Nelbrake es la banquera de El Libro Firme. Es de la familia Nelbrake, mercaderes, y comparte casa con su esposo. Es alguien que pesa una moneda en la palma, luego en la balanza y luego en la conciencia. Quiere encontrar un camino mejor para los carros y guardar el secreto.
+A los 42 años, Casmira Nelbrake es la banquera del Libro Firme. Es de la familia Nelbrake, mercaderes, y comparte casa con su esposo. Es alguien que pesa una moneda en la palma, luego en la balanza y luego en la conciencia. Quiere encontrar un camino mejor para los carros y guardar el secreto.
 
 Larkin Brenmoor lleva La Gavilla Justa como carnicero. Es un hombre de treinta y tantos. Quien lo conoce nota que empaqueta cada venta en paja, aunque sea un solo botón. Los Brenmoor, su familia, son gente de oficio. En su casa en el Puerto tiene a su esposa y tres hijos. Lo que más desea es lograr que un forastero honrado vuelva una segunda vez.
 
-Arlo Velmoor, de 52 años, está al frente de El Caldero Torcido como tabernero. Guarda un taburete para el único cliente que siempre va de pie. Aspira a devolver a la comunidad el campo que se cerró con una valla. Es el padre de Evrin Velmoor, cabeza de la familia Velmoor.
+Arlo Velmoor, de 52 años, está al frente del Caldero Torcido como tabernero. Guarda un taburete para el único cliente que siempre va de pie. Aspira a devolver a la comunidad el campo que se cerró con una valla. Es el padre de Evrin Velmoor, cabeza de la familia Velmoor.
 
-Renvar Elmoor, un hombre de unos treinta y cinco, es el alquimista de La Llave Oculta. Lo primero que se nota es que acaricia el morro de cada caballo como quien saluda a un conocido. Es de la familia Elmoor, gente de oficio, y comparte casa en el Barrio de artesanos con su padre. Daría lo que fuera por ver abolido un peaje que todo el mundo odia.
+Renvar Elmoor, un hombre de unos treinta y cinco, es el alquimista de la Llave Oculta. Lo primero que se nota es que acaricia el morro de cada caballo como quien saluda a un conocido. Es de la familia Elmoor, gente de oficio, y comparte casa en el Barrio de artesanos con su padre. Daría lo que fuera por ver abolido un peaje que todo el mundo odia.
 
 Danvel Volfmar tiene 50 años y lleva la Catedral de la Cosecha Fiel como prelado. Es alguien que presta herramientas sin pedir nada y lleva en la cabeza la cuenta de cuándo han de volver. Se ha propuesto recuperar el vaso sagrado que se perdió en la riada. Los Volfmar, su familia, son gente corriente. En su casa tiene a un hijo de 34 años.
 
@@ -250,23 +250,23 @@ La Pluma Negra es un círculo de estudiosos que dirige Renvar Elmoor, alquimista
 
 Casmira Nelbrake, banquera, dirige La Moneda Dorada, una compañía de mercaderes. Por ahora trabaja para costear la fiesta del patrón de los comerciantes para que nadie la llame mezquina. Cuenta con Larkin Brenmoor y Arlo Velmoor entre sus miembros. Tiene su peso en el lugar.
 
-Al frente de La Clave Dorada, una liga de burgueses, está Evrin Velmoor, alcalde. Entre los suyos están Larkin Brenmoor y Osmund Rovane. Quiere impedir que los forasteros abran tiendas sin permiso. Se la escucha en casi todas las calles.
+Al frente de la Clave Dorada, una liga de burgueses, está Evrin Velmoor, alcalde. Entre los suyos están Larkin Brenmoor y Osmund Rovane. Quiere impedir que los forasteros abran tiendas sin permiso. Se la escucha en casi todas las calles.
 
 Hay lazos entre vecinos que todo el mundo conoce. Lander Oakhalvane y Larkin Brenmoor se disputan la misma clientela y lo han dicho en público. Casmira Nelbrake prometió a Evrin Velmoor una parte de lo que diera la venta de la vieja granja, y Evrin Velmoor sigue esperándola. Osmund Rovane se ha ofrecido para cada tarea que Renvar Elmoor no quería encargar. Danvel Volfmar y Evrin Velmoor heredaron una misma granja a medias, y ni Danvel Volfmar ni Evrin Velmoor quieren venderle su mitad a la otra parte. Arlo Velmoor y Renvar Elmoor se quieren, y toda la calle lo sabe desde hace un año.
 
 RUMORES:
-1. Dicen que una puertecita al fondo de La Llave Oculta se abre sola de madrugada y que algo pequeño entra y sale.
+1. Dicen que una puertecita al fondo de la Llave Oculta se abre sola de madrugada y que algo pequeño entra y sale.
 2. Un hombre de aquí ahorra en silencio cada moneda sobrante desde hace años, y la gente dice que debe de tener una fortuna, aunque viva como un pobre.
 3. Dicen que cada semana se celebra en secreto una conferencia sobre un tema prohibido, y que el público crece.
 4. Unos desconocidos dejan paquetes en El Libro Firme, y Casmira Nelbrake los entrega a otros sin una palabra.
-5. A los registros de La Pluma Negra les han cortado una página, y los bibliotecarios juran que nadie la tocó.
+5. A los registros de la Pluma Negra les han cortado una página, y los bibliotecarios juran que nadie la tocó.
 
 PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
 1. Un hurón domesticado, adiestrado por un aprendiz, lleva mensajes a una casa cercana, y el aprendiz está enamorado de alguien de allí. El hurón es rápido y obediente. Los mensajes avergonzarían a varias personas. Una palabra amable podría librar al aprendiz del escándalo.
 2. Los ahorros son para un rescate: a su hermano lo secuestró una banda y él trabaja para reunir la suma desde hace nueve años. El precio de la banda sube cada año, y él está cerca. Si alguien dijera a la banda que se conoce el precio, quizá lo reducirían a la mitad.
 3. El tema es solo una teoría de los astros que contradice a una autoridad aceptada, y la conferenciante es una mujer modesta a la que han mandado callar. La autoridad no es poderosa, solo orgullosa. Un debate público podría zanjar la cuestión, y ella agradecería un valedor.
 4. Casmira Nelbrake es un eslabón de una cadena que lleva mensajes y géneros pequeños, y lo hace para lograr un propósito privado. Los paquetes son inofensivos, por ahora. El día que uno no lo sea, el lugar tendrá que responder.
-5. Renvar Elmoor dirige La Pluma Negra con un solo objetivo: ganar una ayuda para comprar tinta, pergamino y velas durante el año. Actúa invitando a los viajeros a contar sus historias a cambio de una comida. La Pluma Negra la cortó para ocultar que se había equivocado, y ahora teme que un rival encuentre el hueco. Quien recupere la página tendrá a La Pluma Negra en deuda; quien revele el hueco le quitará su reputación.
+5. Renvar Elmoor dirige La Pluma Negra con un solo objetivo: ganar una ayuda para comprar tinta, pergamino y velas durante el año. Actúa invitando a los viajeros a contar sus historias a cambio de una comida. La Pluma Negra la cortó para ocultar que se había equivocado, y ahora teme que un rival encuentre el hueco. Quien recupere la página tendrá a la Pluma Negra en deuda; quien revele el hueco le quitará su reputación.
 
 SECRETOS:
 - Evrin Velmoor (alcalde): Limpia cada día una habitación de la casa a la que nadie puede entrar.
@@ -288,6 +288,6 @@ RELACIONES SECRETAS:
 - Alianza: La Moneda Dorada y El Cuervo Plateado fundaron una escuela entre las dos partes, y cada cual sigue eligiendo a uno de sus maestros.
 - Deuda: Danvel Volfmar declaró a favor de Larkin Brenmoor ante el tribunal, y Larkin Brenmoor prometió un favor a cambio, que Danvel Volfmar escogerá cuando quiera.
 - Alianza: Evrin Velmoor y Renvar Elmoor se reparten un trabajo que sería demasiado para una sola persona, y se elogian mutuamente.
-- Viejo rencor: Los fundadores de La Pluma Negra y de El Cuervo Plateado se pelearon por una campana, y nunca se colgó.
+- Viejo rencor: Los fundadores de la Pluma Negra y del Cuervo Plateado se pelearon por una campana, y nunca se colgó.
 
 ==========================================================================================

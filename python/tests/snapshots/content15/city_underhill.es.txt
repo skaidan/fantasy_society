@@ -322,7 +322,7 @@ Otro nombre conocido es La Hierba Firme, una herboristería. Se encuentra en Gre
 
 El Mojón Fiel, una oficina de maestro de caravanas, merece una mención. Se alza en The Forge. Quien guía siempre pregunta qué piensas comer antes de aceptar llevarte a ninguna parte. Un guía contratado para un viaje corto nunca cobró, se quedó igualmente y hoy es el de más rango, y a nadie le da el corazón para sacar el tema.
 
-Cualquier visitante oirá hablar de La Herradura Terca, una herrería. Está en Wine Shade. El banco de trabajo está lleno de quemaduras, cada una con una fecha rayada al lado. Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.
+Cualquier visitante oirá hablar de la Herradura Terca, una herrería. Está en Wine Shade. El banco de trabajo está lleno de quemaduras, cada una con una fecha rayada al lado. Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.
 
 Otro lugar conocido es la Catedral de la Semilla Abierta. Se levanta en Iron Court. Un gran cuenco de bronce zumba suavemente cada vez que se abren las puertas, como si saludara al día. Una gran tormenta apagó todas las lámparas menos una, y quienes rezaban se sentaron a su luz hasta el alba; esa lámpara solo la ha despabilado la misma pareja de manos.
 
@@ -339,11 +339,11 @@ Osmara Ordevik ha visto pasar 30 inviernos y es la deana de la Catedral de la Se
 
 Aquí vive Brelise Rusmoor, de 66 años, que trabaja como alquimista en La Estrella Errante. Aspira a compartir el último vino con quienes pasan frío. Es difícil no darse cuenta de que lleva un alfiler clavado en la solapa de cada abrigo que tiene. Vive con su esposo y una hija de 24 años, dentro de la familia Rusmoor, mercaderes.
 
-Olrik Ordevik es el herbolario de La Hierba Firme. Tiene 30 años. Es el esposo de Osmara Ordevik, cabeza de la familia Ordevik. Es, sobre todo, alguien que toma el pulso con la mirada perdida, como si escuchara un tambor lejano. Tarde o temprano pretende saber qué vive en el estanque que siempre está quieto.
+Olrik Ordevik es el herbolario de la Hierba Firme. Tiene 30 años. Es el esposo de Osmara Ordevik, cabeza de la familia Ordevik. Es, sobre todo, alguien que toma el pulso con la mirada perdida, como si escuchara un tambor lejano. Tarde o temprano pretende saber qué vive en el estanque que siempre está quieto.
 
 Halolf Rusmoor (61) lleva El Mojón Fiel como maestro de carretas. Anhela ser parada favorita en el camino de todo viajero. Es el esposo de Brelise Rusmoor, cabeza de la familia Rusmoor. Hay algo que conviene saber: explica lo obvio con todo detalle y se salta la parte difícil.
 
-Ulmira Marlane, con 46 años, responde de La Herradura Terca como herrera. Es esa clase de persona que tira de la manga de quien pasa para que le hagan caso, aunque todos ya se lo hacen. Es de los Marlane, gente corriente. Vive en Blue Bank con una hija de 18 años. Lo que más desea es llevar una cinta en el sombrero como señal de buena suerte.
+Ulmira Marlane, con 46 años, responde de la Herradura Terca como herrera. Es esa clase de persona que tira de la manga de quien pasa para que le hagan caso, aunque todos ya se lo hacen. Es de los Marlane, gente corriente. Vive en Blue Bank con una hija de 18 años. Lo que más desea es llevar una cinta en el sombrero como señal de buena suerte.
 
 A los 32 años, Marden Derivant no ocupa ningún cargo en Underhill, pero, como carretero, es a quien todos acuden. Daría lo que fuera por encontrar compañía para las tardes largas que no hable demasiado. Es alguien que lleva un relojito de sol y lo consulta dentro de casa, de noche. Es cabeza de la familia Derivant, gente de pocos recursos, y tiene a un hijo de 2 años en casa.
 
@@ -375,8 +375,8 @@ La Fuente Paciente es una liga de burgueses que dirige Calder Collivar, prefecto
 Hay lazos entre vecinos que todo el mundo conoce. Danessa Dellrake y Rikena Rillbrek discuten en bandos opuestos en cada reunión y comparten una jarra después. Dunric Rendorn ha estado al lado de Ulmira Marlane en dos desastres, y estará en el siguiente. Halolf Rusmoor se casó con la persona a quien cortejaba Osmara Ordevik, y desde entonces no se hablan. Olrik Ordevik escondió a Brelise Rusmoor de unos acreedores en un pajar durante dos noches. Marden Derivant y Torben Holberg se han avalado mutuamente ante los mercaderes del valle vecino. Calder Collivar volvió tras años fuera solo porque Arnolf Hulkamp se lo pidió. Rodvik Dellrake y Tavo Drester afirman cada cual haber abierto el viejo sendero hacia el pasto de altura. Marden Derivant repitió en público lo que Brelise Rusmoor dijo en un funeral, aún en pleno duelo.
 
 RUMORES:
-1. Los guías de El Mojón Fiel han empezado a preguntar a cada viajero lo mismo: «¿Por dónde viniste?» y a anotar la respuesta.
-2. Dicen que una puertecita al fondo de La Estrella Errante se abre sola de madrugada y que algo pequeño entra y sale.
+1. Los guías del Mojón Fiel han empezado a preguntar a cada viajero lo mismo: «¿Por dónde viniste?» y a anotar la respuesta.
+2. Dicen que una puertecita al fondo de la Estrella Errante se abre sola de madrugada y que algo pequeño entra y sale.
 3. Cada noche suena una campana de queda, y los vecinos dicen que no es para ellos sino para alguien que anda en la oscuridad y nunca para.
 4. Danessa Dellrake faltó a tres reuniones y luego llegó con un discurso que todos creen escrito por otro.
 5. Brelise Rusmoor compró la casa de al lado de la de Marden Derivant, y pasa las tardes en una ventana que da a ella.
@@ -416,9 +416,9 @@ FACCIONES EN ACCIÓN:
 - Los Informantes del Camino (oculta: una red de espías extranjeros), dirigida por Rikena Rillbrek con Rodvik Dellrake. Quieren conocer el precio del grano y la sal en cada pueblo del camino. Actúan poniendo a una viuda alegre en el centro de los chismes del pueblo. Influencia 1 de 5.
 
 RELACIONES SECRETAS:
-- Deuda: Los Arrieros de la Mula Gris deben una compensación a Los Guardas de Stern por un puesto que sus miembros destrozaron en una feria.
+- Deuda: Los Arrieros de la Mula Gris deben una compensación a los Guardas de Stern por un puesto que sus miembros destrozaron en una feria.
 - Viejo rencor: Las Tutoras de los Herederos y Los Informantes del Camino se separaron por el nombre de la fiesta, y desde entonces la celebran en días distintos.
 - Chantaje: Randel Harnor tiene la prueba de que las cuentas de Cornelle Hulkamp no cuadran, y solo le pide un poco cada vez.
-- Deuda: Los Informantes del Camino aún deben a Los Arrieros de la Mula Gris el coste de un banquete que dieron sin poder pagarlo.
+- Deuda: Los Informantes del Camino aún deben a los Arrieros de la Mula Gris el coste de un banquete que dieron sin poder pagarlo.
 
 ==========================================================================================

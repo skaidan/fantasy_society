@@ -254,9 +254,9 @@ Lugares de culto: gran catedral, distrito de los templos, templos sagrados, sant
 LUGARES DESTACADOS:
 El Sello Cuidadoso es un banco. Cada empleado lleva guantes de algodón, y el libro de cuentas nunca se toca con las manos desnudas. Los clientes susurran que una deuda escrita con tinta verde no ha quedado jamás sin pagar, y nadie se ha atrevido a preguntar por qué.
 
-Cualquier visitante oirá hablar de La Lanzadera Ingeniosa, un taller de cuero. Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.
+Cualquier visitante oirá hablar de la Lanzadera Ingeniosa, un taller de cuero. Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.
 
-Una tienda de magia lleva el nombre de El Caldero Errante. Una lechuza disecada en el rincón tiene cada día una expresión algo distinta, y quien dirige la casa dice que es casualidad. Se dice que un armario cerrado del fondo guarda un objeto que nunca se encargó ni se recogió, y nadie recuerda quién lo dejó.
+Una tienda de magia lleva el nombre del Caldero Errante. Una lechuza disecada en el rincón tiene cada día una expresión algo distinta, y quien dirige la casa dice que es casualidad. Se dice que un armario cerrado del fondo guarda un objeto que nunca se encargó ni se recogió, y nadie recuerda quién lo dejó.
 
 Otro nombre conocido es Las Siete Herraduras, una herrería. Quien lleva la forja cobra el hierro por peso y las reparaciones por silencio, y hace descuento a quien no se queja. La familia de quien lleva la forja guarda siempre una pieza terminada sin vender en la pared, y dice que pertenece a un cliente que todavía no ha nacido.
 
@@ -275,13 +275,13 @@ A los 44 años, Dalmira Fallmoor es la general de la guarnición, a cargo del or
 
 Lurina Merrimoor dirige el culto de Yarrowplain como prelada. Es una mujer de treinta y pocos. Quien la conoce nota que habla tan bajo que los demás se inclinan sin darse cuenta. Los Merrimoor, su familia, son de sangre noble. En su casa tiene a su hermano. Lo que más desea es ganar lo bastante en un buen negocio para descansar un año.
 
-Kirsel Brannel, de 60 años, es la banquera de El Sello Cuidadoso. Se encoge ante el sonido de la tiza, la pizarra o una cuerda desafinada. Aspira a aprender el truco de las cuentas de cabeza que usan los comerciantes. Nació en la familia Brannel, mercaderes, y vive con su esposa, su madre y una hija de 3 años.
+Kirsel Brannel, de 60 años, es la banquera del Sello Cuidadoso. Se encoge ante el sonido de la tiza, la pizarra o una cuerda desafinada. Aspira a aprender el truco de las cuentas de cabeza que usan los comerciantes. Nació en la familia Brannel, mercaderes, y vive con su esposa, su madre y una hija de 3 años.
 
 Branko Tarnmoor, un hombre de treinta y tantos, lleva La Lanzadera Ingeniosa como talabartero. Lo primero que se nota es que nunca vende a un cliente que antes no haya admirado la tienda. Es de la familia Tarnmoor, gente corriente, y comparte casa con su esposa y tres hijos. Daría lo que fuera por llevar a casa una carga de manzanas sin una sola magulladura.
 
-Aldis Brekmor tiene 49 años y está al frente de El Caldero Errante como maga. Es alguien que silba cuando el trabajo va bien y calla cuando no. Se ha propuesto ayudar a encontrarse a dos personas demasiado tímidas para hablar. Los Brekmor, su familia, son gente de oficio. Nunca se casó y vive sola.
+Aldis Brekmor tiene 49 años y está al frente del Caldero Errante como maga. Es alguien que silba cuando el trabajo va bien y calla cuando no. Se ha propuesto ayudar a encontrarse a dos personas demasiado tímidas para hablar. Los Brekmor, su familia, son gente de oficio. Nunca se casó y vive sola.
 
-A los 49 años, Talbor Ulbrek es el herrero de Las Siete Herraduras. Nació en la familia Ulbrek, gente de oficio, y vive con su esposa y tres hijos. Quien lo conoce nota que se para ante cada mojón como quien saluda a un viejo amigo. Quiere volverse tan útil a quienes mandan que nadie se atreva a negarle nada.
+A los 49 años, Talbor Ulbrek es el herrero de las Siete Herraduras. Nació en la familia Ulbrek, gente de oficio, y vive con su esposa y tres hijos. Quien lo conoce nota que se para ante cada mojón como quien saluda a un viejo amigo. Quiere volverse tan útil a quienes mandan que nadie se atreva a negarle nada.
 
 Ilmara Benvane lleva La Bota Larga como maestra de caravanas. Es una mujer de treinta y tantos. Sopesa cada moneda en la palma antes de guardarla. Lo que más desea es recibir el otoño en la única arboleda donde las hojas enrojecen primero. Es de la familia Benvane, mercaderes, y comparte casa con su esposo y una hija de 18 años.
 
@@ -290,16 +290,16 @@ Odelle Tarnmoor, de 40 años, se ocupa del Santuario de las Tres Piedras. Es la 
 FACCIONES:
 El Martillo Rojo es un gremio de gente de oficio que dirige Talbor Ulbrek, herrero. Hoy por hoy, ninguna voz del lugar suena más fuerte que la suya. Su objetivo declarado es comprar los solares de los talleres antes de que suban de precio. Entre los suyos están Branko Tarnmoor y Aldis Brekmor.
 
-Orrin Oakhalvane, cabeza de casa noble, dirige El León Callado, una casa noble. Por ahora trabaja para que se honre al fundador de la casa con una fiesta. Es una de las voces más fuertes del lugar. La Veleta Paciente y El León Callado hicieron frente a una misma amenaza y todavía recuerdan la fecha. Branko Tarnmoor se negó a unirse a El León Callado cuando se lo pidieron, y lo avergonzaron por ello.
+Orrin Oakhalvane, cabeza de casa noble, dirige El León Callado, una casa noble. Por ahora trabaja para que se honre al fundador de la casa con una fiesta. Es una de las voces más fuertes del lugar. La Veleta Paciente y El León Callado hicieron frente a una misma amenaza y todavía recuerdan la fecha. Branko Tarnmoor se negó a unirse al León Callado cuando se lo pidieron, y lo avergonzaron por ello.
 
-Al frente de La Hogaza Negra, un movimiento popular, está Odelle Tarnmoor, guardiana del santuario. Entre los suyos está Kirsel Brannel. Quiere detener el desahucio de las familias de una calle. Tiene poco peso, aunque hay quien le hace caso. Orrin Oakhalvane pidió a La Hogaza Negra un caballo, un carro y un buen nombre, y solo ha devuelto el caballo.
+Al frente de la Hogaza Negra, un movimiento popular, está Odelle Tarnmoor, guardiana del santuario. Entre los suyos está Kirsel Brannel. Quiere detener el desahucio de las familias de una calle. Tiene poco peso, aunque hay quien le hace caso. Orrin Oakhalvane pidió a la Hogaza Negra un caballo, un carro y un buen nombre, y solo ha devuelto el caballo.
 
-La Veleta Paciente es una liga de burgueses que dirige Brenna Bressin, cabeza de casa noble. Pocos se atreven a plantarle cara. Su objetivo declarado es reunir una colecta para las familias arruinadas por el último incendio. Cuenta con Ottilie Dammar y Lurina Merrimoor entre sus miembros. Kirsel Brannel lleva una lista privada de los errores de La Veleta Paciente.
+La Veleta Paciente es una liga de burgueses que dirige Brenna Bressin, cabeza de casa noble. Pocos se atreven a plantarle cara. Su objetivo declarado es reunir una colecta para las familias arruinadas por el último incendio. Cuenta con Ottilie Dammar y Lurina Merrimoor entre sus miembros. Kirsel Brannel lleva una lista privada de los errores de la Veleta Paciente.
 
 Hay lazos entre vecinos que todo el mundo conoce. Ottilie Dammar respondió por Brenna Bressin cuando llegó sin nada, y se lo recuerda de vez en cuando. Lurina Merrimoor está en deuda de honor con Ilmara Benvane por una mentira que ella dijo una vez en su favor. Un mal año unió a Aldis Brekmor y a Talbor Ulbrek, y el acuerdo ha durado más que el año.
 
 RUMORES:
-1. Dicen que un dibujo expuesto en el escaparate de La Lanzadera Ingeniosa se cambia cada alba, y cada nuevo es copia de algo robado a un vecino.
+1. Dicen que un dibujo expuesto en el escaparate de la Lanzadera Ingeniosa se cambia cada alba, y cada nuevo es copia de algo robado a un vecino.
 2. Un fardo de clavos entregado en Las Siete Herraduras resultó contener uno de oro, y el cliente que los encargó se niega a recogerlos.
 3. Dicen que al último forastero que hizo demasiadas preguntas le dieron las gracias con mucha cortesía, y que desde entonces nadie lo ha vuelto a ver.
 4. Un tendero encontró una bolsita de monedas en el barril de harina, sin nota alguna.
@@ -333,7 +333,7 @@ FACCIONES EN ACCIÓN:
 - La Veleta Paciente: actúa alabando a los cargos en voz alta y vigilándolos en voz baja. Influencia 4 de 5.
 
 RELACIONES SECRETAS:
-- Deuda: El Martillo Rojo pagó los entierros de los miembros de La Hogaza Negra muertos en un mal año y aún no ha pedido que se lo devuelvan.
+- Deuda: El Martillo Rojo pagó los entierros de los miembros de la Hogaza Negra muertos en un mal año y aún no ha pedido que se lo devuelvan.
 - Alianza: El Martillo Rojo y La Polilla Plateada se necesitan para sacar adelante algo frente a quienes dicen que no.
 - Chantaje: Dalmira Fallmoor callará el desliz de Odelle Tarnmoor mientras ella vote como se le pide.
 
