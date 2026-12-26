@@ -10,7 +10,9 @@ key in the JSON, no section in the text.
 import dataclasses
 import json
 import math
+import random
 import re
+import zlib
 from collections import Counter
 from pathlib import Path
 
@@ -25,10 +27,13 @@ from fantasy_lore.content_labels import LABELS
 from fantasy_lore.enclave import settlement_to_dict
 from fantasy_lore.export_foundry import foundry_files
 from fantasy_lore.export_obsidian import obsidian_files
+from fantasy_lore.faction_goals import ALL_KINDS
+from fantasy_lore.festivals import BIOME_TAGS, LOCATION_TAGS, TYPE_TAGS
 from fantasy_lore.formatting import settlement_full, settlement_report
 from fantasy_lore.hooks import lore_text
 from fantasy_lore.i18n import Language, LocalizedText
 from fantasy_lore.models import Faction
+from fantasy_lore.places import ENTRIES, family_of
 from fantasy_lore.world_run import Entry, Legends, burg_settlement, load_entries
 from fantasy_lore.world_run import generate as generate_burg
 from fantasy_lore.world_ties import make_plan, make_town
@@ -62,9 +67,8 @@ def test_the_version_is_at_least_nineteen_and_has_a_label():
     assert LABELS[19] == ("local legends", "leyendas locales")
 
 
-def test_the_first_batch_has_the_pieces_it_promises_and_all_are_added_in_version_19():
-    minimum = (20, 15, 25, 15, 20, 12)  # the first batch of the design
-    for pool, least in zip(lg.POOLS, minimum, strict=True):
+def test_the_tables_hold_the_full_volume_of_the_design_and_all_are_added_in_version_19():
+    for pool, least in zip(lg.POOLS, lg.TARGETS, strict=True):
         assert len(pool) >= least
         assert all(content.since(piece) == 19 for piece in pool)
     assert lg.sizes(19) == tuple(len(pool) for pool in lg.POOLS)
@@ -74,7 +78,7 @@ def test_the_first_batch_has_the_pieces_it_promises_and_all_are_added_in_version
 def test_the_number_of_combinations_is_computed_from_the_tables():
     sizes = [len(pool) for pool in lg.POOLS]
     assert lg.combinations(19) == math.prod(sizes)
-    assert lg.combinations(19) >= 20 * 15 * 25 * 15 * 20 * 12
+    assert lg.combinations(19) >= math.prod(lg.TARGETS) >= 2_700_000_000
     print(f"pieces {sizes}: {lg.combinations(19):,} skeletons")
 
 
@@ -91,7 +95,7 @@ def test_the_keys_are_unique_in_their_table():
 
 def test_each_table_is_big_enough_for_a_lane():
     # the lanes of the space: each slot needs many skeletons to choose from
-    assert lg.combinations(19) // space.LANES >= 500
+    assert lg.combinations(19) // space.LANES >= 2000
 
 
 SLOT_NAMES = {
@@ -153,6 +157,96 @@ def test_every_piece_can_be_chosen_by_some_place():
         assert lg.fits(piece, frozenset(tokens)), (lg.TABLES[table], piece.key)
 
 
+# -- every place, every settlement, every land has enough to choose from -----------------------
+
+# The groups a family of places can come from (the lists of the settlement it is picked from)
+GROUPS_OF = {
+    "mage": ("shop", "service"), "smith": ("shop", "service"), "craft": ("shop",),
+    "food": ("shop", "service"), "bank": ("shop", "service"), "healer": ("shop", "service"),
+    "library": ("shop",), "scribe": ("shop",), "tavern": ("shop",), "travel": ("service",),
+    "inn": ("service",), "guards": ("service",), "intrigue": ("service",),
+    "stores": ("service",), "stables": ("service",), "shrine": ("worship",),
+    "temple": ("worship",), "grove": ("worship",),
+}  # fmt: skip
+# The floor: a place of any kind, in any settlement, on any land, fits at least 0.15 % of the
+# skeletons (about 5 million). The lane of a slot holds about 3,200 of them, so it holds five
+# that fit on average, and the lane that holds none (below 1 in 100) falls back to the best one.
+FLOOR = 0.0015
+SAMPLE = 3000
+
+
+def _share(tokens: frozenset[str], seed: int) -> float:
+    """The share of the skeletons whose six pieces fit ``tokens`` (a sample of ``SAMPLE``)."""
+    rng = random.Random(seed)
+    pools = lg.pools(19)
+    fit = 0
+    for _ in range(SAMPLE):
+        chosen = [pool[rng.randrange(len(pool))] for pool in pools]
+        fit += lg.violations(chosen, tokens) == 0
+    return fit / SAMPLE
+
+
+def test_every_kind_of_place_belongs_to_a_family_with_a_group():
+    assert {family_of(kind) for kind in ENTRIES} == set(GROUPS_OF)
+
+
+@pytest.mark.parametrize("stype", list(T))
+def test_every_kind_of_place_has_enough_skeletons_in_every_type_of_settlement(stype):
+    """The poorest place there is: only the type of settlement is known (no land, no faction)."""
+    kinds = [(stype.value, set(TYPE_TAGS[stype]))]
+    if stype is T.VILLAGE:
+        kinds.append(("hamlet", set(TYPE_TAGS[stype]) | {"hamlet"}))
+    worst = 1.0
+    for name, tags in kinds:
+        for family, groups in GROUPS_OF.items():
+            for group in groups:
+                tokens = frozenset(tags | {f"place:{family}", f"group:{group}"})
+                share = _share(tokens, zlib.crc32(f"{name}/{family}/{group}".encode()))
+                assert share >= FLOOR, (name, family, group, share)
+                worst = min(worst, share)
+    print(f"{stype.value}: the poorest place fits {worst:.3%} of {lg.combinations(19):,}")
+
+
+@pytest.mark.parametrize(
+    "land", [("loc", k) for k in LOCATION_TAGS] + [("biome", k) for k in BIOME_TAGS]
+)
+def test_every_land_has_enough_skeletons_for_every_type_of_settlement(land):
+    kind, name = land
+    tags = set(LOCATION_TAGS[name] if kind == "loc" else BIOME_TAGS[name])
+    if tags & {"cold", "tundra", "mountain"}:
+        tags.add("snow")
+    for stype in (T.VILLAGE, T.TRADING_POST, T.VILLA, T.CITY, T.CAPITAL, T.FORTIFICATION):
+        for family, group in (("tavern", "shop"), ("grove", "worship"), ("smith", "service")):
+            tokens = frozenset(tags | set(TYPE_TAGS[stype]) | {f"place:{family}", f"group:{group}"})
+            assert _share(tokens, len(name) + len(family)) >= FLOOR, (name, stype, family)
+
+
+@pytest.mark.parametrize(
+    "faith", [{"deity", "worship"}, {"grove", "worship"}, {"theocracy", "faith", "worship"}, set()]
+)
+def test_every_setting_of_faith_and_government_has_enough_skeletons(faith):
+    for government in ("monarchy", "republic", "council", "theocracy"):
+        tags = set(TYPE_TAGS[T.CITY]) | faith | {government}
+        for family, group in (("temple", "worship"), ("tavern", "shop"), ("bank", "shop")):
+            tokens = frozenset(tags | {f"place:{family}", f"group:{group}"})
+            assert _share(tokens, len(government)) >= FLOOR, (faith, government, family)
+
+
+def test_every_kind_of_faction_can_be_told_in_a_legend():
+    """The names of a public and a hidden faction fit every kind: a kind shows no loose mark."""
+    s = generate(T.CITY, 3)
+    base = lg.base_of(s)
+    for kind in ALL_KINDS:
+        rich = lg.Base(
+            base.tokens | {"pubfac", "hidfac", f"fac:{kind}", f"hid:{kind}"},
+            base.env,
+            (_faction(kind, "ms", True),),
+            (_faction(kind, "fp", False),),
+        )
+        tokens = lg.place_tokens(rich, s.notable_places[0])
+        assert _share(tokens, len(kind)) >= FLOOR, kind
+
+
 # -- the space and its bijection -----------------------------------------------------------------
 
 
@@ -187,6 +281,22 @@ def test_the_lanes_of_different_slots_never_meet():
             skeleton = space.in_lane(slot, step, shape, 12345)
             assert skeleton not in seen, (slot, step, seen[skeleton])
             seen[skeleton] = (slot, step)
+
+
+def test_the_lanes_hold_burg_ids_up_to_100000_without_sharing_a_slot():
+    assert space.LANES >= 100_000 * lg.PLACE_SLOTS + lg.PLACE_SLOTS
+    seen = set()
+    for burg in range(1, 100_001):
+        for index in range(lg.PLACE_SLOTS):
+            slot = (burg * lg.PLACE_SLOTS + index) % space.LANES
+            assert slot not in seen
+            seen.add(slot)
+
+
+def test_the_lane_of_the_last_slot_is_long_enough_to_find_a_skeleton_that_fits():
+    shape = lg.sizes(19)
+    assert space.lane_size(space.LANES - 1, space.total(shape)) >= 2000
+    assert space.lane_size(0, space.total(shape)) >= 2000
 
 
 # -- a settlement ----------------------------------------------------------------------------
@@ -394,6 +504,44 @@ def test_every_piece_renders_in_every_grammar_without_marks_or_a_wrong_contracti
                             r"\bde (?:El|La|Los|Las) |\ba (?:El|La|Los|Las) ", text
                         )
                         assert "  " not in text and ".." not in text, (piece.key, text)
+
+
+PLACE_GRAMMARS = {
+    "ms": ("the Rusty Anvil", "El Yunque Oxidado"),
+    "fs": ("the Raven Tavern", "La Taberna del Cuervo"),
+    "mp": ("the Three Wells", "Los Tres Pozos"),
+    "fp": ("the Four Lamps", "Las Cuatro Lámparas"),
+}
+SINGULAR_PLACE = r"(?:Yunque Oxidado|Taberna del Cuervo)"
+PLURAL_PLACE = r"(?:Tres Pozos|Cuatro Lámparas)"
+# a verb of the wrong number straight after the name of the place, and "abierto" of the wrong form
+SUBJECT = r"(?:^|[.,:;] |\bque |\bdonde )(?:el|la|los|las) (?:\w+ )?"  # the place opens a clause
+WRONG_NUMBER = re.compile(
+    rf"{SUBJECT}{SINGULAR_PLACE},? (?:nunca |siempre |ya )?(?:están|han|son|eran|fueron|tienen|cuelgan|quedan|siguen)\b"
+    rf"|{SUBJECT}{PLURAL_PLACE},? (?:nunca |siempre |ya )?(?:está|ha|es|era|fue|tiene|cuelga|queda|sigue)\b",
+    re.IGNORECASE,
+)
+OPEN = {"ms": "abierto", "fs": "abierta", "mp": "abiertos", "fp": "abiertas"}
+
+
+@pytest.mark.parametrize("grammar_key", PLACE_GRAMMARS)
+def test_every_piece_agrees_with_a_masculine_feminine_or_plural_place(grammar_key):
+    s = fresh(T.CITY, 3)
+    en, es = PLACE_GRAMMARS[grammar_key]
+    s.notable_places[0] = dataclasses.replace(s.notable_places[0], name=LocalizedText(en, es))
+    base = _rich_base(s, "ms")
+    for table, pool in enumerate(lg.POOLS):
+        for piece in pool:
+            legend = _render(s, base, table, piece)
+            for part in (legend.text, legend.saying, legend.truth):
+                text = part.es
+                assert not WRONG_NUMBER.search(text), (piece.key, text)
+                if "<p:abierto" in piece.text[1]:  # the adjective that follows the place
+                    for form in set(OPEN.values()) - {OPEN[grammar_key]}:
+                        assert not re.search(rf"\b{form}\b", text), (piece.key, text)
+                assert not re.search(r"\bde (?:el|la|los|las) (?:El|La|Los|Las) ", text)
+            if table == 4:  # after "Hoy se dice:" a saying does not say "se dice" again
+                assert "se dice" not in legend.saying.es.lower(), piece.key
 
 
 def test_the_hidden_faction_is_named_only_in_what_the_game_master_reads():
@@ -631,9 +779,9 @@ def test_10000_settlements_standing_alone_never_repeat_a_skeleton_inside_one_and
         f"{total} legends of 10000 settlements; {shared} share a skeleton with another seed "
         f"({share:.3%})"
     )
-    # a place fits about 13 % of the 83 million skeletons (4 % at worst), so a legend meets another
-    # one about once in ten million times: far under the one in a hundred this asserts
-    assert share < 0.01
+    # a place fits about 2 % of the 3.3 billion skeletons (0.15 % at worst), so a legend meets
+    # another one about once in tens of millions of times: far under the one in a thousand asserted
+    assert share < 0.001
 
 
 def test_the_world_key_is_the_lowest_burg_and_does_not_depend_on_the_order():

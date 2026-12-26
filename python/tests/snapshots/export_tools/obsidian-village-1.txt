@@ -198,8 +198,8 @@ FESTIVAL HOOKS:
 
 LEGEND TRUTHS:
 
-- The Open Sprig: There really is something under the Open Sprig: a sealed cellar older than the building. The legend was kept alive to explain the noises and to stop anyone from digging.
-- The Patient Horseshoe: The whole tale is an invention. The grandfather of Felisenne Jedmond made it up to raise the price of the Patient Horseshoe when he sold it, and the family has never corrected it.
+- The Open Sprig: The tale was made up to keep children away from a real danger nearby: an old shaft, a rotten floor or a bad well. The danger is still there.
+- The Patient Horseshoe: Something real remains of it, and it is small. Whoever spends a full week at the Patient Horseshoe starts to lose little things: keys first, then names, then the way home.
 === en/Factions/The Golden Compass.md
 ---
 name: "The Golden Compass"
@@ -505,15 +505,15 @@ Some say the pestle was carved from a tree struck by lightning, and that it mash
 
 ## Legend
 
-One bitter winter, when the stores of Cindercot were nearly empty, three brothers from beyond the hills stood in the Open Sprig and asked for help. By morning the larders were full, and nobody could say how. In the yard behind the Open Sprig there is a well that nobody draws from after dark; the water is said to remember. Within a generation nobody remembered what had really happened, only that something had, which suited everyone.
+In the year the wells ran dry, a band of travelling players still found water and handed it out from the doorway of the Open Sprig. A tall mirror hangs inside the Open Sprig and shows the room as it was on a night long ago. It has been covered with a cloth ever since. Whoever ruled Cindercot then forbade the tale to be sung in the market, and that is why it is sung there so often.
 
-Told today: The story is told to strangers on their first evening in Cindercot, so that nobody can say afterwards that they were not warned.
+Told today: Sweethearts tie a ribbon to the railing beside the Open Sprig, and a knot made there is thought to hold longer than any promise.
 
 ## For the game master
 
 ### The truth of the legend
 
-There really is something under the Open Sprig: a sealed cellar older than the building. The legend was kept alive to explain the noises and to stop anyone from digging.
+The tale was made up to keep children away from a real danger nearby: an old shaft, a rotten floor or a bad well. The danger is still there.
 === en/Places/The Patient Horseshoe.md
 ---
 name: "The Patient Horseshoe"
@@ -539,15 +539,15 @@ A stable cat is said to have lived through nine ostlers and expects the tenth to
 
 ## Legend
 
-A fire began in the Patient Horseshoe one dry night and burned until dawn. Some swear that the Silver Ox started it, and others that the very same hands put it out; the tellers have never agreed. Anyone who calls out inside the Patient Horseshoe is answered a moment later by a voice that is not their own, and which says something different. Nothing has been built on the land beside the Patient Horseshoe since, and the weeds there grow in a ring.
+On a wager, the first lord of Cindercot promised to spend a whole night in the Patient Horseshoe with a single candle. By morning the candle was still burning and the door was barred from inside, but whoever had stayed left no trace. In the last stall of the Patient Horseshoe no animal will stand. The straw there is always fresh, and the oats vanish. Every child born that year was given the same name, and Cindercot still has so many people called by it that they are told apart by their trades.
 
-Told today: 'To owe the Patient Horseshoe a favour' is how people say that somebody will end up paying back far more than they borrowed.
+Told today: 'As quiet as the Patient Horseshoe at midnight' is what people say of anyone who is up to something.
 
 ## For the game master
 
 ### The truth of the legend
 
-The whole tale is an invention. The grandfather of Felisenne Jedmond made it up to raise the price of the Patient Horseshoe when he sold it, and the family has never corrected it.
+Something real remains of it, and it is small. Whoever spends a full week at the Patient Horseshoe starts to lose little things: keys first, then names, then the way home.
 === es/Cindercot.md
 ---
 name: "Cindercot"
@@ -748,8 +748,8 @@ GANCHOS DE LAS FIESTAS:
 
 VERDAD DE LAS LEYENDAS:
 
-- La Ramita Abierta: De verdad hay algo bajo la Ramita Abierta: una bodega sellada más antigua que el edificio. La leyenda se mantuvo viva para explicar los ruidos y para que nadie cavara.
-- La Herradura Paciente: El cuento entero es un invento. El abuelo de Felisenne Jedmond lo ideó para subir el precio de la Herradura Paciente cuando se vendió, y la familia nunca lo ha desmentido.
+- La Ramita Abierta: El cuento se inventó para alejar a los niños de un peligro real cercano: un pozo viejo, un suelo podrido o un mal aljibe. El peligro sigue ahí.
+- La Herradura Paciente: Algo real queda de todo aquello, y es pequeño. Quien pasa una semana entera en la Herradura Paciente empieza a perder cosas menudas: primero las llaves, luego los nombres, luego el camino de vuelta.
 === es/Facciones/El Buey Plateado.md
 ---
 name: "El Buey Plateado"
@@ -1055,15 +1055,15 @@ Se dice que un gato de cuadra ha sobrevivido a nueve personas al cargo y espera 
 
 ## Leyenda
 
-Una noche seca empezó un incendio en la Herradura Paciente y ardió hasta el amanecer. Unos aseguran que lo provocó el Buey Plateado, y otros que esas mismas manos lo apagaron; los narradores nunca se han puesto de acuerdo. A quien llama a voces dentro de la Herradura Paciente, le responde un momento después una voz que no es la suya y que dice algo distinto. Desde entonces no se ha construido nada en el terreno junto a la Herradura Paciente, y la maleza crece allí en círculo.
+Por una apuesta, el primer señor de Cindercot prometió pasar una noche entera en la Herradura Paciente con una sola vela. Por la mañana la vela seguía encendida y la puerta estaba atrancada por dentro, pero quien se había quedado no dejó rastro. En la última cuadra de la Herradura Paciente no se queda ningún animal. La paja de allí está siempre fresca, y la avena desaparece. A todos los niños nacidos aquel año se les puso el mismo nombre, y en Cindercot hay todavía tanta gente que lo lleva que se distingue a unos de otros por su oficio.
 
-Hoy se dice: «Deberle un favor a la Herradura Paciente» es la manera de decir que alguien acabará pagando mucho más de lo que pidió.
+Hoy se dice: «Más callado que la Herradura Paciente a medianoche» se aplica a quien trama algo.
 
 ## Para el máster
 
 ### La verdad de la leyenda
 
-El cuento entero es un invento. El abuelo de Felisenne Jedmond lo ideó para subir el precio de la Herradura Paciente cuando se vendió, y la familia nunca lo ha desmentido.
+Algo real queda de todo aquello, y es pequeño. Quien pasa una semana entera en la Herradura Paciente empieza a perder cosas menudas: primero las llaves, luego los nombres, luego el camino de vuelta.
 === es/Lugares/La Ramita Abierta.md
 ---
 name: "La Ramita Abierta"
@@ -1089,12 +1089,12 @@ Algunos dicen que la mano del mortero se talló de un árbol alcanzado por un ra
 
 ## Leyenda
 
-Un invierno cruel, cuando las despensas de Cindercot estaban casi vacías, tres hermanos de más allá de las colinas se plantaron en la Ramita Abierta y pidieron ayuda. A la mañana siguiente las despensas estaban llenas, y nadie supo decir cómo. En el patio trasero de la Ramita Abierta hay un pozo del que nadie saca agua después de anochecer; dicen que el agua recuerda. En una generación nadie recordaba qué había pasado de verdad, solo que algo había pasado, lo que convenía a todos.
+El año en que se secaron los pozos, un grupo de cómicos ambulantes aún encontraba agua y la repartía desde la puerta de la Ramita Abierta. Un espejo alto cuelga dentro de la Ramita Abierta y muestra la sala tal como era una noche lejana. Desde entonces lo cubre un paño. Quien gobernaba Cindercot entonces prohibió que se cantase el cuento en el mercado, y por eso se canta allí tan a menudo.
 
-Hoy se dice: La historia se cuenta a los forasteros la primera tarde que pasan en Cindercot, para que luego nadie pueda decir que no se le avisó.
+Hoy se dice: Los enamorados atan una cinta a la barandilla junto a la Ramita Abierta, y se cree que un nudo hecho allí aguanta más que cualquier promesa.
 
 ## Para el máster
 
 ### La verdad de la leyenda
 
-De verdad hay algo bajo la Ramita Abierta: una bodega sellada más antigua que el edificio. La leyenda se mantuvo viva para explicar los ruidos y para que nadie cavara.
+El cuento se inventó para alejar a los niños de un peligro real cercano: un pozo viejo, un suelo podrido o un mal aljibe. El peligro sigue ahí.

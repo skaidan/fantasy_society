@@ -21,6 +21,7 @@ from collections.abc import Iterator, Sequence
 from contextlib import contextmanager
 from contextvars import ContextVar
 from dataclasses import dataclass
+from functools import lru_cache
 
 from . import legend_pieces_a, legend_pieces_b, legend_pieces_c
 from . import legend_space as space
@@ -175,6 +176,22 @@ def cross_tokens(chosen: Sequence[Piece]) -> frozenset[str]:
     return frozenset(f"{TABLES[i]}:{tag}" for i, piece in enumerate(chosen) for tag in piece.tags)
 
 
+def _crosses(piece: Piece) -> bool:
+    """Whether the piece reads the pieces chosen in the other tables (a ``table:tag`` token)."""
+    tokens = [t for group in piece.need for t in group] + list(piece.avoid)
+    return any(t.partition(":")[0] in TABLES for t in tokens)
+
+
+@lru_cache(maxsize=512)
+def static_fits(tokens: frozenset[str], version: int) -> tuple[tuple[bool | None, ...], ...]:
+    """For each table and each piece, whether it fits ``tokens``: ``None`` for a piece that reads
+    the other pieces (it is judged once the skeleton is known)."""
+    return tuple(
+        tuple(None if _crosses(piece) else fits(piece, tokens) for piece in pool)
+        for pool in pools(version)
+    )
+
+
 def violations(chosen: Sequence[Piece], tokens: frozenset[str]) -> int:
     """How many of the six pieces do not fit the place and the other pieces."""
     everything = tokens | cross_tokens(chosen)
@@ -214,13 +231,35 @@ def choose(
         raise ValueError("the tables are too small for the number of slots")
     rng = derived_rng(seed, f"slot:{slot}")
 
-    def badness(digits: Sequence[int]) -> int:
-        chosen = [lengths[i][d] for i, d in enumerate(digits)]
-        return violations(chosen, tokens) + sum((i, d) in used for i, d in enumerate(digits))
+    static = static_fits(tokens, version)
+
+    def badness(digits: Sequence[int], stop: bool = False) -> int:
+        """Pieces that do not fit or are used again (``stop``: give up at the first one)."""
+        bad = 0
+        reading = False
+        for i, d in enumerate(digits):
+            ok = static[i][d]
+            if ok is None:
+                reading = True
+            elif not ok:
+                bad += 1
+            if (i, d) in used:
+                bad += 1
+            if stop and bad:
+                return bad
+        if reading:
+            chosen = [lengths[i][d] for i, d in enumerate(digits)]
+            everything = tokens | cross_tokens(chosen)
+            bad += sum(
+                1
+                for i, d in enumerate(digits)
+                if static[i][d] is None and not fits(chosen[i], everything)
+            )
+        return bad
 
     for _ in range(PROBES):
         digits = space.in_lane(slot, rng.randrange(count), shape, seed)
-        if badness(digits) == 0:
+        if badness(digits, stop=True) == 0:
             return digits
     best: tuple[int, tuple[int, ...]] | None = None
     start = rng.randrange(count)
