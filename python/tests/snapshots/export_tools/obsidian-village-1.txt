@@ -749,7 +749,7 @@ GANCHOS DE LAS FIESTAS:
 VERDAD DE LAS LEYENDAS:
 
 - La Ramita Abierta: De verdad hay algo bajo la Ramita Abierta: una bodega sellada más antigua que el edificio. La leyenda se mantuvo viva para explicar los ruidos y para que nadie cavara.
-- La Herradura Paciente: El cuento entero es un invento. El abuelo de Felisenne Jedmond lo ideó para subir el precio de la Herradura Paciente cuando lo vendió, y la familia nunca lo ha desmentido.
+- La Herradura Paciente: El cuento entero es un invento. El abuelo de Felisenne Jedmond lo ideó para subir el precio de la Herradura Paciente cuando se vendió, y la familia nunca lo ha desmentido.
 === es/Facciones/El Buey Plateado.md
 ---
 name: "El Buey Plateado"
@@ -1057,13 +1057,13 @@ Se dice que un gato de cuadra ha sobrevivido a nueve personas al cargo y espera 
 
 Una noche seca empezó un incendio en la Herradura Paciente y ardió hasta el amanecer. Unos aseguran que lo provocó el Buey Plateado, y otros que esas mismas manos lo apagaron; los narradores nunca se han puesto de acuerdo. A quien llama a voces dentro de la Herradura Paciente, le responde un momento después una voz que no es la suya y que dice algo distinto. Desde entonces no se ha construido nada en el terreno junto a la Herradura Paciente, y la maleza crece allí en círculo.
 
-Hoy se dice: «Deberle un favor a la Herradura Paciente» es como se dice que alguien acabará pagando mucho más de lo que pidió.
+Hoy se dice: «Deberle un favor a la Herradura Paciente» es la manera de decir que alguien acabará pagando mucho más de lo que pidió.
 
 ## Para el máster
 
 ### La verdad de la leyenda
 
-El cuento entero es un invento. El abuelo de Felisenne Jedmond lo ideó para subir el precio de la Herradura Paciente cuando lo vendió, y la familia nunca lo ha desmentido.
+El cuento entero es un invento. El abuelo de Felisenne Jedmond lo ideó para subir el precio de la Herradura Paciente cuando se vendió, y la familia nunca lo ha desmentido.
 === es/Lugares/La Ramita Abierta.md
 ---
 name: "La Ramita Abierta"
