@@ -863,6 +863,10 @@ function setMode(next: 'city' | 'world'): void {
   els.citySource.hidden = next !== 'city';
   els.worldSource.hidden = next !== 'world';
   for (const input of els.modes) input.checked = input.value === next;
+  // the city fields are hidden in world mode; if they were empty (a kept choice or a link opened
+  // straight in world mode) their `required` would stop the browser from submitting the form.
+  // A disabled control is not validated, and its value stays.
+  for (const input of [els.name, els.population, els.seed]) input.disabled = next === 'world';
   ticket++;
   clearError();
   say(null);
