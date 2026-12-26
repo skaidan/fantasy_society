@@ -205,7 +205,7 @@ def test_no_version_before_18_has_festivals_or_customs(version, stype):
 @pytest.mark.parametrize("stype", list(SettlementType))
 def test_version_18_has_them_in_every_format(stype):
     s = generate(stype, 7)
-    assert s.content == 18 and s.festivals and s.customs
+    assert s.content >= 18 and s.festivals and s.customs
     data = settlement_to_dict(s)
     assert len(data["festivals"]) == len(s.festivals) and len(data["customs"]) == len(s.customs)
     for language in (EN, ES):

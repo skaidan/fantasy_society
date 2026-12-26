@@ -15,6 +15,8 @@ from ..festivals import FROM as FESTIVALS_FROM
 from ..festivals import build_traditions, festivals_section
 from ..hooks import generate_hooks, generate_society_hooks, with_rumours
 from ..i18n import Language, LocalizedText, entry_text, lower_first, translate
+from ..legends import FROM as LEGENDS_FROM
+from ..legends import build_legends
 from ..map_lore import map_paragraph
 from ..map_places import keep_households_at_home, place_in_districts
 from ..map_plans import place_buildings
@@ -125,6 +127,9 @@ class SettlementGenerator(ABC):
         # and draw on a stream of their own
         if self.settlement.content >= FESTIVALS_FROM:
             self.settlement.festivals, self.settlement.customs = build_traditions(self.settlement)
+        # From content version 19 every notable place has a legend, chosen by its slot alone
+        if self.settlement.content >= LEGENDS_FROM:
+            self.settlement.legends = build_legends(self.settlement)
         lore = LocalizedText(en=self._lore_en(), es=self._lore_es())
         self.settlement.lore = with_rumours(lore, self.settlement.hooks)
 

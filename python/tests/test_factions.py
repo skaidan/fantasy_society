@@ -83,7 +83,7 @@ def test_nothing_else_moves(monkeypatch, t, part):
             if f == "hooks":
                 old = [h for h in s.hooks if h.sources != ["society"]]
                 assert old == [h for h in plain.hooks if h.sources != ["society"]]
-            elif f not in ("society", "lore", "festivals", "customs"):
+            elif f not in ("society", "lore", "festivals", "customs", "legends"):
                 assert getattr(plain, f) == getattr(s, f), (t, sd, f)
         for language, rumours in ((Language.EN, "RUMOURS"), (Language.ES, "RUMORES")):
             section = _es(faction_lore.factions_section(s, language), language)
@@ -106,7 +106,7 @@ def test_nothing_else_moves_with_a_profile(monkeypatch, n):
     assert plain.society.people == s.society.people
     assert plain.society.families == s.society.families
     for f in s.__dataclass_fields__:
-        if f not in ("society", "lore", "hooks", "festivals", "customs"):
+        if f not in ("society", "lore", "hooks", "festivals", "customs", "legends"):
             assert getattr(plain, f) == getattr(s, f), (n, f)
 
 

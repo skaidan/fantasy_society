@@ -370,6 +370,25 @@ class Custom:
     text: LocalizedText
 
 
+@dataclass
+class Legend:
+    """The local legend of one notable place (content version 19 and later).
+
+    ``place`` is the index into ``Settlement.notable_places``. ``skeleton`` is the keys of the six
+    pieces it was built from (origin, actor, object, outcome, saying, truth: see ``legends``).
+    ``text`` is what happened, ``saying`` what people say now and ``truth`` what is really so (for
+    the game master only). ``also`` is the name of another burg where the same story is told
+    too (a wandering legend of a whole-world run), else empty.
+    """
+
+    place: int
+    skeleton: list[str]
+    text: LocalizedText
+    saying: LocalizedText
+    truth: LocalizedText
+    also: str = ""
+
+
 Details = VillageDetails | CityDetails | CapitalDetails | FortificationDetails
 
 
@@ -438,6 +457,9 @@ class Settlement:
     # Yearly festivals and everyday customs: only content version 18 and later make them
     festivals: list[Festival] = field(default_factory=list)
     customs: list[Custom] = field(default_factory=list)
+
+    # A local legend for each notable place: only content version 19 and later make them
+    legends: list[Legend] = field(default_factory=list)
 
     # Type-specific section (None for trading posts and villas)
     details: Details | None = None

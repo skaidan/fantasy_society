@@ -31,6 +31,7 @@ from .content import check_content, using_content
 from .enclave import EnclaveGenerator, settlement_to_dict
 from .formatting import settlement_report
 from .i18n import Language, translate
+from .legends import WanderEntry, using_world, wander, wanderers, world_key
 from .models import Settlement
 from .world_pages import (
     INDEX_STEM,
@@ -207,8 +208,43 @@ def write_file(out: Path, name: str, text: str) -> None:
         handle.write(text)
 
 
-def generate(generator: EnclaveGenerator, entry: Entry, coherent: bool, content: int) -> Settlement:
-    return generator.generate_settlement(profile=entry.profile, coherent=coherent, content=content)
+def generate(
+    generator: EnclaveGenerator,
+    entry: Entry,
+    coherent: bool,
+    content: int,
+    key: str | None = None,
+) -> Settlement:
+    """The settlement of an entry; its legends belong to the world with this ``key``."""
+    with using_world(key, entry.id):
+        return generator.generate_settlement(
+            profile=entry.profile, coherent=coherent, content=content
+        )
+
+
+class Legends:
+    """What the legends of a world need, from the profiles alone: the key of the world and the
+    burgs that tell a wandering legend, each with the burgs it may have the story from."""
+
+    def __init__(self, entries: list[Entry]) -> None:
+        self.key = world_key([(e.id, e.profile.seed) for e in entries])
+        self.wanderers = wanderers(self.key, [_wander_entry(e) for e in entries])
+
+    def tell(self, settlement: Settlement, burg: int, towns: dict[int, Town]) -> None:
+        """Make the legend of ``burg`` a wandering one, when the burg is one that wanders and a
+        burg it takes the story from is in ``towns``."""
+        sources = [
+            (towns[i].name, towns[i].legends) for i in self.wanderers.get(burg, ()) if i in towns
+        ]
+        if sources:
+            wander(settlement, sources)
+
+
+def _wander_entry(entry: Entry) -> WanderEntry:
+    world = entry.profile.world
+    state = world.state.name if world is not None and world.state is not None else None
+    nearby = tuple(n.id for n in world.nearby) if world is not None else ()
+    return WanderEntry(entry.id, state, nearby)
 
 
 def _progress(say: Callable[[str], None], label: str, number: int, total: int) -> None:
@@ -279,6 +315,7 @@ def run_world(
     plan = plan_of(entries)
     result = Result(errors=problems)
     generator = EnclaveGenerator()
+    legends = Legends(entries)
 
     # Pass 1: every settlement as it is alone; keep what the ties read
     towns: dict[int, Town] = {}
@@ -286,7 +323,7 @@ def run_world(
     for number, entry in enumerate(chosen, 1):
         _progress(say, "generating", number, len(chosen))
         try:
-            settlement = generate(generator, entry, coherent, content)
+            settlement = generate(generator, entry, coherent, content, legends.key)
         except Exception as exc:  # one burg must not stop the world
             say(f"Error: {entry.source.name}: {exc}")
             result.errors += 1
@@ -301,9 +338,10 @@ def run_world(
     for number, entry in enumerate(todo, 1):
         _progress(say, "writing", number, len(todo))
         try:
-            settlement = generate(generator, entry, coherent, content)
+            settlement = generate(generator, entry, coherent, content, legends.key)
             with using_content(content):
                 settlement.ties = ties_of(towns[entry.id], towns, plan)
+                legends.tell(settlement, entry.id, towns)
             links = nearby_links(records, settlement.world, language)
             write_file(
                 out,
@@ -362,19 +400,25 @@ def burg_settlement(
         raise RunError(f"no burg {burg_id}{where} in the world", 2)
     plan = plan_of(entries)
     generator = EnclaveGenerator()
+    legends = Legends(entries)
     by_id = {e.id: e for e in chosen}
     needed = [entry] + [by_id[i] for i in plan.partners.get(entry.id, ()) if i in by_id]
+    # a burg that tells a wandering legend needs the burgs it takes the story from
+    needed += [by_id[i] for i in legends.wanderers.get(entry.id, ()) if i in by_id]
     towns: dict[int, Town] = {}
-    for other in needed:
-        towns[other.id] = make_town(generate(generator, other, coherent, content), other.id, plan)
+    for other in dict.fromkeys(e.id for e in needed):
+        towns[other] = make_town(
+            generate(generator, by_id[other], coherent, content, legends.key), other, plan
+        )
     # A link says the stem and the name of a nearby burg, and a settlement is named as its profile
     records = {
         e.id: Record(e.id, e.stem, e.profile.name, "", "", e.profile.population, e.profile.world)
         for e in chosen
     }
-    settlement = generate(generator, entry, coherent, content)
+    settlement = generate(generator, entry, coherent, content, legends.key)
     with using_content(content):
         settlement.ties = ties_of(towns[entry.id], towns, plan)
+        legends.tell(settlement, entry.id, towns)
     return settlement, nearby_links(records, settlement.world, language)
 
 

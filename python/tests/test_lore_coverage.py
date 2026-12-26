@@ -43,6 +43,8 @@ EXCLUDED = {
     "place_districts": "the lore tells where each notable place stands (notable_places); the "
     "full report lists the districts of the shops and services",
     "settlement_type": "told by the heading and the first sentence of every lore",
+    "legends": "told by their own section of the report (and by the notes of the places): a "
+    "whole-world run may give a legend a wandering story after the lore is written",
     "content": "the version of the lore that made the settlement: a row of the full report, "
     "not a fact of the world",
 }

@@ -52,6 +52,7 @@ DERIVED = {
     "coherent",
     "festivals",
     "customs",
+    "legends",
 }
 
 

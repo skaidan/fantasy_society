@@ -432,7 +432,7 @@ def test_the_hooks_move_no_other_field(monkeypatch):
         da, db = settlement_to_dict(a), settlement_to_dict(b)
         assert da["hooks"] and not db["hooks"]
         # the people are told what the rumours say (a ruling family has an heir): they may differ
-        for key in ("hooks", "lore", "society", "festivals", "customs"):
+        for key in ("hooks", "lore", "society", "festivals", "customs", "legends"):
             da.pop(key)
             db.pop(key)
         assert da == db

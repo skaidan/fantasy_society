@@ -26,6 +26,7 @@ from .hook_society_catalog import TEMPLATES as SOCIETY_CATALOG
 from .hook_types import HookTemplate, Slots, Variant, usable_variants
 from .hook_world import WORLD
 from .i18n import LANGUAGES, Language, LocalizedText
+from .legends import TRUTH_NOTE, legends_master
 from .models import Hook, Settlement, SettlementType
 from .places import family_of
 from .society_lore import secrets_section
@@ -241,18 +242,22 @@ def master_section(
     secrets: str = "",
     world_notes: str = "",
     festival_hooks: str = "",
+    legend_truths: str = "",
 ) -> str:
     """The truths for the game master, numbered like the rumours, then ``secrets`` (the
     people's, already under their own subheading), ``festival_hooks`` (what may go wrong at the
-    festivals, from content version 18) and ``world_notes`` (what the world's author wrote, with
+    festivals, from content version 18), ``legend_truths`` (what is really behind the local
+    legends, from content version 19) and ``world_notes`` (what the world's author wrote, with
     its own heading); empty without any."""
-    if not hooks and not secrets and not world_notes and not festival_hooks:
+    if not hooks and not secrets and not world_notes and not festival_hooks and not legend_truths:
         return ""
     notes = [MASTER_NOTE[language]] if hooks else []
     if secrets:
         notes.append(SECRETS_NOTE[language])
     if festival_hooks:
         notes.append(HOOKS_NOTE[language])
+    if legend_truths:
+        notes.append(TRUTH_NOTE[language])
     if world_notes:
         notes.append(NOTES_NOTE[language])
     body = [_numbered([h.truth.get(language) for h in hooks])] if hooks else []
@@ -260,6 +265,8 @@ def master_section(
         body.append(secrets)
     if festival_hooks:
         body.append(festival_hooks)
+    if legend_truths:
+        body.append(legend_truths)
     if world_notes:
         body.append(world_notes)
     return f"{MASTER_HEADING[language]} ({'; '.join(notes)}):\n" + "\n\n".join(body)
@@ -282,7 +289,12 @@ def master_for(settlement: Settlement, language: Language) -> str:
         secrets = f"{secrets}\n\n{blocks}" if blocks else secrets
     notes = world_notes_block(settlement, language)
     return master_section(
-        settlement.hooks, language, secrets, notes, festivals_master(settlement, language)
+        settlement.hooks,
+        language,
+        secrets,
+        notes,
+        festivals_master(settlement, language),
+        legends_master(settlement, language),
     )
 
 

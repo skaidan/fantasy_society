@@ -412,7 +412,7 @@ def test_only_the_constrained_fields_differ_from_a_run_without_the_map_rules(sty
         monkeypatch.undo()
         for a, b in zip(with_rules, without, strict=True):
             for key in b:
-                if key not in CONSTRAINED and key not in ("festivals", "customs"):
+                if key not in CONSTRAINED and key not in ("festivals", "customs", "legends"):
                     assert a[key] == b[key], (stype, name, key)
             assert "map" not in b
 

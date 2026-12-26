@@ -63,6 +63,8 @@ class Town:
     leaders: Mapping[str, str]
     # The ids of the towns this one may have ties with, in order (from the plan)
     partners: tuple[int, ...]
+    # The skeletons of its legends (keys of the pieces), for a burg that tells the same story
+    legends: tuple[tuple[str, ...], ...] = ()
 
 
 def make_town(settlement: Settlement, town_id: int, plan: "Plan") -> Town:
@@ -80,6 +82,7 @@ def make_town(settlement: Settlement, town_id: int, plan: "Plan") -> Town:
         families={f.id: f for f in society.families},
         leaders={f.id: names.get(f.leader, "") for f in public},
         partners=plan.partners.get(town_id, ()),
+        legends=tuple(tuple(legend.skeleton) for legend in settlement.legends),
     )
 
 
