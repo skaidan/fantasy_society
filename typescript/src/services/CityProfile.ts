@@ -163,6 +163,12 @@ export interface CityProfileSheet {
   events?: { year: number; name: string }[];
 }
 
+/** What the burg sold to (`to`) or bought from (`from`) a market, named by its centre burg. */
+export type CityProfileFlow<K extends 'to' | 'from'> = { good: string; amount: number } & Record<
+  K,
+  { id: number; name: string }
+>;
+
 /**
  * The world around a burg, from an Azgaar export (`fantasy-city world`). A field the export does
  * not carry is left out. Every text is the user's own: at most 120 characters, no control
@@ -201,6 +207,17 @@ export interface CityProfileWorld {
   temperature?: number;
   /** The economy fields of Azgaar 1.163 and later, when the file has them. */
   economy?: { product?: number; treasury?: number; salesTax?: number };
+  /** At most 8: what the burg produces, the largest first. */
+  goods?: { name: string; tags: string[]; amount: number }[];
+  /** The market the burg belongs to, with up to 5 goods dear and 5 cheap there. */
+  market?: {
+    center: { id: number; name: string };
+    isCenter: boolean;
+    dear: string[];
+    cheap: string[];
+  };
+  /** At most 6 of each: what the burg sold to and bought from markets, the largest first. */
+  trade?: { exports: CityProfileFlow<'to'>[]; imports: CityProfileFlow<'from'>[] };
   neighbours: { name: string; relation: WorldRelation }[];
   /** At most 5: the nearest burgs, nearest first. */
   nearby?: CityProfileNearby[];

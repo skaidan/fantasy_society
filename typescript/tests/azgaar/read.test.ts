@@ -38,7 +38,7 @@ const burg = (world: World, id: number): WorldBurg => {
 describe('readWorld: the Full JSON', () => {
   it('reads the header and the settings', () => {
     expect(full.format).toBe('json-full');
-    expect(full.version).toBe(TESTED_AZGAAR_VERSION);
+    expect(full.version).toBe('1.162.0');
     expect(full.seed).toBe('123456789');
     expect(full.mapName).toBe('Matia');
     expect(full.width).toBe(1536);
@@ -50,7 +50,8 @@ describe('readWorld: the Full JSON', () => {
     });
     expect(full.hasCells).toBe(true);
     expect(full.hasGeometry).toBe(true);
-    expect(full.warnings).toEqual([]);
+    // the fixtures are from 1.162.0, older than the tested version
+    expect(full.warnings).toEqual([expect.stringContaining(TESTED_AZGAAR_VERSION)]);
   });
 
   it('skips the placeholder at index 0 and keeps the ids of the burgs', () => {
@@ -203,7 +204,7 @@ describe('readWorld: the Minimal JSON', () => {
 describe('readWorld: the .map save', () => {
   it('reads the header and the cell arrays it has', () => {
     expect(map.format).toBe('map');
-    expect(map.version).toBe(TESTED_AZGAAR_VERSION);
+    expect(map.version).toBe('1.162.0');
     expect(map.seed).toBe('123456789');
     expect(map.mapName).toBe('Matia');
     expect(map.hasCells).toBe(true);

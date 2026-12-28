@@ -167,9 +167,10 @@ describe('fantasy-city world', () => {
   it('reads the .map and the Minimal JSON, and warns on stderr', async () => {
     const minimal = await run(['world', path.join(FIXTURES, 'world-minimal.json')]);
     expect(minimal.code).toBe(0);
-    expect(minimal.err).toMatch(/^Warning: .*no cell data/);
+    expect(minimal.err).toMatch(/^Warning: .*no cell data/m);
     const map = await run(['world', path.join(FIXTURES, 'world.map')]);
     expect(map.code).toBe(0);
+    expect(map.err).toMatch(/height, temperature and coast of the burgs come from the map's grid/);
     expect(JSON.parse(map.out).format).toBe('map');
   });
 
@@ -417,7 +418,11 @@ describe('the world block', () => {
     }
     expect(small.state?.name).toBe("Shas'nek");
     const saved = worldBlock(map, map.burgs[0]);
-    for (const key of ['height', 'coast', 'island']) expect(saved).not.toHaveProperty(key);
+    // height and temperature come from the map's grid; the fixture keeps no coast distances
+    // (record 10) and no feature subtypes, so it says nothing of the coast or an island
+    expect(saved.height).toBeGreaterThanOrEqual(20);
+    expect(saved.temperature).toBeDefined();
+    for (const key of ['coast', 'island']) expect(saved).not.toHaveProperty(key);
     expect(saved.river).toBe(false);
     expect(saved.religion?.name).toBe("Lal'raz Faith");
   });

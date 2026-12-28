@@ -8,7 +8,7 @@
  */
 
 /** The only version of Azgaar's app these readers were checked against. */
-export const TESTED_AZGAAR_VERSION = '1.162.0';
+export const TESTED_AZGAAR_VERSION = '1.163.2';
 
 /** Where the data was read from. */
 export type WorldFormat = 'json-full' | 'json-minimal' | 'map';
@@ -142,6 +142,39 @@ export interface BurgLink {
   reason?: string;
 }
 
+/** A good a burg produced in the last economy run (`burg.production`). */
+export interface WorldGood {
+  name: string;
+  tags: string[];
+  /** Units made in the last run. */
+  amount: number;
+}
+
+/** The market a burg belongs to. */
+export interface WorldMarket {
+  /** The burg the market is centred on. */
+  center: { id: number; name: string };
+  isCenter: boolean;
+  /** Goods priced above their catalogue value there, the dearest first. */
+  dear: string[];
+  /** Goods priced below their catalogue value there, the cheapest first. */
+  cheap: string[];
+}
+
+/** What a burg sold to, or bought from, one market in the last economy run. */
+export interface WorldTradeFlow {
+  good: string;
+  /** The market, by the burg it is centred on. */
+  market: { id: number; name: string };
+  /** Units of the good. */
+  amount: number;
+}
+
+export interface WorldTrade {
+  exports: WorldTradeFlow[];
+  imports: WorldTradeFlow[];
+}
+
 export interface WorldBurg {
   id: number;
   name: string;
@@ -169,6 +202,12 @@ export interface WorldBurg {
   product?: number;
   /** Cash of the burg (`treasury`), when the file has the economy. */
   treasury?: number;
+  /** What the burg produces, the largest first, when the file has the economy. */
+  goods?: WorldGood[];
+  /** The market it belongs to, when the file has markets. */
+  market?: WorldMarket;
+  /** What it trades with markets, when the file has the deals. */
+  trade?: WorldTrade;
   /** The seed of its watabou maps: the map seed and the burg id as 4 digits. */
   seed: string;
   state?: WorldState;

@@ -22,3 +22,6 @@ The files carry the distance unit and scale (km, 2 per map unit). The routes are
 the real ones are too large to keep: 900 a road 16, 1, 2; 901 a trail 94, 69; 902 a trail 20, 3;
 903 a sea route between the havens of burgs 2 and 30 (only in the Full JSON, the others have no
 cells); 904 a trail 2, 94.
+
+`world-1163.map` is not from Azgaar: a few lines made by hand in the shape of a 1.163 `.map` (a
+4 x 3 grid, three burgs, two goods, one market, a few deals) for `economy.test.ts`.
