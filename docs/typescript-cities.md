@@ -206,8 +206,9 @@ and the watabou preview link.
   `GridCells` is refused. Minimal has no cell data, so the burg has no religion, biome, province,
   river, height, temperature or coast, and no exact link (the world carries a warning). A `.map`
   stores the cell arrays (biome, religion, province, river, routes) but not the geometry (the
-  cell points, height, coast, harbour), so it gives no height or temperature, and no exact link
-  for a port or a village.
+  cell points, harbour), so it gives no exact link for a port or a village; height, temperature
+  and coast come from its grid (see [AZGAAR_MAPPINGS.md](AZGAAR_MAPPINGS.md)). The readers are
+  checked against Azgaar 1.163.2; another version is a warning.
 - The link is rebuilt in our code (`links.ts`) from Azgaar's `createWatabouCityLinks`,
   `createWatabouVillageLinks` and `createWatabouDwellingLinks`, so it needs no browser. Its
   `kind` is `city`, `village`, `dwelling`, `custom` (a link the user set on the burg that is
@@ -228,8 +229,8 @@ and the watabou preview link.
 - Every profile, fetched or not, has the `world` block (`worldBlock`): the burg group, its state
   with the form and the neighbouring states and their relation, the province, culture, religion
   and deity, the biome, the height, and whether it is a port, on the coast, on a river, on an
-  island, the capital of its state. A field the file does not carry is left out (a Minimal JSON
-  has no cells; a `.map` has no height, coast or island), and neutral lands (state 0) give no
+  island, the capital of its state, and, from the economy, its goods, market and trade. A field the file does not carry is left out (a Minimal JSON
+  has no cells; an old `.map` with no grid points has no height or coast), and neutral lands (state 0) give no
   state. Every text is cleaned: control characters out, white space collapsed, 120 characters.
   The Python side puts it in the lore: see [AZGAAR_MAPPINGS.md](AZGAAR_MAPPINGS.md).
 - The burg's own sheet (`sheetOf`, `world.sheet`): the coat of arms, the meaning of the name when it

@@ -10,6 +10,10 @@ Every pull request adds its line here.
 
 ## Unreleased
 
+### Azgaar 1.163
+
+- A 1.163.2 world is read in full and no longer warns: biome names again, height, temperature, coast and island of a `.map` burg, and the burg's goods, market and trade in its profile (#?)
+
 ### Web page
 
 - Fixed: in world mode, Generate did nothing after the page was reopened (the hidden city fields were empty and the browser refused the form); they are now disabled in world mode (#103)
