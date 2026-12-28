@@ -105,6 +105,29 @@ def _python_accepts(data) -> bool:
     return True
 
 
+BURG = {"id": 5, "name": "Zassen"}
+ECONOMY = {
+    "goods": [{"name": "Timber", "tags": ["fuel"], "amount": 2.11}],
+    "market": {"center": BURG, "isCenter": False, "dear": ["Salt"], "cheap": []},
+    "trade": {
+        "exports": [{"good": "Timber", "to": BURG, "amount": 3}],
+        "imports": [{"good": "Salt", "from": BURG, "amount": 1.5}],
+    },
+}
+
+
+def test_the_economy_is_carried_on_the_world_and_not_yet_told():
+    data = base(1)
+    data["world"].update(copy.deepcopy(ECONOMY))
+    assert _schema_accepts(data) and _python_accepts(data)
+    world = parse_city_profile(data).world
+    assert world.goods[0].name == "Timber"
+    assert world.market.center.id == 5
+    assert world.trade.imports[0].partner.name == "Zassen"
+    told = settlement_to_dict(generate(data))["world"]
+    assert not {"goods", "market", "trade"} & set(told)
+
+
 def _broken_worlds() -> list[tuple[str, dict]]:
     cases: list[tuple[str, dict]] = []
 
@@ -192,6 +215,26 @@ def _broken_worlds() -> list[tuple[str, dict]]:
     broken("nearby name long", near(name="x" * 200))
     broken("nearby extra", near(travelDays=3))
     broken("nearby entry not an object", lambda d: d["world"].update(nearby=["Zassen"]))
+
+    def economy(key, change):
+        def apply(d):
+            d["world"][key] = copy.deepcopy(ECONOMY[key])
+            change(d["world"][key])
+
+        return apply
+
+    broken("goods not a list", lambda d: d["world"].update(goods={}))
+    broken("nine goods", economy("goods", lambda g: g.extend(g[:1] * 8)))
+    broken("good without tags", economy("goods", lambda g: g[0].pop("tags")))
+    broken("good amount negative", economy("goods", lambda g: g[0].update(amount=-1)))
+    broken("good name control", economy("goods", lambda g: g[0].update(name="a\x07b")))
+    broken("market extra", economy("market", lambda m: m.update(id=1)))
+    broken("market centre id zero", economy("market", lambda m: m["center"].update(id=0)))
+    broken("market isCenter number", economy("market", lambda m: m.update(isCenter=1)))
+    broken("six dear", economy("market", lambda m: m.update(dear=["a"] * 6)))
+    broken("trade without imports", economy("trade", lambda t: t.pop("imports")))
+    broken("export without to", economy("trade", lambda t: t["exports"][0].pop("to")))
+    broken("seven imports", economy("trade", lambda t: t.update(imports=t["imports"] * 7)))
     return cases
 
 
