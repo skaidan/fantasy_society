@@ -12,7 +12,7 @@ Every pull request adds its line here.
 
 ### Azgaar 1.163
 
-- A 1.163.2 world is read in full and no longer warns: biome names again, height, temperature, coast and island of a `.map` burg, and the burg's goods, market and trade in its profile (#?)
+- A 1.163.2 world is read in full and no longer warns: biome names again, height, temperature, coast and island of a `.map` burg, and the burg's goods, market and trade in its profile (#105)
 
 ### Web page
 
