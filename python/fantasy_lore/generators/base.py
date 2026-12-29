@@ -30,6 +30,8 @@ from ..society import build_society
 from ..society_census import build_census
 from ..society_factions import add_factions
 from ..society_lore import people_section
+from ..trade import FROM as TRADE_FROM
+from ..trade import build_trade
 from ..world_lore import add_faith, world_paragraph
 from .labels import label
 
@@ -135,6 +137,9 @@ class SettlementGenerator(ABC):
         # From content version 20 the prices and the market days read the finished settlement
         if self.settlement.content >= PRICES_FROM:
             self.settlement.prices = build_prices(self.settlement)
+        # From content version 21 the trade goods read the finished settlement and its prices
+        if self.settlement.content >= TRADE_FROM:
+            self.settlement.trade = build_trade(self.settlement)
         lore = LocalizedText(en=self._lore_en(), es=self._lore_es())
         self.settlement.lore = with_rumours(lore, self.settlement.hooks)
 

@@ -451,6 +451,48 @@ class Prices:
     market: Market
 
 
+@dataclass
+class TradePartner:
+    """Who a good goes to or comes from: ``burg`` (a burg of the world, ``burg`` is its id),
+    ``own`` (the settlement's own square or market) or ``place`` (a place of its land)."""
+
+    kind: str
+    name: LocalizedText
+    burg: int | None = None
+
+
+@dataclass
+class TradeGood:
+    """A good the place sells, buys or passes on, with its partner, its route (``road``,
+    ``trail``, ``sea``, ``river`` or empty) and the line that tells it. ``source`` is only for
+    what passes through: where it comes from."""
+
+    good: str
+    name: LocalizedText
+    partner: TradePartner
+    route: str
+    text: LocalizedText
+    source: TradePartner | None = None
+
+
+@dataclass
+class TradeNote:
+    """A note on the trade; a ``secret`` one is for the game master."""
+
+    text: LocalizedText
+    secret: bool = False
+
+
+@dataclass
+class Trade:
+    """What a settlement makes, buys and sells (content version 21 and later)."""
+
+    sells: list[TradeGood]
+    buys: list[TradeGood]
+    through: list[TradeGood]
+    notes: list[TradeNote]
+
+
 Details = VillageDetails | CityDetails | CapitalDetails | FortificationDetails
 
 
@@ -525,6 +567,9 @@ class Settlement:
 
     # What things cost and when the market is held: only content version 20 and later make it
     prices: Prices | None = None
+
+    # What it makes, buys and sells: only content version 21 and later make it
+    trade: Trade | None = None
 
     # Type-specific section (None for trading posts and villas)
     details: Details | None = None

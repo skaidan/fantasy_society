@@ -38,6 +38,7 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
     _tidy_traditions(data, players)
     _tidy_legends(data, players)
     _tidy_prices(data)
+    _tidy_trade(data, players)
     if not data["coherent"]:
         del data["coherent"]
     if not data["society"]["census"]:
@@ -149,6 +150,29 @@ def _tidy_prices(data: dict[str, Any]) -> None:
             del market[key]
     if not market["fair_festival"]:
         del market["fair_festival"]
+
+
+def _tidy_trade(data: dict[str, Any], players: bool) -> None:
+    """The trade exists only from content version 21: older versions have no key. A partner that
+    is not a burg has no id, only what passes through has a source, a road nobody knows is left
+    out and the players' copy has no secret note."""
+    trade = data["trade"]
+    if trade is None:
+        del data["trade"]
+        return
+    for good in (*trade["sells"], *trade["buys"], *trade["through"]):
+        for key in ("partner", "source"):
+            if good[key] is not None and good[key]["burg"] is None:
+                del good[key]["burg"]
+        if good["source"] is None:
+            del good["source"]
+        if not good["route"]:
+            del good["route"]
+    if players:
+        trade["notes"] = [n for n in trade["notes"] if not n["secret"]]
+    for note in trade["notes"]:
+        if not note["secret"]:
+            del note["secret"]
 
 
 def _without_none(value: Any) -> Any:
