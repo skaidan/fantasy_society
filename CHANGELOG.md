@@ -10,6 +10,10 @@ Every pull request adds its line here.
 
 ## Unreleased
 
+### Deeper lore (phase 16)
+
+- Content version 21, the new default: a "Trade" / "Comercio" section with what the settlement makes and sells, what it buys, what passes through and a trade note; in an Azgaar 1.163 world the goods and partner markets are the map's, else they follow the facts of the place and the burgs around it; world pages, vaults and journals link the partner burgs ([docs/TRADE.md](docs/TRADE.md)) (#?)
+
 ### Azgaar 1.163
 
 - A 1.163.2 world is read in full and no longer warns: biome names again, height, temperature, coast and island of a `.map` burg, and the burg's goods, market and trade in its profile (#105)
