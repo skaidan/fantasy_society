@@ -28,17 +28,18 @@ Optional, `profileVersion` stays 1. `fantasy-city world --profiles` writes it fo
 | `culture` | `name` | the default culture (0) |
 | `religion` | `name`, `type`, `form`, `deity` | the file has no cells |
 | `biome` | Azgaar's name of the biome | the file has no cells |
-| `height` | the cell's height, 0 to 100 (land from 20) | the file has no geometry (a `.map`, a Minimal JSON) |
+| `height` | the cell's height, 0 to 100 (land from 20) | a Minimal JSON, or a `.map` with no grid points |
 | `port`, `capitalOfState` | flags of the burg | never |
 | `currency` | the name of the map's money (`moneyUnit`; in a `.map`, `options.map.units.money.unit`); one unit is a gold coin of a troy ounce | the file does not carry it |
 | `people` | the burg's people (population points times the map's rate and urbanization) | the burg has none |
 | `features` | the buildings the burg has: `walls`, `citadel`, `plaza` (a market centre), `temple`, `shanty` | the burg has none |
-| `temperature` | mean yearly temperature of the cell, rounded, in Celsius | the file has no grid or cells |
+| `temperature` | mean yearly temperature of the cell, rounded, in Celsius | a Minimal JSON, or a `.map` with no grid points |
 | `economy` | `product` and `treasury` of the burg and `salesTax` of its state (Azgaar 1.163 and the later economy), only those the file has | the file has none |
 | `culture.type` | Azgaar's culture type (Generic, Naval, Nomadic, Highland, Lake, River, Hunting) | the culture has none |
-| `coast` | the cell touches water | the file has no geometry |
+| `coast` | the cell touches water | a Minimal JSON, or a `.map` without grid points or coast distances |
 | `river` | the cell has a river | the file has no cells |
-| `island` | the cell is on an island, an isle or a lake island (not the continent) | the file has no map features (a `.map`, a Minimal JSON) |
+| `island` | the cell is on an island, an isle or a lake island (not the continent) | a Minimal JSON, or the features of the map give no subtype |
+| `goods`, `market`, `trade` | the burg's economy: see "The economy of Azgaar 1.163" below | the file has no goods, markets or deals |
 | `id` | the burg's id in the map (so a profile can be found by the `nearby` of another) | never (written by `fantasy-city world`) |
 | `nearby` | up to 5 nearest burgs: see "The nearest burgs" below | the world has one burg |
 | `sheet` | the burg's own sheet: see "The burg's own sheet" below | the burg has nothing to say |
@@ -315,6 +316,80 @@ and the building counts are not facts:
 - the rules that read an absence from the map (no tavern on the map means none, no market means no
   market text, no noble estate means no noble government) do not apply: the rolled places stand.
   The facts of the sheet still do: no walls means no gates.
+
+## The economy of Azgaar 1.163
+
+Read from Azgaar's source at version 1.163.2 (merge commit `3cd1a6b` of
+github.com/Azgaar/Fantasy-Map-Generator, pull request 2098; there is no `v1.163.2` tag), compared
+with the tag `v1.162.0`. Files: `src/services/io/save.ts`, `load.ts` and `export-json.ts`,
+`src/types/economy.ts`, `src/model/economy/` (`deals.ts`, `trade.ts`, `production-generator.ts`,
+`markets-generator.ts`), `src/model/graph/pack-generator.ts`.
+
+### The records of a `.map`
+
+57 records joined by CRLF (`prepareMapData` of `save.ts`). The only change from 1.162.0 is record
+3: the biome table moved to `options.map.biomes`, and record 3 is now empty. Records 2 (map
+coordinates), 4 (flat notes), 31 (name bases), 33 (rulers), 41 (goods) and 45 (custom icons) are
+deprecated and empty in both.
+
+| Record | Content |
+|---|---|
+| 0 | `version`, licence text, date, seed, width, height, map id, joined by `\|` |
+| 1 | `options.map` as JSON: among others `lore`, `units`, `burgs.groups`, `goods` (the catalogue) and, from 1.163, `biomes` |
+| 5 | the SVG |
+| 6 | the grid: `spacing`, `cellsX`, `cellsY`, `boundary`, `points`, `features` |
+| 7 to 11 | per grid cell: height, precipitation, feature, distance to the coast (1 is land next to water), temperature |
+| 12, 13, 14, 15 | pack features, cultures, states, burgs (JSON) |
+| 16 to 28 | per pack cell: biome, burg, confluence, culture, flux, population, river, (road, unused), suitability, state, religion, province, (unused) |
+| 29, 30, 32 | religions, provinces, rivers |
+| 34, 35, 36, 37 | fonts, markers, the routes of each cell, routes |
+| 38, 39, 40 | zones, ice, the good deposit of each pack cell |
+| 42 | markets (JSON) |
+| 43 | deals (JSON) |
+| 44 | the market of each pack cell (0 for none) |
+| 46 to 53 | measurers, labels, style, relief, layers, graph override, journeys, legends |
+| 54, 55 | prosperity and development per pack cell |
+| 56 | Chronicle events |
+
+A `.map` keeps no pack cell geometry: on load Azgaar rebuilds the cells from the grid
+(`pack-generator.ts`). So there are no pack `h` or `t` records to read. The reader takes a burg's
+height, temperature and coast from the nearest land point of the grid around the burg (a burg's
+cell is made from such a point), and `island` from the feature of the burg (`burg.feature`,
+record 12, `subtype`). A river port whose grid cell is not next to water has `coast: false`.
+
+### The data
+
+- A good: `{i, name, tags, value, unit, carriage, ...}`.
+- `burg.production`: `[[goodId, units], ...]`, what the burg made in the last economy run.
+- A market (record 42): `{i, centerBurgId, color, name?, goods: {goodId: {stock, price}}, rural?, feePaid?}`.
+- A deal (record 43): `[burg, market, good, kind, units, price, tax, tariff, carriage]`, a burg's
+  trade with a market in one good and kind, summed over the run. The kinds (`DEAL_KINDS`) are 0 a
+  sale of the burg to the market, 1 an input it bought, 2 goods it bought for its demand, 3 goods
+  it kept of its own production, 4 an order of its state (the burg is the state's seat).
+
+The deals do not join two burgs: each is between a burg and a market.
+
+### What the profile carries
+
+- `world.goods`: `[{name, tags, amount}]` from `burg.production`, at most 8, the largest first.
+- `world.market`: `{center: {id, name}, isCenter, dear, cheap}`. The market of the burg's cell
+  (record 44), else the market centred on the burg. A market is named by its centre burg. `dear`
+  and `cheap` are up to 5 goods whose `price` there is furthest above and below the catalogue
+  `value`.
+- `world.trade`: `{exports: [{good, to, amount}], imports: [{good, from, amount}]}`, at most 6 of
+  each, the largest first. `to` and `from` are a market, named by its centre burg (it can be the
+  burg itself). Exports are the sales; imports are the inputs and the demand, added up by good and
+  market. Goods kept at home and state orders are not trade and are left out.
+
+`fantasy-lore` validates these fields and carries them on `ProfileWorld`; nothing is generated
+from them yet and they are not in the lore's JSON.
+
+### The JSON exports
+
+Full and Minimal JSON hold `pack.goods`, `pack.markets` and `pack.deals` (and `pack.biomes` is
+still the key of the biome table); the Full JSON also has `market` on each cell. The same fields
+are read from them. A Minimal JSON has no cells, so only the centre burg of a market gets
+`world.market`.
 
 ## Coherence
 

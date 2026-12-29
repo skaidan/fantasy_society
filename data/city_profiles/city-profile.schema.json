@@ -437,6 +437,217 @@
             }
           }
         },
+        "goods": {
+          "type": "array",
+          "maxItems": 8,
+          "description": "Optional. What the burg produces (Azgaar's economy), the largest first.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "tags",
+              "amount"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120,
+                "not": {
+                  "pattern": "[\\u0000-\\u001f\\u007f]"
+                }
+              },
+              "tags": {
+                "type": "array",
+                "maxItems": 12,
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 120,
+                  "not": {
+                    "pattern": "[\\u0000-\\u001f\\u007f]"
+                  }
+                }
+              },
+              "amount": {
+                "type": "number",
+                "minimum": 0
+              }
+            }
+          }
+        },
+        "market": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "center",
+            "isCenter",
+            "dear",
+            "cheap"
+          ],
+          "description": "Optional. The market the burg belongs to, named by the burg it is centred on, with the goods priced above (dear) and below (cheap) their catalogue value there.",
+          "properties": {
+            "center": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "name"
+              ],
+              "properties": {
+                "id": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 120,
+                  "not": {
+                    "pattern": "[\\u0000-\\u001f\\u007f]"
+                  }
+                }
+              }
+            },
+            "isCenter": {
+              "type": "boolean"
+            },
+            "dear": {
+              "type": "array",
+              "maxItems": 5,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120,
+                "not": {
+                  "pattern": "[\\u0000-\\u001f\\u007f]"
+                }
+              }
+            },
+            "cheap": {
+              "type": "array",
+              "maxItems": 5,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120,
+                "not": {
+                  "pattern": "[\\u0000-\\u001f\\u007f]"
+                }
+              }
+            }
+          }
+        },
+        "trade": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "exports",
+            "imports"
+          ],
+          "description": "Optional. What the burg sold to and bought from markets in the last economy run, the largest first; a market is named by its centre burg.",
+          "properties": {
+            "exports": {
+              "type": "array",
+              "maxItems": 6,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "good",
+                  "to",
+                  "amount"
+                ],
+                "properties": {
+                  "good": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 120,
+                    "not": {
+                      "pattern": "[\\u0000-\\u001f\\u007f]"
+                    }
+                  },
+                  "to": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "id",
+                      "name"
+                    ],
+                    "properties": {
+                      "id": {
+                        "type": "integer",
+                        "minimum": 1
+                      },
+                      "name": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 120,
+                        "not": {
+                          "pattern": "[\\u0000-\\u001f\\u007f]"
+                        }
+                      }
+                    }
+                  },
+                  "amount": {
+                    "type": "number",
+                    "minimum": 0
+                  }
+                }
+              }
+            },
+            "imports": {
+              "type": "array",
+              "maxItems": 6,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "good",
+                  "from",
+                  "amount"
+                ],
+                "properties": {
+                  "good": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 120,
+                    "not": {
+                      "pattern": "[\\u0000-\\u001f\\u007f]"
+                    }
+                  },
+                  "from": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "id",
+                      "name"
+                    ],
+                    "properties": {
+                      "id": {
+                        "type": "integer",
+                        "minimum": 1
+                      },
+                      "name": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 120,
+                        "not": {
+                          "pattern": "[\\u0000-\\u001f\\u007f]"
+                        }
+                      }
+                    }
+                  },
+                  "amount": {
+                    "type": "number",
+                    "minimum": 0
+                  }
+                }
+              }
+            }
+          }
+        },
         "neighbours": {
           "type": "array",
           "maxItems": 12,

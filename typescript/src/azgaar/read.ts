@@ -11,6 +11,7 @@
  * error. A file that is not an Azgaar export is refused with a clear message.
  */
 
+import { economyReader, jsonEconomy, type RawEconomy } from './economy';
 import { buildLink, type GridSpot, type LinkBurg, type LinkCells } from './links';
 import { burgSeed } from './links';
 import { clean, flag, isObject, list, num, numbers, own, parseJson, str, strings } from './safe';
@@ -48,9 +49,23 @@ interface RawCells extends LinkCells {
   /** The cell is on an island, an isle or a lake island (not on the continent). */
   isIsland(cell: number): boolean | undefined;
   height(cell: number): number | undefined;
+  /** The market of the cell (0 for none), when the file says. */
+  market(cell: number): number | undefined;
+  /** Facts read at a point of the map, for a file whose cells have none (a `.map`). */
+  at?(x: number, y: number): CellFacts;
+  /** `isIsland` by the id of a feature of the map, for a file that does not say the cell's. */
+  isIslandFeature?(feature: number): boolean | undefined;
+}
+
+/** What the grid of a `.map` says about the place of a burg. */
+interface CellFacts {
+  height?: number;
+  temperature?: number;
+  coast?: boolean;
 }
 
 interface Raw {
+  economy: Omit<RawEconomy, 'burgs'>;
   format: WorldFormat;
   version: string;
   seed: string;
@@ -222,6 +237,15 @@ function featureSizes(features: unknown[]): (id: number) => number | undefined {
   return (id) => num(map.get(id), 'cells');
 }
 
+/** Whether a feature of the map is an island, when it says its subtype. */
+function islands(features: unknown[]): (id: number) => boolean | undefined {
+  const map = byId(features);
+  return (id) => {
+    const subtype = str(map.get(id), 'subtype');
+    return subtype === undefined ? undefined : ISLAND_SUBTYPES.includes(subtype);
+  };
+}
+
 /** Cells of a Full JSON export: `pack.cells` and `grid.cells` (each with its own `i`). */
 function jsonCells(pack: unknown, grid: unknown): RawCells | undefined {
   const packCells = list(pack, 'cells');
@@ -231,9 +255,7 @@ function jsonCells(pack: unknown, grid: unknown): RawCells | undefined {
   const groupOf = routeGroups(list(pack, 'routes'));
   const features = list(pack, 'features');
   const sizeOf = featureSizes(features);
-  const featureById = byId(features);
-  const subtypeOf = (feature: number): string | undefined =>
-    str(featureById.get(feature), 'subtype');
+  const islandOf = islands(features);
   const read = (cell: number, key: string): number | undefined => num(cells.get(cell), key);
   return {
     hasCells: true,
@@ -266,10 +288,10 @@ function jsonCells(pack: unknown, grid: unknown): RawCells | undefined {
     },
     isIsland: (cell) => {
       const feature = read(cell, 'f');
-      const subtype = feature === undefined ? undefined : subtypeOf(feature);
-      return subtype === undefined ? undefined : ISLAND_SUBTYPES.includes(subtype);
+      return feature === undefined ? undefined : islandOf(feature);
     },
     height: (cell) => read(cell, 'h'),
+    market: (cell) => read(cell, 'market'),
   };
 }
 
@@ -278,7 +300,7 @@ function numberList(text: string | undefined): number[] | undefined {
   return text.split(',').map(Number);
 }
 
-/** Cells of a `.map`: the pack arrays it stores. Not the geometry: Azgaar rebuilds that on load. */
+/** Grid cells lower than this are water. */
 const WATER_BELOW = 20;
 
 /** The grid of a `.map`: its points, heights and temperatures, checked to fit together. */
@@ -291,6 +313,8 @@ interface MapGrid {
   temps: number[];
   /** Feature id of each grid cell (record 9), when the save has it and it fits. */
   features?: number[];
+  /** Distance of each grid cell to the coast (record 10): 1 is land next to water. */
+  coasts?: number[];
 }
 
 function readMapGrid(records: string[]): MapGrid | undefined {
@@ -317,6 +341,7 @@ function readMapGrid(records: string[]): MapGrid | undefined {
     return undefined;
   }
   const features = numberList(records[9]);
+  const coasts = numberList(records[10]);
   return {
     spacing,
     cellsX,
@@ -325,6 +350,7 @@ function readMapGrid(records: string[]): MapGrid | undefined {
     heights,
     temps,
     ...(features?.length === points.length && { features }),
+    ...(coasts?.length === points.length && { coasts }),
   };
 }
 
@@ -362,14 +388,55 @@ function waterInRing(
 }
 
 /**
+ * The grid cell of the land at `(x, y)`: the nearest point that is land, of the square cell there
+ * and the eight around it. A `.map` does not keep the cells of the burgs (Azgaar builds them from
+ * the grid on load), and a burg's cell takes its height and temperature from such a grid cell.
+ */
+function landCell(grid: MapGrid, x: number, y: number): number | undefined {
+  const { spacing, cellsX, cellsY, points, heights } = grid;
+  const col = Math.floor(Math.min(x / spacing, cellsX - 1));
+  const row = Math.floor(Math.min(y / spacing, cellsY - 1));
+  if (!(col >= 0 && row >= 0)) return undefined;
+  let best = Infinity;
+  let found: number | undefined;
+  for (let r = Math.max(row - 1, 0); r <= Math.min(row + 1, cellsY - 1); r++) {
+    for (let c = Math.max(col - 1, 0); c <= Math.min(col + 1, cellsX - 1); c++) {
+      const index = r * cellsX + c;
+      const p = points[index];
+      if (!((heights[index] ?? 0) >= WATER_BELOW) || !Array.isArray(p)) continue;
+      const d = (Number(p[0]) - x) ** 2 + (Number(p[1]) - y) ** 2;
+      if (d < best) {
+        best = d;
+        found = index;
+      }
+    }
+  }
+  return found;
+}
+
+/** The height, temperature and coast of the land at a point, by the grid of a `.map`. */
+function factsAt(grid: MapGrid): (x: number, y: number) => CellFacts {
+  return (x, y) => {
+    const cell = landCell(grid, x, y);
+    if (cell === undefined) return {};
+    const height = grid.heights[cell];
+    const temperature = grid.temps[cell];
+    const coast = grid.coasts?.[cell];
+    return {
+      ...(height !== undefined && Number.isFinite(height) && { height }),
+      ...(temperature !== undefined && Number.isFinite(temperature) && { temperature }),
+      ...(coast !== undefined && Number.isFinite(coast) && { coast: coast === 1 }),
+    };
+  };
+}
+
+/**
  * The grid of a `.map` (records 6, 7 and 11): its points, heights and temperatures. Absent in
  * older saves, which keep no points.
  */
 function mapGrid(
-  records: string[]
-): ((x: number, y: number, reach: number, feature?: number) => GridSpot | undefined) | undefined {
-  const grid = readMapGrid(records);
-  if (grid === undefined) return undefined;
+  grid: MapGrid
+): (x: number, y: number, reach: number, feature?: number) => GridSpot | undefined {
   const { spacing, cellsX, cellsY, temps } = grid;
   return (x, y, reach, feature) => {
     // Azgaar's `findGridCell`
@@ -401,11 +468,12 @@ function mapCells(records: string[], routes: unknown[], features: unknown[]): Ra
   const province = numberList(records[27]);
   const cellRoutes = parseJson(records[36] ?? '');
   const groupOf = routeGroups(routes);
-  const grid = mapGrid(records);
+  const grid = readMapGrid(records);
+  const market = numberList(records[44]);
   return {
     hasCells: true,
     hasGeometry: false,
-    ...(grid !== undefined && { approximate: true, gridAt: grid }),
+    ...(grid !== undefined && { approximate: true, gridAt: mapGrid(grid), at: factsAt(grid) }),
     river: (cell) => river?.[cell] ?? 0,
     biome: (cell) => biome[cell],
     routes: (cell) => {
@@ -423,6 +491,8 @@ function mapCells(records: string[], routes: unknown[], features: unknown[]): Ra
     isCoast: () => undefined,
     isIsland: () => undefined,
     height: () => undefined,
+    market: (cell) => market?.[cell],
+    isIslandFeature: islands(features),
   };
 }
 
@@ -469,6 +539,7 @@ function rawFromJson(data: unknown): Raw {
     events: list(pack, 'events'),
     routes: list(pack, 'routes'),
     legacyNotes: list(data, 'notes'),
+    economy: jsonEconomy(pack),
     cells,
   };
 }
@@ -487,6 +558,8 @@ function rawFromMap(records: string[]): Raw {
     return Array.isArray(parsed) ? parsed : [];
   };
   const routes = json(37);
+  // Azgaar 1.163 moved the biome table from record 3 into the settings
+  const biomeTable = list(optionsMap, 'biomes');
   return {
     format: 'map',
     version,
@@ -501,12 +574,13 @@ function rawFromMap(records: string[]): Raw {
     cultures: json(13),
     religions: json(29),
     provinces: json(30),
-    biomes: json(3),
+    biomes: biomeTable.length > 0 ? biomeTable : json(3),
     rivers: json(32),
     markers: json(35),
     events: json(56),
     routes,
     legacyNotes: json(4),
+    economy: { goods: list(optionsMap, 'goods'), markets: json(42), deals: json(43) },
     cells: mapCells(records, routes, json(12)),
   };
 }
@@ -722,6 +796,7 @@ function burgLookups(raw: Raw, tables: Tables, legacy: Map<string, string>) {
     religionById: lookup(tables.religions),
     biomeById: lookup(tables.biomes),
     legacy,
+    economyOf: economyReader({ ...raw.economy, burgs: raw.burgs }),
     riverById: byId(raw.rivers),
     previews: groupPreviews(raw.optionsMap),
   };
@@ -756,6 +831,17 @@ function addCellFacts(
   if (height !== undefined) burg.height = height;
   const temperature = cells.temperature(cell);
   if (temperature !== undefined) burg.temperature = temperature;
+}
+
+/** The facts a `.map` gives by the burg's place and feature, where its cells give none. */
+function addMapFacts(burg: WorldBurg, item: unknown, cells: RawCells): void {
+  const { height, temperature, coast } = cells.at?.(burg.x, burg.y) ?? {};
+  if (height !== undefined) burg.height ??= height;
+  if (temperature !== undefined) burg.temperature ??= temperature;
+  if (coast !== undefined) burg.coast ??= coast;
+  const feature = num(item, 'feature');
+  const island = feature === undefined ? undefined : cells.isIslandFeature?.(feature);
+  if (island !== undefined) burg.island ??= island;
 }
 
 /** The province, religion, biome and river of the cell of a burg. */
@@ -860,7 +946,12 @@ function readBurg(item: Record<string, unknown>, id: number, raw: Raw, lookups: 
   const cultureId = num(item, 'culture');
   if (cultureId !== undefined && cultureById.has(cultureId))
     burg.culture = cultureById.get(cultureId);
-  if (raw.cells !== undefined && burg.cell >= 0) addCellFacts(burg, burg.cell, raw.cells, lookups);
+  if (raw.cells !== undefined && burg.cell >= 0) {
+    addCellFacts(burg, burg.cell, raw.cells, lookups);
+    addMapFacts(burg, item, raw.cells);
+  }
+  const cellMarket = burg.cell >= 0 ? raw.cells?.market(burg.cell) : undefined;
+  Object.assign(burg, lookups.economyOf(item, id, cellMarket));
 
   const coa = own(item, 'coa');
   if (coa !== undefined) burg.coa = clean(coa);
@@ -908,7 +999,7 @@ function buildWorld(raw: Raw): World {
   } else if (!raw.cells.hasGeometry) {
     warnings.push(
       raw.cells.approximate
-        ? "a .map does not store the cells next to the burgs: no height, temperature or coast of the burgs, and the watabou link of a port or a village is approximate (the sea side and the water come from the map's grid); the Full JSON has them exact"
+        ? "a .map does not store the cells next to the burgs: the height, temperature and coast of the burgs come from the map's grid, and the watabou link of a port or a village is approximate (the sea side and the water come from the grid too); the Full JSON has them exact"
         : 'this .map keeps no grid points: no height, temperature or coast of the burgs, and no watabou link for a port or a village; the Full JSON has them'
     );
   }

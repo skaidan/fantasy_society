@@ -11,6 +11,15 @@ from dataclasses import dataclass
 from typing import Any
 
 from ._validate import boolean_of, integer_of, object_of, text_of
+from .world_economy import (
+    EconomyError,
+    WorldGood,
+    WorldMarket,
+    WorldTrade,
+    parse_goods,
+    parse_market,
+    parse_trade,
+)
 from .world_sheet import SheetError, WorldSheet, parse_sheet
 
 # The longest text of any field of the block (the schema says the same)
@@ -128,6 +137,10 @@ class ProfileWorld:
     product: float | None = None
     treasury: float | None = None
     sales_tax: float | None = None
+    # What the burg produces, its market and its trade (see ``world_economy``)
+    goods: tuple[WorldGood, ...] | None = None
+    market: WorldMarket | None = None
+    trade: WorldTrade | None = None
 
 
 class WorldError(ValueError):
@@ -240,6 +253,7 @@ def parse_world(value: Any) -> ProfileWorld:
         "generator", "version", "group", "state", "province", "culture", "religion", "biome",
         "height", "port", "coast", "river", "island", "capitalOfState", "neighbours", "sheet",
         "id", "nearby", "currency", "people", "features", "temperature", "economy",
+        "goods", "market", "trade",
     )  # fmt: skip
     root = _object(value, "world", ("generator", "version", "port", "capitalOfState"), keys)
     if root["generator"] != "azgaar":
@@ -304,6 +318,13 @@ def parse_world(value: Any) -> ProfileWorld:
 
     features = _features(root.get("features", []))
     economy = _economy(root["economy"]) if "economy" in root else {}
+    goods = market = trade = None
+    try:
+        goods = parse_goods(root["goods"]) if "goods" in root else None
+        market = parse_market(root["market"]) if "market" in root else None
+        trade = parse_trade(root["trade"]) if "trade" in root else None
+    except EconomyError as error:
+        raise WorldError(str(error)) from None
     people = None
     if "people" in root:
         people = integer_of(WorldError, root["people"], "world.people")
@@ -342,4 +363,7 @@ def parse_world(value: Any) -> ProfileWorld:
         product=economy.get("product"),
         treasury=economy.get("treasury"),
         sales_tax=economy.get("salesTax"),
+        goods=goods,
+        market=market,
+        trade=trade,
     )

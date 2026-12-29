@@ -211,7 +211,7 @@ Each item is a content version of its own, so older versions keep giving the sam
 - [ ] Provinces as regions: a short page per province (its towns, its governor, its mood)
 - [ ] Azgaar's economy (1.163): treasury, taxes and production per burg, used for the burg's wealth and its trade
 - [ ] People's names from the burg's culture: Azgaar's name bases for the culture of each burg, so a town of one culture sounds like it
-- [ ] Check the readers against Azgaar 1.163 and make it the tested version, so a 1.163 file no longer warns
+- [x] Check the readers against Azgaar 1.163 and make it the tested version, so a 1.163 file no longer warns. Done: checked against the source of 1.163.2; only the biome table moved (into `options.map`); a `.map` now also gives height, temperature, coast and island, and the profile carries the burg's goods, market and trade ([AZGAAR_MAPPINGS.md](AZGAAR_MAPPINGS.md))
 
 ## Phase 18 — The web page, faster and friendlier
 
@@ -322,7 +322,7 @@ that grows with the content versions, as the rest of the lore does.
 
 Both tools keep changing. Checked on 2026-12-25:
 
-- **Azgaar's Fantasy Map Generator** releases about once a week: v1.157.0 on 2026-11-09 and v1.163.1 on 2026-12-21, with 1.163.2 already in files people save. The changes touch what we read: the 1.163 climate rework, Köppen classes in the Full JSON, a rework of goods, migrations of biomes and the loading code. We test against 1.162.0.
+- **Azgaar's Fantasy Map Generator** releases about once a week: v1.157.0 on 2026-11-09 and v1.163.1 on 2026-12-21, with 1.163.2 already in files people save. The changes touch what we read: the 1.163 climate rework, Köppen classes in the Full JSON, a rework of goods, migrations of biomes and the loading code. We test against 1.163.2.
 - **watabou's City Generator** publishes its updates in its devlog on itch.io (`watabou.itch.io/medieval-fantasy-city-generator/devlog`, with an RSS feed). Releases come a few times a year: 0.11.0 to 0.11.4 in 2024, then 0.12.0-preview on 2026-11-13, 0.12.0-preview-2 on 2026-12-03 and **0.12.0 on 2026-12-18**. Our schema and the three bundled profiles come from 0.11.5. The same devlog announces the Village Generator and Dwellings updates ("Three generators have been updated", 2025-02-03). Those tools have no feed of their own.
 
 The items:

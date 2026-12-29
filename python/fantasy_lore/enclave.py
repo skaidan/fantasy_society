@@ -85,6 +85,9 @@ def _tidy_world(data: dict[str, Any], players: bool) -> None:
         del data["world"]
         return
     data["world"] = _without_none(data["world"])
+    # carried from the profile; nothing is generated from the economy yet
+    for key in ("goods", "market", "trade"):
+        data["world"].pop(key, None)
     if not data["world"]["nearby"]:
         del data["world"]["nearby"]
     _tidy_sheet(data["world"], players)

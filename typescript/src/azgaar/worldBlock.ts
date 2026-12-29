@@ -6,11 +6,11 @@
  * export does not carry is left out too. See `docs/AZGAAR_MAPPINGS.md`.
  */
 
-import type { CityProfileWorld, WorldRelation } from '../services/CityProfile';
+import type { CityProfileFlow, CityProfileWorld, WorldRelation } from '../services/CityProfile';
 import { nearbyBurgs } from './nearby';
 import { sheetOf } from './sheet';
 import { cleanText } from './text';
-import type { World, WorldBurg, WorldState } from './types';
+import type { World, WorldBurg, WorldState, WorldTradeFlow } from './types';
 
 /** The most neighbouring states of the block (the schema says the same). */
 const MAX_NEIGHBOURS = 12;
@@ -108,6 +108,47 @@ function tradeFacts(world: World, burg: WorldBurg): Partial<CityProfileWorld> {
   return block;
 }
 
+/** A burg as a partner of a trade, when its name says something once cleaned. */
+function partner({ id, name }: { id: number; name: string }) {
+  const cleaned = cleanText(name);
+  return cleaned === undefined || id <= 0 ? undefined : { id, name: cleaned };
+}
+
+const names = (list: string[]): string[] => list.flatMap((name) => cleanText(name) ?? []);
+
+/** The most tags of a good (the schema says the same). */
+const MAX_TAGS = 12;
+
+function flowsOf<K extends 'to' | 'from'>(flows: WorldTradeFlow[], key: K) {
+  return flows.flatMap((flow) => {
+    const good = cleanText(flow.good);
+    const market = partner(flow.market);
+    if (good === undefined || market === undefined) return [];
+    return [{ good, [key]: market, amount: flow.amount } as CityProfileFlow<K>];
+  });
+}
+
+/** What the burg produces, the market it belongs to and what it trades. */
+function economyFacts(burg: WorldBurg): Partial<CityProfileWorld> {
+  const block: Partial<CityProfileWorld> = {};
+  const goods = (burg.goods ?? []).flatMap(({ name, tags, amount }) => {
+    const cleaned = cleanText(name);
+    return cleaned === undefined
+      ? []
+      : [{ name: cleaned, tags: names(tags).slice(0, MAX_TAGS), amount }];
+  });
+  if (goods.length > 0) block.goods = goods;
+  const center = burg.market && partner(burg.market.center);
+  if (burg.market !== undefined && center !== undefined) {
+    const { isCenter, dear, cheap } = burg.market;
+    block.market = { center, isCenter, dear: names(dear), cheap: names(cheap) };
+  }
+  const exports = flowsOf(burg.trade?.exports ?? [], 'to');
+  const imports = flowsOf(burg.trade?.imports ?? [], 'from');
+  if (exports.length > 0 || imports.length > 0) block.trade = { exports, imports };
+  return block;
+}
+
 /**
  * The world block of a burg. The keys are in a fixed order, so the same world always writes the
  * same file; a field the export does not carry is left out.
@@ -131,7 +172,7 @@ export function worldBlock(world: World, burg: WorldBurg): CityProfileWorld {
   if (religion !== undefined) block.religion = religion;
   Object.assign(block, landFacts(world, burg));
   block.capitalOfState = burg.capital;
-  Object.assign(block, tradeFacts(world, burg));
+  Object.assign(block, tradeFacts(world, burg), economyFacts(burg));
   block.neighbours = state !== undefined && burg.state ? neighboursOf(world, burg.state) : [];
   const nearby = nearbyBurgs(world, burg);
   if (nearby.length > 0) block.nearby = nearby;

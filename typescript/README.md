@@ -47,7 +47,7 @@ fantasy-city world world.json --profiles profiles/ --fetch --burg Underhill
 ```
 
 Reads an export of [Azgaar's Fantasy Map Generator](https://azgaar.github.io/Fantasy-Map-Generator/)
-(tested against 1.162.0): the Full JSON, the Minimal JSON (no cell data, so no religion, biome,
+(tested against 1.163.2): the Full JSON, the Minimal JSON (no cell data, so no religion, biome,
 river or height; it warns) or the `.map` save (plain text, base64 or gzip). Every burg gets a
 profile; a burg with a city link goes through the watabou fetch when `--fetch` is given, and the
 others get a profile made from the burg's sheet alone (name, seed, people, walls, river, water)
