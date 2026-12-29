@@ -81,7 +81,7 @@ def test_release_answer():
 
 def test_nothing_new_opens_nothing():
     posts = cs.parse_feed(feed(("0.12.0 is released", "Fri, 18 Dec 2026 GMT")))
-    report, title = cs.build_report(STATE, ("v1.162.0", "u"), posts, [])
+    report, title = cs.build_report(STATE, ("v1.163.2", "u"), posts, [])
     assert title == ""
     assert "up to date" in report
     assert "Known, not yet tested" in report
@@ -94,8 +94,8 @@ def test_new_versions_make_a_title_and_safe_report():
             ("0.12.0 is released", "Fri, 18 Dec 2026 GMT"),
         )
     )
-    report, title = cs.build_report(STATE, ("v1.163.1", "https://h.test/r"), posts, [])
-    assert title.startswith("New upstream versions: Azgaar v1.163.1, watabou devlog post ")
+    report, title = cs.build_report(STATE, ("v1.164.0", "https://h.test/r"), posts, [])
+    assert title.startswith("New upstream versions: Azgaar v1.164.0, watabou devlog post ")
     assert "`Hi 'x'`" in report  # markup is dropped and a backtick cannot close the code span
     assert "UPGRADING_SOURCES.md" in report
 
