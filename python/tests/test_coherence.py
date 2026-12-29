@@ -54,6 +54,7 @@ DERIVED = {
     "customs",
     "legends",
     "prices",
+    "trade",
 }
 
 

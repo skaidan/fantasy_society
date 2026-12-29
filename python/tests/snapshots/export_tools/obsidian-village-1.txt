@@ -14,7 +14,7 @@ aliases: []
 
 - Type: VILLAGE
 - Seed: 1
-- Content: 20
+- Content: 21
 - Location: Desert - Arid lands
 - Size: Large
 - Age: Recent
@@ -129,6 +129,23 @@ Made here:
 - Where: In the village square
 - Sold most: Ore, iron and tools; water, dates and caravan goods
 
+## TRADE
+
+Makes and sells:
+
+- Ore: the smelters guard their recipes like a family debt; they send it to the oasis towns whenever there is enough to load.
+- Iron: the ore comes down from the shafts up the valley; the road to the caravan stations carries the greater part.
+- Coal: an old concession says who may dig and where; it leaves by road to the nearest market town.
+
+Buys:
+
+- Fruit: without the trade with the travelling merchants there would be none.
+- Ropes: they come up the road from a city several days off and are gone within days.
+
+Trade note:
+
+- Loans for a season's buying are most often had from the White Bell.
+
 ## MODIFIERS
 
 - density: -5
@@ -221,7 +238,7 @@ RUMOURS:\
 
 ## For the game master
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends)
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade)
 
 1\. The children are taught and fed by a former burglar who is too old to climb and shares the proceeds fairly. They steal only from the unkind. The ringleader is a girl of twelve with remarkable judgement. Someone could offer her better work before a cruel recruiter finds her.\
 2. The barrel was empty and he left it by the road; the lad was recruited by a smuggling crew that promised him a share. He regrets it already. The cooper says nothing because the barrels he makes are what the crew uses. Everyone around is in some measure complicit.\
@@ -254,8 +271,12 @@ FESTIVAL HOOKS:
 
 LEGEND TRUTHS:
 
-- The Open Sprig: The ruler of Cindercot encourages the tale because it keeps people away from the Open Sprig after dark, which suits a private arrangement.
-- The Patient Horseshoe: The tale was made up to keep children away from a real danger nearby: an old shaft, a rotten floor or a bad well. The danger is still there.
+- The Open Sprig: The tale was made up to keep children away from a real danger nearby: an old shaft, a rotten floor or a bad well. The danger is still there.
+- The Patient Horseshoe: The only person who saw what really happened is still alive, very old, and lives in Cindercot. They will talk to anyone who brings honey cake.
+
+TRADE SECRETS:
+
+- Much comes in after dark and never sees a ledger.
 === en/Factions/The Golden Compass.md
 ---
 name: "The Golden Compass"
@@ -561,15 +582,15 @@ Some say the pestle was carved from a tree struck by lightning, and that it mash
 
 ## Legend
 
-A sandstorm buried half the houses of Cindercot in a single night. The door of the Open Sprig was the only one that could still be opened next morning, and a pedlar woman passing through opened it. A single herb grows in a crack by the step of the Open Sprig and has never been seen anywhere else. The healers will not say what it cures. Every child born that year was given the same name, and Cindercot still has so many people called by it that they are told apart by their trades.
+A singing contest was held at the Open Sprig, and three brothers from beyond the hills won it with a song that nobody remembered hearing before. The judges kept the winning verse a secret. A single herb grows in a crack by the step of the Open Sprig and has never been seen anywhere else. The healers will not say what it cures. Whatever was left of it was buried under the floor of the Open Sprig, and the floor was laid again with the same stones in the same order.
 
-Told today: The story is told to strangers on their first evening in Cindercot, so that nobody can say afterwards that they were not warned.
+Told today: The bench by the Open Sprig is kept for the one who is not there, and anyone who sits on it is politely asked to move.
 
 ## For the game master
 
 ### The truth of the legend
 
-The ruler of Cindercot encourages the tale because it keeps people away from the Open Sprig after dark, which suits a private arrangement.
+The tale was made up to keep children away from a real danger nearby: an old shaft, a rotten floor or a bad well. The danger is still there.
 === en/Places/The Patient Horseshoe.md
 ---
 name: "The Patient Horseshoe"
@@ -595,15 +616,15 @@ A stable cat is said to have lived through nine ostlers and expects the tenth to
 
 ## Legend
 
-At the door of the Patient Horseshoe, a great-grandmother of Felisenne Jedmond swore an oath before witnesses and broke it before sunrise. The witnesses were never quite the same afterwards. Hundreds of horseshoes are nailed to the wall of the Patient Horseshoe, and every one of them is from a right front hoof. Peace was made at last by marrying two families who had never spoken, at a wedding that nobody remembers being invited to.
+In the year the wells ran dry, the ghost of an old keeper of the Patient Horseshoe still found water and handed it out from the doorway of the Patient Horseshoe. A lantern hangs by the door of the Patient Horseshoe that has never needed oil. Nobody lights it, and it goes out only when a stranger is on the road to Cindercot. Within a generation nobody remembered what had really happened, only that something had, which suited everyone.
 
-Told today: Children dare each other to touch the door of the Patient Horseshoe at dusk, and the bravest wait until the first star is out.
+Told today: Farmers sow by the shadow of the Patient Horseshoe: when it reaches the old gatepost it is time, and the almanac is only for show.
 
 ## For the game master
 
 ### The truth of the legend
 
-The tale was made up to keep children away from a real danger nearby: an old shaft, a rotten floor or a bad well. The danger is still there.
+The only person who saw what really happened is still alive, very old, and lives in Cindercot. They will talk to anyone who brings honey cake.
 === es/Cindercot.md
 ---
 name: "Cindercot"
@@ -620,7 +641,7 @@ aliases: []
 
 - Tipo: Pueblo
 - Semilla: 1
-- Contenido: 20
+- Contenido: 21
 - Ubicación: Desierto - Tierras áridas
 - Tamaño: Grande
 - Antigüedad: Reciente
@@ -735,6 +756,23 @@ Hecho aquí:
 - Dónde: En la plaza del pueblo
 - Lo que más se vende: Mineral, hierro y herramientas; agua, dátiles y mercancías de caravana
 
+## COMERCIO
+
+Hace y vende:
+
+- Mineral: los fundidores guardan sus mezclas como una deuda de familia; lo mandan a los pueblos de los oasis en cuanto hay para una carga.
+- Hierro: el mineral baja de las galerías de valle arriba; por el camino a los caravasares se va la mayor parte.
+- Carbón: una vieja concesión dice quién puede excavar y dónde; sale por el camino rumbo a la villa de mercado más cercana.
+
+Compra:
+
+- Fruta: sin el trato con los mercaderes ambulantes no habría existencias.
+- Cuerdas: llegan por el camino de una ciudad a varios días de viaje y en pocos días no queda nada.
+
+Apunte comercial:
+
+- Los préstamos para la compra de temporada suelen salir de la Campana Blanca.
+
 ## MODIFICADORES
 
 - densidad de población: -5
@@ -827,7 +865,7 @@ RUMORES:\
 
 ## Para el máster
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales)
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio)
 
 1\. A los niños los enseña y alimenta un antiguo ladrón demasiado viejo para trepar, que reparte el botín con justicia. Solo roban a los desabridos. La cabecilla es una niña de doce años con un criterio notable. Alguien podría ofrecerle mejor trabajo antes de que la encuentre un reclutador cruel.\
 2. El barril estaba vacío y el chico lo dejó junto al camino; lo reclutó una banda de contrabandistas que le prometió una parte. Ya se arrepiente. El tonelero calla porque los barriles que hace son los que usa la banda. Todos en torno son en alguna medida cómplices.\
@@ -860,8 +898,12 @@ GANCHOS DE LAS FIESTAS:
 
 VERDAD DE LAS LEYENDAS:
 
-- La Ramita Abierta: Quien gobierna Cindercot fomenta el cuento porque mantiene a la gente lejos de la Ramita Abierta después del anochecer, lo que le conviene para un asunto privado.
-- La Herradura Paciente: El cuento se inventó para alejar a los niños de un peligro real cercano: un pozo viejo, un suelo podrido o un mal aljibe. El peligro sigue ahí.
+- La Ramita Abierta: El cuento se inventó para alejar a los niños de un peligro real cercano: un pozo viejo, un suelo podrido o un mal aljibe. El peligro sigue ahí.
+- La Herradura Paciente: La única persona que vio lo que pasó de verdad sigue viva, es muy anciana y vive en Cindercot. Hablará con cualquiera que le lleve pastel de miel.
+
+LO QUE NO CUENTA EL COMERCIO:
+
+- Mucho entra de noche y no pasa por ningún libro.
 === es/Facciones/El Buey Plateado.md
 ---
 name: "El Buey Plateado"
@@ -1167,15 +1209,15 @@ Se dice que un gato de cuadra ha sobrevivido a nueve personas al cargo y espera 
 
 ## Leyenda
 
-A la puerta de la Herradura Paciente, una bisabuela de Felisenne Jedmond juró un voto ante testigos y lo rompió antes del amanecer. Los testigos ya no volvieron a ser los mismos. Cientos de herraduras están clavadas en el muro de la Herradura Paciente, y todas son del casco delantero derecho. Al fin se hizo la paz casando a dos familias que nunca se habían hablado, en una boda a la que nadie recuerda haber sido invitado.
+El año en que se secaron los pozos, el fantasma de un antiguo encargado de la Herradura Paciente aún encontraba agua y la repartía desde la puerta de la Herradura Paciente. Junto a la puerta de la Herradura Paciente cuelga un farol que nunca ha necesitado aceite. No lo enciende nadie, y solo se apaga cuando un forastero va de camino a Cindercot. En una generación nadie recordaba qué había pasado de verdad, solo que algo había pasado, lo que convenía a todos.
 
-Hoy se dice: Los niños se retan a tocar la puerta de la Herradura Paciente al anochecer, y los más valientes esperan a que salga la primera estrella.
+Hoy se dice: Los labradores siembran por la sombra de la Herradura Paciente: cuando llega al viejo poste de la cerca es el momento, y el calendario solo sirve de adorno.
 
 ## Para el máster
 
 ### La verdad de la leyenda
 
-El cuento se inventó para alejar a los niños de un peligro real cercano: un pozo viejo, un suelo podrido o un mal aljibe. El peligro sigue ahí.
+La única persona que vio lo que pasó de verdad sigue viva, es muy anciana y vive en Cindercot. Hablará con cualquiera que le lleve pastel de miel.
 === es/Lugares/La Ramita Abierta.md
 ---
 name: "La Ramita Abierta"
@@ -1201,12 +1243,12 @@ Algunos dicen que la mano del mortero se talló de un árbol alcanzado por un ra
 
 ## Leyenda
 
-Una tormenta de arena enterró la mitad de las casas de Cindercot en una sola noche. La puerta de la Ramita Abierta fue la única que aún pudo abrirse a la mañana siguiente, y una buhonera de paso la abrió. Una sola hierba crece en una grieta junto al escalón de la Ramita Abierta y nunca se ha visto en ningún otro lugar. Los curanderos no dicen para qué sirve. A todos los niños nacidos aquel año se les puso el mismo nombre, y en Cindercot hay todavía tanta gente que lo lleva que se distingue a unos de otros por su oficio.
+Se celebró un concurso de canto en la Ramita Abierta y tres hermanos de más allá de las colinas lo ganaron con una canción que nadie recordaba haber oído antes. Los jueces guardaron en secreto el verso vencedor. Una sola hierba crece en una grieta junto al escalón de la Ramita Abierta y nunca se ha visto en ningún otro lugar. Los curanderos no dicen para qué sirve. Lo que quedó de todo aquello se enterró bajo el suelo de la Ramita Abierta, y se volvió a poner el suelo con las mismas piedras y en el mismo orden.
 
-Hoy se dice: La historia se cuenta a los forasteros la primera tarde que pasan en Cindercot, para que luego nadie pueda decir que no se le avisó.
+Hoy se dice: El banco junto a la Ramita Abierta se guarda para quien no está, y a quien se sienta en él se le pide con educación que se mueva.
 
 ## Para el máster
 
 ### La verdad de la leyenda
 
-Quien gobierna Cindercot fomenta el cuento porque mantiene a la gente lejos de la Ramita Abierta después del anochecer, lo que le conviene para un asunto privado.
+El cuento se inventó para alejar a los niños de un peligro real cercano: un pozo viejo, un suelo podrido o un mal aljibe. El peligro sigue ahí.

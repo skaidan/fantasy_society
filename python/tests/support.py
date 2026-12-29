@@ -195,3 +195,5 @@ def hide_festival_secrets(data):
     for legend in data.get("legends", []):  # the truth and the skeleton are the game master's
         del legend["truth"]
         del legend["skeleton"]
+    if "trade" in data:  # nor the secret notes on the trade (a public one has no mark)
+        data["trade"]["notes"] = [n for n in data["trade"]["notes"] if not n.get("secret")]
