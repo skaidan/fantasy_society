@@ -30,6 +30,7 @@ TEXT = {
         "contents": "Contents",
         "back": "Back to the index",
         "nearby": "Nearby towns in this world",
+        "partners": "Trade partners in this world",
         "form": "Form of government",
         "relations": "Relations",
         "people": "people",
@@ -43,6 +44,7 @@ TEXT = {
         "contents": "Contenido",
         "back": "Volver al índice",
         "nearby": "Poblaciones cercanas de este mundo",
+        "partners": "Socios comerciales de este mundo",
         "form": "Forma de gobierno",
         "relations": "Relaciones",
         "people": "personas",
@@ -98,6 +100,8 @@ class Link:
     id: int
     name: str
     where: str
+    # a trade partner of the burg (content version 21), listed apart from the nearby towns
+    partner: bool = False
 
 
 @dataclass
@@ -194,19 +198,39 @@ def nearby_links(
     ]
 
 
+def _nearby_of(links: list[Link]) -> list[Link]:
+    return [link for link in links if not link.partner]
+
+
+def _partners_of(links: list[Link]) -> list[Link]:
+    return [link for link in links if link.partner]
+
+
+def partner_links(records: dict[int, Record], ids: list[int], own: int) -> list[Link]:
+    """The burgs of the run that the trade of the burg ``own`` names, in that order."""
+    return [
+        Link(records[i].stem, i, records[i].name, "", True)
+        for i in ids
+        if i != own and i in records
+    ]
+
+
 def html_page(report: Report, language: Language, links: list[Link]) -> str:
     text = TEXT[language]
     body = [
         f'<nav class="top"><a href="{file_name(INDEX_STEM, "html")}">{esc(text["back"])}</a></nav>',
         html_article(report, report.name),
     ]
-    if links:
+    for key, group in (("nearby", _nearby_of(links)), ("partners", _partners_of(links))):
+        if not group:
+            continue
         items = "".join(
-            f'<li><a href="{file_name(link.stem, "html")}">{esc(link.name)}</a> '
-            f"({esc(link.where)})</li>"
-            for link in links
+            f'<li><a href="{file_name(link.stem, "html")}">{esc(link.name)}</a>'
+            + (f" ({esc(link.where)})" if link.where else "")
+            + "</li>"
+            for link in group
         )
-        body.append(f'<nav class="nearby"><h2>{esc(text["nearby"])}</h2><ul>{items}</ul></nav>')
+        body.append(f'<nav class="nearby"><h2>{esc(text[key])}</h2><ul>{items}</ul></nav>')
     return _document(report.name, language, "\n".join(body))
 
 
@@ -219,11 +243,14 @@ def markdown_page(report: Report, language: Language, links: list[Link]) -> str:
         "",
         markdown_body(report, report.name).rstrip("\n"),
     ]
-    if links:
-        out += ["", f"## {escape(text['nearby'])}", ""]
+    for key, group in (("nearby", _nearby_of(links)), ("partners", _partners_of(links))):
+        if not group:
+            continue
+        out += ["", f"## {escape(text[key])}", ""]
         out += [
-            f"- [{escape(link.name)}]({file_name(link.stem, 'markdown')}) ({escape(link.where)})"
-            for link in links
+            f"- [{escape(link.name)}]({file_name(link.stem, 'markdown')})"
+            + (f" ({escape(link.where)})" if link.where else "")
+            for link in group
         ]
     return "\n".join(out) + "\n"
 
@@ -239,9 +266,14 @@ def json_page(data: dict, links: list[Link]) -> str:
                 "file": file_name(link.stem, "json"),
                 "where": link.where,
             }
-            for link in links
+            for link in _nearby_of(links)
         ],
     }
+    if _partners_of(links):
+        data["links"]["partners"] = [
+            {"id": link.id, "name": link.name, "file": file_name(link.stem, "json")}
+            for link in _partners_of(links)
+        ]
     return json.dumps(data, indent=2, ensure_ascii=False) + "\n"
 
 

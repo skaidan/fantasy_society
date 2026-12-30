@@ -30,6 +30,7 @@ from .report import (
     render_text,
 )
 from .society_lore import people_report_sections
+from .trade import trade_report_section
 from .world_lore import world_report_section
 from .world_ties_report import ties_report_section
 
@@ -327,6 +328,7 @@ def settlement_report(
         festivals_report_section(s, language),
         legends_report_section(s, language),
         prices_report_section(s, language),
+        trade_report_section(s, language),
         census_report_section(s, language),
         _modifiers_section(v),
         _lore_section(v, players),

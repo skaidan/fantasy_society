@@ -46,6 +46,7 @@ EXCLUDED = {
     "legends": "told by their own section of the report (and by the notes of the places): a "
     "whole-world run may give a legend a wandering story after the lore is written",
     "prices": "told by their own section of the report (prices and market days), not by the lore",
+    "trade": "told by its own section of the report (trade), not by the lore",
     "content": "the version of the lore that made the settlement: a row of the full report, "
     "not a fact of the world",
 }

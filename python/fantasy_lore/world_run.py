@@ -33,6 +33,7 @@ from .formatting import settlement_report
 from .i18n import Language, translate
 from .legends import WanderEntry, using_world, wander, wanderers, world_key
 from .models import Settlement
+from .trade import partner_ids
 from .world_pages import (
     INDEX_STEM,
     Link,
@@ -46,6 +47,7 @@ from .world_pages import (
     markdown_index,
     markdown_page,
     nearby_links,
+    partner_links,
 )
 from .world_ties import Plan, PlanEntry, Town, make_plan, make_town, ties_of
 
@@ -343,6 +345,7 @@ def run_world(
                 settlement.ties = ties_of(towns[entry.id], towns, plan)
                 legends.tell(settlement, entry.id, towns)
             links = nearby_links(records, settlement.world, language)
+            links += partner_links(records, partner_ids(settlement.trade), entry.id)
             write_file(
                 out,
                 file_name(entry.stem, fmt),
@@ -419,7 +422,8 @@ def burg_settlement(
     with using_content(content):
         settlement.ties = ties_of(towns[entry.id], towns, plan)
         legends.tell(settlement, entry.id, towns)
-    return settlement, nearby_links(records, settlement.world, language)
+    links = nearby_links(records, settlement.world, language)
+    return settlement, links + partner_links(records, partner_ids(settlement.trade), entry.id)
 
 
 def burg_page(

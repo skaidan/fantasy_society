@@ -51,6 +51,7 @@ from .export_notes import (
 from .export_obsidian import FOLDERS, file_stem, render_note, stems
 from .i18n import Language
 from .models import Tie
+from .trade import partner_ids
 from .world_pages import (
     TEXT,
     Link,
@@ -59,6 +60,7 @@ from .world_pages import (
     entry_text,
     group_records,
     nearby_links,
+    partner_links,
     state_lines,
 )
 from .world_run import (
@@ -277,13 +279,18 @@ def with_links(
     tail: list[Block] = []
     if town_lines:
         tail.append(Block(lab["linked"], tuple(town_lines)))
-    if links:
+    near = [k for k in links if not k.partner]
+    if near:
         tail.append(
             Block(
                 TEXT[notes.language]["nearby"],
-                tuple(text_line(Ref(f"burg:{k.id}"), f" ({k.where})") for k in links),
+                tuple(text_line(Ref(f"burg:{k.id}"), f" ({k.where})") for k in near),
             )
         )
+    partners = [k for k in links if k.partner]
+    if partners:
+        lines = tuple(text_line(Ref(f"burg:{k.id}")) for k in partners)
+        tail.append(Block(TEXT[notes.language]["partners"], lines))
     blocks = (top, *first.blocks, *tail)
     out = [replace(first, blocks=tuple(sorted(blocks, key=lambda b: b.secret)))]
     for note in notes.notes[1:]:
@@ -620,6 +627,7 @@ def _steps(
             for lang in languages:
                 writer = writers[lang]
                 links = nearby_links(records[lang], settlement.world, lang)
+                links += partner_links(records[lang], partner_ids(settlement.trade), entry.id)
                 notes = with_links(
                     build_notes(settlement, lang, players=players),
                     entry.id,
