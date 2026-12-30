@@ -238,6 +238,23 @@ export interface WorldBurg {
   link: BurgLink;
 }
 
+/** What a warning about a file is about, for a caller that says it in its own words. */
+export type WorldNoticeCode =
+  | 'version'
+  | 'mapNoCells'
+  | 'minimalNoCells'
+  | 'approximateCells'
+  | 'noGridPoints'
+  | 'burgsLeftOut';
+
+/** A warning as data: its code, its values and the English text (the one in `warnings`). */
+export interface WorldNotice {
+  code: WorldNoticeCode;
+  /** `version`: `version`, `tested`; `burgsLeftOut`: `limit`, `skipped`; the others have none. */
+  params: Record<string, string | number>;
+  text: string;
+}
+
 export interface World {
   format: WorldFormat;
   /** The version of Azgaar's app that wrote the file. */
@@ -265,6 +282,8 @@ export interface World {
   hasGeometry: boolean;
   /** Things to know about the file: another version, no cell data, burgs left out. */
   warnings: string[];
+  /** The same warnings as data, one for each, in the same order. */
+  notices: WorldNotice[];
 }
 
 /** An error for a file that cannot be read as an Azgaar export. */

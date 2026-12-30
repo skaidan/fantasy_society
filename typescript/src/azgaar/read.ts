@@ -25,6 +25,8 @@ import {
   type WorldEvent,
   type WorldFormat,
   type WorldMarker,
+  type WorldNotice,
+  type WorldNoticeCode,
   type WorldProvince,
   type WorldReligion,
   type WorldRoute,
@@ -976,7 +978,15 @@ function readBurg(item: Record<string, unknown>, id: number, raw: Raw, lookups: 
   return burg;
 }
 
-function readBurgs(raw: Raw, lookups: BurgLookups, warnings: string[]) {
+function notice(
+  code: WorldNoticeCode,
+  text: string,
+  params: WorldNotice['params'] = {}
+): WorldNotice {
+  return { code, params, text };
+}
+
+function readBurgs(raw: Raw, lookups: BurgLookups, notices: WorldNotice[]) {
   const out: WorldBurg[] = [];
   let skipped = 0;
   raw.burgs.forEach((item, index) => {
@@ -989,35 +999,53 @@ function readBurgs(raw: Raw, lookups: BurgLookups, warnings: string[]) {
     }
     out.push(readBurg(item, id, raw, lookups));
   });
-  if (skipped > 0)
-    warnings.push(`only the first ${MAX_BURGS} burgs were read; ${skipped} were left out`);
+  if (skipped > 0) {
+    const text = `only the first ${MAX_BURGS} burgs were read; ${skipped} were left out`;
+    notices.push(notice('burgsLeftOut', text, { limit: MAX_BURGS, skipped }));
+  }
   return out;
 }
 
 /** Build the `World` from the two layouts. */
 function buildWorld(raw: Raw): World {
-  const warnings: string[] = [];
+  const notices: WorldNotice[] = [];
   if (raw.version !== TESTED_AZGAAR_VERSION) {
-    warnings.push(
-      `the file is from Azgaar ${raw.version}; these readers were checked against ${TESTED_AZGAAR_VERSION}, so some fields may differ`
+    notices.push(
+      notice(
+        'version',
+        `the file is from Azgaar ${raw.version}; these readers were checked against ${TESTED_AZGAAR_VERSION}, so some fields may differ`,
+        { version: raw.version, tested: TESTED_AZGAAR_VERSION }
+      )
     );
   }
   if (raw.cells === undefined) {
-    warnings.push(
+    notices.push(
       raw.format === 'map'
-        ? 'the .map file has no cell data: no religion, biome, river or province of the burgs'
-        : 'the Minimal JSON has no cell data: no religion, biome, province, river, height or temperature of the burgs, and no exact watabou links for them; export the Full JSON'
+        ? notice(
+            'mapNoCells',
+            'the .map file has no cell data: no religion, biome, river or province of the burgs'
+          )
+        : notice(
+            'minimalNoCells',
+            'the Minimal JSON has no cell data: no religion, biome, province, river, height or temperature of the burgs, and no exact watabou links for them; export the Full JSON'
+          )
     );
   } else if (!raw.cells.hasGeometry) {
-    warnings.push(
+    notices.push(
       raw.cells.approximate
-        ? "a .map does not store the cells next to the burgs: the height, temperature and coast of the burgs come from the map's grid, and the watabou link of a port or a village is approximate (the sea side and the water come from the grid too); the Full JSON has them exact"
-        : 'this .map keeps no grid points: no height, temperature or coast of the burgs, and no watabou link for a port or a village; the Full JSON has them'
+        ? notice(
+            'approximateCells',
+            "a .map does not store the cells next to the burgs: the height, temperature and coast of the burgs come from the map's grid, and the watabou link of a port or a village is approximate (the sea side and the water come from the grid too); the Full JSON has them exact"
+          )
+        : notice(
+            'noGridPoints',
+            'this .map keeps no grid points: no height, temperature or coast of the burgs, and no watabou link for a port or a village; the Full JSON has them'
+          )
     );
   }
   const legacy = legacyNoteTexts(raw.legacyNotes);
   const tables = tablesOf(raw, legacy);
-  const burgs = readBurgs(raw, burgLookups(raw, tables, legacy), warnings);
+  const burgs = readBurgs(raw, burgLookups(raw, tables, legacy), notices);
   return {
     format: raw.format,
     version: raw.version,
@@ -1037,7 +1065,8 @@ function buildWorld(raw: Raw): World {
     routes: routes(raw.routes),
     hasCells: raw.cells !== undefined,
     hasGeometry: raw.cells?.hasGeometry === true,
-    warnings,
+    warnings: notices.map((entry) => entry.text),
+    notices,
   };
 }
 
