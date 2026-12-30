@@ -12,7 +12,7 @@ from fantasy_lore.faction_lore import KIND_PHRASE
 from fantasy_lore.faction_names import NAMES
 from fantasy_lore.formatting import settlement_full
 from fantasy_lore.i18n import Language
-from fantasy_lore.society_factions import COUNTS, COUNTS_10
+from fantasy_lore.society_factions import COUNTS
 from fantasy_lore.society_factions_10 import ALWAYS_HIDDEN
 
 TYPES = list(SettlementType)
@@ -52,25 +52,14 @@ def test_each_new_kind_has_the_texts_it_needs(kind):
     assert en_phrase.split()[0] in ("a", "an") and es_phrase.split()[0] in ("un", "una")
 
 
-def test_the_counts_of_version_ten_double_those_before():
-    assert COUNTS_10[SettlementType.VILLAGE] == (1, 3)
-    assert COUNTS_10[SettlementType.TRADING_POST] == (2, 4)
-    assert COUNTS_10[SettlementType.FORTIFICATION] == (2, 4)
-    assert COUNTS_10[SettlementType.VILLA] == (4, 6)
-    assert COUNTS_10[SettlementType.CITY] == (6, 9)
-    assert COUNTS_10[SettlementType.CAPITAL] == (10, 14)
-    for t in TYPES:
-        assert COUNTS_10[t][1] > COUNTS[t][1]
-
-
 def test_a_settlement_has_the_factions_of_its_type_(ten):
     for s in ten:
-        low, high = COUNTS_10[s.settlement_type]
+        low, high = COUNTS[s.settlement_type]
         # a faction without a leader is dropped: never above the most, rarely below the least
         assert len(s.society.factions) <= high, (s.settlement_type, s.seed)
     for t in TYPES:
         counts = [len(s.society.factions) for s in ten if s.settlement_type is t]
-        low, high = COUNTS_10[t]
+        low, high = COUNTS[t]
         assert min(counts) >= max(1, low - 1) and max(counts) >= high - 1, (t, counts)
 
 
