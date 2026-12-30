@@ -20,7 +20,7 @@ from . import food_pieces as fp
 from .coins import nice, show_both
 from .content import current
 from .dice import derived_rng
-from .i18n import Language, LocalizedText, upper_first, with_article_es
+from .i18n import Language, LocalizedText, town_es, upper_first, with_article_es
 from .models import (
     Dish,
     District,
@@ -69,7 +69,8 @@ EATERIES = ("tavern", "inn")
 SEA = frozenset({"coast", "port", "island"})
 FRESH = frozenset({"river", "riverfolk", "lakefolk", "swamp", "wet"})
 DISTRICT_MEAL = {"Rich": 1.5, "Poor": 0.75}
-NAME_METHOD, NAME_LOCAL = 0.55, 0.22  # the share of dishes with a way of cooking, a place name
+NAME_METHOD, NAME_LOCAL = 0.75, 0.35  # the chance of a way of cooking, of a place name
+NAME_PLAIN = 0.15  # the chance that a dish may go by the bare name of what it is
 SPECIALITY_DISH = 0.7
 CUSTOM_COUNTS = (0, 1, 1, 2, 2)
 # The festivals that are about one thing to eat
@@ -84,8 +85,9 @@ SWEET_METHODS = frozenset(
 ONLY_FOR = {"aged": ("cheese", "sausage"), "fresh": ("cheese", "sausage", "salad", "spread")}
 # Drinks no house would boast of
 PLAIN_DRINKS = frozenset(
-    {"small_beer", "watered", "buttermilk", "herb_tea", "barley_water", "vinegar_water",
-     "apple_must", "honey_water", "moss_tea", "cactus_water"}
+    {"small_beer", "watered", "buttermilk", "barley_water", "vinegar_water",
+     "apple_must", "honey_water", "moss_tea", "cactus_water", "herb_tea", "mint_tea", "pine_tea",
+     "smoke_tea"}
 )  # fmt: skip
 # A base whose English name goes before the main thing ("cured strips of mutton")
 BEFORE = frozenset({"mess", "cured", "terrine", "jerky"})
@@ -262,13 +264,7 @@ def _method(c: _Cook, base: fp.Base, main: fp.Ingredient) -> fp.Method | None:
 def _local(c: _Cook) -> LocalizedText | None:
     """The name of the place, of a district of the map or of the culture, for a dish."""
     s = c.s
-    if c.rng.random() > NAME_LOCAL:
-        return None
-    names = (
-        []
-        if s.name.startswith("Unnamed")
-        else [LocalizedText(s.name, with_article_es("de", s.name))]
-    )
+    names = [] if s.name.startswith("Unnamed") else [LocalizedText(s.name, town_es("de", s.name))]
     names += [
         LocalizedText(d.name, with_article_es("de", d.name))
         for d in s.districts
@@ -294,7 +290,13 @@ def _name(c: _Cook, base: fp.Base, main: fp.Ingredient) -> LocalizedText:
         if method.es_f:
             after_es = f" {_agree(method, base)}"
     es += f" de {main.es}"
-    local = None if method is not None and not method.adjective else _local(c)
+    local = None
+    if method is None or method.adjective:
+        chance = NAME_LOCAL
+        if method is None and c.rng.random() > NAME_PLAIN:
+            chance = 1.0  # a bare "goat cheese" would be on half the tables of the world
+        if c.rng.random() < chance:
+            local = _local(c)
     if local is not None:
         # the Spanish name of a place already carries its "de": a culture goes bare
         en = f"{local.en} {en}"
@@ -382,6 +384,8 @@ def _contents(c: _Cook, plate: _Plate) -> LocalizedText:
     pool = fp.CONTENTS
     if plate.base.group in ("cured", "cold"):  # nothing there is cooked
         pool = tuple(x for x in pool if not x.en.startswith("Cooked"))
+    if not all(x.cat in ("herb", "spice", "fat") for x in sides):  # beans do not season
+        pool = tuple(x for x in pool if not x.en.startswith("Seasoned"))
     line = c.line(pool)
     return _say(line, plate.base, a=a, b=b, A=LocalizedText(upper_first(a.en), upper_first(a.es)))
 
@@ -422,7 +426,8 @@ def _dishes(c: _Cook) -> list[Dish]:
             festival = c.draw(feasts)
             cat = FESTIVAL_FOOD.get(festival.key)
             forced = [i for i in c.ingredients if i.cat == cat] or None
-        plate = _plate(c, kind, forced)
+        # a second sweet thing may be all the forced things could make: then anything will do
+        plate = _plate(c, kind, forced) or (_plate(c, kind) if forced else None)
         if plate is None:
             continue
         contents = _contents(c, plate)

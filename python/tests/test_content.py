@@ -183,7 +183,7 @@ def test_cli_content_option(capsys):
 
 
 @pytest.mark.parametrize("command", [["generate"], ["world", str(WHOLE), "-o", "unused"]])
-@pytest.mark.parametrize("bad", ["0", "22", "-3", "one", "1.5"])
+@pytest.mark.parametrize("bad", ["0", "23", "-3", "one", "1.5"])
 def test_cli_rejects_a_version_that_does_not_exist(capsys, command, bad):
     assert main([*command, "--content", bad]) == 2
     error = capsys.readouterr().err
@@ -200,7 +200,7 @@ def test_cli_world_accepts_content(tmp_path, capsys):
 
 def test_run_world_rejects_a_version_that_does_not_exist(tmp_path):
     with pytest.raises(content.ContentVersionError):
-        run_world(WHOLE, tmp_path / "w", content=22, say=lambda _line: None)
+        run_world(WHOLE, tmp_path / "w", content=23, say=lambda _line: None)
     assert not (tmp_path / "w").exists()
 
 

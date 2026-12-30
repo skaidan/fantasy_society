@@ -455,7 +455,7 @@ CONTENTS = lines(
     """
  || With {a} and {b} || Lleva{n} {a} y {b}
  || Made with {a} and a little {b} || Se hace{n} con {a} y un poco de {b}
- || {A} and plenty of {b} go into {them} || Lleva{n} {a} y mucho sabor a {b}
+ || {A} and plenty of {b} go into {them} || Lleva{n} {a} y {b} a manos llenas
  || Cooked with {a}, finished with {b} || Se cocina{n} con {a} y se remata{n} con {b}
  || Seasoned with {a} and {b} || Se adereza{n} con {a} y {b}
  || Nothing but {a}, {b} and patience || No lleva{n} más que {a}, {b} y paciencia

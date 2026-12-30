@@ -46,8 +46,8 @@ date_wine|date wine|vino de dátiles||desert|cold,tundra|Dates|Thick, sweet and 
 palm_toddy|palm toddy|savia de palma fermentada||hot,desert,swamp|cold,tundra,mountain||Fresh at dawn and sour by noon|Fresca al alba y agria a mediodía
 rice_wine|rice wine|vino de arroz||wet,swamp,hot|cold,tundra,desert,mountain||Milky, mild and served in shallow cups|Lechoso, suave y servido en cuencos bajos
 kumis|fermented mare's milk|leche de yegua fermentada||nomad,grass,plains|underground|Horses|Sour, fizzy and offered to every guest|Agria, con algo de gas y ofrecida a todo invitado
-kefir|sour milk|leche agria||herd,highland,mountain,desert,nomad|underground|Cheese,Cattle|Thick and cool, drunk with a pinch of salt|Espesa y fresca, se bebe con una pizca de sal
-buttermilk|buttermilk|suero de mantequilla||herd,farm,village|desert,underground|Cheese|What is left in the churn, nothing wasted|Lo que queda en la mantequera, que aquí nada se tira
+kefir|sour milk|leche agria||herd,highland,mountain,desert,nomad|underground||Thick and cool, drunk with a pinch of salt|Espesa y fresca, se bebe con una pizca de sal
+buttermilk|buttermilk|suero de mantequilla||herd,farm,village|desert,underground||What is left in the churn, nothing wasted|Lo que queda en la mantequera, que aquí nada se tira
 spirit_grain|grain spirit|aguardiente de grano||cold,tundra,mine,fort,highland|desert,underground|Liquor,Grain|Clear, fierce and measured in small cups|Claro, bravo y medido en vasos pequeños
 spirit_fruit|fruit brandy|aguardiente de fruta||valley,mountain,village|desert,tundra,underground|Liquor,Fruit|Distilled quietly in somebody's shed|Destilado con discreción en el cobertizo de alguien
 spirit_root|root spirit|aguardiente de raíces||underground,cold,swamp|hot||Earthy and harsh, an acquired taste|Terroso y áspero, hay que acostumbrarse
