@@ -1,13 +1,13 @@
 Riventoll (trading_post, seed 21017)
 
 Hace y vende:
-- Cerveza: los posaderos la elaboran ellos mismos y venden lo que sobra de sus huéspedes; hay pedidos fijos de los pueblos de los oasis.
+- Cerveza: los posaderos la elaboran ellos mismos y venden lo que no gastan sus huéspedes; hay pedidos fijos de los pueblos de los oasis.
 - Sal: se saca a mano y se escoge a la boca del tajo; sale por el camino rumbo a los caravasares.
-- Camellos: cada animal lleva el hierro de la familia que lo crió; cada pocos días salen carros cargados por el camino a una ciudad a varios días de viaje.
+- Camellos: cada animal lleva el hierro de la familia que lo crió; los mercaderes los pagan por adelantado y se los llevan a una ciudad a varios días de viaje.
 Compra:
 - Vino: se paga lo que pidan, refunfuñando contra los pueblos lejanos de la calzada.
-- Armas: casi todo lo que se gasta aquí viene de los mercaderes ambulantes.
+- Armas: los carros las traen por el camino de la villa de mercado más cercana.
 - Incienso: cuando la lluvia corta el camino de la villa de mercado más cercana, los precios se disparan.
-- Madera: los carros la traen por el camino de los caravasares.
+- Madera: el lugar la compra de los caravasares.
 Apunte comercial:
 - Lo único que nadie fía es el hierro.

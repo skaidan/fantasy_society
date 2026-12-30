@@ -154,18 +154,18 @@ def _tidy_prices(data: dict[str, Any]) -> None:
 
 def _tidy_trade(data: dict[str, Any], players: bool) -> None:
     """The trade exists only from content version 21: older versions have no key. A partner that
-    is not a burg has no id, only what passes through has a source, a road nobody knows is left
+    is not a burg has no id, only what passes through has sources, a road nobody knows is left
     out and the players' copy has no secret note."""
     trade = data["trade"]
     if trade is None:
         del data["trade"]
         return
     for good in (*trade["sells"], *trade["buys"], *trade["through"]):
-        for key in ("partner", "source"):
-            if good[key] is not None and good[key]["burg"] is None:
-                del good[key]["burg"]
-        if good["source"] is None:
-            del good["source"]
+        for partner in (*good["partners"], *good["sources"]):
+            if partner["burg"] is None:
+                del partner["burg"]
+        if not good["sources"]:
+            del good["sources"]
         if not good["route"]:
             del good["route"]
     if players:

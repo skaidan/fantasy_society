@@ -107,8 +107,8 @@ def test_a_settlement_alone_sells_and_buys_two_to_five_goods_with_places_of_its_
         assert 2 <= len(t.sells) <= 5 and 2 <= len(t.buys) <= 5, (stype, seed)
         assert len(t.through) <= 2 and 1 <= len(t.notes) <= 2
         assert not {g.good for g in t.sells} & {g.good for g in t.buys}, (stype, seed)
-        assert {g.partner.kind for g in t.sells + t.buys} <= {"place", "own"}
-        assert all(g.partner.burg is None for g in t.sells + t.buys)
+        assert {g.partners[0].kind for g in t.sells + t.buys} <= {"place", "own"}
+        assert all(g.partners[0].burg is None for g in t.sells + t.buys)
         section = settlement_full(s, ES)
         assert f"\n{tr.HEADING[ES]}\n" in section
         assert not re.search(r"[{}]", every_line(t, EN) + every_line(t, ES))
@@ -138,14 +138,14 @@ def test_a_world_with_an_economy_says_what_the_map_says():
     assert set(sells) == {"Iron", "Grain", "Moonpetal"}
     assert set(buys) == {"Wine", "Spices"}  # one import, and the dear good of the market
     assert [g.good for g in t.through] == ["Silk"]
-    assert sells["Iron"].partner.burg == near["id"]
-    assert sells["Iron"].partner.name.en == near["name"]
+    assert sells["Iron"].partners[0].burg == near["id"]
+    assert sells["Iron"].partners[0].name.en == near["name"]
     assert sells["Iron"].route == near.get("by", "")
-    assert sells["Grain"].partner.kind == "own"
-    assert sells["Grain"].partner.name.en == "the market of El Vado"
-    assert buys["Wine"].partner.name.es == "Orlund"
+    assert sells["Grain"].partners[0].kind == "own"
+    assert sells["Grain"].partners[0].name.en == "the market of El Vado"
+    assert buys["Wine"].partners[0].name.es == "Orlund"
     silk = t.through[0]
-    assert (silk.source.burg, silk.partner.burg) == (900, 901)
+    assert (silk.sources[0].burg, silk.partners[0].burg) == (900, 901)
     assert sells["Moonpetal"].name.es == "Moonpetal"
     assert sells["Iron"].text.es.startswith("Hierro: ")
     notes = every_line(t, EN)
@@ -164,7 +164,7 @@ def test_a_centre_sells_in_its_own_square():
             "cheap": [],
         },
     )
-    assert s.trade.sells[0].partner.name.en == "its own square"
+    assert s.trade.sells[0].partners[0].name.en == "its own square"
     assert "its own square" in s.trade.sells[0].text.en
 
 
@@ -172,9 +172,49 @@ def test_a_world_without_economy_takes_its_partners_from_the_nearby_burgs():
     s = world_town()
     near = {n.id: n for n in s.world.nearby}
     for g in (*s.trade.sells, *s.trade.buys):
-        assert g.partner.burg in near
-        assert g.partner.name.en == near[g.partner.burg].name
-        assert g.route == (near[g.partner.burg].by or "")
+        assert g.partners[0].burg in near
+        assert g.partners[0].name.en == near[g.partners[0].burg].name
+        assert g.route == (near[g.partners[0].burg].by or "")
+
+
+def test_a_good_of_several_markets_names_them_all_largest_first():
+    def flow(end, good, ident, name, amount):
+        return {"good": good, end: {"id": ident, "name": name}, "amount": amount}
+
+    markets = [(901, "Aldea", 1), (902, "Brisa", 5), (903, "Cumbre", 3)]
+    s = world_town(
+        goods=[{"name": "Iron", "tags": ["ore", "metal"], "amount": 4}],
+        trade={
+            "exports": [flow("to", "Iron", *m) for m in markets],
+            "imports": [flow("from", "Wine", *m) for m in markets[:2]],
+        },
+    )
+    (iron,) = [g for g in s.trade.sells if g.good == "Iron"]
+    (wine,) = [g for g in s.trade.buys if g.good == "Wine"]
+    assert [p.burg for p in iron.partners] == [902, 903, 901]
+    assert "Brisa, Cumbre and Aldea" in iron.text.en
+    assert "Brisa, Cumbre y Aldea" in iron.text.es
+    assert "Brisa and Aldea" in wine.text.en and "Brisa y Aldea" in wine.text.es
+    assert {901, 902, 903} <= set(tr.partner_ids(s.trade))
+
+
+def test_what_passes_through_names_every_market_at_both_ends():
+    def flow(end, ident, name, amount):
+        return {"good": "Silk", end: {"id": ident, "name": name}, "amount": amount}
+
+    for seed in range(1, 60):
+        s = world_town(
+            players_seed=seed,
+            goods=[],
+            trade={
+                "exports": [flow("to", 901, "Aldea", 2), flow("to", 902, "Brisa", 1)],
+                "imports": [flow("from", 903, "Cumbre", 2), flow("from", 904, "Duna", 1)],
+            },
+        )
+        (silk,) = s.trade.through
+        assert "Aldea and Brisa" in silk.text.en and "Cumbre and Duna" in silk.text.en
+        assert "Aldea y Brisa" in silk.text.es and "Cumbre y Duna" in silk.text.es
+        assert "between" not in silk.text.en and "entre " not in silk.text.es
 
 
 # -- the words ----------------------------------------------------------------------------------
@@ -215,6 +255,113 @@ def test_most_settlements_read_differently():
     assert len(seen) >= 395
 
 
+# -- grammar ------------------------------------------------------------------------------------
+
+# one good of each gender and number of Spanish: the pronouns and endings it asks for
+AGREEING = {
+    "Iron": ("lo", "", "él", "es"),
+    "Wood": ("la", "", "ella", "es"),
+    "Horses": ("los", "n", "ellos", "son"),
+    "Furs": ("las", "n", "ellas", "son"),
+}
+
+
+def all_lines():
+    for name in dir(tx):
+        value = getattr(tx, name)
+        if name.isupper() and not name.startswith("_") and name not in ("PLACES", "HOLDER", "MAKE"):
+            yield from value
+    for pool in tx.MAKE.values():
+        yield from pool
+
+
+@pytest.mark.parametrize("good", list(AGREEING))
+def test_every_line_agrees_with_the_good(good):
+    lo, plural, el, ser = AGREEING[good]
+    words = tr._Writer(generate(T.CITY, 3)).words(tg.GOODS[good])
+    for key in (
+        "to",
+        "from_",
+        "name",
+        "other",
+        "square",
+        "market",
+        "dear",
+        "cheap",
+        "tax",
+        "of",
+        "to_f",
+        "from_f",
+    ):
+        words[key] = {EN: "x", ES: "X"}
+    for line in all_lines():
+        es, en = (tr._say(line, lang, words) for lang in (ES, EN))
+        assert not re.search(r"[{}]", es + en), line.es
+        assert not re.search(r"\b(ello|a esto|de esto|con esto|por esto|sin esto)\b", es), es
+        for found in re.findall(
+            r"\b(?:colocar|sacar|cargar|comprar|traer|mover|tocar)(l[oa]s?)\b", es
+        ):
+            assert found == lo, es
+        for found in re.findall(r"\bsin (él|ellas?|ellos)\b", es):
+            assert found == el, es
+        for found in re.findall(r"\bno se produce(n?)\b|\bque se trae(n?)\b", es):
+            assert "".join(found) == plural, es
+        for found in re.findall(r"\b(es|son) el orgullo\b", es):
+            assert found == ser, es
+
+
+def test_the_lines_leave_no_pronoun_or_ending_unmarked():
+    # a pronoun of the good glued to an infinitive or before a verb has to be a mark
+    for line in all_lines():
+        assert not re.search(r"\b(ello|colocarlo|comprarlo|traerlo|moverlo)\b", line.es), line.es
+
+
+@pytest.mark.parametrize("kind", list(T))
+def test_no_article_is_left_apart_from_its_preposition(kind):
+    for seed in range(1, 120):
+        trade = generate(kind, seed).trade
+        for g in (*trade.sells, *trade.buys, *trade.through):
+            assert not re.search(r"\b(a|de) el\b", g.text.es), g.text.es
+
+
+def test_live_animals_are_not_carted_or_packed():
+    carried = r"carreter|carros |fardos pequeños|lomo de bestia|las recuas|las mulas|en cestas|salen los arrieros|los arrieros salen"
+    seen = 0
+    for seed in range(1, 400):
+        trade = generate(T.VILLAGE, seed).trade
+        for g in (*trade.sells, *trade.buys):
+            if g.good in ("Horses", "Cattle", "Camels"):
+                seen += 1
+                assert not re.search(carried, g.text.es.split("; ")[-1]), g.text.es
+    assert seen
+
+
+def test_a_river_line_goes_the_way_of_its_partner():
+    seen = {"río arriba": 0, "río abajo": 0}
+    for seed in range(1, 400):
+        s = generate(T.VILLAGE, seed)
+        for g in (*s.trade.sells, *s.trade.buys):
+            name, text = g.partners[0].name.es, g.text.es.split("; ")[-1]
+            said = text.replace(name, "")
+            if name.endswith("río arriba"):
+                seen["río arriba"] += 1
+                if g in s.trade.sells:
+                    assert not re.search(r"río abajo|baja", said), g.text.es
+                else:
+                    assert not re.search(r"pértiga|sube|remont", said), g.text.es
+            elif name.endswith("río abajo"):
+                seen["río abajo"] += 1
+                if g in s.trade.sells:
+                    assert not re.search(r"río arriba|\bsube|remont", said), g.text.es
+                else:
+                    assert "baja" not in said, g.text.es
+    assert all(seen.values())
+
+
+def test_every_partner_of_a_settlement_alone_is_a_place():
+    assert not any("merchant" in spot.line.en for spot in tx.PLACES)
+
+
 # -- the players and the formats -------------------------------------------------------------
 
 
@@ -236,7 +383,7 @@ def test_the_json_has_both_languages_and_the_exports_the_section():
     s = generate(T.VILLAGE, 4)
     data = settlement_to_dict(s)["trade"]
     good = data["sells"][0]
-    assert set(good["text"]) == {"en", "es"} and set(good["partner"]["name"]) == {"en", "es"}
+    assert set(good["text"]) == {"en", "es"} and set(good["partners"][0]["name"]) == {"en", "es"}
     for language in (EN, ES):
         vault = "\n".join(obsidian_files(s, [language]).values())
         assert s.trade.sells[0].text.get(language) in vault
@@ -251,14 +398,16 @@ def test_a_world_links_the_partner_burgs(tmp_path):
         data = json.loads(path.read_text(encoding="utf-8"))
         if "trade" not in data:
             continue
-        named = {g["partner"].get("burg") for g in data["trade"]["sells"] + data["trade"]["buys"]}
+        named = {
+            p.get("burg")
+            for g in data["trade"]["sells"] + data["trade"]["buys"]
+            for p in g["partners"]
+        }
         ids = {p["id"] for p in data["links"].get("partners", [])}
         linked += len(ids)
         assert all((tmp_path / p["file"]).exists() for p in data["links"].get("partners", []))
         assert ids <= named | {
-            g.get(k, {}).get("burg")
-            for g in data["trade"]["through"]
-            for k in ("partner", "source")
+            p.get("burg") for g in data["trade"]["through"] for p in g["partners"] + g["sources"]
         }
     assert linked
 

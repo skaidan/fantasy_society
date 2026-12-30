@@ -26,10 +26,11 @@ from .i18n import (
     upper_first,
     with_article_es,
 )
-from .models import Settlement, SettlementType, Trade, TradeGood, TradeNote, TradePartner
+from .models import District, Settlement, SettlementType, Trade, TradeGood, TradeNote, TradePartner
 from .prices import CRIME, price_tags
 from .report import Item, Items, Section
 from .trade_goods import GoodName, good_name
+from .world_economy import WorldFlow
 from .world_info import WorldNearby, WorldTrade
 
 FROM = 21  # the first content version with trade goods
@@ -180,6 +181,7 @@ class _Writer:
             self.tags.add("district")
         self.used: set[tx.Line] = set()
         self.squares = 0  # how many lines have named the own square or market
+        self.ways: dict[str, str] = {}  # a river partner's English name: "down" or "up" of it
 
     def fits(self, line: tx.Line, extra: tuple[str, ...] = ()) -> bool:
         tags = self.tags | set(extra)
@@ -211,12 +213,34 @@ class _Writer:
             "n": ("", "n" if many else ""),
             "o": ("", ("as" if fem else "os") if many else ("a" if fem else "o")),
         }
+        marks |= {
+            "el": ("", ("ellas" if fem else "ellos") if many else ("ella" if fem else "él")),
+            "le": ("", "les" if many else "le"),
+            "ser": ("", "son" if many else "es"),
+            "pl": ("", "s" if many else ""),
+            "much": ("many" if plural else "much", ""),
+            "good": (good.en, good.es) if good is not None else ("", ""),
+        }
         found = {k: {Language.EN: en, Language.ES: es} for k, (en, es) in marks.items()}
         d = self.district
-        found["district"] = {
-            lang: district_name(d, lang) if d is not None else "" for lang in Language
-        }
+        found["district"] = {lang: _the_district(d, lang) for lang in Language}
+        es = with_article_es("de", found["district"][Language.ES])
+        found["of_district"] = {Language.EN: "", Language.ES: es}
         return found
+
+
+def _the_district(d: District | None, language: Language) -> str:
+    """ "the Merchant District", "el barrio militar"; a name of a map stays as it is."""
+    if d is None:
+        return ""
+    name = district_name(d, language)
+    if d.id is not None:
+        called = "the district called" if language is Language.EN else "el distrito llamado"
+        return f"{called} {name}"
+    if language is Language.EN:
+        return f"the {name}"
+    article = "los" if name.startswith("Barrios") else "la" if name.startswith("Plaza") else "el"
+    return f"{article} {lower_first(name)}"
 
 
 def _say(line: tx.Line, language: Language, words: dict[str, dict[Language, str]]) -> str:
@@ -224,12 +248,19 @@ def _say(line: tx.Line, language: Language, words: dict[str, dict[Language, str]
     return text.format(**{key: value[language] for key, value in words.items()})
 
 
-def _partner_words(partner: TradePartner) -> dict[str, dict[Language, str]]:
-    en, es = partner.name.en, partner.name.es
+def _partner_words(partners: list[TradePartner]) -> dict[str, dict[Language, str]]:
+    """The partners of a line, "to A, B and C" / "a A, B y C"."""
+    en = [p.name.en for p in partners]
+    es = [p.name.es for p in partners]
+
+    def after(word: str) -> str:
+        return join_list([with_article_es(word, es[0]), *es[1:]], Language.ES)
+
+    names = {Language.EN: join_list(en, Language.EN), Language.ES: join_list(es, Language.ES)}
     return {
-        "name": {Language.EN: en, Language.ES: es},
-        "to": {Language.EN: f"to {en}", Language.ES: with_article_es("a", es)},
-        "from_": {Language.EN: f"from {en}", Language.ES: with_article_es("de", es)},
+        "name": names,
+        "to": {Language.EN: f"to {names[Language.EN]}", Language.ES: after("a")},
+        "from_": {Language.EN: f"from {names[Language.EN]}", Language.ES: after("de")},
     }
 
 
@@ -293,7 +324,10 @@ class _Partners:
             for spot in visible(tx.PLACES):
                 if w.fits(spot.line):
                     name = LocalizedText(spot.line.en, spot.line.es)
-                    self.deals.append((TradePartner("place", name), spot.route))
+                    route, _, way = spot.route.partition(" ")
+                    if way:
+                        w.ways[spot.line.en] = way
+                    self.deals.append((TradePartner("place", name), route))
                     self.weights.append(3.0 if spot.line.need else 1.0)
         self.left: list[int] = []
 
@@ -318,6 +352,20 @@ def _flow_deal(w: _Writer, burg_id: int, name: str) -> Deal:
     near = next((n for n in world.nearby if n.id == burg_id), None)
     route = near.by if near is not None and near.by else ""
     return TradePartner("burg", LocalizedText(name, name), burg_id), route
+
+
+def _by_good(w: _Writer, flows: tuple[WorldFlow, ...]) -> dict[str, list[Deal]]:
+    """Every partner market of each good, the largest first; the goods by their largest flow."""
+    totals: dict[str, dict[tuple[str, int | None], tuple[float, Deal]]] = {}
+    for f in sorted(flows, key=lambda f: (-f.amount, f.good)):
+        deal = _flow_deal(w, f.partner.id, f.partner.name)
+        key = (deal[0].kind, deal[0].burg)
+        found = totals.setdefault(f.good, {})
+        found[key] = (found.get(key, (0, deal))[0] + f.amount, deal)
+    return {
+        good: [d for _, d in sorted(found.values(), key=lambda x: (-x[0], x[1][0].name.en))]
+        for good, found in totals.items()
+    }
 
 
 # -- the goods -----------------------------------------------------------------------------------
@@ -374,9 +422,9 @@ def _priced(s: Settlement) -> tuple[list[str], list[str]]:
 class _Pick:
     good: str
     tags: tuple[str, ...]
-    deal: Deal
+    deals: list[Deal]  # the largest first
     short: bool = False  # made here, and bought as well
-    source: Deal | None = None  # what passes through comes from here
+    sources: list[Deal] | None = None  # what passes through comes from here
 
 
 Picks = tuple[list[_Pick], list[_Pick], list[_Pick]]  # sold, bought, passing through
@@ -397,28 +445,24 @@ def _from_map(w: _Writer) -> Picks:
     goods = sorted(world.goods or (), key=lambda g: (-g.amount, g.name))
     tags = {g.name: g.tags for g in goods}
     produced = [g.name for g in goods]
-    exports: dict[str, Deal] = {}
-    imports: dict[str, Deal] = {}
     trade = world.trade
-    if trade is not None:
-        for flows, found in ((trade.exports, exports), (trade.imports, imports)):
-            for f in sorted(flows, key=lambda f: (-f.amount, f.good)):
-                found.setdefault(f.good, _flow_deal(w, f.partner.id, f.partner.name))
+    exports = _by_good(w, trade.exports) if trade is not None else {}
+    imports = _by_good(w, trade.imports) if trade is not None else {}
     passing = [g for g in exports if g in imports and g not in produced][:2]
-    through = [_Pick(g, tags.get(g, ()), exports[g], source=imports[g]) for g in passing]
+    through = [_Pick(g, tags.get(g, ()), exports[g], sources=imports[g]) for g in passing]
     sold = [g for g in exports if g not in passing]
     sold += [g for g in produced if g not in sold]
-    sells = [_Pick(g, tags.get(g, ()), exports.get(g) or (_own(w), "")) for g in sold[:MOST]]
+    sells = [_Pick(g, tags.get(g, ()), exports.get(g) or [(_own(w), "")]) for g in sold[:MOST]]
     buys = [
-        _Pick(g, tags.get(g, ()), deal, short=g in produced)
-        for g, deal in imports.items()
+        _Pick(g, tags.get(g, ()), deals, short=g in produced)
+        for g, deals in imports.items()
         if g not in passing
     ][:MOST]
     # what the map leaves empty comes from the place itself, and trades in its own market
     taken = set(sold) | set(imports)
     spare = _weighted(w.rng, {g: v for g, v in _makes(w).items() if g not in taken}, MOST)
     for good in spare[: max(0, LEAST - len(sells))]:
-        sells.append(_Pick(good, (), (_own(w), "")))
+        sells.append(_Pick(good, (), [(_own(w), "")]))
         taken.add(good)
     market = world.market
     dear = [g for g in (market.dear if market is not None else ()) if g not in taken]
@@ -426,7 +470,7 @@ def _from_map(w: _Writer) -> Picks:
         w.rng, {g: v for g, v in _needs(w).items() if g not in taken and g not in dear}, MOST
     )
     for good in spare[: max(0, LEAST - len(buys))]:
-        buys.append(_Pick(good, (), (_own(w), "")))
+        buys.append(_Pick(good, (), [(_own(w), "")]))
     return sells, buys, through
 
 
@@ -449,8 +493,8 @@ def _from_place(w: _Writer) -> Picks:
     bought += _weighted(
         w.rng, {g: v for g, v in needs.items() if g not in bought}, max(0, count - len(bought))
     )
-    sells = [_Pick(g, (), partners.next()) for g in sold[:MOST]]
-    buys = [_Pick(g, (), partners.next()) for g in bought]
+    sells = [_Pick(g, (), [partners.next()]) for g in sold[:MOST]]
+    buys = [_Pick(g, (), [partners.next()]) for g in bought]
     through: list[_Pick] = []
     world = s.world
     roads = sum(n.by == "road" for n in world.nearby) if world is not None else 0
@@ -458,7 +502,7 @@ def _from_place(w: _Writer) -> Picks:
         free = {g: 1.0 for g in PASSING if g not in sold and g not in bought}
         for good in _weighted(w.rng, free, w.rng.choice((0, 1, 1, 2))):
             source = partners.next()
-            through.append(_Pick(good, (), partners.next(source[0]), source=source))
+            through.append(_Pick(good, (), [partners.next(source[0])], sources=[source]))
     return sells, buys, through
 
 
@@ -467,19 +511,28 @@ def _from_place(w: _Writer) -> Picks:
 
 def _good(w: _Writer, slot: str, p: _Pick) -> TradeGood:
     name = good_name(p.good, p.tags)
-    partner, route = p.deal
-    words = w.words(name) | _partner_words(partner)
+    partners = [d[0] for d in p.deals]
+    sources = [d[0] for d in p.sources or []]
+    routes = {d[1] for d in p.deals}
+    route = routes.pop() if len(routes) == 1 else ""  # lines of a route need all to share it
+    words = w.words(name) | _partner_words(partners)
     words["square"] = words["name"]
-    if partner.kind == "own":
+    own = [x.kind for x in partners] == ["own"]
+    if own:
         # named in full once; a line after that says which square it is in fewer words
         if w.squares:
             again = w.rng.choice(_AGAIN)
             words["square"] = {Language.EN: again[0], Language.ES: again[1]}
         w.squares += 1
-    extra = (f"r:{route}",) if route else ()
+    extra: tuple[str, ...] = (f"r:{route}",) if route else ()
+    if partners[0].name.en in w.ways:
+        extra += (f"way:{w.ways[partners[0].name.en]}",)
+    if len(partners) > 1 or len(sources) > 1:
+        extra += ("many",)
+    if name.family == "livestock":
+        extra += ("beasts",)  # they walk: no carts, packs or loads
     lines: list[tx.Line] = []
     captive = name.family == "captive"
-    own = partner.kind == "own"
     if slot == "sells":
         lines.append(w.pick(tx.MAKE[name.family]))
         if captive:
@@ -494,12 +547,11 @@ def _good(w: _Writer, slot: str, p: _Pick) -> TradeGood:
         else:
             lines.append(w.pick(tx.BUY_OWN if own else tx.BUY, extra))
     else:
-        assert p.source is not None
-        source = _partner_words(p.source[0])
+        source = _partner_words(sources)
+        words["other"] = words["name"]
         words["name"] = source["name"]
         words["from_"] = source["from_"]
-        words["other"] = {Language.EN: partner.name.en, Language.ES: partner.name.es}
-        lines.append(w.pick(tx.THROUGH))
+        lines.append(w.pick(tx.THROUGH, extra))
     text = [
         _line(
             language,
@@ -511,8 +563,8 @@ def _good(w: _Writer, slot: str, p: _Pick) -> TradeGood:
     return TradeGood(
         good=p.good,
         name=LocalizedText(name.en, name.es),
-        partner=partner,
-        source=p.source[0] if p.source is not None else None,
+        partners=partners,
+        sources=sources,
         route=route,
         text=LocalizedText(*text),
     )
@@ -638,8 +690,8 @@ def partner_ids(trade: Trade | None) -> list[int]:
         return []
     found = []
     for good in (*trade.sells, *trade.buys, *trade.through):
-        for partner in (good.source, good.partner):
-            if partner is not None and partner.burg is not None:
+        for partner in (*good.sources, *good.partners):
+            if partner.burg is not None:
                 found.append(partner.burg)
     return list(dict.fromkeys(found))
 

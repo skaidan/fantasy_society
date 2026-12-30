@@ -61,7 +61,7 @@ Saltpeter|salitre|m|stone
 Coal|carbón|m|stone
 Oil|aceite|m|cellar
 Mahogany|caoba|f|wood
-Blubber|grasa de ballena|f|sea
+Blubber|grasa de ballena|f|other
 Sugar|azúcar|m|food
 Tea|té|m|luxury
 Tobacco|tabaco|m|luxury
@@ -78,7 +78,7 @@ Ink|tinta|f|learning
 Books*|libros|mp|learning
 Sails*|velas de barco|fp|craft
 Boats*|barcas|fp|craft
-Boots*|botas|fp|cloth
+Boots*|botas|fp|craft
 Tack|arreos|mp|craft
 Barrels*|toneles|mp|craft
 Bronze|bronce|m|metal
@@ -93,8 +93,8 @@ Vinegar|vinagre|m|cellar
 Cheese|queso|m|food
 Beer|cerveza|f|cellar
 Liquor|aguardiente|m|cellar
-Candles*|velas|fp|luxury
-Soap|jabón|m|luxury
+Candles*|velas|fp|craft
+Soap|jabón|m|craft
 Perfume|perfume|m|luxury
 Vegetables*|hortalizas|fp|food
 Fruit|fruta|f|food

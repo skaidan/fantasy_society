@@ -463,16 +463,16 @@ class TradePartner:
 
 @dataclass
 class TradeGood:
-    """A good the place sells, buys or passes on, with its partner, its route (``road``,
-    ``trail``, ``sea``, ``river`` or empty) and the line that tells it. ``source`` is only for
-    what passes through: where it comes from."""
+    """A good the place sells, buys or passes on, with its partners (the largest first), the
+    route they share (``road``, ``trail``, ``sea``, ``river``, or empty) and the line that tells
+    it. ``sources`` is only for what passes through: where it comes from."""
 
     good: str
     name: LocalizedText
-    partner: TradePartner
+    partners: list[TradePartner]
     route: str
     text: LocalizedText
-    source: TradePartner | None = None
+    sources: list[TradePartner] = field(default_factory=list)
 
 
 @dataclass
