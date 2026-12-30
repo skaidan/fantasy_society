@@ -1,10 +1,9 @@
-# Eating and drinking (content version 22)
+# Eating and drinking
 
-From content version 22 every settlement says what people eat and drink, what its taverns and
+Every settlement says what people eat and drink, what its taverns and
 inns serve and what is done at table. The code is `python/fantasy_lore/food.py` (the choice and
 the section), `food_pieces.py` (ingredients, bases, ways of cooking, lines of the dishes) and
-`food_lines.py` (drinks, tavern names, crowds, customs). Versions 1 to 21 have no `food` key and
-no section.
+`food_lines.py` (drinks, tavern names, crowds, customs).
 
 ## Sources, in order of trust
 
@@ -14,7 +13,7 @@ no section.
    type), `religion` (name, deity) and `people`.
 2. **The facts of the settlement**: type, specialty, wealth, location, districts (rich and poor
    quarters eat differently), crime, festivals, notable places, the taverns and inns of the map,
-   and the trade goods and prices of versions 20 and 21 (`docs/TRADE.md`,
+   and the trade goods and prices (`docs/TRADE.md`,
    `docs/PRICES_AND_MARKETS.md`). A settlement with no world works from these alone.
 
 ## The variables
