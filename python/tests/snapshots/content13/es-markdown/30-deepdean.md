@@ -51,12 +51,12 @@ tags: [settlement, village]
 
 ## MUNDO
 
-- **Grupo del burgo:** village
+- **Grupo del burgo:** aldea
 - **Estado:** Principality of Thornland
-- **Forma de gobierno:** monarquía (Principality)
+- **Forma de gobierno:** monarquía (principado)
 - **Provincia:** Edredia County
 - **Cultura:** Angshire
-- **Religión:** Angshire Spirits (Folk, Animism)
+- **Religión:** Angshire Spirits (popular, animismo)
 - **Bioma:** selva templada
 - **Vecinos:** Runjord (buenas relaciones)
 - **Poblaciones cercanas:** Vigdiszar (villa, Vicia; a 416 km al oeste); Castrum Decimum (fuerte, Vicia; a 552 km al noroeste); Ad Ostia (capital, Blesia; a 638 km al noroeste, por mar); Lal'raz (capital, Shas'nek; a 838 km al noroeste); Zassen (villa, Blesia; a 948 km al noroeste)

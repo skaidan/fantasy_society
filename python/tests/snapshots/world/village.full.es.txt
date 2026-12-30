@@ -41,12 +41,12 @@ MAPA
 
 MUNDO
 ------------------------------------------------------------------------------------------
-    Grupo del burgo: village
+    Grupo del burgo: aldea
     Estado: Kingdom of Launland
-    Forma de gobierno: monarquía (Kingdom)
+    Forma de gobierno: monarquía (reino)
     Provincia: Houndshire County
     Cultura: Kentian
-    Religión: Redwald Deities (Organized, Polytheism)
+    Religión: Redwald Deities (organizada, politeísmo)
     Deidad: Offa, The Friendly
     Bioma: bosque caducifolio templado
     Vecinos: Jimarhaesh (señorío); Rhaesh Titi (rivalidad); Oxshire (señorío)

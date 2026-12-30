@@ -42,12 +42,12 @@ MAPA
 
 MUNDO
 ------------------------------------------------------------------------------------------
-    Grupo del burgo: fort
+    Grupo del burgo: fuerte
     Estado: Vician Theocracy
     Forma de gobierno: teocracia
     Provincia: Humile Forum Parish
     Cultura: Romian
-    Religión: Colonese Religion (Organized, Deism)
+    Religión: Colonese Religion (organizada, deísmo)
     Deidad: Flavia, The Pure
     Bioma: selva templada
     Vecinos: Blesia (recelo); Runjord (recelo)

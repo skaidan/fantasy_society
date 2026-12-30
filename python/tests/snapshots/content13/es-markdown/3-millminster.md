@@ -52,10 +52,10 @@ tags: [settlement, capital]
 
 - **Grupo del burgo:** capital
 - **Estado:** Kingdom of Launland
-- **Forma de gobierno:** monarquía (Kingdom)
+- **Forma de gobierno:** monarquía (reino)
 - **Provincia:** Millminster County
 - **Cultura:** Kentian
-- **Religión:** Faith of the God of Time (Organized, Syncretism)
+- **Religión:** Faith of the God of Time (organizada, sincretismo)
 - **Deidad:** Swein, The Wise
 - **Bioma:** bosque caducifolio templado
 - **Vecinos:** Jimarhaesh (señorío); Rhaesh Titi (rivalidad); Oxshire (señorío)
