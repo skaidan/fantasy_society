@@ -22,6 +22,7 @@ from .faction_lore import (
     known_relations,
     public_factions,
 )
+from .food import speciality_line
 from .formatting import settlement_report
 from .i18n import Language, district_name, translate
 from .legends import HEADING as LEGENDS_HEADING
@@ -365,6 +366,9 @@ def _place_note(s: Settlement, index: int, language: Language, players: bool) ->
         blocks.append(
             Block("", (text_line(Url(translate("Plan", language), place.plan), bullet=False),))
         )
+    for eatery in s.food.taverns if s.food is not None else []:
+        if eatery.place == index:
+            blocks.append(Block("", (text_line(speciality_line(eatery, language), bullet=False),)))
     legend = legend_of(s, index)
     if legend is not None:
         said = f"{SAYS[language]} {legend.saying.get(language)}"

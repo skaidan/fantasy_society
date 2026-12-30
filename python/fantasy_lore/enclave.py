@@ -39,6 +39,7 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
     _tidy_legends(data, players)
     _tidy_prices(data)
     _tidy_trade(data, players)
+    _tidy_food(data)
     if not data["coherent"]:
         del data["coherent"]
     if not data["society"]["census"]:
@@ -173,6 +174,24 @@ def _tidy_trade(data: dict[str, Any], players: bool) -> None:
     for note in trade["notes"]:
         if not note["secret"]:
             del note["secret"]
+
+
+def _tidy_food(data: dict[str, Any]) -> None:
+    """The food exists only from content version 22: older versions have no key. A tavern that is
+    not a notable place has no ``place``; a price or a district nobody says is left out."""
+    food = data["food"]
+    if food is None:
+        del data["food"]
+        return
+    for drink in food["drinks"]:
+        if not drink["price"]["en"]:
+            del drink["price"]
+    for tavern in food["taverns"]:
+        if tavern["place"] is None:
+            del tavern["place"]
+        for key in ("price", "district"):
+            if not tavern[key]["en"]:
+                del tavern[key]
 
 
 def _without_none(value: Any) -> Any:

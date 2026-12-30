@@ -493,6 +493,51 @@ class Trade:
     notes: list[TradeNote]
 
 
+@dataclass
+class Dish:
+    """A dish of the place: ``kind`` is ``staple``, ``rich``, ``poor`` or ``festival``."""
+
+    name: LocalizedText
+    text: LocalizedText
+    kind: str
+
+
+@dataclass
+class DrinkServed:
+    """A drink of the place; ``price`` is that of the price list, for ale and wine only."""
+
+    name: LocalizedText
+    text: LocalizedText
+    price: LocalizedText = field(default_factory=LocalizedText)
+
+
+@dataclass
+class Eatery:
+    """A tavern or an inn: its house speciality, who drinks there and what a meal costs.
+    ``place`` is the index into ``notable_places`` when it is one of them."""
+
+    name: LocalizedText
+    kind: str
+    speciality: LocalizedText
+    text: LocalizedText
+    crowd: LocalizedText
+    price: LocalizedText = field(default_factory=LocalizedText)
+    place: int | None = None
+    district: LocalizedText = field(default_factory=LocalizedText)
+
+
+@dataclass
+class Food:
+    """What a settlement eats and drinks (content version 22 and later); ``more`` counts the
+    taverns and inns that are not listed."""
+
+    dishes: list[Dish]
+    drinks: list[DrinkServed]
+    taverns: list[Eatery]
+    more: int
+    customs: list[LocalizedText]
+
+
 Details = VillageDetails | CityDetails | CapitalDetails | FortificationDetails
 
 
@@ -570,6 +615,9 @@ class Settlement:
 
     # What it makes, buys and sells: only content version 21 and later make it
     trade: Trade | None = None
+
+    # What it eats and drinks: only content version 22 and later make it
+    food: Food | None = None
 
     # Type-specific section (None for trading posts and villas)
     details: Details | None = None

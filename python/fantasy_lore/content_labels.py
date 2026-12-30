@@ -29,4 +29,5 @@ LABELS: dict[int, tuple[str, str]] = {
     19: ("local legends", "leyendas locales"),
     20: ("prices and market days", "precios y días de mercado"),
     21: ("trade goods", "mercancías y comercio"),
+    22: ("eating and drinking", "comer y beber"),
 }
