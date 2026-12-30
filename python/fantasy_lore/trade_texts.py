@@ -105,7 +105,7 @@ MAKE: dict[str, tuple[Line, ...]] = {
  || the lord's foresters take their share first || los guardabosques del señor se cobran primero su parte
  forest || the deep woods supply {it}, to those who dare go in || {lo} da la espesura a quien se atreve a entrar
  mountain || {It} come{s} down from the high ground on men's backs || baja{n} de las cumbres a hombros
- cold,tundra || the cold makes {it} better than any from the south || con el frío sale{n} mejor que nada de lo que llega del sur
+ cold,tundra || the cold makes {it} better than any from the south || con este frío sale{n} de mejor calidad que lo que llega del sur
  plains,grass || riders take {it} on the open grassland || los jinetes {lo} consiguen en los pastizales abiertos
 """),
     "livestock": _lines("""
@@ -230,7 +230,7 @@ MAKE: dict[str, tuple[Line, ...]] = {
  || hammering and cursing start at first light || los martillazos y los juramentos empiezan con el primer sol
  craft || {It} {is} the pride of the local workshops || {ser} el orgullo de los talleres del lugar
  district || the artisans of {district} make {it} || los artesanos {of_district} {lo} fabrican
- port,coast || the yards by the water keep the makers busy || los astilleros de la orilla dan mucho trabajo a los artesanos
+ port,coast || the yards by the water take a good share of {it} || los astilleros de la orilla se llevan buena parte
  war,citadel || the garrison is the first and worst-paying customer || la guarnición es el primer cliente y el que peor paga
 """),
     "captive": _lines("""
@@ -338,13 +338,13 @@ CAPTIVE_BUY_OWN = _lines("""
 BUY = _lines("""
  || {It} {has} to be brought in {from_} || hay que traer{lo} {from_}
  || nobody here makes enough, so more come{s} {from_} || aquí no se produce{n} bastante{pl}, así que se trae{n} {from_}
- || the storekeepers order {it} {from_} || los tenderos hacen sus pedidos {from_}
+ || the storekeepers order {it} {from_} || los tenderos {lo} hacen traer {from_}
  || supplies arrive {from_}, never quite on time || las remesas llegan {from_}, nunca del todo a tiempo
  !beasts || what the place uses is mostly {from_} || casi todo lo que se gasta aquí viene {from_}
  || dealers {from_} bring {it} and leave with full purses || los tratantes {from_} {lo} traen y se van con la bolsa llena
  || without the trade with {name} there would be none || sin el trato con {name} no habría existencias
  || people pay whatever is asked for {it}, grumbling about {name} || se paga lo que pidan, refunfuñando contra {name}
- || the place buys {it} {from_} || el lugar {lo} compra {from_}
+ || the place buys {it} {from_} || el lugar {lo} trae {from_}
  || an agent goes to {name} twice a season to buy {it} || un agente va dos veces por temporada {to} a comprar{lo}
  r:road !beasts || carts bring {it} by road {from_} || los carros {lo} traen por el camino {from_}
  r:road || {It} come{s} up the road {from_} and {is} gone within days || llega{n} por el camino {from_} y en pocos días no queda{n}
@@ -353,7 +353,7 @@ BUY = _lines("""
  r:trail !beasts || pack mules bring {it} over the trail {from_} || las mulas {lo} traen por el sendero {from_}
  r:trail !beasts || {It} arrive{s} {from_} in small loads, along a narrow trail || llega{n} {from_} en cargas pequeñas, por un sendero estrecho
  r:trail || a snowed or flooded trail {from_} means doing without || si el sendero {from_} se anega o se cierra, toca apañarse sin {el}
- r:sea || {It} come{s} by sea {from_} || llega{n} por mar {from_}
+ r:sea || {It} come{s} by sea {from_} || llega{n} en barco {from_}
  r:sea || the ship {from_} is watched for from the quay || desde el muelle se otea el barco {from_}
  r:sea || cargoes {from_} are unloaded and sold on the spot || los cargamentos {from_} se descargan y se venden allí mismo
  r:river || {It} come{s} by boat {from_} || llega{n} en barca {from_}
