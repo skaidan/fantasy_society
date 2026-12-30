@@ -7,10 +7,13 @@ renderer escapes what it writes. The validation is plain Python and gives the sa
 the schema ``data/city_profiles/city-profile.schema.json``; the tests check both together.
 """
 
+from collections.abc import Iterator
+from contextlib import contextmanager
 from dataclasses import dataclass
-from typing import Any
+from typing import TYPE_CHECKING, Any
 
 from ._validate import boolean_of, integer_of, object_of, text_of
+from .i18n import using_towns
 from .world_economy import (
     EconomyError,
     WorldGood,
@@ -21,6 +24,9 @@ from .world_economy import (
     parse_trade,
 )
 from .world_sheet import SheetError, WorldSheet, parse_sheet
+
+if TYPE_CHECKING:  # models imports this module
+    from .models import Settlement
 
 # The longest text of any field of the block (the schema says the same)
 MAX_TEXT = 120
@@ -99,6 +105,25 @@ class WorldNearby:
     distance: float | None = None
     unit: str | None = None
     by: str | None = None
+
+
+def world_towns(world: "ProfileWorld | None") -> list[str]:
+    """The names of the burgs a world block names: nearby, the market centre and trade partners."""
+    if world is None:
+        return []
+    names = [n.name for n in world.nearby]
+    if world.market is not None:
+        names.append(world.market.center.name)
+    if world.trade is not None:
+        names += [f.partner.name for f in (*world.trade.exports, *world.trade.imports)]
+    return names
+
+
+@contextmanager
+def using_towns_of(s: "Settlement") -> Iterator[None]:
+    """``using_towns`` with the town names a text of ``s`` may hold: its own and its world's."""
+    with using_towns([s.name, *world_towns(s.world)]):
+        yield
 
 
 @dataclass(frozen=True)

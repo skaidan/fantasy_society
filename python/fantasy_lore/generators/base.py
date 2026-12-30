@@ -14,7 +14,7 @@ from ..faction_lore import factions_section
 from ..festivals import FROM as FESTIVALS_FROM
 from ..festivals import build_traditions, festivals_section
 from ..hooks import generate_hooks, generate_society_hooks, with_rumours
-from ..i18n import Language, LocalizedText, entry_text, lower_first, translate
+from ..i18n import Language, LocalizedText, entry_text, lower_first, translate, using_towns
 from ..legends import FROM as LEGENDS_FROM
 from ..legends import build_legends
 from ..map_lore import map_paragraph
@@ -32,6 +32,7 @@ from ..society_factions import add_factions
 from ..society_lore import people_section
 from ..trade import FROM as TRADE_FROM
 from ..trade import build_trade
+from ..world_info import world_towns
 from ..world_lore import add_faith, world_paragraph
 from .labels import label
 
@@ -83,6 +84,14 @@ class SettlementGenerator(ABC):
         With ``coherent`` the coherence rules then fix the fields that contradict each other
         (no new dice; after the map, which still wins; see ``coherence``).
         """
+        world = profile.world if profile is not None else None
+        # The Spanish texts keep the article of a town's name ("de El Paso")
+        with using_towns([name or "", *world_towns(world)]):
+            return self._build(name, profile, census, coherent)
+
+    def _build(
+        self, name: str | None, profile: CityProfile | None, census: bool, coherent: bool
+    ) -> Settlement:
         # The number that used to name the settlement is still drawn (and thrown away), so every
         # later roll stays where it was; the name comes from its own stream, once fields are final.
         if not name or profile:

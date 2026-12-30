@@ -19,6 +19,7 @@ from .i18n import Language, a_en, join_en, join_es
 from .models import Faction, Person, Relation, Settlement
 from .report import Item, Items, Section
 from .society import agree
+from .world_info import using_towns_of
 from .world_lore import faction_kind
 
 HEADING = {Language.EN: "FACTIONS", Language.ES: "FACCIONES"}
@@ -364,7 +365,7 @@ def faction_paragraph(
     def agreed_es(template: str) -> str:
         """A Spanish text read for the name of the faction: its verbs and pronouns agree with it
         (the opening from content version 15, the rest of the paragraph from version 16)."""
-        with using_content(s.content):
+        with using_content(s.content), using_towns_of(s):
             return said(template, {"f": grammar(faction.name.es)})
 
     def fill(template: str) -> str:

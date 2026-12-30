@@ -23,6 +23,7 @@ from .i18n import (
     euphony_es,
     join_list,
     lower_first,
+    town_es,
     upper_first,
     with_article_es,
 )
@@ -254,7 +255,8 @@ def _partner_words(partners: list[TradePartner]) -> dict[str, dict[Language, str
     es = [p.name.es for p in partners]
 
     def after(word: str) -> str:
-        return join_list([with_article_es(word, es[0]), *es[1:]], Language.ES)
+        before = town_es if partners[0].kind == "burg" else with_article_es
+        return join_list([before(word, es[0]), *es[1:]], Language.ES)
 
     names = {Language.EN: join_list(en, Language.EN), Language.ES: join_list(es, Language.ES)}
     return {
@@ -299,7 +301,7 @@ def _own(w: _Writer) -> TradePartner:
 
 
 def _of(name: str) -> str:
-    return "del mercado " + with_article_es("de", name)
+    return "del mercado " + town_es("de", name)
 
 
 def _near_partner(n: WorldNearby) -> Deal:

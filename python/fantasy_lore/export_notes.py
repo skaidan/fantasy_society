@@ -39,6 +39,7 @@ from .society_lore import (
     STANDING_NAME,
     person_paragraph,
 )
+from .world_info import using_towns_of
 
 SETTLEMENT = "settlement"
 PERSON = "person"
@@ -470,7 +471,7 @@ def _district_note(
 
 
 def _district_paragraphs(s: Settlement, language: Language) -> list[str]:
-    with using_content(s.content):
+    with using_content(s.content), using_towns_of(s):
         return districts_with_places(s.districts, language, s.notable_places, settlement_key(s))
 
 

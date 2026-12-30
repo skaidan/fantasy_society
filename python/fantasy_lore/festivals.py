@@ -35,6 +35,7 @@ from .i18n import LANGUAGES, Language, LocalizedText, euphony_es, upper_first, w
 from .models import Custom, Faction, Festival, NotablePlace, Person, Settlement, SettlementType
 from .places import family_of
 from .report import Item, Items, Section
+from .world_info import using_towns_of
 
 _SLOT = re.compile(r"<([a-z_]+)>")
 FROM = 18  # the first content version that has festivals and customs
@@ -576,7 +577,7 @@ def festival_paragraph(
 ) -> str:
     """One festival as a paragraph: its name and season, what happens, who leads it and, when the
     hook is public (or ``secret``), what may go wrong."""
-    with using_content(s.content):
+    with using_content(s.content), using_towns_of(s):
         season = SEASON_NAME[language][f.season]
         parts = [f"{f.name.get(language)} ({season}): {f.text.get(language)}"]
         lead = _leader_sentence(s, f, index, language)
@@ -603,7 +604,7 @@ def festivals_report_section(s: Settlement, language: Language) -> Section | Non
     reveals a secret is not here: it is in the game master's part)."""
     if not s.festivals and not s.customs:
         return None
-    with using_content(s.content):
+    with using_content(s.content), using_towns_of(s):
         blocks = []
         if s.festivals:
             items = []
