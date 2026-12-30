@@ -887,15 +887,23 @@ select[size] optgroup {
 }
 
 .burg-map {
+  flex-flow: row wrap;
   flex-basis: 100%;
+  align-items: center;
+  gap: 0.25rem 0.8rem;
   min-width: 0;
+}
+
+/* the hints of the report's head grow sideways in its row; these are lines under the field */
+.report-head .burg-map .hint {
+  flex: 0 0 100%;
 }
 
 .burg-map input {
   max-width: 100%;
 }
 
-.burg-map p:empty {
+.report-head .burg-map p:empty {
   display: none;
 }
 

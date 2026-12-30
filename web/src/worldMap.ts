@@ -80,6 +80,15 @@ function withAttribute(tag: string, name: string, value: string): string {
 }
 
 /**
+ * The few rules of Azgaar's own stylesheet that the save does not carry and without which the
+ * drawing is wrong: the coasts are lines, not black shapes; the land colour is only on the land;
+ * names are centred on their place.
+ */
+const AZGAAR_RULES =
+  '<style>#coastline{fill:none}#landmass{mask:url(#land)}' +
+  '#labels text{text-anchor:middle;dominant-baseline:central}</style>';
+
+/**
  * The SVG of a `.map` ready to be shown as an image of the whole map: the SVG namespace, the size
  * of the map as `width`, `height` and `viewBox` (the save may keep the window's), and no zoom left
  * on the `viewbox` group. Scripts are cut out as well, although an image runs none. Layers that
@@ -100,5 +109,5 @@ export function imageSvg(svg: string, size: MapSize): string | undefined {
     .slice(root.length)
     .replace(/<script\b[\s\S]*?(<\/script\s*>|$)/gi, '')
     .replace(/<g\b[^>]*\sid="viewbox"[^>]*>/, (group) => group.replace(/\stransform="[^"]*"/, ''));
-  return tag + rest;
+  return tag + AZGAAR_RULES + rest;
 }

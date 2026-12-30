@@ -52,9 +52,12 @@ Fantasy Map Generator instead of a city map:
    at most 400 burgs at a time. The check box "Only this state's world" is the command's
    `--state`: the ties and the nearby burgs then stay inside the state.
 3. Press "Generate the lore". The language, players' copy, coherent and lore version options
-   work as for a city. The map pane says that a burg of a world has no map in the page, and
-   beside the lore a link opens its map on watabou in a new tab (a city link for a city, a village
+   work as for a city. The map pane shows the world map (see "The world map"), and beside the
+   lore a link opens the burg's map on watabou in a new tab (a city link for a city, a village
    link for a village, none for a fort). Nothing is fetched from watabou or Azgaar.
+4. To see the burg's own map, download its JSON from watabou and load it with "Load its map
+   (JSON)" beside the link (see "A burg's city map"). Once there is a report, choosing another
+   burg (in the list, or with a click on the world map) shows that burg's report at once.
 
 The page makes the profile of every burg with the same code as `fantasy-city world --profiles DIR`
 (`readWorld`, `worldProfiles`, map-less: no map is fetched) and hands them to
@@ -66,6 +69,33 @@ most) are generated (`world_run.burg_page`), so a burg of a world of 637 takes a
 settlement. The page shows a copy without the links to the other files (there is no folder), while
 the downloads are the bytes the command writes. The seed, name and population of a burg are the
 world's: the fields of a city are hidden.
+
+### The world map
+
+The map pane shows the world as soon as the file is read, with the chosen burg marked and named.
+It pans and zooms like a city map; choosing a burg centres on it, and a click near a burg (of the
+states the filter shows) chooses it. Dots mark the burgs, coloured by state.
+
+- A `.map` file holds Azgaar's own SVG drawing (record 5, `mapSvgOf` in the city library). The
+  page shows it **only as an image** (a `blob:` address in an SVG `<image>`, allowed by `img-src`
+  in the page's policy): an image runs no script and loads nothing from elsewhere, and its markup
+  never enters the page. `src/worldMap.ts` sets its size to the map's, takes off the saved zoom
+  and adds the few rules of Azgaar's stylesheet that the save lacks (coasts as lines, land colour
+  only on land, centred names). Layers hidden in Azgaar stay hidden. Because it is an image, the
+  map's web fonts, its texture and pattern files and its burg and anchor icons are not there.
+- A JSON export has no drawing: the page draws the burgs on a plain ground.
+
+### A burg's city map
+
+The City Generator's and the Village Generator's JSON are read as the city mode reads them. The
+profile is made as `fantasy-city world --fetch` makes one (`profileFromJson` with the burg's name,
+people and seed and the world block, `src/burgMap.ts`), replaces that burg's profile
+(`fantasy_lore.web.set_world_profile`), and the report is made again; the pane draws the city map,
+with "World map / City map" to switch. The world stays loaded. The loaded maps are kept in memory
+for the visit, marked in the burg list, and used by the downloads, the whole-world ones included.
+A file named after another city is accepted, with a note (the export itself names no city); the
+profile then has no "Source" link. A `.json` watabou export dropped on the page while a report is
+shown is taken as that burg's map. The page never fetches watabou.
 
 ## Obsidian and Foundry downloads
 

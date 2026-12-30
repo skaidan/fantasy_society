@@ -4,6 +4,7 @@
 
 Added:
 
+- `mapSvgOf`: the SVG drawing a `.map` holds, as text (untrusted: show it only as an image) (#?).
 - Azgaar 1.163.2 is the tested version: the biome table is read from the settings of a 1.163 `.map`, a `.map` burg gets `height`, `temperature`, `coast` and `island` (from the grid and the burg's feature, in older saves with grid points too), and the `world` block gains `goods`, `market` and `trade` when the file has the economy (#105).
 - The `world` block of a burg gains `currency` (the map's money, from `moneyUnit` of a JSON export or `options.map.units.money.unit` of a `.map`), `people`, `features` (`walls`, `citadel`, `plaza`, `temple`, `shanty`), `temperature`, `economy` (`product`, `treasury` and the state's `salesTax`) and `culture.type`, all optional and left out when the file does not carry them (`city-profile.schema.json` and the `world_info` validation of `fantasy-lore` say the same); the lore reads them for its prices and market days. The profiles of the Python tests are regenerated (#102).
 - `profileStem(burg, profile)` and `nameSlug(name)` (`azgaar/profiles.ts`): the file name (without `.json`) that `fantasy-city world --profiles` gives a burg's profile, `<id>-<slug>`, now shared with the web page (which needs the names the links of `fantasy-lore world` are made from); the command's output does not change.

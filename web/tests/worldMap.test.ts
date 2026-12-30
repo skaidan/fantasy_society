@@ -61,6 +61,7 @@ describe('the drawing of a .map', () => {
     expect(out).not.toContain('transform=');
     expect(out).not.toContain('script');
     expect(out).toContain('Ñandú');
+    expect(out).toContain('<style>#coastline{fill:none}');
   });
 
   it('refuses what is not an svg', () => {
