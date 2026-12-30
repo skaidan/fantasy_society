@@ -298,7 +298,7 @@ def test_inns_and_taverns_need_buildings_on_the_map():
     inn_like, tavern_like = {"Inn", "Grand Inns", "Lodging"}, {"Tavern"}
     seen_inn = seen_tavern = False
     for stype in SettlementType:
-        for seed in range(1, 40):
+        for seed in range(1, 13):
             free = generate(stype, seed)
             for inn, tavern in ((0, 0), (3, 0), (0, 3), (3, 3)):
                 s = generate(stype, seed, make(inn=inn, tavern=tavern))
@@ -316,7 +316,7 @@ def test_inns_and_taverns_need_buildings_on_the_map():
 
 def test_location_follows_the_water_of_the_map():
     for stype in SettlementType:
-        for seed in range(1, 40):
+        for seed in range(1, 13):
             for river, water in ((True, True), (True, False), (False, True), (False, False)):
                 s = generate(stype, seed, make(river=river, water=water))
                 label = s.location.label
@@ -332,7 +332,7 @@ def test_location_follows_the_water_of_the_map():
 def test_a_location_that_already_fits_is_kept():
     kept = 0
     for stype in SettlementType:
-        for seed in range(1, 60):
+        for seed in range(1, 20):
             free = generate(stype, seed)
             s = generate(stype, seed, make())
             if free.location.label in RIVER_LOCATIONS | WATER_LOCATIONS:

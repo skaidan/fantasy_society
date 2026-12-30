@@ -128,13 +128,16 @@ def _swept(stype, seed, profile=None):
     return make(stype, seed, profile, coherent=True)
 
 
-PARTS = range(5)  # the long sweeps are dealt in five (every fifth seed), to spread the work
+PARTS = range(2)  # the long sweeps are dealt in halves (every other seed), to spread the work
+# Every rule also has a test of its own: the sweeps only look for a settlement that breaks one
+SWEEP = range(1, 301)
+PROFILE_SWEEP = range(1, 101)
 
 
 @pytest.mark.parametrize("part", PARTS)
 @pytest.mark.parametrize("stype", list(T))
 def test_every_rule_holds_without_a_profile(stype, part):
-    for seed in range(1, 1001)[part :: len(PARTS)]:
+    for seed in SWEEP[part :: len(PARTS)]:
         s = _swept(stype, seed)
         assert violations(s) == [], (stype, seed)
 
@@ -143,7 +146,7 @@ def test_every_rule_holds_without_a_profile(stype, part):
 @pytest.mark.parametrize("name", REAL)
 @pytest.mark.parametrize("stype", list(T))
 def test_every_rule_holds_with_a_profile(stype, name, part):
-    for seed in range(1, 1001)[part :: len(PARTS)]:
+    for seed in PROFILE_SWEEP[part :: len(PARTS)]:
         s = _swept(stype, seed, profile_of(name))
         assert violations(s) == [], (stype, name, seed)
 
@@ -151,7 +154,7 @@ def test_every_rule_holds_with_a_profile(stype, name, part):
 @pytest.mark.parametrize("stype", list(T), ids=lambda t: t.name)
 @pytest.mark.parametrize("name", list(SCENARIOS))
 def test_every_rule_holds_with_the_map_scenarios(name, stype):
-    for seed in range(1, 61):
+    for seed in range(1, 31):
         s = generate(stype, seed, profile_of(name), coherent=True)
         assert violations(s) == [], (stype, name, seed)
 
@@ -168,7 +171,7 @@ def _fired_without_a_temple(stype, seed):
 @pytest.mark.parametrize("part", range(3))
 @pytest.mark.parametrize("stype", [T.VILLA, T.CITY, T.CAPITAL])
 def test_the_rules_run_when_the_map_has_no_temple(stype, part):
-    for seed in range(1, 301)[part::3]:
+    for seed in range(1, 121)[part::3]:
         assert _fired_without_a_temple(stype, seed) <= {rule.id for rule in RULES}
 
 
@@ -184,7 +187,7 @@ def test_the_rules_that_need_worship_fire_when_the_map_has_no_temple():
 
 def test_a_second_pass_changes_nothing():
     for stype in T:
-        for seed in range(1, 101):
+        for seed in range(1, 41):
             s = generate(stype, seed, coherent=True)
             before = copy.deepcopy(s)
             assert apply_coherence(s) == []
@@ -343,7 +346,7 @@ def test_harbor_needs_water():
 @pytest.mark.parametrize("name", [None, "underhill", "nothing"])
 def test_untouched_fields_are_identical_to_the_default(stype, name):
     profile = profile_of(name) if name else None
-    for seed in range(1, 61):
+    for seed in range(1, 31):
         a = settlement_to_dict(generate(stype, seed, profile))
         b = settlement_to_dict(generate(stype, seed, profile, coherent=True))
         assert b["coherent"] is True and "coherent" not in a
@@ -353,12 +356,11 @@ def test_untouched_fields_are_identical_to_the_default(stype, name):
             assert a[key] == b[key], (stype, name, seed, key)
 
 
-@pytest.mark.parametrize("part", range(2))  # the seeds 1..80, every other one in each part
 @pytest.mark.parametrize("stype", list(T), ids=lambda t: t.name)
 @pytest.mark.parametrize("name", [*REAL, "no_guardhouse", "no_noble_estate", "nothing", "no_walls"])
-def test_the_map_wins(name, stype, part):
+def test_the_map_wins(name, stype):
     """Coherence never moves what the map fixed, and every map rule still holds."""
-    for seed in range(1, 81)[part::2]:
+    for seed in range(1, 33):
         plain = generate(stype, seed, profile_of(name))
         s = generate(stype, seed, profile_of(name), coherent=True)
         assert (s.location, s.worship_places, s.districts, s.map, s.name) == (

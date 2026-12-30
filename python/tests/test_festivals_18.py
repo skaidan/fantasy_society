@@ -8,6 +8,7 @@ the JSON, no section in the text.
 """
 
 import copy
+import dataclasses
 import json
 import re
 from collections import Counter
@@ -246,11 +247,16 @@ def test_the_counts_follow_the_type():
 def test_every_kind_is_drawn_by_some_settlement_over_many_seeds():
     drawn = Counter()
     customs = Counter()
+    # the festivals have a random stream of their own and are drawn last: the draw alone is
+    # repeated with other seeds over the same settlements
     for stype in SettlementType:
-        for seed in range(1, 240):
+        for seed in range(1, 41):
             s = generate(stype, seed)
-            drawn.update(f.key for f in s.festivals)
-            customs.update(c.key for c in s.customs)
+            for turn in range(8):
+                moved = dataclasses.replace(s, seed=seed + 1000 * turn)
+                festivals, traditions = fest.build_traditions(moved)
+                drawn.update(f.key for f in festivals)
+                customs.update(c.key for c in traditions)
     assert len(drawn) >= 80
     assert len(customs) >= 100
     # only a kind that needs a rare faction or a world can be missing
