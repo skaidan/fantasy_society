@@ -359,3 +359,9 @@ def test_spanish_keeps_the_article_of_a_town_name_in_a_dish():
         assert "del Paso" not in text, seed
         seen = seen or "al estilo de El Paso" in text
     assert seen
+
+
+def test_a_dish_does_not_say_the_embers_twice():
+    for stype, seed in SWEEP:
+        for d in generate(stype, seed).food.dishes:
+            assert "ember-baked" not in d.name.en or "in the embers" not in d.name.en, d.name.en

@@ -244,6 +244,8 @@ def _method(c: _Cook, base: fp.Base, main: fp.Ingredient) -> fp.Method | None:
             continue
         if base.key not in ONLY_FOR.get(m.key, (base.key,)):
             continue
+        if m.key == base.key:  # "ember-baked parcels cooked in the embers"
+            continue
         if m.key == "stuffed" and base.key in ("noodle", "pudding", "filled"):
             continue
         needs = fp.METHOD_NEEDS.get(m.key)
