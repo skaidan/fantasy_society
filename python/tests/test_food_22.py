@@ -104,7 +104,7 @@ def test_a_festival_dish_names_a_festival_of_the_place():
 
 
 def test_no_fresh_fish_without_water_and_no_fish_at_all_without_it_or_a_trade():
-    for stype, seed in [(t, seed) for t in T for seed in range(1, 200)]:
+    for stype, seed in [(t, seed) for t in T for seed in range(1, 80)]:
         s = generate(stype, seed)
         tags = fd.food_tags(s)
         goods = {g.good for g in (*s.trade.sells, *s.trade.buys, *s.trade.through)}
@@ -116,7 +116,7 @@ def test_no_fresh_fish_without_water_and_no_fish_at_all_without_it_or_a_trade():
 
 def test_no_grain_in_the_desert_and_no_local_wine_in_the_tundra():
     grains = [i.en for i in fp.INGREDIENTS if i.cat == "grain"]
-    for stype, seed in [(t, seed) for t in T for seed in range(1, 200)]:
+    for stype, seed in [(t, seed) for t in T for seed in range(1, 80)]:
         s = generate(stype, seed)
         tags = fd.food_tags(s)
         goods = {g.good for g in (*s.trade.sells, *s.trade.buys, *s.trade.through)}

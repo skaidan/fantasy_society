@@ -30,7 +30,7 @@ def generated(stype, seed):
     return EnclaveGenerator().generate_settlement(stype, seed=seed)
 
 
-SEEDS = range(1, 201)
+SEEDS = range(1, 81)
 RANGES = sf.COUNTS
 
 

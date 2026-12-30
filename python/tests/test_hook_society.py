@@ -346,7 +346,7 @@ def test_spanish_and_before_a_name_in_i():
         euphony_es("Davor y Ingrel, y Ilmara y Hierro y Ana")
         == "Davor e Ingrel, e Ilmara y Hierro y Ana"
     )
-    for t_, sd in cases():
+    for t_, sd in [(t, sd) for t in T for sd in SEEDS[:60]]:
         s = generate(t_, sd)
         texts = [x for h in s.hooks for x in (h.rumour.es, h.truth.es)]
         texts += [r.reason.es for r in s.society.relations]

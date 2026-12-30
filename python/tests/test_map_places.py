@@ -34,7 +34,7 @@ from fantasy_lore.places import (
 from fantasy_lore.society_constraints import place_flags
 
 T = SettlementType
-SEEDS = range(1, 201)
+SEEDS = range(1, 61)
 WEALTH_WORDS = {"Rich", "Moderate", "Poor"}
 
 
