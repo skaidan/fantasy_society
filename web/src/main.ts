@@ -3,7 +3,8 @@
 import { DEFAULT_POPULATION, DEFAULT_SEED, SAMPLES } from './config';
 import { contentArgument, contentChoices, type ContentVersions } from './contentVersion';
 import { errorMessage, nameSlug, type World } from './lib';
-import { LANGS, t, type Lang, type MessageKey } from './i18n';
+import { errorText } from './errorText';
+import { groupWord, LANGS, noticeText, t, type Lang, type MessageKey } from './i18n';
 import { buildMapModel } from './mapModel';
 import { burgMap, looksLikeCityExport, replaceProfile } from './burgMap';
 import { MAX_BYTES, startBridge, type BridgeMessage } from './bridge';
@@ -140,8 +141,9 @@ interface CityDrawing {
 }
 /** What is drawn on the map (a preview of the chosen map, or the generated one). */
 let shown: CityDrawing | undefined;
-/** The numbers the last report was made with, for the summary line (`extra`: a burg's kind and state). */
-let lastRun: { name: string; population: number; seed?: number; extra?: string[] } | undefined;
+/** The numbers the last report was made with, for the summary line (`group` and `extra`: a burg's). */
+let lastRun:
+  { name: string; population: number; seed?: number; group?: string; extra?: string[] } | undefined;
 let renderer: Renderer | undefined;
 /** The content versions Python knows, once it has started. */
 let versions: ContentVersions | undefined;
@@ -209,19 +211,51 @@ function isEditing(): boolean {
   return document.body.classList.contains('editing');
 }
 
-function say(key: MessageKey | null): void {
-  els.status.textContent = key === null ? '' : t(lang(), key);
+/** The lines the page has written, so that another language can write them again. */
+const lines = new Map<HTMLElement, (current: Lang) => string>();
+
+/** Write a line, or empty it. */
+function setLine(node: HTMLElement, text: ((current: Lang) => string) | null): void {
+  if (text === null) lines.delete(node);
+  else lines.set(node, text);
+  node.textContent = text === null ? '' : text(lang());
 }
 
-function fail(message: string): void {
+/** Write a line that is one of the page's messages, or empty it. */
+function sayLine(
+  node: HTMLElement,
+  key: MessageKey | null,
+  values: Record<string, string> = {}
+): void {
+  setLine(node, key === null ? null : (current) => t(current, key, values));
+}
+
+function say(key: MessageKey | null): void {
+  sayLine(els.status, key);
+}
+
+/**
+ * Show an error: the library's or Python's message, with one of the page's before it if given
+ * (an empty message leaves only the page's).
+ */
+function fail(message: string, key?: MessageKey): void {
   els.error.hidden = false;
-  els.error.textContent = `${t(lang(), 'errorPrefix')}: ${message}`;
+  setLine(els.error, (current) => {
+    const detail = errorText(current, message);
+    const text =
+      key === undefined
+        ? detail
+        : detail === ''
+          ? t(current, key)
+          : `${t(current, key)}: ${detail}`;
+    return `${t(current, 'errorPrefix')}: ${text}`;
+  });
   say(null);
 }
 
 function clearError(): void {
   els.error.hidden = true;
-  els.error.textContent = '';
+  setLine(els.error, null);
 }
 
 /** The name, population, seed and language of the last report, on one line. */
@@ -232,7 +266,9 @@ function updateSummary(): void {
   const name = document.createElement('strong');
   name.textContent = lastRun.name;
   const facts = [
-    ...(lastRun.extra ?? []).filter((text) => text !== ''),
+    ...[groupWord(current, lastRun.group ?? ''), ...(lastRun.extra ?? [])].filter(
+      (text) => text !== ''
+    ),
     `${t(current, 'population')} ${lastRun.population}`,
     ...(lastRun.seed === undefined ? [] : [`${t(current, 'seed')} ${lastRun.seed}`]),
     els.lang.selectedOptions[0]?.textContent ?? current,
@@ -260,6 +296,8 @@ function applyLanguage(): void {
   }
   fillContent();
   fillWorldPicker();
+  for (const [node, text] of lines) node.textContent = text(current);
+  showWorldNotes();
   sayWorld(worldLine);
   sayBurgMap(burgMapLine);
   if (worldRun !== undefined && mode === 'world') showWorldLink();
@@ -347,9 +385,12 @@ function readUrlFieldMessage(): void {
   const text = els.url.value.trim();
   if (text === '') return;
   const reading = readWatabouUrl(text);
-  els.urlStatus.textContent = reading.ok
-    ? t(lang(), 'urlOk')
-    : `${t(lang(), 'errorPrefix')}: ${reading.message}`;
+  els.urlStatus.textContent = reading.ok ? t(lang(), 'urlOk') : urlProblem(reading.message);
+}
+
+/** Why the text of the URL field is not a watabou URL, in the page language. */
+function urlProblem(message: string): string {
+  return `${t(lang(), 'errorPrefix')}: ${errorText(lang(), message)}`;
 }
 
 function readUrlField(): void {
@@ -366,7 +407,7 @@ function readUrlField(): void {
   }
   const reading = readWatabouUrl(text);
   if (!reading.ok) {
-    els.urlStatus.textContent = `${t(lang(), 'errorPrefix')}: ${reading.message}`;
+    els.urlStatus.textContent = urlProblem(reading.message);
     return;
   }
   urlReading = reading;
@@ -391,7 +432,7 @@ async function readFile(file: File): Promise<void> {
   try {
     setSource(await file.text(), baseName(file.name), DEFAULT_POPULATION, true);
   } catch (error) {
-    fail(`${t(lang(), 'readFailed')}: ${errorMessage(error)}`);
+    fail(errorMessage(error), 'readFailed');
   }
 }
 
@@ -400,14 +441,14 @@ let stopWaiting: (() => void) | undefined;
 function stopBridge(): void {
   stopWaiting?.();
   stopWaiting = undefined;
-  els.bridgeStatus.textContent = '';
+  setLine(els.bridgeStatus, null);
 }
 
 /** Open the export URL in a tab the userscript recognises and wait for the JSON it sends. */
 function fetchFromWatabou(): void {
   if (urlReading === undefined) return;
   stopBridge();
-  els.bridgeStatus.textContent = t(lang(), 'bridgeWaiting');
+  sayLine(els.bridgeStatus, 'bridgeWaiting');
   stopWaiting = startBridge(
     urlReading.exportUrl,
     {
@@ -421,12 +462,12 @@ function fetchFromWatabou(): void {
     {
       onMessage: (message: BridgeMessage) => {
         stopWaiting = undefined;
-        els.bridgeStatus.textContent = t(lang(), 'bridgeReceived');
+        sayLine(els.bridgeStatus, 'bridgeReceived');
         useMapText(message.text, message.name === '' ? els.name.value : message.name);
       },
       onTimeout: () => {
         stopWaiting = undefined;
-        els.bridgeStatus.textContent = t(lang(), 'bridgeTimeout');
+        sayLine(els.bridgeStatus, 'bridgeTimeout');
       },
     }
   );
@@ -442,7 +483,7 @@ async function loadSample(id: string): Promise<void> {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     setSource(await response.text(), sample.label, sample.population, false);
   } catch (error) {
-    fail(`${t(lang(), 'sampleFailed')}: ${errorMessage(error)}`);
+    fail(errorMessage(error), 'sampleFailed');
   }
 }
 
@@ -511,7 +552,7 @@ async function ensureRenderer(): Promise<Renderer> {
     adopt(loaded);
     return loaded;
   } catch (error) {
-    throw new Error(`${t(lang(), 'pythonFailed')}: ${errorMessage(error)}`);
+    throw new Error(`Could not start Python: ${errorMessage(error)}`);
   }
 }
 
@@ -541,7 +582,7 @@ async function generate(): Promise<void> {
   const mine = ++ticket;
   clearError();
   if (source === undefined) {
-    fail(t(lang(), 'noFile'));
+    fail('', 'noFile');
     return;
   }
   const wasDone = document.body.dataset.state === 'done';
@@ -689,7 +730,7 @@ function sayWorld(line: WorldLine | undefined): void {
   if (line === undefined) {
     els.worldStatus.textContent = '';
   } else if (line.kind === 'problem') {
-    const detail = line.problem === 'unreadable' ? `: ${line.detail}` : '';
+    const detail = line.problem === 'unreadable' ? `: ${errorText(current, line.detail)}` : '';
     els.worldStatus.textContent = `${t(current, 'errorPrefix')}: ${t(current, PROBLEM_KEY[line.problem])}${detail}`;
   } else if (line.kind === 'loaded' && loadedWorld !== undefined) {
     els.worldStatus.textContent = t(current, 'worldLoaded', {
@@ -774,7 +815,8 @@ function fillWorldBurgs(): void {
     for (const burg of group.burgs.slice(0, room)) {
       const option = document.createElement('option');
       option.value = String(burg.id);
-      const label = burg.group === '' ? burg.name : `${burg.name} (${burg.group})`;
+      const kind = groupWord(lang(), burg.group);
+      const label = kind === '' ? burg.name : `${burg.name} (${kind})`;
       option.textContent = loadedWorld.maps.has(burg.id)
         ? `${label} · ${t(lang(), 'worldHasMap')}`
         : label;
@@ -818,14 +860,12 @@ function showWorldExport(): void {
 }
 
 function sayWorldExport(step: ExportStep): void {
-  const current = lang();
-  els.worldExportStatus.textContent =
-    step.phase === 'index'
-      ? t(current, 'worldExportIndex')
-      : t(current, step.phase === 'generating' ? 'worldExportGenerating' : 'worldExportWriting', {
-          done: String(step.number),
-          total: String(step.total),
-        });
+  if (step.phase === 'index') {
+    sayLine(els.worldExportStatus, 'worldExportIndex');
+    return;
+  }
+  const key = step.phase === 'generating' ? 'worldExportGenerating' : 'worldExportWriting';
+  sayLine(els.worldExportStatus, key, { done: String(step.number), total: String(step.total) });
 }
 
 /** Download the whole world (or the chosen state) as a vault or a journal, in steps. */
@@ -835,7 +875,7 @@ async function downloadWholeWorld(format: TreeFormat): Promise<void> {
   const run = { cancelled: false };
   worldExporting = run;
   clearError();
-  els.worldExportStatus.textContent = '';
+  setLine(els.worldExportStatus, null);
   showWorldExport();
   try {
     const python = await ensureRenderer();
@@ -862,7 +902,7 @@ async function downloadWholeWorld(format: TreeFormat): Promise<void> {
       }
     );
     if (result.status === 'cancelled') {
-      els.worldExportStatus.textContent = t(lang(), 'worldExportCancelled');
+      sayLine(els.worldExportStatus, 'worldExportCancelled');
       return;
     }
     const stem = nameSlug(world.world.mapName || 'world');
@@ -871,15 +911,12 @@ async function downloadWholeWorld(format: TreeFormat): Promise<void> {
       new Blob(result.zip.parts(), { type: 'application/zip' }),
       `${stem}${scope}-${format}.zip`
     );
-    els.worldExportStatus.textContent =
-      result.skipped > 0
-        ? t(lang(), 'worldExportSkipped', {
-            files: String(result.zip.count),
-            skipped: String(result.skipped),
-          })
-        : t(lang(), 'worldExportDone', { files: String(result.zip.count) });
+    sayLine(els.worldExportStatus, result.skipped > 0 ? 'worldExportSkipped' : 'worldExportDone', {
+      files: String(result.zip.count),
+      skipped: String(result.skipped),
+    });
   } catch (error) {
-    els.worldExportStatus.textContent = '';
+    setLine(els.worldExportStatus, null);
     fail(pythonMessage(error));
   } finally {
     worldExporting = undefined;
@@ -984,7 +1021,8 @@ function showBurgReport(burgId: number): void {
   lastRun = {
     name: item.name,
     population: item.people,
-    extra: [item.group, item.stateName ?? ''],
+    group: item.group,
+    extra: [item.stateName ?? ''],
   };
   updateSummary();
   try {
@@ -1003,7 +1041,7 @@ function sayBurgMap(line: typeof burgMapLine): void {
     line === undefined
       ? ''
       : line.kind === 'problem'
-        ? `${t(current, 'burgMapFailed')}: ${line.detail}`
+        ? `${t(current, 'burgMapFailed')}: ${errorText(current, line.detail)}`
         : line.file === undefined
           ? t(current, 'burgMapLoaded')
           : t(current, 'burgMapOtherName', { file: line.file, burg: line.burg ?? '' });
@@ -1054,6 +1092,19 @@ async function dropOnWorld(file: File): Promise<void> {
     }
   }
   await readWorldFile(file);
+}
+
+/** The warnings of the world's reader, in the page language. */
+function showWorldNotes(): void {
+  const notices = loadedWorld?.world.notices ?? [];
+  els.worldNotes.replaceChildren(
+    ...notices.map((entry) => {
+      const item = document.createElement('li');
+      item.textContent = noticeText(lang(), entry);
+      return item;
+    })
+  );
+  els.worldNotes.hidden = notices.length === 0;
 }
 
 /** Forget the loaded world and free its image. */
@@ -1137,14 +1188,7 @@ async function readWorldFile(file: File): Promise<void> {
         ? {}
         : { image: URL.createObjectURL(new Blob([drawing], { type: 'image/svg+xml' })) }),
     };
-    els.worldNotes.replaceChildren(
-      ...world.warnings.map((warning) => {
-        const item = document.createElement('li');
-        item.textContent = warning;
-        return item;
-      })
-    );
-    els.worldNotes.hidden = world.warnings.length === 0;
+    showWorldNotes();
     els.worldState.value = '';
     els.worldSearch.value = '';
     els.worldBurg.replaceChildren();
@@ -1222,13 +1266,13 @@ async function generateWorld(): Promise<void> {
   const mine = ++ticket;
   clearError();
   if (loadedWorld === undefined) {
-    fail(t(lang(), 'worldNoWorld'));
+    fail('', 'worldNoWorld');
     return;
   }
   const burgId = chosenBurgId();
   const item = loadedWorld.burgs.find((entry) => entry.id === burgId);
   if (burgId === undefined || item === undefined) {
-    fail(t(lang(), 'worldNoBurgChosen'));
+    fail('', 'worldNoBurgChosen');
     return;
   }
   const wasDone = document.body.dataset.state === 'done';
@@ -1239,7 +1283,8 @@ async function generateWorld(): Promise<void> {
     lastRun = {
       name: item.name,
       population: item.people,
-      extra: [item.group, item.stateName ?? ''],
+      group: item.group,
+      extra: [item.stateName ?? ''],
     };
     setEditing(false);
     setState(wasDone ? 'done' : 'busy');
@@ -1333,7 +1378,7 @@ function storage(): Storage | undefined {
 }
 
 function saidShare(key: MessageKey | null): void {
-  els.shareStatus.textContent = key === null ? '' : t(lang(), key);
+  sayLine(els.shareStatus, key);
 }
 
 /** Show the link in a field, selected, so that Ctrl+C copies it. */
@@ -1406,7 +1451,7 @@ function applyCitySettings(settings: ShareSettings): void {
 
 function shareNote(key: MessageKey | null): void {
   els.shareNote.hidden = key === null;
-  els.shareNote.textContent = key === null ? '' : t(lang(), key);
+  sayLine(els.shareNote, key);
 }
 
 /** Open the page the way the link (or, with none, the last choice) says. */

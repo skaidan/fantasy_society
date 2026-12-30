@@ -23,6 +23,7 @@ Every pull request adds its line here.
 ### Web page
 
 - Fixed: in world mode, Generate did nothing after the page was reopened (the hidden city fields were empty and the browser refused the form); they are now disabled in world mode (#103)
+- Fixed: with the page in Spanish, world mode no longer shows English: the warnings about the file, Azgaar's default burg groups (also in the search), the library's messages and the status lines, which now change with the language (#?)
 - World mode shows the world map (Azgaar's own drawing of a `.map`, only as an image; the burgs as dots for a JSON export), with the chosen burg marked and click to choose; a burg's watabou JSON can be loaded beside its link, drawing its city map and lore with the world still loaded (#108)
 
 ### Keeping up with watabou and Azgaar (phase 26)

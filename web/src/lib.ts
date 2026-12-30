@@ -37,5 +37,7 @@ export type {
   ProfileSource,
   World,
   WorldBurg,
+  WorldNotice,
+  WorldNoticeCode,
   WorldState,
 } from '../../typescript/src';

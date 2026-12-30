@@ -97,3 +97,16 @@ describe('the map link of a burg', () => {
     expect(mapLinkOf(withLink('custom', 'https://example.com/my-map'))?.host).toBe('example.com');
   });
 });
+
+describe('the search by group', () => {
+  const burgs = [
+    { id: 1, name: 'A', group: 'hamlet', stateId: 0, stateName: undefined, people: 1 },
+  ];
+
+  it('finds a burg by its group in either language', () => {
+    for (const query of ['hamlet', 'caserio', 'Caserío']) {
+      expect(filterBurgs(burgs, { query })).toHaveLength(1);
+    }
+    expect(filterBurgs(burgs, { query: 'ciudad' })).toHaveLength(0);
+  });
+});
