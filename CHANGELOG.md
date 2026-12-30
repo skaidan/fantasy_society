@@ -12,6 +12,7 @@ Every pull request adds its line here.
 
 ### Deeper lore (phase 16)
 
+- Fixed: in Spanish, the article of a town's name keeps its capital and is not contracted ("de El Paso", "a Las Peñas", not "del Paso", "a las Peñas"), in every content version; other names contract as before (#107)
 - Content version 21, the new default: a "Trade" / "Comercio" section with what the settlement makes and sells, what it buys, what passes through and a trade note; in an Azgaar 1.163 world the goods and partner markets are the map's, else they follow the facts of the place and the burgs around it; world pages, vaults and journals link the partner burgs ([docs/TRADE.md](docs/TRADE.md)) (#106)
 
 ### Azgaar 1.163

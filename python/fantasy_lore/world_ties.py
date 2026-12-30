@@ -27,7 +27,7 @@ from dataclasses import dataclass
 from .content import visible
 from .dice import derived_rng
 from .faction_agreement import grammar, said
-from .i18n import Language, LocalizedText, euphony_es, with_article_es
+from .i18n import Language, LocalizedText, euphony_es, using_towns, with_article_es
 from .models import Faction, Family, Person, Settlement, Tie
 from .relation_render import allows
 from .society import ILLITERATE, agree
@@ -558,6 +558,12 @@ def pair_ties(lo: Town, hi: Town, allowed: int) -> tuple[list[Tie], list[Tie]]:
     The same two settlements always give the same ties: the only draws are from the stream of the
     pair.
     """
+    with using_towns([lo.name, hi.name]):
+        return _pair_ties(lo, hi, allowed)
+
+
+def _pair_ties(lo: Town, hi: Town, allowed: int) -> tuple[list[Tie], list[Tie]]:
+    """``pair_ties`` with the names of both towns known to the Spanish texts."""
     rng, _ = pair_stream(lo, hi)
     mood = mood_of(lo.world, hi.world)
     column = MOODS.index(mood)

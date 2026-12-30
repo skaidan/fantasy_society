@@ -7,6 +7,9 @@ English string to Spanish through the catalog in ``translations_es``.
 
 import logging
 import re
+from collections.abc import Iterable, Iterator
+from contextlib import contextmanager
+from contextvars import ContextVar
 from dataclasses import dataclass, field
 from enum import Enum
 from typing import TYPE_CHECKING
@@ -212,6 +215,41 @@ def with_article_es(preposition: str, name: str) -> str:
     return f"{preposition} {name}"
 
 
+def town_es(preposition: str, name: str) -> str:
+    """Spanish preposition before the name of a town (a settlement or a burg of its world).
+
+    The article of a toponym is part of the name: it keeps its capital and is not contracted
+    ("de El Paso", "a Las Pe\u00f1as"), as the RAE says. ``with_article_es`` is for every other name.
+    """
+    return f"{preposition} {name}"
+
+
+# The town names in reach that start with their article (see ``using_towns``)
+_TOWNS: ContextVar[frozenset[str]] = ContextVar("towns", default=frozenset())
+_ARTICLED = re.compile(r"(?:El|La|Los|Las) ")
+
+
+@contextmanager
+def using_towns(names: Iterable[str]) -> Iterator[None]:
+    """Tell ``contract_es`` which town names the texts built inside the block may hold.
+
+    Added to the names of an outer block. Only a name that starts with its article matters.
+    """
+    found = frozenset(name for name in names if _ARTICLED.match(name))
+    token = _TOWNS.set(_TOWNS.get() | found)
+    try:
+        yield
+    finally:
+        _TOWNS.reset(token)
+
+
+def _starts_town(text: str, start: int, towns: frozenset[str]) -> bool:
+    return any(
+        text.startswith(town, start) and not text[start + len(town) :][:1].isalnum()
+        for town in towns
+    )
+
+
 _UNCONTRACTED = re.compile(r"\b([Dd]e|[Aa]) (El|La|Los|Las) (?=\S)")
 
 
@@ -221,9 +259,18 @@ def contract_es(text: str) -> str:
 
     For the hand-written sentences that put a name after a plain "de" or "a". The marks of the
     texts (``<fac_de>`` and the like) already come contracted from ``with_article_es``.
+
+    A town name is left alone ("de El Paso", see ``town_es``). The text alone cannot tell a town
+    from a faction, so the caller says which towns it may meet with ``using_towns``: the
+    settlement and the burgs of its world. A match is skipped when one of those names starts at
+    the article. No marker is written in the text, so none can leak into an output. Texts that may
+    hold a town name must be built inside such a block, or the net contracts it.
     """
+    towns = _TOWNS.get()
 
     def fix(m: re.Match[str]) -> str:
+        if towns and _starts_town(m.string, m.start(2), towns):
+            return m.group(0)
         fixed = with_article_es(m.group(1).lower(), f"{m.group(2)} x")[:-1]
         return fixed[0].upper() + fixed[1:] if m.group(1)[0].isupper() else fixed
 

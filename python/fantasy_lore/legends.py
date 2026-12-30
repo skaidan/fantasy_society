@@ -43,6 +43,7 @@ from .legend_pieces import TABLES, Piece, parse_pieces
 from .models import Legend, NotablePlace, Settlement
 from .places import family_of
 from .report import Item, Items, Section
+from .world_info import using_towns_of
 
 FROM = 19  # the first content version that has legends
 PLACE_SLOTS = 6  # the most notable places of a settlement (a capital): slots of a burg
@@ -284,7 +285,7 @@ def slot_of(s: Settlement, index: int) -> tuple[str, int]:
 
 def build_legends(s: Settlement) -> list[Legend]:
     """The legends of a finished settlement (version 19 and later), one for each notable place."""
-    with using_content(s.content):
+    with using_content(s.content), using_towns_of(s):
         base = base_of(s)
         legends = []
         used: set[tuple[int, int]] = set()
@@ -341,7 +342,7 @@ def wander(s: Settlement, sources: Sequence[tuple[str, Sequence[Sequence[str]]]]
     place, which then says where else it is told. ``None`` when nothing fits."""
     if not s.legends:
         return None
-    with using_content(s.content):
+    with using_content(s.content), using_towns_of(s):
         base = base_of(s)
         tables = pools(s.content)
         by_key = [{p.key: p for p in pool} for pool in tables]

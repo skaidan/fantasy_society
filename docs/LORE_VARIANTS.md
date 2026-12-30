@@ -984,3 +984,18 @@ one a legend built from six independent pieces (see [LOCAL_LEGENDS.md](LOCAL_LEG
 These multiply into 5,239,080,000 skeletons (the product of the sizes), of which about 2 % fit a given
 place, so two legends rarely meet; the design asked for at least 2.7 billion. Every text is original, in
 English and in Spanish, and the Spanish agrees with the gender and number of the actor and of the place.
+
+## Spanish articles
+
+A name may start with its article ("El Club", "Las Máscaras", "El Paso"). Two rules apply after
+"de" and "a":
+
+* A **town's** name (the settlement and the burgs of its world) keeps its article capital and is
+  not contracted, as the RAE says for toponyms: "de El Paso", "a Las Peñas", "en La Hondonada".
+  Use `i18n.town_es`.
+* Every **other** name (factions, temples, taverns, districts, festivals, places in a town)
+  contracts and lowers it: "del Club", "a las Máscaras". Use `i18n.with_article_es`.
+
+`i18n.contract_es` applies the second rule to hand-written sentences. It cannot tell a town from a
+faction by the text, so code that builds Spanish text which may hold a town name runs inside
+`i18n.using_towns` (or `world_info.using_towns_of` for a finished settlement).
