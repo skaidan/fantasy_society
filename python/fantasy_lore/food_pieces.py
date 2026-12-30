@@ -34,6 +34,7 @@ class Ingredient:
     goods: tuple[str, ...]
     dear: bool = False  # for the tables of the rich
     cheap: bool = False  # for the poor quarter
+    since: int = 1  # a later version appends with ``content.added``
 
 
 # key | English | Spanish | category | one of these tags | none of these | goods | flags (r, p)
@@ -204,6 +205,7 @@ class Base:
     takes: tuple[str, ...]  # categories of the main ingredient
     group: str  # pot, oven, griddle, boil, fire, cured or cold
     sweet: bool = False
+    since: int = 1
 
 
 # key | English (* plural) | Spanish | gender (p: plural) | main categories | group | flags (s)
@@ -288,6 +290,7 @@ class Method:
     en: str
     es: str  # masculine singular of an adjective, or the whole phrase
     es_f: str = ""  # feminine of an adjective; a phrase has none
+    since: int = 1
 
     @property
     def adjective(self) -> bool:
@@ -439,6 +442,7 @@ class Line:
     need: tuple[str, ...]
     en: str
     es: str
+    since: int = 1
 
 
 def lines(text: str) -> tuple[Line, ...]:
@@ -456,7 +460,7 @@ CONTENTS = lines(
  || With {a} and {b} || Lleva{n} {a} y {b}
  || Made with {a} and a little {b} || Se hace{n} con {a} y un poco de {b}
  || {A} and plenty of {b} go into {them} || Lleva{n} {a} y {b} a manos llenas
- || Cooked with {a}, finished with {b} || Se cocina{n} con {a} y se remata{n} con {b}
+ || Flavoured with {a}, finished with {b} || Se prepara{n} con {a} y se remata{n} con {b}
  || Seasoned with {a} and {b} || Se adereza{n} con {a} y {b}
  || Nothing but {a}, {b} and patience || No lleva{n} más que {a}, {b} y paciencia
  || The secret, they say, is the {a} and the {b} || Dicen que el secreto está en añadir {a} y {b}

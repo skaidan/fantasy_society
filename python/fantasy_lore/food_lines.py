@@ -24,6 +24,7 @@ class Drink:
     goods: tuple[str, ...]
     what_en: str
     what_es: str
+    since: int = 1
 
 
 # key | English | Spanish | family | one of these tags | none of these | goods | what it is | es

@@ -147,7 +147,7 @@ def test_render_shows_the_content_version_it_was_asked_for():
     assert '"content": 22' in render(profile, "json", "en", False, False)
 
 
-@pytest.mark.parametrize("bad", [0, 22, 99, "x"])
+@pytest.mark.parametrize("bad", [0, 23, 99, "x"])
 def test_render_refuses_a_content_version_that_does_not_exist_like_the_command(bad, capsys):
     profile = (PROFILES / "underhill.json").read_text(encoding="utf-8")
     with pytest.raises(RenderError) as raised:

@@ -66,7 +66,7 @@ def test_the_latest_version_is_twenty_and_version_one_is_still_the_first_release
     assert old.content == 1 and settlement_to_dict(old)["content"] == 1
 
 
-@pytest.mark.parametrize("bad", [0, -1, 22, 99])
+@pytest.mark.parametrize("bad", [0, -1, 23, 99])
 def test_a_version_that_does_not_exist_is_an_error_with_a_clear_message(bad):
     with pytest.raises(content.ContentVersionError, match=f"content version {bad} does not exist"):
         EnclaveGenerator().generate_settlement(SettlementType.VILLAGE, seed=1, content=bad)
