@@ -36,7 +36,7 @@ wheat_beer|cloudy wheat beer|cerveza de trigo|ale|farm,plains|desert,tundra,unde
 ginger_beer|spiced root beer|cerveza de raíces|ale|forest,swamp,wet|desert,tundra||Fizzy, peppery and barely alcoholic|Burbujeante, picante y casi sin alcohol
 red_wine|red wine|vino tinto|wine|valley|cold,tundra,underground|Wine|Rough when young, kinder after a year|Áspero de joven, más amable al cabo de un año
 white_wine|white wine|vino blanco|wine|valley|tundra,desert,underground|Wine|Dry and pale, cooled in the well when possible|Seco y claro, refrescado en el pozo cuando se puede
-mulled|mulled wine|vino caliente con especias|wine|valley,cold|desert,hot|Wine|Warmed with peel and whatever spice can be found|Templado con cortezas y la especia que haya
+mulled|mulled wine|vino caliente con especias|wine|valley|desert,hot|Wine|Warmed with peel and whatever spice can be found|Templado con cortezas y la especia que haya
 watered|watered wine|vino aguado|wine|valley|cold,tundra|Wine|Cut with water so that it lasts the afternoon|Rebajado con agua para que dure la tarde
 perry|perry|sidra de pera|ale|valley,farm|desert,tundra,underground||Sweet, still and easy to drink too fast|Dulce, sin burbujas y fácil de beber demasiado deprisa
 cider|cider|sidra|ale|valley,farm,forest,village|desert,tundra,underground|Fruit|Sour and sharp, poured from a height|Ácida y seca, escanciada desde lo alto
@@ -59,7 +59,7 @@ pine_tea|pine needle tea|infusión de pino||cold,mountain,forest,tundra|hot,dese
 moss_tea|moss broth|caldo de musgo||underground,tundra|hot||Bitter, warming and cheap|Amargo, reconfortante y barato
 cactus_water|cactus juice|agua de cactus||desert|cold,tundra||Green, sharp and drunk before the heat of the day|Verde, ácida y se toma antes del calor fuerte
 barley_water|barley water|agua de cebada||farm,hot,village,urban|tundra,underground|Grain|Cool, plain and kind to a sore head|Fresca, sencilla y buena para la resaca
-apple_must|fresh must|mosto||valley|cold,tundra|Fruit,Wine|Pressed that week, before it turns|Recién prensado, antes de que se pique
+apple_must|fresh must|mosto||valley|cold,tundra|Fruit|Pressed that week, before it turns|Recién prensado, antes de que se pique
 berry_water|berry cordial|refresco de bayas||forest,cold,village,wet|desert,underground||Red, sour and stored in stoppered jars|Rojo, ácido y guardado en tarros tapados
 vinegar_water|vinegar water|agua con vinagre||fort,hot,desert||Vinegar|The drink of those who march or dig|La bebida de quien marcha o cava
 honey_water|honey water|aguamiel||desert,hot,village,plains|tundra,underground|Honey|Water and honey, a treat for children and the sick|Agua con miel, un lujo para niños y enfermos

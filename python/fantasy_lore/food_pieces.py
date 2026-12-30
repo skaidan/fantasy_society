@@ -92,14 +92,14 @@ goose_egg|goose egg|huevos de ganso|egg|farm,fresh,wet|desert,underground||
 egg|egg|huevos|egg|farm,village,urban,villa,fort,post|tundra||
 seabird_egg|seabird egg|huevos de gaviota|egg|island,sea|desert||
 wheat|wheat|trigo|grain|farm,plains,valley,urban,village,villa|desert,tundra,underground,mountain,cold,swamp|Grain|
-barley|barley|cebada|grain||desert,tundra,underground|Grain,Beer|p
+barley|barley|cebada|grain||desert,tundra,underground|Grain|p
 rye|rye|centeno|grain|cold,mountain,highland,forest|desert,hot,underground|Grain|p
 oat|oat|avena|grain|cold,highland,mountain,wet,grass|desert,hot,underground|Grain|p
 millet|millet|mijo|grain|hot,desert,grass|cold,tundra,underground|Grain|p
 spelt|spelt|escanda|grain|mountain,valley,highland|desert,tundra,underground|Grain|
 buckwheat|buckwheat|alforfón|grain|mountain,cold,highland|desert,hot,underground|Grain|p
 rice|rice|arroz|grain|wet,swamp,hot|desert,cold,tundra,mountain,underground||
-maize|maize|maíz|grain|hot,valley,farm|cold,tundra,underground,mountain|Grain|
+maize|maize|maíz|grain|hot,valley,farm|desert,cold,tundra,underground,mountain|Grain|
 acorn|acorn meal|harina de bellota|grain|forest|desert,tundra,underground||p
 chestnut_flour|chestnut flour|harina de castaña|grain|forest,mountain,valley|desert,tundra,underground||p
 chickpea|chickpea|garbanzos|pulse|hot,desert,plains,valley,farm|tundra,underground|Vegetables|
@@ -148,7 +148,7 @@ plum|plum|ciruelas|fruit|valley,village,farm|desert,tundra,underground|Fruit|
 cherry|cherry|cerezas|fruit|valley,mountain,villa|desert,tundra,underground|Fruit|r
 fig|fig|higos|fruit|hot,valley|cold,tundra,underground|Fruit|
 date|date|dátiles|fruit|desert|cold,tundra|Dates|
-grape|grape|uvas|fruit|valley|cold,tundra,desert,underground|Wine|
+grape|grape|uvas|fruit|valley|cold,tundra,desert,underground||
 quince|quince|membrillo|fruit|valley,farm|desert,tundra,underground|Fruit|
 bramble|blackberry|moras|fruit|forest,village,wet|desert,tundra,underground||p
 bilberry|bilberry|arándanos|fruit|forest,mountain,tundra,cold|desert,hot,underground|Fruit|
@@ -161,7 +161,7 @@ almond|almond|almendras|nut|hot,valley|cold,tundra,underground||r
 pine_nut|pine nut|piñones|nut|forest,mountain,coast|tundra,underground||r
 honey|honey|miel|sweet|forest,farm,valley,village,plains|tundra,underground|Honey|
 sugar|sugar|azúcar|sweet|||Sugar|r
-must|boiled grape must|arrope|sweet|valley|cold,tundra|Wine|
+must|boiled grape must|arrope|sweet|valley|cold,tundra||
 birch_syrup|birch syrup|savia de abedul|sweet|cold,forest,tundra|hot,desert||
 thyme|thyme|tomillo|herb||tundra,underground||
 rosemary|rosemary|romero|herb|hot,valley,mountain,coast|tundra,underground||
@@ -179,7 +179,7 @@ cinnamon|cinnamon|canela|spice|||Spices|r
 cumin|cumin|comino|spice|hot,desert,plains||Spices|
 mustard|mustard seed|mostaza en grano|spice|farm,plains,valley,village|desert,tundra,underground||
 paprika|dried red pepper|pimentón|spice|hot,valley,farm|cold,tundra,underground|Spices|
-vinegar|vinegar|vinagre|spice|valley||Vinegar,Wine|
+vinegar|vinegar|vinagre|spice|valley||Vinegar|
 """
 
 
@@ -319,7 +319,7 @@ embers|fire,oven,griddle|cooked in the embers|al rescoldo|
 spit|fire|on the spit|al espetón|
 slate|fire,griddle|seared on a hot slate|a la piedra|
 clay|pot,oven,fire|sealed in clay|en olla de barro|
-saltcrust|oven,fire|in a salt crust|a la sal|
+saltcrust|fire|in a salt crust|a la sal|
 leaves|fire,oven,boil|wrapped in leaves|envuelto en hojas|envuelta en hojas
 brine|cured,cold|in brine|en salmuera|
 alebraise|pot,oven,fire|in ale|a la cerveza|
@@ -330,7 +330,7 @@ herbcrust|oven,fire|under a herb crust|con costra de hierbas|
 peat|fire,cured|over a peat fire|al humo de turba|
 double|oven,griddle,pot|twice-cooked|recocido|recocida
 pan|griddle,fire|from the iron pan|a la sartén|
-steam|boil,pot|steamed|al vapor|
+steam|boil|from the steam pot|al vapor|
 """
 
 
@@ -383,6 +383,28 @@ NOT_ON_FIRE = frozenset(
 )
 # The main things a base takes, when not every one of its categories will do
 BASE_MAINS: dict[str, frozenset[str]] = {
+    "mess": frozenset(
+        [
+            "turnip",
+            "carrot",
+            "parsnip",
+            "beet",
+            "tuber",
+            "cabbage",
+            "leek",
+            "chard",
+            "chickpea",
+            "lentil",
+            "bean",
+            "pea",
+            "broad_bean",
+            "mutton",
+            "beef",
+            "pork",
+            "tripe",
+            "oxtail",
+        ]
+    ),
     "haunch": BIG_CUTS,
     "chop": BIG_CUTS - {"camel", "bear"},
     "grill": BIG_CUTS | FILLET_FISH | {"chicken", "duck", "goose"},

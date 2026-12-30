@@ -71,6 +71,7 @@ def test_no_other_field_depends_on_the_places(stype, monkeypatch):
             "legends",
             "prices",
             "trade",
+            "food",
         )
     ]
     for name in fields:

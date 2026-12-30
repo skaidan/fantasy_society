@@ -140,6 +140,8 @@ class _Cook:
         self.ingredients = [i for i in fp.INGREDIENTS if self.has(i.need, i.avoid, i.goods)]
         self.used: set[str] = set()  # the keys of ingredients, bases, drinks and lines said
         self.names: set[str] = set()
+        self.sweets = 0  # one sweet thing on the table is enough, two in a big town
+        self.most_sweets = 2 if s.settlement_type in (T.CITY, T.CAPITAL) else 1
 
     # -- what there is --------------------------------------------------------------------
 
@@ -300,6 +302,10 @@ def _name(c: _Cook, base: fp.Base, main: fp.Ingredient) -> LocalizedText:
     return LocalizedText(upper_first(en + after_en), upper_first(es + after_es))
 
 
+def _is_sweet(base: fp.Base, main: fp.Ingredient) -> bool:
+    return base.sweet or main.cat == "fruit"
+
+
 def _plate(c: _Cook, kind: str, forced: list[fp.Ingredient] | None = None) -> _Plate | None:
     """A base and its main thing, neither of them served yet, and the name of the dish."""
     pool = forced or c.ingredients
@@ -318,6 +324,10 @@ def _plate(c: _Cook, kind: str, forced: list[fp.Ingredient] | None = None) -> _P
                 break
             main = c.draw([i for i, _ in usable], [w for _, w in usable])
             bases = [b for b in fp.BASES if fp.takes(b, main)]
+            if c.sweets >= c.most_sweets:
+                bases = [b for b in bases if not _is_sweet(b, main)]
+            if not bases:
+                continue
             fresh = [b for b in bases if b.key not in c.used]
             base = c.draw(fresh or bases)
             name = _name(c, base, main)
@@ -325,12 +335,13 @@ def _plate(c: _Cook, kind: str, forced: list[fp.Ingredient] | None = None) -> _P
                 continue
             c.names.add(name.en)
             c.used.update((main.key, base.key))
+            c.sweets += _is_sweet(base, main)
             return _Plate(base, main, name)
     return None
 
 
 def _sides(c: _Cook, plate: _Plate) -> list[fp.Ingredient]:
-    sweet = plate.base.sweet
+    sweet = _is_sweet(plate.base, plate.main)
     cats = fp.SWEET_SIDES if sweet else fp.SAVOURY_SIDES
     found = []
     for i in c.ingredients:
@@ -368,7 +379,10 @@ def _contents(c: _Cook, plate: _Plate) -> LocalizedText:
             a=LocalizedText(only.en, only.es),
         )
     a, b = (LocalizedText(x.en, x.es) for x in sides)
-    line = c.line(fp.CONTENTS)
+    pool = fp.CONTENTS
+    if plate.base.group in ("cured", "cold"):  # nothing there is cooked
+        pool = tuple(x for x in pool if not x.en.startswith("Cooked"))
+    line = c.line(pool)
     return _say(line, plate.base, a=a, b=b, A=LocalizedText(upper_first(a.en), upper_first(a.es)))
 
 
@@ -571,8 +585,8 @@ def _speciality(c: _Cook, wealth: str) -> tuple[LocalizedText, LocalizedText]:
         if plate is not None:
             return plate.name, _sentence(_contents(c, plate))
     pool = [d for d in _drink_pool(c) if d.key not in PLAIN_DRINKS]
-    fresh = [d for d in pool if d.key not in c.used] or pool
-    if not pool:
+    fresh = [d for d in pool if d.key not in c.used]
+    if not fresh:  # no house repeats what another drink already was
         return _speciality_dish(c)
     d = c.draw(fresh, [_drink_weight(c, x) for x in fresh])
     c.used.add(d.key)
