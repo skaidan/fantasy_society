@@ -11,6 +11,8 @@ lore without that section (``lore_text(..., players=True)``).
 """
 
 import hashlib
+from functools import cache
+from random import Random
 
 from .dice import derived_rng
 from .faction_lore import master_blocks
@@ -86,12 +88,29 @@ def generate_hooks(settlement: Settlement) -> list[Hook]:
     data cannot.
     """
     rng = derived_rng(settlement.seed or 0, "hooks")
-    available: list[tuple[HookTemplate, list[str]]] = []
+    chosen = _choose(settlement, _available(settlement), rng)
+    hooks = []
+    for template, sources in chosen:
+        variant = rng.choice(template.usable_variants(settlement))
+        slots = template.slots(settlement, rng) if template.slots else None
+        hooks.append(_render(template, variant, slots, sources))
+    return hooks
+
+
+def _available(settlement: Settlement) -> list[tuple[HookTemplate, list[str]]]:
+    """The templates that fit the settlement, with their sources; the seed plays no part."""
+    available = []
     for template in sorted(CATALOG, key=lambda t: _order(settlement.settlement_type, t.key)):
         sources = template.matched_sources(settlement)
         if sources is not None:
             available.append((template, sources))
+    return available
 
+
+def _choose(
+    settlement: Settlement, available: list[tuple[HookTemplate, list[str]]], rng: Random
+) -> list[tuple[HookTemplate, list[str]]]:
+    """The templates of the hooks, drawn from the available ones."""
     chosen: list[tuple[HookTemplate, list[str]]] = []
     used_sources: set[str] = set()
     limit = PLACE_LIMIT[settlement.settlement_type]
@@ -114,13 +133,7 @@ def generate_hooks(settlement: Settlement) -> list[Hook]:
         chosen.append((template, sources))
         if not template.place_family:
             used_sources.update(sources[:1])
-
-    hooks = []
-    for template, sources in chosen:
-        variant = rng.choice(template.usable_variants(settlement))
-        slots = template.slots(settlement, rng) if template.slots else None
-        hooks.append(_render(template, variant, slots, sources))
-    return hooks
+    return chosen
 
 
 def generate_society_hooks(settlement: Settlement, existing: list[Hook]) -> list[Hook]:
@@ -192,6 +205,7 @@ def _weight(template: HookTemplate) -> int:
     return SPECIFIC_WEIGHT if template.sources else 1
 
 
+@cache
 def _order(settlement_type: SettlementType, key: str) -> str:
     """A fixed order of the catalogue per type, so one seed does not pick the same hook everywhere."""
     return hashlib.sha256(f"{settlement_type.value}:{key}".encode()).hexdigest()

@@ -64,7 +64,11 @@ def test_the_texts_are_complete_and_distinct():
             assert v.rumour[0].rstrip().endswith(".") and v.rumour[1].rstrip().endswith(".")
 
 
-CHUNKS = 8  # the rendering test is split by type and by eighth of the seeds, to spread it
+# The settlements of each type that each template is rendered for: enough names to meet the
+# articles and contractions of the slots
+RENDERS_PER_TEMPLATE = 8
+GENDERS = list(itertools.product("fm", repeat=3))
+CHUNKS = 2  # the sweeps of the society hooks are split in halves of the seeds, to spread them
 
 
 def seed_chunk(chunk: int) -> range:
@@ -84,16 +88,17 @@ def test_every_template_is_reachable():
     assert not missing, missing
 
 
-@pytest.mark.parametrize("chunk", range(CHUNKS))
 @pytest.mark.parametrize("t_", list(T), ids=lambda t: t.name)
-def test_every_template_renders_in_both_languages(t_, chunk):
-    for sd in seed_chunk(chunk):
+def test_every_template_renders_in_both_languages(t_):
+    rendered: Counter[str] = Counter()
+    for sd in SEEDS:
         s = generate(t_, sd)
         ctx = Ctx(s)
         for template in TEMPLATES:
             subjects = template.find(ctx)
-            if not subjects:
+            if not subjects or rendered[template.key] >= RENDERS_PER_TEMPLATE:
                 continue
+            rendered[template.key] += 1
             subject = subjects[0]
             for variant in template.variants:
                 for language in LANGUAGES:
@@ -103,8 +108,10 @@ def test_every_template_renders_in_both_languages(t_, chunk):
                         # every gender combination of the people and of the faction, and of its
                         # name (the marks of the texts)
                         readings = [fa.agreed(text, {"f": g}) for g in fa.GRAMMARS]
-                        for ga, gb, gf in itertools.product("fm", repeat=3):
-                            for read in readings:
+                        for read in dict.fromkeys(readings):
+                            # without a gender mark every gender reads the same
+                            marked = any(m in read for m in ("{", "[", "((", "<<"))
+                            for ga, gb, gf in GENDERS if marked else GENDERS[:1]:
                                 out = fill(read, slots, ga, gb, gf, language)
                                 assert not re.search(r"[<>{}\[\]|]|\(\(|\)\)", out), (
                                     template.key,
