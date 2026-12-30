@@ -13,6 +13,7 @@ interface PyodideApi {
     render(...args: unknown[]): string;
     content_versions(): string;
     load_world(filesJson: string): number;
+    set_world_profile(name: string, profileJson: string): void;
     render_world(...args: unknown[]): string;
     export_files(...args: unknown[]): string;
     export_world_files(...args: unknown[]): string;
@@ -41,6 +42,8 @@ export interface Renderer {
   contentVersions(): ContentVersions;
   /** Keep the profile files of a world (`fantasy_lore.web.load_world`); how many were read. */
   loadWorld(filesJson: string): number;
+  /** Replace the profile of one burg of the loaded world (`fantasy_lore.web.set_world_profile`). */
+  setWorldProfile(name: string, profileJson: string): void;
   /**
    * The page that `fantasy-lore world DIR --output OUT [--state S]` writes for a burg of the
    * loaded world, with its ties and its nearby burgs.
@@ -133,6 +136,7 @@ async function start(): Promise<Renderer> {
       bridge.render(profileJson, format, lang, players, coherent, content),
     contentVersions: () => parseContentVersions(bridge.content_versions()),
     loadWorld: (filesJson) => bridge.load_world(filesJson),
+    setWorldProfile: (name, profileJson) => bridge.set_world_profile(name, profileJson),
     renderWorld: (burgId, format, lang, players, coherent, content, state) =>
       bridge.render_world(burgId, format, lang, players, coherent, content, state),
     exportFiles: (profileJson, format, lang, players, coherent, content) =>
