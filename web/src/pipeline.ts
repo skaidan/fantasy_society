@@ -22,6 +22,8 @@ export interface ProfileOptions {
   seed: number;
   /** Written to the profile as `source`; only for a map that came from a watabou URL. */
   source?: ProfileSource;
+  /** The `world` block of a burg of an Azgaar world. */
+  world?: CityProfile['world'];
 }
 
 /** What the URL field says: the values it fills in and the link that downloads the JSON. */

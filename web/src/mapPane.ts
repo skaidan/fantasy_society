@@ -9,6 +9,7 @@
 import { buildingWord, t, type Lang } from './i18n';
 import type { MapDistrict, MapModel } from './mapModel';
 import {
+  clampState,
   focusState,
   formatBox,
   panBy,
@@ -25,12 +26,14 @@ import {
   type PlanCard,
   type PlanIndex,
 } from './planCard';
-import { districtFacts, drawMap } from './svgView';
+import { districtFacts, drawMap, drawWorld, type WorldView } from './svgView';
 
 /** A tap or click that moves less than this many pixels is not a drag. */
 const DRAG_PIXELS = 5;
 const ZOOM_STEP = 1.5;
 const PAN_STEP = 0.2;
+/** How close the view goes to a chosen burg of the world map. */
+const BURG_ZOOM = 4;
 
 function byId<T extends HTMLElement>(id: string): T {
   const node = document.getElementById(id);
@@ -43,6 +46,12 @@ export interface MapPane {
   show(model: MapModel, lang: Lang, cityName: string, plans?: PlanIndex): void;
   /** The places of the lore by building: they get a card line and can be reached with the keyboard. */
   setPlaces(places: PlacesByBuilding): void;
+  /** Draw the world map; the view is kept while the map is the same, also after a city map. */
+  showWorld(view: WorldView, lang: Lang): void;
+  /** Bring a point of the world map to the middle. */
+  centerOn(x: number, y: number): void;
+  /** A click on the world map: the point, and how many map units a screen pixel is there. */
+  onPick(listener: (x: number, y: number, unitsPerPixel: number) => void): void;
   /** Show a message instead of a map. */
   message(text: string, key: string | null): void;
 }
@@ -79,8 +88,45 @@ export function createMapPane(stage: HTMLElement): MapPane {
     return clientWidth > 0 && clientHeight > 0 ? clientWidth / clientHeight : bounds.w / bounds.h;
   };
 
+  /** The world map on screen (its image and size), or `null` when a city or a message is. */
+  let worldKey: string | null = null;
+  /** Where the reader left the world map, to come back to it from a city map. */
+  let worldLeft: { key: string; state: ViewState; pristine: boolean } | undefined;
+  let pinScale = 0;
+  let pick: ((x: number, y: number, unitsPerPixel: number) => void) | undefined;
+
+  const unitsPerPixel = (): number => viewBox(bounds, aspect(), state).w / (stage.clientWidth || 1);
+
+  /** The pins of the world map keep their size on screen. */
+  function scalePins(): void {
+    const scale = unitsPerPixel();
+    if (worldKey === null || svg === undefined || Math.abs(scale - pinScale) < 1e-9) return;
+    pinScale = scale;
+    for (const pin of svg.querySelectorAll('g.pin')) {
+      const { x, y } = (pin as SVGGElement).dataset;
+      pin.setAttribute('transform', `translate(${x} ${y}) scale(${scale})`);
+    }
+  }
+
   function apply(): void {
     svg?.setAttribute('viewBox', formatBox(viewBox(bounds, aspect(), state)));
+    scalePins();
+  }
+
+  /** Keep the world map's view before something else is drawn. */
+  function leaveWorld(): void {
+    if (worldKey !== null) worldLeft = { key: worldKey, state, pristine };
+    worldKey = null;
+  }
+
+  /** No districts, cards or plans: what the world map and a message have in common. */
+  function forgetCity(): void {
+    plans = undefined;
+    selectedBuilding = null;
+    districts = [];
+    selected = null;
+    hovered = null;
+    refreshCard();
   }
 
   function paths(): SVGPathElement[] {
@@ -348,6 +394,12 @@ export function createMapPane(stage: HTMLElement): MapPane {
       travelled = 0;
       return;
     }
+    if (worldKey !== null) {
+      const [fx, fy] = fraction(event.clientX, event.clientY);
+      const box = viewBox(bounds, aspect(), state);
+      pick?.(box.x + fx * box.w, box.y + fy * box.h, unitsPerPixel());
+      return;
+    }
     const building = buildingIndexOf(event.target);
     if (building !== null) {
       selectBuilding(building);
@@ -447,6 +499,8 @@ export function createMapPane(stage: HTMLElement): MapPane {
 
   return {
     show(model, lang, cityName, planIndex) {
+      const fromWorld = worldKey !== null;
+      leaveWorld();
       currentLang = lang;
       const sameMap = planIndex !== undefined && planIndex.buildings === plans?.buildings;
       plans = planIndex;
@@ -461,7 +515,7 @@ export function createMapPane(stage: HTMLElement): MapPane {
       const next = parseBox(model.viewBox) ?? { x: 0, y: 0, w: 100, h: 100 };
       // the same map redrawn (a new language): keep the view where the reader left it
       const home = parseBox(model.focus) ?? next;
-      const moved = formatBox(next) !== formatBox(bounds);
+      const moved = fromWorld || formatBox(next) !== formatBox(bounds);
       bounds = next;
       focus = home;
       if (moved) {
@@ -477,14 +531,39 @@ export function createMapPane(stage: HTMLElement): MapPane {
       markPlaces();
       refreshBuildingCard();
     },
+    showWorld(view, lang) {
+      currentLang = lang;
+      const key = `${view.width} ${view.height} ${view.image ?? ''}`;
+      const same = key === worldKey;
+      worldKey = key;
+      forgetCity();
+      stage.classList.remove('placeholder');
+      stage.removeAttribute('data-i18n');
+      svg = drawWorld(view, lang);
+      stage.replaceChildren(svg);
+      pinScale = 0;
+      bounds = { x: 0, y: 0, w: view.width, h: view.height };
+      focus = bounds;
+      if (!same) {
+        const left = worldLeft?.key === key ? worldLeft : undefined;
+        pristine = left?.pristine ?? true;
+        state = left?.state ?? focusState(bounds, focus, aspect());
+      }
+      apply();
+    },
+    centerOn(x, y) {
+      if (worldKey === null) return;
+      pristine = false;
+      state = clampState(bounds, { cx: x, cy: y, zoom: Math.max(state.zoom, BURG_ZOOM) });
+      apply();
+    },
+    onPick(listener) {
+      pick = listener;
+    },
     message(text, key) {
+      leaveWorld();
       svg = undefined;
-      plans = undefined;
-      selectedBuilding = null;
-      districts = [];
-      selected = null;
-      hovered = null;
-      refreshCard();
+      forgetCity();
       stage.classList.add('placeholder');
       if (key === null) stage.removeAttribute('data-i18n');
       else stage.dataset.i18n = key;

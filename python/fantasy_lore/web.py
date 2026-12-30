@@ -23,7 +23,15 @@ from .enclave import EnclaveGenerator
 from .export import settlement_tree
 from .i18n import Language
 from .world_export import Step, world_steps
-from .world_run import Entry, Result, RunError, burg_page, burg_settlement, make_entries
+from .world_run import (
+    Entry,
+    Result,
+    RunError,
+    burg_id_of,
+    burg_page,
+    burg_settlement,
+    make_entries,
+)
 
 
 class RenderError(ValueError):
@@ -156,6 +164,32 @@ def load_world(files_json: str) -> int:
         raise RenderError(problems[0].removeprefix("Error: ") if problems else "no profile")
     _world = entries
     return len(entries)
+
+
+def set_world_profile(name: str, profile_json: str) -> None:
+    """Replace the profile of one burg of the loaded world (the page read the burg's city map).
+
+    ``name`` is the file name the burg's profile was loaded with and ``profile_json`` the new
+    profile, read as ``load_world`` reads one. The entry of the same burg id takes the new profile
+    and keeps its page name; the other burgs stay as they are, and the ties are planned from all
+    of them on the next page. Raises ``RenderError``, and changes nothing, when no world is
+    loaded, the profile is not valid or the world has no such burg.
+    """
+    global _world
+    if not _world:
+        raise RenderError("no world is loaded")
+    try:
+        profile = read_city_profile(profile_json, name)
+    except ProfileError as exc:
+        raise RenderError(f"{name}: {exc}") from exc
+    burg_id = burg_id_of(profile, Path(name), -1)
+    if all(entry.id != burg_id for entry in _world):
+        raise RenderError(f"the world has no burg with id {burg_id}")
+    # a new list: an export that is running keeps the profiles it started with
+    _world = [
+        Entry(entry.id, entry.stem, entry.source, profile) if entry.id == burg_id else entry
+        for entry in _world
+    ]
 
 
 def render_world(

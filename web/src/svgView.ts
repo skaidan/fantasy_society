@@ -11,6 +11,7 @@
 
 import { t, word, type Lang } from './i18n';
 import type { MapModel } from './mapModel';
+import type { BurgDot } from './worldMap';
 
 const NS = 'http://www.w3.org/2000/svg';
 /** Layers drawn twice, a wider line under (the casing: roads' edge, the shore of a river). */
@@ -120,5 +121,61 @@ export function drawMap(model: MapModel, lang: Lang, cityName: string): SVGSVGEl
     labels.append(text);
   }
   svg.append(labels);
+  return svg;
+}
+
+/** The world map: Azgaar's drawing (or a plain ground), the burgs and the chosen one. */
+export interface WorldView {
+  width: number;
+  height: number;
+  /** The address of the image of Azgaar's SVG; without it the dots are the map. */
+  image?: string;
+  dots: readonly BurgDot[];
+  /** The chosen burg. */
+  marker?: { x: number; y: number; name: string };
+}
+
+/**
+ * A pin stays the same size on screen at every zoom: the pane scales each `g.pin` from its
+ * `data-x` and `data-y`, so the shapes inside are in screen pixels.
+ */
+function pin(x: number, y: number, className: string): SVGElement {
+  return el('g', { class: `pin ${className}`, 'data-x': String(x), 'data-y': String(y) });
+}
+
+export function drawWorld(view: WorldView, lang: Lang): SVGSVGElement {
+  const size = { width: String(view.width), height: String(view.height) };
+  const svg = el('svg', {
+    viewBox: `0 0 ${view.width} ${view.height}`,
+    class: view.image === undefined ? 'world-map simple' : 'world-map',
+    role: 'img',
+    'aria-label':
+      view.marker === undefined
+        ? t(lang, 'worldMapTitle')
+        : t(lang, 'worldMapChosen', { name: view.marker.name }),
+    preserveAspectRatio: 'xMidYMid meet',
+  }) as SVGSVGElement;
+  svg.append(el('rect', { class: 'world-ground', ...size }));
+  // the file's SVG only ever as an image: it runs nothing and loads nothing
+  if (view.image !== undefined) svg.append(el('image', { href: view.image, ...size }));
+  for (const dot of view.dots) {
+    const node = pin(dot.x, dot.y, 'burg-pin');
+    node.append(
+      el('circle', {
+        class: dot.tone === null ? 'burg-dot' : `burg-dot tone-${dot.tone}`,
+        r: String((view.image === undefined ? 3.5 : 2.5) * (dot.capital ? 1.6 : 1)),
+      })
+    );
+    svg.append(node);
+  }
+  if (view.marker !== undefined) {
+    const node = pin(view.marker.x, view.marker.y, 'chosen-pin');
+    node.append(el('circle', { class: 'chosen-ring', r: '11' }));
+    node.append(el('circle', { class: 'chosen-dot', r: '4' }));
+    const label = el('text', { class: 'chosen-label', y: '-17' });
+    label.textContent = view.marker.name;
+    node.append(label);
+    svg.append(node);
+  }
   return svg;
 }

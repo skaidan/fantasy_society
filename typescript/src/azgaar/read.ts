@@ -146,6 +146,18 @@ function mapRecords(text: string): string[] {
   return content.split('\r\n');
 }
 
+/**
+ * The `<svg id="map">` record of a `.map` save: Azgaar's own drawing of the map, as text; or
+ * `undefined` for a JSON export and a `.map` without one. The text is as untrusted as the rest of
+ * the file: show it only as an image.
+ */
+export function mapSvgOf(input: string | Uint8Array): string | undefined {
+  const text = fileText(input);
+  if (text.trimStart().startsWith('{')) return undefined;
+  const record = mapRecords(text)[5]?.trim();
+  return record !== undefined && record.startsWith('<svg') ? record : undefined;
+}
+
 // ---------------------------------------------------------------------------------------------
 // versions
 

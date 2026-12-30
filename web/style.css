@@ -350,6 +350,95 @@ body:not([data-state='start']) .layout {
   stroke-width: 2px;
 }
 
+/* ---- the world map ---- */
+
+.map-view {
+  position: absolute;
+  top: 0.9rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  max-width: calc(100% - 11rem);
+  background: var(--sheet);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.map-view[hidden] {
+  display: none;
+}
+
+.map-view button {
+  min-height: 2.5rem;
+  padding: 0.2rem 0.8rem;
+  font: inherit;
+  line-height: 1.15;
+  color: var(--ink);
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+
+.map-view button + button {
+  border-left: 1px solid var(--rule);
+}
+
+.map-view button[aria-pressed='true'] {
+  color: var(--on-madder);
+  background: var(--madder);
+}
+
+.map-view button:focus-visible {
+  outline-offset: -3px;
+}
+
+.world-ground {
+  fill: var(--water);
+}
+
+.world-map.simple .world-ground {
+  fill: var(--land);
+}
+
+.burg-dot {
+  fill: var(--sheet);
+  stroke: var(--ink);
+  stroke-width: 1;
+}
+
+.burg-dot.tone-0 { fill: var(--tone-0); }
+.burg-dot.tone-1 { fill: var(--tone-1); }
+.burg-dot.tone-2 { fill: var(--tone-2); }
+.burg-dot.tone-3 { fill: var(--tone-3); }
+.burg-dot.tone-4 { fill: var(--tone-4); }
+.burg-dot.tone-5 { fill: var(--tone-5); }
+
+.chosen-ring {
+  fill: none;
+  stroke: var(--madder);
+  stroke-width: 3;
+}
+
+.chosen-dot {
+  fill: var(--madder);
+  stroke: var(--sheet);
+  stroke-width: 1.5;
+}
+
+.chosen-label {
+  fill: var(--ink);
+  font:
+    700 16px 'Alegreya',
+    Georgia,
+    serif;
+  text-anchor: middle;
+  paint-order: stroke;
+  stroke: var(--sheet);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+
 .map-tools {
   position: absolute;
   top: 0.9rem;
@@ -797,6 +886,35 @@ select[size] optgroup {
   display: none;
 }
 
+.burg-map {
+  flex-flow: row wrap;
+  flex-basis: 100%;
+  align-items: center;
+  gap: 0.25rem 0.8rem;
+  min-width: 0;
+}
+
+/* the hints of the report's head grow sideways in its row; these are lines under the field */
+.report-head .burg-map .hint {
+  flex: 0 0 100%;
+}
+
+.burg-map input {
+  max-width: 100%;
+}
+
+.report-head .burg-map p:empty {
+  display: none;
+}
+
+.burg-map p {
+  margin: 0;
+}
+
+.burg-map p.error {
+  color: var(--error-fg);
+}
+
 .world-link {
   display: flex;
   flex-wrap: wrap;
@@ -1118,6 +1236,18 @@ body.busy .loading {
 
   .lede {
     font-size: 1.3rem;
+  }
+
+  /* below the compass and the zoom buttons there is room for both words */
+  .map-view {
+    top: auto;
+    bottom: 0.9rem;
+    max-width: calc(100% - 1.8rem);
+    white-space: nowrap;
+  }
+
+  .map-view button {
+    min-height: 2.75rem;
   }
 
   .summary {

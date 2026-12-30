@@ -131,8 +131,20 @@ const EN = {
   worldExportSkipped: 'Done: {files} files in the zip; {skipped} burgs could not be made.',
   worldNoWorld: 'Choose a world file first.',
   worldNoBurgChosen: 'Choose a burg first.',
-  worldMapNote:
-    'A burg of a world has no map in this page. Open its map on watabou with the link next to the lore.',
+  worldMapNote: 'The map of the world appears here once you choose a world file.',
+  worldMapTitle: 'Map of the world',
+  worldMapChosen: 'Map of the world, with {name} marked',
+  mapViewLabel: 'Which map to show',
+  viewWorld: 'World map',
+  viewCity: 'City map',
+  worldHasMap: 'map loaded',
+  burgMapFile: 'Load its map (JSON)',
+  burgMapHint:
+    'Download the JSON from watabou (the link above), then load it here. The world stays loaded.',
+  burgMapLoaded: 'Map loaded. The lore now describes it.',
+  burgMapOtherName:
+    'Map loaded. The file is named "{file}", not "{burg}": the lore keeps the name and population of {burg}.',
+  burgMapFailed: 'This file is not a city or village map exported by watabou, so nothing changed',
   worldOpenCity: 'Open its city map on watabou',
   worldOpenVillage: 'Open its village map on watabou',
   worldOpenDwelling: 'Open its dwelling map on watabou',
@@ -272,8 +284,21 @@ const ES: Record<MessageKey, string> = {
   worldExportSkipped: 'Hecho: {files} archivos en el zip; {skipped} burgos no se pudieron hacer.',
   worldNoWorld: 'Elige primero un archivo de mundo.',
   worldNoBurgChosen: 'Elige primero un burgo.',
-  worldMapNote:
-    'Un burgo de un mundo no tiene mapa en esta página. Abre su mapa en watabou con el enlace junto al relato.',
+  worldMapNote: 'El mapa del mundo aparece aquí cuando eliges el archivo de un mundo.',
+  worldMapTitle: 'Mapa del mundo',
+  worldMapChosen: 'Mapa del mundo, con {name} marcado',
+  mapViewLabel: 'Qué mapa mostrar',
+  viewWorld: 'Mapa del mundo',
+  viewCity: 'Plano de la ciudad',
+  worldHasMap: 'con plano',
+  burgMapFile: 'Cargar su plano (JSON)',
+  burgMapHint:
+    'Descarga el JSON desde watabou (el enlace de arriba) y cárgalo aquí. El mundo sigue cargado.',
+  burgMapLoaded: 'Plano cargado. El relato ya lo describe.',
+  burgMapOtherName:
+    'Plano cargado. El archivo se llama «{file}», no «{burg}»: el relato conserva el nombre y la población de {burg}.',
+  burgMapFailed:
+    'Este archivo no es un plano de ciudad o pueblo exportado por watabou, así que no ha cambiado nada',
   worldOpenCity: 'Abrir su mapa de ciudad en watabou',
   worldOpenVillage: 'Abrir su mapa de aldea en watabou',
   worldOpenDwelling: 'Abrir su mapa de vivienda en watabou',

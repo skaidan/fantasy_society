@@ -5,7 +5,8 @@ import { contentArgument, contentChoices, type ContentVersions } from './content
 import { errorMessage, nameSlug, type World } from './lib';
 import { LANGS, t, type Lang, type MessageKey } from './i18n';
 import { buildMapModel } from './mapModel';
-import { startBridge, type BridgeMessage } from './bridge';
+import { burgMap, looksLikeCityExport, replaceProfile } from './burgMap';
+import { MAX_BYTES, startBridge, type BridgeMessage } from './bridge';
 import { createMapPane } from './mapPane';
 import { placesOfLore, planIndexOf, type PlanIndex } from './planCard';
 import {
@@ -41,6 +42,7 @@ import {
   type BurgItem,
   type StateItem,
 } from './worldList';
+import { burgDots, imageSvg, mapSize, nearestBurg, type BurgDot, type MapSize } from './worldMap';
 
 function byId<T extends HTMLElement>(id: string): T {
   const node = document.getElementById(id);
@@ -87,6 +89,11 @@ const els = {
   worldLinkRow: byId<HTMLElement>('world-link-row'),
   worldMapLink: byId<HTMLAnchorElement>('world-map-link'),
   worldLinkNote: byId<HTMLElement>('world-link-note'),
+  burgMapFile: byId<HTMLInputElement>('burg-map-file'),
+  burgMapStatus: byId<HTMLElement>('burg-map-status'),
+  mapView: byId<HTMLElement>('map-view'),
+  viewWorld: byId<HTMLButtonElement>('view-world'),
+  viewCity: byId<HTMLButtonElement>('view-city'),
   form: byId<HTMLFormElement>('form'),
   copyLink: byId<HTMLButtonElement>('copy-link'),
   print: byId<HTMLButtonElement>('print'),
@@ -126,8 +133,13 @@ const MIME: Record<Format, string> = {
 let source: { text: string; label: string; fromFile: boolean } | undefined;
 /** The last profile, kept so a change of language or players does not rebuild it. */
 let built: BuiltProfile | undefined;
+/** A city map that can be drawn; its plans are worked out the first time. */
+interface CityDrawing {
+  profile: BuiltProfile;
+  plans?: PlanIndex;
+}
 /** What is drawn on the map (a preview of the chosen map, or the generated one). */
-let shown: { profile: BuiltProfile; plans?: PlanIndex } | undefined;
+let shown: CityDrawing | undefined;
 /** The numbers the last report was made with, for the summary line (`extra`: a burg's kind and state). */
 let lastRun: { name: string; population: number; seed?: number; extra?: string[] } | undefined;
 let renderer: Renderer | undefined;
@@ -142,8 +154,29 @@ let ticket = 0;
 let mode: 'city' | 'world' = 'city';
 /** The world of the chosen file, its burgs and states, and whether Python has its profiles. */
 let loadedWorld:
-  | { world: World; filesJson: string; burgs: BurgItem[]; states: StateItem[]; inPython: boolean }
+  | {
+      world: World;
+      filesJson: string;
+      burgs: BurgItem[];
+      states: StateItem[];
+      inPython: boolean;
+      /** The world map: its size, its burgs and, of a `.map`, the address of its image. */
+      size: MapSize;
+      dots: BurgDot[];
+      image?: string;
+      /** The city maps the user loaded in this visit, by burg id. */
+      maps: Map<number, CityDrawing>;
+    }
   | undefined;
+/** Which map the pane shows for a burg that has its city map. */
+let worldView: 'world' | 'city' = 'world';
+/** What the line under "Load its map" says. */
+let burgMapLine:
+  | { kind: 'loaded'; file?: string; burg?: string }
+  | { kind: 'problem'; detail: string }
+  | undefined;
+/** The report of a burg chosen in the list waits a moment: the arrow keys pass many. */
+let reportTimer: number | undefined;
 /** What the world line says (a step, the summary or a refusal), so it can be said again in another language. */
 type WorldLine =
   | { kind: 'step'; step: WorldStep }
@@ -228,6 +261,7 @@ function applyLanguage(): void {
   fillContent();
   fillWorldPicker();
   sayWorld(worldLine);
+  sayBurgMap(burgMapLine);
   if (worldRun !== undefined && mode === 'world') showWorldLink();
   updateSummary();
 }
@@ -429,20 +463,23 @@ function profileOptions(): Parameters<typeof buildProfile>[1] {
   };
 }
 
-function drawShown(): void {
-  if (shown === undefined) return;
-  const { raw, profile } = shown.profile;
+function drawCity(drawing: CityDrawing): void {
+  const { raw, profile } = drawing.profile;
   // the buildings are classified once per profile, with the profile's own seed
-  if (shown.plans === undefined) {
+  if (drawing.plans === undefined) {
     try {
-      shown.plans = planIndexOf(raw, profile);
+      drawing.plans = planIndexOf(raw, profile);
     } catch {
       // a map whose buildings cannot be read still draws; it just has no cards
     }
   }
-  const model = buildMapModel(raw, profile.districts, shown.plans?.buildings);
+  const model = buildMapModel(raw, profile.districts, drawing.plans?.buildings);
   if (model.empty) mapPane.message(t(lang(), 'noMap'), 'noMap');
-  else mapPane.show(model, lang(), profile.name, shown.plans);
+  else mapPane.show(model, lang(), profile.name, drawing.plans);
+}
+
+function drawShown(): void {
+  if (shown !== undefined) drawCity(shown);
 }
 
 /** Draw the chosen map at once: drawing needs no Python, only the profile's district names. */
@@ -546,7 +583,7 @@ function refresh(): void {
   applyLanguage();
   readUrlFieldMessage();
   if (mode === 'world') {
-    showWorldMapNote();
+    showWorldPane();
     if (worldRun === undefined || renderer === undefined) return;
     ticket++;
     clearError();
@@ -737,7 +774,10 @@ function fillWorldBurgs(): void {
     for (const burg of group.burgs.slice(0, room)) {
       const option = document.createElement('option');
       option.value = String(burg.id);
-      option.textContent = burg.group === '' ? burg.name : `${burg.name} (${burg.group})`;
+      const label = burg.group === '' ? burg.name : `${burg.name} (${burg.group})`;
+      option.textContent = loadedWorld.maps.has(burg.id)
+        ? `${label} · ${t(lang(), 'worldHasMap')}`
+        : label;
       node.append(option);
     }
     room -= group.burgs.length;
@@ -852,9 +892,179 @@ function fillWorldPicker(): void {
   fillWorldBurgs();
 }
 
-/** The map pane of a world has no map: it says where the burg's map is. */
-function showWorldMapNote(): void {
-  mapPane.message(t(lang(), 'worldMapNote'), 'worldMapNote');
+/** The burg the map pane is about: the one chosen in the list, else the report's. */
+function paneBurgId(): number | undefined {
+  return chosenBurgId() ?? worldRun?.burgId;
+}
+
+/** The map pane of a world: the burg's city map when it has one and it is asked, else the world. */
+function showWorldPane(): void {
+  const world = loadedWorld;
+  const id = paneBurgId();
+  const city = id === undefined ? undefined : world?.maps.get(id);
+  const showCity = city !== undefined && worldView === 'city';
+  els.mapView.hidden = city === undefined;
+  els.viewWorld.setAttribute('aria-pressed', String(!showCity));
+  els.viewCity.setAttribute('aria-pressed', String(showCity));
+  if (world === undefined) {
+    mapPane.message(t(lang(), 'worldMapNote'), 'worldMapNote');
+  } else if (showCity) {
+    drawCity(city);
+  } else {
+    const dot = world.dots.find((entry) => entry.id === id);
+    const item = world.burgs.find((entry) => entry.id === id);
+    mapPane.showWorld(
+      {
+        ...world.size,
+        dots: world.dots,
+        ...(world.image === undefined ? {} : { image: world.image }),
+        ...(dot === undefined || item === undefined
+          ? {}
+          : { marker: { x: dot.x, y: dot.y, name: item.name } }),
+      },
+      lang()
+    );
+  }
+}
+
+/** Bring the burg of the pane to the middle of the world map (nothing on a city map). */
+function centerBurg(): void {
+  const id = paneBurgId();
+  const dot = loadedWorld?.dots.find((entry) => entry.id === id);
+  if (dot !== undefined) mapPane.centerOn(dot.x, dot.y);
+}
+
+/** A burg was chosen (in the list or on the world map): show it; the world stays as it is. */
+function chooseBurg(): void {
+  const id = chosenBurgId();
+  if (loadedWorld === undefined || id === undefined) return;
+  sayBurgMap(undefined);
+  mapPane.setPlaces(new Map());
+  worldView = loadedWorld.maps.has(id) ? 'city' : 'world';
+  showWorldPane();
+  centerBurg();
+  window.clearTimeout(reportTimer);
+  // once there is a report, it follows the burg
+  if (worldRun !== undefined) reportTimer = window.setTimeout(() => showBurgReport(id), 200);
+}
+
+/** A click on the world map chooses the nearest burg the state filter shows. */
+function pickBurg(x: number, y: number, unitsPerPixel: number): void {
+  if (mode !== 'world' || loadedWorld === undefined) return;
+  const stateId = chosenStateId();
+  const allowed = filterBurgs(loadedWorld.burgs, stateId === undefined ? {} : { stateId });
+  const id = nearestBurg(
+    loadedWorld.dots,
+    x,
+    y,
+    18 * unitsPerPixel,
+    new Set(allowed.map((burg) => burg.id))
+  );
+  if (id === undefined) return;
+  // the list must hold it: a search that leaves it out is cleared, and so is its cap
+  const found = filterBurgs(loadedWorld.burgs, { query: els.worldSearch.value });
+  if (!found.some((burg) => burg.id === id)) els.worldSearch.value = '';
+  fillWorldBurgs();
+  if (!Array.from(els.worldBurg.options).some((option) => option.value === String(id))) {
+    els.worldSearch.value = String(id);
+    fillWorldBurgs();
+  }
+  els.worldBurg.value = String(id);
+  chooseBurg();
+  syncShare();
+}
+
+/** The report of another burg of the loaded world, in place of the one shown. */
+function showBurgReport(burgId: number): void {
+  const item = loadedWorld?.burgs.find((entry) => entry.id === burgId);
+  if (item === undefined || renderer === undefined || mode !== 'world') return;
+  ticket++;
+  clearError();
+  worldRun = { burgId, stem: `${burgId}-${nameSlug(item.name)}` };
+  lastRun = {
+    name: item.name,
+    population: item.people,
+    extra: [item.group, item.stateName ?? ''],
+  };
+  updateSummary();
+  try {
+    showWorldReport();
+  } catch (error) {
+    fail(pythonMessage(error));
+  }
+}
+
+/** Say what became of the city map the user loaded. */
+function sayBurgMap(line: typeof burgMapLine): void {
+  burgMapLine = line;
+  const current = lang();
+  els.burgMapStatus.classList.toggle('error', line?.kind === 'problem');
+  els.burgMapStatus.textContent =
+    line === undefined
+      ? ''
+      : line.kind === 'problem'
+        ? `${t(current, 'burgMapFailed')}: ${line.detail}`
+        : line.file === undefined
+          ? t(current, 'burgMapLoaded')
+          : t(current, 'burgMapOtherName', { file: line.file, burg: line.burg ?? '' });
+}
+
+/** Read the watabou export of the report's burg: its map, its profile and a new report. */
+async function loadBurgMap(file: File): Promise<void> {
+  const world = loadedWorld;
+  const burgId = worldRun?.burgId;
+  const burg = world?.world.burgs.find((entry) => entry.id === burgId);
+  if (world === undefined || burg === undefined) return;
+  clearError();
+  sayBurgMap(undefined);
+  try {
+    if (file.size > MAX_BYTES) throw new Error(`> ${MAX_BYTES / 1024 / 1024} MB`);
+    const map = burgMap(world.world, burg, await file.text(), file.name);
+    const filesJson = replaceProfile(world.filesJson, map.fileName, map.built.profileJson);
+    const python = await ensureRenderer();
+    if (loadedWorld !== world) return;
+    if (!world.inPython) {
+      python.loadWorld(world.filesJson);
+      world.inPython = true;
+    }
+    python.setWorldProfile(map.fileName, map.built.profileJson);
+    world.filesJson = filesJson;
+    world.maps.set(burg.id, { profile: map.built });
+    fillWorldBurgs();
+    // the user may have gone on to another burg while this one was read
+    if (worldRun?.burgId !== burg.id) return;
+    worldView = 'city';
+    showBurgReport(burg.id);
+    sayBurgMap(
+      map.otherName === undefined
+        ? { kind: 'loaded' }
+        : { kind: 'loaded', file: map.otherName, burg: map.built.profile.name }
+    );
+  } catch (error) {
+    sayBurgMap({ kind: 'problem', detail: pythonMessage(error) });
+  }
+}
+
+/** A file dropped on a world: a watabou export is the map of the report's burg. */
+async function dropOnWorld(file: File): Promise<void> {
+  if (worldRun !== undefined && /\.json$/i.test(file.name)) {
+    if (looksLikeCityExport(await file.slice(0, 300).text())) {
+      await loadBurgMap(file);
+      return;
+    }
+  }
+  await readWorldFile(file);
+}
+
+/** Forget the loaded world and free its image. */
+function dropWorld(): void {
+  if (loadedWorld?.image !== undefined) URL.revokeObjectURL(loadedWorld.image);
+  loadedWorld = undefined;
+  worldRun = undefined;
+  worldView = 'world';
+  window.clearTimeout(reportTimer);
+  sayBurgMap(undefined);
+  mapPane.setPlaces(new Map());
 }
 
 function setMode(next: 'city' | 'world'): void {
@@ -877,8 +1087,13 @@ function setMode(next: 'city' | 'world'): void {
   built = undefined;
   worldRun = undefined;
   lastRun = undefined;
+  window.clearTimeout(reportTimer);
+  sayBurgMap(undefined);
+  mapPane.setPlaces(new Map());
+  els.mapView.hidden = true;
   if (next === 'world') {
-    showWorldMapNote();
+    showWorldPane();
+    centerBurg();
   } else if (shown !== undefined) {
     drawShown();
   } else {
@@ -890,8 +1105,8 @@ async function readWorldFile(file: File): Promise<void> {
   const mine = ++ticket;
   clearError();
   if (worldExporting !== undefined) worldExporting.cancelled = true; // it was the old world's
-  loadedWorld = undefined;
-  worldRun = undefined;
+  dropWorld();
+  showWorldPane();
   els.worldPicker.hidden = true;
   els.worldNotes.hidden = true;
   setState('start');
@@ -900,14 +1115,28 @@ async function readWorldFile(file: File): Promise<void> {
   try {
     const bytes = new Uint8Array(await file.arrayBuffer());
     if (mine !== ticket) return;
-    const { world, filesJson } = await loadWorldBytes(bytes, async (step) => {
+    const { world, filesJson, svg } = await loadWorldBytes(bytes, async (step) => {
       if (mine !== ticket) return;
       sayWorld({ kind: 'step', step });
       await frame();
     });
     if (mine !== ticket) return;
     const burgs = burgItems(world);
-    loadedWorld = { world, filesJson, burgs, states: stateItems(burgs), inPython: false };
+    const size = mapSize(world);
+    const drawing = svg === undefined ? undefined : imageSvg(svg, size);
+    loadedWorld = {
+      world,
+      filesJson,
+      burgs,
+      states: stateItems(burgs),
+      inPython: false,
+      size,
+      dots: burgDots(world),
+      maps: new Map(),
+      ...(drawing === undefined
+        ? {}
+        : { image: URL.createObjectURL(new Blob([drawing], { type: 'image/svg+xml' })) }),
+    };
     els.worldNotes.replaceChildren(
       ...world.warnings.map((warning) => {
         const item = document.createElement('li');
@@ -922,6 +1151,8 @@ async function readWorldFile(file: File): Promise<void> {
     fillWorldPicker();
     applyPendingBurg();
     els.worldPicker.hidden = false;
+    showWorldPane();
+    centerBurg();
     sayWorld({ kind: 'loaded' });
     // Python can start now, while the person looks for a burg
     void ensureRenderer().then(
@@ -977,7 +1208,12 @@ function showWorldLink(): void {
 function showWorldReport(): void {
   els.report.srcdoc = styleReport(worldReportView(renderWorld('html')));
   els.report.hidden = false;
-  showWorldMapNote();
+  showWorldPane();
+  mapPane.setPlaces(
+    worldRun !== undefined && loadedWorld?.maps.has(worldRun.burgId) === true
+      ? placesOfLore(renderWorld('json'))
+      : new Map()
+  );
   showWorldLink();
   for (const button of Object.values(els.downloads)) button.disabled = false;
 }
@@ -1014,8 +1250,11 @@ async function generateWorld(): Promise<void> {
       python.loadWorld(loadedWorld.filesJson);
       loadedWorld.inPython = true;
     }
+    window.clearTimeout(reportTimer);
     worldRun = { burgId, stem: `${burgId}-${nameSlug(item.name)}` };
+    worldView = loadedWorld.maps.has(burgId) ? 'city' : 'world';
     showWorldReport();
+    centerBurg();
     setState('done');
     say('ready');
   } catch (error) {
@@ -1203,7 +1442,8 @@ async function restoreChoices(): Promise<void> {
 function listenToPrint(): void {
   window.addEventListener('beforeprint', () => {
     const done = document.body.dataset.state === 'done';
-    buildPrintSheet(els.map, done ? els.report.srcdoc : '', mode === 'city');
+    // the sheet has the map the pane shows
+    buildPrintSheet(els.map, done ? els.report.srcdoc : '', true);
   });
   window.addEventListener('afterprint', removePrintSheet);
   els.print.addEventListener('click', () => window.print());
@@ -1232,6 +1472,22 @@ function start(): void {
   });
   els.worldState.addEventListener('change', fillWorldBurgs);
   els.worldSearch.addEventListener('input', fillWorldBurgs);
+  els.worldBurg.addEventListener('change', chooseBurg);
+  mapPane.onPick(pickBurg);
+  els.burgMapFile.addEventListener('change', () => {
+    const file = els.burgMapFile.files?.[0];
+    // so that the same file can be chosen again
+    if (file !== undefined) void loadBurgMap(file).then(() => (els.burgMapFile.value = ''));
+  });
+  for (const [button, view] of [
+    [els.viewWorld, 'world'],
+    [els.viewCity, 'city'],
+  ] as const) {
+    button.addEventListener('click', () => {
+      worldView = view;
+      showWorldPane();
+    });
+  }
   els.edit.addEventListener('click', () => {
     setEditing(!isEditing());
     if (isEditing()) els.name.focus();
@@ -1269,7 +1525,7 @@ function start(): void {
     event.preventDefault();
     const file = event.dataTransfer?.files[0];
     if (file === undefined) return;
-    void (mode === 'world' ? readWorldFile(file) : readFile(file));
+    void (mode === 'world' ? dropOnWorld(file) : readFile(file));
   });
 
   // the list of versions comes from Python: start it now, Generate waits for the same promise

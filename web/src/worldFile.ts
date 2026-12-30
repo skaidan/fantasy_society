@@ -12,6 +12,7 @@
 import {
   AzgaarFormatError,
   errorMessage,
+  mapSvgOf,
   MAX_WORLD_BYTES,
   profileStem,
   readWorld,
@@ -41,6 +42,8 @@ export interface LoadedWorld {
   world: World;
   /** `[{name, profile}]` as JSON: what `fantasy_lore.web.load_world` takes. */
   filesJson: string;
+  /** Azgaar's drawing of the map, of a `.map` only. Untrusted: show it only as an image. */
+  svg?: string;
 }
 
 const isGzip = (bytes: Uint8Array): boolean =>
@@ -76,8 +79,8 @@ export async function gunzip(bytes: Uint8Array): Promise<Uint8Array> {
   return out;
 }
 
-/** The world of the bytes of a file; refuses what is not an Azgaar export. */
-export async function readWorldBytes(bytes: Uint8Array): Promise<World> {
+/** The bytes of the file, unpacked when it is a gzip; refuses what is too large. */
+async function unpack(bytes: Uint8Array): Promise<Uint8Array> {
   if (bytes.length > MAX_WORLD_BYTES) {
     throw new WorldFileError(
       'tooBig',
@@ -93,6 +96,11 @@ export async function readWorldBytes(bytes: Uint8Array): Promise<World> {
       throw new WorldFileError('notAzgaar', 'the gzip file cannot be read');
     }
   }
+  return data;
+}
+
+/** The world of unpacked bytes. */
+function worldOf(data: Uint8Array): World {
   let world: World;
   try {
     world = readWorld(data);
@@ -104,6 +112,11 @@ export async function readWorldBytes(bytes: Uint8Array): Promise<World> {
     throw new WorldFileError('noBurgs', 'the file has no burgs');
   }
   return world;
+}
+
+/** The world of the bytes of a file; refuses what is not an Azgaar export. */
+export async function readWorldBytes(bytes: Uint8Array): Promise<World> {
+  return worldOf(await unpack(bytes));
 }
 
 /** The profile files of every burg of a world, as the JSON of `fantasy_lore.web.load_world`. */
@@ -132,6 +145,12 @@ export async function loadWorldBytes(
   onStep: (step: WorldStep) => void | Promise<void> = () => undefined
 ): Promise<LoadedWorld> {
   await onStep({ step: 'parsing' });
-  const world = await readWorldBytes(bytes);
-  return { world, filesJson: await worldFilesJson(world, onStep) };
+  const data = await unpack(bytes);
+  const world = worldOf(data);
+  const svg = mapSvgOf(data);
+  return {
+    world,
+    filesJson: await worldFilesJson(world, onStep),
+    ...(svg === undefined ? {} : { svg }),
+  };
 }
